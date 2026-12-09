@@ -19,6 +19,10 @@ RODZAJE = {
     "book": "ksiega", "part": "czesc", "titl": "tytul", "chpt": "rozdzial",
     "bran": "dzial", "schp": "oddzial", "pass": "fragment",
 }
+# Ustep w artykule bywa oznaczony jako unit_pass ("arti_5-pass_1", naglowek "1."), nie unit_para:
+# traktujemy go jak ustep (id "arti_5-para_1"). Fragmenty obwieszczenia (pass_ poza artykulem, np. KC)
+# nie maja przodka arti_ i zostaja fragmentami.
+USTEP_PASS_RE = re.compile(r"(arti_[^-]+)-pass_")
 ELI_RE = re.compile(r"/eli/acts/(DU|MP)/(\d{4})/(\d+)")
 # art. 12, art. 12a, art. 649^1 (indeks gorny zapisujemy jako ^), z opcjonalnym ust./§/pkt/lit.
 REF_RE = re.compile(
@@ -54,8 +58,13 @@ OGON_AKTU_RE = re.compile(
     r"\s(?:ustawy|ustawie|ustawą|kodeksu|rozporządzenia|dekretu|tego\s+kodeksu|tej\s+ustawy|w\s+brzmieniu\s+nadanym)\b")
 
 
-def _obce_w_tekscie(tekst: str, m: re.Match) -> bool:
-    """Odeslanie, po ktorym w tym samym zdaniu pada wskazanie innego aktu albo ktore stoi po "otrzymuja sankcje:"."""
+def _obce_w_tekscie(tekst: str, m: re.Match, tylko_ogon: bool = False) -> bool:
+    """Odeslanie, po ktorym w tym samym zdaniu pada wskazanie innego aktu albo ktore stoi po "otrzymuja sankcje:".
+
+    tylko_ogon: sprawdza wylacznie wskazanie aktu po odeslaniu (fragmenty obwieszczenia, w ktorych
+    "Dz. U." wystepuje w kazdym wierszu wykazu zmieniajacych ustaw)."""
+    if tylko_ogon:
+        return bool(OGON_AKTU_RE.match(tekst[m.end():m.end() + 700]))
     s = SANKCJE_RE.search(tekst)
     if s and s.start() < m.start():
         return True
@@ -118,7 +127,10 @@ class Parser(HTMLParser):
             self.bez_id.append(m[1])
         if m and not self.cytat and a.get("id"):
             rodzaj = RODZAJE.get(m[1], m[1])
-            jednostka = {"id": a["id"], "rodzaj": rodzaj, "tekst": ""}
+            jid = USTEP_PASS_RE.sub(r"\g<1>-para_", a["id"])  # ustep w artykule zapisany jako pass_
+            if m[1] == "pass" and jid != a["id"]:
+                rodzaj = "ust"
+            jednostka = {"id": jid, "rodzaj": rodzaj, "tekst": ""}
             self.jednostki.append(jednostka)
         self.stos.append(jednostka)
 
@@ -220,8 +232,8 @@ def parsuj(sciezka: str) -> dict:
         for m in REF_RE.finditer(tekst):
             if m["dalej"]:
                 continue  # odeslanie do innego aktu; cel bierzemy z pro-lexlink
-            # fragmenty obwieszczenia (pass_) zostaja jak byly: wynik KC (102 odeslania) jest wymogiem
-            if not j["id"].startswith("pass_") and _obce_w_tekscie(tekst, m):
+            # fragmenty obwieszczenia (pass_): tylko wskazanie aktu po odeslaniu ("art. 16 i art. 26 ustawy z dnia ...")
+            if _obce_w_tekscie(tekst, m, tylko_ogon=j["id"].startswith("pass_")):
                 obce.append({"z": j["id"], "art": m["art"], "ust": m["ust"], "pkt": m["pkt"], "lit": m["lit"],
                               "tekst": m[0].strip(), "cel": cel})
                 continue
@@ -232,7 +244,7 @@ def parsuj(sciezka: str) -> dict:
             })
         # kolejne artykuly z wyliczen i zakresow: "art. 5 i 6", "art. 415-417", "art. 1, 3 oraz 7"
         for m in LISTA_RE.finditer(tekst):
-            if m["dalej"] or (not j["id"].startswith("pass_") and _obce_w_tekscie(tekst, m)):
+            if m["dalej"] or _obce_w_tekscie(tekst, m, tylko_ogon=j["id"].startswith("pass_")):
                 continue
             for n in NUM_RE.findall(m["reszta"]):
                 dodaj({"z": j["id"], "art": n, "ust": None, "pkt": None, "lit": None,
