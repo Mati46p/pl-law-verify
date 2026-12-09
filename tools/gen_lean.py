@@ -117,7 +117,13 @@ def generuj_pelny(html: str, eli: str, title: str) -> tuple[str, int, int, list[
     adresy = [None] * len(numery)
     for a, n in numery.items():
         adresy[n] = tekst_adresu(a)
-    units = [f"⟨{numery[a]}, .{a[-1][0]}⟩" for a in sorted(istniejace)]
+    # kolejnosc jednostek, odesłan i uchylonych jest nieistotna dla znaczenia aktu; zapisujemy je rosnaco
+    # po numerze adresu (odeslania po `dst`), zeby jadro sprawdzalo przynaleznosc jednym przebiegiem
+    # (`memCheck`/`noneIn` w Basic.lean) zamiast O(odeslania * jednostki)
+    units = [f"⟨{numery[a]}, .{a[-1][0]}⟩" for a in sorted(istniejace, key=numery.__getitem__)]
+    dobre.sort(key=lambda p: p[1])
+    zle.sort(key=lambda p: p[1])
+    martwe_ref.sort(key=lambda p: p[1])
 
     l = [
         "import PlLaw.Basic", "", "set_option maxRecDepth 1000000",
@@ -133,13 +139,13 @@ def generuj_pelny(html: str, eli: str, title: str) -> tuple[str, int, int, list[
         "  addrs := #[" + ", ".join(lean_str(x) for x in adresy) + "]",
         "  units := [" + ", ".join(units) + "]",
         "  refs := [" + ", ".join(f"⟨{s}, {d}⟩" for s, d, _ in dobre) + "]",
-        "  repealed := [" + ", ".join(str(numery[a]) for a in sorted(martwe)) + "]",
+        "  repealed := [" + ", ".join(str(n) for n in sorted(numery[a] for a in martwe)) + "]",
         "",
         "/-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/",
-        "theorem refs_valid : act.refsValid := by decide +kernel",
+        "theorem refs_valid : act.refsValid := Act.refsValid_of_check act (by decide +kernel)",
         "",
         "/-- Odesłania z `act.refs` nie wskazują jednostek uchylonych (te są w `deadFaults`). -/",
-        "theorem refs_live_except_faults : act.refsLive := by decide +kernel",
+        "theorem refs_live_except_faults : act.refsLive :=\n  Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)",
         "",
         "/-- Adres każdej jednostki z osobna, w kolejności tekstu. -/",
         "def own : List Nat := [" + ", ".join(str(numery[a]) for a in wlasne) + "]",
@@ -158,13 +164,13 @@ def generuj_pelny(html: str, eli: str, title: str) -> tuple[str, int, int, list[
         l.append(f"-- usterka: {bezpieczny_komentarz(adresy[s])} -> {bezpieczny_komentarz(t)}")
     l += [
         "",
-        "theorem faults_broken : ∀ r ∈ faults, act.broken r := by decide +kernel",
+        "theorem faults_broken : ∀ r ∈ faults, act.broken r :=\n  Act.broken_of_check act faults (by decide +kernel) (by decide +kernel) (by decide +kernel)",
         "",
         "/-- Odesłania do jednostek, które istnieją, ale są uchylone. -/",
         "def deadFaults : List Ref := [" + ", ".join(f"⟨{s}, {d}⟩" for s, d, _ in martwe_ref) + "]",
         *[f"-- uchylone: {bezpieczny_komentarz(adresy[s])} -> {bezpieczny_komentarz(t)}" for s, d, t in martwe_ref],
         "",
-        "theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r := by decide +kernel",
+        "theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r :=\n  Act.deadRef_of_check act deadFaults (by decide +kernel) (by decide +kernel)",
         "",
         f"end PlLaw.Acts.{nazwa}",
         "",
