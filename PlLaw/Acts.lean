@@ -1,0 +1,32 @@
+import PlLaw.Acts.DU_1957_173
+import PlLaw.Acts.DU_1960_297
+import PlLaw.Acts.DU_1964_60
+import PlLaw.Acts.DU_1990_126
+import PlLaw.Acts.DU_1990_191
+import PlLaw.Acts.DU_1990_256
+import PlLaw.Acts.DU_1990_540
+import PlLaw.Acts.DU_1992_74
+import PlLaw.Acts.DU_1996_409
+import PlLaw.Acts.DU_1997_163
+import PlLaw.Acts.DU_1997_255
+import PlLaw.Acts.DU_1997_554
+import PlLaw.Acts.DU_1997_733
+import PlLaw.Acts.DU_1997_1083
+import PlLaw.Acts.DU_1998_758
+import PlLaw.Acts.DU_2001_969
+import PlLaw.Acts.DU_2002_1033
+import PlLaw.Acts.DU_2002_1803
+import PlLaw.Acts.DU_2003_845
+import PlLaw.Acts.DU_2003_1864
+import PlLaw.Acts.DU_2004_632
+import PlLaw.Acts.DU_2004_1695
+import PlLaw.Acts.DU_2004_2783
+import PlLaw.Acts.DU_2004_2785
+import PlLaw.Acts.DU_2005_64
+import PlLaw.Acts.DU_2005_1315
+import PlLaw.Acts.DU_2005_1439
+import PlLaw.Acts.DU_2006_1538
+import PlLaw.Acts.DU_2006_1827
+import PlLaw.Acts.DU_2024_1061
+
+/-! Wszystkie akty (wygenerowane przez tools/build_all.py, nie edytuj) -/
