@@ -21,3 +21,14 @@ API Sejmu ELI (`https://api.sejm.gov.pl/eli`): lista aktów per rok, status (`ob
 
 - Tekst jednolity bywa nieaktualny względem nowelizacji; stan „na dziś” może wymagać składania zmian.
 - API daje tekst w HTML/PDF, nie w strukturze; parser jest główną pracą.
+
+## Uruchomienie
+
+Wymagane: Python 3.11+ i [elan](https://github.com/leanprover/elan).
+
+```
+./run.sh --offline     # Linux/macOS
+./run.ps1 --offline    # Windows (PowerShell 7+)
+```
+
+Przebieg generuje Lean z tekstu aktu, buduje projekt (`lake build`), liczy graf odesłań i zapisuje `results/meta.json`. Flaga `--fresh` pobiera najpierw akty z API Sejmu. Szczegóły: [REPRODUCE.md](REPRODUCE.md). Licencja: MIT.

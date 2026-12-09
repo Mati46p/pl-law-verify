@@ -1,5 +1,6 @@
 fetch.log
-samples/
 __pycache__/
 data/html/
 .lake/
+samples/*.usterki.json
+results/meta.json
