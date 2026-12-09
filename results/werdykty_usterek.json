@@ -1,0 +1,162 @@
+[
+ {
+  "stem": "2001_1382",
+  "przepis": "art. 2",
+  "odeslanie": "art. 30 ust. 5",
+  "werdykt": "błąd parsera",
+  "typ": "obcy_akt_zmieniany",
+  "uwaga": "lista odesłań w przepisach wprowadzających; art. 30 nie istnieje w tym akcie"
+ },
+ {
+  "stem": "2004_1291",
+  "przepis": "art. 2 pkt 3 lit. b",
+  "odeslanie": "art. 87",
+  "werdykt": "błąd parsera",
+  "typ": "traktat_lub_akt_ue",
+  "uwaga": "art. 87 i 88 Traktatu WE"
+ },
+ {
+  "stem": "2004_1546",
+  "przepis": "art. 102 ust. 1",
+  "odeslanie": "art. 89 ust. 1a",
+  "werdykt": "błąd parsera",
+  "typ": "obcy_akt_nazwany",
+  "uwaga": "art. 89 ust. 1a prawa o publicznym obrocie papierami wartościowymi"
+ },
+ {
+  "stem": "1998_717",
+  "przepis": "art. 3",
+  "odeslanie": "art. 509",
+  "werdykt": "błąd parsera",
+  "typ": "obcy_akt_nazwany",
+  "uwaga": "Kodeks postępowania w sprawach o wykroczenia / karnego"
+ },
+ {
+  "stem": "2002_1661",
+  "przepis": "art. 16 ust. 1 pkt 9",
+  "odeslanie": "art. 258 (z: art. 256-258)",
+  "werdykt": "błąd parsera",
+  "typ": "obcy_akt_nazwany",
+  "uwaga": "Kodeks karny; zakres art. 256-258"
+ },
+ {
+  "stem": "1997_557",
+  "przepis": "art. 50 ust. 1",
+  "odeslanie": "art. 24 § 2",
+  "werdykt": "błąd parsera",
+  "typ": "paragraf",
+  "uwaga": "art. 24 § 2 w KKW; § nie są jednostkami, art. 24 istnieje"
+ },
+ {
+  "stem": "2003_507",
+  "przepis": "art. 1",
+  "odeslanie": "art. 90 ust. 3",
+  "werdykt": "błąd parsera",
+  "typ": "obcy_akt_nazwany",
+  "uwaga": "Konstytucja RP"
+ },
+ {
+  "stem": "1964_276",
+  "przepis": "art. 16 pkt 2",
+  "odeslanie": "art. 60",
+  "werdykt": "błąd parsera",
+  "typ": "obcy_akt_nazwany",
+  "uwaga": "Prawo o stowarzyszeniach z 1932 r."
+ },
+ {
+  "stem": "2002_1661",
+  "przepis": "art. 16 ust. 1 pkt 3",
+  "odeslanie": "art. 228",
+  "werdykt": "błąd parsera",
+  "typ": "obcy_akt_nazwany",
+  "uwaga": "Kodeks karny; zakres art. 228-230"
+ },
+ {
+  "stem": "2008_894",
+  "przepis": "art. 5 ust. 8",
+  "odeslanie": "art. 76a",
+  "werdykt": "błąd parsera",
+  "typ": "obcy_akt_nazwany",
+  "uwaga": "Ordynacja podatkowa"
+ },
+ {
+  "stem": "2010_963",
+  "przepis": "art. 8",
+  "odeslanie": "art. 97 § 1 pkt 1",
+  "werdykt": "błąd parsera",
+  "typ": "obcy_akt_nazwany",
+  "uwaga": "Kodeks postępowania administracyjnego"
+ },
+ {
+  "stem": "1997_557",
+  "przepis": "art. 205",
+  "odeslanie": "art. 180",
+  "werdykt": "błąd parsera",
+  "typ": "cel_istnieje_w_html",
+  "uwaga": "art. 180-195 w KKW; art. 180 jest w HTML, adres nie rozpoznany (do weryfikacji przyczyny)"
+ },
+ {
+  "stem": "1997_557",
+  "przepis": "art. 95 ust. 4",
+  "odeslanie": "art. 96",
+  "werdykt": "błąd parsera",
+  "typ": "cel_istnieje_w_html",
+  "uwaga": "art. 96 w KKW istnieje w HTML (do weryfikacji przyczyny)"
+ },
+ {
+  "stem": "2008_1546",
+  "przepis": "art. 5",
+  "odeslanie": "art. 45 ust. 2 pkt 1",
+  "werdykt": "błąd parsera",
+  "typ": "obcy_akt_zmieniany",
+  "uwaga": "ustawy, o której mowa w art. 1"
+ },
+ {
+  "stem": "1997_557",
+  "przepis": "art. 45 ust. 2",
+  "odeslanie": "art. 63 (z: art. 60, 62 i 63)",
+  "werdykt": "błąd parsera",
+  "typ": "lista_po_nazwie_aktu",
+  "uwaga": "art. 60, 62 i 63 kontynuują wyliczenie po Kodeksie karnym"
+ },
+ {
+  "stem": "1964_94",
+  "przepis": "art. i",
+  "odeslanie": "art. 1088 (z: art. 1058-1088)",
+  "werdykt": "błąd parsera",
+  "typ": "obcy_akt_zmieniany",
+  "uwaga": "przepisy wprowadzające: art. 160-167, 1058-1088 dotyczą wprowadzanego kodeksu"
+ },
+ {
+  "stem": "1998_887",
+  "przepis": "art. 31",
+  "odeslanie": "art. 74 § 1 pkt 1",
+  "werdykt": "błąd parsera",
+  "typ": "paragraf_lub_obcy_akt",
+  "uwaga": "wyliczenie z § (art. 74 § 1 pkt 1), akt nieustalony"
+ },
+ {
+  "stem": "1999_688",
+  "przepis": "art. 1",
+  "odeslanie": "art. 118 ust. 2",
+  "werdykt": "błąd parsera",
+  "typ": "obcy_akt_nazwany",
+  "uwaga": "Konstytucja RP"
+ },
+ {
+  "stem": "2001_1085",
+  "przepis": "art. 4 ust. 4 pkt 1",
+  "odeslanie": "art. 62b",
+  "werdykt": "błąd parsera",
+  "typ": "obcy_akt_zmieniany",
+  "uwaga": "tekst nowelizacji cudzego artykułu (art. 45 pkt 15 ... dotyczącym art. 62b)"
+ },
+ {
+  "stem": "2009_286",
+  "przepis": "art. 7",
+  "odeslanie": "art. 68 ust. 6a",
+  "werdykt": "błąd parsera",
+  "typ": "obcy_akt_zmieniany",
+  "uwaga": "ustawy, o której mowa w art. 1"
+ }
+]
