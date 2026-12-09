@@ -1,0 +1,94 @@
+"""Generuje PlLaw/ExtActs/DU_RRRR_POZ.lean (odeslania zewnetrzne + status celow) i results/ext_faults.json.
+
+Uzycie: python tools/gen_ext_lean.py [--dane KATALOG_DATA]
+Akty: samples/2024_1061.html (Kodeks cywilny) i data/html/*.html (katalog danych z --dane / ext_refs).
+
+Dla kazdego aktu: `status` (tabela celow; cel nieznany = nieznany), `okRefs` (odeslania bez usterki),
+`faults` (cel uchylony albo nieistniejacy), twierdzenia `ext_ok_except_faults` i `ext_faults_broken`
+sprawdzane przez `decide +kernel`. `src` = numer jednostki w kolejnosci tekstu (parse_act).
+Odeslania bez ustalonego celu (dst = null) nie wchodza do Leana, zostaja w ext_refs.py.
+"""
+import argparse
+import json
+import pathlib
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import ext_refs  # noqa: E402
+
+KORZEN = pathlib.Path(__file__).resolve().parent.parent
+LEAN_STATUS = {ext_refs.OBOWIAZUJACY: ".obowiazujacy", ext_refs.UCHYLONY: ".uchylony",
+               ext_refs.NIE_ISTNIEJE: ".nieIstnieje"}
+USTERKA = (ext_refs.UCHYLONY, ext_refs.NIE_ISTNIEJE)
+
+
+def s(x: str) -> str:
+    return '"' + x.replace("\\", "\\\\").replace('"', '\\"') + '"'
+
+
+def generuj(eli: str, odesl: list[dict]) -> tuple[str, list[dict]]:
+    nazwa = eli.replace("/", "_")
+    z_celem = list(dict.fromkeys((r["src_nr"], r["dst"]) for r in odesl if r["dst"]))
+    stat = {r["dst"]: r["status"] for r in odesl if r["dst"]}
+    usterki = {(sn, d) for sn, d in z_celem if stat[d] in USTERKA}
+    ok = [(sn, d) for sn, d in z_celem if (sn, d) not in usterki]
+    zle = [(sn, d) for sn, d in z_celem if (sn, d) in usterki]
+    ref = lambda l: "[" + ", ".join(f"⟨{sn}, {s(d)}⟩" for sn, d in l) + "]"
+    tab = "".join(f"  | {s(d)} => {LEAN_STATUS[st]}\n" for d, st in sorted(stat.items()) if st in LEAN_STATUS)
+    tekst = f"""import PlLaw.Ext
+
+/-! {eli}: odesłania zewnętrzne i status celów (wygenerowane przez tools/gen_ext_lean.py, nie edytuj) -/
+
+namespace PlLaw.ExtActs.{nazwa}
+open PlLaw
+
+/-- Status celu odesłania; cel spoza tabeli to `nieznany` (brak w danych). -/
+def status : String → Status
+{tab}  | _ => .nieznany
+
+/-- Odesłania zewnętrzne bez usterki (`src` = numer jednostki w kolejności tekstu). -/
+def okRefs : List ExtRef := {ref(ok)}
+
+/-- Odesłania do aktów uchylonych albo nieistniejących. -/
+def faults : List ExtRef := {ref(zle)}
+
+/-- Wszystkie odesłania poza usterkami wskazują akt obowiązujący albo o nieznanym stanie. -/
+theorem ext_ok_except_faults : extRefsOk status okRefs := by decide +kernel
+
+/-- Każda usterka rzeczywiście wskazuje akt uchylony albo nieistniejący. -/
+theorem ext_faults_broken : ∀ r ∈ faults, extBroken status r := by decide +kernel
+
+end PlLaw.ExtActs.{nazwa}
+"""
+    return tekst, [{"nazwa": nazwa, "src_nr": sn, "dst": d} for sn, d in zle]
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dane")
+    a = ap.parse_args()
+    meta = ext_refs.Metadane(a.dane)
+    pliki = [KORZEN / "samples" / "2024_1061.html"] + sorted((meta.kat / "html").glob("*.html"))
+    (KORZEN / "PlLaw" / "ExtActs").mkdir(parents=True, exist_ok=True)
+    usterki, razem = [], 0
+    for p in pliki:
+        rok, poz = p.stem.split("_")
+        eli = f"DU/{rok}/{poz}"
+        w = ext_refs.parse_act.parsuj(str(p))
+        odesl = ext_refs.z_wyniku(w, meta)
+        razem += len(odesl)
+        tekst, zle = generuj(eli, odesl)
+        (KORZEN / "PlLaw" / "ExtActs" / f"DU_{rok}_{poz}.lean").write_text(tekst, encoding="utf-8", newline="\n")
+        for z in zle:
+            r = next(o for o in odesl if o["src_nr"] == z["src_nr"] and o["dst"] == z["dst"])
+            usterki.append({"eli": eli, "przepis": r["src"], "cel": r["dst"], "status": r["status"],
+                            "cytat": r["cytat"],
+                            "twierdzenie": f"PlLaw.ExtActs.{z['nazwa']}.ext_faults_broken"})
+    out = KORZEN / "results" / "ext_faults.json"
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(json.dumps(usterki, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
+    print("akty:", len(pliki), "odeslania zewn.:", razem, "usterki:", len(usterki))
+
+
+if __name__ == "__main__":
+    main()
