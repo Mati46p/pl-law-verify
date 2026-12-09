@@ -19,7 +19,7 @@ for a in "$@"; do
   esac
 done
 
-# plik html | ELI | tytul
+# graf odeslan: tylko Kodeks cywilny; plik html | ELI | tytul
 AKTY=("2024_1061|DU/2024/1061|Kodeks cywilny (t.j.)")
 
 mkdir -p results
@@ -44,13 +44,11 @@ if [ "$TRYB" = fresh ]; then
   krok fetch_texts "$PY" tools/fetch_texts.py
 fi
 
-for w in "${AKTY[@]}"; do
-  IFS='|' read -r plik eli tytul <<<"$w"
-  html="$(html_aktu "$plik")"
-  krok "gen_lean_$plik" "$PY" tools/gen_lean.py "$html" --eli "$eli" --title "$tytul"
-done
+# wszystkie akty z data/html (+ samples) -> PlLaw/Acts/*.lean, results/faults.json
+krok build_all "$PY" tools/build_all.py
 
-krok lake_build lake build
+krok lake_build bash -c 'lake build 2>&1 | tee results/lake.log; exit "${PIPESTATUS[0]}"'
+krok build_times "$PY" tools/build_all.py --times results/lake.log
 
 for w in "${AKTY[@]}"; do
   IFS='|' read -r plik eli tytul <<<"$w"

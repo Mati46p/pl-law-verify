@@ -1,0 +1,132 @@
+"""Wszystkie akty z data/html (+ samples) -> PlLaw/Acts/DU_RRRR_POZ.lean, PlLaw/Acts.lean, results/faults.json.
+
+Uzycie: python tools/build_all.py [--samples-only]
+Katalog danych: zmienna LEAN_PL_LAW_DATA (domyslnie <repo>/data); tam data/html/RRRR_POZ.html
+oraz acts/RRRR/POZ.json (metadane: title, address).
+Akt bez jednostek: tylko usterka zrodla, bez pliku Lean.
+Wynik deterministyczny: akty i usterki posortowane.
+"""
+import argparse
+import json
+import os
+import pathlib
+import re
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from gen_lean import generuj_pelny  # noqa: E402
+from parse_act import parsuj  # noqa: E402
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+DATA = pathlib.Path(os.environ.get("LEAN_PL_LAW_DATA") or ROOT / "data")
+ISAP = "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id="
+NAZWA_RE = re.compile(r"^(\d{4})_(\d+)$")
+
+
+def znajdz_html() -> dict[str, pathlib.Path]:
+    """RRRR_POZ -> plik; data/html ma pierwszenstwo przed samples."""
+    wynik: dict[str, pathlib.Path] = {}
+    for katalog in (ROOT / "samples", DATA / "html"):
+        if katalog.is_dir():
+            for p in katalog.glob("*.html"):
+                if NAZWA_RE.match(p.stem):
+                    wynik[p.stem] = p
+    return wynik
+
+
+def klucz(stem: str) -> tuple[int, int]:
+    r, p = NAZWA_RE.match(stem).groups()
+    return int(r), int(p)
+
+
+def metadane(rok: str, poz: str) -> dict:
+    p = DATA / "acts" / rok / f"{poz}.json"
+    if p.is_file():
+        try:
+            return json.loads(p.read_text(encoding="utf-8"))
+        except ValueError:
+            pass
+    return {}
+
+
+def link(rok: str, poz: str, meta: dict) -> str:
+    # adres ISAP z metadanych (zawiera numer dziennika), a gdy ich brak: WDU + rok + 7 cyfr pozycji
+    return ISAP + (meta.get("address") or f"WDU{rok}{int(poz):07d}")
+
+
+def czasy_z_logu(log: str) -> None:
+    """Wyjscie `lake build` -> results/build_times.json (sekundy na modul; tylko przebudowane)."""
+    t = {}
+    for m in re.finditer(r"Built (PlLaw\S*) \((\d+(?:\.\d+)?)(ms|s)\)", pathlib.Path(log).read_text(encoding="utf-8", errors="replace")):
+        t[m[1]] = round(float(m[2]) / (1000 if m[3] == "ms" else 1), 2)
+    if not t:
+        print("czasy: nic nie przebudowano, build_times.json bez zmian")
+        return
+    out = ROOT / "results" / "build_times.json"
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(json.dumps(dict(sorted(t.items())), indent=1) + "\n", encoding="utf-8", newline="\n")
+    najdluzszy = max(t.items(), key=lambda x: x[1]) if t else ("-", 0)
+    print(f"czasy: {len(t)} modulow, najdluzszy {najdluzszy[0]} {najdluzszy[1]} s")
+    if najdluzszy[1] > 60:
+        print("UWAGA: modul powyzej 60 s", file=sys.stderr)
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--times", metavar="LOG", help="zamiast budowac: wyciagnij czasy z logu lake build")
+    ap.add_argument("--samples-only", action="store_true")
+    a = ap.parse_args()
+    if a.times:
+        return czasy_z_logu(a.times)
+    html = znajdz_html()
+    if a.samples_only:
+        html = {k: v for k, v in html.items() if v.parent.name == "samples"}
+    if not html:
+        sys.exit("Brak plikow HTML (samples/ ani data/html/)")
+
+    acts_dir = ROOT / "PlLaw" / "Acts"
+    acts_dir.mkdir(parents=True, exist_ok=True)
+    for stary in acts_dir.glob("DU_*.lean"):
+        stary.unlink()  # zbior aktow = zbior tekstow; stare pliki nie zostaja
+
+    usterki: list[dict] = []
+    moduly: list[str] = []
+    for stem in sorted(html, key=klucz):
+        rok, poz = (str(x) for x in klucz(stem))
+        eli = f"DU/{rok}/{poz}"
+        meta = metadane(rok, poz)
+        tytul = meta.get("title") or eli
+        lnk = link(rok, poz, meta)
+        sciezka = str(html[stem])
+        w = parsuj(sciezka)
+        for u in w["usterki_zrodla"]:
+            usterki.append({"eli": eli, "przepis": u["id_html"], "cytat": u["cytat"], "link": lnk,
+                            "twierdzenie": "", "kategoria": "zrodlo", "rodzaj": u["rodzaj"]})
+        if not w["jednostki"]:
+            print(f"{eli}: 0 jednostek, bez pliku Lean")
+            continue
+        kod, ok, zle, szczegoly = generuj_pelny(sciezka, eli, tytul)
+        nazwa = f"DU_{rok}_{poz}"
+        (acts_dir / f"{nazwa}.lean").write_text(kod, encoding="utf-8", newline="\n")
+        moduly.append(nazwa)
+        for s in szczegoly:
+            usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
+                            "twierdzenie": f"PlLaw.Acts.{nazwa}.faults_broken", "kategoria": "prawo",
+                            "rodzaj": "odeslanie_do_nieistniejacej_jednostki"})
+        print(f"{eli}: odeslania poprawne {ok}, usterki prawa {zle}, usterki zrodla {len(w['usterki_zrodla'])}")
+
+    agregat = [f"import PlLaw.Acts.{m}" for m in moduly]
+    agregat += ["", "/-! Wszystkie akty (wygenerowane przez tools/build_all.py, nie edytuj) -/"]
+    (ROOT / "PlLaw" / "Acts.lean").write_text("\n".join(agregat) + "\n", encoding="utf-8", newline="\n")
+
+    usterki.sort(key=lambda u: (klucz(u["eli"].split("/", 1)[1].replace("/", "_")), u["kategoria"],
+                                u["rodzaj"], u["przepis"], u["cytat"]))
+    out = ROOT / "results" / "faults.json"
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(json.dumps(usterki, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    pr = sum(1 for u in usterki if u["kategoria"] == "prawo")
+    print(f"akty z Lean: {len(moduly)}, usterki prawa: {pr}, usterki zrodla: {len(usterki) - pr}")
+
+
+if __name__ == "__main__":
+    main()

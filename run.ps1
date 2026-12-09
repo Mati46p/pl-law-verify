@@ -19,7 +19,7 @@ foreach ($a in $args) {
     }
 }
 
-# plik html | ELI | tytul
+# graf odeslan: tylko Kodeks cywilny; plik html | ELI | tytul
 $akty = @(, @('2024_1061', 'DU/2024/1061', 'Kodeks cywilny (t.j.)'))
 
 New-Item -ItemType Directory -Force results | Out-Null
@@ -41,10 +41,10 @@ try {
         Krok 'fetch_acts' $py @('tools/fetch_acts.py')
         Krok 'fetch_texts' $py @('tools/fetch_texts.py')
     }
-    foreach ($w in $akty) {
-        Krok "gen_lean_$($w[0])" $py @('tools/gen_lean.py', (Html $w[0]), '--eli', $w[1], '--title', $w[2])
-    }
-    Krok 'lake_build' 'lake' @('build')
+    # wszystkie akty z data/html (+ samples) -> PlLaw/Acts/*.lean, results/faults.json
+    Krok 'build_all' $py @('tools/build_all.py')
+    Krok 'lake_build' 'pwsh' @('-NoProfile', '-Command', 'lake build 2>&1 | Tee-Object results/lake.log; exit $LASTEXITCODE')
+    Krok 'build_times' $py @('tools/build_all.py', '--times', 'results/lake.log')
     foreach ($w in $akty) {
         Krok "graph_$($w[0])" $py @('tools/graph.py', (Html $w[0]), '--eli', $w[1])
     }

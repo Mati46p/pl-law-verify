@@ -28,8 +28,31 @@ def lean_str(s: str) -> str:
     return json.dumps(s, ensure_ascii=False)
 
 
+def bezpieczny_komentarz(s: str) -> str:
+    """Tekst do komentarza Lean: bez zamkniecia `-/` i znakow sterujacych."""
+    s = re.sub(r"[\x00-\x1f\x7f]", " ", s)
+    return s.replace("-/", "- /").replace("/-", "/ -")
+
+
+def wycinek(tekst: str, fragment: str) -> str:
+    """Cytat +-80 znakow wokol fragmentu w tekscie jednostki."""
+    m = re.match(r"art\. (\S+) \(z: (.*)\)$", fragment, re.S)
+    szukane = m[2] if m else fragment
+    poz = tekst.find(szukane)
+    if poz < 0:
+        poz = 0
+    return tekst[max(0, poz - 80):poz + len(szukane) + 80]
+
+
 def generuj(html: str, eli: str, title: str) -> tuple[str, int, int]:
+    kod, dobre, zle, _ = generuj_pelny(html, eli, title)
+    return kod, dobre, zle
+
+
+def generuj_pelny(html: str, eli: str, title: str) -> tuple[str, int, int, list[dict]]:
+    """Jak `generuj`, plus lista usterek prawa: {przepis, cytat, odeslanie}."""
     w = parsuj(html)
+    teksty = {j["id"]: j["tekst"] for j in w["jednostki"]}
     numery: dict[tuple, int] = {}
 
     def nr(a: tuple) -> int:
@@ -59,14 +82,19 @@ def generuj(html: str, eli: str, title: str) -> tuple[str, int, int]:
     for a in sorted(istniejace):
         nr(a)
 
-    dobre, zle = [], []
+    dobre, zle, szczegoly = [], [], []
     for o in w["odeslania"]:
         cel = oznacz([o[k] for k in ("art", "ust", "pkt", "lit")])
         s = src(o["z"])
         if not s:
             continue
         para = (nr(s), nr(cel), o["tekst"])
-        (dobre if cel in istniejace else zle).append(para)
+        if cel in istniejace:
+            dobre.append(para)
+        else:
+            zle.append(para)
+            szczegoly.append({"przepis": tekst_adresu(s), "odeslanie": o["tekst"],
+                              "cytat": wycinek(teksty.get(o["z"], ""), o["tekst"])})
 
     import collections
     duble = [a for a, n in collections.Counter(wlasne).items() if n > 1]
@@ -79,7 +107,7 @@ def generuj(html: str, eli: str, title: str) -> tuple[str, int, int]:
     l = [
         "import PlLaw.Basic", "", "set_option maxRecDepth 1000000",
         "",
-        f"/-! {eli}: {title} (wygenerowane przez tools/gen_lean.py, nie edytuj) -/",
+        f"/-! {eli}: {bezpieczny_komentarz(title)} (wygenerowane przez tools/gen_lean.py, nie edytuj) -/",
         "",
         f"namespace PlLaw.Acts.{nazwa}",
         "open PlLaw",
@@ -100,7 +128,7 @@ def generuj(html: str, eli: str, title: str) -> tuple[str, int, int]:
         *(["/-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/",
            "theorem own_nodup : strictInc own = true := by decide +kernel"] if not duble else []),
         # dla kazdego dubla: dwie rozne pozycje w tekscie z tym samym adresem
-        *[f"/-- dubel: {tekst_adresu(a)} -/\ntheorem dup_{k} : own[{i}]! = own[{j}]! := by decide +kernel"
+        *[f"/-- dubel: {bezpieczny_komentarz(tekst_adresu(a))} -/\ntheorem dup_{k} : own[{i}]! = own[{j}]! := by decide +kernel"
           for k, (a, i, j) in enumerate(
               (a, wlasne.index(a), wlasne.index(a, wlasne.index(a) + 1)) for a in duble)],
         "",
@@ -108,7 +136,7 @@ def generuj(html: str, eli: str, title: str) -> tuple[str, int, int]:
         "def faults : List Ref := [" + ", ".join(f"⟨{s}, {d}⟩" for s, d, _ in zle) + "]",
     ]
     for s, d, t in zle:
-        l.append(f"-- usterka: {adresy[s]} -> {t!r}")
+        l.append(f"-- usterka: {bezpieczny_komentarz(adresy[s])} -> {bezpieczny_komentarz(t)}")
     l += [
         "",
         "theorem faults_broken : ∀ r ∈ faults, act.broken r := by decide +kernel",
@@ -116,7 +144,7 @@ def generuj(html: str, eli: str, title: str) -> tuple[str, int, int]:
         f"end PlLaw.Acts.{nazwa}",
         "",
     ]
-    return "\n".join(l), len(dobre), len(zle)
+    return "\n".join(l), len(dobre), len(zle), szczegoly
 
 
 def main() -> None:

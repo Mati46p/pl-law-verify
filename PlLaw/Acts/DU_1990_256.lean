@@ -1,0 +1,31 @@
+import PlLaw.Basic
+
+set_option maxRecDepth 1000000
+
+/-! DU/1990/256: Ustawa z dnia 21 czerwca 1990 r. o zniesieniu Akademii Nauk Społecznych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
+
+namespace PlLaw.Acts.DU_1990_256
+open PlLaw
+
+def act : Act where
+  eli := "DU/1990/256"
+  title := "Ustawa z dnia 21 czerwca 1990 r. o zniesieniu Akademii Nauk Społecznych."
+  addrs := #["art. 1", "art. 2", "art. 3", "art. 4", "art. 5", "art. 6"]
+  units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .art⟩, ⟨3, .art⟩, ⟨4, .art⟩, ⟨5, .art⟩]
+  refs := []
+
+/-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
+theorem refs_valid : act.refsValid := by decide +kernel
+
+/-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
+def own : List Nat := [0, 1, 2, 3, 4, 5]
+
+/-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
+theorem own_nodup : strictInc own = true := by decide +kernel
+
+/-- Odesłania do jednostek, których w akcie nie ma. -/
+def faults : List Ref := []
+
+theorem faults_broken : ∀ r ∈ faults, act.broken r := by decide +kernel
+
+end PlLaw.Acts.DU_1990_256

@@ -4,3 +4,4 @@ data/html/
 .lake/
 samples/*.usterki.json
 results/meta.json
+results/lake.log

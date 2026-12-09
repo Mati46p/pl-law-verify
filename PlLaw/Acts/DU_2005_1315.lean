@@ -1,0 +1,36 @@
+import PlLaw.Basic
+
+set_option maxRecDepth 1000000
+
+/-! DU/2005/1315: Ustawa z dnia 7 lipca 2005 r. o zmianie niektórych ustaw dotyczących nabywania własności nieruchomości (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
+
+namespace PlLaw.Acts.DU_2005_1315
+open PlLaw
+
+def act : Act where
+  eli := "DU/2005/1315"
+  title := "Ustawa z dnia 7 lipca 2005 r. o zmianie niektórych ustaw dotyczących nabywania własności nieruchomości"
+  addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 1 pkt 3", "art. 2", "art. 2 pkt 1", "art. 2 pkt 1 lit. a", "art. 2 pkt 1 lit. b", "art. 2 pkt 1 lit. c", "art. 2 pkt 2", "art. 3", "art. 3 pkt 1", "art. 3 pkt 1 lit. a", "art. 3 pkt 1 lit. b", "art. 3 pkt 2", "art. 3 pkt 3", "art. 3 pkt 3 lit. a", "art. 3 pkt 3 lit. b", "art. 3 pkt 4", "art. 3 pkt 5", "art. 3 pkt 5 lit. a", "art. 3 pkt 5 lit. b", "art. 3 pkt 6", "art. 4", "art. 4 pkt 1", "art. 4 pkt 2", "art. 5", "art. 6", "art. 7", "art. 40a", "art. 42", "art. 44", "art. 5 ust. 1", "art. 10 ust. 2"]
+  units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .art⟩, ⟨5, .pkt⟩, ⟨6, .lit⟩, ⟨7, .lit⟩, ⟨8, .lit⟩, ⟨9, .pkt⟩, ⟨10, .art⟩, ⟨11, .pkt⟩, ⟨12, .lit⟩, ⟨13, .lit⟩, ⟨14, .pkt⟩, ⟨15, .pkt⟩, ⟨16, .lit⟩, ⟨17, .lit⟩, ⟨18, .pkt⟩, ⟨19, .pkt⟩, ⟨20, .lit⟩, ⟨21, .lit⟩, ⟨22, .pkt⟩, ⟨23, .art⟩, ⟨24, .pkt⟩, ⟨25, .pkt⟩, ⟨26, .art⟩, ⟨27, .art⟩, ⟨28, .art⟩]
+  refs := [⟨11, 4⟩, ⟨14, 10⟩, ⟨15, 23⟩, ⟨19, 27⟩, ⟨24, 10⟩]
+
+/-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
+theorem refs_valid : act.refsValid := by decide +kernel
+
+/-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
+def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28]
+
+/-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
+theorem own_nodup : strictInc own = true := by decide +kernel
+
+/-- Odesłania do jednostek, których w akcie nie ma. -/
+def faults : List Ref := [⟨0, 29⟩, ⟨5, 30⟩, ⟨9, 31⟩, ⟨18, 32⟩, ⟨22, 33⟩]
+-- usterka: art. 1 -> art. 40a
+-- usterka: art. 2 pkt 1 -> art. 42
+-- usterka: art. 2 pkt 2 -> art. 44
+-- usterka: art. 3 pkt 4 -> art. 5 ust. 1
+-- usterka: art. 3 pkt 6 -> art. 10 ust. 2
+
+theorem faults_broken : ∀ r ∈ faults, act.broken r := by decide +kernel
+
+end PlLaw.Acts.DU_2005_1315
