@@ -39,6 +39,10 @@ def main() -> None:
     nieudane = []
     for rok in range(a.od, a.do + 1):
         lista = get_json(f"{API}/DU/{rok}")
+        # pelna lista roku (wszystkie statusy) – do sprawdzania, czy cel odeslania obowiazuje
+        listy = DATA.parent / "lists"
+        listy.mkdir(parents=True, exist_ok=True)
+        (listy / f"DU_{rok}.json").write_text(json.dumps(lista, ensure_ascii=False), encoding="utf-8")
         for it in lista.get("items", []):
             if it.get("type") != a.typ or it["status"] not in W_MOCY:
                 continue

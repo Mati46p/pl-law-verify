@@ -1,0 +1,47 @@
+"""Pobiera tekst HTML ustaw z data/acts/ do data/html/ (z eli.gov.pl, 1 zapytanie na 3 s).
+
+Uzycie: python tools/fetch_texts.py
+Pomija akty bez tekstu HTML i pliki juz pobrane. data/html/ nie trafia do gita.
+"""
+import json
+import pathlib
+import time
+import urllib.request
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+ACTS = ROOT / "data" / "acts"
+HTML = ROOT / "data" / "html"
+
+
+def main() -> None:
+    HTML.mkdir(parents=True, exist_ok=True)
+    pliki = sorted(p for p in ACTS.glob("*/*.json"))
+    ok = brak = blad = 0
+    for p in pliki:
+        akt = json.loads(p.read_text(encoding="utf-8"))
+        cel = HTML / f"{akt['year']}_{akt['pos']}.html"
+        if cel.exists():
+            ok += 1
+            continue
+        if not akt.get("textHTML"):
+            brak += 1
+            continue
+        url = f"https://eli.gov.pl/api/acts/DU/{akt['year']}/{akt['pos']}/text.html"
+        try:
+            time.sleep(3)
+            req = urllib.request.Request(url, headers={"User-Agent": "lean-pl-law/0.1"})
+            with urllib.request.urlopen(req, timeout=120) as r:
+                tresc = r.read()
+            if b"Request Rejected" in tresc[:500]:
+                raise RuntimeError("WAF")
+            cel.write_bytes(tresc)
+            ok += 1
+        except Exception as e:
+            blad += 1
+            print("blad", url, e, flush=True)
+            time.sleep(60)
+    print(f"html: {ok}, bez html (tylko PDF): {brak}, bledy: {blad}")
+
+
+if __name__ == "__main__":
+    main()

@@ -29,6 +29,13 @@ REF_RE = re.compile(
     r"(?P<dalej>\s+(?:ustawy|ustawie|kodeksu|Kodeksu|rozporządzenia|ustawą)\b)?"
 )
 
+NUM = r"\d+[a-z]*(?:\^\d+)?"
+NUM_RE = re.compile(NUM)
+LISTA_RE = re.compile(
+    rf"\bart\.\s*{NUM}(?P<reszta>(?:\s*(?:[-–]|,|\bi\b|\boraz\b|\blub\b)\s*{NUM}(?![\s.]*(?:ust|pkt|lit|§)))+)"
+    r"(?P<dalej>\s+(?:ustawy|ustawie|kodeksu|Kodeksu|rozporządzenia|ustawą)\b)?"
+)
+
 
 class Parser(HTMLParser):
     def __init__(self) -> None:
@@ -125,6 +132,13 @@ def parsuj(sciezka: str) -> dict:
                 "art": m["art"], "ust": m["ust"], "pkt": m["pkt"], "lit": m["lit"],
                 "tekst": m[0].strip(),
             })
+        # kolejne artykuly z wyliczen i zakresow: "art. 5 i 6", "art. 415-417", "art. 1, 3 oraz 7"
+        for m in LISTA_RE.finditer(tekst):
+            if m["dalej"]:
+                continue
+            for n in NUM_RE.findall(m["reszta"]):
+                odeslania.append({"z": j["id"], "art": n, "ust": None, "pkt": None, "lit": None,
+                                  "tekst": f"art. {n} (z: {m[0].strip()})"})
     return {"jednostki": jednostki, "odeslania": odeslania, "linki": p.linki}
 
 
