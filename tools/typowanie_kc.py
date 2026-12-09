@@ -5,6 +5,8 @@ Wiersz: N(przepis, cytat, podmiot, modalnosc, czynnosc, warunki, wyj=, p=, u=)
   - cytat: dosłowny fragment jednostki (test sprawdza, że jest podciągiem tekstu z parsera);
   - warunki: identyfikatory oddzielone spacjami; `brak_X` = negacja faktu `X` (konwencja:
     „brak_odmiennej_umowy" = nie zachodzi `odmiennej_umowy”);
+  - szcz: przepisy norm, wobec których ta jest lex specialis (węższa, wyłącza ogólną w swoim zakresie);
+    inaczej niż wyj nie wynika z sygnału w tekście ("chyba że", "z wyjątkiem"), tylko z zestawienia przepisów;
   - wyj: przepisy norm, od których ta jest wyjątkiem; "art. 558 § 1#2" = druga norma tej jednostki;
   - jedna norma = jedno zdanie normatywne albo jedna czynność w zdaniu złożonym (uwagi to notują).
 Wyjątek wpisujemy tylko tam, gdzie tekst go sygnalizuje („chyba że”, „z zastrzeżeniem”, „jednakże”,
@@ -16,9 +18,9 @@ OB, ZA, UP, DE, KO = "obowiazek", "zakaz", "uprawnienie", "definicja", "kompeten
 NORMY: list[dict] = []
 
 
-def N(przepis, cytat, podmiot, mod, czyn, warunki="", wyj=(), p="wysoka", u=""):
+def N(przepis, cytat, podmiot, mod, czyn, warunki="", wyj=(), p="wysoka", u="", szcz=()):
     NORMY.append({"przepis": przepis, "cytat": cytat, "podmiot": podmiot, "modalnosc": mod, "czynnosc": czyn,
-                  "warunki": warunki.split(), "wyj": list(wyj), "pewnosc": p, "uwagi": u})
+                  "warunki": warunki.split(), "wyj": list(wyj), "szcz": list(szcz), "pewnosc": p, "uwagi": u})
 
 
 US = "umowa_sprzedazy"
@@ -197,8 +199,8 @@ N("art. 560 § 1", "Ograniczenie to nie ma zastosowania, jeżeli rzecz była ju�
 N("art. 560 § 3", "Obniżona cena powinna pozostawać w takiej proporcji do ceny wynikającej z umowy, w jakiej wartość rzeczy z wadą pozostaje do wartości rzeczy bez wady",
   OG, DE, "sposob_obliczenia_obnizonej_ceny", f"{US} obnizenie_ceny_z_powodu_wady_zlozone")
 N("art. 560 § 4", "Kupujący nie może odstąpić od umowy, jeżeli wada jest nieistotna", K, ZA, "odstapienie_od_umowy_z_powodu_wady",
-  f"{US} {WAD} wada_nieistotna", p="srednia",
-  u="Brak sygnału wyjątku w tekście, więc wyjatki_od puste; faktycznie §4 zawęża §1 (lex specialis).")
+  f"{US} {WAD} wada_nieistotna", p="srednia", szcz=["art. 560 § 1#2", "art. 568 § 3"],
+  u="Brak sygnału wyjątku w tekście, więc wyjatki_od puste; §4 zawęża §1 i art. 568 § 3 (lex specialis, pole szczegolna_wobec).")
 N("art. 561 § 1", "kupujący może żądać wymiany rzeczy na wolną od wad albo usunięcia wady", K, UP, "zadanie_wymiany_lub_naprawy", f"{US} {WAD}")
 N("art. 561 § 2", "Sprzedawca jest obowiązany wymienić rzecz wadliwą na wolną od wad lub usunąć wadę w rozsądnym czasie bez nadmiernych niedogodności dla kupującego",
   S, OB, "wymiana_lub_naprawa_rzeczy", f"{US} {WAD} zadanie_wymiany_lub_naprawy_przez_kupujacego")
@@ -348,7 +350,7 @@ N("art. 583 § 2", "Wystawienie przez kupującego weksli na pokrycie lub zabezpi
   "stosowanie_przepisow_o_sprzedazy_na_raty_mimo_weksli", f"{US} {RAT} wystawienie_weksli_przez_kupujacego")
 N("art. 584 § 1", "Odpowiedzialność sprzedawcy z tytułu rękojmi za wady rzeczy sprzedanej na raty może być przez umowę wyłączona lub ograniczona tylko w wypadkach przewidzianych przez przepisy szczególne",
   ST, ZA, "modyfikacja_odpowiedzialnosci_z_rekojmi", f"{US} {RAT} brak_przepis_szczegolny_dopuszczajacy_modyfikacje", p="srednia",
-  u="Brak sygnału wyjątku w tekście; to lex specialis względem art. 558 § 1.")
+  szcz=["art. 558 § 1"], u="Brak sygnału wyjątku w tekście; to lex specialis względem art. 558 § 1 (sprzedaż na raty).")
 N("art. 584 § 2", "Umowa nie może utrudnić kupującemu wykonania uprawnień z tytułu rękojmi", ST, ZA, "utrudnienie_wykonania_uprawnien_z_rekojmi", f"{US} {RAT}")
 N("art. 585", "Kupujący może płacić raty przed terminem płatności", K, UP, "przedterminowa_zaplata_raty", f"{US} {RAT}")
 N("art. 585", "kupujący może odliczyć kwotę, która odpowiada wysokości stopy procentowej obowiązującej dla danego rodzaju kredytów Narodowego Banku Polskiego", K, UP,

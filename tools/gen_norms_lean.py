@@ -3,8 +3,8 @@
 Uzycie: python tools/gen_norms_lean.py
 Wejscie: data/norms/kc_535_602.json, data/norms/slownik.json, results/norm_candidates.json
 Wyjscie: PlLaw/NormsKC.lean - definicje norm, lista `normyKC` oraz dla kazdego kandydata N:
-  def swiat_N, theorem konflikt_N (konflikt n_a n_b swiat_N = true := by decide)
-  i theorem konfliktPelny_N (z uwzglednieniem wyjatkow). Bez `sorry`.
+  klasa `sprzecznosc`: def swiat_N, theorem konflikt_N i konfliktPelny_N (z wyjatkami i lex specialis) = true;
+  klasy pozorne: theorem konfliktSurowy_N (= true) i pozorny_N (konfliktPelny = false, `decide`). Bez `sorry`.
 Numeracja: id normy = indeks w pliku; podmioty, czynnosci i fakty = indeks w liscie posortowanej.
 """
 import json
@@ -30,6 +30,11 @@ def generuj(normy: list[dict], kandydaci: list[dict]) -> str:
     ci = {x: i for i, x in enumerate(czynnosci)}
     fi = {x: i for i, x in enumerate(fakty)}
     nid = {n["id"]: i for i, n in enumerate(normy)}
+    # lex specialis: pole `szczegolna_wobec` plus relacje wykryte regula warunkow (zapisane w kandydatach)
+    szcz = {n["id"]: set(n.get("szczegolna_wobec", [])) for n in normy}
+    for k in kandydaci:
+        if k["klasa"] == "pozorna_lex_specialis":
+            szcz[k["szczegolna"]].add(k["ogolna"])
     L = ["import PlLaw.Norms", "",
          "/-! Wygenerowane przez tools/gen_norms_lean.py z data/norms/kc_535_602.json. Nie edytować ręcznie.", "",
          "Podmioty: " + ", ".join(f"{i}={x}" for x, i in pi.items()), "-/"]
@@ -40,16 +45,22 @@ def generuj(normy: list[dict], kandydaci: list[dict]) -> str:
         wyj = [nid[x] for x in n["wyjatki_od"]]
         L.append(f"/-- {n['przepis']}: {n['czynnosc']} (czynnosc {ci[n['czynnosc']]}) -/")
         L.append(f"def {ident(n['id'])} : Norma :=\n  {{ id := {nid[n['id']]}, podmiot := {pi[n['podmiot']]}, modalnosc := {n['modalnosc']}, "
-                 f"czynnosc := {ci[n['czynnosc']]},\n    warunki := {pos}, bez := {neg}, wyjatkiOd := {wyj} }}")
+                 f"czynnosc := {ci[n['czynnosc']]},\n    warunki := {pos}, bez := {neg}, wyjatkiOd := {wyj},"
+                 f"\n    szczegolnaWobec := {sorted(nid[x] for x in szcz[n['id']])} }}")
     L += ["", "/-- Wszystkie normy KC art. 535–602 (kolejność jak w data/norms/kc_535_602.json). -/",
           "def normyKC : List Norma :=\n  [" + ",\n   ".join(ident(n["id"]) for n in normy) + "]", ""]
     for k, c in enumerate(kandydaci, 1):
         swiat = [fi[x] for x, val in c["model"].items() if val]
-        L.append(f"/-- Świat dla kandydata {k}: {c['a']} vs {c['b']} ({c['czynnosc']}). Prawdziwe fakty: "
+        L.append(f"/-- Świat dla kandydata {k} ({c['klasa']}): {c['a']} vs {c['b']} ({c['czynnosc']}). Prawdziwe fakty: "
                  + ", ".join(x for x, val in c["model"].items() if val) + ". -/")
         L.append(f"def swiat_{k} : List Nat := {swiat}")
-        L.append(f"theorem konflikt_{k} : konflikt {ident(c['a'])} {ident(c['b'])} swiat_{k} = true := by decide")
-        L.append(f"theorem konfliktPelny_{k} : konfliktPelny normyKC {ident(c['a'])} {ident(c['b'])} swiat_{k} = true := by decide")
+        pa, pb = ident(c["a"]), ident(c["b"])
+        if c["klasa"] == "sprzecznosc":
+            L.append(f"theorem konflikt_{k} : konflikt {pa} {pb} swiat_{k} = true := by decide")
+            L.append(f"theorem konfliktPelny_{k} : konfliktPelny normyKC {pa} {pb} swiat_{k} = true := by decide")
+        else:   # pozorna: surowy konflikt jest, po uwzglednieniu wyjatku / lex specialis znika
+            L.append(f"theorem konfliktSurowy_{k} : konflikt {pa} {pb} swiat_{k} = true := by decide")
+            L.append(f"theorem pozorny_{k} : konfliktPelny normyKC {pa} {pb} swiat_{k} = false := by decide")
         L.append("")
     L.append("end PlLaw")
     return "\n".join(L) + "\n"
