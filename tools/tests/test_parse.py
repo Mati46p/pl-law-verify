@@ -120,3 +120,72 @@ class TestWydajnosc20(unittest.TestCase):
             w = parse_act.parsuj(p)
             self.assertLess(time.time() - t, 20, p)
             self.assertTrue(w["jednostki"], p)
+
+
+class TestPrecyzja21(unittest.TestCase):
+    """Regresja #21: akty obce wskazane nazwa, indeksy, ustepy i identyfikatory bez numeru."""
+
+    def _p(self, html: str) -> dict:
+        return TestAktZmieniany._parsuj(None, html)
+
+    def _art(self, tekst: str, reszta: str = "") -> dict:
+        return self._p(f"<div class='unit unit_arti pro-text' id='arti_1'>Art. 1. {tekst}</div>"
+                       f"<div class='unit unit_arti pro-text' id='arti_2'>Art. 2. Tekst.</div>{reszta}")
+
+    def test_nazwa_aktu_po_odeslaniu(self):
+        for tekst in ("Stosuje się art. 509 Kodeksu postępowania karnego.",
+                      "Zgodnie z art. 118 ust. 2 Konstytucji.",
+                      "Przepisy art. 60, 62 i 63 Kodeksu karnego stosuje się.",
+                      "Zgodnie z art. 92 i 93 Traktatu ustanawiającego Wspólnotę.",
+                      "Jak w art. 77^4Kodeksu pracy.",
+                      "Okoliczności z art. 76 pkt 1 lit. c) i e) oraz § 2 i 3 Ordynacji podatkowej."):
+            with self.subTest(tekst=tekst):
+                w = self._art(tekst)
+                self.assertEqual(w["odeslania"], [], tekst)
+                self.assertTrue(w["odeslania_obce"], tekst)
+
+    def test_nazwa_przed_odeslaniem(self):
+        w = self._art("Do postępowania stosuje się przepisy Kodeksu cywilnego, z wyjątkiem art. 737 i 738.")
+        self.assertEqual(w["odeslania"], [])
+        self.assertEqual({o["art"] for o in w["odeslania_obce"]}, {"737", "738"})
+
+    def test_cel_z_nazwy(self):
+        self.assertEqual(parse_act.cel_z_nazwy("Konstytucji"), "Konstytucja")
+        self.assertIsNone(parse_act.cel_z_nazwy("Czegoś zupełnie innego"))
+
+    def test_akt_posredni(self):
+        w = self._art("Przepisy art. 62 ust. 1 ustawy, o której mowa w art. 2, kto przed dniem określonym w art. 62 ust. 3.")
+        self.assertEqual([o["art"] for o in w["odeslania"]], ["2"])
+        self.assertEqual({o["art"] for o in w["odeslania_obce"]}, {"62"})
+
+    def test_wlasne_odeslanie_zostaje(self):
+        w = self._art("Zob. art. 2 oraz art. 99.")
+        self.assertEqual({o["art"] for o in w["odeslania"]}, {"2", "99"})  # art. 99 nie istnieje: usterka prawa
+
+    def test_indeks_gorny_z_litera(self):
+        w = self._art("Zob. art. 241^25a § 1.")
+        self.assertEqual([o["art"] for o in w["odeslania"]], ["241^25a"])
+
+    def test_zakres_procentowy_nie_jest_artykulem(self):
+        w = self._art("Stawka wynosi art. 60 - 0,3% ceny.")
+        self.assertEqual([o["art"] for o in w["odeslania"]], ["60"])
+
+    def test_segment_none_w_id(self):
+        w = self._p("<div class='unit unit_chpt pro-text' id='none_-chpt_I'>Rozdział I"
+                    "<div class='unit unit_arti pro-text' id='none_-chpt_I-arti_1'>Art. 1."
+                    "<div class='unit unit_para pro-text' id='none_-chpt_I-arti_1-para_1'>§ 1. Tekst.</div></div></div>")
+        self.assertEqual([j["id"] for j in w["jednostki"]], ["chpt_I", "chpt_I-arti_1", "chpt_I-arti_1-para_1"])
+
+    def test_ustep_w_nawiasie(self):
+        w = self._p("<div class='unit unit_arti pro-text' id='arti_4'>Art. 4."
+                    "<div class='unit unit_pint pro-text' id='arti_4-pint_(1'>(1) Tekst.</div></div>")
+        self.assertEqual([(j["id"], j["rodzaj"]) for j in w["jednostki"]], [("arti_4", "art"), ("arti_4-para_1", "ust")])
+
+    def test_ust_1_w_artykule_bez_ustepow(self):
+        w = self._art("Zob. art. 2 ust. 1.")
+        self.assertEqual([(o["art"], o["ust"]) for o in w["odeslania"]], [("2", None)])
+
+    def test_brakujacy_cel_w_przepisach_koncowych_to_akt_zmieniany(self):
+        w = self._art("Przepisy wydane na podstawie art. 15 ust. 2 zachowują moc.")
+        self.assertEqual(w["odeslania"], [])
+        self.assertEqual(w["odeslania_obce"][0]["powod"], "brak_celu:koncowe")

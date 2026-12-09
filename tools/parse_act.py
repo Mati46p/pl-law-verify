@@ -22,21 +22,22 @@ RODZAJE = {
 # Ustep w artykule bywa oznaczony jako unit_pass ("arti_5-pass_1", naglowek "1."), nie unit_para:
 # traktujemy go jak ustep (id "arti_5-para_1"). Fragmenty obwieszczenia (pass_ poza artykulem, np. KC)
 # nie maja przodka arti_ i zostaja fragmentami.
+NAWIAS_USTEP_RE = re.compile(r"-pint_\((\w+)")
 USTEP_PASS_RE = re.compile(r"(arti_[^-]+)-pass_")
 ELI_RE = re.compile(r"/eli/acts/(DU|MP)/(\d{4})/(\d+)")
 # art. 12, art. 12a, art. 649^1 (indeks gorny zapisujemy jako ^), z opcjonalnym ust./§/pkt/lit.
 REF_RE = re.compile(
-    r"\bart\.\s*(?P<art>\d+[a-z]*(?:\^\d+)?)"
-    r"(?:\s*(?:ust\.|§)\s*(?P<ust>\d+[a-z]*(?:\^\d+)?))?"
-    r"(?:\s*pkt\s*(?P<pkt>\d+[a-z]*(?:\^\d+)?))?"
+    r"\bart\.\s*(?P<art>\d+[a-z]*(?:\^\d+[a-z]*)?)"
+    r"(?:\s*(?:ust\.|§)\s*(?P<ust>\d+[a-z]*(?:\^\d+[a-z]*)?))?"
+    r"(?:\s*pkt\s*(?P<pkt>\d+[a-z]*(?:\^\d+[a-z]*)?))?"
     r"(?:\s*lit\.\s*(?P<lit>[a-z]+))?"
     r"(?P<dalej>\s+(?:ustawy|ustawie|kodeksu|Kodeksu|rozporządzenia|ustawą)\b)?"
 )
 
-NUM = r"\d+[a-z]*(?:\^\d+)?"
+NUM = r"\d+[a-z]*(?:\^\d+[a-z]*)?"
 NUM_RE = re.compile(NUM)
 LISTA_RE = re.compile(
-    rf"\bart\.\s*{NUM}(?P<reszta>(?:\s*(?:[-–]|,|\bi\b|\boraz\b|\blub\b)\s*{NUM}(?![\w^])(?![\s.]*(?:ust|pkt|lit|§)))+)"
+    rf"\bart\.\s*{NUM}(?P<reszta>(?:\s*(?:[-–]|,|\bi\b|\boraz\b|\blub\b)\s*{NUM}(?![\w^])(?![,.]\d)(?![\s.]*(?:ust|pkt|lit|§)))+)"
     r"(?P<dalej>\s+(?:ustawy|ustawie|kodeksu|Kodeksu|rozporządzenia|ustawą)\b)?"
 )
 
@@ -52,32 +53,144 @@ OBCY_CZYNNOSC_RE = re.compile(
 # ref po "sankcje:" dotyczy aktu wskazanego wczesniej w jednostce
 SANKCJE_RE = re.compile(r"otrzymuj\w*\s+(?:następujące\s+)?sankcj\w+\s*:", re.I)
 DZU_RE = re.compile(r"Dz\.\s*U\.")
-# ogon odeslania: wyliczenie numerow konczace sie wskazaniem aktu ("art. 117 § 2, art. 118 ustawy", "art. 124 tego kodeksu")
+# ogon odeslania: wyliczenie numerow konczace sie wskazaniem aktu ("art. 117 § 2, art. 118 ustawy", "art. 124 tego kodeksu",
+# "art. 60, 62 i 63 Kodeksu karnego", "art. 92 i 93 Traktatu ..."). Nazwa wlasna aktu (wielka litera) moze stac bez spacji
+# po indeksie gornym ("art. 77^4Kodeksu"). Grupa `nazwa`: poczatek nazwy do rozpoznania w slowniku (#21).
+_NAZWY_WLASNE = (r"Wspólnotow\w+\s+Kodeks\w*|Kodeks\w*|Prawa\s+o|Konstytucj\w*|Ordynacj\w*|Prawa|Prawie|Prawem|Prawo|Traktat\w*|Konwencj\w*|Kart[aęy]|Układ\w*"
+                 r"|Protokoł\w*|Dyrektyw\w*|Rozporządzeni\w*|Regulamin\w*|Statut\w*|Umow\w*|Ustaw[aąęy]|Dekret\w*|Pakt\w*")
+_PRZERWNIK = (r"[\s,;]|\bi\b|\boraz\b|\blub\b|\balbo\b|\bodpowiednio\b|[-–]|\d+[a-z]*(?:\^\d+[a-z]*)?(?!\d)|\bart\.|\bust\.|\bpkt\b|§"
+              r"|\blit\.|\b(?![iw]\b)[a-z]\b|\)|\([ivx]+\)|\bw\b|\bprzepis\w*|\bwydan\w+"
+              r"|\bzdani\w+|\b(?:pierwsz|drugi|trzeci|czwart|piąt|ostatni)\w+|\btiret\b"
+              r"|\btymi\s+przepis\w+|\btego\s+artykułu"
+              r"|\bna\s+podstawie\b|\bw\s+związku\s+z\b|\bw\s+zw\.\s+z\b")
+# akty wskazywane slowem pospolitym (nie nazwa wlasna): "art. 7 lit. b rozporzadzenia 2137/85", "art. 5 ust. 1 dyrektywy Rady"
+_AKT_POSPOLITY = (r"tego\s+rozporządzenia|tej\s+dyrektywy|wymienion\w+\s+ustaw\w+|prawa\s+o|ustawy|ustawie|ustawą|kodeksu|rozporządzenia|rozporządzeniu|dekretu|dyrektywy|dyrektywie|decyzji\s+(?:Rady|Komisji)"
+                  r"|konwencji|traktatu|umowy|porozumienia|protokołu|statutu|karty|tego\s+kodeksu|tej\s+ustawy|w\s+brzmieniu\s+nadanym")
 OGON_AKTU_RE = re.compile(
-    r"^(?:[\s,;]|\bi\b|\boraz\b|\bodpowiednio\b|[-–]|\d+[a-z]*(?:\^\d+)?(?!\d)|\bart\.|\bust\.|\bpkt\b|\blit\.|§)*"
-    r"\s(?:ustawy|ustawie|ustawą|kodeksu|rozporządzenia|dekretu|tego\s+kodeksu|tej\s+ustawy|w\s+brzmieniu\s+nadanym)\b")
+    rf"^(?:{_PRZERWNIK})*"
+    rf"(?:\s(?:{_AKT_POSPOLITY})\b"
+    rf"|\s*(?:tego\s+)?(?P<nazwa>(?:{_NAZWY_WLASNE})\b(?:\s+[a-ząćęłńóśźż]+){{0,3}}))")
+# odeslanie poprzedzone "w zakresie/czesci dotyczacym ..." (przepisy wchodzace w zycie): dotyczy aktu zmienianego
+DOTYCZACYM_RE = re.compile(r"dotycząc\w+\s+(?:przepis\w+\s+)?$")
+# nazwa aktu stoi PRZED odeslaniem: "przepisy Kodeksu postepowania ... z wyjatkiem art. 647", "W Kodeksie cywilnym
+# skresla sie art. 136 i art. 137", "przepisy Kodeksu X: art. 9-11, 127 § 1" (do odeslania same numery i spojniki)
+_LISTA_NUMEROW = (r"(?:(?:[\s,]|\bi\b|\boraz\b|\blub\b|\bw\b|[-–]|\d+[a-z]*(?:\^\d+[a-z]*)?|\bart\.|\bust\.|\bpkt\b|§|\blit\.|[a-z]\))*)$")
+PRZED_W_RE = re.compile(rf"(?:{_NAZWY_WLASNE})\b(?:\s+[a-ząćęłńóśźż]+){{0,3}}\s+w\s+" + _LISTA_NUMEROW)
+PRZED_NAZWA_RE = re.compile(
+    rf"(?:{_NAZWY_WLASNE}|ustaw\w+\s+z\s+dnia|Dz\.\s*U\.)\b[^;:]{{0,250}}?(?:z\s+wyjątkiem|z\s+wyłączeniem|wyjątkiem|wyłączeniem|skreśla\s+się|uchyla\s+się"
+    rf"|dodaje\s+się|zmienia\s+się|stosuje\s+się\s+odpowiednio|:)\s*(?:przepis\w*\s+)?"
+    rf"(?:(?:[\s,]|\bi\b|\boraz\b|\blub\b|\bw\b|[-–]|\d+[a-z]*(?:\^\d+[a-z]*)?|\bart\.|\bust\.|\bpkt\b|§|\blit\.|[a-z]\))*)$")
+# akt wskazany posrednio: "ustawy, o ktorej mowa w art. 1", "ustawy wymienionej w art. 1", "ustawy uchylanej w art. 214"
+AKT_POSREDNI_RE = re.compile(
+    r"(?:ustaw\w+|rozporządzeni\w+|dekret\w*|kodeks\w*),?\s+(?:o\s+któr\w+\s+mowa|wymienion\w+|uchylan\w+|zmienian\w+"
+    r"|zmieniając\w+|nowelizowan\w+)\s+(?:w\s+)?art\.")
+WSKAZANIE_AKTU_RE = re.compile(r"(?:mowa|wymienion\w+|uchylan\w+|zmienian\w+|zmieniając\w+|nowelizowan\w+|określon\w+)\s+(?:w\s+)?$")
+# "pkt 5 w zakresie art. 5 ust. 2, art. 8 ust. 2 i art. 13", "w zakresie dodawanych art. 71b": przepisy aktu zmienianego
+PRZED_ZAKRES_RE = re.compile(
+    r"(?:w\s+(?:zakresie|części)(?:\s+\w+){0,2}?|dodawan\w+|dotycząc\w+)\s+(?:przepis\w+\s+)?"
+    r"(?:(?:[\s,]|\bi\b|\boraz\b|\blub\b|\bw\b|[-–]|\d+[a-z]*(?:\^\d+[a-z]*)?|\bart\.|\bust\.|\bpkt\b|§|\blit\.|[a-z]\))*)$")
+# przepisy koncowe: odeslanie do nieistniejacej jednostki to zwykle przepis aktu zmienianego, nie wlasnego
+# w jednostce (lub nadrzednej) pada nazwa innego aktu: brakujacy cel to prawie zawsze ten akt
+INNY_AKT_RE = re.compile(rf"(?:{_NAZWY_WLASNE})\b|ustaw\w+\s+z\s+dnia|Dz\.\s*U\.|\bustaw[yąie]\s+o\s+\w+"
+                         r"|rozporządzeni\w+\s+(?:\w+\s+)?nr\b|dyrektyw\w+|decyzj\w+\s+Rady"
+                         r"|\bkodeks\w*\s+(?:karn|cywiln|pracy|postęp|rodzin|handl|wykrocz|morsk|spółek|drogow|celn)\w*|\bprawo\s+karne\b")
+NOWELA_ART_RE = re.compile(r"Art\.\s*\S+\s+(?:W\s+)?(?:ustawie|rozporządzeniu|dekrecie|Kodeksie)\b.{0,1500}?(?:wprowadza\s+się\s+(?:następujące\s+)?zmiany|otrzymuj\w+\s+brzmienie|zmienia\s+się\s+następująco)", re.S)
+# ustawa zmieniajaca inne akty: brakujacy cel odeslania w jej przepisach to prawie zawsze akt zmieniany
+NOWELA_RE = re.compile(r"wprowadza\s+się\s+(?:następujące\s+)?zmiany|otrzymuj\w+\s+brzmienie|zmienia\s+się\s+następująco|ulega\s+zmianie")
+KONCOWE_RE = re.compile(r"wchodz\w*\s+w\s+życie|zachowuj\w*\s+moc|tracą\s+moc|zachowują\s+moc")
+_SLOWNIK: list | None = None
+STALE_CELE = ((("konstytucj",), "Konstytucja"), (("traktat",), "Traktat"), (("konwencj",), "Konwencja"))
 
 
-def _obce_w_tekscie(tekst: str, m: re.Match, tylko_ogon: bool = False) -> bool:
-    """Odeslanie, po ktorym w tym samym zdaniu pada wskazanie innego aktu albo ktore stoi po "otrzymuja sankcje:".
+def _slownik() -> list:
+    """Nazwy kodeksow i ustaw o nazwie wlasnej z metadanych data/acts: [(rdzenie slow, ELI)], dluzsze pierwsze."""
+    global _SLOWNIK
+    if _SLOWNIK is not None:
+        return _SLOWNIK
+    import glob
+    import os
+    kat = [os.environ.get("LEAN_PL_LAW_DATA"), os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data"),
+           os.path.join(os.path.expanduser("~"), "lean-pl-law", "data")]
+    wpisy: dict[tuple, tuple] = {}
+    tyt = re.compile(r"^Ustawa z dnia \d+ \w+ \d{4} r\.?\s*[-–]?\s*((?:Kodeks|Prawo|Ordynacja)\s[^.]+?)\.?$", re.I)
+    for k in kat:
+        if not k or not os.path.isdir(os.path.join(k, "acts")):
+            continue
+        for f in glob.glob(os.path.join(k, "acts", "*", "*.json")):
+            try:
+                with open(f, encoding="utf-8") as fh:
+                    d = json.load(fh)
+                m = tyt.match((d.get("title") or "").strip())
+            except (OSError, ValueError, AttributeError):
+                continue
+            if not m or d.get("publisher") != "DU":
+                continue
+            klucz = _rdzenie(m[1])
+            eli = (d["year"], f"DU/{d['year']}/{d['pos']}")
+            if klucz not in wpisy or eli[0] > wpisy[klucz][0]:
+                wpisy[klucz] = eli
+        break
+    _SLOWNIK = sorted(((k, v[1]) for k, v in wpisy.items()), key=lambda x: -len(x[0]))
+    return _SLOWNIK
 
+
+def _rdzenie(nazwa: str) -> tuple:
+    return tuple(w.lower()[:4] for w in re.findall(r"[^\W\d_]+", nazwa))
+
+
+def cel_z_nazwy(nazwa: str) -> str | None:
+    """ELI aktu o podanej nazwie (dowolna odmiana) albo etykieta stala (Konstytucja, Traktat); inaczej None."""
+    r = _rdzenie(nazwa)
+    for klucz, eli in _slownik():
+        if r[:len(klucz)] == klucz:
+            return eli
+    for klucz, etykieta in STALE_CELE:
+        if r and r[0] == klucz[0][:4]:
+            return etykieta
+    return None
+
+
+def _obce_w_tekscie(tekst: str, m: re.Match, tylko_ogon: bool = False) -> tuple[bool, str | None]:
+    """(czy odeslanie dotyczy innego aktu, cel jesli rozpoznany z nazwy).
+
+    Obce: po odeslaniu w tym samym zdaniu pada wskazanie innego aktu, odeslanie stoi po "otrzymuja sankcje:"
+    albo po "w zakresie dotyczacym".
     tylko_ogon: sprawdza wylacznie wskazanie aktu po odeslaniu (fragmenty obwieszczenia, w ktorych
     "Dz. U." wystepuje w kazdym wierszu wykazu zmieniajacych ustaw)."""
+    o = OGON_AKTU_RE.match(tekst[m.end():m.end() + 1500])
+    cel = cel_z_nazwy(o["nazwa"]) if o and o["nazwa"] else None
     if tylko_ogon:
-        return bool(OGON_AKTU_RE.match(tekst[m.end():m.end() + 700]))
+        return bool(o), cel
     s = SANKCJE_RE.search(tekst)
     if s and s.start() < m.start():
-        return True
+        return True, cel
     d = DZU_RE.search(tekst)
     if d and d.start() < m.start():
-        return True  # "W ustawie z dnia ... (Dz. U. ...) w art. 40a:" - art. aktu zmienianego
-    return bool(OGON_AKTU_RE.match(tekst[m.end():m.end() + 700]))
+        return True, cel  # "W ustawie z dnia ... (Dz. U. ...) w art. 40a:" - art. aktu zmienianego
+    if DOTYCZACYM_RE.search(tekst[max(0, m.start() - 40):m.start()]) or PRZED_ZAKRES_RE.search(tekst[max(0, m.start() - 300):m.start()]):
+        return True, cel
+    przed = tekst[max(0, m.start() - 400):m.start()]
+    p = PRZED_NAZWA_RE.search(przed) or PRZED_W_RE.search(przed)
+    if p:
+        n = re.match(rf"(?:{_NAZWY_WLASNE})\b(?:\s+[a-ząćęłńóśźż]+){{0,3}}", przed[p.start():])
+        return True, cel_z_nazwy(n[0]) if n else cel
+    if AKT_POSREDNI_RE.search(tekst) and not WSKAZANIE_AKTU_RE.search(tekst[max(0, m.start() - 40):m.start()]):
+        return True, cel
+    return bool(o), cel
 
 
 # Jednostka uchylona: caly jej tekst to numer + "(uchylony/uchylona/uchylone)", np. "Art. 5. (uchylony)",
 # "§ 2. (uchylony)", "3) (uchylony)". Zwykle zdanie z "uchylenie"/"uchyla się" nie pasuje (kotwica na caly tekst).
 UCHYLONA_RE = re.compile(
     r"^(?:Art\.\s*\S+?\.|§\s*\S+?\.|\S+?\)|[-–])?\s*\(\s*uchylon[aey]\s*\)\s*[;.,]?$", re.I)
+
+
+def _bez_none(jid: str) -> str:
+    """Segment "none_" to cześć bez numeru ("none_-chpt_I-arti_1" w KK): wyrzucamy go z id,
+    inaczej gen_lean uznaje cały akt za jednostki bez numeru (#21)."""
+    if jid == "none_":
+        return jid
+    return "-".join(s for s in jid.split("-") if s != "none_") or jid
 
 
 def rodzice(jid: str) -> list[str]:
@@ -133,9 +246,13 @@ class Parser(HTMLParser):
             self.bez_id.append(m[1])
         if m and not self.cytat and a.get("id"):
             rodzaj = RODZAJE.get(m[1], m[1])
-            jid = USTEP_PASS_RE.sub(r"\g<1>-para_", a["id"])  # ustep w artykule zapisany jako pass_
+            jid = _bez_none(USTEP_PASS_RE.sub(r"\g<1>-para_", a["id"]))  # ustep w artykule zapisany jako pass_
             if m[1] == "pass" and jid != a["id"]:
                 rodzaj = "ust"
+            if m[1] == "pint" and NAWIAS_USTEP_RE.search(jid):
+                # ustep numerowany "(1)" zapisany jako pint_(1 (1933_311): jak ustep
+                rodzaj = "ust"
+                jid = NAWIAS_USTEP_RE.sub(r"-para_\g<1>", jid)
             jednostka = {"id": jid, "rodzaj": rodzaj, "tekst": ""}
             self.jednostki.append(jednostka)
         self.stos.append(jednostka)
@@ -170,7 +287,7 @@ def normalizuj(t: str) -> str:
 
 
 ART_NUM_RE = re.compile(r"Art\.\s*(\d|[IVXLC]+)", re.I)
-PAR_NUM_RE = re.compile(r"(\d+[a-z]*(?:\^\d+)?|§\s*\d)")
+PAR_NUM_RE = re.compile(r"(\d+[a-z]*(?:\^\d+[a-z]*)?|§\s*\d)")
 
 
 def _cytat(tekst: str, poz: int = 0) -> str:
@@ -194,6 +311,20 @@ def usterki_zrodla(p: Parser, jednostki: list[dict]) -> list[dict]:
         elif j["rodzaj"] == "pkt" and j["tekst"] and not PAR_NUM_RE.match(j["tekst"]):
             u.append({"rodzaj": "pkt_bez_numeru", "id_html": j["id"], "cytat": _cytat(j["tekst"])})
     return u
+
+
+def _norm(n: str | None) -> str | None:
+    return n.replace("_", "^").lower() if n else n
+
+
+def _adres(jid: str) -> tuple:
+    """id jednostki -> adres ((art, 5), (ust, 2), ...); ust i § oba jako ust (jak check_refs.adres + gen_lean)."""
+    cz = dict(re.findall(r"(arti|para|pint|lett)_([^-]+)", jid))
+    return tuple((k, _norm(cz[K])) for k, K in (("art", "arti"), ("ust", "para"), ("pkt", "pint"), ("lit", "lett")) if K in cz)
+
+
+def _adres_celu(o: dict) -> tuple:
+    return tuple((k, _norm(o[k])) for k in ("art", "ust", "pkt", "lit") if o[k] is not None)
 
 
 def parsuj(sciezka: str) -> dict:
@@ -230,7 +361,6 @@ def parsuj(sciezka: str) -> dict:
             continue  # naglowki (np. "Tytul IV (zawierajacy art. 397-404 - uchylony)") to opis, nie odeslanie
         obcy, cel = kontekst_obcy(j["id"])
         cel_lista = odeslania if not obcy else obce
-
         def dodaj(rekord: dict) -> None:
             if obcy:
                 rekord["cel"] = cel
@@ -238,11 +368,18 @@ def parsuj(sciezka: str) -> dict:
 
         for m in REF_RE.finditer(tekst):
             if m["dalej"]:
-                continue  # odeslanie do innego aktu; cel bierzemy z pro-lexlink
+                # odeslanie do innego aktu ("art. 509 Kodeksu ..."): obce; cel z nazwy, inaczej z pro-lexlink.
+                # Fragmenty obwieszczenia (pass_) zostaja bez wpisu (wykaz zmieniajacych ustaw, test KC).
+                if not j["id"].startswith("pass_"):
+                    n = re.match(rf"(?:{_NAZWY_WLASNE})\b(?:\s+[a-ząćęłńóśźż]+){{0,3}}", tekst[m.start("dalej"):].lstrip())
+                    obce.append({"z": j["id"], "art": m["art"], "ust": m["ust"], "pkt": m["pkt"], "lit": m["lit"],
+                                 "tekst": m[0].strip(), "cel": (cel_z_nazwy(n[0]) if n else None) or cel})
+                continue
             # fragmenty obwieszczenia (pass_): tylko wskazanie aktu po odeslaniu ("art. 16 i art. 26 ustawy z dnia ...")
-            if _obce_w_tekscie(tekst, m, tylko_ogon=j["id"].startswith("pass_")):
+            czy_obce, cel_nazwa = _obce_w_tekscie(tekst, m, tylko_ogon=j["id"].startswith("pass_"))
+            if czy_obce:
                 obce.append({"z": j["id"], "art": m["art"], "ust": m["ust"], "pkt": m["pkt"], "lit": m["lit"],
-                              "tekst": m[0].strip(), "cel": cel})
+                              "tekst": m[0].strip(), "cel": cel_nazwa or cel})
                 continue
             dodaj({
                 "z": j["id"],
@@ -251,11 +388,45 @@ def parsuj(sciezka: str) -> dict:
             })
         # kolejne artykuly z wyliczen i zakresow: "art. 5 i 6", "art. 415-417", "art. 1, 3 oraz 7"
         for m in LISTA_RE.finditer(tekst):
-            if m["dalej"] or _obce_w_tekscie(tekst, m, tylko_ogon=j["id"].startswith("pass_")):
+            czy_obce, cel_nazwa = _obce_w_tekscie(tekst, m, tylko_ogon=j["id"].startswith("pass_"))
+            if m["dalej"] or czy_obce:
+                if not j["id"].startswith("pass_"):
+                    for n in NUM_RE.findall(m["reszta"]):
+                        obce.append({"z": j["id"], "art": n, "ust": None, "pkt": None, "lit": None,
+                                     "tekst": f"art. {n} (z: {m[0].strip()})", "cel": cel_nazwa or cel})
                 continue
             for n in NUM_RE.findall(m["reszta"]):
                 dodaj({"z": j["id"], "art": n, "ust": None, "pkt": None, "lit": None,
                        "tekst": f"art. {n} (z: {m[0].strip()})"})
+    # przepisy koncowe ("wchodzi w zycie", "zachowuja moc"): odeslanie do nieistniejacej jednostki to z reguly
+    # przepis aktu zmienianego/uchylanego, nie wlasnego (#21); gdzie cel istnieje, zostaje wewnetrzne
+    istn: set[tuple] = set()
+    for j in p.jednostki:
+        a = _adres(j["id"])
+        istn.update(a[:i] for i in range(1, len(a) + 1))
+    ma_ust = {a[0] for a in (_adres(j["id"]) for j in p.jednostki) if len(a) > 1 and a[1][0] == "ust"}
+    # ustawa zmieniajaca: artykuly, ktore sama zmienia w innych aktach ("w art. 17c ..."); brakujacy cel o takim
+    # numerze artykulu to ten sam akt zmieniany (samo "otrzymuje brzmienie" gdzies w akcie nie wystarcza: ukrywalo usterki)
+    # Albo sam akt jest nowelizacja ("Art. 1. W ustawie z dnia ... wprowadza sie zmiany"), albo numer artykulu pada
+    # w jego wlasnych zmianach cudzego aktu.
+    pierwszy = next((j for j in p.jednostki if j["rodzaj"] == "art"), None)  # tylko pierwszy artykul aktu
+    nowela_akt = bool(pierwszy and NOWELA_ART_RE.match(teksty[pierwszy["id"]]))
+    nowela = {_norm(o["art"]) for o in obce}
+    zostaje = []
+    for o in odeslania:
+        # "art. 24 ust. 1" / "art. 5 § 1" w artykule bez numerowanych ustepow to caly artykul
+        if o["ust"] in ("1", "I") and ("art", _norm(o["art"])) not in ma_ust:
+            o = {**o, "ust": None}
+        inny = any(INNY_AKT_RE.search(teksty.get(x, "")) or AKT_POSREDNI_RE.search(teksty.get(x, ""))
+                   for x in [o["z"]] + rodzice(o["z"]))
+        koncowe = any(KONCOWE_RE.search(teksty.get(x, "")) for x in [o["z"]] + rodzice(o["z"]))
+        nowela_o = nowela_akt or _norm(o["art"]) in nowela
+        if (koncowe or nowela_o or inny) and _adres_celu(o) not in istn:
+            powod = "inny_akt" if inny else "koncowe" if koncowe else "nowela"  # kolejnosc: najmocniejsze wskazanie
+            obce.append({**o, "cel": o.get("cel"), "powod": "brak_celu:" + powod})
+        else:
+            zostaje.append(o)
+    odeslania = zostaje
     return {"jednostki": jednostki, "odeslania": odeslania, "odeslania_obce": obce, "linki": p.linki,
             "usterki_zrodla": usterki_zrodla(p, jednostki)}
 
