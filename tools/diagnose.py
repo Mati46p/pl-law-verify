@@ -54,7 +54,7 @@ def analizuj(args):
         return r
     t = time.perf_counter()
     try:
-        kod, ok, zle, szcz = generuj_pelny(sciezka, f"DU/{rok}/{poz}", stem)
+        kod, ok, zle, szcz, _ = generuj_pelny(sciezka, f"DU/{rok}/{poz}", stem)
     except Exception as e:  # noqa: BLE001
         r["gen_wyjatek"] = f"{type(e).__name__}: {e}"[:300]
         r["gen_slad"] = traceback.format_exc().strip().splitlines()[-3:]
@@ -110,6 +110,7 @@ def main():
     ap.add_argument("--jeden", nargs=2, metavar=("HTML", "TMP"), help="tryb wewnetrzny: jeden akt -> JSON na stdout")
     ap.add_argument("--limit", type=int, default=120, help="limit czasu na akt (s)")
     ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--procesy", type=int, default=8, help="rownolegle procesy fazy Python (parser + generator)")
     a = ap.parse_args()
     if a.jeden:
         print(json.dumps(analizuj(tuple(a.jeden))))
@@ -133,7 +134,7 @@ def main():
             return {"stem": p.stem, "html_bajty": p.stat().st_size, "parse_s": 0,
                     "parser_wyjatek": f"PROCES: {e}"[:200]}
 
-    with cf.ThreadPoolExecutor(max_workers=8) as ex:
+    with cf.ThreadPoolExecutor(max_workers=a.procesy) as ex:
         wyniki = list(ex.map(jeden, pliki))
 
     wywrotki = collections.defaultdict(list)
