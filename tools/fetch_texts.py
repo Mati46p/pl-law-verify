@@ -1,4 +1,4 @@
-"""Pobiera tekst HTML ustaw z data/acts/ do data/html/ (z eli.gov.pl, 1 zapytanie na 3 s).
+"""Pobiera tekst HTML ustaw z data/acts/ do data/html/ (z api.sejm.gov.pl, 1 zapytanie na 3 s).
 
 Uzycie: python tools/fetch_texts.py
 Pomija akty bez tekstu HTML i pliki juz pobrane. data/html/ nie trafia do gita.
@@ -26,7 +26,8 @@ def main() -> None:
         if not akt.get("textHTML"):
             brak += 1
             continue
-        url = f"https://eli.gov.pl/api/acts/DU/{akt['year']}/{akt['pos']}/text.html"
+        # api.sejm.gov.pl, bo eli.gov.pl obsluguje rownolegle fetch_acts.py (WAF)
+        url = f"https://api.sejm.gov.pl/eli/acts/DU/{akt['year']}/{akt['pos']}/text.html"
         try:
             time.sleep(3)
             req = urllib.request.Request(url, headers={"User-Agent": "lean-pl-law/0.1"})
