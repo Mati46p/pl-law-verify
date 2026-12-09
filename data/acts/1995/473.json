@@ -1,0 +1,58 @@
+{
+ "address": "WDU19950950473",
+ "announcementDate": "1995-07-06",
+ "changeDate": "2024-03-15T11:31:17",
+ "displayAddress": "Dz.U. 1995 nr 95 poz. 473",
+ "pos": 473,
+ "promulgation": "1995-08-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 lipca 1995 r. o zmianie ustawy o rewaloryzacji emerytur i rent, o zasadach ustalania emerytur i rent oraz o zmianie niektórych ustaw.",
+ "type": "Ustawa",
+ "volume": 95,
+ "year": 1995,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1996-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "emerytury i renty"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/450",
+    "date": "1996-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19950473.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19950473.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19950473L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1996-01-01",
+ "ELI": "DU/1995/473"
+}

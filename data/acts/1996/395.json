@@ -1,0 +1,220 @@
+{
+ "address": "WDU19960870395",
+ "announcementDate": "1996-05-31",
+ "changeDate": "2026-02-18T00:00:00",
+ "displayAddress": "Dz.U. 1996 nr 87 poz. 395",
+ "pos": 395,
+ "promulgation": "1996-07-23",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 31 maja 1996 r. o osobach deportowanych do pracy przymusowej oraz osadzonych w obozach pracy przez III Rzeszę i Związek Socjalistycznych Republik Radzieckich",
+ "type": "Ustawa",
+ "volume": 87,
+ "year": 1996,
+ "authorizedBody": [],
+ "comments": "Przepisy art. 4 ust. 1 i art. 5 ust. 1 wchodzą w życie z dniem 24 października 1996 r.",
+ "directives": [],
+ "entryIntoForce": "1996-08-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "praca przymusowa",
+  "świadczenia pieniężne",
+  "kombatanci",
+  "deportowani",
+  "emerytury i renty",
+  "administracyjne postępowanie",
+  "podatek dochodowy od osób fizycznych"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "KIER. URZĘDU DO SPRAW KOMBATANTÓW I OSÓB REPRESJONOWANYCH",
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [
+  "Ustawa z dnia 31 maja 1996 r. o świadczeniach pieniężnych przysługujących osobom deportowanym do pracy przymusowej oraz osadzonym w obozach pracy przez III Rzeszę i Związek Socjalistycznych Republik Radzieckich."
+ ],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2026/228"
+   },
+   {
+    "id": "MP/2025/150"
+   },
+   {
+    "id": "MP/2024/119"
+   },
+   {
+    "id": "MP/2022/258"
+   },
+   {
+    "id": "MP/2018/220"
+   },
+   {
+    "id": "MP/2016/164"
+   },
+   {
+    "id": "MP/2014/163"
+   },
+   {
+    "id": "MP/2013/96"
+   },
+   {
+    "id": "MP/2011/161"
+   },
+   {
+    "id": "MP/2010/108"
+   },
+   {
+    "id": "MP/2009/187"
+   },
+   {
+    "id": "MP/2008/210"
+   },
+   {
+    "id": "MP/2006/164"
+   },
+   {
+    "id": "MP/2004/165"
+   },
+   {
+    "id": "MP/2003/157"
+   },
+   {
+    "id": "MP/2001/267"
+   },
+   {
+    "id": "MP/2000/319"
+   },
+   {
+    "id": "MP/1999/259"
+   },
+   {
+    "id": "MP/1996/450"
+   },
+   {
+    "id": "DU/2018/2044"
+   },
+   {
+    "id": "DU/1999/1300"
+   },
+   {
+    "id": "DU/1996/505"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2021/794",
+    "date": "2021-05-30"
+   },
+   {
+    "id": "DU/2019/752",
+    "date": "2019-05-10"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2018/1552",
+    "date": "2018-10-30"
+   },
+   {
+    "id": "DU/2014/496",
+    "date": "2014-05-18"
+   },
+   {
+    "id": "DU/2011/380",
+    "date": "2011-04-20"
+   },
+   {
+    "id": "DU/2009/1734",
+    "date": "2009-12-23"
+   },
+   {
+    "id": "DU/2009/1709",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/2005/725",
+    "date": "2005-06-01"
+   },
+   {
+    "id": "DU/2003/1060",
+    "date": "2003-06-27"
+   },
+   {
+    "id": "DU/2001/1788",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1999/257",
+    "date": "1999-04-17"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "1999-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/450",
+    "date": "1996-08-07"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "1996-08-07"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2021/1818"
+   },
+   {
+    "id": "DU/2019/1168"
+   },
+   {
+    "id": "DU/2014/1001"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1960/168"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2009/1734"
+   },
+   {
+    "id": "DU/2003/1060"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19960395.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19960395.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19960395Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1996-08-07",
+ "ELI": "DU/1996/395"
+}

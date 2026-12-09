@@ -1,0 +1,249 @@
+{
+ "address": "WDU19960100056",
+ "announcementDate": "1995-12-14",
+ "changeDate": "2026-01-28T00:00:00",
+ "displayAddress": "Dz.U. 1996 nr 10 poz. 56",
+ "pos": 56,
+ "promulgation": "1996-01-30",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 grudnia 1995 r. o urzędzie Ministra Obrony Narodowej.",
+ "type": "Ustawa",
+ "volume": 10,
+ "year": 1996,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1996-02-14",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finansowa gospodarka",
+  "nadzór",
+  "organizacja i zakres działania",
+  "działalność gospodarcza",
+  "powszechny obowiązek obrony",
+  "służba wojskowa",
+  "szkolnictwo wojskowe",
+  "administracja rządowa",
+  "wojsko"
+ ],
+ "keywordsNames": [
+  "Siły Zbrojne",
+  "Żandarmeria Wojskowa",
+  "Min. Obrony Narodowej"
+ ],
+ "obligated": [
+  "MIN. OBRONY NARODOWEJ",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2026/144"
+   },
+   {
+    "id": "MP/2024/974"
+   },
+   {
+    "id": "MP/2021/955"
+   },
+   {
+    "id": "MP/2021/711"
+   },
+   {
+    "id": "MP/2020/818"
+   },
+   {
+    "id": "MP/2018/226"
+   },
+   {
+    "id": "MP/2016/481"
+   },
+   {
+    "id": "MP/2015/32"
+   },
+   {
+    "id": "MP/2013/1014"
+   },
+   {
+    "id": "MP/2012/8"
+   },
+   {
+    "id": "MP/2010/1168"
+   },
+   {
+    "id": "MP/2008/611"
+   },
+   {
+    "id": "MP/2007/647"
+   },
+   {
+    "id": "MP/2007/1073"
+   },
+   {
+    "id": "MP/2006/768"
+   },
+   {
+    "id": "MP/2005/800"
+   },
+   {
+    "id": "MP/2004/177"
+   },
+   {
+    "id": "MP/2002/29"
+   },
+   {
+    "id": "DU/2014/933"
+   },
+   {
+    "id": "DU/2000/119"
+   },
+   {
+    "id": "DU/2000/1170"
+   },
+   {
+    "id": "DU/1999/951"
+   },
+   {
+    "id": "DU/1999/267"
+   },
+   {
+    "id": "DU/1996/426"
+   },
+   {
+    "id": "DU/1996/399"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/1222",
+    "date": "2024-11-10"
+   },
+   {
+    "id": "DU/2022/655",
+    "date": "2022-04-23"
+   },
+   {
+    "id": "DU/2018/2182",
+    "date": "2018-12-23"
+   },
+   {
+    "id": "DU/2018/138",
+    "date": "2018-02-01"
+   },
+   {
+    "id": "DU/2016/2138",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2014/932",
+    "date": "2014-07-30"
+   },
+   {
+    "id": "DU/2013/852",
+    "date": "2014-01-01"
+   },
+   {
+    "id": "DU/2011/439",
+    "date": "2011-05-03"
+   },
+   {
+    "id": "DU/2011/1092",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2010/143",
+    "date": "2010-07-01"
+   },
+   {
+    "id": "DU/2007/732",
+    "date": "2007-07-04"
+   },
+   {
+    "id": "DU/2006/711",
+    "date": "2006-10-01"
+   },
+   {
+    "id": "DU/2003/2036",
+    "date": "2004-07-01"
+   },
+   {
+    "id": "DU/2002/1301",
+    "date": "2002-10-26"
+   },
+   {
+    "id": "DU/2001/1800",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/2001/1353",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1999/95",
+    "date": "1999-03-11"
+   },
+   {
+    "id": "DU/1997/944",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1997/770",
+    "date": "1997-10-22"
+   },
+   {
+    "id": "DU/1996/474",
+    "date": "1996-09-03"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1967/220",
+    "date": "1996-02-14"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2025/445"
+   },
+   {
+    "id": "DU/2022/1438"
+   },
+   {
+    "id": "DU/2019/196"
+   },
+   {
+    "id": "DU/2017/2149"
+   },
+   {
+    "id": "DU/2013/189"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19960056.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19960056.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19960056Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1996-02-14",
+ "ELI": "DU/1996/56"
+}

@@ -1,0 +1,80 @@
+{
+ "address": "WDU19990010001",
+ "announcementDate": "1998-12-03",
+ "changeDate": "2024-03-15T11:34:17",
+ "displayAddress": "Dz.U. 1999 nr 1 poz. 1",
+ "pos": 1,
+ "promulgation": "1999-01-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 3 grudnia 1998 r. o odpowiedzialności dyscyplinarnej sędziów, którzy w latach 1944-1989 sprzeniewierzyli się niezawisłości sędziowskiej.",
+ "type": "Ustawa",
+ "volume": 1,
+ "year": 1999,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1999-01-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "dyscyplinarne postępowanie",
+  "sędziowie",
+  "sądy powszechne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/576.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/576",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/576",
+   "number": "576",
+   "term": 3
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/614.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/614",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/614",
+   "number": "614",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2001/1070",
+    "date": "2001-10-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1985/137"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19990001.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19990001.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19990001Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1999-01-27",
+ "ELI": "DU/1999/1"
+}

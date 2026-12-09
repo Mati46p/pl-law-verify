@@ -1,0 +1,141 @@
+{
+ "address": "WDU19981130717",
+ "announcementDate": "1998-08-28",
+ "changeDate": "2024-03-15T11:29:59",
+ "displayAddress": "Dz.U. 1998 nr 113 poz. 717",
+ "pos": 717,
+ "promulgation": "1998-08-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 sierpnia 1998 r. o zmianie ustawy - Kodeks wykroczeń, ustawy - Kodeks postępowania w sprawach o wykroczenia, ustawy o ustroju kolegiów do spraw wykroczeń, ustawy - Kodeks pracy i niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 113,
+ "year": 1998,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1998-09-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kolegia do spraw wykroczeń",
+  "kodeks postępowania w sprawach o wykroczenia",
+  "kodeks pracy",
+  "kodeks wykroczeń"
+ ],
+ "keywordsNames": [
+  "Państwowa Inspekcja Pracy"
+ ],
+ "obligated": [
+  "PREZYDENT RZECZYPOSPOLITEJ",
+  "RADA MINISTRÓW",
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/169.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/169",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/169",
+   "number": "169",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1973/90",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1971/330",
+    "date": "1998-09-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2007/756"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2007/589",
+    "date": "2007-07-01"
+   },
+   {
+    "id": "DU/2006/1600",
+    "date": "2007-01-01"
+   },
+   {
+    "id": "DU/2001/1149",
+    "date": "2001-10-17"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1994/163",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1991/258",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1983/163",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1981/23",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1974/141",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1971/118",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1971/116",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "1998-09-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/555"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19980717.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19980717.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19980717L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19980717Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1998-09-01",
+ "ELI": "DU/1998/717"
+}

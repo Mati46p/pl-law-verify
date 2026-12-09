@@ -1,0 +1,220 @@
+{
+ "address": "WDU19990931063",
+ "announcementDate": "1999-09-23",
+ "changeDate": "2025-06-30T00:00:00",
+ "displayAddress": "Dz.U. 1999 nr 93 poz. 1063",
+ "pos": 1063,
+ "promulgation": "1999-11-20",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 września 1999 r. o zasadach pobytu wojsk obcych na terytorium Rzeczypospolitej Polskiej, zasadach ich przemieszczania się przez to terytorium oraz zasadach udzielania pomocy wojskom sojuszniczym i organizacjom międzynarodowym",
+ "type": "Ustawa",
+ "volume": 93,
+ "year": 1999,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1999-12-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "transport",
+  "wojsko"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "MIN. OBRONY NARODOWEJ"
+ ],
+ "previousTitle": [
+  "Ustawa z dnia 23 września 1999 r. o zasadach pobytu wojsk obcych na terytorium Rzeczypospolitej Polskiej oraz zasadach ich przemieszczania się przez to terytorium."
+ ],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1107.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1107",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1107",
+   "number": "1107",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2025/604"
+   },
+   {
+    "id": "MP/2024/545"
+   },
+   {
+    "id": "MP/2024/1094"
+   },
+   {
+    "id": "MP/2023/623"
+   },
+   {
+    "id": "MP/2023/1400"
+   },
+   {
+    "id": "MP/2022/555"
+   },
+   {
+    "id": "MP/2022/440"
+   },
+   {
+    "id": "MP/2022/274"
+   },
+   {
+    "id": "MP/2022/1271"
+   },
+   {
+    "id": "MP/2021/1104"
+   },
+   {
+    "id": "DU/2024/1611"
+   },
+   {
+    "id": "DU/2015/722"
+   },
+   {
+    "id": "DU/2015/2270"
+   },
+   {
+    "id": "DU/2013/1518"
+   },
+   {
+    "id": "DU/2005/44"
+   },
+   {
+    "id": "DU/2005/1357"
+   },
+   {
+    "id": "DU/2002/641"
+   },
+   {
+    "id": "DU/2000/1282"
+   },
+   {
+    "id": "DU/2000/1208"
+   },
+   {
+    "id": "DU/2000/1137"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/1248",
+    "date": "2024-08-31"
+   },
+   {
+    "id": "DU/2022/655",
+    "date": "2022-04-23"
+   },
+   {
+    "id": "DU/2018/529",
+    "date": "2018-03-28"
+   },
+   {
+    "id": "DU/2016/738",
+    "date": "2016-06-15"
+   },
+   {
+    "id": "DU/2016/2138",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2016/178",
+    "date": "2016-04-04"
+   },
+   {
+    "id": "DU/2015/1844",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2013/852",
+    "date": "2014-01-01"
+   },
+   {
+    "id": "DU/2011/654",
+    "date": "2011-07-01"
+   },
+   {
+    "id": "DU/2010/825",
+    "date": "2010-07-22"
+   },
+   {
+    "id": "DU/2004/1805",
+    "date": "2004-08-19"
+   },
+   {
+    "id": "DU/2003/536",
+    "date": "2003-04-24"
+   },
+   {
+    "id": "DU/2003/2036",
+    "date": "2004-07-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1995/433",
+    "date": "1999-12-21"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1770"
+   },
+   {
+    "id": "DU/2023/807"
+   },
+   {
+    "id": "DU/2018/35"
+   },
+   {
+    "id": "DU/2018/2110"
+   },
+   {
+    "id": "DU/2016/1108"
+   },
+   {
+    "id": "DU/2014/1077"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/602"
+   },
+   {
+    "id": "DU/1997/483"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19991063.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19991063.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19991063L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19991063Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1999-12-21",
+ "ELI": "DU/1999/1063"
+}

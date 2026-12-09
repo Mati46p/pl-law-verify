@@ -1,0 +1,80 @@
+{
+ "address": "WDU20011021117",
+ "announcementDate": "2001-08-23",
+ "changeDate": "2024-03-15T09:58:51",
+ "displayAddress": "Dz.U. 2001 nr 102 poz. 1117",
+ "pos": 1117,
+ "promulgation": "2001-09-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 sierpnia 2001 r. o zmianie ustawy o rachunkowości oraz niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 102,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2001-10-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "handlowe prawo",
+  "rachunkowość",
+  "podatek dochodowy od osób fizycznych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2814.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2814",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2814",
+   "number": "2814",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/1186",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/2000/1037",
+    "date": "2001-10-06"
+   },
+   {
+    "id": "DU/1994/591",
+    "date": "2001-10-06"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2001-10-06"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20011117.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20011117.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20011117L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2001-10-06",
+ "ELI": "DU/2001/1117"
+}

@@ -1,0 +1,532 @@
+{
+ "address": "WDU20000260306",
+ "announcementDate": "2000-03-03",
+ "changeDate": "2026-11-19T00:00:00",
+ "displayAddress": "Dz.U. 2000 nr 26 poz. 306",
+ "pos": 306,
+ "promulgation": "2000-04-10",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 3 marca 2000 r. o wynagradzaniu osób kierujących niektórymi podmiotami prawnymi.",
+ "type": "Ustawa",
+ "volume": 26,
+ "year": 2000,
+ "authorizedBody": [],
+ "comments": "art. 5 ust. 2 i 3 oraz art. 10 i 11 wchodzą w życie z dniem 1 stycznia 2001 r., natomiast art. 18 pkt 3  wchodzi w życie z dniem 1 sierpnia 2000 r.",
+ "directives": [],
+ "entryIntoForce": "2000-06-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze",
+  "spółki",
+  "badawczo-rozwojowe jednostki",
+  "nagrody",
+  "wynagrodzenia",
+  "zakłady budżetowe",
+  "kasy chorych",
+  "fundacje",
+  "zakłady opieki zdrowotnej",
+  "odprawy",
+  "przedsiębiorstwa państwowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1020.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1020",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1020",
+   "number": "1020",
+   "term": 3
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/516.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/516",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/516",
+   "number": "516",
+   "term": 3
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/948.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/948",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/948",
+   "number": "948",
+   "term": 3
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/963.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/963",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/963",
+   "number": "963",
+   "term": 3
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/973.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/973",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/973",
+   "number": "973",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1998/959",
+    "date": "2000-08-01"
+   },
+   {
+    "id": "DU/1998/958",
+    "date": "2000-08-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2026/1528"
+   },
+   {
+    "id": "DU/2026/1285"
+   },
+   {
+    "id": "DU/2026/1284"
+   },
+   {
+    "id": "DU/2026/1279"
+   },
+   {
+    "id": "DU/2025/1639"
+   },
+   {
+    "id": "DU/2025/1637"
+   },
+   {
+    "id": "DU/2024/1244"
+   },
+   {
+    "id": "DU/2023/864"
+   },
+   {
+    "id": "DU/2023/2258"
+   },
+   {
+    "id": "DU/2022/2735"
+   },
+   {
+    "id": "DU/2022/2717"
+   },
+   {
+    "id": "DU/2022/2447"
+   },
+   {
+    "id": "DU/2022/2446"
+   },
+   {
+    "id": "DU/2022/2445"
+   },
+   {
+    "id": "DU/2021/979"
+   },
+   {
+    "id": "DU/2021/978"
+   },
+   {
+    "id": "DU/2021/977"
+   },
+   {
+    "id": "DU/2021/2411"
+   },
+   {
+    "id": "DU/2021/1413"
+   },
+   {
+    "id": "DU/2020/593"
+   },
+   {
+    "id": "DU/2020/2427"
+   },
+   {
+    "id": "DU/2020/2190"
+   },
+   {
+    "id": "DU/2020/1542"
+   },
+   {
+    "id": "DU/2020/14"
+   },
+   {
+    "id": "DU/2019/308"
+   },
+   {
+    "id": "DU/2019/2476"
+   },
+   {
+    "id": "DU/2019/2415"
+   },
+   {
+    "id": "DU/2019/2389"
+   },
+   {
+    "id": "DU/2018/887"
+   },
+   {
+    "id": "DU/2018/886"
+   },
+   {
+    "id": "DU/2017/2034"
+   },
+   {
+    "id": "DU/2017/1848"
+   },
+   {
+    "id": "DU/2017/1563"
+   },
+   {
+    "id": "DU/2017/1542"
+   },
+   {
+    "id": "DU/2016/2256"
+   },
+   {
+    "id": "DU/2016/1598"
+   },
+   {
+    "id": "DU/2016/1164"
+   },
+   {
+    "id": "DU/2015/1811"
+   },
+   {
+    "id": "DU/2013/4"
+   },
+   {
+    "id": "DU/2013/1260"
+   },
+   {
+    "id": "DU/2012/842"
+   },
+   {
+    "id": "DU/2012/710"
+   },
+   {
+    "id": "DU/2012/484"
+   },
+   {
+    "id": "DU/2012/323"
+   },
+   {
+    "id": "DU/2012/1269"
+   },
+   {
+    "id": "DU/2012/112"
+   },
+   {
+    "id": "DU/2011/644"
+   },
+   {
+    "id": "DU/2011/400"
+   },
+   {
+    "id": "DU/2011/147"
+   },
+   {
+    "id": "DU/2011/1409"
+   },
+   {
+    "id": "DU/2011/1049"
+   },
+   {
+    "id": "DU/2010/715"
+   },
+   {
+    "id": "DU/2010/581"
+   },
+   {
+    "id": "DU/2009/464"
+   },
+   {
+    "id": "DU/2009/1837"
+   },
+   {
+    "id": "DU/2008/565"
+   },
+   {
+    "id": "DU/2008/1641"
+   },
+   {
+    "id": "DU/2008/1164"
+   },
+   {
+    "id": "DU/2007/1769"
+   },
+   {
+    "id": "DU/2007/1481"
+   },
+   {
+    "id": "DU/2007/1335"
+   },
+   {
+    "id": "DU/2006/417"
+   },
+   {
+    "id": "DU/2005/1125"
+   },
+   {
+    "id": "DU/2004/486"
+   },
+   {
+    "id": "DU/2004/485"
+   },
+   {
+    "id": "DU/2003/139"
+   },
+   {
+    "id": "DU/2002/873"
+   },
+   {
+    "id": "DU/2002/38"
+   },
+   {
+    "id": "DU/2002/1214"
+   },
+   {
+    "id": "DU/2001/933"
+   },
+   {
+    "id": "DU/2001/771"
+   },
+   {
+    "id": "DU/2001/742"
+   },
+   {
+    "id": "DU/2001/652"
+   },
+   {
+    "id": "DU/2001/595"
+   },
+   {
+    "id": "DU/2001/524"
+   },
+   {
+    "id": "DU/2001/259"
+   },
+   {
+    "id": "DU/2001/1668"
+   },
+   {
+    "id": "DU/2001/1510"
+   },
+   {
+    "id": "DU/2001/1226"
+   },
+   {
+    "id": "DU/2001/1109"
+   },
+   {
+    "id": "DU/2001/1062"
+   },
+   {
+    "id": "DU/2001/1060"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2019/534",
+    "date": "2019-04-01"
+   },
+   {
+    "id": "DU/2019/492",
+    "date": "2019-09-15"
+   },
+   {
+    "id": "DU/2018/2215",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2017/2371",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2016/2260",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2016/1202",
+    "date": "2016-09-09"
+   },
+   {
+    "id": "DU/2015/1322",
+    "date": "2015-10-01"
+   },
+   {
+    "id": "DU/2014/1877",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2013/1645",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2012/1456",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2011/1707",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2010/620",
+    "date": "2010-10-01"
+   },
+   {
+    "id": "DU/2010/1578",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/2010/143",
+    "date": "2010-07-01"
+   },
+   {
+    "id": "DU/2009/1241",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/2004/1207",
+    "date": "2004-06-01"
+   },
+   {
+    "id": "DU/2003/535",
+    "date": "2003-10-01"
+   },
+   {
+    "id": "DU/2003/391",
+    "date": "2003-04-01"
+   },
+   {
+    "id": "DU/2003/1759",
+    "date": "2003-11-07"
+   },
+   {
+    "id": "DU/2002/984",
+    "date": "2002-10-27"
+   },
+   {
+    "id": "DU/2002/361",
+    "date": "2002-10-27"
+   },
+   {
+    "id": "DU/2001/924",
+    "date": "2001-09-01"
+   },
+   {
+    "id": "DU/2001/1799",
+    "date": "2002-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/578",
+    "date": "2000-08-01"
+   },
+   {
+    "id": "DU/1998/576",
+    "date": "2000-08-01"
+   },
+   {
+    "id": "DU/1997/679",
+    "date": "2000-06-01"
+   },
+   {
+    "id": "DU/1996/561",
+    "date": "2000-06-01"
+   },
+   {
+    "id": "DU/1994/195",
+    "date": "2000-08-01"
+   },
+   {
+    "id": "DU/1990/95",
+    "date": "2000-06-01"
+   },
+   {
+    "id": "DU/1990/124",
+    "date": "2000-08-01"
+   },
+   {
+    "id": "DU/1981/122",
+    "date": "2000-06-01"
+   },
+   {
+    "id": "DU/1934/834",
+    "date": "2000-06-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2019/2136"
+   },
+   {
+    "id": "DU/2018/1252"
+   },
+   {
+    "id": "DU/2017/1222"
+   },
+   {
+    "id": "DU/2015/2099"
+   },
+   {
+    "id": "DU/2013/254"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1999/1255"
+   },
+   {
+    "id": "DU/1981/101"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2009/1394"
+   },
+   {
+    "id": "DU/2001/489"
+   },
+   {
+    "id": "DU/2001/1271"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20000306.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20000306.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20000306L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20000306Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2000-06-01",
+ "ELI": "DU/2000/306"
+}

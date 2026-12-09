@@ -1,0 +1,67 @@
+{
+ "address": "WDU19960230102",
+ "announcementDate": "1996-01-18",
+ "changeDate": "2024-03-15T11:32:29",
+ "displayAddress": "Dz.U. 1996 nr 23 poz. 102",
+ "pos": 102,
+ "promulgation": "1996-02-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 stycznia 1996 r. o zmianie ustawy - Przepisy wprowadzające ustawę o samorządzie terytorialnym i ustawę o pracownikach samorządowych.",
+ "type": "Ustawa",
+ "volume": 23,
+ "year": 1996,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1996-03-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "terenowe organy administracji rządowej",
+  "inwestycje",
+  "spółdzielczość mieszkaniowa",
+  "samorząd terytorialny",
+  "kredyty i pożyczki"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa"
+ ],
+ "obligated": [
+  "MIN. FINANSÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1990/191",
+    "date": "1996-03-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19960102.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19960102.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19960102L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1996-03-15",
+ "ELI": "DU/1996/102"
+}

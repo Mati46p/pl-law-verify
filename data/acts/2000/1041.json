@@ -1,0 +1,162 @@
+{
+ "address": "WDU20000951041",
+ "announcementDate": "2000-10-13",
+ "changeDate": "2024-03-15T09:49:57",
+ "displayAddress": "Dz.U. 2000 nr 95 poz. 1041",
+ "pos": 1041,
+ "promulgation": "2000-11-09",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 października 2000 r. o zmianie ustawy o dochodach jednostek samorządu terytorialnego w latach 1999 i 2000 oraz niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 95,
+ "year": 2000,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2001-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "budżet",
+  "najem",
+  "województwa",
+  "darowizny",
+  "finanse publiczne",
+  "lasy",
+  "opłaty",
+  "gminy",
+  "gry losowe i zakłady wzajemne",
+  "powiaty",
+  "drogi publiczne",
+  "ubezpieczenia zdrowotne",
+  "opłata skarbowa",
+  "dodatki mieszkaniowe",
+  "samorząd terytorialny",
+  "podatek od spadków i darowizn"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2164.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2164",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2164",
+   "number": "2164",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2004/1206",
+    "date": "2004-06-08"
+   },
+   {
+    "id": "DU/2003/391",
+    "date": "2003-04-01"
+   },
+   {
+    "id": "DU/2001/733",
+    "date": "2001-07-10"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/550",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/2000/136",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/983",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/872",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/578",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/576",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/1014",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1997/153",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1996/405",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1994/509",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1991/31",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1990/95",
+    "date": "2001-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1998/1112"
+   },
+   {
+    "id": "DU/1997/780"
+   },
+   {
+    "id": "DU/1992/341"
+   },
+   {
+    "id": "DU/1991/444"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2004/1710"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20001041.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20001041.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20001041L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2001-01-01",
+ "ELI": "DU/2000/1041"
+}

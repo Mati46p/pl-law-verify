@@ -1,0 +1,98 @@
+{
+ "address": "WDU20000310383",
+ "announcementDate": "2000-03-29",
+ "changeDate": "2024-03-15T09:50:07",
+ "displayAddress": "Dz.U. 2000 nr 31 poz. 383",
+ "pos": 383,
+ "promulgation": "2000-04-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 marca 2000 r. o zmianie ustawy o komercjalizacji i prywatyzacji przedsiębiorstw państwowych oraz ustawy o wykorzystaniu wpływów z prywatyzacji części mienia Skarbu Państwa na cele związane z reformą systemu ubezpieczeń społecznych.",
+ "type": "Ustawa",
+ "volume": 31,
+ "year": 2000,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "directives": [],
+ "entryIntoForce": "2000-05-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przedsiębiorstwa",
+  "budżet",
+  "prywatyzacja",
+  "komercjalizacja",
+  "ubezpieczenia społeczne"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1758.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1758",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1758",
+   "number": "1758",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2001/745",
+    "date": "2001-07-28"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/673",
+    "date": "2000-05-06"
+   },
+   {
+    "id": "DU/1996/561",
+    "date": "2000-05-06"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "MP/1993/482"
+   },
+   {
+    "id": "DU/1998/1014"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20000383.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20000383.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20000383L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20000383Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2000-05-06",
+ "ELI": "DU/2000/383"
+}

@@ -1,0 +1,207 @@
+{
+ "address": "WDU19970090043",
+ "announcementDate": "1996-12-20",
+ "changeDate": "2024-03-15T11:35:47",
+ "displayAddress": "Dz.U. 1997 nr 9 poz. 43",
+ "pos": 43,
+ "promulgation": "1997-02-05",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 grudnia 1996 r. o gospodarce komunalnej.",
+ "type": "Ustawa",
+ "volume": 9,
+ "year": 1997,
+ "authorizedBody": [],
+ "comments": "przepis art. 11 wchodzi w życie z dniem 6 maja 1997 r.",
+ "directives": [
+  {
+   "address": "32004L0018",
+   "date": "2004-03-31",
+   "title": "DYREKTYWA 2004/18/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 31 marca 2004 r. w sprawie koordynacji procedur udzielania zamówień publicznych na roboty budowlane, dostawy i usługi"
+  }
+ ],
+ "entryIntoForce": "1997-02-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "spółki",
+  "zadania własne",
+  "jednostki budżetowe",
+  "komunalna gospodarka"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2021/8",
+    "date": "2021-01-19"
+   },
+   {
+    "id": "DU/2019/492",
+    "date": "2019-03-29"
+   },
+   {
+    "id": "DU/2019/2020",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2018/1693",
+    "date": "2018-09-19"
+   },
+   {
+    "id": "DU/2018/1496",
+    "date": "2018-08-22"
+   },
+   {
+    "id": "DU/2016/960",
+    "date": "2016-07-15"
+   },
+   {
+    "id": "DU/2016/2260",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2016/1920",
+    "date": "2016-12-14"
+   },
+   {
+    "id": "DU/2015/1890",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2015/1045",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2011/13",
+    "date": "2011-03-01"
+   },
+   {
+    "id": "DU/2010/857",
+    "date": "2010-10-16"
+   },
+   {
+    "id": "DU/2010/675",
+    "date": "2010-07-17"
+   },
+   {
+    "id": "DU/2009/1241",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/2009/101",
+    "date": "2009-02-20"
+   },
+   {
+    "id": "DU/2009/100",
+    "date": "2009-02-27"
+   },
+   {
+    "id": "DU/2008/1458",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2003/874",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2003/1937",
+    "date": "2003-12-09"
+   },
+   {
+    "id": "DU/2002/984",
+    "date": "2002-10-27"
+   },
+   {
+    "id": "DU/1998/668",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1997/770",
+    "date": "1997-10-22"
+   },
+   {
+    "id": "DU/1997/679",
+    "date": "1998-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1990/95",
+    "date": "1997-02-20"
+   },
+   {
+    "id": "DU/1990/191",
+    "date": "1997-02-20"
+   },
+   {
+    "id": "DU/1990/124",
+    "date": "1997-02-20"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2021/679"
+   },
+   {
+    "id": "DU/2019/712"
+   },
+   {
+    "id": "DU/2017/827"
+   },
+   {
+    "id": "DU/2016/573"
+   },
+   {
+    "id": "DU/2011/236"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1996/561"
+   },
+   {
+    "id": "DU/1991/18"
+   },
+   {
+    "id": "DU/1964/93"
+   },
+   {
+    "id": "DU/1934/502"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/1998/293"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19970043.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19970043.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19970043Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1997-02-20",
+ "ELI": "DU/1997/43"
+}

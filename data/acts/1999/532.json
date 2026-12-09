@@ -1,0 +1,101 @@
+{
+ "address": "WDU19990520532",
+ "announcementDate": "1999-05-21",
+ "changeDate": "2024-03-15T11:34:25",
+ "displayAddress": "Dz.U. 1999 nr 52 poz. 532",
+ "pos": 532,
+ "promulgation": "1999-06-15",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 maja 1999 r. o zmianie ustaw Kodeks rodzinny i opiekuńczy, Kodeks cywilny, Kodeks postępowania cywilnego oraz niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 52,
+ "year": 1999,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1999-12-16",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "konsularne prawo",
+  "cywilne prawo",
+  "rodzinne i opiekuńcze prawo",
+  "akta stanu cywilnego",
+  "cywilne postępowanie",
+  "spadki",
+  "kodeks postępowania cywilnego",
+  "międzynarodowe prawo prywatne",
+  "konsularne urzędy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/591.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/591",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/591",
+   "number": "591",
+   "term": 3
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/708.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/708",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/708",
+   "number": "708",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1986/180",
+    "date": "1999-12-16"
+   },
+   {
+    "id": "DU/1984/34",
+    "date": "1999-12-16"
+   },
+   {
+    "id": "DU/1965/290",
+    "date": "1999-12-16"
+   },
+   {
+    "id": "DU/1964/93",
+    "date": "1999-12-16"
+   },
+   {
+    "id": "DU/1964/59",
+    "date": "1999-12-16"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "1999-12-16"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19990532.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19990532.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19990532L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1999-12-16",
+ "ELI": "DU/1999/532"
+}

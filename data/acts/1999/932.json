@@ -1,0 +1,205 @@
+{
+ "address": "WDU19990830932",
+ "announcementDate": "1999-10-07",
+ "changeDate": "2024-03-15T11:34:46",
+ "displayAddress": "Dz.U. 1999 nr 83 poz. 932",
+ "pos": 932,
+ "promulgation": "1999-10-15",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 października 1999 r. o wspieraniu restrukturyzacji przemysłowego potencjału obronnego i modernizacji technicznej Sił Zbrojnych Rzeczypospolitej Polskiej.",
+ "type": "Ustawa",
+ "volume": 83,
+ "year": 1999,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "31980L0723",
+   "date": "1980-06-25",
+   "title": "DYREKTYWA KOMISJI z dnia 25 czerwca 1980 r. w sprawie przejrzystości stosunków finansowych między Państwami Członkowskimi a przedsiębiorstwami publicznymi"
+  }
+ ],
+ "entryIntoForce": "1999-10-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "obrona narodowa",
+  "przemysł",
+  "restrukturyzacja"
+ ],
+ "keywordsNames": [
+  "Siły Zbrojne"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1252.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1252",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1252",
+   "number": "1252",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2019/1817"
+   },
+   {
+    "id": "DU/2010/1313"
+   },
+   {
+    "id": "DU/2003/830"
+   },
+   {
+    "id": "DU/2003/790"
+   },
+   {
+    "id": "DU/2001/516"
+   },
+   {
+    "id": "DU/2001/480"
+   },
+   {
+    "id": "DU/1999/1102"
+   },
+   {
+    "id": "DU/1999/1027"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2020/284",
+    "date": "2020-02-29"
+   },
+   {
+    "id": "DU/2019/2020",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2016/2260",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2015/1322",
+    "date": "2015-10-01"
+   },
+   {
+    "id": "DU/2015/1240",
+    "date": "2015-09-11"
+   },
+   {
+    "id": "DU/2006/1600",
+    "date": "2007-01-01"
+   },
+   {
+    "id": "DU/2004/177",
+    "date": "2004-03-02"
+   },
+   {
+    "id": "DU/2004/1291",
+    "date": "2004-05-31"
+   },
+   {
+    "id": "DU/2004/1252",
+    "date": "2004-06-01"
+   },
+   {
+    "id": "DU/2002/2053",
+    "date": "2003-01-15"
+   },
+   {
+    "id": "DU/2001/805",
+    "date": "2001-08-09"
+   },
+   {
+    "id": "DU/2001/1080",
+    "date": "2001-10-19"
+   },
+   {
+    "id": "DU/2000/1250",
+    "date": "2001-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2020/1663"
+   },
+   {
+    "id": "DU/2017/2011"
+   },
+   {
+    "id": "DU/2015/677"
+   },
+   {
+    "id": "DU/2015/1876"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/926"
+   },
+   {
+    "id": "DU/1996/561"
+   },
+   {
+    "id": "DU/1996/493"
+   },
+   {
+    "id": "DU/1996/405"
+   },
+   {
+    "id": "DU/1995/2"
+   },
+   {
+    "id": "DU/1994/344"
+   },
+   {
+    "id": "DU/1994/1"
+   },
+   {
+    "id": "DU/1992/86"
+   },
+   {
+    "id": "DU/1990/19"
+   },
+   {
+    "id": "DU/1967/220"
+   },
+   {
+    "id": "DU/1934/834"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19990932.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19990932.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19990932L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19990932Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1999-10-30",
+ "ELI": "DU/1999/932"
+}

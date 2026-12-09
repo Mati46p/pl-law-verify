@@ -1,0 +1,82 @@
+{
+ "address": "WDU19961490704",
+ "announcementDate": "1996-12-06",
+ "changeDate": "2024-03-15T11:32:29",
+ "displayAddress": "Dz.U. 1996 nr 149 poz. 704",
+ "pos": 704,
+ "promulgation": "1996-12-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 grudnia 1996 r. o zmianie ustawy o podatkach i opłatach lokalnych i ustawy o finansowaniu gmin.",
+ "type": "Ustawa",
+ "volume": 149,
+ "year": 1996,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1 wchodzi w życie z dniem 1 stycznia 1997 r., a określone w art. 5 ustawy z dnia 12 stycznia 1991 r. o podatkach i opłatach lokalnych (Dz.U.Nr 9 poz. 31) górne granice stawek podatku od nieruchomości mają zastosowanie w 1997 r.).",
+ "directives": [],
+ "entryIntoForce": "1996-12-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "podatek rolny",
+  "podatki",
+  "działalność gospodarcza",
+  "opłaty lokalne",
+  "grunty"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1996/409",
+    "date": "1996-12-19"
+   },
+   {
+    "id": "DU/1993/600",
+    "date": "1997-01-01"
+   },
+   {
+    "id": "DU/1991/31",
+    "date": "1996-12-19"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1984/268"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/1997/1039"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19960704.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19960704.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19960704L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1996-12-19",
+ "ELI": "DU/1996/704"
+}

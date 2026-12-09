@@ -1,0 +1,84 @@
+{
+ "address": "WDU20010410465",
+ "announcementDate": "2001-03-30",
+ "changeDate": "2024-03-15T09:59:52",
+ "displayAddress": "Dz.U. 2001 nr 41 poz. 465",
+ "pos": 465,
+ "promulgation": "2001-05-09",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 marca 2001 r. o zmianie ustawy o bezpieczeństwie imprez masowych i ustawy o Policji.",
+ "type": "Ustawa",
+ "volume": 41,
+ "year": 2001,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 14 dotyczący art. 15 ust. 2 wchodzi w życie 10 listopada 2001 r.",
+ "directives": [],
+ "entryIntoForce": "2001-05-24",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "imprezy artystyczne",
+  "zezwolenia",
+  "imprezy rozrywkowe",
+  "imprezy sportowe",
+  "imprezy masowe"
+ ],
+ "keywordsNames": [
+  "Policja"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1904.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1904",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1904",
+   "number": "1904",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/680",
+    "date": "2001-05-24"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2001-05-24"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1971/114"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20010465.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20010465.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20010465L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2001-05-24",
+ "ELI": "DU/2001/465"
+}

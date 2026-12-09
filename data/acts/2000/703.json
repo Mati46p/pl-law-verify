@@ -1,0 +1,99 @@
+{
+ "address": "WDU20000600703",
+ "announcementDate": "2000-06-29",
+ "changeDate": "2024-04-25T09:52:14",
+ "displayAddress": "Dz.U. 2000 nr 60 poz. 703",
+ "pos": 703,
+ "promulgation": "2000-07-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 czerwca 2000 r. o uchyleniu ustawy o funduszach przemysłowych i ich prywatyzacji w związku z reformą systemu ubezpieczeń społecznych oraz o zmianie niektórych ustaw.",
+ "type": "Ustawa",
+ "volume": 60,
+ "year": 2000,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2000-07-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze",
+  "kodeks karny skarbowy",
+  "prywatyzacja",
+  "ubezpieczenia społeczne",
+  "karne skarbowe prawo",
+  "papiery wartościowe",
+  "rachunkowość",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/987.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/987",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/987",
+   "number": "987",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1997/945",
+    "date": "2000-07-27"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1999/930",
+    "date": "2000-07-27"
+   },
+   {
+    "id": "DU/1997/754",
+    "date": "2000-07-27"
+   },
+   {
+    "id": "DU/1996/561",
+    "date": "2000-07-27"
+   },
+   {
+    "id": "DU/1994/591",
+    "date": "2000-07-27"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2000-07-27"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2000-07-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20000703.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20000703.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20000703L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2000-07-27",
+ "ELI": "DU/2000/703"
+}

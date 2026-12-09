@@ -2,3 +2,4 @@ fetch.log
 samples/
 __pycache__/
 data/html/
+.lake/

@@ -1,0 +1,564 @@
+{
+ "address": "WDU19970790484",
+ "announcementDate": "1997-05-08",
+ "changeDate": "2026-12-03T00:00:00",
+ "displayAddress": "Dz.U. 1997 nr 79 poz. 484",
+ "pos": 484,
+ "promulgation": "1997-07-17",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne.",
+ "type": "Ustawa",
+ "volume": 79,
+ "year": 1997,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "directives": [
+  {
+   "address": "32008R0800",
+   "date": "2008-08-06",
+   "title": "ROZPORZĄDZENIE KOMISJI (WE) NR 800/2008 z dnia 6 sierpnia 2008 r. uznające niektóre rodzaje pomocy za zgodne ze wspólnym rynkiem w zastosowaniu art. 87 i 88 Traktatu (ogólne rozporządzenie w sprawie wyłączeń blokowych) (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32014R0651",
+   "date": "2014-06-17",
+   "title": "Rozporządzenie Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznające niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32014R0702",
+   "date": "2014-06-25",
+   "title": "Rozporządzenie Komisji (UE) nr 702/2014 z dnia 25 czerwca 2014 r. uznające niektóre kategorie pomocy w sektorach rolnym i leśnym oraz na obszarach wiejskich za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej\n"
+  },
+  {
+   "address": "32014R1388",
+   "date": "2014-12-16",
+   "title": "Rozporządzenie Komisji (UE) nr 1388/2014 z dnia 16 grudnia 2014 r. uznające niektóre kategorie pomocy udzielanej przedsiębiorstwom prowadzącym działalność w zakresie produkcji, przetwórstwa i wprowadzania do obrotu produktów rybołówstwa i akwakultury za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej"
+  }
+ ],
+ "entryIntoForce": "1997-08-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "odszkodowania",
+  "poręczenia państwowe",
+  "papiery wartościowe",
+  "gwarancja",
+  "kredyty i pożyczki"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa",
+  "Bank Gospodarstwa Krajowego",
+  "Krajowy Fundusz Poręczeń Kredytowych"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2015/1053"
+   },
+   {
+    "id": "DU/2026/1408"
+   },
+   {
+    "id": "DU/2024/673"
+   },
+   {
+    "id": "DU/2024/672"
+   },
+   {
+    "id": "DU/2024/665"
+   },
+   {
+    "id": "DU/2024/664"
+   },
+   {
+    "id": "DU/2024/635"
+   },
+   {
+    "id": "DU/2024/1601"
+   },
+   {
+    "id": "DU/2023/2824"
+   },
+   {
+    "id": "DU/2023/2756"
+   },
+   {
+    "id": "DU/2023/2504"
+   },
+   {
+    "id": "DU/2023/2050"
+   },
+   {
+    "id": "DU/2022/2845"
+   },
+   {
+    "id": "DU/2022/1592"
+   },
+   {
+    "id": "DU/2021/950"
+   },
+   {
+    "id": "DU/2021/2413"
+   },
+   {
+    "id": "DU/2021/1406"
+   },
+   {
+    "id": "DU/2021/1103"
+   },
+   {
+    "id": "DU/2021/1099"
+   },
+   {
+    "id": "DU/2021/1074"
+   },
+   {
+    "id": "DU/2020/454"
+   },
+   {
+    "id": "DU/2019/1632"
+   },
+   {
+    "id": "DU/2019/1623"
+   },
+   {
+    "id": "DU/2019/1015"
+   },
+   {
+    "id": "DU/2018/707"
+   },
+   {
+    "id": "DU/2018/1825"
+   },
+   {
+    "id": "DU/2018/1824"
+   },
+   {
+    "id": "DU/2018/1166"
+   },
+   {
+    "id": "DU/2018/1165"
+   },
+   {
+    "id": "DU/2017/982"
+   },
+   {
+    "id": "DU/2017/921"
+   },
+   {
+    "id": "DU/2017/2255"
+   },
+   {
+    "id": "DU/2017/2144"
+   },
+   {
+    "id": "DU/2016/788"
+   },
+   {
+    "id": "DU/2016/1471"
+   },
+   {
+    "id": "DU/2015/1674"
+   },
+   {
+    "id": "DU/2015/1671"
+   },
+   {
+    "id": "DU/2014/790"
+   },
+   {
+    "id": "DU/2014/1781"
+   },
+   {
+    "id": "DU/2013/239"
+   },
+   {
+    "id": "DU/2013/1425"
+   },
+   {
+    "id": "DU/2012/675"
+   },
+   {
+    "id": "DU/2012/674"
+   },
+   {
+    "id": "DU/2011/1407"
+   },
+   {
+    "id": "DU/2009/938"
+   },
+   {
+    "id": "DU/2009/650"
+   },
+   {
+    "id": "DU/2009/1198"
+   },
+   {
+    "id": "DU/2008/774"
+   },
+   {
+    "id": "DU/2007/802"
+   },
+   {
+    "id": "DU/2006/830"
+   },
+   {
+    "id": "DU/2006/686"
+   },
+   {
+    "id": "DU/2005/955"
+   },
+   {
+    "id": "DU/2004/230"
+   },
+   {
+    "id": "DU/2004/1786"
+   },
+   {
+    "id": "DU/2004/1600"
+   },
+   {
+    "id": "DU/2003/432"
+   },
+   {
+    "id": "DU/2003/348"
+   },
+   {
+    "id": "DU/2003/1071"
+   },
+   {
+    "id": "DU/2002/171"
+   },
+   {
+    "id": "DU/2001/175"
+   },
+   {
+    "id": "DU/2001/1237"
+   },
+   {
+    "id": "DU/1999/245"
+   },
+   {
+    "id": "DU/1999/1046"
+   },
+   {
+    "id": "DU/1997/683"
+   },
+   {
+    "id": "DU/1997/606"
+   },
+   {
+    "id": "DU/1997/549"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/680",
+    "date": "2025-06-09"
+   },
+   {
+    "id": "DU/2026/635",
+    "date": "2026-05-27"
+   },
+   {
+    "id": "DU/2026/1604",
+    "date": "2027-01-01"
+   },
+   {
+    "id": "DU/2023/412",
+    "date": "2022-03-15"
+   },
+   {
+    "id": "DU/2023/28",
+    "date": "2023-03-01"
+   },
+   {
+    "id": "DU/2023/1114",
+    "date": "2023-07-01"
+   },
+   {
+    "id": "DU/2022/830",
+    "date": "2022-02-24"
+   },
+   {
+    "id": "DU/2022/1079",
+    "date": "2022-06-04"
+   },
+   {
+    "id": "DU/2021/2232",
+    "date": "2021-12-18"
+   },
+   {
+    "id": "DU/2021/2133",
+    "date": "2021-12-10"
+   },
+   {
+    "id": "DU/2021/1535",
+    "date": "2021-08-21"
+   },
+   {
+    "id": "DU/2020/568",
+    "date": "2020-03-31"
+   },
+   {
+    "id": "DU/2020/2127",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2020/1747",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/2020/1086",
+    "date": "2020-06-24"
+   },
+   {
+    "id": "DU/2019/504",
+    "date": "2019-03-16"
+   },
+   {
+    "id": "DU/2019/492",
+    "date": "2019-03-29"
+   },
+   {
+    "id": "DU/2017/2433",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2016/2260",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2015/238",
+    "date": "2015-07-01"
+   },
+   {
+    "id": "DU/2015/1854",
+    "date": "2015-11-27"
+   },
+   {
+    "id": "DU/2014/84",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/2014/1662",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2013/198",
+    "date": "2013-02-27"
+   },
+   {
+    "id": "DU/2011/622",
+    "date": "2011-07-01"
+   },
+   {
+    "id": "DU/2010/144",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/2009/545",
+    "date": "2009-05-15"
+   },
+   {
+    "id": "DU/2008/634",
+    "date": "2008-06-24"
+   },
+   {
+    "id": "DU/2005/684",
+    "date": "2005-05-21"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2005-10-24"
+   },
+   {
+    "id": "DU/2004/2785",
+    "date": "2005-01-01"
+   },
+   {
+    "id": "DU/2004/1537",
+    "date": "2004-07-10"
+   },
+   {
+    "id": "DU/2004/1291",
+    "date": "2004-05-31"
+   },
+   {
+    "id": "DU/2003/758",
+    "date": "2003-05-13"
+   },
+   {
+    "id": "DU/2003/1325",
+    "date": "2003-08-23"
+   },
+   {
+    "id": "DU/2002/253",
+    "date": "2002-04-01"
+   },
+   {
+    "id": "DU/2002/1824",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2002/1032",
+    "date": "2002-07-31"
+   },
+   {
+    "id": "DU/2001/876",
+    "date": "2001-08-22"
+   },
+   {
+    "id": "DU/2001/167",
+    "date": "2001-03-24"
+   },
+   {
+    "id": "DU/2000/958",
+    "date": "2000-11-17"
+   },
+   {
+    "id": "DU/2000/693",
+    "date": "2000-08-11"
+   },
+   {
+    "id": "DU/2000/550",
+    "date": "2000-07-15"
+   },
+   {
+    "id": "DU/1998/1014",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1997/938",
+    "date": "1998-01-01"
+   },
+   {
+    "id": "DU/1997/511",
+    "date": "1997-07-18"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1995/59",
+    "date": "1997-08-17"
+   },
+   {
+    "id": "DU/1995/18",
+    "date": "1997-08-17"
+   },
+   {
+    "id": "DU/1994/398",
+    "date": "1997-08-17"
+   },
+   {
+    "id": "DU/1994/2",
+    "date": "1997-08-17"
+   },
+   {
+    "id": "DU/1993/600",
+    "date": "1997-08-17"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "1997-08-17"
+   },
+   {
+    "id": "DU/1991/464",
+    "date": "1997-08-17"
+   },
+   {
+    "id": "DU/1991/18",
+    "date": "1997-08-17"
+   },
+   {
+    "id": "DU/1989/22",
+    "date": "1997-08-17"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/291"
+   },
+   {
+    "id": "DU/2023/926"
+   },
+   {
+    "id": "DU/2022/445"
+   },
+   {
+    "id": "DU/2022/1613"
+   },
+   {
+    "id": "DU/2021/442"
+   },
+   {
+    "id": "DU/2020/122"
+   },
+   {
+    "id": "DU/2018/1808"
+   },
+   {
+    "id": "DU/2017/2022"
+   },
+   {
+    "id": "DU/2015/1052"
+   },
+   {
+    "id": "DU/2012/657"
+   },
+   {
+    "id": "DU/2003/1689"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/106"
+   },
+   {
+    "id": "DU/1996/561"
+   },
+   {
+    "id": "DU/1996/493"
+   },
+   {
+    "id": "DU/1995/420"
+   },
+   {
+    "id": "DU/1994/703"
+   },
+   {
+    "id": "DU/1966/151"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19970484.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19970484.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19970484Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1997-08-17",
+ "ELI": "DU/1997/484"
+}

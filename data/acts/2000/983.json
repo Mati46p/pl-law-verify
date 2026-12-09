@@ -1,0 +1,222 @@
+{
+ "address": "WDU20000880983",
+ "announcementDate": "2000-09-15",
+ "changeDate": "2025-06-11T00:00:00",
+ "displayAddress": "Dz.U. 2000 nr 88 poz. 983",
+ "pos": 983,
+ "promulgation": "2000-10-20",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 września 2000 r. o grupach producentów rolnych i ich związkach oraz o zmianie innych ustaw.",
+ "type": "Ustawa",
+ "volume": 88,
+ "year": 2000,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2000-11-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gospodarstwa rolne",
+  "produkty rolne",
+  "rolnicy",
+  "rolnictwo",
+  "kredyty i pożyczki",
+  "pomoc finansowa"
+ ],
+ "keywordsNames": [
+  "Agencja Restrukturyzacji i Modernizacji Rolnictwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1002.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1002",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1002",
+   "number": "1002",
+   "term": 3
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/505.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/505",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/505",
+   "number": "505",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2004/135"
+   },
+   {
+    "id": "MP/2003/141"
+   },
+   {
+    "id": "MP/2002/160"
+   },
+   {
+    "id": "DU/2025/766"
+   },
+   {
+    "id": "DU/2023/1823"
+   },
+   {
+    "id": "DU/2023/1176"
+   },
+   {
+    "id": "DU/2022/1091"
+   },
+   {
+    "id": "DU/2019/295"
+   },
+   {
+    "id": "DU/2018/2084"
+   },
+   {
+    "id": "DU/2017/1614"
+   },
+   {
+    "id": "DU/2016/701"
+   },
+   {
+    "id": "DU/2016/577"
+   },
+   {
+    "id": "DU/2016/237"
+   },
+   {
+    "id": "DU/2014/648"
+   },
+   {
+    "id": "DU/2012/1292"
+   },
+   {
+    "id": "DU/2011/318"
+   },
+   {
+    "id": "DU/2008/424"
+   },
+   {
+    "id": "DU/2006/938"
+   },
+   {
+    "id": "DU/2006/1548"
+   },
+   {
+    "id": "DU/2005/258"
+   },
+   {
+    "id": "DU/2005/1722"
+   },
+   {
+    "id": "DU/2004/401"
+   },
+   {
+    "id": "DU/2004/2030"
+   },
+   {
+    "id": "DU/2003/1319"
+   },
+   {
+    "id": "DU/2001/292"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/412",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2021/1603",
+    "date": "2021-10-02"
+   },
+   {
+    "id": "DU/2017/624",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/2015/1888",
+    "date": "2015-12-18"
+   },
+   {
+    "id": "DU/2008/634",
+    "date": "2008-06-24"
+   },
+   {
+    "id": "DU/2006/1847",
+    "date": "2007-01-29"
+   },
+   {
+    "id": "DU/2005/1462",
+    "date": "2006-01-01"
+   },
+   {
+    "id": "DU/2004/1694",
+    "date": "2004-08-03"
+   },
+   {
+    "id": "DU/2003/2273",
+    "date": "2004-05-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1994/2",
+    "date": "2000-11-21"
+   },
+   {
+    "id": "DU/1991/31",
+    "date": "2000-11-21"
+   },
+   {
+    "id": "DU/1989/195",
+    "date": "2000-11-21"
+   },
+   {
+    "id": "DU/1964/93",
+    "date": "2000-11-21"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/1145"
+   },
+   {
+    "id": "DU/2022/395"
+   },
+   {
+    "id": "DU/2018/1026"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20000983.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20000983.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20000983L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20000983Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2000-11-21",
+ "ELI": "DU/2000/983"
+}

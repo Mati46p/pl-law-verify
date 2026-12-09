@@ -1,0 +1,89 @@
+{
+ "address": "WDU20010890968",
+ "announcementDate": "2001-06-20",
+ "changeDate": "2024-03-15T10:00:15",
+ "displayAddress": "Dz.U. 2001 nr 89 poz. 968",
+ "pos": 968,
+ "promulgation": "2001-08-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 czerwca 2001 r. o zmianie ustawy o świadczeniu pieniężnym i uprawnieniach przysługujących żołnierzom zastępczej służby wojskowej przymusowo zatrudnianym w kopalniach węgla, kamieniołomach i zakładach wydobywania rud uranu oraz ustawy o podatku dochodowym od osób fizycznych i ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych.",
+ "type": "Ustawa",
+ "volume": 89,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2002-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "służba wojskowa żołnierzy",
+  "świadczenia pieniężne",
+  "kopalnie",
+  "emerytury i renty",
+  "zatrudnianie",
+  "podatek dochodowy od osób fizycznych",
+  "służba zastępcza"
+ ],
+ "keywordsNames": [
+  "Fundusz Ubezpieczeń Społecznych"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1997.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1997",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1997",
+   "number": "1997",
+   "term": 3
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2163.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2163",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2163",
+   "number": "2163",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/1118",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1994/537",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2002-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20010968.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20010968.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20010968L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2002-01-01",
+ "ELI": "DU/2001/968"
+}

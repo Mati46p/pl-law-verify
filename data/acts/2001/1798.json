@@ -1,0 +1,72 @@
+{
+ "address": "WDU20011541798",
+ "announcementDate": "2001-12-21",
+ "changeDate": "2024-03-15T10:00:40",
+ "displayAddress": "Dz.U. 2001 nr 154 poz. 1798",
+ "pos": 1798,
+ "promulgation": "2001-12-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 grudnia 2001 r. o zmianie ustawy o zawodzie psychologa i samorządzie zawodowym psychologów oraz ustawy o zmianie ustawy - Prawo o ruchu drogowym.",
+ "type": "Ustawa",
+ "volume": 154,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2001-12-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "samorząd zawodowy",
+  "prawo o ruchu drogowym",
+  "ruch drogowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/67.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/67",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/67",
+   "number": "67",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/763",
+    "date": "2001-12-31"
+   },
+   {
+    "id": "DU/2001/1444",
+    "date": "2001-12-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20011798.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20011798.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20011798L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2001-12-31",
+ "ELI": "DU/2001/1798"
+}

@@ -1,0 +1,67 @@
+{
+ "address": "WDU19990150135",
+ "announcementDate": "1999-01-21",
+ "changeDate": "2024-03-15T11:35:05",
+ "displayAddress": "Dz.U. 1999 nr 15 poz. 135",
+ "pos": 135,
+ "promulgation": "1999-02-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 stycznia 1999 r. o zmianie ustawy o stosowaniu szczególnych rozwiązań w związku z likwidacją skutków powodzi, która miała miejsce w lipcu 1997 r.",
+ "type": "Ustawa",
+ "volume": 15,
+ "year": 1999,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1999-02-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "klęski żywiołowe",
+  "powodzie"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/759.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/759",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/759",
+   "number": "759",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/491",
+    "date": "1998-07-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19990135.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19990135.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19990135L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1998-07-01",
+ "ELI": "DU/1999/135"
+}

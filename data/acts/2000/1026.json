@@ -1,0 +1,68 @@
+{
+ "address": "WDU20000931026",
+ "announcementDate": "2000-09-09",
+ "changeDate": "2024-03-15T09:49:20",
+ "displayAddress": "Dz.U. 2000 nr 93 poz. 1026",
+ "pos": 1026,
+ "promulgation": "2000-11-03",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 września 2000 r. o zmianie ustawy o narodowym spisie powszechnym ludności i mieszkań w 2001 r.",
+ "type": "Ustawa",
+ "volume": 93,
+ "year": 2000,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2000-11-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "statystyka",
+  "powszechny spis ludności",
+  "ewidencja ludności"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1820.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1820",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1820",
+   "number": "1820",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/1",
+    "date": "2000-11-18"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20001026.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20001026.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20001026L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2000-11-18",
+ "ELI": "DU/2000/1026"
+}

@@ -1,0 +1,89 @@
+{
+ "address": "WDU19971601083",
+ "announcementDate": "1997-12-12",
+ "changeDate": "2024-11-25T09:48:05",
+ "displayAddress": "Dz.U. 1997 nr 160 poz. 1083",
+ "pos": 1083,
+ "promulgation": "1997-12-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 grudnia 1997 r. o zmianie ustawy - Przepisy wprowadzające Kodeks karny, ustawy - Przepisy wprowadzające Kodeks postępowania karnego, ustawy - Kodeks karny wykonawczy oraz o zmianie niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 160,
+ "year": 1997,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1997-12-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny wykonawczy",
+  "karne prawo wykonawcze",
+  "karne postępowanie",
+  "karne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/46.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/46",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/46",
+   "number": "46",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/944",
+    "date": "1997-12-29"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "1997-12-29"
+   },
+   {
+    "id": "DU/1997/738",
+    "date": "1997-12-29"
+   },
+   {
+    "id": "DU/1997/557",
+    "date": "1997-12-29"
+   },
+   {
+    "id": "DU/1997/556",
+    "date": "1997-12-29"
+   },
+   {
+    "id": "DU/1997/554",
+    "date": "1997-12-29"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19971083.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19971083.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19971083L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1997-12-29",
+ "ELI": "DU/1997/1083"
+}

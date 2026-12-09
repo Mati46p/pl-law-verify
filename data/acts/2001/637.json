@@ -1,0 +1,80 @@
+{
+ "address": "WDU20010630637",
+ "announcementDate": "2001-05-11",
+ "changeDate": "2024-03-15T09:59:26",
+ "displayAddress": "Dz.U. 2001 nr 63 poz. 637",
+ "pos": 637,
+ "promulgation": "2001-06-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 maja 2001 r. o zmianie ustawy o restrukturyzacji finansowej przedsiębiorstw i banków oraz o zmianie niektórych ustaw, ustawy o narodowych funduszach inwestycyjnych i ich prywatyzacji oraz ustawy o komercjalizacji i prywatyzacji przedsiębiorstw państwowych.",
+ "type": "Ustawa",
+ "volume": 63,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2004-05-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółki",
+  "przedsiębiorstwa",
+  "fundusz inwestycyjny",
+  "prywatyzacja",
+  "komercjalizacja",
+  "restrukturyzacja",
+  "banki"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2645.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2645",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2645",
+   "number": "2645",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1996/561",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1993/82",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1993/202",
+    "date": "2004-05-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20010637.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20010637.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20010637L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2004-05-01",
+ "ELI": "DU/2001/637"
+}

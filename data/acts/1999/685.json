@@ -1,0 +1,80 @@
+{
+ "address": "WDU19990620685",
+ "announcementDate": "1999-06-18",
+ "changeDate": "2024-03-15T11:34:16",
+ "displayAddress": "Dz.U. 1999 nr 62 poz. 685",
+ "pos": 685,
+ "promulgation": "1999-07-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 czerwca 1999 r. o zmianie ustawy o portach i przystaniach morskich.",
+ "type": "Ustawa",
+ "volume": 62,
+ "year": 1999,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1999-08-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółki",
+  "porty morskie"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1043.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1043",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1043",
+   "number": "1043",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2004/1766",
+    "date": "2004-08-30"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/44",
+    "date": "1999-08-07"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1996/561"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19990685.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19990685.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19990685L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1999-08-07",
+ "ELI": "DU/1999/685"
+}

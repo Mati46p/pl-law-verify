@@ -1,0 +1,91 @@
+{
+ "address": "WDU20010700726",
+ "announcementDate": "2001-06-07",
+ "changeDate": "2024-09-05T10:33:08",
+ "displayAddress": "Dz.U. 2001 nr 70 poz. 726",
+ "pos": 726,
+ "promulgation": "2001-07-07",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 czerwca 2001 r. o ustanowieniu Medalu za Zasługi dla Policji oraz Medalu imienia podkomisarza Policji Andrzeja Struja",
+ "type": "Ustawa",
+ "volume": 70,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2001-08-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cudzoziemcy",
+  "ordery, odznaczenia i odznaki"
+ ],
+ "keywordsNames": [
+  "Policja"
+ ],
+ "obligated": [],
+ "previousTitle": [
+  "Ustawa z dnia 7 czerwca 2001 r. o ustanowieniu medalu za Zasługi dla Policji."
+ ],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2576.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2576",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2576",
+   "number": "2576",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2023/1377"
+   },
+   {
+    "id": "DU/2022/302"
+   },
+   {
+    "id": "DU/2001/1012"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2021/2448",
+    "date": "2022-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1187"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20010726.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20010726.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20010726L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20010726Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2001-08-07",
+ "ELI": "DU/2001/726"
+}

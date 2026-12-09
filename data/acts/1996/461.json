@@ -1,0 +1,120 @@
+{
+ "address": "WDU19961000461",
+ "announcementDate": "1996-06-28",
+ "changeDate": "2024-03-15T11:32:37",
+ "displayAddress": "Dz.U. 1996 nr 100 poz. 461",
+ "pos": 461,
+ "promulgation": "1996-08-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 czerwca 1996 r. o zmianie niektórych ustaw o zaopatrzeniu emerytalnym i o ubezpieczeniu społecznym.",
+ "type": "Ustawa",
+ "volume": 100,
+ "year": 1996,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1997-09-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rehabilitacja zawodowa",
+  "spółdzielczość",
+  "inwalidzi",
+  "działalność gospodarcza",
+  "zatrudnianie",
+  "emerytury i renty",
+  "niepełnosprawni",
+  "rewaloryzacja",
+  "choroby zawodowe",
+  "duchowni",
+  "kółka rolnicze",
+  "wypadki przy pracy",
+  "ubezpieczenia społeczne",
+  "rolnictwo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "MIN. PRACY I POLITYKI SOCJALNEJ"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2002/1673",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "1999-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/450",
+    "date": "1997-09-01"
+   },
+   {
+    "id": "DU/1991/201",
+    "date": "1997-09-01"
+   },
+   {
+    "id": "DU/1989/156",
+    "date": "1997-09-01"
+   },
+   {
+    "id": "DU/1982/267",
+    "date": "1997-09-01"
+   },
+   {
+    "id": "DU/1976/54",
+    "date": "1997-09-01"
+   },
+   {
+    "id": "DU/1976/235",
+    "date": "1997-09-01"
+   },
+   {
+    "id": "DU/1975/232",
+    "date": "1997-09-01"
+   },
+   {
+    "id": "DU/1975/105",
+    "date": "1997-09-01"
+   },
+   {
+    "id": "DU/1973/225",
+    "date": "1997-09-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19960461.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19960461.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19960461L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1997-09-01",
+ "ELI": "DU/1996/461"
+}

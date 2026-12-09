@@ -1,0 +1,93 @@
+{
+ "address": "WDU20011541791",
+ "announcementDate": "2001-12-17",
+ "changeDate": "2024-03-15T10:00:39",
+ "displayAddress": "Dz.U. 2001 nr 154 poz. 1791",
+ "pos": 1791,
+ "promulgation": "2001-12-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 grudnia 2001 r. o zmianie ustawy o funduszu alimentacyjnym, ustawy o zasiłkach rodzinnych, pielęgnacyjnych i wychowawczych i ustawy o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa.",
+ "type": "Ustawa",
+ "volume": 154,
+ "year": 2001,
+ "authorizedBody": [],
+ "comments": "art. 3 pkt 1 i 3 wchodzą w życie z dniem 15 stycznia , natomiast art. 3 pkt 5 i 6 wchodzą w życie z dniem 31 stycznia 2002 r.",
+ "directives": [],
+ "entryIntoForce": "2002-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zasiłek rodzinny",
+  "ubezpieczenia społeczne",
+  "fundusz alimentacyjny"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/68.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/68",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/68",
+   "number": "68",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1998/70",
+    "date": "2002-01-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2003/79",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2003/2255",
+    "date": "2004-05-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1999/636",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1995/17",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1974/157",
+    "date": "2002-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20011791.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20011791.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20011791Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2002-01-01",
+ "ELI": "DU/2001/1791"
+}

@@ -1,0 +1,243 @@
+{
+ "address": "WDU20001141188",
+ "announcementDate": "2000-10-26",
+ "changeDate": "2026-10-30T00:00:00",
+ "displayAddress": "Dz.U. 2000 nr 114 poz. 1188",
+ "pos": 1188,
+ "promulgation": "2000-12-20",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 października 2000 r. o sposobie obliczania wartości rocznego produktu krajowego brutto.",
+ "type": "Ustawa",
+ "volume": 114,
+ "year": 2000,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2001-01-04",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "statystyka",
+  "produkcja",
+  "klasyfikacja"
+ ],
+ "keywordsNames": [
+  "Główny Urząd Statystyczny"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1879.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1879",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1879",
+   "number": "1879",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2026/1061"
+   },
+   {
+    "id": "MP/2025/448"
+   },
+   {
+    "id": "MP/2025/1133"
+   },
+   {
+    "id": "MP/2024/924"
+   },
+   {
+    "id": "MP/2024/368"
+   },
+   {
+    "id": "MP/2023/506"
+   },
+   {
+    "id": "MP/2023/1174"
+   },
+   {
+    "id": "MP/2022/472"
+   },
+   {
+    "id": "MP/2022/1039"
+   },
+   {
+    "id": "MP/2021/991"
+   },
+   {
+    "id": "MP/2021/446"
+   },
+   {
+    "id": "MP/2020/415"
+   },
+   {
+    "id": "MP/2020/1009"
+   },
+   {
+    "id": "MP/2019/431"
+   },
+   {
+    "id": "MP/2019/1040"
+   },
+   {
+    "id": "MP/2018/474"
+   },
+   {
+    "id": "MP/2018/1054"
+   },
+   {
+    "id": "MP/2017/989"
+   },
+   {
+    "id": "MP/2017/447"
+   },
+   {
+    "id": "MP/2016/448"
+   },
+   {
+    "id": "MP/2016/1030"
+   },
+   {
+    "id": "MP/2015/443"
+   },
+   {
+    "id": "MP/2015/1070"
+   },
+   {
+    "id": "MP/2014/354"
+   },
+   {
+    "id": "MP/2014/1043"
+   },
+   {
+    "id": "MP/2013/880"
+   },
+   {
+    "id": "MP/2013/393"
+   },
+   {
+    "id": "MP/2012/836"
+   },
+   {
+    "id": "MP/2012/317"
+   },
+   {
+    "id": "MP/2011/448"
+   },
+   {
+    "id": "MP/2011/1003"
+   },
+   {
+    "id": "MP/2010/974"
+   },
+   {
+    "id": "MP/2010/547"
+   },
+   {
+    "id": "MP/2009/880"
+   },
+   {
+    "id": "MP/2009/474"
+   },
+   {
+    "id": "MP/2008/711"
+   },
+   {
+    "id": "MP/2008/358"
+   },
+   {
+    "id": "MP/2007/771"
+   },
+   {
+    "id": "MP/2007/367"
+   },
+   {
+    "id": "MP/2006/743"
+   },
+   {
+    "id": "MP/2006/378"
+   },
+   {
+    "id": "MP/2005/804"
+   },
+   {
+    "id": "MP/2005/431"
+   },
+   {
+    "id": "MP/2004/707"
+   },
+   {
+    "id": "MP/2004/380"
+   },
+   {
+    "id": "MP/2003/784"
+   },
+   {
+    "id": "MP/2003/368"
+   },
+   {
+    "id": "MP/2002/687"
+   },
+   {
+    "id": "MP/2002/369"
+   },
+   {
+    "id": "MP/2001/609"
+   },
+   {
+    "id": "MP/2001/245"
+   },
+   {
+    "id": "MP/2000/857"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2020/1098",
+    "date": "2020-07-09"
+   },
+   {
+    "id": "DU/2009/817",
+    "date": "2009-07-10"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2021/151"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20001188.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20001188.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20001188L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20001188Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2001-01-04",
+ "ELI": "DU/2000/1188"
+}

@@ -1,0 +1,64 @@
+{
+ "address": "WDU19970960589",
+ "announcementDate": "1997-05-21",
+ "changeDate": "2024-03-15T11:35:55",
+ "displayAddress": "Dz.U. 1997 nr 96 poz. 589",
+ "pos": 589,
+ "promulgation": "1997-08-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 maja 1997 r. o zmianie ustawy o Najwyższej Izbie Kontroli oraz ustawy o związkach zawodowych.",
+ "type": "Ustawa",
+ "volume": 96,
+ "year": 1997,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1997-08-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "związki zawodowe"
+ ],
+ "keywordsNames": [
+  "Najwyższa Izba Kontroli"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1995/59",
+    "date": "1997-08-28"
+   },
+   {
+    "id": "DU/1991/234",
+    "date": "1997-08-28"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19970589.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19970589.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19970589L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1997-08-28",
+ "ELI": "DU/1997/589"
+}

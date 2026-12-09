@@ -1,0 +1,431 @@
+{
+ "address": "WDU19971060681",
+ "announcementDate": "1997-08-22",
+ "changeDate": "2026-11-16T00:00:00",
+ "displayAddress": "Dz.U. 1997 nr 106 poz. 681",
+ "pos": 681,
+ "promulgation": "1997-09-11",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 sierpnia 1997 r. o publicznej służbie krwi.",
+ "type": "Ustawa",
+ "volume": 106,
+ "year": 1997,
+ "authorizedBody": [],
+ "comments": "Art. 6-13, art. 23 ust. 1 pkt 1, art. 35 oraz art. 37 ust. 7 wchodzą w życie  z dniem 11 września 1997 r.",
+ "directives": [
+  {
+   "address": "32005L0061",
+   "date": "2005-09-30",
+   "title": "Dyrektywa Komisji 2005/61/WE z dnia 30 września 2005 r. wykonująca dyrektywę 2002/98/WE Parlamentu Europejskiego i Rady w zakresie wymogów dotyczących śledzenia losów krwi oraz powiadamiania o poważnych, niepożądanych reakcjach i zdarzeniach (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32005L0062",
+   "date": "2005-09-30",
+   "title": "Dyrektywa Komisji 2005/62/WE z dnia 30 września 2005 r. wykonująca dyrektywę 2002/98/WE Parlamentu Europejskiego i Rady w zakresie norm i specyfikacji wspólnotowych odnoszących się do systemu jakości obowiązującego w placówkach służby krwi (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32002l0098",
+   "date": "2005-01-27",
+   "title": "DYREKTYWA 2002/98/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 27 stycznia1975 r. ustanawiająca normy jakości i bezpiecznego pobierania, testowania, przetwarzania, przechowywania i dystrybucji krwi ludzkiej i składników krwi oraz zmieniająca dyrektywę 2001/83/WE"
+  },
+  {
+   "address": "32004L0033",
+   "date": "2004-03-22",
+   "title": "DYREKTYWA KOMISJI 2004/33/WE z dnia 22 marca 2004 r. wykonująca dyrektywę 2002/98/WE Parlamentu Europejskiego i Rady w zakresie niektórych wymagań technicznych dotyczących krwi i składników krwi"
+  },
+  {
+   "address": "32001L0083",
+   "date": "2001-11-06",
+   "title": "DYREKTYWA 2001/83/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 6 listopada 2001 r. w sprawie wspólnotowego kodeksu odnoszącego się do produktów leczniczych stosowanych u ludzi"
+  }
+ ],
+ "entryIntoForce": "1999-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przepisy karne",
+  "zakłady opieki zdrowotnej",
+  "krwiodawstwo",
+  "leki i artykuły sanitarne",
+  "opieka zdrowotna",
+  "ochrona zdrowia"
+ ],
+ "keywordsNames": [
+  "Polski Czerwony Krzyż"
+ ],
+ "obligated": [
+  "MIN. ZDROWIA I OPIEKI SPOŁECZNEJ",
+  "MIN. OBRONY NARODOWEJ"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2026/1503"
+   },
+   {
+    "id": "DU/2026/1361"
+   },
+   {
+    "id": "DU/2025/1787"
+   },
+   {
+    "id": "DU/2024/650"
+   },
+   {
+    "id": "DU/2024/1738"
+   },
+   {
+    "id": "DU/2024/1502"
+   },
+   {
+    "id": "DU/2024/1436"
+   },
+   {
+    "id": "DU/2023/886"
+   },
+   {
+    "id": "DU/2023/2497"
+   },
+   {
+    "id": "DU/2023/1430"
+   },
+   {
+    "id": "DU/2022/2817"
+   },
+   {
+    "id": "DU/2022/2477"
+   },
+   {
+    "id": "DU/2022/1043"
+   },
+   {
+    "id": "DU/2021/902"
+   },
+   {
+    "id": "DU/2021/1592"
+   },
+   {
+    "id": "DU/2021/1353"
+   },
+   {
+    "id": "DU/2021/1351"
+   },
+   {
+    "id": "DU/2020/536"
+   },
+   {
+    "id": "DU/2020/535"
+   },
+   {
+    "id": "DU/2020/1768"
+   },
+   {
+    "id": "DU/2019/1611"
+   },
+   {
+    "id": "DU/2019/1441"
+   },
+   {
+    "id": "DU/2018/2414"
+   },
+   {
+    "id": "DU/2018/1662"
+   },
+   {
+    "id": "DU/2017/646"
+   },
+   {
+    "id": "DU/2017/235"
+   },
+   {
+    "id": "DU/2017/2262"
+   },
+   {
+    "id": "DU/2017/2051"
+   },
+   {
+    "id": "DU/2017/1742"
+   },
+   {
+    "id": "DU/2017/1741"
+   },
+   {
+    "id": "DU/2017/1724"
+   },
+   {
+    "id": "DU/2017/1677"
+   },
+   {
+    "id": "DU/2017/1516"
+   },
+   {
+    "id": "DU/2017/1026"
+   },
+   {
+    "id": "DU/2016/1951"
+   },
+   {
+    "id": "DU/2016/1845"
+   },
+   {
+    "id": "DU/2016/1538"
+   },
+   {
+    "id": "DU/2015/1033"
+   },
+   {
+    "id": "DU/2015/1012"
+   },
+   {
+    "id": "DU/2014/1251"
+   },
+   {
+    "id": "DU/2013/5"
+   },
+   {
+    "id": "DU/2013/1559"
+   },
+   {
+    "id": "DU/2012/958"
+   },
+   {
+    "id": "DU/2011/1309"
+   },
+   {
+    "id": "DU/2010/50"
+   },
+   {
+    "id": "DU/2010/1426"
+   },
+   {
+    "id": "DU/2010/1072"
+   },
+   {
+    "id": "DU/2010/1031"
+   },
+   {
+    "id": "DU/2009/1173"
+   },
+   {
+    "id": "DU/2008/1286"
+   },
+   {
+    "id": "DU/2007/1778"
+   },
+   {
+    "id": "DU/2007/1582"
+   },
+   {
+    "id": "DU/2007/1568"
+   },
+   {
+    "id": "DU/2006/163"
+   },
+   {
+    "id": "DU/2006/1324"
+   },
+   {
+    "id": "DU/2006/1126"
+   },
+   {
+    "id": "DU/2005/918"
+   },
+   {
+    "id": "DU/2005/691"
+   },
+   {
+    "id": "DU/2005/573"
+   },
+   {
+    "id": "DU/2005/363"
+   },
+   {
+    "id": "DU/2005/2007"
+   },
+   {
+    "id": "DU/2005/1607"
+   },
+   {
+    "id": "DU/2005/1284"
+   },
+   {
+    "id": "DU/2004/794"
+   },
+   {
+    "id": "DU/2004/2625"
+   },
+   {
+    "id": "DU/2004/2602"
+   },
+   {
+    "id": "DU/2004/2482"
+   },
+   {
+    "id": "DU/2004/2216"
+   },
+   {
+    "id": "DU/1999/939"
+   },
+   {
+    "id": "DU/1999/652"
+   },
+   {
+    "id": "DU/1998/825"
+   },
+   {
+    "id": "DU/1998/824"
+   },
+   {
+    "id": "DU/1998/1267"
+   },
+   {
+    "id": "DU/1998/1261"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/1229",
+    "date": "2024-08-27"
+   },
+   {
+    "id": "DU/2023/650",
+    "date": "2023-04-20"
+   },
+   {
+    "id": "DU/2022/974",
+    "date": "2022-05-26"
+   },
+   {
+    "id": "DU/2022/2280",
+    "date": "2022-12-10"
+   },
+   {
+    "id": "DU/2021/159",
+    "date": "2021-01-26"
+   },
+   {
+    "id": "DU/2020/567",
+    "date": "2020-04-01"
+   },
+   {
+    "id": "DU/2020/1493",
+    "date": "2020-09-01"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2018/1375",
+    "date": "2018-08-01"
+   },
+   {
+    "id": "DU/2017/1524",
+    "date": "2017-08-25"
+   },
+   {
+    "id": "DU/2016/823",
+    "date": "2016-09-11"
+   },
+   {
+    "id": "DU/2012/908",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/2012/742",
+    "date": "2012-06-30"
+   },
+   {
+    "id": "DU/2011/654",
+    "date": "2011-07-01"
+   },
+   {
+    "id": "DU/2010/620",
+    "date": "2010-10-01"
+   },
+   {
+    "id": "DU/2007/1172",
+    "date": "2007-09-29"
+   },
+   {
+    "id": "DU/2003/2215",
+    "date": "2004-01-13"
+   },
+   {
+    "id": "DU/2001/1382",
+    "date": "2002-10-01"
+   },
+   {
+    "id": "DU/1998/756",
+    "date": "1999-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/281"
+   },
+   {
+    "id": "DU/2024/1782"
+   },
+   {
+    "id": "DU/2023/318"
+   },
+   {
+    "id": "DU/2021/1749"
+   },
+   {
+    "id": "DU/2020/1777"
+   },
+   {
+    "id": "DU/2019/1222"
+   },
+   {
+    "id": "DU/2017/1371"
+   },
+   {
+    "id": "DU/2014/332"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1991/452"
+   },
+   {
+    "id": "DU/1991/408"
+   },
+   {
+    "id": "DU/1974/141"
+   },
+   {
+    "id": "DU/1964/93"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19970681.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19970681.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19970681Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1999-01-01",
+ "ELI": "DU/1997/681"
+}

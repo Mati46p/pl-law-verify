@@ -1,0 +1,222 @@
+{
+ "address": "WDU19971400940",
+ "announcementDate": "1997-08-29",
+ "changeDate": "2026-06-03T14:46:10",
+ "displayAddress": "Dz.U. 1997 nr 140 poz. 940",
+ "pos": 940,
+ "promulgation": "1997-11-21",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 sierpnia 1997 r. o listach zastawnych i bankach hipotecznych.",
+ "type": "Ustawa",
+ "volume": 140,
+ "year": 1997,
+ "authorizedBody": [
+  "PRZEW. KOMISJI PAPIERÓW WARTOŚCIOWYCH I GIEŁD",
+  "KOMISJA NADZORU BANKOWEGO"
+ ],
+ "directives": [
+  {
+   "address": "32013R0575",
+   "date": "2013-06-26",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) nr 575/2013 z dnia 26 czerwca 2013 r. w sprawie wymogów ostrożnościowych dla instytucji kredytowych i firm inwestycyjnych, zmieniające rozporządzenie (UE) nr 648/2012 (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32017R1129",
+   "date": "2017-06-14",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2017/1129 z dnia 14 czerwca 2017 r. w sprawie prospektu, który ma być publikowany w związku z ofertą publiczną papierów wartościowych lub dopuszczeniem ich do obrotu na rynku regulowanym oraz uchylenia dyrektywy 2003/71/WE. Tekst mający znaczenie dla EOG."
+  }
+ ],
+ "entryIntoForce": "1998-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kontrola",
+  "nadzór",
+  "papiery wartościowe",
+  "upadłościowe prawo",
+  "listy hipoteczne i zastawne, długów gruntowych i rentowych",
+  "banki hipoteczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "KOMISJA NADZORU BANKOWEGO",
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2022/1412"
+   },
+   {
+    "id": "DU/2015/2360"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/644",
+    "date": "2030-01-10"
+   },
+   {
+    "id": "DU/2022/872",
+    "date": "2022-07-08"
+   },
+   {
+    "id": "DU/2021/2140",
+    "date": "2021-12-10"
+   },
+   {
+    "id": "DU/2019/2217",
+    "date": "2019-11-30"
+   },
+   {
+    "id": "DU/2018/2243",
+    "date": "2019-07-01"
+   },
+   {
+    "id": "DU/2016/996",
+    "date": "2016-10-09"
+   },
+   {
+    "id": "DU/2015/238",
+    "date": "2015-07-01"
+   },
+   {
+    "id": "DU/2015/1259",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2009/1241",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/2006/1119",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2005/2104",
+    "date": "2006-01-01"
+   },
+   {
+    "id": "DU/2005/1539",
+    "date": "2005-10-24"
+   },
+   {
+    "id": "DU/2003/535",
+    "date": "2003-10-01"
+   },
+   {
+    "id": "DU/2002/1271",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2002/1070",
+    "date": "2002-09-09"
+   },
+   {
+    "id": "DU/2001/459",
+    "date": "2001-06-05"
+   },
+   {
+    "id": "DU/2001/148",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2000/702",
+    "date": "2000-08-27"
+   },
+   {
+    "id": "DU/2000/70",
+    "date": "2000-02-15"
+   },
+   {
+    "id": "DU/1998/669",
+    "date": "1998-08-20"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1995/18",
+    "date": "1998-01-01"
+   },
+   {
+    "id": "DU/1982/147",
+    "date": "1998-01-01"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "1998-01-01"
+   },
+   {
+    "id": "DU/1934/834",
+    "date": "1998-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/110"
+   },
+   {
+    "id": "DU/2022/581"
+   },
+   {
+    "id": "DU/2020/415"
+   },
+   {
+    "id": "DU/2016/1771"
+   },
+   {
+    "id": "DU/2015/1588"
+   },
+   {
+    "id": "DU/2003/919"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/939"
+   },
+   {
+    "id": "DU/1997/938"
+   },
+   {
+    "id": "DU/1995/420"
+   },
+   {
+    "id": "DU/1994/703"
+   },
+   {
+    "id": "DU/1992/128"
+   },
+   {
+    "id": "DU/1991/155"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19970940.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19970940.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19970940Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1998-01-01",
+ "ELI": "DU/1997/940"
+}

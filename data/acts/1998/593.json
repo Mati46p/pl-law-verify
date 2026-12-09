@@ -1,0 +1,68 @@
+{
+ "address": "WDU19980940593",
+ "announcementDate": "1998-06-18",
+ "changeDate": "2024-03-15T11:30:01",
+ "displayAddress": "Dz.U. 1998 nr 94 poz. 593",
+ "pos": 593,
+ "promulgation": "1998-07-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 czerwca 1998 r. o zmianie ustawy o stosowaniu szczególnych rozwiązań podatkowych w związku z likwidacją skutków powodzi, która miała miejsce w lipcu 1997 r.",
+ "type": "Ustawa",
+ "volume": 94,
+ "year": 1998,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1998-07-24",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "klęski żywiołowe",
+  "podatki",
+  "powodzie"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/358.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/358",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/358",
+   "number": "358",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/736",
+    "date": "1998-07-24"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19980593.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19980593.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19980593L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1998-07-24",
+ "ELI": "DU/1998/593"
+}

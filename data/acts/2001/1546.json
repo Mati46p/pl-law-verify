@@ -1,0 +1,170 @@
+{
+ "address": "WDU20011381546",
+ "announcementDate": "2001-09-18",
+ "changeDate": "2024-03-15T09:59:29",
+ "displayAddress": "Dz.U. 2001 nr 138 poz. 1546",
+ "pos": 1546,
+ "promulgation": "2001-12-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 września 2001 r. Przepisy wprowadzające ustawę - Kodeks morski.",
+ "type": "Ustawa",
+ "volume": 138,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2002-06-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks morski",
+  "cywilne prawo",
+  "administracja morska",
+  "porty morskie",
+  "cywilne postępowanie",
+  "mandaty karne",
+  "statki morskie",
+  "wykroczenia"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1990.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1990",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1990",
+   "number": "1990",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1998/36",
+    "date": "2002-06-05"
+   },
+   {
+    "id": "DU/1996/39",
+    "date": "2002-06-05"
+   },
+   {
+    "id": "DU/1991/73",
+    "date": "2002-06-05"
+   },
+   {
+    "id": "DU/1986/71",
+    "date": "2002-06-05"
+   },
+   {
+    "id": "DU/1977/31",
+    "date": "2002-06-05"
+   },
+   {
+    "id": "DU/1961/319",
+    "date": "2002-06-05"
+   },
+   {
+    "id": "DU/1961/318",
+    "date": "2002-06-05"
+   },
+   {
+    "id": "DU/1932/783",
+    "date": "2002-06-05"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1992/156",
+    "date": "2002-06-05"
+   },
+   {
+    "id": "MP/1964/146",
+    "date": "2002-06-05"
+   },
+   {
+    "id": "DU/1997/29",
+    "date": "2004-06-05"
+   },
+   {
+    "id": "DU/1993/228",
+    "date": "2002-06-05"
+   },
+   {
+    "id": "DU/1986/191",
+    "date": "2004-06-06"
+   },
+   {
+    "id": "DU/1976/210",
+    "date": "2004-06-05"
+   },
+   {
+    "id": "DU/1973/98",
+    "date": "2004-06-05"
+   },
+   {
+    "id": "DU/1971/175",
+    "date": "2004-06-06"
+   },
+   {
+    "id": "DU/1968/280",
+    "date": "2004-06-05"
+   },
+   {
+    "id": "DU/1964/35",
+    "date": "2004-06-06"
+   },
+   {
+    "id": "DU/1963/198",
+    "date": "2004-06-06"
+   },
+   {
+    "id": "DU/1963/104",
+    "date": "2004-06-05"
+   },
+   {
+    "id": "DU/1962/322",
+    "date": "2004-06-06"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/131",
+    "date": "2002-06-05"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2002-06-05"
+   }
+  ],
+  "Przepisy wprowadzane": [
+   {
+    "id": "DU/2001/1545"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20011546.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20011546.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20011546L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2002-06-05",
+ "ELI": "DU/2001/1546"
+}

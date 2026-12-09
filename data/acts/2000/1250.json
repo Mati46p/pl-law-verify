@@ -1,0 +1,626 @@
+{
+ "address": "WDU20001191250",
+ "announcementDate": "2000-11-29",
+ "changeDate": "2026-10-22T00:00:00",
+ "displayAddress": "Dz.U. 2000 nr 119 poz. 1250",
+ "pos": 1250,
+ "promulgation": "2000-12-28",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 listopada 2000 r. o obrocie z zagranicą towarami, technologiami i usługami o znaczeniu strategicznym dla bezpieczeństwa państwa, a także dla utrzymania międzynarodowego pokoju i bezpieczeństwa",
+ "type": "Ustawa",
+ "volume": 119,
+ "year": 2000,
+ "authorizedBody": [],
+ "comments": "Art. 8 ust. 2 wchodzi w życie z dniem 29 grudnia 2003 r. Art. 9 ust. 4 pkt 1 i 4 i art. 10 ust. 1 wchodzą w życie z dniem 1 stycznia 2002 r. Zmiana tytyłu ustawy \"Ustawa z dnia 29 listopada 2000 r. o obrocie z zagranicą towarami, technologiami i usługami o znaczeniu strategicznym dla bezpieczeństwa państwa, a także dla utrzymania międzynarodowego pokoju i bezpieczeństwa\" Na podstawie Dz. U. 2004 nr 162, poz. 1695",
+ "directives": [
+  {
+   "address": "32009R0428",
+   "date": "2009-05-05",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 428/2009 z dnia 5 maja 2009 r. ustanawiające wspólnotowy system kontroli wywozu, transferu, pośrednictwa i tranzytu w odniesieniu do produktów podwójnego zastosowania (wersja przekształcona)"
+  },
+  {
+   "address": "32009R0428R(03)",
+   "date": "2009-05-05",
+   "title": "Sprostowanie do rozporządzenia Rady (WE) nr 428/2009 z dnia 5 maja 2009 r. ustanawiającego wspólnotowy system kontroli wywozu, transferu, pośrednictwa i tranzytu w odniesieniu do produktów podwójnego zastosowania (Dziennik Urzędowy Unii Europejskiej L 134 z dnia 29 maja 2009 r.)"
+  },
+  {
+   "address": "32013R0952",
+   "date": "2013-10-09",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 952/2013 z dnia 9 października 2013 r. ustanawiające unijny kodeks celny"
+  },
+  {
+   "address": "32013R0952R(01)",
+   "date": "2013-10-09",
+   "title": "Sprostowanie do rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 952/2013 z dnia 9 października 2013 r. ustanawiającego unijny kodeks celny (wersja przekształcona)"
+  }
+ ],
+ "entryIntoForce": "2001-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "badania i certyfikacje",
+  "kontrola",
+  "przepisy karne",
+  "import",
+  "ewidencja",
+  "zezwolenia",
+  "działalność gospodarcza",
+  "koncesje",
+  "tranzyt",
+  "broń, amunicja i materiały wybuchowe",
+  "bezpieczeństwo państwa",
+  "naczelne i centralne organy administracji",
+  "obrót towarowy z zagranicą",
+  "kary pieniężne i porządkowe",
+  "eksport"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [
+  "Ustawa z dnia 29 listopada 2000 r. o obrocie z zagranicą towarami, technologiami i usługami o znaczeniu strategicznym dla bezpieczeństwa państwa, a także dla utrzymania międzynarodowego pokoju i bezpieczeństwa oraz o zmianie niektórych ustaw."
+ ],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2127.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2127",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2127",
+   "number": "2127",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1999/775",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1993/598",
+    "date": "2001-01-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2000/560",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1999/952",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1999/865",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/85",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/80",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/79",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/78",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/77",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/622",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/514",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/49",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/48",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/47",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/321",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1997/534",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1997/342",
+    "date": "2001-01-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2026/719"
+   },
+   {
+    "id": "DU/2026/1384"
+   },
+   {
+    "id": "DU/2026/1383"
+   },
+   {
+    "id": "DU/2026/1375"
+   },
+   {
+    "id": "DU/2026/1216"
+   },
+   {
+    "id": "DU/2026/1035"
+   },
+   {
+    "id": "DU/2025/736"
+   },
+   {
+    "id": "DU/2025/1544"
+   },
+   {
+    "id": "DU/2024/839"
+   },
+   {
+    "id": "DU/2024/57"
+   },
+   {
+    "id": "DU/2024/1815"
+   },
+   {
+    "id": "DU/2023/787"
+   },
+   {
+    "id": "DU/2023/1344"
+   },
+   {
+    "id": "DU/2022/2263"
+   },
+   {
+    "id": "DU/2022/1721"
+   },
+   {
+    "id": "DU/2022/1567"
+   },
+   {
+    "id": "DU/2021/2274"
+   },
+   {
+    "id": "DU/2021/1860"
+   },
+   {
+    "id": "DU/2020/901"
+   },
+   {
+    "id": "DU/2020/1743"
+   },
+   {
+    "id": "DU/2019/1748"
+   },
+   {
+    "id": "DU/2019/1360"
+   },
+   {
+    "id": "DU/2018/747"
+   },
+   {
+    "id": "DU/2018/482"
+   },
+   {
+    "id": "DU/2017/365"
+   },
+   {
+    "id": "DU/2017/346"
+   },
+   {
+    "id": "DU/2017/1156"
+   },
+   {
+    "id": "DU/2017/1045"
+   },
+   {
+    "id": "DU/2016/965"
+   },
+   {
+    "id": "DU/2016/1540"
+   },
+   {
+    "id": "DU/2016/1441"
+   },
+   {
+    "id": "DU/2015/660"
+   },
+   {
+    "id": "DU/2015/387"
+   },
+   {
+    "id": "DU/2015/1021"
+   },
+   {
+    "id": "DU/2014/885"
+   },
+   {
+    "id": "DU/2014/702"
+   },
+   {
+    "id": "DU/2014/627"
+   },
+   {
+    "id": "DU/2014/623"
+   },
+   {
+    "id": "DU/2014/602"
+   },
+   {
+    "id": "DU/2014/601"
+   },
+   {
+    "id": "DU/2014/331"
+   },
+   {
+    "id": "DU/2014/1113"
+   },
+   {
+    "id": "DU/2013/774"
+   },
+   {
+    "id": "DU/2013/754"
+   },
+   {
+    "id": "DU/2013/620"
+   },
+   {
+    "id": "DU/2013/619"
+   },
+   {
+    "id": "DU/2013/541"
+   },
+   {
+    "id": "DU/2013/525"
+   },
+   {
+    "id": "DU/2013/1576"
+   },
+   {
+    "id": "DU/2012/963"
+   },
+   {
+    "id": "DU/2012/924"
+   },
+   {
+    "id": "DU/2012/923"
+   },
+   {
+    "id": "DU/2012/893"
+   },
+   {
+    "id": "DU/2012/171"
+   },
+   {
+    "id": "DU/2011/241"
+   },
+   {
+    "id": "DU/2011/163"
+   },
+   {
+    "id": "DU/2010/1731"
+   },
+   {
+    "id": "DU/2009/1427"
+   },
+   {
+    "id": "DU/2009/1417"
+   },
+   {
+    "id": "DU/2008/1350"
+   },
+   {
+    "id": "DU/2008/1060"
+   },
+   {
+    "id": "DU/2007/212"
+   },
+   {
+    "id": "DU/2007/1505"
+   },
+   {
+    "id": "DU/2007/1061"
+   },
+   {
+    "id": "DU/2007/1020"
+   },
+   {
+    "id": "DU/2007/1006"
+   },
+   {
+    "id": "DU/2006/750"
+   },
+   {
+    "id": "DU/2006/620"
+   },
+   {
+    "id": "DU/2006/1390"
+   },
+   {
+    "id": "DU/2005/1389"
+   },
+   {
+    "id": "DU/2005/1157"
+   },
+   {
+    "id": "DU/2004/749"
+   },
+   {
+    "id": "DU/2004/2829"
+   },
+   {
+    "id": "DU/2004/2557"
+   },
+   {
+    "id": "DU/2004/2431"
+   },
+   {
+    "id": "DU/2004/2319"
+   },
+   {
+    "id": "DU/2004/2248"
+   },
+   {
+    "id": "DU/2004/2234"
+   },
+   {
+    "id": "DU/2004/2174"
+   },
+   {
+    "id": "DU/2004/2173"
+   },
+   {
+    "id": "DU/2004/2133"
+   },
+   {
+    "id": "DU/2004/2119"
+   },
+   {
+    "id": "DU/2004/195"
+   },
+   {
+    "id": "DU/2004/1574"
+   },
+   {
+    "id": "DU/2003/2207"
+   },
+   {
+    "id": "DU/2003/2015"
+   },
+   {
+    "id": "DU/2003/1801"
+   },
+   {
+    "id": "DU/2003/1253"
+   },
+   {
+    "id": "DU/2002/545"
+   },
+   {
+    "id": "DU/2002/405"
+   },
+   {
+    "id": "DU/2002/404"
+   },
+   {
+    "id": "DU/2002/39"
+   },
+   {
+    "id": "DU/2002/1518"
+   },
+   {
+    "id": "DU/2002/1198"
+   },
+   {
+    "id": "DU/2001/80"
+   },
+   {
+    "id": "DU/2001/79"
+   },
+   {
+    "id": "DU/2001/78"
+   },
+   {
+    "id": "DU/2001/660"
+   },
+   {
+    "id": "DU/2001/648"
+   },
+   {
+    "id": "DU/2001/647"
+   },
+   {
+    "id": "DU/2001/202"
+   },
+   {
+    "id": "DU/2001/201"
+   },
+   {
+    "id": "DU/2001/200"
+   },
+   {
+    "id": "DU/2001/199"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/471",
+    "date": "2026-04-22"
+   },
+   {
+    "id": "DU/2023/185",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2022/613",
+    "date": "2022-03-17"
+   },
+   {
+    "id": "DU/2022/1137",
+    "date": "2022-05-18"
+   },
+   {
+    "id": "DU/2019/1214",
+    "date": "2019-08-01"
+   },
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2016/1948",
+    "date": "2017-03-01"
+   },
+   {
+    "id": "DU/2016/1228",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2012/707",
+    "date": "2012-07-07"
+   },
+   {
+    "id": "DU/2009/97",
+    "date": "2009-03-07"
+   },
+   {
+    "id": "DU/2006/546",
+    "date": "2006-07-30"
+   },
+   {
+    "id": "DU/2004/1695",
+    "date": "2004-08-03"
+   },
+   {
+    "id": "DU/2002/804",
+    "date": "2002-07-01"
+   },
+   {
+    "id": "DU/2002/676",
+    "date": "2002-06-29"
+   },
+   {
+    "id": "DU/2002/365",
+    "date": "2002-05-01"
+   },
+   {
+    "id": "DU/2001/1789",
+    "date": "2001-12-31"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1999/932",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1999/931",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1999/903",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1997/554",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1997/117",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1997/1026",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1996/496",
+    "date": "2001-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/1582"
+   },
+   {
+    "id": "DU/2022/1666"
+   },
+   {
+    "id": "DU/2020/509"
+   },
+   {
+    "id": "DU/2019/953"
+   },
+   {
+    "id": "DU/2017/1050"
+   },
+   {
+    "id": "DU/2013/194"
+   },
+   {
+    "id": "DU/2004/2315"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2000/489"
+   },
+   {
+    "id": "DU/1999/1178"
+   },
+   {
+    "id": "DU/1991/442"
+   },
+   {
+    "id": "DU/1971/116"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20001250.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20001250.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20001250Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2001-01-01",
+ "ELI": "DU/2000/1250"
+}

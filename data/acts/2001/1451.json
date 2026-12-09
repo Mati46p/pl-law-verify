@@ -1,0 +1,96 @@
+{
+ "address": "WDU20011301451",
+ "announcementDate": "2001-09-18",
+ "changeDate": "2024-03-15T09:59:45",
+ "displayAddress": "Dz.U. 2001 nr 130 poz. 1451",
+ "pos": 1451,
+ "promulgation": "2001-11-15",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 września 2001 r. o fundacji - Zakłady Kórnickie.",
+ "type": "Ustawa",
+ "volume": 130,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2002-02-16",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "nauka",
+  "fundacje",
+  "rolnictwo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/849.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/849",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/849",
+   "number": "849",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2020/284",
+    "date": "2020-02-29"
+   },
+   {
+    "id": "DU/2018/1669",
+    "date": "2018-10-01"
+   },
+   {
+    "id": "DU/2016/2260",
+    "date": "2017-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2020/1705"
+   },
+   {
+    "id": "DU/2019/1082"
+   },
+   {
+    "id": "DU/2017/1964"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1984/97"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20011451.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20011451.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20011451L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20011451Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2002-02-16",
+ "ELI": "DU/2001/1451"
+}

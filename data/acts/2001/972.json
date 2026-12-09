@@ -1,0 +1,97 @@
+{
+ "address": "WDU20010890972",
+ "announcementDate": "2001-06-22",
+ "changeDate": "2024-03-15T10:00:15",
+ "displayAddress": "Dz.U. 2001 nr 89 poz. 972",
+ "pos": 972,
+ "promulgation": "2001-08-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 czerwca 2001 r. o ustanowieniu programu wieloletniego \"Wyposażenie Sił Zbrojnych Rzeczypospolitej Polskiej w samoloty wielozadaniowe\" i zapewnieniu warunków jego realizacji.",
+ "type": "Ustawa",
+ "volume": 89,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2001-09-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lotniarstwo",
+  "obrona narodowa",
+  "finanse publiczne",
+  "programy wieloletnie",
+  "broń, amunicja i materiały wybuchowe",
+  "bezpieczeństwo państwa",
+  "budżetowe prawo"
+ ],
+ "keywordsNames": [
+  "Siły Zbrojne"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2911.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2911",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2911",
+   "number": "2911",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2006/468",
+    "date": "2006-04-21"
+   },
+   {
+    "id": "DU/2003/393",
+    "date": "2003-03-18"
+   },
+   {
+    "id": "DU/2002/332",
+    "date": "2002-04-27"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1999/903",
+    "date": "2001-09-12"
+   },
+   {
+    "id": "DU/1997/117",
+    "date": "2001-09-12"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1998/1014"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20010972.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20010972.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20010972Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2001-09-12",
+ "ELI": "DU/2001/972"
+}

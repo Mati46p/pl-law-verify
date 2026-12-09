@@ -1,0 +1,73 @@
+{
+ "address": "WDU20010991075",
+ "announcementDate": "2001-08-24",
+ "changeDate": "2024-03-15T10:00:11",
+ "displayAddress": "Dz.U. 2001 nr 99 poz. 1075",
+ "pos": 1075,
+ "promulgation": "2001-09-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 sierpnia 2001 r. o zmianie ustawy - Kodeks pracy oraz ustawy o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa.",
+ "type": "Ustawa",
+ "volume": 99,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2001-09-14",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zasiłek macierzyński",
+  "świadczenia pieniężne w razie choroby i macierzyństwa",
+  "ubezpieczenia społeczne",
+  "kodeks pracy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/3124.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/3124",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/3124",
+   "number": "3124",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1999/636",
+    "date": "2001-05-26"
+   },
+   {
+    "id": "DU/1974/141",
+    "date": "2001-05-26"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20011075.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20011075.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20011075L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2001-05-26",
+ "ELI": "DU/2001/1075"
+}

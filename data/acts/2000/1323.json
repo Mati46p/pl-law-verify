@@ -1,0 +1,124 @@
+{
+ "address": "WDU20001221323",
+ "announcementDate": "2000-12-22",
+ "changeDate": "2024-03-15T09:50:09",
+ "displayAddress": "Dz.U. 2000 nr 122 poz. 1323",
+ "pos": 1323,
+ "promulgation": "2000-12-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 grudnia 2000 r. o zmianie ustawy - Karta Nauczyciela, ustawy o gospodarowaniu nieruchomościami rolnymi Skarbu Państwa, ustawy o oznaczaniu wyrobów znakami skarbowymi akcyzy, ustawy o zatrudnieniu i przeciwdziałaniu bezrobociu oraz ustawy o zmianie niektórych ustaw związanych z funkcjonowaniem administracji publicznej.",
+ "type": "Ustawa",
+ "volume": 122,
+ "year": 2000,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "directives": [],
+ "entryIntoForce": "2001-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wynagrodzenia",
+  "urzędy i izby skarbowe",
+  "zasiłek dla bezrobotnych",
+  "bezrobocie",
+  "akcyza",
+  "kredyty i pożyczki",
+  "nieruchomości"
+ ],
+ "keywordsNames": [
+  "Karta Nauczyciela"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2390.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2390",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2390",
+   "number": "2390",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2000/807",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/2000/464",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1999/363",
+    "date": "2001-01-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2004/257",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2004-06-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/136",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1995/1",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1993/584",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1991/464",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1982/19",
+    "date": "2001-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1999/341"
+   },
+   {
+    "id": "DU/1998/1014"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20001323.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20001323.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20001323L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2001-01-01",
+ "ELI": "DU/2000/1323"
+}

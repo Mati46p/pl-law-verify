@@ -1,0 +1,218 @@
+{
+ "address": "WDU19960010003",
+ "announcementDate": "1995-12-14",
+ "changeDate": "2024-03-15T11:32:43",
+ "displayAddress": "Dz.U. 1996 nr 1 poz. 3",
+ "pos": 3,
+ "promulgation": "1996-01-04",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 grudnia 1995 r. o izbach rolniczych.",
+ "type": "Ustawa",
+ "volume": 1,
+ "year": 1996,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1996-04-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finansowa gospodarka",
+  "izby rolnicze",
+  "samorząd zawodowy",
+  "administracyjne postępowanie",
+  "rachunkowość",
+  "wybory"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. ROLNICTWA I GOSPODARKI ŻYWNOŚCIOWEJ",
+  "MIN. FINANSÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1996/291"
+   },
+   {
+    "id": "DU/2021/2030"
+   },
+   {
+    "id": "DU/2018/2181"
+   },
+   {
+    "id": "DU/2016/1830"
+   },
+   {
+    "id": "DU/2015/1391"
+   },
+   {
+    "id": "DU/2014/1555"
+   },
+   {
+    "id": "DU/2008/1091"
+   },
+   {
+    "id": "DU/2006/1542"
+   },
+   {
+    "id": "DU/1998/320"
+   },
+   {
+    "id": "DU/1998/221"
+   },
+   {
+    "id": "DU/1997/329"
+   },
+   {
+    "id": "DU/1997/294"
+   },
+   {
+    "id": "DU/1997/221"
+   },
+   {
+    "id": "DU/1997/194"
+   },
+   {
+    "id": "DU/1997/157"
+   },
+   {
+    "id": "DU/1997/141"
+   },
+   {
+    "id": "DU/1997/112"
+   },
+   {
+    "id": "DU/1996/469"
+   },
+   {
+    "id": "DU/1996/468"
+   },
+   {
+    "id": "DU/1996/299"
+   },
+   {
+    "id": "DU/1996/273"
+   },
+   {
+    "id": "DU/1996/272"
+   },
+   {
+    "id": "DU/1996/271"
+   },
+   {
+    "id": "DU/1996/222"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2021/1579",
+    "date": "2021-09-11"
+   },
+   {
+    "id": "DU/2018/651",
+    "date": "2018-04-01"
+   },
+   {
+    "id": "DU/2017/1089",
+    "date": "2017-06-21"
+   },
+   {
+    "id": "DU/2015/838",
+    "date": "2015-07-03"
+   },
+   {
+    "id": "DU/2015/1830",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2014/434",
+    "date": "2014-04-18"
+   },
+   {
+    "id": "DU/2008/876",
+    "date": "2008-08-16"
+   },
+   {
+    "id": "DU/2007/766",
+    "date": "2007-07-28"
+   },
+   {
+    "id": "DU/2006/1472",
+    "date": "2006-11-07"
+   },
+   {
+    "id": "DU/2002/984",
+    "date": "2002-10-27"
+   },
+   {
+    "id": "DU/2002/1271",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2001/875",
+    "date": "2001-08-22"
+   },
+   {
+    "id": "DU/1998/668",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1998/1126",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1997/770",
+    "date": "1997-10-22"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2022/183"
+   },
+   {
+    "id": "DU/2018/1027"
+   },
+   {
+    "id": "DU/2016/1315"
+   },
+   {
+    "id": "DU/2014/1079"
+   },
+   {
+    "id": "DU/2002/927"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2003/1118"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19960003.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19960003.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19960003Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1996-04-05",
+ "ELI": "DU/1996/3"
+}

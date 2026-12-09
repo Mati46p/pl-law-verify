@@ -1,0 +1,61 @@
+{
+ "address": "WDU19970800511",
+ "announcementDate": "1997-07-17",
+ "changeDate": "2024-03-15T11:35:16",
+ "displayAddress": "Dz.U. 1997 nr 80 poz. 511",
+ "pos": 511,
+ "promulgation": "1997-07-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 lipca 1997 r. o zmianie ustawy o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne.",
+ "type": "Ustawa",
+ "volume": 80,
+ "year": 1997,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1997-07-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "poręczenia państwowe",
+  "gwarancja"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/484",
+    "date": "1997-07-18"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19970511.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19970511.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19970511L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1997-07-18",
+ "ELI": "DU/1997/511"
+}

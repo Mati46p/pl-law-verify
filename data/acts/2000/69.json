@@ -1,0 +1,208 @@
+{
+ "address": "WDU20000060069",
+ "announcementDate": "2000-01-06",
+ "changeDate": "2024-03-15T09:49:25",
+ "displayAddress": "Dz.U. 2000 nr 6 poz. 69",
+ "pos": 69,
+ "promulgation": "2000-01-31",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 stycznia 2000 r. o Rzeczniku Praw Dziecka.",
+ "type": "Ustawa",
+ "volume": 6,
+ "year": 2000,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2000-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "dzieci",
+  "rodzinne i opiekuńcze prawo"
+ ],
+ "keywordsNames": [
+  "Rzecznik Praw Dziecka"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/617.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/617",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/617",
+   "number": "617",
+   "term": 3
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/830.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/830",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/830",
+   "number": "830",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2023/1358"
+   },
+   {
+    "id": "MP/2023/1357"
+   },
+   {
+    "id": "MP/2018/1254"
+   },
+   {
+    "id": "MP/2018/1253"
+   },
+   {
+    "id": "MP/2013/681"
+   },
+   {
+    "id": "MP/2013/680"
+   },
+   {
+    "id": "MP/2008/491"
+   },
+   {
+    "id": "MP/2008/490"
+   },
+   {
+    "id": "MP/2008/350"
+   },
+   {
+    "id": "MP/2008/349"
+   },
+   {
+    "id": "MP/2006/274"
+   },
+   {
+    "id": "MP/2001/111"
+   },
+   {
+    "id": "MP/2001/109"
+   },
+   {
+    "id": "MP/2000/805"
+   },
+   {
+    "id": "MP/2000/712"
+   },
+   {
+    "id": "MP/2000/710"
+   },
+   {
+    "id": "MP/2000/411"
+   },
+   {
+    "id": "MP/2000/403"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/2140",
+    "date": "2023-02-01"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2016/677",
+    "date": "2016-06-01"
+   },
+   {
+    "id": "DU/2015/1309",
+    "date": "2015-09-19"
+   },
+   {
+    "id": "DU/2015/1192",
+    "date": "2015-09-01"
+   },
+   {
+    "id": "DU/2011/1004",
+    "date": "2011-08-31"
+   },
+   {
+    "id": "DU/2010/1307",
+    "date": "2010-11-09"
+   },
+   {
+    "id": "DU/2010/1228",
+    "date": "2011-01-02"
+   },
+   {
+    "id": "DU/2008/1345",
+    "date": "2008-12-18"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/1014",
+    "date": "2000-01-01"
+   },
+   {
+    "id": "DU/1996/350",
+    "date": "2000-01-01"
+   },
+   {
+    "id": "DU/1995/163",
+    "date": "2000-01-01"
+   },
+   {
+    "id": "DU/1987/123",
+    "date": "2000-01-01"
+   },
+   {
+    "id": "DU/1982/214",
+    "date": "2000-01-01"
+   },
+   {
+    "id": "DU/1981/101",
+    "date": "2000-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/292"
+   },
+   {
+    "id": "DU/2020/141"
+   },
+   {
+    "id": "DU/2017/922"
+   },
+   {
+    "id": "DU/2015/2086"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20000069.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20000069.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20000069L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20000069Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2000-01-01",
+ "ELI": "DU/2000/69"
+}

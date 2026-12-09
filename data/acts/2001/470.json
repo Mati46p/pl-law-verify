@@ -1,0 +1,80 @@
+{
+ "address": "WDU20010420470",
+ "announcementDate": "2001-03-29",
+ "changeDate": "2024-03-15T09:59:11",
+ "displayAddress": "Dz.U. 2001 nr 42 poz. 470",
+ "pos": 470,
+ "promulgation": "2001-05-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 marca 2001 r. o zasadach i formach uregulowania zobowiązań Skarbu Państwa wynikających z orzeczeń Społecznej Komisji Rewindykacyjnej.",
+ "type": "Ustawa",
+ "volume": 42,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2001-05-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "stan wojenny",
+  "organizacje społeczne",
+  "papiery wartościowe",
+  "związki zawodowe"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2662.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2662",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2662",
+   "number": "2662",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2009/1316",
+    "date": "2009-10-21"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1991/17"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20010470.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20010470.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20010470L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20010470Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2001-05-26",
+ "ELI": "DU/2001/470"
+}

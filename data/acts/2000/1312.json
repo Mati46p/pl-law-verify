@@ -1,0 +1,73 @@
+{
+ "address": "WDU20001221312",
+ "announcementDate": "2000-12-08",
+ "changeDate": "2024-03-15T09:50:09",
+ "displayAddress": "Dz.U. 2000 nr 122 poz. 1312",
+ "pos": 1312,
+ "promulgation": "2000-12-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 grudnia 2000 r. o zmianie ustawy - Przepisy wprowadzające ustawy reformujące administrację publiczną oraz ustawy - Przepisy wprowadzające reformę ustroju szkolnego.",
+ "type": "Ustawa",
+ "volume": 122,
+ "year": 2000,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2000-12-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo",
+  "muzea",
+  "administracja rządowa",
+  "szkolnictwo artystyczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2383.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2383",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2383",
+   "number": "2383",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1999/96",
+    "date": "2000-12-31"
+   },
+   {
+    "id": "DU/1998/872",
+    "date": "2000-12-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20001312.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20001312.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20001312L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2000-12-31",
+ "ELI": "DU/2000/1312"
+}

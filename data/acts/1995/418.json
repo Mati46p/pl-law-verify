@@ -1,0 +1,59 @@
+{
+ "address": "WDU19950830418",
+ "announcementDate": "1995-05-26",
+ "changeDate": "2024-03-15T11:30:59",
+ "displayAddress": "Dz.U. 1995 nr 83 poz. 418",
+ "pos": 418,
+ "promulgation": "1995-07-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 maja 1995 r. o zmianie ustawy o dopłatach do oprocentowania niektórych kredytów bankowych.",
+ "type": "Ustawa",
+ "volume": 83,
+ "year": 1995,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1995-08-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "bankowe prawo",
+  "kredyty i pożyczki"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1995/60",
+    "date": "1995-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19950418.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19950418.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19950418L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1995-01-01",
+ "ELI": "DU/1995/418"
+}

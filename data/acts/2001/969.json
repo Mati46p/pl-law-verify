@@ -1,0 +1,75 @@
+{
+ "address": "WDU20010890969",
+ "announcementDate": "2001-06-21",
+ "changeDate": "2024-03-15T10:00:14",
+ "displayAddress": "Dz.U. 2001 nr 89 poz. 969",
+ "pos": 969,
+ "promulgation": "2001-08-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 czerwca 2001 r. o zmianie ustawy o zawodach pielęgniarki i położnej oraz ustawy o zawodzie lekarza.",
+ "type": "Ustawa",
+ "volume": 89,
+ "year": 2001,
+ "authorizedBody": [],
+ "comments": "Art. 2 pkt 2 wchodzi w życie z mocą od dnia 1 lipca 2001 r.",
+ "directives": [],
+ "entryIntoForce": "2001-09-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lekarze",
+  "położne",
+  "działalność gospodarcza",
+  "pielęgniarstwo",
+  "praktyka lekarska"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2726.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2726",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2726",
+   "number": "2726",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/152",
+    "date": "2001-09-12"
+   },
+   {
+    "id": "DU/1996/410",
+    "date": "2001-09-12"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20010969.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20010969.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20010969L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2001-09-12",
+ "ELI": "DU/2001/969"
+}

@@ -1,0 +1,87 @@
+{
+ "address": "WDU20010160166",
+ "announcementDate": "2001-02-03",
+ "changeDate": "2024-03-15T10:00:26",
+ "displayAddress": "Dz.U. 2001 nr 16 poz. 166",
+ "pos": 166,
+ "promulgation": "2001-03-09",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 3 lutego 2001 r. o zmianie ustawy o nabywaniu nieruchomości przez cudzoziemców oraz ustawy - Ordynacja Podatkowa - w związku z dostosowaniem do prawa Unii Europejskiej.",
+ "type": "Ustawa",
+ "volume": 16,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2001-03-24",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cudzoziemcy",
+  "podatki",
+  "ordynacja podatkowa",
+  "zezwolenia",
+  "nieruchomości"
+ ],
+ "keywordsNames": [
+  "Unia Europejska"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2302.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2302",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2302",
+   "number": "2302",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/926",
+    "date": "2001-03-24"
+   },
+   {
+    "id": "DU/1920/178",
+    "date": "2001-03-24"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2000/1037"
+   },
+   {
+    "id": "DU/1996/245"
+   },
+   {
+    "id": "DU/1994/38"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20010166.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20010166.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20010166L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2001-03-24",
+ "ELI": "DU/2001/166"
+}

@@ -1,0 +1,96 @@
+{
+ "address": "WDU19960750356",
+ "announcementDate": "1996-05-30",
+ "changeDate": "2024-03-15T11:33:11",
+ "displayAddress": "Dz.U. 1996 nr 75 poz. 356",
+ "pos": 356,
+ "promulgation": "1996-07-04",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 maja 1996 r. o uposażeniu byłego Prezydenta Rzeczypospolitej Polskiej.",
+ "type": "Ustawa",
+ "volume": 75,
+ "year": 1996,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1996-07-04",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wynagrodzenia"
+ ],
+ "keywordsNames": [
+  "Prezydent RP"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2021/1834",
+    "date": "2021-11-01"
+   },
+   {
+    "id": "DU/2018/138",
+    "date": "2018-02-01"
+   },
+   {
+    "id": "DU/2016/2003",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2011/654",
+    "date": "2011-07-01"
+   },
+   {
+    "id": "DU/2011/407",
+    "date": "2011-04-26"
+   },
+   {
+    "id": "DU/1998/1065",
+    "date": "1999-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2022/207"
+   },
+   {
+    "id": "DU/2018/1972"
+   },
+   {
+    "id": "DU/2017/1992"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1981/101"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19960356.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19960356.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19960356Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1996-07-04",
+ "ELI": "DU/1996/356"
+}

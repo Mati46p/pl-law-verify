@@ -1,0 +1,84 @@
+{
+ "address": "WDU20011441615",
+ "announcementDate": "2001-11-21",
+ "changeDate": "2024-03-15T10:00:51",
+ "displayAddress": "Dz.U. 2001 nr 144 poz. 1615",
+ "pos": 1615,
+ "promulgation": "2001-12-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 listopada 2001 r. o zmianie ustawy - Karta Nauczyciela, ustawy o systemie oświaty oraz ustawy - Przepisy wprowadzające reformę ustroju szkolnego.",
+ "type": "Ustawa",
+ "volume": 144,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2002-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo",
+  "szkolnictwo zawodowe",
+  "oświata i wychowanie"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS OŚWIATY I WYCHOWANIA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/46.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/46",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/46",
+   "number": "46",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2000/887",
+    "date": "2002-09-02"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1999/96",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1991/425",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1982/19",
+    "date": "2002-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20011615.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20011615.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20011615L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2002-01-01",
+ "ELI": "DU/2001/1615"
+}

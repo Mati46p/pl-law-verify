@@ -1,0 +1,79 @@
+{
+ "address": "WDU19990640729",
+ "announcementDate": "1999-07-08",
+ "changeDate": "2024-03-15T11:34:52",
+ "displayAddress": "Dz.U. 1999 nr 64 poz. 729",
+ "pos": 729,
+ "promulgation": "1999-08-02",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 lipca 1999 r. o zmianie ustawy - Kodeks karny oraz ustawy o zawodzie lekarza.",
+ "type": "Ustawa",
+ "volume": 64,
+ "year": 1999,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1999-08-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ciąża",
+  "lekarze",
+  "kodeks karny"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/417.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/417",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/417",
+   "number": "417",
+   "term": 3
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/429.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/429",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/429",
+   "number": "429",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/553",
+    "date": "1999-08-17"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "1999-08-17"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19990729.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19990729.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19990729L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1999-08-17",
+ "ELI": "DU/1999/729"
+}

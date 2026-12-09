@@ -1,0 +1,505 @@
+{
+ "address": "WDU20000500580",
+ "announcementDate": "2000-05-24",
+ "changeDate": "2026-07-28T15:44:54",
+ "displayAddress": "Dz.U. 2000 nr 50 poz. 580",
+ "pos": 580,
+ "promulgation": "2000-06-21",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 maja 2000 r. o Krajowym Rejestrze Karnym.",
+ "type": "Ustawa",
+ "volume": 50,
+ "year": 2000,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32009D0310",
+   "date": "2009-04-02",
+   "title": "DECYZJA KOMISJI z dnia 2 kwietnia 2009 r. zatwierdzająca wnioski Cypru, Malty, Austrii, Rumunii i Słowacji o zwolnienie z obowiązku przygotowania planu gospodarowania zasobami węgorza zgodnie z rozporządzeniem Rady (WE) nr 1100/2007 (notyfikowana jako dokument nr C(2009) 2231) (Jedynie teksty w językach greckim, maltańskim, niemieckim, rumuńskim i słowackim są autentyczne) (2009/310/WE)"
+  },
+  {
+   "address": "32009D0316",
+   "date": "2009-04-06",
+   "title": "DECYZJA RADY 2009/316/WSiSW z dnia 6 kwietnia 2009 r. w sprawie ustanowienia europejskiego systemu przekazywania informacji z rejestrów karnych (ECRIS), zgodnie z art. 11 decyzji ramowej 2009/315/WSiSW"
+  },
+  {
+   "address": "32016L0680",
+   "date": "2016-04-27",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2016/680 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych przez właściwe organy do celów zapobiegania przestępczości, prowadzenia postępowań przygotowawczych, wykrywania i ścigania czynów zabronionych i wykonywania kar, w sprawie swobodnego przepływu takich danych oraz uchylająca decyzję ramową Rady 2008/977/WSiSW"
+  }
+ ],
+ "entryIntoForce": "2001-06-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona danych osobowych",
+  "sądy powszechne",
+  "kodeks karny wykonawczy",
+  "karne prawo wykonawcze",
+  "karne skarbowe prawo",
+  "rejestry sądowe",
+  "karne prawo"
+ ],
+ "keywordsNames": [
+  "Krajowy Rejestr Karny"
+ ],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1174.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1174",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1174",
+   "number": "1174",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1996/682",
+    "date": "2001-06-22"
+   },
+   {
+    "id": "DU/1994/580",
+    "date": "2001-06-22"
+   },
+   {
+    "id": "DU/1993/388",
+    "date": "2001-06-22"
+   },
+   {
+    "id": "DU/1993/387",
+    "date": "2001-06-22"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2026/716"
+   },
+   {
+    "id": "DU/2025/721"
+   },
+   {
+    "id": "DU/2024/279"
+   },
+   {
+    "id": "DU/2024/1396"
+   },
+   {
+    "id": "DU/2023/34"
+   },
+   {
+    "id": "DU/2023/2469"
+   },
+   {
+    "id": "DU/2022/1999"
+   },
+   {
+    "id": "DU/2022/1838"
+   },
+   {
+    "id": "DU/2021/728"
+   },
+   {
+    "id": "DU/2017/1721"
+   },
+   {
+    "id": "DU/2016/947"
+   },
+   {
+    "id": "DU/2016/411"
+   },
+   {
+    "id": "DU/2016/390"
+   },
+   {
+    "id": "DU/2016/1681"
+   },
+   {
+    "id": "DU/2016/1673"
+   },
+   {
+    "id": "DU/2015/984"
+   },
+   {
+    "id": "DU/2015/853"
+   },
+   {
+    "id": "DU/2015/846"
+   },
+   {
+    "id": "DU/2015/1464"
+   },
+   {
+    "id": "DU/2015/1025"
+   },
+   {
+    "id": "DU/2014/861"
+   },
+   {
+    "id": "DU/2014/841"
+   },
+   {
+    "id": "DU/2014/660"
+   },
+   {
+    "id": "DU/2013/955"
+   },
+   {
+    "id": "DU/2013/892"
+   },
+   {
+    "id": "DU/2013/731"
+   },
+   {
+    "id": "DU/2012/564"
+   },
+   {
+    "id": "DU/2012/518"
+   },
+   {
+    "id": "DU/2012/487"
+   },
+   {
+    "id": "DU/2012/458"
+   },
+   {
+    "id": "DU/2012/367"
+   },
+   {
+    "id": "DU/2012/130"
+   },
+   {
+    "id": "DU/2011/461"
+   },
+   {
+    "id": "DU/2011/396"
+   },
+   {
+    "id": "DU/2011/1045"
+   },
+   {
+    "id": "DU/2010/1564"
+   },
+   {
+    "id": "DU/2009/431"
+   },
+   {
+    "id": "DU/2009/1109"
+   },
+   {
+    "id": "DU/2008/286"
+   },
+   {
+    "id": "DU/2008/130"
+   },
+   {
+    "id": "DU/2006/1178"
+   },
+   {
+    "id": "DU/2004/2714"
+   },
+   {
+    "id": "DU/2003/1930"
+   },
+   {
+    "id": "DU/2003/1929"
+   },
+   {
+    "id": "DU/2003/1928"
+   },
+   {
+    "id": "DU/2003/1468"
+   },
+   {
+    "id": "DU/2001/644"
+   },
+   {
+    "id": "DU/2001/643"
+   },
+   {
+    "id": "DU/2001/618"
+   },
+   {
+    "id": "DU/2001/534"
+   },
+   {
+    "id": "DU/2001/383"
+   },
+   {
+    "id": "DU/2000/1141"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/760",
+    "date": "2026-06-12"
+   },
+   {
+    "id": "DU/2026/421",
+    "date": "2026-04-14"
+   },
+   {
+    "id": "DU/2026/252",
+    "date": "2026-04-03"
+   },
+   {
+    "id": "DU/2025/1235",
+    "date": "2026-07-12"
+   },
+   {
+    "id": "DU/2023/497",
+    "date": "2023-03-31"
+   },
+   {
+    "id": "DU/2023/1705",
+    "date": "2023-09-15"
+   },
+   {
+    "id": "DU/2022/1933",
+    "date": "2022-12-14"
+   },
+   {
+    "id": "DU/2022/1700",
+    "date": "2022-09-01"
+   },
+   {
+    "id": "DU/2021/187",
+    "date": "2021-02-12"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2019/60",
+    "date": "2019-03-04"
+   },
+   {
+    "id": "DU/2018/730",
+    "date": "2018-05-20"
+   },
+   {
+    "id": "DU/2018/431",
+    "date": "2018-03-14"
+   },
+   {
+    "id": "DU/2018/398",
+    "date": "2018-10-01"
+   },
+   {
+    "id": "DU/2018/1544",
+    "date": "2018-09-11"
+   },
+   {
+    "id": "DU/2018/138",
+    "date": "2018-02-01"
+   },
+   {
+    "id": "DU/2018/106",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2017/1475",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/2016/862",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2016/1948",
+    "date": "2017-03-01"
+   },
+   {
+    "id": "DU/2016/1579",
+    "date": "2016-10-07"
+   },
+   {
+    "id": "DU/2015/396",
+    "date": "2015-07-01"
+   },
+   {
+    "id": "DU/2015/1629",
+    "date": "2016-04-01"
+   },
+   {
+    "id": "DU/2014/1690",
+    "date": "2015-01-02"
+   },
+   {
+    "id": "DU/2013/1621",
+    "date": "2013-12-31"
+   },
+   {
+    "id": "DU/2012/1514",
+    "date": "2013-06-30"
+   },
+   {
+    "id": "DU/2011/1432",
+    "date": "2012-04-27"
+   },
+   {
+    "id": "DU/2011/1430",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2010/1497",
+    "date": "2011-03-07"
+   },
+   {
+    "id": "DU/2010/1385",
+    "date": "2010-11-24"
+   },
+   {
+    "id": "DU/2009/432",
+    "date": "2009-04-16"
+   },
+   {
+    "id": "DU/2009/1323",
+    "date": "2009-10-31"
+   },
+   {
+    "id": "DU/2007/957",
+    "date": "2007-08-15"
+   },
+   {
+    "id": "DU/2007/1366",
+    "date": "2008-07-01"
+   },
+   {
+    "id": "DU/2007/1289",
+    "date": "2007-11-02"
+   },
+   {
+    "id": "DU/2006/711",
+    "date": "2006-10-01"
+   },
+   {
+    "id": "DU/2006/708",
+    "date": "2006-07-24"
+   },
+   {
+    "id": "DU/2006/1119",
+    "date": "2006-09-19"
+   },
+   {
+    "id": "DU/2005/1537",
+    "date": "2005-10-24"
+   },
+   {
+    "id": "DU/2003/1302",
+    "date": "2003-09-01"
+   },
+   {
+    "id": "DU/2002/676",
+    "date": "2002-06-29"
+   },
+   {
+    "id": "DU/2002/1661",
+    "date": "2003-11-28"
+   },
+   {
+    "id": "DU/2001/579",
+    "date": "2001-06-22"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2001-10-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/883",
+    "date": "2001-06-22"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2001-06-22"
+   },
+   {
+    "id": "DU/1985/137",
+    "date": "2001-06-22"
+   },
+   {
+    "id": "DU/1982/228",
+    "date": "2001-06-22"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/276"
+   },
+   {
+    "id": "DU/2023/159"
+   },
+   {
+    "id": "DU/2023/1068"
+   },
+   {
+    "id": "DU/2021/1709"
+   },
+   {
+    "id": "DU/2019/1158"
+   },
+   {
+    "id": "DU/2018/1218"
+   },
+   {
+    "id": "DU/2017/678"
+   },
+   {
+    "id": "DU/2015/1036"
+   },
+   {
+    "id": "DU/2012/654"
+   },
+   {
+    "id": "DU/2008/292"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/557"
+   },
+   {
+    "id": "DU/1997/553"
+   },
+   {
+    "id": "DU/1982/228"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20000580.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20000580.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20000580L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20000580Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2001-06-22",
+ "ELI": "DU/2000/580"
+}

@@ -1,0 +1,99 @@
+{
+ "address": "WDU20000290358",
+ "announcementDate": "2000-03-31",
+ "changeDate": "2024-03-15T09:49:36",
+ "displayAddress": "Dz.U. 2000 nr 29 poz. 358",
+ "pos": 358,
+ "promulgation": "2000-04-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 31 marca 2000 r. o zmianie ustawy o radiofonii i telewizji i ustawy o języku polskim.",
+ "type": "Ustawa",
+ "volume": 29,
+ "year": 2000,
+ "authorizedBody": [
+  "KRAJOWA RADA RADIOFONII I TELEWIZJI"
+ ],
+ "directives": [],
+ "entryIntoForce": "2000-05-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółki",
+  "radiofonia i telewizja",
+  "kultura i sztuka",
+  "reklama",
+  "alkohol",
+  "leki i artykuły sanitarne",
+  "koncesje",
+  "język państwowy",
+  "karne prawo",
+  "tytoń"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "KRAJOWA RADA RADIOFONII I TELEWIZJI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1471.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1471",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1471",
+   "number": "1471",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1997/970",
+    "date": "2000-05-19"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2001/1114"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1999/999",
+    "date": "2000-05-19"
+   },
+   {
+    "id": "DU/1993/34",
+    "date": "2000-05-19"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/754"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20000358.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20000358.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20000358L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2000-05-19",
+ "ELI": "DU/2000/358"
+}

@@ -1,0 +1,103 @@
+{
+ "address": "WDU19970060031",
+ "announcementDate": "1996-11-21",
+ "changeDate": "2024-03-15T11:35:31",
+ "displayAddress": "Dz.U. 1997 nr 6 poz. 31",
+ "pos": 31,
+ "promulgation": "1997-01-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 listopada 1996 r. o zmianie ustaw: o broni, amunicji i materiałach wybuchowych, o powszechnym obowiązku obrony Rzeczypospolitej Polskiej, Kodeks karny, Kodeks postępowania karnego, o drogach publicznych, Prawo celne, o ochronie granicy państwowej oraz o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej.",
+ "type": "Ustawa",
+ "volume": 6,
+ "year": 1997,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1997-02-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "celne prawo",
+  "drogi publiczne",
+  "powszechny obowiązek obrony",
+  "granice państwa",
+  "karne postępowanie",
+  "broń, amunicja i materiały wybuchowe",
+  "karne prawo",
+  "zakwaterowanie sił zbrojnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2002/1063",
+    "date": "2002-11-07"
+   },
+   {
+    "id": "DU/1997/117",
+    "date": "1998-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1995/433",
+    "date": "1997-02-08"
+   },
+   {
+    "id": "DU/1990/461",
+    "date": "1997-02-08"
+   },
+   {
+    "id": "DU/1989/445",
+    "date": "1997-02-08"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "1997-02-08"
+   },
+   {
+    "id": "DU/1969/96",
+    "date": "1997-02-08"
+   },
+   {
+    "id": "DU/1969/94",
+    "date": "1997-02-08"
+   },
+   {
+    "id": "DU/1967/220",
+    "date": "1997-02-08"
+   },
+   {
+    "id": "DU/1961/43",
+    "date": "1997-02-08"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19970031.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19970031.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19970031L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1997-02-08",
+ "ELI": "DU/1997/31"
+}

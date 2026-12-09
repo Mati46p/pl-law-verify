@@ -1,0 +1,77 @@
+{
+ "address": "WDU19960590268",
+ "announcementDate": "1996-04-25",
+ "changeDate": "2024-03-15T11:32:42",
+ "displayAddress": "Dz.U. 1996 nr 59 poz. 268",
+ "pos": 268,
+ "promulgation": "1996-05-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 kwietnia 1996 r. o zmianie ustawy o gospodarowaniu nieruchomościami rolnymi Skarbu Państwa.",
+ "type": "Ustawa",
+ "volume": 59,
+ "year": 1996,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1996-06-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "grunty",
+  "rolnictwo",
+  "nieruchomości"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa",
+  "Agencja Własności Rolnej Skarbu Państwa"
+ ],
+ "obligated": [
+  "MIN. FINANSÓW",
+  "MIN. ROLNICTWA I GOSPODARKI ŻYWNOŚCIOWEJ"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/464",
+    "date": "1996-06-12"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1993/82"
+   },
+   {
+    "id": "DU/1991/492"
+   },
+   {
+    "id": "DU/1980/111"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19960268.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19960268.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19960268L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1996-06-12",
+ "ELI": "DU/1996/268"
+}

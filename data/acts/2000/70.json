@@ -1,0 +1,152 @@
+{
+ "address": "WDU20000060070",
+ "announcementDate": "2000-01-07",
+ "changeDate": "2024-03-15T09:49:25",
+ "displayAddress": "Dz.U. 2000 nr 6 poz. 70",
+ "pos": 70,
+ "promulgation": "2000-01-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 stycznia 2000 r. o zmianie ustawy o gospodarce nieruchomościami oraz innych ustaw.",
+ "type": "Ustawa",
+ "volume": 6,
+ "year": 2000,
+ "authorizedBody": [],
+ "comments": "przepisy art. 1 pkt 94 lit. a) i c) oraz pkt 96 lit. b) wchodzą w życie z dniem 31 stycznia 2000 r. z mocą od dnia 1 stycznia 2000 r., a przepisy art. 1 pkt 63, pkt 66 oraz pkt 72, wchodzą w życie z dniem 31 grudnia 2000 r.",
+ "directives": [],
+ "entryIntoForce": "2000-02-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "licencje",
+  "odszkodowania",
+  "drogi publiczne",
+  "grunty",
+  "banki hipoteczne",
+  "nieruchomości"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/572.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/572",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/572",
+   "number": "572",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2000/543"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2007/468",
+    "date": "2007-04-18"
+   },
+   {
+    "id": "DU/2006/456",
+    "date": "2006-04-18"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/872",
+    "date": "2000-02-15"
+   },
+   {
+    "id": "DU/1997/940",
+    "date": "2000-02-15"
+   },
+   {
+    "id": "DU/1997/741",
+    "date": "2000-02-15"
+   },
+   {
+    "id": "DU/1995/433",
+    "date": "2000-02-15"
+   },
+   {
+    "id": "DU/1991/464",
+    "date": "2000-02-15"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1996/405"
+   },
+   {
+    "id": "DU/1994/344"
+   },
+   {
+    "id": "DU/1989/163"
+   },
+   {
+    "id": "DU/1961/30"
+   },
+   {
+    "id": "DU/1961/159"
+   },
+   {
+    "id": "DU/1947/318"
+   },
+   {
+    "id": "DU/1946/87"
+   },
+   {
+    "id": "DU/1946/17"
+   },
+   {
+    "id": "DU/1945/97"
+   },
+   {
+    "id": "DU/1945/96"
+   },
+   {
+    "id": "DU/1945/13"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2007/468"
+   },
+   {
+    "id": "DU/2006/456"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20000070.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20000070.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20000070L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20000070Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2000-02-15",
+ "ELI": "DU/2000/70"
+}

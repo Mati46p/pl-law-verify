@@ -1,0 +1,89 @@
+{
+ "address": "WDU20001191249",
+ "announcementDate": "2000-11-09",
+ "changeDate": "2024-03-15T09:50:06",
+ "displayAddress": "Dz.U. 2000 nr 119 poz. 1249",
+ "pos": 1249,
+ "promulgation": "2000-12-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 listopada 2000 r. o zmianie ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych oraz niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 119,
+ "year": 2000,
+ "authorizedBody": [],
+ "comments": "art 4 wchodzi w życie  z dniem ogłoszenia tj 28 grudnia 2000 r. ",
+ "directives": [],
+ "entryIntoForce": "2000-12-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rehabilitacja zawodowa",
+  "podatki",
+  "ewidencja",
+  "ubezpieczenia społeczne",
+  "zatrudnianie",
+  "niepełnosprawni"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2264.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2264",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2264",
+   "number": "2264",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/384",
+    "date": "2000-12-28"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2000-12-31"
+   },
+   {
+    "id": "DU/1997/776",
+    "date": "2000-12-31"
+   },
+   {
+    "id": "DU/1995/702",
+    "date": "2000-12-31"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/926"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20001249.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20001249.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20001249L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2000-12-31",
+ "ELI": "DU/2000/1249"
+}

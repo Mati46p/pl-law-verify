@@ -1,0 +1,80 @@
+{
+ "address": "WDU20000480553",
+ "announcementDate": "2000-05-12",
+ "changeDate": "2024-03-15T09:50:21",
+ "displayAddress": "Dz.U. 2000 nr 48 poz. 553",
+ "pos": 553,
+ "promulgation": "2000-06-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 maj 2000 r. o zmianie ustawy o prokuraturze, ustawy o dyscyplinie wojskowej oraz ustawy o Instytucie Pamięci Narodowej - Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu.",
+ "type": "Ustawa",
+ "volume": 48,
+ "year": 2000,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2000-06-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "dyscyplinarne postępowanie",
+  "wojsko",
+  "prokuratura"
+ ],
+ "keywordsNames": [
+  "Komisja Badania Zbrodni przeciwko Narodowi Polskiemu"
+ ],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1421.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1421",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1421",
+   "number": "1421",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/1016",
+    "date": "2000-06-29"
+   },
+   {
+    "id": "DU/1997/944",
+    "date": "2000-06-29"
+   },
+   {
+    "id": "DU/1985/138",
+    "date": "2000-06-29"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20000553.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20000553.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20000553L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2000-06-29",
+ "ELI": "DU/2000/553"
+}

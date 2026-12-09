@@ -1,0 +1,115 @@
+{
+ "address": "WDU20011541792",
+ "announcementDate": "2001-12-17",
+ "changeDate": "2024-03-15T10:00:40",
+ "displayAddress": "Dz.U. 2001 nr 154 poz. 1792",
+ "pos": 1792,
+ "promulgation": "2001-12-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 grudnia 2001 r. o zmianie ustawy o pomocy społecznej, ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży, ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych, ustawy o systemie ubezpieczeń społecznych oraz o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych.",
+ "type": "Ustawa",
+ "volume": 154,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2002-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ciąża",
+  "rehabilitacja zawodowa",
+  "pomoc społeczna",
+  "ubezpieczenia społeczne",
+  "emerytury i renty",
+  "niepełnosprawni"
+ ],
+ "keywordsNames": [
+  "Fundusz Ubezpieczeń Społecznych"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/66.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/66",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/66",
+   "number": "66",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2001/60",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1999/72",
+    "date": "2002-01-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2004/593",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2003/79",
+    "date": "2003-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/887",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1997/776",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1993/78",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1990/506",
+    "date": "2002-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20011792.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20011792.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20011792L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20011792Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2002-01-01",
+ "ELI": "DU/2001/1792"
+}

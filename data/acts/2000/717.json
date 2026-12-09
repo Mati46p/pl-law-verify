@@ -1,0 +1,89 @@
+{
+ "address": "WDU20000620717",
+ "announcementDate": "2000-07-20",
+ "changeDate": "2024-04-25T09:52:29",
+ "displayAddress": "Dz.U. 2000 nr 62 poz. 717",
+ "pos": 717,
+ "promulgation": "2000-08-01",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 lipca 2000 r. o zmianie ustawy - Kodeks postępowania karnego, ustawy - Przepisy wprowadzające Kodeks postępowania karnego oraz ustawy - Kodeks karny skarbowy.",
+ "type": "Ustawa",
+ "volume": 62,
+ "year": 2000,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2000-09-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "kasacja",
+  "kodeks postępowania karnego",
+  "karne skarbowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1314.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1314",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1314",
+   "number": "1314",
+   "term": 3
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1373.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1373",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1373",
+   "number": "1373",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1999/930",
+    "date": "2000-09-01"
+   },
+   {
+    "id": "DU/1997/556",
+    "date": "2000-09-01"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2000-09-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/553"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20000717.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20000717.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20000717L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2000-09-01",
+ "ELI": "DU/2000/717"
+}

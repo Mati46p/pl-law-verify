@@ -1,0 +1,110 @@
+{
+ "address": "WDU19950160077",
+ "announcementDate": "1995-02-03",
+ "changeDate": "2024-03-15T11:31:05",
+ "displayAddress": "Dz.U. 1995 nr 16 poz. 77",
+ "pos": 77,
+ "promulgation": "1995-02-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 3 lutego 1995 r. o zmianie ustawy o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa oraz o zmianie ustawy - Kodeks pracy.",
+ "type": "Ustawa",
+ "volume": 16,
+ "year": 1995,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1995-03-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ciąża",
+  "wynagrodzenia",
+  "zasiłek chorobowy",
+  "kobiety",
+  "prawo pracy",
+  "zasiłek macierzyński",
+  "choroby zakaźne",
+  "podstawa wymiaru",
+  "zaświadczenia",
+  "dni wolne od pracy",
+  "świadczenia lecznicze",
+  "zasiłek wychowawczy",
+  "choroby zawodowe",
+  "zasiłek pogrzebowy",
+  "wypadki przy pracy",
+  "ubezpieczenia społeczne"
+ ],
+ "keywordsNames": [
+  "Zakład Ubezpieczeń Społecznych"
+ ],
+ "obligated": [
+  "MIN. PRACY I POLITYKI SOCJALNEJ",
+  "PREZ. ZAKŁADU UBEZPIECZEŃ SPOŁECZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1989/226",
+    "date": "1995-03-01"
+   },
+   {
+    "id": "DU/1988/16",
+    "date": "1995-03-01"
+   },
+   {
+    "id": "DU/1985/165",
+    "date": "1995-03-01"
+   },
+   {
+    "id": "DU/1983/77",
+    "date": "1995-03-01"
+   },
+   {
+    "id": "DU/1983/157",
+    "date": "1995-03-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/1999/636",
+    "date": "1999-09-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1974/280",
+    "date": "1995-03-01"
+   },
+   {
+    "id": "DU/1974/141",
+    "date": "1995-03-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19950077.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19950077.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19950077L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1995-03-01",
+ "ELI": "DU/1995/77"
+}

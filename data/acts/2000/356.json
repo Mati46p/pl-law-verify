@@ -1,0 +1,74 @@
+{
+ "address": "WDU20000290356",
+ "announcementDate": "2000-03-16",
+ "changeDate": "2024-03-15T09:49:35",
+ "displayAddress": "Dz.U. 2000 nr 29 poz. 356",
+ "pos": 356,
+ "promulgation": "2000-04-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 marca 2000 r. o zmianie ustawy o zwalczaniu nieuczciwej konkurencji oraz o zmianie ustawy o radiofonii i telewizji.",
+ "type": "Ustawa",
+ "volume": 29,
+ "year": 2000,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2000-07-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "radiofonia i telewizja",
+  "reklama",
+  "konkurencja",
+  "towar",
+  "karne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1235.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1235",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1235",
+   "number": "1235",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1993/34",
+    "date": "2000-07-19"
+   },
+   {
+    "id": "DU/1993/211",
+    "date": "2000-07-19"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20000356.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20000356.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20000356L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2000-07-19",
+ "ELI": "DU/2000/356"
+}

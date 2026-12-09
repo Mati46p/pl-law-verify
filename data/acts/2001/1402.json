@@ -1,0 +1,120 @@
+{
+ "address": "WDU20011281402",
+ "announcementDate": "2001-07-27",
+ "changeDate": "2024-12-11T09:34:25",
+ "displayAddress": "Dz.U. 2001 nr 128 poz. 1402",
+ "pos": 1402,
+ "promulgation": "2001-11-09",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 lipca 2001 r. o ochronie baz danych.",
+ "type": "Ustawa",
+ "volume": 128,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "31996L0009",
+   "date": "1996-11-03",
+   "title": "Dyrektywa 96/9/WE Parlamentu Europejskiego i Rady z dnia 11 marca 1996 r. w sprawie ochrony prawnej baz danych"
+  }
+ ],
+ "entryIntoForce": "2002-11-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona",
+  "informatyzacja",
+  "autorskie prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/3121.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/3121",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/3121",
+   "number": "3121",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/1254",
+    "date": "2024-09-20"
+   },
+   {
+    "id": "DU/2020/288",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2018/2339",
+    "date": "2018-12-28"
+   },
+   {
+    "id": "DU/2007/662",
+    "date": "2007-06-20"
+   },
+   {
+    "id": "DU/2007/1238",
+    "date": "2007-10-10"
+   },
+   {
+    "id": "DU/2004/959",
+    "date": "2004-05-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1994/83",
+    "date": "2001-11-10"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1769"
+   },
+   {
+    "id": "DU/2021/386"
+   },
+   {
+    "id": "DU/2019/2134"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1999/1178"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20011402.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20011402.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20011402L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20011402Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2002-11-10",
+ "ELI": "DU/2001/1402"
+}

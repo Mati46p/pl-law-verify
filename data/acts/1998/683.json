@@ -1,0 +1,73 @@
+{
+ "address": "WDU19981080683",
+ "announcementDate": "1998-07-16",
+ "changeDate": "2024-03-15T11:30:09",
+ "displayAddress": "Dz.U. 1998 nr 108 poz. 683",
+ "pos": 683,
+ "promulgation": "1998-08-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 lipca 1998 r. o zmianie ustawy o waloryzacji udziałów członkowskich w spółdzielniach i zmianie niektórych ustaw.",
+ "type": "Ustawa",
+ "volume": 108,
+ "year": 1998,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1998-09-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółdzielczość",
+  "waloryzacja",
+  "spółdzielczość mieszkaniowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/328.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/328",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/328",
+   "number": "328",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/373",
+    "date": "1998-09-05"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/1999/320"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19980683.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19980683.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19980683L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1998-09-05",
+ "ELI": "DU/1998/683"
+}

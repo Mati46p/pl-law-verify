@@ -1,0 +1,95 @@
+{
+ "address": "WDU19960340148",
+ "announcementDate": "1996-02-02",
+ "changeDate": "2025-10-28T08:23:40",
+ "displayAddress": "Dz.U. 1996 nr 34 poz. 148",
+ "pos": 148,
+ "promulgation": "1996-03-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 2 lutego 1996 r. o zmianie ustawy o zakładowym funduszu świadczeń socjalnych, ustawy o organizacjach pracodawców oraz ustawy o wprowadzeniu częściowej odpłatności za koszty wyżywienia i zakwaterowania w sanatoriach uzdrowiskowych.",
+ "type": "Ustawa",
+ "volume": 34,
+ "year": 1996,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1996-04-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze",
+  "sądy pracy i ubezpieczeń społecznych",
+  "składki",
+  "socjalna działalność",
+  "zakładowy fundusz świadczeń socjalnych",
+  "zakłady pracy",
+  "żywność i żywienie",
+  "uzdrowiska",
+  "zakwaterowanie",
+  "związki zawodowe",
+  "związki pracodawców"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "MIN. PRACY I POLITYKI SOCJALNEJ"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1996/335"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/1998/1116",
+    "date": "1999-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1994/163",
+    "date": "1996-04-05"
+   },
+   {
+    "id": "DU/1991/272",
+    "date": "1996-04-05"
+   },
+   {
+    "id": "DU/1991/235",
+    "date": "1996-04-05"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19960148.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19960148.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19960148L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1996-04-05",
+ "ELI": "DU/1996/148"
+}

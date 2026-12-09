@@ -1,0 +1,1020 @@
+{
+ "address": "WDU20010050044",
+ "announcementDate": "2000-12-21",
+ "changeDate": "2026-11-19T00:00:00",
+ "displayAddress": "Dz.U. 2001 nr 5 poz. 44",
+ "pos": 44,
+ "promulgation": "2001-01-24",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 grudnia 2000 r. o jakości handlowej artykułów rolno-spożywczych.",
+ "type": "Ustawa",
+ "volume": 5,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "31989L0396",
+   "date": "1989-06-14",
+   "title": "DYREKTYWA RADY z dnia 14 czerwca 1989 r. w sprawie wskazówek lub oznakowań identyfikacyjnych partii towarów, do których należy dany środek spożywczy"
+  },
+  {
+   "address": "31991L0238",
+   "date": "1991-04-22",
+   "title": "Dyrektywa Rady 91/238/EWG z dnia 22 kwietnia 1991 r. zmieniająca dyrektywę 89/396/EWG w sprawie wskazówek lub oznakowań identyfikacyjnych partii artykułów, do których należy dany środek spożywczy"
+  },
+  {
+   "address": "31992L0011",
+   "date": "1992-03-03",
+   "title": "Dyrektywa Rady 1992/11/EWG z dnia 3 marca 1992 r. zmieniająca dyrektywę 89/396/EWG w sprawie wskazówek lub oznakowań identyfikacyjnych partii artykułów, do których należy dany środek spożywczy"
+  },
+  {
+   "address": "32002R0178",
+   "date": "2002-01-28",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (WE) NR 178/2002 z dnia 28 stycznia 2002 r. ustalające ogólne zasady i wymagania prawa żywnościowego, ustanawiające Europejski Urząd ds. Bezpieczeństwa Żywności oraz ustanawiające procedury w sprawie bezpieczeństwa żywnościowego"
+  },
+  {
+   "address": "32004R0882",
+   "date": "2004-04-29",
+   "title": "ROZPORZĄDZENIE (WE) NR 882/2004 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 29 kwietnia 2004 r. w sprawie kontroli urzędowych przeprowadzanych w celu sprawdzenia zgodności z prawem paszowym i żywnościowym oraz regułami dotyczącymi zdrowia zwierząt i dobrostanu zwierząt"
+  },
+  {
+   "address": "32008R0543",
+   "date": "2008-06-16",
+   "title": "ROZPORZĄDZENIE KOMISJI (WE) NR 543/2008 z dnia 16 czerwca 2008 r. wprowadzające szczegółowe przepisy wykonawcze do rozporządzenia Rady (WE) nr 1234/2007 w sprawie niektórych norm handlowych w odniesieniu do mięsa drobiowego"
+  },
+  {
+   "address": "32008R0589",
+   "date": "2008-06-23",
+   "title": "ROZPORZĄDZENIE KOMISJI (WE) NR 589/2008 z dnia 23 czerwca 2008 r. ustanawiające szczegółowe zasady wykonywania rozporządzenia Rady (WE) nr 1234/2007 w sprawie norm handlowych w odniesieniu do jaj"
+  },
+  {
+   "address": "32008R1249",
+   "date": "2008-12-10",
+   "title": "ROZPORZĄDZENIE KOMISJI (WE) NR 1249/2008 z dnia 10 grudnia 2008 r. ustanawiające szczegółowe zasady wdrożenia wspólnotowych skal klasyfikacji tusz wołowych, wieprzowych i baranich oraz raportowania ich cen"
+  },
+  {
+   "address": "32011R1169",
+   "date": "2011-10-25",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1169/2011 z dnia 25 października 2011 r. w sprawie przekazywania konsumentom informacji na temat żywności, zmiany rozporządzeń Parlamentu Europejskiego i Rady (WE) nr 1924/2006 i (WE) nr 1925/2006 oraz uchylenia dyrektywy Komisji 87/250/EWG, dyrektywy Rady 90/496/EWG, dyrektywy Komisji 1999/10/WE, dyrektywy 2000/13/WE Parlamentu Europejskiego i Rady, dyrektyw Komisji 2002/67/WE i 2008/5/WE oraz rozporządzenia Komisji (WE) nr 608/2004 Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32013R1306",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1306/2013 z dnia 17 grudnia 2013 w sprawie finansowania wspólnej polityki rolnej, zarządzania nią i monitorowania jej oraz uchylające rozporządzenia Rady (EWG) nr 352/78, (WE) nr 165/94, (WE) nr 2799/98, (WE) nr 814/2000, (WE) nr 1290/2005 i (WE) nr 485/2008"
+  },
+  {
+   "address": "32013R1308",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1308/2013 z dnia 17 grudnia 2013 r. ustanawiające wspólną organizację rynków produktów rolnych oraz uchylające rozporządzenia Rady (EWG) nr 922/72, (EWG) nr 234/79, (WE) nr 1037/2001 i (WE) nr 1234/2007"
+  },
+  {
+   "address": "32004R0852R(11)",
+   "date": "2004-04-29",
+   "title": "\"Sprostowanie do rozporządzenia (WE) nr 852/2004 Parlamentu Europejskiego i Rady z dnia 29 kwietnia 2004 r. w sprawie higieny środków spożywczych (Dziennik Urzędowy Unii Europejskiej L 139 z dnia 30 kwietnia 2004 r.; wersja poprawiona w Dzienniku Urzędowym Unii Europejskiej L 226 z dnia 25 czerwca 2004 r.) (Polskie wydanie specjalne, rozdział 13, tom 34, s. 319)\""
+  },
+  {
+   "address": "32017R1182",
+   "date": "2017-04-20",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2017/1182 z dnia 20 kwietnia 2017 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1308/2013 w odniesieniu do unijnych skal klasyfikacji tusz wołowych, wieprzowych i baranich oraz raportowania cen rynkowych niektórych kategorii tusz i żywych zwierząt"
+  },
+  {
+   "address": "32017R1184",
+   "date": "2017-04-20",
+   "title": "Rozporządzenie wykonawcze Komisji (UE) 2017/1184 z dnia 20 kwietnia 2017 r. ustanawiające zasady stosowania rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1308/2013 w odniesieniu do unijnych skal klasyfikacji tusz wołowych, wieprzowych i baranich oraz raportowania cen rynkowych niektórych kategorii tusz i żywych zwierząt"
+  },
+  {
+   "address": "32005D0240",
+   "date": "2005-03-11",
+   "title": "DECYZJA KOMISJI z dnia 11 marca 2005 r. zatwierdzająca metody klasyfikacji tusz wieprzowych w Polsce (notyfikowana jako dokument nr C(2005) 552) (Jedynie tekst w języku polskim jest autentyczny) (2005/240/WE)"
+  },
+  {
+   "address": "32012R1151",
+   "date": "2012-11-21",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 1151/2012 z dnia 21 listopada 2012 r. w sprawie systemów jakości produktów rolnych i środków spożywczych"
+  },
+  {
+   "address": "32011R0543",
+   "date": "2011-06-07",
+   "title": "ROZPORZĄDZENIE WYKONAWCZE KOMISJI (UE) NR 543/2011 z dnia 7 czerwca 2011 r. ustanawiające szczegółowe zasady stosowania rozporządzenia Rady (WE) nr 1234/2007 w odniesieniu do sektora owoców i warzyw oraz sektora przetworzonych owoców i warzyw"
+  },
+  {
+   "address": "32011R0543R(01)",
+   "date": "2011-06-07",
+   "title": "Sprostowanie do rozporządzenia wykonawczego Komisji (UE) nr 543/2011 z dnia 7 czerwca 2011 r. ustanawiającego szczegółowe zasady stosowania rozporządzenia Rady (WE) nr 1234/2007 w odniesieniu do sektora owoców i warzyw oraz sektora przetworzonych owoców i warzyw ( Dz.U. L 157 z 15.6.2011 )"
+  },
+  {
+   "address": "32008R0543R(02)",
+   "date": "2008-06-16",
+   "title": "Sprostowanie do rozporządzenia Komisji (WE) nr 543/2008 z dnia 16 czerwca 2008 r. wprowadzającego szczegółowe przepisy wykonawcze do rozporządzenia Rady (WE) nr 1234/2007 w sprawie niektórych norm handlowych w odniesieniu do mięsa drobiowego (Dziennik Urzędowy Unii Europejskiej L 157 z dnia 17 czerwca 2008 r.)"
+  },
+  {
+   "address": "32004R0852",
+   "date": "2004-04-29",
+   "title": "ROZPORZĄDZENIE (WE) NR 852/2004 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 29 kwietnia 2004 r. w sprawie higieny środków spożywczych"
+  }
+ ],
+ "entryIntoForce": "2003-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "obrót towarowy z zagranicą",
+  "jakość wyrobów",
+  "kontrola",
+  "przepisy karne",
+  "artykuły spożywcze",
+  "znak jakości",
+  "rejestry",
+  "wino",
+  "administracja rządowa",
+  "rolnictwo",
+  "rzeczoznawcy",
+  "inspekcja"
+ ],
+ "keywordsNames": [
+  "Inspekcja Jakości Handlowej Artykułów Rolno-Spożywczych"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS RYNKÓW ROLNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2060.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2060",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2060",
+   "number": "2060",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2000/293",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1996/584",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1970/137",
+    "date": "2003-01-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1998/614",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "MP/1997/16",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2002/939",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2002/682",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2002/681",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2001/379",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2000/336",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1999/745",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1999/744",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1999/62",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1999/352",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1998/253",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1998/1252",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1998/1152",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1997/42",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1997/41",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1997/312",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1997/246",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1997/223",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1997/18",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1997/1031",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1991/520",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1972/222",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1970/161",
+    "date": "2003-01-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2026/423"
+   },
+   {
+    "id": "DU/2026/1529"
+   },
+   {
+    "id": "DU/2026/1520"
+   },
+   {
+    "id": "DU/2026/107"
+   },
+   {
+    "id": "DU/2025/991"
+   },
+   {
+    "id": "DU/2025/965"
+   },
+   {
+    "id": "DU/2025/1741"
+   },
+   {
+    "id": "DU/2025/1735"
+   },
+   {
+    "id": "DU/2025/1574"
+   },
+   {
+    "id": "DU/2025/118"
+   },
+   {
+    "id": "DU/2024/547"
+   },
+   {
+    "id": "DU/2024/217"
+   },
+   {
+    "id": "DU/2023/2233"
+   },
+   {
+    "id": "DU/2023/1269"
+   },
+   {
+    "id": "DU/2023/1153"
+   },
+   {
+    "id": "DU/2023/1055"
+   },
+   {
+    "id": "DU/2022/917"
+   },
+   {
+    "id": "DU/2022/775"
+   },
+   {
+    "id": "DU/2022/2460"
+   },
+   {
+    "id": "DU/2022/2354"
+   },
+   {
+    "id": "DU/2022/2114"
+   },
+   {
+    "id": "DU/2021/2318"
+   },
+   {
+    "id": "DU/2021/2134"
+   },
+   {
+    "id": "DU/2021/1226"
+   },
+   {
+    "id": "DU/2020/987"
+   },
+   {
+    "id": "DU/2020/1284"
+   },
+   {
+    "id": "DU/2020/1149"
+   },
+   {
+    "id": "DU/2020/1112"
+   },
+   {
+    "id": "DU/2019/754"
+   },
+   {
+    "id": "DU/2019/306"
+   },
+   {
+    "id": "DU/2019/1478"
+   },
+   {
+    "id": "DU/2019/139"
+   },
+   {
+    "id": "DU/2019/1330"
+   },
+   {
+    "id": "DU/2018/934"
+   },
+   {
+    "id": "DU/2018/1332"
+   },
+   {
+    "id": "DU/2018/1227"
+   },
+   {
+    "id": "DU/2017/765"
+   },
+   {
+    "id": "DU/2017/541"
+   },
+   {
+    "id": "DU/2017/2461"
+   },
+   {
+    "id": "DU/2017/2150"
+   },
+   {
+    "id": "DU/2017/1944"
+   },
+   {
+    "id": "DU/2017/1029"
+   },
+   {
+    "id": "DU/2016/523"
+   },
+   {
+    "id": "DU/2016/398"
+   },
+   {
+    "id": "DU/2016/2148"
+   },
+   {
+    "id": "DU/2016/2019"
+   },
+   {
+    "id": "DU/2016/1998"
+   },
+   {
+    "id": "DU/2016/1974"
+   },
+   {
+    "id": "DU/2016/1949"
+   },
+   {
+    "id": "DU/2016/1856"
+   },
+   {
+    "id": "DU/2015/850"
+   },
+   {
+    "id": "DU/2015/798"
+   },
+   {
+    "id": "DU/2015/592"
+   },
+   {
+    "id": "DU/2015/474"
+   },
+   {
+    "id": "DU/2015/29"
+   },
+   {
+    "id": "DU/2015/2328"
+   },
+   {
+    "id": "DU/2015/1173"
+   },
+   {
+    "id": "DU/2014/1809"
+   },
+   {
+    "id": "DU/2014/1796"
+   },
+   {
+    "id": "DU/2014/1775"
+   },
+   {
+    "id": "DU/2013/443"
+   },
+   {
+    "id": "DU/2013/414"
+   },
+   {
+    "id": "DU/2013/327"
+   },
+   {
+    "id": "DU/2013/174"
+   },
+   {
+    "id": "DU/2013/110"
+   },
+   {
+    "id": "DU/2012/902"
+   },
+   {
+    "id": "DU/2011/489"
+   },
+   {
+    "id": "DU/2010/580"
+   },
+   {
+    "id": "DU/2010/579"
+   },
+   {
+    "id": "DU/2010/1175"
+   },
+   {
+    "id": "DU/2010/1120"
+   },
+   {
+    "id": "DU/2009/953"
+   },
+   {
+    "id": "DU/2009/94"
+   },
+   {
+    "id": "DU/2009/758"
+   },
+   {
+    "id": "DU/2009/282"
+   },
+   {
+    "id": "DU/2009/181"
+   },
+   {
+    "id": "DU/2009/180"
+   },
+   {
+    "id": "DU/2009/1368"
+   },
+   {
+    "id": "DU/2009/1271"
+   },
+   {
+    "id": "DU/2009/1162"
+   },
+   {
+    "id": "DU/2008/823"
+   },
+   {
+    "id": "DU/2008/595"
+   },
+   {
+    "id": "DU/2008/532"
+   },
+   {
+    "id": "DU/2008/499"
+   },
+   {
+    "id": "DU/2008/330"
+   },
+   {
+    "id": "DU/2008/1543"
+   },
+   {
+    "id": "DU/2008/1516"
+   },
+   {
+    "id": "DU/2008/1166"
+   },
+   {
+    "id": "DU/2007/966"
+   },
+   {
+    "id": "DU/2007/401"
+   },
+   {
+    "id": "DU/2007/1629"
+   },
+   {
+    "id": "DU/2006/1621"
+   },
+   {
+    "id": "DU/2006/1435"
+   },
+   {
+    "id": "DU/2005/933"
+   },
+   {
+    "id": "DU/2005/829"
+   },
+   {
+    "id": "DU/2005/659"
+   },
+   {
+    "id": "DU/2005/603"
+   },
+   {
+    "id": "DU/2005/358"
+   },
+   {
+    "id": "DU/2005/23"
+   },
+   {
+    "id": "DU/2005/2046"
+   },
+   {
+    "id": "DU/2005/1953"
+   },
+   {
+    "id": "DU/2005/1822"
+   },
+   {
+    "id": "DU/2005/1751"
+   },
+   {
+    "id": "DU/2005/1511"
+   },
+   {
+    "id": "DU/2005/1499"
+   },
+   {
+    "id": "DU/2004/974"
+   },
+   {
+    "id": "DU/2004/773"
+   },
+   {
+    "id": "DU/2004/772"
+   },
+   {
+    "id": "DU/2004/663"
+   },
+   {
+    "id": "DU/2004/662"
+   },
+   {
+    "id": "DU/2004/580"
+   },
+   {
+    "id": "DU/2004/579"
+   },
+   {
+    "id": "DU/2004/578"
+   },
+   {
+    "id": "DU/2004/563"
+   },
+   {
+    "id": "DU/2004/370"
+   },
+   {
+    "id": "DU/2004/36"
+   },
+   {
+    "id": "DU/2004/334"
+   },
+   {
+    "id": "DU/2004/301"
+   },
+   {
+    "id": "DU/2004/2810"
+   },
+   {
+    "id": "DU/2004/2577"
+   },
+   {
+    "id": "DU/2004/1863"
+   },
+   {
+    "id": "DU/2004/1794"
+   },
+   {
+    "id": "DU/2004/1723"
+   },
+   {
+    "id": "DU/2004/1722"
+   },
+   {
+    "id": "DU/2004/1703"
+   },
+   {
+    "id": "DU/2004/1630"
+   },
+   {
+    "id": "DU/2004/1586"
+   },
+   {
+    "id": "DU/2004/1507"
+   },
+   {
+    "id": "DU/2004/1345"
+   },
+   {
+    "id": "DU/2004/1311"
+   },
+   {
+    "id": "DU/2004/1277"
+   },
+   {
+    "id": "DU/2004/1276"
+   },
+   {
+    "id": "DU/2003/463"
+   },
+   {
+    "id": "DU/2003/300"
+   },
+   {
+    "id": "DU/2003/2309"
+   },
+   {
+    "id": "DU/2003/1973"
+   },
+   {
+    "id": "DU/2003/1900"
+   },
+   {
+    "id": "DU/2003/1773"
+   },
+   {
+    "id": "DU/2003/1735"
+   },
+   {
+    "id": "DU/2003/1734"
+   },
+   {
+    "id": "DU/2003/1733"
+   },
+   {
+    "id": "DU/2003/1566"
+   },
+   {
+    "id": "DU/2003/1433"
+   },
+   {
+    "id": "DU/2003/1423"
+   },
+   {
+    "id": "DU/2003/1398"
+   },
+   {
+    "id": "DU/2003/1163"
+   },
+   {
+    "id": "DU/2002/2089"
+   },
+   {
+    "id": "DU/2002/2088"
+   },
+   {
+    "id": "DU/2002/1933"
+   },
+   {
+    "id": "DU/2002/1932"
+   },
+   {
+    "id": "DU/2002/1856"
+   },
+   {
+    "id": "DU/2002/1813"
+   },
+   {
+    "id": "DU/2002/1280"
+   },
+   {
+    "id": "DU/2002/1279"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/1154",
+    "date": "2026-09-16"
+   },
+   {
+    "id": "DU/2023/588",
+    "date": "2023-04-28"
+   },
+   {
+    "id": "DU/2023/412",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2023/177",
+    "date": "2023-04-01"
+   },
+   {
+    "id": "DU/2022/24",
+    "date": "2022-03-07"
+   },
+   {
+    "id": "DU/2022/2254",
+    "date": "2022-11-19"
+   },
+   {
+    "id": "DU/2022/2185",
+    "date": "2022-11-10"
+   },
+   {
+    "id": "DU/2022/1370",
+    "date": "2022-07-07"
+   },
+   {
+    "id": "DU/2022/1079",
+    "date": "2022-06-04"
+   },
+   {
+    "id": "DU/2020/285",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2019/1038",
+    "date": "2019-06-20"
+   },
+   {
+    "id": "DU/2018/664",
+    "date": "2018-04-12"
+   },
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2018/2354",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/2018/1633",
+    "date": "2018-09-09"
+   },
+   {
+    "id": "DU/2017/624",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/2016/50",
+    "date": "2016-01-11"
+   },
+   {
+    "id": "DU/2016/2007",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2016/1961",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2016/1948",
+    "date": "2017-03-01"
+   },
+   {
+    "id": "DU/2016/1001",
+    "date": "2016-07-26"
+   },
+   {
+    "id": "DU/2015/211",
+    "date": "2015-04-01"
+   },
+   {
+    "id": "DU/2015/1893",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2015/1505",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2014/1722",
+    "date": "2014-12-13"
+   },
+   {
+    "id": "DU/2014/1662",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2014/1146",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/2011/690",
+    "date": "2011-06-25"
+   },
+   {
+    "id": "DU/2011/622",
+    "date": "2011-07-01"
+   },
+   {
+    "id": "DU/2009/97",
+    "date": "2009-03-07"
+   },
+   {
+    "id": "DU/2009/206",
+    "date": "2009-04-01"
+   },
+   {
+    "id": "DU/2008/1505",
+    "date": "2009-03-24"
+   },
+   {
+    "id": "DU/2008/1346",
+    "date": "2008-12-18"
+   },
+   {
+    "id": "DU/2007/1238",
+    "date": "2007-10-10"
+   },
+   {
+    "id": "DU/2006/1541",
+    "date": "2006-12-06"
+   },
+   {
+    "id": "DU/2006/1225",
+    "date": "2006-10-28"
+   },
+   {
+    "id": "DU/2006/1217",
+    "date": "2006-10-27"
+   },
+   {
+    "id": "DU/2005/834",
+    "date": "2005-06-09"
+   },
+   {
+    "id": "DU/2005/68",
+    "date": "2005-02-17"
+   },
+   {
+    "id": "DU/2005/1362",
+    "date": "2005-09-01"
+   },
+   {
+    "id": "DU/2005/115",
+    "date": "2005-02-09"
+   },
+   {
+    "id": "DU/2004/959",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2004/386",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2003/2221",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2003/2220",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2003/2020",
+    "date": "2003-12-23"
+   },
+   {
+    "id": "DU/2002/1360",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2002/1145",
+    "date": "2002-09-12"
+   },
+   {
+    "id": "DU/2001/1802",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/2001/1401",
+    "date": "2002-11-10"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/19",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2000/991",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2000/1191",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1997/783",
+    "date": "2003-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/1980"
+   },
+   {
+    "id": "DU/2022/1688"
+   },
+   {
+    "id": "DU/2021/630"
+   },
+   {
+    "id": "DU/2019/2178"
+   },
+   {
+    "id": "DU/2018/2164"
+   },
+   {
+    "id": "DU/2017/2212"
+   },
+   {
+    "id": "DU/2016/1604"
+   },
+   {
+    "id": "DU/2015/678"
+   },
+   {
+    "id": "DU/2014/669"
+   },
+   {
+    "id": "DU/2005/1577"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2000/489"
+   },
+   {
+    "id": "DU/1971/116"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20010044.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20010044.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20010044L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20010044Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2003-01-01",
+ "ELI": "DU/2001/44"
+}

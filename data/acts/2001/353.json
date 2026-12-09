@@ -1,0 +1,221 @@
+{
+ "address": "WDU20010310353",
+ "announcementDate": "2001-03-02",
+ "changeDate": "2026-01-09T12:11:15",
+ "displayAddress": "Dz.U. 2001 nr 31 poz. 353",
+ "pos": 353,
+ "promulgation": "2001-04-11",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 2 marca 2001 r. o wyrobie alkoholu etylowego oraz wytwarzaniu wyrobów tytoniowych",
+ "type": "Ustawa",
+ "volume": 31,
+ "year": 2001,
+ "authorizedBody": [],
+ "comments": "zmiana tytułu ustawy Dz. U. z 2002 r. Nr 166, poz. 1362 art. 34 pkt 1",
+ "directives": [],
+ "entryIntoForce": "2001-04-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przepisy karne",
+  "spirytus",
+  "zezwolenia",
+  "działalność gospodarcza",
+  "alkohol",
+  "dokumenty",
+  "tytoń"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [
+  "Ustawa z dnia 2 marca 2001 r. o wyrobie spirytusu, wyrobie i rozlewie wyrobów spirytusowych oraz wytwarzaniu wyrobów tytoniowych."
+ ],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2376.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2376",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2376",
+   "number": "2376",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1959/169",
+    "date": "2001-04-26"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1994/361",
+    "date": "2001-04-26"
+   },
+   {
+    "id": "DU/1993/542",
+    "date": "2001-04-26"
+   },
+   {
+    "id": "DU/1960/136",
+    "date": "2001-04-26"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2023/2311"
+   },
+   {
+    "id": "DU/2021/929"
+   },
+   {
+    "id": "DU/2020/573"
+   },
+   {
+    "id": "DU/2015/1780"
+   },
+   {
+    "id": "DU/2012/67"
+   },
+   {
+    "id": "DU/2008/776"
+   },
+   {
+    "id": "DU/2006/49"
+   },
+   {
+    "id": "DU/2003/1582"
+   },
+   {
+    "id": "DU/2002/485"
+   },
+   {
+    "id": "DU/2001/775"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2025/769",
+    "date": "2025-07-13"
+   },
+   {
+    "id": "DU/2023/1597",
+    "date": "2023-09-11"
+   },
+   {
+    "id": "DU/2022/2015",
+    "date": "2022-10-30"
+   },
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2018/1629",
+    "date": "2018-11-25"
+   },
+   {
+    "id": "DU/2015/1893",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2011/1016",
+    "date": "2011-09-01"
+   },
+   {
+    "id": "DU/2009/11",
+    "date": "2009-03-01"
+   },
+   {
+    "id": "DU/2004/257",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2004/1808",
+    "date": "2004-08-21"
+   },
+   {
+    "id": "DU/2002/1362",
+    "date": "2003-04-08"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/1268",
+    "date": "2001-04-26"
+   },
+   {
+    "id": "DU/1999/1178",
+    "date": "2001-04-26"
+   },
+   {
+    "id": "DU/1997/554",
+    "date": "2001-04-26"
+   },
+   {
+    "id": "DU/1997/272",
+    "date": "2001-04-26"
+   },
+   {
+    "id": "DU/1991/460",
+    "date": "2001-04-26"
+   },
+   {
+    "id": "DU/1988/324",
+    "date": "2001-04-26"
+   },
+   {
+    "id": "DU/1953/144",
+    "date": "2001-04-26"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2025/1893"
+   },
+   {
+    "id": "DU/2024/262"
+   },
+   {
+    "id": "DU/2023/463"
+   },
+   {
+    "id": "DU/2018/2352"
+   },
+   {
+    "id": "DU/2017/206"
+   },
+   {
+    "id": "DU/2015/103"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20010353.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20010353.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20010353L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20010353Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2001-04-26",
+ "ELI": "DU/2001/353"
+}

@@ -1,0 +1,260 @@
+{
+ "address": "WDU19990830931",
+ "announcementDate": "1999-09-10",
+ "changeDate": "2024-10-03T10:10:39",
+ "displayAddress": "Dz.U. 1999 nr 83 poz. 931",
+ "pos": 931,
+ "promulgation": "1999-10-15",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 września 1999 r. Przepisy wprowadzające Kodeks karny skarbowy.",
+ "type": "Ustawa",
+ "volume": 83,
+ "year": 1999,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1999-10-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "porządkowanie prawa",
+  "karne skarbowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1147.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1147",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1147",
+   "number": "1147",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1998/682",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1997/485",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1991/458",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1990/84",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1990/503",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1984/103",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1984/102",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1971/260",
+    "date": "1999-10-17"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1998/1173",
+    "date": "2000-04-17"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2004/623",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2004/257",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2002/804",
+    "date": "2002-07-01"
+   },
+   {
+    "id": "DU/2002/1178",
+    "date": "2002-10-01"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2001-10-01"
+   },
+   {
+    "id": "DU/2000/1250",
+    "date": "2001-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/1063",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1998/1014",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1997/945",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1997/770",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1997/738",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1997/557",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1997/449",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1996/720",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1996/640",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1996/621",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1995/702",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1994/703",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1994/591",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1994/160",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1993/598",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1993/584",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1992/85",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1992/341",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1991/442",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1985/137",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1985/100",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1982/228",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1982/145",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1975/91",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1975/234",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "1999-10-17"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1998/1014"
+   }
+  ],
+  "Przepisy wprowadzane": [
+   {
+    "id": "DU/1999/930"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19990931.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19990931.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19990931L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19990931Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1999-10-17",
+ "ELI": "DU/1999/931"
+}

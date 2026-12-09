@@ -1,0 +1,103 @@
+{
+ "address": "WDU20010600610",
+ "announcementDate": "2001-04-27",
+ "changeDate": "2024-03-15T09:59:53",
+ "displayAddress": "Dz.U. 2001 nr 60 poz. 610",
+ "pos": 610,
+ "promulgation": "2001-06-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 kwietnia 2001 r. o zmianie ustawy o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi, ustawy o radiofonii i telewizji oraz ustawy o opłacie skarbowej.",
+ "type": "Ustawa",
+ "volume": 60,
+ "year": 2001,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 13 lit. b) i pkt 14 - w zakresie art. 13(1) ust. 1-3 i 5-10 oraz pkt 29 wchodzą w życie 14 września 2001 r., art. 1 pkt 14 - w zakresie art. 13(1) ust. 4 wchodzi w życie z dniem 1 stycznia 2002 r., art. 1 pkt 31 wchodzi w życie 14 czerwca 2002 r.",
+ "directives": [],
+ "entryIntoForce": "2001-06-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przeciwdziałanie alkoholizmowi",
+  "radiofonia i telewizja",
+  "grzywny",
+  "zezwolenia",
+  "działalność gospodarcza",
+  "reklama",
+  "alkohol",
+  "opłata skarbowa",
+  "izby wytrzeźwień",
+  "sprzedaż"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1939.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1939",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1939",
+   "number": "1939",
+   "term": 3
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1978.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1978",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1978",
+   "number": "1978",
+   "term": 3
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2111.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2111",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2111",
+   "number": "2111",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/960",
+    "date": "2001-06-28"
+   },
+   {
+    "id": "DU/1993/34",
+    "date": "2001-06-28"
+   },
+   {
+    "id": "DU/1982/230",
+    "date": "2001-06-28"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1999/1178"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20010610.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20010610.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20010610L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2001-06-28",
+ "ELI": "DU/2001/610"
+}

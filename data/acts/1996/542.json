@@ -1,0 +1,76 @@
+{
+ "address": "WDU19961140542",
+ "announcementDate": "1996-08-23",
+ "changeDate": "2024-03-15T11:33:05",
+ "displayAddress": "Dz.U. 1996 nr 114 poz. 542",
+ "pos": 542,
+ "promulgation": "1996-09-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 sierpnia 1996 r. o zmianie ustawy - Kodeks cywilny.",
+ "type": "Ustawa",
+ "volume": 114,
+ "year": 1996,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1996-12-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "odszkodowania",
+  "przetargi",
+  "cywilne prawo",
+  "kodeks cywilny",
+  "fundacje",
+  "rękojmia",
+  "terenowe organy administracji rządowej",
+  "grunty",
+  "prasowe prawo",
+  "gwarancja"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1990/198",
+    "date": "1996-12-28"
+   },
+   {
+    "id": "DU/1984/24",
+    "date": "1996-12-28"
+   },
+   {
+    "id": "DU/1964/93",
+    "date": "1996-12-28"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19960542.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19960542.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19960542L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1996-12-28",
+ "ELI": "DU/1996/542"
+}

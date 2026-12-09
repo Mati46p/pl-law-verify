@@ -1,0 +1,90 @@
+{
+ "address": "WDU19971060678",
+ "announcementDate": "1997-08-21",
+ "changeDate": "2024-03-15T11:35:13",
+ "displayAddress": "Dz.U. 1997 nr 106 poz. 678",
+ "pos": 678,
+ "promulgation": "1997-09-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 sierpnia 1997 r. o zmianie ustawy o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej oraz o zmianie niektórych ustaw.",
+ "type": "Ustawa",
+ "volume": 106,
+ "year": 1997,
+ "authorizedBody": [
+  "MIN. OBRONY NARODOWEJ"
+ ],
+ "directives": [],
+ "entryIntoForce": "1997-09-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sądowe koszty i opłaty",
+  "służba wojskowa żołnierzy",
+  "koszty sądowe w sprawach cywilnych",
+  "zakwaterowanie sił zbrojnych"
+ ],
+ "keywordsNames": [
+  "Siły Zbrojne"
+ ],
+ "obligated": [
+  "MIN. SKARBU",
+  "MIN. OBRONY NARODOWEJ"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2005/1398",
+    "date": "2006-03-02"
+   },
+   {
+    "id": "DU/2003/1750",
+    "date": "2004-07-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1995/433",
+    "date": "1997-09-26"
+   },
+   {
+    "id": "DU/1974/282",
+    "date": "1997-09-26"
+   },
+   {
+    "id": "DU/1970/134",
+    "date": "1997-09-26"
+   },
+   {
+    "id": "DU/1967/110",
+    "date": "1997-09-26"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19970678.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19970678.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19970678L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1997-09-26",
+ "ELI": "DU/1997/678"
+}

@@ -1,0 +1,69 @@
+{
+ "address": "WDU19971230775",
+ "announcementDate": "1997-08-22",
+ "changeDate": "2024-03-15T11:36:10",
+ "displayAddress": "Dz.U. 1997 nr 123 poz. 775",
+ "pos": 775,
+ "promulgation": "1997-10-09",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 sierpnia 1997 r. o zmianie ustawy o samorządzie terytorialnym oraz ustawy - Prawo budżetowe.",
+ "type": "Ustawa",
+ "volume": 123,
+ "year": 1997,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1997-10-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "samorząd terytorialny",
+  "budżetowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/1998/1014",
+    "date": "1999-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/18",
+    "date": "1997-07-01"
+   },
+   {
+    "id": "DU/1990/95",
+    "date": "1997-07-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19970775.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19970775.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19970775L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1997-07-01",
+ "ELI": "DU/1997/775"
+}

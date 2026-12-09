@@ -1,0 +1,140 @@
+{
+ "address": "WDU19981621115",
+ "announcementDate": "1998-12-10",
+ "changeDate": "2024-03-15T11:30:19",
+ "displayAddress": "Dz.U. 1998 nr 162 poz. 1115",
+ "pos": 1115,
+ "promulgation": "1998-12-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 grudnia 1998 r. o zmianie ustaw: o zakładach opieki zdrowotnej, o zawodzie lekarza, o zawodach pielęgniarki i położnej, o szkolnictwie wyższym oraz o zmianie niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 162,
+ "year": 1998,
+ "authorizedBody": [
+  "MIN. ZDROWIA I OPIEKI SPOŁECZNEJ"
+ ],
+ "directives": [],
+ "entryIntoForce": "1998-12-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lekarze",
+  "położne",
+  "świadczenia lecznicze",
+  "szkolnictwo wyższe",
+  "zezwolenia",
+  "zakłady opieki zdrowotnej",
+  "szpitale",
+  "pielęgniarstwo",
+  "praktyka lekarska"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI",
+  "MIN. ZDROWIA I OPIEKI SPOŁECZNEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/301.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/301",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/301",
+   "number": "301",
+   "term": 3
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/426.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/426",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/426",
+   "number": "426",
+   "term": 3
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/555.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/555",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/555",
+   "number": "555",
+   "term": 3
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/580.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/580",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/580",
+   "number": "580",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1998/372",
+    "date": "1999-07-01"
+   },
+   {
+    "id": "DU/1998/371",
+    "date": "1999-07-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2005/1365",
+    "date": "2005-09-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/668",
+    "date": "1998-12-30"
+   },
+   {
+    "id": "DU/1997/661",
+    "date": "1998-12-30"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "1998-12-30"
+   },
+   {
+    "id": "DU/1996/410",
+    "date": "1998-12-30"
+   },
+   {
+    "id": "DU/1993/200",
+    "date": "1998-12-30"
+   },
+   {
+    "id": "DU/1991/408",
+    "date": "1998-12-30"
+   },
+   {
+    "id": "DU/1990/385",
+    "date": "1998-12-30"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19981115.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19981115.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19981115L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1998-12-30",
+ "ELI": "DU/1998/1115"
+}

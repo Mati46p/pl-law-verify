@@ -1,0 +1,81 @@
+{
+ "address": "WDU20011541787",
+ "announcementDate": "2001-12-14",
+ "changeDate": "2024-03-15T10:00:42",
+ "displayAddress": "Dz.U. 2001 nr 154 poz. 1787",
+ "pos": 1787,
+ "promulgation": "2001-12-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 grudnia 2001 r. zmieniająca ustawę - Prawo o ustroju sądów powszechnych, ustawę o prokuraturze oraz ustawę o kuratorach sądowych.",
+ "type": "Ustawa",
+ "volume": 154,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2001-12-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sądy powszechne",
+  "kuratorzy",
+  "prokuratura"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/75.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/75",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/75",
+   "number": "75",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1071",
+    "date": "2001-12-31"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2001-12-31"
+   },
+   {
+    "id": "DU/1985/138",
+    "date": "2001-12-31"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2004/304"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20011787.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20011787.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20011787L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2001-12-31",
+ "ELI": "DU/2001/1787"
+}

@@ -1,0 +1,59 @@
+{
+ "address": "WDU20010370423",
+ "announcementDate": "2001-02-15",
+ "changeDate": "2024-03-15T10:00:24",
+ "displayAddress": "Dz.U. 2001 nr 37 poz. 423",
+ "pos": 423,
+ "promulgation": "2001-04-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 lutego 2001 r. o utworzeniu Akademii Sztuk Pięknych w Katowicach.",
+ "type": "Ustawa",
+ "volume": 37,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2001-05-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe",
+  "szkolnictwo artystyczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2263.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2263",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2263",
+   "number": "2263",
+   "term": 3
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20010423.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20010423.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20010423L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2001/423"
+}

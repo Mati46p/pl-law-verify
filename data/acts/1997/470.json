@@ -1,0 +1,61 @@
+{
+ "address": "WDU19970750470",
+ "announcementDate": "1997-05-09",
+ "changeDate": "2024-03-15T11:35:35",
+ "displayAddress": "Dz.U. 1997 nr 75 poz. 470",
+ "pos": 470,
+ "promulgation": "1997-07-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 maja 1997 r. o zmianie ustawy o udzielaniu dotacji z budżetu państwa na przygotowanie gruntów przeznaczonych pod budownictwo mieszkaniowe.",
+ "type": "Ustawa",
+ "volume": 75,
+ "year": 1997,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1997-07-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "budżet",
+  "grunty",
+  "budownictwo mieszkaniowe",
+  "dotacje"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1996/190",
+    "date": "1997-07-29"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19970470.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19970470.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19970470L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1997-07-29",
+ "ELI": "DU/1997/470"
+}

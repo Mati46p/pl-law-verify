@@ -1,0 +1,108 @@
+{
+ "address": "WDU19981310860",
+ "announcementDate": "1998-06-18",
+ "changeDate": "2024-03-15T11:30:11",
+ "displayAddress": "Dz.U. 1998 nr 131 poz. 860",
+ "pos": 860,
+ "promulgation": "1998-10-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 czerwca 1998 r. o zmianie ustawy o ujawnieniu pracy lub służby w organach bezpieczeństwa państwa lub współpracy z nimi w latach 1944-1990 osób pełniących funkcje publiczne oraz o zmianie niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 131,
+ "year": 1998,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1998-11-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sąd apelacyjny",
+  "sąd lustracyjny",
+  "organizacja i zakres działania",
+  "lustracja",
+  "pracownicy urzędów państwowych",
+  "bezpieczeństwo państwa",
+  "naczelne i centralne organy administracji"
+ ],
+ "keywordsNames": [
+  "Urząd Ochrony Państwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/217.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/217",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/217",
+   "number": "217",
+   "term": 3
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/29.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/29",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/29",
+   "number": "29",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1999/428"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/443",
+    "date": "1998-11-27"
+   },
+   {
+    "id": "DU/1996/491",
+    "date": "1998-11-27"
+   },
+   {
+    "id": "DU/1990/180",
+    "date": "1998-11-27"
+   },
+   {
+    "id": "DU/1982/214",
+    "date": "1998-11-27"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1982/271"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "MP/1998/518"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19980860.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19980860.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19980860L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1998-11-27",
+ "ELI": "DU/1998/860"
+}

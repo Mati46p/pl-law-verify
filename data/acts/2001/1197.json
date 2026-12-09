@@ -1,0 +1,92 @@
+{
+ "address": "WDU20011111197",
+ "announcementDate": "2001-09-06",
+ "changeDate": "2024-03-15T09:59:47",
+ "displayAddress": "Dz.U. 2001 nr 111 poz. 1197",
+ "pos": 1197,
+ "promulgation": "2001-10-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 września 2001 r. o zmianie ustawy o portach i przystaniach morskich oraz niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 111,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2001-11-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "odpady",
+  "podatki",
+  "opłaty lokalne",
+  "porty morskie",
+  "zanieczyszczenia",
+  "regiony",
+  "statki morskie"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS GOSPODARKI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2709.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2709",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2709",
+   "number": "2709",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2004/1206",
+    "date": "2004-06-08"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/550",
+    "date": "2000-11-06"
+   },
+   {
+    "id": "DU/1997/44",
+    "date": "2001-11-06"
+   },
+   {
+    "id": "DU/1995/243",
+    "date": "2001-11-06"
+   },
+   {
+    "id": "DU/1991/31",
+    "date": "2002-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20011197.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20011197.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20011197L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2001-11-06",
+ "ELI": "DU/2001/1197"
+}

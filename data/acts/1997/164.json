@@ -1,0 +1,235 @@
+{
+ "address": "WDU19970300164",
+ "announcementDate": "1997-03-06",
+ "changeDate": "2024-03-15T11:36:13",
+ "displayAddress": "Dz.U. 1997 nr 30 poz. 164",
+ "pos": 164,
+ "promulgation": "1997-03-28",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 marca 1997 r. o zrekompensowaniu okresowego niepodwyższania płac w sferze budżetowej oraz utraty niektórych wzrostów lub dodatków do emerytur i rent.",
+ "type": "Ustawa",
+ "volume": 30,
+ "year": 1997,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1997-04-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "górnicy",
+  "fundusz inwestycyjny",
+  "maklerzy",
+  "prywatyzacja",
+  "jednostki budżetowe",
+  "świadectwa rekompensacyjne",
+  "emerytury i renty",
+  "papiery wartościowe",
+  "podatek dochodowy od osób fizycznych"
+ ],
+ "keywordsNames": [
+  "Krajowy Depozyt Papierów Wartościowych S.A."
+ ],
+ "obligated": [
+  "MIN. PRACY I POLITYKI SOCJALNEJ",
+  "RADA MINISTRÓW",
+  "MIN. FINANSÓW",
+  "PREZ. GŁÓWNEGO URZĘDU STATYSTYCZNEGO",
+  "MIN. SKARBU PAŃSTWA"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2005/59"
+   },
+   {
+    "id": "MP/2004/756"
+   },
+   {
+    "id": "MP/2004/66"
+   },
+   {
+    "id": "MP/2004/573"
+   },
+   {
+    "id": "MP/2004/324"
+   },
+   {
+    "id": "MP/2003/94"
+   },
+   {
+    "id": "MP/2003/765"
+   },
+   {
+    "id": "MP/2003/545"
+   },
+   {
+    "id": "MP/2003/309"
+   },
+   {
+    "id": "MP/2002/709"
+   },
+   {
+    "id": "MP/2002/65"
+   },
+   {
+    "id": "MP/2002/525"
+   },
+   {
+    "id": "MP/2002/253"
+   },
+   {
+    "id": "MP/2001/572"
+   },
+   {
+    "id": "MP/2001/55"
+   },
+   {
+    "id": "MP/2001/391"
+   },
+   {
+    "id": "MP/2001/199"
+   },
+   {
+    "id": "MP/2000/693"
+   },
+   {
+    "id": "MP/2000/461"
+   },
+   {
+    "id": "MP/2000/39"
+   },
+   {
+    "id": "MP/2000/251"
+   },
+   {
+    "id": "MP/1999/517"
+   },
+   {
+    "id": "MP/1999/386"
+   },
+   {
+    "id": "MP/1999/29"
+   },
+   {
+    "id": "MP/1999/214"
+   },
+   {
+    "id": "MP/1998/510"
+   },
+   {
+    "id": "MP/1998/38"
+   },
+   {
+    "id": "MP/1998/359"
+   },
+   {
+    "id": "MP/1998/194"
+   },
+   {
+    "id": "MP/1997/771"
+   },
+   {
+    "id": "MP/1997/440"
+   },
+   {
+    "id": "MP/1997/229"
+   },
+   {
+    "id": "DU/1999/1185"
+   },
+   {
+    "id": "DU/1998/151"
+   },
+   {
+    "id": "DU/1997/811"
+   },
+   {
+    "id": "DU/1997/328"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2008/1056",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/1999/801",
+    "date": "1999-09-15"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1997/754",
+    "date": "1998-01-04"
+   },
+   {
+    "id": "DU/1997/691",
+    "date": "1997-09-15"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1994/385",
+    "date": "1997-04-12"
+   },
+   {
+    "id": "DU/1993/202",
+    "date": "1997-04-12"
+   },
+   {
+    "id": "DU/1991/450",
+    "date": "1997-04-12"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "1997-04-12"
+   },
+   {
+    "id": "DU/1991/155",
+    "date": "1997-04-12"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2000/294"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1992/229"
+   },
+   {
+    "id": "DU/1983/32"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19970164.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19970164.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19970164Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1997-04-12",
+ "ELI": "DU/1997/164"
+}

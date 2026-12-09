@@ -1,0 +1,141 @@
+{
+ "address": "WDU19950050025",
+ "announcementDate": "1994-12-02",
+ "changeDate": "2024-03-15T11:31:11",
+ "displayAddress": "Dz.U. 1995 nr 5 poz. 25",
+ "pos": 25,
+ "promulgation": "1995-01-20",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 2 grudnia 1994 r. o zmianie niektórych ustaw regulujących zasady opodatkowania oraz niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 5,
+ "year": 1995,
+ "authorizedBody": [
+  "MIN. FINANSÓW"
+ ],
+ "comments": "art. 1 i 2 mają zastosowanie do dochodów uzyskanych od dnia 1 stycznia 1995 r.",
+ "directives": [],
+ "entryIntoForce": "1995-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "budżet",
+  "podatki",
+  "spółdzielczość",
+  "darowizny",
+  "działalność gospodarcza",
+  "ubezpieczenia majątkowe i osobowe",
+  "papiery wartościowe",
+  "podatek dochodowy od osób fizycznych",
+  "dotacje",
+  "fundusze",
+  "gminy",
+  "ryczałt podatkowy",
+  "ochrona środowiska",
+  "prywatyzacja",
+  "urzędy i izby skarbowe",
+  "oświata i wychowanie",
+  "budownictwo mieszkaniowe",
+  "kultura fizyczna",
+  "środki trwałe",
+  "podatek dochodowy od osób prawnych",
+  "nieruchomości",
+  "obrona narodowa",
+  "inwalidzi",
+  "dokumenty",
+  "zatrudnianie",
+  "księgi rachunkowe",
+  "podatek od towarów i usług",
+  "autorskie prawo",
+  "spółki",
+  "użytkowanie wieczyste",
+  "cywilne prawo",
+  "transport drogowy i spedycja",
+  "ulgi podatkowe",
+  "usługi",
+  "związki zawodowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. FINANSÓW",
+  "MIN. EDUKACJI NARODOWEJ"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/1997/926",
+    "date": "1998-01-01"
+   },
+   {
+    "id": "DU/1996/638",
+    "date": "1997-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1994/419",
+    "date": "1995-01-01"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "1995-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "1995-01-01"
+   },
+   {
+    "id": "DU/1991/201",
+    "date": "1995-01-01"
+   },
+   {
+    "id": "DU/1980/111",
+    "date": "1995-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1994/591"
+   },
+   {
+    "id": "DU/1967/220"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2011/492"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19950025.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19950025.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19950025L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19950025Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1995-01-01",
+ "ELI": "DU/1995/25"
+}

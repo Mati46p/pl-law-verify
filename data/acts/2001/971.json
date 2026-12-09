@@ -1,0 +1,98 @@
+{
+ "address": "WDU20010890971",
+ "announcementDate": "2001-06-22",
+ "changeDate": "2024-03-15T10:00:15",
+ "displayAddress": "Dz.U. 2001 nr 89 poz. 971",
+ "pos": 971,
+ "promulgation": "2001-08-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 czerwca 2001 r. o zmianie ustawy o pracownikach samorządowych oraz o zmianie niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 89,
+ "year": 2001,
+ "authorizedBody": [],
+ "comments": "art. 6 wchodzi w życie z dniem 28 sierpnia 2001 r. z mocą od dnia 30 maja 2001 r.",
+ "directives": [],
+ "entryIntoForce": "2001-09-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "powiaty",
+  "województwa",
+  "samorząd terytorialny",
+  "sejmiki samorządowe",
+  "pracownicy samorządowi"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2635.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2635",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2635",
+   "number": "2635",
+   "term": 3
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2791.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2791",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2791",
+   "number": "2791",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/497",
+    "date": "2001-05-30"
+   },
+   {
+    "id": "DU/1998/602",
+    "date": "2001-09-12"
+   },
+   {
+    "id": "DU/1998/578",
+    "date": "2001-09-12"
+   },
+   {
+    "id": "DU/1998/576",
+    "date": "2001-09-12"
+   },
+   {
+    "id": "DU/1990/95",
+    "date": "2001-09-12"
+   },
+   {
+    "id": "DU/1990/124",
+    "date": "2001-09-12"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20010971.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20010971.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20010971L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2001-09-12",
+ "ELI": "DU/2001/971"
+}

@@ -1,0 +1,256 @@
+{
+ "address": "WDU20011231351",
+ "announcementDate": "2001-08-24",
+ "changeDate": "2026-10-09T09:24:36",
+ "displayAddress": "Dz.U. 2001 nr 123 poz. 1351",
+ "pos": 1351,
+ "promulgation": "2001-10-25",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 sierpnia 2001 r. o ostateczności rozrachunku w systemach płatności i systemach rozrachunku papierów wartościowych oraz zasadach nadzoru nad tymi systemami.",
+ "type": "Ustawa",
+ "volume": 123,
+ "year": 2001,
+ "authorizedBody": [],
+ "comments": "przepisy art. 1 pkt 4 i 5 lit. f) i lit. j), art. 4-15, art. 22-23 oraz zmiana do ustawy z dnia 21 sierpnia 1997 r. - Prawo o publicznym obrocie papierami wartościowymi (Dz. U. Nr 118, poz. 754) wchodzą w życie z dniem uzyskania przez RP członkostwa w UE",
+ "directives": [
+  {
+   "address": "31998L0026",
+   "date": "1998-05-19",
+   "title": "Dyrektywa 98/26/WE Parlamentu Europejskiego i Rady z dnia 19 maja 1998 r. w sprawie zamknięcia rozliczeń w systemach płatności i rozrachunku papierów wartościowych"
+  },
+  {
+   "address": "32012R0648",
+   "date": "2012-07-04",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 648/2012 z dnia 4 lipca 2012 r. w sprawie instrumentów pochodnych będących przedmiotem obrotu poza rynkiem regulowanym, kontrahentów centralnych i repozytoriów transakcji (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32014R0909",
+   "date": "2014-07-23",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 909/2014 z dnia 23 lipca 2014 r. w sprawie usprawnienia rozrachunku papierów wartościowych w Unii Europejskiej i w sprawie centralnych depozytów papierów wartościowych, zmieniające dyrektywy 98/26/WE i 2014/65/UE oraz rozporządzenie (UE) nr 236/2012  Tekst mający znaczenie dla EOG"
+  }
+ ],
+ "entryIntoForce": "2002-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rachunki bankowe",
+  "papiery wartościowe",
+  "banki"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2953.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2953",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2953",
+   "number": "2953",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2026/1039"
+   },
+   {
+    "id": "DU/2019/1376"
+   },
+   {
+    "id": "DU/2017/1060"
+   },
+   {
+    "id": "DU/2016/873"
+   },
+   {
+    "id": "DU/2014/1424"
+   },
+   {
+    "id": "DU/2005/535"
+   },
+   {
+    "id": "DU/2004/2392"
+   },
+   {
+    "id": "DU/2003/998"
+   },
+   {
+    "id": "DU/2003/1356"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/340",
+    "date": "2026-03-31"
+   },
+   {
+    "id": "DU/2026/1206",
+    "date": "2027-01-01"
+   },
+   {
+    "id": "DU/2023/1723",
+    "date": "2023-09-29"
+   },
+   {
+    "id": "DU/2021/1598",
+    "date": "2021-09-15"
+   },
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2018/1075",
+    "date": "2018-06-20"
+   },
+   {
+    "id": "DU/2017/791",
+    "date": "2017-04-29"
+   },
+   {
+    "id": "DU/2016/615",
+    "date": "2016-06-04"
+   },
+   {
+    "id": "DU/2016/1997",
+    "date": "2017-02-08"
+   },
+   {
+    "id": "DU/2015/978",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2013/1036",
+    "date": "2013-10-01"
+   },
+   {
+    "id": "DU/2012/855",
+    "date": "2012-10-27"
+   },
+   {
+    "id": "DU/2012/173",
+    "date": "2012-03-02"
+   },
+   {
+    "id": "DU/2012/1385",
+    "date": "2012-12-26"
+   },
+   {
+    "id": "DU/2012/1166",
+    "date": "2012-10-25"
+   },
+   {
+    "id": "DU/2011/1391",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2011/1175",
+    "date": "2011-10-24"
+   },
+   {
+    "id": "DU/2009/1316",
+    "date": "2009-10-21"
+   },
+   {
+    "id": "DU/2006/1119",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2005/719",
+    "date": "2005-05-13"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2005-10-24"
+   },
+   {
+    "id": "DU/2004/959",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2004/594",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2003/535",
+    "date": "2003-10-01"
+   },
+   {
+    "id": "DU/2003/2216",
+    "date": "2004-03-30"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/585"
+   },
+   {
+    "id": "DU/2022/1581"
+   },
+   {
+    "id": "DU/2019/212"
+   },
+   {
+    "id": "DU/2018/145"
+   },
+   {
+    "id": "DU/2016/1224"
+   },
+   {
+    "id": "DU/2013/246"
+   },
+   {
+    "id": "DU/2010/743"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1999/1178"
+   },
+   {
+    "id": "DU/1997/939"
+   },
+   {
+    "id": "DU/1997/754"
+   },
+   {
+    "id": "DU/1960/168"
+   },
+   {
+    "id": "DU/1934/834"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20011351.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20011351.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20011351L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20011351Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2002-01-01",
+ "ELI": "DU/2001/1351"
+}

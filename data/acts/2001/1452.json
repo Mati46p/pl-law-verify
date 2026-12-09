@@ -1,0 +1,103 @@
+{
+ "address": "WDU20011301452",
+ "announcementDate": "2001-09-18",
+ "changeDate": "2024-03-15T09:59:46",
+ "displayAddress": "Dz.U. 2001 nr 130 poz. 1452",
+ "pos": 1452,
+ "promulgation": "2001-11-15",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 września 2001 r. o zmianie ustawy o komornikach sądowych i egzekucji oraz o zmianie niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 130,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2002-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatki",
+  "komornicy",
+  "tajemnica państwowa i służbowa",
+  "ubezpieczenia społeczne",
+  "prawo o ruchu drogowym",
+  "opłaty",
+  "bankowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/3069.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/3069",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/3069",
+   "number": "3069",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/887",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1997/882",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2002-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1999/1178"
+   },
+   {
+    "id": "DU/1964/296"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2003/2077"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20011452.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20011452.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20011452L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2002-01-01",
+ "ELI": "DU/2001/1452"
+}

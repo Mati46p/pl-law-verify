@@ -1,0 +1,80 @@
+{
+ "address": "WDU19990690762",
+ "announcementDate": "1999-07-09",
+ "changeDate": "2024-03-15T11:34:27",
+ "displayAddress": "Dz.U. 1999 nr 69 poz. 762",
+ "pos": 762,
+ "promulgation": "1999-08-20",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 lipca 1999 r. o utworzeniu Uniwersytetu Warmińsko-Mazurskiego w Olsztynie.",
+ "type": "Ustawa",
+ "volume": 69,
+ "year": 1999,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1999-09-04",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1173.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1173",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1173",
+   "number": "1173",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2018/1669",
+    "date": "2018-10-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2019/1284"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1990/385"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19990762.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19990762.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19990762L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19990762Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1999-09-04",
+ "ELI": "DU/1999/762"
+}

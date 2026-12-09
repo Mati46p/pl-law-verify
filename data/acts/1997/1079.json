@@ -1,0 +1,83 @@
+{
+ "address": "WDU19971601079",
+ "announcementDate": "1997-12-11",
+ "changeDate": "2024-03-15T11:36:05",
+ "displayAddress": "Dz.U. 1997 nr 160 poz. 1079",
+ "pos": 1079,
+ "promulgation": "1997-12-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 grudnia 1997 r. zmieniająca ustawę o zmianie ustawy o lasach oraz o zmianie niektórych ustaw i ustawę o ochronie gruntów rolnych i leśnych.",
+ "type": "Ustawa",
+ "volume": 160,
+ "year": 1997,
+ "authorizedBody": [],
+ "comments": "Art. 2 wchodzi w życie z dniem 1 stycznia 1999 r.",
+ "directives": [],
+ "entryIntoForce": "1997-12-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona",
+  "lasy",
+  "grunty rolne i leśne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/68.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/68",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/68",
+   "number": "68",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1998/515"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/349",
+    "date": "1997-12-29"
+   },
+   {
+    "id": "DU/1995/78",
+    "date": "1999-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1991/444"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19971079.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19971079.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19971079L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1997-12-29",
+ "ELI": "DU/1997/1079"
+}

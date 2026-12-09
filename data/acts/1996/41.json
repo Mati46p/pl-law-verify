@@ -1,0 +1,62 @@
+{
+ "address": "WDU19960060041",
+ "announcementDate": "1995-12-01",
+ "changeDate": "2024-03-15T11:33:08",
+ "displayAddress": "Dz.U. 1996 nr 6 poz. 41",
+ "pos": 41,
+ "promulgation": "1996-01-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 1 grudnia 1995 r. zmieniająca ustawę o zmianie ustawy o samorządzie terytorialnym.",
+ "type": "Ustawa",
+ "volume": 6,
+ "year": 1996,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1996-02-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "samorząd terytorialny"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1992/499",
+    "date": "1996-02-07"
+   },
+   {
+    "id": "DU/1990/95",
+    "date": "1996-02-07"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19960041.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19960041.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19960041L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1996-02-07",
+ "ELI": "DU/1996/41"
+}

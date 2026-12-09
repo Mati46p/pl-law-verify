@@ -1,0 +1,82 @@
+{
+ "address": "WDU20010160167",
+ "announcementDate": "2001-02-03",
+ "changeDate": "2024-03-15T10:00:26",
+ "displayAddress": "Dz.U. 2001 nr 16 poz. 167",
+ "pos": 167,
+ "promulgation": "2001-03-09",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 3 lutego 2001 r. o zmianie ustawy o niektórych formach popierania budownictwa mieszkaniowego i ustawy o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne.",
+ "type": "Ustawa",
+ "volume": 16,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2001-03-24",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "odsetki",
+  "poręczenia państwowe",
+  "budownictwo mieszkaniowe",
+  "banki",
+  "kredyty i pożyczki"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa",
+  "Bank Gospodarstwa Krajowego"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2271.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2271",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2271",
+   "number": "2271",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/484",
+    "date": "2001-03-24"
+   },
+   {
+    "id": "DU/1995/654",
+    "date": "2001-03-24"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/939"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20010167.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20010167.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20010167L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2001-03-24",
+ "ELI": "DU/2001/167"
+}

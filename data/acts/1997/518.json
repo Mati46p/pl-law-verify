@@ -1,0 +1,106 @@
+{
+ "address": "WDU19970820518",
+ "announcementDate": "1997-05-09",
+ "changeDate": "2024-03-15T11:35:35",
+ "displayAddress": "Dz.U. 1997 nr 82 poz. 518",
+ "pos": 518,
+ "promulgation": "1997-07-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 maja 1997 r. o zmianie ustawy o związkach zawodowych oraz o zmianie niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 82,
+ "year": 1997,
+ "authorizedBody": [],
+ "comments": "Art. 4 pkt 2 wchodzi w życie z dniem 1 stycznia 1998 r.",
+ "directives": [],
+ "entryIntoForce": "1997-08-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zakładowy fundusz świadczeń socjalnych",
+  "mediacje",
+  "spory zbiorowe",
+  "związki zawodowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. PRACY I POLITYKI SOCJALNEJ"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1988/84",
+    "date": "1997-08-31"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1997/585"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2001/1080",
+    "date": "2001-10-19"
+   },
+   {
+    "id": "DU/1999/6",
+    "date": "1999-01-27"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1994/163",
+    "date": "1997-08-08"
+   },
+   {
+    "id": "DU/1992/85",
+    "date": "1997-08-31"
+   },
+   {
+    "id": "DU/1991/236",
+    "date": "1997-08-08"
+   },
+   {
+    "id": "DU/1991/234",
+    "date": "1997-08-08"
+   },
+   {
+    "id": "DU/1991/17",
+    "date": "1997-08-08"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1996/561"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19970518.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19970518.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19970518Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1997-08-08",
+ "ELI": "DU/1997/518"
+}

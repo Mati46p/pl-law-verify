@@ -1,0 +1,89 @@
+{
+ "address": "WDU20011021115",
+ "announcementDate": "2001-07-20",
+ "changeDate": "2024-03-15T09:58:52",
+ "displayAddress": "Dz.U. 2001 nr 102 poz. 1115",
+ "pos": 1115,
+ "promulgation": "2001-09-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 lipca 2001 r. o zmianie ustawy o kulturze fizycznej oraz ustawy - Prawo działalności gospodarczej.",
+ "type": "Ustawa",
+ "volume": 102,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2001-10-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "działalność gospodarcza",
+  "kultura fizyczna"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS KULTURY FIZYCZNEJ I SPORTU"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2884.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2884",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2884",
+   "number": "2884",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2001/282",
+    "date": "2001-10-06"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2004/1808",
+    "date": "2004-08-21"
+   },
+   {
+    "id": "DU/2002/820",
+    "date": "2002-06-30"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1999/1178",
+    "date": "2001-10-06"
+   },
+   {
+    "id": "DU/1996/113",
+    "date": "2001-10-06"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20011115.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20011115.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20011115Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2001-10-06",
+ "ELI": "DU/2001/1115"
+}

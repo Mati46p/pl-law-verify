@@ -1,0 +1,154 @@
+{
+ "address": "WDU19970750471",
+ "announcementDate": "1997-05-22",
+ "changeDate": "2024-03-15T11:35:34",
+ "displayAddress": "Dz.U. 1997 nr 75 poz. 471",
+ "pos": 471,
+ "promulgation": "1997-07-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 maja 1997 r. o zmianie ustawy - Prawo o adwokaturze, ustawy o radcach prawnych oraz niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 75,
+ "year": 1997,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1997-09-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "adwokatura",
+  "radcy prawni"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1994/14",
+    "date": "1997-09-15"
+   },
+   {
+    "id": "DU/1992/326",
+    "date": "1997-09-15"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2002/1059"
+   },
+   {
+    "id": "DU/2002/1058"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2002/1271",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2002/1069",
+    "date": "2003-02-10"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2001-10-01"
+   },
+   {
+    "id": "DU/1999/853",
+    "date": "1999-09-17"
+   },
+   {
+    "id": "DU/1999/1178",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1997/782",
+    "date": "1997-10-17"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1995/368",
+    "date": "1997-09-15"
+   },
+   {
+    "id": "DU/1988/324",
+    "date": "1997-09-15"
+   },
+   {
+    "id": "DU/1985/137",
+    "date": "1997-09-15"
+   },
+   {
+    "id": "DU/1984/241",
+    "date": "1997-09-15"
+   },
+   {
+    "id": "DU/1982/145",
+    "date": "1997-09-15"
+   },
+   {
+    "id": "DU/1982/124",
+    "date": "1997-09-15"
+   },
+   {
+    "id": "DU/1969/96",
+    "date": "1997-09-15"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "1997-09-15"
+   },
+   {
+    "id": "DU/1960/168",
+    "date": "1997-09-15"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1991/253"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/1999/853"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19970471.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19970471.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19970471L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19970471Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1997-09-15",
+ "ELI": "DU/1997/471"
+}

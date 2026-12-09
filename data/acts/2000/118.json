@@ -1,0 +1,71 @@
+{
+ "address": "WDU20000090118",
+ "announcementDate": "2000-01-21",
+ "changeDate": "2024-03-15T09:49:52",
+ "displayAddress": "Dz.U. 2000 nr 9 poz. 118",
+ "pos": 118,
+ "promulgation": "2000-02-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 stycznia 2000 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych.",
+ "type": "Ustawa",
+ "volume": 9,
+ "year": 2000,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2000-02-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ubezpieczenia społeczne",
+  "emerytury i renty"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1419.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1419",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1419",
+   "number": "1419",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/887",
+    "date": "2000-02-26"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "2000-07-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20000118.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20000118.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20000118L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2000-02-26",
+ "ELI": "DU/2000/118"
+}

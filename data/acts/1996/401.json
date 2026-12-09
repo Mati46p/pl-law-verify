@@ -1,0 +1,78 @@
+{
+ "address": "WDU19960890401",
+ "announcementDate": "1996-07-05",
+ "changeDate": "2024-03-15T11:33:06",
+ "displayAddress": "Dz.U. 1996 nr 89 poz. 401",
+ "pos": 401,
+ "promulgation": "1996-07-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 lipca 1996 r. zmieniająca ustawę o zmianie ustawy o samorządzie terytorialnym oraz niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 89,
+ "year": 1996,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1996-08-09",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "urlopy bezpłatne",
+  "samorząd terytorialny"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1995/601",
+    "date": "1996-08-09"
+   },
+   {
+    "id": "DU/1990/95",
+    "date": "1996-08-09"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1990/96"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/1998/35"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19960401.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19960401.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19960401L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19960491Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1996-08-09",
+ "ELI": "DU/1996/401"
+}

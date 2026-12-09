@@ -1,0 +1,68 @@
+{
+ "address": "WDU19970150084",
+ "announcementDate": "1997-02-07",
+ "changeDate": "2024-03-15T11:35:12",
+ "displayAddress": "Dz.U. 1997 nr 15 poz. 84",
+ "pos": 84,
+ "promulgation": "1997-02-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 lutego 1997 r. o waloryzacji za IV kwartał 1995 r. niektórych emerytur i rent.",
+ "type": "Ustawa",
+ "volume": 15,
+ "year": 1997,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1997-03-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "waloryzacja",
+  "emerytury i renty"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "PREZ. ZAKŁADU UBEZPIECZEŃ SPOŁECZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1997/339"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1996/636"
+   },
+   {
+    "id": "DU/1991/450"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19970084.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19970084.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19970084L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1997-03-05",
+ "ELI": "DU/1997/84"
+}

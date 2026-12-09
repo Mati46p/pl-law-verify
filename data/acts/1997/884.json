@@ -1,0 +1,415 @@
+{
+ "address": "WDU19971330884",
+ "announcementDate": "1997-08-29",
+ "changeDate": "2026-08-31T00:00:00",
+ "displayAddress": "Dz.U. 1997 nr 133 poz. 884",
+ "pos": 884,
+ "promulgation": "1997-10-29",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 sierpnia 1997 r. o usługach hotelarskich oraz usługach pilotów wycieczek i przewodników turystycznych",
+ "type": "Ustawa",
+ "volume": 133,
+ "year": 1997,
+ "authorizedBody": [
+  "MIN. EDUKACJI NARODOWEJ",
+  "PREZ. URZĘDU KULTURY FIZYCZNEJ I TURYSTYKI"
+ ],
+ "directives": [
+  {
+   "address": "31990L0314",
+   "date": "1990-06-13",
+   "title": "Dyrektywa Rady 90/314/EWG z dnia 13 czerwca 1990 r. w sprawie zorganizowanych podróży, wakacji i wycieczek"
+  }
+ ],
+ "entryIntoForce": "1998-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "turystyka",
+  "działalność gospodarcza",
+  "hotele",
+  "koncesje",
+  "usługi"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "PREZ. URZĘDU KULTURY FIZYCZNEJ I TURYSTYKI",
+  "MIN. FINANSÓW",
+  "MIN. KULTURY I SZTUKI",
+  "MIN. SPRAW WEWNĘTRZNYCH I ADMINISTRACJI"
+ ],
+ "previousTitle": [
+  "Ustawa z dnia 29 sierpnia 1997 r. o usługach turystycznych."
+ ],
+ "prints": [],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1998/392",
+    "date": "1999-05-21"
+   },
+   {
+    "id": "DU/1998/1205",
+    "date": "1999-05-21"
+   },
+   {
+    "id": "DU/1998/1150",
+    "date": "1999-05-21"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2006/906"
+   },
+   {
+    "id": "MP/2005/534"
+   },
+   {
+    "id": "DU/2026/1150"
+   },
+   {
+    "id": "DU/2019/1328"
+   },
+   {
+    "id": "DU/2016/1901"
+   },
+   {
+    "id": "DU/2016/1900"
+   },
+   {
+    "id": "DU/2016/1893"
+   },
+   {
+    "id": "DU/2016/1891"
+   },
+   {
+    "id": "DU/2016/1861"
+   },
+   {
+    "id": "DU/2016/1035"
+   },
+   {
+    "id": "DU/2015/1626"
+   },
+   {
+    "id": "DU/2014/869"
+   },
+   {
+    "id": "DU/2014/868"
+   },
+   {
+    "id": "DU/2014/862"
+   },
+   {
+    "id": "DU/2013/511"
+   },
+   {
+    "id": "DU/2013/510"
+   },
+   {
+    "id": "DU/2013/1113"
+   },
+   {
+    "id": "DU/2011/54"
+   },
+   {
+    "id": "DU/2011/499"
+   },
+   {
+    "id": "DU/2011/302"
+   },
+   {
+    "id": "DU/2011/1553"
+   },
+   {
+    "id": "DU/2011/1353"
+   },
+   {
+    "id": "DU/2010/1690"
+   },
+   {
+    "id": "DU/2010/1584"
+   },
+   {
+    "id": "DU/2010/1167"
+   },
+   {
+    "id": "DU/2006/29"
+   },
+   {
+    "id": "DU/2006/28"
+   },
+   {
+    "id": "DU/2006/22"
+   },
+   {
+    "id": "DU/2006/104"
+   },
+   {
+    "id": "DU/2005/281"
+   },
+   {
+    "id": "DU/2005/279"
+   },
+   {
+    "id": "DU/2004/2290"
+   },
+   {
+    "id": "DU/2004/1945"
+   },
+   {
+    "id": "DU/2004/1944"
+   },
+   {
+    "id": "DU/2003/2269"
+   },
+   {
+    "id": "DU/2003/2028"
+   },
+   {
+    "id": "DU/2002/1190"
+   },
+   {
+    "id": "DU/2001/752"
+   },
+   {
+    "id": "DU/2001/751"
+   },
+   {
+    "id": "DU/2001/665"
+   },
+   {
+    "id": "DU/2001/633"
+   },
+   {
+    "id": "DU/2001/1427"
+   },
+   {
+    "id": "DU/2000/829"
+   },
+   {
+    "id": "DU/2000/824"
+   },
+   {
+    "id": "DU/1999/87"
+   },
+   {
+    "id": "DU/1999/782"
+   },
+   {
+    "id": "DU/1999/301"
+   },
+   {
+    "id": "DU/1999/1142"
+   },
+   {
+    "id": "DU/1998/733"
+   },
+   {
+    "id": "DU/1998/392"
+   },
+   {
+    "id": "DU/1998/1205"
+   },
+   {
+    "id": "DU/1998/1150"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/2185",
+    "date": "2022-11-10"
+   },
+   {
+    "id": "DU/2020/568",
+    "date": "2020-03-31"
+   },
+   {
+    "id": "DU/2020/374",
+    "date": "2020-03-08"
+   },
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2017/60",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/2017/2361",
+    "date": "2018-07-01"
+   },
+   {
+    "id": "DU/2016/65",
+    "date": "2016-01-18"
+   },
+   {
+    "id": "DU/2016/1334",
+    "date": "2016-11-26"
+   },
+   {
+    "id": "DU/2015/390",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2015/1164",
+    "date": "2015-08-28"
+   },
+   {
+    "id": "DU/2014/822",
+    "date": "2014-12-25"
+   },
+   {
+    "id": "DU/2013/829",
+    "date": "2014-01-01"
+   },
+   {
+    "id": "DU/2013/1014",
+    "date": "2013-09-19"
+   },
+   {
+    "id": "DU/2011/432",
+    "date": "2011-05-16"
+   },
+   {
+    "id": "DU/2011/1016",
+    "date": "2011-09-01"
+   },
+   {
+    "id": "DU/2010/672",
+    "date": "2010-09-17"
+   },
+   {
+    "id": "DU/2008/1112",
+    "date": "2008-10-25"
+   },
+   {
+    "id": "DU/2006/1600",
+    "date": "2007-01-01"
+   },
+   {
+    "id": "DU/2005/1462",
+    "date": "2006-01-01"
+   },
+   {
+    "id": "DU/2004/959",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2004/576",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2004/2703",
+    "date": "2005-01-01"
+   },
+   {
+    "id": "DU/2004/1808",
+    "date": "2004-08-21"
+   },
+   {
+    "id": "DU/2003/1966",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2003/1152",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2000/486",
+    "date": "2000-06-09"
+   },
+   {
+    "id": "DU/2000/1314",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1999/401",
+    "date": "1999-05-21"
+   },
+   {
+    "id": "DU/1999/1178",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/714",
+    "date": "1998-08-31"
+   },
+   {
+    "id": "DU/1997/1043",
+    "date": "1997-12-24"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1995/713",
+    "date": "1998-07-01"
+   },
+   {
+    "id": "DU/1988/324",
+    "date": "1998-07-01"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "1998-07-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/1944"
+   },
+   {
+    "id": "DU/2020/2211"
+   },
+   {
+    "id": "DU/2019/238"
+   },
+   {
+    "id": "DU/2017/1553"
+   },
+   {
+    "id": "DU/2016/187"
+   },
+   {
+    "id": "DU/2014/196"
+   },
+   {
+    "id": "DU/2004/2268"
+   },
+   {
+    "id": "DU/2001/578"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1964/93"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19970884.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19970884.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19970884Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1998-07-01",
+ "ELI": "DU/1997/884"
+}

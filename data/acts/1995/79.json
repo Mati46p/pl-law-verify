@@ -1,0 +1,59 @@
+{
+ "address": "WDU19950160079",
+ "announcementDate": "1995-02-03",
+ "changeDate": "2024-03-15T11:31:06",
+ "displayAddress": "Dz.U. 1995 nr 16 poz. 79",
+ "pos": 79,
+ "promulgation": "1995-02-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 3 lutego 1995 r. o zmianie ustawy o denominacji złotego.",
+ "type": "Ustawa",
+ "volume": 16,
+ "year": 1995,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1995-02-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "pieniężny system",
+  "bankowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1994/386",
+    "date": "1995-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19950079.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19950079.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19950079L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1995-01-01",
+ "ELI": "DU/1995/79"
+}

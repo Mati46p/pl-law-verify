@@ -1,0 +1,52 @@
+{
+ "address": "WDU19961000464",
+ "announcementDate": "1996-07-04",
+ "changeDate": "2024-03-15T11:32:37",
+ "displayAddress": "Dz.U. 1996 nr 100 poz. 464",
+ "pos": 464,
+ "promulgation": "1996-08-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 lipca 1996 r. o nadaniu Akademii Rolniczej w Poznaniu nazwy \"Akademia Rolnicza im. Augusta Cieszkowskiego\" w Poznaniu.",
+ "type": "Ustawa",
+ "volume": 100,
+ "year": 1996,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1996-09-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe",
+  "szkolnictwo rolnicze"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19960464.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19960464.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19960464L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1996-09-30",
+ "ELI": "DU/1996/464"
+}

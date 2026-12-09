@@ -1,0 +1,118 @@
+{
+ "address": "WDU19980980607",
+ "announcementDate": "1997-12-17",
+ "changeDate": "2024-03-15T11:30:23",
+ "displayAddress": "Dz.U. 1998 nr 98 poz. 607",
+ "pos": 607,
+ "promulgation": "1998-07-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 grudnia 1997 r. o zmianie ustawy - Prawo o ustroju sądów powszechnych oraz niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 98,
+ "year": 1998,
+ "authorizedBody": [],
+ "comments": "Przepis art. 1 pkt 1 wchodzi w życie z dniem 1 stycznia 1999 r.",
+ "directives": [],
+ "entryIntoForce": "1998-08-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wymiar sprawiedliwości",
+  "sędziowie",
+  "sądy powszechne",
+  "sądy wojskowe",
+  "wyłączenia",
+  "prokuratura"
+ ],
+ "keywordsNames": [
+  "Trybunał Konstytucyjny",
+  "Krajowa Rada Sądownictwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/51.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/51",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/51",
+   "number": "51",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2011/714",
+    "date": "2011-07-18"
+   },
+   {
+    "id": "DU/2001/1082",
+    "date": "2001-10-01"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2001-10-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/782",
+    "date": "1998-08-15"
+   },
+   {
+    "id": "DU/1989/435",
+    "date": "1998-08-15"
+   },
+   {
+    "id": "DU/1985/138",
+    "date": "1998-08-15"
+   },
+   {
+    "id": "DU/1985/137",
+    "date": "1998-08-15"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/443"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "MP/1998/331"
+   },
+   {
+    "id": "DU/2003/1266"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19980607.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19980607.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19980607L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19980607Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1998-08-15",
+ "ELI": "DU/1998/607"
+}

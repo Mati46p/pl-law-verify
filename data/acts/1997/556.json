@@ -1,0 +1,157 @@
+{
+ "address": "WDU19970890556",
+ "announcementDate": "1997-06-06",
+ "changeDate": "2024-03-15T11:35:38",
+ "displayAddress": "Dz.U. 1997 nr 89 poz. 556",
+ "pos": 556,
+ "promulgation": "1997-08-02",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 czerwca 1997 r. - Przepisy wprowadzające Kodeks postępowania karnego.",
+ "type": "Ustawa",
+ "volume": 89,
+ "year": 1997,
+ "authorizedBody": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "comments": "Przepis art. 11 obowiązywał  do dnia 2 września 2003 r.",
+ "directives": [],
+ "entryIntoForce": "1998-09-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "porządkowanie prawa",
+  "kodeks postępowania karnego",
+  "karne postępowanie"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1996/757",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1995/444",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1994/332",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1969/97",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1969/96",
+    "date": "1998-09-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1994/581",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1988/198",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1969/323",
+    "date": "1998-09-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1999/823"
+   },
+   {
+    "id": "DU/1999/821"
+   },
+   {
+    "id": "DU/1999/820"
+   },
+   {
+    "id": "DU/1998/704"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2007/766",
+    "date": "2007-07-28"
+   },
+   {
+    "id": "DU/2007/1823",
+    "date": "2007-12-31"
+   },
+   {
+    "id": "DU/2003/155",
+    "date": "2003-07-01"
+   },
+   {
+    "id": "DU/2002/1801",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/2001/1149",
+    "date": "2001-10-17"
+   },
+   {
+    "id": "DU/2000/717",
+    "date": "2000-09-01"
+   },
+   {
+    "id": "DU/1997/1083",
+    "date": "1997-12-29"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/555"
+   },
+   {
+    "id": "DU/1997/553"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2005/88"
+   }
+  ],
+  "Przepisy wprowadzane": [
+   {
+    "id": "DU/1997/555"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19970556.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19970556.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19970556Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1998-09-01",
+ "ELI": "DU/1997/556"
+}

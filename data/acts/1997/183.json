@@ -1,0 +1,63 @@
+{
+ "address": "WDU19970320183",
+ "announcementDate": "1997-02-06",
+ "changeDate": "2024-03-15T11:35:46",
+ "displayAddress": "Dz.U. 1997 nr 32 poz. 183",
+ "pos": 183,
+ "promulgation": "1997-04-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 lutego 1997 r. o zmianie ustawy - Prawo spółdzielcze i ustawy o rachunkowości.",
+ "type": "Ustawa",
+ "volume": 32,
+ "year": 1997,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1997-04-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółdzielczość",
+  "rachunkowość"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1994/591",
+    "date": "1996-01-01"
+   },
+   {
+    "id": "DU/1982/210",
+    "date": "1996-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19970183.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19970183.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19970183L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1996-01-01",
+ "ELI": "DU/1997/183"
+}

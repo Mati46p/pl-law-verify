@@ -1,0 +1,60 @@
+{
+ "address": "WDU20011541785",
+ "announcementDate": "2001-12-05",
+ "changeDate": "2024-03-15T10:00:45",
+ "displayAddress": "Dz.U. 2001 nr 154 poz. 1785",
+ "pos": 1785,
+ "promulgation": "2001-12-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 grudnia 2001 r. o nadaniu Wyższej Szkole Morskiej w Gdyni nazwy Akademia Morska w Gdyni.",
+ "type": "Ustawa",
+ "volume": 154,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2002-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "morskie prawo",
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/52.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/52",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/52",
+   "number": "52",
+   "term": 4
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20011785.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20011785.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20011785L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2002-01-01",
+ "ELI": "DU/2001/1785"
+}

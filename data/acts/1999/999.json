@@ -1,0 +1,231 @@
+{
+ "address": "WDU19990900999",
+ "announcementDate": "1999-10-07",
+ "changeDate": "2026-06-16T11:55:43",
+ "displayAddress": "Dz.U. 1999 nr 90 poz. 999",
+ "pos": 999,
+ "promulgation": "1999-11-08",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 października 1999 r. o języku polskim.",
+ "type": "Ustawa",
+ "volume": 90,
+ "year": 1999,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2000-05-09",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kultura i sztuka",
+  "język polski",
+  "ochrona",
+  "język państwowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS SZKOLNICTWA WYŻSZEGO I NAUKI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/10.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/10",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/10",
+   "number": "10",
+   "term": 3
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/561.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/561",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/561",
+   "number": "561",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1945/324",
+    "date": "2000-05-09"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2025/217"
+   },
+   {
+    "id": "DU/2016/405"
+   },
+   {
+    "id": "DU/2016/1499"
+   },
+   {
+    "id": "DU/2015/2288"
+   },
+   {
+    "id": "DU/2011/1349"
+   },
+   {
+    "id": "DU/2006/526"
+   },
+   {
+    "id": "DU/2003/1871"
+   },
+   {
+    "id": "DU/2003/1870"
+   },
+   {
+    "id": "DU/2002/349"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/676",
+    "date": "2027-01-01"
+   },
+   {
+    "id": "DU/2025/622",
+    "date": "2025-07-01"
+   },
+   {
+    "id": "DU/2025/1564",
+    "date": "2025-12-02"
+   },
+   {
+    "id": "DU/2023/1672",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2020/285",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2018/1669",
+    "date": "2018-10-01"
+   },
+   {
+    "id": "DU/2017/60",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/2015/1132",
+    "date": "2015-11-12"
+   },
+   {
+    "id": "DU/2011/455",
+    "date": "2011-10-01"
+   },
+   {
+    "id": "DU/2009/1280",
+    "date": "2010-10-15"
+   },
+   {
+    "id": "DU/2008/976",
+    "date": "2008-12-31"
+   },
+   {
+    "id": "DU/2005/1567",
+    "date": "2006-06-30"
+   },
+   {
+    "id": "DU/2005/141",
+    "date": "2005-05-01"
+   },
+   {
+    "id": "DU/2005/1365",
+    "date": "2005-09-01"
+   },
+   {
+    "id": "DU/2004/878",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2003/661",
+    "date": "2003-05-15"
+   },
+   {
+    "id": "DU/2002/1204",
+    "date": "2003-03-10"
+   },
+   {
+    "id": "DU/2000/358",
+    "date": "2000-05-19"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1993/34",
+    "date": "2000-05-09"
+   },
+   {
+    "id": "DU/1984/24",
+    "date": "2000-05-09"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2026/81"
+   },
+   {
+    "id": "DU/2024/1556"
+   },
+   {
+    "id": "DU/2021/672"
+   },
+   {
+    "id": "DU/2019/1480"
+   },
+   {
+    "id": "DU/2018/931"
+   },
+   {
+    "id": "DU/2011/224"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/469"
+   },
+   {
+    "id": "DU/1994/83"
+   },
+   {
+    "id": "DU/1964/93"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2005/1567"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19990999.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19990999.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19990999L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19990999Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2000-05-09",
+ "ELI": "DU/1999/999"
+}

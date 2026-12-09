@@ -1,0 +1,342 @@
+{
+ "address": "WDU20011381545",
+ "announcementDate": "2001-09-18",
+ "changeDate": "2026-10-15T00:00:00",
+ "displayAddress": "Dz.U. 2001 nr 138 poz. 1545",
+ "pos": 1545,
+ "promulgation": "2001-12-04",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 września 2001 r. Kodeks morski.",
+ "type": "Ustawa",
+ "volume": 138,
+ "year": 2001,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS GOSPODARKI MORSKIEJ"
+ ],
+ "directives": [
+  {
+   "address": "32001R0044",
+   "date": "2000-12-22",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 44/2001 z dnia 22 grudnia 2000 r. w sprawie jurysdykcji i uznawania orzeczeń sądowych oraz ich wykonywania w sprawach cywilnych i handlowych"
+  },
+  {
+   "address": "32009R0392",
+   "date": "2009-04-23",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (WE) NR 392/2009 z dnia 23 kwietnia 2009 r. w sprawie odpowiedzialności przewoźników pasażerskich na morskich drogach wodnych z tytułu wypadków (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2002-06-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks morski",
+  "składki",
+  "badania i certyfikacje",
+  "świadczenia",
+  "działalność gospodarcza",
+  "ubezpieczenia majątkowe i osobowe",
+  "izby morskie",
+  "konsularne urzędy",
+  "fundusze",
+  "przewozowe prawo",
+  "ratownictwo",
+  "biegli",
+  "rejestry",
+  "umowy międzynarodowe",
+  "postępowanie egzekucyjne",
+  "żegluga morska",
+  "statki morskie",
+  "ubezpieczenia wypadkowe",
+  "kontrola",
+  "wynagrodzenia",
+  "kwalifikacje",
+  "dokumenty",
+  "transport morski",
+  "opłaty",
+  "odszkodowania",
+  "spółki",
+  "ochrona środowiska morskiego",
+  "księgi wieczyste i hipoteka",
+  "maklerzy",
+  "budownictwo",
+  "świadectwa i dyplomy",
+  "własność"
+ ],
+ "keywordsNames": [
+  "Policja",
+  "Straż Graniczna"
+ ],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI",
+  "MIN. OBRONY NARODOWEJ",
+  "MIN. WŁAŚCIWY DS GOSPODARKI MORSKIEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1989.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1989",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1989",
+   "number": "1989",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2026/1339"
+   },
+   {
+    "id": "DU/2023/1435"
+   },
+   {
+    "id": "DU/2021/2026"
+   },
+   {
+    "id": "DU/2012/1408"
+   },
+   {
+    "id": "DU/2010/1239"
+   },
+   {
+    "id": "DU/2009/1013"
+   },
+   {
+    "id": "DU/2009/1012"
+   },
+   {
+    "id": "DU/2005/738"
+   },
+   {
+    "id": "DU/2005/43"
+   },
+   {
+    "id": "DU/2005/405"
+   },
+   {
+    "id": "DU/2004/769"
+   },
+   {
+    "id": "DU/2004/441"
+   },
+   {
+    "id": "DU/2004/2689"
+   },
+   {
+    "id": "DU/2004/1696"
+   },
+   {
+    "id": "DU/2004/1338"
+   },
+   {
+    "id": "DU/2004/1248"
+   },
+   {
+    "id": "DU/2004/1246"
+   },
+   {
+    "id": "DU/2004/1237"
+   },
+   {
+    "id": "DU/2004/1196"
+   },
+   {
+    "id": "DU/2004/1167"
+   },
+   {
+    "id": "DU/2004/1158"
+   },
+   {
+    "id": "DU/2004/1157"
+   },
+   {
+    "id": "DU/2004/1074"
+   },
+   {
+    "id": "DU/2003/400"
+   },
+   {
+    "id": "DU/2003/2088"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/1004",
+    "date": "2026-08-27"
+   },
+   {
+    "id": "DU/2023/261",
+    "date": "2023-03-11"
+   },
+   {
+    "id": "DU/2022/2642",
+    "date": "2023-03-07"
+   },
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2018/1137",
+    "date": "2020-08-01"
+   },
+   {
+    "id": "DU/2015/1320",
+    "date": "2015-12-08"
+   },
+   {
+    "id": "DU/2014/1554",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2013/1014",
+    "date": "2013-09-19"
+   },
+   {
+    "id": "DU/2012/1544",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2012/1398",
+    "date": "2012-12-27"
+   },
+   {
+    "id": "DU/2012/1069",
+    "date": "2012-10-27"
+   },
+   {
+    "id": "DU/2012/1068",
+    "date": "2012-10-27"
+   },
+   {
+    "id": "DU/2011/432",
+    "date": "2011-05-16"
+   },
+   {
+    "id": "DU/2011/1368",
+    "date": "2012-01-25"
+   },
+   {
+    "id": "DU/2010/857",
+    "date": "2010-10-16"
+   },
+   {
+    "id": "DU/2009/789",
+    "date": "2009-04-07"
+   },
+   {
+    "id": "DU/2005/1298",
+    "date": "2001-09-01"
+   },
+   {
+    "id": "DU/2004/895",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2004/1808",
+    "date": "2004-08-21"
+   },
+   {
+    "id": "DU/2003/2277",
+    "date": "2004-04-01"
+   },
+   {
+    "id": "DU/2002/365",
+    "date": "2002-06-05"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/1309"
+   },
+   {
+    "id": "DU/2018/2175"
+   },
+   {
+    "id": "DU/2016/66"
+   },
+   {
+    "id": "DU/2013/758"
+   },
+   {
+    "id": "DU/2009/1689"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2001/1529"
+   },
+   {
+    "id": "DU/1999/1178"
+   },
+   {
+    "id": "DU/1994/479"
+   },
+   {
+    "id": "DU/1987/108"
+   },
+   {
+    "id": "DU/1986/79"
+   },
+   {
+    "id": "DU/1986/175"
+   },
+   {
+    "id": "DU/1985/26"
+   },
+   {
+    "id": "DU/1983/247"
+   },
+   {
+    "id": "DU/1980/48"
+   },
+   {
+    "id": "DU/1964/296"
+   },
+   {
+    "id": "DU/1961/320"
+   },
+   {
+    "id": "DU/1937/258"
+   },
+   {
+    "id": "DU/1936/139"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2010/90"
+   }
+  ],
+  "Przepisy wprowadzające": [
+   {
+    "id": "DU/2001/1546"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20011545.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20011545.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20011545Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2002-06-05",
+ "ELI": "DU/2001/1545"
+}

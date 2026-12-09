@@ -1,0 +1,121 @@
+{
+ "address": "WDU19990620688",
+ "announcementDate": "1999-06-24",
+ "changeDate": "2024-03-15T11:34:14",
+ "displayAddress": "Dz.U. 1999 nr 62 poz. 688",
+ "pos": 688,
+ "promulgation": "1999-07-23",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 czerwca 1999 r. o wykonywaniu inicjatywy ustawodawczej przez obywateli.",
+ "type": "Ustawa",
+ "volume": 62,
+ "year": 1999,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1999-08-24",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "prawa obywatelskie",
+  "tworzenie prawa",
+  "konstytucja"
+ ],
+ "keywordsNames": [
+  "Sejm"
+ ],
+ "obligated": [
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/225.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/225",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/225",
+   "number": "225",
+   "term": 3
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/226.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/226",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/226",
+   "number": "226",
+   "term": 3
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/253.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/253",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/253",
+   "number": "253",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2018/2217"
+   },
+   {
+    "id": "DU/2001/1036"
+   },
+   {
+    "id": "DU/1999/893"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2018/4",
+    "date": "2018-01-17"
+   },
+   {
+    "id": "DU/2014/498",
+    "date": "2014-07-18"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2018/2120"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/483"
+   },
+   {
+    "id": "DU/1993/205"
+   },
+   {
+    "id": "DU/1933/162"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19990688.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19990688.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19990688L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19990688Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1999-08-24",
+ "ELI": "DU/1999/688"
+}

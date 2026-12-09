@@ -1,0 +1,110 @@
+{
+ "address": "WDU20010160168",
+ "announcementDate": "2001-02-03",
+ "changeDate": "2025-09-30T00:00:00",
+ "displayAddress": "Dz.U. 2001 nr 16 poz. 168",
+ "pos": 168,
+ "promulgation": "2001-03-09",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 3 lutego 2001 r. o ochronie dziedzictwa Fryderyka Chopina.",
+ "type": "Ustawa",
+ "volume": 16,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2001-03-24",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kultura i sztuka",
+  "ochrona",
+  "znaki towarowe",
+  "autorskie prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1414.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1414",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1414",
+   "number": "1414",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2025/1310"
+   },
+   {
+    "id": "DU/2021/167"
+   },
+   {
+    "id": "DU/2011/98"
+   },
+   {
+    "id": "DU/2006/180"
+   },
+   {
+    "id": "DU/2005/1234"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2021/464",
+    "date": "2021-06-16"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2021/1578"
+   },
+   {
+    "id": "DU/2020/115"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1994/83"
+   },
+   {
+    "id": "DU/1991/493"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20010168.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20010168.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20010168L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20010168Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2001-03-24",
+ "ELI": "DU/2001/168"
+}

@@ -1,0 +1,115 @@
+{
+ "address": "WDU19960910409",
+ "announcementDate": "1996-07-04",
+ "changeDate": "2024-03-15T11:32:57",
+ "displayAddress": "Dz.U. 1996 nr 91 poz. 409",
+ "pos": 409,
+ "promulgation": "1996-07-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 lipca 1996 r. o zmianie ustaw o podatku rolnym, o lasach, o podatkach i opłatach lokalnych oraz o ochronie przyrody.",
+ "type": "Ustawa",
+ "volume": 91,
+ "year": 1996,
+ "authorizedBody": [],
+ "comments": "Art. 7 wchodzi w życie z dniem 14 sierpnia 1996 r.",
+ "directives": [],
+ "entryIntoForce": "1997-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gospodarstwa rolne",
+  "podatki",
+  "działalność gospodarcza",
+  "służba wojskowa",
+  "grunty",
+  "lasy",
+  "opłaty",
+  "gminy",
+  "podatek rolny",
+  "ulgi podatkowe",
+  "drogi publiczne",
+  "opłaty lokalne",
+  "własność",
+  "grunty rolne i leśne",
+  "podatek leśny",
+  "ochrona przyrody",
+  "nieruchomości"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1995/714",
+    "date": "1997-01-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1996/596"
+   },
+   {
+    "id": "MP/1996/595"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2004/880",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1996/704",
+    "date": "1996-12-19"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/492",
+    "date": "1997-01-01"
+   },
+   {
+    "id": "DU/1991/444",
+    "date": "1997-01-01"
+   },
+   {
+    "id": "DU/1991/31",
+    "date": "1997-01-01"
+   },
+   {
+    "id": "DU/1984/268",
+    "date": "1997-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19960409.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19960409.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19960409L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19960409Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1997-01-01",
+ "ELI": "DU/1996/409"
+}

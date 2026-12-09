@@ -1,0 +1,114 @@
+{
+ "address": "WDU19961520720",
+ "announcementDate": "1996-11-07",
+ "changeDate": "2024-03-15T11:32:33",
+ "displayAddress": "Dz.U. 1996 nr 152 poz. 720",
+ "pos": 720,
+ "promulgation": "1996-12-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 listopada 1996 r. o zmianie ustawy o kontroli skarbowej i niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 152,
+ "year": 1996,
+ "authorizedBody": [
+  "MIN. FINANSÓW"
+ ],
+ "comments": "Art. 1 pkt 24 i 25 wchodzą w życie z dniem 1 stycznia 1998 r.",
+ "directives": [],
+ "entryIntoForce": "1997-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przepisy karne",
+  "nadzór",
+  "podatki",
+  "prawo pracy",
+  "urzędy i izby skarbowe",
+  "tajemnica państwowa i służbowa",
+  "karne skarbowe prawo",
+  "kontrola skarbowa",
+  "banki",
+  "bankowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. FINANSÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1999/572"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/1999/931",
+    "date": "1999-10-17"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/442",
+    "date": "1997-01-01"
+   },
+   {
+    "id": "DU/1971/260",
+    "date": "1997-01-01"
+   },
+   {
+    "id": "DU/1969/96",
+    "date": "1997-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1982/214"
+   },
+   {
+    "id": "DU/1969/96"
+   },
+   {
+    "id": "DU/1969/94"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ],
+  "Sprostowanie": [
+   {
+    "id": "DU/1997/105"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19960720.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19960720.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19960720L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19960720Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1997-01-01",
+ "ELI": "DU/1996/720"
+}

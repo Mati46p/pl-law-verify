@@ -1,0 +1,73 @@
+{
+ "address": "WDU19960320139",
+ "announcementDate": "1994-07-07",
+ "changeDate": "2024-03-15T11:32:39",
+ "displayAddress": "Dz.U. 1996 nr 32 poz. 139",
+ "pos": 139,
+ "promulgation": "1996-03-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 lipca 1994 r. o zmianie ustawy o przejęciu majątku byłej Polskiej Zjednoczonej Partii Robotniczej.",
+ "type": "Ustawa",
+ "volume": 32,
+ "year": 1996,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 1 lit. b) wchodzi w życie w dniu 3 kwietnia 1996 r.",
+ "directives": [],
+ "entryIntoForce": "1996-03-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wywłaszczenia",
+  "sądy powszechne",
+  "partie polityczne",
+  "nieruchomości"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/1997/325",
+    "date": "1997-06-10"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/72",
+    "date": "1993-01-01"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/1997/325"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19960139.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19960139.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19960139L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1993-01-01",
+ "ELI": "DU/1996/139"
+}

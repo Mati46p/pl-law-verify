@@ -1,0 +1,73 @@
+{
+ "address": "WDU20000220269",
+ "announcementDate": "2000-03-02",
+ "changeDate": "2024-03-15T09:49:44",
+ "displayAddress": "Dz.U. 2000 nr 22 poz. 269",
+ "pos": 269,
+ "promulgation": "2000-03-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 2 marca 2000 r. o zmianie ustawy - Kodeks celny oraz ustawy - Kodeks postępowania cywilnego.",
+ "type": "Ustawa",
+ "volume": 22,
+ "year": 2000,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 4 wchodzi w życie z dniem 15 kwietnia 2000 r.",
+ "directives": [],
+ "entryIntoForce": "2000-06-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks celny",
+  "towar",
+  "kodeks postępowania cywilnego"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1380.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1380",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1380",
+   "number": "1380",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/117",
+    "date": "2000-06-01"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2000-06-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20000269.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20000269.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20000269L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2000-06-01",
+ "ELI": "DU/2000/269"
+}

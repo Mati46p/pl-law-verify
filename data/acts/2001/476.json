@@ -1,0 +1,100 @@
+{
+ "address": "WDU20010430476",
+ "announcementDate": "2001-04-11",
+ "changeDate": "2024-03-15T09:59:04",
+ "displayAddress": "Dz.U. 2001 nr 43 poz. 476",
+ "pos": 476,
+ "promulgation": "2001-05-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 kwietnia 2001 r. o zmianie ustawy o ewidencji ludności i dowodach osobistych oraz o zmianie niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 43,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2001-05-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "imiona i nazwiska",
+  "dowody osobiste",
+  "ewidencja ludności",
+  "akta stanu cywilnego",
+  "dokumenty"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "MARSZAŁEK SEJMU"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2430.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2430",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2430",
+   "number": "2430",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2001/960"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2005/2254",
+    "date": "2006-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/733",
+    "date": "2001-05-27"
+   },
+   {
+    "id": "DU/1986/180",
+    "date": "2001-05-27"
+   },
+   {
+    "id": "DU/1974/85",
+    "date": "2001-05-27"
+   },
+   {
+    "id": "DU/1956/254",
+    "date": "2001-05-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20010476.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20010476.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20010476L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20010476Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2001-05-27",
+ "ELI": "DU/2001/476"
+}

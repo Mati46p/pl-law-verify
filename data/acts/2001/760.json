@@ -1,0 +1,88 @@
+{
+ "address": "WDU20010730760",
+ "announcementDate": "2001-06-07",
+ "changeDate": "2024-03-15T09:59:28",
+ "displayAddress": "Dz.U. 2001 nr 73 poz. 760",
+ "pos": 760,
+ "promulgation": "2001-07-18",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 czerwca 2001 r. o utworzeniu Uniwersytetu Rzeszowskiego.",
+ "type": "Ustawa",
+ "volume": 73,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2001-08-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "nadzór",
+  "szkolnictwo wyższe",
+  "oświata i wychowanie"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1569.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1569",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1569",
+   "number": "1569",
+   "term": 3
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1584.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1584",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1584",
+   "number": "1584",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2018/1669",
+    "date": "2018-10-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2019/1233"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1990/385"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20010760.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20010760.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20010760L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20010760Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2001/760"
+}

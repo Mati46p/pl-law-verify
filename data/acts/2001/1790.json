@@ -1,0 +1,72 @@
+{
+ "address": "WDU20011541790",
+ "announcementDate": "2001-12-14",
+ "changeDate": "2024-03-15T10:00:39",
+ "displayAddress": "Dz.U. 2001 nr 154 poz. 1790",
+ "pos": 1790,
+ "promulgation": "2001-12-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 grudnia 2001 r. zmieniająca ustawę o zmianie ustawy o zawodzie lekarza weterynarii i izbach lekarsko-weterynaryjnych, ustawy o zwalczaniu chorób zakaźnych zwierząt, badaniu zwierząt rzeźnych i mięsa oraz o Inspekcji Weterynaryjnej oraz ustawy o organizacji hodowli i rozrodzie zwierząt gospodarskich.",
+ "type": "Ustawa",
+ "volume": 154,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2002-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "izby lekarsko-weterynaryjne",
+  "lekarze weterynarii",
+  "mięso",
+  "hodowla",
+  "choroby zwierząt"
+ ],
+ "keywordsNames": [
+  "Inspekcja Weterynaryjna"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/118.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/118",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/118",
+   "number": "118",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1438",
+    "date": "2002-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20011790.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20011790.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20011790L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2002-01-01",
+ "ELI": "DU/2001/1790"
+}

@@ -1,0 +1,6 @@
+name = "PlLaw"
+defaultTargets = ["PlLaw"]
+
+[[lean_lib]]
+name = "PlLaw"
+globs = ["PlLaw.+"]

@@ -1,0 +1,70 @@
+{
+ "address": "WDU19971030650",
+ "announcementDate": "1997-06-26",
+ "changeDate": "2024-03-15T11:35:59",
+ "displayAddress": "Dz.U. 1997 nr 103 poz. 650",
+ "pos": 650,
+ "promulgation": "1997-09-03",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 czerwca 1997 r. o finansowaniu Papieskiej Akademii Teologicznej w Krakowie z budżetu państwa.",
+ "type": "Ustawa",
+ "volume": 103,
+ "year": 1997,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1997-09-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "budżet",
+  "szkolnictwo wyższe",
+  "dotacje"
+ ],
+ "keywordsNames": [
+  "Papieska Akademia Teologiczna w Krakowie"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2009/1710",
+    "date": "2010-06-01"
+   },
+   {
+    "id": "DU/2005/1365",
+    "date": "2005-09-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19970650.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19970650.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19970650L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19970650Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1998-01-01",
+ "ELI": "DU/1997/650"
+}

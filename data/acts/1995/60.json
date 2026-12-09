@@ -1,0 +1,229 @@
+{
+ "address": "WDU19950130060",
+ "announcementDate": "1995-01-05",
+ "changeDate": "2024-03-15T11:31:28",
+ "displayAddress": "Dz.U. 1995 nr 13 poz. 60",
+ "pos": 60,
+ "promulgation": "1995-02-16",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 stycznia 1995 r. o dopłatach do oprocentowania niektórych kredytów bankowych.",
+ "type": "Ustawa",
+ "volume": 13,
+ "year": 1995,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "comments": "Przepis art. 10 ust. 1 wchodzi w życie z dniem 1995.02.16 z mocą od dnia 1995.01.01 i ma zastosowanie do kredytów udzielanych od dnia 1995.01.01",
+ "directives": [
+  {
+   "address": "31980L0723",
+   "date": "1980-06-25",
+   "title": "DYREKTYWA KOMISJI z dnia 25 czerwca 1980 r. w sprawie przejrzystości stosunków finansowych między Państwami Członkowskimi a przedsiębiorstwami publicznymi"
+  }
+ ],
+ "entryIntoForce": "1995-03-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "budżet",
+  "działalność gospodarcza",
+  "żywność i żywienie",
+  "pojazdy mechaniczne",
+  "zboża",
+  "dokumenty",
+  "alkohol",
+  "owoce i warzywa",
+  "bankowe prawo",
+  "maszyny i urządzenia",
+  "rolnictwo",
+  "rybołówstwo morskie",
+  "eksport",
+  "usługi",
+  "kredyty i pożyczki",
+  "tytoń"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2004/1787"
+   },
+   {
+    "id": "DU/2003/909"
+   },
+   {
+    "id": "DU/2003/775"
+   },
+   {
+    "id": "DU/2003/2320"
+   },
+   {
+    "id": "DU/2003/1981"
+   },
+   {
+    "id": "DU/2002/428"
+   },
+   {
+    "id": "DU/2001/950"
+   },
+   {
+    "id": "DU/2001/1411"
+   },
+   {
+    "id": "DU/2000/87"
+   },
+   {
+    "id": "DU/2000/1286"
+   },
+   {
+    "id": "DU/1999/97"
+   },
+   {
+    "id": "DU/1999/733"
+   },
+   {
+    "id": "DU/1999/550"
+   },
+   {
+    "id": "DU/1999/1048"
+   },
+   {
+    "id": "DU/1998/133"
+   },
+   {
+    "id": "DU/1997/964"
+   },
+   {
+    "id": "DU/1997/665"
+   },
+   {
+    "id": "DU/1997/597"
+   },
+   {
+    "id": "DU/1997/519"
+   },
+   {
+    "id": "DU/1997/219"
+   },
+   {
+    "id": "DU/1997/122"
+   },
+   {
+    "id": "DU/1996/229"
+   },
+   {
+    "id": "DU/1996/18"
+   },
+   {
+    "id": "DU/1995/92"
+   },
+   {
+    "id": "DU/1995/421"
+   },
+   {
+    "id": "DU/1995/167"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2004/867",
+    "date": "2004-04-30"
+   },
+   {
+    "id": "DU/2004/1291",
+    "date": "2004-05-31"
+   },
+   {
+    "id": "DU/2003/962",
+    "date": "2003-06-28"
+   },
+   {
+    "id": "DU/2003/1839",
+    "date": "2003-11-20"
+   },
+   {
+    "id": "DU/2001/746",
+    "date": "2001-07-28"
+   },
+   {
+    "id": "DU/2001/744",
+    "date": "2001-07-28"
+   },
+   {
+    "id": "DU/2000/1315",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1999/778",
+    "date": "1999-09-10"
+   },
+   {
+    "id": "DU/1999/702",
+    "date": "1999-07-30"
+   },
+   {
+    "id": "DU/1999/243",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1997/770",
+    "date": "1997-10-22"
+   },
+   {
+    "id": "DU/1997/690",
+    "date": "1997-09-15"
+   },
+   {
+    "id": "DU/1997/504",
+    "date": "1997-07-18"
+   },
+   {
+    "id": "DU/1997/1044",
+    "date": "1998-01-08"
+   },
+   {
+    "id": "DU/1996/719",
+    "date": "1997-01-07"
+   },
+   {
+    "id": "DU/1995/418",
+    "date": "1995-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2013/370"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19950060.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19950060.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19950060Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1995-03-02",
+ "ELI": "DU/1995/60"
+}

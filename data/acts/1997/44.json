@@ -1,0 +1,268 @@
+{
+ "address": "WDU19970090044",
+ "announcementDate": "1996-12-20",
+ "changeDate": "2026-11-20T00:00:00",
+ "displayAddress": "Dz.U. 1997 nr 9 poz. 44",
+ "pos": 44,
+ "promulgation": "1997-02-05",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 grudnia 1996 r. o portach i przystaniach morskich.",
+ "type": "Ustawa",
+ "volume": 9,
+ "year": 1997,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32013R1315",
+   "date": "2013-12-11",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1315/2013 z dnia 11 grudnia 2013 r. w sprawie unijnych wytycznych dotyczących rozwoju transeuropejskiej sieci transportowej i uchylające decyzję nr 661/2010/UE Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32017R0352",
+   "date": "2017-02-15",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2017/352 z dnia 15 lutego 2017 r. ustanawiające ramy w zakresie świadczenia usług portowych oraz wspólne zasady dotyczące przejrzystości finansowej portów (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "1997-08-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółki",
+  "porty morskie",
+  "grunty"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa"
+ ],
+ "obligated": [
+  "MIN. TRANSPORTU I GOSPODARKI MORSKIEJ",
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1997/613"
+   },
+   {
+    "id": "DU/2026/1532"
+   },
+   {
+    "id": "DU/2023/1679"
+   },
+   {
+    "id": "DU/2022/139"
+   },
+   {
+    "id": "DU/2021/2334"
+   },
+   {
+    "id": "DU/2015/733"
+   },
+   {
+    "id": "DU/2015/732"
+   },
+   {
+    "id": "DU/2013/632"
+   },
+   {
+    "id": "DU/2013/597"
+   },
+   {
+    "id": "DU/2010/1139"
+   },
+   {
+    "id": "DU/2009/89"
+   },
+   {
+    "id": "DU/2006/167"
+   },
+   {
+    "id": "DU/2005/407"
+   },
+   {
+    "id": "DU/2004/1082"
+   },
+   {
+    "id": "DU/2003/459"
+   },
+   {
+    "id": "DU/2003/41"
+   },
+   {
+    "id": "DU/2003/2160"
+   },
+   {
+    "id": "DU/2003/2085"
+   },
+   {
+    "id": "DU/2002/678"
+   },
+   {
+    "id": "DU/2001/1656"
+   },
+   {
+    "id": "DU/1998/53"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/176",
+    "date": "2027-02-18"
+   },
+   {
+    "id": "DU/2023/261",
+    "date": "2023-02-23"
+   },
+   {
+    "id": "DU/2021/1873",
+    "date": "2021-10-30"
+   },
+   {
+    "id": "DU/2020/1747",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/2020/1086",
+    "date": "2020-06-24"
+   },
+   {
+    "id": "DU/2019/1716",
+    "date": "2019-09-17"
+   },
+   {
+    "id": "DU/2017/785",
+    "date": "2017-04-29"
+   },
+   {
+    "id": "DU/2016/1954",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/2015/1642",
+    "date": "2015-11-19"
+   },
+   {
+    "id": "DU/2015/1569",
+    "date": "2015-11-09"
+   },
+   {
+    "id": "DU/2004/2782",
+    "date": "2005-01-01"
+   },
+   {
+    "id": "DU/2004/1766",
+    "date": "2004-08-30"
+   },
+   {
+    "id": "DU/2002/1683",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2002/1361",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2001/1197",
+    "date": "2001-11-06"
+   },
+   {
+    "id": "DU/2000/1268",
+    "date": "2001-03-30"
+   },
+   {
+    "id": "DU/1999/685",
+    "date": "1999-08-07"
+   },
+   {
+    "id": "DU/1999/1178",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1997/770",
+    "date": "1997-10-22"
+   },
+   {
+    "id": "DU/1997/741",
+    "date": "1998-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1996/199",
+    "date": "1997-08-06"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "1997-08-06"
+   },
+   {
+    "id": "DU/1988/324",
+    "date": "1997-08-06"
+   },
+   {
+    "id": "DU/1985/99",
+    "date": "1997-08-06"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/1796"
+   },
+   {
+    "id": "DU/2022/1624"
+   },
+   {
+    "id": "DU/2021/491"
+   },
+   {
+    "id": "DU/2020/998"
+   },
+   {
+    "id": "DU/2017/1933"
+   },
+   {
+    "id": "DU/2010/179"
+   },
+   {
+    "id": "DU/2002/967"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1990/298"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "MP/2003/797"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19970044.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19970044.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19970044Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1997-08-06",
+ "ELI": "DU/1997/44"
+}

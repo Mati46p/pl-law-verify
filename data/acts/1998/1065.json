@@ -1,0 +1,111 @@
+{
+ "address": "WDU19981601065",
+ "announcementDate": "1998-12-18",
+ "changeDate": "2024-03-15T11:30:04",
+ "displayAddress": "Dz.U. 1998 nr 160 poz. 1065",
+ "pos": 1065,
+ "promulgation": "1998-12-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 grudnia 1998 r. o zmianie ustawy o wynagrodzeniu osób zajmujących kierownicze stanowiska państwowe oraz o zmianie ustawy o uposażeniu byłego Prezydenta Rzeczypospolitej Polskiej.",
+ "type": "Ustawa",
+ "volume": 160,
+ "year": 1998,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1999-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "służba cywilna",
+  "wynagrodzenia",
+  "kierownicze stanowiska państwowe"
+ ],
+ "keywordsNames": [
+  "Prezydent RP"
+ ],
+ "obligated": [
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/756.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/756",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/756",
+   "number": "756",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1997/839",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1997/814",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1997/433",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1996/750",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1996/24",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1994/280",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1993/75",
+    "date": "1999-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1996/356",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1981/101",
+    "date": "1999-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1996/402"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19981065.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19981065.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19981065L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1999-01-01",
+ "ELI": "DU/1998/1065"
+}

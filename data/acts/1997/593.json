@@ -1,0 +1,329 @@
+{
+ "address": "WDU19970960593",
+ "announcementDate": "1997-06-27",
+ "changeDate": "2026-05-04T00:00:00",
+ "displayAddress": "Dz.U. 1997 nr 96 poz. 593",
+ "pos": 593,
+ "promulgation": "1997-08-13",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 czerwca 1997 r. o służbie medycyny pracy.",
+ "type": "Ustawa",
+ "volume": 96,
+ "year": 1997,
+ "authorizedBody": [
+  "MIN. ZDROWIA I OPIEKI SPOŁECZNEJ"
+ ],
+ "directives": [],
+ "entryIntoForce": "1998-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lekarze",
+  "budżet",
+  "zakłady opieki zdrowotnej",
+  "dokumenty",
+  "służba medycyny pracy",
+  "opieka zdrowotna",
+  "pielęgniarstwo",
+  "ochrona zdrowia"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. ZDROWIA I OPIEKI SPOŁECZNEJ",
+  "MIN. OBRONY NARODOWEJ",
+  "MIN. TRANSPORTU I GOSPODARKI MORSKIEJ",
+  "MIN. SPRAWIEDLIWOŚCI",
+  "MIN. SPRAW WEWNĘTRZNYCH I ADMINISTRACJI"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1951/466",
+    "date": "1998-01-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1968/82",
+    "date": "1998-01-01"
+   },
+   {
+    "id": "MP/1954/1013",
+    "date": "1998-01-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1997/670"
+   },
+   {
+    "id": "DU/2026/598"
+   },
+   {
+    "id": "DU/2026/459"
+   },
+   {
+    "id": "DU/2024/1667"
+   },
+   {
+    "id": "DU/2024/1311"
+   },
+   {
+    "id": "DU/2023/573"
+   },
+   {
+    "id": "DU/2022/2034"
+   },
+   {
+    "id": "DU/2021/1289"
+   },
+   {
+    "id": "DU/2019/2127"
+   },
+   {
+    "id": "DU/2019/1651"
+   },
+   {
+    "id": "DU/2019/165"
+   },
+   {
+    "id": "DU/2017/971"
+   },
+   {
+    "id": "DU/2014/1144"
+   },
+   {
+    "id": "DU/2012/53"
+   },
+   {
+    "id": "DU/2012/52"
+   },
+   {
+    "id": "DU/2011/606"
+   },
+   {
+    "id": "DU/2011/1223"
+   },
+   {
+    "id": "DU/2011/102"
+   },
+   {
+    "id": "DU/2011/1013"
+   },
+   {
+    "id": "DU/2010/888"
+   },
+   {
+    "id": "DU/2010/758"
+   },
+   {
+    "id": "DU/2010/736"
+   },
+   {
+    "id": "DU/2010/720"
+   },
+   {
+    "id": "DU/2010/577"
+   },
+   {
+    "id": "DU/2010/1257"
+   },
+   {
+    "id": "DU/2010/1045"
+   },
+   {
+    "id": "DU/2010/1002"
+   },
+   {
+    "id": "DU/2009/1082"
+   },
+   {
+    "id": "DU/2009/1081"
+   },
+   {
+    "id": "DU/2004/4"
+   },
+   {
+    "id": "DU/2003/992"
+   },
+   {
+    "id": "DU/2003/328"
+   },
+   {
+    "id": "DU/2003/1321"
+   },
+   {
+    "id": "DU/2002/1975"
+   },
+   {
+    "id": "DU/2002/1297"
+   },
+   {
+    "id": "DU/2001/1270"
+   },
+   {
+    "id": "DU/2001/1064"
+   },
+   {
+    "id": "DU/2000/42"
+   },
+   {
+    "id": "DU/1999/674"
+   },
+   {
+    "id": "DU/1999/665"
+   },
+   {
+    "id": "DU/1999/377"
+   },
+   {
+    "id": "DU/1998/374"
+   },
+   {
+    "id": "DU/1997/796"
+   },
+   {
+    "id": "DU/1997/795"
+   },
+   {
+    "id": "DU/1997/768"
+   },
+   {
+    "id": "DU/1997/767"
+   },
+   {
+    "id": "DU/1997/766"
+   },
+   {
+    "id": "DU/1997/1103"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/187",
+    "date": "2028-05-19"
+   },
+   {
+    "id": "DU/2021/1997",
+    "date": "2021-12-05"
+   },
+   {
+    "id": "DU/2018/2245",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/2018/1669",
+    "date": "2018-10-01"
+   },
+   {
+    "id": "DU/2017/60",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/2014/7",
+    "date": "2014-01-18"
+   },
+   {
+    "id": "DU/2011/654",
+    "date": "2011-07-01"
+   },
+   {
+    "id": "DU/2008/1570",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2008/1416",
+    "date": "2008-12-27"
+   },
+   {
+    "id": "DU/2006/1011",
+    "date": "2006-02-08"
+   },
+   {
+    "id": "DU/2003/1966",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2003/1938",
+    "date": "2003-12-25"
+   },
+   {
+    "id": "DU/2002/1145",
+    "date": "2002-09-12"
+   },
+   {
+    "id": "DU/2001/634",
+    "date": "2001-09-23"
+   },
+   {
+    "id": "DU/2001/1194",
+    "date": "2001-10-21"
+   },
+   {
+    "id": "DU/2000/948",
+    "date": "2000-10-27"
+   },
+   {
+    "id": "DU/1998/668",
+    "date": "1999-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2022/437"
+   },
+   {
+    "id": "DU/2019/1175"
+   },
+   {
+    "id": "DU/2018/1155"
+   },
+   {
+    "id": "DU/2014/1184"
+   },
+   {
+    "id": "DU/2004/1317"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1991/408"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2006/1011"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19970593.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19970593.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19970593Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1998-01-01",
+ "ELI": "DU/1997/593"
+}

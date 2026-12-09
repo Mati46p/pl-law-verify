@@ -1,0 +1,135 @@
+{
+ "address": "WDU20001171228",
+ "announcementDate": "2000-11-16",
+ "changeDate": "2024-03-15T09:49:10",
+ "displayAddress": "Dz.U. 2000 nr 117 poz. 1228",
+ "pos": 1228,
+ "promulgation": "2000-12-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 listopada 2000 r. o zmianie ustawy o specjalnych strefach ekonomicznych oraz o zmianie niektórych ustaw.",
+ "type": "Ustawa",
+ "volume": 117,
+ "year": 2000,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "comments": "Art. 1 pkt 1 i pkt 3, art. 6 wchodzą w życie z dniem 23 grudnia 2000 r.",
+ "directives": [],
+ "entryIntoForce": "2001-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "specjalna strefa ekonomiczna",
+  "ulgi podatkowe",
+  "zezwolenia",
+  "działalność gospodarcza",
+  "bezrobocie",
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych",
+  "wykroczenia",
+  "nieruchomości"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1705.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1705",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1705",
+   "number": "1705",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1997/410",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "MP/1997/408",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "MP/1997/406",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "MP/1997/286",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "MP/1997/285",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "MP/1995/758",
+    "date": "2001-01-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2003/1840",
+    "date": "2004-05-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1994/600",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2000-12-23"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2000/704"
+   },
+   {
+    "id": "DU/1999/1178"
+   },
+   {
+    "id": "DU/1997/741"
+   },
+   {
+    "id": "DU/1995/1"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20001228.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20001228.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20001228L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2001-01-01",
+ "ELI": "DU/2000/1228"
+}

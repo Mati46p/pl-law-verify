@@ -1,0 +1,257 @@
+{
+ "address": "WDU20011291438",
+ "announcementDate": "2001-07-25",
+ "changeDate": "2025-09-16T14:24:17",
+ "displayAddress": "Dz.U. 2001 nr 129 poz. 1438",
+ "pos": 1438,
+ "promulgation": "2001-11-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 lipca 2001 r. o zmianie ustawy o zawodzie lekarza weterynarii i izbach lekarsko-weterynaryjnych, ustawy o zwalczaniu chorób zakaźnych zwierząt, badaniu zwierząt rzeźnych i mięsa oraz o Inspekcji Weterynaryjnej oraz ustawy o organizacji hodowli i rozrodzie zwierząt gospodarskich.",
+ "type": "Ustawa",
+ "volume": 129,
+ "year": 2001,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS ROLNICTWA"
+ ],
+ "comments": "wejście w życie poszczególnych przepisów ustawy - patrz art. 8 i 9",
+ "directives": [],
+ "entryIntoForce": "2002-02-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "badanie zwierząt rzeźnych",
+  "izby lekarsko-weterynaryjne",
+  "lekarze weterynarii",
+  "hodowla",
+  "choroby zwierząt"
+ ],
+ "keywordsNames": [
+  "Inspekcja Weterynaryjna"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ROLNICTWA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/3123.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/3123",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/3123",
+   "number": "3123",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/2000/747",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "MP/2000/190",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/2002/103",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/2001/487",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/2001/257",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/2001/255",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/2001/254",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/2001/253",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/2001/1505",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/2001/1231",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/2000/796",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1999/90",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1999/89",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1999/649",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1999/601",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1999/394",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1999/37",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1999/296",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1999/295",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1999/26",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1999/23",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1999/176",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1999/174",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1999/1080",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1998/828",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1998/821",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1998/597",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1998/337",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1998/283",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1998/139",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1998/1024",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1997/996",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1992/118",
+    "date": "2003-01-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2008/634",
+    "date": "2008-06-24"
+   },
+   {
+    "id": "DU/2007/921",
+    "date": "2007-08-08"
+   },
+   {
+    "id": "DU/2004/625",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2003/450",
+    "date": "2003-04-28"
+   },
+   {
+    "id": "DU/2002/976",
+    "date": "2002-08-04"
+   },
+   {
+    "id": "DU/2001/1790",
+    "date": "2002-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/774",
+    "date": "2002-02-13"
+   },
+   {
+    "id": "DU/1997/369",
+    "date": "2002-02-13"
+   },
+   {
+    "id": "DU/1994/2",
+    "date": "2002-02-13"
+   },
+   {
+    "id": "DU/1991/27",
+    "date": "2002-02-13"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2002-02-13"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20011438.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20011438.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20011438L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20011438Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2002-02-13",
+ "ELI": "DU/2001/1438"
+}

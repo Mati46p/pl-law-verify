@@ -1,0 +1,99 @@
+{
+ "address": "WDU20000010001",
+ "announcementDate": "1999-12-02",
+ "changeDate": "2024-03-15T09:50:02",
+ "displayAddress": "Dz.U. 2000 nr 1 poz. 1",
+ "pos": 1,
+ "promulgation": "2000-01-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 2 grudnia 1999 r. o narodowym spisie powszechnym ludności i mieszkań w 2001 r.",
+ "type": "Ustawa",
+ "volume": 1,
+ "year": 2000,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "directives": [],
+ "entryIntoForce": "2000-01-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "statystyka",
+  "powszechny spis ludności",
+  "ewidencja ludności"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/758.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/758",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/758",
+   "number": "758",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2002/598"
+   },
+   {
+    "id": "DU/2000/276"
+   },
+   {
+    "id": "DU/2000/275"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2002/676",
+    "date": "2002-06-29"
+   },
+   {
+    "id": "DU/2000/1026",
+    "date": "2000-11-18"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1995/439"
+   },
+   {
+    "id": "DU/1975/105"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20000001.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20000001.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20000001L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20000001Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2000-01-29",
+ "ELI": "DU/2000/1"
+}

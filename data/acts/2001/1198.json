@@ -1,0 +1,238 @@
+{
+ "address": "WDU20011121198",
+ "announcementDate": "2001-09-06",
+ "changeDate": "2026-07-28T15:40:56",
+ "displayAddress": "Dz.U. 2001 nr 112 poz. 1198",
+ "pos": 1198,
+ "promulgation": "2001-10-08",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 września 2001 r. o dostępie do informacji publicznej.",
+ "type": "Ustawa",
+ "volume": 112,
+ "year": 2001,
+ "authorizedBody": [],
+ "comments": "Art. 8 ust. 3 w zakresie, o którym mowa w : art. 6 ust. 1 pkt 1 i pkt 3 lit. e) oraz pkt 4 lit. a) tiret drugie, lit. c) i d) wchodzi w życie 2 stycznia 2004 r., art. 6 ust. 1 pkt 2 i pkt 3 lit. a)-d) i lit. f) wchodzi w życie 2 lipca 2003 r., art. 6 ust. 1 pkt 5 wchodzi w życie 2 stycznia 2005 r.",
+ "directives": [],
+ "entryIntoForce": "2002-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "informacja publiczna",
+  "dokumenty",
+  "prasowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "MIN. WŁAŚCIWY DS ADMINISTRACJI PUBLICZNEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2094.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2094",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2094",
+   "number": "2094",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2021/290"
+   },
+   {
+    "id": "DU/2020/646"
+   },
+   {
+    "id": "DU/2018/1790"
+   },
+   {
+    "id": "DU/2017/492"
+   },
+   {
+    "id": "DU/2015/803"
+   },
+   {
+    "id": "DU/2014/491"
+   },
+   {
+    "id": "DU/2014/361"
+   },
+   {
+    "id": "DU/2012/94"
+   },
+   {
+    "id": "DU/2007/68"
+   },
+   {
+    "id": "DU/2002/619"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2025/1844",
+    "date": "2026-07-01"
+   },
+   {
+    "id": "DU/2021/1641",
+    "date": "2021-12-08"
+   },
+   {
+    "id": "DU/2021/1598",
+    "date": "2021-09-15"
+   },
+   {
+    "id": "DU/2020/695",
+    "date": "2020-04-18"
+   },
+   {
+    "id": "DU/2018/1669",
+    "date": "2018-10-01"
+   },
+   {
+    "id": "DU/2017/933",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2016/996",
+    "date": "2016-10-09"
+   },
+   {
+    "id": "DU/2016/352",
+    "date": "2016-06-16"
+   },
+   {
+    "id": "DU/2016/34",
+    "date": "2016-01-23"
+   },
+   {
+    "id": "DU/2015/1240",
+    "date": "2015-09-11"
+   },
+   {
+    "id": "DU/2014/1662",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2013/1474",
+    "date": "2014-03-10"
+   },
+   {
+    "id": "DU/2012/908",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/2012/473",
+    "date": "2012-04-30"
+   },
+   {
+    "id": "DU/2011/1195",
+    "date": "2011-12-29"
+   },
+   {
+    "id": "DU/2010/1228",
+    "date": "2011-01-02"
+   },
+   {
+    "id": "DU/2005/565",
+    "date": "2005-07-21"
+   },
+   {
+    "id": "DU/2005/1110",
+    "date": "2005-08-19"
+   },
+   {
+    "id": "DU/2004/2407",
+    "date": "2004-11-23"
+   },
+   {
+    "id": "DU/2002/1271",
+    "date": "2004-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1984/24",
+    "date": "2002-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2022/902"
+   },
+   {
+    "id": "DU/2020/2176"
+   },
+   {
+    "id": "DU/2019/1429"
+   },
+   {
+    "id": "DU/2018/1330"
+   },
+   {
+    "id": "DU/2016/1764"
+   },
+   {
+    "id": "DU/2015/2058"
+   },
+   {
+    "id": "DU/2014/782"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2000/1037"
+   },
+   {
+    "id": "DU/1997/557"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2019/10"
+   },
+   {
+    "id": "DU/2013/1435"
+   },
+   {
+    "id": "DU/2012/473"
+   },
+   {
+    "id": "DU/2006/358"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20011198.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20011198.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20011198L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20011198Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2002-01-01",
+ "ELI": "DU/2001/1198"
+}

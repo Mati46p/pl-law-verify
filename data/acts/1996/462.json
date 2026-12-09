@@ -1,0 +1,52 @@
+{
+ "address": "WDU19961000462",
+ "announcementDate": "1996-07-04",
+ "changeDate": "2024-03-15T11:32:36",
+ "displayAddress": "Dz.U. 1996 nr 100 poz. 462",
+ "pos": 462,
+ "promulgation": "1996-08-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 lipca 1996 r. o zmianie nazw niektórych wyższych szkół artystycznych.",
+ "type": "Ustawa",
+ "volume": 100,
+ "year": 1996,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1996-08-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe",
+  "szkolnictwo artystyczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19960462.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19960462.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19960462L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1996-08-29",
+ "ELI": "DU/1996/462"
+}

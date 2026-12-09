@@ -1,0 +1,52 @@
+{
+ "address": "WDU19960410176",
+ "announcementDate": "1996-02-16",
+ "changeDate": "2024-03-15T11:32:31",
+ "displayAddress": "Dz.U. 1996 nr 41 poz. 176",
+ "pos": 176,
+ "promulgation": "1996-04-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 lutego 1996 r. o przystąpieniu Rzeczypospolitej Polskiej do Poprawek londyńskich oraz Poprawek kopenhaskich do Protokołu Montrealskiego w sprawie substancji zubożających warstwę ozonową.",
+ "type": "Ustawa",
+ "volume": 41,
+ "year": 1996,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1996-04-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "umowy międzynarodowe",
+  "ochrona środowiska"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19960176.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19960176.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19960176L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1996-04-25",
+ "ELI": "DU/1996/176"
+}

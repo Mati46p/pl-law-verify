@@ -1,0 +1,67 @@
+{
+ "address": "WDU20011471644",
+ "announcementDate": "2001-11-07",
+ "changeDate": "2024-03-15T10:00:20",
+ "displayAddress": "Dz.U. 2001 nr 147 poz. 1644",
+ "pos": 1644,
+ "promulgation": "2001-12-20",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 listopada 2001 r. o zmianie ustawy - Przepisy wprowadzające reformę ustroju szkolnego.",
+ "type": "Ustawa",
+ "volume": 147,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2001-12-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo",
+  "oświata i wychowanie"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/22.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/22",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/22",
+   "number": "22",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1999/96",
+    "date": "2001-12-20"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20011644.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20011644.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20011644L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2001-12-20",
+ "ELI": "DU/2001/1644"
+}

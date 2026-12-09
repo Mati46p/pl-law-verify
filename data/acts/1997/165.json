@@ -1,0 +1,62 @@
+{
+ "address": "WDU19970300165",
+ "announcementDate": "1997-03-06",
+ "changeDate": "2024-03-15T11:36:13",
+ "displayAddress": "Dz.U. 1997 nr 30 poz. 165",
+ "pos": 165,
+ "promulgation": "1997-03-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 marca 1997 r. o przekazaniu środków na jednorazowe wyrównanie poziomu wynagrodzeń pracownikom szkół podstawowych.",
+ "type": "Ustawa",
+ "volume": 30,
+ "year": 1997,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1997-03-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "nauczyciele",
+  "subwencje",
+  "wynagrodzenia",
+  "finansowanie",
+  "oświata i wychowanie"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Odesłania": [
+   {
+    "id": "DU/1993/600"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19970165.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19970165.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19970165L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1997-03-28",
+ "ELI": "DU/1997/165"
+}

@@ -1,0 +1,111 @@
+{
+ "address": "WDU20010810875",
+ "announcementDate": "2001-06-21",
+ "changeDate": "2024-03-15T10:00:45",
+ "displayAddress": "Dz.U. 2001 nr 81 poz. 875",
+ "pos": 875,
+ "promulgation": "2001-08-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 czerwca 2001 r. o zmianie ustawy o izbach rolniczych oraz niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 81,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2001-08-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "łowieckie prawo",
+  "rybactwo śródlądowe",
+  "podatek rolny",
+  "ochrona środowiska",
+  "izby rolnicze",
+  "grunty"
+ ],
+ "keywordsNames": [
+  "Agencja Rynku Rolnego"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2344.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2344",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2344",
+   "number": "2344",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2001/1085",
+    "date": "2001-10-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/1157",
+    "date": "2001-08-22"
+   },
+   {
+    "id": "DU/1998/1126",
+    "date": "2001-08-22"
+   },
+   {
+    "id": "DU/1996/3",
+    "date": "2001-08-22"
+   },
+   {
+    "id": "DU/1995/78",
+    "date": "2001-08-22"
+   },
+   {
+    "id": "DU/1995/713",
+    "date": "2001-08-22"
+   },
+   {
+    "id": "DU/1990/223",
+    "date": "2001-08-22"
+   },
+   {
+    "id": "DU/1985/91",
+    "date": "2001-08-22"
+   },
+   {
+    "id": "DU/1984/268",
+    "date": "2001-08-22"
+   },
+   {
+    "id": "DU/1982/80",
+    "date": "2001-08-22"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20010875.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20010875.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20010875L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2001-08-22",
+ "ELI": "DU/2001/875"
+}

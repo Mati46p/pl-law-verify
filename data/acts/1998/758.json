@@ -1,0 +1,80 @@
+{
+ "address": "WDU19981170758",
+ "announcementDate": "1998-07-24",
+ "changeDate": "2024-03-15T11:30:40",
+ "displayAddress": "Dz.U. 1998 nr 117 poz. 758",
+ "pos": 758,
+ "promulgation": "1998-09-09",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 lipca 1998 r. o zmianie ustawy - Kodeks cywilny oraz ustawy - Prawo przewozowe.",
+ "type": "Ustawa",
+ "volume": 117,
+ "year": 1998,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1998-09-24",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "odszkodowania",
+  "przewozowe prawo",
+  "kąpielowe zakłady",
+  "kodeks cywilny",
+  "hotele"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/293.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/293",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/293",
+   "number": "293",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1965/2",
+    "date": "1998-09-24"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1984/272",
+    "date": "1998-09-24"
+   },
+   {
+    "id": "DU/1964/93",
+    "date": "1998-09-24"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19980758.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19980758.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19980758L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1998-09-24",
+ "ELI": "DU/1998/758"
+}

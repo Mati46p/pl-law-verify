@@ -1,0 +1,60 @@
+{
+ "address": "WDU19950280143",
+ "announcementDate": "1995-02-03",
+ "changeDate": "2024-03-15T11:31:29",
+ "displayAddress": "Dz.U. 1995 nr 28 poz. 143",
+ "pos": 143,
+ "promulgation": "1995-03-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 3 lutego 1995 r. o zmianie ustawy o uznaniu za nieważne orzeczeń wydanych wobec osób represjonowanych za działalność na rzecz niepodległego bytu Państwa Polskiego.",
+ "type": "Ustawa",
+ "volume": 28,
+ "year": 1995,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1995-03-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sądy powszechne",
+  "karne postępowanie",
+  "osoby represjonowane"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/149",
+    "date": "1995-03-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19950143.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19950143.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19950143L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1995-03-31",
+ "ELI": "DU/1995/143"
+}

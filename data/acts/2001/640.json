@@ -1,0 +1,91 @@
+{
+ "address": "WDU20010630640",
+ "announcementDate": "2001-05-25",
+ "changeDate": "2026-10-09T09:20:32",
+ "displayAddress": "Dz.U. 2001 nr 63 poz. 640",
+ "pos": 640,
+ "promulgation": "2001-06-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 maja 2001 r. o skutkach wprowadzania w niektórych państwach członkowskich Unii Europejskiej wspólnej waluty euro.",
+ "type": "Ustawa",
+ "volume": 63,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2002-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "waluta",
+  "banki"
+ ],
+ "keywordsNames": [
+  "Unia Europejska"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2707.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2707",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2707",
+   "number": "2707",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/1206",
+    "date": "2027-01-11"
+   },
+   {
+    "id": "DU/2002/1178",
+    "date": "2002-10-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/117",
+    "date": "2001-07-07"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1998/1063"
+   },
+   {
+    "id": "DU/1997/939"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20010640.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20010640.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20010640L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20010640Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2002-01-01",
+ "ELI": "DU/2001/640"
+}

@@ -1,0 +1,68 @@
+{
+ "address": "WDU20010981068",
+ "announcementDate": "2001-07-18",
+ "changeDate": "2024-03-15T10:00:23",
+ "displayAddress": "Dz.U. 2001 nr 98 poz. 1068",
+ "pos": 1068,
+ "promulgation": "2001-09-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 lipca 2001 r. o zmianie ustawy o postępowaniu egzekucyjnym w administracji.",
+ "type": "Ustawa",
+ "volume": 98,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2001-09-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "postępowanie egzekucyjne w administracji",
+  "grzywny",
+  "budownictwo mieszkaniowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2970.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2970",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2970",
+   "number": "2970",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1966/151",
+    "date": "2001-09-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20011068.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20011068.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20011068L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2001-09-27",
+ "ELI": "DU/2001/1068"
+}

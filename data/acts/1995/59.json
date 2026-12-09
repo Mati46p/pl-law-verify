@@ -1,0 +1,449 @@
+{
+ "address": "WDU19950130059",
+ "announcementDate": "1994-12-23",
+ "changeDate": "2026-04-21T13:12:54",
+ "displayAddress": "Dz.U. 1995 nr 13 poz. 59",
+ "pos": 59,
+ "promulgation": "1995-02-16",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 grudnia 1994 r. o Najwyższej Izbie Kontroli.",
+ "type": "Ustawa",
+ "volume": 13,
+ "year": 1995,
+ "authorizedBody": [],
+ "comments": "Przepisy art. 14-19 i art. 102 wchodzą w życie od dnia 1995.03.18.\nTekst jednolity ustawy (DZ. U. 2001 nr 85, poz. 937) nie obejmuje art. 99-102.",
+ "directives": [],
+ "entryIntoForce": "1995-08-16",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "nagrody jubileuszowe",
+  "budżet",
+  "spółdzielczość",
+  "prawo pracy",
+  "działalność gospodarcza",
+  "terenowe organy administracji rządowej",
+  "wykładnia prawa",
+  "tajemnica państwowa i służbowa",
+  "emerytury i renty",
+  "podróże służbowe",
+  "administracyjne postępowanie",
+  "bankowe prawo",
+  "naczelne i centralne organy administracji",
+  "gminy",
+  "szkolnictwo wyższe",
+  "odprawy",
+  "przedsiębiorstwa państwowe",
+  "wybory",
+  "sejmiki samorządowe",
+  "karne prawo",
+  "czas pracy",
+  "kontrola",
+  "wynagrodzenia",
+  "pieniężny system",
+  "dokumenty",
+  "karne postępowanie",
+  "zatrudnianie",
+  "konstytucja",
+  "finansowa gospodarka",
+  "nagrody",
+  "sądy administracyjne",
+  "dyscyplinarne postępowanie",
+  "kary pieniężne i porządkowe",
+  "inwestycje",
+  "obywatelstwo",
+  "wysługa lat",
+  "samorząd terytorialny",
+  "zamówienia publiczne"
+ ],
+ "keywordsNames": [
+  "Kancelaria Prezydenta Rzeczypospolitej Polskiej",
+  "Kancelaria Sejmu",
+  "Sejm",
+  "Najwyższa Izba Kontroli",
+  "Sąd Najwyższy",
+  "Krajowa Rada Radiofonii i Telewizji",
+  "Państwowa Inspekcja Pracy",
+  "Trybunał Konstytucyjny",
+  "Rzecznik Praw Obywatelskich",
+  "Senat",
+  "Prezydent RP"
+ ],
+ "obligated": [
+  "PREZ. NAJWYŻSZEJ IZBY KONTROLI",
+  "MARSZAŁEK SEJMU"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1980/82",
+    "date": "1995-08-16"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1985/84",
+    "date": "1996-02-16"
+   },
+   {
+    "id": "MP/1981/5",
+    "date": "1996-02-16"
+   },
+   {
+    "id": "MP/1981/4",
+    "date": "1996-02-16"
+   },
+   {
+    "id": "MP/1981/2",
+    "date": "1996-02-16"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2025/1002"
+   },
+   {
+    "id": "MP/2025/1001"
+   },
+   {
+    "id": "MP/2024/568"
+   },
+   {
+    "id": "MP/2023/997"
+   },
+   {
+    "id": "MP/2020/994"
+   },
+   {
+    "id": "MP/2019/782"
+   },
+   {
+    "id": "MP/2019/781"
+   },
+   {
+    "id": "MP/2016/1014"
+   },
+   {
+    "id": "MP/2016/1013"
+   },
+   {
+    "id": "MP/2014/586"
+   },
+   {
+    "id": "MP/2013/678"
+   },
+   {
+    "id": "MP/2013/677"
+   },
+   {
+    "id": "MP/2012/1023"
+   },
+   {
+    "id": "MP/2011/913"
+   },
+   {
+    "id": "MP/2011/900"
+   },
+   {
+    "id": "MP/2011/803"
+   },
+   {
+    "id": "MP/2007/573"
+   },
+   {
+    "id": "MP/2007/564"
+   },
+   {
+    "id": "MP/2001/397"
+   },
+   {
+    "id": "MP/2001/395"
+   },
+   {
+    "id": "MP/2000/776"
+   },
+   {
+    "id": "MP/1999/242"
+   },
+   {
+    "id": "MP/1997/763"
+   },
+   {
+    "id": "MP/1996/735"
+   },
+   {
+    "id": "MP/1996/659"
+   },
+   {
+    "id": "MP/1995/578"
+   },
+   {
+    "id": "MP/1995/510"
+   },
+   {
+    "id": "MP/1995/485"
+   },
+   {
+    "id": "MP/1995/474"
+   },
+   {
+    "id": "MP/1995/417"
+   },
+   {
+    "id": "MP/1995/364"
+   },
+   {
+    "id": "MP/1995/211"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/26",
+    "date": "2027-01-01"
+   },
+   {
+    "id": "DU/2020/2320",
+    "date": "2021-10-05"
+   },
+   {
+    "id": "DU/2019/1571",
+    "date": "2019-09-12"
+   },
+   {
+    "id": "DU/2018/1000",
+    "date": "2018-05-25"
+   },
+   {
+    "id": "DU/2016/677",
+    "date": "2016-06-01"
+   },
+   {
+    "id": "DU/2016/2261",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2015/684",
+    "date": "2015-06-02"
+   },
+   {
+    "id": "DU/2015/142",
+    "date": "2015-01-27"
+   },
+   {
+    "id": "DU/2012/1544",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2012/1529",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2011/1429",
+    "date": "2012-02-11"
+   },
+   {
+    "id": "DU/2010/1578",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/2010/1482",
+    "date": "2011-06-02"
+   },
+   {
+    "id": "DU/2010/1228",
+    "date": "2011-01-02"
+   },
+   {
+    "id": "DU/2008/1505",
+    "date": "2009-03-24"
+   },
+   {
+    "id": "DU/2008/1502",
+    "date": "2008-12-22"
+   },
+   {
+    "id": "DU/2008/1315",
+    "date": "2008-12-13"
+   },
+   {
+    "id": "DU/2007/162",
+    "date": "2007-03-15"
+   },
+   {
+    "id": "DU/2006/549",
+    "date": "2006-05-25"
+   },
+   {
+    "id": "DU/2006/1218",
+    "date": "2006-10-27"
+   },
+   {
+    "id": "DU/2005/71",
+    "date": "2005-02-08"
+   },
+   {
+    "id": "DU/2005/1417",
+    "date": "2006-03-15"
+   },
+   {
+    "id": "DU/2005/114",
+    "date": "2005-07-01"
+   },
+   {
+    "id": "DU/2004/1291",
+    "date": "2004-05-31"
+   },
+   {
+    "id": "DU/2002/1271",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2001/1800",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/2000/704",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/966",
+    "date": "1998-12-25"
+   },
+   {
+    "id": "DU/1998/1126",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1998/1116",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1998/1016",
+    "date": "1999-01-19"
+   },
+   {
+    "id": "DU/1997/883",
+    "date": "1997-11-13"
+   },
+   {
+    "id": "DU/1997/770",
+    "date": "1997-10-22"
+   },
+   {
+    "id": "DU/1997/643",
+    "date": "1997-10-17"
+   },
+   {
+    "id": "DU/1997/589",
+    "date": "1997-08-28"
+   },
+   {
+    "id": "DU/1997/484",
+    "date": "1997-08-17"
+   },
+   {
+    "id": "DU/1997/153",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1996/402",
+    "date": "1997-01-01"
+   },
+   {
+    "id": "DU/1996/315",
+    "date": "1996-06-26"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1989/178",
+    "date": "1995-08-16"
+   },
+   {
+    "id": "DU/1985/98",
+    "date": "1995-08-16"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2022/623"
+   },
+   {
+    "id": "DU/2020/1200"
+   },
+   {
+    "id": "DU/2019/489"
+   },
+   {
+    "id": "DU/2017/524"
+   },
+   {
+    "id": "DU/2015/1096"
+   },
+   {
+    "id": "DU/2012/82"
+   },
+   {
+    "id": "DU/2007/1701"
+   },
+   {
+    "id": "DU/2001/937"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1969/94"
+   },
+   {
+    "id": "DU/1966/151"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2008/1502"
+   },
+   {
+    "id": "DU/2002/517"
+   },
+   {
+    "id": "DU/1998/928"
+   },
+   {
+    "id": "DU/1996/315"
+   },
+   {
+    "id": "DU/1996/112"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19950059.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19950059.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19950059Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1995-08-16",
+ "ELI": "DU/1995/59"
+}

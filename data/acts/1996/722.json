@@ -1,0 +1,126 @@
+{
+ "address": "WDU19961520722",
+ "announcementDate": "1996-11-07",
+ "changeDate": "2026-11-18T00:00:00",
+ "displayAddress": "Dz.U. 1996 nr 152 poz. 722",
+ "pos": 722,
+ "promulgation": "1996-12-23",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 listopada 1996 r. o obowiązkowych egzemplarzach bibliotecznych.",
+ "type": "Ustawa",
+ "volume": 152,
+ "year": 1996,
+ "authorizedBody": [
+  "MIN. KULTURY I SZTUKI"
+ ],
+ "directives": [],
+ "entryIntoForce": "1997-03-24",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "biblioteki",
+  "elektroniczne urządzenia",
+  "wydawnictwa i publikacje",
+  "geodezja i kartografia",
+  "kinematografia",
+  "archiwa państwowe"
+ ],
+ "keywordsNames": [
+  "Biblioteka Narodowa",
+  "Biblioteka Jagiellońska",
+  "Filmoteka Narodowa",
+  "Biblioteka Sejmowa"
+ ],
+ "obligated": [
+  "MIN. KULTURY I SZTUKI"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1950/605",
+    "date": "1997-03-24"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1999/513"
+   },
+   {
+    "id": "DU/1997/161"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/1522",
+    "date": "2027-01-01"
+   },
+   {
+    "id": "DU/2017/961",
+    "date": "2017-06-01"
+   },
+   {
+    "id": "DU/2012/1529",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2008/1056",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/2003/1188",
+    "date": "2003-08-24"
+   },
+   {
+    "id": "DU/1997/539",
+    "date": "1997-08-28"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1968/63",
+    "date": "1997-03-24"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2018/545"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1971/116"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19960722.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19960722.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19960722L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19960722Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1997-03-24",
+ "ELI": "DU/1996/722"
+}

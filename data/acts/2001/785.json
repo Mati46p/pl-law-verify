@@ -1,0 +1,75 @@
+{
+ "address": "WDU20010740785",
+ "announcementDate": "2001-06-07",
+ "changeDate": "2024-03-15T10:00:12",
+ "displayAddress": "Dz.U. 2001 nr 74 poz. 785",
+ "pos": 785,
+ "promulgation": "2001-07-20",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 czerwca 2001 r. o utworzeniu Uniwersytetu Zielonogórskiego w Zielonej Górze.",
+ "type": "Ustawa",
+ "volume": 74,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2001-08-04",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "instytuty naukowo-badawcze",
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2890.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2890",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2890",
+   "number": "2890",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2018/1669",
+    "date": "2018-10-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2019/1269"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20010785.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20010785.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20010785L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20010785Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2001/785"
+}

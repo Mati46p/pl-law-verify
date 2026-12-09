@@ -1,0 +1,128 @@
+{
+ "address": "WDU19950850426",
+ "announcementDate": "1995-06-22",
+ "changeDate": "2024-03-15T11:31:14",
+ "displayAddress": "Dz.U. 1995 nr 85 poz. 426",
+ "pos": 426,
+ "promulgation": "1995-07-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 czerwca 1995 r. o zmianie ustawy o organizacji i finansowaniu ubezpieczeń społecznych oraz o zmianie niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 85,
+ "year": 1995,
+ "authorizedBody": [],
+ "comments": "Przepisy art. 3, 6 i 7 ustawy wchodzą w życie z dniem 1 stycznia 1996 r.",
+ "directives": [],
+ "entryIntoForce": "1995-08-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatki",
+  "inwalidzi",
+  "działalność gospodarcza",
+  "dokumenty",
+  "młodociani",
+  "administracyjne postępowanie",
+  "naczelne i centralne organy administracji",
+  "księgi wieczyste i hipoteka",
+  "choroby zawodowe",
+  "wypadki przy pracy",
+  "ubezpieczenia społeczne",
+  "kontrola skarbowa",
+  "samorząd terytorialny",
+  "upadłościowe prawo",
+  "związki zawodowe"
+ ],
+ "keywordsNames": [
+  "Fundusz Pracy",
+  "Zakład Ubezpieczeń Społecznych"
+ ],
+ "obligated": [
+  "MIN. PRACY I POLITYKI SOCJALNEJ",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2003/535",
+    "date": "2003-10-01"
+   },
+   {
+    "id": "DU/1999/1178",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "1998-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/474",
+    "date": "1995-08-23"
+   },
+   {
+    "id": "DU/1988/324",
+    "date": "1995-08-23"
+   },
+   {
+    "id": "DU/1986/202",
+    "date": "1995-08-23"
+   },
+   {
+    "id": "DU/1980/111",
+    "date": "1995-08-23"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "1995-08-23"
+   },
+   {
+    "id": "DU/1934/834",
+    "date": "1995-08-23"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1991/442"
+   },
+   {
+    "id": "DU/1991/234"
+   },
+   {
+    "id": "DU/1934/836"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19950426.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19950426.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19950426L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1995-08-23",
+ "ELI": "DU/1995/426"
+}

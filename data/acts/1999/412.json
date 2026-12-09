@@ -1,0 +1,167 @@
+{
+ "address": "WDU19990410412",
+ "announcementDate": "1999-05-07",
+ "changeDate": "2024-03-15T11:34:37",
+ "displayAddress": "Dz.U. 1999 nr 41 poz. 412",
+ "pos": 412,
+ "promulgation": "1999-05-10",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 maja 1999 r. o ochronie terenów byłych hitlerowskich obozów zagłady.",
+ "type": "Ustawa",
+ "volume": 41,
+ "year": 1999,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1999-05-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zgromadzenia",
+  "wywłaszczenia",
+  "budowlane prawo",
+  "działalność gospodarcza",
+  "muzea",
+  "pomniki walki i męczeństwa",
+  "strefy ochronne",
+  "nieruchomości"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/994.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/994",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/994",
+   "number": "994",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2015/1678"
+   },
+   {
+    "id": "DU/2011/1017"
+   },
+   {
+    "id": "DU/2009/580"
+   },
+   {
+    "id": "DU/2007/945"
+   },
+   {
+    "id": "DU/2007/944"
+   },
+   {
+    "id": "DU/2007/943"
+   },
+   {
+    "id": "DU/2007/1157"
+   },
+   {
+    "id": "DU/1999/474"
+   },
+   {
+    "id": "DU/1999/473"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2015/1485",
+    "date": "2015-10-14"
+   },
+   {
+    "id": "DU/2006/1600",
+    "date": "2007-01-01"
+   },
+   {
+    "id": "DU/2003/717",
+    "date": "2003-07-11"
+   },
+   {
+    "id": "DU/2002/984",
+    "date": "2002-10-27"
+   },
+   {
+    "id": "DU/2002/1271",
+    "date": "2004-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/943",
+    "date": "1999-05-25"
+   },
+   {
+    "id": "DU/1994/415",
+    "date": "1999-05-25"
+   },
+   {
+    "id": "DU/1994/414",
+    "date": "1999-05-25"
+   },
+   {
+    "id": "DU/1990/297",
+    "date": "1999-05-25"
+   },
+   {
+    "id": "DU/1988/324",
+    "date": "1999-05-25"
+   },
+   {
+    "id": "DU/1947/265",
+    "date": "1999-05-25"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2015/2120"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/741"
+   },
+   {
+    "id": "DU/1990/179"
+   },
+   {
+    "id": "DU/1960/168"
+   },
+   {
+    "id": "DU/1947/266"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19990412.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19990412.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19990412L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19990412Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1999-05-25",
+ "ELI": "DU/1999/412"
+}

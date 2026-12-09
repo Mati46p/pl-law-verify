@@ -1,0 +1,267 @@
+{
+ "address": "WDU20010710734",
+ "announcementDate": "2001-06-21",
+ "changeDate": "2024-03-15T09:59:44",
+ "displayAddress": "Dz.U. 2001 nr 71 poz. 734",
+ "pos": 734,
+ "promulgation": "2001-07-10",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 czerwca 2001 r. o dodatkach mieszkaniowych.",
+ "type": "Ustawa",
+ "volume": 71,
+ "year": 2001,
+ "authorizedBody": [],
+ "comments": "Art. 3 ust. 1, art. 6 ust. 2 oraz art. 10 ust. 7 wchodzą w życie z dniem 1 stycznia 2005 r. Art. 14 wchodzi w życie z dniem 1 listopada 2001 r.",
+ "directives": [],
+ "entryIntoForce": "2002-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "podatek rolny",
+  "lokal",
+  "spółdzielczość mieszkaniowa",
+  "wskaźnik",
+  "emerytury i renty",
+  "dodatki mieszkaniowe",
+  "lokalowe prawo",
+  "samorząd terytorialny",
+  "dotacje"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/1422.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/1422",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/1422",
+   "number": "1422",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1998/1119",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1996/257",
+    "date": "2002-01-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/2000/739",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "MP/2000/45",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "MP/1998/576",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "MP/1997/807",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/2001/105",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/2000/300",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1999/878",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1999/403",
+    "date": "2002-01-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2002/744"
+   },
+   {
+    "id": "MP/2001/664"
+   },
+   {
+    "id": "DU/2013/589"
+   },
+   {
+    "id": "DU/2005/1094"
+   },
+   {
+    "id": "DU/2002/68"
+   },
+   {
+    "id": "DU/2001/1828"
+   },
+   {
+    "id": "DU/2001/1817"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/2456",
+    "date": "2022-12-01"
+   },
+   {
+    "id": "DU/2022/1561",
+    "date": "2022-08-10"
+   },
+   {
+    "id": "DU/2021/11",
+    "date": "2021-01-19"
+   },
+   {
+    "id": "DU/2019/1622",
+    "date": "2019-10-01"
+   },
+   {
+    "id": "DU/2018/756",
+    "date": "2019-04-21"
+   },
+   {
+    "id": "DU/2018/2529",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2018/1540",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2016/195",
+    "date": "2016-04-01"
+   },
+   {
+    "id": "DU/2016/1250",
+    "date": "2016-08-31"
+   },
+   {
+    "id": "DU/2015/693",
+    "date": "2015-08-31"
+   },
+   {
+    "id": "DU/2013/984",
+    "date": "2013-09-11"
+   },
+   {
+    "id": "DU/2012/951",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2011/622",
+    "date": "2011-07-01"
+   },
+   {
+    "id": "DU/2007/219",
+    "date": "2007-02-27"
+   },
+   {
+    "id": "DU/2006/587",
+    "date": "2006-05-18"
+   },
+   {
+    "id": "DU/2006/447",
+    "date": "2006-04-18"
+   },
+   {
+    "id": "DU/2006/1535",
+    "date": "2007-01-01"
+   },
+   {
+    "id": "DU/2004/2406",
+    "date": "2004-11-23"
+   },
+   {
+    "id": "DU/2003/1966",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2002/1826",
+    "date": "2003-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1994/509",
+    "date": "2002-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/1335"
+   },
+   {
+    "id": "DU/2021/2021"
+   },
+   {
+    "id": "DU/2019/2133"
+   },
+   {
+    "id": "DU/2017/180"
+   },
+   {
+    "id": "DU/2013/966"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1998/983"
+   },
+   {
+    "id": "DU/1998/1118"
+   },
+   {
+    "id": "DU/1984/268"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2006/587"
+   },
+   {
+    "id": "DU/2004/1784"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20010734.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20010734.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20010734L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20010734Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2002-01-01",
+ "ELI": "DU/2001/734"
+}

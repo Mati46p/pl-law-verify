@@ -1,0 +1,150 @@
+{
+ "address": "WDU20010420471",
+ "announcementDate": "2001-03-30",
+ "changeDate": "2026-09-09T11:46:36",
+ "displayAddress": "Dz.U. 2001 nr 42 poz. 471",
+ "pos": 471,
+ "promulgation": "2001-05-11",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 marca 2001 r. o rolniczych badaniach rynkowych.",
+ "type": "Ustawa",
+ "volume": 42,
+ "year": 2001,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2002-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "artykuły spożywcze",
+  "rybactwo śródlądowe",
+  "rynek wewnętrzny",
+  "leśnictwo",
+  "działalność gospodarcza",
+  "zwierzęta hodowlane",
+  "owoce i warzywa",
+  "rolnictwo",
+  "ryby"
+ ],
+ "keywordsNames": [
+  "Inspekcja Jakości Handlowej Artykułów Rolno-Spożywczych"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2527.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2527",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2527",
+   "number": "2527",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2023/906"
+   },
+   {
+    "id": "DU/2022/1506"
+   },
+   {
+    "id": "DU/2021/589"
+   },
+   {
+    "id": "DU/2019/535"
+   },
+   {
+    "id": "DU/2014/920"
+   },
+   {
+    "id": "DU/2012/881"
+   },
+   {
+    "id": "DU/2011/960"
+   },
+   {
+    "id": "DU/2009/185"
+   },
+   {
+    "id": "DU/2007/1767"
+   },
+   {
+    "id": "DU/2006/6"
+   },
+   {
+    "id": "DU/2006/1426"
+   },
+   {
+    "id": "DU/2004/1971"
+   },
+   {
+    "id": "DU/2002/781"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/1154",
+    "date": "2026-09-16"
+   },
+   {
+    "id": "DU/2011/690",
+    "date": "2011-06-25"
+   },
+   {
+    "id": "DU/2007/1238",
+    "date": "2007-10-10"
+   },
+   {
+    "id": "DU/2004/292",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2002/1145",
+    "date": "2002-09-12"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2015/1160"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1999/1178"
+   },
+   {
+    "id": "DU/1971/116"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20010471.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20010471.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20010471L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20010471Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2002-01-01",
+ "ELI": "DU/2001/471"
+}

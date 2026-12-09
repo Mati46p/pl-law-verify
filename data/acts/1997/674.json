@@ -1,0 +1,79 @@
+{
+ "address": "WDU19971060674",
+ "announcementDate": "1997-06-26",
+ "changeDate": "2024-03-15T11:35:14",
+ "displayAddress": "Dz.U. 1997 nr 106 poz. 674",
+ "pos": 674,
+ "promulgation": "1997-09-11",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 czerwca 1997 r. o Międzynarodowym Instytucie Biologii Molekularnej i Komórkowej w Warszawie.",
+ "type": "Ustawa",
+ "volume": 106,
+ "year": 1997,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1997-09-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "instytuty naukowo-badawcze",
+  "organizacja i zakres działania",
+  "siedziba"
+ ],
+ "keywordsNames": [
+  "Międzynarodowy Instytut Biologii Molekularnej i Komórkowej"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2019/2227",
+    "date": "2019-11-30"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2020/982"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1996/521"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19970674.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19970674.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19970674L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19970674Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1997-09-26",
+ "ELI": "DU/1997/674"
+}

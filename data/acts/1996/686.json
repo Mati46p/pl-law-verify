@@ -1,0 +1,69 @@
+{
+ "address": "WDU19961470686",
+ "announcementDate": "1996-11-21",
+ "changeDate": "2024-03-15T11:33:10",
+ "displayAddress": "Dz.U. 1996 nr 147 poz. 686",
+ "pos": 686,
+ "promulgation": "1996-12-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 listopada 1996 r. o zmianie ustawy o zakładowym funduszu świadczeń socjalnych oraz o zmianie niektórych ustaw.",
+ "type": "Ustawa",
+ "volume": 147,
+ "year": 1996,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1997-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "socjalna działalność",
+  "zakładowy fundusz świadczeń socjalnych",
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1994/163",
+    "date": "1997-01-01"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "1997-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "1997-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19960686.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19960686.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19960686L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1997-01-01",
+ "ELI": "DU/1996/686"
+}
