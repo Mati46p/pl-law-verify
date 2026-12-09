@@ -1,0 +1,610 @@
+[
+ {
+  "przepis": "art. 535 § 1",
+  "cytat": "Przez umowę sprzedaży sprzedawca zobowiązuje się przenieść na kupującego własność rzeczy i wydać mu rzecz, a kupujący zobowiązuje się rzecz odebrać i zapłacić sprzedawcy cenę."
+ },
+ {
+  "przepis": "art. 536 § 1",
+  "cytat": "Cenę można określić przez wskazanie podstaw do jej ustalenia."
+ },
+ {
+  "przepis": "art. 536 § 2",
+  "cytat": "Jeżeli z okoliczności wynika, że strony miały na względzie cenę przyjętą w stosunkach danego rodzaju, poczytuje się w razie wątpliwości, że chodziło o cenę w miejscu i czasie, w którym rzecz ma być kupującemu wydana."
+ },
+ {
+  "przepis": "art. 537 § 1",
+  "cytat": "Jeżeli w miejscu i czasie zawarcia umowy sprzedaży obowiązuje zarządzenie, według którego za rzeczy danego rodzaju lub gatunku może być zapłacona jedynie cena ściśle określona (cena sztywna), cena ta wiąże strony bez względu na to, jaką cenę w umowie ustaliły."
+ },
+ {
+  "przepis": "art. 537 § 2",
+  "cytat": "Sprzedawca, który otrzymał cenę wyższą od ceny sztywnej, obowiązany jest zwrócić kupującemu pobraną różnicę."
+ },
+ {
+  "przepis": "art. 537 § 3",
+  "cytat": "Kupujący, który według umowy miał zapłacić cenę niższą od ceny sztywnej, a rzecz zużył lub odprzedał po cenie obliczonej na podstawie ceny umówionej, obowiązany jest zapłacić cenę sztywną tylko wtedy, gdy przed zużyciem lub odprzedaniem rzeczy znał cenę sztywną lub mógł ją znać przy zachowaniu należytej staranności. Kupujący, który rzeczy nie zużył ani nie odprzedał, może od umowy odstąpić."
+ },
+ {
+  "przepis": "art. 538",
+  "cytat": "Jeżeli w miejscu i czasie zawarcia umowy sprzedaży obowiązuje zarządzenie, według którego za rzeczy danego rodzaju lub gatunku nie może być zapłacona cena wyższa od ceny określonej (cena maksymalna), kupujący nie jest obowiązany do zapłaty ceny wyższej, a sprzedawca, który otrzymał cenę wyższą, obowiązany jest zwrócić kupującemu pobraną różnicę."
+ },
+ {
+  "przepis": "art. 539",
+  "cytat": "Jeżeli w miejscu i czasie zawarcia umowy sprzedaży obowiązuje zarządzenie, według którego za rzeczy danego rodzaju lub gatunku nie może być zapłacona cena niższa od ceny określonej (cena minimalna), sprzedawcy, który otrzymał cenę niższą, przysługuje roszczenie o dopłatę różnicy."
+ },
+ {
+  "przepis": "art. 540 § 1",
+  "cytat": "Jeżeli właściwy organ państwowy ustalił, w jaki sposób sprzedawca ma obliczyć cenę za rzeczy danego rodzaju lub gatunku (cena wynikowa), stosuje się, zależnie od właściwości takiej ceny, bądź przepisy o cenie sztywnej, bądź przepisy o cenie maksymalnej."
+ },
+ {
+  "przepis": "art. 540 § 2",
+  "cytat": "W razie sporu co do prawidłowości obliczenia ceny wynikowej cenę tę ustali sąd."
+ },
+ {
+  "przepis": "art. 541",
+  "cytat": "Wynikające z przepisów o cenie sztywnej, maksymalnej, minimalnej lub wynikowej roszczenie sprzedawcy o dopłatę różnicy ceny, jak również roszczenie kupującego o zwrot tej różnicy przedawnia się z upływem roku od dnia zapłaty."
+ },
+ {
+  "przepis": "art. 543",
+  "cytat": "Wystawienie rzeczy w miejscu sprzedaży na widok publiczny z oznaczeniem ceny uważa się za ofertę sprzedaży."
+ },
+ {
+  "przepis": "art. 543^1 § 1",
+  "cytat": "Jeżeli kupującym jest konsument, sprzedawca obowiązany jest niezwłocznie wydać rzecz kupującemu, nie później niż trzydzieści dni od dnia zawarcia umowy, chyba że umowa stanowi inaczej."
+ },
+ {
+  "przepis": "art. 543^1 § 2",
+  "cytat": "W razie opóźnienia sprzedawcy kupujący może wyznaczyć dodatkowy termin do wydania rzeczy, a po jego bezskutecznym upływie może od umowy odstąpić. Przepisy art. 492, art. 492^1 i art. 494 stosuje się."
+ },
+ {
+  "przepis": "art. 544 § 1",
+  "cytat": "Jeżeli rzecz sprzedana ma być przesłana przez sprzedawcę do miejsca, które nie jest miejscem spełnienia świadczenia, poczytuje się w razie wątpliwości, że wydanie zostało dokonane z chwilą, gdy w celu dostarczenia rzeczy na miejsce przeznaczenia sprzedawca powierzył ją przewoźnikowi trudniącemu się przewozem rzeczy tego rodzaju."
+ },
+ {
+  "przepis": "art. 544 § 2",
+  "cytat": "Jednakże kupujący obowiązany jest zapłacić cenę dopiero po nadejściu rzeczy na miejsce przeznaczenia i po umożliwieniu mu zbadania rzeczy."
+ },
+ {
+  "przepis": "art. 545 § 1",
+  "cytat": "Sposób wydania i odebrania rzeczy sprzedanej powinien zapewnić jej całość i nienaruszalność; w szczególności sposób opakowania i przewozu powinien odpowiadać właściwościom rzeczy."
+ },
+ {
+  "przepis": "art. 545 § 2",
+  "cytat": "W razie przesłania rzeczy sprzedanej na miejsce przeznaczenia za pośrednictwem przewoźnika, kupujący obowiązany jest zbadać przesyłkę w czasie i w sposób przyjęty przy przesyłkach tego rodzaju; jeżeli stwierdził, że w czasie przewozu nastąpił ubytek lub uszkodzenie rzeczy, obowiązany jest dokonać wszelkich czynności niezbędnych do ustalenia odpowiedzialności przewoźnika."
+ },
+ {
+  "przepis": "art. 546 § 1",
+  "cytat": "Sprzedawca obowiązany jest przed zawarciem umowy udzielić kupującemu potrzebnych wyjaśnień o stosunkach prawnych i faktycznych dotyczących rzeczy."
+ },
+ {
+  "przepis": "art. 546 § 2",
+  "cytat": "Sprzedawca obowiązany jest wydać posiadane przez siebie dokumenty, które dotyczą rzeczy. Jeżeli treść takiego dokumentu dotyczy także innych rzeczy, sprzedawca obowiązany jest wydać uwierzytelniony wyciąg z dokumentu. Ponadto, jeżeli jest to potrzebne do należytego korzystania z rzeczy zgodnie z jej przeznaczeniem, sprzedawca obowiązany jest załączyć instrukcję i udzielić wyjaśnień dotyczących sposobu korzystania z rzeczy."
+ },
+ {
+  "przepis": "art. 546^1 § 1",
+  "cytat": "Jeżeli kupującym jest konsument, sprzedawca jest obowiązany udzielić mu przed zawarciem umowy jasnych, zrozumiałych i niewprowadzających w błąd informacji w języku polskim, wystarczających do prawidłowego i pełnego korzystania z rzeczy sprzedanej. W szczególności należy podać: rodzaj rzeczy, określenie jej producenta lub importera, znak bezpieczeństwa i znak zgodności wymagane przez odrębne przepisy, informacje o dopuszczeniu do obrotu w Rzeczypospolitej Polskiej oraz, stosownie do rodzaju rzeczy, określenie jego energochłonności, a także inne dane wskazane w odrębnych przepisach."
+ },
+ {
+  "przepis": "art. 546^1 § 2",
+  "cytat": "Jeżeli rzecz jest sprzedawana w opakowaniu jednostkowym lub w zestawie, informacje, o których mowa w § 1, powinny znajdować się na rzeczy sprzedanej lub być z nią trwale połączone. W pozostałych przypadkach sprzedawca jest obowiązany umieścić w miejscu sprzedaży informację, która może być ograniczona do rodzaju rzeczy, jej głównej cechy użytkowej oraz wskazania producenta lub importera rzeczy."
+ },
+ {
+  "przepis": "art. 546^1 § 3",
+  "cytat": "Sprzedawca jest obowiązany zapewnić w miejscu sprzedaży odpowiednie warunki techniczno-organizacyjne umożliwiające dokonanie wyboru rzeczy sprzedanej i sprawdzenie jej jakości, kompletności oraz funkcjonowania głównych mechanizmów i podstawowych podzespołów."
+ },
+ {
+  "przepis": "art. 546^1 § 4",
+  "cytat": "Na żądanie kupującego sprzedawca jest obowiązany wyjaśnić znaczenie poszczególnych postanowień umowy."
+ },
+ {
+  "przepis": "art. 546^1 § 5",
+  "cytat": "Sprzedawca jest obowiązany wydać kupującemu wraz z rzeczą sprzedaną wszystkie elementy jej wyposażenia oraz sporządzone w języku polskim instrukcje obsługi, konserwacji i inne dokumenty wymagane przez odrębne przepisy."
+ },
+ {
+  "przepis": "art. 547 § 1",
+  "cytat": "Jeżeli ani z umowy, ani z zarządzeń określających cenę nie wynika, kogo obciążają koszty wydania i odebrania rzeczy, sprzedawca ponosi koszty wydania, w szczególności koszty zmierzenia lub zważenia, opakowania, ubezpieczenia za czas przewozu i koszty przesłania rzeczy, a koszty odebrania ponosi kupujący."
+ },
+ {
+  "przepis": "art. 547 § 2",
+  "cytat": "Jeżeli rzecz ma być przesłana do miejsca, które nie jest miejscem spełnienia świadczenia, koszty ubezpieczenia i przesłania ponosi kupujący."
+ },
+ {
+  "przepis": "art. 547 § 3",
+  "cytat": "Koszty niewymienione w paragrafach poprzedzających ponoszą obie strony po połowie."
+ },
+ {
+  "przepis": "art. 548 § 1",
+  "cytat": "Z chwilą wydania rzeczy sprzedanej przechodzą na kupującego korzyści i ciężary związane z rzeczą oraz niebezpieczeństwo przypadkowej utraty lub uszkodzenia rzeczy."
+ },
+ {
+  "przepis": "art. 548 § 2",
+  "cytat": "Jeżeli strony zastrzegły inną chwilę przejścia korzyści i ciężarów, poczytuje się w razie wątpliwości, że niebezpieczeństwo przypadkowej utraty lub uszkodzenia rzeczy przechodzi na kupującego z tą samą chwilą."
+ },
+ {
+  "przepis": "art. 548 § 3",
+  "cytat": "Jeżeli rzecz sprzedana ma zostać przesłana przez sprzedawcę kupującemu będącemu konsumentem, niebezpieczeństwo przypadkowej utraty lub uszkodzenia rzeczy przechodzi na kupującego z chwilą jej wydania kupującemu. Za wydanie rzeczy uważa się jej powierzenie przez sprzedawcę przewoźnikowi, jeżeli sprzedawca nie miał wpływu na wybór przewoźnika przez kupującego. Postanowienia mniej korzystne dla kupującego są nieważne."
+ },
+ {
+  "przepis": "art. 549",
+  "cytat": "Jeżeli kupujący zastrzegł sobie oznaczenie kształtu, wymiaru lub innych właściwości rzeczy albo terminu i miejsca wydania, a dopuszcza się zwłoki z dokonaniem oznaczenia, sprzedawca może:"
+ },
+ {
+  "przepis": "art. 549 pkt 1",
+  "cytat": "wykonać uprawnienia, które przysługują wierzycielowi w razie zwłoki dłużnika ze spełnieniem świadczenia wzajemnego, albo"
+ },
+ {
+  "przepis": "art. 549 pkt 2",
+  "cytat": "dokonać sam oznaczenia i podać je do wiadomości kupującego wyznaczając mu odpowiedni termin do odmiennego oznaczenia; po bezskutecznym upływie wyznaczonego terminu oznaczenie dokonane przez sprzedawcę staje się dla kupującego wiążące."
+ },
+ {
+  "przepis": "art. 550",
+  "cytat": "Jeżeli w umowie sprzedaży zastrzeżona została na rzecz kupującego wyłączność bądź w ten sposób, że sprzedawca nie będzie dostarczał rzeczy określonego rodzaju innym osobom, bądź też w ten sposób, że kupujący będzie jedynym odprzedawcą zakupionych rzeczy na oznaczonym obszarze, sprzedawca nie może w zakresie, w którym wyłączność została zastrzeżona, ani bezpośrednio, ani pośrednio zawierać umów sprzedaży, które mogłyby naruszyć wyłączność przysługującą kupującemu."
+ },
+ {
+  "przepis": "art. 551 § 1",
+  "cytat": "Jeżeli kupujący dopuścił się zwłoki z odebraniem rzeczy sprzedanej, sprzedawca może oddać rzecz na przechowanie na koszt i niebezpieczeństwo kupującego."
+ },
+ {
+  "przepis": "art. 551 § 2",
+  "cytat": "Sprzedawca może również sprzedać rzecz na rachunek kupującego, powinien jednak uprzednio wyznaczyć kupującemu dodatkowy termin do odebrania, chyba że wyznaczenie terminu nie jest możliwe albo że rzecz jest narażona na zepsucie, albo że z innych względów groziłaby szkoda. O dokonaniu sprzedaży sprzedawca obowiązany jest niezwłocznie zawiadomić kupującego."
+ },
+ {
+  "przepis": "art. 552",
+  "cytat": "Jeżeli kupujący dopuścił się zwłoki z zapłatą ceny za dostarczoną część rzeczy sprzedanych albo jeżeli ze względu na jego stan majątkowy jest wątpliwe, czy zapłata ceny za część rzeczy, które mają być dostarczone później, nastąpi w terminie, sprzedawca może powstrzymać się z dostarczeniem dalszych części rzeczy sprzedanych wyznaczając kupującemu odpowiedni termin do zabezpieczenia zapłaty, a po bezskutecznym upływie wyznaczonego terminu może od umowy odstąpić."
+ },
+ {
+  "przepis": "art. 554",
+  "cytat": "Roszczenia z tytułu sprzedaży dokonanej w zakresie działalności przedsiębiorstwa sprzedawcy, roszczenia rzemieślników z takiego tytułu oraz roszczenia prowadzących gospodarstwa rolne z tytułu sprzedaży płodów rolnych i leśnych przedawniają się z upływem lat dwóch."
+ },
+ {
+  "przepis": "art. 555",
+  "cytat": "Przepisy o sprzedaży rzeczy stosuje się odpowiednio do sprzedaży energii, praw oraz wody."
+ },
+ {
+  "przepis": "art. 556",
+  "cytat": "Sprzedawca jest odpowiedzialny względem kupującego, jeżeli rzecz sprzedana ma wadę (rękojmia)."
+ },
+ {
+  "przepis": "art. 556^1 § 1",
+  "cytat": "Wada polega na niezgodności rzeczy sprzedanej z umową. W szczególności rzecz sprzedana jest niezgodna z umową, jeżeli:"
+ },
+ {
+  "przepis": "art. 556^1 § 1 pkt 1",
+  "cytat": "nie ma właściwości, które rzecz tego rodzaju powinna mieć ze względu na cel w umowie oznaczony albo wynikający z okoliczności lub przeznaczenia;"
+ },
+ {
+  "przepis": "art. 556^1 § 1 pkt 2",
+  "cytat": "nie ma właściwości, o których istnieniu sprzedawca zapewnił kupującego, w tym przedstawiając próbkę lub wzór;"
+ },
+ {
+  "przepis": "art. 556^1 § 1 pkt 3",
+  "cytat": "nie nadaje się do celu, o którym kupujący poinformował sprzedawcę przy zawarciu umowy, a sprzedawca nie zgłosił zastrzeżenia co do takiego jej przeznaczenia;"
+ },
+ {
+  "przepis": "art. 556^1 § 1 pkt 4",
+  "cytat": "została kupującemu wydana w stanie niezupełnym."
+ },
+ {
+  "przepis": "art. 556^1 § 2",
+  "cytat": "Jeżeli kupującym jest konsument, na równi z zapewnieniem sprzedawcy traktuje się publiczne zapewnienia producenta lub jego przedstawiciela, osoby, która wprowadza rzecz do obrotu w zakresie swojej działalności gospodarczej, oraz osoby, która przez umieszczenie na rzeczy sprzedanej swojej nazwy, znaku towarowego lub innego oznaczenia odróżniającego przedstawia się jako producent."
+ },
+ {
+  "przepis": "art. 556^1 § 3",
+  "cytat": "Rzecz sprzedana ma wadę także w razie nieprawidłowego jej zamontowania i uruchomienia, jeżeli czynności te zostały wykonane przez sprzedawcę lub osobę trzecią, za którą sprzedawca ponosi odpowiedzialność, albo przez kupującego, który postąpił według instrukcji otrzymanej od sprzedawcy."
+ },
+ {
+  "przepis": "art. 556^2",
+  "cytat": "Jeżeli kupującym jest konsument, a wada została stwierdzona przed upływem roku od dnia wydania rzeczy sprzedanej, domniemywa się, że wada lub jej przyczyna istniała w chwili przejścia niebezpieczeństwa na kupującego."
+ },
+ {
+  "przepis": "art. 556^3",
+  "cytat": "Rzecz dotknięta jest wadą prawną, jeżeli stanowi własność osoby trzeciej, jest obciążona prawem osoby trzeciej albo ograniczenie w korzystaniu lub rozporządzaniu rzeczą wynika z decyzji lub orzeczenia właściwego organu. W przypadku sprzedaży prawa wada prawna może również polegać na nieistnieniu prawa. Pozostałe wady stanowią wady fizyczne."
+ },
+ {
+  "przepis": "art. 556^4",
+  "cytat": "Zawarte w niniejszym dziale przepisy dotyczące konsumenta, z wyjątkiem art. 558 § 1 zdanie drugie, stosuje się do osoby fizycznej zawierającej umowę bezpośrednio związaną z jej działalnością gospodarczą, gdy z treści tej umowy wynika, że nie posiada ona dla tej osoby charakteru zawodowego, wynikającego w szczególności z przedmiotu wykonywanej przez nią działalności gospodarczej, udostępnionego na podstawie przepisów o Centralnej Ewidencji i Informacji o Działalności Gospodarczej."
+ },
+ {
+  "przepis": "art. 556^5",
+  "cytat": "Przepisów art. 563 oraz art. 567 § 2 dotyczących kupującego nie stosuje się do osoby fizycznej zawierającej umowę bezpośrednio związaną z jej działalnością gospodarczą, gdy z treści tej umowy wynika, że nie posiada ona dla tej osoby charakteru zawodowego, wynikającego w szczególności z przedmiotu wykonywanej przez nią działalności gospodarczej, udostępnionego na podstawie przepisów o Centralnej Ewidencji i Informacji o Działalności Gospodarczej."
+ },
+ {
+  "przepis": "art. 557 § 1",
+  "cytat": "Sprzedawca jest zwolniony od odpowiedzialności z tytułu rękojmi, jeżeli kupujący wiedział o wadzie w chwili zawarcia umowy."
+ },
+ {
+  "przepis": "art. 557 § 2",
+  "cytat": "Gdy przedmiotem sprzedaży są rzeczy oznaczone tylko co do gatunku albo rzeczy mające powstać w przyszłości, sprzedawca jest zwolniony od odpowiedzialności z tytułu rękojmi, jeżeli kupujący wiedział o wadzie w chwili wydania rzeczy."
+ },
+ {
+  "przepis": "art. 557 § 3",
+  "cytat": "Sprzedawca nie jest odpowiedzialny względem kupującego będącego konsumentem za to, że rzecz sprzedana nie ma właściwości wynikających z publicznych zapewnień, o których mowa w art. 556^1 § 2, jeżeli zapewnień tych nie znał ani, oceniając rozsądnie, nie mógł znać albo nie mogły one mieć wpływu na decyzję kupującego o zawarciu umowy sprzedaży, albo gdy ich treść została sprostowana przed zawarciem umowy sprzedaży."
+ },
+ {
+  "przepis": "art. 558 § 1",
+  "cytat": "Strony mogą odpowiedzialność z tytułu rękojmi rozszerzyć, ograniczyć lub wyłączyć. Jeżeli kupującym jest konsument, ograniczenie lub wyłączenie odpowiedzialności z tytułu rękojmi jest dopuszczalne tylko w przypadkach określonych w przepisach szczególnych."
+ },
+ {
+  "przepis": "art. 558 § 2",
+  "cytat": "Wyłączenie lub ograniczenie odpowiedzialności z tytułu rękojmi jest bezskuteczne, jeżeli sprzedawca zataił podstępnie wadę przed kupującym."
+ },
+ {
+  "przepis": "art. 559",
+  "cytat": "Sprzedawca jest odpowiedzialny z tytułu rękojmi za wady fizyczne, które istniały w chwili przejścia niebezpieczeństwa na kupującego lub wynikły z przyczyny tkwiącej w rzeczy sprzedanej w tej samej chwili."
+ },
+ {
+  "przepis": "art. 560 § 1",
+  "cytat": "Jeżeli rzecz sprzedana ma wadę, kupujący może złożyć oświadczenie o obniżeniu ceny albo odstąpieniu od umowy, chyba że sprzedawca niezwłocznie i bez nadmiernych niedogodności dla kupującego wymieni rzecz wadliwą na wolną od wad albo wadę usunie. Ograniczenie to nie ma zastosowania, jeżeli rzecz była już wymieniona lub naprawiana przez sprzedawcę albo sprzedawca nie uczynił zadość obowiązkowi wymiany rzeczy na wolną od wad lub usunięcia wady."
+ },
+ {
+  "przepis": "art. 560 § 3",
+  "cytat": "Obniżona cena powinna pozostawać w takiej proporcji do ceny wynikającej z umowy, w jakiej wartość rzeczy z wadą pozostaje do wartości rzeczy bez wady."
+ },
+ {
+  "przepis": "art. 560 § 4",
+  "cytat": "Kupujący nie może odstąpić od umowy, jeżeli wada jest nieistotna."
+ },
+ {
+  "przepis": "art. 561 § 1",
+  "cytat": "Jeżeli rzecz sprzedana ma wadę, kupujący może żądać wymiany rzeczy na wolną od wad albo usunięcia wady."
+ },
+ {
+  "przepis": "art. 561 § 2",
+  "cytat": "Sprzedawca jest obowiązany wymienić rzecz wadliwą na wolną od wad lub usunąć wadę w rozsądnym czasie bez nadmiernych niedogodności dla kupującego."
+ },
+ {
+  "przepis": "art. 561 § 3",
+  "cytat": "Sprzedawca może odmówić zadośćuczynienia żądaniu kupującego, jeżeli doprowadzenie do zgodności z umową rzeczy wadliwej w sposób wybrany przez kupującego jest niemożliwe albo w porównaniu z drugim możliwym sposobem doprowadzenia do zgodności z umową wymagałoby nadmiernych kosztów. Jeżeli kupującym jest przedsiębiorca, sprzedawca może odmówić wymiany rzeczy na wolną od wad lub usunięcia wady także wtedy, gdy koszty zadośćuczynienia temu obowiązkowi przewyższają cenę rzeczy sprzedanej."
+ },
+ {
+  "przepis": "art. 561^1 § 1",
+  "cytat": "Jeżeli rzecz wadliwa została zamontowana, kupujący może żądać od sprzedawcy demontażu i ponownego zamontowania po dokonaniu wymiany na wolną od wad lub usunięciu wady. W razie niewykonania tego obowiązku przez sprzedawcę kupujący jest upoważniony do dokonania tych czynności na koszt i niebezpieczeństwo sprzedawcy."
+ },
+ {
+  "przepis": "art. 561^1 § 2",
+  "cytat": "Sprzedawca może odmówić demontażu i ponownego zamontowania, jeżeli koszt tych czynności przewyższa cenę rzeczy sprzedanej."
+ },
+ {
+  "przepis": "art. 561^2 § 1",
+  "cytat": "Kupujący, który wykonuje uprawnienia z tytułu rękojmi, jest obowiązany na koszt sprzedawcy dostarczyć rzecz wadliwą do miejsca oznaczonego w umowie sprzedaży, a gdy takiego miejsca nie określono w umowie - do miejsca, w którym rzecz została wydana kupującemu."
+ },
+ {
+  "przepis": "art. 561^2 § 2",
+  "cytat": "Jeżeli ze względu na rodzaj rzeczy lub sposób jej zamontowania dostarczenie rzeczy przez kupującego byłoby nadmiernie utrudnione, kupujący obowiązany jest udostępnić rzecz sprzedawcy w miejscu, w którym rzecz się znajduje."
+ },
+ {
+  "przepis": "art. 561^2 § 3",
+  "cytat": "Przepisy § 1 i 2 stosuje się do zwrotu rzeczy w razie odstąpienia od umowy i wymiany rzeczy na wolną od wad."
+ },
+ {
+  "przepis": "art. 561^3",
+  "cytat": "Z zastrzeżeniem art. 561^1 § 2 koszty wymiany lub naprawy ponosi sprzedawca. W szczególności obejmuje to koszty demontażu i dostarczenia rzeczy, robocizny, materiałów oraz ponownego zamontowania i uruchomienia."
+ },
+ {
+  "przepis": "art. 561^4",
+  "cytat": "Sprzedawca obowiązany jest przyjąć od kupującego rzecz wadliwą w razie wymiany rzeczy na wolną od wad lub odstąpienia od umowy."
+ },
+ {
+  "przepis": "art. 561^5",
+  "cytat": "Jeżeli kupujący będący konsumentem zażądał wymiany rzeczy lub usunięcia wady albo złożył oświadczenie o obniżeniu ceny, określając kwotę, o którą cena ma być obniżona, a sprzedawca nie ustosunkował się do tego żądania w terminie czternastu dni, uważa się, że żądanie to uznał za uzasadnione."
+ },
+ {
+  "przepis": "art. 562 § 1",
+  "cytat": "Jeżeli w umowie sprzedaży zastrzeżono, że dostarczenie rzeczy sprzedanych ma nastąpić częściami, a sprzedawca mimo żądania kupującego nie dostarczył zamiast rzeczy wadliwych takiej samej ilości rzeczy wolnych od wad, kupujący może od umowy odstąpić także co do części rzeczy, które mają być dostarczone później."
+ },
+ {
+  "przepis": "art. 563 § 1",
+  "cytat": "Przy sprzedaży między przedsiębiorcami kupujący traci uprawnienia z tytułu rękojmi, jeżeli nie zbadał rzeczy w czasie i w sposób przyjęty przy rzeczach tego rodzaju i nie zawiadomił niezwłocznie sprzedawcy o wadzie, a w przypadku gdy wada wyszła na jaw dopiero później - jeżeli nie zawiadomił sprzedawcy niezwłocznie po jej stwierdzeniu."
+ },
+ {
+  "przepis": "art. 563 § 2",
+  "cytat": "Do zachowania powyższego terminu wystarczy wysłanie przed jego upływem zawiadomienia o wadzie."
+ },
+ {
+  "przepis": "art. 564",
+  "cytat": "W przypadkach przewidzianych w art. 563 utrata uprawnień z tytułu rękojmi za wady fizyczne rzeczy nie następuje mimo niezachowania terminów do zbadania rzeczy przez kupującego lub do zawiadomienia sprzedawcy o wadzie, jeżeli sprzedawca wiedział o wadzie albo zapewnił kupującego, że wady nie istnieją."
+ },
+ {
+  "przepis": "art. 565",
+  "cytat": "Jeżeli spośród rzeczy sprzedanych tylko niektóre są wadliwe i dają się odłączyć od rzeczy wolnych od wad, bez szkody dla stron obu, uprawnienie kupującego do odstąpienia od umowy ogranicza się do rzeczy wadliwych."
+ },
+ {
+  "przepis": "art. 566 § 1",
+  "cytat": "Jeżeli z powodu wady fizycznej rzeczy sprzedanej kupujący złożył oświadczenie o odstąpieniu od umowy albo obniżeniu ceny, może on żądać naprawienia szkody, którą poniósł przez to, że zawarł umowę, nie wiedząc o istnieniu wady, choćby szkoda była następstwem okoliczności, za które sprzedawca nie ponosi odpowiedzialności, a w szczególności może żądać zwrotu kosztów zawarcia umowy, kosztów odebrania, przewozu, przechowania i ubezpieczenia rzeczy oraz zwrotu dokonanych nakładów w takim zakresie, w jakim nie odniósł korzyści z tych nakładów. Nie uchybia to przepisom o obowiązku naprawienia szkody na zasadach ogólnych."
+ },
+ {
+  "przepis": "art. 566 § 2",
+  "cytat": "Przepis § 1 stosuje się odpowiednio w razie dostarczenia rzeczy wolnej od wad zamiast rzeczy wadliwej albo usunięcia wady przez sprzedawcę."
+ },
+ {
+  "przepis": "art. 567 § 1",
+  "cytat": "Jeżeli sprzedawca dopuszcza się zwłoki z odebraniem rzeczy, kupujący może odesłać rzecz na koszt i niebezpieczeństwo sprzedawcy."
+ },
+ {
+  "przepis": "art. 567 § 2",
+  "cytat": "W przypadku sprzedaży między przedsiębiorcami kupujący jest uprawniony, a gdy interes sprzedawcy tego wymaga - obowiązany sprzedać rzecz z zachowaniem należytej staranności, jeżeli istnieje niebezpieczeństwo pogorszenia rzeczy. O zamiarze sprzedaży kupujący powinien w miarę możliwości zawiadomić sprzedawcę, w każdym zaś razie powinien wysłać mu zawiadomienie niezwłocznie po dokonaniu sprzedaży. Kupujący może również odesłać rzecz sprzedawcy na jego koszt i niebezpieczeństwo."
+ },
+ {
+  "przepis": "art. 568 § 1",
+  "cytat": "Sprzedawca odpowiada z tytułu rękojmi, jeżeli wada fizyczna zostanie stwierdzona przed upływem dwóch lat, a gdy chodzi o wady nieruchomości - przed upływem pięciu lat od dnia wydania rzeczy kupującemu."
+ },
+ {
+  "przepis": "art. 568 § 2",
+  "cytat": "Roszczenie o usunięcie wady lub wymianę rzeczy sprzedanej na wolną od wad przedawnia się z upływem roku, licząc od dnia stwierdzenia wady. Jeżeli kupującym jest konsument, bieg terminu przedawnienia nie może zakończyć się przed upływem terminów określonych w § 1 zdanie pierwsze."
+ },
+ {
+  "przepis": "art. 568 § 3",
+  "cytat": "W terminach określonych w § 2 kupujący może złożyć oświadczenie o odstąpieniu od umowy albo obniżeniu ceny z powodu wady rzeczy sprzedanej. Jeżeli kupujący żądał wymiany rzeczy na wolną od wad lub usunięcia wady, bieg terminu do złożenia oświadczenia o odstąpieniu od umowy albo obniżeniu ceny rozpoczyna się z chwilą bezskutecznego upływu terminu do wymiany rzeczy lub usunięcia wady."
+ },
+ {
+  "przepis": "art. 568 § 4",
+  "cytat": "W razie dochodzenia przed sądem albo sądem polubownym jednego z uprawnień z tytułu rękojmi termin do wykonania innych uprawnień, przysługujących kupującemu z tego tytułu, ulega zawieszeniu do czasu prawomocnego zakończenia postępowania."
+ },
+ {
+  "przepis": "art. 568 § 5",
+  "cytat": "Przepis § 4 stosuje się odpowiednio do postępowania mediacyjnego, przy czym termin do wykonania innych uprawnień z tytułu rękojmi, przysługujących kupującemu, zaczyna biec od dnia odmowy przez sąd zatwierdzenia ugody zawartej przed mediatorem lub bezskutecznego zakończenia mediacji."
+ },
+ {
+  "przepis": "art. 568 § 6",
+  "cytat": "Upływ terminu do stwierdzenia wady nie wyłącza wykonania uprawnień z tytułu rękojmi, jeżeli sprzedawca wadę podstępnie zataił."
+ },
+ {
+  "przepis": "art. 568^1",
+  "cytat": "Jeżeli określony przez sprzedawcę lub producenta termin przydatności rzeczy do użycia kończy się po upływie dwóch lat od dnia wydania rzeczy kupującemu, sprzedawca odpowiada z tytułu rękojmi za wady fizyczne tej rzeczy stwierdzone przed upływem tego terminu. Przepis art. 568 § 6 stosuje się."
+ },
+ {
+  "przepis": "art. 573",
+  "cytat": "Kupujący, przeciwko któremu osoba trzecia dochodzi roszczeń dotyczących rzeczy sprzedanej, obowiązany jest niezwłocznie zawiadomić o tym sprzedawcę i wezwać go do wzięcia udziału w sprawie. Jeżeli tego zaniechał, a osoba trzecia uzyskała orzeczenie dla siebie korzystne, sprzedawca zostaje zwolniony od odpowiedzialności z tytułu rękojmi za wadę prawną o tyle, o ile jego udział w postępowaniu był potrzebny do wykazania, że roszczenia osoby trzeciej były całkowicie lub częściowo bezzasadne."
+ },
+ {
+  "przepis": "art. 574 § 1",
+  "cytat": "Jeżeli z powodu wady prawnej rzeczy sprzedanej kupujący złożył oświadczenie o odstąpieniu od umowy albo obniżeniu ceny, może on żądać naprawienia szkody, którą poniósł przez to, że zawarł umowę, nie wiedząc o istnieniu wady, choćby szkoda była następstwem okoliczności, za które sprzedawca nie ponosi odpowiedzialności, a w szczególności może żądać zwrotu kosztów zawarcia umowy, kosztów odebrania, przewozu, przechowania i ubezpieczenia rzeczy, zwrotu dokonanych nakładów w takim zakresie, w jakim nie odniósł z nich korzyści, a nie otrzymał ich zwrotu od osoby trzeciej, oraz zwrotu kosztów procesu. Nie uchybia to przepisom o obowiązku naprawienia szkody na zasadach ogólnych."
+ },
+ {
+  "przepis": "art. 574 § 2",
+  "cytat": "Przepis § 1 stosuje się odpowiednio w razie dostarczenia rzeczy wolnej od wad zamiast rzeczy wadliwej."
+ },
+ {
+  "przepis": "art. 575",
+  "cytat": "Jeżeli z powodu wady prawnej rzeczy sprzedanej kupujący jest zmuszony wydać rzecz osobie trzeciej, umowne wyłączenie odpowiedzialności z tytułu rękojmi nie zwalnia sprzedawcy od obowiązku zwrotu otrzymanej ceny, chyba że kupujący wiedział, iż prawa sprzedawcy były sporne, albo że nabył rzecz na własne niebezpieczeństwo."
+ },
+ {
+  "przepis": "art. 575^1",
+  "cytat": "Jeżeli kupujący uniknął utraty w całości lub w części nabytej rzeczy, albo skutków jej obciążenia na korzyść osoby trzeciej przez zapłatę sumy pieniężnej lub spełnienie innego świadczenia, sprzedawca może zwolnić się od odpowiedzialności z tytułu rękojmi, zwracając kupującemu zapłaconą sumę lub wartość spełnionego świadczenia wraz z odsetkami i kosztami."
+ },
+ {
+  "przepis": "art. 576",
+  "cytat": "Do wykonywania uprawnień z tytułu rękojmi za wady prawne rzeczy sprzedanej stosuje się przepisy art. 568 § 2-5, z tym że bieg terminu, o którym mowa w art. 568 § 2, rozpoczyna się od dnia, w którym kupujący dowiedział się o istnieniu wady, a jeżeli kupujący dowiedział się o istnieniu wady dopiero na skutek powództwa osoby trzeciej - od dnia, w którym orzeczenie wydane w sporze z osobą trzecią stało się prawomocne."
+ },
+ {
+  "przepis": "art. 577 § 1",
+  "cytat": "Udzielenie gwarancji następuje przez złożenie oświadczenia gwarancyjnego, które określa obowiązki gwaranta i uprawnienia kupującego w przypadku, gdy rzecz sprzedana nie ma właściwości określonych w tym oświadczeniu. Oświadczenie gwarancyjne może zostać złożone w reklamie."
+ },
+ {
+  "przepis": "art. 577 § 2",
+  "cytat": "Obowiązki gwaranta mogą w szczególności polegać na zwrocie zapłaconej ceny, wymianie rzeczy bądź jej naprawie oraz zapewnieniu innych usług."
+ },
+ {
+  "przepis": "art. 577 § 3",
+  "cytat": "Jeżeli została udzielona gwarancja co do jakości rzeczy sprzedanej, poczytuje się w razie wątpliwości, że gwarant jest obowiązany do usunięcia wady fizycznej rzeczy lub do dostarczenia rzeczy wolnej od wad, o ile wady te ujawnią się w ciągu terminu określonego w oświadczeniu gwarancyjnym."
+ },
+ {
+  "przepis": "art. 577 § 4",
+  "cytat": "Jeżeli nie zastrzeżono innego terminu, termin gwarancji wynosi dwa lata licząc od dnia, kiedy rzecz została kupującemu wydana."
+ },
+ {
+  "przepis": "art. 577^1 § 1",
+  "cytat": "Gwarant formułuje oświadczenie gwarancyjne w sposób jasny i zrozumiały, a gdy rodzaj informacji na to pozwala - w powszechnie zrozumiałej formie graficznej. Jeżeli rzecz jest wprowadzana do obrotu w Rzeczypospolitej Polskiej, oświadczenie gwarancyjne sporządza się w języku polskim. Wymagania używania języka polskiego nie stosuje się do nazw własnych, znaków towarowych, nazw handlowych, oznaczeń pochodzenia towarów oraz zwyczajowo stosowanej terminologii naukowej i technicznej."
+ },
+ {
+  "przepis": "art. 577^1 § 2",
+  "cytat": "Oświadczenie gwarancyjne zawiera:"
+ },
+ {
+  "przepis": "art. 577^1 § 2 pkt 1",
+  "cytat": "wyraźne stwierdzenie, że w przypadku braku zgodności rzeczy sprzedanej z umową kupującemu z mocy prawa przysługują środki ochrony prawnej ze strony i na koszt sprzedawcy oraz że gwarancja nie ma wpływu na te środki ochrony prawnej;"
+ },
+ {
+  "przepis": "art. 577^1 § 2 pkt 2",
+  "cytat": "nazwę i adres gwaranta;"
+ },
+ {
+  "przepis": "art. 577^1 § 2 pkt 3",
+  "cytat": "opis procedury, której uprawniony ma przestrzegać, aby móc skorzystać z gwarancji;"
+ },
+ {
+  "przepis": "art. 577^1 § 2 pkt 4",
+  "cytat": "wskazanie rzeczy, których dotyczy gwarancja;"
+ },
+ {
+  "przepis": "art. 577^1 § 2 pkt 5",
+  "cytat": "warunki gwarancji."
+ },
+ {
+  "przepis": "art. 577^1 § 3",
+  "cytat": "Uchybienie wymaganiom określonym w § 1 i 2 nie wpływa na ważność oświadczenia gwarancyjnego i nie pozbawia wynikających z niego uprawnień."
+ },
+ {
+  "przepis": "art. 577^2",
+  "cytat": "Uprawniony z gwarancji może żądać od gwaranta wydania oświadczenia gwarancyjnego utrwalonego na papierze lub innym trwałym nośniku (dokument gwarancyjny)."
+ },
+ {
+  "przepis": "art. 577^3",
+  "cytat": "Sprzedawca wydaje kupującemu wraz z rzeczą sprzedaną dokument gwarancyjny oraz sprawdza zgodność znajdujących się na rzeczy oznaczeń z danymi zawartymi w dokumencie gwarancyjnym oraz stan plomb i innych umieszczonych na rzeczy zabezpieczeń."
+ },
+ {
+  "przepis": "art. 578",
+  "cytat": "Jeżeli w gwarancji inaczej nie zastrzeżono, odpowiedzialność z tytułu gwarancji obejmuje tylko wady powstałe z przyczyn tkwiących w sprzedanej rzeczy."
+ },
+ {
+  "przepis": "art. 579 § 1",
+  "cytat": "Kupujący może wykonywać uprawnienia z tytułu niezgodności rzeczy sprzedanej z umową niezależnie od uprawnień wynikających z gwarancji."
+ },
+ {
+  "przepis": "art. 579 § 2",
+  "cytat": "Wykonanie uprawnień z gwarancji nie wpływa na odpowiedzialność sprzedawcy z tytułu niezgodności rzeczy sprzedanej z umową."
+ },
+ {
+  "przepis": "art. 579 § 3",
+  "cytat": "Jednakże w razie wykonywania przez kupującego uprawnień z gwarancji bieg terminu do wykonania uprawnień z tytułu niezgodności rzeczy sprzedanej z umową ulega zawieszeniu z dniem zawiadomienia sprzedawcy o wadzie. Termin ten biegnie dalej od dnia odmowy przez gwaranta wykonania obowiązków wynikających z gwarancji albo bezskutecznego upływu czasu na ich wykonanie."
+ },
+ {
+  "przepis": "art. 580 § 1",
+  "cytat": "Kto wykonuje uprawnienia wynikające z gwarancji, powinien dostarczyć rzecz na koszt gwaranta do miejsca wskazanego w gwarancji lub do miejsca, w którym rzecz została wydana przy udzieleniu gwarancji, chyba że z okoliczności wynika, iż wada powinna być usunięta w miejscu, w którym rzecz znajdowała się w chwili ujawnienia wady."
+ },
+ {
+  "przepis": "art. 580 § 2",
+  "cytat": "Gwarant jest obowiązany wykonać swoje obowiązki w terminie określonym w treści oświadczenia gwarancyjnego, a gdy go nie określono - niezwłocznie, ale nie później niż w terminie czternastu dni, licząc od dnia dostarczenia rzeczy przez uprawnionego z gwarancji, oraz dostarczyć mu rzecz na swój koszt do miejsca wskazanego w § 1."
+ },
+ {
+  "przepis": "art. 580 § 3",
+  "cytat": "Niebezpieczeństwo przypadkowej utraty lub uszkodzenia rzeczy w czasie od wydania jej gwarantowi do jej odebrania przez uprawnionego z gwarancji ponosi gwarant."
+ },
+ {
+  "przepis": "art. 581 § 1",
+  "cytat": "Jeżeli w wykonaniu swoich obowiązków gwarant dostarczył uprawnionemu z gwarancji zamiast rzeczy wadliwej rzecz wolną od wad albo dokonał istotnych napraw rzeczy objętej gwarancją, termin gwarancji biegnie na nowo od chwili dostarczenia rzeczy wolnej od wad lub zwrócenia rzeczy naprawionej. Jeżeli gwarant wymienił część rzeczy, przepis powyższy stosuje się odpowiednio do części wymienionej."
+ },
+ {
+  "przepis": "art. 581 § 2",
+  "cytat": "W innych wypadkach termin gwarancji ulega przedłużeniu o czas, w ciągu którego wskutek wady rzeczy objętej gwarancją uprawniony z gwarancji nie mógł z niej korzystać."
+ },
+ {
+  "przepis": "art. 583 § 1",
+  "cytat": "Sprzedażą na raty jest dokonana w zakresie działalności przedsiębiorstwa sprzedaż rzeczy ruchomej osobie fizycznej za cenę płatną w określonych ratach, jeżeli według umowy rzecz ma być kupującemu wydana przed całkowitym zapłaceniem ceny."
+ },
+ {
+  "przepis": "art. 583 § 2",
+  "cytat": "Wystawienie przez kupującego weksli na pokrycie lub zabezpieczenie ceny kupna nie wyłącza stosowania przepisów rozdziału niniejszego."
+ },
+ {
+  "przepis": "art. 584 § 1",
+  "cytat": "Odpowiedzialność sprzedawcy z tytułu rękojmi za wady rzeczy sprzedanej na raty może być przez umowę wyłączona lub ograniczona tylko w wypadkach przewidzianych przez przepisy szczególne."
+ },
+ {
+  "przepis": "art. 584 § 2",
+  "cytat": "Umowa nie może utrudnić kupującemu wykonania uprawnień z tytułu rękojmi."
+ },
+ {
+  "przepis": "art. 585",
+  "cytat": "Kupujący może płacić raty przed terminem płatności. W razie przedterminowej zapłaty kupujący może odliczyć kwotę, która odpowiada wysokości stopy procentowej obowiązującej dla danego rodzaju kredytów Narodowego Banku Polskiego."
+ },
+ {
+  "przepis": "art. 586 § 1",
+  "cytat": "Zastrzeżenie natychmiastowej wymagalności nieuiszczonej ceny na wypadek uchybienia terminom poszczególnych rat jest skuteczne tylko wtedy, gdy było uczynione na piśmie przy zawarciu umowy, a kupujący jest w zwłoce z zapłatą co najmniej dwóch rat, łączna zaś suma zaległych rat przewyższa jedną piątą część umówionej ceny."
+ },
+ {
+  "przepis": "art. 586 § 2",
+  "cytat": "Sprzedawca może odstąpić od umowy z powodu niezapłacenia ceny tylko wtedy, gdy kupujący jest w zwłoce z zapłatą co najmniej dwóch rat, a łączna suma zaległych rat przewyższa jedną piątą część umówionej ceny. W wypadku takim sprzedawca powinien wyznaczyć kupującemu odpowiedni termin dodatkowy do zapłacenia zaległości z zagrożeniem, iż w razie bezskutecznego upływu wyznaczonego terminu będzie uprawniony do odstąpienia od umowy."
+ },
+ {
+  "przepis": "art. 586 § 3",
+  "cytat": "Postanowienia umowne mniej korzystne dla kupującego są nieważne. Zamiast nich stosuje się przepisy niniejszego artykułu."
+ },
+ {
+  "przepis": "art. 587",
+  "cytat": "Przepisów rozdziału niniejszego nie stosuje się do sprzedaży na raty, jeżeli kupujący nabył rzecz w zakresie działalności swego przedsiębiorstwa."
+ },
+ {
+  "przepis": "art. 588 § 1",
+  "cytat": "Przepisy rozdziału niniejszego stosuje się odpowiednio w wypadkach, gdy rzecz ruchoma zostaje sprzedana osobie fizycznej korzystającej z kredytu udzielonego w tym celu przez bank, jeżeli kredyt ten ma być spłacony ratami, a rzecz została kupującemu wydana przed całkowitą spłatą kredytu."
+ },
+ {
+  "przepis": "art. 588 § 2",
+  "cytat": "Do zabezpieczenia roszczeń banku, który kredytu udziela, przysługuje mu ustawowe prawo zastawu na rzeczy sprzedanej, dopóki rzecz znajduje się u kupującego."
+ },
+ {
+  "przepis": "art. 588 § 3",
+  "cytat": "Odpowiedzialność z tytułu rękojmi za wady rzeczy ponosi wyłącznie sprzedawca."
+ },
+ {
+  "przepis": "art. 589",
+  "cytat": "Jeżeli sprzedawca zastrzegł sobie własność sprzedanej rzeczy ruchomej aż do uiszczenia ceny, poczytuje się w razie wątpliwości, że przeniesienie własności rzeczy nastąpiło pod warunkiem zawieszającym."
+ },
+ {
+  "przepis": "art. 590 § 1",
+  "cytat": "Jeżeli rzecz zostaje kupującemu wydana, zastrzeżenie własności powinno być stwierdzone pismem. Jest ono skuteczne względem wierzycieli kupującego, jeżeli pismo ma datę pewną."
+ },
+ {
+  "przepis": "art. 591",
+  "cytat": "W razie zastrzeżenia prawa własności sprzedawca odbierając rzecz może żądać odpowiedniego wynagrodzenia za zużycie lub uszkodzenie rzeczy."
+ },
+ {
+  "przepis": "art. 592 § 1",
+  "cytat": "Sprzedaż na próbę albo z zastrzeżeniem zbadania rzeczy przez kupującego poczytuje się w razie wątpliwości za zawartą pod warunkiem zawieszającym, że kupujący uzna przedmiot sprzedaży za dobry. W braku oznaczenia w umowie terminu próby lub zbadania rzeczy sprzedawca może wyznaczyć kupującemu odpowiedni termin."
+ },
+ {
+  "przepis": "art. 592 § 2",
+  "cytat": "Jeżeli kupujący rzecz odebrał i nie złożył oświadczenia przed upływem umówionego przez strony lub wyznaczonego przez sprzedawcę terminu, uważa się, że uznał przedmiot sprzedaży za dobry."
+ },
+ {
+  "przepis": "art. 593 § 1",
+  "cytat": "Prawo odkupu może być zastrzeżone na czas nieprzenoszący lat pięciu; termin dłuższy ulega skróceniu do lat pięciu."
+ },
+ {
+  "przepis": "art. 593 § 2",
+  "cytat": "Prawo odkupu wykonywa się przez oświadczenie sprzedawcy złożone kupującemu. Jeżeli zawarcie umowy sprzedaży wymagało zachowania szczególnej formy, oświadczenie o wykonaniu prawa odkupu powinno być złożone w tej samej formie."
+ },
+ {
+  "przepis": "art. 594 § 1",
+  "cytat": "Z chwilą wykonania prawa odkupu kupujący obowiązany jest przenieść z powrotem na sprzedawcę własność kupionej rzeczy za zwrotem ceny i kosztów sprzedaży oraz za zwrotem nakładów; jednakże zwrot nakładów, które nie stanowiły nakładów koniecznych, należy się kupującemu tylko w granicach istniejącego zwiększenia wartości rzeczy."
+ },
+ {
+  "przepis": "art. 594 § 2",
+  "cytat": "Jeżeli określona w umowie sprzedaży cena odkupu przenosi cenę i koszty sprzedaży, sprzedawca może żądać obniżenia ceny odkupu do wartości rzeczy w chwili wykonania prawa odkupu, jednakże nie niżej sumy obliczonej według paragrafu poprzedzającego."
+ },
+ {
+  "przepis": "art. 595 § 1",
+  "cytat": "Prawo odkupu jest niezbywalne i niepodzielne."
+ },
+ {
+  "przepis": "art. 595 § 2",
+  "cytat": "Jeżeli jest kilku uprawnionych do odkupu, a niektórzy z nich nie wykonywają tego prawa, pozostali mogą je wykonać w całości."
+ },
+ {
+  "przepis": "art. 596",
+  "cytat": "Jeżeli ustawa lub czynność prawna zastrzega dla jednej ze stron pierwszeństwo kupna oznaczonej rzeczy na wypadek, gdyby druga strona sprzedała rzecz osobie trzeciej (prawo pierwokupu), stosuje się w braku przepisów szczególnych przepisy niniejszego rozdziału."
+ },
+ {
+  "przepis": "art. 597 § 1",
+  "cytat": "Rzecz, której dotyczy prawo pierwokupu, może być sprzedana osobie trzeciej tylko pod warunkiem, że uprawniony do pierwokupu swego prawa nie wykona."
+ },
+ {
+  "przepis": "art. 597 § 2",
+  "cytat": "Prawo pierwokupu wykonywa się przez oświadczenie złożone zobowiązanemu. Jeżeli zawarcie umowy sprzedaży rzeczy, której dotyczy prawo pierwokupu, wymaga zachowania szczególnej formy, oświadczenie o wykonaniu prawa pierwokupu powinno być złożone w tej samej formie."
+ },
+ {
+  "przepis": "art. 598 § 1",
+  "cytat": "Zobowiązany z tytułu prawa pierwokupu powinien niezwłocznie zawiadomić uprawnionego o treści umowy sprzedaży zawartej z osobą trzecią."
+ },
+ {
+  "przepis": "art. 598 § 2",
+  "cytat": "Prawo pierwokupu co do nieruchomości można wykonać w ciągu miesiąca, a co do innych rzeczy - w ciągu tygodnia od otrzymania zawiadomienia o sprzedaży, chyba że zostały zastrzeżone inne terminy."
+ },
+ {
+  "przepis": "art. 599 § 1",
+  "cytat": "Jeżeli zobowiązany z tytułu prawa pierwokupu sprzedał rzecz osobie trzeciej bezwarunkowo albo jeżeli nie zawiadomił uprawnionego o sprzedaży lub podał mu do wiadomości istotne postanowienia umowy sprzedaży niezgodnie z rzeczywistością, ponosi on odpowiedzialność za wynikłą stąd szkodę."
+ },
+ {
+  "przepis": "art. 599 § 2",
+  "cytat": "Jednakże jeżeli prawo pierwokupu przysługuje z mocy ustawy Skarbowi Państwa lub jednostce samorządu terytorialnego, współwłaścicielowi albo dzierżawcy, sprzedaż dokonana bezwarunkowo jest nieważna."
+ },
+ {
+  "przepis": "art. 600 § 1",
+  "cytat": "Przez wykonanie prawa pierwokupu dochodzi do skutku między zobowiązanym a uprawnionym umowa sprzedaży tej samej treści, co umowa zawarta przez zobowiązanego z osobą trzecią, chyba że przepis szczególny stanowi inaczej. Jednakże postanowienia umowy z osobą trzecią, mające na celu udaremnienie prawa pierwokupu, są względem uprawnionego bezskuteczne."
+ },
+ {
+  "przepis": "art. 600 § 2",
+  "cytat": "Jeżeli umowa sprzedaży zawarta z osobą trzecią przewiduje świadczenia dodatkowe, których uprawniony do pierwokupu nie mógłby spełnić, może on swe prawo wykonać uiszczając wartość tych świadczeń. Jednakże gdy prawo pierwokupu przysługuje Skarbowi Państwa lub jednostce samorządu terytorialnego z mocy ustawy, takie świadczenie dodatkowe uważa się za niezastrzeżone."
+ },
+ {
+  "przepis": "art. 601",
+  "cytat": "Jeżeli według umowy sprzedaży zawartej z osobą trzecią cena ma być zapłacona w terminie późniejszym, uprawniony do pierwokupu może z tego terminu skorzystać tylko wtedy, gdy zabezpieczy zapłatę ceny. Przepisu tego nie stosuje się, gdy uprawnionym jest państwowa jednostka organizacyjna."
+ },
+ {
+  "przepis": "art. 602 § 1",
+  "cytat": "Prawo pierwokupu jest niezbywalne. Jest ono niepodzielne, chyba że przepisy szczególne zezwalają na częściowe wykonanie tego prawa."
+ },
+ {
+  "przepis": "art. 602 § 2",
+  "cytat": "Jeżeli jest kilku uprawnionych, a niektórzy z nich nie wykonywają prawa pierwokupu, pozostali mogą wykonać je w całości."
+ }
+]

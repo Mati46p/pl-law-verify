@@ -1,0 +1,3286 @@
+[
+ {
+  "id": "kc-535-1",
+  "przepis": "art. 535 § 1",
+  "cytat": "sprzedawca zobowiązuje się przenieść na kupującego własność rzeczy",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "przeniesienie_wlasnosci",
+  "warunki": [
+   "umowa_sprzedazy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Zdanie złożone: cztery świadczenia typowane osobno (535-1 .. 535-1d)."
+ },
+ {
+  "id": "kc-535-1b",
+  "przepis": "art. 535 § 1",
+  "cytat": "wydać mu rzecz",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wydanie_rzeczy",
+  "warunki": [
+   "umowa_sprzedazy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-535-1c",
+  "przepis": "art. 535 § 1",
+  "cytat": "kupujący zobowiązuje się rzecz odebrać",
+  "podmiot": "kupujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "odebranie_rzeczy",
+  "warunki": [
+   "umowa_sprzedazy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-535-1d",
+  "przepis": "art. 535 § 1",
+  "cytat": "zapłacić sprzedawcy cenę",
+  "podmiot": "kupujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zaplata_ceny",
+  "warunki": [
+   "umowa_sprzedazy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-536-1",
+  "przepis": "art. 536 § 1",
+  "cytat": "Cenę można określić przez wskazanie podstaw do jej ustalenia.",
+  "podmiot": "strony",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "okreslenie_ceny_przez_wskazanie_podstaw",
+  "warunki": [
+   "umowa_sprzedazy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-536-2",
+  "przepis": "art. 536 § 2",
+  "cytat": "poczytuje się w razie wątpliwości, że chodziło o cenę w miejscu i czasie, w którym rzecz ma być kupującemu wydana",
+  "podmiot": "sąd",
+  "modalnosc": "definicja",
+  "czynnosc": "wykladnia_ceny_wedlug_stosunkow_danego_rodzaju",
+  "warunki": [
+   "umowa_sprzedazy",
+   "cena_przyjeta_w_stosunkach_danego_rodzaju",
+   "watpliwosci_co_do_woli_stron"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "srednia",
+  "uwagi": "Reguła interpretacyjna, adresat: sąd."
+ },
+ {
+  "id": "kc-537-1",
+  "przepis": "art. 537 § 1",
+  "cytat": "cena ta wiąże strony bez względu na to, jaką cenę w umowie ustaliły",
+  "podmiot": "strony",
+  "modalnosc": "obowiazek",
+  "czynnosc": "stosowanie_ceny_sztywnej",
+  "warunki": [
+   "umowa_sprzedazy",
+   "zarzadzenie_o_cenie_sztywnej"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-537-2",
+  "przepis": "art. 537 § 2",
+  "cytat": "Sprzedawca, który otrzymał cenę wyższą od ceny sztywnej, obowiązany jest zwrócić kupującemu pobraną różnicę",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zwrot_roznicy_ceny",
+  "warunki": [
+   "umowa_sprzedazy",
+   "zarzadzenie_o_cenie_sztywnej",
+   "cena_otrzymana_wyzsza_od_regulowanej"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-537-3",
+  "przepis": "art. 537 § 3",
+  "cytat": "obowiązany jest zapłacić cenę sztywną tylko wtedy, gdy przed zużyciem lub odprzedaniem rzeczy znał cenę sztywną lub mógł ją znać przy zachowaniu należytej staranności",
+  "podmiot": "kupujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zaplata_ceny",
+  "warunki": [
+   "umowa_sprzedazy",
+   "zarzadzenie_o_cenie_sztywnej",
+   "umowna_cena_nizsza_od_sztywnej",
+   "rzecz_zuzyta_lub_odprzedana",
+   "znajomosc_ceny_sztywnej"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Warunek „znał lub mógł znać” sprowadzony do jednego faktu."
+ },
+ {
+  "id": "kc-537-3b",
+  "przepis": "art. 537 § 3",
+  "cytat": "Kupujący, który rzeczy nie zużył ani nie odprzedał, może od umowy odstąpić.",
+  "podmiot": "kupujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odstapienie_od_umowy_o_cenie_sztywnej",
+  "warunki": [
+   "umowa_sprzedazy",
+   "zarzadzenie_o_cenie_sztywnej",
+   "umowna_cena_nizsza_od_sztywnej",
+   "brak_rzecz_zuzyta_lub_odprzedana"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-538-0",
+  "przepis": "art. 538",
+  "cytat": "kupujący nie jest obowiązany do zapłaty ceny wyższej",
+  "podmiot": "kupujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odmowa_zaplaty_ceny_wyzszej_od_maksymalnej",
+  "warunki": [
+   "umowa_sprzedazy",
+   "zarzadzenie_o_cenie_maksymalnej",
+   "cena_zadana_wyzsza_od_maksymalnej"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "srednia",
+  "uwagi": "„Nie jest obowiązany” jako uprawnienie odmowy."
+ },
+ {
+  "id": "kc-538-0b",
+  "przepis": "art. 538",
+  "cytat": "sprzedawca, który otrzymał cenę wyższą, obowiązany jest zwrócić kupującemu pobraną różnicę",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zwrot_roznicy_ceny",
+  "warunki": [
+   "umowa_sprzedazy",
+   "zarzadzenie_o_cenie_maksymalnej",
+   "cena_otrzymana_wyzsza_od_regulowanej"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-539-0",
+  "przepis": "art. 539",
+  "cytat": "sprzedawcy, który otrzymał cenę niższą, przysługuje roszczenie o dopłatę różnicy",
+  "podmiot": "sprzedawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "roszczenie_o_doplate_roznicy_ceny",
+  "warunki": [
+   "umowa_sprzedazy",
+   "zarzadzenie_o_cenie_minimalnej",
+   "cena_otrzymana_nizsza_od_minimalnej"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-540-1",
+  "przepis": "art. 540 § 1",
+  "cytat": "stosuje się, zależnie od właściwości takiej ceny, bądź przepisy o cenie sztywnej, bądź przepisy o cenie maksymalnej",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "stosowanie_przepisow_o_cenie_wynikowej",
+  "warunki": [
+   "umowa_sprzedazy",
+   "cena_wynikowa"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-540-2",
+  "przepis": "art. 540 § 2",
+  "cytat": "cenę tę ustali sąd",
+  "podmiot": "sąd",
+  "modalnosc": "kompetencja",
+  "czynnosc": "ustalenie_ceny_wynikowej",
+  "warunki": [
+   "umowa_sprzedazy",
+   "cena_wynikowa",
+   "spor_o_obliczenie_ceny_wynikowej"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-541-0",
+  "przepis": "art. 541",
+  "cytat": "przedawnia się z upływem roku od dnia zapłaty",
+  "podmiot": "inny:wierzyciel_roszczenia_o_roznice_ceny",
+  "modalnosc": "definicja",
+  "czynnosc": "przedawnienie_roszczenia_o_roznice_ceny",
+  "warunki": [
+   "umowa_sprzedazy",
+   "roszczenie_o_roznice_ceny_regulowanej"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-543-0",
+  "przepis": "art. 543",
+  "cytat": "uważa się za ofertę sprzedaży",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "kwalifikacja_wystawienia_rzeczy_jako_oferty",
+  "warunki": [
+   "wystawienie_rzeczy_na_widok_publiczny_z_cena"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-543_1-1",
+  "przepis": "art. 543^1 § 1",
+  "cytat": "sprzedawca obowiązany jest niezwłocznie wydać rzecz kupującemu, nie później niż trzydzieści dni od dnia zawarcia umowy, chyba że umowa stanowi inaczej",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wydanie_rzeczy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "kupujacy_konsument",
+   "brak_odmiennej_umowy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-543_1-2",
+  "przepis": "art. 543^1 § 2",
+  "cytat": "kupujący może wyznaczyć dodatkowy termin do wydania rzeczy",
+  "podmiot": "kupujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wyznaczenie_dodatkowego_terminu_wydania",
+  "warunki": [
+   "umowa_sprzedazy",
+   "kupujacy_konsument",
+   "opoznienie_sprzedawcy_z_wydaniem"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-543_1-2b",
+  "przepis": "art. 543^1 § 2",
+  "cytat": "po jego bezskutecznym upływie może od umowy odstąpić",
+  "podmiot": "kupujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odstapienie_od_umowy_przy_opoznieniu_wydania",
+  "warunki": [
+   "umowa_sprzedazy",
+   "kupujacy_konsument",
+   "opoznienie_sprzedawcy_z_wydaniem",
+   "bezskuteczny_uplyw_dodatkowego_terminu"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-544-1",
+  "przepis": "art. 544 § 1",
+  "cytat": "poczytuje się w razie wątpliwości, że wydanie zostało dokonane z chwilą, gdy w celu dostarczenia rzeczy na miejsce przeznaczenia sprzedawca powierzył ją przewoźnikowi",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "moment_wydania_rzeczy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "przesylka_do_miejsca_innego_niz_miejsce_spelnienia",
+   "watpliwosci_co_do_woli_stron"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-544-2",
+  "przepis": "art. 544 § 2",
+  "cytat": "kupujący obowiązany jest zapłacić cenę dopiero po nadejściu rzeczy na miejsce przeznaczenia i po umożliwieniu mu zbadania rzeczy",
+  "podmiot": "kupujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zaplata_ceny",
+  "warunki": [
+   "umowa_sprzedazy",
+   "przesylka_do_miejsca_innego_niz_miejsce_spelnienia",
+   "rzecz_nadeszla_na_miejsce_przeznaczenia",
+   "umozliwienie_zbadania_rzeczy"
+  ],
+  "wyjatki_od": [
+   "kc-544-1"
+  ],
+  "pewnosc": "srednia",
+  "uwagi": "„Jednakże” względem § 1; warunki określają, kiedy zapłata jest wymagalna."
+ },
+ {
+  "id": "kc-545-1",
+  "przepis": "art. 545 § 1",
+  "cytat": "Sposób wydania i odebrania rzeczy sprzedanej powinien zapewnić jej całość i nienaruszalność",
+  "podmiot": "strony",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zapewnienie_calosci_rzeczy_przy_wydaniu",
+  "warunki": [
+   "umowa_sprzedazy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-545-2",
+  "przepis": "art. 545 § 2",
+  "cytat": "kupujący obowiązany jest zbadać przesyłkę w czasie i w sposób przyjęty przy przesyłkach tego rodzaju",
+  "podmiot": "kupujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zbadanie_przesylki",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_przeslana_za_posrednictwem_przewoznika"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-545-2b",
+  "przepis": "art. 545 § 2",
+  "cytat": "obowiązany jest dokonać wszelkich czynności niezbędnych do ustalenia odpowiedzialności przewoźnika",
+  "podmiot": "kupujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ustalenie_odpowiedzialnosci_przewoznika",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_przeslana_za_posrednictwem_przewoznika",
+   "ubytek_lub_uszkodzenie_w_czasie_przewozu"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-546-1",
+  "przepis": "art. 546 § 1",
+  "cytat": "Sprzedawca obowiązany jest przed zawarciem umowy udzielić kupującemu potrzebnych wyjaśnień o stosunkach prawnych i faktycznych dotyczących rzeczy",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "udzielenie_wyjasnien_o_rzeczy",
+  "warunki": [
+   "przed_zawarciem_umowy_sprzedazy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-546-2",
+  "przepis": "art. 546 § 2",
+  "cytat": "Sprzedawca obowiązany jest wydać posiadane przez siebie dokumenty, które dotyczą rzeczy",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wydanie_dokumentow_dotyczacych_rzeczy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedawca_posiada_dokumenty_dotyczace_rzeczy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-546-2b",
+  "przepis": "art. 546 § 2",
+  "cytat": "sprzedawca obowiązany jest wydać uwierzytelniony wyciąg z dokumentu",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wydanie_wyciagu_z_dokumentu",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedawca_posiada_dokumenty_dotyczace_rzeczy",
+   "dokument_dotyczy_takze_innych_rzeczy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-546-2c",
+  "przepis": "art. 546 § 2",
+  "cytat": "sprzedawca obowiązany jest załączyć instrukcję i udzielić wyjaśnień dotyczących sposobu korzystania z rzeczy",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zalaczenie_instrukcji_i_wyjasnien",
+  "warunki": [
+   "umowa_sprzedazy",
+   "instrukcja_potrzebna_do_nalezytego_korzystania_z_rzeczy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-546_1-1",
+  "przepis": "art. 546^1 § 1",
+  "cytat": "sprzedawca jest obowiązany udzielić mu przed zawarciem umowy jasnych, zrozumiałych i niewprowadzających w błąd informacji w języku polskim",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "informowanie_konsumenta_przed_zawarciem_umowy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "kupujacy_konsument",
+   "przed_zawarciem_umowy_sprzedazy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-546_1-2",
+  "przepis": "art. 546^1 § 2",
+  "cytat": "informacje, o których mowa w § 1, powinny znajdować się na rzeczy sprzedanej lub być z nią trwale połączone",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "umieszczenie_informacji_na_rzeczy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "kupujacy_konsument",
+   "rzecz_w_opakowaniu_jednostkowym_lub_zestawie"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-546_1-2b",
+  "przepis": "art. 546^1 § 2",
+  "cytat": "sprzedawca jest obowiązany umieścić w miejscu sprzedaży informację",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "umieszczenie_informacji_w_miejscu_sprzedazy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "kupujacy_konsument",
+   "brak_rzecz_w_opakowaniu_jednostkowym_lub_zestawie"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-546_1-3",
+  "przepis": "art. 546^1 § 3",
+  "cytat": "Sprzedawca jest obowiązany zapewnić w miejscu sprzedaży odpowiednie warunki techniczno-organizacyjne",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zapewnienie_warunkow_wyboru_i_sprawdzenia_rzeczy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "kupujacy_konsument"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "srednia",
+  "uwagi": "Konsument wynika z kontekstu paragrafu 1."
+ },
+ {
+  "id": "kc-546_1-4",
+  "przepis": "art. 546^1 § 4",
+  "cytat": "Na żądanie kupującego sprzedawca jest obowiązany wyjaśnić znaczenie poszczególnych postanowień umowy",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wyjasnienie_postanowien_umowy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "kupujacy_konsument",
+   "zadanie_kupujacego_wyjasnienia_umowy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-546_1-5",
+  "przepis": "art. 546^1 § 5",
+  "cytat": "Sprzedawca jest obowiązany wydać kupującemu wraz z rzeczą sprzedaną wszystkie elementy jej wyposażenia oraz sporządzone w języku polskim instrukcje",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wydanie_wyposazenia_i_instrukcji_obslugi",
+  "warunki": [
+   "umowa_sprzedazy",
+   "kupujacy_konsument"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-547-1",
+  "przepis": "art. 547 § 1",
+  "cytat": "sprzedawca ponosi koszty wydania",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ponoszenie_kosztow_wydania",
+  "warunki": [
+   "umowa_sprzedazy",
+   "brak_odmiennej_umowy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Obejmuje m.in. opakowanie, ubezpieczenie za czas przewozu i przesłanie."
+ },
+ {
+  "id": "kc-547-1b",
+  "przepis": "art. 547 § 1",
+  "cytat": "a koszty odebrania ponosi kupujący",
+  "podmiot": "kupujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ponoszenie_kosztow_odebrania",
+  "warunki": [
+   "umowa_sprzedazy",
+   "brak_odmiennej_umowy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-547-2",
+  "przepis": "art. 547 § 2",
+  "cytat": "koszty ubezpieczenia i przesłania ponosi kupujący",
+  "podmiot": "kupujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ponoszenie_kosztow_przesylki",
+  "warunki": [
+   "umowa_sprzedazy",
+   "przesylka_do_miejsca_innego_niz_miejsce_spelnienia"
+  ],
+  "wyjatki_od": [
+   "kc-547-1"
+  ],
+  "pewnosc": "srednia",
+  "uwagi": "Odstępstwo od § 1; dyspozytywność dziedziczona z § 1, brak_odmiennej_umowy nie wpisany."
+ },
+ {
+  "id": "kc-547-3",
+  "przepis": "art. 547 § 3",
+  "cytat": "Koszty niewymienione w paragrafach poprzedzających ponoszą obie strony po połowie",
+  "podmiot": "strony",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ponoszenie_kosztow_pozostalych_po_polowie",
+  "warunki": [
+   "umowa_sprzedazy",
+   "brak_odmiennej_umowy",
+   "koszt_niewymieniony_w_art_547"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-548-1",
+  "przepis": "art. 548 § 1",
+  "cytat": "przechodzą na kupującego korzyści i ciężary związane z rzeczą oraz niebezpieczeństwo przypadkowej utraty lub uszkodzenia rzeczy",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "przejscie_korzysci_ciezarow_i_ryzyka",
+  "warunki": [
+   "umowa_sprzedazy",
+   "wydanie_rzeczy_kupujacemu"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-548-2",
+  "przepis": "art. 548 § 2",
+  "cytat": "poczytuje się w razie wątpliwości, że niebezpieczeństwo przypadkowej utraty lub uszkodzenia rzeczy przechodzi na kupującego z tą samą chwilą",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "przejscie_ryzyka_z_chwila_przejscia_korzysci",
+  "warunki": [
+   "umowa_sprzedazy",
+   "zastrzezenie_innej_chwili_przejscia_korzysci",
+   "watpliwosci_co_do_woli_stron"
+  ],
+  "wyjatki_od": [
+   "kc-548-1"
+  ],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-548-3",
+  "przepis": "art. 548 § 3",
+  "cytat": "niebezpieczeństwo przypadkowej utraty lub uszkodzenia rzeczy przechodzi na kupującego z chwilą jej wydania kupującemu",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "przejscie_ryzyka_przy_przesylce_do_konsumenta",
+  "warunki": [
+   "umowa_sprzedazy",
+   "kupujacy_konsument",
+   "przesylka_przez_sprzedawce"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-548-3b",
+  "przepis": "art. 548 § 3",
+  "cytat": "Za wydanie rzeczy uważa się jej powierzenie przez sprzedawcę przewoźnikowi, jeżeli sprzedawca nie miał wpływu na wybór przewoźnika przez kupującego",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "moment_wydania_rzeczy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "kupujacy_konsument",
+   "przesylka_przez_sprzedawce",
+   "brak_wplyw_sprzedawcy_na_wybor_przewoznika"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-548-3c",
+  "przepis": "art. 548 § 3",
+  "cytat": "Postanowienia mniej korzystne dla kupującego są nieważne.",
+  "podmiot": "strony",
+  "modalnosc": "zakaz",
+  "czynnosc": "postanowienia_mniej_korzystne_dla_konsumenta_w_art_548",
+  "warunki": [
+   "umowa_sprzedazy",
+   "kupujacy_konsument",
+   "przesylka_przez_sprzedawce"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "srednia",
+  "uwagi": "Nieważność typowana jako zakaz zastrzegania."
+ },
+ {
+  "id": "kc-549-p1",
+  "przepis": "art. 549 pkt 1",
+  "cytat": "wykonać uprawnienia, które przysługują wierzycielowi w razie zwłoki dłużnika ze spełnieniem świadczenia wzajemnego",
+  "podmiot": "sprzedawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wykonanie_uprawnien_wierzyciela_przy_zwloce",
+  "warunki": [
+   "umowa_sprzedazy",
+   "zastrzezenie_oznaczenia_przez_kupujacego",
+   "zwloka_kupujacego_z_oznaczeniem"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-549-p2",
+  "przepis": "art. 549 pkt 2",
+  "cytat": "dokonać sam oznaczenia i podać je do wiadomości kupującego",
+  "podmiot": "sprzedawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "samodzielne_oznaczenie_wlasciwosci_rzeczy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "zastrzezenie_oznaczenia_przez_kupujacego",
+   "zwloka_kupujacego_z_oznaczeniem"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-549-p2b",
+  "przepis": "art. 549 pkt 2",
+  "cytat": "po bezskutecznym upływie wyznaczonego terminu oznaczenie dokonane przez sprzedawcę staje się dla kupującego wiążące",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wiazaca_moc_oznaczenia_sprzedawcy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "zwloka_kupujacego_z_oznaczeniem",
+   "bezskuteczny_uplyw_terminu_do_odmiennego_oznaczenia"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-550-0",
+  "przepis": "art. 550",
+  "cytat": "sprzedawca nie może w zakresie, w którym wyłączność została zastrzeżona, ani bezpośrednio, ani pośrednio zawierać umów sprzedaży, które mogłyby naruszyć wyłączność przysługującą kupującemu",
+  "podmiot": "sprzedawca",
+  "modalnosc": "zakaz",
+  "czynnosc": "zawieranie_umow_naruszajacych_wylacznosc",
+  "warunki": [
+   "umowa_sprzedazy",
+   "zastrzezona_wylacznosc_na_rzecz_kupujacego"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-551-1",
+  "przepis": "art. 551 § 1",
+  "cytat": "sprzedawca może oddać rzecz na przechowanie na koszt i niebezpieczeństwo kupującego",
+  "podmiot": "sprzedawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "oddanie_rzeczy_na_przechowanie",
+  "warunki": [
+   "umowa_sprzedazy",
+   "zwloka_kupujacego_z_odebraniem"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-551-2",
+  "przepis": "art. 551 § 2",
+  "cytat": "Sprzedawca może również sprzedać rzecz na rachunek kupującego",
+  "podmiot": "sprzedawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "sprzedaz_rzeczy_na_rachunek_kupujacego",
+  "warunki": [
+   "umowa_sprzedazy",
+   "zwloka_kupujacego_z_odebraniem"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-551-2b",
+  "przepis": "art. 551 § 2",
+  "cytat": "powinien jednak uprzednio wyznaczyć kupującemu dodatkowy termin do odebrania, chyba że wyznaczenie terminu nie jest możliwe albo że rzecz jest narażona na zepsucie, albo że z innych względów groziłaby szkoda",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wyznaczenie_dodatkowego_terminu_do_odebrania",
+  "warunki": [
+   "umowa_sprzedazy",
+   "zwloka_kupujacego_z_odebraniem",
+   "zamiar_sprzedazy_rzeczy_na_rachunek_kupujacego",
+   "brak_niemozliwosc_wyznaczenia_terminu",
+   "brak_rzecz_narazona_na_zepsucie",
+   "brak_grozba_szkody_z_innych_wzgledow"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-551-2c",
+  "przepis": "art. 551 § 2",
+  "cytat": "O dokonaniu sprzedaży sprzedawca obowiązany jest niezwłocznie zawiadomić kupującego",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawiadomienie_kupujacego_o_sprzedazy_rzeczy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_rzeczy_na_rachunek_kupujacego_dokonana"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-552-0",
+  "przepis": "art. 552",
+  "cytat": "sprzedawca może powstrzymać się z dostarczeniem dalszych części rzeczy sprzedanych wyznaczając kupującemu odpowiedni termin do zabezpieczenia zapłaty",
+  "podmiot": "sprzedawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "powstrzymanie_sie_z_dostawa_dalszych_czesci",
+  "warunki": [
+   "umowa_sprzedazy",
+   "dostawa_czesciami",
+   "zwloka_lub_watpliwa_zaplata_za_czesc_rzeczy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "srednia",
+  "uwagi": "Dwie alternatywne przesłanki (zwłoka albo wątpliwa zapłata) zwinięte w jeden fakt."
+ },
+ {
+  "id": "kc-552-0b",
+  "przepis": "art. 552",
+  "cytat": "po bezskutecznym upływie wyznaczonego terminu może od umowy odstąpić",
+  "podmiot": "sprzedawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odstapienie_od_umowy_z_powodu_braku_zabezpieczenia_zaplaty",
+  "warunki": [
+   "umowa_sprzedazy",
+   "dostawa_czesciami",
+   "zwloka_lub_watpliwa_zaplata_za_czesc_rzeczy",
+   "bezskuteczny_uplyw_terminu_do_zabezpieczenia_zaplaty"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-554-0",
+  "przepis": "art. 554",
+  "cytat": "przedawniają się z upływem lat dwóch",
+  "podmiot": "inny:wierzyciel_roszczenia_ze_sprzedazy",
+  "modalnosc": "definicja",
+  "czynnosc": "przedawnienie_roszczen_ze_sprzedazy_w_dzialalnosci_gospodarczej",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_w_zakresie_dzialalnosci_przedsiebiorstwa_sprzedawcy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-555-0",
+  "przepis": "art. 555",
+  "cytat": "Przepisy o sprzedaży rzeczy stosuje się odpowiednio do sprzedaży energii, praw oraz wody",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "stosowanie_przepisow_o_sprzedazy_rzeczy_odpowiednio",
+  "warunki": [
+   "sprzedaz_energii_praw_lub_wody"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-556-0",
+  "przepis": "art. 556",
+  "cytat": "Sprzedawca jest odpowiedzialny względem kupującego, jeżeli rzecz sprzedana ma wadę (rękojmia)",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "odpowiedzialnosc_z_tytulu_rekojmi",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-556_1-1",
+  "przepis": "art. 556^1 § 1",
+  "cytat": "Wada polega na niezgodności rzeczy sprzedanej z umową.",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wada_jako_niezgodnosc_z_umowa",
+  "warunki": [
+   "umowa_sprzedazy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-556_1-1p1",
+  "przepis": "art. 556^1 § 1 pkt 1",
+  "cytat": "nie ma właściwości, które rzecz tego rodzaju powinna mieć ze względu na cel w umowie oznaczony albo wynikający z okoliczności lub przeznaczenia",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "niezgodnosc_rzeczy_z_umowa",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_bez_wlasciwosci_wynikajacych_z_celu"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-556_1-1p2",
+  "przepis": "art. 556^1 § 1 pkt 2",
+  "cytat": "nie ma właściwości, o których istnieniu sprzedawca zapewnił kupującego",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "niezgodnosc_rzeczy_z_umowa",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_bez_zapewnionych_wlasciwosci"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-556_1-1p3",
+  "przepis": "art. 556^1 § 1 pkt 3",
+  "cytat": "nie nadaje się do celu, o którym kupujący poinformował sprzedawcę przy zawarciu umowy, a sprzedawca nie zgłosił zastrzeżenia",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "niezgodnosc_rzeczy_z_umowa",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_nie_nadaje_sie_do_celu_podanego_przez_kupujacego",
+   "brak_zastrzezenie_sprzedawcy_co_do_przeznaczenia"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-556_1-1p4",
+  "przepis": "art. 556^1 § 1 pkt 4",
+  "cytat": "została kupującemu wydana w stanie niezupełnym",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "niezgodnosc_rzeczy_z_umowa",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_wydana_w_stanie_niezupelnym"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-556_1-2",
+  "przepis": "art. 556^1 § 2",
+  "cytat": "na równi z zapewnieniem sprzedawcy traktuje się publiczne zapewnienia producenta lub jego przedstawiciela",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "rownowaznosc_publicznych_zapewnien_producenta_z_zapewnieniem_sprzedawcy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "kupujacy_konsument"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-556_1-3",
+  "przepis": "art. 556^1 § 3",
+  "cytat": "Rzecz sprzedana ma wadę także w razie nieprawidłowego jej zamontowania i uruchomienia",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wada_z_powodu_nieprawidlowego_zamontowania",
+  "warunki": [
+   "umowa_sprzedazy",
+   "nieprawidlowe_zamontowanie_lub_uruchomienie_przez_odpowiedzialny_podmiot"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-556_2-0",
+  "przepis": "art. 556^2",
+  "cytat": "domniemywa się, że wada lub jej przyczyna istniała w chwili przejścia niebezpieczeństwa na kupującego",
+  "podmiot": "sąd",
+  "modalnosc": "definicja",
+  "czynnosc": "domniemanie_istnienia_wady_w_chwili_przejscia_ryzyka",
+  "warunki": [
+   "umowa_sprzedazy",
+   "kupujacy_konsument",
+   "wada_stwierdzona_przed_uplywem_roku_od_wydania"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-556_3-0",
+  "przepis": "art. 556^3",
+  "cytat": "Rzecz dotknięta jest wadą prawną, jeżeli stanowi własność osoby trzeciej, jest obciążona prawem osoby trzeciej albo ograniczenie w korzystaniu lub rozporządzaniu rzeczą wynika z decyzji lub orzeczenia właściwego organu",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wada_prawna",
+  "warunki": [
+   "umowa_sprzedazy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-556_3-0b",
+  "przepis": "art. 556^3",
+  "cytat": "Pozostałe wady stanowią wady fizyczne.",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wada_fizyczna",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "brak_wada_prawna"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-556_4-0",
+  "przepis": "art. 556^4",
+  "cytat": "stosuje się do osoby fizycznej zawierającej umowę bezpośrednio związaną z jej działalnością gospodarczą, gdy z treści tej umowy wynika, że nie posiada ona dla tej osoby charakteru zawodowego",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "rozszerzenie_pojecia_konsumenta_na_osobe_fizyczna_przedsiebiorce",
+  "warunki": [
+   "umowa_sprzedazy",
+   "umowa_bez_charakteru_zawodowego_dla_osoby_fizycznej"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "srednia",
+  "uwagi": "Z wyjątkiem art. 558 § 1 zd. 2 (wyłączenie zapisane w uwagach, nie w wyjatki_od, bo dotyczy zakresu stosowania)."
+ },
+ {
+  "id": "kc-556_5-0",
+  "przepis": "art. 556^5",
+  "cytat": "Przepisów art. 563 oraz art. 567 § 2 dotyczących kupującego nie stosuje się do osoby fizycznej zawierającej umowę bezpośrednio związaną z jej działalnością gospodarczą",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wylaczenie_art_563_i_567_par_2_wobec_osoby_fizycznej",
+  "warunki": [
+   "umowa_sprzedazy",
+   "umowa_bez_charakteru_zawodowego_dla_osoby_fizycznej"
+  ],
+  "wyjatki_od": [
+   "kc-563-1",
+   "kc-567-2"
+  ],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-557-1",
+  "przepis": "art. 557 § 1",
+  "cytat": "Sprzedawca jest zwolniony od odpowiedzialności z tytułu rękojmi, jeżeli kupujący wiedział o wadzie w chwili zawarcia umowy",
+  "podmiot": "sprzedawca",
+  "modalnosc": "definicja",
+  "czynnosc": "zwolnienie_od_odpowiedzialnosci_z_rekojmi",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "wiedza_kupujacego_o_wadzie_w_chwili_zawarcia_umowy"
+  ],
+  "wyjatki_od": [
+   "kc-556-0"
+  ],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-557-2",
+  "przepis": "art. 557 § 2",
+  "cytat": "sprzedawca jest zwolniony od odpowiedzialności z tytułu rękojmi, jeżeli kupujący wiedział o wadzie w chwili wydania rzeczy",
+  "podmiot": "sprzedawca",
+  "modalnosc": "definicja",
+  "czynnosc": "zwolnienie_od_odpowiedzialnosci_z_rekojmi",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "rzecz_oznaczona_co_do_gatunku_lub_przyszla",
+   "wiedza_kupujacego_o_wadzie_w_chwili_wydania"
+  ],
+  "wyjatki_od": [
+   "kc-556-0"
+  ],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-557-3",
+  "przepis": "art. 557 § 3",
+  "cytat": "Sprzedawca nie jest odpowiedzialny względem kupującego będącego konsumentem za to, że rzecz sprzedana nie ma właściwości wynikających z publicznych zapewnień",
+  "podmiot": "sprzedawca",
+  "modalnosc": "definicja",
+  "czynnosc": "zwolnienie_od_odpowiedzialnosci_z_rekojmi",
+  "warunki": [
+   "umowa_sprzedazy",
+   "kupujacy_konsument",
+   "publiczne_zapewnienia_nieznane_lub_bez_wplywu_lub_sprostowane"
+  ],
+  "wyjatki_od": [
+   "kc-556-0"
+  ],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-558-1",
+  "przepis": "art. 558 § 1",
+  "cytat": "Strony mogą odpowiedzialność z tytułu rękojmi rozszerzyć, ograniczyć lub wyłączyć.",
+  "podmiot": "strony",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "modyfikacja_odpowiedzialnosci_z_rekojmi",
+  "warunki": [
+   "umowa_sprzedazy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-558-1b",
+  "przepis": "art. 558 § 1",
+  "cytat": "Jeżeli kupującym jest konsument, ograniczenie lub wyłączenie odpowiedzialności z tytułu rękojmi jest dopuszczalne tylko w przypadkach określonych w przepisach szczególnych",
+  "podmiot": "strony",
+  "modalnosc": "zakaz",
+  "czynnosc": "modyfikacja_odpowiedzialnosci_z_rekojmi",
+  "warunki": [
+   "umowa_sprzedazy",
+   "kupujacy_konsument",
+   "brak_przepis_szczegolny_dopuszczajacy_modyfikacje"
+  ],
+  "wyjatki_od": [
+   "kc-558-1"
+  ],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-558-2",
+  "przepis": "art. 558 § 2",
+  "cytat": "Wyłączenie lub ograniczenie odpowiedzialności z tytułu rękojmi jest bezskuteczne, jeżeli sprzedawca zataił podstępnie wadę przed kupującym",
+  "podmiot": "strony",
+  "modalnosc": "definicja",
+  "czynnosc": "bezskutecznosc_modyfikacji_rekojmi_przy_podstepie",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedawca_zatail_podstepnie_wade"
+  ],
+  "wyjatki_od": [
+   "kc-558-1"
+  ],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-559-0",
+  "przepis": "art. 559",
+  "cytat": "Sprzedawca jest odpowiedzialny z tytułu rękojmi za wady fizyczne, które istniały w chwili przejścia niebezpieczeństwa na kupującego",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "odpowiedzialnosc_z_tytulu_rekojmi",
+  "warunki": [
+   "umowa_sprzedazy",
+   "wada_fizyczna",
+   "wada_istniala_w_chwili_przejscia_ryzyka"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-560-1",
+  "przepis": "art. 560 § 1",
+  "cytat": "kupujący może złożyć oświadczenie o obniżeniu ceny albo odstąpieniu od umowy, chyba że sprzedawca niezwłocznie i bez nadmiernych niedogodności dla kupującego wymieni rzecz wadliwą na wolną od wad albo wadę usunie",
+  "podmiot": "kupujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "obnizenie_ceny_z_powodu_wady",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "brak_niezwloczna_wymiana_lub_naprawa_przez_sprzedawce"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Zdanie złożone: obniżenie ceny i odstąpienie typowane osobno."
+ },
+ {
+  "id": "kc-560-1b",
+  "przepis": "art. 560 § 1",
+  "cytat": "kupujący może złożyć oświadczenie o obniżeniu ceny albo odstąpieniu od umowy, chyba że sprzedawca niezwłocznie i bez nadmiernych niedogodności dla kupującego wymieni rzecz wadliwą na wolną od wad albo wadę usunie",
+  "podmiot": "kupujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odstapienie_od_umowy_z_powodu_wady",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "brak_niezwloczna_wymiana_lub_naprawa_przez_sprzedawce"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-560-1c",
+  "przepis": "art. 560 § 1",
+  "cytat": "Ograniczenie to nie ma zastosowania, jeżeli rzecz była już wymieniona lub naprawiana przez sprzedawcę albo sprzedawca nie uczynił zadość obowiązkowi wymiany rzeczy na wolną od wad lub usunięcia wady",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wylaczenie_ograniczenia_prawa_obnizenia_i_odstapienia",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "rzecz_juz_wymieniona_lub_naprawiana_albo_obowiazek_niewykonany"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "srednia",
+  "uwagi": "Zdejmuje „chyba że” z zdania 1; nie da się tego wyrazić przez wyjatki_od, bo dotyczy warunku, nie całej normy."
+ },
+ {
+  "id": "kc-560-3",
+  "przepis": "art. 560 § 3",
+  "cytat": "Obniżona cena powinna pozostawać w takiej proporcji do ceny wynikającej z umowy, w jakiej wartość rzeczy z wadą pozostaje do wartości rzeczy bez wady",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "sposob_obliczenia_obnizonej_ceny",
+  "warunki": [
+   "umowa_sprzedazy",
+   "obnizenie_ceny_z_powodu_wady_zlozone"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-560-4",
+  "przepis": "art. 560 § 4",
+  "cytat": "Kupujący nie może odstąpić od umowy, jeżeli wada jest nieistotna",
+  "podmiot": "kupujący",
+  "modalnosc": "zakaz",
+  "czynnosc": "odstapienie_od_umowy_z_powodu_wady",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "wada_nieistotna"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "srednia",
+  "uwagi": "Brak sygnału wyjątku w tekście, więc wyjatki_od puste; faktycznie §4 zawęża §1 (lex specialis)."
+ },
+ {
+  "id": "kc-561-1",
+  "przepis": "art. 561 § 1",
+  "cytat": "kupujący może żądać wymiany rzeczy na wolną od wad albo usunięcia wady",
+  "podmiot": "kupujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zadanie_wymiany_lub_naprawy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-561-2",
+  "przepis": "art. 561 § 2",
+  "cytat": "Sprzedawca jest obowiązany wymienić rzecz wadliwą na wolną od wad lub usunąć wadę w rozsądnym czasie bez nadmiernych niedogodności dla kupującego",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wymiana_lub_naprawa_rzeczy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "zadanie_wymiany_lub_naprawy_przez_kupujacego"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-561-3",
+  "przepis": "art. 561 § 3",
+  "cytat": "Sprzedawca może odmówić zadośćuczynienia żądaniu kupującego, jeżeli doprowadzenie do zgodności z umową rzeczy wadliwej w sposób wybrany przez kupującego jest niemożliwe albo w porównaniu z drugim możliwym sposobem doprowadzenia do zgodności z umową wymagałoby nadmiernych kosztów",
+  "podmiot": "sprzedawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odmowa_wymiany_lub_naprawy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "zadanie_wymiany_lub_naprawy_przez_kupujacego",
+   "sposob_wybrany_niemozliwy_lub_nadmiernie_kosztowny"
+  ],
+  "wyjatki_od": [
+   "kc-561-2"
+  ],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-561-3b",
+  "przepis": "art. 561 § 3",
+  "cytat": "Jeżeli kupującym jest przedsiębiorca, sprzedawca może odmówić wymiany rzeczy na wolną od wad lub usunięcia wady także wtedy, gdy koszty zadośćuczynienia temu obowiązkowi przewyższają cenę rzeczy sprzedanej",
+  "podmiot": "sprzedawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odmowa_wymiany_lub_naprawy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "kupujacy_przedsiebiorca",
+   "zadanie_wymiany_lub_naprawy_przez_kupujacego",
+   "koszty_przewyzszaja_cene_rzeczy"
+  ],
+  "wyjatki_od": [
+   "kc-561-2"
+  ],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-561_1-1",
+  "przepis": "art. 561^1 § 1",
+  "cytat": "kupujący może żądać od sprzedawcy demontażu i ponownego zamontowania po dokonaniu wymiany na wolną od wad lub usunięciu wady",
+  "podmiot": "kupujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zadanie_demontazu_i_ponownego_zamontowania",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "rzecz_wadliwa_zostala_zamontowana"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-561_1-1b",
+  "przepis": "art. 561^1 § 1",
+  "cytat": "kupujący jest upoważniony do dokonania tych czynności na koszt i niebezpieczeństwo sprzedawcy",
+  "podmiot": "kupujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "demontaz_i_zamontowanie_przez_kupujacego_na_koszt_sprzedawcy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "rzecz_wadliwa_zostala_zamontowana",
+   "niewykonanie_obowiazku_demontazu_przez_sprzedawce"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-561_1-2",
+  "przepis": "art. 561^1 § 2",
+  "cytat": "Sprzedawca może odmówić demontażu i ponownego zamontowania, jeżeli koszt tych czynności przewyższa cenę rzeczy sprzedanej",
+  "podmiot": "sprzedawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odmowa_demontazu_i_ponownego_zamontowania",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "koszt_demontazu_przewyzsza_cene_rzeczy"
+  ],
+  "wyjatki_od": [
+   "kc-561_3-0"
+  ],
+  "pewnosc": "srednia",
+  "uwagi": "Wyjątek od ponoszenia kosztów (561^3 „z zastrzeżeniem”)."
+ },
+ {
+  "id": "kc-561_2-1",
+  "przepis": "art. 561^2 § 1",
+  "cytat": "Kupujący, który wykonuje uprawnienia z tytułu rękojmi, jest obowiązany na koszt sprzedawcy dostarczyć rzecz wadliwą do miejsca oznaczonego w umowie sprzedaży",
+  "podmiot": "kupujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "dostarczenie_rzeczy_wadliwej_do_miejsca_wskazanego",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "wykonywanie_uprawnien_z_rekojmi"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-561_2-2",
+  "przepis": "art. 561^2 § 2",
+  "cytat": "kupujący obowiązany jest udostępnić rzecz sprzedawcy w miejscu, w którym rzecz się znajduje",
+  "podmiot": "kupujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "udostepnienie_rzeczy_w_miejscu_jej_polozenia",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "wykonywanie_uprawnien_z_rekojmi",
+   "dostarczenie_nadmiernie_utrudnione"
+  ],
+  "wyjatki_od": [
+   "kc-561_2-1"
+  ],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-561_2-3",
+  "przepis": "art. 561^2 § 3",
+  "cytat": "Przepisy § 1 i 2 stosuje się do zwrotu rzeczy w razie odstąpienia od umowy i wymiany rzeczy na wolną od wad",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "stosowanie_art_561_2_par_1_i_2_do_zwrotu_rzeczy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "odstapienie_od_umowy_lub_wymiana_rzeczy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-561_3-0",
+  "przepis": "art. 561^3",
+  "cytat": "koszty wymiany lub naprawy ponosi sprzedawca",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ponoszenie_kosztow_wymiany_lub_naprawy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "wymiana_lub_naprawa_rzeczy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-561_3-0b",
+  "przepis": "art. 561^3",
+  "cytat": "W szczególności obejmuje to koszty demontażu i dostarczenia rzeczy, robocizny, materiałów oraz ponownego zamontowania i uruchomienia",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "zakres_kosztow_wymiany_lub_naprawy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "wymiana_lub_naprawa_rzeczy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-561_4-0",
+  "przepis": "art. 561^4",
+  "cytat": "Sprzedawca obowiązany jest przyjąć od kupującego rzecz wadliwą w razie wymiany rzeczy na wolną od wad lub odstąpienia od umowy",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "przyjecie_rzeczy_wadliwej",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "wymiana_rzeczy_lub_odstapienie_od_umowy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-561_5-0",
+  "przepis": "art. 561^5",
+  "cytat": "uważa się, że żądanie to uznał za uzasadnione",
+  "podmiot": "sprzedawca",
+  "modalnosc": "definicja",
+  "czynnosc": "uznanie_zadania_konsumenta_za_uzasadnione",
+  "warunki": [
+   "umowa_sprzedazy",
+   "kupujacy_konsument",
+   "zadanie_wymiany_naprawy_lub_obnizenia_ceny_zglosone",
+   "brak_ustosunkowanie_sprzedawcy_w_14_dni"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-562-1",
+  "przepis": "art. 562 § 1",
+  "cytat": "kupujący może od umowy odstąpić także co do części rzeczy, które mają być dostarczone później",
+  "podmiot": "kupujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odstapienie_od_umowy_co_do_pozniejszych_czesci",
+  "warunki": [
+   "umowa_sprzedazy",
+   "dostawa_czesciami",
+   "brak_dostawa_rzeczy_wolnych_od_wad_mimo_zadania"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-563-1",
+  "przepis": "art. 563 § 1",
+  "cytat": "kupujący traci uprawnienia z tytułu rękojmi, jeżeli nie zbadał rzeczy w czasie i w sposób przyjęty przy rzeczach tego rodzaju i nie zawiadomił niezwłocznie sprzedawcy o wadzie",
+  "podmiot": "kupujący",
+  "modalnosc": "definicja",
+  "czynnosc": "utrata_uprawnien_z_rekojmi",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_miedzy_przedsiebiorcami",
+   "rzecz_ma_wade",
+   "brak_zbadanie_rzeczy_w_przyjetym_czasie_i_sposobie",
+   "brak_niezwloczne_zawiadomienie_o_wadzie"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-563-2",
+  "przepis": "art. 563 § 2",
+  "cytat": "Do zachowania powyższego terminu wystarczy wysłanie przed jego upływem zawiadomienia o wadzie",
+  "podmiot": "kupujący",
+  "modalnosc": "definicja",
+  "czynnosc": "zachowanie_terminu_zawiadomienia_o_wadzie",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_miedzy_przedsiebiorcami",
+   "wyslanie_zawiadomienia_przed_uplywem_terminu"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-564-0",
+  "przepis": "art. 564",
+  "cytat": "utrata uprawnień z tytułu rękojmi za wady fizyczne rzeczy nie następuje mimo niezachowania terminów do zbadania rzeczy przez kupującego lub do zawiadomienia sprzedawcy o wadzie, jeżeli sprzedawca wiedział o wadzie albo zapewnił kupującego, że wady nie istnieją",
+  "podmiot": "kupujący",
+  "modalnosc": "definicja",
+  "czynnosc": "zachowanie_uprawnien_z_rekojmi_mimo_uchybienia_terminom",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_miedzy_przedsiebiorcami",
+   "wada_fizyczna",
+   "sprzedawca_wiedzial_o_wadzie_lub_zapewnil_brak_wad"
+  ],
+  "wyjatki_od": [
+   "kc-563-1"
+  ],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-565-0",
+  "przepis": "art. 565",
+  "cytat": "uprawnienie kupującego do odstąpienia od umowy ogranicza się do rzeczy wadliwych",
+  "podmiot": "kupujący",
+  "modalnosc": "zakaz",
+  "czynnosc": "odstapienie_od_umowy_co_do_rzeczy_wolnych_od_wad",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "tylko_niektore_rzeczy_wadliwe_i_odlaczalne_bez_szkody"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "srednia",
+  "uwagi": "Ograniczenie zakresu uprawnienia typowane jako zakaz."
+ },
+ {
+  "id": "kc-566-1",
+  "przepis": "art. 566 § 1",
+  "cytat": "może on żądać naprawienia szkody, którą poniósł przez to, że zawarł umowę, nie wiedząc o istnieniu wady",
+  "podmiot": "kupujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zadanie_naprawienia_szkody_z_powodu_zawarcia_umowy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "wada_fizyczna",
+   "oswiadczenie_o_odstapieniu_lub_obnizeniu_ceny_zlozone",
+   "kupujacy_nie_wiedzial_o_wadzie"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-566-1b",
+  "przepis": "art. 566 § 1",
+  "cytat": "Nie uchybia to przepisom o obowiązku naprawienia szkody na zasadach ogólnych.",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "zachowanie_odpowiedzialnosci_na_zasadach_ogolnych",
+  "warunki": [
+   "umowa_sprzedazy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-566-2",
+  "przepis": "art. 566 § 2",
+  "cytat": "Przepis § 1 stosuje się odpowiednio w razie dostarczenia rzeczy wolnej od wad zamiast rzeczy wadliwej albo usunięcia wady przez sprzedawcę",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "stosowanie_art_566_par_1_przy_wymianie_lub_naprawie",
+  "warunki": [
+   "umowa_sprzedazy",
+   "wada_fizyczna",
+   "wymiana_lub_naprawa_rzeczy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-567-1",
+  "przepis": "art. 567 § 1",
+  "cytat": "kupujący może odesłać rzecz na koszt i niebezpieczeństwo sprzedawcy",
+  "podmiot": "kupujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odeslanie_rzeczy_sprzedawcy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "zwloka_sprzedawcy_z_odebraniem_rzeczy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-567-2",
+  "przepis": "art. 567 § 2",
+  "cytat": "kupujący jest uprawniony, a gdy interes sprzedawcy tego wymaga - obowiązany sprzedać rzecz z zachowaniem należytej staranności",
+  "podmiot": "kupujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "sprzedaz_rzeczy_przez_kupujacego",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_miedzy_przedsiebiorcami",
+   "zwloka_sprzedawcy_z_odebraniem_rzeczy",
+   "niebezpieczenstwo_pogorszenia_rzeczy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-567-2b",
+  "przepis": "art. 567 § 2",
+  "cytat": "kupujący jest uprawniony, a gdy interes sprzedawcy tego wymaga - obowiązany sprzedać rzecz z zachowaniem należytej staranności",
+  "podmiot": "kupujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "sprzedaz_rzeczy_przez_kupujacego",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_miedzy_przedsiebiorcami",
+   "zwloka_sprzedawcy_z_odebraniem_rzeczy",
+   "niebezpieczenstwo_pogorszenia_rzeczy",
+   "interes_sprzedawcy_wymaga_sprzedazy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-567-2c",
+  "przepis": "art. 567 § 2",
+  "cytat": "O zamiarze sprzedaży kupujący powinien w miarę możliwości zawiadomić sprzedawcę",
+  "podmiot": "kupujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawiadomienie_sprzedawcy_o_zamiarze_sprzedazy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_miedzy_przedsiebiorcami",
+   "zamiar_sprzedazy_rzeczy_przez_kupujacego",
+   "zawiadomienie_mozliwe"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-567-2d",
+  "przepis": "art. 567 § 2",
+  "cytat": "w każdym zaś razie powinien wysłać mu zawiadomienie niezwłocznie po dokonaniu sprzedaży",
+  "podmiot": "kupujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawiadomienie_sprzedawcy_o_dokonanej_sprzedazy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_miedzy_przedsiebiorcami",
+   "sprzedaz_rzeczy_przez_kupujacego_dokonana"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-567-2e",
+  "przepis": "art. 567 § 2",
+  "cytat": "Kupujący może również odesłać rzecz sprzedawcy na jego koszt i niebezpieczeństwo",
+  "podmiot": "kupujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odeslanie_rzeczy_sprzedawcy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_miedzy_przedsiebiorcami",
+   "zwloka_sprzedawcy_z_odebraniem_rzeczy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-568-1",
+  "przepis": "art. 568 § 1",
+  "cytat": "Sprzedawca odpowiada z tytułu rękojmi, jeżeli wada fizyczna zostanie stwierdzona przed upływem dwóch lat, a gdy chodzi o wady nieruchomości - przed upływem pięciu lat od dnia wydania rzeczy kupującemu",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "odpowiedzialnosc_z_tytulu_rekojmi",
+  "warunki": [
+   "umowa_sprzedazy",
+   "wada_fizyczna",
+   "wada_stwierdzona_w_terminie_rekojmi"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Terminy 2 i 5 lat zwinięte w jeden fakt."
+ },
+ {
+  "id": "kc-568-2",
+  "przepis": "art. 568 § 2",
+  "cytat": "Roszczenie o usunięcie wady lub wymianę rzeczy sprzedanej na wolną od wad przedawnia się z upływem roku, licząc od dnia stwierdzenia wady",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "przedawnienie_roszczenia_o_wymiane_lub_naprawe",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-568-2b",
+  "przepis": "art. 568 § 2",
+  "cytat": "Jeżeli kupującym jest konsument, bieg terminu przedawnienia nie może zakończyć się przed upływem terminów określonych w § 1 zdanie pierwsze",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "przedawnienie_roszczenia_o_wymiane_lub_naprawe",
+  "warunki": [
+   "umowa_sprzedazy",
+   "kupujacy_konsument",
+   "rzecz_ma_wade"
+  ],
+  "wyjatki_od": [
+   "kc-568-2"
+  ],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-568-3",
+  "przepis": "art. 568 § 3",
+  "cytat": "kupujący może złożyć oświadczenie o odstąpieniu od umowy albo obniżeniu ceny z powodu wady rzeczy sprzedanej",
+  "podmiot": "kupujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odstapienie_od_umowy_z_powodu_wady",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "w_terminach_z_art_568_par_2"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Zdanie złożone: odstąpienie i obniżenie osobno."
+ },
+ {
+  "id": "kc-568-3b",
+  "przepis": "art. 568 § 3",
+  "cytat": "kupujący może złożyć oświadczenie o odstąpieniu od umowy albo obniżeniu ceny z powodu wady rzeczy sprzedanej",
+  "podmiot": "kupujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "obnizenie_ceny_z_powodu_wady",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "w_terminach_z_art_568_par_2"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-568-3c",
+  "przepis": "art. 568 § 3",
+  "cytat": "bieg terminu do złożenia oświadczenia o odstąpieniu od umowy albo obniżeniu ceny rozpoczyna się z chwilą bezskutecznego upływu terminu do wymiany rzeczy lub usunięcia wady",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "poczatek_biegu_terminu_na_odstapienie_lub_obnizenie_ceny",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "zadanie_wymiany_lub_naprawy_przez_kupujacego",
+   "bezskuteczny_uplyw_terminu_do_wymiany_lub_naprawy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-568-4",
+  "przepis": "art. 568 § 4",
+  "cytat": "termin do wykonania innych uprawnień, przysługujących kupującemu z tego tytułu, ulega zawieszeniu do czasu prawomocnego zakończenia postępowania",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "zawieszenie_terminu_do_wykonania_innych_uprawnien_z_rekojmi",
+  "warunki": [
+   "umowa_sprzedazy",
+   "dochodzenie_uprawnienia_z_rekojmi_przed_sadem_lub_sadem_polubownym"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-568-5",
+  "przepis": "art. 568 § 5",
+  "cytat": "Przepis § 4 stosuje się odpowiednio do postępowania mediacyjnego",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "stosowanie_art_568_par_4_do_mediacji",
+  "warunki": [
+   "umowa_sprzedazy",
+   "postepowanie_mediacyjne"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-568-6",
+  "przepis": "art. 568 § 6",
+  "cytat": "Upływ terminu do stwierdzenia wady nie wyłącza wykonania uprawnień z tytułu rękojmi, jeżeli sprzedawca wadę podstępnie zataił",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "zachowanie_uprawnien_z_rekojmi_po_uplywie_terminu",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedawca_zatail_podstepnie_wade"
+  ],
+  "wyjatki_od": [
+   "kc-568-1"
+  ],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-568_1-0",
+  "przepis": "art. 568^1",
+  "cytat": "sprzedawca odpowiada z tytułu rękojmi za wady fizyczne tej rzeczy stwierdzone przed upływem tego terminu",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "odpowiedzialnosc_z_tytulu_rekojmi",
+  "warunki": [
+   "umowa_sprzedazy",
+   "wada_fizyczna",
+   "termin_przydatnosci_konczy_sie_po_dwoch_latach_od_wydania",
+   "wada_stwierdzona_przed_koncem_terminu_przydatnosci"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-568_1-0b",
+  "przepis": "art. 568^1",
+  "cytat": "Przepis art. 568 § 6 stosuje się",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "stosowanie_art_568_par_6",
+  "warunki": [
+   "umowa_sprzedazy",
+   "wada_fizyczna"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-573-0",
+  "przepis": "art. 573",
+  "cytat": "obowiązany jest niezwłocznie zawiadomić o tym sprzedawcę i wezwać go do wzięcia udziału w sprawie",
+  "podmiot": "kupujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawiadomienie_sprzedawcy_o_roszczeniach_osoby_trzeciej",
+  "warunki": [
+   "umowa_sprzedazy",
+   "osoba_trzecia_dochodzi_roszczen_dotyczacych_rzeczy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-573-0b",
+  "przepis": "art. 573",
+  "cytat": "sprzedawca zostaje zwolniony od odpowiedzialności z tytułu rękojmi za wadę prawną o tyle, o ile jego udział w postępowaniu był potrzebny do wykazania, że roszczenia osoby trzeciej były całkowicie lub częściowo bezzasadne",
+  "podmiot": "sprzedawca",
+  "modalnosc": "definicja",
+  "czynnosc": "zwolnienie_od_odpowiedzialnosci_z_rekojmi",
+  "warunki": [
+   "umowa_sprzedazy",
+   "wada_prawna",
+   "brak_zawiadomienie_sprzedawcy_o_roszczeniach_osoby_trzeciej",
+   "orzeczenie_korzystne_dla_osoby_trzeciej",
+   "udzial_sprzedawcy_byl_potrzebny"
+  ],
+  "wyjatki_od": [
+   "kc-556-0"
+  ],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-574-1",
+  "przepis": "art. 574 § 1",
+  "cytat": "może on żądać naprawienia szkody, którą poniósł przez to, że zawarł umowę, nie wiedząc o istnieniu wady",
+  "podmiot": "kupujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zadanie_naprawienia_szkody_z_powodu_zawarcia_umowy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "wada_prawna",
+   "oswiadczenie_o_odstapieniu_lub_obnizeniu_ceny_zlozone",
+   "kupujacy_nie_wiedzial_o_wadzie"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-574-1b",
+  "przepis": "art. 574 § 1",
+  "cytat": "Nie uchybia to przepisom o obowiązku naprawienia szkody na zasadach ogólnych.",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "zachowanie_odpowiedzialnosci_na_zasadach_ogolnych",
+  "warunki": [
+   "umowa_sprzedazy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-574-2",
+  "przepis": "art. 574 § 2",
+  "cytat": "Przepis § 1 stosuje się odpowiednio w razie dostarczenia rzeczy wolnej od wad zamiast rzeczy wadliwej",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "stosowanie_art_574_par_1_przy_wymianie_rzeczy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "wada_prawna",
+   "wymiana_rzeczy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-575-0",
+  "przepis": "art. 575",
+  "cytat": "umowne wyłączenie odpowiedzialności z tytułu rękojmi nie zwalnia sprzedawcy od obowiązku zwrotu otrzymanej ceny, chyba że kupujący wiedział, iż prawa sprzedawcy były sporne, albo że nabył rzecz na własne niebezpieczeństwo",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zwrot_ceny",
+  "warunki": [
+   "umowa_sprzedazy",
+   "wada_prawna",
+   "kupujacy_zmuszony_wydac_rzecz_osobie_trzeciej",
+   "brak_wiedza_kupujacego_o_spornosci_praw",
+   "brak_nabycie_na_wlasne_niebezpieczenstwo"
+  ],
+  "wyjatki_od": [
+   "kc-558-1"
+  ],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-575_1-0",
+  "przepis": "art. 575^1",
+  "cytat": "sprzedawca może zwolnić się od odpowiedzialności z tytułu rękojmi, zwracając kupującemu zapłaconą sumę lub wartość spełnionego świadczenia wraz z odsetkami i kosztami",
+  "podmiot": "sprzedawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zwolnienie_sie_od_odpowiedzialnosci_przez_zwrot_swiadczenia",
+  "warunki": [
+   "umowa_sprzedazy",
+   "wada_prawna",
+   "kupujacy_uniknal_utraty_rzeczy_przez_swiadczenie_na_rzecz_osoby_trzeciej"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-576-0",
+  "przepis": "art. 576",
+  "cytat": "stosuje się przepisy art. 568 § 2-5, z tym że bieg terminu, o którym mowa w art. 568 § 2, rozpoczyna się od dnia, w którym kupujący dowiedział się o istnieniu wady",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "stosowanie_art_568_par_2_5_do_wady_prawnej",
+  "warunki": [
+   "umowa_sprzedazy",
+   "wada_prawna"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-577-1",
+  "przepis": "art. 577 § 1",
+  "cytat": "Udzielenie gwarancji następuje przez złożenie oświadczenia gwarancyjnego",
+  "podmiot": "inny:gwarant",
+  "modalnosc": "definicja",
+  "czynnosc": "udzielenie_gwarancji",
+  "warunki": [
+   "umowa_sprzedazy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-577-1b",
+  "przepis": "art. 577 § 1",
+  "cytat": "Oświadczenie gwarancyjne może zostać złożone w reklamie.",
+  "podmiot": "inny:gwarant",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zlozenie_oswiadczenia_gwarancyjnego_w_reklamie",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-577-2",
+  "przepis": "art. 577 § 2",
+  "cytat": "Obowiązki gwaranta mogą w szczególności polegać na zwrocie zapłaconej ceny, wymianie rzeczy bądź jej naprawie oraz zapewnieniu innych usług",
+  "podmiot": "inny:gwarant",
+  "modalnosc": "definicja",
+  "czynnosc": "zakres_obowiazkow_gwaranta",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-577-3",
+  "przepis": "art. 577 § 3",
+  "cytat": "poczytuje się w razie wątpliwości, że gwarant jest obowiązany do usunięcia wady fizycznej rzeczy lub do dostarczenia rzeczy wolnej od wad",
+  "podmiot": "inny:gwarant",
+  "modalnosc": "obowiazek",
+  "czynnosc": "usuniecie_wady_lub_dostarczenie_rzeczy_wolnej_od_wad_przez_gwaranta",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja",
+   "gwarancja_co_do_jakosci_rzeczy",
+   "wada_ujawniona_w_terminie_gwarancji",
+   "watpliwosci_co_do_woli_stron"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-577-4",
+  "przepis": "art. 577 § 4",
+  "cytat": "termin gwarancji wynosi dwa lata licząc od dnia, kiedy rzecz została kupującemu wydana",
+  "podmiot": "inny:gwarant",
+  "modalnosc": "definicja",
+  "czynnosc": "termin_gwarancji",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja",
+   "brak_odmiennej_umowy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-577_1-1",
+  "przepis": "art. 577^1 § 1",
+  "cytat": "Gwarant formułuje oświadczenie gwarancyjne w sposób jasny i zrozumiały",
+  "podmiot": "inny:gwarant",
+  "modalnosc": "obowiazek",
+  "czynnosc": "formulowanie_oswiadczenia_gwarancyjnego_jasno",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-577_1-1b",
+  "przepis": "art. 577^1 § 1",
+  "cytat": "oświadczenie gwarancyjne sporządza się w języku polskim",
+  "podmiot": "inny:gwarant",
+  "modalnosc": "obowiazek",
+  "czynnosc": "sporzadzenie_oswiadczenia_gwarancyjnego_po_polsku",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja",
+   "rzecz_wprowadzana_do_obrotu_w_rp"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-577_1-1c",
+  "przepis": "art. 577^1 § 1",
+  "cytat": "Wymagania używania języka polskiego nie stosuje się do nazw własnych, znaków towarowych, nazw handlowych, oznaczeń pochodzenia towarów oraz zwyczajowo stosowanej terminologii naukowej i technicznej",
+  "podmiot": "inny:gwarant",
+  "modalnosc": "definicja",
+  "czynnosc": "wylaczenie_wymogu_jezyka_polskiego_dla_nazw_i_terminologii",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja",
+   "element_to_nazwa_wlasna_lub_terminologia"
+  ],
+  "wyjatki_od": [
+   "kc-577_1-1b"
+  ],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-577_1-2p1",
+  "przepis": "art. 577^1 § 2 pkt 1",
+  "cytat": "wyraźne stwierdzenie, że w przypadku braku zgodności rzeczy sprzedanej z umową kupującemu z mocy prawa przysługują środki ochrony prawnej",
+  "podmiot": "inny:gwarant",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawarcie_w_oswiadczeniu_gwarancyjnym",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Pkt 1-5: ten sam obowiązek treści oświadczenia."
+ },
+ {
+  "id": "kc-577_1-2p2",
+  "przepis": "art. 577^1 § 2 pkt 2",
+  "cytat": "nazwę i adres gwaranta",
+  "podmiot": "inny:gwarant",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawarcie_w_oswiadczeniu_gwarancyjnym",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-577_1-2p3",
+  "przepis": "art. 577^1 § 2 pkt 3",
+  "cytat": "opis procedury, której uprawniony ma przestrzegać, aby móc skorzystać z gwarancji",
+  "podmiot": "inny:gwarant",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawarcie_w_oswiadczeniu_gwarancyjnym",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-577_1-2p4",
+  "przepis": "art. 577^1 § 2 pkt 4",
+  "cytat": "wskazanie rzeczy, których dotyczy gwarancja",
+  "podmiot": "inny:gwarant",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawarcie_w_oswiadczeniu_gwarancyjnym",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-577_1-2p5",
+  "przepis": "art. 577^1 § 2 pkt 5",
+  "cytat": "warunki gwarancji",
+  "podmiot": "inny:gwarant",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawarcie_w_oswiadczeniu_gwarancyjnym",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-577_1-3",
+  "przepis": "art. 577^1 § 3",
+  "cytat": "nie wpływa na ważność oświadczenia gwarancyjnego i nie pozbawia wynikających z niego uprawnień",
+  "podmiot": "inny:gwarant",
+  "modalnosc": "definicja",
+  "czynnosc": "waznosc_oswiadczenia_gwarancyjnego_mimo_uchybien",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja",
+   "uchybienie_wymaganiom_art_577_1"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-577_2-0",
+  "przepis": "art. 577^2",
+  "cytat": "Uprawniony z gwarancji może żądać od gwaranta wydania oświadczenia gwarancyjnego utrwalonego na papierze lub innym trwałym nośniku",
+  "podmiot": "inny:uprawniony_z_gwarancji",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zadanie_dokumentu_gwarancyjnego",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-577_3-0",
+  "przepis": "art. 577^3",
+  "cytat": "Sprzedawca wydaje kupującemu wraz z rzeczą sprzedaną dokument gwarancyjny",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wydanie_dokumentu_gwarancyjnego",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-577_3-0b",
+  "przepis": "art. 577^3",
+  "cytat": "sprawdza zgodność znajdujących się na rzeczy oznaczeń z danymi zawartymi w dokumencie gwarancyjnym oraz stan plomb i innych umieszczonych na rzeczy zabezpieczeń",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "sprawdzenie_oznaczen_i_zabezpieczen_rzeczy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-578-0",
+  "przepis": "art. 578",
+  "cytat": "odpowiedzialność z tytułu gwarancji obejmuje tylko wady powstałe z przyczyn tkwiących w sprzedanej rzeczy",
+  "podmiot": "inny:gwarant",
+  "modalnosc": "definicja",
+  "czynnosc": "zakres_odpowiedzialnosci_gwaranta",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja",
+   "brak_odmiennej_umowy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": "„Jeżeli w gwarancji inaczej nie zastrzeżono” = brak_odmiennej_umowy (odmiennej_umowy = odmienne zastrzeżenie w gwarancji)."
+ },
+ {
+  "id": "kc-579-1",
+  "przepis": "art. 579 § 1",
+  "cytat": "Kupujący może wykonywać uprawnienia z tytułu niezgodności rzeczy sprzedanej z umową niezależnie od uprawnień wynikających z gwarancji",
+  "podmiot": "kupujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wykonywanie_uprawnien_z_rekojmi",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "udzielona_gwarancja"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-579-2",
+  "przepis": "art. 579 § 2",
+  "cytat": "Wykonanie uprawnień z gwarancji nie wpływa na odpowiedzialność sprzedawcy z tytułu niezgodności rzeczy sprzedanej z umową",
+  "podmiot": "sprzedawca",
+  "modalnosc": "definicja",
+  "czynnosc": "niezaleznosc_odpowiedzialnosci_z_rekojmi_od_gwarancji",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja",
+   "wykonanie_uprawnien_z_gwarancji"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-579-3",
+  "przepis": "art. 579 § 3",
+  "cytat": "bieg terminu do wykonania uprawnień z tytułu niezgodności rzeczy sprzedanej z umową ulega zawieszeniu z dniem zawiadomienia sprzedawcy o wadzie",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "zawieszenie_terminu_rekojmi_w_czasie_wykonywania_gwarancji",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja",
+   "wykonywanie_uprawnien_z_gwarancji",
+   "zawiadomienie_sprzedawcy_o_wadzie"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-579-3b",
+  "przepis": "art. 579 § 3",
+  "cytat": "Termin ten biegnie dalej od dnia odmowy przez gwaranta wykonania obowiązków wynikających z gwarancji albo bezskutecznego upływu czasu na ich wykonanie",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wznowienie_biegu_terminu_rekojmi",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja",
+   "odmowa_lub_bezskuteczny_uplyw_czasu_na_wykonanie_gwarancji"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-580-1",
+  "przepis": "art. 580 § 1",
+  "cytat": "powinien dostarczyć rzecz na koszt gwaranta do miejsca wskazanego w gwarancji lub do miejsca, w którym rzecz została wydana przy udzieleniu gwarancji, chyba że z okoliczności wynika, iż wada powinna być usunięta w miejscu, w którym rzecz znajdowała się w chwili ujawnienia wady",
+  "podmiot": "inny:uprawniony_z_gwarancji",
+  "modalnosc": "obowiazek",
+  "czynnosc": "dostarczenie_rzeczy_gwarantowi",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja",
+   "wykonywanie_uprawnien_z_gwarancji",
+   "brak_wada_ma_byc_usunieta_w_miejscu_polozenia_rzeczy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-580-2",
+  "przepis": "art. 580 § 2",
+  "cytat": "Gwarant jest obowiązany wykonać swoje obowiązki w terminie określonym w treści oświadczenia gwarancyjnego, a gdy go nie określono - niezwłocznie, ale nie później niż w terminie czternastu dni",
+  "podmiot": "inny:gwarant",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wykonanie_obowiazkow_gwaranta_w_terminie",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja",
+   "dostarczenie_rzeczy_przez_uprawnionego_z_gwarancji"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-580-2b",
+  "przepis": "art. 580 § 2",
+  "cytat": "dostarczyć mu rzecz na swój koszt do miejsca wskazanego w § 1",
+  "podmiot": "inny:gwarant",
+  "modalnosc": "obowiazek",
+  "czynnosc": "dostarczenie_rzeczy_uprawnionemu_z_gwarancji",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja",
+   "dostarczenie_rzeczy_przez_uprawnionego_z_gwarancji"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-580-3",
+  "przepis": "art. 580 § 3",
+  "cytat": "Niebezpieczeństwo przypadkowej utraty lub uszkodzenia rzeczy w czasie od wydania jej gwarantowi do jej odebrania przez uprawnionego z gwarancji ponosi gwarant",
+  "podmiot": "inny:gwarant",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ponoszenie_niebezpieczenstwa_utraty_rzeczy_przez_gwaranta",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja",
+   "rzecz_wydana_gwarantowi"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-581-1",
+  "przepis": "art. 581 § 1",
+  "cytat": "termin gwarancji biegnie na nowo od chwili dostarczenia rzeczy wolnej od wad lub zwrócenia rzeczy naprawionej",
+  "podmiot": "inny:gwarant",
+  "modalnosc": "definicja",
+  "czynnosc": "bieg_terminu_gwarancji_na_nowo",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja",
+   "wymiana_lub_istotna_naprawa_rzeczy_przez_gwaranta"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-581-1b",
+  "przepis": "art. 581 § 1",
+  "cytat": "przepis powyższy stosuje się odpowiednio do części wymienionej",
+  "podmiot": "inny:gwarant",
+  "modalnosc": "definicja",
+  "czynnosc": "bieg_terminu_gwarancji_na_nowo_dla_wymienionej_czesci",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja",
+   "wymiana_czesci_rzeczy_przez_gwaranta"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-581-2",
+  "przepis": "art. 581 § 2",
+  "cytat": "termin gwarancji ulega przedłużeniu o czas, w ciągu którego wskutek wady rzeczy objętej gwarancją uprawniony z gwarancji nie mógł z niej korzystać",
+  "podmiot": "inny:gwarant",
+  "modalnosc": "definicja",
+  "czynnosc": "przedluzenie_terminu_gwarancji",
+  "warunki": [
+   "umowa_sprzedazy",
+   "udzielona_gwarancja",
+   "brak_wymiana_lub_istotna_naprawa_rzeczy_przez_gwaranta"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-583-1",
+  "przepis": "art. 583 § 1",
+  "cytat": "Sprzedażą na raty jest dokonana w zakresie działalności przedsiębiorstwa sprzedaż rzeczy ruchomej osobie fizycznej za cenę płatną w określonych ratach",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "sprzedaz_na_raty",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_w_zakresie_dzialalnosci_przedsiebiorstwa_sprzedawcy",
+   "rzecz_ruchoma",
+   "kupujacy_osoba_fizyczna",
+   "cena_platna_w_ratach",
+   "rzecz_wydana_przed_zaplata_calej_ceny"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-583-2",
+  "przepis": "art. 583 § 2",
+  "cytat": "Wystawienie przez kupującego weksli na pokrycie lub zabezpieczenie ceny kupna nie wyłącza stosowania przepisów rozdziału niniejszego",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "stosowanie_przepisow_o_sprzedazy_na_raty_mimo_weksli",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_na_raty",
+   "wystawienie_weksli_przez_kupujacego"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-584-1",
+  "przepis": "art. 584 § 1",
+  "cytat": "Odpowiedzialność sprzedawcy z tytułu rękojmi za wady rzeczy sprzedanej na raty może być przez umowę wyłączona lub ograniczona tylko w wypadkach przewidzianych przez przepisy szczególne",
+  "podmiot": "strony",
+  "modalnosc": "zakaz",
+  "czynnosc": "modyfikacja_odpowiedzialnosci_z_rekojmi",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_na_raty",
+   "brak_przepis_szczegolny_dopuszczajacy_modyfikacje"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "srednia",
+  "uwagi": "Brak sygnału wyjątku w tekście; to lex specialis względem art. 558 § 1."
+ },
+ {
+  "id": "kc-584-2",
+  "przepis": "art. 584 § 2",
+  "cytat": "Umowa nie może utrudnić kupującemu wykonania uprawnień z tytułu rękojmi",
+  "podmiot": "strony",
+  "modalnosc": "zakaz",
+  "czynnosc": "utrudnienie_wykonania_uprawnien_z_rekojmi",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_na_raty"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-585-0",
+  "przepis": "art. 585",
+  "cytat": "Kupujący może płacić raty przed terminem płatności",
+  "podmiot": "kupujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "przedterminowa_zaplata_raty",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_na_raty"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-585-0b",
+  "przepis": "art. 585",
+  "cytat": "kupujący może odliczyć kwotę, która odpowiada wysokości stopy procentowej obowiązującej dla danego rodzaju kredytów Narodowego Banku Polskiego",
+  "podmiot": "kupujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odliczenie_odsetek_przy_przedterminowej_zaplacie",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_na_raty",
+   "przedterminowa_zaplata_raty"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-586-1",
+  "przepis": "art. 586 § 1",
+  "cytat": "Zastrzeżenie natychmiastowej wymagalności nieuiszczonej ceny na wypadek uchybienia terminom poszczególnych rat jest skuteczne tylko wtedy, gdy było uczynione na piśmie przy zawarciu umowy, a kupujący jest w zwłoce z zapłatą co najmniej dwóch rat, łączna zaś suma zaległych rat przewyższa jedną piątą część umówionej ceny",
+  "podmiot": "strony",
+  "modalnosc": "definicja",
+  "czynnosc": "skutecznosc_zastrzezenia_natychmiastowej_wymagalnosci",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_na_raty",
+   "zastrzezenie_na_pismie_przy_zawarciu_umowy",
+   "zwloka_z_co_najmniej_dwoma_ratami",
+   "zalegle_raty_ponad_jedna_piata_ceny"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-586-2",
+  "przepis": "art. 586 § 2",
+  "cytat": "Sprzedawca może odstąpić od umowy z powodu niezapłacenia ceny tylko wtedy, gdy kupujący jest w zwłoce z zapłatą co najmniej dwóch rat, a łączna suma zaległych rat przewyższa jedną piątą część umówionej ceny",
+  "podmiot": "sprzedawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odstapienie_od_umowy_z_powodu_niezaplacenia_ceny",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_na_raty",
+   "zwloka_z_co_najmniej_dwoma_ratami",
+   "zalegle_raty_ponad_jedna_piata_ceny",
+   "bezskuteczny_uplyw_terminu_dodatkowego_do_zaplaty"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-586-2b",
+  "przepis": "art. 586 § 2",
+  "cytat": "sprzedawca powinien wyznaczyć kupującemu odpowiedni termin dodatkowy do zapłacenia zaległości",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wyznaczenie_terminu_dodatkowego_do_zaplaty_zaleglosci",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_na_raty",
+   "zwloka_z_co_najmniej_dwoma_ratami",
+   "zalegle_raty_ponad_jedna_piata_ceny",
+   "zamiar_odstapienia_od_umowy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-586-3",
+  "przepis": "art. 586 § 3",
+  "cytat": "Postanowienia umowne mniej korzystne dla kupującego są nieważne.",
+  "podmiot": "strony",
+  "modalnosc": "zakaz",
+  "czynnosc": "postanowienia_mniej_korzystne_dla_kupujacego_w_art_586",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_na_raty"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "srednia",
+  "uwagi": "Nieważność typowana jako zakaz zastrzegania."
+ },
+ {
+  "id": "kc-586-3b",
+  "przepis": "art. 586 § 3",
+  "cytat": "Zamiast nich stosuje się przepisy niniejszego artykułu",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "stosowanie_art_586_zamiast_postanowien_umownych",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_na_raty",
+   "postanowienie_mniej_korzystne_dla_kupujacego"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-587-0",
+  "przepis": "art. 587",
+  "cytat": "Przepisów rozdziału niniejszego nie stosuje się do sprzedaży na raty, jeżeli kupujący nabył rzecz w zakresie działalności swego przedsiębiorstwa",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wylaczenie_przepisow_o_sprzedazy_na_raty",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_na_raty",
+   "kupujacy_nabyl_rzecz_w_zakresie_dzialalnosci_przedsiebiorstwa"
+  ],
+  "wyjatki_od": [
+   "kc-584-1",
+   "kc-584-2",
+   "kc-585-0",
+   "kc-585-0b",
+   "kc-586-1",
+   "kc-586-2",
+   "kc-586-2b",
+   "kc-586-3"
+  ],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-588-1",
+  "przepis": "art. 588 § 1",
+  "cytat": "Przepisy rozdziału niniejszego stosuje się odpowiednio w wypadkach, gdy rzecz ruchoma zostaje sprzedana osobie fizycznej korzystającej z kredytu udzielonego w tym celu przez bank",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "stosowanie_przepisow_o_sprzedazy_na_raty_do_sprzedazy_kredytowanej",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ruchoma",
+   "kupujacy_osoba_fizyczna",
+   "kredyt_bankowy_splacany_ratami",
+   "rzecz_wydana_przed_calkowita_splata_kredytu"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-588-2",
+  "przepis": "art. 588 § 2",
+  "cytat": "przysługuje mu ustawowe prawo zastawu na rzeczy sprzedanej, dopóki rzecz znajduje się u kupującego",
+  "podmiot": "inny:bank_kredytujacy",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "ustawowe_prawo_zastawu_banku",
+  "warunki": [
+   "umowa_sprzedazy",
+   "kredyt_bankowy_splacany_ratami",
+   "rzecz_znajduje_sie_u_kupujacego"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-588-3",
+  "przepis": "art. 588 § 3",
+  "cytat": "Odpowiedzialność z tytułu rękojmi za wady rzeczy ponosi wyłącznie sprzedawca",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "odpowiedzialnosc_z_tytulu_rekojmi",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ma_wade",
+   "kredyt_bankowy_splacany_ratami"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "srednia",
+  "uwagi": "„Wyłącznie” zawęża krąg odpowiedzialnych; typowane jako obowiązek sprzedawcy."
+ },
+ {
+  "id": "kc-589-0",
+  "przepis": "art. 589",
+  "cytat": "poczytuje się w razie wątpliwości, że przeniesienie własności rzeczy nastąpiło pod warunkiem zawieszającym",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "przeniesienie_wlasnosci_pod_warunkiem_zawieszajacym",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_ruchoma",
+   "zastrzezenie_wlasnosci_do_uiszczenia_ceny",
+   "watpliwosci_co_do_woli_stron"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-590-1",
+  "przepis": "art. 590 § 1",
+  "cytat": "zastrzeżenie własności powinno być stwierdzone pismem",
+  "podmiot": "strony",
+  "modalnosc": "obowiazek",
+  "czynnosc": "stwierdzenie_zastrzezenia_wlasnosci_pismem",
+  "warunki": [
+   "umowa_sprzedazy",
+   "rzecz_wydana_kupujacemu",
+   "zastrzezenie_wlasnosci_do_uiszczenia_ceny"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-590-1b",
+  "przepis": "art. 590 § 1",
+  "cytat": "Jest ono skuteczne względem wierzycieli kupującego, jeżeli pismo ma datę pewną",
+  "podmiot": "strony",
+  "modalnosc": "definicja",
+  "czynnosc": "skutecznosc_zastrzezenia_wlasnosci_wobec_wierzycieli",
+  "warunki": [
+   "umowa_sprzedazy",
+   "zastrzezenie_wlasnosci_do_uiszczenia_ceny",
+   "pismo_ma_date_pewna"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-591-0",
+  "przepis": "art. 591",
+  "cytat": "sprzedawca odbierając rzecz może żądać odpowiedniego wynagrodzenia za zużycie lub uszkodzenie rzeczy",
+  "podmiot": "sprzedawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zadanie_wynagrodzenia_za_zuzycie_lub_uszkodzenie_rzeczy",
+  "warunki": [
+   "umowa_sprzedazy",
+   "zastrzezenie_wlasnosci_do_uiszczenia_ceny",
+   "odbior_rzeczy_przez_sprzedawce"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-592-1",
+  "przepis": "art. 592 § 1",
+  "cytat": "poczytuje się w razie wątpliwości za zawartą pod warunkiem zawieszającym, że kupujący uzna przedmiot sprzedaży za dobry",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "warunek_zawieszajacy_uznania_przedmiotu_za_dobry",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_na_probe_lub_z_zastrzezeniem_zbadania",
+   "watpliwosci_co_do_woli_stron"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-592-1b",
+  "przepis": "art. 592 § 1",
+  "cytat": "sprzedawca może wyznaczyć kupującemu odpowiedni termin",
+  "podmiot": "sprzedawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wyznaczenie_terminu_proby_lub_zbadania",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_na_probe_lub_z_zastrzezeniem_zbadania",
+   "brak_termin_proby_oznaczony_w_umowie"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-592-2",
+  "przepis": "art. 592 § 2",
+  "cytat": "uważa się, że uznał przedmiot sprzedaży za dobry",
+  "podmiot": "kupujący",
+  "modalnosc": "definicja",
+  "czynnosc": "uznanie_przedmiotu_sprzedazy_za_dobry",
+  "warunki": [
+   "umowa_sprzedazy",
+   "sprzedaz_na_probe_lub_z_zastrzezeniem_zbadania",
+   "rzecz_odebrana_przez_kupujacego",
+   "brak_oswiadczenie_kupujacego_w_terminie"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-593-1",
+  "przepis": "art. 593 § 1",
+  "cytat": "Prawo odkupu może być zastrzeżone na czas nieprzenoszący lat pięciu",
+  "podmiot": "strony",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zastrzezenie_prawa_odkupu",
+  "warunki": [
+   "umowa_sprzedazy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-593-1b",
+  "przepis": "art. 593 § 1",
+  "cytat": "termin dłuższy ulega skróceniu do lat pięciu",
+  "podmiot": "strony",
+  "modalnosc": "definicja",
+  "czynnosc": "skrocenie_terminu_odkupu_do_pieciu_lat",
+  "warunki": [
+   "umowa_sprzedazy",
+   "prawo_odkupu",
+   "termin_odkupu_dluzszy_niz_piec_lat"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-593-2",
+  "przepis": "art. 593 § 2",
+  "cytat": "Prawo odkupu wykonywa się przez oświadczenie sprzedawcy złożone kupującemu",
+  "podmiot": "sprzedawca",
+  "modalnosc": "kompetencja",
+  "czynnosc": "wykonanie_prawa_odkupu",
+  "warunki": [
+   "umowa_sprzedazy",
+   "prawo_odkupu"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-593-2b",
+  "przepis": "art. 593 § 2",
+  "cytat": "oświadczenie o wykonaniu prawa odkupu powinno być złożone w tej samej formie",
+  "podmiot": "sprzedawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zachowanie_formy_oswiadczenia_o_odkupie",
+  "warunki": [
+   "umowa_sprzedazy",
+   "prawo_odkupu",
+   "zawarcie_umowy_sprzedazy_wymagalo_szczegolnej_formy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-594-1",
+  "przepis": "art. 594 § 1",
+  "cytat": "kupujący obowiązany jest przenieść z powrotem na sprzedawcę własność kupionej rzeczy za zwrotem ceny i kosztów sprzedaży oraz za zwrotem nakładów",
+  "podmiot": "kupujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "przeniesienie_wlasnosci",
+  "warunki": [
+   "umowa_sprzedazy",
+   "prawo_odkupu",
+   "wykonanie_prawa_odkupu"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-594-1b",
+  "przepis": "art. 594 § 1",
+  "cytat": "zwrot nakładów, które nie stanowiły nakładów koniecznych, należy się kupującemu tylko w granicach istniejącego zwiększenia wartości rzeczy",
+  "podmiot": "kupujący",
+  "modalnosc": "definicja",
+  "czynnosc": "zwrot_nakladow_niekoniecznych_w_granicach_zwiekszenia_wartosci",
+  "warunki": [
+   "umowa_sprzedazy",
+   "prawo_odkupu",
+   "wykonanie_prawa_odkupu",
+   "naklady_nie_byly_konieczne"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-594-2",
+  "przepis": "art. 594 § 2",
+  "cytat": "sprzedawca może żądać obniżenia ceny odkupu do wartości rzeczy w chwili wykonania prawa odkupu",
+  "podmiot": "sprzedawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zadanie_obnizenia_ceny_odkupu",
+  "warunki": [
+   "umowa_sprzedazy",
+   "prawo_odkupu",
+   "cena_odkupu_przenosi_cene_i_koszty_sprzedazy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-595-1",
+  "przepis": "art. 595 § 1",
+  "cytat": "Prawo odkupu jest niezbywalne i niepodzielne.",
+  "podmiot": "sprzedawca",
+  "modalnosc": "zakaz",
+  "czynnosc": "zbycie_lub_podzial_prawa_odkupu",
+  "warunki": [
+   "umowa_sprzedazy",
+   "prawo_odkupu"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Niezbywalność i niepodzielność w jednym zakazie."
+ },
+ {
+  "id": "kc-595-2",
+  "przepis": "art. 595 § 2",
+  "cytat": "pozostali mogą je wykonać w całości",
+  "podmiot": "inny:wspoluprawniony_do_odkupu",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wykonanie_prawa_odkupu_w_calosci",
+  "warunki": [
+   "umowa_sprzedazy",
+   "prawo_odkupu",
+   "kilku_uprawnionych_do_odkupu",
+   "niektorzy_uprawnieni_nie_wykonuja_prawa"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-596-0",
+  "przepis": "art. 596",
+  "cytat": "stosuje się w braku przepisów szczególnych przepisy niniejszego rozdziału",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "stosowanie_przepisow_o_prawie_odkupu_do_pierwokupu",
+  "warunki": [
+   "prawo_pierwokupu",
+   "brak_przepis_szczegolny"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-597-1",
+  "przepis": "art. 597 § 1",
+  "cytat": "Rzecz, której dotyczy prawo pierwokupu, może być sprzedana osobie trzeciej tylko pod warunkiem, że uprawniony do pierwokupu swego prawa nie wykona",
+  "podmiot": "inny:zobowiazany_z_pierwokupu",
+  "modalnosc": "zakaz",
+  "czynnosc": "sprzedaz_rzeczy_osobie_trzeciej_bezwarunkowo",
+  "warunki": [
+   "prawo_pierwokupu"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-597-2",
+  "przepis": "art. 597 § 2",
+  "cytat": "Prawo pierwokupu wykonywa się przez oświadczenie złożone zobowiązanemu",
+  "podmiot": "inny:uprawniony_do_pierwokupu",
+  "modalnosc": "kompetencja",
+  "czynnosc": "wykonanie_prawa_pierwokupu",
+  "warunki": [
+   "prawo_pierwokupu"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-597-2b",
+  "przepis": "art. 597 § 2",
+  "cytat": "oświadczenie o wykonaniu prawa pierwokupu powinno być złożone w tej samej formie",
+  "podmiot": "inny:uprawniony_do_pierwokupu",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zachowanie_formy_oswiadczenia_o_pierwokupie",
+  "warunki": [
+   "prawo_pierwokupu",
+   "zawarcie_umowy_sprzedazy_wymagalo_szczegolnej_formy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-598-1",
+  "przepis": "art. 598 § 1",
+  "cytat": "Zobowiązany z tytułu prawa pierwokupu powinien niezwłocznie zawiadomić uprawnionego o treści umowy sprzedaży zawartej z osobą trzecią",
+  "podmiot": "inny:zobowiazany_z_pierwokupu",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawiadomienie_uprawnionego_o_umowie_z_osoba_trzecia",
+  "warunki": [
+   "prawo_pierwokupu",
+   "umowa_sprzedazy_z_osoba_trzecia_zawarta"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-598-2",
+  "przepis": "art. 598 § 2",
+  "cytat": "Prawo pierwokupu co do nieruchomości można wykonać w ciągu miesiąca, a co do innych rzeczy - w ciągu tygodnia od otrzymania zawiadomienia o sprzedaży, chyba że zostały zastrzeżone inne terminy",
+  "podmiot": "inny:uprawniony_do_pierwokupu",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wykonanie_prawa_pierwokupu",
+  "warunki": [
+   "prawo_pierwokupu",
+   "otrzymanie_zawiadomienia_o_sprzedazy",
+   "brak_odmiennej_umowy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-599-1",
+  "przepis": "art. 599 § 1",
+  "cytat": "ponosi on odpowiedzialność za wynikłą stąd szkodę",
+  "podmiot": "inny:zobowiazany_z_pierwokupu",
+  "modalnosc": "obowiazek",
+  "czynnosc": "naprawienie_szkody_uprawnionego_z_pierwokupu",
+  "warunki": [
+   "prawo_pierwokupu",
+   "sprzedaz_bezwarunkowa_albo_brak_lub_falszywe_zawiadomienie_o_sprzedazy"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-599-2",
+  "przepis": "art. 599 § 2",
+  "cytat": "sprzedaż dokonana bezwarunkowo jest nieważna",
+  "podmiot": "inny:zobowiazany_z_pierwokupu",
+  "modalnosc": "definicja",
+  "czynnosc": "niewaznosc_sprzedazy_bezwarunkowej",
+  "warunki": [
+   "prawo_pierwokupu",
+   "pierwokup_z_mocy_ustawy_dla_skarbu_panstwa_jst_wspolwlasciciela_lub_dzierzawcy",
+   "sprzedaz_bezwarunkowa"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-600-1",
+  "przepis": "art. 600 § 1",
+  "cytat": "dochodzi do skutku między zobowiązanym a uprawnionym umowa sprzedaży tej samej treści, co umowa zawarta przez zobowiązanego z osobą trzecią, chyba że przepis szczególny stanowi inaczej",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "zawarcie_umowy_sprzedazy_przez_wykonanie_pierwokupu",
+  "warunki": [
+   "prawo_pierwokupu",
+   "wykonanie_prawa_pierwokupu",
+   "brak_przepis_szczegolny"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-600-1b",
+  "przepis": "art. 600 § 1",
+  "cytat": "postanowienia umowy z osobą trzecią, mające na celu udaremnienie prawa pierwokupu, są względem uprawnionego bezskuteczne",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "bezskutecznosc_postanowien_udaremniajacych_pierwokup",
+  "warunki": [
+   "prawo_pierwokupu",
+   "postanowienie_umowy_z_osoba_trzecia_udaremnia_pierwokup"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-600-2",
+  "przepis": "art. 600 § 2",
+  "cytat": "może on swe prawo wykonać uiszczając wartość tych świadczeń",
+  "podmiot": "inny:uprawniony_do_pierwokupu",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wykonanie_prawa_pierwokupu",
+  "warunki": [
+   "prawo_pierwokupu",
+   "swiadczenia_dodatkowe_w_umowie_z_osoba_trzecia_niemozliwe_do_spelnienia_przez_uprawnionego"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-600-2b",
+  "przepis": "art. 600 § 2",
+  "cytat": "takie świadczenie dodatkowe uważa się za niezastrzeżone",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "uznanie_swiadczenia_dodatkowego_za_niezastrzezone",
+  "warunki": [
+   "prawo_pierwokupu",
+   "pierwokup_z_mocy_ustawy_dla_skarbu_panstwa_lub_jst",
+   "swiadczenia_dodatkowe_w_umowie_z_osoba_trzecia_niemozliwe_do_spelnienia_przez_uprawnionego"
+  ],
+  "wyjatki_od": [
+   "kc-600-2"
+  ],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-601-0",
+  "przepis": "art. 601",
+  "cytat": "uprawniony do pierwokupu może z tego terminu skorzystać tylko wtedy, gdy zabezpieczy zapłatę ceny",
+  "podmiot": "inny:uprawniony_do_pierwokupu",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "skorzystanie_z_pozniejszego_terminu_zaplaty_ceny",
+  "warunki": [
+   "prawo_pierwokupu",
+   "cena_platna_w_terminie_pozniejszym",
+   "zabezpieczenie_zaplaty_ceny"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-601-0b",
+  "przepis": "art. 601",
+  "cytat": "Przepisu tego nie stosuje się, gdy uprawnionym jest państwowa jednostka organizacyjna",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wylaczenie_wymogu_zabezpieczenia_zaplaty_ceny",
+  "warunki": [
+   "prawo_pierwokupu",
+   "uprawniony_jest_panstwowa_jednostka_organizacyjna"
+  ],
+  "wyjatki_od": [
+   "kc-601-0"
+  ],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-602-1",
+  "przepis": "art. 602 § 1",
+  "cytat": "Prawo pierwokupu jest niezbywalne.",
+  "podmiot": "inny:uprawniony_do_pierwokupu",
+  "modalnosc": "zakaz",
+  "czynnosc": "zbycie_prawa_pierwokupu",
+  "warunki": [
+   "prawo_pierwokupu"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-602-1b",
+  "przepis": "art. 602 § 1",
+  "cytat": "Jest ono niepodzielne, chyba że przepisy szczególne zezwalają na częściowe wykonanie tego prawa",
+  "podmiot": "inny:uprawniony_do_pierwokupu",
+  "modalnosc": "zakaz",
+  "czynnosc": "podzial_prawa_pierwokupu",
+  "warunki": [
+   "prawo_pierwokupu",
+   "brak_przepis_szczegolny_zezwalajacy_na_czesciowe_wykonanie"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-602-2",
+  "przepis": "art. 602 § 2",
+  "cytat": "pozostali mogą wykonać je w całości",
+  "podmiot": "inny:uprawniony_do_pierwokupu",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wykonanie_prawa_pierwokupu_w_calosci",
+  "warunki": [
+   "prawo_pierwokupu",
+   "kilku_uprawnionych_do_pierwokupu",
+   "niektorzy_uprawnieni_nie_wykonuja_prawa"
+  ],
+  "wyjatki_od": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ }
+]
