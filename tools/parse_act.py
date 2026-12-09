@@ -46,6 +46,7 @@ class Parser(HTMLParser):
         self.linki: list[dict] = []
         self.w_sup = False
         self.przypis = 0                    # glebokosc wewnatrz <a class="gloss-link">
+        self.bez_id: list[str] = []         # jednostki bez atrybutu id (pomijane), z poczatkiem tekstu
 
     def biezaca(self) -> dict | None:
         for j in reversed(self.stos):
@@ -79,6 +80,8 @@ class Parser(HTMLParser):
             self.stos.append({"_cytat": True})
             return
         m = re.match(r"unit unit_(\w+) pro-text", klasa)
+        if m and not self.cytat and not a.get("id"):
+            self.bez_id.append(m[1])
         if m and not self.cytat and a.get("id"):
             rodzaj = RODZAJE.get(m[1], m[1])
             jednostka = {"id": a["id"], "rodzaj": rodzaj, "tekst": ""}
@@ -114,9 +117,38 @@ def normalizuj(t: str) -> str:
     return re.sub(r"\s+", " ", t).strip()
 
 
+ART_NUM_RE = re.compile(r"Art\.\s*(\d|[IVXLC]+)", re.I)
+PAR_NUM_RE = re.compile(r"(\d+[a-z]*(?:\^\d+)?|§\s*\d)")
+
+
+def _cytat(tekst: str, poz: int = 0) -> str:
+    return tekst[max(0, poz - 80):poz + 80]
+
+
+def usterki_zrodla(p: Parser, jednostki: list[dict]) -> list[dict]:
+    """Problemy tekstu zrodlowego (nie bledy parsera): zwracane, nie rzucane."""
+    u = []
+    if not jednostki:
+        u.append({"rodzaj": "brak_tekstu", "id_html": "", "cytat": "akt bez jednostek (np. tylko skan PDF)"})
+    for rodzaj in p.bez_id:
+        u.append({"rodzaj": "jednostka_bez_id", "id_html": "", "cytat": f"unit_{rodzaj}"})
+    widziane: set[str] = set()
+    for j in jednostki:
+        if j["id"] in widziane:
+            u.append({"rodzaj": "id_zdublowany", "id_html": j["id"], "cytat": _cytat(j["tekst"])})
+        widziane.add(j["id"])
+        if j["rodzaj"] == "art" and not ART_NUM_RE.match(j["tekst"]):
+            u.append({"rodzaj": "art_bez_numeru", "id_html": j["id"], "cytat": _cytat(j["tekst"])})
+        elif j["rodzaj"] == "pkt" and j["tekst"] and not PAR_NUM_RE.match(j["tekst"]):
+            u.append({"rodzaj": "pkt_bez_numeru", "id_html": j["id"], "cytat": _cytat(j["tekst"])})
+    return u
+
+
 def parsuj(sciezka: str) -> dict:
     p = Parser()
-    p.feed(open(sciezka, encoding="utf-8").read())
+    with open(sciezka, encoding="utf-8", errors="replace") as f:
+        p.feed(f.read())
+    p.close()
     jednostki = []
     odeslania = []
     for j in p.jednostki:
@@ -139,7 +171,8 @@ def parsuj(sciezka: str) -> dict:
             for n in NUM_RE.findall(m["reszta"]):
                 odeslania.append({"z": j["id"], "art": n, "ust": None, "pkt": None, "lit": None,
                                   "tekst": f"art. {n} (z: {m[0].strip()})"})
-    return {"jednostki": jednostki, "odeslania": odeslania, "linki": p.linki}
+    return {"jednostki": jednostki, "odeslania": odeslania, "linki": p.linki,
+            "usterki_zrodla": usterki_zrodla(p, jednostki)}
 
 
 def main() -> None:
@@ -151,7 +184,8 @@ def main() -> None:
     if a.out:
         open(a.out, "w", encoding="utf-8").write(json.dumps(wynik, ensure_ascii=False, indent=1))
     print("jednostki:", len(wynik["jednostki"]), "odeslania wewn.:", len(wynik["odeslania"]),
-          "linki zewn.:", len(wynik["linki"]))
+          "linki zewn.:", len(wynik["linki"]),
+          "usterki zrodla:", len(wynik["usterki_zrodla"]))
 
 
 if __name__ == "__main__":
