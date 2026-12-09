@@ -4,8 +4,16 @@ Uzycie: python tools/ext_refs.py plik.html [--dane KATALOG_DATA] [--out ext.json
 
 Zrodla odesłań (pole "sposob"):
   - "lexlink": <a class="pro-lexlink" href=".../eli/acts/DU/RRRR/POZ"> (zbiera parse_act.py),
-  - "tekst": "ustawy z dnia D miesiaca RRRR r. o ..." dopasowane do metadanych po dacie
-    (pole announcementDate) i poczatku tytulu; brak jednoznacznego dopasowania => dst = null.
+  - "tekst": "ustawy z dnia D miesiaca RRRR r. o ..." dopasowane do metadanych. Kolejnosc dowodow
+    (pole "metoda"):
+      dzu    – nawias "(Dz. U. z RRRR r. poz. N)" zaraz po tytule; wskazuje cel, jesli zgadza sie z metadanymi
+               (data uchwalenia = announcementDate) albo – gdy pozycji nie ma w metadanych – rok to rok daty lub
+               kolejny; nawias z "t.j." / pozycja obwieszczenia o tekscie jednolitym -> akt pierwotny
+               (odwrotna relacja z pola references["Inf. o tekscie jednolitym"]),
+      data   – data uchwalenia (announcementDate = data w tytule, nie data ogloszenia) + poczatek tytulu,
+      kodeks – nazwa "Kodeksu cywilnego" bez daty (jednoznaczny tytul "... - Kodeks X").
+    Brak jednoznacznego dopasowania => dst = null. Rozporzadzenia, uchwaly itp. nie sa odeslaniami do ustaw
+    (nie lapie ich DATA_RE).
     Odeslanie tekstowe pomijamy, gdy ten sam cel (albo ta sama pozycja "poz. N") ma lexlink
     w tej samej jednostce.
 
@@ -41,10 +49,17 @@ MIESIACE = {
 }
 _M = "|".join(sorted(MIESIACE, key=len, reverse=True))
 DATA_RE = re.compile(
-    rf"\b(?P<rodz>ustaw\w*)\s+z\s+dnia\s+(?P<d>\d{{1,2}})\s+(?P<m>{_M})\s+(?P<y>\d{{4}})"
+    rf"\b(?P<rodz>ustaw(?:a|y|ie|ą|ę|o|ach|om|ami))\s+z\s+dnia\s+(?P<d>\d{{1,2}})\s+(?P<m>{_M})\s+(?P<y>\d{{4}})"
     r"(?:\s*r\.?)?(?P<ogon>[^()\n;]{0,160})",
     re.I,
 )
+DZU_RE = re.compile(
+    r"\s*\(\s*(?P<tj>(?:tekst\s+jednolity|t\.\s*j\.)\s*:?\s*)?Dz\.\s*U\.\s*"
+    r"(?:(?:z\s+)?(?P<rok>\d{4})\s*r?\.?\s*,?\s*)?(?:Nr\s+\d+\s*,?\s*)?poz\.\s*(?P<poz>\d+)",
+    re.I,
+)
+KODEKS_RE = re.compile(r"\bKodeks(?:u|owi|em|ie)?\s+((?:[a-ząćęłńóśźż]+\s+){0,3}[a-ząćęłńóśźż]+)", re.I)
+KODEKS_TYTUL_RE = re.compile(r"r\.?\s*[-\u2013\u2014]?\s*Kodeks\s+(.+?)\s*$", re.I)
 POZ_RE = re.compile(r"poz\.\s*(\d+)")
 ELI_RE = re.compile(r"^(DU|MP)/(\d{4})/(\d+)$")
 
@@ -105,6 +120,15 @@ class Metadane:
             except (OSError, ValueError, IndexError):
                 continue
             self.pelne[rok] = {int(i["pos"]): i for i in items if "pos" in i}
+        self.tj_do_orig: dict[str, str] = {}
+        for eli, d in self.akty.items():
+            ref = d.get("references")
+            if isinstance(ref, dict):
+                for k, v in ref.items():
+                    if k.lower().startswith("inf. o te"):
+                        for x in v or []:
+                            self.tj_do_orig.setdefault(x["id"], eli)
+        self.kodeksy: dict[tuple, set] = {}
         self.po_dacie: dict[str, list[dict]] = {}
         rekordy = list(self.akty.values()) + [i for r in self.pelne.values() for i in r.values()]
         for rek in rekordy:
@@ -114,6 +138,55 @@ class Metadane:
             lista = self.po_dacie.setdefault(rek["announcementDate"], [])
             if all(x["eli"] != eli for x in lista):
                 lista.append({"eli": eli, "tytul": rek.get("title", "")})
+                mk = KODEKS_TYTUL_RE.search(rek.get("title", ""))
+                if mk:
+                    self.kodeksy.setdefault(self._klucz(slowa(mk[1])), set()).add(eli)
+
+    @staticmethod
+    def _klucz(w: list[str]) -> tuple:
+        return tuple(x[:4] for x in w)
+
+    def rekord(self, eli: str) -> dict | None:
+        m = ELI_RE.match(eli)
+        if m and m[1] == "DU" and int(m[2]) in self.pelne:
+            r = self.pelne[int(m[2])].get(int(m[3]))
+            if r:
+                return r
+        return self.akty.get(eli)
+
+    def z_dzu(self, tail: str, data_iso: str) -> tuple[str | None, str | None]:
+        """Cel z nawiasu (Dz. U. ... poz. N) zaraz po tytule: (ELI, metoda) albo (None, None)."""
+        m = DZU_RE.match(tail)
+        if not m:
+            return None, None
+        poz, rok_d = int(m["poz"]), int(data_iso[:4])
+        lata = [int(m["rok"])] if m["rok"] else [rok_d, rok_d + 1]
+        for rok in lata:
+            eli = f"DU/{rok}/{poz}"
+            if eli in self.tj_do_orig:
+                orig = self.tj_do_orig[eli]
+                r = self.rekord(orig)
+                if r is None or r.get("announcementDate") == data_iso:
+                    return orig, "tj"
+                continue
+            r = self.rekord(eli)
+            if r is not None:
+                if r.get("type", "Ustawa") == "Ustawa" and r.get("announcementDate") == data_iso:
+                    return eli, "dzu"
+                continue
+            if rok in self.pelne:
+                continue  # rocznik pelny, a pozycji nie ma: cytat nie trafia w nic znanego
+            if not m["tj"] and rok in (rok_d, rok_d + 1) and m["rok"]:
+                return eli, "dzu"
+        return None, None
+
+    def z_kodeksu(self, nazwa: str) -> str | None:
+        w = self._klucz(slowa(nazwa))
+        for n in range(len(w), 0, -1):
+            kand = self.kodeksy.get(w[:n])
+            if kand:
+                return next(iter(kand)) if len(kand) == 1 else None
+        return None
 
     def status(self, eli: str) -> str:
         m = ELI_RE.match(eli)
@@ -148,10 +221,17 @@ def cytat(tekst: str, poz: int) -> str:
 
 
 def odeslania_zewnetrzne(sciezka: str, meta: Metadane) -> list[dict]:
-    return z_wyniku(parse_act.parsuj(sciezka), meta)
+    m = re.match(r"(\d{4})_(\d+)$", pathlib.Path(sciezka).stem)
+    return z_wyniku(parse_act.parsuj(sciezka), meta, f"DU/{m[1]}/{m[2]}" if m else None)
 
 
-def z_wyniku(w: dict, meta: Metadane) -> list[dict]:
+def z_wyniku(w: dict, meta: Metadane, zrodlo: str | None = None) -> list[dict]:
+    """Odeslania zewnetrzne wyniku parse_act.parsuj. `zrodlo` = ELI aktu zrodlowego (np. "DU/2008/1227").
+
+    Odeslania po samej nazwie kodeksu ("Kodeksu karnego") wymagaja `zrodlo`: starszy akt odsyla wtedy do
+    poprzedniego kodeksu (np. Kodeks karny z 1969 r. w tekstach sprzed 1997 r.), wiec przyjmujemy kodeks
+    tylko, gdy jego rok <= rok aktu zrodlowego. Bez `zrodlo` takie odeslania sa pomijane."""
+    rok_zr = int(zrodlo.split("/")[1]) if zrodlo and ELI_RE.match(zrodlo) else None
     nr = {j["id"]: i for i, j in enumerate(w["jednostki"])}
     linki: dict[str, list[str]] = {}
     for l in w["linki"]:
@@ -166,16 +246,36 @@ def z_wyniku(w: dict, meta: Metadane) -> list[dict]:
             wynik.append({"src": jid, "src_nr": nr[jid], "dst": dst, "sposob": "lexlink",
                           "cytat": cytat(tekst, p) if p >= 0 else tekst[:160],
                           "status": meta.status(dst)})
+        zajete = []
+        dst_jednostki = set(wlasne)
         for m in DATA_RE.finditer(tekst):
-            dst = meta.dopasuj(iso(m["d"], m["m"], m["y"]), m["ogon"])
+            zajete.append((m.start(), m.end()))
+            d_iso = iso(m["d"], m["m"], m["y"])
+            dst, metoda = meta.z_dzu(tekst[m.end():m.end() + 200], d_iso)
+            if not dst:
+                dst, metoda = meta.dopasuj(d_iso, m["ogon"]), "data"
             if dst and dst in wlasne:
                 continue
             nast = POZ_RE.search(tekst[m.end():m.end() + 120])
             if not dst and nast and nast[1] in pokryte_poz:
                 continue
+            if dst:
+                dst_jednostki.add(dst)
             wynik.append({"src": jid, "src_nr": nr[jid], "dst": dst, "sposob": "tekst",
+                          "metoda": metoda if dst else None,
                           "cytat": cytat(tekst, m.start() + 40),
                           "status": meta.status(dst) if dst else BRAK})
+        for m in KODEKS_RE.finditer(tekst):
+            if any(a <= m.start() < b for a, b in zajete):
+                continue
+            dst = meta.z_kodeksu(m[1]) if rok_zr else None
+            if not dst or dst in dst_jednostki:
+                continue
+            if int(meta.rekord(dst)["announcementDate"][:4]) > rok_zr:
+                continue
+            dst_jednostki.add(dst)
+            wynik.append({"src": jid, "src_nr": nr[jid], "dst": dst, "sposob": "tekst", "metoda": "kodeks",
+                          "cytat": cytat(tekst, m.start()), "status": meta.status(dst)})
     return wynik
 
 

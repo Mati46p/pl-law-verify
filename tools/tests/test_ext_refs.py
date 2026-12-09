@@ -61,6 +61,90 @@ class TestDopasowanie(unittest.TestCase):
         self.assertIn("poz. 93", r[0]["cytat"])
 
 
+def jedn(tekst: str) -> dict:
+    return {"jednostki": [{"id": "arti_1", "rodzaj": "art", "tekst": tekst}], "linki": [], "odeslania": []}
+
+
+KK = {"type": "Ustawa", "status": "obowiązujący", "announcementDate": "1997-06-06",
+      "title": "Ustawa z dnia 6 czerwca 1997 r. - Kodeks karny",
+      "references": {"Inf. o tekście jednolitym": [{"id": "DU/2025/383"}]}}
+KKW = {"type": "Ustawa", "status": "obowiązujący", "announcementDate": "1997-06-06",
+       "title": "Ustawa z dnia 6 czerwca 1997 r. - Kodeks karny wykonawczy"}
+KPC = {"type": "Ustawa", "status": "obowiązujący", "announcementDate": "1964-11-17",
+       "title": "Ustawa z dnia 17 listopada 1964 r. - Kodeks postępowania cywilnego"}
+
+
+class TestPrecyzja(unittest.TestCase):
+    def test_dzu_ma_pierwszenstwo_przed_data(self):
+        # dwa akty z ta sama data i podobnym poczatkiem tytulu: data+tytul niejednoznaczne, Dz. U. rozstrzyga
+        a = {"type": "Ustawa", "status": "obowiązujący", "announcementDate": "2001-03-02",
+             "title": "Ustawa z dnia 2 marca 2001 r. o zmianie ustawy A"}
+        b = {"type": "Ustawa", "status": "obowiązujący", "announcementDate": "2001-03-02",
+             "title": "Ustawa z dnia 2 marca 2001 r. o zmianie ustawy B"}
+        m = dane({"DU/2001/10": a, "DU/2001/11": b})
+        self.assertIsNone(m.dopasuj("2001-03-02", " o zmianie"))
+        r = ext_refs.z_wyniku(jedn("W ustawie z dnia 2 marca 2001 r. o zmianie (Dz. U. z 2001 r. Nr 5, poz. 11) x."), m)
+        self.assertEqual([(x["dst"], x["metoda"]) for x in r], [("DU/2001/11", "dzu")])
+
+    def test_dzu_niezgodne_z_data_odpada(self):
+        m = dane({"DU/1964/93": KC, "DU/2001/10": {**KC, "announcementDate": "2001-01-01",
+                                                  "title": "Ustawa z dnia 1 stycznia 2001 r. o x"}})
+        r = ext_refs.z_wyniku(jedn("ustawy z dnia 23 kwietnia 1964 r. - Kodeks cywilny (Dz. U. z 2001 r. poz. 10)"), m)
+        self.assertEqual([(x["dst"], x["metoda"]) for x in r], [("DU/1964/93", "data")])
+
+    def test_dzu_poza_metadanymi_rok_daty(self):
+        m = dane({}, {2010: [{"pos": 1, "status": "obowiązujący"}]})
+        r = ext_refs.z_wyniku(jedn("ustawy z dnia 5 maja 1933 r. o czyms (Dz. U. z 1933 r. poz. 77)"), m)
+        self.assertEqual([(x["dst"], x["status"]) for x in r], [("DU/1933/77", "brak_w_danych")])
+        # rok nie pasuje do daty (to zapewne tekst jednolity) i brak relacji: nie zgadujemy
+        r = ext_refs.z_wyniku(jedn("ustawy z dnia 5 maja 1933 r. o czyms (Dz. U. z 2005 r. poz. 77)"), m)
+        self.assertEqual([x["dst"] for x in r], [None])
+
+    def test_tekst_jednolity_do_aktu_pierwotnego(self):
+        m = dane({"DU/1997/553": KK})
+        for nawias in ("(Dz. U. z 2025 r. poz. 383)", "(t.j. Dz. U. z 2025 r. poz. 383, z późn. zm.)"):
+            r = ext_refs.z_wyniku(jedn(f"ustawy z dnia 6 czerwca 1997 r. - Kodeks karny {nawias} stosuje się"), m)
+            self.assertEqual([(x["dst"], x["metoda"]) for x in r], [("DU/1997/553", "tj")], nawias)
+
+    def test_stary_format_bez_roku(self):
+        m = dane({"DU/1964/93": KC})
+        r = ext_refs.z_wyniku(jedn("ustawy z dnia 23 kwietnia 1964 r. - Kodeks cywilny (Dz. U. Nr 16, poz. 93)"), m)
+        self.assertEqual([(x["dst"], x["metoda"]) for x in r], [("DU/1964/93", "dzu")])
+
+    def test_odmiany_ustawy(self):
+        m = dane({"DU/1964/93": KC})
+        for rodz in ("ustawy", "ustawie", "ustawą", "ustawa", "ustawę"):
+            r = ext_refs.z_wyniku(jedn(f"zgodnie z {rodz} z dnia 23 kwietnia 1964 r. - Kodeks cywilny."), m)
+            self.assertEqual([x["dst"] for x in r], ["DU/1964/93"], rodz)
+
+    def test_rozporzadzenie_to_nie_ustawa(self):
+        m = dane({"DU/1964/93": KC})
+        r = ext_refs.z_wyniku(jedn("rozporządzenia z dnia 23 kwietnia 1964 r. - o cywilnym"), m)
+        self.assertEqual(r, [])
+
+    def test_kodeks_po_nazwie(self):
+        m = dane({"DU/1964/93": KC, "DU/1997/553": KK, "DU/1997/557": KKW, "DU/1964/296": KPC})
+        for tekst, cel in [("na podstawie Kodeksu cywilnego", "DU/1964/93"),
+                           ("przepisy Kodeksu karnego", "DU/1997/553"),
+                           ("przepisy Kodeksu karnego wykonawczego", "DU/1997/557"),
+                           ("w Kodeksie postępowania cywilnego", "DU/1964/296")]:
+            r = ext_refs.z_wyniku(jedn(tekst), m, "DU/2008/1")
+            self.assertEqual([(x["dst"], x["metoda"]) for x in r], [(cel, "kodeks")], tekst)
+        self.assertEqual(ext_refs.z_wyniku(jedn("Kodeksu etyki lekarskiej"), m, "DU/2008/1"), [])
+
+    def test_kodeks_tylko_dla_aktu_nie_starszego(self):
+        m = dane({"DU/1997/553": KK})
+        t = jedn("przepisy Kodeksu karnego")
+        self.assertEqual(ext_refs.z_wyniku(t, m, "DU/1984/192"), [])  # wtedy obowiazywal kodeks z 1969 r.
+        self.assertEqual(ext_refs.z_wyniku(t, m), [])  # bez aktu zrodlowego nie zgadujemy
+        self.assertEqual(len(ext_refs.z_wyniku(t, m, "DU/1998/1")), 1)
+
+    def test_kodeks_nie_dubluje_odeslania_z_data(self):
+        m = dane({"DU/1964/93": KC})
+        r = ext_refs.z_wyniku(jedn("ustawy z dnia 23 kwietnia 1964 r. - Kodeks cywilny oraz Kodeksu cywilnego"), m, "DU/2008/1")
+        self.assertEqual(len(r), 1)
+
+
 class TestStatus(unittest.TestCase):
     def test_mapowanie(self):
         f = ext_refs.status_z_pola
