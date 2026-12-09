@@ -105,7 +105,7 @@ def main() -> None:
         if not w["jednostki"]:
             print(f"{eli}: 0 jednostek, bez pliku Lean")
             continue
-        kod, ok, zle, szczegoly = generuj_pelny(sciezka, eli, tytul)
+        kod, ok, zle, szczegoly, uchylone = generuj_pelny(sciezka, eli, tytul)
         nazwa = f"DU_{rok}_{poz}"
         (acts_dir / f"{nazwa}.lean").write_text(kod, encoding="utf-8", newline="\n")
         moduly.append(nazwa)
@@ -113,6 +113,10 @@ def main() -> None:
             usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
                             "twierdzenie": f"PlLaw.Acts.{nazwa}.faults_broken", "kategoria": "prawo",
                             "rodzaj": "odeslanie_do_nieistniejacej_jednostki"})
+        for s in uchylone:
+            usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
+                            "twierdzenie": f"PlLaw.Acts.{nazwa}.dead_faults", "kategoria": "prawo",
+                            "rodzaj": "odeslanie_do_uchylonego"})
         print(f"{eli}: odeslania poprawne {ok}, usterki prawa {zle}, usterki zrodla {len(w['usterki_zrodla'])}")
 
     agregat = [f"import PlLaw.Acts.{m}" for m in moduly]
