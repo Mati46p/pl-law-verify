@@ -106,9 +106,15 @@ def zloz(jed: dict[str, str]) -> tuple[list[dict], dict]:
             if klucz not in ids:
                 raise ValueError(f"wyjatek od nieznanej normy: {ref} (w {nid})")
             wyj.append(ids[klucz])
+        szcz = []
+        for ref in w.get("szcz", []):
+            klucz = ref if "#" in ref else ref + "#1"
+            if klucz not in ids:
+                raise ValueError(f"lex specialis wobec nieznanej normy: {ref} (w {nid})")
+            szcz.append(ids[klucz])
         normy.append({"id": nid, "przepis": w["przepis"], "cytat": w["cytat"], "podmiot": w["podmiot"],
                       "modalnosc": w["modalnosc"], "czynnosc": w["czynnosc"], "warunki": w["warunki"],
-                      "wyjatki_od": wyj, "pewnosc": w["pewnosc"], "uwagi": w["uwagi"]})
+                      "wyjatki_od": wyj, "szczegolna_wobec": szcz, "pewnosc": w["pewnosc"], "uwagi": w["uwagi"]})
     if len({n["id"] for n in normy}) != len(normy):
         raise ValueError("zduplikowane id norm")
     czyn = {n["czynnosc"] for n in normy}

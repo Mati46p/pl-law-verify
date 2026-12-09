@@ -10,6 +10,7 @@
    "umowa_sprzedazy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": "Zdanie złożone: cztery świadczenia typowane osobno (535-1 .. 535-1d)."
  },
@@ -24,6 +25,7 @@
    "umowa_sprzedazy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -38,6 +40,7 @@
    "umowa_sprzedazy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -52,6 +55,7 @@
    "umowa_sprzedazy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -66,6 +70,7 @@
    "umowa_sprzedazy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -82,6 +87,7 @@
    "watpliwosci_co_do_woli_stron"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": "Reguła interpretacyjna, adresat: sąd."
  },
@@ -97,6 +103,7 @@
    "zarzadzenie_o_cenie_sztywnej"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -113,6 +120,7 @@
    "cena_otrzymana_wyzsza_od_regulowanej"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -131,6 +139,7 @@
    "znajomosc_ceny_sztywnej"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": "Warunek „znał lub mógł znać” sprowadzony do jednego faktu."
  },
@@ -148,6 +157,7 @@
    "brak_rzecz_zuzyta_lub_odprzedana"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -164,6 +174,7 @@
    "cena_zadana_wyzsza_od_maksymalnej"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": "„Nie jest obowiązany” jako uprawnienie odmowy."
  },
@@ -180,6 +191,7 @@
    "cena_otrzymana_wyzsza_od_regulowanej"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -196,6 +208,7 @@
    "cena_otrzymana_nizsza_od_minimalnej"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -211,6 +224,7 @@
    "cena_wynikowa"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": ""
  },
@@ -227,6 +241,7 @@
    "spor_o_obliczenie_ceny_wynikowej"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -242,6 +257,7 @@
    "roszczenie_o_roznice_ceny_regulowanej"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -256,6 +272,7 @@
    "wystawienie_rzeczy_na_widok_publiczny_z_cena"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -272,6 +289,7 @@
    "brak_odmiennej_umowy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -288,6 +306,7 @@
    "opoznienie_sprzedawcy_z_wydaniem"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -305,6 +324,7 @@
    "bezskuteczny_uplyw_dodatkowego_terminu"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -321,6 +341,7 @@
    "watpliwosci_co_do_woli_stron"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -340,6 +361,7 @@
   "wyjatki_od": [
    "kc-544-1"
   ],
+  "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": "„Jednakże” względem § 1; warunki określają, kiedy zapłata jest wymagalna."
  },
@@ -354,6 +376,7 @@
    "umowa_sprzedazy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -369,6 +392,7 @@
    "rzecz_przeslana_za_posrednictwem_przewoznika"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -385,6 +409,7 @@
    "ubytek_lub_uszkodzenie_w_czasie_przewozu"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -399,6 +424,7 @@
    "przed_zawarciem_umowy_sprzedazy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -414,6 +440,7 @@
    "sprzedawca_posiada_dokumenty_dotyczace_rzeczy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -430,6 +457,7 @@
    "dokument_dotyczy_takze_innych_rzeczy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -445,6 +473,7 @@
    "instrukcja_potrzebna_do_nalezytego_korzystania_z_rzeczy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -461,6 +490,7 @@
    "przed_zawarciem_umowy_sprzedazy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -477,6 +507,7 @@
    "rzecz_w_opakowaniu_jednostkowym_lub_zestawie"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -493,6 +524,7 @@
    "brak_rzecz_w_opakowaniu_jednostkowym_lub_zestawie"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -508,6 +540,7 @@
    "kupujacy_konsument"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": "Konsument wynika z kontekstu paragrafu 1."
  },
@@ -524,6 +557,7 @@
    "zadanie_kupujacego_wyjasnienia_umowy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": ""
  },
@@ -539,6 +573,7 @@
    "kupujacy_konsument"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": ""
  },
@@ -554,6 +589,7 @@
    "brak_odmiennej_umowy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": "Obejmuje m.in. opakowanie, ubezpieczenie za czas przewozu i przesłanie."
  },
@@ -569,6 +605,7 @@
    "brak_odmiennej_umowy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -586,6 +623,7 @@
   "wyjatki_od": [
    "kc-547-1"
   ],
+  "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": "Odstępstwo od § 1; dyspozytywność dziedziczona z § 1, brak_odmiennej_umowy nie wpisany."
  },
@@ -602,6 +640,7 @@
    "koszt_niewymieniony_w_art_547"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -617,6 +656,7 @@
    "wydanie_rzeczy_kupujacemu"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -635,6 +675,7 @@
   "wyjatki_od": [
    "kc-548-1"
   ],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -651,6 +692,7 @@
    "przesylka_przez_sprzedawce"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": ""
  },
@@ -668,6 +710,7 @@
    "brak_wplyw_sprzedawcy_na_wybor_przewoznika"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -684,6 +727,7 @@
    "przesylka_przez_sprzedawce"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": "Nieważność typowana jako zakaz zastrzegania."
  },
@@ -700,6 +744,7 @@
    "zwloka_kupujacego_z_oznaczeniem"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -716,6 +761,7 @@
    "zwloka_kupujacego_z_oznaczeniem"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -732,6 +778,7 @@
    "bezskuteczny_uplyw_terminu_do_odmiennego_oznaczenia"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -747,6 +794,7 @@
    "zastrzezona_wylacznosc_na_rzecz_kupujacego"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -762,6 +810,7 @@
    "zwloka_kupujacego_z_odebraniem"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -777,6 +826,7 @@
    "zwloka_kupujacego_z_odebraniem"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -796,6 +846,7 @@
    "brak_grozba_szkody_z_innych_wzgledow"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -811,6 +862,7 @@
    "sprzedaz_rzeczy_na_rachunek_kupujacego_dokonana"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -827,6 +879,7 @@
    "zwloka_lub_watpliwa_zaplata_za_czesc_rzeczy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": "Dwie alternatywne przesłanki (zwłoka albo wątpliwa zapłata) zwinięte w jeden fakt."
  },
@@ -844,6 +897,7 @@
    "bezskuteczny_uplyw_terminu_do_zabezpieczenia_zaplaty"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -859,6 +913,7 @@
    "sprzedaz_w_zakresie_dzialalnosci_przedsiebiorstwa_sprzedawcy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": ""
  },
@@ -873,6 +928,7 @@
    "sprzedaz_energii_praw_lub_wody"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -888,6 +944,7 @@
    "rzecz_ma_wade"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -902,6 +959,7 @@
    "umowa_sprzedazy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -917,6 +975,7 @@
    "rzecz_bez_wlasciwosci_wynikajacych_z_celu"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -932,6 +991,7 @@
    "rzecz_bez_zapewnionych_wlasciwosci"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -948,6 +1008,7 @@
    "brak_zastrzezenie_sprzedawcy_co_do_przeznaczenia"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -963,6 +1024,7 @@
    "rzecz_wydana_w_stanie_niezupelnym"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -978,6 +1040,7 @@
    "kupujacy_konsument"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -993,6 +1056,7 @@
    "nieprawidlowe_zamontowanie_lub_uruchomienie_przez_odpowiedzialny_podmiot"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1009,6 +1073,7 @@
    "wada_stwierdzona_przed_uplywem_roku_od_wydania"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1023,6 +1088,7 @@
    "umowa_sprzedazy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1039,6 +1105,7 @@
    "brak_wada_prawna"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1054,6 +1121,7 @@
    "umowa_bez_charakteru_zawodowego_dla_osoby_fizycznej"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": "Z wyjątkiem art. 558 § 1 zd. 2 (wyłączenie zapisane w uwagach, nie w wyjatki_od, bo dotyczy zakresu stosowania)."
  },
@@ -1072,6 +1140,7 @@
    "kc-563-1",
    "kc-567-2"
   ],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1090,6 +1159,7 @@
   "wyjatki_od": [
    "kc-556-0"
   ],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1109,6 +1179,7 @@
   "wyjatki_od": [
    "kc-556-0"
   ],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1127,6 +1198,7 @@
   "wyjatki_od": [
    "kc-556-0"
   ],
+  "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": ""
  },
@@ -1141,6 +1213,7 @@
    "umowa_sprzedazy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1159,6 +1232,7 @@
   "wyjatki_od": [
    "kc-558-1"
   ],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1176,6 +1250,7 @@
   "wyjatki_od": [
    "kc-558-1"
   ],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1192,6 +1267,7 @@
    "wada_istniala_w_chwili_przejscia_ryzyka"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1208,6 +1284,7 @@
    "brak_niezwloczna_wymiana_lub_naprawa_przez_sprzedawce"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": "Zdanie złożone: obniżenie ceny i odstąpienie typowane osobno."
  },
@@ -1224,6 +1301,7 @@
    "brak_niezwloczna_wymiana_lub_naprawa_przez_sprzedawce"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1240,6 +1318,7 @@
    "rzecz_juz_wymieniona_lub_naprawiana_albo_obowiazek_niewykonany"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": "Zdejmuje „chyba że” z zdania 1; nie da się tego wyrazić przez wyjatki_od, bo dotyczy warunku, nie całej normy."
  },
@@ -1255,6 +1334,7 @@
    "obnizenie_ceny_z_powodu_wady_zlozone"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1271,8 +1351,12 @@
    "wada_nieistotna"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [
+   "kc-560-1b",
+   "kc-568-3"
+  ],
   "pewnosc": "srednia",
-  "uwagi": "Brak sygnału wyjątku w tekście, więc wyjatki_od puste; faktycznie §4 zawęża §1 (lex specialis)."
+  "uwagi": "Brak sygnału wyjątku w tekście, więc wyjatki_od puste; §4 zawęża §1 i art. 568 § 3 (lex specialis, pole szczegolna_wobec)."
  },
  {
   "id": "kc-561-1",
@@ -1286,6 +1370,7 @@
    "rzecz_ma_wade"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1302,6 +1387,7 @@
    "zadanie_wymiany_lub_naprawy_przez_kupujacego"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1321,6 +1407,7 @@
   "wyjatki_od": [
    "kc-561-2"
   ],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1341,6 +1428,7 @@
   "wyjatki_od": [
    "kc-561-2"
   ],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1357,6 +1445,7 @@
    "rzecz_wadliwa_zostala_zamontowana"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1374,6 +1463,7 @@
    "niewykonanie_obowiazku_demontazu_przez_sprzedawce"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1392,6 +1482,7 @@
   "wyjatki_od": [
    "kc-561_3-0"
   ],
+  "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": "Wyjątek od ponoszenia kosztów (561^3 „z zastrzeżeniem”)."
  },
@@ -1408,6 +1499,7 @@
    "wykonywanie_uprawnien_z_rekojmi"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1427,6 +1519,7 @@
   "wyjatki_od": [
    "kc-561_2-1"
   ],
+  "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": ""
  },
@@ -1442,6 +1535,7 @@
    "odstapienie_od_umowy_lub_wymiana_rzeczy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1458,6 +1552,7 @@
    "wymiana_lub_naprawa_rzeczy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1474,6 +1569,7 @@
    "wymiana_lub_naprawa_rzeczy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1490,6 +1586,7 @@
    "wymiana_rzeczy_lub_odstapienie_od_umowy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1507,6 +1604,7 @@
    "brak_ustosunkowanie_sprzedawcy_w_14_dni"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1523,6 +1621,7 @@
    "brak_dostawa_rzeczy_wolnych_od_wad_mimo_zadania"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1541,6 +1640,7 @@
    "brak_niezwloczne_zawiadomienie_o_wadzie"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1557,6 +1657,7 @@
    "wyslanie_zawiadomienia_przed_uplywem_terminu"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1576,6 +1677,7 @@
   "wyjatki_od": [
    "kc-563-1"
   ],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1592,6 +1694,7 @@
    "tylko_niektore_rzeczy_wadliwe_i_odlaczalne_bez_szkody"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": "Ograniczenie zakresu uprawnienia typowane jako zakaz."
  },
@@ -1609,6 +1712,7 @@
    "kupujacy_nie_wiedzial_o_wadzie"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1623,6 +1727,7 @@
    "umowa_sprzedazy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1639,6 +1744,7 @@
    "wymiana_lub_naprawa_rzeczy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1654,6 +1760,7 @@
    "zwloka_sprzedawcy_z_odebraniem_rzeczy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1671,6 +1778,7 @@
    "niebezpieczenstwo_pogorszenia_rzeczy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1689,6 +1797,7 @@
    "interes_sprzedawcy_wymaga_sprzedazy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1706,6 +1815,7 @@
    "zawiadomienie_mozliwe"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": ""
  },
@@ -1722,6 +1832,7 @@
    "sprzedaz_rzeczy_przez_kupujacego_dokonana"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1738,6 +1849,7 @@
    "zwloka_sprzedawcy_z_odebraniem_rzeczy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1754,6 +1866,7 @@
    "wada_stwierdzona_w_terminie_rekojmi"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": "Terminy 2 i 5 lat zwinięte w jeden fakt."
  },
@@ -1769,6 +1882,7 @@
    "rzecz_ma_wade"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1787,6 +1901,7 @@
   "wyjatki_od": [
    "kc-568-2"
   ],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1803,6 +1918,7 @@
    "w_terminach_z_art_568_par_2"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": "Zdanie złożone: odstąpienie i obniżenie osobno."
  },
@@ -1819,6 +1935,7 @@
    "w_terminach_z_art_568_par_2"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1836,6 +1953,7 @@
    "bezskuteczny_uplyw_terminu_do_wymiany_lub_naprawy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1851,6 +1969,7 @@
    "dochodzenie_uprawnienia_z_rekojmi_przed_sadem_lub_sadem_polubownym"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1866,6 +1985,7 @@
    "postepowanie_mediacyjne"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1883,6 +2003,7 @@
   "wyjatki_od": [
    "kc-568-1"
   ],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1900,6 +2021,7 @@
    "wada_stwierdzona_przed_koncem_terminu_przydatnosci"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1915,6 +2037,7 @@
    "wada_fizyczna"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1930,6 +2053,7 @@
    "osoba_trzecia_dochodzi_roszczen_dotyczacych_rzeczy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1950,6 +2074,7 @@
   "wyjatki_od": [
    "kc-556-0"
   ],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1967,6 +2092,7 @@
    "kupujacy_nie_wiedzial_o_wadzie"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1981,6 +2107,7 @@
    "umowa_sprzedazy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -1997,6 +2124,7 @@
    "wymiana_rzeczy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2017,6 +2145,7 @@
   "wyjatki_od": [
    "kc-558-1"
   ],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2033,6 +2162,7 @@
    "kupujacy_uniknal_utraty_rzeczy_przez_swiadczenie_na_rzecz_osoby_trzeciej"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2048,6 +2178,7 @@
    "wada_prawna"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2062,6 +2193,7 @@
    "umowa_sprzedazy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2077,6 +2209,7 @@
    "udzielona_gwarancja"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2092,6 +2225,7 @@
    "udzielona_gwarancja"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2110,6 +2244,7 @@
    "watpliwosci_co_do_woli_stron"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": ""
  },
@@ -2126,6 +2261,7 @@
    "brak_odmiennej_umowy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2141,6 +2277,7 @@
    "udzielona_gwarancja"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2157,6 +2294,7 @@
    "rzecz_wprowadzana_do_obrotu_w_rp"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2175,6 +2313,7 @@
   "wyjatki_od": [
    "kc-577_1-1b"
   ],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2190,6 +2329,7 @@
    "udzielona_gwarancja"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": "Pkt 1-5: ten sam obowiązek treści oświadczenia."
  },
@@ -2205,6 +2345,7 @@
    "udzielona_gwarancja"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2220,6 +2361,7 @@
    "udzielona_gwarancja"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2235,6 +2377,7 @@
    "udzielona_gwarancja"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2250,6 +2393,7 @@
    "udzielona_gwarancja"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2266,6 +2410,7 @@
    "uchybienie_wymaganiom_art_577_1"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2281,6 +2426,7 @@
    "udzielona_gwarancja"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2296,6 +2442,7 @@
    "udzielona_gwarancja"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2311,6 +2458,7 @@
    "udzielona_gwarancja"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2327,6 +2475,7 @@
    "brak_odmiennej_umowy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": "„Jeżeli w gwarancji inaczej nie zastrzeżono” = brak_odmiennej_umowy (odmiennej_umowy = odmienne zastrzeżenie w gwarancji)."
  },
@@ -2343,6 +2492,7 @@
    "udzielona_gwarancja"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2359,6 +2509,7 @@
    "wykonanie_uprawnien_z_gwarancji"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2376,6 +2527,7 @@
    "zawiadomienie_sprzedawcy_o_wadzie"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2392,6 +2544,7 @@
    "odmowa_lub_bezskuteczny_uplyw_czasu_na_wykonanie_gwarancji"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2409,6 +2562,7 @@
    "brak_wada_ma_byc_usunieta_w_miejscu_polozenia_rzeczy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2425,6 +2579,7 @@
    "dostarczenie_rzeczy_przez_uprawnionego_z_gwarancji"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2441,6 +2596,7 @@
    "dostarczenie_rzeczy_przez_uprawnionego_z_gwarancji"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2457,6 +2613,7 @@
    "rzecz_wydana_gwarantowi"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2473,6 +2630,7 @@
    "wymiana_lub_istotna_naprawa_rzeczy_przez_gwaranta"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2489,6 +2647,7 @@
    "wymiana_czesci_rzeczy_przez_gwaranta"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2505,6 +2664,7 @@
    "brak_wymiana_lub_istotna_naprawa_rzeczy_przez_gwaranta"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2524,6 +2684,7 @@
    "rzecz_wydana_przed_zaplata_calej_ceny"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2540,6 +2701,7 @@
    "wystawienie_weksli_przez_kupujacego"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2556,8 +2718,11 @@
    "brak_przepis_szczegolny_dopuszczajacy_modyfikacje"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [
+   "kc-558-1"
+  ],
   "pewnosc": "srednia",
-  "uwagi": "Brak sygnału wyjątku w tekście; to lex specialis względem art. 558 § 1."
+  "uwagi": "Brak sygnału wyjątku w tekście; to lex specialis względem art. 558 § 1 (sprzedaż na raty)."
  },
  {
   "id": "kc-584-2",
@@ -2571,6 +2736,7 @@
    "sprzedaz_na_raty"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2586,6 +2752,7 @@
    "sprzedaz_na_raty"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2602,6 +2769,7 @@
    "przedterminowa_zaplata_raty"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2620,6 +2788,7 @@
    "zalegle_raty_ponad_jedna_piata_ceny"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2638,6 +2807,7 @@
    "bezskuteczny_uplyw_terminu_dodatkowego_do_zaplaty"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2656,6 +2826,7 @@
    "zamiar_odstapienia_od_umowy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2671,6 +2842,7 @@
    "sprzedaz_na_raty"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": "Nieważność typowana jako zakaz zastrzegania."
  },
@@ -2687,6 +2859,7 @@
    "postanowienie_mniej_korzystne_dla_kupujacego"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2712,6 +2885,7 @@
    "kc-586-2b",
    "kc-586-3"
   ],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2730,6 +2904,7 @@
    "rzecz_wydana_przed_calkowita_splata_kredytu"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2746,6 +2921,7 @@
    "rzecz_znajduje_sie_u_kupujacego"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2762,6 +2938,7 @@
    "kredyt_bankowy_splacany_ratami"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": "„Wyłącznie” zawęża krąg odpowiedzialnych; typowane jako obowiązek sprzedawcy."
  },
@@ -2779,6 +2956,7 @@
    "watpliwosci_co_do_woli_stron"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2795,6 +2973,7 @@
    "zastrzezenie_wlasnosci_do_uiszczenia_ceny"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2811,6 +2990,7 @@
    "pismo_ma_date_pewna"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2827,6 +3007,7 @@
    "odbior_rzeczy_przez_sprzedawce"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2843,6 +3024,7 @@
    "watpliwosci_co_do_woli_stron"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2859,6 +3041,7 @@
    "brak_termin_proby_oznaczony_w_umowie"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2876,6 +3059,7 @@
    "brak_oswiadczenie_kupujacego_w_terminie"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2890,6 +3074,7 @@
    "umowa_sprzedazy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2906,6 +3091,7 @@
    "termin_odkupu_dluzszy_niz_piec_lat"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2921,6 +3107,7 @@
    "prawo_odkupu"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2937,6 +3124,7 @@
    "zawarcie_umowy_sprzedazy_wymagalo_szczegolnej_formy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2953,6 +3141,7 @@
    "wykonanie_prawa_odkupu"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2970,6 +3159,7 @@
    "naklady_nie_byly_konieczne"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -2986,6 +3176,7 @@
    "cena_odkupu_przenosi_cene_i_koszty_sprzedazy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -3001,6 +3192,7 @@
    "prawo_odkupu"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": "Niezbywalność i niepodzielność w jednym zakazie."
  },
@@ -3018,6 +3210,7 @@
    "niektorzy_uprawnieni_nie_wykonuja_prawa"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -3033,6 +3226,7 @@
    "brak_przepis_szczegolny"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -3047,6 +3241,7 @@
    "prawo_pierwokupu"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -3061,6 +3256,7 @@
    "prawo_pierwokupu"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -3076,6 +3272,7 @@
    "zawarcie_umowy_sprzedazy_wymagalo_szczegolnej_formy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -3091,6 +3288,7 @@
    "umowa_sprzedazy_z_osoba_trzecia_zawarta"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -3107,6 +3305,7 @@
    "brak_odmiennej_umowy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -3122,6 +3321,7 @@
    "sprzedaz_bezwarunkowa_albo_brak_lub_falszywe_zawiadomienie_o_sprzedazy"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -3138,6 +3338,7 @@
    "sprzedaz_bezwarunkowa"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -3154,6 +3355,7 @@
    "brak_przepis_szczegolny"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -3169,6 +3371,7 @@
    "postanowienie_umowy_z_osoba_trzecia_udaremnia_pierwokup"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -3184,6 +3387,7 @@
    "swiadczenia_dodatkowe_w_umowie_z_osoba_trzecia_niemozliwe_do_spelnienia_przez_uprawnionego"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -3202,6 +3406,7 @@
   "wyjatki_od": [
    "kc-600-2"
   ],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -3218,6 +3423,7 @@
    "zabezpieczenie_zaplaty_ceny"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -3235,6 +3441,7 @@
   "wyjatki_od": [
    "kc-601-0"
   ],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -3249,6 +3456,7 @@
    "prawo_pierwokupu"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -3264,6 +3472,7 @@
    "brak_przepis_szczegolny_zezwalajacy_na_czesciowe_wykonanie"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  },
@@ -3280,6 +3489,7 @@
    "niektorzy_uprawnieni_nie_wykonuja_prawa"
   ],
   "wyjatki_od": [],
+  "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
  }

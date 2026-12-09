@@ -5,7 +5,13 @@ albo (uprawnienie, zakaz), jest kandydatem na sprzecznosc, gdy istnieje swiat (p
 faktow), w ktorym obie normy sie stosuja. Norma `n` stosuje sie, gdy:
   - zachodza wszystkie jej warunki (`brak_X` = fakt X nie zachodzi), oraz
   - nie zachodzi zaden wyjatek: dla kazdej normy `e`, ktora ma `n` w `wyjatki_od`, jej warunki sa niespelnione.
-Wynik: results/norm_candidates.json, lista {a, b, model, cytaty, ...}. Zaleznosc: z3-solver.
+Klasy kandydata (pole `klasa`):
+  - sprzecznosc: obie normy stosuja sie naraz, nic ich nie rozdziela;
+  - pozorna_lex_specialis: stosuja sie naraz tylko przy pominieciu relacji szczegolna/ogolna. Relacja to pole
+    `szczegolna_wobec` albo (gdy pole nie rozstrzyga w zadna strone) regula: warunki A to scisly nadzbior warunkow B
+    przy tej samej czynnosci i podmiocie, wtedy A jest szczegolna wobec B;
+  - pozorna_wyjatek: konflikt znosi wyjatek zadeklarowany w tekscie (`wyjatki_od`).
+Wynik: results/norm_candidates.json, lista {a, b, klasa, model, cytaty, ...}. Zaleznosc: z3-solver.
 
 Uzycie: python tools/z3_check.py [--normy data/norms/kc_535_602.json] [--out results/norm_candidates.json]
 """
@@ -44,9 +50,46 @@ def kandydaci(normy: list[dict]) -> list[dict]:
         for cel in e["wyjatki_od"]:
             wyjatki_dla.setdefault(cel, []).append(e)
 
-    def stosuje(n: dict) -> z3.BoolRef:
-        wyl = [z3.Not(warunki(e)) for e in wyjatki_dla.get(n["id"], [])]
+    def stosuje(n: dict, z_wyjatkami: bool = True) -> z3.BoolRef:
+        wyl = [z3.Not(warunki(e)) for e in wyjatki_dla.get(n["id"], [])] if z_wyjatkami else []
         return z3.And(warunki(n), *wyl)
+
+    def szczegolna(a: dict, b: dict) -> tuple[dict, dict, str] | None:
+        """(norma szczegolna, ogolna, zrodlo) albo None. Pole `szczegolna_wobec` ma pierwszenstwo
+        przed regula automatyczna: warunki A to scisly nadzbior warunkow B (ta sama czynnosc i podmiot)."""
+        sa, sb = a["id"] in b.get("szczegolna_wobec", []), b["id"] in a.get("szczegolna_wobec", [])
+        if sa != sb:
+            return (a, b, "pole") if sa else (b, a, "pole")
+        if sa and sb:
+            return None
+        wa, wb = set(a["warunki"]), set(b["warunki"])
+        if wa > wb:
+            return a, b, "warunki"
+        if wb > wa:
+            return b, a, "warunki"
+        return None
+
+    def rozwiaz(a: dict, b: dict, wyj: bool):
+        """Swiat, w ktorym obie normy sie stosuja (wyj=True: z wyjatkami z tekstu), albo None.
+        wyj=False: warunki obu norm spelnione i zachodzi jakis wyjatek od nich (swiadek konfliktu,
+        ktory wyjatek znosi); modele maja wtedy komplet faktow wyjatkow."""
+        o = z3.Optimize()
+        wyjatki = [e for n in (a, b) for e in wyjatki_dla.get(n["id"], [])]
+        if wyj:
+            o.add(stosuje(a, True), stosuje(b, True))
+        else:
+            o.add(warunki(a), warunki(b))
+            if wyjatki:
+                o.add(z3.Or(*[warunki(e) for e in wyjatki]))
+        uzyte = {atom(w)[0] for n in (a, b) for w in n["warunki"]}
+        for e in wyjatki:
+            uzyte |= {atom(w)[0] for w in e["warunki"]}
+        for x in sorted(uzyte):
+            o.add_soft(z3.Not(v(x)))   # model z mozliwie malym zbiorem prawdziwych faktow
+        if o.check() != z3.sat:
+            return None
+        m = o.model()
+        return {x: bool(z3.is_true(m.eval(v(x), model_completion=True))) for x in sorted(uzyte)}
 
     wynik = []
     for i, a in enumerate(normy):
@@ -55,21 +98,24 @@ def kandydaci(normy: list[dict]) -> list[dict]:
                 continue
             if {a["modalnosc"], b["modalnosc"]} not in PARY:
                 continue
-            o = z3.Optimize()
-            o.add(stosuje(a), stosuje(b))
-            uzyte = {atom(w)[0] for n in (a, b) for w in n["warunki"]}
-            for n in (a, b):
-                for e in wyjatki_dla.get(n["id"], []):
-                    uzyte |= {atom(w)[0] for w in e["warunki"]}
-            for x in sorted(uzyte):
-                o.add_soft(z3.Not(v(x)))   # model z mozliwie malym zbiorem prawdziwych faktow
-            if o.check() != z3.sat:
-                continue
-            m = o.model()
-            model = {x: bool(z3.is_true(m.eval(v(x), model_completion=True))) for x in sorted(uzyte)}
-            wynik.append({"a": a["id"], "b": b["id"], "czynnosc": a["czynnosc"], "podmiot": a["podmiot"],
-                          "modalnosci": [a["modalnosc"], b["modalnosc"]], "przepisy": [a["przepis"], b["przepis"]],
-                          "model": model, "cytaty": [a["cytat"], b["cytat"]]})
+            spec = szczegolna(a, b)
+            z_wyj = rozwiaz(a, b, True)
+            if z_wyj is not None:
+                # norma szczegolna wyklucza ogolna w swoim zakresie, wiec obie naraz sie nie stosuja
+                klasa, model = ("pozorna_lex_specialis", z_wyj) if spec else ("sprzecznosc", z_wyj)
+            else:
+                surowy = rozwiaz(a, b, False)
+                if surowy is None:
+                    continue   # normy nie stosuja sie nigdy razem
+                klasa, model = "pozorna_wyjatek", surowy   # konflikt znosi wyjatek zapisany w tekscie
+            rekord = {"a": a["id"], "b": b["id"], "klasa": klasa, "czynnosc": a["czynnosc"], "podmiot": a["podmiot"],
+                      "modalnosci": [a["modalnosc"], b["modalnosc"]], "przepisy": [a["przepis"], b["przepis"]],
+                      "model": model, "cytaty": [a["cytat"], b["cytat"]]}
+            if klasa == "pozorna_lex_specialis":
+                rekord["szczegolna"] = spec[0]["id"]
+                rekord["ogolna"] = spec[1]["id"]
+                rekord["zrodlo_relacji"] = spec[2]
+            wynik.append(rekord)
     return wynik
 
 
@@ -84,9 +130,9 @@ def main() -> None:
     with open(a.out, "w", encoding="utf-8") as f:
         json.dump(w, f, ensure_ascii=False, indent=1)
         f.write("\n")
-    print(f"normy: {len(normy)}, kandydaci sprzecznosci: {len(w)}")
+    print(f"normy: {len(normy)}, kandydaci: {len(w)}")
     for k in w:
-        print(" ", k["a"], k["b"], k["czynnosc"])
+        print(" ", k["klasa"], k["a"], k["b"], k["czynnosc"])
 
 
 if __name__ == "__main__":

@@ -17,9 +17,9 @@ MODALNOSCI = {"obowiazek", "zakaz", "uprawnienie", "definicja", "kompetencja"}
 PEWNOSC = {"wysoka", "srednia", "niska"}
 
 
-def n(id_, pod, mod, czyn, war=(), wyj=()):
+def n(id_, pod, mod, czyn, war=(), wyj=(), szcz=()):
     return {"id": id_, "przepis": id_, "cytat": id_, "podmiot": pod, "modalnosc": mod, "czynnosc": czyn,
-            "warunki": list(war), "wyjatki_od": list(wyj), "pewnosc": "wysoka", "uwagi": ""}
+            "warunki": list(war), "wyjatki_od": list(wyj), "szczegolna_wobec": list(szcz), "pewnosc": "wysoka", "uwagi": ""}
 
 
 def wczytaj(*segmenty):
@@ -36,7 +36,7 @@ class TestNormyKC(unittest.TestCase):
     def test_schemat(self):
         for x in self.normy:
             self.assertEqual(set(x), {"id", "przepis", "cytat", "podmiot", "modalnosc", "czynnosc", "warunki",
-                                      "wyjatki_od", "pewnosc", "uwagi"})
+                                      "wyjatki_od", "szczegolna_wobec", "pewnosc", "uwagi"})
             self.assertIn(x["modalnosc"], MODALNOSCI)
             self.assertIn(x["pewnosc"], PEWNOSC)
             self.assertRegex(x["czynnosc"], r"^[a-z0-9_]+$")
@@ -56,6 +56,11 @@ class TestNormyKC(unittest.TestCase):
         ids = {x["id"] for x in self.normy}
         for x in self.normy:
             self.assertTrue(set(x["wyjatki_od"]) <= ids, x["id"])
+
+    def test_szczegolna_wobec_wskazuje_istniejace_normy(self):
+        ids = {x["id"] for x in self.normy}
+        for x in self.normy:
+            self.assertTrue(set(x["szczegolna_wobec"]) <= ids, x["id"])
 
     def test_slownik_pokrywa_identyfikatory(self):
         for x in self.normy:
@@ -90,7 +95,32 @@ class TestZ3(unittest.TestCase):
     def test_wyjatek_wyklucza(self):
         a = n("a", "s", "obowiazek", "c", ["x"])
         b = n("b", "s", "zakaz", "c", ["x"], wyj=["a"])
-        self.assertEqual(z3_check.kandydaci([a, b]), [])
+        w = z3_check.kandydaci([a, b])
+        self.assertEqual([k["klasa"] for k in w], ["pozorna_wyjatek"])
+
+    def test_synteza_identyczne_warunki_to_sprzecznosc(self):
+        w = z3_check.kandydaci([n("a", "s", "obowiazek", "c", ["x", "y"]), n("b", "s", "zakaz", "c", ["x", "y"])])
+        self.assertEqual([k["klasa"] for k in w], ["sprzecznosc"])
+
+    def test_nadzbior_warunkow_to_lex_specialis(self):
+        w = z3_check.kandydaci([n("a", "s", "uprawnienie", "c", ["x"]), n("b", "s", "zakaz", "c", ["x", "y"])])
+        self.assertEqual([k["klasa"] for k in w], ["pozorna_lex_specialis"])
+        self.assertEqual((w[0]["szczegolna"], w[0]["ogolna"], w[0]["zrodlo_relacji"]), ("b", "a", "warunki"))
+
+    def test_pole_szczegolna_wobec_bez_nadzbioru(self):
+        a, b = n("a", "s", "uprawnienie", "c", ["x"]), n("b", "s", "zakaz", "c", ["y"], szcz=["a"])
+        self.assertEqual([k["klasa"] for k in z3_check.kandydaci([a, b])], ["pozorna_lex_specialis"])
+
+    def test_pole_mowi_inaczej_niz_regula(self):
+        a = n("a", "s", "uprawnienie", "c", ["x"], szcz=["b"])
+        b = n("b", "s", "zakaz", "c", ["x", "y"], szcz=["a"])   # wzajemne: pole wylacza regule
+        self.assertEqual([k["klasa"] for k in z3_check.kandydaci([a, b])], ["sprzecznosc"])
+
+    def test_znane_pary_kc_sa_pozorne(self):
+        klasy = {(k["a"], k["b"]): k["klasa"] for k in wczytaj("results", "norm_candidates.json")}
+        for para in (("kc-558-1", "kc-584-1"), ("kc-560-1b", "kc-560-4"), ("kc-560-4", "kc-568-3")):
+            self.assertEqual(klasy[para], "pozorna_lex_specialis", para)
+        self.assertNotIn("sprzecznosc", klasy.values())
 
     def test_rozne_podmioty_i_modalnosci_pomijane(self):
         self.assertEqual(z3_check.kandydaci([n("a", "s", "obowiazek", "c"), n("b", "k", "zakaz", "c")]), [])
@@ -100,7 +130,8 @@ class TestZ3(unittest.TestCase):
         wynik = wczytaj("results", "norm_candidates.json")
         self.assertEqual(wynik, z3_check.kandydaci(wczytaj("data", "norms", "kc_535_602.json")))
         for k in wynik:
-            self.assertTrue(set(k) >= {"a", "b", "model", "cytaty"})
+            self.assertTrue(set(k) >= {"a", "b", "klasa", "model", "cytaty"})
+            self.assertIn(k["klasa"], {"sprzecznosc", "pozorna_lex_specialis", "pozorna_wyjatek"})
 
 
 class TestLean(unittest.TestCase):
@@ -109,7 +140,9 @@ class TestLean(unittest.TestCase):
         self.assertNotIn("sorry", kod)
         with open(os.path.join(KORZEN, "PlLaw", "NormsKC.lean"), encoding="utf-8") as f:
             self.assertEqual(kod, f.read())
-        self.assertEqual(kod.count("theorem konflikt_"), len(wczytaj("results", "norm_candidates.json")))
+        kand = wczytaj("results", "norm_candidates.json")
+        self.assertEqual(kod.count("theorem konflikt_"), sum(k["klasa"] == "sprzecznosc" for k in kand))
+        self.assertEqual(kod.count("theorem pozorny_"), sum(k["klasa"] != "sprzecznosc" for k in kand))
 
 
 if __name__ == "__main__":

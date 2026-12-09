@@ -27,6 +27,9 @@ structure Norma where
   warunki : List Nat
   bez : List Nat
   wyjatkiOd : List Nat
+  /-- Numery norm ogólnych, wobec których ta norma jest lex specialis (węższa wyłącza ogólną
+  w swoim zakresie). Inaczej niż `wyjatkiOd` nie wynika z sygnału w tekście przepisu. -/
+  szczegolnaWobec : List Nat := []
   deriving Repr
 
 /-- Modalności, które przeczą sobie przy tej samej czynności i tym samym podmiocie. -/
@@ -47,12 +50,13 @@ def konflikt (a b : Norma) (swiat : List Nat) : Bool :=
   a.podmiot == b.podmiot && a.czynnosc == b.czynnosc && przeciwne a.modalnosc b.modalnosc
     && spelnione swiat a && spelnione swiat b
 
-/-- Norma obowiązuje w świecie wobec zbioru norm: jest spełniona i żaden jej wyjątek nie zachodzi. -/
+/-- Norma obowiązuje w świecie wobec zbioru norm: jest spełniona, żaden jej wyjątek nie zachodzi
+i żadna norma szczególna wobec niej nie jest spełniona (lex specialis). -/
 def stosuje (wszystkie : List Norma) (swiat : List Nat) (n : Norma) : Bool :=
   spelnione swiat n
-    && wszystkie.all (fun e => !e.wyjatkiOd.contains n.id || !spelnione swiat e)
+    && wszystkie.all (fun e => (!e.wyjatkiOd.contains n.id && !e.szczegolnaWobec.contains n.id) || !spelnione swiat e)
 
-/-- Konflikt z uwzględnieniem wyjątków (tak liczy `tools/z3_check.py`). -/
+/-- Konflikt z uwzględnieniem wyjątków i lex specialis (tak liczy `tools/z3_check.py`). -/
 def konfliktPelny (wszystkie : List Norma) (a b : Norma) (swiat : List Nat) : Bool :=
   a.podmiot == b.podmiot && a.czynnosc == b.czynnosc && przeciwne a.modalnosc b.modalnosc
     && stosuje wszystkie swiat a && stosuje wszystkie swiat b
