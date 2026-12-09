@@ -74,6 +74,12 @@ def _obce_w_tekscie(tekst: str, m: re.Match, tylko_ogon: bool = False) -> bool:
     return bool(OGON_AKTU_RE.match(tekst[m.end():m.end() + 700]))
 
 
+# Jednostka uchylona: caly jej tekst to numer + "(uchylony/uchylona/uchylone)", np. "Art. 5. (uchylony)",
+# "§ 2. (uchylony)", "3) (uchylony)". Zwykle zdanie z "uchylenie"/"uchyla się" nie pasuje (kotwica na caly tekst).
+UCHYLONA_RE = re.compile(
+    r"^(?:Art\.\s*\S+?\.|§\s*\S+?\.|\S+?\)|[-–])?\s*\(\s*uchylon[aey]\s*\)\s*[;.,]?$", re.I)
+
+
 def rodzice(jid: str) -> list[str]:
     """id nadrzednych jednostek wg prefiksow id ("chpt_I-arti_5-para_2" -> "chpt_I-arti_5", "chpt_I")."""
     czesci = jid.split("-")
@@ -218,7 +224,8 @@ def parsuj(sciezka: str) -> dict:
 
     for j in p.jednostki:
         tekst = teksty[j["id"]]
-        jednostki.append({"id": j["id"], "rodzaj": j["rodzaj"], "tekst": tekst})
+        jednostki.append({"id": j["id"], "rodzaj": j["rodzaj"], "tekst": tekst,
+                          "uchylona": bool(UCHYLONA_RE.match(tekst))})
         if j["rodzaj"] not in ("art", "ust", "pkt", "lit", "tiret"):
             continue  # naglowki (np. "Tytul IV (zawierajacy art. 397-404 - uchylony)") to opis, nie odeslanie
         obcy, cel = kontekst_obcy(j["id"])

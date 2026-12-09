@@ -32,6 +32,11 @@ structure Act where
   addrs : Array String
   units : List Unit
   refs  : List Ref
+  /-- Adresy jednostek uchylonych (tekst jednostki to "(uchylony)") wraz z ich podrzędnymi.
+  Osobna, krótka lista (w KC ok. 140 pozycji na ok. 2900 jednostek) zamiast flagi w każdej
+  `Unit`: nie zmienia postaci `units`, a sprawdzenie `∈` przechodzi tylko po tej liście,
+  więc jądro nie płaci za jednostki żywe. Domyślnie pusta (akty bez uchyleń). -/
+  repealed : List Nat := []
 
 /-- Adresy, które istnieją w akcie: każda jednostka i każdy jej nadrzędny adres. -/
 def Act.exists (a : Act) (n : Nat) : Bool :=
@@ -51,6 +56,22 @@ instance (a : Act) : Decidable a.refsValid :=
 /-- Usterka: odesłanie do adresu, którego w akcie nie ma. -/
 abbrev Act.broken (a : Act) (r : Ref) : Prop :=
   r.valid a = false
+
+/-- Odesłanie jest żywe, gdy wskazany adres nie jest uchylony. -/
+def Ref.live (a : Act) (r : Ref) : Bool :=
+  !a.repealed.contains r.dst
+
+/-- Wszystkie odesłania wewnętrzne aktu wskazują jednostki istniejące i nieuchylone
+(poza wyliczonymi osobno usterkami). -/
+abbrev Act.refsLive (a : Act) : Prop :=
+  ∀ r ∈ a.refs, r.live a = true
+
+instance (a : Act) : Decidable a.refsLive :=
+  inferInstanceAs (Decidable (∀ r ∈ a.refs, r.live a = true))
+
+/-- Usterka: odesłanie do jednostki, która istnieje, ale jest uchylona (albo ma uchylonego rodzica). -/
+abbrev Act.deadRef (a : Act) (r : Ref) : Prop :=
+  r.valid a = true ∧ r.live a = false
 
 /-- Lista ściśle rosnąca (liniowo, żeby jądro sprawdzało tysiące jednostek szybko). -/
 def strictInc : List Nat → Bool

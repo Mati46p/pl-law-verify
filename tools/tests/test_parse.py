@@ -32,6 +32,8 @@ class TestKC(unittest.TestCase):
         self.assertEqual(sorted(o["z"] for o in w["odeslania_obce"] if o["z"].startswith("pass_")),
                          ["pass_2-pint_1", "pass_2-pint_2", "pass_2-pint_3"])
         self.assertEqual(w["usterki_zrodla"], [])
+        # 141 jednostek "(uchylony)" (98 artykulow); zadne z 99 odeslan wewnetrznych nie wskazuje uchylonej (#13)
+        self.assertEqual(sum(j["uchylona"] for j in w["jednostki"]), 141)
 
 
 class TestOdpornosc(unittest.TestCase):

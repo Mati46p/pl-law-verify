@@ -45,12 +45,12 @@ def wycinek(tekst: str, fragment: str) -> str:
 
 
 def generuj(html: str, eli: str, title: str) -> tuple[str, int, int]:
-    kod, dobre, zle, _ = generuj_pelny(html, eli, title)
+    kod, dobre, zle, _, _ = generuj_pelny(html, eli, title)
     return kod, dobre, zle
 
 
-def generuj_pelny(html: str, eli: str, title: str) -> tuple[str, int, int, list[dict]]:
-    """Jak `generuj`, plus lista usterek prawa: {przepis, cytat, odeslanie}."""
+def generuj_pelny(html: str, eli: str, title: str) -> tuple[str, int, int, list[dict], list[dict]]:
+    """Jak `generuj`, plus listy usterek prawa: do nieistniejacych i do uchylonych jednostek."""
     w = parsuj(html)
     teksty = {j["id"]: j["tekst"] for j in w["jednostki"]}
     numery: dict[tuple, int] = {}
@@ -68,6 +68,8 @@ def generuj_pelny(html: str, eli: str, title: str) -> tuple[str, int, int, list[
 
     istniejace = set()
     wlasne = []  # adres kazdej jednostki art./ust./pkt/lit. z osobna, w kolejnosci tekstu
+    lacznie: dict[tuple, int] = {}  # ile jednostek ma dany adres
+    uchyl: dict[tuple, int] = {}    # ile z nich to "(uchylony)"; uchylony tylko, gdy wszystkie
     bez_numeru = []  # jednostki, ktorym zrodlowy HTML nie nadal numeru (np. "arti_263-para_")
     for j in w["jednostki"]:
         if re.search(r"_(-|$)", j["id"]):
@@ -79,17 +81,30 @@ def generuj_pelny(html: str, eli: str, title: str) -> tuple[str, int, int, list[
             nr(a)  # numeracja w kolejnosci tekstu: bez dubli lista `own` jest scisle rosnaca
         for i in range(1, len(a) + 1):
             istniejace.add(a[:i])
+        if j["rodzaj"] in ("art", "ust", "pkt", "lit") and a and a[0][0] == "art":
+            lacznie[a] = lacznie.get(a, 0) + 1
+            uchyl[a] = uchyl.get(a, 0) + (1 if j.get("uchylona") else 0)
     for a in sorted(istniejace):
         nr(a)
 
+    uchylone = {a for a, n in uchyl.items() if n and n == lacznie[a]}
+    # uchylona jest tez kazda jednostka podrzedna wzgledem uchylonej (prefiks adresu)
+    martwe = {a for a in istniejace if any(a[:i] in uchylone for i in range(1, len(a) + 1))}
+
     dobre, zle, szczegoly = [], [], []
+    martwe_ref, szczegoly_uch = [], []
     for o in w["odeslania"]:
         cel = oznacz([o[k] for k in ("art", "ust", "pkt", "lit")])
         s = src(o["z"])
         if not s:
             continue
         para = (nr(s), nr(cel), o["tekst"])
-        if cel in istniejace:
+        if cel in istniejace and cel in martwe:
+            martwe_ref.append(para)
+            szczegoly_uch.append({"przepis": tekst_adresu(s), "odeslanie": o["tekst"],
+                                  "cel": tekst_adresu(cel),
+                                  "cytat": wycinek(teksty.get(o["z"], ""), o["tekst"])})
+        elif cel in istniejace:
             dobre.append(para)
         else:
             zle.append(para)
@@ -118,9 +133,13 @@ def generuj_pelny(html: str, eli: str, title: str) -> tuple[str, int, int, list[
         "  addrs := #[" + ", ".join(lean_str(x) for x in adresy) + "]",
         "  units := [" + ", ".join(units) + "]",
         "  refs := [" + ", ".join(f"⟨{s}, {d}⟩" for s, d, _ in dobre) + "]",
+        "  repealed := [" + ", ".join(str(numery[a]) for a in sorted(martwe)) + "]",
         "",
         "/-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/",
         "theorem refs_valid : act.refsValid := by decide +kernel",
+        "",
+        "/-- Odesłania z `act.refs` nie wskazują jednostek uchylonych (te są w `deadFaults`). -/",
+        "theorem refs_live_except_faults : act.refsLive := by decide +kernel",
         "",
         "/-- Adres każdej jednostki z osobna, w kolejności tekstu. -/",
         "def own : List Nat := [" + ", ".join(str(numery[a]) for a in wlasne) + "]",
@@ -141,10 +160,16 @@ def generuj_pelny(html: str, eli: str, title: str) -> tuple[str, int, int, list[
         "",
         "theorem faults_broken : ∀ r ∈ faults, act.broken r := by decide +kernel",
         "",
+        "/-- Odesłania do jednostek, które istnieją, ale są uchylone. -/",
+        "def deadFaults : List Ref := [" + ", ".join(f"⟨{s}, {d}⟩" for s, d, _ in martwe_ref) + "]",
+        *[f"-- uchylone: {bezpieczny_komentarz(adresy[s])} -> {bezpieczny_komentarz(t)}" for s, d, t in martwe_ref],
+        "",
+        "theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r := by decide +kernel",
+        "",
         f"end PlLaw.Acts.{nazwa}",
         "",
     ]
-    return "\n".join(l), len(dobre), len(zle), szczegoly
+    return "\n".join(l), len(dobre), len(zle), szczegoly, szczegoly_uch
 
 
 def main() -> None:

@@ -17,7 +17,7 @@ class TestNietypoweAdresy(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             p = os.path.join(d, "a.html")
             open(p, "w", encoding="utf-8").write(HTML)
-            kod, ok, zle, szcz = gen_lean.generuj_pelny(p, "DU/1964/60", 'Tytul "z" cudzyslowem \ i -/')
+            kod, ok, zle, szcz, _ = gen_lean.generuj_pelny(p, "DU/1964/60", 'Tytul "z" cudzyslowem \ i -/')
         self.assertIn('"art. i"', kod)
         self.assertIn('"art. xiv"', kod)
         self.assertIn(r'\"z\"', kod)
@@ -25,6 +25,26 @@ class TestNietypoweAdresy(unittest.TestCase):
         self.assertEqual(naglowek.count("-/"), 1)  # tytul nie zamyka komentarza
         self.assertEqual(zle, 1)  # art. 2 nie istnieje
         self.assertIn("art. 2", szcz[0]["odeslanie"])
+
+    def test_odeslanie_do_uchylonego(self):
+        html = (
+            '<div class="unit unit_arti pro-text" id="arti_1"><div>Art. 1. Zgodnie z art. 2 i art. 3 oraz art. 4.</div></div>'
+            '<div class="unit unit_arti pro-text" id="arti_2"><div>Art. 2. (uchylony)</div></div>'
+            '<div class="unit unit_arti pro-text" id="arti_3"><div>Art. 3. Tekst.</div>'
+            '<div class="unit unit_para pro-text" id="arti_3-para_1"><div>§ 1. (uchylony)</div></div>'
+            '<div class="unit unit_para pro-text" id="arti_3-para_2"><div>§ 2. Zob. art. 3 § 1.'
+            ' Uchylenie się od skutków jest możliwe.</div></div></div>'
+            '<div class="unit unit_arti pro-text" id="arti_6"><div>Art. 6. (uchylony)</div></div>'
+        )
+        with tempfile.TemporaryDirectory() as d:
+            p = os.path.join(d, "a.html")
+            open(p, "w", encoding="utf-8").write(html)
+            kod, ok, zle, szcz, uch = gen_lean.generuj_pelny(p, "DU/2000/1", "T")
+        self.assertEqual(sorted(u["odeslanie"] for u in uch), ["art. 2", "art. 3 § 1"])
+        self.assertEqual(zle, 1)  # art. 4 nie istnieje
+        self.assertIn("theorem dead_faults", kod)
+        self.assertIn("theorem refs_live_except_faults", kod)
+        self.assertEqual(ok, 1)  # art. 3 (zywy)
 
     def test_komentarz(self):
         self.assertNotIn("-/", gen_lean.bezpieczny_komentarz("a -/ b\n"))
