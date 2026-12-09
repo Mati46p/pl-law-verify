@@ -1,0 +1,25 @@
+import PlLaw.Ext
+
+/-! DU/1997/163: odesłania zewnętrzne i status celów (wygenerowane przez tools/gen_ext_lean.py, nie edytuj) -/
+
+namespace PlLaw.ExtActs.DU_1997_163
+open PlLaw
+
+/-- Status celu odesłania; cel spoza tabeli to `nieznany` (brak w danych). -/
+def status : String → Status
+  | "DU/1984/97" => .obowiazujacy
+  | _ => .nieznany
+
+/-- Odesłania zewnętrzne bez usterki (`src` = numer jednostki w kolejności tekstu). -/
+def okRefs : List ExtRef := [⟨29, "DU/1991/203"⟩, ⟨29, "DU/1984/97"⟩, ⟨51, "DU/1994/344"⟩, ⟨51, "DU/1994/645"⟩, ⟨51, "DU/1995/488"⟩, ⟨60, "DU/1991/203"⟩, ⟨60, "DU/1984/97"⟩]
+
+/-- Odesłania do aktów uchylonych albo nieistniejących. -/
+def faults : List ExtRef := []
+
+/-- Wszystkie odesłania poza usterkami wskazują akt obowiązujący albo o nieznanym stanie. -/
+theorem ext_ok_except_faults : extRefsOk status okRefs := by decide +kernel
+
+/-- Każda usterka rzeczywiście wskazuje akt uchylony albo nieistniejący. -/
+theorem ext_faults_broken : ∀ r ∈ faults, extBroken status r := by decide +kernel
+
+end PlLaw.ExtActs.DU_1997_163
