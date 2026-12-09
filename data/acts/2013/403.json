@@ -1,0 +1,234 @@
+{
+ "address": "WDU20130000403",
+ "announcementDate": "2013-03-08",
+ "changeDate": "2026-06-26T00:00:00",
+ "displayAddress": "Dz.U. 2013 poz. 403",
+ "pos": 403,
+ "promulgation": "2013-03-28",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 marca 2013 r. o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2013-04-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "działalność gospodarcza",
+  "wierzytelności",
+  "handlowe prawo",
+  "terminy",
+  "zamówienia publiczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [
+  "Ustawa z dnia 8 marca 2013 r. o terminach zapłaty w transakcjach handlowych"
+ ],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1001",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1001",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1001",
+   "number": "1001",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2003/1323",
+    "date": "2013-04-28"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2026/642"
+   },
+   {
+    "id": "MP/2025/602"
+   },
+   {
+    "id": "MP/2025/1257"
+   },
+   {
+    "id": "MP/2024/546"
+   },
+   {
+    "id": "MP/2024/1106"
+   },
+   {
+    "id": "MP/2023/626"
+   },
+   {
+    "id": "MP/2023/1465"
+   },
+   {
+    "id": "MP/2022/8"
+   },
+   {
+    "id": "MP/2022/636"
+   },
+   {
+    "id": "MP/2021/591"
+   },
+   {
+    "id": "MP/2020/610"
+   },
+   {
+    "id": "MP/2020/2"
+   },
+   {
+    "id": "MP/2020/1212"
+   },
+   {
+    "id": "MP/2019/671"
+   },
+   {
+    "id": "MP/2019/42"
+   },
+   {
+    "id": "MP/2018/671"
+   },
+   {
+    "id": "MP/2018/139"
+   },
+   {
+    "id": "MP/2017/686"
+   },
+   {
+    "id": "MP/2017/10"
+   },
+   {
+    "id": "MP/2016/601"
+   },
+   {
+    "id": "MP/2016/43"
+   },
+   {
+    "id": "DU/2019/2451"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/852",
+    "date": "2023-05-20"
+   },
+   {
+    "id": "DU/2022/2414",
+    "date": "2022-12-08"
+   },
+   {
+    "id": "DU/2021/2317",
+    "date": "2021-12-16"
+   },
+   {
+    "id": "DU/2020/1086",
+    "date": "2020-06-24"
+   },
+   {
+    "id": "DU/2019/2020",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2019/1649",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2015/1830",
+    "date": "2016-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1964/296",
+    "date": "2013-04-28"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/711"
+   },
+   {
+    "id": "DU/2023/1790"
+   },
+   {
+    "id": "DU/2022/893"
+   },
+   {
+    "id": "DU/2021/424"
+   },
+   {
+    "id": "DU/2020/935"
+   },
+   {
+    "id": "DU/2019/118"
+   },
+   {
+    "id": "DU/2016/684"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2011/654"
+   },
+   {
+    "id": "DU/2004/1807"
+   },
+   {
+    "id": "DU/2004/177"
+   },
+   {
+    "id": "DU/2003/535"
+   },
+   {
+    "id": "DU/1997/939"
+   },
+   {
+    "id": "DU/1997/926"
+   },
+   {
+    "id": "DU/1982/146"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20130403.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20130403.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20130403L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20130403Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20130403L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2013-04-28",
+ "ELI": "DU/2013/403"
+}

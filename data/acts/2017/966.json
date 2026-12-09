@@ -1,0 +1,86 @@
+{
+ "address": "WDU20170000966",
+ "announcementDate": "2017-03-23",
+ "changeDate": "2024-03-14T20:30:36",
+ "displayAddress": "Dz.U. 2017 poz. 966",
+ "pos": 966,
+ "promulgation": "2017-05-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 marca 2017 r. o zmianie ustawy - Kodeks karny oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "comments": "art. 5 pkt 1 wchodzi w życie z dniem 1 stycznia 2018 r.",
+ "directives": [],
+ "entryIntoForce": "2017-06-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny",
+  "kodeks postępowania w sprawach o wykroczenia",
+  "kodeks postępowania karnego",
+  "kodeks wykroczeń",
+  "prawo o ruchu drogowym"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1231",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1231",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1231",
+   "number": "1231",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1148",
+    "date": "2017-06-01"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2017-06-01"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2017-06-01"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2017-06-01"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2017-06-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20170966.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20170966.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20170966L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/966"
+}

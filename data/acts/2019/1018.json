@@ -1,0 +1,110 @@
+{
+ "address": "WDU20190001018",
+ "announcementDate": "2019-04-12",
+ "changeDate": "2024-03-14T19:51:48",
+ "displayAddress": "Dz.U. 2019 poz. 1018",
+ "pos": 1018,
+ "promulgation": "2019-05-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 kwietnia 2019 r. o zmianie ustawy o podatku od towarów i usług oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "art. 7 i art. 8 wchodzą w życie z dniem 31 maja 2019 r.\nart. 2, art. 3, art. 5 i art. 10 wchodzą w życie z dniem 1 stycznia 2020 r.",
+ "directives": [],
+ "entryIntoForce": "2019-09-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "identyfikacja podatkowa",
+  "administracja skarbowa",
+  "spółdzielcze kasy oszczędnościowo-kredytowe",
+  "podatki",
+  "ewidencja",
+  "podatek dochodowy",
+  "podatek od towarów i usług",
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [
+  "Krajowa Administracja Skarbowa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3301",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3301",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3301",
+   "number": "3301",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2019/1751",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/2019/1520",
+    "date": "2019-09-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2012/855",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/2004/535",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/1995/702",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2020-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191018.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191018.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191018L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20191018Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2019/1018"
+}

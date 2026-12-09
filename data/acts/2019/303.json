@@ -1,0 +1,139 @@
+{
+ "address": "WDU20190000303",
+ "announcementDate": "2019-01-31",
+ "changeDate": "2026-11-23T00:00:00",
+ "displayAddress": "Dz.U. 2019 poz. 303",
+ "pos": 303,
+ "promulgation": "2019-02-18",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 31 stycznia 2019 r. o rodzicielskim świadczeniu uzupełniającym",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2019-03-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia",
+  "rodzinne i opiekuńcze prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3157",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3157",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3157",
+   "number": "3157",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/1542",
+    "date": "2027-01-01"
+   },
+   {
+    "id": "DU/2025/620",
+    "date": "2025-06-01"
+   },
+   {
+    "id": "DU/2021/1621",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2018/730",
+    "date": "2019-03-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/730",
+    "date": "2019-03-01"
+   },
+   {
+    "id": "DU/2016/195",
+    "date": "2019-03-01"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2019-03-01"
+   },
+   {
+    "id": "DU/2007/1378",
+    "date": "2019-03-01"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2019-03-01"
+   },
+   {
+    "id": "DU/2003/2255",
+    "date": "2019-03-01"
+   },
+   {
+    "id": "DU/1999/636",
+    "date": "2019-03-01"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2019-03-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2019-03-01"
+   },
+   {
+    "id": "DU/1991/24",
+    "date": "2019-03-01"
+   },
+   {
+    "id": "DU/1964/59",
+    "date": "2019-03-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2025/1577"
+   },
+   {
+    "id": "DU/2022/1051"
+   },
+   {
+    "id": "DU/2021/419"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20190303.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20190303.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20190303L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20190303Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2019/303"
+}

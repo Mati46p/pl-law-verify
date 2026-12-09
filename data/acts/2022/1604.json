@@ -1,0 +1,70 @@
+{
+ "address": "WDU20220001604",
+ "announcementDate": "2022-07-07",
+ "changeDate": "2024-03-14T12:18:16",
+ "displayAddress": "Dz.U. 2022 poz. 1604",
+ "pos": 1604,
+ "promulgation": "2022-07-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 lipca 2022 r. o zmianie ustawy o bezpieczeństwie morskim oraz ustawy o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2022-08-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "administracja morska",
+  "bezpieczeństwo żeglugi i wypadki morskie"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2071",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2071",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2071",
+   "number": "2071",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/1368",
+    "date": "2022-08-13"
+   },
+   {
+    "id": "DU/1991/131",
+    "date": "2022-08-13"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20221604.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20221604.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20221604L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/1604"
+}

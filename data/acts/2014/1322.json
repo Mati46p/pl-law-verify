@@ -1,0 +1,161 @@
+{
+ "address": "WDU20140001322",
+ "announcementDate": "2014-08-29",
+ "changeDate": "2024-03-14T20:17:26",
+ "displayAddress": "Dz.U. 2014 poz. 1322",
+ "pos": 1322,
+ "promulgation": "2014-10-03",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 sierpnia 2014 r. o zmianie ustawy o bateriach i akumulatorach oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS ŚRODOWISKA"
+ ],
+ "comments": "art. 1 pkt 3 lit. a wchodzi w życie z dniem 2 października 2015 r.;  art. 1 pkt 3 lit. b, pkt 20 lit. a oraz pkt 36 w zakresie art. 99c wchodzą w życie z dniem 1 stycznia 2017 r.",
+ "directives": [
+  {
+   "address": "31991L0157",
+   "date": "1991-03-18",
+   "title": "DYREKTYWA RADY z dnia 18 marca 1991 r. w sprawie baterii i akumulatorów zawierających niektóre substancje niebezpieczne"
+  },
+  {
+   "address": "32006L0066",
+   "date": "2006-09-06",
+   "title": "Dyrektywa 2006/66/WE Parlamentu Europejskiego i Rady z dnia 6 września 2006 r. w sprawie baterii i akumulatorów oraz zużytych baterii i akumulatorów oraz uchylająca dyrektywę 91/157/EWG Tekst mający znaczenie dla EOG."
+  },
+  {
+   "address": "32012R0493",
+   "date": "2012-06-11",
+   "title": "ROZPORZĄDZENIE KOMISJI (UE) NR 493/2012 z dnia 11 czerwca 2012 r. ustanawiające na podstawie dyrektywy 2006/66/WE Parlamentu Europejskiego i Rady szczegółowe przepisy dotyczące obliczania wydajności recyklingu dla procesów recyklingu zużytych baterii i akumulatorów (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32013R1407",
+   "date": "2013-12-18",
+   "title": "Rozporządzenie Komisji (UE) nr 1407/2013 z dnia 18 grudnia 2013 r. w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej do pomocy de minimis Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32013R1408",
+   "date": "2013-12-18",
+   "title": "Rozporządzenie Komisji (UE) nr 1408/2013 z dnia 18 grudnia 2013 r. w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej do pomocy de minimis w sektorze rolnym"
+  }
+ ],
+ "entryIntoForce": "2015-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "recykling",
+  "odpady",
+  "elektroniczne urządzenia",
+  "ochrona środowiska",
+  "elektroniczne wyroby",
+  "pojazdy mechaniczne",
+  "baterie i akumulatory"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ŚRODOWISKA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2244",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2244",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2244",
+   "number": "2244",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2012/319",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2011/536",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2011/198",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2010/882",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2010/201",
+    "date": "2017-01-02"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2015/657"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2013/21",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2009/666",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2005/202",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2005/1495",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2015-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/1807"
+   },
+   {
+    "id": "DU/2004/1291"
+   },
+   {
+    "id": "DU/1997/926"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20141322.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20141322.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20141322L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20141322L.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-01-01",
+ "ELI": "DU/2014/1322"
+}

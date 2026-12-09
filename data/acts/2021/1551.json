@@ -1,0 +1,119 @@
+{
+ "address": "WDU20210001551",
+ "announcementDate": "2021-08-11",
+ "changeDate": "2026-07-16T13:13:05",
+ "displayAddress": "Dz.U. 2021 poz. 1551",
+ "pos": 1551,
+ "promulgation": "2021-08-24",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 sierpnia 2021 r. o przygotowaniu i realizacji inwestycji w zakresie odbudowy Pałacu Saskiego, Pałacu Brühla oraz kamienic przy ulicy Królewskiej w Warszawie",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2021-09-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "działalność kulturalna",
+  "finansowanie",
+  "zabytki",
+  "administracyjne postępowanie",
+  "podatek dochodowy od osób fizycznych",
+  "spółki",
+  "odszkodowania",
+  "budownictwo",
+  "ochrona środowiska",
+  "mienie",
+  "inwestycje",
+  "jednoosobowe spółki Skarbu Państwa",
+  "działalność pożytku publicznego",
+  "nieruchomości"
+ ],
+ "keywordsNames": [
+  "Krajowy Zasób Nieruchomości"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1388",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1388",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1388",
+   "number": "1388",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/781",
+    "date": "2026-07-01"
+   },
+   {
+    "id": "DU/2023/1688",
+    "date": "2023-09-24"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2017/1529",
+    "date": "2021-09-08"
+   },
+   {
+    "id": "DU/2016/2259",
+    "date": "2021-09-08"
+   },
+   {
+    "id": "DU/2008/1227",
+    "date": "2021-09-08"
+   },
+   {
+    "id": "DU/1997/741",
+    "date": "2021-09-08"
+   },
+   {
+    "id": "DU/1995/792",
+    "date": "2021-09-08"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2021-09-08"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/578"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211551.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211551.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211551L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20211551Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2021/1551"
+}

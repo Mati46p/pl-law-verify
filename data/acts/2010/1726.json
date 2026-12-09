@@ -1,0 +1,187 @@
+{
+ "address": "WDU20102571726",
+ "announcementDate": "2010-12-16",
+ "changeDate": "2024-03-14T20:25:47",
+ "displayAddress": "Dz.U. 2010 nr 257 poz. 1726",
+ "pos": 1726,
+ "promulgation": "2010-12-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 grudnia 2010 r. o zmianie ustawy o finansach publicznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 257,
+ "year": 2010,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1, 6, 12-15 i 17 oraz art. 23 wchodzą w życie z dniem 1 maja 2011 r., art. 1 pkt 16 wchodzi w życie z dniem 1 stycznia 2012 r.",
+ "directives": [],
+ "entryIntoForce": "2011-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "budżet",
+  "finanse publiczne",
+  "prywatyzacja",
+  "komercjalizacja",
+  "budownictwo mieszkaniowe",
+  "emerytury i renty",
+  "prawo o ruchu drogowym",
+  "zatrudnianie",
+  "podatek od towarów i usług",
+  "nieruchomości"
+ ],
+ "keywordsNames": [
+  "Polska Agencja Żeglugi Powietrznej",
+  "Skarb Państwa",
+  "Agencja Rynku Rolnego",
+  "Fundusz Ubezpieczeń Społecznych",
+  "Polska Agencja Rozwoju Przedsiębiorczości"
+ ],
+ "obligated": [
+  "MIN. FINANSÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3576.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3576",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3576",
+   "number": "3576",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2012/1285",
+    "date": "2012-11-22"
+   },
+   {
+    "id": "DU/2011/1707",
+    "date": "2011-12-30"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/617",
+    "date": "2011-05-01"
+   },
+   {
+    "id": "DU/2010/616",
+    "date": "2011-05-01"
+   },
+   {
+    "id": "DU/2010/1578",
+    "date": "2010-12-30"
+   },
+   {
+    "id": "DU/2010/1478",
+    "date": "2010-12-30"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/2008/730",
+    "date": "2011-05-01"
+   },
+   {
+    "id": "DU/2008/634",
+    "date": "2011-05-01"
+   },
+   {
+    "id": "DU/2008/1507",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/2006/1829",
+    "date": "2011-05-01"
+   },
+   {
+    "id": "DU/2006/1121",
+    "date": "2011-05-01"
+   },
+   {
+    "id": "DU/2005/1468",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/2005/1418",
+    "date": "2011-05-01"
+   },
+   {
+    "id": "DU/2004/535",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/2004/386",
+    "date": "2011-05-01"
+   },
+   {
+    "id": "DU/2004/2507",
+    "date": "2011-05-01"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2011-05-01"
+   },
+   {
+    "id": "DU/2000/1158",
+    "date": "2011-05-01"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/1997/776",
+    "date": "2011-05-01"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2011-05-01"
+   },
+   {
+    "id": "DU/1996/561",
+    "date": "2011-05-01"
+   },
+   {
+    "id": "DU/1991/464",
+    "date": "2011-05-01"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2012/1285"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20101726.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20101726.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20101726L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20101726Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2011-01-01",
+ "ELI": "DU/2010/1726"
+}

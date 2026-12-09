@@ -1,0 +1,249 @@
+{
+ "address": "WDU20180002244",
+ "announcementDate": "2018-11-09",
+ "changeDate": "2024-03-14T21:17:11",
+ "displayAddress": "Dz.U. 2018 poz. 2244",
+ "pos": 2244,
+ "promulgation": "2018-11-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 listopada 2018 r. o zmianie niektórych ustaw w celu wprowadzenia uproszczeń dla przedsiębiorców w prawie podatkowym i gospodarczym",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "comments": "1) art. 1, art. 18 i art. 35  wchodzą w życie z dniem 1 marca 2019 r.;\n2) art. 4, art. 6, art. 17, art. 19 i art. 44 wchodzą w życie z dniem 1 lipca 2019 r.;\n3) art. 7 pkt 1 i art. 8 pkt 1 lit. a wchodzą w życie z dniem 1 stycznia 2020 r.",
+ "directives": [],
+ "entryIntoForce": "2019-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "składki",
+  "podatki i opłaty terenowe",
+  "świadczenia pieniężne",
+  "żywność i żywienie",
+  "kierowcy",
+  "rachunkowość",
+  "podatek dochodowy od osób fizycznych",
+  "przewozowe prawo",
+  "obrót towarowy z zagranicą",
+  "fundusz inwestycyjny",
+  "ryczałt podatkowy",
+  "świadczenia pieniężne w razie choroby i macierzyństwa",
+  "ubezpieczenia społeczne",
+  "kodeks pracy",
+  "prawo o ruchu drogowym",
+  "podatek leśny",
+  "podatek dochodowy od osób prawnych",
+  "autostrady",
+  "przeciwdziałanie alkoholizmowi",
+  "instrumenty finansowe",
+  "kodeks cywilny",
+  "ewidencja",
+  "bezpieczeństwo produktów",
+  "podatek od towarów i usług",
+  "podatek akcyzowy",
+  "broń, amunicja i materiały wybuchowe",
+  "identyfikacja podatkowa",
+  "podatek rolny",
+  "kodeks spółek handlowych",
+  "komornicy",
+  "ochrona",
+  "ochrona przyrody"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2862",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2862",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2862",
+   "number": "2862",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2015/739",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2015/2210",
+    "date": "2019-07-02"
+   },
+   {
+    "id": "DU/2002/1839",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2002/1838",
+    "date": "2019-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/771",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2018/770",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2018/647",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2018/1577",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2011/151",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2011/1377",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2009/11",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2006/379",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2006/1225",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2004/963",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2004/880",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2004/622",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2004/535",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2004/1546",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2002/1682",
+    "date": "2019-07-01"
+   },
+   {
+    "id": "DU/2000/959",
+    "date": "2019-07-01"
+   },
+   {
+    "id": "DU/2000/1037",
+    "date": "2019-03-01"
+   },
+   {
+    "id": "DU/1999/636",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1999/549",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1998/930",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1995/702",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1994/627",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1994/591",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1991/31",
+    "date": "2019-07-01"
+   },
+   {
+    "id": "DU/1984/272",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1984/268",
+    "date": "2019-07-01"
+   },
+   {
+    "id": "DU/1982/230",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1974/141",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1964/93",
+    "date": "2019-03-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20182244.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20182244.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20182244L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/2244"
+}

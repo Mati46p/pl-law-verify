@@ -1,0 +1,76 @@
+{
+ "address": "WDU20240001964",
+ "announcementDate": "2024-12-05",
+ "changeDate": "2025-01-03T14:16:04",
+ "displayAddress": "Dz.U. 2024 poz. 1964",
+ "pos": 1964,
+ "promulgation": "2024-12-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 grudnia 2024 r. o zmianie ustawy o Funduszu Ochrony Rolnictwa oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2025-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "postępowanie egzekucyjne w administracji"
+ ],
+ "keywordsNames": [
+  "Krajowy Ośrodek Wsparcia Rolnictwa",
+  "Fundusz Ochrony Rolnictwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=842",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/842",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/842",
+   "number": "842",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2023/1130",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2017/623",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2025-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20241964.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20241964.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20241964L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/1964"
+}

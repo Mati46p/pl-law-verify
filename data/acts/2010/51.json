@@ -1,0 +1,101 @@
+{
+ "address": "WDU20100080051",
+ "announcementDate": "2008-09-04",
+ "changeDate": "2024-03-14T20:25:46",
+ "displayAddress": "Dz.U. 2010 nr 8 poz. 51",
+ "pos": 51,
+ "promulgation": "2010-01-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 września 2008 r. o zmianie ustawy o dokumentach paszportowych oraz ustawy o opłacie skarbowej",
+ "type": "Ustawa",
+ "volume": 8,
+ "year": 2010,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 7 w zakresie dotyczącym art. 18 ust. 4 wszedł w życie z dniem 29 czerwca 2009 r.",
+ "directives": [],
+ "entryIntoForce": "2010-02-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "opłata skarbowa",
+  "paszporty"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/102.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/102",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/102",
+   "number": "102",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/527.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/527",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/527",
+   "number": "527",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2009/795",
+    "date": "2010-08-20"
+   },
+   {
+    "id": "DU/2007/1887",
+    "date": "2010-08-20"
+   },
+   {
+    "id": "DU/2006/1090",
+    "date": "2010-08-20"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1635",
+    "date": "2010-02-19"
+   },
+   {
+    "id": "DU/2006/1027",
+    "date": "2010-02-19"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "MP/2009/1040"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20100051.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20100051.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20100051L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2010-02-19",
+ "ELI": "DU/2010/51"
+}

@@ -1,0 +1,243 @@
+{
+ "address": "WDU20220001370",
+ "announcementDate": "2022-06-23",
+ "changeDate": "2026-05-25T00:00:00",
+ "displayAddress": "Dz.U. 2022 poz. 1370",
+ "pos": 1370,
+ "promulgation": "2022-06-29",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 czerwca 2022 r. o rolnictwie ekologicznym i produkcji ekologicznej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS ROLNICTWA"
+ ],
+ "comments": "art. 33 wchodzi w życie z dniem 1 lipca 2022 r.",
+ "directives": [
+  {
+   "address": "32018R0848",
+   "date": "2018-05-30",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2018/848 z dnia 30 maja 2018 r. w sprawie produkcji ekologicznej i znakowania produktów ekologicznych i uchylające rozporządzenie Rady (WE) nr 834/2007"
+  },
+  {
+   "address": "32017R0625",
+   "date": "2017-03-15",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2017/625 z dnia 15 marca 2017 r. w sprawie kontroli urzędowych i innych czynności urzędowych przeprowadzanych w celu zapewnienia stosowania prawa żywnościowego i paszowego oraz zasad dotyczących zdrowia i dobrostanu zwierząt, zdrowia roślin i środków ochrony roślin, zmieniające rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 999/2001, (WE) nr 396/2005, (WE) nr 1069/2009, (WE) nr 1107/2009, (UE) nr 1151/2012, (UE) nr 652/2014, (UE) 2016/429 i (UE) 2016/2031, rozporządzenia Rady (WE) nr 1/2005 i (WE) nr 1099/2009 oraz dyrektywy Rady 98/58/WE, 1999/74/WE, 2007/43/WE, 2008/119/WE i 2008/120/WE, oraz uchylające rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 854/2004 i (WE) nr 882/2004, dyrektywy Rady 89/608/EWG, 89/662/EWG, 90/425/EWG, 91/496/EWG, 96/23/WE, 96/93/WE i 97/78/WE oraz decyzję Rady 92/438/EWG (rozporządzenie w sprawie kontroli urzędowych)Tekst mający znaczenie dla EOG."
+  },
+  {
+   "address": "32002R0178",
+   "date": "2002-01-28",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (WE) NR 178/2002 z dnia 28 stycznia 2002 r. ustalające ogólne zasady i wymagania prawa żywnościowego, ustanawiające Europejski Urząd ds. Bezpieczeństwa Żywności oraz ustanawiające procedury w sprawie bezpieczeństwa żywnościowego"
+  },
+  {
+   "address": "32021R1165",
+   "date": "2021-07-15",
+   "title": "Rozporządzenie wykonawcze Komisji (UE) 2021/1165 z dnia 15 lipca 2021 r. zezwalające na stosowanie niektórych produktów i substancji w produkcji ekologicznej oraz ustanawiające ich wykazy (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32020R2146",
+   "date": "2020-09-24",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2020/2146 z dnia 24 września 2020 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) 2018/848 w odniesieniu do wyjątkowych zasad produkcji w przypadku produkcji ekologicznej (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2022-07-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "jakość wyrobów",
+  "ekologia",
+  "artykuły spożywcze",
+  "nawozy",
+  "owoce i warzywa",
+  "ochrona roślin",
+  "rolnictwo",
+  "produkcja",
+  "nieruchomości"
+ ],
+ "keywordsNames": [
+  "Państwowa Inspekcja Ochrony Roślin i Nasiennictwa",
+  "Krajowy Ośrodek Wsparcia Rolnictwa"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ROLNICTWA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2180",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2180",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2180",
+   "number": "2180",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2020/1324",
+    "date": "2022-07-07"
+   },
+   {
+    "id": "DU/2015/55",
+    "date": "2022-07-07"
+   },
+   {
+    "id": "DU/2009/975",
+    "date": "2022-07-07"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2019/167",
+    "date": "2025-07-08"
+   },
+   {
+    "id": "DU/2018/599",
+    "date": "2022-07-07"
+   },
+   {
+    "id": "DU/2017/707",
+    "date": "2025-07-08"
+   },
+   {
+    "id": "DU/2017/1761",
+    "date": "2022-07-07"
+   },
+   {
+    "id": "DU/2016/777",
+    "date": "2022-07-07"
+   },
+   {
+    "id": "DU/2015/799",
+    "date": "2022-07-07"
+   },
+   {
+    "id": "DU/2015/676",
+    "date": "2025-07-08"
+   },
+   {
+    "id": "DU/2010/348",
+    "date": "2022-07-07"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2026/679"
+   },
+   {
+    "id": "DU/2026/628"
+   },
+   {
+    "id": "DU/2025/827"
+   },
+   {
+    "id": "DU/2025/648"
+   },
+   {
+    "id": "DU/2023/671"
+   },
+   {
+    "id": "DU/2023/2124"
+   },
+   {
+    "id": "DU/2023/1442"
+   },
+   {
+    "id": "DU/2023/1107"
+   },
+   {
+    "id": "DU/2022/2326"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/588",
+    "date": "2023-04-28"
+   },
+   {
+    "id": "DU/2023/412",
+    "date": "2023-03-15"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2021/2262",
+    "date": "2022-07-07"
+   },
+   {
+    "id": "DU/2020/425",
+    "date": "2022-07-07"
+   },
+   {
+    "id": "DU/2020/424",
+    "date": "2022-07-01"
+   },
+   {
+    "id": "DU/2020/374",
+    "date": "2022-07-07"
+   },
+   {
+    "id": "DU/2017/623",
+    "date": "2022-07-07"
+   },
+   {
+    "id": "DU/2007/1033",
+    "date": "2022-07-07"
+   },
+   {
+    "id": "DU/2005/68",
+    "date": "2022-07-07"
+   },
+   {
+    "id": "DU/2004/386",
+    "date": "2022-07-07"
+   },
+   {
+    "id": "DU/2003/2221",
+    "date": "2022-07-07"
+   },
+   {
+    "id": "DU/2001/44",
+    "date": "2022-07-07"
+   },
+   {
+    "id": "DU/1991/464",
+    "date": "2022-07-07"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/1235"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20221370.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20221370.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20221370L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20221370Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2022/1370"
+}

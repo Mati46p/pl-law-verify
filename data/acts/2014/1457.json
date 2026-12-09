@@ -1,0 +1,91 @@
+{
+ "address": "WDU20140001457",
+ "announcementDate": "2014-08-29",
+ "changeDate": "2024-03-14T20:18:51",
+ "displayAddress": "Dz.U. 2014 poz. 1457",
+ "pos": 1457,
+ "promulgation": "2014-10-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 sierpnia 2014 r. o zmianie ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2014-11-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rehabilitacja zawodowa",
+  "finanse publiczne",
+  "zatrudnianie",
+  "podatek dochodowy od osób prawnych",
+  "niepełnosprawni"
+ ],
+ "keywordsNames": [
+  "Fundusz Rehabilitacji Osób Niepełnosprawnych"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2616",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2616",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2616",
+   "number": "2616",
+   "term": 7
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2617",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2617",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2617",
+   "number": "2617",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/1241",
+    "date": "2014-11-08"
+   },
+   {
+    "id": "DU/1997/776",
+    "date": "2014-11-08"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2014-11-08"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20141457.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20141457.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20141457L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20141457.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2014-11-08",
+ "ELI": "DU/2014/1457"
+}

@@ -1,0 +1,89 @@
+{
+ "address": "WDU20180000008",
+ "announcementDate": "2017-12-14",
+ "changeDate": "2024-03-14T21:10:40",
+ "displayAddress": "Dz.U. 2018 poz. 8",
+ "pos": 8,
+ "promulgation": "2018-01-03",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 grudnia 2017 r. o zmianie ustawy o działalności ubezpieczeniowej i reasekuracyjnej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 10 wchodzi w życie z dniem 4 stycznia 2018 r.",
+ "directives": [
+  {
+   "address": "32009L0138",
+   "date": "2009-11-25",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II) (wersja przekształcona) (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32015R0035",
+   "date": "2014-10-10",
+   "title": "ROZPORZĄDZENIE DELEGOWANE KOMISJI (UE) 2015/35 z dnia 10 października 2014 r. uzupełniające dyrektywę Parlamentu Europejskiego i Rady 2009/138/WE w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2018-01-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "obligacje",
+  "ubezpieczenia",
+  "działalność ubezpieczeniowa"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2068",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2068",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2068",
+   "number": "2068",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/238",
+    "date": "2018-01-11"
+   },
+   {
+    "id": "DU/2015/1844",
+    "date": "2018-01-11"
+   },
+   {
+    "id": "DU/1994/398",
+    "date": "2018-01-11"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20180008.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20180008.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20180008L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/8"
+}

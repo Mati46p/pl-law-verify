@@ -1,0 +1,67 @@
+{
+ "address": "WDU20260001600",
+ "announcementDate": "2026-10-08",
+ "changeDate": "2026-12-07T14:24:43",
+ "displayAddress": "Dz.U. 2026 poz. 1600",
+ "pos": 1600,
+ "promulgation": "2026-12-03",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 października 2026 r. o zmianie ustawy - Kodeks postępowania karnego oraz ustawy o doręczeniach elektronicznych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2026-12-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "elektroniczne nośniki informacji",
+  "doręczenia",
+  "kodeks postępowania karnego"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2800",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2800",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2800",
+   "number": "2800",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/2320",
+    "date": "2026-12-18"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2026-12-18"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20261600.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20261600.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20261600L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/1600"
+}

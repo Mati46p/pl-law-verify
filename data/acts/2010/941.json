@@ -1,0 +1,59 @@
+{
+ "address": "WDU20101400941",
+ "announcementDate": "2010-06-10",
+ "changeDate": "2024-03-14T20:26:10",
+ "displayAddress": "Dz.U. 2010 nr 140 poz. 941",
+ "pos": 941,
+ "promulgation": "2010-08-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 czerwca 2010 r. o nadaniu Pomorskiej Akademii Medycznej w Szczecinie nazwy \"Pomorski Uniwersytet Medyczny w Szczecinie\"",
+ "type": "Ustawa",
+ "volume": 140,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2010-08-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3019.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3019",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3019",
+   "number": "3019",
+   "term": 6
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20100941.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20100941.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20100941L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2010-08-21",
+ "ELI": "DU/2010/941"
+}

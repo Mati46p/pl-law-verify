@@ -1,0 +1,126 @@
+{
+ "address": "WDU20120000985",
+ "announcementDate": "2012-07-13",
+ "changeDate": "2024-03-14T20:59:35",
+ "displayAddress": "Dz.U. 2012 poz. 985",
+ "pos": 985,
+ "promulgation": "2012-08-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 lipca 2012 r. o zmianie ustawy o ochronie przyrody oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS RYBOŁÓWSTWA",
+  "MIN. WŁAŚCIWY DS ŚRODOWISKA"
+ ],
+ "directives": [
+  {
+   "address": "31992L0043",
+   "date": "1992-05-21",
+   "title": "DYREKTYWA RADY 92/43/EWG z dnia 21 maja 1992 r. w sprawie ochrony siedlisk naturalnych oraz dzikiej fauny i flory"
+  },
+  {
+   "address": "31997R0338",
+   "date": "1996-12-09",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 338/97 z dnia 9 grudnia 1996 r. w sprawie ochrony gatunków dzikiej fauny i flory w drodze regulacji handlu nimi"
+  },
+  {
+   "address": "32009L0147",
+   "date": "2009-11-30",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2009/147/WE z dnia 30 listopada 2009 r. w sprawie ochrony dzikiego ptactwa (wersja ujednolicona)"
+  },
+  {
+   "address": "32009R1007",
+   "date": "2009-09-16",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (WE) NR 1007/2009 z dnia 16 września 2009 r. w sprawie handlu produktami z fok (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2012-10-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "łowieckie prawo",
+  "rybactwo śródlądowe",
+  "zezwolenia",
+  "ochrona roślin",
+  "rybołówstwo morskie",
+  "ochrona zwierząt",
+  "ochrona przyrody"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=441",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/441",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/441",
+   "number": "441",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2012/81",
+    "date": "2014-10-02"
+   },
+   {
+    "id": "DU/2011/1419",
+    "date": "2014-10-02"
+   },
+   {
+    "id": "DU/2004/1765",
+    "date": "2014-10-02"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2008/1237",
+    "date": "2012-10-01"
+   },
+   {
+    "id": "DU/2004/880",
+    "date": "2012-10-01"
+   },
+   {
+    "id": "DU/1997/724",
+    "date": "2012-10-01"
+   },
+   {
+    "id": "DU/1995/713",
+    "date": "2012-10-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/574"
+   },
+   {
+    "id": "DU/1985/91"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20120985.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20120985.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "2012-10-01",
+ "ELI": "DU/2012/985"
+}

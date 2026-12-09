@@ -1,0 +1,271 @@
+{
+ "address": "WDU20180000106",
+ "announcementDate": "2017-11-09",
+ "changeDate": "2024-03-14T21:07:47",
+ "displayAddress": "Dz.U. 2018 poz. 106",
+ "pos": 106,
+ "promulgation": "2018-01-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 listopada 2017 r. o zmianie ustawy o niektórych uprawnieniach pracowników urzędu obsługującego ministra właściwego do spraw wewnętrznych oraz funkcjonariuszy i pracowników urzędów nadzorowanych przez tego ministra oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "comments": "art. 36 i art. 40 wchodzą w życie z dniem 12 stycznia 2018 r.",
+ "directives": [],
+ "entryIntoForce": "2018-01-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "służba cywilna",
+  "spółdzielcze kasy oszczędnościowo-kredytowe",
+  "przymus bezpośredni",
+  "telekomunikacja",
+  "instrumenty finansowe",
+  "podatki",
+  "sądy powszechne",
+  "ewidencja",
+  "informacje niejawne",
+  "giełdy",
+  "poczta",
+  "świadczenia odszkodowawcze",
+  "podatek dochodowy od osób fizycznych",
+  "naczelne i centralne organy administracji",
+  "bankowe prawo",
+  "księgi wieczyste i hipoteka",
+  "fundusz inwestycyjny",
+  "ochrona",
+  "kodeks postępowania karnego",
+  "ubezpieczenia społeczne",
+  "broń palna",
+  "prawo o ruchu drogowym",
+  "działalność ubezpieczeniowa"
+ ],
+ "keywordsNames": [
+  "Policja",
+  "Państwowa Straż Pożarna",
+  "Krajowy Rejestr Karny",
+  "Biuro Ochrony Rządu",
+  "Krajowa Administracja Skarbowa",
+  "Straż Graniczna"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1835",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1835",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1835",
+   "number": "1835",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2015/945",
+    "date": "2019-01-28"
+   },
+   {
+    "id": "DU/2015/1565",
+    "date": "2019-01-28"
+   },
+   {
+    "id": "DU/2014/1241",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2011/847",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2011/424",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2002/881",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2002/1159",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2001/3",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2001/12",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/1998/223",
+    "date": "2018-01-27"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2018/138",
+    "date": "2018-01-17"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/862",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2016/1947",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2015/1844",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2014/616",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2013/628",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2012/855",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2012/1529",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2011/1371",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2010/1228",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2008/1505",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2004/1800",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2004/1546",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2001/298",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2000/580",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2000/1099",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/1999/549",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/1996/491",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/1995/702",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/1991/400",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/1982/214",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/1982/147",
+    "date": "2018-01-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20180106.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20180106.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20180106L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20180106Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2018/106"
+}

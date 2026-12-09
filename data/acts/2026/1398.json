@@ -1,0 +1,63 @@
+{
+ "address": "WDU20260001398",
+ "announcementDate": "2026-09-18",
+ "changeDate": "2026-10-28T11:00:44",
+ "displayAddress": "Dz.U. 2026 poz. 1398",
+ "pos": 1398,
+ "promulgation": "2026-10-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 września 2026 r. o zmianie ustawy o podatku akcyzowym",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 2 w zakresie art. 99b ust. 4 wchodzi w życie z dniem 1 stycznia 2027 r.",
+ "directives": [],
+ "entryIntoForce": "2026-11-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatki",
+  "podatek akcyzowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2839",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2839",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2839",
+   "number": "2839",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/11",
+    "date": "2026-11-07"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20261398.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20261398.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20261398L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/1398"
+}

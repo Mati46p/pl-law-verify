@@ -1,0 +1,91 @@
+{
+ "address": "WDU20180000858",
+ "announcementDate": "2018-04-13",
+ "changeDate": "2024-03-14T21:22:55",
+ "displayAddress": "Dz.U. 2018 poz. 858",
+ "pos": 858,
+ "promulgation": "2018-05-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 kwietnia 2018 r. o zmianie ustawy o ubezpieczeniu społecznym rolników oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 12, 13 i 15, art. 3 pkt 2 lit. b i c, pkt 7 lit. b i c oraz pkt 8 wchodzą w życie z dniem 1 stycznia 2019 r.",
+ "directives": [
+  {
+   "address": "32013R1308",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1308/2013 z dnia 17 grudnia 2013 r. ustanawiające wspólną organizację rynków produktów rolnych oraz uchylające rozporządzenia Rady (EWG) nr 922/72, (EWG) nr 234/79, (WE) nr 1037/2001 i (WE) nr 1234/2007"
+  }
+ ],
+ "entryIntoForce": "2018-05-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia lecznicze",
+  "rolnicy",
+  "ubezpieczenia społeczne",
+  "opieka zdrowotna",
+  "zatrudnianie",
+  "podatek dochodowy od osób fizycznych"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ROZWOJU WSI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2334",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2334",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2334",
+   "number": "2334",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/2135",
+    "date": "2018-05-18"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2018-05-18"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2018-05-18"
+   },
+   {
+    "id": "DU/1991/24",
+    "date": "2018-05-18"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20180858.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20180858.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20180858L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/858"
+}

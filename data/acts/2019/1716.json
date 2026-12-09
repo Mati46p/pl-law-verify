@@ -1,0 +1,135 @@
+{
+ "address": "WDU20190001716",
+ "announcementDate": "2019-07-19",
+ "changeDate": "2024-03-14T19:50:14",
+ "displayAddress": "Dz.U. 2019 poz. 1716",
+ "pos": 1716,
+ "promulgation": "2019-09-09",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 lipca 2019 r. o zmianie ustawy o portach i przystaniach morskich oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 12 w zakresie art. 25 ust. 5 wchodzi w życie z dniem 1 stycznia 2020 r.\n",
+ "directives": [
+  {
+   "address": "32013R1315",
+   "date": "2013-12-11",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1315/2013 z dnia 11 grudnia 2013 r. w sprawie unijnych wytycznych dotyczących rozwoju transeuropejskiej sieci transportowej i uchylające decyzję nr 661/2010/UE Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32017R0352",
+   "date": "2017-02-15",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2017/352 z dnia 15 lutego 2017 r. ustanawiające ramy w zakresie świadczenia usług portowych oraz wspólne zasady dotyczące przejrzystości finansowej portów (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2019-09-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "morza",
+  "odpady",
+  "administracja morska",
+  "planowanie przestrzenne",
+  "jednostki pływające",
+  "użytkowanie wieczyste",
+  "paliwa alternatywne",
+  "drogi publiczne",
+  "porty morskie",
+  "inwestycje",
+  "dokumenty publiczne",
+  "usługi",
+  "nieruchomości"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS GOSPODARKI MORSKIEJ",
+  "RADA MINISTRÓW",
+  "MIN. WŁAŚCIWY DS TRANSPORTU"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3582",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3582",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3582",
+   "number": "3582",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2017/2266",
+    "date": "2022-09-18"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2019/53",
+    "date": "2019-09-17"
+   },
+   {
+    "id": "DU/2018/317",
+    "date": "2019-09-17"
+   },
+   {
+    "id": "DU/2018/1137",
+    "date": "2019-09-17"
+   },
+   {
+    "id": "DU/2003/721",
+    "date": "2019-09-17"
+   },
+   {
+    "id": "DU/2003/717",
+    "date": "2019-09-17"
+   },
+   {
+    "id": "DU/2002/1361",
+    "date": "2019-09-17"
+   },
+   {
+    "id": "DU/1997/741",
+    "date": "2019-09-17"
+   },
+   {
+    "id": "DU/1997/44",
+    "date": "2019-09-17"
+   },
+   {
+    "id": "DU/1991/131",
+    "date": "2019-09-17"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2019-09-17"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191716.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191716.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191716L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/1716"
+}

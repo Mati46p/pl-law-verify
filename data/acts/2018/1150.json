@@ -1,0 +1,69 @@
+{
+ "address": "WDU20180001150",
+ "announcementDate": "2018-05-10",
+ "changeDate": "2024-03-14T21:22:24",
+ "displayAddress": "Dz.U. 2018 poz. 1150",
+ "pos": 1150,
+ "promulgation": "2018-06-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 maja 2018 r. zmieniająca ustawę o zmianie ustawy o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-06-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia",
+  "świadczenia pieniężne",
+  "ubezpieczenia",
+  "ubezpieczenia zdrowotne",
+  "ubezpieczenia społeczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2463",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2463",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2463",
+   "number": "2463",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/1066",
+    "date": "2018-06-29"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20181150.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20181150.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20181150L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/1150"
+}

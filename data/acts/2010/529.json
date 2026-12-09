@@ -1,0 +1,96 @@
+{
+ "address": "WDU20100810529",
+ "announcementDate": "2010-04-08",
+ "changeDate": "2024-03-14T20:26:14",
+ "displayAddress": "Dz.U. 2010 nr 81 poz. 529",
+ "pos": 529,
+ "promulgation": "2010-05-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 kwietnia 2010 r. o zmianie ustawy o ochronie zdrowia przed następstwami używania tytoniu i wyrobów tytoniowych oraz ustawę o Państwowej Inspekcji Sanitarnej",
+ "type": "Ustawa",
+ "volume": 81,
+ "year": 2010,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 6 wchodzi w życie z dniem 15 maja 2012 r.",
+ "directives": [],
+ "entryIntoForce": "2010-11-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona zdrowia",
+  "tytoń"
+ ],
+ "keywordsNames": [
+  "Państwowa Inspekcja Sanitarna"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1030.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1030",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1030",
+   "number": "1030",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2007/464",
+    "date": "2011-05-16"
+   },
+   {
+    "id": "DU/2001/1163",
+    "date": "2011-05-16"
+   },
+   {
+    "id": "DU/2000/512",
+    "date": "2011-05-16"
+   },
+   {
+    "id": "DU/1998/54",
+    "date": "2011-05-16"
+   },
+   {
+    "id": "DU/1996/658",
+    "date": "2011-05-16"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1996/55",
+    "date": "2010-11-15"
+   },
+   {
+    "id": "DU/1985/49",
+    "date": "2010-11-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20100529.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20100529.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20100529L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2010-11-15",
+ "ELI": "DU/2010/529"
+}

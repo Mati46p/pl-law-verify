@@ -1,0 +1,76 @@
+{
+ "address": "WDU20210000847",
+ "announcementDate": "2021-03-17",
+ "changeDate": "2026-10-30T14:19:37",
+ "displayAddress": "Dz.U. 2021 poz. 847",
+ "pos": 847,
+ "promulgation": "2021-05-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 marca 2021 r. o zmianie ustawy - Prawo lotnicze",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32012R0965",
+   "date": "2012-10-05",
+   "title": "ROZPORZĄDZENIE KOMISJI (UE) NR 965/2012 z dnia 5 października 2012 r. ustanawiające wymagania techniczne i procedury administracyjne odnoszące się do operacji lotniczych zgodnie z rozporządzeniem Parlamentu Europejskiego i Rady (WE) nr 216/2008"
+  },
+  {
+   "address": "32012R0748",
+   "date": "2012-08-03",
+   "title": "ROZPORZĄDZENIE KOMISJI (UE) NR 748/2012 z dnia 3 sierpnia 2012 r. ustanawiające przepisy wykonawcze dotyczące certyfikacji statków powietrznych i związanych z nimi wyrobów, części i akcesoriów w zakresie zdatności do lotu i ochrony środowiska oraz dotyczące certyfikacji organizacji projektujących i produkujących (wersja przekształcona) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2021-05-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lotnicze prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=986",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/986",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/986",
+   "number": "986",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/1112",
+    "date": "2021-05-20"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20210847.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20210847.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20210847L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/847"
+}

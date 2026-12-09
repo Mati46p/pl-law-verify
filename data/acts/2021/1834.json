@@ -1,0 +1,144 @@
+{
+ "address": "WDU20210001834",
+ "announcementDate": "2021-09-17",
+ "changeDate": "2024-03-14T12:36:23",
+ "displayAddress": "Dz.U. 2021 poz. 1834",
+ "pos": 1834,
+ "promulgation": "2021-10-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 września 2021 r. o zmianie ustawy o wynagrodzeniu osób zajmujących kierownicze stanowiska państwowe oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2021-11-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ubezpieczenia wypadkowe",
+  "wynagrodzenia",
+  "kodeks wyborczy",
+  "województwa",
+  "powiaty",
+  "świadczenia pieniężne w razie choroby i macierzyństwa",
+  "kierownicze stanowiska państwowe",
+  "ubezpieczenia zdrowotne",
+  "ubezpieczenia społeczne",
+  "samorząd terytorialny",
+  "podatek dochodowy od osób fizycznych",
+  "pracownicy samorządowi"
+ ],
+ "keywordsNames": [
+  "Prezydent RP"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1447",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1447",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1447",
+   "number": "1447",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2021/791",
+    "date": "2021-11-01"
+   },
+   {
+    "id": "DU/2021/1723",
+    "date": "2021-11-01"
+   },
+   {
+    "id": "DU/2020/268",
+    "date": "2021-11-01"
+   },
+   {
+    "id": "DU/2018/936",
+    "date": "2021-11-01"
+   },
+   {
+    "id": "DU/2018/2437",
+    "date": "2021-11-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/112",
+    "date": "2021-11-01"
+   },
+   {
+    "id": "DU/2008/1458",
+    "date": "2021-11-01"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2021-11-01"
+   },
+   {
+    "id": "DU/2002/1673",
+    "date": "2021-11-01"
+   },
+   {
+    "id": "DU/1999/636",
+    "date": "2021-11-01"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2021-11-01"
+   },
+   {
+    "id": "DU/1998/578",
+    "date": "2021-11-01"
+   },
+   {
+    "id": "DU/1998/576",
+    "date": "2021-11-01"
+   },
+   {
+    "id": "DU/1996/356",
+    "date": "2021-11-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2021-11-01"
+   },
+   {
+    "id": "DU/1990/95",
+    "date": "2021-11-01"
+   },
+   {
+    "id": "DU/1981/101",
+    "date": "2021-11-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211834.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211834.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211834L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/1834"
+}

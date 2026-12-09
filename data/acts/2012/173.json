@@ -1,0 +1,113 @@
+{
+ "address": "WDU20120000173",
+ "announcementDate": "2012-01-27",
+ "changeDate": "2024-03-14T21:04:43",
+ "displayAddress": "Dz.U. 2012 poz. 173",
+ "pos": 173,
+ "promulgation": "2012-02-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 stycznia 2012 r. o zmianie ustawy o ostateczności rozrachunku w systemach płatności i systemach rozrachunku papierów wartościowych oraz zasadach nadzoru nad tymi systemami, ustawy o niektórych zabezpieczeniach finansowych oraz ustawy - Prawo upadłościowe i naprawcze",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "31998L0026",
+   "date": "1998-05-19",
+   "title": "Dyrektywa 98/26/WE Parlamentu Europejskiego i Rady z dnia 19 maja 1998 r. w sprawie zamknięcia rozliczeń w systemach płatności i rozrachunku papierów wartościowych"
+  },
+  {
+   "address": "32002L0047",
+   "date": "2002-06-06",
+   "title": "DYREKTYWA 2002/47/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 6 czerwca 2002 r. w sprawie uzgodnień dotyczących zabezpieczeń finansowych"
+  },
+  {
+   "address": "32006L0048",
+   "date": "2006-06-14",
+   "title": "Dyrektywa 2006/48/WE Parlamentu Europejskiego i Rady z dnia 14 czerwca 2006 r. w sprawie podejmowania i prowadzenia działalności przez instytucje kredytowe (wersja przeredagowana) Tekst mający znaczenie dla EOG."
+  },
+  {
+   "address": "32009L0044",
+   "date": "2009-05-06",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2009/44/WE z dnia 6 maja 2009 r. zmieniająca dyrektywę 98/26/WE w sprawie zamknięcia rozliczeń w systemach płatności i rozrachunku papierów wartościowych oraz dyrektywę 2002/47/WE w sprawie uzgodnień dotyczących zabezpieczeń finansowych w odniesieniu do systemów powiązanych i do wierzytelności kredytowych (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2012-03-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finansowa gospodarka",
+  "nadzór",
+  "papiery wartościowe",
+  "upadłościowe prawo",
+  "naprawcze postępowanie"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=72",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/72",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/72",
+   "number": "72",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/871",
+    "date": "2012-03-02"
+   },
+   {
+    "id": "DU/2003/535",
+    "date": "2012-03-02"
+   },
+   {
+    "id": "DU/2001/1351",
+    "date": "2012-03-02"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2011/715"
+   },
+   {
+    "id": "DU/2005/1538"
+   },
+   {
+    "id": "DU/1997/939"
+   },
+   {
+    "id": "DU/1964/93"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20120173.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20120173.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20120173L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-03-02",
+ "ELI": "DU/2012/173"
+}

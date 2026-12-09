@@ -1,0 +1,108 @@
+{
+ "address": "WDU20220001383",
+ "announcementDate": "2022-06-08",
+ "changeDate": "2024-03-14T12:09:32",
+ "displayAddress": "Dz.U. 2022 poz. 1383",
+ "pos": 1383,
+ "promulgation": "2022-07-01",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 czerwca 2022 r. o zmianie ustawy o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 10 lit. a i b oraz art. 6 pkt 1 wchodzą w życie z dniem 15 lipca 2022 r.;\n2) art. 1 pkt 11 oraz pkt 13 lit. a wchodzą w życie z dniem 1 lipca 2022 r. , z mocą od dnia 24 lutego 2022 r.;\n3) art. 1 pkt 17 oraz art. 7 wchodzą w życie z dniem 1 września 2022 r.;\n4) art. 3 pkt 4 wchodzi w życie z dniem 1 lipca 2022 r., z mocą od dnia 4 czerwca 2022 r.;\n5) art. 6 pkt 2 wchodzi w życie z dniem 1 sierpnia 2022 r.",
+ "directives": [
+  {
+   "address": "32001L0055",
+   "date": "2001-07-20",
+   "title": "DYREKTYWA RADY 2001/55/WE z dnia 20 lipca 2001 r. w sprawie minimalnych norm przyznawania tymczasowej ochrony na wypadek masowego napływu wysiedleńców oraz środków wspierających równowagę wysiłków między Państwami Członkowskimi związanych z przyjęciem takich osób wraz z jego następstwami"
+  }
+ ],
+ "entryIntoForce": "2022-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cudzoziemcy",
+  "praca",
+  "ochrona",
+  "oświata i wychowanie",
+  "zatrudnianie",
+  "odnawialne źródła energii"
+ ],
+ "keywordsNames": [
+  "Ukraina"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2290",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2290",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2290",
+   "number": "2290",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2022/1485"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/583",
+    "date": "2022-07-01"
+   },
+   {
+    "id": "DU/2017/59",
+    "date": "2022-09-01"
+   },
+   {
+    "id": "DU/2015/478",
+    "date": "2022-07-01"
+   },
+   {
+    "id": "DU/2013/1650",
+    "date": "2022-07-01"
+   },
+   {
+    "id": "DU/2011/235",
+    "date": "2022-07-01"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2022-07-01"
+   },
+   {
+    "id": "DU/2003/1176",
+    "date": "2022-07-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20221383.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20221383.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20221383L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/1383"
+}

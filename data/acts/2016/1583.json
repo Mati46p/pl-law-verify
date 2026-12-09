@@ -1,0 +1,78 @@
+{
+ "address": "WDU20160001583",
+ "announcementDate": "2016-09-05",
+ "changeDate": "2024-03-14T21:27:33",
+ "displayAddress": "Dz.U. 2016 poz. 1583",
+ "pos": 1583,
+ "promulgation": "2016-09-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 września 2016 r. o zmianie ustawy o wspieraniu rodziny i systemie pieczy zastępczej, ustawy o pomocy społecznej oraz ustawy o zmianie ustawy o samorządzie gminnym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2016-10-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "pomoc społeczna",
+  "rodzinne i opiekuńcze prawo",
+  "placówka opiekuńczo-wychowawcza",
+  "samorząd terytorialny"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=679",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/679",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/679",
+   "number": "679",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/1045",
+    "date": "2016-10-15"
+   },
+   {
+    "id": "DU/2011/887",
+    "date": "2016-10-15"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2016-10-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20161583.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20161583.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20161583L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2016-10-15",
+ "ELI": "DU/2016/1583"
+}

@@ -1,0 +1,213 @@
+{
+ "address": "WDU20091611277",
+ "announcementDate": "2009-08-27",
+ "changeDate": "2024-12-23T00:00:00",
+ "displayAddress": "Dz.U. 2009 nr 161 poz. 1277",
+ "pos": 1277,
+ "promulgation": "2009-09-30",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 sierpnia 2009 r. o Komitecie do Spraw Europejskich",
+ "type": "Ustawa",
+ "volume": 161,
+ "year": 2009,
+ "authorizedBody": [],
+ "comments": "art. 20 oraz art. 23 ust. 2 wchodzą w życie z dniem 30 września 2009 r.",
+ "directives": [],
+ "entryIntoForce": "2010-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "komitety",
+  "naczelne i centralne organy administracji"
+ ],
+ "keywordsNames": [
+  "Unia Europejska",
+  "Komitet do Spraw Europejskich"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1614.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1614",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1614",
+   "number": "1614",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1996/494",
+    "date": "2010-01-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/2009/707",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "MP/2009/33",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "MP/2008/609",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "MP/2008/508",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "MP/2007/380",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "MP/2006/70",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "MP/2005/765",
+    "date": "2010-01-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2024/1092"
+   },
+   {
+    "id": "MP/2021/285"
+   },
+   {
+    "id": "MP/2021/124"
+   },
+   {
+    "id": "MP/2020/401"
+   },
+   {
+    "id": "MP/2014/835"
+   },
+   {
+    "id": "MP/2014/433"
+   },
+   {
+    "id": "MP/2013/1041"
+   },
+   {
+    "id": "MP/2011/554"
+   },
+   {
+    "id": "MP/2010/80"
+   },
+   {
+    "id": "MP/2010/79"
+   },
+   {
+    "id": "MP/2010/53"
+   },
+   {
+    "id": "MP/2010/519"
+   },
+   {
+    "id": "MP/2010/1032"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/1914",
+    "date": "2023-10-04"
+   },
+   {
+    "id": "DU/2020/284",
+    "date": "2020-02-29"
+   },
+   {
+    "id": "DU/2016/2261",
+    "date": "2017-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/2104",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/2004/1206",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/2001/1403",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/2001/1067",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/1996/492",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/1994/398",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/1981/101",
+    "date": "2010-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/562"
+   },
+   {
+    "id": "DU/2020/2084"
+   },
+   {
+    "id": "DU/2017/2078"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2008/1505"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20091277.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20091277.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20091277L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20091277Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2010-01-01",
+ "ELI": "DU/2009/1277"
+}

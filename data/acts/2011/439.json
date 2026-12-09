@@ -1,0 +1,77 @@
+{
+ "address": "WDU20110810439",
+ "announcementDate": "2011-02-04",
+ "changeDate": "2024-03-14T21:39:06",
+ "displayAddress": "Dz.U. 2011 nr 81 poz. 439",
+ "pos": 439,
+ "promulgation": "2011-04-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 lutego 2011 r. o zmianie ustawy o urzędzie Ministra Obrony Narodowej oraz ustawy o przebudowie i modernizacji technicznej oraz finansowaniu Sił Zbrojnych Rzeczypospolitej Polskiej",
+ "type": "Ustawa",
+ "volume": 81,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-05-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finansowanie",
+  "dotacje",
+  "naczelne i centralne organy administracji"
+ ],
+ "keywordsNames": [
+  "Siły Zbrojne",
+  "Min. Obrony Narodowej"
+ ],
+ "obligated": [
+  "MIN. OBRONY NARODOWEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3773.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3773",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3773",
+   "number": "3773",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/804",
+    "date": "2011-05-03"
+   },
+   {
+    "id": "DU/1996/56",
+    "date": "2011-05-03"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110439.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110439.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110439L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-05-03",
+ "ELI": "DU/2011/439"
+}

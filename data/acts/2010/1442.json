@@ -1,0 +1,81 @@
+{
+ "address": "WDU20102191442",
+ "announcementDate": "2010-09-24",
+ "changeDate": "2024-03-14T20:26:33",
+ "displayAddress": "Dz.U. 2010 nr 219 poz. 1442",
+ "pos": 1442,
+ "promulgation": "2010-11-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 września 24 września 2010 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne",
+ "type": "Ustawa",
+ "volume": 219,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ryczałt podatkowy",
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2897.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2897",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2897",
+   "number": "2897",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/930",
+    "date": "2011-01-10"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2011-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2008/1293"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20101442.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20101442.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20101442L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-01-01",
+ "ELI": "DU/2010/1442"
+}

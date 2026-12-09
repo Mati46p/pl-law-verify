@@ -1,0 +1,83 @@
+{
+ "address": "WDU20140000169",
+ "announcementDate": "2013-12-13",
+ "changeDate": "2024-03-14T20:22:09",
+ "displayAddress": "Dz.U. 2014 poz. 169",
+ "pos": 169,
+ "promulgation": "2014-02-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 grudnia 2013 r. o ustaleniu i wypłacie emerytur, do których prawo uległo zawieszeniu w okresie od dnia 1 października 2011 r. do dnia 21 listopada 2012 r.",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2014-02-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "emerytury i renty"
+ ],
+ "keywordsNames": [
+  "Fundusz Ubezpieczeń Społecznych"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1844",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1844",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1844",
+   "number": "1844",
+   "term": 7
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1907",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1907",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1907",
+   "number": "1907",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Odesłania": [
+   {
+    "id": "DU/2010/1726"
+   },
+   {
+    "id": "DU/1998/887"
+   },
+   {
+    "id": "DU/1998/1118"
+   },
+   {
+    "id": "DU/1991/450"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20140169.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20140169.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20140169L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2014-02-19",
+ "ELI": "DU/2014/169"
+}

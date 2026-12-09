@@ -1,0 +1,257 @@
+{
+ "address": "WDU20090190100",
+ "announcementDate": "2008-12-19",
+ "changeDate": "2026-04-07T09:13:59",
+ "displayAddress": "Dz.U. 2009 nr 19 poz. 100",
+ "pos": 100,
+ "promulgation": "2009-02-05",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym",
+ "type": "Ustawa",
+ "volume": 19,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-02-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze",
+  "przedsiębiorstwa",
+  "inwestycje",
+  "administracja rządowa",
+  "zamówienia publiczne",
+  "samorząd terytorialny",
+  "osobowość prawna"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1180.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1180",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1180",
+   "number": "1180",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2005/1420",
+    "date": "2009-02-27"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2006/868",
+    "date": "2009-02-27"
+   },
+   {
+    "id": "DU/2006/867",
+    "date": "2009-02-27"
+   },
+   {
+    "id": "DU/2006/866",
+    "date": "2009-02-27"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2015/284"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/426",
+    "date": "2026-04-14"
+   },
+   {
+    "id": "DU/2023/203",
+    "date": "2023-02-14"
+   },
+   {
+    "id": "DU/2022/1079",
+    "date": "2022-06-04"
+   },
+   {
+    "id": "DU/2021/868",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2020/2275",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2019/2020",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2019/1572",
+    "date": "2019-09-05"
+   },
+   {
+    "id": "DU/2018/1693",
+    "date": "2018-09-19"
+   },
+   {
+    "id": "DU/2016/1920",
+    "date": "2016-12-14"
+   },
+   {
+    "id": "DU/2015/1777",
+    "date": "2015-11-18"
+   },
+   {
+    "id": "DU/2014/1146",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/2012/1342",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2011/1378",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2010/675",
+    "date": "2010-07-17"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/1366",
+    "date": "2009-02-27"
+   },
+   {
+    "id": "DU/2007/1219",
+    "date": "2009-02-27"
+   },
+   {
+    "id": "DU/2006/1829",
+    "date": "2009-02-27"
+   },
+   {
+    "id": "DU/2006/1658",
+    "date": "2009-02-27"
+   },
+   {
+    "id": "DU/2005/2251",
+    "date": "2009-02-27"
+   },
+   {
+    "id": "DU/2005/2104",
+    "date": "2009-02-27"
+   },
+   {
+    "id": "DU/2004/386",
+    "date": "2009-02-27"
+   },
+   {
+    "id": "DU/2003/873",
+    "date": "2009-02-27"
+   },
+   {
+    "id": "DU/2003/789",
+    "date": "2009-02-27"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2009-02-27"
+   },
+   {
+    "id": "DU/1997/741",
+    "date": "2009-02-27"
+   },
+   {
+    "id": "DU/1997/43",
+    "date": "2009-02-27"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2009-02-27"
+   },
+   {
+    "id": "DU/1991/464",
+    "date": "2009-02-27"
+   },
+   {
+    "id": "DU/1991/408",
+    "date": "2009-02-27"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2009-02-27"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2009-02-27"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/30"
+   },
+   {
+    "id": "DU/2023/1637"
+   },
+   {
+    "id": "DU/2022/407"
+   },
+   {
+    "id": "DU/2020/711"
+   },
+   {
+    "id": "DU/2019/1445"
+   },
+   {
+    "id": "DU/2017/1834"
+   },
+   {
+    "id": "DU/2015/696"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2009/101"
+   },
+   {
+    "id": "DU/2004/177"
+   },
+   {
+    "id": "DU/1964/93"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090100.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090100.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20090100L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20090100Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2009-02-27",
+ "ELI": "DU/2009/100"
+}

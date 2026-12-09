@@ -1,0 +1,60 @@
+{
+ "address": "WDU20101090707",
+ "announcementDate": "2010-04-29",
+ "changeDate": "2024-03-14T20:26:02",
+ "displayAddress": "Dz.U. 2010 nr 109 poz. 707",
+ "pos": 707,
+ "promulgation": "2010-06-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 kwietnia 2010 r. o nadaniu nowej nazwy Akademii Sztuk Pięknych w Poznaniu",
+ "type": "Ustawa",
+ "volume": 109,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2010-07-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe",
+  "szkolnictwo artystyczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2894.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2894",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2894",
+   "number": "2894",
+   "term": 6
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20100707.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20100707.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20100707L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2010-07-07",
+ "ELI": "DU/2010/707"
+}

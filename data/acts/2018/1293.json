@@ -1,0 +1,138 @@
+{
+ "address": "WDU20180001293",
+ "announcementDate": "2018-06-15",
+ "changeDate": "2024-11-25T14:00:38",
+ "displayAddress": "Dz.U. 2018 poz. 1293",
+ "pos": 1293,
+ "promulgation": "2018-07-04",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 czerwca 2018 r. o zbiorowym zarządzaniu prawami autorskimi i prawami pokrewnymi",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32016R0679",
+   "date": "2016-04-27",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32014L0026",
+   "date": "2014-02-26",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady 2014/26/UE z dnia 26 lutego 2014 r. w sprawie zbiorowego zarządzania prawami autorskimi i prawami pokrewnymi oraz udzielania licencji wieloterytorialnych dotyczących praw do utworów muzycznych do korzystania online na rynku wewnętrznym Tekst mający znaczenie dla EOG"
+  }
+ ],
+ "entryIntoForce": "2018-07-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "licencje",
+  "ochrona danych osobowych",
+  "nadzór",
+  "zezwolenia",
+  "działalność gospodarcza",
+  "opłata skarbowa",
+  "koszty sądowe w sprawach cywilnych",
+  "autorskie prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS KULTURY I OCHRONY DZIEDZICTWA NARODOWEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2232",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2232",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2232",
+   "number": "2232",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2014/978",
+    "date": "2018-07-19"
+   },
+   {
+    "id": "DU/2011/186",
+    "date": "2018-07-19"
+   },
+   {
+    "id": "DU/2004/1301",
+    "date": "2018-07-19"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2018/1451"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/1254",
+    "date": "2024-09-20"
+   },
+   {
+    "id": "DU/2022/2185",
+    "date": "2022-11-10"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/649",
+    "date": "2018-07-19"
+   },
+   {
+    "id": "DU/2006/1635",
+    "date": "2018-07-19"
+   },
+   {
+    "id": "DU/2005/1398",
+    "date": "2018-07-19"
+   },
+   {
+    "id": "DU/1994/83",
+    "date": "2018-07-19"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1665"
+   },
+   {
+    "id": "DU/2023/2207"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20181293.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20181293.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20181293L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20181293Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2018/1293"
+}

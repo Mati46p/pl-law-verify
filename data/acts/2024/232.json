@@ -1,0 +1,77 @@
+{
+ "address": "WDU20240000232",
+ "announcementDate": "2024-02-09",
+ "changeDate": "2024-03-14T13:02:47",
+ "displayAddress": "Dz.U. 2024 poz. 232",
+ "pos": 232,
+ "promulgation": "2024-02-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 lutego 2024 r. o zmianie ustawy o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa, ustawy o podatku dochodowym od osób fizycznych oraz ustawy o podatku dochodowym od osób prawnych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2024-02-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych",
+  "pomoc finansowa"
+ ],
+ "keywordsNames": [
+  "Ukraina"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=188",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/188",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/188",
+   "number": "188",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/583",
+    "date": "2024-02-22"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2024-02-22"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2024-02-22"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20240232.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20240232.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20240232L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/232"
+}

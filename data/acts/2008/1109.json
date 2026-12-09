@@ -1,0 +1,218 @@
+{
+ "address": "WDU20081801109",
+ "announcementDate": "2008-09-05",
+ "changeDate": "2024-03-15T10:05:05",
+ "displayAddress": "Dz.U. 2008 nr 180 poz. 1109",
+ "pos": 1109,
+ "promulgation": "2008-10-10",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 września 2008 r. o komercjalizacji państwowego przedsiębiorstwa użyteczności publicznej \"Poczta Polska\"",
+ "type": "Ustawa",
+ "volume": 180,
+ "year": 2008,
+ "authorizedBody": [],
+ "comments": "Zmiany do ustaw: Dz. U. 1967 nr 44, poz. 220, Dz. U. 1995 nr 133, poz. 654, Dz. U. 1997 nr 139, poz. 934, Dz. U. 1997 nr 137, poz. 926, Dz. U. 2000 nr 116, poz. 1216 i Dz. U. 2003 nr 130, poz. 1188 wchodzą w życie zgodnie z art. 9 ust. 3.",
+ "directives": [],
+ "entryIntoForce": "2008-11-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "komercjalizacja",
+  "poczta",
+  "przedsiębiorstwa państwowe",
+  "spółki akcyjne"
+ ],
+ "keywordsNames": [
+  "Poczta Polska",
+  "Skarb Państwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/401.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/401",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/401",
+   "number": "401",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2005/1442",
+    "date": "2011-11-11"
+   },
+   {
+    "id": "DU/1997/675",
+    "date": "2008-11-10"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/2008/479",
+    "date": "2008-11-10"
+   },
+   {
+    "id": "MP/2007/186",
+    "date": "2008-11-10"
+   },
+   {
+    "id": "MP/2007/175",
+    "date": "2008-11-10"
+   },
+   {
+    "id": "MP/2006/781",
+    "date": "2008-11-10"
+   },
+   {
+    "id": "MP/2005/252",
+    "date": "2008-11-10"
+   },
+   {
+    "id": "MP/2004/738",
+    "date": "2008-11-10"
+   },
+   {
+    "id": "MP/2004/737",
+    "date": "2008-11-10"
+   },
+   {
+    "id": "MP/2004/736",
+    "date": "2008-11-10"
+   },
+   {
+    "id": "MP/2003/67",
+    "date": "2008-11-10"
+   },
+   {
+    "id": "MP/1998/221",
+    "date": "2008-11-10"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2020/284",
+    "date": "2020-02-29"
+   },
+   {
+    "id": "DU/2018/2133",
+    "date": "2018-11-28"
+   },
+   {
+    "id": "DU/2018/1089",
+    "date": "2018-06-21"
+   },
+   {
+    "id": "DU/2017/1529",
+    "date": "2017-09-11"
+   },
+   {
+    "id": "DU/2016/2260",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2013/1036",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/2012/1529",
+    "date": "2013-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/1188",
+    "date": "2008-11-10"
+   },
+   {
+    "id": "DU/2000/1216",
+    "date": "2008-11-10"
+   },
+   {
+    "id": "DU/1997/934",
+    "date": "2008-11-10"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2008-11-10"
+   },
+   {
+    "id": "DU/1996/561",
+    "date": "2008-11-10"
+   },
+   {
+    "id": "DU/1995/654",
+    "date": "2008-11-10"
+   },
+   {
+    "id": "DU/1981/122",
+    "date": "2008-11-10"
+   },
+   {
+    "id": "DU/1967/220",
+    "date": "2008-11-10"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2020/2064"
+   },
+   {
+    "id": "DU/2019/261"
+   },
+   {
+    "id": "DU/2017/2164"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2006/1119"
+   },
+   {
+    "id": "DU/2003/1188"
+   },
+   {
+    "id": "DU/2001/1371"
+   },
+   {
+    "id": "DU/2000/1037"
+   },
+   {
+    "id": "DU/1997/939"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20081109.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20081109.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20081109L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20081109Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2008-11-10",
+ "ELI": "DU/2008/1109"
+}

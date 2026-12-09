@@ -1,0 +1,92 @@
+{
+ "address": "WDU20111380808",
+ "announcementDate": "2011-04-28",
+ "changeDate": "2024-03-14T21:37:47",
+ "displayAddress": "Dz.U. 2011 nr 138 poz. 808",
+ "pos": 808,
+ "promulgation": "2011-07-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 kwietnia 2011 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 138,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-07-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia lecznicze",
+  "choroby zawodowe",
+  "wypadki przy pracy",
+  "ubezpieczenia społeczne",
+  "emerytury i renty"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3753.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3753",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3753",
+   "number": "3753",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2007/576",
+    "date": "2011-07-20"
+   },
+   {
+    "id": "DU/2003/2329",
+    "date": "2011-07-20"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2008/1656",
+    "date": "2011-07-20"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2011-07-20"
+   },
+   {
+    "id": "DU/2002/1673",
+    "date": "2011-07-20"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2011-07-20"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110808.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110808.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110808L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-07-20",
+ "ELI": "DU/2011/808"
+}

@@ -1,0 +1,72 @@
+{
+ "address": "WDU20150001770",
+ "announcementDate": "2015-09-25",
+ "changeDate": "2024-03-14T20:44:13",
+ "displayAddress": "Dz.U. 2015 poz. 1770",
+ "pos": 1770,
+ "promulgation": "2015-11-02",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 września 2015 r. o finansowaniu niektórych świadczeń zdrowotnych w latach 2015-2018",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2015-11-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia lecznicze",
+  "finansowanie",
+  "opieka zdrowotna"
+ ],
+ "keywordsNames": [],
+ "legalStatusDate": "2018-12-31",
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3834",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3834",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3834",
+   "number": "3834",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Odesłania": [
+   {
+    "id": "DU/2004/2135"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151770.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151770.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151770L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151770.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-11-17",
+ "ELI": "DU/2015/1770"
+}

@@ -1,0 +1,102 @@
+{
+ "address": "WDU20170000088",
+ "announcementDate": "2016-12-15",
+ "changeDate": "2024-04-25T10:02:25",
+ "displayAddress": "Dz.U. 2017 poz. 88",
+ "pos": 88,
+ "promulgation": "2017-01-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 grudnia 2016 r. o zmianie ustawy o grach hazardowych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS ZDROWIA",
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "comments": "art. 1 pkt 17 w zakresie art. 15 f ust. 5 i art. 15g oraz pkt 67 w zakresie art. 89 ust. 1 pkt 5 i 7 wchodzą w życie z dniem 1 lipca 2017 r.",
+ "directives": [
+  {
+   "address": "32015L1535",
+   "date": "2015-09-09",
+   "title": "Dyrektywa (UE) 2015/1535 Parlamentu Europejskiego i Rady z dnia 9 września 2015 r. ustanawiająca procedurę udzielania informacji w dziedzinie przepisów technicznych oraz zasad dotyczących usług społeczeństwa informacyjnego (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2017-04-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "gry losowe i zakłady wzajemne",
+  "podatki",
+  "karne skarbowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=795",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/795",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/795",
+   "number": "795",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2016/24",
+    "date": "2017-10-02"
+   },
+   {
+    "id": "DU/2015/2252",
+    "date": "2017-10-02"
+   },
+   {
+    "id": "DU/2012/416",
+    "date": "2017-04-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/1947",
+    "date": "2017-04-01"
+   },
+   {
+    "id": "DU/2009/1540",
+    "date": "2017-04-01"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2017-04-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20170088.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20170088.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20170088L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/88"
+}

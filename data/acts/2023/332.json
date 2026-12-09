@@ -1,0 +1,115 @@
+{
+ "address": "WDU20230000332",
+ "announcementDate": "2023-01-26",
+ "changeDate": "2024-03-14T12:49:41",
+ "displayAddress": "Dz.U. 2023 poz. 332",
+ "pos": 332,
+ "promulgation": "2023-02-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 stycznia 2023 r. o finansowaniu wspólnej polityki rolnej na lata 2023-2027",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32021R2116",
+   "date": "2021-12-02",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2021/2116 z dnia 2 grudnia 2021 r. w sprawie finansowania wspólnej polityki rolnej, zarządzania nią i monitorowania jej oraz uchylenia rozporządzenia (UE) nr 1306/2013"
+  },
+  {
+   "address": "32021R2115",
+   "date": "2021-12-02",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2021/2115 z dnia 2 grudnia 2021 r. ustanawiające przepisy dotyczące wsparcia planów strategicznych sporządzanych przez państwa członkowskie w ramach wspólnej polityki rolnej (planów strategicznych WPR) i finansowanych z Europejskiego Funduszu Rolniczego Gwarancji (EFRG) i z Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich (EFRROW) oraz uchylające rozporządzenia (UE) nr 1305/2013 i (UE) nr 1307/2013"
+  },
+  {
+   "address": "32022R0127",
+   "date": "2021-12-07",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2022/127 z dnia 7 grudnia 2021 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) 2021/2116 o przepisy dotyczące agencji płatniczych i innych organów, zarządzania finansami, rozliczania rachunków, zabezpieczeń oraz stosowania euro"
+  },
+  {
+   "address": "32022R0128",
+   "date": "2021-12-21",
+   "title": "Rozporządzenie wykonawcze Komisji (UE) 2022/128 z dnia 21 grudnia 2021 r. określające przepisy dotyczące stosowania rozporządzenia Parlamentu Europejskiego i Rady (UE) 2021/2116 w odniesieniu do agencji płatniczych i innych organów, zarządzania finansami, rozliczania rachunków, kontroli, zabezpieczeń i przejrzystości"
+  },
+  {
+   "address": "32013R1308",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1308/2013 z dnia 17 grudnia 2013 r. ustanawiające wspólną organizację rynków produktów rolnych oraz uchylające rozporządzenia Rady (EWG) nr 922/72, (EWG) nr 234/79, (WE) nr 1037/2001 i (WE) nr 1234/2007"
+  }
+ ],
+ "entryIntoForce": "2023-02-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze",
+  "produkty rolne",
+  "budżet",
+  "audyt",
+  "finanse publiczne",
+  "finansowanie",
+  "rolnictwo",
+  "agencje płatnicze"
+ ],
+ "keywordsNames": [
+  "Europejski Fundusz Rolny na rzecz Rozwoju Obszarów Wiejskich"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH",
+  "RADA MINISTRÓW",
+  "MIN. WŁAŚCIWY DS ROZWOJU WSI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2934",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2934",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2934",
+   "number": "2934",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2023/959"
+   },
+   {
+    "id": "DU/2023/881"
+   },
+   {
+    "id": "DU/2023/768"
+   },
+   {
+    "id": "DU/2023/664"
+   },
+   {
+    "id": "DU/2023/1171"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20230332.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20230332.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20230332L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2023/332"
+}

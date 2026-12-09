@@ -1,0 +1,81 @@
+{
+ "address": "WDU20210001918",
+ "announcementDate": "2021-10-14",
+ "changeDate": "2024-03-14T12:23:48",
+ "displayAddress": "Dz.U. 2021 poz. 1918",
+ "pos": 1918,
+ "promulgation": "2021-10-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 października 2021 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32016R0399",
+   "date": "2016-03-09",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/399 z dnia 9 marca 2016 r. w sprawie unijnego kodeksu zasad regulujących przepływ osób przez granice (kodeks graniczny Schengen)"
+  }
+ ],
+ "entryIntoForce": "2021-10-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cudzoziemcy",
+  "ochrona",
+  "granice państwa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1507",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1507",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1507",
+   "number": "1507",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2013/1650",
+    "date": "2021-10-26"
+   },
+   {
+    "id": "DU/2003/1176",
+    "date": "2021-10-26"
+   },
+   {
+    "id": "DU/1990/461",
+    "date": "2021-10-26"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211918.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211918.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211918L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/1918"
+}

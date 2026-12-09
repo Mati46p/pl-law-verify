@@ -1,0 +1,120 @@
+{
+ "address": "WDU20112051208",
+ "announcementDate": "2011-08-19",
+ "changeDate": "2024-03-14T21:38:31",
+ "displayAddress": "Dz.U. 2011 nr 205 poz. 1208",
+ "pos": 1208,
+ "promulgation": "2011-09-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 sierpnia 2011 r. o zmianie ustawy - Prawo energetyczne oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 205,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32010R0617",
+   "date": "2010-06-24",
+   "title": "ROZPORZĄDZENIE RADY (UE, EURATOM) NR 617/2010 z dnia 24 czerwca 2010 r. w sprawie zgłaszania Komisji projektów inwestycyjnych dotyczących infrastruktury energetycznej w Unii Europejskiej oraz uchylające rozporządzenie (WE) nr 736/96"
+  }
+ ],
+ "entryIntoForce": "2011-10-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "energetyczna gospodarka",
+  "biopaliwa",
+  "energetyczne prawo",
+  "podatek akcyzowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3237.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3237",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3237",
+   "number": "3237",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3794.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3794",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3794",
+   "number": "3794",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2007/1121",
+    "date": "2011-10-30"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/11",
+    "date": "2011-10-30"
+   },
+   {
+    "id": "DU/2007/343",
+    "date": "2011-10-30"
+   },
+   {
+    "id": "DU/2006/1199",
+    "date": "2011-10-30"
+   },
+   {
+    "id": "DU/2006/1119",
+    "date": "2011-10-30"
+   },
+   {
+    "id": "DU/2004/386",
+    "date": "2011-10-30"
+   },
+   {
+    "id": "DU/2000/1099",
+    "date": "2011-10-30"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2011-10-30"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2005/1538"
+   },
+   {
+    "id": "DU/1964/93"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20111208.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20111208.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20111208L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-10-30",
+ "ELI": "DU/2011/1208"
+}

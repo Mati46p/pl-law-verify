@@ -1,0 +1,183 @@
+{
+ "address": "WDU20220000830",
+ "announcementDate": "2022-04-08",
+ "changeDate": "2024-03-14T12:05:24",
+ "displayAddress": "Dz.U. 2022 poz. 830",
+ "pos": 830,
+ "promulgation": "2022-04-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 kwietnia 2022 r. o zmianie ustawy o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS ZAGRANICZNYCH",
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH"
+ ],
+ "comments": "1) art. 1 pkt 12, pkt 21 lit. b i art. 7 wchodzą w życie z dniem 29 kwietnia 2022 r.;\n2) art. 1 pkt 22, 24, pkt 26 lit. a i c, pkt 42 lit. b, pkt 44, art. 10, art. 11 pkt 3, art. 12, art. 17 pkt 1-14, 17 i 18 oraz art. 19-21, wchodzą w życie z dniem 15 kwietnia 2022 r.;\n3) art. 1 pkt 29 wchodzi w życie z dniem 15 kwietnia 2022 r., z mocą od dnia 1 kwietnia 2022 r.;\n4) art. 1 pkt 38 w zakresie art. 66a ust. 3-7 i 9-12 wchodzi w życie z dniem 17 kwietnia 2022 r.;\n5) art. 17 pkt 15 i 16 wchodzą w życie z dniem 1 stycznia 2023 r",
+ "directives": [
+  {
+   "address": "32013D1313",
+   "date": "2013-12-17",
+   "title": "Decyzja Parlamentu Europejskiego i Rady nr 1313/2013/EU z dnia 17 grudnia 2013 r. w sprawie Unijnego Mechanizmu Ochrony Ludności Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32011L0083",
+   "date": "2011-10-25",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2011/83/UE z dnia 25 października 2011 r. w sprawie praw konsumentów, zmieniająca dyrektywę Rady 93/13/EWG i dyrektywę 1999/44/WE Parlamentu Europejskiego i Rady oraz uchylająca dyrektywę Rady 85/577/EWG i dyrektywę 97/7/WE Parlamentu Europejskiego i Rady (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2022-04-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lekarze",
+  "statystyka",
+  "ewidencja ludności",
+  "poręczenia państwowe",
+  "choroby zakaźne",
+  "transport",
+  "zatrudnianie",
+  "ochrona zdrowia",
+  "kodeks postępowania cywilnego",
+  "podatek dochodowy od osób fizycznych",
+  "bankowe prawo",
+  "farmaceutyczne prawo",
+  "cudzoziemcy",
+  "położne",
+  "lekarze dentyści",
+  "dokumenty publiczne",
+  "opłata skarbowa",
+  "pielęgniarstwo",
+  "podatek dochodowy od osób prawnych",
+  "wolontariat"
+ ],
+ "keywordsNames": [
+  "Ukraina",
+  "Narodowy Instytut Wolności"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2147",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2147",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2147",
+   "number": "2147",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/684",
+    "date": "2022-04-15"
+   },
+   {
+    "id": "DU/2022/583",
+    "date": "2022-02-24"
+   },
+   {
+    "id": "DU/2020/374",
+    "date": "2022-04-15"
+   },
+   {
+    "id": "DU/2019/53",
+    "date": "2022-04-15"
+   },
+   {
+    "id": "DU/2017/1909",
+    "date": "2022-02-24"
+   },
+   {
+    "id": "DU/2013/1650",
+    "date": "2022-02-24"
+   },
+   {
+    "id": "DU/2011/657",
+    "date": "2022-02-24"
+   },
+   {
+    "id": "DU/2011/1243",
+    "date": "2022-02-24"
+   },
+   {
+    "id": "DU/2011/1039",
+    "date": "2022-02-24"
+   },
+   {
+    "id": "DU/2010/1427",
+    "date": "2022-02-24"
+   },
+   {
+    "id": "DU/2006/1635",
+    "date": "2022-04-15"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2022-02-24"
+   },
+   {
+    "id": "DU/2003/1176",
+    "date": "2022-04-15"
+   },
+   {
+    "id": "DU/2001/1381",
+    "date": "2022-02-24"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2022-02-24"
+   },
+   {
+    "id": "DU/1997/484",
+    "date": "2022-02-24"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "2022-02-24"
+   },
+   {
+    "id": "DU/1995/439",
+    "date": "2022-02-24"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2022-02-24"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2022-02-24"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2022-02-24"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20220830.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20220830.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20220830L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2022-02-24",
+ "ELI": "DU/2022/830"
+}

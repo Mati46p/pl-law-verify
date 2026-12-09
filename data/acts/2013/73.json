@@ -1,0 +1,77 @@
+{
+ "address": "WDU20130000073",
+ "announcementDate": "2012-12-07",
+ "changeDate": "2024-03-14T20:12:44",
+ "displayAddress": "Dz.U. 2013 poz. 73",
+ "pos": 73,
+ "promulgation": "2013-01-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 grudnia 2012 r. o zmianie ustawy o ochronie przyrody oraz ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2013-02-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rehabilitacja zawodowa",
+  "zatrudnianie",
+  "ochrona przyrody",
+  "niepełnosprawni"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=539",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/539",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/539",
+   "number": "539",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/880",
+    "date": "2013-02-01"
+   },
+   {
+    "id": "DU/1997/776",
+    "date": "2013-02-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20130073.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20130073.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20130073L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20130073L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2013-02-01",
+ "ELI": "DU/2013/73"
+}

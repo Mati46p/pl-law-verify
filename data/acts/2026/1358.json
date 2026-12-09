@@ -1,0 +1,61 @@
+{
+ "address": "WDU20260001358",
+ "announcementDate": "2026-09-04",
+ "changeDate": "2026-10-26T10:29:55",
+ "displayAddress": "Dz.U. 2026 poz. 1358",
+ "pos": 1358,
+ "promulgation": "2026-10-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 września 2026 r. o zmianie ustawy - Prawo wodne",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2026-11-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wodne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2866",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2866",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2866",
+   "number": "2866",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2017/1566",
+    "date": "2026-11-03"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20261358.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20261358.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20261358L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/1358"
+}

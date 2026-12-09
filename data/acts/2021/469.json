@@ -1,0 +1,97 @@
+{
+ "address": "WDU20210000469",
+ "announcementDate": "2021-01-21",
+ "changeDate": "2024-03-14T12:31:44",
+ "displayAddress": "Dz.U. 2021 poz. 469",
+ "pos": 469,
+ "promulgation": "2021-03-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 stycznia 2021 r. o zmianie ustawy o ochronie osób i mienia oraz ustawy o Żandarmerii Wojskowej i wojskowych organach porządkowych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2021-04-16",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona osób i mienia"
+ ],
+ "keywordsNames": [
+  "Żandarmeria Wojskowa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=764",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/764",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/764",
+   "number": "764",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2014/1770",
+    "date": "2021-04-16"
+   },
+   {
+    "id": "DU/2013/1582",
+    "date": "2021-04-16"
+   },
+   {
+    "id": "DU/2008/1600",
+    "date": "2021-04-16"
+   },
+   {
+    "id": "DU/2006/148",
+    "date": "2021-04-16"
+   },
+   {
+    "id": "DU/2002/1446",
+    "date": "2021-04-16"
+   },
+   {
+    "id": "DU/1999/647",
+    "date": "2021-04-16"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1353",
+    "date": "2021-04-16"
+   },
+   {
+    "id": "DU/1997/740",
+    "date": "2021-04-16"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20210469.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20210469.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20210469L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/469"
+}

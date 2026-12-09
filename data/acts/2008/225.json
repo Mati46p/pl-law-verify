@@ -1,0 +1,60 @@
+{
+ "address": "WDU20080390225",
+ "announcementDate": "2008-01-23",
+ "changeDate": "2024-03-15T10:02:28",
+ "displayAddress": "Dz.U. 2008 nr 39 poz. 225",
+ "pos": 225,
+ "promulgation": "2008-03-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 stycznia 2008 r. o nadaniu Akademii Medycznej im. prof. Feliksa Skubiszewskiego w Lublinie nazwy \"Uniwersytet Medyczny w Lublinie\"",
+ "type": "Ustawa",
+ "volume": 39,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2008-03-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe",
+  "szkolnictwo medyczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/109.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/109",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/109",
+   "number": "109",
+   "term": 6
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20080225.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20080225.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20080225L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2008-03-22",
+ "ELI": "DU/2008/225"
+}

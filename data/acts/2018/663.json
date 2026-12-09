@@ -1,0 +1,71 @@
+{
+ "address": "WDU20180000663",
+ "announcementDate": "2018-03-06",
+ "changeDate": "2024-03-14T21:15:33",
+ "displayAddress": "Dz.U. 2018 poz. 663",
+ "pos": 663,
+ "promulgation": "2018-04-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 marca 2018 r. o zmianie ustawy o ochronie zwierząt oraz ustawy - Kodeks karny",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-04-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny",
+  "zwierzęta",
+  "ochrona zwierząt"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1509",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1509",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1509",
+   "number": "1509",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/724",
+    "date": "2018-04-19"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2018-04-19"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20180663.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20180663.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20180663L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/663"
+}

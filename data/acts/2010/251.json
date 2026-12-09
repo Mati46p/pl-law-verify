@@ -1,0 +1,80 @@
+{
+ "address": "WDU20100440251",
+ "announcementDate": "2010-01-22",
+ "changeDate": "2024-03-14T20:26:53",
+ "displayAddress": "Dz.U. 2010 nr 44 poz. 251",
+ "pos": 251,
+ "promulgation": "2010-03-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 stycznia 2010 r. o zmianie ustawy o podatku od czynności cywilnoprawnych",
+ "type": "Ustawa",
+ "volume": 44,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2010-04-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cywilne prawo",
+  "podatki",
+  "podatek od czynności cywilnoprawnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1017.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1017",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1017",
+   "number": "1017",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2253.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2253",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2253",
+   "number": "2253",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/959",
+    "date": "2010-04-22"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2005/1538"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20100251.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20100251.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20100251L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2010-04-22",
+ "ELI": "DU/2010/251"
+}

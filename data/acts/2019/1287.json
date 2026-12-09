@@ -1,0 +1,132 @@
+{
+ "address": "WDU20190001287",
+ "announcementDate": "2019-06-13",
+ "changeDate": "2024-03-14T20:01:28",
+ "displayAddress": "Dz.U. 2019 poz. 1287",
+ "pos": 1287,
+ "promulgation": "2019-07-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 czerwca 2019 r. o zmianie ustawy - Karta Nauczyciela oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "art. 5 oraz art. 7 pkt 8 wchodzą w życie z dniem 12 lipca 2019 r.;\n2) art. 7 pkt 5 i art. 9 wchodzą w życie z dniem 26 lipca 2019 r.;\n3) art. 7 pkt 2 lit. a wchodzi w życie z dniem 1 stycznia 2021 r.",
+ "directives": [],
+ "entryIntoForce": "2019-09-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kierowcy",
+  "oświata i wychowanie",
+  "samorząd terytorialny"
+ ],
+ "keywordsNames": [
+  "Karta Nauczyciela"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS OŚWIATY I WYCHOWANIA",
+  "MIN. SPRAWIEDLIWOŚCI",
+  "MIN. WŁAŚCIWY DS KULTURY I OCHRONY DZIEDZICTWA NARODOWEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3496",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3496",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3496",
+   "number": "3496",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2019/928",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/2019/5",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/2019/148",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/2018/2263",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/2018/1855",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/2018/1133",
+    "date": "2019-09-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/2245",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/2017/60",
+    "date": "2019-07-12"
+   },
+   {
+    "id": "DU/2017/59",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/2017/2203",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/2016/64",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/2011/814",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/2011/151",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/2003/1966",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/1982/19",
+    "date": "2019-09-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191287.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191287.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191287L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/1287"
+}

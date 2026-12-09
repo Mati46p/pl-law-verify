@@ -1,0 +1,107 @@
+{
+ "address": "WDU20071911365",
+ "announcementDate": "2007-09-07",
+ "changeDate": "2024-03-15T09:50:41",
+ "displayAddress": "Dz.U. 2007 nr 191 poz. 1365",
+ "pos": 1365,
+ "promulgation": "2007-10-18",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 września 2007 r. o ujawnieniu w księgach wieczystych prawa własności nieruchomości Skarbu Państwa oraz jednostek samorządu terytorialnego",
+ "type": "Ustawa",
+ "volume": 191,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2007-11-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "księgi wieczyste i hipoteka",
+  "samorząd terytorialny",
+  "nieruchomości"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ADMINISTRACJI PUBLICZNEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/2107.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/2107",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/2107",
+   "number": "2107",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2012/1056"
+   },
+   {
+    "id": "DU/2008/143"
+   },
+   {
+    "id": "DU/2007/1770"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2012/840",
+    "date": "2012-08-24"
+   },
+   {
+    "id": "DU/2008/733",
+    "date": "2008-05-18"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2012/1460"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2001/733"
+   },
+   {
+    "id": "DU/1964/296"
+   },
+   {
+    "id": "DU/1945/279"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20071365.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20071365.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20071365L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20071365Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2007-11-19",
+ "ELI": "DU/2007/1365"
+}

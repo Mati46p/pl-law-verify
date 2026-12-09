@@ -1,0 +1,146 @@
+{
+ "address": "WDU20071761243",
+ "announcementDate": "2007-08-24",
+ "changeDate": "2024-03-15T09:50:26",
+ "displayAddress": "Dz.U. 2007 nr 176 poz. 1243",
+ "pos": 1243,
+ "promulgation": "2007-09-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 sierpnia 2007 r. o zmianie ustawy o promocji zatrudnienia i instytucjach rynku pracy oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 176,
+ "year": 2007,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 46 i 47 lit. e wchodzą w życie z dniem 25 września 2007 r. z mocą od dnia 1 kwietnia 2007 r., art. 1 pkt 5 lit. b-d, pkt 6, 28 lit. a, pkt 42, 47 lit. a i b i pkt 48 lit. a i b wchodzą w życie z dniem 1 stycznia 2008 r.;\nodesłanie do przepisów UE: rozp. (WE) nr 1081/2006, nr 1083/2006",
+ "directives": [
+  {
+   "address": "32006R1081",
+   "date": "2006-07-05",
+   "title": "Rozporządzenie (WE) nr 1081/2006 Parlamentu Europejskiego i Rady z dnia 5 lipca 2006 r. w sprawie Europejskiego Funduszu Społecznego i uchylające rozporządzenie (WE) nr 1784/1999"
+  },
+  {
+   "address": "32006R1083",
+   "date": "2006-07-11",
+   "title": "Rozporządzenie Rady (WE) nr 1083/2006 z dnia 11 lipca 2006 r. ustanawiające przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego oraz Funduszu Spójności i uchylające rozporządzenie (WE) nr 1260/1999"
+  },
+  {
+   "address": "32006R1083R(01)",
+   "date": "2006-07-11",
+   "title": "SPROSTOWANIA Sprostowanie do rozporządzenia Rady (WE) nr 1083/2006 z dnia 11 lipca 2006 r. ustanawiającego przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego oraz Funduszu Spójności i uchylającego rozporządzenie (WE) nr 1260/1999"
+  }
+ ],
+ "entryIntoForce": "2007-10-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "postępowanie egzekucyjne w administracji",
+  "praca i ubezpieczenia społeczne",
+  "stypendia",
+  "roboty publiczne",
+  "zasiłki",
+  "działalność gospodarcza",
+  "cywilne postępowanie",
+  "bezrobocie",
+  "opieka zdrowotna",
+  "zatrudnianie"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS PRACY"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1293.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1293",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1293",
+   "number": "1293",
+   "term": 5
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1443.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1443",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1443",
+   "number": "1443",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2007/486",
+    "date": "2008-05-01"
+   },
+   {
+    "id": "DU/2006/1760",
+    "date": "2008-05-01"
+   },
+   {
+    "id": "DU/2005/1768",
+    "date": "2007-10-26"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/2135",
+    "date": "2007-10-26"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2007-10-26"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2007-10-26"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2007-10-26"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2007-10-26"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2007-10-26"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2006/1658"
+   },
+   {
+    "id": "DU/2004/1206"
+   },
+   {
+    "id": "DU/2003/1966"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20071243.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20071243.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20071243L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-10-26",
+ "ELI": "DU/2007/1243"
+}

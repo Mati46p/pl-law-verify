@@ -1,0 +1,108 @@
+{
+ "address": "WDU20160002173",
+ "announcementDate": "2016-11-04",
+ "changeDate": "2024-03-14T21:31:26",
+ "displayAddress": "Dz.U. 2016 poz. 2173",
+ "pos": 2173,
+ "promulgation": "2016-12-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 listopada 2016 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "comments": "art. 3 pkt 1 i 2 wchodzi w życie z dniem 1 stycznia 2017 r.",
+ "directives": [],
+ "entryIntoForce": "2017-01-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia",
+  "finansowanie",
+  "choroby zakaźne",
+  "opieka zdrowotna"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=890",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/890",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/890",
+   "number": "890",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/2770",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2021/2445",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2020/278",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/2020/2400",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2018/2435",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2017/1774",
+    "date": "2017-09-26"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/1365",
+    "date": "2017-01-12"
+   },
+   {
+    "id": "DU/2008/1570",
+    "date": "2017-01-12"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2017-01-12"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20162173.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20162173.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20162173L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20162173Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2017-01-12",
+ "ELI": "DU/2016/2173"
+}

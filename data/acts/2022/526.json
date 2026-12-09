@@ -1,0 +1,90 @@
+{
+ "address": "WDU20220000526",
+ "announcementDate": "2022-02-24",
+ "changeDate": "2024-03-14T12:03:48",
+ "displayAddress": "Dz.U. 2022 poz. 526",
+ "pos": 526,
+ "promulgation": "2022-03-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 lutego 2022 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "comments": "art. 2 pkt 2, art. 3 i art. 4 wchodzą  życie z dniem 5 marca 2022 r.",
+ "directives": [],
+ "entryIntoForce": "2022-03-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia lecznicze",
+  "świadczenia",
+  "szkolnictwo wyższe",
+  "finansowanie",
+  "choroby zakaźne",
+  "opieka zdrowotna"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1948",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1948",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1948",
+   "number": "1948",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2022/774"
+   },
+   {
+    "id": "DU/2022/2614"
+   },
+   {
+    "id": "DU/2022/1653"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2021/616",
+    "date": "2022-03-19"
+   },
+   {
+    "id": "DU/2021/2232",
+    "date": "2022-03-05"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2022-03-19"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20220526.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20220526.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20220526L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/526"
+}

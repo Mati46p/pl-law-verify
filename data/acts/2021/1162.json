@@ -1,0 +1,136 @@
+{
+ "address": "WDU20210001162",
+ "announcementDate": "2021-06-24",
+ "changeDate": "2024-03-14T12:39:14",
+ "displayAddress": "Dz.U. 2021 poz. 1162",
+ "pos": 1162,
+ "promulgation": "2021-06-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 czerwca 2021 r. o zmianie niektórych ustaw związanych ze świadczeniami na rzecz rodziny",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "comments": "art. 3 pkt 1 wchodzi w życie z dniem 1 lipca 2021 r.\nart. 1 wchodzi w życie z dniem 1 grudnia 2021 r.\nart. 7 wchodzi w życie 29 grudnia 2021 r.",
+ "directives": [],
+ "entryIntoForce": "2021-07-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "praca",
+  "alimenty",
+  "świadczenia",
+  "rodzinne i opiekuńcze prawo",
+  "pomoc dla rodzin",
+  "dzieci",
+  "zatrudnianie",
+  "informacje gospodarcze",
+  "remonty"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1015",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1015",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1015",
+   "number": "1015",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2020/2447",
+    "date": "2021-07-13"
+   },
+   {
+    "id": "DU/2020/2440",
+    "date": "2021-07-13"
+   },
+   {
+    "id": "DU/2020/1713",
+    "date": "2021-07-13"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2023/121"
+   },
+   {
+    "id": "DU/2021/1379"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/374",
+    "date": "2021-07-13"
+   },
+   {
+    "id": "DU/2020/1068",
+    "date": "2021-07-13"
+   },
+   {
+    "id": "DU/2019/743",
+    "date": "2021-07-13"
+   },
+   {
+    "id": "DU/2016/195",
+    "date": "2021-07-13"
+   },
+   {
+    "id": "DU/2010/530",
+    "date": "2021-12-29"
+   },
+   {
+    "id": "DU/2008/1459",
+    "date": "2021-07-13"
+   },
+   {
+    "id": "DU/2007/1378",
+    "date": "2021-07-13"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2021-07-13"
+   },
+   {
+    "id": "DU/2003/2255",
+    "date": "2021-07-13"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2021-07-13"
+   },
+   {
+    "id": "DU/1974/141",
+    "date": "2021-12-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211162.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211162.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211162L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/1162"
+}

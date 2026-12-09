@@ -1,0 +1,67 @@
+{
+ "address": "WDU20160000832",
+ "announcementDate": "2016-06-09",
+ "changeDate": "2024-03-14T21:30:27",
+ "displayAddress": "Dz.U. 2016 poz. 832",
+ "pos": 832,
+ "promulgation": "2016-06-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 czerwca 2016 r. zmieniająca ustawę o zmianie ustawy o systemie informacji w ochronie zdrowia oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2016-06-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona zdrowia",
+  "systemy teleinformatyczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=561",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/561",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/561",
+   "number": "561",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/1991",
+    "date": "2016-06-12"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20160832.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20160832.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20160832L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2016-06-12",
+ "ELI": "DU/2016/832"
+}

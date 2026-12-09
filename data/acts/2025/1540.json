@@ -1,0 +1,59 @@
+{
+ "address": "WDU20250001540",
+ "announcementDate": "2025-09-26",
+ "changeDate": "2025-11-17T10:00:28",
+ "displayAddress": "Dz.U. 2025 poz. 1540",
+ "pos": 1540,
+ "promulgation": "2025-11-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 września 2025 r. o pomocy państwa skierowanej do armatorów jednostek pływających w związku z wprowadzeniem zakazu połowu dorsza na Morzu Bałtyckim",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2025-11-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "pomoc publiczna",
+  "rybołówstwo morskie",
+  "ryby",
+  "pomoc finansowa"
+ ],
+ "keywordsNames": [
+  "Bałtyk"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1612",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/1612",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/1612",
+   "number": "1612",
+   "term": 10
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20251540.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20251540.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20251540L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/1540"
+}

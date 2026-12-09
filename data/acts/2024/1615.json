@@ -1,0 +1,104 @@
+{
+ "address": "WDU20240001615",
+ "announcementDate": "2024-09-27",
+ "changeDate": "2024-11-05T12:11:46",
+ "displayAddress": "Dz.U. 2024 poz. 1615",
+ "pos": 1615,
+ "promulgation": "2024-11-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 września 2024 r. o zmianie ustawy o rencie socjalnej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2025-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "postępowanie egzekucyjne w administracji",
+  "renta socjalna",
+  "świadczenia lecznicze",
+  "ubezpieczenia społeczne",
+  "emerytury i renty",
+  "podatek dochodowy od osób fizycznych"
+ ],
+ "keywordsNames": [
+  "Fundusz Solidarnościowy"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=30",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/30",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/30",
+   "number": "30",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2023/1407",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2018/2192",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2007/1378",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2003/2255",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2003/1268",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2025-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20241615.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20241615.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20241615L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/1615"
+}

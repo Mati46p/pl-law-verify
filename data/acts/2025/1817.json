@@ -1,0 +1,67 @@
+{
+ "address": "WDU20250001817",
+ "announcementDate": "2025-11-07",
+ "changeDate": "2026-01-02T13:03:03",
+ "displayAddress": "Dz.U. 2025 poz. 1817",
+ "pos": 1817,
+ "promulgation": "2025-12-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 listopada 2025 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz ustawy o podatku dochodowym od osób prawnych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 3 w zakresie art. 22j ust. 12 oraz art. 2 pkt 3 w zakresie art. 16j ust. 12 wchodzą w życie z dniem 18 grudnia 2025 r.",
+ "directives": [],
+ "entryIntoForce": "2026-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1798",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/1798",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/1798",
+   "number": "1798",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1992/86",
+    "date": "2026-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2026-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20251817.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20251817.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20251817L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/1817"
+}

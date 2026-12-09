@@ -1,0 +1,70 @@
+{
+ "address": "WDU20220000727",
+ "announcementDate": "2022-02-24",
+ "changeDate": "2024-03-14T12:12:06",
+ "displayAddress": "Dz.U. 2022 poz. 727",
+ "pos": 727,
+ "promulgation": "2022-04-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 lutego 2022 r. o zmianie ustawy o dozorze technicznym oraz ustawy o transporcie kolejowym",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2022-04-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "dozór techniczny",
+  "transport kolejowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1999",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1999",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1999",
+   "number": "1999",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/789",
+    "date": "2022-04-19"
+   },
+   {
+    "id": "DU/2000/1321",
+    "date": "2022-04-19"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20220727.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20220727.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20220727L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/727"
+}

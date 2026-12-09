@@ -1,0 +1,161 @@
+{
+ "address": "WDU20071360959",
+ "announcementDate": "2007-06-29",
+ "changeDate": "2024-03-15T09:51:11",
+ "displayAddress": "Dz.U. 2007 nr 136 poz. 959",
+ "pos": 959,
+ "promulgation": "2007-07-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 czerwca 2007 r. o zmianie ustawy - Prawo o ustroju sądów powszechnych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 136,
+ "year": 2007,
+ "authorizedBody": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "comments": "art. 1 pkt 18, 23-25 i 31, art. 2 pkt 1, 3 i 4, pkt 6 lit. d w zakresie dodawanego ust. 4b i pkt 12 wchodzą w życie z dniem 1 lipca 2008 r.",
+ "directives": [],
+ "entryIntoForce": "2007-08-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona danych osobowych",
+  "sędziowie",
+  "sądy powszechne",
+  "aplikacja",
+  "referendarz sądowy",
+  "prokuratura"
+ ],
+ "keywordsNames": [
+  "Krajowa Rada Sądownictwa"
+ ],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1057.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1057",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1057",
+   "number": "1057",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2007/1323",
+    "date": "2008-07-01"
+   },
+   {
+    "id": "DU/2006/987",
+    "date": "2008-07-01"
+   },
+   {
+    "id": "DU/2006/1814",
+    "date": "2007-08-31"
+   },
+   {
+    "id": "DU/2006/1643",
+    "date": "2007-08-31"
+   },
+   {
+    "id": "DU/2006/1642",
+    "date": "2007-08-31"
+   },
+   {
+    "id": "DU/2005/1695",
+    "date": "2008-07-01"
+   },
+   {
+    "id": "DU/2004/2678",
+    "date": "2007-08-31"
+   },
+   {
+    "id": "DU/2004/1788",
+    "date": "2008-07-01"
+   },
+   {
+    "id": "DU/2003/1357",
+    "date": "2008-07-01"
+   },
+   {
+    "id": "DU/2002/1982",
+    "date": "2008-07-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2007/1698",
+    "date": "2007-12-11"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1082",
+    "date": "2008-07-01"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2007-08-31"
+   },
+   {
+    "id": "DU/1998/1125",
+    "date": "2007-08-31"
+   },
+   {
+    "id": "DU/1985/138",
+    "date": "2007-08-31"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2007/425"
+   },
+   {
+    "id": "DU/2005/114"
+   },
+   {
+    "id": "DU/1998/1125"
+   },
+   {
+    "id": "DU/1997/883"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2007/1698"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070959.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070959.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20070959L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20070959Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2007-08-31",
+ "ELI": "DU/2007/959"
+}

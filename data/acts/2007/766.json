@@ -1,0 +1,142 @@
+{
+ "address": "WDU20071120766",
+ "announcementDate": "2007-03-15",
+ "changeDate": "2024-04-25T09:57:09",
+ "displayAddress": "Dz.U. 2007 nr 112 poz. 766",
+ "pos": 766,
+ "promulgation": "2007-06-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 marca 2007 r. o zmianie ustawy - Kodeks postępowania cywilnego, ustawy - Kodeks postępowania karnego oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 112,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2007-07-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ordynacja wyborcza",
+  "kodeks karny skarbowy",
+  "zastaw rejestrowy",
+  "sądy powszechne",
+  "nieletni",
+  "stowarzyszenia",
+  "kodeks postępowania cywilnego",
+  "ochrona zdrowia psychicznego",
+  "rodzinne i opiekuńcze prawo",
+  "kodeks postępowania karnego",
+  "sądy wojskowe",
+  "karne skarbowe prawo",
+  "referendum"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/639.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/639",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/639",
+   "number": "639",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/219",
+    "date": "2007-07-28"
+   },
+   {
+    "id": "DU/2003/507",
+    "date": "2007-07-28"
+   },
+   {
+    "id": "DU/2001/499",
+    "date": "2007-07-28"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2007-07-28"
+   },
+   {
+    "id": "DU/2000/985",
+    "date": "2007-07-28"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2007-07-28"
+   },
+   {
+    "id": "DU/1998/602",
+    "date": "2007-07-28"
+   },
+   {
+    "id": "DU/1997/753",
+    "date": "2007-07-28"
+   },
+   {
+    "id": "DU/1997/556",
+    "date": "2007-07-28"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2007-07-28"
+   },
+   {
+    "id": "DU/1996/703",
+    "date": "2007-07-28"
+   },
+   {
+    "id": "DU/1996/3",
+    "date": "2007-07-28"
+   },
+   {
+    "id": "DU/1994/535",
+    "date": "2007-07-28"
+   },
+   {
+    "id": "DU/1990/398",
+    "date": "2007-07-28"
+   },
+   {
+    "id": "DU/1989/104",
+    "date": "2007-07-28"
+   },
+   {
+    "id": "DU/1982/228",
+    "date": "2007-07-28"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2007-07-28"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070766.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070766.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20070766L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-07-28",
+ "ELI": "DU/2007/766"
+}

@@ -1,0 +1,194 @@
+{
+ "address": "WDU20200001378",
+ "announcementDate": "2020-07-15",
+ "changeDate": "2026-07-28T15:43:54",
+ "displayAddress": "Dz.U. 2020 poz. 1378",
+ "pos": 1378,
+ "promulgation": "2020-08-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 lipca 2020 r. o zmianie ustawy o zasadach prowadzenia polityki rozwoju oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 31 wchodzi w życie z dniem 1 lipca 2022 r.;\n2) art. 1 pkt 40 wchodzi w życie z dniem 1 stycznia 2027 r.;\n3) art. 8 pkt 14 i 15 wchodzą w życie z dniem 31 października 2020 r.",
+ "directives": [],
+ "entryIntoForce": "2020-11-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "transport zbiorowy",
+  "lotnicze prawo",
+  "telekomunikacja",
+  "administracja morska",
+  "zabytki",
+  "wodne prawo",
+  "transport kolejowy",
+  "transport",
+  "planowanie przestrzenne",
+  "gazociągi i sieci gazowe",
+  "związek metropolitalny",
+  "ochrona środowiska",
+  "energetyczne prawo",
+  "inwestycje",
+  "oświata i wychowanie",
+  "sektor naftowy",
+  "samorząd terytorialny",
+  "ochrona przyrody",
+  "planowanie społeczno-gospodarcze"
+ ],
+ "keywordsNames": [
+  "Centralny Port Komunikacyjny"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=64",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/64",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/64",
+   "number": "64",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "MP/2013/121",
+    "date": "2020-11-13"
+   },
+   {
+    "id": "MP/2012/252",
+    "date": "2020-11-13"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/451",
+    "date": "2026-07-01"
+   },
+   {
+    "id": "DU/2024/862",
+    "date": "2024-06-27"
+   },
+   {
+    "id": "DU/2022/1079",
+    "date": "2022-06-04"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2019/630",
+    "date": "2020-11-13"
+   },
+   {
+    "id": "DU/2018/1089",
+    "date": "2020-11-13"
+   },
+   {
+    "id": "DU/2017/730",
+    "date": "2020-11-13"
+   },
+   {
+    "id": "DU/2017/59",
+    "date": "2020-11-13"
+   },
+   {
+    "id": "DU/2017/1566",
+    "date": "2020-11-13"
+   },
+   {
+    "id": "DU/2016/961",
+    "date": "2020-11-13"
+   },
+   {
+    "id": "DU/2011/13",
+    "date": "2020-11-13"
+   },
+   {
+    "id": "DU/2010/675",
+    "date": "2020-11-13"
+   },
+   {
+    "id": "DU/2009/700",
+    "date": "2020-11-13"
+   },
+   {
+    "id": "DU/2008/1227",
+    "date": "2020-11-13"
+   },
+   {
+    "id": "DU/2006/1658",
+    "date": "2020-11-13"
+   },
+   {
+    "id": "DU/2004/880",
+    "date": "2020-11-13"
+   },
+   {
+    "id": "DU/2003/789",
+    "date": "2020-11-13"
+   },
+   {
+    "id": "DU/2003/717",
+    "date": "2020-11-13"
+   },
+   {
+    "id": "DU/2003/1568",
+    "date": "2020-11-13"
+   },
+   {
+    "id": "DU/2002/1112",
+    "date": "2020-11-13"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2020-11-13"
+   },
+   {
+    "id": "DU/1998/576",
+    "date": "2020-11-13"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2020-11-13"
+   },
+   {
+    "id": "DU/1991/131",
+    "date": "2020-11-13"
+   },
+   {
+    "id": "DU/1990/95",
+    "date": "2020-11-13"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20201378.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20201378.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20201378L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20201378Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2020/1378"
+}

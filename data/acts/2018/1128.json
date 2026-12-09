@@ -1,0 +1,75 @@
+{
+ "address": "WDU20180001128",
+ "announcementDate": "2018-04-12",
+ "changeDate": "2024-03-14T21:14:35",
+ "displayAddress": "Dz.U. 2018 poz. 1128",
+ "pos": 1128,
+ "promulgation": "2018-06-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 kwietnia 2018 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-07-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia lecznicze",
+  "działalność lecznicza",
+  "finanse publiczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2347",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2347",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2347",
+   "number": "2347",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/1355",
+    "date": "2018-07-13"
+   },
+   {
+    "id": "DU/2011/654",
+    "date": "2018-07-13"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2018-07-13"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20181128.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20181128.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20181128L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/1128"
+}

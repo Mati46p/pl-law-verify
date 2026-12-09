@@ -1,0 +1,96 @@
+{
+ "address": "WDU20200000462",
+ "announcementDate": "2020-01-09",
+ "changeDate": "2024-03-14T13:08:17",
+ "displayAddress": "Dz.U. 2020 poz. 462",
+ "pos": 462,
+ "promulgation": "2020-03-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 stycznia 2020 r. o zmianie ustawy o transporcie kolejowym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32013R0549",
+   "date": "2013-05-21",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 549/2013 z dnia 21 maja 2013 r. w sprawie europejskiego systemu rachunków narodowych i regionalnych w Unii Europejskiej (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2020-04-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "transport zbiorowy",
+  "transport kolejowy",
+  "transport",
+  "przedsiębiorstwa państwowe"
+ ],
+ "keywordsNames": [
+  "Polskie Koleje Państwowe"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=43",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/43",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/43",
+   "number": "43",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/13",
+    "date": "2020-04-17"
+   },
+   {
+    "id": "DU/2006/61",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2003/789",
+    "date": "2020-04-17"
+   },
+   {
+    "id": "DU/2000/948",
+    "date": "2020-04-17"
+   },
+   {
+    "id": "DU/1990/191",
+    "date": "2020-04-17"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2020-04-17"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20200462.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20200462.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20200462L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/462"
+}

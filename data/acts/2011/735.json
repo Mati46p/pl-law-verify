@@ -1,0 +1,86 @@
+{
+ "address": "WDU20111290735",
+ "announcementDate": "2011-04-28",
+ "changeDate": "2024-03-14T21:38:00",
+ "displayAddress": "Dz.U. 2011 nr 129 poz. 735",
+ "pos": 735,
+ "promulgation": "2011-06-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 kwietnia 2011 r. o zmianie ustawy - Kodeks postępowania cywilnego, ustawy o prawie pomocy w postępowaniu w sprawach cywilnych prowadzonym w państwach członkowskich Unii Europejskiej oraz o prawie pomocy w celu ugodowego załatwienia sporu przed wszczęciem takiego postępowania oraz ustawy o pomocy osobom uprawnionym do alimentów",
+ "type": "Ustawa",
+ "volume": 129,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32009R0004",
+   "date": "2008-12-18",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 4/2009 z dnia 18 grudnia 2008 r. w sprawie jurysdykcji, prawa właściwego, uznawania i wykonywania orzeczeń oraz współpracy w zakresie zobowiązań alimentacyjnych"
+  }
+ ],
+ "entryIntoForce": "2011-06-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "alimenty",
+  "mediacje",
+  "postępowanie egzekucyjne",
+  "cywilne postępowanie",
+  "kodeks postępowania cywilnego"
+ ],
+ "keywordsNames": [
+  "Unia Europejska"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3723.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3723",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3723",
+   "number": "3723",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/1378",
+    "date": "2011-06-18"
+   },
+   {
+    "id": "DU/2005/67",
+    "date": "2011-06-18"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2011-06-18"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110735.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110735.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110735L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-06-18",
+ "ELI": "DU/2011/735"
+}

@@ -1,0 +1,84 @@
+{
+ "address": "WDU20071711208",
+ "announcementDate": "2007-08-23",
+ "changeDate": "2024-03-15T09:51:34",
+ "displayAddress": "Dz.U. 2007 nr 171 poz. 1208",
+ "pos": 1208,
+ "promulgation": "2007-09-20",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 sierpnia 2007 r. o zmianie ustawy o sporcie kwalifikowanym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 171,
+ "year": 2007,
+ "authorizedBody": [],
+ "comments": "art. 3 pkt 3 wchodzi w życie z dniem 1 stycznia 2008 r.",
+ "directives": [],
+ "entryIntoForce": "2007-10-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sport"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS KULTURY FIZYCZNEJ I SPORTU"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1501.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1501",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1501",
+   "number": "1501",
+   "term": 5
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/716.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/716",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/716",
+   "number": "716",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1298",
+    "date": "2007-10-05"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/1996/113",
+    "date": "2007-10-05"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2008-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20071208.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20071208.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "2007-10-05",
+ "ELI": "DU/2007/1208"
+}

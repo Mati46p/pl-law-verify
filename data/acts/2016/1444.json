@@ -1,0 +1,125 @@
+{
+ "address": "WDU20160001444",
+ "announcementDate": "2016-09-05",
+ "changeDate": "2024-03-18T00:00:00",
+ "displayAddress": "Dz.U. 2016 poz. 1444",
+ "pos": 1444,
+ "promulgation": "2016-09-12",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 września 2016 r. o szczególnych rozwiązaniach związanych z wystąpieniem afrykańskiego pomoru świń na terytorium Rzeczypospolitej Polskiej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2016-09-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zwierzęta hodowlane",
+  "mięso",
+  "ochrona zwierząt",
+  "choroby zwierząt"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ROLNICTWA",
+  "MIN. WŁAŚCIWY DS RYNKÓW ROLNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=793",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/793",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/793",
+   "number": "793",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2024/403"
+   },
+   {
+    "id": "DU/2021/1511"
+   },
+   {
+    "id": "DU/2020/2373"
+   },
+   {
+    "id": "DU/2019/1766"
+   },
+   {
+    "id": "DU/2018/2125"
+   },
+   {
+    "id": "DU/2017/2088"
+   },
+   {
+    "id": "DU/2017/1792"
+   },
+   {
+    "id": "DU/2016/2015"
+   },
+   {
+    "id": "DU/2016/1521"
+   },
+   {
+    "id": "DU/2016/1520"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2019/2020",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2018/1929",
+    "date": "2018-10-09"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2021/1573"
+   },
+   {
+    "id": "DU/2019/988"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2005/114"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20161444.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20161444.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20161444L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20161444Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2016-09-13",
+ "ELI": "DU/2016/1444"
+}

@@ -1,0 +1,70 @@
+{
+ "address": "WDU20190001835",
+ "announcementDate": "2019-08-30",
+ "changeDate": "2024-03-14T20:00:33",
+ "displayAddress": "Dz.U. 2019 poz. 1835",
+ "pos": 1835,
+ "promulgation": "2019-09-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 sierpnia 2019 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz ustawy o zmianie ustawy o podatku dochodowym od osób fizycznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1-3 i 5, art. 2 i art. 7 ust. 2 wchodzą w życie z dniem 1 stycznia 2020",
+ "directives": [],
+ "entryIntoForce": "2019-10-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatek dochodowy od osób fizycznych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3714",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3714",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3714",
+   "number": "3714",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/2126",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2019-10-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191835.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191835.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191835L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/1835"
+}

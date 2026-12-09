@@ -1,0 +1,91 @@
+{
+ "address": "WDU20101080686",
+ "announcementDate": "2010-05-20",
+ "changeDate": "2024-03-14T20:26:06",
+ "displayAddress": "Dz.U. 2010 nr 108 poz. 686",
+ "pos": 686,
+ "promulgation": "2010-06-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 maja 2010 r. o zmianie ustawy o Funduszu Kolejowym oraz ustawy o komercjalizacji, restrukturyzacji i prywatyzacji przedsiębiorstwa państwowego \"Polskie Koleje Państwowe\"",
+ "type": "Ustawa",
+ "volume": 108,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2010-07-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "prywatyzacja",
+  "komercjalizacja"
+ ],
+ "keywordsNames": [
+  "Polskie Koleje Państwowe"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS TRANSPORTU"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2967.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2967",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2967",
+   "number": "2967",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2009/134",
+    "date": "2011-01-04"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2010/1651",
+    "date": "2011-01-11"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/61",
+    "date": "2010-07-03"
+   },
+   {
+    "id": "DU/2000/948",
+    "date": "2010-07-03"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20100686.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20100686.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20100686L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20100686Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2010-07-03",
+ "ELI": "DU/2010/686"
+}

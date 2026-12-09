@@ -1,0 +1,102 @@
+{
+ "address": "WDU20180000012",
+ "announcementDate": "2017-12-08",
+ "changeDate": "2024-03-14T21:10:40",
+ "displayAddress": "Dz.U. 2018 poz. 12",
+ "pos": 12,
+ "promulgation": "2018-01-03",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 grudnia 2017 r. o zmianie ustawy o drogach publicznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 8 i 9, art. 2, art. 3 pkt 6 lit. a w zakresie art. 39f ust. 1 pkt 6 lit. a i c ustawy zmienianej w art. 3, w brzmieniu\nnadanym niniejszą ustawą, lit. b i d oraz pkt 7 lit. a, art. 6, art. 8 ust. 3, art. 9, art. 12?15 wchodzą w życie\nz dniem 4 stycznia 2018 r.;\n2) art. 3 pkt 3 oraz art. 4 pkt 4 wchodzą w życie z dniem 18 stycznia 2018 r.;\n3) art. 1 pkt 3 oraz art. 4 pkt 7?9 wchodzą w życie z dniem 4 lipca 2018 r.;\n4) art. 4 pkt 6 wchodzi w życie z dniem 25 maja 2018 r.",
+ "directives": [],
+ "entryIntoForce": "2018-11-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółki",
+  "drogi publiczne",
+  "budowlane prawo",
+  "transport drogowy",
+  "autostrady"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2048",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2048",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2048",
+   "number": "2048",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2020/1087",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2018/1039",
+    "date": "2018-06-14"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/136",
+    "date": "2018-11-03"
+   },
+   {
+    "id": "DU/2001/1371",
+    "date": "2018-11-03"
+   },
+   {
+    "id": "DU/1994/627",
+    "date": "2018-11-03"
+   },
+   {
+    "id": "DU/1994/414",
+    "date": "2018-01-04"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2018-11-03"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20180012.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20180012.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20180012L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20180012Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2018/12"
+}

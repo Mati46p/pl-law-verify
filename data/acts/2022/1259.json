@@ -1,0 +1,118 @@
+{
+ "address": "WDU20220001259",
+ "announcementDate": "2022-06-09",
+ "changeDate": "2024-03-14T12:09:05",
+ "displayAddress": "Dz.U. 2022 poz. 1259",
+ "pos": 1259,
+ "promulgation": "2022-06-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 czerwca 2022 r. o zmianie ustawy o Sądzie Najwyższym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2022-07-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sądy administracyjne",
+  "sądy powszechne",
+  "sądy wojskowe",
+  "prokuratura"
+ ],
+ "keywordsNames": [
+  "Instytut Pamięci Narodowej - Komisja Ścigania Zbrodni przeciwko Narodowi Polskiemu",
+  "Sąd Najwyższy"
+ ],
+ "obligated": [
+  "PREZYDENT RZECZYPOSPOLITEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2011",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2011",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2011",
+   "number": "2011",
+   "term": 9
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2013",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2013",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2013",
+   "number": "2013",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2021/1077",
+    "date": "2022-07-15"
+   },
+   {
+    "id": "DU/2019/274",
+    "date": "2022-07-15"
+   },
+   {
+    "id": "DU/2019/1049",
+    "date": "2022-07-15"
+   },
+   {
+    "id": "DU/2018/660",
+    "date": "2022-07-15"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/5",
+    "date": "2022-07-15"
+   },
+   {
+    "id": "DU/2016/177",
+    "date": "2022-07-15"
+   },
+   {
+    "id": "DU/2002/1269",
+    "date": "2022-07-15"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2022-07-15"
+   },
+   {
+    "id": "DU/1998/1016",
+    "date": "2022-07-15"
+   },
+   {
+    "id": "DU/1997/753",
+    "date": "2022-07-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20221259.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20221259.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20221259L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/1259"
+}

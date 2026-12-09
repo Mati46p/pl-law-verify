@@ -1,0 +1,238 @@
+{
+ "address": "WDU20120000908",
+ "announcementDate": "2012-07-13",
+ "changeDate": "2024-03-14T21:02:48",
+ "displayAddress": "Dz.U. 2012 poz. 908",
+ "pos": 908,
+ "promulgation": "2012-08-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 lipca 2012 r. o zmianie ustawy o działach administracji rządowej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "comments": "art. 33 ust. 2 wchodzi w życie z dniem 8 sierpnia 2012 r.",
+ "directives": [],
+ "entryIntoForce": "2012-09-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "administracja rządowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS INFORMATYZACJI",
+  "MIN. WŁAŚCIWY DS TRANSPORTU",
+  "MIN. WŁAŚCIWY DS ZDROWIA",
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH",
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH",
+  "MIN. WŁAŚCIWY DS ADMINISTRACJI PUBLICZNEJ",
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=215",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/215",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/215",
+   "number": "215",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2011/30",
+    "date": "2013-03-09"
+   },
+   {
+    "id": "DU/2010/1336",
+    "date": "2013-03-09"
+   },
+   {
+    "id": "DU/2000/917",
+    "date": "2013-03-09"
+   },
+   {
+    "id": "DU/1999/299",
+    "date": "2013-03-09"
+   },
+   {
+    "id": "DU/1998/732",
+    "date": "2013-03-09"
+   },
+   {
+    "id": "DU/1998/627",
+    "date": "2013-03-09"
+   },
+   {
+    "id": "DU/1997/524",
+    "date": "2012-09-08"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2012/1430"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/322",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/2011/1385",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/2009/1323",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/2008/1227",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/2007/590",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/2004/622",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/2004/1800",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/2002/676",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/2002/558",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/2001/18",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/2001/1198",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/1999/903",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/1998/1117",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/1998/1016",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/1997/938",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/1997/741",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/1997/740",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/1997/724",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/1997/681",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/1997/557",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/1997/539",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/1996/491",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/1995/433",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/1994/163",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/1991/351",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/1982/19",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/1974/141",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/1933/162",
+    "date": "2012-09-08"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2008/1505"
+   },
+   {
+    "id": "DU/1972/345"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20120908.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20120908.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20120908L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-09-08",
+ "ELI": "DU/2012/908"
+}

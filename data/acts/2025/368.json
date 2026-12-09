@@ -1,0 +1,100 @@
+{
+ "address": "WDU20250000368",
+ "announcementDate": "2025-03-07",
+ "changeDate": "2025-03-27T12:08:55",
+ "displayAddress": "Dz.U. 2025 poz. 368",
+ "pos": 368,
+ "promulgation": "2025-03-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 marca 2025 r. o unijnej sieci danych dotyczących poziomu zrównoważenia gospodarstw rolnych (FSDN)",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32009R1217",
+   "date": "2009-11-30",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 1217/2009 z dnia 30 listopada 2009 r. ustanawiające sieć zbierania danych rachunkowych o dochodach i działalności gospodarczej gospodarstw rolnych we Wspólnocie Europejskiej (wersja ujednolicona)"
+  },
+  {
+   "address": "32018R1091",
+   "date": "2018-07-18",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2018/1091 z dnia 18 lipca 2018 r. w sprawie zintegrowanych statystyk dotyczących gospodarstw rolnych oraz uchylenia rozporządzeń (WE) nr 1166/2008 i (UE) nr 1337/2011 (Tekst mający znaczenie dla EOG.)"
+  }
+ ],
+ "entryIntoForce": "2025-04-09",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gospodarstwa rolne",
+  "produkty rolne",
+  "rolne prawo",
+  "statystyka",
+  "rolnicy",
+  "ewidencja",
+  "rolnictwo",
+  "rachunkowość",
+  "systemy teleinformatyczne"
+ ],
+ "keywordsNames": [
+  "Państwowa Inspekcja Pracy"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=989",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/989",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/989",
+   "number": "989",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2021/1215",
+    "date": "2025-04-09"
+   },
+   {
+    "id": "DU/2001/20",
+    "date": "2025-04-09"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/589",
+    "date": "2025-04-09"
+   },
+   {
+    "id": "DU/2004/76",
+    "date": "2025-04-09"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2025-04-09"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20250368.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20250368.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20250368L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/368"
+}

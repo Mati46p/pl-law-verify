@@ -1,0 +1,69 @@
+{
+ "address": "WDU20082251487",
+ "announcementDate": "2008-12-05",
+ "changeDate": "2024-03-15T10:02:48",
+ "displayAddress": "Dz.U. 2008 nr 225 poz. 1487",
+ "pos": 1487,
+ "promulgation": "2008-12-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 grudnia 2008 r. o zmianie ustawy o ustanowieniu programu wieloletniego \"Pomoc państwa w zakresie dożywiania\"",
+ "type": "Ustawa",
+ "volume": 225,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "pomoc dla dzieci i młodzieży",
+  "finanse publiczne",
+  "żywność i żywienie",
+  "programy wieloletnie"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/750.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/750",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/750",
+   "number": "750",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/2259",
+    "date": "2009-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20081487.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20081487.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20081487L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-01-01",
+ "ELI": "DU/2008/1487"
+}

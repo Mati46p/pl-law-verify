@@ -1,0 +1,160 @@
+{
+ "address": "WDU20140001004",
+ "announcementDate": "2014-06-26",
+ "changeDate": "2024-03-14T20:22:54",
+ "displayAddress": "Dz.U. 2014 poz. 1004",
+ "pos": 1004,
+ "promulgation": "2014-07-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 czerwca 2014 r. o zmianie ustawy o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32002R1030",
+   "date": "2002-06-13",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 1030/2002 z dnia 13 czerwca 2002 r. ustanawiające jednolity wzór dokumentów pobytowych dla obywateli państw trzecich"
+  },
+  {
+   "address": "32011L0095",
+   "date": "2011-12-13",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2011/95/UE z dnia 13 grudnia 2011 r. w sprawie norm dotyczących kwalifikowania obywateli państw trzecich lub bezpaństwowców jako beneficjentów ochrony międzynarodowej, jednolitego statusu uchodźców lub osób kwalifikujących się do otrzymania ochrony uzupełniającej oraz zakresu udzielanej ochrony (wersja przekształcona)"
+  }
+ ],
+ "entryIntoForce": "2014-08-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lekarze",
+  "kwalifikacje",
+  "rzecznicy patentowi",
+  "pomoc społeczna",
+  "weterynaryjna służba",
+  "samorząd zawodowy",
+  "cudzoziemcy",
+  "położne",
+  "świadczenia lecznicze",
+  "lekarze dentyści",
+  "szkolnictwo wyższe",
+  "izby aptekarskie",
+  "ochrona",
+  "uchodźcy",
+  "opieka zdrowotna",
+  "pielęgniarstwo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS SZKOLNICTWA WYŻSZEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2243",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2243",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2243",
+   "number": "2243",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2013/1056",
+    "date": "2015-03-01"
+   },
+   {
+    "id": "DU/2011/1168",
+    "date": "2015-08-31"
+   },
+   {
+    "id": "DU/2009/366",
+    "date": "2015-03-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2013/1650",
+    "date": "2014-08-30"
+   },
+   {
+    "id": "DU/2011/1039",
+    "date": "2014-08-30"
+   },
+   {
+    "id": "DU/2011/1038",
+    "date": "2014-08-30"
+   },
+   {
+    "id": "DU/2008/394",
+    "date": "2014-08-30"
+   },
+   {
+    "id": "DU/2006/1043",
+    "date": "2014-08-30"
+   },
+   {
+    "id": "DU/2005/1365",
+    "date": "2014-08-30"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2014-08-30"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2014-08-30"
+   },
+   {
+    "id": "DU/2003/1176",
+    "date": "2014-08-30"
+   },
+   {
+    "id": "DU/2001/509",
+    "date": "2014-08-30"
+   },
+   {
+    "id": "DU/2001/42",
+    "date": "2014-08-30"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "2014-08-30"
+   },
+   {
+    "id": "DU/1991/27",
+    "date": "2014-08-30"
+   },
+   {
+    "id": "DU/1991/179",
+    "date": "2014-08-30"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20141004.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20141004.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20141004L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2014-08-30",
+ "ELI": "DU/2014/1004"
+}

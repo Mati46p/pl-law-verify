@@ -1,0 +1,88 @@
+{
+ "address": "WDU20071811290",
+ "announcementDate": "2007-09-05",
+ "changeDate": "2024-03-15T09:50:24",
+ "displayAddress": "Dz.U. 2007 nr 181 poz. 1290",
+ "pos": 1290,
+ "promulgation": "2007-10-01",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 września 2007 r. o zmianie ustawy o przekazaniu środków finansowych świadczeniodawcom na wzrost wynagrodzeń oraz o zmianie ustawy o zakładach opieki zdrowotnej",
+ "type": "Ustawa",
+ "volume": 181,
+ "year": 2007,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 4, 5 i 8 oraz art. 3 wchodzą w życie z dniem 1 października 2007 r.",
+ "directives": [],
+ "entryIntoForce": "2007-10-16",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wynagrodzenia",
+  "finansowanie",
+  "zakłady opieki zdrowotnej"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/2038.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/2038",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/2038",
+   "number": "2038",
+   "term": 5
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/2056.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/2056",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/2056",
+   "number": "2056",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1076",
+    "date": "2007-10-16"
+   },
+   {
+    "id": "DU/1991/408",
+    "date": "2007-10-16"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2007/589"
+   },
+   {
+    "id": "DU/1995/2"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20071290.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20071290.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20071290L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-10-16",
+ "ELI": "DU/2007/1290"
+}

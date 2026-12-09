@@ -1,0 +1,61 @@
+{
+ "address": "WDU20111440849",
+ "announcementDate": "2011-05-13",
+ "changeDate": "2026-10-09T13:33:36",
+ "displayAddress": "Dz.U. 2011 nr 144 poz. 849",
+ "pos": 849,
+ "promulgation": "2011-07-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 maja 2011 r. o finansowaniu Prawosławnego Seminarium Duchownego w Warszawie z budżetu państwa",
+ "type": "Ustawa",
+ "volume": 144,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-07-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wyznania",
+  "budżet",
+  "finansowanie"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1411.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1411",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1411",
+   "number": "1411",
+   "term": 6
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110849.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110849.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110849L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-07-28",
+ "ELI": "DU/2011/849"
+}

@@ -1,0 +1,144 @@
+{
+ "address": "WDU20071921381",
+ "announcementDate": "2007-09-19",
+ "changeDate": "2024-03-15T09:51:04",
+ "displayAddress": "Dz.U. 2007 nr 192 poz. 1381",
+ "pos": 1381,
+ "promulgation": "2007-10-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 września 2007 r. o zmianie ustawy o transporcie drogowym oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 192,
+ "year": 2007,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 4 w zakresie art. 54b ust. 2 i 3 wchodzi w życie z dniem 1 maja 2009 r.",
+ "directives": [
+  {
+   "address": "31985R3820",
+   "date": "1985-12-20",
+   "title": "ROZPORZĄDZENIE RADY (EWG) NR 3820/85 z dnia 20 grudnia 1985 r. w sprawie harmonizacji niektórych przepisów socjalnych odnoszących sie do transportu drogowego"
+  },
+  {
+   "address": "31985R3821",
+   "date": "1985-12-20",
+   "title": "ROZPORZĄDZENIE RADY (EWG) NR 3821/85 z dnia 20 grudnia 1985 r. w sprawie urządzeń rejestrujących stosowanych w transporcie drogowym"
+  },
+  {
+   "address": "31988L0599",
+   "date": "1988-11-23",
+   "title": "DYREKTYWA RADY z dnia 23 listopada 1988 r. w sprawie standardowych procedur sprawdzających przy wykonaniu rozporządzenia (EWG) nr 3820/85 w sprawie harmonizacji niektórych przepisów socjalnych odnoszących się do transportu drogowego oraz rozporządzenia (EWG) nr 3821/85 w sprawie urządzeń rejestrujących stosowanych w transporcie drogowym"
+  },
+  {
+   "address": "32006L0022",
+   "date": "2006-03-15",
+   "title": "Dyrektywa 2006/22/WE Parlamentu Europejskiego i Rady z dnia 15 marca 2006 r. w sprawie minimalnych warunków wykonania rozporządzeń Rady (EWG) nr 3820/85 i (EWG) nr 3821/85 dotyczących przepisów socjalnych odnoszących się do działalności w transporcie drogowym oraz uchylająca dyrektywę Rady 88/599/EWG (Tekst mający znaczenie dla EOG) - Deklaracje"
+  },
+  {
+   "address": "32006R0561",
+   "date": "2006-03-15",
+   "title": "ROZPORZĄDZENIE (WE) nr 561/2006 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 15 marca 2006 r. w sprawie harmonizacji niektórych przepisów socjalnych odnoszących się do transportu drogowego oraz zmieniające rozporządzenia Rady (EWG) nr 3821/85 i (WE) 2135/98, jak również uchylające rozporządzenie Rady (EWG) nr 3820/85 (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32007D0230",
+   "date": "2007-04-12",
+   "title": "DECYZJA KOMISJI z dnia 12 kwietnia 2007 r. w sprawie formularza dotyczącego przepisów socjalnych odnoszących się do działalności w transporcie drogowym (notyfikowana jako dokument nr C(2007) 1470) (2007/230/WE)"
+  }
+ ],
+ "entryIntoForce": "2007-11-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przewozowe prawo",
+  "czas pracy",
+  "drogi publiczne",
+  "dokumenty",
+  "kierowcy",
+  "transport drogowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS TRANSPORTU"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/2106.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/2106",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/2106",
+   "number": "2106",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2006/153",
+    "date": "2008-05-04"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/879",
+    "date": "2007-11-03"
+   },
+   {
+    "id": "DU/2002/1671",
+    "date": "2007-11-03"
+   },
+   {
+    "id": "DU/2002/1360",
+    "date": "2007-11-03"
+   },
+   {
+    "id": "DU/2001/1371",
+    "date": "2007-11-03"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2007-11-03"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/962"
+   },
+   {
+    "id": "DU/2004/879"
+   },
+   {
+    "id": "DU/2001/1148"
+   },
+   {
+    "id": "DU/1984/254"
+   },
+   {
+    "id": "DU/1966/151"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20071381.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20071381.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20071381L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-11-03",
+ "ELI": "DU/2007/1381"
+}

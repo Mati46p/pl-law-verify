@@ -1,0 +1,89 @@
+{
+ "address": "WDU20111340781",
+ "announcementDate": "2011-06-10",
+ "changeDate": "2024-03-14T21:38:39",
+ "displayAddress": "Dz.U. 2011 nr 134 poz. 781",
+ "pos": 781,
+ "promulgation": "2011-06-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 czerwca 2011 r. o zmianie ustawy - Prawo bankowe oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 134,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-07-14",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatek dochodowy od osób prawnych",
+  "bankowe prawo"
+ ],
+ "keywordsNames": [
+  "Bankowy Fundusz Gwarancyjny"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/4276.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/4276",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/4276",
+   "number": "4276",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/939",
+    "date": "2011-07-14"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2011-07-14"
+   },
+   {
+    "id": "DU/1995/18",
+    "date": "2011-07-14"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2011-07-14"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2000/1037"
+   },
+   {
+    "id": "DU/1994/591"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110781.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110781.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110781L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-07-14",
+ "ELI": "DU/2011/781"
+}

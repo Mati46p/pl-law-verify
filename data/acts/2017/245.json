@@ -1,0 +1,81 @@
+{
+ "address": "WDU20170000245",
+ "announcementDate": "2017-01-26",
+ "changeDate": "2024-03-14T20:30:03",
+ "displayAddress": "Dz.U. 2017 poz. 245",
+ "pos": 245,
+ "promulgation": "2017-02-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 stycznia 2017 r. o zmianie ustawy o spółdzielczych kasach oszczędnościowo-kredytowych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2017-02-14",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółdzielcze kasy oszczędnościowo-kredytowe",
+  "dzieci",
+  "rachunkowość"
+ ],
+ "keywordsNames": [
+  "Rzecznik Finansowy"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1144",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1144",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1144",
+   "number": "1144",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/195",
+    "date": "2017-02-14"
+   },
+   {
+    "id": "DU/2015/1348",
+    "date": "2017-02-14"
+   },
+   {
+    "id": "DU/2012/855",
+    "date": "2017-02-14"
+   },
+   {
+    "id": "DU/1994/591",
+    "date": "2017-02-14"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20170245.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20170245.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20170245L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/245"
+}

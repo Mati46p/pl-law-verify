@@ -1,0 +1,102 @@
+{
+ "address": "WDU20190001694",
+ "announcementDate": "2019-07-19",
+ "changeDate": "2024-11-25T09:48:05",
+ "displayAddress": "Dz.U. 2019 poz. 1694",
+ "pos": 1694,
+ "promulgation": "2019-09-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 lipca 2019 r. o zmianie ustawy - Kodeks postępowania karnego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 14 oraz 15 wchodzą w życie z dniem 5 grudnia 2019 r.\nart. 1 pkt 68 wchodzi w życie z dniem 5 września 2019 r.",
+ "directives": [],
+ "entryIntoForce": "2019-10-04",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "kodeks karny wykonawczy",
+  "kodeks postępowania karnego",
+  "karne prawo wykonawcze",
+  "karne postępowanie",
+  "karne skarbowe prawo",
+  "wykroczenia"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3134",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3134",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3134",
+   "number": "3134",
+   "term": 8
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3193",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3193",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3193",
+   "number": "3193",
+   "term": 8
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3251",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3251",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3251",
+   "number": "3251",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/2135",
+    "date": "2019-10-05"
+   },
+   {
+    "id": "DU/2001/1148",
+    "date": "2019-10-05"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2019-10-05"
+   },
+   {
+    "id": "DU/1997/557",
+    "date": "2019-10-05"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2019-10-05"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191694.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191694.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191694L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/1694"
+}

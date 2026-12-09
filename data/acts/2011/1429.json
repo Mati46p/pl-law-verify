@@ -1,0 +1,111 @@
+{
+ "address": "WDU20112401429",
+ "announcementDate": "2011-08-19",
+ "changeDate": "2024-03-14T21:39:02",
+ "displayAddress": "Dz.U. 2011 nr 240 poz. 1429",
+ "pos": 1429,
+ "promulgation": "2011-11-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 sierpnia 2011 r. o zmianie ustawy o odpowiedzialności za naruszenie dyscypliny finansów publicznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 240,
+ "year": 2011,
+ "authorizedBody": [
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "directives": [],
+ "entryIntoForce": "2012-02-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finansowa gospodarka",
+  "budżet",
+  "finanse publiczne",
+  "izby obrachunkowe",
+  "kontrola finansowa",
+  "kary pieniężne i porządkowe",
+  "administracja rządowa",
+  "zamówienia publiczne"
+ ],
+ "keywordsNames": [
+  "Najwyższa Izba Kontroli"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/4465.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/4465",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/4465",
+   "number": "4465",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/1240",
+    "date": "2012-02-11"
+   },
+   {
+    "id": "DU/2005/114",
+    "date": "2012-02-11"
+   },
+   {
+    "id": "DU/2004/177",
+    "date": "2012-02-11"
+   },
+   {
+    "id": "DU/2002/1112",
+    "date": "2011-11-10"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2012-02-11"
+   },
+   {
+    "id": "DU/1995/59",
+    "date": "2012-02-11"
+   },
+   {
+    "id": "DU/1992/428",
+    "date": "2012-02-11"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/926"
+   },
+   {
+    "id": "DU/1994/163"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20111429.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20111429.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20111429L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-02-11",
+ "ELI": "DU/2011/1429"
+}

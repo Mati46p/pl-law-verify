@@ -1,0 +1,84 @@
+{
+ "address": "WDU20071210831",
+ "announcementDate": "2007-05-09",
+ "changeDate": "2024-03-15T09:51:43",
+ "displayAddress": "Dz.U. 2007 nr 121 poz. 831",
+ "pos": 831,
+ "promulgation": "2007-07-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 maja 2007 r. o zmianie ustawy - Kodeks postępowania cywilnego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 121,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2007-10-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rodzinne i opiekuńcze prawo",
+  "kodeks postępowania cywilnego",
+  "ochrona zdrowia psychicznego"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/715.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/715",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/715",
+   "number": "715",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/1270",
+    "date": "2007-10-07"
+   },
+   {
+    "id": "DU/2002/1069",
+    "date": "2007-10-07"
+   },
+   {
+    "id": "DU/1994/535",
+    "date": "2007-10-07"
+   },
+   {
+    "id": "DU/1964/59",
+    "date": "2007-10-07"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2007-10-07"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070831.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070831.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20070831L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-10-07",
+ "ELI": "DU/2007/831"
+}

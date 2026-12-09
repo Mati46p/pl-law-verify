@@ -1,0 +1,144 @@
+{
+ "address": "WDU20120000769",
+ "announcementDate": "2012-06-15",
+ "changeDate": "2025-11-18T14:17:10",
+ "displayAddress": "Dz.U. 2012 poz. 769",
+ "pos": 769,
+ "promulgation": "2012-07-06",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 czerwca 2012 r. o skutkach powierzania wykonywania pracy cudzoziemcom przebywającym wbrew przepisom na terytorium Rzeczypospolitej Polskiej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32009L0052",
+   "date": "2009-06-18",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2009/52/WE z dnia 18 czerwca 2009 r. przewidująca minimalne normy w odniesieniu do kar i środków stosowanych wobec pracodawców zatrudniających nielegalnie przebywających obywateli krajów trzecich"
+  }
+ ],
+ "entryIntoForce": "2012-07-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "karne postępowanie w sprawach o wykroczenia",
+  "cudzoziemcy",
+  "dokumenty",
+  "ubezpieczenia społeczne",
+  "zatrudnianie",
+  "zamówienia publiczne",
+  "podatek dochodowy od osób fizycznych",
+  "karne prawo"
+ ],
+ "keywordsNames": [
+  "Państwowa Inspekcja Pracy",
+  "Straż Graniczna"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=120",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/120",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/120",
+   "number": "120",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2025/621",
+    "date": "2025-06-01"
+   },
+   {
+    "id": "DU/2020/2023",
+    "date": "2020-12-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/589",
+    "date": "2012-07-21"
+   },
+   {
+    "id": "DU/2004/177",
+    "date": "2012-07-21"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2012-07-21"
+   },
+   {
+    "id": "DU/2003/1175",
+    "date": "2012-07-21"
+   },
+   {
+    "id": "DU/2002/1661",
+    "date": "2012-07-21"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2012-07-21"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2012-07-21"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2012-07-21"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2012-07-21"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2025/1567"
+   },
+   {
+    "id": "DU/2021/1745"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2009/1240"
+   },
+   {
+    "id": "DU/1997/553"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20120769.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20120769.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20120769L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20120769Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2012-07-21",
+ "ELI": "DU/2012/769"
+}

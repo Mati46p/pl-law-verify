@@ -1,0 +1,132 @@
+{
+ "address": "WDU20112341391",
+ "announcementDate": "2011-09-16",
+ "changeDate": "2024-03-14T21:38:16",
+ "displayAddress": "Dz.U. 2011 nr 234 poz. 1391",
+ "pos": 1391,
+ "promulgation": "2011-11-03",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 września 2011 r. o zmianie ustawy o obrocie instrumentami finansowymi oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 234,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2012-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "instrumenty finansowe",
+  "kodeks postępowania cywilnego",
+  "papiery wartościowe",
+  "podatek dochodowy od osób fizycznych",
+  "bankowe prawo",
+  "postępowanie egzekucyjne w administracji",
+  "fundusz inwestycyjny",
+  "kodeks spółek handlowych",
+  "depozyty",
+  "upadłościowe prawo",
+  "podatek dochodowy od osób prawnych",
+  "banki",
+  "spółka europejska"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/4468.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/4468",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/4468",
+   "number": "4468",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/551",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2005/1537",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2004/871",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2004/1546",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2003/535",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2001/1351",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2000/1216",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2000/1037",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2012-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20111391.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20111391.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20111391L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-01-01",
+ "ELI": "DU/2011/1391"
+}

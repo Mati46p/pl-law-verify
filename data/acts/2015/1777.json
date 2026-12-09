@@ -1,0 +1,234 @@
+{
+ "address": "WDU20150001777",
+ "announcementDate": "2015-10-09",
+ "changeDate": "2026-08-03T11:54:57",
+ "displayAddress": "Dz.U. 2015 poz. 1777",
+ "pos": 1777,
+ "promulgation": "2015-11-03",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 października 2015 r. o rewitalizacji",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2015-11-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lotnicze prawo",
+  "telekomunikacja",
+  "podatki",
+  "budowlane prawo",
+  "geodezja i kartografia",
+  "transport kolejowy",
+  "planowanie przestrzenne",
+  "gminy",
+  "gazociągi i sieci gazowe",
+  "porty lotnicze",
+  "inwestycje",
+  "działalność pożytku publicznego",
+  "zamówienia publiczne",
+  "samorząd terytorialny",
+  "wolontariat",
+  "nieruchomości"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS BUDOWNICTWA, LOKALNEGO PLANOWANIA I ZAGOSPODAROWANIA PRZESTRZENNEGO ORAZ MIESZKALNICTWA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3594",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3594",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3594",
+   "number": "3594",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/912",
+    "date": "2026-07-31"
+   },
+   {
+    "id": "DU/2023/28",
+    "date": "2023-03-01"
+   },
+   {
+    "id": "DU/2023/1688",
+    "date": "2023-09-24"
+   },
+   {
+    "id": "DU/2021/11",
+    "date": "2021-01-19"
+   },
+   {
+    "id": "DU/2020/1086",
+    "date": "2020-06-24"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2019/2020",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2019/1696",
+    "date": "2019-09-20"
+   },
+   {
+    "id": "DU/2018/756",
+    "date": "2018-05-01"
+   },
+   {
+    "id": "DU/2017/1566",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2017/1529",
+    "date": "2017-09-11"
+   },
+   {
+    "id": "DU/2016/1250",
+    "date": "2016-08-31"
+   },
+   {
+    "id": "DU/2016/1020",
+    "date": "2016-07-28"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/789",
+    "date": "2015-11-18"
+   },
+   {
+    "id": "DU/2010/963",
+    "date": "2015-11-18"
+   },
+   {
+    "id": "DU/2010/675",
+    "date": "2015-11-18"
+   },
+   {
+    "id": "DU/2009/700",
+    "date": "2015-11-18"
+   },
+   {
+    "id": "DU/2009/340",
+    "date": "2015-11-18"
+   },
+   {
+    "id": "DU/2009/100",
+    "date": "2015-11-18"
+   },
+   {
+    "id": "DU/2004/177",
+    "date": "2015-11-18"
+   },
+   {
+    "id": "DU/2003/873",
+    "date": "2015-11-18"
+   },
+   {
+    "id": "DU/2003/789",
+    "date": "2015-11-18"
+   },
+   {
+    "id": "DU/2003/721",
+    "date": "2015-11-18"
+   },
+   {
+    "id": "DU/2003/717",
+    "date": "2015-11-16"
+   },
+   {
+    "id": "DU/2001/733",
+    "date": "2015-11-18"
+   },
+   {
+    "id": "DU/1997/741",
+    "date": "2015-11-18"
+   },
+   {
+    "id": "DU/1994/414",
+    "date": "2015-11-18"
+   },
+   {
+    "id": "DU/1991/31",
+    "date": "2016-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/278"
+   },
+   {
+    "id": "DU/2021/485"
+   },
+   {
+    "id": "DU/2020/802"
+   },
+   {
+    "id": "DU/2018/1398"
+   },
+   {
+    "id": "DU/2017/1023"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2012/1169"
+   },
+   {
+    "id": "DU/2009/1240"
+   },
+   {
+    "id": "DU/2003/1568"
+   },
+   {
+    "id": "DU/2001/1198"
+   },
+   {
+    "id": "DU/1989/163"
+   },
+   {
+    "id": "DU/1964/93"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151777.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151777.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151777L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151777Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2015-11-18",
+ "ELI": "DU/2015/1777"
+}

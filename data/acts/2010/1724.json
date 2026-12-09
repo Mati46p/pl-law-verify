@@ -1,0 +1,132 @@
+{
+ "address": "WDU20102571724",
+ "announcementDate": "2010-12-16",
+ "changeDate": "2024-03-14T20:25:48",
+ "displayAddress": "Dz.U. 2010 nr 257 poz. 1724",
+ "pos": 1724,
+ "promulgation": "2010-12-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 grudnia 2010 r. o zmianie ustawy o Bankowym Funduszu Gwarancyjnym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 257,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "31994L0019",
+   "date": "1994-05-30",
+   "title": "Dyrektywa 94/19/WE Parlamentu Europejskiego i Rady z dnia 30 maja 1994 r. w sprawie systemów gwarancji depozytów"
+  },
+  {
+   "address": "32009L0014",
+   "date": "2009-03-11",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2009/14/WE z dnia 11 marca 2009 r. zmieniająca dyrektywę 94/19/WE w sprawie systemów gwarancji depozytów w odniesieniu do poziomu gwarancji oraz terminu wypłaty (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2010-12-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "emerytury i renty",
+  "upadłościowe prawo",
+  "bankowe prawo",
+  "naprawcze postępowanie"
+ ],
+ "keywordsNames": [
+  "Bankowy Fundusz Gwarancyjny"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS INSTYTUCJI FINANSOWYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3554.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3554",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3554",
+   "number": "3554",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2003/1634",
+    "date": "2010-12-30"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/1205",
+    "date": "2010-12-30"
+   },
+   {
+    "id": "DU/2003/535",
+    "date": "2010-12-30"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2010-12-30"
+   },
+   {
+    "id": "DU/1997/938",
+    "date": "2010-12-30"
+   },
+   {
+    "id": "DU/1995/18",
+    "date": "2010-12-30"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2006/1119"
+   },
+   {
+    "id": "DU/2005/1538"
+   },
+   {
+    "id": "DU/2004/1546"
+   },
+   {
+    "id": "DU/2003/1152"
+   },
+   {
+    "id": "DU/2003/1151"
+   },
+   {
+    "id": "DU/1997/940"
+   },
+   {
+    "id": "DU/1997/934"
+   },
+   {
+    "id": "DU/1993/202"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20101724.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20101724.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20101724L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2010-12-30",
+ "ELI": "DU/2010/1724"
+}

@@ -1,0 +1,101 @@
+{
+ "address": "WDU20090690595",
+ "announcementDate": "2009-04-02",
+ "changeDate": "2024-03-15T09:54:20",
+ "displayAddress": "Dz.U. 2009 nr 69 poz. 595",
+ "pos": 595,
+ "promulgation": "2009-05-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 2 kwietnia 2009 r. o zmianie ustawy o gromadzeniu, przetwarzaniu i przekazywaniu informacji kryminalnych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 69,
+ "year": 2009,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 8 w części dotyczącej art. 29 ust. 2 wchodzi w życie 08.11.2009 r.",
+ "directives": [],
+ "entryIntoForce": "2009-05-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "elektroniczne nośniki informacji",
+  "informacje niejawne",
+  "karne postępowanie",
+  "karne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1373.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1373",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1373",
+   "number": "1373",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1027",
+    "date": "2009-05-22"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2009-05-22"
+   },
+   {
+    "id": "DU/2001/1189",
+    "date": "2009-05-22"
+   },
+   {
+    "id": "DU/1996/703",
+    "date": "2009-05-22"
+   },
+   {
+    "id": "DU/1991/444",
+    "date": "2009-05-22"
+   },
+   {
+    "id": "DU/1991/24",
+    "date": "2009-05-22"
+   },
+   {
+    "id": "DU/1974/85",
+    "date": "2009-05-22"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1967/220"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090595.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090595.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20090595L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-05-22",
+ "ELI": "DU/2009/595"
+}

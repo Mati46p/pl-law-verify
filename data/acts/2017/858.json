@@ -1,0 +1,146 @@
+{
+ "address": "WDU20170000858",
+ "announcementDate": "2017-04-07",
+ "changeDate": "2025-08-01T11:01:49",
+ "displayAddress": "Dz.U. 2017 poz. 858",
+ "pos": 858,
+ "promulgation": "2017-04-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 kwietnia 2017 r. o zmianie ustawy o repatriacji oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "comments": "art. 17 ust. 1 pkt 3 ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą wchodzi w życie z dniem 1 września 2017 r.",
+ "directives": [],
+ "entryIntoForce": "2017-05-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cudzoziemcy",
+  "konsularne prawo",
+  "świadczenia lecznicze",
+  "szkolnictwo wyższe",
+  "wizy",
+  "ordery, odznaczenia i odznaki",
+  "repatrianci",
+  "konsularne urzędy",
+  "podatek od spadków i darowizn",
+  "pomoc finansowa"
+ ],
+ "keywordsNames": [
+  "Karta Polaka"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH",
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1378",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1378",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1378",
+   "number": "1378",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2012/46",
+    "date": "2017-05-01"
+   },
+   {
+    "id": "DU/2004/1757",
+    "date": "2017-05-01"
+   },
+   {
+    "id": "DU/2003/2033",
+    "date": "2017-05-01"
+   },
+   {
+    "id": "DU/2002/613",
+    "date": "2017-11-02"
+   },
+   {
+    "id": "DU/2001/778",
+    "date": "2017-05-01"
+   },
+   {
+    "id": "DU/2001/260",
+    "date": "2017-05-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2025/921",
+    "date": "2025-08-01"
+   },
+   {
+    "id": "DU/2022/2303",
+    "date": "2022-11-29"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/1274",
+    "date": "2017-05-01"
+   },
+   {
+    "id": "DU/2013/1650",
+    "date": "2017-05-01"
+   },
+   {
+    "id": "DU/2007/1280",
+    "date": "2017-05-01"
+   },
+   {
+    "id": "DU/2005/1365",
+    "date": "2017-05-01"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2017-05-01"
+   },
+   {
+    "id": "DU/2000/1118",
+    "date": "2017-05-01"
+   },
+   {
+    "id": "DU/1983/207",
+    "date": "2017-05-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20170858.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20170858.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20170858L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20170858Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2017/858"
+}

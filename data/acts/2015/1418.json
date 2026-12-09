@@ -1,0 +1,168 @@
+{
+ "address": "WDU20150001418",
+ "announcementDate": "2015-08-05",
+ "changeDate": "2026-03-12T11:53:24",
+ "displayAddress": "Dz.U. 2015 poz. 1418",
+ "pos": 1418,
+ "promulgation": "2015-09-18",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 sierpnia 2015 r. o opiniodawczych zespołach sądowych specjalistów",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "comments": "Art. 27 ust. 4 wchodzi w życie z dniem 3 października 2015 r.",
+ "directives": [],
+ "entryIntoForce": "2016-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sądy okręgowe",
+  "sądy powszechne",
+  "nieletni",
+  "oświata i wychowanie",
+  "kodeks postępowania cywilnego",
+  "koszty sądowe w sprawach cywilnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3058",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3058",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3058",
+   "number": "3058",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2013/819",
+    "date": "2017-01-02"
+   },
+   {
+    "id": "DU/2001/1063",
+    "date": "2016-01-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2025/583"
+   },
+   {
+    "id": "DU/2024/660"
+   },
+   {
+    "id": "DU/2023/657"
+   },
+   {
+    "id": "DU/2022/927"
+   },
+   {
+    "id": "DU/2020/1042"
+   },
+   {
+    "id": "DU/2019/1178"
+   },
+   {
+    "id": "DU/2016/367"
+   },
+   {
+    "id": "DU/2015/2280"
+   },
+   {
+    "id": "DU/2015/2260"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/187",
+    "date": "2028-05-19"
+   },
+   {
+    "id": "DU/2018/416",
+    "date": "2018-08-27"
+   },
+   {
+    "id": "DU/2017/1139",
+    "date": "2017-06-21"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1398",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1991/425",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1982/228",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1982/19",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2016-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2018/708"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1974/141"
+   },
+   {
+    "id": "DU/1964/296"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151418.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151418.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151418L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151418Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20151418.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2016-01-01",
+ "ELI": "DU/2015/1418"
+}

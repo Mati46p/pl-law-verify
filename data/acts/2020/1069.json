@@ -1,0 +1,78 @@
+{
+ "address": "WDU20200001069",
+ "announcementDate": "2020-05-07",
+ "changeDate": "2024-03-14T13:22:18",
+ "displayAddress": "Dz.U. 2020 poz. 1069",
+ "pos": 1069,
+ "promulgation": "2020-06-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 maja 2020 r. o zmianie ustawy o nawozach i nawożeniu oraz ustawy o Państwowej Inspekcji Ochrony Roślin i Nasiennictwa",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 4 i 5 oraz art. 2-6  wchodzą w życie z dniem 1 lipca 2020 r., oraz art. 1 pkt 3 i 6 wchodzą w życie z dniem 1 sierpnia 2021 r.",
+ "directives": [
+  {
+   "address": "32019R1009",
+   "date": "2019-06-05",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2019/1009 z dnia 5 czerwca 2019 r. ustanawiające przepisy dotyczące udostępniania na rynku produktów nawozowych UE, zmieniające rozporządzenia (WE) nr 1069/2009 i (WE) nr 1107/2009 oraz uchylające rozporządzenie (WE) nr 2003/2003 (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2020-06-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "nawozy"
+ ],
+ "keywordsNames": [
+  "Państwowa Inspekcja Ochrony Roślin i Nasiennictwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=335",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/335",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/335",
+   "number": "335",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/425",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2007/1033",
+    "date": "2020-06-23"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20201069.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20201069.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20201069L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/1069"
+}

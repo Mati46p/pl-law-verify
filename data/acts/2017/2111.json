@@ -1,0 +1,83 @@
+{
+ "address": "WDU20170002111",
+ "announcementDate": "2017-09-15",
+ "changeDate": "2024-03-14T20:44:02",
+ "displayAddress": "Dz.U. 2017 poz. 2111",
+ "pos": 2111,
+ "promulgation": "2017-11-15",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 września 2017 r. o ochronie zdrowia przed następstwami korzystania z solarium",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-02-16",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "radiofonia i telewizja",
+  "urządzenia elektryczne",
+  "reklama",
+  "administracja rządowa",
+  "ochrona zdrowia",
+  "samorząd terytorialny"
+ ],
+ "keywordsNames": [
+  "Państwowa Inspekcja Sanitarna"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZDROWIA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1651",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1651",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1651",
+   "number": "1651",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2018/275"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1993/34",
+    "date": "2018-02-16"
+   },
+   {
+    "id": "DU/1985/49",
+    "date": "2018-02-16"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20172111.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20172111.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20172111L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/2111"
+}

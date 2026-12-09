@@ -1,0 +1,109 @@
+{
+ "address": "WDU20081540958",
+ "announcementDate": "2008-07-25",
+ "changeDate": "2024-03-15T10:05:02",
+ "displayAddress": "Dz.U. 2008 nr 154 poz. 958",
+ "pos": 958,
+ "promulgation": "2008-08-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 lipca 2008 r. o zmianie ustawy o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 154,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2008-09-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "górnictwo",
+  "ochrona środowiska",
+  "drogi publiczne",
+  "inwestycje",
+  "ochrona przyrody",
+  "budowa i utrzymanie dróg",
+  "geologiczne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS TRANSPORTU"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/671.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/671",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/671",
+   "number": "671",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/880",
+    "date": "2008-09-10"
+   },
+   {
+    "id": "DU/2003/721",
+    "date": "2008-09-10"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2008-09-10"
+   },
+   {
+    "id": "DU/1994/96",
+    "date": "2008-09-10"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2005/1419"
+   },
+   {
+    "id": "DU/2001/1229"
+   },
+   {
+    "id": "DU/1997/741"
+   },
+   {
+    "id": "DU/1994/414"
+   },
+   {
+    "id": "DU/1991/131"
+   },
+   {
+    "id": "DU/1985/60"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20080958.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20080958.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20080958L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2008-09-10",
+ "ELI": "DU/2008/958"
+}

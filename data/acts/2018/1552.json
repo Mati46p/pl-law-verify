@@ -1,0 +1,77 @@
+{
+ "address": "WDU20180001552",
+ "announcementDate": "2018-07-20",
+ "changeDate": "2024-03-14T21:22:03",
+ "displayAddress": "Dz.U. 2018 poz. 1552",
+ "pos": 1552,
+ "promulgation": "2018-08-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 lipca 2018 r. o zmianie ustawy o świadczeniu pieniężnym przysługującym osobom deportowanym do pracy przymusowej oraz osadzonym w obozach pracy przez III Rzeszę i Związek Socjalistycznych Republik Radzieckich, ustawy o podatku dochodowym od osób fizycznych oraz ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-10-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia pieniężne",
+  "podatek dochodowy",
+  "opieka zdrowotna"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2062",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2062",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2062",
+   "number": "2062",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/2135",
+    "date": "2018-10-30"
+   },
+   {
+    "id": "DU/1996/395",
+    "date": "2018-10-30"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2018-10-30"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20181552.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20181552.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20181552L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/1552"
+}

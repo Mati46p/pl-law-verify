@@ -1,0 +1,70 @@
+{
+ "address": "WDU20150000165",
+ "announcementDate": "2014-12-17",
+ "changeDate": "2024-03-14T20:49:26",
+ "displayAddress": "Dz.U. 2015 poz. 165",
+ "pos": 165,
+ "promulgation": "2015-01-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 grudnia 2014 r. o zmianie ustawy o organizacji rynku mleka i przetworów mlecznych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2015-01-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "mleczarstwo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2934",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2934",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2934",
+   "number": "2934",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/897",
+    "date": "2015-01-30"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20150165.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20150165.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20150165L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20150165.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-01-30",
+ "ELI": "DU/2015/165"
+}

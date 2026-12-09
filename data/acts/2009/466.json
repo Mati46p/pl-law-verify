@@ -1,0 +1,98 @@
+{
+ "address": "WDU20090570466",
+ "announcementDate": "2009-03-05",
+ "changeDate": "2024-03-15T09:54:54",
+ "displayAddress": "Dz.U. 2009 nr 57 poz. 466",
+ "pos": 466,
+ "promulgation": "2009-04-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 marca 2009 r. o zmianie ustawy - Ordynacja podatkowa oraz ustawy o opłacie skarbowej",
+ "type": "Ustawa",
+ "volume": 57,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-04-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "elektroniczne nośniki informacji",
+  "podatki",
+  "ordynacja podatkowa",
+  "deklaracja podatkowa",
+  "opłata skarbowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1695.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1695",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1695",
+   "number": "1695",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2008/417",
+    "date": "2009-04-08"
+   },
+   {
+    "id": "DU/2008/1150",
+    "date": "2009-04-08"
+   },
+   {
+    "id": "DU/2007/1818",
+    "date": "2009-04-08"
+   },
+   {
+    "id": "DU/2006/1196",
+    "date": "2009-04-08"
+   },
+   {
+    "id": "DU/2006/1061",
+    "date": "2009-04-08"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1635",
+    "date": "2009-04-08"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2009-04-08"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090466.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090466.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20090466L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-04-08",
+ "ELI": "DU/2009/466"
+}

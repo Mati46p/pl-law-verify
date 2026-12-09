@@ -1,0 +1,143 @@
+{
+ "address": "WDU20180001356",
+ "announcementDate": "2018-06-06",
+ "changeDate": "2024-03-14T21:22:44",
+ "displayAddress": "Dz.U. 2018 poz. 1356",
+ "pos": 1356,
+ "promulgation": "2018-07-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 czerwca 2018 r. o zmianie ustawy o biokomponentach i biopaliwach ciekłych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "comments": "1) art. 1 pkt 2, pkt 3 lit. a-d, pkt 4-6 i 8-11, art. 16 i art. 17 wchodzą w życie z dniem 1 października 2018 r.;\n2) art. 4 pkt 6 i art. 19 wchodzą w życie z dniem 14 lipca 2018 r.;\n3) art. 7 pkt 1 i 2, pkt 4 lit. b i pkt 5 lit. c oraz d wchodzą w życie z dniem 1 stycznia 2019 r.",
+ "directives": [],
+ "entryIntoForce": "2018-07-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "postępowanie egzekucyjne w administracji",
+  "dozór techniczny",
+  "ochrona środowiska",
+  "drogi publiczne",
+  "energetyczna gospodarka",
+  "biopaliwa",
+  "energetyczne prawo",
+  "paliwa i smary",
+  "prawo o ruchu drogowym",
+  "podatek akcyzowy",
+  "akcyza"
+ ],
+ "keywordsNames": [
+  "Fundusz Niskoemisyjnego Transportu"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ENERGII",
+  "MIN. WŁAŚCIWY DS ŚRODOWISKA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2411",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2411",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2411",
+   "number": "2411",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2018/600",
+    "date": "2018-10-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2020/1565",
+    "date": "2020-10-01"
+   },
+   {
+    "id": "DU/2019/412",
+    "date": "2019-03-20"
+   },
+   {
+    "id": "DU/2019/1527",
+    "date": "2019-08-29"
+   },
+   {
+    "id": "DU/2018/2533",
+    "date": "2019-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/317",
+    "date": "2018-07-28"
+   },
+   {
+    "id": "DU/2009/11",
+    "date": "2018-07-28"
+   },
+   {
+    "id": "DU/2006/1199",
+    "date": "2018-07-28"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2018-07-28"
+   },
+   {
+    "id": "DU/2000/1321",
+    "date": "2018-07-28"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2018-07-28"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2018-07-28"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2018-07-28"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2018-07-28"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20181356.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20181356.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20181356L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20181356Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2018/1356"
+}

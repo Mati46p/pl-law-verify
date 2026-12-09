@@ -1,0 +1,79 @@
+{
+ "address": "WDU20061260875",
+ "announcementDate": "2006-05-12",
+ "changeDate": "2024-03-15T09:58:33",
+ "displayAddress": "Dz.U. 2006 nr 126 poz. 875",
+ "pos": 875,
+ "promulgation": "2006-07-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 maja 2006 r. o zmianie ustawy o ochronie zabytków i opiece nad zabytkami oraz o zmianie ustawy o samorządzie województwa",
+ "type": "Ustawa",
+ "volume": 126,
+ "year": 2006,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2006-07-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "województwa",
+  "zabytki",
+  "samorząd terytorialny"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/425.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/425",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/425",
+   "number": "425",
+   "term": 5
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/476.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/476",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/476",
+   "number": "476",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/1568",
+    "date": "2006-07-29"
+   },
+   {
+    "id": "DU/1998/576",
+    "date": "2006-07-29"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20060875.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20060875.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20060875L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2006-07-29",
+ "ELI": "DU/2006/875"
+}

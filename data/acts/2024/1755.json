@@ -1,0 +1,67 @@
+{
+ "address": "WDU20240001755",
+ "announcementDate": "2024-11-08",
+ "changeDate": "2024-12-02T12:08:13",
+ "displayAddress": "Dz.U. 2024 poz. 1755",
+ "pos": 1755,
+ "promulgation": "2024-11-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 listopada 2024 r. o zmianie ustawy o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na rok 2024",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2024-11-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "budżet",
+  "finanse publiczne",
+  "budżetowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=755",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/755",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/755",
+   "number": "755",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2024/123",
+    "date": "2024-11-30"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20241755.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20241755.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20241755L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/1755"
+}

@@ -1,0 +1,72 @@
+{
+ "address": "WDU20091150962",
+ "announcementDate": "2009-06-18",
+ "changeDate": "2024-03-15T09:55:25",
+ "displayAddress": "Dz.U. 2009 nr 115 poz. 962",
+ "pos": 962,
+ "promulgation": "2009-07-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 czerwca 2009 r. o zmianie ustawy o działalności ubezpieczeniowej oraz ustawy o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych",
+ "type": "Ustawa",
+ "volume": 115,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-08-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "instrumenty finansowe",
+  "działalność ubezpieczeniowa",
+  "oferty"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2022.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2022",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2022",
+   "number": "2022",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1539",
+    "date": "2009-08-05"
+   },
+   {
+    "id": "DU/2003/1151",
+    "date": "2009-08-05"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090962.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090962.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20090962L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-08-05",
+ "ELI": "DU/2009/962"
+}

@@ -1,0 +1,77 @@
+{
+ "address": "WDU20240001081",
+ "announcementDate": "2024-06-28",
+ "changeDate": "2024-07-24T14:33:19",
+ "displayAddress": "Dz.U. 2024 poz. 1081",
+ "pos": 1081,
+ "promulgation": "2024-07-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 czerwca 2024 r. o zmianie ustawy o zapewnianiu dostępności osobom ze szczególnymi potrzebami, ustawy o dokumentach publicznych oraz ustawy o pomocy państwa w oszczędzaniu na cele mieszkaniowe",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "comments": "art. 2 wchodzi w życie z dniem 19 lipca 2024 r.",
+ "directives": [],
+ "entryIntoForce": "2024-08-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "dokumenty publiczne",
+  "budownictwo mieszkaniowe",
+  "pomoc finansowa",
+  "niepełnosprawni"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=430",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/430",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/430",
+   "number": "430",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2023/1114",
+    "date": "2024-08-03"
+   },
+   {
+    "id": "DU/2019/53",
+    "date": "2024-07-19"
+   },
+   {
+    "id": "DU/2019/1696",
+    "date": "2024-08-03"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20241081.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20241081.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20241081L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/1081"
+}

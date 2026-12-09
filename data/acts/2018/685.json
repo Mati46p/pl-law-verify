@@ -1,0 +1,311 @@
+{
+ "address": "WDU20180000685",
+ "announcementDate": "2018-03-01",
+ "changeDate": "2024-03-14T21:13:10",
+ "displayAddress": "Dz.U. 2018 poz. 685",
+ "pos": 685,
+ "promulgation": "2018-04-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 1 marca 2018 r. o zmianie ustawy o obrocie instrumentami finansowymi oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32014L0065",
+   "date": "2014-05-15",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady 2014/65/UE z dnia 15 maja 2014 r. w sprawie rynków instrumentów finansowych oraz zmieniająca dyrektywę 2002/92/WE i dyrektywę 2011/61/UE  Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32011L0061",
+   "date": "2011-06-08",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2011/61/UE z dnia 8 czerwca 2011 r. w sprawie zarządzających alternatywnymi funduszami inwestycyjnymi i zmiany dyrektyw 2003/41/WE i 2009/65/WE oraz rozporządzeń (WE) nr 1060/2009 i (UE) nr 1095/2010 (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32002L0092",
+   "date": "2002-09-12",
+   "title": "Dyrektywa 2002/92/WE Parlamentu Europejskiego i Rady z dnia 9 grudnia 2002 r. w sprawie pośrednictwa ubezpieczeniowego"
+  },
+  {
+   "address": "32002L0092(01)",
+   "date": "2002-09-12",
+   "title": "Dyrektywa 2002/92/WE Parlamentu Europejskiego i Rady z dnia 9 grudnia 2002 r. w sprawie pośrednictwa ubezpieczeniowego"
+  },
+  {
+   "address": "32017L0593",
+   "date": "2016-04-07",
+   "title": "Dyrektywa delegowana Komisji (UE) 2017/593 z dnia 7 kwietnia 2016 r. uzupełniająca dyrektywę Parlamentu Europejskiego i Rady 2014/65/UE w odniesieniu do zabezpieczenia instrumentów finansowych i środków pieniężnych należących do klientów, zobowiązań w zakresie zarządzania produktami oraz zasad mających zastosowanie do oferowania lub przyjmowania wynagrodzeń, prowizji bądź innych korzyści pieniężnych lub niepieniężnych (Tekst mający znaczenie dla EOG. )"
+  },
+  {
+   "address": "32014R0600",
+   "date": "2014-05-15",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 600/2014 z dnia 15 maja 2014 r. w sprawie rynków instrumentów finansowych oraz zmieniające rozporządzenie (EU) nr 648/2012  Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32012R0648",
+   "date": "2012-07-04",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 648/2012 z dnia 4 lipca 2012 r. w sprawie instrumentów pochodnych będących przedmiotem obrotu poza rynkiem regulowanym, kontrahentów centralnych i repozytoriów transakcji (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32015R2365",
+   "date": "2015-11-25",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2015/2365 z dnia 25 listopada 2015 r. w sprawie przejrzystości transakcji finansowanych z użyciem papierów wartościowych i ponownego wykorzystania oraz zmiany rozporządzenia (UE) nr 648/2012 (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32016R1011",
+   "date": "2016-06-08",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/1011 z dnia 8 czerwca 2016 r. w sprawie indeksów stosowanych jako wskaźniki referencyjne w instrumentach finansowych i umowach finansowych lub do pomiaru wyników funduszy inwestycyjnych i zmieniające dyrektywy 2008/48/WE i 2014/17/UE oraz rozporządzenie (UE) nr 596/2014 (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32008L0048",
+   "date": "2008-04-23",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2008/48/WE z dnia 23 kwietnia 2008 r. w sprawie umów o kredyt konsumencki oraz uchylająca dyrektywę Rady 87/102/EWG"
+  },
+  {
+   "address": "32014L0017",
+   "date": "2014-02-04",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady 2014/17/UE z dnia 4 lutego 2014 r. w sprawie konsumenckich umów o kredyt związanych z nieruchomościami mieszkalnymi i zmieniająca dyrektywy 2008/48/WE i 2013/36/UE oraz rozporządzenie (UE) nr 1093/2010  Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32014L0017R(03)",
+   "date": "2015-09-23",
+   "title": "Sprostowanie do dyrektywy Parlamentu Europejskiego i Rady 2014/17/UE z dnia 4 lutego 2014 r. w sprawie konsumenckich umów o kredyt związanych z nieruchomościami mieszkalnymi i zmieniającej dyrektywy 2008/48/WE i 2013/36/UE oraz rozporządzenie (UE) nr 1093/2010 (Dz.U. L 60 z 28.2.2014)"
+  },
+  {
+   "address": "32014R0596",
+   "date": "2014-04-16",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 596/2014 z dnia 16 kwietnia 2014 r. w sprawie nadużyć na rynku (rozporządzenie w sprawie nadużyć na rynku) oraz uchylające dyrektywę 2003/6/WE Parlamentu Europejskiego i Rady i dyrektywy Komisji 2003/124/WE, 2003/125/WE i 2004/72/WE  Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32014R0596R(03)",
+   "date": "2016-10-21",
+   "title": "Sprostowanie do rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 596/2014 z dnia 16 kwietnia 2014 r. w sprawie nadużyć na rynku (rozporządzenia w sprawie nadużyć na rynku) oraz uchylającego dyrektywę 2003/6/WE Parlamentu Europejskiego i Rady i dyrektywy Komisji 2003/124/WE, 2003/125/WE i 2004/72/WE (Dz.U. L 173 z 12.6.2014)"
+  },
+  {
+   "address": "32010R1095",
+   "date": "2010-11-24",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 1095/2010 z dnia 24 listopada 2010 r. w sprawie ustanowienia Europejskiego Urzędu Nadzoru (Europejskiego Urzędu Nadzoru Giełd i Papierów Wartościowych), zmiany decyzji nr 716/2009/WE i uchylenia decyzji Komisji 2009/77/WE"
+  },
+  {
+   "address": "32009D0716",
+   "date": "2009-09-16",
+   "title": "DECYZJA PARLAMENTU EUROPEJSKIEGO I RADY NR 716/2009/WE z dnia 16 września 2009 r. ustanawiająca wspólnotowy program wspierania określonych działań w obszarach usług finansowych, sprawozdawczości finansowej oraz badania sprawozdań finansowych"
+  },
+  {
+   "address": "32009D0077",
+   "date": "2009-01-23",
+   "title": "DECYZJA KOMISJI z dnia 23 stycznia 2009 r. ustanawiająca Komitet Europejskich Organów Nadzoru nad Rynkiem Papierów Wartościowych (Tekst mający znaczenie dla EOG) (2009/77/WE)"
+  },
+  {
+   "address": "32011R1227",
+   "date": "2011-10-25",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1227/2011 z dnia 25 października 2011 r. w sprawie integralności i przejrzystości hurtowego rynku energii Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32017R0565",
+   "date": "2016-04-25",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2017/565 z dnia 25 kwietnia 2016 r. uzupełniające dyrektywę Parlamentu Europejskiego i Rady 2014/65/UE w odniesieniu do wymogów organizacyjnych i warunków prowadzenia działalności przez firmy inwestycyjne oraz pojęć zdefiniowanych na potrzeby tej dyrektywy (Tekst mający znaczenie dla EOG. )"
+  },
+  {
+   "address": "32016R0824",
+   "date": "2016-05-25",
+   "title": "Rozporządzenie wykonawcze Komisji (UE) 2016/824 z dnia 25 maja 2016 r. ustanawiające wykonawcze standardy techniczne w odniesieniu do treści i formatu opisu funkcjonowania wielostronnych platform obrotu i zorganizowanych platform obrotu oraz powiadamiania Europejskiego Urzędu Nadzoru Giełd i Papierów Wartościowych zgodnie z dyrektywą Parlamentu Europejskiego i Rady 2014/65/UE w sprawie rynków instrumentów finansowych (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32017R0575",
+   "date": "2016-06-08",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2017/575 z dnia 8 czerwca 2016 r. uzupełniające dyrektywę Parlamentu Europejskiego i Rady 2014/65/UE w sprawie rynków instrumentów finansowych w odniesieniu do regulacyjnych standardów technicznych dotyczących danych publikowanych przez systemy wykonywania zleceń na temat jakości wykonywania transakcji (Tekst mający znaczenie dla EOG. )"
+  },
+  {
+   "address": "32017R1018",
+   "date": "2016-06-29",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2017/1018 z dnia 29 czerwca 2016 r. uzupełniające dyrektywę Parlamentu Europejskiego i Rady 2014/65/UE w sprawie rynków instrumentów finansowych w odniesieniu do regulacyjnych standardów technicznych określających informacje zgłaszane przez firmy inwestycyjne, operatorów rynku i instytucje kredytowe (Tekst mający znaczenie dla EOG. )"
+  },
+  {
+   "address": "32017R0584",
+   "date": "2016-07-14",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2017/584 z dnia 14 lipca 2016 r. uzupełniające dyrektywę Parlamentu Europejskiego i Rady 2014/65/UE w odniesieniu do regulacyjnych standardów technicznych określających wymogi organizacyjne w zakresie systemów obrotu (Tekst mający znaczenie dla EOG. )"
+  },
+  {
+   "address": "32017R0588",
+   "date": "2016-07-14",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2017/588 z dnia 14 lipca 2016 r. uzupełniające dyrektywę Parlamentu Europejskiego i Rady 2014/65/UE w odniesieniu do regulacyjnych standardów technicznych w zakresie minimalnej wielkości zmiany ceny dla akcji, kwitów depozytowych i funduszy inwestycyjnych typu ETF (Tekst mający znaczenie dla EOG. )"
+  },
+  {
+   "address": "32017R1943",
+   "date": "2016-07-14",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2017/1943 z dnia 14 lipca 2016 r. uzupełniające dyrektywę Parlamentu Europejskiego i Rady 2014/65/UE w odniesieniu do regulacyjnych standardów technicznych dotyczących informacji i wymogów w zakresie udzielania zezwoleń firmom inwestycyjnym (Tekst mający znaczenie dla EOG. )"
+  },
+  {
+   "address": "32017R0589",
+   "date": "2016-07-19",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2017/589 z dnia 19 lipca 2016 r. uzupełniające dyrektywę Parlamentu Europejskiego i Rady 2014/65/UE w odniesieniu do regulacyjnych standardów technicznych określających wymogi organizacyjne dla firm inwestycyjnych prowadzących handel algorytmiczny (Tekst mający znaczenie dla EOG. )"
+  },
+  {
+   "address": "32017R0591",
+   "date": "2016-12-01",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2017/591 z dnia 1 grudnia 2016 r. uzupełniające dyrektywę Parlamentu Europejskiego i Rady 2014/65/UE w odniesieniu do regulacyjnych standardów technicznych dotyczących stosowania limitów pozycji dla towarowych instrumentów pochodnych (Tekst mający znaczenie dla EOG. )"
+  },
+  {
+   "address": "32017R0592",
+   "date": "2016-12-01",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2017/592 z dnia 1 grudnia 2016 r. uzupełniające dyrektywę Parlamentu Europejskiego i Rady 2014/65/UE w odniesieniu do regulacyjnych standardów technicznych dotyczących kryteriów pozwalających ustalić, kiedy działalność ma być uznawana za działalność dodatkową względem głównego zakresu działalności (Tekst mający znaczenie dla EOG. )"
+  },
+  {
+   "address": "32017R1946",
+   "date": "2017-07-11",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2017/1946 z dnia 11 lipca 2017 r. w sprawie uzupełnienia dyrektyw 2004/39/WE i 2014/65/UE Parlamentu Europejskiego i Rady w odniesieniu do regulacyjnych standardów technicznych dotyczących wyczerpującego wykazu informacji, które potencjalni nabywcy muszą umieścić w powiadomieniu o planowanym nabyciu znacznego pakietu akcji w firmie inwestycyjnej (Tekst mający znaczenie dla EOG. )"
+  }
+ ],
+ "entryIntoForce": "2018-04-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "instrumenty finansowe",
+  "podatki",
+  "giełdy",
+  "podatek dochodowy od osób fizycznych",
+  "bankowe prawo",
+  "nadzór",
+  "fundusz inwestycyjny",
+  "maklerzy",
+  "energetyczne prawo",
+  "upadłościowe prawo",
+  "działalność ubezpieczeniowa",
+  "podatek dochodowy od osób prawnych",
+  "oferty"
+ ],
+ "keywordsNames": [
+  "Bankowy Fundusz Gwarancyjny"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2191",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2191",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2191",
+   "number": "2191",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2017/879",
+    "date": "2018-04-21"
+   },
+   {
+    "id": "DU/2017/769",
+    "date": "2019-04-22"
+   },
+   {
+    "id": "DU/2017/1444",
+    "date": "2019-04-22"
+   },
+   {
+    "id": "DU/2016/139",
+    "date": "2019-04-22"
+   },
+   {
+    "id": "DU/2010/547",
+    "date": "2019-04-22"
+   },
+   {
+    "id": "DU/2010/30",
+    "date": "2018-04-21"
+   },
+   {
+    "id": "DU/2010/1084",
+    "date": "2019-04-22"
+   },
+   {
+    "id": "DU/2009/1448",
+    "date": "2019-04-22"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/996",
+    "date": "2018-04-21"
+   },
+   {
+    "id": "DU/2015/1844",
+    "date": "2018-04-21"
+   },
+   {
+    "id": "DU/2014/1215",
+    "date": "2018-04-21"
+   },
+   {
+    "id": "DU/2006/1119",
+    "date": "2018-04-21"
+   },
+   {
+    "id": "DU/2005/1539",
+    "date": "2018-04-21"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2018-04-21"
+   },
+   {
+    "id": "DU/2005/1537",
+    "date": "2018-04-21"
+   },
+   {
+    "id": "DU/2004/1546",
+    "date": "2018-04-21"
+   },
+   {
+    "id": "DU/2003/535",
+    "date": "2018-04-21"
+   },
+   {
+    "id": "DU/2000/1099",
+    "date": "2018-04-21"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2018-04-21"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2018-04-21"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2018-04-21"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2018-04-21"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20180685.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20180685.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20180685L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/685"
+}

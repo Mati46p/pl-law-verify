@@ -1,0 +1,93 @@
+{
+ "address": "WDU20210001655",
+ "announcementDate": "2021-08-11",
+ "changeDate": "2024-03-14T12:29:40",
+ "displayAddress": "Dz.U. 2021 poz. 1655",
+ "pos": 1655,
+ "promulgation": "2021-09-09",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 sierpnia 2021 r. o zmianie ustawy - Kodeks postępowania cywilnego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2021-09-24",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "konsumenci",
+  "wekslowe prawo",
+  "kodeks wykroczeń",
+  "kodeks postępowania cywilnego",
+  "koszty sądowe w sprawach cywilnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1222",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1222",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1222",
+   "number": "1222",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/715",
+    "date": "2021-09-24"
+   },
+   {
+    "id": "DU/2005/67",
+    "date": "2021-09-24"
+   },
+   {
+    "id": "DU/2005/1398",
+    "date": "2021-09-24"
+   },
+   {
+    "id": "DU/1993/211",
+    "date": "2021-09-24"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2021-09-24"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2021-09-24"
+   },
+   {
+    "id": "DU/1936/282",
+    "date": "2021-09-24"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211655.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211655.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211655L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/1655"
+}

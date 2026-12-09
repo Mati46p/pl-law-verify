@@ -1,0 +1,75 @@
+{
+ "address": "WDU20170001282",
+ "announcementDate": "2017-05-25",
+ "changeDate": "2024-03-14T20:38:31",
+ "displayAddress": "Dz.U. 2017 poz. 1282",
+ "pos": 1282,
+ "promulgation": "2017-06-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 maja 2017 r. o zmianie ustawy o podatku rolnym, ustawy o podatkach i opłatach lokalnych oraz ustawy o podatku leśnym",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2017-07-14",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatek rolny",
+  "podatki i opłaty terenowe",
+  "podatek leśny"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1232",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1232",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1232",
+   "number": "1232",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/1682",
+    "date": "2017-07-14"
+   },
+   {
+    "id": "DU/1991/31",
+    "date": "2017-07-14"
+   },
+   {
+    "id": "DU/1984/268",
+    "date": "2017-07-14"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20171282.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20171282.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20171282L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/1282"
+}

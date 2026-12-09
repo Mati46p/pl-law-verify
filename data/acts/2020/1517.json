@@ -1,0 +1,322 @@
+{
+ "address": "WDU20200001517",
+ "announcementDate": "2020-08-14",
+ "changeDate": "2025-09-08T10:35:34",
+ "displayAddress": "Dz.U. 2020 poz. 1517",
+ "pos": 1517,
+ "promulgation": "2020-09-03",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 sierpnia 2020 r. o zmianie ustawy - Prawo o ruchu drogowym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 9 lit. e tiret pierwsze oraz pkt 15 i 30, art. 5, art. 7, art. 8 pkt 1 i 2 oraz art. 22 wchodzą w życie z dniem 4 września 2020 r.;\n2) art. 1 pkt 33 i pkt 38 lit. e wchodzą w życie 4 października 2020 r.;\n3) art. 1 pkt 1, pkt 10 w zakresie art. 73c, pkt 11 lit. c w zakresie art. 74 ust. 2c oraz pkt 14 wchodzą w życie 4 czrewca 2021 r.;\n4) art. 1 pkt 10 w zakresie art. 73d wchodzi w życie 4 września 2021 r.;\n5) art. 1 pkt 12 w zakresie art. 74b wchodzi w życie z dniem 1 stycznia 2022 r.;\n6) art. 1 pkt 7, pkt 8 lit. a, lit. b tiret drugie i lit. c, pkt 9 lit. a, c, d oraz lit. e tiret drugie, pkt 13 lit. b, pkt 16 i 17, pkt 18 lit. b oraz c, pkt 20 i 22, pkt 23 lit. a, pkt 24 lit. a tiret drugie i trzecie oraz pkt 28, art. 4 pkt 1 i 2, pkt 4 lit. a oraz pkt 6 lit. a, art. 10-12 oraz art. 28 wchodzą w życie 4 września 2022 r.;\n7) art. 1 pkt 19 lit. b-e wchodzą w życie z dniem 31 stycznia 2022 r.;\n8) art. 1 pkt 9 lit. b w zakresie art. 73 ust. 1a oraz pkt 11 lit. c w zakresie art. 74 ust. 2d i 2e wchodzą w życie z dniem 31 stycznia 2022 r.;\n9) art. 1 pkt 24 lit. a tiret czwarte oraz lit. b i pkt 25 lit. a tiret pierwsze oraz lit. b, które wchodzą w życie z dniem wdrożenia rozwiązań technicznych umożliwiających przekazywanie do centralnej ewidencji pojazdów i gromadzenie w tej ewidencji danych o przekroczeniach terminów, o których mowa w art. 71 ust. 7 i art. 78 ust. 2 pkt 1 ustawy zmienianej w art. 1, określonym w komunikacie, o którym mowa w art. 19;\n10) art. 1 pkt 27, który wchodzi w życie z dniem wdrożenia rozwiązań technicznych umożliwiających generowanie z systemu teleinformatycznego obsługującego centralną ewidencję pojazdów raportu potwierdzającego dane zgro-madzone w tej ewidencji, określonym w komunikacie, o którym mowa w art. 21;\n11) art. 1 pkt 2 lit. a tiret pierwsze, pkt 34, 35 i 37, pkt 38 lit. a-d oraz pkt 40-44, art. 2, art. 3, art. 6, art. 8 pkt 3 i 4, art. 9 oraz art. 25 wchodzą w życie z dniem 5 grudnia 2020 r.;\n12) art. 1 pkt 21 lit. b oraz art. 4 pkt 3, pkt 4 lit. b-e, pkt 5, pkt 6 lit. b oraz pkt 7 i 8 wchodzą w życie z dniem 30 czerwca 2026 r.",
+ "directives": [
+  {
+   "address": "31999L0037",
+   "date": "1999-04-29",
+   "title": "Dyrektywa Rady 1999/37/WE z dnia 29 kwietnia 1999 w sprawie dokumentów rejestracyjnych pojazdów"
+  }
+ ],
+ "entryIntoForce": "2020-12-04",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "pojazdy mechaniczne",
+  "prawo o ruchu drogowym"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=388",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/388",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/388",
+   "number": "388",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2022/738",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2022/167",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2021/2080",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2021/1892",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2021/1604",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2021/1007",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2021/1002",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2020/79",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2020/2169",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2020/2168",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2020/2152",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2020/1479",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2019/2547",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2019/2483",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2019/2130",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2019/1840",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2019/1272",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2019/1144",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2019/1143",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2019/1142",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2018/893",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2018/2200",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2018/1054",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2017/2355",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2017/2014",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2016/689",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2016/488",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2016/457",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2016/2152",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2015/670",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2014/451",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2014/431",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2013/711",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2013/592",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2013/591",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2011/182",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2011/1737",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2010/476",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2009/1003",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2006/600",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2006/1398",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2005/1168",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2004/2311",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2003/1878",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2003/1858",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2003/1857",
+    "date": "2022-09-04"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2025/1227"
+   },
+   {
+    "id": "DU/2021/1522"
+   },
+   {
+    "id": "DU/2021/1521"
+   },
+   {
+    "id": "DU/2020/1533"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/1394"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2019/53",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2019/2019",
+    "date": "2022-09-04"
+   },
+   {
+    "id": "DU/2018/957",
+    "date": "2020-12-05"
+   },
+   {
+    "id": "DU/2011/151",
+    "date": "2020-12-04"
+   },
+   {
+    "id": "DU/2010/1131",
+    "date": "2020-09-04"
+   },
+   {
+    "id": "DU/2007/1378",
+    "date": "2020-12-05"
+   },
+   {
+    "id": "DU/2005/565",
+    "date": "2020-09-04"
+   },
+   {
+    "id": "DU/2005/202",
+    "date": "2020-12-04"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2020-12-04"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2020-12-05"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2020-12-05"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20201517.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20201517.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20201517L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20201517Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2020/1517"
+}

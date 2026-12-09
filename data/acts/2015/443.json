@@ -1,0 +1,112 @@
+{
+ "address": "WDU20150000443",
+ "announcementDate": "2015-02-20",
+ "changeDate": "2024-03-14T20:46:32",
+ "displayAddress": "Dz.U. 2015 poz. 443",
+ "pos": 443,
+ "promulgation": "2015-03-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 lutego 2015 r. o zmianie ustawy - Prawo budowlane oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "comments": "art. 1 pkt 34 wchodzi w życie w dniu 1 stycznia 2016 r.",
+ "directives": [],
+ "entryIntoForce": "2015-06-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "socjalna działalność",
+  "rejestry",
+  "lokal",
+  "budowlane prawo",
+  "finansowanie",
+  "opłata skarbowa",
+  "planowanie przestrzenne",
+  "remonty",
+  "roboty budowlane"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS BUDOWNICTWA, LOKALNEGO PLANOWANIA I ZAGOSPODAROWANIA PRZESTRZENNEGO ORAZ MIESZKALNICTWA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2710",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2710",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2710",
+   "number": "2710",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1844",
+    "date": "2015-06-28"
+   },
+   {
+    "id": "DU/2006/1635",
+    "date": "2015-06-28"
+   },
+   {
+    "id": "DU/2003/717",
+    "date": "2015-06-28"
+   },
+   {
+    "id": "DU/1994/414",
+    "date": "2015-06-28"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2012/1529"
+   },
+   {
+    "id": "DU/2008/1227"
+   },
+   {
+    "id": "DU/1997/926"
+   },
+   {
+    "id": "DU/1991/131"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20150443.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20150443.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20150443L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20150443.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-06-28",
+ "ELI": "DU/2015/443"
+}

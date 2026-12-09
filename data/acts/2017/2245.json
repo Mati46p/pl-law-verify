@@ -1,0 +1,77 @@
+{
+ "address": "WDU20170002245",
+ "announcementDate": "2017-10-12",
+ "changeDate": "2024-03-14T20:29:35",
+ "displayAddress": "Dz.U. 2017 poz. 2245",
+ "pos": 2245,
+ "promulgation": "2017-12-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 października 2017 r. o zmianie ustawy - Kodeks postępowania cywilnego, ustawy o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi oraz ustawy o ochronie zdrowia psychicznego",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-01-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przeciwdziałanie alkoholizmowi",
+  "alkohol",
+  "cywilne postępowanie",
+  "kodeks postępowania cywilnego",
+  "ochrona zdrowia psychicznego"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1676",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1676",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1676",
+   "number": "1676",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1994/535",
+    "date": "2018-01-05"
+   },
+   {
+    "id": "DU/1982/230",
+    "date": "2018-01-05"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2018-01-05"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20172245.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20172245.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20172245L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/2245"
+}

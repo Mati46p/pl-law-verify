@@ -1,0 +1,86 @@
+{
+ "address": "WDU20260001646",
+ "announcementDate": "2026-11-06",
+ "changeDate": "2026-12-09T12:56:38",
+ "displayAddress": "Dz.U. 2026 poz. 1646",
+ "pos": 1646,
+ "promulgation": "2026-12-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 listopada 2026 r. o zmianie ustawy o Straży Granicznej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32019R1896",
+   "date": "2019-11-13",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2019/1896 z dnia 13 listopada 2019 r. w sprawie Europejskiej Straży Granicznej i Przybrzeżnej oraz uchylenia rozporządzeń (UE) nr 1052/2013 i (UE) 2016/1624"
+  }
+ ],
+ "entryIntoForce": "2026-12-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cudzoziemcy",
+  "nadzór",
+  "granice państwa",
+  "broń palna",
+  "prawo o ruchu drogowym",
+  "broń, amunicja i materiały wybuchowe"
+ ],
+ "keywordsNames": [
+  "Straż Graniczna"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2013/1650",
+    "date": "2026-12-23"
+   },
+   {
+    "id": "DU/1999/549",
+    "date": "2026-12-23"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2026-12-23"
+   },
+   {
+    "id": "DU/1996/491",
+    "date": "2026-12-23"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2026-12-23"
+   },
+   {
+    "id": "DU/1990/461",
+    "date": "2026-12-23"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20261646.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20261646.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20261646L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/1646"
+}

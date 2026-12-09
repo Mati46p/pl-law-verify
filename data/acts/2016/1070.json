@@ -1,0 +1,95 @@
+{
+ "address": "WDU20160001070",
+ "announcementDate": "2016-06-10",
+ "changeDate": "2024-03-14T21:32:17",
+ "displayAddress": "Dz.U. 2016 poz. 1070",
+ "pos": 1070,
+ "promulgation": "2016-07-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 czerwca 2016 r. o zmianie ustawy - Kodeks postępowania karnego, ustawy o zawodach lekarza i lekarza dentysty oraz ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2016-08-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lekarze",
+  "pacjenci",
+  "lekarze dentyści",
+  "kodeks postępowania karnego"
+ ],
+ "keywordsNames": [
+  "Rzecznik Praw Pacjenta"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=451",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/451",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/451",
+   "number": "451",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2012/219",
+    "date": "2017-08-06"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2016/2103",
+    "date": "2016-12-23"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/417",
+    "date": "2016-08-05"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2016-08-05"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "2016-08-05"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20161070.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20161070.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20161070L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20161070Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2016-08-05",
+ "ELI": "DU/2016/1070"
+}

@@ -1,0 +1,79 @@
+{
+ "address": "WDU20081801110",
+ "announcementDate": "2008-09-05",
+ "changeDate": "2024-03-15T10:05:06",
+ "displayAddress": "Dz.U. 2008 nr 180 poz. 1110",
+ "pos": 1110,
+ "promulgation": "2008-10-10",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 września 2008 r. o utworzeniu Zachodniopomorskiego Uniwersytetu Technologicznego w Szczecinie",
+ "type": "Ustawa",
+ "volume": 180,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2008-10-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/656.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/656",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/656",
+   "number": "656",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2018/1669",
+    "date": "2018-10-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2019/882"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2005/1365"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20081110.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20081110.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20081110Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2008-10-25",
+ "ELI": "DU/2008/1110"
+}

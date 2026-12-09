@@ -1,0 +1,98 @@
+{
+ "address": "WDU20180000369",
+ "announcementDate": "2018-01-26",
+ "changeDate": "2024-03-14T21:08:50",
+ "displayAddress": "Dz.U. 2018 poz. 369",
+ "pos": 369,
+ "promulgation": "2018-02-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 stycznia 2018 r. o zmianie ustawy o Instytucie Pamięci Narodowej - Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu, ustawy o grobach i cmentarzach wojennych, ustawy o muzeach oraz ustawy o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 4  wchodzi w życie z dniem 15 maja 2018 r.",
+ "directives": [],
+ "entryIntoForce": "2018-03-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "karne prawo"
+ ],
+ "keywordsNames": [
+  "Instytut Pamięci Narodowej - Komisja Ścigania Zbrodni przeciwko Narodowi Polskiemu"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=771",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/771",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/771",
+   "number": "771",
+   "term": 8
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=806",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/806",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/806",
+   "number": "806",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2019/131",
+    "date": "2019-01-23"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/1661",
+    "date": "2018-03-01"
+   },
+   {
+    "id": "DU/1998/1016",
+    "date": "2018-03-01"
+   },
+   {
+    "id": "DU/1997/24",
+    "date": "2018-05-15"
+   },
+   {
+    "id": "DU/1933/311",
+    "date": "2018-03-01"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2019/131"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20180369.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20180369.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20180369L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/369"
+}

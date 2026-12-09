@@ -1,0 +1,127 @@
+{
+ "address": "WDU20220000202",
+ "announcementDate": "2022-01-26",
+ "changeDate": "2024-03-14T12:17:51",
+ "displayAddress": "Dz.U. 2022 poz. 202",
+ "pos": 202,
+ "promulgation": "2022-01-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 stycznia 2022 r. o szczególnych rozwiązaniach służących ochronie odbiorców paliw gazowych w związku z sytuacją na rynku gazu",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2022-01-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "paliwa",
+  "dodatek osłonowy",
+  "energetyczne prawo",
+  "sektor naftowy",
+  "podatek akcyzowy",
+  "rezerwy strategiczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ENERGII",
+  "MIN. WŁAŚCIWY DS AKTYWÓW PAŃSTWOWYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1902",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1902",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1902",
+   "number": "1902",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/2760",
+    "date": "2023-12-31"
+   },
+   {
+    "id": "DU/2022/2687",
+    "date": "2022-12-21"
+   },
+   {
+    "id": "DU/2022/2127",
+    "date": "2022-10-18"
+   },
+   {
+    "id": "DU/2022/1723",
+    "date": "2020-09-01"
+   },
+   {
+    "id": "DU/2022/1692",
+    "date": "2022-08-12"
+   },
+   {
+    "id": "DU/2022/1477",
+    "date": "2022-07-28"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/1",
+    "date": "2022-01-29"
+   },
+   {
+    "id": "DU/2021/255",
+    "date": "2022-01-29"
+   },
+   {
+    "id": "DU/2020/568",
+    "date": "2022-01-29"
+   },
+   {
+    "id": "DU/2020/374",
+    "date": "2022-01-29"
+   },
+   {
+    "id": "DU/2018/2538",
+    "date": "2022-01-29"
+   },
+   {
+    "id": "DU/2007/343",
+    "date": "2022-01-29"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2022-01-29"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20220202.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20220202.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20220202L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20220202Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2022/202"
+}

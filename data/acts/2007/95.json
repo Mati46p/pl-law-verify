@@ -1,0 +1,94 @@
+{
+ "address": "WDU20070170095",
+ "announcementDate": "2007-01-12",
+ "changeDate": "2024-03-15T09:50:50",
+ "displayAddress": "Dz.U. 2007 nr 17 poz. 95",
+ "pos": 95,
+ "promulgation": "2007-02-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 stycznia 2007 r. o zmianie ustawy o organizacji i funkcjonowaniu funduszy emerytalnych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 17,
+ "year": 2007,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "directives": [],
+ "entryIntoForce": "2007-02-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "składki",
+  "nauczyciele",
+  "fundusze emerytalne",
+  "ubezpieczenia społeczne",
+  "emerytury i renty"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1236.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1236",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1236",
+   "number": "1236",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2003/2286",
+    "date": "2007-02-21"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/1450",
+    "date": "2007-02-21"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2007-02-21"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "2007-02-21"
+   },
+   {
+    "id": "DU/1997/934",
+    "date": "2007-02-21"
+   },
+   {
+    "id": "DU/1982/19",
+    "date": "2007-02-21"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070095.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070095.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20070095L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-02-21",
+ "ELI": "DU/2007/95"
+}

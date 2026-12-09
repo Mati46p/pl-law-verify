@@ -1,0 +1,118 @@
+{
+ "address": "WDU20200001565",
+ "announcementDate": "2020-08-14",
+ "changeDate": "2024-03-14T13:09:48",
+ "displayAddress": "Dz.U. 2020 poz. 1565",
+ "pos": 1565,
+ "promulgation": "2020-09-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 sierpnia 2020 r. o zmianie ustawy o biokomponentach i biopaliwach ciekłych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "comments": "1) art. 7 i art. 16,wchodzą w życie z dniem 19 września 2020 r.;\n2) art. 10 i art. 11 wchodzą w życie z dniem 30 września 2020 r.",
+ "directives": [],
+ "entryIntoForce": "2020-10-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona środowiska",
+  "biopaliwa",
+  "energetyczne prawo",
+  "opłata skarbowa",
+  "opłaty",
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=437",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/437",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/437",
+   "number": "437",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2019/2538",
+    "date": "2020-10-01"
+   },
+   {
+    "id": "DU/2019/2526",
+    "date": "2020-10-01"
+   },
+   {
+    "id": "DU/2019/2189",
+    "date": "2020-10-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2019/1123",
+    "date": "2020-10-01"
+   },
+   {
+    "id": "DU/2018/9",
+    "date": "2020-09-19"
+   },
+   {
+    "id": "DU/2018/1356",
+    "date": "2020-10-01"
+   },
+   {
+    "id": "DU/2006/1635",
+    "date": "2020-10-01"
+   },
+   {
+    "id": "DU/2006/1199",
+    "date": "2020-10-01"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2020-10-01"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2020-10-01"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2020-10-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2020-10-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20201565.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20201565.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20201565L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/1565"
+}

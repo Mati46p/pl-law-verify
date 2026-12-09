@@ -1,0 +1,101 @@
+{
+ "address": "WDU20260000791",
+ "announcementDate": "2026-05-15",
+ "changeDate": "2026-10-26T10:02:14",
+ "displayAddress": "Dz.U. 2026 poz. 791",
+ "pos": 791,
+ "promulgation": "2026-06-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 maja 2026 r. o zmianie niektórych ustaw w związku z rozwojem usług e-zdrowia",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1-6 i art. 9 wchodzą w życie z dniem 17 czerwca 2026 r.",
+ "directives": [],
+ "entryIntoForce": "2026-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "farmaceutyczne prawo",
+  "świadczenia lecznicze",
+  "lekarze",
+  "farmaceutyczne środki",
+  "pacjenci",
+  "lekarze dentyści",
+  "refundacja",
+  "leki i artykuły sanitarne",
+  "choroby zakaźne",
+  "opieka zdrowotna",
+  "choroby",
+  "systemy teleinformatyczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2460",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2460",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2460",
+   "number": "2460",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2017/2217",
+    "date": "2026-07-01"
+   },
+   {
+    "id": "DU/2011/696",
+    "date": "2026-07-01"
+   },
+   {
+    "id": "DU/2011/657",
+    "date": "2026-07-01"
+   },
+   {
+    "id": "DU/2009/417",
+    "date": "2026-07-01"
+   },
+   {
+    "id": "DU/2008/1570",
+    "date": "2026-07-01"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2026-07-01"
+   },
+   {
+    "id": "DU/2001/1381",
+    "date": "2026-07-01"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "2026-07-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20260791.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20260791.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20260791L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/791"
+}

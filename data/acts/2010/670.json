@@ -1,0 +1,66 @@
+{
+ "address": "WDU20101060670",
+ "announcementDate": "2010-04-09",
+ "changeDate": "2024-03-14T20:26:26",
+ "displayAddress": "Dz.U. 2010 nr 106 poz. 670",
+ "pos": 670,
+ "promulgation": "2010-06-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 kwietnia 2010 r. o zmianie ustawy o funduszach inwestycyjnych",
+ "type": "Ustawa",
+ "volume": 106,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2010-07-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusz inwestycyjny"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2681.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2681",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2681",
+   "number": "2681",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/1546",
+    "date": "2010-07-17"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20100670.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20100670.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20100670L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2010-07-17",
+ "ELI": "DU/2010/670"
+}

@@ -1,0 +1,76 @@
+{
+ "address": "WDU20180000848",
+ "announcementDate": "2018-04-12",
+ "changeDate": "2024-03-14T21:08:20",
+ "displayAddress": "Dz.U. 2018 poz. 848",
+ "pos": 848,
+ "promulgation": "2018-05-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 kwietnia 2018 r. o zmianie ustawy - Prawo o ustroju sądów powszechnych, ustawy o Krajowej Radzie Sądownictwa oraz ustawy o Sądzie Najwyższym",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-05-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sądy powszechne"
+ ],
+ "keywordsNames": [
+  "Sąd Najwyższy",
+  "Krajowa Rada Sądownictwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2389",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2389",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2389",
+   "number": "2389",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/5",
+    "date": "2018-05-23"
+   },
+   {
+    "id": "DU/2011/714",
+    "date": "2018-05-23"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2018-05-23"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20180848.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20180848.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20180848L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/848"
+}

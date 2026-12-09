@@ -1,0 +1,77 @@
+{
+ "address": "WDU20092061591",
+ "announcementDate": "2009-11-05",
+ "changeDate": "2024-03-15T09:54:00",
+ "displayAddress": "Dz.U. 2009 nr 206 poz. 1591",
+ "pos": 1591,
+ "promulgation": "2009-12-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 listopada 2009 r. o zmianie ustawy - Prawo zamówień publicznych oraz ustawy o kosztach sądowych w sprawach cywilnych",
+ "type": "Ustawa",
+ "volume": 206,
+ "year": 2009,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt  5 oraz art. 3 ust. 2 wchodzą w życie z dniem 7 grudnia 2009 r.",
+ "directives": [],
+ "entryIntoForce": "2009-12-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zamówienia publiczne",
+  "koszty sądowe w sprawach cywilnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2154.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2154",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2154",
+   "number": "2154",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1398",
+    "date": "2009-12-22"
+   },
+   {
+    "id": "DU/2004/177",
+    "date": "2009-12-22"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2014/106"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20091591.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20091591.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20091591L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-12-22",
+ "ELI": "DU/2009/1591"
+}

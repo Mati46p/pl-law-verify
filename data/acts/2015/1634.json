@@ -1,0 +1,125 @@
+{
+ "address": "WDU20150001634",
+ "announcementDate": "2015-08-05",
+ "changeDate": "2024-03-14T20:53:20",
+ "displayAddress": "Dz.U. 2015 poz. 1634",
+ "pos": 1634,
+ "promulgation": "2015-10-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 sierpnia 2015 r. o zmianie ustawy o ochronie konkurencji i konsumentów oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "comments": "Art. 2 pkt 2 w zakresie uchylanego art. 479(45) wchodzi w życie z dniem 18 kwietnia 2026 r.",
+ "directives": [
+  {
+   "address": "31993L0013",
+   "date": "1993-04-05",
+   "title": "Dyrektywa Rady 93/13/EWG z dnia 5 kwietnia 1993 r. w sprawie nieuczciwych warunków w umowach konsumenckich"
+  },
+  {
+   "address": "32009L0022",
+   "date": "2009-04-23",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2009/22/WE z dnia 23 kwietnia 2009 r. w sprawie nakazów zaprzestania szkodliwych praktyk w celu ochrony interesów konsumentów (Wersja skodyfikowana) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2016-04-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "konsumenci",
+  "fundusz inwestycyjny",
+  "ochrona",
+  "konkurencja",
+  "kodeks wykroczeń",
+  "kodeks postępowania cywilnego",
+  "bankowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3662",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3662",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3662",
+   "number": "3662",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2000/723",
+    "date": "2026-04-18"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/331",
+    "date": "2016-04-17"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2016-04-17"
+   },
+   {
+    "id": "DU/2004/1546",
+    "date": "2016-04-17"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2016-04-17"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2026-04-18"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2016-04-17"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/1291"
+   },
+   {
+    "id": "DU/1964/93"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151634.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151634.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151634L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151634.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2016-04-17",
+ "ELI": "DU/2015/1634"
+}

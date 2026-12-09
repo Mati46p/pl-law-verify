@@ -1,0 +1,67 @@
+{
+ "address": "WDU20102291494",
+ "announcementDate": "2010-10-22",
+ "changeDate": "2024-03-14T20:26:20",
+ "displayAddress": "Dz.U. 2010 nr 229 poz. 1494",
+ "pos": 1494,
+ "promulgation": "2010-12-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 października 2010 r. o zmianie ustawy o pracownikach urzędów państwowych oraz ustawy o pracownikach samorządowych",
+ "type": "Ustawa",
+ "volume": 229,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2010-12-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "pracownicy urzędów państwowych",
+  "pracownicy samorządowi"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3365.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3365",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3365",
+   "number": "3365",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2008/1458",
+    "date": "2010-12-21"
+   },
+   {
+    "id": "DU/1982/214",
+    "date": "2010-12-21"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20101494.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20101494.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "2010-12-21",
+ "ELI": "DU/2010/1494"
+}

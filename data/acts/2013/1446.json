@@ -1,0 +1,146 @@
+{
+ "address": "WDU20130001446",
+ "announcementDate": "2013-10-23",
+ "changeDate": "2024-03-14T20:04:29",
+ "displayAddress": "Dz.U. 2013 poz. 1446",
+ "pos": 1446,
+ "promulgation": "2013-12-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 października 2013 r. o zmianie ustawy - Prawo o ruchu drogowym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 3 wchodzi w życie z dniem 4 stycznia 2016 r.",
+ "directives": [],
+ "entryIntoForce": "2014-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "drogi publiczne",
+  "kodeks wykroczeń",
+  "planowanie przestrzenne",
+  "prawo o ruchu drogowym",
+  "niepełnosprawni"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH",
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=823",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/823",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/823",
+   "number": "823",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2013/617",
+    "date": "2014-07-01"
+   },
+   {
+    "id": "DU/2004/617",
+    "date": "2014-07-01"
+   },
+   {
+    "id": "DU/2004/616",
+    "date": "2014-07-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2018/957",
+    "date": "2018-05-04"
+   },
+   {
+    "id": "DU/2016/2001",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2015/2183",
+    "date": "2015-12-31"
+   },
+   {
+    "id": "DU/2015/1273",
+    "date": "2015-09-15"
+   },
+   {
+    "id": "DU/2014/486",
+    "date": "2014-04-30"
+   },
+   {
+    "id": "DU/2014/1589",
+    "date": "2014-11-29"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/717",
+    "date": "2014-07-01"
+   },
+   {
+    "id": "DU/1997/776",
+    "date": "2014-07-01"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2014-07-01"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2014-09-01"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2013-12-20"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/177"
+   },
+   {
+    "id": "DU/1997/776"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20131446.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20131446.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20131446L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20131446Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20131446L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2014-07-01",
+ "ELI": "DU/2013/1446"
+}

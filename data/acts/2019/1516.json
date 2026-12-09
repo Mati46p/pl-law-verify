@@ -1,0 +1,67 @@
+{
+ "address": "WDU20190001516",
+ "announcementDate": "2019-07-19",
+ "changeDate": "2024-03-14T19:50:24",
+ "displayAddress": "Dz.U. 2019 poz. 1516",
+ "pos": 1516,
+ "promulgation": "2019-08-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 lipca 2019 r. o okresie przejściowym, o którym mowa w Umowie o wystąpieniu Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii Północnej z Unii Europejskiej i Europejskiej Wspólnoty Energii Atomowej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "Ustawa wchodzi w życie z dniem wejścia w życie Umowy o wystąpieniu Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii Północnej z Unii Europejskiej i Europejskiej Wspólnoty Energii Atomowej, z wyjątkiem art. 3, który wchodzi w życie z dniem 13 sierpnia 2019 r.",
+ "directives": [],
+ "entryIntoForce": "2020-02-01",
+ "inForce": "IN_FORCE",
+ "keywords": [],
+ "keywordsNames": [
+  "Wielka Brytania",
+  "Wielka Brytania i Irlandia Północna",
+  "Unia Europejska"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3469",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3469",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3469",
+   "number": "3469",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2020/107"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191516.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191516.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191516L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/1516"
+}

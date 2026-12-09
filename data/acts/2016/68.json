@@ -1,0 +1,158 @@
+{
+ "address": "WDU20160000068",
+ "announcementDate": "2016-01-15",
+ "changeDate": "2026-10-08T13:19:18",
+ "displayAddress": "Dz.U. 2016 poz. 68",
+ "pos": 68,
+ "promulgation": "2016-01-15",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 stycznia 2016 r. o podatku od niektórych instytucji finansowych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2016-02-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatki",
+  "ubezpieczenia",
+  "podatek dochodowy od osób prawnych",
+  "banki"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=75",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/75",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/75",
+   "number": "75",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2023/209"
+   },
+   {
+    "id": "DU/2022/1154"
+   },
+   {
+    "id": "DU/2019/1118"
+   },
+   {
+    "id": "DU/2016/193"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/1206",
+    "date": "2027-01-11"
+   },
+   {
+    "id": "DU/2025/1658",
+    "date": "2027-01-01"
+   },
+   {
+    "id": "DU/2022/872",
+    "date": "2022-05-07"
+   },
+   {
+    "id": "DU/2022/2745",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2018/2215",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2016/996",
+    "date": "2016-10-09"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1992/86",
+    "date": "2016-02-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/623"
+   },
+   {
+    "id": "DU/2022/1685"
+   },
+   {
+    "id": "DU/2019/1836"
+   },
+   {
+    "id": "DU/2017/1410"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2015/1844"
+   },
+   {
+    "id": "DU/2012/855"
+   },
+   {
+    "id": "DU/2011/715"
+   },
+   {
+    "id": "DU/2009/1240"
+   },
+   {
+    "id": "DU/2006/1119"
+   },
+   {
+    "id": "DU/2000/1252"
+   },
+   {
+    "id": "DU/1997/939"
+   },
+   {
+    "id": "DU/1997/938"
+   },
+   {
+    "id": "DU/1994/591"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20160068.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20160068.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20160068L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20160068Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2016-02-01",
+ "ELI": "DU/2016/68"
+}

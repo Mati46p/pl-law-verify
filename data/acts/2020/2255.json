@@ -1,0 +1,107 @@
+{
+ "address": "WDU20200002255",
+ "announcementDate": "2020-12-09",
+ "changeDate": "2024-03-14T13:04:27",
+ "displayAddress": "Dz.U. 2020 poz. 2255",
+ "pos": 2255,
+ "promulgation": "2020-12-15",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 grudnia 2020 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 6 i 22 wchodzą w życie z dniem 19 grudnia 2020 r.,\nart. 1 pkt 14, pkt 30 lit. a w zakresie zmienianego art. 31zo ust. 9, oraz lit. b. pkt 31-33 wchodzą w życie z dniem 30 grudnia 2020 r.,\nart. 1 pkt 14 w zakresie dodawanego art. 15zs(3) wchodzi w życie z dniem 15 stycznia 2021 r.,\nart. 1 pkt 3 lit. a wchodzi w życie z dniem 16 grudnia 2020 r.z mocą obowiązującą od dnia 24 czerwca 2020 r.,\nart. 1 pkt 3 lit. b oraz pkt 19 i 20 wchodzi w życie z dniem 16 grudnia 2020 r. z mocą obowiązującą od dnia 31 marca 2020 r.,\nart. 1 pkt 26 wchodzi w życie z dniem 16 grudnia 2020 r. z mocą obowiązującą od dnia 8 marca 2020 r.,\nart. 8 w zakresie dodawanego art. 58 ust. 2 wchodzi w życie z dniem 16 grudnia 2020 r. z mocą od dnia 24 czerwca 2020 r.",
+ "directives": [],
+ "entryIntoForce": "2020-12-16",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "farmaceutyczne prawo",
+  "świadczenia lecznicze",
+  "telekomunikacja",
+  "finanse publiczne",
+  "powszechny obowiązek obrony",
+  "finansowanie",
+  "oświata i wychowanie",
+  "choroby zakaźne",
+  "hotele",
+  "ochrona zdrowia",
+  "samorząd terytorialny",
+  "inspekcja sanitarna"
+ ],
+ "keywordsNames": [
+  "Państwowe Ratownictwo Medyczne"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=704",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/704",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/704",
+   "number": "704",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/875",
+    "date": "2020-12-16"
+   },
+   {
+    "id": "DU/2020/568",
+    "date": "2020-12-16"
+   },
+   {
+    "id": "DU/2020/374",
+    "date": "2020-12-16"
+   },
+   {
+    "id": "DU/2019/1572",
+    "date": "2020-12-16"
+   },
+   {
+    "id": "DU/2019/1495",
+    "date": "2020-12-16"
+   },
+   {
+    "id": "DU/2018/649",
+    "date": "2020-12-16"
+   },
+   {
+    "id": "DU/2000/1321",
+    "date": "2020-12-16"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2020-12-30"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20202255.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20202255.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20202255L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/2255"
+}

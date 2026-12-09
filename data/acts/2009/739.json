@@ -1,0 +1,75 @@
+{
+ "address": "WDU20090910739",
+ "announcementDate": "2009-03-05",
+ "changeDate": "2024-03-15T09:54:56",
+ "displayAddress": "Dz.U. 2009 nr 91 poz. 739",
+ "pos": 739,
+ "promulgation": "2009-06-15",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 marca 2009 r. o zmianie ustawy - Prawo o ruchu drogowym oraz ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+ "type": "Ustawa",
+ "volume": 91,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-06-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "prawo o ruchu drogowym",
+  "ruch drogowy",
+  "ubezpieczenia komunikacyjne"
+ ],
+ "keywordsNames": [
+  "Polskie Biuro Ubezpieczycieli Komunikacyjnych",
+  "Ubezpieczeniowy Fundusz Gwarancyjny"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/914.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/914",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/914",
+   "number": "914",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/1152",
+    "date": "2009-06-30"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2009-06-30"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090739.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090739.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20090739L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-06-30",
+ "ELI": "DU/2009/739"
+}

@@ -1,0 +1,147 @@
+{
+ "address": "WDU20081570976",
+ "announcementDate": "2008-07-10",
+ "changeDate": "2024-03-15T10:05:24",
+ "displayAddress": "Dz.U. 2008 nr 157 poz. 976",
+ "pos": 976,
+ "promulgation": "2008-08-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 lipca 2008 r. o zniesieniu Głównego Inspektora Inspekcji Handlowej, o zmianie ustawy o Inspekcji Handlowej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 157,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2008-12-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "służba cywilna",
+  "konsumenci",
+  "ceny",
+  "medyczne wyroby",
+  "chemiczne wyroby",
+  "weterynaryjna służba",
+  "bezpieczeństwo produktów",
+  "paliwa i smary",
+  "pracownicy urzędów państwowych"
+ ],
+ "keywordsNames": [
+  "Inspekcja Handlowa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/400.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/400",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/400",
+   "number": "400",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2002/521",
+    "date": "2008-12-31"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/343",
+    "date": "2008-12-31"
+   },
+   {
+    "id": "DU/2007/331",
+    "date": "2008-12-31"
+   },
+   {
+    "id": "DU/2006/1218",
+    "date": "2008-12-31"
+   },
+   {
+    "id": "DU/2006/1200",
+    "date": "2008-12-31"
+   },
+   {
+    "id": "DU/2004/896",
+    "date": "2008-12-31"
+   },
+   {
+    "id": "DU/2004/893",
+    "date": "2008-12-31"
+   },
+   {
+    "id": "DU/2003/2275",
+    "date": "2008-12-31"
+   },
+   {
+    "id": "DU/2002/1360",
+    "date": "2008-12-31"
+   },
+   {
+    "id": "DU/2001/84",
+    "date": "2008-12-31"
+   },
+   {
+    "id": "DU/2001/25",
+    "date": "2008-12-31"
+   },
+   {
+    "id": "DU/2001/1189",
+    "date": "2008-12-31"
+   },
+   {
+    "id": "DU/2001/1050",
+    "date": "2008-12-31"
+   },
+   {
+    "id": "DU/1999/999",
+    "date": "2008-12-31"
+   },
+   {
+    "id": "DU/1982/214",
+    "date": "2008-12-31"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2006/1217"
+   },
+   {
+    "id": "DU/1964/93"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2011/911"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20080976.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20080976.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20080976L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2008-12-31",
+ "ELI": "DU/2008/976"
+}

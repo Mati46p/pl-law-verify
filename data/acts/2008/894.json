@@ -1,0 +1,107 @@
+{
+ "address": "WDU20081430894",
+ "announcementDate": "2008-07-25",
+ "changeDate": "2024-03-15T10:02:38",
+ "displayAddress": "Dz.U. 2008 nr 143 poz. 894",
+ "pos": 894,
+ "promulgation": "2008-08-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 lipca 2008 r. o szczególnych rozwiązaniach dla podatników uzyskujących niektóre przychody poza terytorium Rzeczypospolitej Polskiej",
+ "type": "Ustawa",
+ "volume": 143,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2008-08-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatek dochodowy",
+  "podatek dochodowy od osób fizycznych"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/548.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/548",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/548",
+   "number": "548",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/549.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/549",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/549",
+   "number": "549",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/550.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/550",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/550",
+   "number": "550",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2008/950"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2012/1529",
+    "date": "2013-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/930",
+    "date": "2008-08-06"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2008-08-06"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/926"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20080894.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20080894.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20080894L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20080894Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2008-08-06",
+ "ELI": "DU/2008/894"
+}

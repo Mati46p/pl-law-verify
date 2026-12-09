@@ -1,0 +1,71 @@
+{
+ "address": "WDU20210002430",
+ "announcementDate": "2021-12-17",
+ "changeDate": "2024-03-14T12:31:25",
+ "displayAddress": "Dz.U. 2021 poz. 2430",
+ "pos": 2430,
+ "promulgation": "2021-12-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 grudnia 2021 r. o jednorazowym świadczeniu pieniężnym dla działaczy opozycji antykomunistycznej oraz osób represjonowanych z powodów politycznych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2021-12-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia pieniężne",
+  "kombatanci"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1730",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1730",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1730",
+   "number": "1730",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2021/2446"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/350",
+    "date": "2021-12-29"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20212430.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20212430.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20212430L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/2430"
+}

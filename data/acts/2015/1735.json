@@ -1,0 +1,98 @@
+{
+ "address": "WDU20150001735",
+ "announcementDate": "2015-09-25",
+ "changeDate": "2024-03-14T20:51:28",
+ "displayAddress": "Dz.U. 2015 poz. 1735",
+ "pos": 1735,
+ "promulgation": "2015-10-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 września 2015 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "comments": "Art. 1 wchodzi w życie z dniem 1 stycznia 2016 r.\nArt. 3 wchodzi w życie z dniem 31 października 2015 r.",
+ "directives": [],
+ "entryIntoForce": "2015-11-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia lecznicze",
+  "świadczenia",
+  "rodzinne i opiekuńcze prawo",
+  "urlopy",
+  "kodeks pracy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3840",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3840",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3840",
+   "number": "3840",
+   "term": 7
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3887",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3887",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3887",
+   "number": "3887",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/995",
+    "date": "2015-11-13"
+   },
+   {
+    "id": "DU/2015/1268",
+    "date": "2015-11-13"
+   },
+   {
+    "id": "DU/2015/1217",
+    "date": "2015-11-13"
+   },
+   {
+    "id": "DU/2015/1066",
+    "date": "2015-10-31"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2016-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151735.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151735.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151735L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151735.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-11-13",
+ "ELI": "DU/2015/1735"
+}

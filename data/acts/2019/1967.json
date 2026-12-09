@@ -1,0 +1,73 @@
+{
+ "address": "WDU20190001967",
+ "announcementDate": "2019-08-30",
+ "changeDate": "2024-03-14T19:53:38",
+ "displayAddress": "Dz.U. 2019 poz. 1967",
+ "pos": 1967,
+ "promulgation": "2019-10-15",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 sierpnia 2019 r. o lotach najważniejszych osób w państwie",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "art. 7 i art. 8 wchodzą w życie z dniem 16 kwietnia 2020 r.",
+ "directives": [],
+ "entryIntoForce": "2019-10-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lotnicze prawo",
+  "statki powietrzne"
+ ],
+ "keywordsNames": [
+  "Marszałek Senatu",
+  "Prezes Rady Ministrów",
+  "Marszałek Sejmu",
+  "Prezydent RP"
+ ],
+ "obligated": [
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3763",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3763",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3763",
+   "number": "3763",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2020/663"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191967.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191967.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191967L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/1967"
+}

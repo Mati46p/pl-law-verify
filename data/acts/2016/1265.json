@@ -1,0 +1,121 @@
+{
+ "address": "WDU20160001265",
+ "announcementDate": "2016-07-22",
+ "changeDate": "2024-03-14T21:32:01",
+ "displayAddress": "Dz.U. 2016 poz. 1265",
+ "pos": 1265,
+ "promulgation": "2016-08-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 lipca 2016 r. o zmianie ustawy o minimalnym wynagrodzeniu za pracę oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 1 lit. a oraz art. 7 wchodzą w życie z dniem 17 sierpnia 2016 r.;\n2) art. 4 oraz art. 8-11 wchodzą w życie z dniem 1 września 2016 r.",
+ "directives": [],
+ "entryIntoForce": "2017-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wynagrodzenia minimalne",
+  "wynagrodzenia",
+  "kodeks postępowania w sprawach o wykroczenia",
+  "świadczenia pieniężne",
+  "stawki",
+  "świadczenia pieniężne w razie choroby i macierzyństwa",
+  "zatrudnianie",
+  "zamówienia publiczne"
+ ],
+ "keywordsNames": [
+  "Państwowa Inspekcja Pracy"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=600",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/600",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/600",
+   "number": "600",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2016/934"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2016/1986",
+    "date": "2016-12-09"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/589",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2004/177",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2002/1679",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2001/1148",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1999/636",
+    "date": "2017-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2009/1240"
+   },
+   {
+    "id": "DU/2004/593"
+   },
+   {
+    "id": "DU/2004/1807"
+   },
+   {
+    "id": "DU/1964/93"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20161265.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20161265.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20161265Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2017-01-01",
+ "ELI": "DU/2016/1265"
+}

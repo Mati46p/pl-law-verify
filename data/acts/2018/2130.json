@@ -1,0 +1,71 @@
+{
+ "address": "WDU20180002130",
+ "announcementDate": "2018-10-04",
+ "changeDate": "2024-03-14T21:18:37",
+ "displayAddress": "Dz.U. 2018 poz. 2130",
+ "pos": 2130,
+ "promulgation": "2018-11-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 października 2018 r. zmieniająca ustawę o zmianie ustawy o Państwowym Ratownictwie Medycznym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-11-14",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ratownictwo"
+ ],
+ "keywordsNames": [
+  "Państwowe Ratownictwo Medyczne"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2853",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2853",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2853",
+   "number": "2853",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/1115",
+    "date": "2018-11-14"
+   },
+   {
+    "id": "DU/2006/1410",
+    "date": "2018-11-14"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20182130.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20182130.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20182130L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/2130"
+}

@@ -1,0 +1,137 @@
+{
+ "address": "WDU20081410888",
+ "announcementDate": "2008-07-10",
+ "changeDate": "2024-03-15T10:04:33",
+ "displayAddress": "Dz.U. 2008 nr 141 poz. 888",
+ "pos": 888,
+ "promulgation": "2008-08-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 lipca 2008 r. o zmianie ustawy o swobodzie działalności gospodarczej oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 141,
+ "year": 2008,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 8-13 wchodzą w życie z dniem 31 marca 2009 r., odesłanie do przepisów UE: rozp. (WE) nr 178/2002 Parlamentu Europejskiego i Rady",
+ "directives": [
+  {
+   "address": "32002R0178",
+   "date": "2002-01-28",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (WE) NR 178/2002 z dnia 28 stycznia 2002 r. ustalające ogólne zasady i wymagania prawa żywnościowego, ustanawiające Europejski Urząd ds. Bezpieczeństwa Żywności oraz ustanawiające procedury w sprawie bezpieczeństwa żywnościowego"
+  }
+ ],
+ "entryIntoForce": "2008-09-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ryczałt podatkowy",
+  "działalność gospodarcza",
+  "ubezpieczenia społeczne",
+  "opieka zdrowotna",
+  "kodeks wykroczeń",
+  "podatek od towarów i usług",
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [
+  "Krajowy Rejestr Sądowy"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/241.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/241",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/241",
+   "number": "241",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/535",
+    "date": "2008-09-20"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2008-09-20"
+   },
+   {
+    "id": "DU/2004/1808",
+    "date": "2008-09-20"
+   },
+   {
+    "id": "DU/2004/1807",
+    "date": "2008-09-20"
+   },
+   {
+    "id": "DU/1999/1178",
+    "date": "2008-09-20"
+   },
+   {
+    "id": "DU/1998/930",
+    "date": "2008-09-20"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2008-09-20"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2008-09-20"
+   },
+   {
+    "id": "DU/1997/769",
+    "date": "2008-09-20"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2008-09-20"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2008-09-20"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2008-09-20"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2006/1043"
+   },
+   {
+    "id": "DU/2004/864"
+   },
+   {
+    "id": "DU/2003/1175"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20080888.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20080888.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20080888L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2008-09-20",
+ "ELI": "DU/2008/888"
+}

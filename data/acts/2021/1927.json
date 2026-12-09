@@ -1,0 +1,121 @@
+{
+ "address": "WDU20210001927",
+ "announcementDate": "2021-10-14",
+ "changeDate": "2024-12-06T10:53:42",
+ "displayAddress": "Dz.U. 2021 poz. 1927",
+ "pos": 1927,
+ "promulgation": "2021-10-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 października 2021 r. o zmianie ustawy o dochodach jednostek samorządu terytorialnego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 4-6, 10, 12 i 15-22, art. 2-5, art. 6 pkt 2, art. 21 i art. 23 wchodzą w życie z dniem 1 stycznia 2022 r",
+ "directives": [],
+ "entryIntoForce": "2021-10-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "postępowanie egzekucyjne w administracji",
+  "związek metropolitalny",
+  "izby obrachunkowe",
+  "finanse publiczne",
+  "samorząd terytorialny",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1531",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1531",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1531",
+   "number": "1531",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2021/454",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2007/1693",
+    "date": "2022-01-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/1756",
+    "date": "2024-11-30"
+   },
+   {
+    "id": "DU/2021/2427",
+    "date": "2022-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/2500",
+    "date": "2021-10-26"
+   },
+   {
+    "id": "DU/2017/730",
+    "date": "2021-10-26"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2003/1966",
+    "date": "2021-10-26"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/1992/428",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2022-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211927.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211927.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211927L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20211927Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2021/1927"
+}

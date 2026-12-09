@@ -1,0 +1,94 @@
+{
+ "address": "WDU20180001735",
+ "announcementDate": "2018-07-20",
+ "changeDate": "2024-11-29T11:33:06",
+ "displayAddress": "Dz.U. 2018 poz. 1735",
+ "pos": 1735,
+ "promulgation": "2018-09-07",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 lipca 2018 r. o Polskim Instytucie Ekonomicznym",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-09-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "instytuty naukowo-badawcze",
+  "organizacja instytutów",
+  "organizacja i zakres działania",
+  "ekonomiści"
+ ],
+ "keywordsNames": [
+  "Polski Instytut Ekonomiczny"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2745",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2745",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2745",
+   "number": "2745",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2018/1087"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/834",
+    "date": "2024-07-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/2259",
+    "date": "2018-09-22"
+   },
+   {
+    "id": "DU/2006/1592",
+    "date": "2018-09-22"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1687"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20181735.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20181735.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20181735L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20181735Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2018/1735"
+}

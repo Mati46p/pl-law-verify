@@ -1,0 +1,73 @@
+{
+ "address": "WDU20111290734",
+ "announcementDate": "2011-04-15",
+ "changeDate": "2024-03-14T21:38:00",
+ "displayAddress": "Dz.U. 2011 nr 129 poz. 734",
+ "pos": 734,
+ "promulgation": "2011-06-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 kwietnia 2011 r. zmieniająca ustawę o zmianie ustawy - Kodeks karny, ustawy - Kodeks karny wykonawczy oraz ustawy - Prawo ochrony środowiska",
+ "type": "Ustawa",
+ "volume": 129,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-06-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze",
+  "kodeks karny",
+  "kodeks karny wykonawczy",
+  "ochrona środowiska",
+  "postępowanie egzekucyjne",
+  "pomoc finansowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3832.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3832",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3832",
+   "number": "3832",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/227",
+    "date": "2011-06-30"
+   },
+   {
+    "id": "DU/1997/557",
+    "date": "2011-06-30"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110734.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110734.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "2011-06-30",
+ "ELI": "DU/2011/734"
+}

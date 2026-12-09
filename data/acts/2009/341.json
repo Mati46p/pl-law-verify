@@ -1,0 +1,200 @@
+{
+ "address": "WDU20090420341",
+ "announcementDate": "2009-02-13",
+ "changeDate": "2024-03-15T09:54:30",
+ "displayAddress": "Dz.U. 2009 nr 42 poz. 341",
+ "pos": 341,
+ "promulgation": "2009-03-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 lutego 2009 r. o zmianie ustawy o działalności ubezpieczeniowej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 42,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "31973L0239",
+   "date": "1973-07-24",
+   "title": "PIERWSZA DYREKTYWA RADY z dnia 24 lipca 1973 r. w sprawie koordynacji przepisów ustawowych, wykonawczych i administracyjnych odnoszących się do podejmowania i prowadzenia działalności w dziedzinie ubezpieczeń bezpośrednich innych niż ubezpieczenia na życie"
+  },
+  {
+   "address": "31992L0049",
+   "date": "1992-06-18",
+   "title": "Dyrektywa Rady 92/49/EWG z dnia 18 czerwca 1992 r. w sprawie koordynacji przepisów ustawowych, wykonawczych i administracyjnych odnoszących się do ubezpieczeń bezpośrednich innych niż ubezpieczenia na życie oraz zmieniająca dyrektywy 73/239/EWG i 88/357/EWG (trzecia dyrektywa w sprawie ubezpieczeń innych niż ubezpieczenia na życie)"
+  },
+  {
+   "address": "31998L0078",
+   "date": "1998-10-27",
+   "title": "Dyrektywa 98/78/WE Parlamentu Europejskiego i Rady z dnia 27 października 1998 r. w sprawie dodatkowego nadzoru nad zakładami ubezpieczeń w grupach ubezpieczeniowych"
+  },
+  {
+   "address": "32001R2157",
+   "date": "2001-10-08",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 2157/2001 z dnia 8 października 2001 r. w sprawie statutu spółki europejskiej (SE)"
+  },
+  {
+   "address": "32002L0083",
+   "date": "2002-05-11",
+   "title": "Dyrektywa 2002/83/WE Parlamentu Europejskiego i Rady z dnia 5 listopada 2002 r. dotycząca ubezpieczeń na życie"
+  },
+  {
+   "address": "32005L0068",
+   "date": "2005-11-16",
+   "title": "Dyrektywa 2005/68/WE Parlamentu Europejskiego i Rady z dnia 16 listopada 2005 r. w sprawie reasekuracji oraz zmieniająca dyrektywy Rady 73/239/EWG, 92/49/EWG, a także dyrektywy 98/78/WE i 2002/83/WE Tekst mający znaczenie dla EOG."
+  }
+ ],
+ "entryIntoForce": "2009-06-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "instrumenty finansowe",
+  "rachunkowość",
+  "spółki akcyjne",
+  "bankowe prawo",
+  "spółki",
+  "finansowa gospodarka",
+  "likwidacja",
+  "cywilne prawo",
+  "nadzór",
+  "sprawozdawczość",
+  "towarzystwa ubezpieczeń wzajemnych",
+  "handlowe prawo",
+  "ubezpieczenia społeczne",
+  "działalność ubezpieczeniowa",
+  "upadłościowe prawo",
+  "podatek dochodowy od osób prawnych",
+  "naprawcze postępowanie",
+  "zabezpieczenia"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS INSTYTUCJI FINANSOWYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1273.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1273",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1273",
+   "number": "1273",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2008/1628",
+    "date": "2009-06-18"
+   },
+   {
+    "id": "DU/2006/835",
+    "date": "2009-06-18"
+   },
+   {
+    "id": "DU/2003/2203",
+    "date": "2009-06-18"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1119",
+    "date": "2009-06-18"
+   },
+   {
+    "id": "DU/2005/719",
+    "date": "2009-06-18"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2009-06-18"
+   },
+   {
+    "id": "DU/2004/871",
+    "date": "2009-06-18"
+   },
+   {
+    "id": "DU/2004/1546",
+    "date": "2009-06-18"
+   },
+   {
+    "id": "DU/2003/535",
+    "date": "2009-06-18"
+   },
+   {
+    "id": "DU/2003/1154",
+    "date": "2009-06-18"
+   },
+   {
+    "id": "DU/2003/1153",
+    "date": "2009-06-18"
+   },
+   {
+    "id": "DU/2003/1151",
+    "date": "2009-06-18"
+   },
+   {
+    "id": "DU/2000/1216",
+    "date": "2009-06-18"
+   },
+   {
+    "id": "DU/2000/1037",
+    "date": "2009-06-18"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2009-06-18"
+   },
+   {
+    "id": "DU/1997/769",
+    "date": "2009-06-18"
+   },
+   {
+    "id": "DU/1994/591",
+    "date": "2009-06-18"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2009-06-18"
+   },
+   {
+    "id": "DU/1964/93",
+    "date": "2009-06-18"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/1807"
+   },
+   {
+    "id": "DU/2002/1385"
+   },
+   {
+    "id": "DU/2000/1099"
+   },
+   {
+    "id": "DU/1997/938"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090341.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090341.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "2009-06-18",
+ "ELI": "DU/2009/341"
+}

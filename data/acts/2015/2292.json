@@ -1,0 +1,83 @@
+{
+ "address": "WDU20150002292",
+ "announcementDate": "2015-12-17",
+ "changeDate": "2024-03-14T20:48:30",
+ "displayAddress": "Dz.U. 2015 poz. 2292",
+ "pos": 2292,
+ "promulgation": "2015-12-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 grudnia 2015 r. o Instytucie Zachodnim im. Zygmunta Wojciechowskiego",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2016-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "instytuty naukowo-badawcze",
+  "osobowość prawna"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=49",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/49",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/49",
+   "number": "49",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2022/1180"
+   },
+   {
+    "id": "DU/2017/1165"
+   },
+   {
+    "id": "DU/2016/650"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20152292.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20152292.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20152292L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20152292.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2016-01-01",
+ "ELI": "DU/2015/2292"
+}

@@ -1,0 +1,97 @@
+{
+ "address": "WDU20130000983",
+ "announcementDate": "2013-07-26",
+ "changeDate": "2024-03-14T20:12:08",
+ "displayAddress": "Dz.U. 2013 poz. 983",
+ "pos": 983,
+ "promulgation": "2013-08-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 lipca 2013 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 8 lit. a wchodzi w życie z dniem 1 stycznia 2014 r.",
+ "directives": [],
+ "entryIntoForce": "2013-09-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia lecznicze",
+  "świadczenia",
+  "dzieci",
+  "rolnicy",
+  "działalność gospodarcza",
+  "ubezpieczenia społeczne",
+  "opieka zdrowotna"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=939",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/939",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/939",
+   "number": "939",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/235",
+    "date": "2013-09-01"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2013-09-01"
+   },
+   {
+    "id": "DU/2004/1807",
+    "date": "2013-09-01"
+   },
+   {
+    "id": "DU/2003/2255",
+    "date": "2013-09-01"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2013-09-01"
+   },
+   {
+    "id": "DU/1991/24",
+    "date": "2013-09-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20130983.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20130983.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20130983L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20130983L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2013-09-01",
+ "ELI": "DU/2013/983"
+}

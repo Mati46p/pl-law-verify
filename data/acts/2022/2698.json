@@ -1,0 +1,63 @@
+{
+ "address": "WDU20220002698",
+ "announcementDate": "2022-12-01",
+ "changeDate": "2024-03-14T12:06:10",
+ "displayAddress": "Dz.U. 2022 poz. 2698",
+ "pos": 2698,
+ "promulgation": "2022-12-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 1 grudnia 2022 r. o zaniechaniu ścigania za niektóre czyny związane z organizacją wyborów Prezydenta Rzeczypospolitej Polskiej, zarządzonych na dzień 10 maja 2020 r.",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2022-12-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "poczta",
+  "karne postępowanie",
+  "wybory",
+  "karne prawo"
+ ],
+ "keywordsNames": [
+  "Prezydent RP"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2812",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2812",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2812",
+   "number": "2812",
+   "term": 9
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20222698.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20222698.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20222698L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/2698"
+}

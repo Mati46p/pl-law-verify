@@ -1,0 +1,59 @@
+{
+ "address": "WDU20062021483",
+ "announcementDate": "2006-10-18",
+ "changeDate": "2024-03-15T09:58:49",
+ "displayAddress": "Dz.U. 2006 nr 202 poz. 1483",
+ "pos": 1483,
+ "promulgation": "2006-11-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 października 2006 r. o nadaniu nowych nazw niektórym publicznym uczelniom akademickim",
+ "type": "Ustawa",
+ "volume": 202,
+ "year": 2006,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2006-11-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/966.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/966",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/966",
+   "number": "966",
+   "term": 5
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20061483.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20061483.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20061483L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2006-11-23",
+ "ELI": "DU/2006/1483"
+}

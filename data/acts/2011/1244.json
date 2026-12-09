@@ -1,0 +1,94 @@
+{
+ "address": "WDU20112091244",
+ "announcementDate": "2011-08-19",
+ "changeDate": "2024-03-14T21:39:17",
+ "displayAddress": "Dz.U. 2011 nr 209 poz. 1244",
+ "pos": 1244,
+ "promulgation": "2011-10-03",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 sierpnia 2011 r. o zmianie ustawy o działalności pożytku publicznego i o wolontariacie oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 209,
+ "year": 2011,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 12 lit. a, b i c w zakresie dotyczącym ust. 6a i 6b wchodzą w życie z dniem 1 stycznia 2012 r., art. 1 pkt 12 lit. c w zakresie dotyczącym ust. 6c-6e oraz lit. d, wchodzą w życie z dniem 1 stycznia 2013 r.",
+ "directives": [],
+ "entryIntoForce": "2011-11-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółki",
+  "rehabilitacja zawodowa",
+  "sprawozdawczość",
+  "komisje",
+  "sprawozdanie finansowe",
+  "działalność pożytku publicznego",
+  "sport",
+  "spółki akcyjne",
+  "wolontariat",
+  "niepełnosprawni"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3902.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3902",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3902",
+   "number": "3902",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2011/434",
+    "date": "2013-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/873",
+    "date": "2011-11-03"
+   },
+   {
+    "id": "DU/1997/776",
+    "date": "2011-11-03"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2010/857"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20111244.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20111244.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20111244L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-11-03",
+ "ELI": "DU/2011/1244"
+}

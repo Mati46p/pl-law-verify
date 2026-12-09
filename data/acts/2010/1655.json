@@ -1,0 +1,67 @@
+{
+ "address": "WDU20102491655",
+ "announcementDate": "2010-11-25",
+ "changeDate": "2024-03-14T20:26:47",
+ "displayAddress": "Dz.U. 2010 nr 249 poz. 1655",
+ "pos": 1655,
+ "promulgation": "2010-12-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 listopada 2010 r. o zmianie ustawy - Kodeks pracy",
+ "type": "Ustawa",
+ "volume": 249,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "urlopy",
+  "kodeks pracy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3478.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3478",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3478",
+   "number": "3478",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1974/141",
+    "date": "2011-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20101655.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20101655.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20101655L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-01-01",
+ "ELI": "DU/2010/1655"
+}

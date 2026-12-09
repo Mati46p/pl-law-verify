@@ -1,0 +1,118 @@
+{
+ "address": "WDU20220002581",
+ "announcementDate": "2022-12-01",
+ "changeDate": "2024-03-14T12:12:18",
+ "displayAddress": "Dz.U. 2022 poz. 2581",
+ "pos": 2581,
+ "promulgation": "2022-12-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 1 grudnia 2022 r. o zmianie ustawy o prawach konsumenta oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32019L2161",
+   "date": "2019-11-27",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2019/2161 z dnia 27 listopada 2019 r. zmieniająca dyrektywę Rady 93/13/EWG i dyrektywy Parlamentu Europejskiego i Rady 98/6/WE, 2005/29/WE oraz 2011/83/UE w odniesieniu do lepszego egzekwowania i unowocześnienia unijnych przepisów dotyczących ochrony konsumenta (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32016R0679",
+   "date": "2016-04-27",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32019R1150",
+   "date": "2019-06-20",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2019/1150 z dnia 20 czerwca 2019 r. w sprawie propagowania sprawiedliwości i przejrzystości dla użytkowników biznesowych korzystających z usług pośrednictwa internetowego (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32017R2394",
+   "date": "2017-12-12",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2017/2394 z dnia 12 grudnia 2017 r. w sprawie współpracy między organami krajowymi odpowiedzialnymi za egzekwowanie przepisów prawa w zakresie ochrony konsumentów i uchylające rozporządzenie (WE) nr 2006/2004 (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2023-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "konsumenci",
+  "telekomunikacja",
+  "ochrona",
+  "konkurencja",
+  "kodeks wykroczeń"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS GOSPODARKI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2476",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2476",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2476",
+   "number": "2476",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2015/2121",
+    "date": "2023-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2014/915",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2014/827",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2007/331",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2007/1206",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2004/1800",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2023-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20222581.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20222581.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20222581L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/2581"
+}

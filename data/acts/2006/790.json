@@ -1,0 +1,81 @@
+{
+ "address": "WDU20061170790",
+ "announcementDate": "2006-06-23",
+ "changeDate": "2024-03-15T09:58:23",
+ "displayAddress": "Dz.U. 2006 nr 117 poz. 790",
+ "pos": 790,
+ "promulgation": "2006-06-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 czerwca 2006 r. o zmianie ustawy o diagnostyce laboratoryjnej oraz ustawy o zawodach lekarz i lekarza dentysty",
+ "type": "Ustawa",
+ "volume": 117,
+ "year": 2006,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2006-06-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lekarze",
+  "lekarze dentyści",
+  "kwalifikacje",
+  "diagnostyka laboratoryjna",
+  "badania lekarskie"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZDROWIA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/477.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/477",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/477",
+   "number": "477",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1083",
+    "date": "2006-06-30"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "2006-06-30"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2001/954"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20060790.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20060790.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20060790L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2006-06-30",
+ "ELI": "DU/2006/790"
+}

@@ -1,0 +1,182 @@
+{
+ "address": "WDU20200002369",
+ "announcementDate": "2020-12-10",
+ "changeDate": "2024-03-14T13:08:47",
+ "displayAddress": "Dz.U. 2020 poz. 2369",
+ "pos": 2369,
+ "promulgation": "2020-12-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 grudnia 2020 r. o zmianie ustawy o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 8 w zakresie art. 8b ust. 2, pkt 9, 18, 19, 22-30, 32-35, 40-47, pkt 48 w zakresie art. 59, art. 60 ust. 2 i 3 oraz art. 61, pkt 49, 50, pkt 68 w zakresie art. 79 pkt 2 i 4, pkt 70 w zakresie art. 80 pkt 1 lit. a, d i f, pkt 2 lit. a, b i d, pkt 3 lit. a, pkt 4 lit. a, b i d, pkt 71 w zakresie art. 80a i pkt 72,\n2) art. 5 pkt 3 lit. b i d\n- wchodzą w życie z dniem 2 sierpnia 2021 r.",
+ "directives": [
+  {
+   "address": "32004L0038",
+   "date": "2004-04-29",
+   "title": "DYREKTYWA 2004/38/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 29 kwietnia 2004 r. w sprawie prawa obywateli Unii i członków ich rodzin do swobodnego przemieszczania się i pobytu na terytorium Państw Członkowskich, zmieniająca rozporządzenie (EWG) nr 1612/68 i uchylająca dyrektywy 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG, 90/365/EWG i 93/96/EWG"
+  },
+  {
+   "address": "32011L0036",
+   "date": "2011-04-05",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2011/36/UE z dnia 5 kwietnia 2011 r. w sprawie zapobiegania handlowi ludźmi i zwalczania tego procederu oraz ochrony ofiar, zastępująca decyzję ramową Rady 2002/629/WSiSW"
+  },
+  {
+   "address": "32019R1157",
+   "date": "2019-06-20",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2019/1157 z dnia 20 czerwca 2019 r. w sprawie poprawy zabezpieczeń dowodów osobistych obywateli Unii i dokumentów pobytowych wydawanych obywatelom Unii i członkom ich rodzin korzystającym z prawa do swobodnego przemieszczania się (Tekst mający znaczenie dla EOG.)"
+  },
+  {
+   "address": "32018R1806",
+   "date": "2018-11-14",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2018/1806 z dnia 14 listopada 2018 r. wymieniające państwa trzecie, których obywatele muszą posiadać wizy podczas przekraczania granic zewnętrznych, oraz te, których obywatele są zwolnieni z tego wymogu"
+  }
+ ],
+ "entryIntoForce": "2021-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cudzoziemcy",
+  "pomoc społeczna",
+  "ewidencja ludności",
+  "opłata skarbowa",
+  "zatrudnianie"
+ ],
+ "keywordsNames": [
+  "Wielka Brytania",
+  "Wielka Brytania i Irlandia Północna",
+  "Unia Europejska"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=798",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/798",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/798",
+   "number": "798",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2019/622",
+    "date": "2021-01-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2020/2442",
+    "date": "2021-08-02"
+   },
+   {
+    "id": "DU/2019/1114",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2017/1969",
+    "date": "2021-08-02"
+   },
+   {
+    "id": "DU/2017/1916",
+    "date": "2021-08-02"
+   },
+   {
+    "id": "DU/2014/541",
+    "date": "2021-08-02"
+   },
+   {
+    "id": "DU/2014/540",
+    "date": "2021-08-02"
+   },
+   {
+    "id": "DU/2011/1655",
+    "date": "2021-08-02"
+   },
+   {
+    "id": "DU/2011/1417",
+    "date": "2021-08-02"
+   },
+   {
+    "id": "DU/2011/1369",
+    "date": "2021-08-02"
+   },
+   {
+    "id": "DU/2007/1215",
+    "date": "2021-08-02"
+   },
+   {
+    "id": "DU/2007/1214",
+    "date": "2021-08-02"
+   },
+   {
+    "id": "DU/2006/1106",
+    "date": "2021-08-02"
+   },
+   {
+    "id": "DU/2006/1105",
+    "date": "2021-08-02"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2020/2457"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2013/1650",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2010/1427",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2006/1635",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2006/1043",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2021-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20202369.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20202369.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20202369L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/2369"
+}

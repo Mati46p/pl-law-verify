@@ -1,0 +1,92 @@
+{
+ "address": "WDU20110390202",
+ "announcementDate": "2011-02-03",
+ "changeDate": "2024-03-14T21:38:24",
+ "displayAddress": "Dz.U. 2011 nr 39 poz. 202",
+ "pos": 202,
+ "promulgation": "2011-02-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 3 lutego 2011 r. o zmianie ustawy - Kodeks karny wykonawczy oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 39,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-03-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny wykonawczy",
+  "skazani",
+  "zatrudnianie"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3363.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3363",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3363",
+   "number": "3363",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2005/869",
+    "date": "2011-03-08"
+   },
+   {
+    "id": "DU/2005/1101",
+    "date": "2011-03-08"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/227",
+    "date": "2011-03-08"
+   },
+   {
+    "id": "DU/1997/777",
+    "date": "2011-03-08"
+   },
+   {
+    "id": "DU/1997/557",
+    "date": "2011-03-08"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2011-03-08"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110202.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110202.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110202L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-03-08",
+ "ELI": "DU/2011/202"
+}

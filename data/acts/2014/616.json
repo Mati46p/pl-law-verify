@@ -1,0 +1,225 @@
+{
+ "address": "WDU20140000616",
+ "announcementDate": "2014-04-04",
+ "changeDate": "2024-03-14T20:16:13",
+ "displayAddress": "Dz.U. 2014 poz. 616",
+ "pos": 616,
+ "promulgation": "2014-05-15",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 kwietnia 2014 r. o świadczeniach odszkodowawczych przysługujących w razie wypadku lub choroby pozostających w związku ze służbą",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2014-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia",
+  "choroby zawodowe",
+  "wypadki w związku z pełnieniem służby",
+  "świadczenia odszkodowawcze"
+ ],
+ "keywordsNames": [
+  "Agencja Bezpieczeństwa Wewnętrznego",
+  "Policja",
+  "Państwowa Straż Pożarna",
+  "Agencja Wywiadu",
+  "Centralne Biuro Antykorupcyjne",
+  "Biuro Ochrony Rządu",
+  "Straż Graniczna"
+ ],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI",
+  "PREZ. RADY MINISTRÓW",
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1499",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1499",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1499",
+   "number": "1499",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1972/345",
+    "date": "2014-07-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2013/1702",
+    "date": "2014-07-01"
+   },
+   {
+    "id": "DU/2011/66",
+    "date": "2014-07-01"
+   },
+   {
+    "id": "DU/2003/11",
+    "date": "2014-07-01"
+   },
+   {
+    "id": "DU/1993/589",
+    "date": "2014-07-01"
+   },
+   {
+    "id": "DU/1992/393",
+    "date": "2014-07-01"
+   },
+   {
+    "id": "DU/1992/129",
+    "date": "2014-07-01"
+   },
+   {
+    "id": "DU/1973/83",
+    "date": "2015-01-02"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2019/921"
+   },
+   {
+    "id": "DU/2019/895"
+   },
+   {
+    "id": "DU/2018/1742"
+   },
+   {
+    "id": "DU/2017/2441"
+   },
+   {
+    "id": "DU/2014/872"
+   },
+   {
+    "id": "DU/2014/871"
+   },
+   {
+    "id": "DU/2014/866"
+   },
+   {
+    "id": "DU/2014/863"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/1088",
+    "date": "2023-08-01"
+   },
+   {
+    "id": "DU/2021/2448",
+    "date": "2022-04-01"
+   },
+   {
+    "id": "DU/2021/2447",
+    "date": "2022-01-12"
+   },
+   {
+    "id": "DU/2018/730",
+    "date": "2018-05-20"
+   },
+   {
+    "id": "DU/2018/138",
+    "date": "2018-02-01"
+   },
+   {
+    "id": "DU/2018/106",
+    "date": "2018-01-27"
+   },
+   {
+    "id": "DU/2017/1321",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2014/1199",
+    "date": "2014-10-09"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/523",
+    "date": "2014-07-01"
+   },
+   {
+    "id": "DU/2006/708",
+    "date": "2014-07-01"
+   },
+   {
+    "id": "DU/2002/676",
+    "date": "2014-07-01"
+   },
+   {
+    "id": "DU/2001/298",
+    "date": "2014-07-01"
+   },
+   {
+    "id": "DU/1991/400",
+    "date": "2014-07-01"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2014-07-01"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2014-07-01"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2014-07-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/2015"
+   },
+   {
+    "id": "DU/2022/1032"
+   },
+   {
+    "id": "DU/2018/1448"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20140616.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20140616.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20140616L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20140616Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2014-07-01",
+ "ELI": "DU/2014/616"
+}

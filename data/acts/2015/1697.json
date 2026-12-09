@@ -1,0 +1,81 @@
+{
+ "address": "WDU20150001697",
+ "announcementDate": "2015-09-25",
+ "changeDate": "2024-03-14T20:52:05",
+ "displayAddress": "Dz.U. 2015 poz. 1697",
+ "pos": 1697,
+ "promulgation": "2015-10-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 września 2015 r. o zmianie ustawy o działalności leczniczej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2015-11-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "działalność lecznicza"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3864",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3864",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3864",
+   "number": "3864",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/654",
+    "date": "2015-11-07"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2010/523"
+   },
+   {
+    "id": "DU/1997/593"
+   },
+   {
+    "id": "DU/1997/557"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151697.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151697.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151697L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151697.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-11-07",
+ "ELI": "DU/2015/1697"
+}

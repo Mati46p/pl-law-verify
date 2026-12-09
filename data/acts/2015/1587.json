@@ -1,0 +1,80 @@
+{
+ "address": "WDU20150001587",
+ "announcementDate": "2015-08-05",
+ "changeDate": "2024-03-14T20:53:18",
+ "displayAddress": "Dz.U. 2015 poz. 1587",
+ "pos": 1587,
+ "promulgation": "2015-10-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 sierpnia 2015 r. o zmianie ustawy o państwowej kompensacie przysługującej ofiarom niektórych przestępstw, ustawy - Kodeks postępowania cywilnego oraz ustawy o kosztach sądowych w sprawach cywilnych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2016-01-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "odszkodowania",
+  "kodeks postępowania cywilnego",
+  "koszty sądowe w sprawach cywilnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3078",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3078",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3078",
+   "number": "3078",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1415",
+    "date": "2016-01-13"
+   },
+   {
+    "id": "DU/2005/1398",
+    "date": "2016-01-13"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2016-01-13"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151587.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151587.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151587L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151587.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2016-01-13",
+ "ELI": "DU/2015/1587"
+}

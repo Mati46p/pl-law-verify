@@ -1,0 +1,93 @@
+{
+ "address": "WDU20160000744",
+ "announcementDate": "2016-04-01",
+ "changeDate": "2025-12-16T15:01:54",
+ "displayAddress": "Dz.U. 2016 poz. 744",
+ "pos": 744,
+ "promulgation": "2016-06-01",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 1 kwietnia 2016 r. o zakazie propagowania komunizmu lub innego ustroju totalitarnego przez nazwy jednostek organizacyjnych, jednostek pomocniczych gminy, budowli, obiektów i urządzeń użyteczności publicznej oraz pomniki",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "comments": "zmiana tytułu ustawy \"Ustawa z dnia 1 kwietnia 2016 r. o zakazie propagowania komunizmu lub innego ustroju totalitarnego przez nazwy jednostek organizacyjnych, jednostek pomocniczych gminy, budowli, obiektów i urządzeń użyteczności publicznej oraz pomniki\" - Dz. U. z 2017 r. poz. 1389",
+ "directives": [],
+ "entryIntoForce": "2016-09-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ustrój państwa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [
+  "Ustawa z dnia 1 kwietnia 2016 r. o zakazie propagowania komunizmu lub innego ustroju totalitarnego przez nazwy budowli, obiektów i urządzeń użyteczności publicznej"
+ ],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=302",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/302",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/302",
+   "number": "302",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2017/2495",
+    "date": "2018-01-07"
+   },
+   {
+    "id": "DU/2017/1389",
+    "date": "2017-10-21"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2018/1103"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1998/578"
+   },
+   {
+    "id": "DU/1998/576"
+   },
+   {
+    "id": "DU/1990/95"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20160744.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20160744.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20160744L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20160744Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2016-09-02",
+ "ELI": "DU/2016/744"
+}

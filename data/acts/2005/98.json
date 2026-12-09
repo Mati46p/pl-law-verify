@@ -1,0 +1,99 @@
+{
+ "address": "WDU20050130098",
+ "announcementDate": "2004-12-22",
+ "changeDate": "2024-03-15T10:02:24",
+ "displayAddress": "Dz.U. 2005 nr 13 poz. 98",
+ "pos": 98,
+ "promulgation": "2005-01-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 grudnia 2004 r. o zmianie ustawy - Kodeks postępowania cywilnego oraz ustawy - Prawo o ustroju sądów powszechnych",
+ "type": "Ustawa",
+ "volume": 13,
+ "year": 2005,
+ "authorizedBody": [],
+ "comments": "przepis art. 67 par. 3 ustawy z dnia 17 listopada 1964 r. - Kodeks postępowania cywilnego (Dz. U. Nr 43, poz. 296), w brzmieniu nadanym niniejszą ustawą, wchodzi w życie z dniem 21 stycznia 2005 r., a przepisy art. 353(1), art. 498 par. 1, art. 502 par. 1, art. 503 par. 1, art. 781 par. 3 oraz art. 782 tej ustawy, w brzmieniu nadanym niniejszą ustawą oraz art. 2 i art. 4 wchodzą w życie z dniem 22 lutego 2005 r.",
+ "directives": [],
+ "entryIntoForce": "2005-02-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "odszkodowania",
+  "kasacja",
+  "sądy powszechne",
+  "rejestry sądowe",
+  "kodeks postępowania cywilnego"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2500.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2500",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2500",
+   "number": "2500",
+   "term": 4
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2696.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2696",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2696",
+   "number": "2696",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2008/779",
+    "date": "2008-07-08"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1070",
+    "date": "2005-02-06"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2005-02-06"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2010/82"
+   },
+   {
+    "id": "DU/2009/486"
+   },
+   {
+    "id": "DU/2008/779"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20050098.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20050098.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20050098L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2005-02-06",
+ "ELI": "DU/2005/98"
+}

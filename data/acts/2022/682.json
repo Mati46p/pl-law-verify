@@ -1,0 +1,73 @@
+{
+ "address": "WDU20220000682",
+ "announcementDate": "2022-03-23",
+ "changeDate": "2024-03-14T12:21:30",
+ "displayAddress": "Dz.U. 2022 poz. 682",
+ "pos": 682,
+ "promulgation": "2022-03-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 marca 2022 r. o zmianie ustawy o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa oraz ustawy - Prawo o szkolnictwie wyższym i nauce",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2022-03-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cudzoziemcy",
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [
+  "Ukraina"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2090",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2090",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2090",
+   "number": "2090",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/583",
+    "date": "2022-02-24"
+   },
+   {
+    "id": "DU/2018/1668",
+    "date": "2022-02-24"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20220682.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20220682.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20220682L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2022-02-24",
+ "ELI": "DU/2022/682"
+}

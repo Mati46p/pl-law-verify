@@ -1,0 +1,80 @@
+{
+ "address": "WDU20170002110",
+ "announcementDate": "2017-09-29",
+ "changeDate": "2024-03-14T20:44:03",
+ "displayAddress": "Dz.U. 2017 poz. 2110",
+ "pos": 2110,
+ "promulgation": "2017-11-15",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 września 2017 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 11 lit. a i pkt 16 wchodzą w życie z dniem 16 listopada 2017 r.",
+ "directives": [],
+ "entryIntoForce": "2017-11-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia lecznicze",
+  "działalność lecznicza",
+  "finanse publiczne",
+  "finansowanie",
+  "opieka zdrowotna"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZDROWIA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1791",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1791",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1791",
+   "number": "1791",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/654",
+    "date": "2017-11-30"
+   },
+   {
+    "id": "DU/2005/114",
+    "date": "2017-11-30"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2017-11-30"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20172110.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20172110.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20172110L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/2110"
+}

@@ -1,0 +1,366 @@
+{
+ "address": "WDU20090980817",
+ "announcementDate": "2009-05-07",
+ "changeDate": "2024-03-15T09:55:17",
+ "displayAddress": "Dz.U. 2009 nr 98 poz. 817",
+ "pos": 817,
+ "promulgation": "2009-06-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 maja 2009 r. o uchyleniu niektórych upoważnień do wydawania aktów wykonawczych",
+ "type": "Ustawa",
+ "volume": 98,
+ "year": 2009,
+ "authorizedBody": [
+  "MIN. ZDROWIA",
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH",
+  "MIN. WŁAŚCIWY DS ROLNICTWA"
+ ],
+ "directives": [],
+ "entryIntoForce": "2009-07-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "felczerzy",
+  "kodeks karny wykonawczy",
+  "ochrona osób i mienia",
+  "żywność i żywienie",
+  "nasiennictwo i szkółkarstwo",
+  "transport kolejowy",
+  "cmentarze",
+  "morskie urzędy",
+  "ochrona zdrowia psychicznego",
+  "transport drogowy",
+  "alimenty",
+  "farmaceutyczne środki",
+  "wyznania",
+  "dozór techniczny",
+  "bezpieczeństwo żeglugi i wypadki morskie",
+  "energetyczne prawo",
+  "skazani",
+  "narkomania",
+  "ochrona roślin",
+  "opieka zdrowotna",
+  "kodeks pracy",
+  "prawo o ruchu drogowym",
+  "nieruchomości"
+ ],
+ "keywordsNames": [
+  "Policja",
+  "Rada Ministrów",
+  "Straż Graniczna"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH",
+  "MIN. WŁAŚCIWY DS BUDOWNICTWA, GOSPODARKI PRZESTRZENNEJ I MIESZKANIOWEJ",
+  "MIN. WŁAŚCIWY DS ADMINISTRACJI PUBLICZNEJ",
+  "MIN. SPRAWIEDLIWOŚCI",
+  "RADA MINISTRÓW",
+  "PREZ. RADY MINISTRÓW",
+  "MIN. ZDROWIA",
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO",
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH",
+  "MIN. WŁAŚCIWY DS GOSPODARKI",
+  "MIN. WŁAŚCIWY DS ROLNICTWA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1661.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1661",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1661",
+   "number": "1661",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1963/259",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/2008/949",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2008/948",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2008/895",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/2008/605",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2008/475",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2008/205",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2008/1597",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2008/156",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2008/1398",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2007/396",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2007/1009",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2006/956",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2006/891",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2006/1662",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2005/2185",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2005/1959",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2005/1819",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2005/1763",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2005/1169",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2004/2728",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/2004/2707",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2004/2553",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2004/1391",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2003/2136",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2003/1985",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2002/1860",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2001/1762",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/2000/221",
+    "date": "2010-07-11"
+   },
+   {
+    "id": "DU/1998/858",
+    "date": "2010-07-11"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/905",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/2007/1378",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/2006/1225",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/2005/1485",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/2004/94",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/2003/789",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/2003/1299",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/2002/676",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/2002/2059",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/2001/1381",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/2001/1371",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/2000/1321",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/2000/1188",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/2000/1156",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/1997/777",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/1997/776",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/1997/741",
+    "date": "2009-07-01"
+   },
+   {
+    "id": "DU/1997/740",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/1997/673",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2009-07-01"
+   },
+   {
+    "id": "DU/1997/557",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/1996/492",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/1994/535",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/1991/464",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/1991/408",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/1991/131",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/1989/163",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/1989/155",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/1987/127",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/1974/141",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/1959/62",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/1950/336",
+    "date": "2009-07-10"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090817.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090817.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20090817L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-07-10",
+ "ELI": "DU/2009/817"
+}

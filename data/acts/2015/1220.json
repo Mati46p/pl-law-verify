@@ -1,0 +1,123 @@
+{
+ "address": "WDU20150001220",
+ "announcementDate": "2015-06-25",
+ "changeDate": "2024-03-14T20:47:07",
+ "displayAddress": "Dz.U. 2015 poz. 1220",
+ "pos": 1220,
+ "promulgation": "2015-08-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 czerwca 2015 r. o zmianie ustawy - Kodeks pracy oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2016-02-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "służba cywilna",
+  "powszechny obowiązek obrony",
+  "świadczenia pieniężne w razie choroby i macierzyństwa",
+  "ubezpieczenia społeczne",
+  "pracownicy urzędów państwowych",
+  "kodeks pracy",
+  "pracownicy socjalni",
+  "zatrudnianie",
+  "służba zastępcza",
+  "służba zagraniczna"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3321",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3321",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3321",
+   "number": "3321",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/693",
+    "date": "2015-08-30"
+   },
+   {
+    "id": "DU/2008/1505",
+    "date": "2016-02-22"
+   },
+   {
+    "id": "DU/2008/1458",
+    "date": "2016-02-22"
+   },
+   {
+    "id": "DU/2003/844",
+    "date": "2016-02-22"
+   },
+   {
+    "id": "DU/2003/2217",
+    "date": "2016-02-22"
+   },
+   {
+    "id": "DU/2003/1608",
+    "date": "2016-02-22"
+   },
+   {
+    "id": "DU/2003/1143",
+    "date": "2016-02-22"
+   },
+   {
+    "id": "DU/2001/1403",
+    "date": "2016-02-22"
+   },
+   {
+    "id": "DU/1999/636",
+    "date": "2016-02-22"
+   },
+   {
+    "id": "DU/1982/214",
+    "date": "2016-02-22"
+   },
+   {
+    "id": "DU/1974/141",
+    "date": "2016-02-22"
+   },
+   {
+    "id": "DU/1967/220",
+    "date": "2016-02-22"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151220.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151220.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151220L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151220.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2016-02-22",
+ "ELI": "DU/2015/1220"
+}

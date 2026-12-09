@@ -1,0 +1,94 @@
+{
+ "address": "WDU20170000085",
+ "announcementDate": "2016-12-15",
+ "changeDate": "2024-03-14T20:32:59",
+ "displayAddress": "Dz.U. 2017 poz. 85",
+ "pos": 85,
+ "promulgation": "2017-01-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 grudnia 2016 r. o zmianie ustawy - Kodeks postępowania cywilnego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32014R0655",
+   "date": "2014-05-15",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 655/2014 z dnia 15 maja 2014 r. ustanawiające procedurę europejskiego nakazu zabezpieczenia na rachunku bankowym w celu ułatwienia transgranicznego dochodzenia wierzytelności w sprawach cywilnych i handlowych"
+  }
+ ],
+ "entryIntoForce": "2017-01-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółdzielcze kasy oszczędnościowo-kredytowe",
+  "komornicy",
+  "postępowanie egzekucyjne",
+  "kodeks postępowania cywilnego",
+  "koszty sądowe w sprawach cywilnych",
+  "bankowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1048",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1048",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1048",
+   "number": "1048",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2012/855",
+    "date": "2017-01-18"
+   },
+   {
+    "id": "DU/2005/1398",
+    "date": "2017-01-18"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2017-01-18"
+   },
+   {
+    "id": "DU/1997/882",
+    "date": "2017-01-18"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2017-01-18"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20170085.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20170085.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20170085L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/85"
+}

@@ -1,0 +1,76 @@
+{
+ "address": "WDU20130000153",
+ "announcementDate": "2012-12-14",
+ "changeDate": "2024-03-14T20:11:17",
+ "displayAddress": "Dz.U. 2013 poz. 153",
+ "pos": 153,
+ "promulgation": "2013-01-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 grudnia 2012 r. o zmianie ustawy o referendum lokalnym oraz ustawy o samorządzie gminnym",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2013-02-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "samorząd terytorialny",
+  "referendum"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=493",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/493",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/493",
+   "number": "493",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/985",
+    "date": "2013-02-15"
+   },
+   {
+    "id": "DU/1990/95",
+    "date": "2013-02-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20130153.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20130153.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20130153L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20130153L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2013-02-15",
+ "ELI": "DU/2013/153"
+}

@@ -1,0 +1,55 @@
+{
+ "address": "WDU20260001343",
+ "announcementDate": "2026-09-18",
+ "changeDate": "2026-10-26T10:02:14",
+ "displayAddress": "Dz.U. 2026 poz. 1343",
+ "pos": 1343,
+ "promulgation": "2026-10-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 września 2026 r. o szczególnych rozwiązaniach związanych z organizacją XXVI Światowego Jamboree Skautowego w Rzeczypospolitej Polskiej w 2027 r.",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2026-10-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "harcerstwo",
+  "imprezy masowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2846",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2846",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2846",
+   "number": "2846",
+   "term": 10
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20261343.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20261343.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20261343L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/1343"
+}

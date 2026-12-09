@@ -1,0 +1,71 @@
+{
+ "address": "WDU20240001560",
+ "announcementDate": "2024-10-11",
+ "changeDate": "2024-10-22T11:23:17",
+ "displayAddress": "Dz.U. 2024 poz. 1560",
+ "pos": 1560,
+ "promulgation": "2024-10-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 października 2024 r. o zmianie ustawy o kołach gospodyń wiejskich oraz ustawy o społeczno-zawodowych organizacjach rolników",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2024-10-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "koła gospodyń wiejskich",
+  "rolnicy",
+  "rolnictwo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=655",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/655",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/655",
+   "number": "655",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/2212",
+    "date": "2024-10-22"
+   },
+   {
+    "id": "DU/1982/217",
+    "date": "2024-10-22"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20241560.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20241560.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20241560L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/1560"
+}

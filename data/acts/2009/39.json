@@ -1,0 +1,77 @@
+{
+ "address": "WDU20090080039",
+ "announcementDate": "2008-12-19",
+ "changeDate": "2024-04-25T09:57:50",
+ "displayAddress": "Dz.U. 2009 nr 8 poz. 39",
+ "pos": 39,
+ "promulgation": "2009-01-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 grudnia 2008 r. o zmianie ustawy - Kodeks postępowania karnego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 8,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-02-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "kodeks karny wykonawczy",
+  "kodeks postępowania karnego",
+  "karne skarbowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/894.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/894",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/894",
+   "number": "894",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1999/930",
+    "date": "2009-02-05"
+   },
+   {
+    "id": "DU/1997/557",
+    "date": "2009-02-05"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2009-02-05"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090039.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090039.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20090039L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-02-05",
+ "ELI": "DU/2009/39"
+}

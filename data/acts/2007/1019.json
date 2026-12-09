@@ -1,0 +1,59 @@
+{
+ "address": "WDU20071461019",
+ "announcementDate": "2007-07-06",
+ "changeDate": "2024-03-15T09:50:43",
+ "displayAddress": "Dz.U. 2007 nr 146 poz. 1019",
+ "pos": 1019,
+ "promulgation": "2007-08-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 lipca 2007 r. o nadaniu nowej nazwy Akademii Ekonomicznej w Krakowie",
+ "type": "Ustawa",
+ "volume": 146,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2007-08-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1451.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1451",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1451",
+   "number": "1451",
+   "term": 5
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20071019.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20071019.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20071019L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-08-25",
+ "ELI": "DU/2007/1019"
+}

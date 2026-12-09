@@ -1,0 +1,86 @@
+{
+ "address": "WDU20081390876",
+ "announcementDate": "2008-06-12",
+ "changeDate": "2024-03-15T10:04:25",
+ "displayAddress": "Dz.U. 2008 nr 139 poz. 876",
+ "pos": 876,
+ "promulgation": "2008-08-01",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 czerwca 2008 r. o zmianie ustawy o społeczno-zawodowych organizacjach rolników, ustawy o związkach zawodowych rolników indywidualnych oraz ustawy o izbach rolniczych",
+ "type": "Ustawa",
+ "volume": 139,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2008-08-16",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rolnicy",
+  "izby rolnicze",
+  "związki zawodowe",
+  "dotacje"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/439.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/439",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/439",
+   "number": "439",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/441.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/441",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/441",
+   "number": "441",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2006/1542",
+    "date": "2008-08-16"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1996/3",
+    "date": "2008-08-16"
+   },
+   {
+    "id": "DU/1989/106",
+    "date": "2008-08-16"
+   },
+   {
+    "id": "DU/1982/217",
+    "date": "2008-08-16"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20080876.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20080876.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "2008-08-16",
+ "ELI": "DU/2008/876"
+}

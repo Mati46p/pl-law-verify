@@ -1,0 +1,82 @@
+{
+ "address": "WDU20111130660",
+ "announcementDate": "2011-04-28",
+ "changeDate": "2024-03-14T21:37:33",
+ "displayAddress": "Dz.U. 2011 nr 113 poz. 660",
+ "pos": 660,
+ "promulgation": "2011-06-02",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 kwietnia 2011 r. o zmianie ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta oraz ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+ "type": "Ustawa",
+ "volume": 113,
+ "year": 2011,
+ "authorizedBody": [],
+ "comments": "art. 3 wchodzi w życie z dniem 17 czerwca 2011 r.",
+ "directives": [],
+ "entryIntoForce": "2012-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "pacjenci",
+  "ubezpieczenia"
+ ],
+ "keywordsNames": [
+  "Rzecznik Praw Pacjenta",
+  "Ubezpieczeniowy Fundusz Gwarancyjny"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZDROWIA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3488.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3488",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3488",
+   "number": "3488",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/417",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2003/1152",
+    "date": "2012-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2011/654"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110660.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110660.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110660L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-01-01",
+ "ELI": "DU/2011/660"
+}

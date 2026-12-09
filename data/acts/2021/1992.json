@@ -1,0 +1,97 @@
+{
+ "address": "WDU20210001992",
+ "announcementDate": "2021-10-29",
+ "changeDate": "2024-03-14T12:32:30",
+ "displayAddress": "Dz.U. 2021 poz. 1992",
+ "pos": 1992,
+ "promulgation": "2021-11-03",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 października 2021 r. o budowie zabezpieczenia granicy państwowej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32016R0399",
+   "date": "2016-03-09",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/399 z dnia 9 marca 2016 r. w sprawie unijnego kodeksu zasad regulujących przepływ osób przez granice (kodeks graniczny Schengen)"
+  }
+ ],
+ "entryIntoForce": "2021-11-04",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona",
+  "inwestycje",
+  "granice państwa",
+  "bezpieczeństwo państwa"
+ ],
+ "keywordsNames": [
+  "Straż Graniczna"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1657",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1657",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1657",
+   "number": "1657",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2023/622"
+   },
+   {
+    "id": "MP/2021/1042"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/185",
+    "date": "2023-01-28"
+   },
+   {
+    "id": "DU/2023/1088",
+    "date": "2023-06-27"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/1390"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211992.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211992.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211992L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20211992Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2021/1992"
+}

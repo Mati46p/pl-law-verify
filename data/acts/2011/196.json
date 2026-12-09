@@ -1,0 +1,72 @@
+{
+ "address": "WDU20110380196",
+ "announcementDate": "2011-02-01",
+ "changeDate": "2024-03-14T21:38:09",
+ "displayAddress": "Dz.U. 2011 nr 38 poz. 196",
+ "pos": 196,
+ "promulgation": "2011-02-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 1 lutego 2011 r. o zmianie ustawy o udzielaniu przez Skarb Państwa wsparcia instytucjom finansowym oraz ustawy o rekapitalizacji niektórych instytucji finansowych",
+ "type": "Ustawa",
+ "volume": 38,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-02-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finansowa gospodarka"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3779.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3779",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3779",
+   "number": "3779",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/226",
+    "date": "2011-02-23"
+   },
+   {
+    "id": "DU/2009/308",
+    "date": "2011-02-23"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110196.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110196.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110196L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-02-23",
+ "ELI": "DU/2011/196"
+}

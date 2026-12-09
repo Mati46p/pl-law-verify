@@ -1,0 +1,159 @@
+{
+ "address": "WDU20160001311",
+ "announcementDate": "2016-06-23",
+ "changeDate": "2024-03-14T21:27:51",
+ "displayAddress": "Dz.U. 2016 poz. 1311",
+ "pos": 1311,
+ "promulgation": "2016-08-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 czerwca 2016 r. o zmianie ustawy - Prawo o szkolnictwie wyższym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 10 lit. a i b oraz pkt 21, 32 i 34, art. 2 pkt 1 lit. a i pkt 2, art. 4 pkt 8 wchodzą w życie z dniem 1 stycznia 2017 r.",
+ "directives": [],
+ "entryIntoForce": "2016-10-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "instytuty naukowo-badawcze",
+  "stopnie i tytuły naukowe",
+  "nauka",
+  "szkolnictwo wyższe",
+  "finansowanie",
+  "studenci",
+  "kredyty i pożyczki"
+ ],
+ "keywordsNames": [
+  "Polska Akademia Nauk"
+ ],
+ "obligated": [
+  "MIN. OBRONY NARODOWEJ",
+  "MIN. WŁAŚCIWY DS NAUKI",
+  "MIN. WŁAŚCIWY DS SZKOLNICTWA WYŻSZEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=556",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/556",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/556",
+   "number": "556",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2016/1433",
+    "date": "2016-10-01"
+   },
+   {
+    "id": "DU/2014/1126",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2013/191",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2013/1273",
+    "date": "2016-10-01"
+   },
+   {
+    "id": "DU/2012/877",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2012/744",
+    "date": "2016-10-01"
+   },
+   {
+    "id": "DU/2012/154",
+    "date": "2016-10-01"
+   },
+   {
+    "id": "DU/2011/1521",
+    "date": "2016-10-01"
+   },
+   {
+    "id": "DU/2011/1520",
+    "date": "2016-10-01"
+   },
+   {
+    "id": "DU/2011/1187",
+    "date": "2016-10-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/1767",
+    "date": "2016-10-01"
+   },
+   {
+    "id": "DU/2014/1198",
+    "date": "2016-10-01"
+   },
+   {
+    "id": "DU/2010/619",
+    "date": "2016-10-01"
+   },
+   {
+    "id": "DU/2010/618",
+    "date": "2016-10-01"
+   },
+   {
+    "id": "DU/2010/615",
+    "date": "2016-10-01"
+   },
+   {
+    "id": "DU/2005/1365",
+    "date": "2016-10-01"
+   },
+   {
+    "id": "DU/2003/595",
+    "date": "2016-10-01"
+   },
+   {
+    "id": "DU/1998/685",
+    "date": "2016-10-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2016/64"
+   },
+   {
+    "id": "DU/2014/1146"
+   },
+   {
+    "id": "DU/2002/1679"
+   },
+   {
+    "id": "DU/1991/425"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20161311.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20161311.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "2016-10-01",
+ "ELI": "DU/2016/1311"
+}

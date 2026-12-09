@@ -1,0 +1,93 @@
+{
+ "address": "WDU20210000041",
+ "announcementDate": "2020-12-10",
+ "changeDate": "2024-03-14T12:26:16",
+ "displayAddress": "Dz.U. 2021 poz. 41",
+ "pos": 41,
+ "promulgation": "2021-01-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 grudnia 2020 r. o zmianie ustawy o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi oraz ustawy o postępowaniu egzekucyjnym w administracji",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32013R0952",
+   "date": "2013-10-09",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 952/2013 z dnia 9 października 2013 r. ustanawiające unijny kodeks celny"
+  },
+  {
+   "address": "32013R0952R(01)",
+   "date": "2013-10-09",
+   "title": "Sprostowanie do rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 952/2013 z dnia 9 października 2013 r. ustanawiającego unijny kodeks celny (wersja przekształcona)"
+  },
+  {
+   "address": "32015R2446",
+   "date": "2015-07-28",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2015/2446 z dnia 28 lipca 2015 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 952/2013 w odniesieniu do szczegółowych zasad dotyczących niektórych przepisów unijnego kodeksu celnego"
+  },
+  {
+   "address": "32015R2446R(01)",
+   "date": "2016-04-02",
+   "title": "Sprostowanie do rozporządzenia delegowanego Komisji (UE) 2015/2446 z dnia 28 lipca 2015 r. uzupełniającego rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 952/2013 w odniesieniu do szczegółowych zasad dotyczących niektórych przepisów unijnego kodeksu celnego (Dz.U. L 343 z 29.12.2015)"
+  }
+ ],
+ "entryIntoForce": "2021-04-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przeciwdziałanie alkoholizmowi",
+  "postępowanie egzekucyjne w administracji",
+  "reklama",
+  "alkohol"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=209",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/209",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/209",
+   "number": "209",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1982/230",
+    "date": "2021-04-01"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2021-04-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20210041.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20210041.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20210041L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/41"
+}

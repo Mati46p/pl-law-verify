@@ -1,0 +1,71 @@
+{
+ "address": "WDU20062491825",
+ "announcementDate": "2006-11-16",
+ "changeDate": "2024-03-15T09:58:09",
+ "displayAddress": "Dz.U. 2006 nr 249 poz. 1825",
+ "pos": 1825,
+ "promulgation": "2006-12-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 listopada 2006 r. o zmianie ustawy o podatku rolnym oraz ustawy o podatku leśnym",
+ "type": "Ustawa",
+ "volume": 249,
+ "year": 2006,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2007-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatek rolny",
+  "podatek leśny"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1079.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1079",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1079",
+   "number": "1079",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/1682",
+    "date": "2007-01-01"
+   },
+   {
+    "id": "DU/1984/268",
+    "date": "2007-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20061825.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20061825.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20061825L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-01-01",
+ "ELI": "DU/2006/1825"
+}

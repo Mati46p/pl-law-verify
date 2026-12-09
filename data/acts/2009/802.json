@@ -1,0 +1,157 @@
+{
+ "address": "WDU20090970802",
+ "announcementDate": "2009-05-22",
+ "changeDate": "2024-03-15T09:53:54",
+ "displayAddress": "Dz.U. 2009 nr 97 poz. 802",
+ "pos": 802,
+ "promulgation": "2009-06-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 maja 2009 r. o zmianie ustawy - Prawo o ruchu drogowym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 97,
+ "year": 2009,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1 i 3-7 oraz pkt 10, w zakresie dotyczącym art. 81 ust. 1, pkt 12 i 13 oraz art. 7 wchodzą w życie z dniem 8 lipca 2009 r.",
+ "directives": [],
+ "entryIntoForce": "2009-09-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "odszkodowania",
+  "pojazdy mechaniczne",
+  "prawo o ruchu drogowym",
+  "ruch drogowy",
+  "działalność ubezpieczeniowa",
+  "ubezpieczenia komunikacyjne"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS TRANSPORTU"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1303.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1303",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1303",
+   "number": "1303",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1304.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1304",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1304",
+   "number": "1304",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1376.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1376",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1376",
+   "number": "1376",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1414.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1414",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1414",
+   "number": "1414",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1540.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1540",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1540",
+   "number": "1540",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/436.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/436",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/436",
+   "number": "436",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/916.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/916",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/916",
+   "number": "916",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2009/809",
+    "date": "2009-09-22"
+   },
+   {
+    "id": "DU/2009/316",
+    "date": "2009-09-22"
+   },
+   {
+    "id": "DU/2005/1303",
+    "date": "2009-09-22"
+   },
+   {
+    "id": "DU/2004/2499",
+    "date": "2009-09-22"
+   },
+   {
+    "id": "DU/2003/2250",
+    "date": "2009-09-22"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/1152",
+    "date": "2009-09-22"
+   },
+   {
+    "id": "DU/2003/1151",
+    "date": "2009-09-22"
+   },
+   {
+    "id": "DU/1997/776",
+    "date": "2009-09-22"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2009-09-22"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/535"
+   },
+   {
+    "id": "DU/1992/86"
+   },
+   {
+    "id": "DU/1991/350"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090802.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090802.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "2009-09-22",
+ "ELI": "DU/2009/802"
+}

@@ -1,0 +1,93 @@
+{
+ "address": "WDU20220000558",
+ "announcementDate": "2022-02-24",
+ "changeDate": "2024-03-14T12:08:35",
+ "displayAddress": "Dz.U. 2022 poz. 558",
+ "pos": 558,
+ "promulgation": "2022-03-09",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 lutego 2022 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych oraz ustawy o podatku od wydobycia niektórych kopalin",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "comments": "art. 2 pkt 4 wchodzi w życie z dniem 1 stycznia 2023 r.",
+ "directives": [],
+ "entryIntoForce": "2022-03-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zatrudnianie inwalidów i emerytów",
+  "rehabilitacja zawodowa",
+  "wydobywanie kopalin",
+  "zatrudnianie",
+  "podatek dochodowy od osób fizycznych",
+  "niepełnosprawni"
+ ],
+ "keywordsNames": [
+  "Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1960",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1960",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1960",
+   "number": "1960",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2021/1939",
+    "date": "2023-03-11"
+   },
+   {
+    "id": "DU/2013/29",
+    "date": "2023-03-11"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2012/362",
+    "date": "2022-03-10"
+   },
+   {
+    "id": "DU/1997/776",
+    "date": "2022-03-10"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2022-03-10"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20220558.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20220558.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20220558L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/558"
+}

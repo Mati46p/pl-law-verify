@@ -1,0 +1,136 @@
+{
+ "address": "WDU20140000496",
+ "announcementDate": "2014-03-14",
+ "changeDate": "2024-03-14T20:21:05",
+ "displayAddress": "Dz.U. 2014 poz. 496",
+ "pos": 496,
+ "promulgation": "2014-04-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 marca 2014 r. o zmianie ustawy o kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "comments": "Art. 24a ust. 1 i 2 ustawy, o której mowa w art. 1, który wchodzi w życie z dniem 18 października 2014 r.; art. 24a ust. 3 ustawy, o której mowa w art. 1, który wchodzi w życie z dniem 18 kwietnia 2015 r.",
+ "directives": [],
+ "entryIntoForce": "2014-05-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia pieniężne",
+  "kombatanci",
+  "emerytury i renty",
+  "pomoc finansowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO",
+  "MIN. WŁAŚCIWY DS TRANSPORTU"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1099",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1099",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1099",
+   "number": "1099",
+   "term": 7
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1417",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1417",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1417",
+   "number": "1417",
+   "term": 7
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=677",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/677",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/677",
+   "number": "677",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1997/745",
+    "date": "2014-05-18"
+   },
+   {
+    "id": "DU/1991/263",
+    "date": "2014-05-18"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/741",
+    "date": "2014-05-18"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2014-05-18"
+   },
+   {
+    "id": "DU/1999/804",
+    "date": "2014-05-18"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "2014-05-18"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2014-05-18"
+   },
+   {
+    "id": "DU/1996/395",
+    "date": "2014-05-18"
+   },
+   {
+    "id": "DU/1994/537",
+    "date": "2014-05-18"
+   },
+   {
+    "id": "DU/1991/75",
+    "date": "2014-05-18"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/593"
+   },
+   {
+    "id": "DU/1974/85"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20140496.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20140496.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20140496L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2014-05-18",
+ "ELI": "DU/2014/496"
+}

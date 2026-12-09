@@ -1,0 +1,82 @@
+{
+ "address": "WDU20180002136",
+ "announcementDate": "2018-10-04",
+ "changeDate": "2024-03-14T21:18:39",
+ "displayAddress": "Dz.U. 2018 poz. 2136",
+ "pos": 2136,
+ "promulgation": "2018-11-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 października 2018 r. o zmianie ustawy o produktach pochodzenia zwierzęcego oraz ustawy o bezpieczeństwie żywności i żywienia",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32004R0853",
+   "date": "2004-04-29",
+   "title": "ROZPORZĄDZENIE (WE) NR 853/2004 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 29 kwietnia 2004 r. ustanawiające szczególne przepisy dotyczące higieny w odniesieniu do żywności pochodzenia zwierzęcego"
+  },
+  {
+   "address": "32004R0852",
+   "date": "2004-04-29",
+   "title": "ROZPORZĄDZENIE (WE) NR 852/2004 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 29 kwietnia 2004 r. w sprawie higieny środków spożywczych"
+  }
+ ],
+ "entryIntoForce": "2019-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "produkty rolne",
+  "żywność i żywienie",
+  "bezpieczeństwo produktów"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2858",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2858",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2858",
+   "number": "2858",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/127",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2006/1225",
+    "date": "2019-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20182136.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20182136.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20182136L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/2136"
+}

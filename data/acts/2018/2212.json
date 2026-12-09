@@ -1,0 +1,171 @@
+{
+ "address": "WDU20180002212",
+ "announcementDate": "2018-11-09",
+ "changeDate": "2026-01-30T09:25:26",
+ "displayAddress": "Dz.U. 2018 poz. 2212",
+ "pos": 2212,
+ "promulgation": "2018-11-28",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 listopada 2018 r. o kołach gospodyń wiejskich",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-11-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "koła gospodyń wiejskich",
+  "działalność kulturalna",
+  "organizacje społeczne",
+  "kultura i sztuka",
+  "rejestry",
+  "ewidencja",
+  "statut"
+ ],
+ "keywordsNames": [
+  "Agencja Restrukturyzacji i Modernizacji Rolnictwa"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2856",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2856",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2856",
+   "number": "2856",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2025/1879"
+   },
+   {
+    "id": "DU/2024/1590"
+   },
+   {
+    "id": "DU/2022/2752"
+   },
+   {
+    "id": "DU/2021/1438"
+   },
+   {
+    "id": "DU/2020/992"
+   },
+   {
+    "id": "DU/2019/827"
+   },
+   {
+    "id": "DU/2019/70"
+   },
+   {
+    "id": "DU/2019/1794"
+   },
+   {
+    "id": "DU/2018/2229"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/1761",
+    "date": "2026-01-01"
+   },
+   {
+    "id": "DU/2024/1560",
+    "date": "2024-10-22"
+   },
+   {
+    "id": "DU/2023/412",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2021/1240",
+    "date": "2021-07-22"
+   },
+   {
+    "id": "DU/2020/932",
+    "date": "2020-05-27"
+   },
+   {
+    "id": "DU/2019/693",
+    "date": "2019-04-30"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/646",
+    "date": "2018-11-29"
+   },
+   {
+    "id": "DU/2015/1255",
+    "date": "2018-11-29"
+   },
+   {
+    "id": "DU/2008/634",
+    "date": "2018-11-29"
+   },
+   {
+    "id": "DU/1994/591",
+    "date": "2018-11-29"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2018-11-29"
+   },
+   {
+    "id": "DU/1982/217",
+    "date": "2018-11-29"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2025/310"
+   },
+   {
+    "id": "DU/2023/1179"
+   },
+   {
+    "id": "DU/2021/2256"
+   },
+   {
+    "id": "DU/2021/165"
+   },
+   {
+    "id": "DU/2020/553"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20182212.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20182212.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20182212L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20182212Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2018/2212"
+}

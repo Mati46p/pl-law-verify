@@ -1,0 +1,140 @@
+{
+ "address": "WDU20230000818",
+ "announcementDate": "2023-04-14",
+ "changeDate": "2024-09-04T12:36:53",
+ "displayAddress": "Dz.U. 2023 poz. 818",
+ "pos": 818,
+ "promulgation": "2023-04-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 kwietnia 2023 r. o zmianie ustawy - Kodeks postępowania karnego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "comments": "art. 2 i art. 4 wchodzą w życie z dniem 13 maja 2023 r.",
+ "directives": [
+  {
+   "address": "32011L0093",
+   "date": "2011-12-13",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2011/92/UE z dnia 13 grudnia 2011 r. w sprawie zwalczania niegodziwego traktowania w celach seksualnych i wykorzystywania seksualnego dzieci oraz pornografii dziecięcej, zastępująca decyzję ramową Rady 2004/68/WSiSW"
+  },
+  {
+   "address": "32011L0093R(01)",
+   "date": "2011-12-13",
+   "title": "Sprostowanie do dyrektywy Parlamentu Europejskiego i Rady 2011/92/UE z dnia 13 grudnia 2011 r. w sprawie zwalczania niegodziwego traktowania w celach seksualnych i wykorzystywania seksualnego dzieci oraz pornografii dziecięcej, zastępująca decyzję ramową Rady 2004/68/WSiSW (Dziennik Urzędowy Unii Europejskiej L 335 z dnia 17 grudnia 2011 r.)"
+  },
+  {
+   "address": "32016L0800",
+   "date": "2016-05-11",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2016/800 z dnia 11 maja 2016 r. w sprawie gwarancji procesowych dla dzieci będących podejrzanymi lub oskarżonymi w postępowaniu karnym"
+  },
+  {
+   "address": "32016L1919",
+   "date": "2016-10-26",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2016/1919 z dnia 26 października 2016 r. w sprawie pomocy prawnej z urzędu dla podejrzanych i oskarżonych w postępowaniu karnym oraz dla osób, których dotyczy wniosek w postępowaniu dotyczącym europejskiego nakazu aresztowania"
+  },
+  {
+   "address": "32016L0343",
+   "date": "2016-03-09",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2016/343 z dnia 9 marca 2016 r. w sprawie wzmocnienia niektórych aspektów domniemania niewinności i prawa do obecności na rozprawie w postępowaniu karnym"
+  },
+  {
+   "address": "32018L1673",
+   "date": "2018-10-23",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2018/1673 z dnia 23 października 2018 r. w sprawie zwalczania prania pieniędzy za pomocą środków prawnokarnych"
+  },
+  {
+   "address": "32019L0713",
+   "date": "2019-04-17",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2019/713 z dnia 17 kwietnia 2019 r. w sprawie zwalczania fałszowania i oszustw związanych z bezgotówkowymi środkami płatniczymi, zastępująca decyzję ramową Rady 2001/413/WSiSW"
+  },
+  {
+   "address": "32017L1371",
+   "date": "2017-07-05",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2017/1371 z dnia 5 lipca 2017 r. w sprawie zwalczania za pośrednictwem prawa karnego nadużyć na szkodę interesów finansowych Unii"
+  }
+ ],
+ "entryIntoForce": "2024-02-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "kodeks karny",
+  "kodeks karny wykonawczy",
+  "pomoc dla rodzin",
+  "kodeks postępowania karnego",
+  "karne skarbowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2933",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2933",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2933",
+   "number": "2933",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/1248",
+    "date": "2024-08-17"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/887",
+    "date": "2024-02-15"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2023-05-13"
+   },
+   {
+    "id": "DU/1997/557",
+    "date": "2024-02-15"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2024-02-15"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2023-05-13"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20230818.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20230818.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20230818L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20230818Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2023/818"
+}

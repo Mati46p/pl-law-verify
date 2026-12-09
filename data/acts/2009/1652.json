@@ -1,0 +1,93 @@
+{
+ "address": "WDU20092131652",
+ "announcementDate": "2009-11-19",
+ "changeDate": "2024-03-15T09:54:47",
+ "displayAddress": "Dz.U. 2009 nr 213 poz. 1652",
+ "pos": 1652,
+ "promulgation": "2009-12-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 listopada 2009 r. o zmianie ustawy o wyborze Prezydenta Rzeczypospolitej Polskiej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 213,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-12-24",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wybory"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1740.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1740",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1740",
+   "number": "1740",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2006/1559",
+    "date": "2009-12-24"
+   },
+   {
+    "id": "DU/2002/1126",
+    "date": "2009-12-24"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/984",
+    "date": "2009-12-24"
+   },
+   {
+    "id": "DU/1998/602",
+    "date": "2009-12-24"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2009-12-24"
+   },
+   {
+    "id": "DU/1997/604",
+    "date": "2009-12-24"
+   },
+   {
+    "id": "DU/1990/398",
+    "date": "2009-12-24"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2001/499"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20091652.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20091652.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "2009-12-24",
+ "ELI": "DU/2009/1652"
+}

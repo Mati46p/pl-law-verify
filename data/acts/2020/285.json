@@ -1,0 +1,167 @@
+{
+ "address": "WDU20200000285",
+ "announcementDate": "2020-01-23",
+ "changeDate": "2024-03-14T13:09:10",
+ "displayAddress": "Dz.U. 2020 poz. 285",
+ "pos": 285,
+ "promulgation": "2020-02-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 stycznia 2020 r. o zmianie ustawy o jakości handlowej artykułów rolno-spożywczych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "comments": "art. 18 ust. 2, art. 19 ust. 2 i art. 22 wchodzą w życie z dniem 7 marca 2020 r.; art. 24 ust. 1 wchodzi w życie z dniem 4 maja 2020 r.; art. 1 pkt 12 i art. 29 wchodzą w życie z dniem 1 stycznia 2021 r.",
+ "directives": [
+  {
+   "address": "32003R1829",
+   "date": "2003-09-22",
+   "title": "ROZPORZĄDZENIE (WE) NR 1829/2003 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 22 września 2003 r. w sprawie genetycznie zmodyfikowanej żywności i paszy"
+  },
+  {
+   "address": "32003R1830",
+   "date": "2003-09-22",
+   "title": "ROZPORZĄDZENIE (WE) NR 1830/2003 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 22 września 2003 r. dotyczące możliwości śledzenia i etykietowania organizmów zmodyfikowanych genetycznie oraz możliwości śledzenia żywności i produktów paszowych wyprodukowanych z organizmów zmodyfikowanych genetycznie i zmieniające dyrektywę 2001/18/WE"
+  },
+  {
+   "address": "32017R0625",
+   "date": "2017-03-15",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2017/625 z dnia 15 marca 2017 r. w sprawie kontroli urzędowych i innych czynności urzędowych przeprowadzanych w celu zapewnienia stosowania prawa żywnościowego i paszowego oraz zasad dotyczących zdrowia i dobrostanu zwierząt, zdrowia roślin i środków ochrony roślin, zmieniające rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 999/2001, (WE) nr 396/2005, (WE) nr 1069/2009, (WE) nr 1107/2009, (UE) nr 1151/2012, (UE) nr 652/2014, (UE) 2016/429 i (UE) 2016/2031, rozporządzenia Rady (WE) nr 1/2005 i (WE) nr 1099/2009 oraz dyrektywy Rady 98/58/WE, 1999/74/WE, 2007/43/WE, 2008/119/WE i 2008/120/WE, oraz uchylające rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 854/2004 i (WE) nr 882/2004, dyrektywy Rady 89/608/EWG, 89/662/EWG, 90/425/EWG, 91/496/EWG, 96/23/WE, 96/93/WE i 97/78/WE oraz decyzję Rady 92/438/EWG (rozporządzenie w sprawie kontroli urzędowych)Tekst mający znaczenie dla EOG."
+  }
+ ],
+ "entryIntoForce": "2020-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "jakość wyrobów",
+  "artykuły spożywcze",
+  "żywność i żywienie",
+  "owoce i warzywa",
+  "miary i narzędzia pomiarowe"
+ ],
+ "keywordsNames": [
+  "Inspekcja Weterynaryjna",
+  "Inspekcja Handlowa",
+  "Inspekcja Jakości Handlowej Artykułów Rolno-Spożywczych"
+ ],
+ "obligated": [
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=65",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/65",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/65",
+   "number": "65",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2006/575",
+    "date": "2021-07-02"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2020/1462"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2019/1401",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2015/222",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2011/168",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2009/975",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2008/1505",
+    "date": "2021-07-01"
+   },
+   {
+    "id": "DU/2006/127",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2006/1225",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2006/1045",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2005/68",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2004/625",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2004/287",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2003/2221",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2001/636",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2001/44",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2001/25",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/1999/999",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2020-07-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20200285.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20200285.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20200285L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/285"
+}

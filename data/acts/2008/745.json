@@ -1,0 +1,73 @@
+{
+ "address": "WDU20081180745",
+ "announcementDate": "2008-05-09",
+ "changeDate": "2024-03-15T10:04:25",
+ "displayAddress": "Dz.U. 2008 nr 118 poz. 745",
+ "pos": 745,
+ "promulgation": "2008-07-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 maja 2008 r. o zwrocie nadpłaty w podatku akcyzowym zapłaconym z tytułu nabycia wewnątrzwspólnotowego albo importu samochodu osobowego",
+ "type": "Ustawa",
+ "volume": 118,
+ "year": 2008,
+ "authorizedBody": [],
+ "comments": "Odesłanie do przepisów UE (Dz. Urz UE C 56 z 10.03.2007, str. 6)",
+ "directives": [],
+ "entryIntoForce": "2008-07-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "import",
+  "samochody",
+  "podatek akcyzowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/372.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/372",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/372",
+   "number": "372",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/257",
+    "date": "2008-07-19"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2008-07-19"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20080745.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20080745.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20080745L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2008-07-19",
+ "ELI": "DU/2008/745"
+}

@@ -1,0 +1,67 @@
+{
+ "address": "WDU20111050613",
+ "announcementDate": "2011-04-01",
+ "changeDate": "2024-03-14T21:38:49",
+ "displayAddress": "Dz.U. 2011 nr 105 poz. 613",
+ "pos": 613,
+ "promulgation": "2011-05-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 1 kwietnia 2011 r. o zmianie ustawy o ustanowieniu programu wieloletniego \"Program budowy Zbiornika Wodnego Świnna Poręba w latach 2006-2010\"",
+ "type": "Ustawa",
+ "volume": 105,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-05-24",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "programy wieloletnie",
+  "wodne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3814.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3814",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3814",
+   "number": "3814",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/784",
+    "date": "2011-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110613.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110613.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110613L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-01-01",
+ "ELI": "DU/2011/613"
+}

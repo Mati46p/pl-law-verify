@@ -6,3 +6,4 @@ samples/*.usterki.json
 results/meta.json
 results/lake.log
 dist/
+texts.log

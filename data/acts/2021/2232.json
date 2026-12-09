@@ -1,0 +1,121 @@
+{
+ "address": "WDU20210002232",
+ "announcementDate": "2021-11-17",
+ "changeDate": "2024-03-14T12:32:19",
+ "displayAddress": "Dz.U. 2021 poz. 2232",
+ "pos": 2232,
+ "promulgation": "2021-12-03",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 listopada 2021 r. o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "comments": "art. 7 pkt 1 i 5 wchodzą w życie z dniem 1 stycznia 2022 r.\nart. 3 pkt 1 lit. a i c-e wchodzą w życie z dniem 1 sierpnia 2022 r.\nart. 3 pkt 6 wchodzi w życie z dniem 31 grudnia 2022 r.\nart. 1 pkt 2 i art. 3 pkt 5 wchodzą w życie z dniem 1 stycznia 2023 r.",
+ "directives": [],
+ "entryIntoForce": "2021-12-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo",
+  "lekarze",
+  "nauka",
+  "lekarze dentyści",
+  "szkolnictwo wyższe",
+  "studia w szkołach wyższych",
+  "opieka zdrowotna",
+  "podatek dochodowy od osób fizycznych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1569",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1569",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1569",
+   "number": "1569",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2020/1156",
+    "date": "2022-12-19"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/526",
+    "date": "2022-03-05"
+   },
+   {
+    "id": "DU/2022/2306",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2021/2459",
+    "date": "2022-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/1291",
+    "date": "2021-12-18"
+   },
+   {
+    "id": "DU/2018/1669",
+    "date": "2021-12-18"
+   },
+   {
+    "id": "DU/2018/1668",
+    "date": "2021-12-18"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2021-12-18"
+   },
+   {
+    "id": "DU/1997/484",
+    "date": "2021-12-18"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "2021-12-18"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2021-12-18"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20212232.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20212232.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20212232L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20212232Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2021/2232"
+}

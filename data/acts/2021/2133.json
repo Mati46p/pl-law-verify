@@ -1,0 +1,137 @@
+{
+ "address": "WDU20210002133",
+ "announcementDate": "2021-10-01",
+ "changeDate": "2026-11-03T08:41:12",
+ "displayAddress": "Dz.U. 2021 poz. 2133",
+ "pos": 2133,
+ "promulgation": "2021-11-25",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 1 października 2021 r. o rodzinnym kredycie mieszkaniowym i bezpiecznym kredycie 2%",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "comments": "art. 11 i art. 13-15 wchodzą w życie z dniem 10 grudnia 2021 r.",
+ "directives": [],
+ "entryIntoForce": "2022-05-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kredyt mieszkaniowy",
+  "poręczenia państwowe",
+  "podatek dochodowy od osób fizycznych",
+  "kredyty i pożyczki"
+ ],
+ "keywordsNames": [
+  "Rządowy Fundusz Mieszkaniowy",
+  "Skarb Państwa",
+  "Bank Gospodarstwa Krajowego"
+ ],
+ "obligated": [],
+ "previousTitle": [
+  "Ustawa z dnia 1 października 2021 r. o gwarantowanym kredycie mieszkaniowym",
+  "Ustawa z dnia 1 października 2021 r. o rodzinnym kredycie mieszkaniowym"
+ ],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1541",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1541",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1541",
+   "number": "1541",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/635",
+    "date": "2026-05-27"
+   },
+   {
+    "id": "DU/2025/1077",
+    "date": "2022-08-22"
+   },
+   {
+    "id": "DU/2024/1089",
+    "date": "2024-07-23"
+   },
+   {
+    "id": "DU/2023/28",
+    "date": "2023-03-01"
+   },
+   {
+    "id": "DU/2023/1114",
+    "date": "2023-07-01"
+   },
+   {
+    "id": "DU/2022/1561",
+    "date": "2022-07-27"
+   },
+   {
+    "id": "DU/2021/2427",
+    "date": "2022-05-26"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/374",
+    "date": "2021-12-10"
+   },
+   {
+    "id": "DU/1997/484",
+    "date": "2021-12-10"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2022-05-27"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2026/1396"
+   },
+   {
+    "id": "DU/2024/531"
+   },
+   {
+    "id": "DU/2024/1724"
+   },
+   {
+    "id": "DU/2023/859"
+   },
+   {
+    "id": "DU/2022/2008"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20212133.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20212133.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20212133L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20212133Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2021/2133"
+}

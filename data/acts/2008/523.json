@@ -1,0 +1,72 @@
+{
+ "address": "WDU20080860523",
+ "announcementDate": "2008-03-28",
+ "changeDate": "2024-03-15T10:02:39",
+ "displayAddress": "Dz.U. 2008 nr 86 poz. 523",
+ "pos": 523,
+ "promulgation": "2008-05-20",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 marca 2008 r. zmieniająca ustawę o zmianie ustawy - Kodeks pracy oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 86,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2008-06-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks pracy",
+  "układy zbiorowe pracy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/197.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/197",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/197",
+   "number": "197",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/1127",
+    "date": "2008-06-20"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20080523.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20080523.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20080523L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2008-06-20",
+ "ELI": "DU/2008/523"
+}

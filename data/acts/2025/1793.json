@@ -1,0 +1,66 @@
+{
+ "address": "WDU20250001793",
+ "announcementDate": "2025-11-21",
+ "changeDate": "2026-01-02T12:50:46",
+ "displayAddress": "Dz.U. 2025 poz. 1793",
+ "pos": 1793,
+ "promulgation": "2025-12-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 listopada 2025 r. o zmianie ustawy - Prawo o notariacie oraz ustawy o księgach wieczystych i hipotece",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2026-03-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "księgi wieczyste i hipoteka",
+  "notariat"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1444",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/1444",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/1444",
+   "number": "1444",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/91",
+    "date": "2026-03-17"
+   },
+   {
+    "id": "DU/1982/147",
+    "date": "2026-03-17"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20251793.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20251793.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20251793L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/1793"
+}

@@ -1,0 +1,91 @@
+{
+ "address": "WDU20200002361",
+ "announcementDate": "2020-12-17",
+ "changeDate": "2024-03-14T13:08:43",
+ "displayAddress": "Dz.U. 2020 poz. 2361",
+ "pos": 2361,
+ "promulgation": "2020-12-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 grudnia 2020 r. o zmianie ustawy o utrzymaniu czystości i porządku w gminach oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2020-12-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "odpady",
+  "czystość i porządek"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS KLIMATU"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=723",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/723",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/723",
+   "number": "723",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2016/2167",
+    "date": "2020-12-31"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/374",
+    "date": "2020-12-31"
+   },
+   {
+    "id": "DU/2019/1579",
+    "date": "2020-12-31"
+   },
+   {
+    "id": "DU/2019/1403",
+    "date": "2020-12-31"
+   },
+   {
+    "id": "DU/2013/21",
+    "date": "2020-12-31"
+   },
+   {
+    "id": "DU/1996/622",
+    "date": "2020-12-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20202361.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20202361.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20202361L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/2361"
+}

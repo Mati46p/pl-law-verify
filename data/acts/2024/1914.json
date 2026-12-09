@@ -1,0 +1,79 @@
+{
+ "address": "WDU20240001914",
+ "announcementDate": "2024-12-06",
+ "changeDate": "2025-01-07T15:53:12",
+ "displayAddress": "Dz.U. 2024 poz. 1914",
+ "pos": 1914,
+ "promulgation": "2024-12-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 grudnia 2024 r. o zmianie ustawy o odpadach oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 5, art. 3 i art. 4 wchodzą w życie z dniem 24 grudnnia 2024 r.",
+ "directives": [],
+ "entryIntoForce": "2025-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "odpady",
+  "ochrona środowiska"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=812",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/812",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/812",
+   "number": "812",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2021/2151",
+    "date": "2024-12-24"
+   },
+   {
+    "id": "DU/2019/1403",
+    "date": "2024-12-24"
+   },
+   {
+    "id": "DU/2013/21",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2025-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20241914.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20241914.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20241914L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/1914"
+}

@@ -1,0 +1,114 @@
+{
+ "address": "WDU20230001703",
+ "announcementDate": "2023-07-28",
+ "changeDate": "2026-10-08T13:26:39",
+ "displayAddress": "Dz.U. 2023 poz. 1703",
+ "pos": 1703,
+ "promulgation": "2023-08-25",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 lipca 2023 r. o zwalczaniu nadużyć w komunikacji elektronicznej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "comments": "1) art. 2 pkt 1, 6 i 13, art. 20-22 oraz art. 39 wchodzą w życie z dniem 26 sierpnia 2023 r.;\n2) art. 23 wchodzi w życie z dniem 1 listopada 2023 r.;\n3) art. 17, art. 18 oraz art. 27 ust. 3 pkt 1 i 5 wchodzą w życie 26 marca 2024 r.;\n4) art. 27 ust. 3 pkt 4 wchodzi w życie 26 września 2024 r.",
+ "directives": [
+  {
+   "address": "32018L1972",
+   "date": "2018-12-11",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2018/1972 z dnia 11 grudnia 2018 r. ustanawiająca Europejski kodeks łączności elektronicznej (wersja przekształcona)Tekst mający znaczenie dla EOG."
+  },
+  {
+   "address": "32015L1535",
+   "date": "2015-09-09",
+   "title": "Dyrektywa (UE) 2015/1535 Parlamentu Europejskiego i Rady z dnia 9 września 2015 r. ustanawiająca procedurę udzielania informacji w dziedzinie przepisów technicznych oraz zasad dotyczących usług społeczeństwa informacyjnego (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2023-09-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cyfryzacja",
+  "elektroniczne nośniki informacji",
+  "telekomunikacja",
+  "komunikacja",
+  "internet"
+ ],
+ "keywordsNames": [
+  "Urząd Komunikacji Elektronicznej"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=3069",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/3069",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/3069",
+   "number": "3069",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/252",
+    "date": "2026-04-03"
+   },
+   {
+    "id": "DU/2026/1206",
+    "date": "2027-01-11"
+   },
+   {
+    "id": "DU/2024/1222",
+    "date": "2024-11-10"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/1560",
+    "date": "2023-09-25"
+   },
+   {
+    "id": "DU/2005/565",
+    "date": "2023-09-25"
+   },
+   {
+    "id": "DU/2004/1800",
+    "date": "2023-09-25"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1803"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20231703.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20231703.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20231703L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20231703Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2023/1703"
+}

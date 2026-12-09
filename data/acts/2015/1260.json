@@ -1,0 +1,168 @@
+{
+ "address": "WDU20150001260",
+ "announcementDate": "2015-06-12",
+ "changeDate": "2024-03-14T20:46:18",
+ "displayAddress": "Dz.U. 2015 poz. 1260",
+ "pos": 1260,
+ "promulgation": "2015-08-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 czerwca 2015 r. o zmianie ustawy o nadzorze nad rynkiem kapitałowym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32012R0648",
+   "date": "2012-07-04",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 648/2012 z dnia 4 lipca 2012 r. w sprawie instrumentów pochodnych będących przedmiotem obrotu poza rynkiem regulowanym, kontrahentów centralnych i repozytoriów transakcji (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32013R0575",
+   "date": "2013-06-26",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) nr 575/2013 z dnia 26 czerwca 2013 r. w sprawie wymogów ostrożnościowych dla instytucji kredytowych i firm inwestycyjnych, zmieniające rozporządzenie (UE) nr 648/2012 (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2016-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "nadzór",
+  "instrumenty finansowe",
+  "fundusz inwestycyjny",
+  "ubezpieczenia",
+  "giełdy",
+  "emerytury i renty",
+  "bankowe prawo"
+ ],
+ "keywordsNames": [
+  "Rzecznik Ubezpieczonych"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS INSTYTUCJI FINANSOWYCH",
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3230",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3230",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3230",
+   "number": "3230",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2014/123",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2014/1167",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2013/794",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2012/978",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2012/897",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2010/364",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2008/1629",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2007/1855",
+    "date": "2016-01-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2015/1844",
+    "date": "2015-11-11"
+   },
+   {
+    "id": "DU/2015/1513",
+    "date": "2015-11-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1119",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2005/1539",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2005/1537",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2004/1546",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2003/1153",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2000/1099",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2016-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151260.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151260.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151260L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151260Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20151260.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2016-01-01",
+ "ELI": "DU/2015/1260"
+}

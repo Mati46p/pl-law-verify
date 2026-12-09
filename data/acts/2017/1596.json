@@ -1,0 +1,87 @@
+{
+ "address": "WDU20170001596",
+ "announcementDate": "2017-07-20",
+ "changeDate": "2024-03-14T20:43:20",
+ "displayAddress": "Dz.U. 2017 poz. 1596",
+ "pos": 1596,
+ "promulgation": "2017-08-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 lipca 2017 r. o zmianie ustawy o spółdzielniach mieszkaniowych, ustawy - Kodeks postępowania cywilnego oraz ustawy - Prawo spółdzielcze",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2017-09-09",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółdzielczość",
+  "spółdzielczość mieszkaniowa",
+  "kodeks postępowania cywilnego",
+  "spółdzielcze prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1624",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1624",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1624",
+   "number": "1624",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2020/1055",
+    "date": "2021-06-18"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/27",
+    "date": "2017-09-09"
+   },
+   {
+    "id": "DU/1982/210",
+    "date": "2017-09-09"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2017-09-09"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2020/1055"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20171596.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20171596.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20171596L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/1596"
+}

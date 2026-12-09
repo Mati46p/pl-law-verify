@@ -1,0 +1,162 @@
+{
+ "address": "WDU20230000803",
+ "announcementDate": "2023-01-26",
+ "changeDate": "2024-03-14T12:53:37",
+ "displayAddress": "Dz.U. 2023 poz. 803",
+ "pos": 803,
+ "promulgation": "2023-04-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 stycznia 2023 r. o zmianie ustaw w celu likwidowania zbędnych barier administracyjnych i prawnych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "comments": "1) art. 10 i art. 20 wchodzą w życie z dniem 28 lipca 2023 r.; \n2) art. 5, art. 14 i art. 19 wchodzą w życie z dniem 1 lipca 2023 r.",
+ "directives": [],
+ "entryIntoForce": "2023-05-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przeciwdziałanie alkoholizmowi",
+  "finanse publiczne",
+  "geodezja i kartografia",
+  "lasy",
+  "kodeks wykroczeń",
+  "kodeks postępowania cywilnego",
+  "broń, amunicja i materiały wybuchowe",
+  "przedsiębiorstwa",
+  "sądy administracyjne",
+  "wydawnictwa i publikacje",
+  "izby obrachunkowe",
+  "inwestycje",
+  "budownictwo mieszkaniowe",
+  "kodeks postępowania administracyjnego",
+  "podatek od spadków i darowizn"
+ ],
+ "keywordsNames": [
+  "Rzecznik Małych i Średnich Przedsiębiorców"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2628",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2628",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2628",
+   "number": "2628",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2017/1756",
+    "date": "2023-07-28"
+   },
+   {
+    "id": "DU/2015/634",
+    "date": "2023-07-28"
+   },
+   {
+    "id": "DU/2003/102",
+    "date": "2023-07-28"
+   },
+   {
+    "id": "DU/2000/241",
+    "date": "2023-07-28"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/568",
+    "date": "2023-05-12"
+   },
+   {
+    "id": "DU/2018/648",
+    "date": "2023-05-12"
+   },
+   {
+    "id": "DU/2018/646",
+    "date": "2023-07-01"
+   },
+   {
+    "id": "DU/2018/1496",
+    "date": "2023-05-12"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2023-05-12"
+   },
+   {
+    "id": "DU/2002/1270",
+    "date": "2023-05-12"
+   },
+   {
+    "id": "DU/1999/549",
+    "date": "2023-07-28"
+   },
+   {
+    "id": "DU/1996/42",
+    "date": "2023-05-12"
+   },
+   {
+    "id": "DU/1992/428",
+    "date": "2023-05-12"
+   },
+   {
+    "id": "DU/1991/444",
+    "date": "2023-05-12"
+   },
+   {
+    "id": "DU/1989/163",
+    "date": "2023-05-12"
+   },
+   {
+    "id": "DU/1983/207",
+    "date": "2023-07-01"
+   },
+   {
+    "id": "DU/1982/230",
+    "date": "2023-05-12"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2023-05-12"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2023-05-12"
+   },
+   {
+    "id": "DU/1960/168",
+    "date": "2023-05-12"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20230803.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20230803.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20230803L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2023/803"
+}

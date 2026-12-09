@@ -1,0 +1,193 @@
+{
+ "address": "WDU20180002354",
+ "announcementDate": "2018-11-09",
+ "changeDate": "2024-04-25T10:04:09",
+ "displayAddress": "Dz.U. 2018 poz. 2354",
+ "pos": 2354,
+ "promulgation": "2018-12-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 listopada 2018 r. o zmianie ustawy o Krajowej Administracji Skarbowej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "comments": "1) art. 19 pkt 1,3 i 4, art. 20 oraz art. 21 wchodzą w życie z dniem 19 grudnia 2018 r.\n2) art. 1 pkt 7 w zakresie art. 14 ust. 1 pkt 10-10b, pkt 9 i pkt 38, art. 23 oraz art. 34 ust. 2 wchodzą w życie z dniem 1 stycznia 2019 r. \n3) art. 1 pkt 55 i art. 26 wchodzą w życie z dniem 1 stycznia 2020 r.",
+ "directives": [],
+ "entryIntoForce": "2019-01-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "administracja skarbowa",
+  "kodeks karny skarbowy",
+  "podatki",
+  "karne skarbowe prawo"
+ ],
+ "keywordsNames": [
+  "Krajowa Administracja Skarbowa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2905",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2905",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2905",
+   "number": "2905",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2018/880",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/2018/748",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/2018/637",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/2018/451",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/2018/1336",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/2017/926",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/2017/863",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/2017/641",
+    "date": "2020-03-02"
+   },
+   {
+    "id": "DU/2017/1435",
+    "date": "2021-01-03"
+   },
+   {
+    "id": "DU/2014/1666",
+    "date": "2019-01-02"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/1039",
+    "date": "2018-12-19"
+   },
+   {
+    "id": "DU/2017/2409",
+    "date": "2018-12-19"
+   },
+   {
+    "id": "DU/2016/195",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/2016/1948",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/2016/1947",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/2009/1540",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/2009/11",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/2007/1378",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/2007/1170",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/2004/535",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/2004/1800",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/2003/2255",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/2001/44",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/1997/776",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/1995/702",
+    "date": "2019-01-02"
+   },
+   {
+    "id": "DU/1982/147",
+    "date": "2019-01-02"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20182354.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20182354.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20182354L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/2354"
+}

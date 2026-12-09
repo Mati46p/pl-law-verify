@@ -1,0 +1,161 @@
+{
+ "address": "WDU20230001030",
+ "announcementDate": "2023-04-14",
+ "changeDate": "2024-04-22T10:29:54",
+ "displayAddress": "Dz.U. 2023 poz. 1030",
+ "pos": 1030,
+ "promulgation": "2023-05-30",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 kwietnia 2023 r. o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeństwo wewnętrzne Rzeczypospolitej Polskiej w latach 2007-2022",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32016R0679",
+   "date": "2016-04-27",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2023-05-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sądy powszechne",
+  "informacje niejawne",
+  "finanse publiczne",
+  "komisje",
+  "funkcjonariusz publiczny",
+  "kierownicze stanowiska państwowe",
+  "broń, amunicja i materiały wybuchowe",
+  "bezpieczeństwo państwa"
+ ],
+ "keywordsNames": [
+  "Państwowa Komisja do spraw badania wpływów rosyjskich na bezpieczeństwo wewnętrzne Rzeczypospolitej Polskiej w latach 2007-2022",
+  "Rosja"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2838",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2838",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2838",
+   "number": "2838",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2023/977"
+   },
+   {
+    "id": "MP/2023/976"
+   },
+   {
+    "id": "MP/2023/975"
+   },
+   {
+    "id": "MP/2023/974"
+   },
+   {
+    "id": "MP/2023/973"
+   },
+   {
+    "id": "MP/2023/972"
+   },
+   {
+    "id": "MP/2023/971"
+   },
+   {
+    "id": "MP/2023/970"
+   },
+   {
+    "id": "MP/2023/969"
+   },
+   {
+    "id": "MP/2023/1331"
+   },
+   {
+    "id": "MP/2023/1330"
+   },
+   {
+    "id": "MP/2023/1329"
+   },
+   {
+    "id": "MP/2023/1328"
+   },
+   {
+    "id": "MP/2023/1327"
+   },
+   {
+    "id": "MP/2023/1326"
+   },
+   {
+    "id": "MP/2023/1325"
+   },
+   {
+    "id": "MP/2023/1324"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/1532",
+    "date": "2023-08-08"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/1228",
+    "date": "2023-05-31"
+   },
+   {
+    "id": "DU/2005/114",
+    "date": "2023-05-31"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2023-05-31"
+   },
+   {
+    "id": "DU/1999/549",
+    "date": "2023-05-31"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/548"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20231030.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20231030.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20231030L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20231030Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2023/1030"
+}

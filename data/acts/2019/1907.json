@@ -1,0 +1,80 @@
+{
+ "address": "WDU20190001907",
+ "announcementDate": "2019-09-11",
+ "changeDate": "2024-03-14T19:58:48",
+ "displayAddress": "Dz.U. 2019 poz. 1907",
+ "pos": 1907,
+ "promulgation": "2019-10-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 września 2019 r. o zmianie ustawy o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na rok 2019, ustawy o zakładowym funduszu świadczeń socjalnych oraz ustawy o Karcie Dużej Rodziny",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "art. 4 wchodzi w życie z dniem 9 października 2019 r.  z mocą od dnia 30 września 2019 r.",
+ "directives": [],
+ "entryIntoForce": "2019-10-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze",
+  "zakładowy fundusz świadczeń socjalnych",
+  "budżet",
+  "pomoc dla rodzin",
+  "budżetowe prawo"
+ ],
+ "keywordsNames": [
+  "Karta Dużej Rodziny"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3771",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3771",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3771",
+   "number": "3771",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/2435",
+    "date": "2019-10-23"
+   },
+   {
+    "id": "DU/2014/1863",
+    "date": "2019-10-23"
+   },
+   {
+    "id": "DU/1994/163",
+    "date": "2019-10-23"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191907.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191907.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191907L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/1907"
+}

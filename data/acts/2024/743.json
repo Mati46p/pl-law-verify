@@ -1,0 +1,75 @@
+{
+ "address": "WDU20240000743",
+ "announcementDate": "2024-04-26",
+ "changeDate": "2024-05-27T11:32:50",
+ "displayAddress": "Dz.U. 2024 poz. 743",
+ "pos": 743,
+ "promulgation": "2024-05-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 kwietnia 2024 r. o zmianie ustawy o pomocy społecznej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2024-06-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "pomoc społeczna",
+  "dzieci",
+  "pomoc dla rodzin"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=274",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/274",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/274",
+   "number": "274",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/887",
+    "date": "2024-06-01"
+   },
+   {
+    "id": "DU/2011/235",
+    "date": "2024-06-01"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2024-06-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20240743.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20240743.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20240743L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/743"
+}

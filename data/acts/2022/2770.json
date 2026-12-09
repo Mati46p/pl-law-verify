@@ -1,0 +1,154 @@
+{
+ "address": "WDU20220002770",
+ "announcementDate": "2022-11-16",
+ "changeDate": "2024-03-14T12:10:23",
+ "displayAddress": "Dz.U. 2022 poz. 2770",
+ "pos": 2770,
+ "promulgation": "2022-12-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 listopada 2022 r. o zmianie ustawy o zawodach lekarza i lekarza dentysty oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "comments": "art. 2 pkt 17 i 27, art. 6, art. 11, art. 13, art. 14, art. 24, art, 25 ust. 2 oraz art. 26 ust. 2 wchodzą w życie z dniem 27 grudnia 2022 r.",
+ "directives": [],
+ "entryIntoForce": "2023-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lekarze",
+  "świadczenia lecznicze",
+  "lekarze dentyści",
+  "działalność lecznicza",
+  "akta stanu cywilnego",
+  "choroby zakaźne",
+  "opieka zdrowotna"
+ ],
+ "keywordsNames": [
+  "Państwowe Ratownictwo Medyczne"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZDROWIA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2768",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2768",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2768",
+   "number": "2768",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2022/1601",
+    "date": "2023-07-02"
+   },
+   {
+    "id": "DU/2020/1869",
+    "date": "2023-07-02"
+   },
+   {
+    "id": "DU/2020/1447",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2018/2537",
+    "date": "2023-07-02"
+   },
+   {
+    "id": "DU/2016/824",
+    "date": "2023-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/1855",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2021/2445",
+    "date": "2022-12-27"
+   },
+   {
+    "id": "DU/2020/945",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2020/1291",
+    "date": "2022-12-27"
+   },
+   {
+    "id": "DU/2018/1115",
+    "date": "2022-12-27"
+   },
+   {
+    "id": "DU/2017/1200",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2016/652",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2016/2173",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2016/2020",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2014/1741",
+    "date": "2022-12-27"
+   },
+   {
+    "id": "DU/2011/654",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2008/1570",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2006/1410",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "2023-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20222770.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20222770.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20222770L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/2770"
+}

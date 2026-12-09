@@ -1,0 +1,140 @@
+{
+ "address": "WDU20230000650",
+ "announcementDate": "2023-03-09",
+ "changeDate": "2026-08-03T11:00:52",
+ "displayAddress": "Dz.U. 2023 poz. 650",
+ "pos": 650,
+ "promulgation": "2023-04-05",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 marca 2023 r. o Krajowej Sieci Onkologicznej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "comments": "1) art. 5 wchodzi w życie z dniem 1 kwietnia 2025 r.;\n2) art. 20 ust. 2, 4 i 5 wchodzi w życie z dniem 1 lipca 2025 r.;\n3) art. 41 wchodzi w życie z dniem 1 lipca 2023 r.",
+ "directives": [
+  {
+   "address": "32015R1501",
+   "date": "2015-09-08",
+   "title": "Rozporządzenie wykonawcze Komisji (UE) 2015/1501 z dnia 8 września 2015 r. w sprawie ram interoperacyjności na podstawie art. 12 ust. 8 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 910/2014 w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku wewnętrznym (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2023-04-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "farmaceutyczne prawo",
+  "lekarze",
+  "świadczenia lecznicze",
+  "lekarze dentyści",
+  "krwiodawstwo",
+  "opieka zdrowotna",
+  "ochrona zdrowia"
+ ],
+ "keywordsNames": [
+  "Krajowa Sieć Onkologiczna"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZDROWIA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2935",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2935",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2935",
+   "number": "2935",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2026/992"
+   },
+   {
+    "id": "DU/2025/490"
+   },
+   {
+    "id": "DU/2024/717"
+   },
+   {
+    "id": "DU/2024/1347"
+   },
+   {
+    "id": "DU/2024/1008"
+   },
+   {
+    "id": "DU/2023/2801"
+   },
+   {
+    "id": "DU/2023/1404"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/1007",
+    "date": "2026-08-11"
+   },
+   {
+    "id": "DU/2024/414",
+    "date": "2024-03-31"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/657",
+    "date": "2023-04-20"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2023-04-20"
+   },
+   {
+    "id": "DU/2001/1381",
+    "date": "2023-04-20"
+   },
+   {
+    "id": "DU/1997/681",
+    "date": "2023-04-20"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "2023-07-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1208"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20230650.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20230650.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20230650L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20230650Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2023/650"
+}

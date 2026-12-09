@@ -1,0 +1,80 @@
+{
+ "address": "WDU20210000720",
+ "announcementDate": "2021-03-30",
+ "changeDate": "2024-03-14T12:31:17",
+ "displayAddress": "Dz.U. 2021 poz. 720",
+ "pos": 720,
+ "promulgation": "2021-04-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 marca 2021 r. o zmianie ustawy - Prawo o ruchu drogowym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2021-05-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "drogi publiczne",
+  "kierowcy",
+  "prawo o ruchu drogowym",
+  "kodeks wykroczeń"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=911",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/911",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/911",
+   "number": "911",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/151",
+    "date": "2021-05-20"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2021-05-20"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2021-05-20"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2021-05-20"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20210720.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20210720.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20210720L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/720"
+}

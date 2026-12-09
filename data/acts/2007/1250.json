@@ -1,0 +1,69 @@
+{
+ "address": "WDU20071781250",
+ "announcementDate": "2007-08-23",
+ "changeDate": "2024-03-15T09:51:45",
+ "displayAddress": "Dz.U. 2007 nr 178 poz. 1250",
+ "pos": 1250,
+ "promulgation": "2007-09-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 sierpnia 2007 r. zmieniająca ustawę o zmianie ustawy o prokuraturze, ustawy - Kodeks postępowania karnego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 178,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2007-09-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sądy powszechne",
+  "kodeks postępowania karnego",
+  "właściwość rzeczowa",
+  "prokuratura"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/2033.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/2033",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/2033",
+   "number": "2033",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/432",
+    "date": "2007-09-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20071250.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20071250.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20071250L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-09-27",
+ "ELI": "DU/2007/1250"
+}

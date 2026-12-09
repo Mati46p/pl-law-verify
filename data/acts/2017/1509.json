@@ -1,0 +1,79 @@
+{
+ "address": "WDU20170001509",
+ "announcementDate": "2017-07-20",
+ "changeDate": "2024-03-14T20:35:25",
+ "displayAddress": "Dz.U. 2017 poz. 1509",
+ "pos": 1509,
+ "promulgation": "2017-08-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 lipca 2017 r. o zmianie ustawy o gospodarce nieruchomościami oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 12 wchodzi w życie z dniem 9 sierpnia 2017 r.; art. 1 pkt 2-11 i 13-23, art. 2 pkt 2, art. 4 ust. 1-3 oraz art. 9 wchodzą w życie z dniejm 23 sierpnia 2017 r.; art. 1 pkt 33 lit. a w zakresie wypełniania obowiązku stałego doskonalenia kwalifikacji zawodowych wchodzi w życie z dniem 1 stycznia 2018 r.; art. 1 pkt 45 lit. b w zakresie wypełniania obowiązku stałego doskonalenia kwalifikacji zawodowych wchodzi w życie z dniem 1 stycznia 2019 r.",
+ "directives": [],
+ "entryIntoForce": "2017-09-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "geodezja i kartografia",
+  "rekompensaty pieniężne",
+  "rzeczoznawcy",
+  "nieruchomości"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS BUDOWNICTWA, PLANOWANIA I ZAGOSPODAROWANIA PRZESTRZENNEGO ORAZ MIESZKALNICTWA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1560",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1560",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1560",
+   "number": "1560",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1418",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/1997/741",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/1989/163",
+    "date": "2017-09-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20171509.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20171509.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20171509L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/1509"
+}

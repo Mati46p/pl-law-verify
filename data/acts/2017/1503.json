@@ -1,0 +1,159 @@
+{
+ "address": "WDU20170001503",
+ "announcementDate": "2017-07-07",
+ "changeDate": "2024-03-14T20:32:12",
+ "displayAddress": "Dz.U. 2017 poz. 1503",
+ "pos": 1503,
+ "promulgation": "2017-08-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 lipca 2017 r. o zmianie ustawy o Agencji Rynku Rolnego i organizacji niektórych rynków rolnych oraz zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 3 wchodzi w życie z dniem 8 sierpnia 2017 r.",
+ "directives": [
+  {
+   "address": "32005R1698",
+   "date": "2005-09-20",
+   "title": "ROZPORZĄDZENIE RADY (WE) nr 1698/2005 z dnia 20 września 2005 r. w sprawie wsparcia rozwoju obszarów wiejskich przez Europejski Fundusz Rolny na rzecz Rozwoju Obszarów Wiejskich (EFRROW)"
+  },
+  {
+   "address": "32005R1698R(06)",
+   "date": "2005-09-20",
+   "title": "Sprostowanie do rozporządzenia Rady (WE) nr 1698/2005 z dnia 20 września 2005 r. w sprawie wsparcia rozwoju obszarów wiejskich przez Europejski Fundusz Rolny na rzecz Rozwoju Obszarów Wiejskich (EFRROW) (Dziennik Urzędowy Unii Europejskiej L 277 z dnia 21 października 2005 r.)"
+  },
+  {
+   "address": "32008R0637",
+   "date": "2008-06-23",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 637/2008 z dnia 23 czerwca 2008 r. zmieniające rozporządzenie (WE) nr 1782/2003 i ustanawiające krajowe programy restrukturyzacji sektora bawełny"
+  },
+  {
+   "address": "32009R0073",
+   "date": "2009-01-19",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 73/2009 z dnia 19 stycznia 2009 r. ustanawiające wspólne zasady dla systemów wsparcia bezpośredniego dla rolników w ramach wspólnej polityki rolnej i ustanawiające określone systemy wsparcia dla rolników, zmieniające rozporządzenia (WE) nr 1290/2005, (WE) nr 247/2006, (WE) nr 378/2007 oraz uchylające rozporządzenie (WE) nr 1782/2003"
+  },
+  {
+   "address": "32013R1307",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1307/2013 z dnia 17 grudnia 2013 r. ustanawiające przepisy dotyczące płatności bezpośrednich dla rolników na podstawie systemów wsparcia w ramach wspólnej polityki rolnej oraz uchylające rozporządzenie Rady (WE) nr 637/2008 i rozporządzenie Rady (WE) nr 73/2009"
+  },
+  {
+   "address": "32013R1308",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1308/2013 z dnia 17 grudnia 2013 r. ustanawiające wspólną organizację rynków produktów rolnych oraz uchylające rozporządzenia Rady (EWG) nr 922/72, (EWG) nr 234/79, (WE) nr 1037/2001 i (WE) nr 1234/2007"
+  },
+  {
+   "address": "32014R0907",
+   "date": "2014-03-11",
+   "title": "ROZPORZĄDZENIE DELEGOWANE KOMISJI (UE) NR 907/2014 z dnia 11 marca 2014 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1306/2013 w odniesieniu do agencji płatniczych i innych organów, zarządzania finansami, rozliczania rachunków, zabezpieczeń oraz stosowania euro"
+  },
+  {
+   "address": "32016R1238",
+   "date": "2016-05-18",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2016/1238 z dnia 18 maja 2016 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1308/2013 w odniesieniu do interwencji publicznej i dopłat do prywatnego przechowywania (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32016R1240",
+   "date": "2016-05-18",
+   "title": "Rozporządzenie wykonawcze Komisji (UE) 2016/1240 z dnia 18 maja 2016 r. ustalające zasady stosowania rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1308/2013 w odniesieniu do interwencji publicznej i dopłat do prywatnego przechowywania (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2017-08-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rolne prawo",
+  "rolnicy",
+  "rolnictwo",
+  "szkolnictwo rolnicze"
+ ],
+ "keywordsNames": [
+  "Agencja Rynku Rolnego"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1649",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1649",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1649",
+   "number": "1649",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2016/1457",
+    "date": "2017-08-22"
+   },
+   {
+    "id": "DU/2014/1151",
+    "date": "2017-08-22"
+   },
+   {
+    "id": "DU/2009/1545",
+    "date": "2017-08-22"
+   },
+   {
+    "id": "DU/2007/1039",
+    "date": "2017-08-22"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2017/624",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/2017/623",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/2017/5",
+    "date": "2017-08-22"
+   },
+   {
+    "id": "DU/2004/897",
+    "date": "2017-08-22"
+   },
+   {
+    "id": "DU/2004/386",
+    "date": "2017-08-22"
+   },
+   {
+    "id": "DU/2003/2221",
+    "date": "2017-08-22"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20171503.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20171503.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20171503L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20171503Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2017/1503"
+}

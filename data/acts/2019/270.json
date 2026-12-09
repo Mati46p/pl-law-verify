@@ -1,0 +1,72 @@
+{
+ "address": "WDU20190000270",
+ "announcementDate": "2019-01-31",
+ "changeDate": "2024-03-14T20:03:10",
+ "displayAddress": "Dz.U. 2019 poz. 270",
+ "pos": 270,
+ "promulgation": "2019-02-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 31 stycznia 2019 r. o zmianie ustawy o gospodarce nieruchomościami oraz ustawy o przekształceniu prawa użytkowania wieczystego gruntów zabudowanych na cele mieszkaniowe w prawo własności tych gruntów",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2019-02-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "użytkowanie wieczyste",
+  "przekształcenia własnościowe",
+  "grunty",
+  "nieruchomości"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3161",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3161",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3161",
+   "number": "3161",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/1716",
+    "date": "2019-02-13"
+   },
+   {
+    "id": "DU/1997/741",
+    "date": "2019-02-13"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20190270.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20190270.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20190270L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/270"
+}

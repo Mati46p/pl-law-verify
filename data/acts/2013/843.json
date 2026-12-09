@@ -1,0 +1,82 @@
+{
+ "address": "WDU20130000843",
+ "announcementDate": "2013-05-24",
+ "changeDate": "2024-03-14T20:12:28",
+ "displayAddress": "Dz.U. 2013 poz. 843",
+ "pos": 843,
+ "promulgation": "2013-07-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 maja 2013 r. o zmianie ustawy o autostradach płatnych oraz o Krajowym Funduszu Drogowym oraz ustawy o drogach publicznych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2013-08-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "drogi publiczne",
+  "autostrady"
+ ],
+ "keywordsNames": [
+  "Krajowy Fundusz Drogowy"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1248",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1248",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1248",
+   "number": "1248",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1994/627",
+    "date": "2013-08-10"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2013-08-10"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2009/1240"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20130843.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20130843.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20130843L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20130843L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2013-08-10",
+ "ELI": "DU/2013/843"
+}

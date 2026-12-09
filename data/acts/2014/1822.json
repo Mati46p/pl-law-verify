@@ -1,0 +1,360 @@
+{
+ "address": "WDU20140001822",
+ "announcementDate": "2014-11-28",
+ "changeDate": "2025-05-28T00:00:00",
+ "displayAddress": "Dz.U. 2014 poz. 1822",
+ "pos": 1822,
+ "promulgation": "2014-12-18",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 listopada 2014 r. o komisjach lekarskich podległych ministrowi właściwemu do spraw wewnętrznych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "comments": "art. 60 pkt 6 i art. 63 pkt 5 i 6 wchodzą w życie z dniem 2 stycznia 2015 r.",
+ "directives": [
+  {
+   "address": "32016R0679",
+   "date": "2016-04-27",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2015-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "inwalidzi",
+  "dokumenty",
+  "urlopy",
+  "choroby",
+  "komisje lekarskie",
+  "ochrona zdrowia",
+  "dokumentacja medyczna"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI",
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH",
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH",
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2614",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2614",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2614",
+   "number": "2614",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2014/615",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2014/1641",
+    "date": "2016-01-02"
+   },
+   {
+    "id": "DU/2013/1500",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2013/1492",
+    "date": "2016-01-02"
+   },
+   {
+    "id": "DU/2012/668",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2012/558",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2012/1481",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2012/1477",
+    "date": "2016-01-02"
+   },
+   {
+    "id": "DU/2011/58",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2011/335",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2011/326",
+    "date": "2016-01-02"
+   },
+   {
+    "id": "DU/2010/80",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2009/1770",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2007/1574",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2006/860",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2006/1459",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2006/1304",
+    "date": "2016-01-02"
+   },
+   {
+    "id": "DU/2004/817",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2004/339",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2004/2716",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2003/1552",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2002/891",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/1995/712",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/1995/41",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/1992/425",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/1991/349",
+    "date": "2015-01-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2025/693"
+   },
+   {
+    "id": "DU/2022/772"
+   },
+   {
+    "id": "DU/2022/199"
+   },
+   {
+    "id": "DU/2021/1056"
+   },
+   {
+    "id": "DU/2019/1027"
+   },
+   {
+    "id": "DU/2018/2155"
+   },
+   {
+    "id": "DU/2018/2035"
+   },
+   {
+    "id": "DU/2016/1328"
+   },
+   {
+    "id": "DU/2014/1995"
+   },
+   {
+    "id": "DU/2014/1989"
+   },
+   {
+    "id": "DU/2014/1983"
+   },
+   {
+    "id": "DU/2014/1982"
+   },
+   {
+    "id": "DU/2014/1959"
+   },
+   {
+    "id": "DU/2014/1958"
+   },
+   {
+    "id": "DU/2014/1911"
+   },
+   {
+    "id": "DU/2014/1898"
+   },
+   {
+    "id": "DU/2014/1897"
+   },
+   {
+    "id": "DU/2014/1895"
+   },
+   {
+    "id": "DU/2014/1894"
+   },
+   {
+    "id": "DU/2014/1893"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/658",
+    "date": "2023-04-21"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2019/2020",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2019/15",
+    "date": "2019-04-05"
+   },
+   {
+    "id": "DU/2018/912",
+    "date": "2018-05-31"
+   },
+   {
+    "id": "DU/2018/730",
+    "date": "2018-05-20"
+   },
+   {
+    "id": "DU/2018/138",
+    "date": "2018-02-01"
+   },
+   {
+    "id": "DU/2016/1948",
+    "date": "2017-03-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/523",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2009/417",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2006/710",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2006/708",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2003/760",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2003/1750",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2002/676",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2001/298",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/1994/214",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/1991/442",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/1991/400",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/1967/220",
+    "date": "2015-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/310"
+   },
+   {
+    "id": "DU/2020/398"
+   },
+   {
+    "id": "DU/2019/345"
+   },
+   {
+    "id": "DU/2018/481"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20141822.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20141822.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20141822L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20141822Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20141822.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-01-01",
+ "ELI": "DU/2014/1822"
+}

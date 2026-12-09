@@ -1,0 +1,172 @@
+{
+ "address": "WDU20150001217",
+ "announcementDate": "2015-07-24",
+ "changeDate": "2024-03-14T20:47:06",
+ "displayAddress": "Dz.U. 2015 poz. 1217",
+ "pos": 1217,
+ "promulgation": "2015-08-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 lipca 2015 r. o zmianie ustawy o świadczeniach rodzinnych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 1 lit. a, pkt 2 lit. b tiret pierwsze i lit. c tiret pierwsze oraz pkt 6, art. 14 pkt 1 lit. a i pkt 2 lit. a wchodzą w życie z dniem 5 września 2015 r.",
+ "directives": [],
+ "entryIntoForce": "2016-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "alimenty",
+  "świadczenia",
+  "zasiłki",
+  "dzieci",
+  "rolnicy",
+  "służba wojskowa żołnierzy",
+  "żołnierz zawodowy",
+  "świadczenia pieniężne w razie choroby i macierzyństwa",
+  "ubezpieczenia społeczne",
+  "zatrudnianie",
+  "podatek dochodowy od osób fizycznych"
+ ],
+ "keywordsNames": [
+  "Agencja Bezpieczeństwa Wewnętrznego",
+  "Policja",
+  "Służba Celna",
+  "Służba Więzienna",
+  "Centralne Biuro Antykorupcyjne",
+  "Służba Kontrwywiadu Wojskowego",
+  "Biuro Ochrony Rządu",
+  "Straż Graniczna"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3335",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3335",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3335",
+   "number": "3335",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2015/1735",
+    "date": "2015-11-13"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/235",
+    "date": "2015-09-05"
+   },
+   {
+    "id": "DU/2010/523",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2009/1323",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2007/1378",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2006/710",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2006/708",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2003/2255",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2003/1750",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2002/676",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2001/298",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1999/636",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1991/400",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1991/24",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2016-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1974/141"
+   },
+   {
+    "id": "DU/1964/59"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151217.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151217.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151217L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151217Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20151217.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2016-01-01",
+ "ELI": "DU/2015/1217"
+}

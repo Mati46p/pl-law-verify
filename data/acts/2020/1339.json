@@ -1,0 +1,101 @@
+{
+ "address": "WDU20200001339",
+ "announcementDate": "2020-07-15",
+ "changeDate": "2024-03-14T13:13:38",
+ "displayAddress": "Dz.U. 2020 poz. 1339",
+ "pos": 1339,
+ "promulgation": "2020-08-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 lipca 2020 r. o systemach homologacji typu UE i nadzoru rynku silników spalinowych przeznaczonych do maszyn mobilnych nieporuszających się po drogach",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32017R0654",
+   "date": "2016-12-19",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2017/654 z dnia 19 grudnia 2016 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/1628 odnośnie do wymogów technicznych i ogólnych dotyczących wartości granicznych emisji i homologacji typu w odniesieniu do silników spalinowych wewnętrznego spalania przeznaczonych do maszyn mobilnych nieporuszających się po drogach"
+  },
+  {
+   "address": "31997L0068",
+   "date": "1997-12-16",
+   "title": "DYREKTYWA 97/68/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 16 grudnia 1997 r. sprawie zbliżenia ustawodawstw Państw Członkowskich odnoszących się do środków dotyczących ograniczenia emisji zanieczyszczeń gazowych i pyłowych z silników spalinowych montowanych w maszynach samojezdnych nieporuszających się po drogach"
+  },
+  {
+   "address": "32016R1628",
+   "date": "2016-09-14",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/1628 z dnia 14 września 2016 r. w sprawie wymogów dotyczących wartości granicznych emisji zanieczyszczeń gazowych i pyłowych oraz homologacji typu w odniesieniu do silników spalinowych wewnętrznego spalania przeznaczonych do maszyn mobilnych nieporuszających się po drogach, zmieniające rozporządzenia (UE) nr 1024/2012 i (UE) nr 167/2013 oraz zmieniające i uchylające dyrektywę 97/68/WE (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2020-09-04",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "górnictwo",
+  "nadzór",
+  "techniczne służby",
+  "dozór techniczny",
+  "zezwolenia",
+  "kary pieniężne i porządkowe",
+  "maszyny i urządzenia",
+  "homologacja",
+  "geologiczne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=268",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/268",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/268",
+   "number": "268",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/981",
+    "date": "2020-09-04"
+   },
+   {
+    "id": "DU/2002/1360",
+    "date": "2020-09-04"
+   },
+   {
+    "id": "DU/2000/1321",
+    "date": "2020-09-04"
+   },
+   {
+    "id": "DU/1991/335",
+    "date": "2020-09-04"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20201339.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20201339.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20201339L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/1339"
+}

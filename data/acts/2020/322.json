@@ -1,0 +1,149 @@
+{
+ "address": "WDU20200000322",
+ "announcementDate": "2020-01-23",
+ "changeDate": "2024-03-14T13:12:05",
+ "displayAddress": "Dz.U. 2020 poz. 322",
+ "pos": 322,
+ "promulgation": "2020-02-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 stycznia 2020 r. o zmianie ustawy o Państwowej Inspekcji Sanitarnej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 8, art. 17 ust. 1, 5 i 6 oraz art. 19 wchodzą w życie z dniem 1 lipca 2020 r.",
+ "directives": [],
+ "entryIntoForce": "2020-03-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "inspekcja",
+  "inspekcja sanitarna"
+ ],
+ "keywordsNames": [
+  "Państwowa Inspekcja Sanitarna"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=46",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/46",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/46",
+   "number": "46",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2019/411",
+    "date": "2021-06-01"
+   },
+   {
+    "id": "DU/2018/148",
+    "date": "2021-06-01"
+   },
+   {
+    "id": "DU/2015/810",
+    "date": "2020-03-15"
+   },
+   {
+    "id": "DU/2013/577",
+    "date": "2021-06-01"
+   },
+   {
+    "id": "DU/2002/872",
+    "date": "2020-03-15"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2020/374",
+    "date": "2020-03-08"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/1926",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2015/1916",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2013/21",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2011/322",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2008/1570",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2008/1227",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2006/1592",
+    "date": "2020-03-15"
+   },
+   {
+    "id": "DU/2005/1485",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2003/1176",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2001/811",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2001/18",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2001/1381",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/1985/49",
+    "date": "2020-03-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20200322.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20200322.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20200322L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20200322Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2020/322"
+}

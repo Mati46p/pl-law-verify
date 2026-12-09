@@ -1,0 +1,79 @@
+{
+ "address": "WDU20190001096",
+ "announcementDate": "2019-05-16",
+ "changeDate": "2024-03-14T19:53:42",
+ "displayAddress": "Dz.U. 2019 poz. 1096",
+ "pos": 1096,
+ "promulgation": "2019-06-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 maja 2019 r. o zmianie ustawy o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "art. 2 i art. 3 wchodzą w życie z dniem 30 czerwca 2019 r.",
+ "directives": [],
+ "entryIntoForce": "2019-09-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia lecznicze",
+  "medyczne wyroby",
+  "refundacja",
+  "leki i artykuły sanitarne",
+  "opieka zdrowotna",
+  "ochrona zdrowia"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3409",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3409",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3409",
+   "number": "3409",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2019/399",
+    "date": "2019-06-30"
+   },
+   {
+    "id": "DU/2018/1515",
+    "date": "2019-06-30"
+   },
+   {
+    "id": "DU/2011/696",
+    "date": "2019-09-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191096.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191096.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191096L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/1096"
+}

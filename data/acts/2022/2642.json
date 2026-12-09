@@ -1,0 +1,114 @@
+{
+ "address": "WDU20220002642",
+ "announcementDate": "2022-12-01",
+ "changeDate": "2024-03-14T12:12:53",
+ "displayAddress": "Dz.U. 2022 poz. 2642",
+ "pos": 2642,
+ "promulgation": "2022-12-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 1 grudnia 2022 r. o zmianie ustawy o udziale Rzeczypospolitej Polskiej w Systemie Informacyjnym Schengen oraz Wizowym Systemie Informacyjnym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1, 12, 14 i 15 oraz art. 8 ust. 2 wchodzą w życie z dniem 24 grudnia 2022 r.",
+ "directives": [
+  {
+   "address": "32018R1860",
+   "date": "2018-11-28",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2018/1860 z dnia 28 listopada 2018 r. w sprawie użytkowania Systemu Informacyjnego Schengen do celów powrotu nielegalnie przebywających obywateli państw trzecich"
+  },
+  {
+   "address": "32018R1861",
+   "date": "2018-11-28",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2018/1861 z dnia 28 listopada 2018 r. w sprawie utworzenia, funkcjonowania i użytkowania Systemu Informacyjnego Schengen (SIS) w dziedzinie odpraw granicznych, zmiany konwencji wykonawczej do układu z Schengen oraz zmiany i uchylenia rozporządzenia (WE) nr 1987/2006"
+  },
+  {
+   "address": "32018R1862",
+   "date": "2018-11-28",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2018/1862 z dnia 28 listopada 2018 r. w sprawie utworzenia, funkcjonowania i użytkowania Systemu Informacyjnego Schengen (SIS) w dziedzinie współpracy policyjnej i współpracy wymiarów sprawiedliwości w sprawach karnych, zmiany i uchylenia decyzji Rady 2007/533/WSiSW oraz uchylenia rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1986/2006 i decyzji Komisji 2010/261/UE"
+  },
+  {
+   "address": "32023D0201",
+   "date": "2023-01-30",
+   "title": "Decyzja wykonawcza Komisji (UE) 2023/201 z dnia 30 stycznia 2023 r. określająca datę rozpoczęcia eksploatacji Systemu Informacyjnego Schengen zgodnie z rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2018/1861 i rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2018/1862"
+  }
+ ],
+ "entryIntoForce": "2023-03-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wizy",
+  "systemy teleinformatyczne"
+ ],
+ "keywordsNames": [
+  "Unia Europejska"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2662",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2662",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2662",
+   "number": "2662",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/1137",
+    "date": "2023-03-07"
+   },
+   {
+    "id": "DU/2007/1170",
+    "date": "2023-03-07"
+   },
+   {
+    "id": "DU/2002/1112",
+    "date": "2023-03-07"
+   },
+   {
+    "id": "DU/2001/43",
+    "date": "2023-03-07"
+   },
+   {
+    "id": "DU/2001/1545",
+    "date": "2023-03-07"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2023-03-07"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2023-03-07"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20222642.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20222642.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20222642L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/2642"
+}

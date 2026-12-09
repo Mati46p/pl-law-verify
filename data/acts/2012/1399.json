@@ -1,0 +1,71 @@
+{
+ "address": "WDU20120001399",
+ "announcementDate": "2012-10-12",
+ "changeDate": "2024-03-14T21:04:48",
+ "displayAddress": "Dz.U. 2012 poz. 1399",
+ "pos": 1399,
+ "promulgation": "2012-12-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 października 2012 r. o zmianie ustawy - Przepisy wprowadzające ustawę - Kodeks wyborczy",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2012-12-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks wyborczy",
+  "samorząd terytorialny"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=603",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/603",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/603",
+   "number": "603",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/113",
+    "date": "2012-12-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20121399.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20121399.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20121399L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20121399L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2012-12-27",
+ "ELI": "DU/2012/1399"
+}

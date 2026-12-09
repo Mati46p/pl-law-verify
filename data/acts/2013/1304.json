@@ -1,0 +1,191 @@
+{
+ "address": "WDU20130001304",
+ "announcementDate": "2013-09-27",
+ "changeDate": "2024-04-25T09:59:55",
+ "displayAddress": "Dz.U. 2013 poz. 1304",
+ "pos": 1304,
+ "promulgation": "2013-11-08",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 września 2013 r. o pomocy państwa w nabyciu pierwszego mieszkania przez młodych ludzi",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [],
+ "comments": "art. 27 pkt 1, art. 32 oraz art. 33 wchodzą w życie z dniem 1 stycznia 2014 r.",
+ "directives": [],
+ "entryIntoForce": "2013-11-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "pomoc dla rodzin",
+  "lokal",
+  "budowlane materiały",
+  "budownictwo mieszkaniowe",
+  "karne skarbowe prawo",
+  "podatek dochodowy od osób fizycznych",
+  "kredyty i pożyczki",
+  "pomoc finansowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1421",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1421",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1421",
+   "number": "1421",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2010/338",
+    "date": "2014-01-01"
+   },
+   {
+    "id": "DU/2007/138",
+    "date": "2014-01-01"
+   },
+   {
+    "id": "DU/2005/1468",
+    "date": "2014-01-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2015/1687"
+   },
+   {
+    "id": "DU/2013/1364"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/1561",
+    "date": "2022-08-10"
+   },
+   {
+    "id": "DU/2018/1669",
+    "date": "2018-10-01"
+   },
+   {
+    "id": "DU/2017/60",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/2017/1413",
+    "date": "2017-08-01"
+   },
+   {
+    "id": "DU/2016/1250",
+    "date": "2016-08-31"
+   },
+   {
+    "id": "DU/2015/1194",
+    "date": "2015-09-01"
+   },
+   {
+    "id": "DU/2013/1608",
+    "date": "2013-12-31"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/1807",
+    "date": "2013-11-23"
+   },
+   {
+    "id": "DU/2002/1922",
+    "date": "2013-11-23"
+   },
+   {
+    "id": "DU/2001/733",
+    "date": "2013-11-23"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2013-11-23"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2013-11-23"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2022/2628"
+   },
+   {
+    "id": "DU/2019/1116"
+   },
+   {
+    "id": "DU/2018/604"
+   },
+   {
+    "id": "DU/2017/1184"
+   },
+   {
+    "id": "DU/2015/1865"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2012/1529"
+   },
+   {
+    "id": "DU/2011/1377"
+   },
+   {
+    "id": "DU/2006/1354"
+   },
+   {
+    "id": "DU/2004/535"
+   },
+   {
+    "id": "DU/1997/939"
+   },
+   {
+    "id": "DU/1994/414"
+   },
+   {
+    "id": "DU/1994/388"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20131304.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20131304.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20131304L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20131304Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20131304L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2013-11-23",
+ "ELI": "DU/2013/1304"
+}

@@ -1,0 +1,67 @@
+{
+ "address": "WDU20260001073",
+ "announcementDate": "2026-07-17",
+ "changeDate": "2026-10-26T10:02:14",
+ "displayAddress": "Dz.U. 2026 poz. 1073",
+ "pos": 1073,
+ "promulgation": "2026-08-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 lipca 2026 r. o zmianie ustawy o zastawie rejestrowym i rejestrze zastawów oraz ustawy - Prawo o ruchu drogowym",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2027-05-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zastaw rejestrowy",
+  "rejestr zastawów",
+  "prawo o ruchu drogowym"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2498",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2498",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2498",
+   "number": "2498",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/602",
+    "date": "2027-05-11"
+   },
+   {
+    "id": "DU/1996/703",
+    "date": "2027-05-11"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20261073.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20261073.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20261073L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/1073"
+}

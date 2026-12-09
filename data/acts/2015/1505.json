@@ -1,0 +1,328 @@
+{
+ "address": "WDU20150001505",
+ "announcementDate": "2015-08-05",
+ "changeDate": "2024-03-14T20:57:25",
+ "displayAddress": "Dz.U. 2015 poz. 1505",
+ "pos": 1505,
+ "promulgation": "2015-09-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 sierpnia 2015 r. o zmianie ustaw regulujących warunki dostępu do wykonywania niektórych zawodów",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "comments": "Art. 26 ust. 11, art. 30 ust. 7 wchodzą w życie z dniem 30 września 2015 r.; art. 4 pkt 5 w zakresie art. 31a ust. 2, art. 9 pkt 16, art. 12 pkt 7 oraz art. 28 ust. 1 wchodzą w życie z dniem 1 stycznia 2016 r.; art. 6 pkt 3, art. 27, art. 31-36 oraz art. 37 ust. 2 wchodzą w życie z dniem 31 marca 2016 r.; art. 15 pkt 5 lit. c wchodzi w życie 1 października 2017 r.",
+ "directives": [
+  {
+   "address": "32007R1393",
+   "date": "2007-11-13",
+   "title": "ROZPORZĄDZENIE NR 1393/2007 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 13 listopada 2007 r. dotyczące doręczania w państwach członkowskich dokumentów sądowych i pozasądowych w sprawach cywilnych i handlowych (\"doręczanie dokumentów\") oraz uchylające rozporządzenie Rady (WE) nr 1348/2000"
+  },
+  {
+   "address": "32011R0543",
+   "date": "2011-06-07",
+   "title": "ROZPORZĄDZENIE WYKONAWCZE KOMISJI (UE) NR 543/2011 z dnia 7 czerwca 2011 r. ustanawiające szczegółowe zasady stosowania rozporządzenia Rady (WE) nr 1234/2007 w odniesieniu do sektora owoców i warzyw oraz sektora przetworzonych owoców i warzyw"
+  }
+ ],
+ "entryIntoForce": "2015-11-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "tłumacze",
+  "działalność kulturalna",
+  "instrumenty finansowe",
+  "kwalifikacje",
+  "rzecznicy patentowi",
+  "ochrona osób i mienia",
+  "zabytki",
+  "giełdy",
+  "kodeks postępowania cywilnego",
+  "broń, amunicja i materiały wybuchowe",
+  "jakość wyrobów",
+  "artykuły spożywcze",
+  "górnicze prawo",
+  "atomowe prawo",
+  "muzea",
+  "własność przemysłowa",
+  "przeciwpożarowa ochrona",
+  "geologiczne prawo"
+ ],
+ "keywordsNames": [
+  "Państwowa Straż Pożarna"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "PREZ. RADY MINISTRÓW",
+  "MIN. WŁAŚCIWY DS ZDROWIA",
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH",
+  "MIN. WŁAŚCIWY DS ŚRODOWISKA",
+  "MIN. WŁAŚCIWY DS RYNKÓW ROLNYCH",
+  "MIN. WŁAŚCIWY DS KULTURY I OCHRONY DZIEDZICTWA NARODOWEGO",
+  "MIN. WŁAŚCIWY DS INSTYTUCJI FINANSOWYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2331",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2331",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2331",
+   "number": "2331",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2015/383",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2014/102",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2013/252",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2012/937",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2012/902",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2012/29",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2012/1105",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2012/1022",
+    "date": "2016-03-31"
+   },
+   {
+    "id": "DU/2011/987",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2011/1628",
+    "date": "2016-05-25"
+   },
+   {
+    "id": "DU/2011/1156",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2011/1155",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2011/1154",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2011/1124",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2009/998",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2009/1481",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2005/1823",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2005/1822",
+    "date": "2016-05-31"
+   },
+   {
+    "id": "DU/2005/1511",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2004/905",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2004/1345",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2003/300",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2003/1137",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2002/630",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2002/478",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2001/261",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2000/898",
+    "date": "2015-11-30"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2013/1238",
+    "date": "2015-10-15"
+   },
+   {
+    "id": "DU/2011/981",
+    "date": "2016-03-31"
+   },
+   {
+    "id": "DU/2006/1119",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2004/2702",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2003/1568",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2001/509",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2001/508",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2001/44",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2001/18",
+    "date": "2016-03-31"
+   },
+   {
+    "id": "DU/2000/1099",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/1999/549",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/1997/740",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/1997/24",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/1991/493",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/1991/400",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/1991/351",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2015-11-30"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2010/618"
+   },
+   {
+    "id": "DU/2009/1240"
+   },
+   {
+    "id": "DU/2008/394"
+   },
+   {
+    "id": "DU/2005/1365"
+   },
+   {
+    "id": "DU/2004/177"
+   },
+   {
+    "id": "DU/2000/306"
+   },
+   {
+    "id": "DU/1998/1118"
+   },
+   {
+    "id": "DU/1997/593"
+   },
+   {
+    "id": "DU/1997/152"
+   },
+   {
+    "id": "DU/1994/83"
+   },
+   {
+    "id": "DU/1994/414"
+   },
+   {
+    "id": "DU/1974/141"
+   },
+   {
+    "id": "DU/1964/93"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151505.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151505.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151505.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-11-30",
+ "ELI": "DU/2015/1505"
+}

@@ -1,0 +1,87 @@
+{
+ "address": "WDU20210001236",
+ "announcementDate": "2021-05-20",
+ "changeDate": "2024-11-25T09:48:05",
+ "displayAddress": "Dz.U. 2021 poz. 1236",
+ "pos": 1236,
+ "promulgation": "2021-07-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 maja 2021 r. o zmianie ustawy - Prawo o prokuraturze, ustawy o finansach publicznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "comments": "art. 6 ust. 4-6 wchodzą w życie z dniem 8 lipca 2021 r.",
+ "directives": [],
+ "entryIntoForce": "2022-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "postępowanie egzekucyjne w administracji",
+  "kodeks karny wykonawczy",
+  "finanse publiczne",
+  "karne prawo wykonawcze",
+  "depozyty",
+  "prokuratura"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1086",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1086",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1086",
+   "number": "1086",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/177",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/1997/557",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2022-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211236.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211236.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211236L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/1236"
+}

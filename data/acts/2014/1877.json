@@ -1,0 +1,225 @@
+{
+ "address": "WDU20140001877",
+ "announcementDate": "2014-12-05",
+ "changeDate": "2024-03-14T20:21:39",
+ "displayAddress": "Dz.U. 2014 poz. 1877",
+ "pos": 1877,
+ "promulgation": "2014-12-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 grudnia 2014 r. o zmianie niektórych ustaw w związku z realizacją ustawy budżetowej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH",
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "directives": [],
+ "entryIntoForce": "2015-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lekarze",
+  "wynagrodzenia",
+  "budżet",
+  "finanse publiczne",
+  "zatrudnianie",
+  "podatek akcyzowy",
+  "dotacje",
+  "położne",
+  "lekarze dentyści",
+  "świadczenia socjalne",
+  "oświata i wychowanie",
+  "szkolenie zawodowe",
+  "pielęgniarstwo",
+  "szkolenie pracowników",
+  "budżetowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI",
+  "MIN. WŁAŚCIWY DS KULTURY FIZYCZNEJ",
+  "MIN. WŁAŚCIWY DS ADMINISTRACJI PUBLICZNEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2854",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2854",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2854",
+   "number": "2854",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2015/1956"
+   },
+   {
+    "id": "DU/2015/1882"
+   },
+   {
+    "id": "DU/2015/1471"
+   },
+   {
+    "id": "DU/2015/1351"
+   },
+   {
+    "id": "DU/2015/1072"
+   },
+   {
+    "id": "DU/2014/1969"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2015/2194",
+    "date": "2015-12-29"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2013/1635",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2011/1039",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2009/11",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2000/306",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/1999/1255",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/1994/163",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/1991/425",
+    "date": "2015-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2014/162"
+   },
+   {
+    "id": "DU/2014/1138"
+   },
+   {
+    "id": "DU/2012/855"
+   },
+   {
+    "id": "DU/2011/657"
+   },
+   {
+    "id": "DU/2011/150"
+   },
+   {
+    "id": "DU/2011/1029"
+   },
+   {
+    "id": "DU/2009/1540"
+   },
+   {
+    "id": "DU/2008/1505"
+   },
+   {
+    "id": "DU/2008/1459"
+   },
+   {
+    "id": "DU/2006/1199"
+   },
+   {
+    "id": "DU/2005/2251"
+   },
+   {
+    "id": "DU/2005/1365"
+   },
+   {
+    "id": "DU/2004/880"
+   },
+   {
+    "id": "DU/2004/2135"
+   },
+   {
+    "id": "DU/2003/1966"
+   },
+   {
+    "id": "DU/2002/1922"
+   },
+   {
+    "id": "DU/2001/1403"
+   },
+   {
+    "id": "DU/2001/1070"
+   },
+   {
+    "id": "DU/1996/32"
+   },
+   {
+    "id": "DU/1994/36"
+   },
+   {
+    "id": "DU/1994/214"
+   },
+   {
+    "id": "DU/1982/19"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20141877.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20141877.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20141877L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20141877Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20141877.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-01-01",
+ "ELI": "DU/2014/1877"
+}

@@ -1,0 +1,83 @@
+{
+ "address": "WDU20150002184",
+ "announcementDate": "2015-12-16",
+ "changeDate": "2024-03-14T20:57:36",
+ "displayAddress": "Dz.U. 2015 poz. 2184",
+ "pos": 2184,
+ "promulgation": "2015-12-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 grudnia 2015 r. o zmianie ustawy o administracji podatkowej oraz ustawy o zmianie ustawy - Ordynacja podatkowa oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "directives": [],
+ "entryIntoForce": "2015-12-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatki",
+  "ordynacja podatkowa",
+  "urzędy i izby skarbowe",
+  "izby skarbowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=76",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/76",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/76",
+   "number": "76",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/1649",
+    "date": "2015-12-25"
+   },
+   {
+    "id": "DU/2015/1269",
+    "date": "2015-12-25"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2015-12-25"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20152184.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20152184.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20152184L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20152184.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-12-25",
+ "ELI": "DU/2015/2184"
+}

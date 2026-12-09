@@ -1,0 +1,93 @@
+{
+ "address": "WDU20120001315",
+ "announcementDate": "2012-10-12",
+ "changeDate": "2024-03-14T21:01:19",
+ "displayAddress": "Dz.U. 2012 poz. 1315",
+ "pos": 1315,
+ "promulgation": "2012-11-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 października 2012 r. o zmianie ustawy o radiofonii i telewizji",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32010L0013",
+   "date": "2010-03-10",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2010/13/UE z dnia 10 marca 2010 r. w sprawie koordynacji niektórych przepisów ustawowych, wykonawczych i administracyjnych państw członkowskich dotyczących świadczenia audiowizualnych usług medialnych (dyrektywa o audiowizualnych usługach medialnych) (wersja ujednolicona) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2013-02-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "radiofonia i telewizja"
+ ],
+ "keywordsNames": [
+  "Krajowa Rada Radiofonii i Telewizji"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=693",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/693",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/693",
+   "number": "693",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/1724",
+    "date": "2022-09-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1993/34",
+    "date": "2013-02-28"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2007/1206"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20121315.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20121315.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20121315L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20121315Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20121315L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2013-02-28",
+ "ELI": "DU/2012/1315"
+}

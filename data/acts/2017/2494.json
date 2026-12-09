@@ -1,0 +1,111 @@
+{
+ "address": "WDU20170002494",
+ "announcementDate": "2017-12-15",
+ "changeDate": "2024-03-14T20:36:59",
+ "displayAddress": "Dz.U. 2017 poz. 2494",
+ "pos": 2494,
+ "promulgation": "2017-12-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 grudnia 2017 r. o zmianie ustawy o spółdzielniach socjalnych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 11 wchodzi w życie z dniem 1 stycznia 2018 r.",
+ "directives": [],
+ "entryIntoForce": "2018-03-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółdzielnie socjalne",
+  "rehabilitacja zawodowa",
+  "administracja rządowa",
+  "zatrudnianie",
+  "podatek dochodowy od osób fizycznych",
+  "niepełnosprawni"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS PRACY"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1779",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1779",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1779",
+   "number": "1779",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2015/102",
+    "date": "2018-10-01"
+   },
+   {
+    "id": "DU/2014/847",
+    "date": "2018-10-01"
+   },
+   {
+    "id": "DU/2013/1541",
+    "date": "2018-10-01"
+   },
+   {
+    "id": "DU/2008/906",
+    "date": "2018-10-01"
+   },
+   {
+    "id": "DU/2007/1403",
+    "date": "2018-10-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/651",
+    "date": "2018-03-31"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2018-03-31"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2018-03-31"
+   },
+   {
+    "id": "DU/1997/776",
+    "date": "2018-03-31"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2018-03-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20172494.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20172494.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20172494L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/2494"
+}

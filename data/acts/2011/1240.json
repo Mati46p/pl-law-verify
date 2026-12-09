@@ -1,0 +1,235 @@
+{
+ "address": "WDU20112081240",
+ "announcementDate": "2011-08-18",
+ "changeDate": "2026-07-27T00:00:00",
+ "displayAddress": "Dz.U. 2011 nr 208 poz. 1240",
+ "pos": 1240,
+ "promulgation": "2011-09-30",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 sierpnia 2011 r. o bezpieczeństwie osób przebywających na obszarach wodnych",
+ "type": "Ustawa",
+ "volume": 208,
+ "year": 2011,
+ "authorizedBody": [],
+ "comments": "art. 22 ust. 2 i 3 wchodzą w życie z dniem 1 stycznia 2013 r.",
+ "directives": [],
+ "entryIntoForce": "2012-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ratownictwo",
+  "finansowanie",
+  "bezpieczeństwo żeglugi i wypadki morskie",
+  "wodne prawo",
+  "prawo o ruchu drogowym",
+  "sport"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3448.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3448",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3448",
+   "number": "3448",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2026/731"
+   },
+   {
+    "id": "MP/2025/727"
+   },
+   {
+    "id": "MP/2024/692"
+   },
+   {
+    "id": "MP/2023/781"
+   },
+   {
+    "id": "MP/2022/730"
+   },
+   {
+    "id": "MP/2021/717"
+   },
+   {
+    "id": "MP/2020/677"
+   },
+   {
+    "id": "MP/2019/732"
+   },
+   {
+    "id": "MP/2018/733"
+   },
+   {
+    "id": "MP/2017/769"
+   },
+   {
+    "id": "MP/2016/795"
+   },
+   {
+    "id": "MP/2015/806"
+   },
+   {
+    "id": "MP/2014/676"
+   },
+   {
+    "id": "MP/2013/705"
+   },
+   {
+    "id": "MP/2013/140"
+   },
+   {
+    "id": "DU/2021/349"
+   },
+   {
+    "id": "DU/2021/1761"
+   },
+   {
+    "id": "DU/2018/189"
+   },
+   {
+    "id": "DU/2018/153"
+   },
+   {
+    "id": "DU/2018/118"
+   },
+   {
+    "id": "DU/2015/2016"
+   },
+   {
+    "id": "DU/2012/747"
+   },
+   {
+    "id": "DU/2012/286"
+   },
+   {
+    "id": "DU/2012/261"
+   },
+   {
+    "id": "DU/2012/108"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/2705",
+    "date": "2023-06-22"
+   },
+   {
+    "id": "DU/2021/1190",
+    "date": "2021-10-01"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2019/2020",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2018/1115",
+    "date": "2018-06-26"
+   },
+   {
+    "id": "DU/2017/1566",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2015/779",
+    "date": "2015-06-25"
+   },
+   {
+    "id": "DU/2015/1830",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2015/1642",
+    "date": "2015-11-19"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/857",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2006/1410",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2012-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/714"
+   },
+   {
+    "id": "DU/2022/147"
+   },
+   {
+    "id": "DU/2020/350"
+   },
+   {
+    "id": "DU/2018/1482"
+   },
+   {
+    "id": "DU/2016/656"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/177"
+   },
+   {
+    "id": "DU/2003/873"
+   },
+   {
+    "id": "DU/2001/1229"
+   },
+   {
+    "id": "DU/2001/1148"
+   },
+   {
+    "id": "DU/1964/296"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20111240.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20111240.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20111240L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20111240Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2012-01-01",
+ "ELI": "DU/2011/1240"
+}

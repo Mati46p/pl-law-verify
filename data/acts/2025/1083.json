@@ -1,0 +1,81 @@
+{
+ "address": "WDU20250001083",
+ "announcementDate": "2025-07-25",
+ "changeDate": "2025-08-18T12:28:41",
+ "displayAddress": "Dz.U. 2025 poz. 1083",
+ "pos": 1083,
+ "promulgation": "2025-08-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 lipca 2025 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2026-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ubezpieczenia społeczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1246",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/1246",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/1246",
+   "number": "1246",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2024/858",
+    "date": "2026-01-01"
+   },
+   {
+    "id": "DU/2015/1569",
+    "date": "2026-01-01"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2026-01-01"
+   },
+   {
+    "id": "DU/2002/1673",
+    "date": "2026-01-01"
+   },
+   {
+    "id": "DU/1999/636",
+    "date": "2026-01-01"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2026-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20251083.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20251083.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20251083L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/1083"
+}

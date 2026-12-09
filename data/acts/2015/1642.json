@@ -1,0 +1,157 @@
+{
+ "address": "WDU20150001642",
+ "announcementDate": "2015-08-05",
+ "changeDate": "2024-03-14T20:46:08",
+ "displayAddress": "Dz.U. 2015 poz. 1642",
+ "pos": 1642,
+ "promulgation": "2015-10-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 sierpnia 2015 r. o zmianie ustawy o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "directives": [
+  {
+   "address": "32014L0089",
+   "date": "2014-07-23",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady 2014/89/UE z dnia 23 lipca 2014 r. ustanawiająca ramy planowania przestrzennego obszarów morskich"
+  }
+ ],
+ "entryIntoForce": "2015-11-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona środowiska",
+  "budowlane prawo",
+  "administracja morska",
+  "porty morskie",
+  "bezpieczeństwo żeglugi i wypadki morskie",
+  "wodne prawo"
+ ],
+ "keywordsNames": [
+  "Służba Celna",
+  "Straż Graniczna"
+ ],
+ "obligated": [
+  "MIN. OBRONY NARODOWEJ",
+  "MIN. WŁAŚCIWY DS GOSPODARKI MORSKIEJ",
+  "MIN. WŁAŚCIWY DS ROZWOJU REGIONALNEGO",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3661",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3661",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3661",
+   "number": "3661",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2014/482",
+    "date": "2017-05-20"
+   },
+   {
+    "id": "DU/2013/1051",
+    "date": "2017-05-20"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/1368",
+    "date": "2015-11-19"
+   },
+   {
+    "id": "DU/2011/1240",
+    "date": "2015-11-19"
+   },
+   {
+    "id": "DU/2009/1323",
+    "date": "2015-11-19"
+   },
+   {
+    "id": "DU/2008/1227",
+    "date": "2015-11-19"
+   },
+   {
+    "id": "DU/2001/1229",
+    "date": "2015-11-19"
+   },
+   {
+    "id": "DU/1997/44",
+    "date": "2015-11-19"
+   },
+   {
+    "id": "DU/1995/31",
+    "date": "2015-11-19"
+   },
+   {
+    "id": "DU/1994/414",
+    "date": "2015-11-19"
+   },
+   {
+    "id": "DU/1991/131",
+    "date": "2015-11-19"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2015-11-19"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2010/489"
+   },
+   {
+    "id": "DU/2003/717"
+   },
+   {
+    "id": "DU/2003/1568"
+   },
+   {
+    "id": "DU/2002/543"
+   },
+   {
+    "id": "DU/2001/1148"
+   },
+   {
+    "id": "DU/2000/1037"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151642.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151642.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151642L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151642.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-11-19",
+ "ELI": "DU/2015/1642"
+}

@@ -1,0 +1,72 @@
+{
+ "address": "WDU20200000383",
+ "announcementDate": "2020-01-09",
+ "changeDate": "2024-03-14T13:19:37",
+ "displayAddress": "Dz.U. 2020 poz. 383",
+ "pos": 383,
+ "promulgation": "2020-03-09",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 stycznia 2020 r. o zmianie ustawy o radiofonii i telewizji oraz ustawy o opłatach abonamentowych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2020-03-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "radiofonia i telewizja",
+  "opłaty"
+ ],
+ "keywordsNames": [
+  "Krajowa Rada Radiofonii i Telewizji"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=97",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/97",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/97",
+   "number": "97",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/728",
+    "date": "2020-03-10"
+   },
+   {
+    "id": "DU/1993/34",
+    "date": "2020-03-10"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20200383.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20200383.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20200383L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/383"
+}

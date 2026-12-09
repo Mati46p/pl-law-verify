@@ -1,0 +1,188 @@
+{
+ "address": "WDU20210001718",
+ "announcementDate": "2021-08-11",
+ "changeDate": "2026-03-30T10:58:42",
+ "displayAddress": "Dz.U. 2021 poz. 1718",
+ "pos": 1718,
+ "promulgation": "2021-09-17",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 sierpnia 2021 r. o gatunkach obcych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "comments": "1) art. 43 wchodzi w życie z dniem 2 października 2021 r.;\n2) art. 40 pkt 6 wchodzi w życie z dniem 1 kwietnia 2022 r.",
+ "directives": [
+  {
+   "address": "32014R1143",
+   "date": "2014-10-22",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1143/2014 z dnia 22 października 2014 r. w sprawie działań zapobiegawczych i zaradczych w odniesieniu do wprowadzania i rozprzestrzeniania inwazyjnych gatunków obcych"
+  },
+  {
+   "address": "32018L0350",
+   "date": "2018-03-08",
+   "title": "Dyrektywa Komisji (UE) 2018/350 z dnia 8 marca 2018 r. zmieniająca dyrektywę Parlamentu Europejskiego i Rady 2001/18/WE w odniesieniu do oceny ryzyka organizmów zmodyfikowanych genetycznie dla środowiska naturalnego"
+  },
+  {
+   "address": "31987R2658",
+   "date": "1987-07-23",
+   "title": "ROZPORZĄDZENIE RADY (EWG) NR 2658/87 z dnia 23 lipca 1987 r. w sprawie nomenklatury taryfowej i statystycznej oraz w sprawie Wspólnej Taryfy Celnej"
+  },
+  {
+   "address": "32017R0625",
+   "date": "2017-03-15",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2017/625 z dnia 15 marca 2017 r. w sprawie kontroli urzędowych i innych czynności urzędowych przeprowadzanych w celu zapewnienia stosowania prawa żywnościowego i paszowego oraz zasad dotyczących zdrowia i dobrostanu zwierząt, zdrowia roślin i środków ochrony roślin, zmieniające rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 999/2001, (WE) nr 396/2005, (WE) nr 1069/2009, (WE) nr 1107/2009, (UE) nr 1151/2012, (UE) nr 652/2014, (UE) 2016/429 i (UE) 2016/2031, rozporządzenia Rady (WE) nr 1/2005 i (WE) nr 1099/2009 oraz dyrektywy Rady 98/58/WE, 1999/74/WE, 2007/43/WE, 2008/119/WE i 2008/120/WE, oraz uchylające rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 854/2004 i (WE) nr 882/2004, dyrektywy Rady 89/608/EWG, 89/662/EWG, 90/425/EWG, 91/496/EWG, 96/23/WE, 96/93/WE i 97/78/WE oraz decyzję Rady 92/438/EWG (rozporządzenie w sprawie kontroli urzędowych)Tekst mający znaczenie dla EOG."
+  }
+ ],
+ "entryIntoForce": "2021-12-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "elektroniczne nośniki informacji",
+  "kontrola",
+  "przepisy karne",
+  "rybactwo śródlądowe",
+  "zezwolenia",
+  "dokumenty",
+  "lasy",
+  "ochrona zwierząt",
+  "ochrona środowiska morskiego",
+  "łowieckie prawo",
+  "rejestry",
+  "parki narodowe",
+  "ochrona",
+  "ochrona środowiska",
+  "zwierzęta",
+  "kary pieniężne i porządkowe",
+  "zakaz",
+  "genetyka",
+  "opłata skarbowa",
+  "rybołówstwo morskie",
+  "ochrona przyrody"
+ ],
+ "keywordsNames": [
+  "Unia Europejska",
+  "Krajowa Administracja Skarbowa"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ŚRODOWISKA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1187",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1187",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1187",
+   "number": "1187",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2022/706"
+   },
+   {
+    "id": "DU/2022/2649"
+   },
+   {
+    "id": "DU/2022/2618"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2025/1795",
+    "date": "2026-03-18"
+   },
+   {
+    "id": "DU/2022/2375",
+    "date": "2024-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/1947",
+    "date": "2021-12-18"
+   },
+   {
+    "id": "DU/2015/222",
+    "date": "2021-12-18"
+   },
+   {
+    "id": "DU/2008/1227",
+    "date": "2021-12-18"
+   },
+   {
+    "id": "DU/2006/1635",
+    "date": "2021-12-18"
+   },
+   {
+    "id": "DU/2004/880",
+    "date": "2021-12-18"
+   },
+   {
+    "id": "DU/2001/811",
+    "date": "2021-10-02"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2021-12-18"
+   },
+   {
+    "id": "DU/1997/724",
+    "date": "2021-12-18"
+   },
+   {
+    "id": "DU/1995/713",
+    "date": "2021-12-18"
+   },
+   {
+    "id": "DU/1991/444",
+    "date": "2021-12-18"
+   },
+   {
+    "id": "DU/1991/131",
+    "date": "2021-12-18"
+   },
+   {
+    "id": "DU/1985/91",
+    "date": "2021-12-18"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/1589"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211718.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211718.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211718L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20211718Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2021/1718"
+}

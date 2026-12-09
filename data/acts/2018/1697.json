@@ -1,0 +1,97 @@
+{
+ "address": "WDU20180001697",
+ "announcementDate": "2018-07-20",
+ "changeDate": "2024-03-14T21:14:14",
+ "displayAddress": "Dz.U. 2018 poz. 1697",
+ "pos": 1697,
+ "promulgation": "2018-09-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 lipca 2018 r. o zmianie ustawy o podatku akcyzowym oraz ustawy - Prawo celne",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "comments": "art. 1 pkt 1 lit. a, b, lit. c tiret drugie i lit. d-g, pkt 7, 9-27, pkt 28 lit. b-g, pkt 33, 34, 36-38, art. 4, art. 5, art. 10 i art. 12 ust. 2 i 3 wchodzą w życie z dniem 1 stycznia 2019 r.",
+ "directives": [],
+ "entryIntoForce": "2018-09-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "celne prawo",
+  "podatek akcyzowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2581",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2581",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2581",
+   "number": "2581",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2021/72",
+    "date": "2021-01-31"
+   },
+   {
+    "id": "DU/2019/2496",
+    "date": "2019-12-31"
+   },
+   {
+    "id": "DU/2019/1520",
+    "date": "2019-08-14"
+   },
+   {
+    "id": "DU/2018/2511",
+    "date": "2019-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/11",
+    "date": "2018-09-19"
+   },
+   {
+    "id": "DU/2004/622",
+    "date": "2018-09-19"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20181697.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20181697.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20181697L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20181697Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2018/1697"
+}

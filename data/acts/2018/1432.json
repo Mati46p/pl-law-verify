@@ -1,0 +1,82 @@
+{
+ "address": "WDU20180001432",
+ "announcementDate": "2018-07-05",
+ "changeDate": "2024-03-14T21:09:42",
+ "displayAddress": "Dz.U. 2018 poz. 1432",
+ "pos": 1432,
+ "promulgation": "2018-07-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 lipca 2018 r. o szczególnych rozwiązaniach dotyczących gminy Ostrowice w województwie zachodniopomorskim",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-07-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "administracyjny podział kraju",
+  "samorząd terytorialny"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2650",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2650",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2650",
+   "number": "2650",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2018/1527"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/578",
+    "date": "2018-07-26"
+   },
+   {
+    "id": "DU/1998/576",
+    "date": "2018-07-26"
+   },
+   {
+    "id": "DU/1990/95",
+    "date": "2018-07-26"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20181432.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20181432.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20181432L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/1432"
+}

@@ -1,0 +1,72 @@
+{
+ "address": "WDU20170001136",
+ "announcementDate": "2017-04-21",
+ "changeDate": "2024-03-14T20:40:05",
+ "displayAddress": "Dz.U. 2017 poz. 1136",
+ "pos": 1136,
+ "promulgation": "2017-06-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 kwietnia 2017 r. o zmianie ustawy - Kodeks postępowania cywilnego oraz ustawy - Prawo o postępowaniu przed sądami administracyjnymi",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2017-07-14",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sądy administracyjne",
+  "cywilne postępowanie",
+  "administracyjne postępowanie",
+  "kodeks postępowania cywilnego"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1248",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1248",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1248",
+   "number": "1248",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/1270",
+    "date": "2017-07-14"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2017-07-14"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20171136.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20171136.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20171136L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/1136"
+}

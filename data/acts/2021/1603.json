@@ -1,0 +1,89 @@
+{
+ "address": "WDU20210001603",
+ "announcementDate": "2021-07-08",
+ "changeDate": "2024-03-14T12:37:28",
+ "displayAddress": "Dz.U. 2021 poz. 1603",
+ "pos": 1603,
+ "promulgation": "2021-09-01",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 lipca 2021 r. o zmianie ustawy o grupach producentów rolnych i ich związkach oraz o zmianie innych ustaw oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2021-10-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gospodarstwa rolne",
+  "produkty rolne",
+  "rolnicy",
+  "programy wieloletnie",
+  "rolnictwo",
+  "mleczarstwo"
+ ],
+ "keywordsNames": [
+  "Program Rozwoju Obszarów Wiejskich",
+  "Europejski Fundusz Rolny na rzecz Rozwoju Obszarów Wiejskich"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1343",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1343",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1343",
+   "number": "1343",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/349",
+    "date": "2021-10-02"
+   },
+   {
+    "id": "DU/2015/1888",
+    "date": "2021-10-02"
+   },
+   {
+    "id": "DU/2004/897",
+    "date": "2021-10-02"
+   },
+   {
+    "id": "DU/2004/386",
+    "date": "2021-10-02"
+   },
+   {
+    "id": "DU/2000/983",
+    "date": "2021-10-02"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211603.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211603.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211603L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/1603"
+}

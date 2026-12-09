@@ -1,0 +1,210 @@
+{
+ "address": "WDU20160001954",
+ "announcementDate": "2016-11-16",
+ "changeDate": "2024-03-14T21:32:49",
+ "displayAddress": "Dz.U. 2016 poz. 1954",
+ "pos": 1954,
+ "promulgation": "2016-12-02",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 listopada 2016 r. o zmianie ustawy o działach administracji rządowej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS ŻEGLUGI ŚRÓDLĄDOWEJ",
+  "MIN. WŁAŚCIWY DS TRANSPORTU",
+  "MIN. WŁAŚCIWY DS GOSPODARKI MORSKIEJ"
+ ],
+ "comments": "art. 39 ust. 2 i 3 wchodzi w życie z dniem 3 grudnia 2016 r.",
+ "directives": [],
+ "entryIntoForce": "2016-12-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "stan wyjątkowy",
+  "transport zbiorowy",
+  "towary niebezpieczne",
+  "żegluga śródlądowa",
+  "klęski żywiołowe",
+  "rezerwy państwowe",
+  "telekomunikacja",
+  "odpady",
+  "administracja rządowa",
+  "broń, amunicja i materiały wybuchowe",
+  "przewozowe prawo",
+  "stan wojenny",
+  "porty morskie",
+  "oświata i wychowanie",
+  "ochrona roślin",
+  "statki morskie"
+ ],
+ "keywordsNames": [
+  "Narodowe Centrum Badań i Rozwoju"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS TRANSPORTU",
+  "MIN. WŁAŚCIWY DS ŻEGLUGI ŚRÓDLĄDOWEJ",
+  "PREZ. RADY MINISTRÓW",
+  "MIN. WŁAŚCIWY DS ENERGII"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=750",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/750",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/750",
+   "number": "750",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2012/655",
+    "date": "2018-06-18"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/1272",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/2013/21",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/2013/1014",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/2011/1367",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/2011/13",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/2010/616",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/2010/1496",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/2007/590",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/2006/1658",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/2004/94",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/2004/1800",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/2003/1936",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/2002/985",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/2002/558",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/2002/1672",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/2002/1301",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/2001/43",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/1999/549",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/1997/628",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/1997/44",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/1996/493",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/1995/243",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/1991/425",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/1990/461",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/1984/272",
+    "date": "2016-12-17"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2008/1505"
+   },
+   {
+    "id": "DU/1984/201"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20161954.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20161954.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20161954L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2016-12-17",
+ "ELI": "DU/2016/1954"
+}

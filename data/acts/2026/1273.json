@@ -1,0 +1,62 @@
+{
+ "address": "WDU20260001273",
+ "announcementDate": "2026-09-04",
+ "changeDate": "2026-10-26T10:02:14",
+ "displayAddress": "Dz.U. 2026 poz. 1273",
+ "pos": 1273,
+ "promulgation": "2026-09-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 września 2026 r. o zmianie ustawy o samorządzie gminnym",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2027-03-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "samorząd terytorialny"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2649",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2649",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2649",
+   "number": "2649",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1990/95",
+    "date": "2027-03-30"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20261273.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20261273.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20261273L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/1273"
+}

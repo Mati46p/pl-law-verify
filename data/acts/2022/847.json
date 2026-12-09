@@ -1,0 +1,67 @@
+{
+ "address": "WDU20220000847",
+ "announcementDate": "2022-04-07",
+ "changeDate": "2024-03-14T12:16:46",
+ "displayAddress": "Dz.U. 2022 poz. 847",
+ "pos": 847,
+ "promulgation": "2022-04-20",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 kwietnia 2022 r. o utworzeniu Politechniki Morskiej w Szczecinie",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "comments": "art. 8 wchodzi w życie z dniem 1 września 2022 r.",
+ "directives": [],
+ "entryIntoForce": "2022-05-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe",
+  "szkolnictwo morskie"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2007",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2007",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2007",
+   "number": "2007",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/943",
+    "date": "2022-09-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20220847.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20220847.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20220847L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/847"
+}

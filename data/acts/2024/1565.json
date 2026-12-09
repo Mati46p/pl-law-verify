@@ -1,0 +1,84 @@
+{
+ "address": "WDU20240001565",
+ "announcementDate": "2024-09-13",
+ "changeDate": "2024-10-24T10:54:10",
+ "displayAddress": "Dz.U. 2024 poz. 1565",
+ "pos": 1565,
+ "promulgation": "2024-10-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 września 2024 r. o zmianie ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych oraz ustawy o działalności ubezpieczeniowej i reasekuracyjnej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS INSTYTUCJI FINANSOWYCH"
+ ],
+ "comments": "art. 1 pkt 3 i pkt 16 lit. b wchodzi w życie z dniem 24 lipca 2025 r.",
+ "directives": [
+  {
+   "address": "32009L0103",
+   "date": "2009-09-16",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2009/103/WE z dnia 16 września 2009 r. w sprawie ubezpieczenia od odpowiedzialności cywilnej za szkody powstałe w związku z ruchem pojazdów mechanicznych i egzekwowania obowiązku ubezpieczania od takiej odpowiedzialności (wersja ujednolicona) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2024-11-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "działalność ubezpieczeniowa",
+  "ubezpieczenia komunikacyjne"
+ ],
+ "keywordsNames": [
+  "Ubezpieczeniowy Fundusz Gwarancyjny",
+  "Polskie Biuro Ubezpieczycieli Komunikacyjnych"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS INSTYTUCJI FINANSOWYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=553",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/553",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/553",
+   "number": "553",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/1844",
+    "date": "2024-11-06"
+   },
+   {
+    "id": "DU/2003/1152",
+    "date": "2024-11-06"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20241565.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20241565.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20241565L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/1565"
+}

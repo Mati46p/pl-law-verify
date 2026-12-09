@@ -1,0 +1,106 @@
+{
+ "address": "WDU20180002126",
+ "announcementDate": "2018-10-04",
+ "changeDate": "2024-03-14T21:15:28",
+ "displayAddress": "Dz.U. 2018 poz. 2126",
+ "pos": 2126,
+ "promulgation": "2018-11-09",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 października 2018 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 7 lit. b tiret drugie wchodzi w życie z dniem 10 listopada 2018 r.;\n2) art. 1 pkt 6 lit. a?c, art. 2 pkt 2, art. 4, art. 6 i art. 7 wchodzą w życie z dniem 1 stycznia 2020 r.",
+ "directives": [],
+ "entryIntoForce": "2019-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "identyfikacja podatkowa",
+  "podatki",
+  "ryczałt podatkowy",
+  "ubezpieczenia społeczne",
+  "podatek dochodowy od osób fizycznych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2809",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2809",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2809",
+   "number": "2809",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2017/540",
+    "date": "2019-01-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2021/694",
+    "date": "2021-04-16"
+   },
+   {
+    "id": "DU/2019/1835",
+    "date": "2020-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/930",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1995/702",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2019-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20182126.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20182126.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20182126L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20182126Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2018/2126"
+}

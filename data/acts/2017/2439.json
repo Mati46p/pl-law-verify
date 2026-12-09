@@ -1,0 +1,125 @@
+{
+ "address": "WDU20170002439",
+ "announcementDate": "2017-11-24",
+ "changeDate": "2026-11-05T14:57:48",
+ "displayAddress": "Dz.U. 2017 poz. 2439",
+ "pos": 2439,
+ "promulgation": "2017-12-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 listopada 2017 r. o zmianie ustawy o ochronie zdrowia psychicznego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przeciwdziałanie alkoholizmowi",
+  "ochrona zdrowia psychicznego",
+  "tytoń"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1847",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1847",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1847",
+   "number": "1847",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2012/854",
+    "date": "2018-12-31"
+   },
+   {
+    "id": "DU/2012/1147",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2004/503",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2003/1271",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/1983/121",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/1983/120",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/1983/113",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/1983/112",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/1983/111",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/1983/110",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/1983/105",
+    "date": "2018-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1485",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/1996/55",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/1994/535",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/1982/230",
+    "date": "2018-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20172439.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20172439.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20172439L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/2439"
+}

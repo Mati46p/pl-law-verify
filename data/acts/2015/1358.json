@@ -1,0 +1,314 @@
+{
+ "address": "WDU20150001358",
+ "announcementDate": "2015-07-10",
+ "changeDate": "2024-03-14T20:55:59",
+ "displayAddress": "Dz.U. 2015 poz. 1358",
+ "pos": 1358,
+ "promulgation": "2015-09-10",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 lipca 2015 r. o wspieraniu zrównoważonego rozwoju sektora rybackiego z udziałem Europejskiego Funduszu Morskiego i Rybackiego",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS RYBOŁÓWSTWA"
+ ],
+ "directives": [
+  {
+   "address": "32014R0508",
+   "date": "2014-05-15",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 508/2014 z dnia 15 maja 2014 r. w sprawie Europejskiego Funduszu Morskiego i Rybackiego oraz uchylające rozporządzenia Rady (WE) nr 2328/2003, (WE) nr 861/2006, (WE) nr 1198/2006 i (WE) nr 791/2007 oraz rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1255/2011"
+  },
+  {
+   "address": "32013R1303",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiające wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiające przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylające rozporządzenie Rady (WE) nr 1083/2006"
+  },
+  {
+   "address": "32013R1380",
+   "date": "2013-12-11",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1380/2013 z dnia 11 grudnia 2013 r. w sprawie wspólnej polityki rybołówstwa, zmieniające rozporządzenia Rady (WE) nr 1954/2003 i (WE) nr 1224/2009 oraz uchylające rozporządzenia Rady (WE) nr 2371/2002 i (WE) nr 639/2004 oraz decyzję Rady 2004/585/WE"
+  },
+  {
+   "address": "32016R0679",
+   "date": "2016-04-27",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2015-10-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona środowiska morskiego",
+  "rybactwo śródlądowe",
+  "finanse publiczne",
+  "porty morskie",
+  "rybołówstwo morskie",
+  "pomoc finansowa"
+ ],
+ "keywordsNames": [
+  "Europejski Fundusz Morski i Rybacki",
+  "Europejski Fundusz Rolny na rzecz Rozwoju Obszarów Wiejskich"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS RYBOŁÓWSTWA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3463",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3463",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3463",
+   "number": "3463",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2023/516"
+   },
+   {
+    "id": "DU/2023/2295"
+   },
+   {
+    "id": "DU/2023/1747"
+   },
+   {
+    "id": "DU/2023/1035"
+   },
+   {
+    "id": "DU/2022/704"
+   },
+   {
+    "id": "DU/2022/380"
+   },
+   {
+    "id": "DU/2022/2712"
+   },
+   {
+    "id": "DU/2022/2458"
+   },
+   {
+    "id": "DU/2022/2386"
+   },
+   {
+    "id": "DU/2022/2346"
+   },
+   {
+    "id": "DU/2022/2289"
+   },
+   {
+    "id": "DU/2022/1921"
+   },
+   {
+    "id": "DU/2022/1905"
+   },
+   {
+    "id": "DU/2022/1629"
+   },
+   {
+    "id": "DU/2021/292"
+   },
+   {
+    "id": "DU/2021/114"
+   },
+   {
+    "id": "DU/2020/1707"
+   },
+   {
+    "id": "DU/2020/1561"
+   },
+   {
+    "id": "DU/2020/1245"
+   },
+   {
+    "id": "DU/2020/1241"
+   },
+   {
+    "id": "DU/2019/678"
+   },
+   {
+    "id": "DU/2018/312"
+   },
+   {
+    "id": "DU/2018/2473"
+   },
+   {
+    "id": "DU/2018/2465"
+   },
+   {
+    "id": "DU/2018/2452"
+   },
+   {
+    "id": "DU/2018/2395"
+   },
+   {
+    "id": "DU/2018/1503"
+   },
+   {
+    "id": "DU/2018/1493"
+   },
+   {
+    "id": "DU/2018/1146"
+   },
+   {
+    "id": "DU/2017/754"
+   },
+   {
+    "id": "DU/2017/611"
+   },
+   {
+    "id": "DU/2017/515"
+   },
+   {
+    "id": "DU/2017/2264"
+   },
+   {
+    "id": "DU/2017/2189"
+   },
+   {
+    "id": "DU/2017/2040"
+   },
+   {
+    "id": "DU/2017/1685"
+   },
+   {
+    "id": "DU/2017/1679"
+   },
+   {
+    "id": "DU/2016/2297"
+   },
+   {
+    "id": "DU/2016/2076"
+   },
+   {
+    "id": "DU/2016/1965"
+   },
+   {
+    "id": "DU/2016/1964"
+   },
+   {
+    "id": "DU/2016/1768"
+   },
+   {
+    "id": "DU/2016/1767"
+   },
+   {
+    "id": "DU/2016/1645"
+   },
+   {
+    "id": "DU/2016/1495"
+   },
+   {
+    "id": "DU/2016/1437"
+   },
+   {
+    "id": "DU/2016/1435"
+   },
+   {
+    "id": "DU/2016/1122"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2020/875",
+    "date": "2020-05-16"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2016/1948",
+    "date": "2017-03-01"
+   },
+   {
+    "id": "DU/2016/1203",
+    "date": "2016-09-09"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/619",
+    "date": "2015-10-11"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2015-10-11"
+   },
+   {
+    "id": "DU/2006/1658",
+    "date": "2015-10-11"
+   },
+   {
+    "id": "DU/2006/1635",
+    "date": "2015-10-11"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2020/251"
+   },
+   {
+    "id": "DU/2020/2140"
+   },
+   {
+    "id": "DU/2017/1267"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2015/222"
+   },
+   {
+    "id": "DU/2011/1092"
+   },
+   {
+    "id": "DU/2009/619"
+   },
+   {
+    "id": "DU/2008/634"
+   },
+   {
+    "id": "DU/2002/1270"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151358.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151358.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151358L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151358Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20151358L.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-10-11",
+ "ELI": "DU/2015/1358"
+}

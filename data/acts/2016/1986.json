@@ -1,0 +1,96 @@
+{
+ "address": "WDU20160001986",
+ "announcementDate": "2016-11-30",
+ "changeDate": "2024-03-14T21:29:33",
+ "displayAddress": "Dz.U. 2016 poz. 1986",
+ "pos": 1986,
+ "promulgation": "2016-12-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 listopada 2016 r. o zmianie ustawy - Prawo energetyczne oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 1-8 i 10, art. 2 pkt 1-10, 12 i 14-19  wchodzą w życie z dniem 9 grudnia 2016 r.;\n2) art. 2 pkt 13 w zakresie art. 28b ust. 2 wchodzi w życie z dniem 10 września 2017 r.",
+ "directives": [
+  {
+   "address": "32015L1513",
+   "date": "2015-09-09",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2015/1513 z dnia 9 września 2015 r. zmieniająca dyrektywę 98/70/WE odnoszącą się do jakości benzyny i olejów napędowych oraz zmieniająca dyrektywę 2009/28/WE w sprawie promowania stosowania energii ze źródeł odnawialnych (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2017-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wynagrodzenia",
+  "zapasy",
+  "energetyczna gospodarka",
+  "gazy techniczne",
+  "biopaliwa",
+  "energetyczne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=999",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/999",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/999",
+   "number": "999",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/1265",
+    "date": "2016-12-09"
+   },
+   {
+    "id": "DU/2016/1165",
+    "date": "2016-12-09"
+   },
+   {
+    "id": "DU/2007/343",
+    "date": "2016-12-09"
+   },
+   {
+    "id": "DU/2006/1199",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2017-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20161986.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20161986.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20161986L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2017-01-01",
+ "ELI": "DU/2016/1986"
+}

@@ -1,0 +1,125 @@
+{
+ "address": "WDU20100280144",
+ "announcementDate": "2010-01-22",
+ "changeDate": "2026-10-09T13:17:14",
+ "displayAddress": "Dz.U. 2010 nr 28 poz. 144",
+ "pos": 144,
+ "promulgation": "2010-02-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 stycznia 2010 r. o zmianie ustawy o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne oraz ustawy o komercjalizacji i prywatyzacji",
+ "type": "Ustawa",
+ "volume": 28,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2010-03-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "prywatyzacja",
+  "poręczenia państwowe",
+  "komercjalizacja",
+  "gwarancja"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2483.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2483",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2483",
+   "number": "2483",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2009/938",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/2009/1198",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/2008/774",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/2007/802",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/2006/830",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/2005/955",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/2004/1600",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/2003/1071",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/2002/171",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/2001/175",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/2001/1237",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/1999/245",
+    "date": "2010-03-12"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/484",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/1996/561",
+    "date": "2010-03-12"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20100144.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20100144.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20100144L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2010-03-12",
+ "ELI": "DU/2010/144"
+}

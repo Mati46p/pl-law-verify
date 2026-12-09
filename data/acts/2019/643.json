@@ -1,0 +1,104 @@
+{
+ "address": "WDU20190000643",
+ "announcementDate": "2019-03-15",
+ "changeDate": "2024-03-14T20:03:16",
+ "displayAddress": "Dz.U. 2019 poz. 643",
+ "pos": 643,
+ "promulgation": "2019-04-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 marca 2019 r. o zmianie ustawy - Prawo telekomunikacyjne oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS INFORMATYZACJI"
+ ],
+ "directives": [
+  {
+   "address": "32002L0020",
+   "date": "2002-03-07",
+   "title": "Dyrektywa 2002/20/WE Parlamentu Europejskiego i Rady z dnia 7 marca 2002 r. w sprawie zezwoleń na udostępnienie sieci i usługi łączności elektronicznej (dyrektywa o zezwoleniach)"
+  },
+  {
+   "address": "32002L0021",
+   "date": "2002-03-07",
+   "title": "Dyrektywa 2002/21/WE Parlamentu Europejskiego i Rady z dnia 7 marca 2002 r. w sprawie wspólnych ram regulacyjnych sieci i usług łączności elektronicznej (dyrektywa ramowa)"
+  },
+  {
+   "address": "32014L0053",
+   "date": "2014-04-16",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady 2014/53/UE z dnia 16 kwietnia 2014 r. w sprawie harmonizacji ustawodawstw państw członkowskich dotyczących udostępniania na rynku urządzeń radiowych i uchylająca dyrektywę 1999/5/WE  Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32017D0848",
+   "date": "2017-05-17",
+   "title": "Decyzja Komisji (UE) 2017/848 z dnia 17 maja 2017 r. ustanawiająca kryteria i standardy metodologiczne dotyczące dobrego stanu środowiska wód morskich oraz specyfikacje i ujednolicone metody monitorowania i oceny, oraz uchylająca decyzję 2010/477/UE (Tekst mający znaczenie dla EOG. )"
+  }
+ ],
+ "entryIntoForce": "2019-05-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "radiofonia i telewizja",
+  "telekomunikacja",
+  "opłata skarbowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3116",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3116",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3116",
+   "number": "3116",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2004/2335",
+    "date": "2019-05-06"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1635",
+    "date": "2019-05-06"
+   },
+   {
+    "id": "DU/2004/1800",
+    "date": "2019-05-06"
+   },
+   {
+    "id": "DU/1993/34",
+    "date": "2019-05-06"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20190643.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20190643.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20190643L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/643"
+}

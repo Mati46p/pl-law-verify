@@ -1,0 +1,99 @@
+{
+ "address": "WDU20160001789",
+ "announcementDate": "2016-10-05",
+ "changeDate": "2024-03-14T21:35:11",
+ "displayAddress": "Dz.U. 2016 poz. 1789",
+ "pos": 1789,
+ "promulgation": "2016-11-02",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 października 2016 r. o zmianie ustawy o Agencji Mienia Wojskowego",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2016-11-17",
+ "inForce": "IN_FORCE",
+ "keywords": [],
+ "keywordsNames": [
+  "Agencja Mienia Wojskowego"
+ ],
+ "obligated": [
+  "MIN. OBRONY NARODOWEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=841",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/841",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/841",
+   "number": "841",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2016/76",
+    "date": "2016-11-17"
+   },
+   {
+    "id": "DU/2016/640",
+    "date": "2016-11-17"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/1322",
+    "date": "2016-11-17"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1995/433"
+   },
+   {
+    "id": "DU/1974/141"
+   },
+   {
+    "id": "DU/1966/151"
+   },
+   {
+    "id": "DU/1964/296"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20161789.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20161789.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20161789L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20161789Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2016-11-17",
+ "ELI": "DU/2016/1789"
+}

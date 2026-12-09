@@ -1,0 +1,124 @@
+{
+ "address": "WDU20170001292",
+ "announcementDate": "2017-06-22",
+ "changeDate": "2024-03-14T20:42:30",
+ "displayAddress": "Dz.U. 2017 poz. 1292",
+ "pos": 1292,
+ "promulgation": "2017-06-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 czerwca 2017 r. o zmianie niektórych ustaw w związku z realizacją programu \"Za życiem\"",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "comments": "1) art. 2 pkt 2 wchodzi w życie z dniem 1 marca 2018 r.;\n2) art. 3 pkt 5 i pkt 19 lit. b wchodzą w życie z dniem 1 stycznia 2018 r.",
+ "directives": [],
+ "entryIntoForce": "2017-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "pomoc społeczna",
+  "rodzinne i opiekuńcze prawo",
+  "oświata i wychowanie",
+  "opieka zdrowotna",
+  "zatrudnianie"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO",
+  "MIN. WŁAŚCIWY DS PRACY",
+  "MIN. WŁAŚCIWY DS OŚWIATY I WYCHOWANIA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1638",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1638",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1638",
+   "number": "1638",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2015/639",
+    "date": "2017-07-01"
+   },
+   {
+    "id": "DU/2015/1041",
+    "date": "2017-07-01"
+   },
+   {
+    "id": "DU/2014/846",
+    "date": "2017-07-01"
+   },
+   {
+    "id": "DU/2014/845",
+    "date": "2017-07-01"
+   },
+   {
+    "id": "DU/2012/457",
+    "date": "2017-07-01"
+   },
+   {
+    "id": "DU/2012/456",
+    "date": "2017-07-01"
+   },
+   {
+    "id": "DU/2012/305",
+    "date": "2018-03-01"
+   },
+   {
+    "id": "DU/2011/921",
+    "date": "2018-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/887",
+    "date": "2017-07-01"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2017-07-01"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2017-07-01"
+   },
+   {
+    "id": "DU/1991/425",
+    "date": "2017-09-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20171292.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20171292.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20171292L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/1292"
+}

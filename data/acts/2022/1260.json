@@ -1,0 +1,98 @@
+{
+ "address": "WDU20220001260",
+ "announcementDate": "2022-06-09",
+ "changeDate": "2024-03-14T12:09:05",
+ "displayAddress": "Dz.U. 2022 poz. 1260",
+ "pos": 1260,
+ "promulgation": "2022-06-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 czerwca 2022 r. o zmianie ustawy - Prawo ochrony środowiska oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 3, 4 i 5 oraz art. 6 wchodzą w życie z dniem 15 czerwca 2022 r.",
+ "directives": [
+  {
+   "address": "32020L0367",
+   "date": "2020-03-04",
+   "title": "Dyrektywa Komisji (UE) 2020/367 z dnia 4 marca 2020 r. zmieniająca załącznik III do dyrektywy 2002/49/WE Parlamentu Europejskiego i Rady w odniesieniu do ustalenia metod oceny szkodliwych skutków hałasu w środowisku (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32002L0049",
+   "date": "2002-06-25",
+   "title": "DYREKTYWA 2002/49/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 25 czerwca 2002 r. odnosząca się do oceny i zarządzania poziomem hałasu w środowisku"
+  },
+  {
+   "address": "32021L1226",
+   "date": "2020-12-21",
+   "title": "Dyrektywa delegowana Komisji (UE) 2021/1226 z dnia 21 grudnia 2020 r. zmieniająca, w celu dostosowania do postępu naukowo-technicznego, załącznik II do dyrektywy 2002/49/WE Parlamentu Europejskiego i Rady w odniesieniu do wspólnych metod oceny hałasu (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2022-06-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona środowiska"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2181",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2181",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2181",
+   "number": "2181",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/317",
+    "date": "2022-06-29"
+   },
+   {
+    "id": "DU/2015/478",
+    "date": "2022-06-29"
+   },
+   {
+    "id": "DU/2011/1060",
+    "date": "2022-06-29"
+   },
+   {
+    "id": "DU/2008/1227",
+    "date": "2022-06-29"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2022-06-29"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20221260.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20221260.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20221260L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/1260"
+}

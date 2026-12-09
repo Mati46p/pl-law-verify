@@ -1,0 +1,374 @@
+{
+ "address": "WDU20071921379",
+ "announcementDate": "2007-09-07",
+ "changeDate": "2026-04-27T10:10:18",
+ "displayAddress": "Dz.U. 2007 nr 192 poz. 1379",
+ "pos": 1379,
+ "promulgation": "2007-10-19",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 września 2007 r. o funkcjonowaniu górnictwa węgla kamiennego",
+ "type": "Ustawa",
+ "volume": 192,
+ "year": 2007,
+ "authorizedBody": [],
+ "comments": "Z dniem 4 lutego 2015 r. tytuł ustawy otrzymał brzmienie - Ustawa z dnia 7 września 2007 r. o funkcjonowaniu górnictwa węgla kamiennego (na podst. Dz. U.z 2015, poz. 143)",
+ "directives": [
+  {
+   "address": "32002R1407",
+   "date": "2002-07-23",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 1407/2002 z dnia 23 lipca 2002 r. w sprawie pomocy państwa dla przemysłu węglowego"
+  },
+  {
+   "address": "32015R1589",
+   "date": "2015-07-13",
+   "title": "Rozporządzenie Rady (UE) 2015/1589 z dnia 13 lipca 2015 r. ustanawiające szczegółowe zasady stosowania art. 108 Traktatu o funkcjonowaniu Unii Europejskiej (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2008-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "likwidacja",
+  "przedsiębiorstwa",
+  "górnictwo",
+  "nadzór",
+  "węgiel",
+  "wynagrodzenia",
+  "finansowanie",
+  "kopalnie",
+  "restrukturyzacja",
+  "upadłościowe prawo",
+  "ekwiwalent pieniężny",
+  "dotacje"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS GOSPODARKI"
+ ],
+ "previousTitle": [
+  "Ustawa z dnia 7 września 2007 r. o funkcjonowaniu górnictwa węgla kamiennego w latach 2008-2015"
+ ],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/2077.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/2077",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/2077",
+   "number": "2077",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2007/227",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2006/1835",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2005/1250",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2003/2037",
+    "date": "2008-01-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2004/223",
+    "date": "2008-07-01"
+   },
+   {
+    "id": "DU/2004/171",
+    "date": "2008-07-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2026/97"
+   },
+   {
+    "id": "MP/2025/70"
+   },
+   {
+    "id": "MP/2024/76"
+   },
+   {
+    "id": "MP/2023/165"
+   },
+   {
+    "id": "MP/2022/156"
+   },
+   {
+    "id": "MP/2021/120"
+   },
+   {
+    "id": "MP/2021/119"
+   },
+   {
+    "id": "MP/2020/94"
+   },
+   {
+    "id": "MP/2019/151"
+   },
+   {
+    "id": "MP/2018/101"
+   },
+   {
+    "id": "MP/2017/90"
+   },
+   {
+    "id": "MP/2016/84"
+   },
+   {
+    "id": "MP/2015/105"
+   },
+   {
+    "id": "MP/2014/110"
+   },
+   {
+    "id": "MP/2013/51"
+   },
+   {
+    "id": "MP/2012/51"
+   },
+   {
+    "id": "MP/2011/101"
+   },
+   {
+    "id": "MP/2010/125"
+   },
+   {
+    "id": "MP/2009/80"
+   },
+   {
+    "id": "MP/2008/116"
+   },
+   {
+    "id": "MP/2008/115"
+   },
+   {
+    "id": "DU/2025/1899"
+   },
+   {
+    "id": "DU/2025/1898"
+   },
+   {
+    "id": "DU/2025/1896"
+   },
+   {
+    "id": "DU/2025/1895"
+   },
+   {
+    "id": "DU/2024/47"
+   },
+   {
+    "id": "DU/2022/90"
+   },
+   {
+    "id": "DU/2022/264"
+   },
+   {
+    "id": "DU/2022/2239"
+   },
+   {
+    "id": "DU/2021/2424"
+   },
+   {
+    "id": "DU/2021/2402"
+   },
+   {
+    "id": "DU/2017/684"
+   },
+   {
+    "id": "DU/2016/937"
+   },
+   {
+    "id": "DU/2016/931"
+   },
+   {
+    "id": "DU/2015/627"
+   },
+   {
+    "id": "DU/2015/512"
+   },
+   {
+    "id": "DU/2015/511"
+   },
+   {
+    "id": "DU/2015/510"
+   },
+   {
+    "id": "DU/2010/714"
+   },
+   {
+    "id": "DU/2008/754"
+   },
+   {
+    "id": "DU/2008/753"
+   },
+   {
+    "id": "DU/2008/752"
+   },
+   {
+    "id": "DU/2008/751"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2025/1822",
+    "date": "2026-01-01"
+   },
+   {
+    "id": "DU/2024/834",
+    "date": "2024-07-01"
+   },
+   {
+    "id": "DU/2023/2776",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2022/872",
+    "date": "2022-04-23"
+   },
+   {
+    "id": "DU/2022/241",
+    "date": "2022-02-03"
+   },
+   {
+    "id": "DU/2021/2071",
+    "date": "2021-12-01"
+   },
+   {
+    "id": "DU/2018/2341",
+    "date": "2018-12-28"
+   },
+   {
+    "id": "DU/2017/628",
+    "date": "2017-03-25"
+   },
+   {
+    "id": "DU/2017/1566",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2016/266",
+    "date": "2016-03-17"
+   },
+   {
+    "id": "DU/2016/2260",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2016/1991",
+    "date": "2016-12-10"
+   },
+   {
+    "id": "DU/2016/1592",
+    "date": "2016-10-01"
+   },
+   {
+    "id": "DU/2015/2300",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2015/1960",
+    "date": "2015-11-27"
+   },
+   {
+    "id": "DU/2015/143",
+    "date": "2015-02-04"
+   },
+   {
+    "id": "DU/2014/1395",
+    "date": "2014-10-15"
+   },
+   {
+    "id": "DU/2014/1069",
+    "date": "2014-08-11"
+   },
+   {
+    "id": "DU/2011/981",
+    "date": "2012-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2026/520"
+   },
+   {
+    "id": "DU/2024/415"
+   },
+   {
+    "id": "DU/2024/1383"
+   },
+   {
+    "id": "DU/2022/1309"
+   },
+   {
+    "id": "DU/2019/1821"
+   },
+   {
+    "id": "DU/2018/1374"
+   },
+   {
+    "id": "DU/2017/1327"
+   },
+   {
+    "id": "DU/2016/704"
+   },
+   {
+    "id": "DU/2015/410"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1998/1112"
+   },
+   {
+    "id": "DU/1996/561"
+   },
+   {
+    "id": "DU/1996/493"
+   },
+   {
+    "id": "DU/1994/96"
+   },
+   {
+    "id": "DU/1990/19"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20071379.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20071379.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20071379L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20071379Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2008-01-01",
+ "ELI": "DU/2007/1379"
+}

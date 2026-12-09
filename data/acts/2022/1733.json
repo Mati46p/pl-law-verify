@@ -1,0 +1,162 @@
+{
+ "address": "WDU20220001733",
+ "announcementDate": "2022-08-05",
+ "changeDate": "2024-03-14T12:14:42",
+ "displayAddress": "Dz.U. 2022 poz. 1733",
+ "pos": 1733,
+ "promulgation": "2022-08-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 sierpnia 2022 r. o zmianie ustawy o zawodach pielęgniarki i położnej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "comments": "art. 7 wchodzi w życie z dniem 18 sierpnia 2022 r., z mocą od dnia 18 lipca 2022 r.",
+ "directives": [
+  {
+   "address": "32005L0036",
+   "date": "2005-09-07",
+   "title": "DYREKTYWA 2005/36/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 7 września 2005 r. w sprawie uznawania kwalifikacji zawodowych (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32005L0036R(02)",
+   "date": "2005-09-07",
+   "title": "Sprostowanie do dyrektywy 2005/36/WE Parlamentu Europejskiego i Rady z dnia 7 września 2005 r. w sprawie uznawania kwalifikacji zawodowych (Dziennik Urzędowy Unii Europejskiej L 255 z dnia 30 września 2005 r.)"
+  },
+  {
+   "address": "32005L0036R(03)",
+   "date": "2005-09-07",
+   "title": "Sprostowanie do dyrektywy 2005/36/WE Parlamentu Europejskiego i Rady z dnia 7 września 2005 r. w sprawie uznawania kwalifikacji zawodowych (Dziennik Urzędowy Unii Europejskiej L 255 z dnia 30 września 2005 r.)"
+  },
+  {
+   "address": "32014R0536",
+   "date": "2014-04-16",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 536/2014 z dnia 16 kwietnia 2014 r. w sprawie badań klinicznych produktów leczniczych stosowanych u ludzi oraz uchylenia dyrektywy 2001/20/WE  Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32019R0006",
+   "date": "2018-12-11",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2019/6 z dnia 11 grudnia 2018 r. w sprawie weterynaryjnych produktów leczniczych i uchylające dyrektywę 2001/82/WE (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32017R0745",
+   "date": "2017-04-05",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2017/745 z dnia 5 kwietnia 2017 r. w sprawie wyrobów medycznych, zmiany dyrektywy 2001/83/WE, rozporządzenia (WE) nr 178/2002 i rozporządzenia (WE) nr 1223/2009 oraz uchylenia dyrektyw Rady 90/385/EWG i 93/42/EWG (Tekst mający znaczenie dla EOG. )"
+  },
+  {
+   "address": "32017R0746",
+   "date": "2017-04-05",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2017/746 z dnia 5 kwietnia 2017 r. w sprawie wyrobów medycznych do diagnostyki in vitro oraz uchylenia dyrektywy 98/79/WE i decyzji Komisji 2010/227/UE (Tekst mający znaczenie dla EOG. )"
+  }
+ ],
+ "entryIntoForce": "2022-09-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lekarze",
+  "medyczne wyroby",
+  "fizjoterapeuci",
+  "farmaceuci",
+  "leki i artykuły sanitarne",
+  "izby pielęgniarek i położnych",
+  "komisje lekarskie",
+  "farmaceutyczne prawo",
+  "ratownictwo",
+  "rejestry medyczne",
+  "położne",
+  "farmaceutyczne środki",
+  "lekarze dentyści",
+  "rejestry",
+  "pielęgniarstwo"
+ ],
+ "keywordsNames": [
+  "Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych",
+  "Ukraina",
+  "Państwowe Ratownictwo Medyczne"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2427",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2427",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2427",
+   "number": "2427",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2018/187",
+    "date": "2022-09-02"
+   },
+   {
+    "id": "DU/2017/2155",
+    "date": "2022-09-02"
+   },
+   {
+    "id": "DU/2015/988",
+    "date": "2022-09-02"
+   },
+   {
+    "id": "DU/2007/1777",
+    "date": "2022-09-02"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/583",
+    "date": "2022-07-18"
+   },
+   {
+    "id": "DU/2015/1994",
+    "date": "2022-09-02"
+   },
+   {
+    "id": "DU/2011/451",
+    "date": "2022-09-02"
+   },
+   {
+    "id": "DU/2011/1039",
+    "date": "2022-09-02"
+   },
+   {
+    "id": "DU/2006/1410",
+    "date": "2022-09-02"
+   },
+   {
+    "id": "DU/2001/1381",
+    "date": "2022-09-02"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20221733.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20221733.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20221733L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/1733"
+}

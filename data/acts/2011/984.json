@@ -1,0 +1,92 @@
+{
+ "address": "WDU20111650984",
+ "announcementDate": "2011-07-29",
+ "changeDate": "2024-03-14T21:39:04",
+ "displayAddress": "Dz.U. 2011 nr 165 poz. 984",
+ "pos": 984,
+ "promulgation": "2011-08-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Prawo bankowe oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 165,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-08-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "konsumenci",
+  "waluta",
+  "indeksacja",
+  "bankowe prawo",
+  "kredyty i pożyczki"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/4350.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/4350",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/4350",
+   "number": "4350",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/4381.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/4381",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/4381",
+   "number": "4381",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/4413.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/4413",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/4413",
+   "number": "4413",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/715",
+    "date": "2011-08-26"
+   },
+   {
+    "id": "DU/2001/1081",
+    "date": "2011-08-26"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2011-08-26"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110984.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110984.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110984L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-08-26",
+ "ELI": "DU/2011/984"
+}

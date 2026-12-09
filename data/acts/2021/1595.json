@@ -1,0 +1,120 @@
+{
+ "address": "WDU20210001595",
+ "announcementDate": "2021-07-23",
+ "changeDate": "2024-03-14T12:34:53",
+ "displayAddress": "Dz.U. 2021 poz. 1595",
+ "pos": 1595,
+ "promulgation": "2021-08-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 lipca 2021 r. o zmianie ustawy o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "comments": "1) art. 5 wchodzi w życie z dniem 10 listopada 2021 r.;\n2) art. 1 pkt 5 lit. b w zakresie art. 236 ust. 2i i 2j wchodzi w życie z dniem 1 stycznia 2022 r",
+ "directives": [
+  {
+   "address": "32014R0694",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie delegowane Komisji (UE) nr 694/2014 z dnia 17 grudnia 2013 r. uzupełniające dyrektywę Parlamentu Europejskiego i Rady 2011/61/UE w odniesieniu do regulacyjnych standardów technicznych służących określeniu typów zarządzających alternatywnymi funduszami inwestycyjnymi  Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32015R0760",
+   "date": "2015-04-29",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2015/760 z dnia 29 kwietnia 2015 r. w sprawie europejskich długoterminowych funduszy inwestycyjnych (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32019R1156",
+   "date": "2019-06-20",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2019/1156 z dnia 20 czerwca 2019 r. w sprawie ułatwienia transgranicznej dystrybucji przedsiębiorstw zbiorowego inwestowania oraz zmiany rozporządzeń (UE) nr 345/2013, (UE) nr 346/2013 i (UE) nr 1286/2014 (Tekst mający znaczenie dla EOG.)"
+  },
+  {
+   "address": "32019L1160",
+   "date": "2019-06-20",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2019/1160 z dnia 20 czerwca 2019 r. zmieniająca dyrektywy 2009/65/WE i 2011/61/UE w odniesieniu do transgranicznej dystrybucji prowadzonej przez przedsiębiorstwa zbiorowego inwestowania (Tekst mający znaczenie dla EOG.)"
+  },
+  {
+   "address": "32020L1504",
+   "date": "2020-10-07",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2020/1504 z dnia 7 października 2020 r. zmieniająca dyrektywę 2014/65/UE w sprawie rynków instrumentów finansowych (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32020R1503",
+   "date": "2020-10-07",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1503 z dnia 7 października 2020 r. w sprawie europejskich dostawców usług finansowania społecznościowego dla przedsięwzięć gospodarczych oraz zmieniające rozporządzenie (UE) 2017/1129 i dyrektywę (UE) 2019/1937 (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2021-08-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze",
+  "instrumenty finansowe",
+  "kodeks postępowania w sprawach o wykroczenia",
+  "drogi publiczne",
+  "inwestycje",
+  "autostrady"
+ ],
+ "keywordsNames": [
+  "Krajowy Fundusz Drogowy"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1358",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1358",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1358",
+   "number": "1358",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1538",
+    "date": "2021-11-10"
+   },
+   {
+    "id": "DU/2004/1546",
+    "date": "2021-08-31"
+   },
+   {
+    "id": "DU/2001/1148",
+    "date": "2021-08-31"
+   },
+   {
+    "id": "DU/1994/627",
+    "date": "2021-08-31"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2021-08-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211595.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211595.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211595L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/1595"
+}

@@ -1,0 +1,102 @@
+{
+ "address": "WDU20240001721",
+ "announcementDate": "2024-11-08",
+ "changeDate": "2024-12-02T09:21:28",
+ "displayAddress": "Dz.U. 2024 poz. 1721",
+ "pos": 1721,
+ "promulgation": "2024-11-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 listopada 2024 r. o zmianie ustawy o podatku od towarów i usług oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "comments": "art. 8 wchodzi w życie z dniem 26 listopada 2024 r.",
+ "directives": [
+  {
+   "address": "32020L0285",
+   "date": "2020-02-18",
+   "title": "Dyrektywa Rady (UE) 2020/285 z dnia 18 lutego 2020 r. zmieniająca dyrektywę 2006/112/WE w sprawie wspólnego systemu podatku od wartości dodanej w odniesieniu do procedury szczególnej dla małych przedsiębiorstw oraz rozporządzenie (UE) nr 904/2010 w odniesieniu do współpracy administracyjnej i wymiany informacji do celów monitorowania i prawidłowego stosowania procedury szczególnej dla małych przedsiębiorstw"
+  },
+  {
+   "address": "32022L0542",
+   "date": "2022-04-05",
+   "title": "Dyrektywa Rady (UE) 2022/542 z dnia 5 kwietnia 2022 r. w sprawie zmiany dyrektyw 2006/112/WE i (UE) 2020/285 w zakresie stawek podatku od wartości dodanej"
+  },
+  {
+   "address": "32006L0112",
+   "date": "2006-11-28",
+   "title": "Dyrektywa Rady 2006/112/WE z dnia 28 listopada 2006 r. w sprawie wspólnego systemu podatku od wartości dodanej"
+  }
+ ],
+ "entryIntoForce": "2025-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "ewidencja",
+  "podatek od towarów i usług"
+ ],
+ "keywordsNames": [
+  "Krajowa Administracja Skarbowa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=656",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/656",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/656",
+   "number": "656",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2023/1598",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2016/1947",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2004/535",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/1995/702",
+    "date": "2025-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20241721.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20241721.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20241721L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/1721"
+}

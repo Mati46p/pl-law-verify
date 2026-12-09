@@ -1,0 +1,107 @@
+{
+ "address": "WDU20210000868",
+ "announcementDate": "2021-04-20",
+ "changeDate": "2024-03-14T12:29:07",
+ "displayAddress": "Dz.U. 2021 poz. 868",
+ "pos": 868,
+ "promulgation": "2021-05-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 kwietnia 2021 r. o zmianie ustawy o efektywności energetycznej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1 lit. a oraz pkt 3 i 6 wchodzą w życie z dniem 8 maja\nart. 1 pkt 10 lit. b wchodzi w życie z dniem 1 lipca 2021 r.\nart. 1 pkt 1 lit. b, pkt 4 i 26 oraz art. 13 wchodzą w życie z dniem 1 stycznia 2022 r.",
+ "directives": [
+  {
+   "address": "32018L2002",
+   "date": "2018-12-11",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2018/2002 z dnia 11 grudnia 2018 r. zmieniająca dyrektywę 2012/27/UE w sprawie efektywności energetycznej (Tekst mający znaczenie dla EOG.)"
+  },
+  {
+   "address": "32012L0027",
+   "date": "2012-10-25",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2012/27/UE z dnia 25 października 2012 r. w sprawie efektywności energetycznej, zmiany dyrektyw 2009/125/WE i 2010/30/UE oraz uchylenia dyrektyw 2004/8/WE i 2006/32/WE (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32012L0027R(01)",
+   "date": "2012-10-25",
+   "title": "Sprostowanie do dyrektywy Parlamentu Europejskiego i Rady 2012/27/UE z dnia 25 października 2012 r. w sprawie efektywności energetycznej, zmiany dyrektyw 2009/125/WE i 2010/30/UE oraz uchylenia dyrektyw 2004/8/WE i 2006/32/WE (Dziennik Urzędowy Unii Europejskiej L 315 z dnia 14 listopada 2012 r.)"
+  },
+  {
+   "address": "32017R1369",
+   "date": "2017-07-04",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2017/1369 z dnia 4 lipca 2017 r. ustanawiające ramy etykietowania energetycznego i uchylające dyrektywę 2010/30/UE (Tekst mający znaczenie dla EOG. )"
+  }
+ ],
+ "entryIntoForce": "2021-05-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona środowiska",
+  "energetyczna gospodarka",
+  "budowlane prawo",
+  "energetyka",
+  "energetyczne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=957",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/957",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/957",
+   "number": "957",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/831",
+    "date": "2021-05-22"
+   },
+   {
+    "id": "DU/2009/100",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2021-05-22"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2021-05-22"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2021-05-22"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20210868.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20210868.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20210868L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/868"
+}

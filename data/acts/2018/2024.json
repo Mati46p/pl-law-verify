@@ -1,0 +1,109 @@
+{
+ "address": "WDU20180002024",
+ "announcementDate": "2018-09-13",
+ "changeDate": "2025-04-10T14:19:07",
+ "displayAddress": "Dz.U. 2018 poz. 2024",
+ "pos": 2024,
+ "promulgation": "2018-10-23",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 września 2018 r. o Centrum Medycznego Kształcenia Podyplomowego",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "comments": "art. 18 ust. 3 wchodzi w życie z dniem 7 listopada 2018 r.",
+ "directives": [],
+ "entryIntoForce": "2019-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ratownictwo",
+  "lekarze",
+  "lekarze dentyści",
+  "fizjoterapeuci",
+  "szkolnictwo medyczne",
+  "farmaceuci",
+  "specjalizacja zawodowa"
+ ],
+ "keywordsNames": [
+  "Centrum Medycznego Kształcenia Podyplomowego"
+ ],
+ "obligated": [],
+ "previousTitle": [
+  "Ustawa z dnia 13 września 2018 r. o Centrum Medycznym Kształcenia Podyplomowego"
+ ],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2548",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2548",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2548",
+   "number": "2548",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/1897",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2023/1972",
+    "date": "2024-03-26"
+   },
+   {
+    "id": "DU/2020/1086",
+    "date": "2020-06-24"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/1668",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2016/2259",
+    "date": "2019-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2025/269"
+   },
+   {
+    "id": "DU/2024/570"
+   },
+   {
+    "id": "DU/2021/77"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20182024.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20182024.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20182024L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20182024Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2018/2024"
+}

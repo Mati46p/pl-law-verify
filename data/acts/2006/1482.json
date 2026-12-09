@@ -1,0 +1,62 @@
+{
+ "address": "WDU20062021482",
+ "announcementDate": "2006-10-18",
+ "changeDate": "2024-03-15T09:58:49",
+ "displayAddress": "Dz.U. 2006 nr 202 poz. 1482",
+ "pos": 1482,
+ "promulgation": "2006-11-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 października 2006 r. o dotacji przeznaczonej dla przedsiębiorstwa państwowego Zakłady Chemiczne \"Tarnowskie Góry\" w Tarnowskich Górach w likwidacji",
+ "type": "Ustawa",
+ "volume": 202,
+ "year": 2006,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2006-11-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "likwidacja",
+  "ochrona środowiska",
+  "przedsiębiorstwa państwowe",
+  "dotacje"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/896.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/896",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/896",
+   "number": "896",
+   "term": 5
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20061482.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20061482.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20061482L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2006-11-08",
+ "ELI": "DU/2006/1482"
+}

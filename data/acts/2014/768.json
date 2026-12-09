@@ -1,0 +1,255 @@
+{
+ "address": "WDU20140000768",
+ "announcementDate": "2014-05-09",
+ "changeDate": "2024-03-14T20:17:45",
+ "displayAddress": "Dz.U. 2014 poz. 768",
+ "pos": 768,
+ "promulgation": "2014-06-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 maja 2014 r. o ułatwieniu dostępu do wykonywania niektórych zawodów regulowanych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "comments": "art. 37 ust. 2 i 3 wchodzi w życie z dniem 1 stycznia 2015 r., art. 22 ust. 2 wchodzi w życie z dniem 10 czerwca 2014 r.",
+ "directives": [],
+ "entryIntoForce": "2014-08-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "celne prawo",
+  "lotnicze prawo",
+  "telekomunikacja",
+  "budowlane prawo",
+  "samorząd zawodowy",
+  "transport kolejowy",
+  "planowanie przestrzenne",
+  "rachunkowość",
+  "remonty",
+  "doradztwo podatkowe",
+  "gazociągi i sieci gazowe",
+  "gry losowe i zakłady wzajemne",
+  "biegli",
+  "szkolnictwo wyższe",
+  "ubezpieczenia",
+  "bezpieczeństwo żeglugi i wypadki morskie",
+  "sprawozdanie finansowe",
+  "prawo o ruchu drogowym",
+  "działalność ubezpieczeniowa",
+  "zamówienia publiczne",
+  "nurkowie"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS TRANSPORTU",
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH",
+  "MIN. WŁAŚCIWY DS INSTYTUCJI FINANSOWYCH",
+  "MIN. WŁAŚCIWY DS BUDOWNICTWA, LOKALNEGO PLANOWANIA I ZAGOSPODAROWANIA PRZESTRZENNEGO ORAZ MIESZKALNICTWA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1576",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1576",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1576",
+   "number": "1576",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2011/573",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/2011/301",
+    "date": "2014-12-11"
+   },
+   {
+    "id": "DU/2011/1333",
+    "date": "2014-12-11"
+   },
+   {
+    "id": "DU/2010/946",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/2009/508",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/2009/471",
+    "date": "2015-08-11"
+   },
+   {
+    "id": "DU/2008/488",
+    "date": "2015-08-11"
+   },
+   {
+    "id": "DU/2007/1528",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/2006/578",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/2005/1261",
+    "date": "2015-08-11"
+   },
+   {
+    "id": "DU/2005/1051",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/2004/2469",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/2004/2175",
+    "date": "2015-08-11"
+   },
+   {
+    "id": "DU/2004/1904",
+    "date": "2015-08-11"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/1368",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/2010/675",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/2009/700",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/2009/649",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2009/1540",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/2007/589",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/2005/1365",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/2004/622",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/2004/177",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/2003/789",
+    "date": "2014-12-11"
+   },
+   {
+    "id": "DU/2003/717",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/2003/1936",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/2003/1154",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/2003/1151",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/2002/1112",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/2001/906",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/2001/42",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/1996/475",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/1994/591",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/1994/414",
+    "date": "2014-08-10"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2008/394"
+   },
+   {
+    "id": "DU/1998/1118"
+   },
+   {
+    "id": "DU/1994/415"
+   },
+   {
+    "id": "DU/1984/185"
+   },
+   {
+    "id": "DU/1974/141"
+   },
+   {
+    "id": "DU/1964/296"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2015/476"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20140768.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20140768.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20140768L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2014-08-10",
+ "ELI": "DU/2014/768"
+}

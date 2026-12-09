@@ -1,0 +1,79 @@
+{
+ "address": "WDU20160002249",
+ "announcementDate": "2016-12-16",
+ "changeDate": "2024-03-14T21:36:06",
+ "displayAddress": "Dz.U. 2016 poz. 2249",
+ "pos": 2249,
+ "promulgation": "2016-12-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 grudnia 2016 r. o zmianie ustawy o ochronie przyrody oraz ustawy o lasach",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2017-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lasy",
+  "ochrona przyrody"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ŚRODOWISKA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1143",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1143",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1143",
+   "number": "1143",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2016/1354",
+    "date": "2017-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/880",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1991/444",
+    "date": "2017-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20162249.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20162249.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20162249L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2017-01-01",
+ "ELI": "DU/2016/2249"
+}

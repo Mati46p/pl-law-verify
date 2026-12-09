@@ -1,0 +1,169 @@
+{
+ "address": "WDU20120001544",
+ "announcementDate": "2012-11-23",
+ "changeDate": "2024-03-14T21:05:46",
+ "displayAddress": "Dz.U. 2012 poz. 1544",
+ "pos": 1544,
+ "promulgation": "2012-12-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 listopada 2012 r. o zmianie niektórych ustaw w związku z podwyższeniem wieku emerytalnego",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2013-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks morski",
+  "służba cywilna",
+  "lotnicze prawo",
+  "mandaty poselskie i senatorskie",
+  "pomoc społeczna",
+  "urzędy państwowe",
+  "emerytury i renty",
+  "farmaceutyczne prawo",
+  "szkolnictwo wyższe",
+  "komornicy",
+  "sądy polubowne",
+  "kuratorzy",
+  "kontrola skarbowa",
+  "pracownicy"
+ ],
+ "keywordsNames": [
+  "Karta Nauczyciela",
+  "Najwyższa Izba Kontroli",
+  "Służba Celna",
+  "Państwowa Inspekcja Pracy",
+  "Prokuratoria Generalna Skarbu Państwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=834",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/834",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/834",
+   "number": "834",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/455",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2009/1323",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2008/1505",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2007/589",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2005/1417",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2005/1365",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2002/1112",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2001/508",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2001/1545",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2001/1381",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2001/1071",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/1997/882",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/1996/350",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/1995/59",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/1991/442",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/1982/214",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/1982/19",
+    "date": "2013-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1998/1118"
+   },
+   {
+    "id": "DU/1991/24"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20121544.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20121544.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20121544L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20121544L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2013-01-01",
+ "ELI": "DU/2012/1544"
+}

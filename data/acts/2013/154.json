@@ -1,0 +1,76 @@
+{
+ "address": "WDU20130000154",
+ "announcementDate": "2012-12-14",
+ "changeDate": "2024-03-14T20:11:20",
+ "displayAddress": "Dz.U. 2013 poz. 154",
+ "pos": 154,
+ "promulgation": "2013-01-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 grudnia 2012 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz ustawy o wspieraniu rodziny i systemie pieczy zastępczej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2013-02-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia",
+  "rodzinne i opiekuńcze prawo",
+  "opieka zdrowotna"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=856",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/856",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/856",
+   "number": "856",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/887",
+    "date": "2013-02-15"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2013-02-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20130154.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20130154.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20130154L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20130154L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2013-02-15",
+ "ELI": "DU/2013/154"
+}

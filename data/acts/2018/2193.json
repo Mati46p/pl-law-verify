@@ -1,0 +1,228 @@
+{
+ "address": "WDU20180002193",
+ "announcementDate": "2018-10-23",
+ "changeDate": "2024-04-25T10:03:54",
+ "displayAddress": "Dz.U. 2018 poz. 2193",
+ "pos": 2193,
+ "promulgation": "2018-11-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 października 2018 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych, ustawy - Ordynacja podatkowa oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "comments": "art. 1 pkt 16 w zakresie art. 23s ust. 4 i art. 2 pkt 9 w zakresie art. 11g ust. 4 oraz art. 25 wchodzą w życie z dniem 24 listopada 2018 r.; art. 30 i art. 31 wchodzą w życie 24 lutego 2019 r.",
+ "directives": [
+  {
+   "address": "32016L1164",
+   "date": "2016-07-12",
+   "title": "Dyrektywa Rady (UE) 2016/1164 z dnia 12 lipca 2016 r. ustanawiająca przepisy mające na celu przeciwdziałanie praktykom unikania opodatkowania, które mają bezpośredni wpływ na funkcjonowanie rynku wewnętrznego"
+  },
+  {
+   "address": "32010L0024",
+   "date": "2010-03-16",
+   "title": "DYREKTYWA RADY 2010/24/UE z dnia 16 marca 2010 r. w sprawie wzajemnej pomocy przy odzyskiwaniu wierzytelności dotyczących podatków, ceł i innych obciążeń"
+  },
+  {
+   "address": "32001R2157",
+   "date": "2001-10-08",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 2157/2001 z dnia 8 października 2001 r. w sprawie statutu spółki europejskiej (SE)"
+  },
+  {
+   "address": "32011L0016",
+   "date": "2011-02-15",
+   "title": "DYREKTYWA RADY 2011/16/UE z dnia 15 lutego 2011 r. w sprawie współpracy administracyjnej w dziedzinie opodatkowania i uchylająca dyrektywę 77/799/EWG"
+  },
+  {
+   "address": "32011L0016R(01)",
+   "date": "2011-02-15",
+   "title": "Sprostowanie do dyrektywy Rady 2011/16/UE z dnia 15 lutego 2011 r. w sprawie współpracy administracyjnej w dziedzinie opodatkowania i uchylającej dyrektywę 77/799/EWG (Dziennik Urzędowy Unii Europejskiej L 64 z dnia 11 marca 2011 r.)"
+  }
+ ],
+ "entryIntoForce": "2019-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "podatki",
+  "rzecznicy patentowi",
+  "notariat",
+  "podatek od towarów i usług",
+  "podatek dochodowy od osób fizycznych",
+  "doradztwo podatkowe",
+  "postępowanie egzekucyjne w administracji",
+  "specjalna strefa ekonomiczna",
+  "adwokatura",
+  "biegli",
+  "ordynacja podatkowa",
+  "radcy prawni",
+  "karne skarbowe prawo",
+  "samorząd terytorialny",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2860",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2860",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2860",
+   "number": "2860",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2018/1301",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2018/1300",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2017/1753",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2015/2062",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2015/1980",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2014/1176",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2013/767",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2009/1267",
+    "date": "2019-01-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2019/1107"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2020/1065",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2018/2500",
+    "date": "2019-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/1291",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2017/648",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2017/1089",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2016/1947",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2004/535",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2003/1966",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2001/509",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1996/475",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1994/600",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1991/91",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1982/145",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1982/124",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2019-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20182193.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20182193.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20182193L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20182193Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2018/2193"
+}

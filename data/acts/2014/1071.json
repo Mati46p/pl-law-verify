@@ -1,0 +1,78 @@
+{
+ "address": "WDU20140001071",
+ "announcementDate": "2014-07-11",
+ "changeDate": "2024-03-14T20:21:17",
+ "displayAddress": "Dz.U. 2014 poz. 1071",
+ "pos": 1071,
+ "promulgation": "2014-08-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 lipca 2014 r. o zmianie ustawy o Krajowej Szkole Sądownictwa i Prokuratury oraz ustawy - Prawo o ustroju sądów powszechnych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2014-08-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sądy powszechne"
+ ],
+ "keywordsNames": [
+  "Krajowa Szkoła Sądownictwa i Prokuratury"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1996",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1996",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1996",
+   "number": "1996",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2015/694",
+    "date": "2015-05-21"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/157",
+    "date": "2014-08-26"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2014-08-26"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20141071.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20141071.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20141071L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2014-08-26",
+ "ELI": "DU/2014/1071"
+}

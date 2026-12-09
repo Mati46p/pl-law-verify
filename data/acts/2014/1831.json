@@ -1,0 +1,97 @@
+{
+ "address": "WDU20140001831",
+ "announcementDate": "2014-10-23",
+ "changeDate": "2024-03-14T20:18:21",
+ "displayAddress": "Dz.U. 2014 poz. 1831",
+ "pos": 1831,
+ "promulgation": "2014-12-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 października 2014 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 3 lit. a i b oraz pkt 8 wchodzi w życie z dniem 1 stycznia 2016 r.",
+ "directives": [],
+ "entryIntoForce": "2015-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia lecznicze",
+  "rolnicy",
+  "ubezpieczenia społeczne",
+  "opieka zdrowotna"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2242",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2242",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2242",
+   "number": "2242",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2015/1153",
+    "date": "2015-08-28"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/2135",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/1991/24",
+    "date": "2015-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2014/1232"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20141831.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20141831.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20141831L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20141831Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20141831.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-01-01",
+ "ELI": "DU/2014/1831"
+}

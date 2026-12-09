@@ -1,0 +1,176 @@
+{
+ "address": "WDU20220002640",
+ "announcementDate": "2022-12-01",
+ "changeDate": "2024-03-14T12:17:13",
+ "displayAddress": "Dz.U. 2022 poz. 2640",
+ "pos": 2640,
+ "promulgation": "2022-12-15",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 1 grudnia 2022 r. o zmianie ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego i o Rzeczniku Finansowym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "comments": "1) art. 29 ust. 1, art. 30 ust. 2, art. 31 ust. 2 i art. 35 wchodzą w życie z dniem 16 grudnia 2022 r.;\n2) art. 1 pkt 4 lit. c i pkt 13 oraz art. 12 i art. 20 wchodzą w życie z dniem 16 marca 2023 r.",
+ "directives": [],
+ "entryIntoForce": "2023-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "postępowanie egzekucyjne w administracji",
+  "konsumenci",
+  "spółdzielcze kasy oszczędnościowo-kredytowe",
+  "fundusz inwestycyjny",
+  "instrumenty finansowe",
+  "biegli",
+  "fundusze emerytalne",
+  "konkurencja",
+  "działalność ubezpieczeniowa",
+  "podatek dochodowy od osób prawnych",
+  "bankowe prawo",
+  "ubezpieczenia komunikacyjne"
+ ],
+ "keywordsNames": [
+  "Fundusz Edukacji Finansowej",
+  "Rzecznik Finansowy"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS INSTYTUCJI FINANSOWYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2703",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2703",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2703",
+   "number": "2703",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2020/662",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2019/998",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2019/2553",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2019/2374",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2018/2259",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2017/2082",
+    "date": "2023-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/1488",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2020/374",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2017/2486",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2017/1089",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2015/1844",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2015/1348",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2012/855",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2011/1175",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2010/44",
+    "date": "2023-03-16"
+   },
+   {
+    "id": "DU/2007/331",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2006/1119",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2004/1546",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2003/1152",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/1997/934",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2023-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20222640.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20222640.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20222640L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/2640"
+}

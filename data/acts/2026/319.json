@@ -1,0 +1,67 @@
+{
+ "address": "WDU20260000319",
+ "announcementDate": "2026-02-13",
+ "changeDate": "2026-10-26T10:02:14",
+ "displayAddress": "Dz.U. 2026 poz. 319",
+ "pos": 319,
+ "promulgation": "2026-03-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 lutego 2026 r. o zmianie ustawy o systemie oświaty oraz ustawy o finansowaniu zadań oświatowych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "comments": "art. 1 wchodzi w życie z dniem 1 czerwca 2026 r.",
+ "directives": [],
+ "entryIntoForce": "2026-03-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finansowanie",
+  "oświata i wychowanie"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2178",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2178",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2178",
+   "number": "2178",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2017/2203",
+    "date": "2026-03-13"
+   },
+   {
+    "id": "DU/1991/425",
+    "date": "2026-06-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20260319.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20260319.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20260319L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/319"
+}

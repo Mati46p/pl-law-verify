@@ -1,0 +1,81 @@
+{
+ "address": "WDU20180001625",
+ "announcementDate": "2018-07-20",
+ "changeDate": "2024-03-14T21:08:13",
+ "displayAddress": "Dz.U. 2018 poz. 1625",
+ "pos": 1625,
+ "promulgation": "2018-08-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 lipca 2018 r. o zmianie ustawy o rozwoju lokalnym z udziałem lokalnej społeczności",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32013R1303",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiające wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiające przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylające rozporządzenie Rady (WE) nr 1083/2006"
+  },
+  {
+   "address": "32006R1083",
+   "date": "2006-07-11",
+   "title": "Rozporządzenie Rady (WE) nr 1083/2006 z dnia 11 lipca 2006 r. ustanawiające przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego oraz Funduszu Spójności i uchylające rozporządzenie (WE) nr 1260/1999"
+  },
+  {
+   "address": "32006R1083R(01)",
+   "date": "2006-07-11",
+   "title": "SPROSTOWANIA Sprostowanie do rozporządzenia Rady (WE) nr 1083/2006 z dnia 11 lipca 2006 r. ustanawiającego przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego oraz Funduszu Spójności i uchylającego rozporządzenie (WE) nr 1260/1999"
+  }
+ ],
+ "entryIntoForce": "2018-09-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "planowanie społeczno-gospodarcze"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2670",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2670",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2670",
+   "number": "2670",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/378",
+    "date": "2018-09-07"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20181625.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20181625.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20181625L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/1625"
+}

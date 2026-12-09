@@ -1,0 +1,145 @@
+{
+ "address": "WDU20170002491",
+ "announcementDate": "2017-11-24",
+ "changeDate": "2024-03-14T20:39:11",
+ "displayAddress": "Dz.U. 2017 poz. 2491",
+ "pos": 2491,
+ "promulgation": "2017-12-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 listopada 2017 r. o zmianie niektórych ustaw w celu przeciwdziałania wykorzystywaniu sektora finansowego do wyłudzeń skarbowych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "comments": "art. 13 pkt 18-20 wchodzą w życie 30 marca 2018 r.; art. 1, art. 2, art. 4 pkt 3 w zakresie przepisów art. 119zg pkt 2, art. 119zv?119zze i art. 119zzh § 2 oraz pkt 9 w zakresie art. 305q, art. 5 pkt 1, art. 7, art. 11 pkt 3, art. 12 oraz art. 24 ust. 2 pkt 2 wchodzą w zycie 30 kwietnia 2018 r.",
+ "directives": [],
+ "entryIntoForce": "2018-01-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "postępowanie egzekucyjne w administracji",
+  "spółdzielcze kasy oszczędnościowo-kredytowe",
+  "podatki",
+  "fundusz inwestycyjny",
+  "instrumenty finansowe",
+  "ewidencja",
+  "giełdy",
+  "kodeks postępowania cywilnego",
+  "upadłościowe prawo",
+  "podatek od towarów i usług",
+  "bankowe prawo"
+ ],
+ "keywordsNames": [
+  "Bankowy Fundusz Gwarancyjny",
+  "Krajowa Administracja Skarbowa"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1880",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1880",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1880",
+   "number": "1880",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2017/342",
+    "date": "2018-03-30"
+   },
+   {
+    "id": "DU/2016/1694",
+    "date": "2018-04-30"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2021/971"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/996",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2016/1947",
+    "date": "2018-01-13"
+   },
+   {
+    "id": "DU/2012/855",
+    "date": "2018-01-13"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2018-01-13"
+   },
+   {
+    "id": "DU/2004/535",
+    "date": "2018-01-13"
+   },
+   {
+    "id": "DU/2004/1546",
+    "date": "2018-01-13"
+   },
+   {
+    "id": "DU/2003/535",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2000/1099",
+    "date": "2018-01-13"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2018-01-13"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2018-01-13"
+   },
+   {
+    "id": "DU/1995/702",
+    "date": "2018-01-13"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2018-04-30"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20172491.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20172491.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20172491L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/2491"
+}

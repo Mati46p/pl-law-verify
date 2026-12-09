@@ -1,0 +1,151 @@
+{
+ "address": "WDU20130000433",
+ "announcementDate": "2013-03-08",
+ "changeDate": "2024-03-14T20:03:28",
+ "displayAddress": "Dz.U. 2013 poz. 433",
+ "pos": 433,
+ "promulgation": "2013-04-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 marca 2013 r. o zmianie ustawy o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32001L0034",
+   "date": "2001-05-28",
+   "title": "DYREKTYWA 2001/34/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 28 maja 2001 r. w sprawie dopuszczenia papierów wartościowych do publicznych notowań giełdowych oraz zakresu informacji dotyczących papierów wartościowych podlegających obowiązkowi publikacji"
+  },
+  {
+   "address": "32003L0071",
+   "date": "2003-11-04",
+   "title": "DYREKTYWA 2003/71/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 4 listopada 2003 r. w sprawie prospektu emisyjnego publikowanego w związku z publiczną ofertą lub dopuszczeniem do obrotu papierów wartościowych i zmieniająca dyrektywę 2001/34/WE"
+  },
+  {
+   "address": "32004L0025",
+   "date": "2004-04-21",
+   "title": "Dyrektywa 2004/25/WE Parlamentu Europejskiego i Rady z dnia 21 kwietnia 2004 r. w sprawie ofert przejęcia"
+  },
+  {
+   "address": "32004L0109",
+   "date": "2004-12-15",
+   "title": "DYREKTYWA 2004/109/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 15 grudnia 2004 r. w sprawie harmonizacji wymogów dotyczących przejrzystości informacji o emitentach, których papiery wartościowe dopuszczane są do obrotu na rynku regulowanym oraz zmieniająca dyrektywę 2001/34/WE"
+  },
+  {
+   "address": "32004R0809",
+   "date": "2004-04-29",
+   "title": "ROZPORZĄDZENIE KOMISJI (WE) NR 809/2004 z dnia 29 kwietnia 2004 r. wykonujące dyrektywę 2003/71/WE Parlamentu Europejskiego i Rady w sprawie informacji zawartych w prospektach emisyjnych oraz formy, włączenia przez odniesienie i publikacji takich prospektów emisyjnych oraz rozpowszechniania reklam (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32007L0014",
+   "date": "2007-03-08",
+   "title": "DYREKTYWA KOMISJI 2007/14/WE z dnia 8 marca 2007 r. ustanawiająca szczegółowe zasady wdrożenia niektórych przepisów dyrektywy 2004/109/WE w sprawie harmonizacji wymogów dotyczących przejrzystości informacji o emitentach, których papiery wartościowe dopuszczane są do obrotu na rynku regulowanym"
+  },
+  {
+   "address": "32010L0073",
+   "date": "2010-11-24",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2010/73/UE z dnia 24 listopada 2010 r. zmieniająca dyrektywę 2003/71/WE w sprawie prospektu emisyjnego publikowanego w związku z publiczną ofertą lub dopuszczeniem do obrotu papierów wartościowych oraz dyrektywę 2004/109/WE w sprawie harmonizacji wymogów dotyczących przejrzystości informacji o emitentach, których papiery wartościowe dopuszczane są do obrotu na rynku regulowanym (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2013-04-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółki",
+  "obligacje",
+  "fundusz inwestycyjny",
+  "instrumenty finansowe",
+  "handlowe prawo",
+  "papiery wartościowe",
+  "autostrady"
+ ],
+ "keywordsNames": [
+  "Krajowy Fundusz Drogowy"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=903",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/903",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/903",
+   "number": "903",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2005/1698",
+    "date": "2013-04-23"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1539",
+    "date": "2013-04-23"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2013-04-23"
+   },
+   {
+    "id": "DU/2004/1546",
+    "date": "2013-04-23"
+   },
+   {
+    "id": "DU/2000/1037",
+    "date": "2013-04-23"
+   },
+   {
+    "id": "DU/1995/420",
+    "date": "2013-04-23"
+   },
+   {
+    "id": "DU/1994/627",
+    "date": "2013-04-23"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2009/649"
+   },
+   {
+    "id": "DU/2003/873"
+   },
+   {
+    "id": "DU/1994/591"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20130433.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20130433.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20130433L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20130433L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2013-04-23",
+ "ELI": "DU/2013/433"
+}

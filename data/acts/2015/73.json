@@ -1,0 +1,128 @@
+{
+ "address": "WDU20150000073",
+ "announcementDate": "2014-12-05",
+ "changeDate": "2024-03-14T20:45:14",
+ "displayAddress": "Dz.U. 2015 poz. 73",
+ "pos": 73,
+ "promulgation": "2015-01-15",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 grudnia 2014 r. o zmianie ustawy o obrocie instrumentami finansowymi oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 13 i 14 wchodzą w życie z dniem 16 lipca 2015 r.",
+ "directives": [
+  {
+   "address": "32012R0236",
+   "date": "2012-03-14",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 236/2012 z dnia 14 marca 2012 r. w sprawie krótkiej sprzedaży i wybranych aspektów dotyczących swapów ryzyka kredytowego (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32012R0648",
+   "date": "2012-07-04",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 648/2012 z dnia 4 lipca 2012 r. w sprawie instrumentów pochodnych będących przedmiotem obrotu poza rynkiem regulowanym, kontrahentów centralnych i repozytoriów transakcji (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32012R0918",
+   "date": "2012-07-05",
+   "title": "ROZPORZĄDZENIE DELEGOWANE KOMISJI (UE) NR 918/2012 z dnia 5 lipca 2012 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 236/2012 r. w sprawie krótkiej sprzedaży i wybranych aspektów dotyczących swapów ryzyka kredytowego w odniesieniu do definicji, obliczania pozycji krótkich netto, pokrytych swapów ryzyka kredytowego z tytułu długu państwowego, progów powodujących obowiązek zgłoszenia, progów płynności w odniesieniu do zawieszenia ograniczeń, znacznych spadków wartości instrumentów finansowych i wystąpienia niekorzystnych zdarzeń (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32013R0149",
+   "date": "2012-12-19",
+   "title": "ROZPORZĄDZENIE DELEGOWANE KOMISJI (UE) NR 149/2013 z dnia 19 grudnia 2012 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 648/2012 w odniesieniu do regulacyjnych standardów technicznych dotyczących pośrednich uzgodnień rozliczeniowych, obowiązku rozliczania, rejestru publicznego, dostępu do systemu obrotu, kontrahentów niefinansowych, technik ograniczania ryzyka związanego z kontraktami pochodnymi będącymi przedmiotem obrotu poza rynkiem regulowanym, które nie są rozliczane przez kontrahenta centralnego (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2015-01-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "nadzór",
+  "fundusz inwestycyjny",
+  "instrumenty finansowe",
+  "inwestycje",
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH",
+  "MIN. WŁAŚCIWY DS INSTYTUCJI FINANSOWYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2734",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2734",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2734",
+   "number": "2734",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1119",
+    "date": "2015-01-30"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2015-01-30"
+   },
+   {
+    "id": "DU/2005/1537",
+    "date": "2015-01-30"
+   },
+   {
+    "id": "DU/2004/1546",
+    "date": "2015-01-30"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2015-01-30"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2015-01-30"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/1800"
+   },
+   {
+    "id": "DU/1991/442"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20150073.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20150073.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20150073L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20150073.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-01-30",
+ "ELI": "DU/2015/73"
+}

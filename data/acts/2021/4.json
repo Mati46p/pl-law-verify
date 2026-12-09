@@ -1,0 +1,98 @@
+{
+ "address": "WDU20210000004",
+ "announcementDate": "2020-11-19",
+ "changeDate": "2024-03-14T12:38:17",
+ "displayAddress": "Dz.U. 2021 poz. 4",
+ "pos": 4,
+ "promulgation": "2021-01-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 listopada 2020 r. o zmianie ustawy - Karta Nauczyciela oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "comments": "art. 5 wchodzi w życie z dniem 5 stycznia 2021 r.",
+ "directives": [],
+ "entryIntoForce": "2021-01-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kary pieniężne i porządkowe",
+  "oświata i wychowanie",
+  "systemy teleinformatyczne"
+ ],
+ "keywordsNames": [
+  "Karta Nauczyciela"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS KULTURY I OCHRONY DZIEDZICTWA NARODOWEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=679",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/679",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/679",
+   "number": "679",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2019/1087",
+    "date": "2021-01-19"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/2245",
+    "date": "2021-01-19"
+   },
+   {
+    "id": "DU/2017/59",
+    "date": "2021-01-19"
+   },
+   {
+    "id": "DU/2017/2184",
+    "date": "2021-01-05"
+   },
+   {
+    "id": "DU/2011/814",
+    "date": "2021-01-19"
+   },
+   {
+    "id": "DU/1991/425",
+    "date": "2021-01-19"
+   },
+   {
+    "id": "DU/1982/19",
+    "date": "2021-01-19"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20210004.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20210004.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20210004L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/4"
+}

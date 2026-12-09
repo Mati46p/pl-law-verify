@@ -1,0 +1,73 @@
+{
+ "address": "WDU20260000346",
+ "announcementDate": "2026-02-27",
+ "changeDate": "2026-10-26T10:02:14",
+ "displayAddress": "Dz.U. 2026 poz. 346",
+ "pos": 346,
+ "promulgation": "2026-03-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 lutego 2026 r. o zmianie ustawy - Prawo o stowarzyszeniach, ustawy o Krajowym Rejestrze Sądowym oraz ustawy o kosztach sądowych w sprawach cywilnych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2028-09-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "koszty i opłaty sądowe",
+  "stowarzyszenia",
+  "cywilne postępowanie"
+ ],
+ "keywordsNames": [
+  "Krajowy Rejestr Sądowy"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=868",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/868",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/868",
+   "number": "868",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1398",
+    "date": "2028-09-30"
+   },
+   {
+    "id": "DU/1997/769",
+    "date": "2028-09-30"
+   },
+   {
+    "id": "DU/1989/104",
+    "date": "2028-09-30"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20260346.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20260346.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20260346L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/346"
+}

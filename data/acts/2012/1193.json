@@ -1,0 +1,90 @@
+{
+ "address": "WDU20120001193",
+ "announcementDate": "2012-09-14",
+ "changeDate": "2024-03-14T21:05:13",
+ "displayAddress": "Dz.U. 2012 poz. 1193",
+ "pos": 1193,
+ "promulgation": "2012-10-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 września 2012 r. o zmianie ustawy o kredycie konsumenckim oraz ustawy o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32008L0048",
+   "date": "2008-04-23",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2008/48/WE z dnia 23 kwietnia 2008 r. w sprawie umów o kredyt konsumencki oraz uchylająca dyrektywę Rady 87/102/EWG"
+  },
+  {
+   "address": "32011L0090",
+   "date": "2011-11-14",
+   "title": "DYREKTYWA KOMISJI 2011/90/UE z dnia 14 listopada 2011 r. zmieniająca część II załącznika I do dyrektywy 2008/48/WE Parlamentu Europejskiego i Rady, zawierającą dodatkowe założenia do obliczania rzeczywistej rocznej stopy oprocentowania (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2013-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "prowizja",
+  "konsumenci",
+  "kodeks cywilny",
+  "oprocentowanie",
+  "kary pieniężne i porządkowe",
+  "umowy",
+  "bankowe prawo",
+  "karne prawo",
+  "kredyty i pożyczki",
+  "stopa procentowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=635",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/635",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/635",
+   "number": "635",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/715",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2002/1661",
+    "date": "2012-11-14"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20121193.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20121193.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20121193L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2013-01-01",
+ "ELI": "DU/2012/1193"
+}

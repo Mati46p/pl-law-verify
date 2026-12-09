@@ -1,0 +1,65 @@
+{
+ "address": "WDU20240001762",
+ "announcementDate": "2024-11-08",
+ "changeDate": "2024-12-09T08:14:09",
+ "displayAddress": "Dz.U. 2024 poz. 1762",
+ "pos": 1762,
+ "promulgation": "2024-12-02",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 listopada 2024 r. zmieniająca ustawę o zmianie niektórych ustaw wspierających rozwój mieszkalnictwa",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2024-12-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "budownictwo mieszkaniowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=702",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/702",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/702",
+   "number": "702",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2021/11",
+    "date": "2024-12-03"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20241762.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20241762.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20241762L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/1762"
+}

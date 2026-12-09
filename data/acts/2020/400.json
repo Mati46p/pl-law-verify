@@ -1,0 +1,104 @@
+{
+ "address": "WDU20200000400",
+ "announcementDate": "2020-02-13",
+ "changeDate": "2024-03-14T13:12:15",
+ "displayAddress": "Dz.U. 2020 poz. 400",
+ "pos": 400,
+ "promulgation": "2020-03-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 lutego 2020 r. o zmianie ustawy o transporcie kolejowym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 7 lit. a tiret drugie, art. 3 pkt 3  oraz art. 6 wchodzą w życie z dniem 12 marca 2020 r.",
+ "directives": [
+  {
+   "address": "32016L2370",
+   "date": "2016-12-14",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2016/2370 z dnia 14 grudnia 2016 r. zmieniająca dyrektywę 2012/34/UE w odniesieniu do otwarcia rynku krajowych kolejowych przewozów pasażerskich oraz zarządzania infrastrukturą kolejową (Tekst mający znaczenie dla EOG )"
+  },
+  {
+   "address": "32018R1795",
+   "date": "2018-11-20",
+   "title": "Rozporządzenie wykonawcze Komisji (UE) 2018/1795 z dnia 20 listopada 2018 r. ustanawiające procedurę i kryteria do celów stosowania badania równowagi ekonomicznej zgodnie z art. 11 dyrektywy Parlamentu Europejskiego i Rady 2012/34/UE (Tekst mający znaczenie dla EOG.)"
+  },
+  {
+   "address": "32004R0139",
+   "date": "2004-01-20",
+   "title": "ROZPORZĄDZENIE RADY (WE) Nr 139/2004 z dnia 20 stycznia 2004 r. w sprawie kontroli koncentracji przedsiębiorstw ( rozporządzenie WE w sprawie kontroli łączenia przedsiębiorstw)"
+  },
+  {
+   "address": "32007R1370",
+   "date": "2007-10-23",
+   "title": "ROZPORZĄDZENIE (WE) NR 1370/2007 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 23 października 2007 r. dotyczące usług publicznych w zakresie kolejowego i drogowego transportu pasażerskiego oraz uchylające rozporządzenia Rady (EWG) nr 1191/69 i (EWG) nr 1107/70"
+  },
+  {
+   "address": "32014R0869",
+   "date": "2014-08-11",
+   "title": "Rozporządzenie wykonawcze Komisji (UE) nr 869/2014 z dnia 11 sierpnia 2014 r. w sprawie nowych kolejowych przewozów pasażerskich  Tekst mający znaczenie dla EOG"
+  }
+ ],
+ "entryIntoForce": "2020-05-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "transport zbiorowy",
+  "transport kolejowy",
+  "komercjalizacja",
+  "przedsiębiorstwa państwowe",
+  "restrukturyzacja"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=171",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/171",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/171",
+   "number": "171",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/13",
+    "date": "2020-05-12"
+   },
+   {
+    "id": "DU/2003/789",
+    "date": "2020-05-12"
+   },
+   {
+    "id": "DU/2000/948",
+    "date": "2020-05-12"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20200400.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20200400.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20200400L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/400"
+}

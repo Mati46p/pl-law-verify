@@ -1,0 +1,78 @@
+{
+ "address": "WDU20092231776",
+ "announcementDate": "2009-11-20",
+ "changeDate": "2024-03-15T09:55:03",
+ "displayAddress": "Dz.U. 2009 nr 223 poz. 1776",
+ "pos": 1776,
+ "promulgation": "2009-12-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 listopada 2009 r. o zmianie ustawy o autostradach płatnych oraz o Krajowym Funduszu Drogowym oraz ustawy o obrocie instrumentami finansowymi",
+ "type": "Ustawa",
+ "volume": 223,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32003L0096",
+   "date": "2003-10-27",
+   "title": "DYREKTYWA RADY 2003/96/WE z dnia 27 października 2003 r. w sprawie restrukturyzacji wspólnotowych przepisów ramowych dotyczących opodatkowania produktów energetycznych i energii elektrycznej"
+  }
+ ],
+ "entryIntoForce": "2010-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "instrumenty finansowe",
+  "drogi publiczne",
+  "autostrady"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2489.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2489",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2489",
+   "number": "2489",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1538",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/1994/627",
+    "date": "2010-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20091776.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20091776.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20091776L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2010-01-01",
+ "ELI": "DU/2009/1776"
+}

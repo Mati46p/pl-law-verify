@@ -1,0 +1,128 @@
+{
+ "address": "WDU20130001160",
+ "announcementDate": "2013-08-30",
+ "changeDate": "2025-01-24T09:32:05",
+ "displayAddress": "Dz.U. 2013 poz. 1160",
+ "pos": 1160,
+ "promulgation": "2013-10-01",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 sierpnia 2013 r. o dotacji przeznaczonej dla niektórych podmiotów",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2014-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "górnictwo",
+  "kopalnie",
+  "dotacje"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=917",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/917",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/917",
+   "number": "917",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2009/339",
+    "date": "2014-01-01"
+   },
+   {
+    "id": "DU/2006/446",
+    "date": "2014-01-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/834",
+    "date": "2024-07-01"
+   },
+   {
+    "id": "DU/2021/1535",
+    "date": "2021-08-21"
+   },
+   {
+    "id": "DU/2020/2398",
+    "date": "2020-12-31"
+   },
+   {
+    "id": "DU/2018/2341",
+    "date": "2018-12-28"
+   },
+   {
+    "id": "DU/2016/266",
+    "date": "2016-03-03"
+   },
+   {
+    "id": "DU/2016/2260",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2016/1592",
+    "date": "2016-10-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2025/74"
+   },
+   {
+    "id": "DU/2021/1747"
+   },
+   {
+    "id": "DU/2019/1771"
+   },
+   {
+    "id": "DU/2017/1358"
+   },
+   {
+    "id": "DU/2016/1389"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2011/981"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20131160.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20131160.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20131160L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20131160Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2014-01-01",
+ "ELI": "DU/2013/1160"
+}

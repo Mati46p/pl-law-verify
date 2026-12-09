@@ -1,0 +1,83 @@
+{
+ "address": "WDU20250001844",
+ "announcementDate": "2025-12-04",
+ "changeDate": "2026-01-02T12:48:51",
+ "displayAddress": "Dz.U. 2025 poz. 1844",
+ "pos": 1844,
+ "promulgation": "2025-12-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 grudnia 2025 r. zmieniająca ustawę o zmianie ustawy - Kodeks karny oraz niektórych innych ustaw oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "comments": "art. 2, art. 3 pkt 2 i art. 4 wchodzą w życie z dniem 1 lipca 2026 r.",
+ "directives": [],
+ "entryIntoForce": "2026-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny",
+  "finanse publiczne"
+ ],
+ "keywordsNames": [
+  "Bankowy Fundusz Gwarancyjny"
+ ],
+ "obligated": [
+  "MIN. FINANSÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1863",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/1863",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/1863",
+   "number": "1863",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/1079",
+    "date": "2026-01-01"
+   },
+   {
+    "id": "DU/2021/2054",
+    "date": "2026-01-01"
+   },
+   {
+    "id": "DU/2016/996",
+    "date": "2026-07-01"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2026-01-01"
+   },
+   {
+    "id": "DU/2001/1198",
+    "date": "2026-07-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20251844.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20251844.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20251844L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/1844"
+}

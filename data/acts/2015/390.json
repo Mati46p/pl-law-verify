@@ -1,0 +1,95 @@
+{
+ "address": "WDU20150000390",
+ "announcementDate": "2015-02-20",
+ "changeDate": "2024-03-14T20:54:04",
+ "displayAddress": "Dz.U. 2015 poz. 390",
+ "pos": 390,
+ "promulgation": "2015-03-20",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 lutego 2015 r. o zmianie ustawy o transporcie drogowym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32011R0181",
+   "date": "2011-02-16",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 181/2011 z dnia 16 lutego 2011 r. dotyczące praw pasażerów w transporcie autobusowym i autokarowym oraz zmieniające rozporządzenie (WE) nr 2006/2004 (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2015-04-04",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "transport zbiorowy",
+  "turystyka",
+  "ochrona",
+  "kierowcy",
+  "usługi",
+  "niepełnosprawni",
+  "transport drogowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2959",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2959",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2959",
+   "number": "2959",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/13",
+    "date": "2015-04-04"
+   },
+   {
+    "id": "DU/2001/1371",
+    "date": "2015-04-04"
+   },
+   {
+    "id": "DU/1997/884",
+    "date": "2016-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2011/151"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20150390.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20150390.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20150390L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20150390.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-04-04",
+ "ELI": "DU/2015/390"
+}

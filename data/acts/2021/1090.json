@@ -1,0 +1,83 @@
+{
+ "address": "WDU20210001090",
+ "announcementDate": "2021-05-28",
+ "changeDate": "2024-03-14T12:26:24",
+ "displayAddress": "Dz.U. 2021 poz. 1090",
+ "pos": 1090,
+ "promulgation": "2021-06-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 maja 2021 r. o zmianie ustawy - Kodeks postępowania cywilnego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 3 oraz art. 5 wchodzą w życie 19 września 2021 r.;\n2) art. 2 wchodzi w życie z dniem 19 czerwca 2021 r.;\n3) art. 3 wchodzi w życie z dniem 1 lipca 2021 r.",
+ "directives": [],
+ "entryIntoForce": "2021-07-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "komornicy",
+  "kodeks spółek handlowych",
+  "choroby zakaźne",
+  "kodeks postępowania cywilnego"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=899",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/899",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/899",
+   "number": "899",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/374",
+    "date": "2021-07-03"
+   },
+   {
+    "id": "DU/2019/1798",
+    "date": "2021-07-01"
+   },
+   {
+    "id": "DU/2018/771",
+    "date": "2021-06-19"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2021-07-03"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211090.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211090.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211090L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/1090"
+}

@@ -1,0 +1,82 @@
+{
+ "address": "WDU20190001681",
+ "announcementDate": "2019-07-19",
+ "changeDate": "2024-03-14T20:00:47",
+ "displayAddress": "Dz.U. 2019 poz. 1681",
+ "pos": 1681,
+ "promulgation": "2019-09-03",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 lipca 2019 r. o zmianie ustawy - Prawo oświatowe oraz ustawy o finansowaniu zadań oświatowych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2020-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finansowanie",
+  "oświata i wychowanie"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. OBRONY NARODOWEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3548",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3548",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3548",
+   "number": "3548",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2019/2248",
+    "date": "2020-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2017/59",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/2017/2203",
+    "date": "2020-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191681.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191681.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191681L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20191681Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2019/1681"
+}

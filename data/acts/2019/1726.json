@@ -1,0 +1,223 @@
+{
+ "address": "WDU20190001726",
+ "announcementDate": "2019-07-19",
+ "changeDate": "2024-03-14T19:49:05",
+ "displayAddress": "Dz.U. 2019 poz. 1726",
+ "pos": 1726,
+ "promulgation": "2019-09-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 lipca 2019 r. o zmianie ustawy o weteranach działań poza granicami państwa oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 15, art. 2 pkt 3, art. 3 pkt 3, art. 5 pkt 1, art. 7, art. 9, art. 10 pkt 1, art. 13 pkt 1 i art. 14 pkt 1 wchodzą w życie z dniem 11 marca 2020 r.",
+ "directives": [],
+ "entryIntoForce": "2019-10-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "żołnierz zawodowy",
+  "opieka zdrowotna",
+  "emerytury i renty",
+  "weterani",
+  "podatek dochodowy od osób fizycznych",
+  "zakwaterowanie sił zbrojnych"
+ ],
+ "keywordsNames": [
+  "Policja",
+  "Agencja Bezpieczeństwa Wewnętrznego",
+  "Służba Ochrony Państwa",
+  "Państwowa Straż Pożarna",
+  "Siły Zbrojne",
+  "Straż Marszałkowska",
+  "Agencja Wywiadu",
+  "Służba Kontrwywiadu Wojskowego",
+  "Straż Graniczna"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH",
+  "MIN. OBRONY NARODOWEJ",
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3521",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3521",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3521",
+   "number": "3521",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2017/1765",
+    "date": "2020-10-12"
+   },
+   {
+    "id": "DU/2016/747",
+    "date": "2020-10-12"
+   },
+   {
+    "id": "DU/2016/608",
+    "date": "2020-10-12"
+   },
+   {
+    "id": "DU/2016/1600",
+    "date": "2020-03-11"
+   },
+   {
+    "id": "DU/2015/1563",
+    "date": "2020-10-12"
+   },
+   {
+    "id": "DU/2015/1317",
+    "date": "2020-10-12"
+   },
+   {
+    "id": "DU/2013/336",
+    "date": "2020-10-12"
+   },
+   {
+    "id": "DU/2013/208",
+    "date": "2020-10-12"
+   },
+   {
+    "id": "DU/2013/207",
+    "date": "2020-10-12"
+   },
+   {
+    "id": "DU/2013/197",
+    "date": "2020-10-12"
+   },
+   {
+    "id": "DU/2012/884",
+    "date": "2020-10-12"
+   },
+   {
+    "id": "DU/2012/376",
+    "date": "2020-10-12"
+   },
+   {
+    "id": "DU/2012/351",
+    "date": "2020-10-12"
+   },
+   {
+    "id": "DU/2012/345",
+    "date": "2020-10-12"
+   },
+   {
+    "id": "DU/2012/339",
+    "date": "2020-10-12"
+   },
+   {
+    "id": "DU/2012/1192",
+    "date": "2020-10-12"
+   },
+   {
+    "id": "DU/2012/1054",
+    "date": "2020-10-12"
+   },
+   {
+    "id": "DU/2012/1036",
+    "date": "2020-10-12"
+   },
+   {
+    "id": "DU/2011/950",
+    "date": "2019-10-11"
+   },
+   {
+    "id": "DU/2011/643",
+    "date": "2019-10-11"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/730",
+    "date": "2019-10-11"
+   },
+   {
+    "id": "DU/2018/138",
+    "date": "2019-10-11"
+   },
+   {
+    "id": "DU/2011/1203",
+    "date": "2019-10-11"
+   },
+   {
+    "id": "DU/2006/710",
+    "date": "2019-10-11"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2019-10-11"
+   },
+   {
+    "id": "DU/2003/1750",
+    "date": "2019-10-11"
+   },
+   {
+    "id": "DU/2002/676",
+    "date": "2019-10-11"
+   },
+   {
+    "id": "DU/1998/1117",
+    "date": "2020-03-11"
+   },
+   {
+    "id": "DU/1997/24",
+    "date": "2019-10-11"
+   },
+   {
+    "id": "DU/1995/433",
+    "date": "2020-03-11"
+   },
+   {
+    "id": "DU/1994/36",
+    "date": "2019-10-11"
+   },
+   {
+    "id": "DU/1991/400",
+    "date": "2019-10-11"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2019-10-11"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2019-10-11"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2019-10-11"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191726.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191726.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191726L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/1726"
+}

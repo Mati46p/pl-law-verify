@@ -1,0 +1,73 @@
+{
+ "address": "WDU20120000441",
+ "announcementDate": "2012-03-30",
+ "changeDate": "2024-03-14T20:59:47",
+ "displayAddress": "Dz.U. 2012 poz. 441",
+ "pos": 441,
+ "promulgation": "2012-04-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 marca 2012 r. o zmianie ustawy o przygotowaniu finałowego turnieju Mistrzostw Europy w Piłce Nożnej UEFA EURO 2012",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2012-04-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "porty lotnicze",
+  "finansowanie",
+  "inwestycje",
+  "imprezy sportowe",
+  "remonty",
+  "sport"
+ ],
+ "keywordsNames": [
+  "Mistrzostwa Europy w Piłce Nożnej UEFA EURO 2012"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=249",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/249",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/249",
+   "number": "249",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/1219",
+    "date": "2012-04-23"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20120441.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20120441.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20120441L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-04-23",
+ "ELI": "DU/2012/441"
+}

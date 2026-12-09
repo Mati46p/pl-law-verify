@@ -1,0 +1,72 @@
+{
+ "address": "WDU20250000497",
+ "announcementDate": "2025-04-04",
+ "changeDate": "2025-04-28T12:23:40",
+ "displayAddress": "Dz.U. 2025 poz. 497",
+ "pos": 497,
+ "promulgation": "2025-04-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 kwietnia 2025 r. o zmianie ustawy - Ordynacja podatkowa oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2025-05-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ordynacja podatkowa",
+  "finanse publiczne"
+ ],
+ "keywordsNames": [
+  "Rada Fiskalna"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=964",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/964",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/964",
+   "number": "964",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2025/39",
+    "date": "2025-05-01"
+   },
+   {
+    "id": "DU/2005/114",
+    "date": "2025-05-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2025-05-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20250497.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20250497.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20250497L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/497"
+}

@@ -1,0 +1,74 @@
+{
+ "address": "WDU20170000976",
+ "announcementDate": "2017-03-23",
+ "changeDate": "2024-03-14T20:34:41",
+ "displayAddress": "Dz.U. 2017 poz. 976",
+ "pos": 976,
+ "promulgation": "2017-05-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 marca 2017 r. o zmianie ustawy - Prawo o miarach oraz ustawy o wojewodzie i administracji rządowej w województwie",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 9 i 11, pkt 12 lit. c i d, pkt 13 i 14, pkt 17 lit. b i pkt 19, art. 2-4 oraz art. 5 ust. 1, 2 i 4 wchodzą w życie z dniem 1 stycznia 2018 r.;\n2) art. 1 pkt 6 lit. c i d oraz pkt 8 wchodzą w życie z dniem 19 maja 2018 r.",
+ "directives": [],
+ "entryIntoForce": "2017-06-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "województwa",
+  "administracja rządowa",
+  "miary i narzędzia pomiarowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS GOSPODARKI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1195",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1195",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1195",
+   "number": "1195",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/206",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2001/636",
+    "date": "2017-06-02"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20170976.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20170976.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20170976L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/976"
+}

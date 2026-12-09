@@ -1,0 +1,253 @@
+{
+ "address": "WDU20130001036",
+ "announcementDate": "2013-07-12",
+ "changeDate": "2024-04-25T09:59:27",
+ "displayAddress": "Dz.U. 2013 poz. 1036",
+ "pos": 1036,
+ "promulgation": "2013-09-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 lipca 2013 r. o zmianie ustawy o usługach płatniczych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "comments": "art. 1pkt 35 wchodzi w życie z dniem 7 grudnia 2013 r.",
+ "directives": [
+  {
+   "address": "32001R2560",
+   "date": "2001-12-19",
+   "title": "ROZPORZĄDZENIE (WE) NR 2560/2001 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 19 grudnia 2001 r. w sprawie płatności transgranicznych w euro"
+  },
+  {
+   "address": "32009L0110",
+   "date": "2009-09-16",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2009/110/WE z dnia 16 września 2009 r. w sprawie podejmowania i prowadzenia działalności przez instytucje pieniądza elektronicznego oraz nadzoru ostrożnościowego nad ich działalnością, zmieniająca dyrektywy 2005/60/WE i 2006/48/WE oraz uchylająca dyrektywę 2000/46/WE (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32009R0924",
+   "date": "2009-09-16",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (WE) NR 924/2009 z dnia 16 września 2009 r. w sprawie płatności transgranicznych we Wspólnocie oraz uchylające rozporządzenie (WE) nr 2560/2001 (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32012R0260",
+   "date": "2012-03-14",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 260/2012 z dnia 14 marca 2012 r. ustanawiające wymogi techniczne i handlowe w odniesieniu do poleceń przelewu i poleceń zapłaty w euro oraz zmieniające rozporządzenie (WE) nr 924/2009 (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2013-10-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "elektroniczne nośniki informacji",
+  "spółdzielcze kasy oszczędnościowo-kredytowe",
+  "kodeks karny",
+  "elektroniczny instrument płatniczy",
+  "działalność gospodarcza",
+  "tajemnica państwowa i służbowa",
+  "emerytury i renty",
+  "papiery wartościowe",
+  "podatek dochodowy od osób fizycznych",
+  "bankowe prawo",
+  "dewizowe prawo",
+  "finansowa gospodarka",
+  "gry losowe i zakłady wzajemne",
+  "nadzór",
+  "karne skarbowe prawo",
+  "usługi",
+  "podatek dochodowy od osób prawnych",
+  "banki",
+  "zabezpieczenia"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "MIN. WŁAŚCIWY DS INSTYTUCJI FINANSOWYCH",
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1290",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1290",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1290",
+   "number": "1290",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2012/1232",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/2002/1385",
+    "date": "2013-10-07"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2012/858",
+    "date": "2014-10-08"
+   },
+   {
+    "id": "DU/2012/843",
+    "date": "2014-10-08"
+   },
+   {
+    "id": "DU/2012/290",
+    "date": "2014-10-08"
+   },
+   {
+    "id": "DU/2003/1702",
+    "date": "2014-04-08"
+   },
+   {
+    "id": "DU/2003/1701",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/2003/1700",
+    "date": "2014-04-08"
+   },
+   {
+    "id": "DU/2003/1699",
+    "date": "2014-04-08"
+   },
+   {
+    "id": "DU/2003/1356",
+    "date": "2014-04-08"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2012/855",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/2011/1175",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/2009/649",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/2009/1540",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/2008/1109",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/2006/1119",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/2005/719",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/2004/871",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/2004/1807",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/2002/1204",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/2002/1178",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/2001/1351",
+    "date": "2013-10-01"
+   },
+   {
+    "id": "DU/2000/1252",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/2000/1216",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/1997/938",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/1983/207",
+    "date": "2013-10-07"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20131036.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20131036.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20131036L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20131036Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20131036L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2013-10-07",
+ "ELI": "DU/2013/1036"
+}

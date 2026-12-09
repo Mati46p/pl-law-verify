@@ -1,0 +1,90 @@
+{
+ "address": "WDU20190000201",
+ "announcementDate": "2019-01-17",
+ "changeDate": "2024-03-14T19:57:34",
+ "displayAddress": "Dz.U. 2019 poz. 201",
+ "pos": 201,
+ "promulgation": "2019-02-01",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 stycznia 2019 r. zmieniająca ustawę o zmianie ustawy o płatnościach w ramach systemów wsparcia bezpośredniego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32013R1306",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1306/2013 z dnia 17 grudnia 2013 w sprawie finansowania wspólnej polityki rolnej, zarządzania nią i monitorowania jej oraz uchylające rozporządzenia Rady (EWG) nr 352/78, (WE) nr 165/94, (WE) nr 2799/98, (WE) nr 814/2000, (WE) nr 1290/2005 i (WE) nr 485/2008"
+  },
+  {
+   "address": "32013R1305",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1305/2013 z dnia 17 grudnia 2013 r. w sprawie wsparcia rozwoju obszarów wiejskich przez Europejski Fundusz Rolny na rzecz Rozwoju Obszarów Wiejskich (EFRROW) i uchylające rozporządzenie Rady (WE) nr 1698/2005"
+  },
+  {
+   "address": "32005R1698",
+   "date": "2005-09-20",
+   "title": "ROZPORZĄDZENIE RADY (WE) nr 1698/2005 z dnia 20 września 2005 r. w sprawie wsparcia rozwoju obszarów wiejskich przez Europejski Fundusz Rolny na rzecz Rozwoju Obszarów Wiejskich (EFRROW)"
+  },
+  {
+   "address": "32005R1698R(06)",
+   "date": "2005-09-20",
+   "title": "Sprostowanie do rozporządzenia Rady (WE) nr 1698/2005 z dnia 20 września 2005 r. w sprawie wsparcia rozwoju obszarów wiejskich przez Europejski Fundusz Rolny na rzecz Rozwoju Obszarów Wiejskich (EFRROW) (Dziennik Urzędowy Unii Europejskiej L 277 z dnia 21 października 2005 r.)"
+  }
+ ],
+ "entryIntoForce": "2019-02-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rolnicy",
+  "rolnictwo",
+  "pomoc finansowa"
+ ],
+ "keywordsNames": [
+  "Agencja Restrukturyzacji i Modernizacji Rolnictwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3117",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3117",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3117",
+   "number": "3117",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/311",
+    "date": "2019-02-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20190201.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20190201.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20190201L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/201"
+}

@@ -1,0 +1,158 @@
+{
+ "address": "WDU20120000707",
+ "announcementDate": "2012-05-25",
+ "changeDate": "2024-03-14T21:02:14",
+ "displayAddress": "Dz.U. 2012 poz. 707",
+ "pos": 707,
+ "promulgation": "2012-06-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 maja 2012 r. o zmianie ustawy o obrocie z zagranicą towarami, technologiami i usługami o znaczeniu strategicznym dla bezpieczeństwa państwa, a także dla utrzymania międzynarodowego pokoju i bezpieczeństwa oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS GOSPODARKI"
+ ],
+ "directives": [
+  {
+   "address": "32009L0043",
+   "date": "2009-05-06",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2009/43/WE z dnia 6 maja 2009 r. w sprawie uproszczenia warunków transferów produktów związanych z obronnością we Wspólnocie (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32009R0428",
+   "date": "2009-05-05",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 428/2009 z dnia 5 maja 2009 r. ustanawiające wspólnotowy system kontroli wywozu, transferu, pośrednictwa i tranzytu w odniesieniu do produktów podwójnego zastosowania (wersja przekształcona)"
+  }
+ ],
+ "entryIntoForce": "2012-07-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "obrót towarowy z zagranicą",
+  "badania i certyfikacje",
+  "kontrola",
+  "zezwolenia",
+  "działalność gospodarcza",
+  "koncesje",
+  "tranzyt",
+  "broń, amunicja i materiały wybuchowe",
+  "bezpieczeństwo państwa"
+ ],
+ "keywordsNames": [
+  "Agencja Bezpieczeństwa Wewnętrznego",
+  "Służba Celna",
+  "Centralne Biuro Antykorupcyjne",
+  "Służba Kontrwywiadu Wojskowego",
+  "Agencja Mienia Wojskowego",
+  "Służba Wywiadu Wojskowego"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH",
+  "RADA MINISTRÓW",
+  "PREZ. RADY MINISTRÓW",
+  "MIN. WŁAŚCIWY DS ZAGRANICZNYCH",
+  "MIN. WŁAŚCIWY DS GOSPODARKI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=229",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/229",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/229",
+   "number": "229",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2009/1427",
+    "date": "2013-07-08"
+   },
+   {
+    "id": "DU/2007/1020",
+    "date": "2013-07-08"
+   },
+   {
+    "id": "DU/2006/750",
+    "date": "2013-07-08"
+   },
+   {
+    "id": "DU/2004/2557",
+    "date": "2013-07-08"
+   },
+   {
+    "id": "DU/2004/2119",
+    "date": "2013-07-08"
+   },
+   {
+    "id": "DU/2002/404",
+    "date": "2012-07-07"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/1323",
+    "date": "2012-07-07"
+   },
+   {
+    "id": "DU/2006/709",
+    "date": "2012-07-07"
+   },
+   {
+    "id": "DU/2000/1250",
+    "date": "2012-07-07"
+   },
+   {
+    "id": "DU/1996/405",
+    "date": "2012-07-07"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/1807"
+   },
+   {
+    "id": "DU/2002/1360"
+   },
+   {
+    "id": "DU/2001/679"
+   },
+   {
+    "id": "DU/1999/703"
+   },
+   {
+    "id": "DU/1976/1"
+   },
+   {
+    "id": "DU/1970/60"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20120707.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20120707.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20120707L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-07-07",
+ "ELI": "DU/2012/707"
+}

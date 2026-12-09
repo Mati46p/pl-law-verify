@@ -1,0 +1,111 @@
+{
+ "address": "WDU20220001115",
+ "announcementDate": "2022-05-12",
+ "changeDate": "2024-03-14T12:13:39",
+ "displayAddress": "Dz.U. 2022 poz. 1115",
+ "pos": 1115,
+ "promulgation": "2022-05-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 maja 2022 r. o zmianie ustawy o zaopatrzeniu emerytalnym żołnierzy zawodowych oraz ich rodzin, ustawy o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2022-06-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "żołnierz zawodowy",
+  "emerytury i renty"
+ ],
+ "keywordsNames": [
+  "Policja",
+  "Agencja Bezpieczeństwa Wewnętrznego",
+  "Służba Ochrony Państwa",
+  "Straż Marszałkowska",
+  "Państwowa Straż Pożarna",
+  "Agencja Wywiadu",
+  "Służba Więzienna",
+  "Centralne Biuro Antykorupcyjne",
+  "Służba Celno-Skarbowa",
+  "Służba Kontrwywiadu Wojskowego",
+  "Straż Graniczna",
+  "Służba Wywiadu Wojskowego"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2108",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2108",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2108",
+   "number": "2108",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/138",
+    "date": "2022-06-10"
+   },
+   {
+    "id": "DU/2010/523",
+    "date": "2022-06-10"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2022-06-10"
+   },
+   {
+    "id": "DU/1997/934",
+    "date": "2022-06-10"
+   },
+   {
+    "id": "DU/1994/36",
+    "date": "2022-06-10"
+   },
+   {
+    "id": "DU/1994/214",
+    "date": "2022-06-10"
+   },
+   {
+    "id": "DU/1991/400",
+    "date": "2022-06-10"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2022-06-10"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2022-06-10"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20221115.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20221115.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20221115L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/1115"
+}

@@ -1,0 +1,108 @@
+{
+ "address": "WDU20082201431",
+ "announcementDate": "2008-11-06",
+ "changeDate": "2024-03-15T10:05:16",
+ "displayAddress": "Dz.U. 2008 nr 220 poz. 1431",
+ "pos": 1431,
+ "promulgation": "2008-12-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 listopada 2008 r. o zmianie ustawy - Kodeks rodzinny i opiekuńczy oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 220,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-06-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks cywilny",
+  "pomoc społeczna",
+  "akta stanu cywilnego",
+  "kodeks postępowania cywilnego",
+  "kodeks rodzinny i opiekuńczy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/629.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/629",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/629",
+   "number": "629",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/888.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/888",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/888",
+   "number": "888",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2000/1080",
+    "date": "2009-06-13"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/593",
+    "date": "2009-06-13"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2009-06-13"
+   },
+   {
+    "id": "DU/1986/180",
+    "date": "2009-06-13"
+   },
+   {
+    "id": "DU/1964/93",
+    "date": "2009-06-13"
+   },
+   {
+    "id": "DU/1964/59",
+    "date": "2009-06-13"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2009-06-13"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/553"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20081431.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20081431.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20081431L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-06-13",
+ "ELI": "DU/2008/1431"
+}

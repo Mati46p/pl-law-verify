@@ -1,0 +1,72 @@
+{
+ "address": "WDU20220001751",
+ "announcementDate": "2022-08-05",
+ "changeDate": "2024-03-14T12:19:47",
+ "displayAddress": "Dz.U. 2022 poz. 1751",
+ "pos": 1751,
+ "promulgation": "2022-08-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 sierpnia 2022 r. o zmianie ustawy o Polskiej Organizacji Turystycznej oraz ustawy o grach hazardowych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2022-08-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "turystyka",
+  "gry losowe i zakłady wzajemne"
+ ],
+ "keywordsNames": [
+  "Polska Organizacja Turystyczna"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2353",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2353",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2353",
+   "number": "2353",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/1540",
+    "date": "2022-08-20"
+   },
+   {
+    "id": "DU/1999/689",
+    "date": "2022-08-20"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20221751.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20221751.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20221751L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/1751"
+}

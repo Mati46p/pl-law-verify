@@ -1,0 +1,76 @@
+{
+ "address": "WDU20170000191",
+ "announcementDate": "2016-12-15",
+ "changeDate": "2024-03-14T20:27:51",
+ "displayAddress": "Dz.U. 2017 poz. 191",
+ "pos": 191,
+ "promulgation": "2017-01-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 grudnia 2016 r. o zmianie ustawy o drogach publicznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2017-03-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finanse publiczne",
+  "drogi publiczne",
+  "transport",
+  "transport drogowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1013",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1013",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1013",
+   "number": "1013",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/1240",
+    "date": "2017-03-03"
+   },
+   {
+    "id": "DU/2005/2251",
+    "date": "2017-03-03"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2017-03-03"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20170191.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20170191.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20170191L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/191"
+}

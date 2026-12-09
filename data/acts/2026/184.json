@@ -1,0 +1,66 @@
+{
+ "address": "WDU20260000184",
+ "announcementDate": "2026-01-23",
+ "changeDate": "2026-10-26T10:02:14",
+ "displayAddress": "Dz.U. 2026 poz. 184",
+ "pos": 184,
+ "promulgation": "2026-02-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 stycznia 2026 r. o zmianie ustawy o rzeczach znalezionych oraz ustawy - Kodeks cywilny",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2026-05-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks cywilny",
+  "znalezione rzeczy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1629",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/1629",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/1629",
+   "number": "1629",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/397",
+    "date": "2026-05-19"
+   },
+   {
+    "id": "DU/1964/93",
+    "date": "2026-05-19"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20260184.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20260184.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20260184L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/184"
+}

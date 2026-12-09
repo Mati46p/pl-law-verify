@@ -1,0 +1,67 @@
+{
+ "address": "WDU20061441042",
+ "announcementDate": "2006-06-23",
+ "changeDate": "2024-03-15T09:58:43",
+ "displayAddress": "Dz.U. 2006 nr 144 poz. 1042",
+ "pos": 1042,
+ "promulgation": "2006-08-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 czerwca 2006 r. o zmianie ustawy o utrzymaniu czystości i porządku w gminach",
+ "type": "Ustawa",
+ "volume": 144,
+ "year": 2006,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2006-08-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "czystość i porządek"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/526.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/526",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/526",
+   "number": "526",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1996/622",
+    "date": "2006-08-26"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20061042.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20061042.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20061042L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2006-08-26",
+ "ELI": "DU/2006/1042"
+}

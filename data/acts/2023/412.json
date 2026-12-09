@@ -1,0 +1,1347 @@
+{
+ "address": "WDU20230000412",
+ "announcementDate": "2023-02-08",
+ "changeDate": "2026-12-07T00:00:00",
+ "displayAddress": "Dz.U. 2023 poz. 412",
+ "pos": 412,
+ "promulgation": "2023-03-03",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 lutego 2023 r. o Planie Strategicznym dla Wspólnej Polityki Rolnej na lata 2023-2027",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "comments": "art. 145 wchodzi w życie z dniem 4 maja 2023 r.\nart. 135 pkt 3 w zakresie art. 10c ust. 12 wchodzi w życie z dniem 1 czerwca 2023 r.\nart. 122 pkt 6 lit. b, art. 127 pkt 2, art. 129 pkt 1 i 5, art. 130 pkt 1 oraz art. 142 wchodzą w życie z dniem 1 stycznia 2024 r.\nart. 56 ust. 8 pkt 2 w chodzi w życie z dniem 1 stycznia 2025 r.",
+ "directives": [
+  {
+   "address": "32021R2115",
+   "date": "2021-12-02",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2021/2115 z dnia 2 grudnia 2021 r. ustanawiające przepisy dotyczące wsparcia planów strategicznych sporządzanych przez państwa członkowskie w ramach wspólnej polityki rolnej (planów strategicznych WPR) i finansowanych z Europejskiego Funduszu Rolniczego Gwarancji (EFRG) i z Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich (EFRROW) oraz uchylające rozporządzenia (UE) nr 1305/2013 i (UE) nr 1307/2013"
+  },
+  {
+   "address": "32021R2116",
+   "date": "2021-12-02",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2021/2116 z dnia 2 grudnia 2021 r. w sprawie finansowania wspólnej polityki rolnej, zarządzania nią i monitorowania jej oraz uchylenia rozporządzenia (UE) nr 1306/2013"
+  },
+  {
+   "address": "32021R1060",
+   "date": "2021-06-24",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2021/1060 z dnia 24 czerwca 2021 r. ustanawiające wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego Plus, Funduszu Spójności, Funduszu na rzecz Sprawiedliwej Transformacji i Europejskiego Funduszu Morskiego, Rybackiego i Akwakultury, a także przepisy finansowe na potrzeby tych funduszy oraz na potrzeby Funduszu Azylu, Migracji i Integracji, Funduszu Bezpieczeństwa Wewnętrznego i Instrumentu Wsparcia Finansowego na rzecz Zarządzania Granicami i Polityki Wizowej"
+  },
+  {
+   "address": "32022R0127",
+   "date": "2021-12-07",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2022/127 z dnia 7 grudnia 2021 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) 2021/2116 o przepisy dotyczące agencji płatniczych i innych organów, zarządzania finansami, rozliczania rachunków, zabezpieczeń oraz stosowania euro"
+  },
+  {
+   "address": "32022R1172",
+   "date": "2022-05-04",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2022/1172 z dnia 4 maja 2022 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) 2021/2116 w odniesieniu do zintegrowanego systemu zarządzania i kontroli we wspólnej polityce rolnej oraz stosowania i obliczania wysokości kar administracyjnych w związku z warunkowością"
+  },
+  {
+   "address": "32022R1475",
+   "date": "2022-09-06",
+   "title": "Rozporządzenie wykonawcze Komisji (UE) 2022/1475 z dnia 6 września 2022 r. ustanawiające szczegółowe zasady wdrażania rozporządzenia Parlamentu Europejskiego i Rady (UE) 2021/2115 w odniesieniu do ewaluacji planów strategicznych WPR oraz dostarczania informacji na potrzeby monitorowania i ewaluacji"
+  },
+  {
+   "address": "32022R0126",
+   "date": "2021-12-07",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2022/126 z dnia 7 grudnia 2021 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) 2021/2115 o dodatkowe wymogi w odniesieniu do niektórych rodzajów interwencji określonych przez państwa członkowskie w ich planach strategicznych WPR na lata 2023-2027 na podstawie tego rozporządzenia, jak również o przepisy dotyczące współczynnika dotyczącego normy dobrej kultury rolnej zgodnej z ochroną środowiska (GAEC) nr 1"
+  },
+  {
+   "address": "32022R0129",
+   "date": "2021-12-21",
+   "title": "Rozporządzenie wykonawcze Komisji (UE) 2022/129 z dnia 21 grudnia 2021 r. ustanawiające przepisy dotyczące rodzajów interwencji w odniesieniu do nasion oleistych, bawełny i produktów ubocznych produkcji wina na mocy rozporządzenia Parlamentu Europejskiego i Rady (UE) 2021/2115 oraz dotyczące wymogów w zakresie informowania, upowszechniania i widoczności informacji związanych ze wsparciem unijnym i planami strategicznymi WPR"
+  },
+  {
+   "address": "32021R2289",
+   "date": "2021-12-21",
+   "title": "Rozporządzenie wykonawcze Komisji (UE) 2021/2289 z dnia 21 grudnia 2021 r. ustanawiające zasady stosowania rozporządzenia Parlamentu Europejskiego i Rady (UE) 2021/2115 w sprawie prezentacji treści planów strategicznych WPR oraz w sprawie elektronicznego systemu bezpiecznej wymiany informacji"
+  },
+  {
+   "address": "32009R1107",
+   "date": "2009-10-21",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (WE) NR 1107/2009 z dnia 21 października 2009 r. dotyczące wprowadzania do obrotu środków ochrony roślin i uchylające dyrektywy Rady 79/117/EWG i 91/414/EWG"
+  },
+  {
+   "address": "32009R1107R(01)",
+   "date": "2012-10-21",
+   "title": "Sprostowanie do rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1107/2009 z dnia 21 października 2009 r. dotyczącego wprowadzania do obrotu środków ochrony roślin i uchylającego dyrektywy Rady 79/117/EWG i 91/414/EWG (Dziennik Urzędowy Unii Europejskiej L 309 z dnia 24 listopada 2009 r.)"
+  },
+  {
+   "address": "32013R1303",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiające wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiające przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylające rozporządzenie Rady (WE) nr 1083/2006"
+  }
+ ],
+ "entryIntoForce": "2023-03-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "produkty rolne",
+  "rolne prawo",
+  "weterynaryjna służba",
+  "finanse publiczne",
+  "grunty",
+  "pomoc finansowa",
+  "ekologia",
+  "rejestry",
+  "rolnicy",
+  "ochrona roślin",
+  "opłata skarbowa",
+  "podatek dochodowy od osób prawnych",
+  "planowanie społeczno-gospodarcze",
+  "administracja skarbowa",
+  "ewidencja",
+  "zwierzęta hodowlane",
+  "poręczenia państwowe",
+  "lasy",
+  "wodne prawo",
+  "owoce i warzywa",
+  "nasiennictwo i szkółkarstwo",
+  "mleczarstwo",
+  "artykuły spożywcze",
+  "programy wieloletnie",
+  "rolnictwo",
+  "grunty rolne i leśne",
+  "zamówienia publiczne",
+  "rozwój obszarów wiejskich",
+  "systemy teleinformatyczne"
+ ],
+ "keywordsNames": [
+  "Państwowa Inspekcja Ochrony Roślin i Nasiennictwa",
+  "Agencja Restrukturyzacji i Modernizacji Rolnictwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2953",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2953",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2953",
+   "number": "2953",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2022/1775",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2016/2037",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2015/653",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2015/308",
+    "date": "2023-03-15"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2023/29",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2023/1823",
+    "date": "2025-03-15"
+   },
+   {
+    "id": "DU/2022/960",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2022/952",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2022/588",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2022/586",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2022/568",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2022/2752",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2022/2679",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2022/2619",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2022/155",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2022/1423",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2022/1282",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2022/1281",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2022/1190",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2022/1186",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2021/453",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2021/1488",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2020/868",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2020/834",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2020/417",
+    "date": "2025-03-15"
+   },
+   {
+    "id": "DU/2020/414",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2020/329",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2020/2203",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2020/1007",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2019/581",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2019/487",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2019/433",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2019/2423",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2019/2422",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2019/1867",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2019/1866",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2019/100",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2018/826",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2018/548",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2018/535",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2018/532",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2018/492",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2018/2084",
+    "date": "2025-03-15"
+   },
+   {
+    "id": "DU/2018/1880",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2018/1836",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2018/1635",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2018/1634",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2018/1444",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2018/1052",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2017/534",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2017/523",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2017/316",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2017/1943",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2017/1887",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2017/1729",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2017/1717",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2017/1053",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2016/628",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2016/61",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2016/577",
+    "date": "2025-03-15"
+   },
+   {
+    "id": "DU/2016/450",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2016/348",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2016/330",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2016/313",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2016/2144",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2016/1696",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2016/1008",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2015/743",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2015/692",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2015/672",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2015/453",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2015/433",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2015/374",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2015/354",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2015/352",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2015/351",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2015/348",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2015/344",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2015/340",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2015/339",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2015/338",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2015/336",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2015/1536",
+    "date": "2023-03-15"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2026/990"
+   },
+   {
+    "id": "MP/2026/975"
+   },
+   {
+    "id": "MP/2026/932"
+   },
+   {
+    "id": "MP/2026/921"
+   },
+   {
+    "id": "MP/2026/905"
+   },
+   {
+    "id": "MP/2026/875"
+   },
+   {
+    "id": "MP/2026/874"
+   },
+   {
+    "id": "MP/2026/868"
+   },
+   {
+    "id": "MP/2026/783"
+   },
+   {
+    "id": "MP/2026/774"
+   },
+   {
+    "id": "MP/2026/747"
+   },
+   {
+    "id": "MP/2026/734"
+   },
+   {
+    "id": "MP/2026/733"
+   },
+   {
+    "id": "MP/2026/721"
+   },
+   {
+    "id": "MP/2026/662"
+   },
+   {
+    "id": "MP/2026/660"
+   },
+   {
+    "id": "MP/2026/656"
+   },
+   {
+    "id": "MP/2026/635"
+   },
+   {
+    "id": "MP/2026/634"
+   },
+   {
+    "id": "MP/2026/630"
+   },
+   {
+    "id": "MP/2026/574"
+   },
+   {
+    "id": "MP/2026/524"
+   },
+   {
+    "id": "MP/2026/507"
+   },
+   {
+    "id": "MP/2026/501"
+   },
+   {
+    "id": "MP/2026/361"
+   },
+   {
+    "id": "MP/2026/311"
+   },
+   {
+    "id": "MP/2026/294"
+   },
+   {
+    "id": "MP/2026/255"
+   },
+   {
+    "id": "MP/2026/254"
+   },
+   {
+    "id": "MP/2026/1210"
+   },
+   {
+    "id": "MP/2026/1197"
+   },
+   {
+    "id": "MP/2026/1196"
+   },
+   {
+    "id": "MP/2026/1078"
+   },
+   {
+    "id": "MP/2026/1035"
+   },
+   {
+    "id": "MP/2026/1026"
+   },
+   {
+    "id": "MP/2026/1025"
+   },
+   {
+    "id": "MP/2025/998"
+   },
+   {
+    "id": "MP/2025/841"
+   },
+   {
+    "id": "MP/2025/770"
+   },
+   {
+    "id": "MP/2025/737"
+   },
+   {
+    "id": "MP/2025/731"
+   },
+   {
+    "id": "MP/2025/643"
+   },
+   {
+    "id": "MP/2025/614"
+   },
+   {
+    "id": "MP/2025/596"
+   },
+   {
+    "id": "MP/2025/542"
+   },
+   {
+    "id": "MP/2025/452"
+   },
+   {
+    "id": "MP/2025/446"
+   },
+   {
+    "id": "MP/2025/386"
+   },
+   {
+    "id": "MP/2025/367"
+   },
+   {
+    "id": "MP/2025/316"
+   },
+   {
+    "id": "MP/2025/270"
+   },
+   {
+    "id": "MP/2025/1303"
+   },
+   {
+    "id": "MP/2025/1292"
+   },
+   {
+    "id": "MP/2025/1291"
+   },
+   {
+    "id": "MP/2025/1278"
+   },
+   {
+    "id": "MP/2025/1277"
+   },
+   {
+    "id": "MP/2025/1227"
+   },
+   {
+    "id": "MP/2025/1222"
+   },
+   {
+    "id": "MP/2025/1217"
+   },
+   {
+    "id": "MP/2025/1207"
+   },
+   {
+    "id": "MP/2025/1199"
+   },
+   {
+    "id": "MP/2025/1132"
+   },
+   {
+    "id": "MP/2025/1124"
+   },
+   {
+    "id": "MP/2025/1122"
+   },
+   {
+    "id": "MP/2025/1116"
+   },
+   {
+    "id": "MP/2025/1115"
+   },
+   {
+    "id": "MP/2025/110"
+   },
+   {
+    "id": "MP/2025/109"
+   },
+   {
+    "id": "MP/2025/1068"
+   },
+   {
+    "id": "MP/2025/1054"
+   },
+   {
+    "id": "MP/2025/1051"
+   },
+   {
+    "id": "MP/2025/1050"
+   },
+   {
+    "id": "MP/2024/991"
+   },
+   {
+    "id": "MP/2024/914"
+   },
+   {
+    "id": "MP/2024/894"
+   },
+   {
+    "id": "MP/2024/877"
+   },
+   {
+    "id": "MP/2024/874"
+   },
+   {
+    "id": "MP/2024/855"
+   },
+   {
+    "id": "MP/2024/854"
+   },
+   {
+    "id": "MP/2024/815"
+   },
+   {
+    "id": "MP/2024/814"
+   },
+   {
+    "id": "MP/2024/788"
+   },
+   {
+    "id": "MP/2024/643"
+   },
+   {
+    "id": "MP/2024/640"
+   },
+   {
+    "id": "MP/2024/595"
+   },
+   {
+    "id": "MP/2024/457"
+   },
+   {
+    "id": "MP/2024/340"
+   },
+   {
+    "id": "MP/2024/339"
+   },
+   {
+    "id": "MP/2024/330"
+   },
+   {
+    "id": "MP/2024/327"
+   },
+   {
+    "id": "MP/2024/306"
+   },
+   {
+    "id": "MP/2024/287"
+   },
+   {
+    "id": "MP/2024/286"
+   },
+   {
+    "id": "MP/2024/270"
+   },
+   {
+    "id": "MP/2024/25"
+   },
+   {
+    "id": "MP/2024/233"
+   },
+   {
+    "id": "MP/2024/213"
+   },
+   {
+    "id": "MP/2024/209"
+   },
+   {
+    "id": "MP/2024/168"
+   },
+   {
+    "id": "MP/2024/14"
+   },
+   {
+    "id": "MP/2024/1111"
+   },
+   {
+    "id": "MP/2024/1110"
+   },
+   {
+    "id": "MP/2024/1078"
+   },
+   {
+    "id": "MP/2024/1066"
+   },
+   {
+    "id": "MP/2024/1049"
+   },
+   {
+    "id": "MP/2024/102"
+   },
+   {
+    "id": "MP/2023/942"
+   },
+   {
+    "id": "MP/2023/897"
+   },
+   {
+    "id": "MP/2023/771"
+   },
+   {
+    "id": "MP/2023/695"
+   },
+   {
+    "id": "MP/2023/694"
+   },
+   {
+    "id": "MP/2023/662"
+   },
+   {
+    "id": "MP/2023/661"
+   },
+   {
+    "id": "MP/2023/625"
+   },
+   {
+    "id": "MP/2023/614"
+   },
+   {
+    "id": "MP/2023/520"
+   },
+   {
+    "id": "MP/2023/519"
+   },
+   {
+    "id": "MP/2023/518"
+   },
+   {
+    "id": "MP/2023/464"
+   },
+   {
+    "id": "MP/2023/459"
+   },
+   {
+    "id": "MP/2023/458"
+   },
+   {
+    "id": "MP/2023/319"
+   },
+   {
+    "id": "MP/2023/297"
+   },
+   {
+    "id": "MP/2023/279"
+   },
+   {
+    "id": "MP/2023/274"
+   },
+   {
+    "id": "MP/2023/1334"
+   },
+   {
+    "id": "MP/2023/1271"
+   },
+   {
+    "id": "MP/2023/1219"
+   },
+   {
+    "id": "MP/2023/1117"
+   },
+   {
+    "id": "MP/2023/1090"
+   },
+   {
+    "id": "MP/2023/1037"
+   },
+   {
+    "id": "MP/2023/1002"
+   },
+   {
+    "id": "DU/2026/629"
+   },
+   {
+    "id": "DU/2026/560"
+   },
+   {
+    "id": "DU/2026/338"
+   },
+   {
+    "id": "DU/2026/336"
+   },
+   {
+    "id": "DU/2026/332"
+   },
+   {
+    "id": "DU/2026/325"
+   },
+   {
+    "id": "DU/2026/321"
+   },
+   {
+    "id": "DU/2026/320"
+   },
+   {
+    "id": "DU/2026/301"
+   },
+   {
+    "id": "DU/2026/299"
+   },
+   {
+    "id": "DU/2026/161"
+   },
+   {
+    "id": "DU/2026/1565"
+   },
+   {
+    "id": "DU/2026/1564"
+   },
+   {
+    "id": "DU/2026/1563"
+   },
+   {
+    "id": "DU/2026/1562"
+   },
+   {
+    "id": "DU/2026/1561"
+   },
+   {
+    "id": "DU/2026/1560"
+   },
+   {
+    "id": "DU/2026/1173"
+   },
+   {
+    "id": "DU/2025/695"
+   },
+   {
+    "id": "DU/2025/690"
+   },
+   {
+    "id": "DU/2025/661"
+   },
+   {
+    "id": "DU/2025/632"
+   },
+   {
+    "id": "DU/2025/557"
+   },
+   {
+    "id": "DU/2025/333"
+   },
+   {
+    "id": "DU/2025/330"
+   },
+   {
+    "id": "DU/2025/329"
+   },
+   {
+    "id": "DU/2025/325"
+   },
+   {
+    "id": "DU/2025/324"
+   },
+   {
+    "id": "DU/2025/323"
+   },
+   {
+    "id": "DU/2025/307"
+   },
+   {
+    "id": "DU/2025/297"
+   },
+   {
+    "id": "DU/2025/293"
+   },
+   {
+    "id": "DU/2025/148"
+   },
+   {
+    "id": "DU/2025/1398"
+   },
+   {
+    "id": "DU/2025/1397"
+   },
+   {
+    "id": "DU/2025/1396"
+   },
+   {
+    "id": "DU/2025/1394"
+   },
+   {
+    "id": "DU/2025/1393"
+   },
+   {
+    "id": "DU/2025/1392"
+   },
+   {
+    "id": "DU/2025/1383"
+   },
+   {
+    "id": "DU/2025/1339"
+   },
+   {
+    "id": "DU/2025/1150"
+   },
+   {
+    "id": "DU/2025/1126"
+   },
+   {
+    "id": "DU/2024/951"
+   },
+   {
+    "id": "DU/2024/945"
+   },
+   {
+    "id": "DU/2024/810"
+   },
+   {
+    "id": "DU/2024/723"
+   },
+   {
+    "id": "DU/2024/66"
+   },
+   {
+    "id": "DU/2024/645"
+   },
+   {
+    "id": "DU/2024/381"
+   },
+   {
+    "id": "DU/2024/378"
+   },
+   {
+    "id": "DU/2024/369"
+   },
+   {
+    "id": "DU/2024/365"
+   },
+   {
+    "id": "DU/2024/355"
+   },
+   {
+    "id": "DU/2024/354"
+   },
+   {
+    "id": "DU/2024/346"
+   },
+   {
+    "id": "DU/2024/343"
+   },
+   {
+    "id": "DU/2024/330"
+   },
+   {
+    "id": "DU/2024/33"
+   },
+   {
+    "id": "DU/2024/299"
+   },
+   {
+    "id": "DU/2024/265"
+   },
+   {
+    "id": "DU/2024/1525"
+   },
+   {
+    "id": "DU/2024/1524"
+   },
+   {
+    "id": "DU/2024/1521"
+   },
+   {
+    "id": "DU/2024/1520"
+   },
+   {
+    "id": "DU/2024/1519"
+   },
+   {
+    "id": "DU/2024/1518"
+   },
+   {
+    "id": "DU/2024/1517"
+   },
+   {
+    "id": "DU/2024/1427"
+   },
+   {
+    "id": "DU/2024/1233"
+   },
+   {
+    "id": "DU/2024/1072"
+   },
+   {
+    "id": "DU/2024/1011"
+   },
+   {
+    "id": "DU/2024/1005"
+   },
+   {
+    "id": "DU/2024/1003"
+   },
+   {
+    "id": "DU/2024/1002"
+   },
+   {
+    "id": "DU/2023/907"
+   },
+   {
+    "id": "DU/2023/797"
+   },
+   {
+    "id": "DU/2023/791"
+   },
+   {
+    "id": "DU/2023/737"
+   },
+   {
+    "id": "DU/2023/734"
+   },
+   {
+    "id": "DU/2023/493"
+   },
+   {
+    "id": "DU/2023/488"
+   },
+   {
+    "id": "DU/2023/486"
+   },
+   {
+    "id": "DU/2023/483"
+   },
+   {
+    "id": "DU/2023/482"
+   },
+   {
+    "id": "DU/2023/478"
+   },
+   {
+    "id": "DU/2023/477"
+   },
+   {
+    "id": "DU/2023/476"
+   },
+   {
+    "id": "DU/2023/461"
+   },
+   {
+    "id": "DU/2023/2220"
+   },
+   {
+    "id": "DU/2023/2219"
+   },
+   {
+    "id": "DU/2023/2218"
+   },
+   {
+    "id": "DU/2023/2217"
+   },
+   {
+    "id": "DU/2023/2216"
+   },
+   {
+    "id": "DU/2023/2214"
+   },
+   {
+    "id": "DU/2023/2022"
+   },
+   {
+    "id": "DU/2023/1926"
+   },
+   {
+    "id": "DU/2023/1830"
+   },
+   {
+    "id": "DU/2023/1795"
+   },
+   {
+    "id": "DU/2023/1676"
+   },
+   {
+    "id": "DU/2023/1653"
+   },
+   {
+    "id": "DU/2023/1382"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/305",
+    "date": "2026-03-15"
+   },
+   {
+    "id": "DU/2025/321",
+    "date": "2025-03-15"
+   },
+   {
+    "id": "DU/2024/885",
+    "date": "2024-06-18"
+   },
+   {
+    "id": "DU/2023/1530",
+    "date": "2023-08-05"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/2727",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2022/1370",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2020/425",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2020/374",
+    "date": "2023-05-04"
+   },
+   {
+    "id": "DU/2019/2019",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2018/2212",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2017/1566",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2016/1947",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2015/378",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2015/349",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2013/455",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2008/634",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2007/427",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2006/1658",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2006/1635",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2004/897",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2004/76",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2004/386",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2004/287",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2004/2507",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2003/592",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2003/2273",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2003/2221",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2001/44",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2000/983",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/1997/484",
+    "date": "2022-03-15"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/1991/444",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/1982/80",
+    "date": "2023-03-15"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2026/1462"
+   },
+   {
+    "id": "DU/2024/261"
+   },
+   {
+    "id": "DU/2024/1741"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20230412.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20230412.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20230412L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20230412Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2023/412"
+}

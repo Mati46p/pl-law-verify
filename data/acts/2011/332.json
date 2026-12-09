@@ -1,0 +1,116 @@
+{
+ "address": "WDU20110640332",
+ "announcementDate": "2011-03-18",
+ "changeDate": "2026-02-04T08:49:27",
+ "displayAddress": "Dz.U. 2011 nr 64 poz. 332",
+ "pos": 332,
+ "promulgation": "2011-03-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 marca 2011 r. o zmianie ustawy o podatku od towarów i usług oraz ustawy - Prawo o miarach",
+ "type": "Ustawa",
+ "volume": 64,
+ "year": 2011,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "comments": "art. 1 pkt 25, art. 9 wchodzą w życie z dniem 1 września 2011 r., art. 1 pkt 33 lit. d wchodzi w życie z dniem 1 stycznia 2012 r.",
+ "directives": [
+  {
+   "address": "32006L0112",
+   "date": "2006-11-28",
+   "title": "Dyrektywa Rady 2006/112/WE z dnia 28 listopada 2006 r. w sprawie wspólnego systemu podatku od wartości dodanej"
+  }
+ ],
+ "entryIntoForce": "2011-04-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "stawki",
+  "opłaty",
+  "podatek od towarów i usług",
+  "miary i narzędzia pomiarowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH",
+  "MIN. WŁAŚCIWY DS GOSPODARKI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3066.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3066",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3066",
+   "number": "3066",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3738.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3738",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3738",
+   "number": "3738",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2004/838",
+    "date": "2011-04-01"
+   },
+   {
+    "id": "DU/2004/609",
+    "date": "2011-04-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/535",
+    "date": "2011-04-01"
+   },
+   {
+    "id": "DU/2001/636",
+    "date": "2011-09-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/2784"
+   },
+   {
+    "id": "DU/1999/930"
+   },
+   {
+    "id": "DU/1994/591"
+   },
+   {
+    "id": "DU/1991/408"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110332.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110332.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110332L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-04-01",
+ "ELI": "DU/2011/332"
+}

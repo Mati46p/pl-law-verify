@@ -1,0 +1,112 @@
+{
+ "address": "WDU20250001863",
+ "announcementDate": "2025-11-21",
+ "changeDate": "2026-01-02T13:33:13",
+ "displayAddress": "Dz.U. 2025 poz. 1863",
+ "pos": 1863,
+ "promulgation": "2025-12-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 listopada 2025 r. o zmianie ustawy o systemie zarządzania emisjami gazów cieplarnianych i innych substancji oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 5 wchodzi w życie z dniem 1 stycznia 2026 r.",
+ "directives": [
+  {
+   "address": "32023R0956",
+   "date": "2023-05-10",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2023/956 z dnia 10 maja 2023 r. ustanawiające mechanizm dostosowywania cen na granicach z uwzględnieniem emisji CO2 (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32023R1773",
+   "date": "2023-08-17",
+   "title": "Rozporządzenie wykonawcze Komisji (UE) 2023/1773 z dnia 17 sierpnia 2023 r. ustanawiające zasady stosowania rozporządzenia Parlamentu Europejskiego i Rady (UE) 2023/956 w odniesieniu do obowiązków sprawozdawczych do celów mechanizmu dostosowywania cen na granicach z uwzględnieniem emisji CO2 w okresie przejściowym (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32024R3210",
+   "date": "2024-12-18",
+   "title": "Rozporządzenie wykonawcze Komisji (UE) 2024/3210 z dnia 18 grudnia 2024 r. ustanawiające zasady stosowania rozporządzenia Parlamentu Europejskiego i Rady (UE) 2023/956 w odniesieniu do rejestru CBAM"
+  },
+  {
+   "address": "32025R0486",
+   "date": "2025-03-17",
+   "title": "Rozporządzenie wykonawcze Komisji (UE) 2025/486 z dnia 17 marca 2025 r. ustanawiające zasady stosowania rozporządzenia Parlamentu Europejskiego i Rady (UE) 2023/956 w odniesieniu do warunków i procedur dotyczących statusu upoważnionego zgłaszającego CBAM"
+  }
+ ],
+ "entryIntoForce": "2026-01-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ordynacja podatkowa",
+  "ochrona środowiska",
+  "gazy cieplarniane"
+ ],
+ "keywordsNames": [
+  "Inspekcja Ochrony  Środowiska",
+  "Krajowa Administracja Skarbowa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1855",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/1855",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/1855",
+   "number": "1855",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/1947",
+    "date": "2026-01-13"
+   },
+   {
+    "id": "DU/2015/881",
+    "date": "2026-01-13"
+   },
+   {
+    "id": "DU/2015/1223",
+    "date": "2026-01-13"
+   },
+   {
+    "id": "DU/2009/1070",
+    "date": "2026-01-13"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2026-01-13"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2026-01-13"
+   },
+   {
+    "id": "DU/1991/335",
+    "date": "2026-01-13"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20251863.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20251863.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20251863L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/1863"
+}

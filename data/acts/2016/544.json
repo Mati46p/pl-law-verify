@@ -1,0 +1,248 @@
+{
+ "address": "WDU20160000544",
+ "announcementDate": "2016-04-13",
+ "changeDate": "2024-03-14T21:24:43",
+ "displayAddress": "Dz.U. 2016 poz. 544",
+ "pos": 544,
+ "promulgation": "2016-04-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 kwietnia 2016 r. o zmianie ustawy o materiałach wybuchowych przeznaczonych do użytku cywilnego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "31987D0095",
+   "date": "1986-12-22",
+   "title": "DECYZJA RADY z dnia 22 grudnia 1986 r. w sprawie normalizacji w dziedzinie technologii informatycznych i telekomunikacji"
+  },
+  {
+   "address": "31989L0686",
+   "date": "1989-12-21",
+   "title": "Dyrektywa Rady 89/686/EWG z dnia 21 grudnia 1989 r. w sprawie zbliżenia ustawodawstw Państw Członkowskich odnoszących się do wyposażenia ochrony osobistej"
+  },
+  {
+   "address": "31993L0015",
+   "date": "1993-04-05",
+   "title": "Dyrektywa Rady 93/15/EWG z dnia 5 kwietnia 1993 r. w sprawie harmonizacji przepisów dotyczących wprowadzania do obrotu i kontroli materiałów wybuchowych przeznaczonych do użytku cywilnego"
+  },
+  {
+   "address": "31993R0339",
+   "date": "1993-02-08",
+   "title": "ROZPORZĄDZENIE RADY (EWG) NR 339/93 z dnia 8 lutego 1993 r. w sprawie kontroli zgodności z przepisami w sprawie bezpieczeństwa produktów przywożonych z państw trzecich"
+  },
+  {
+   "address": "31994L0009",
+   "date": "1994-03-23",
+   "title": "DYREKTYWA 94/9/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 23 marca 1994 r. w sprawie zbliżenia ustawodawstw Państw Członkowskich dotyczących urządzeń i systemów ochronnych przeznaczonych do użytku w przestrzeniach zagrożonych wybuchem"
+  },
+  {
+   "address": "31994L0025",
+   "date": "1994-06-16",
+   "title": "DYREKTYWA 94/25/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 16 czerwca 1994 r. w sprawie zbliżenia przepisów ustawowych, wykonawczych i administracyjnych Państw Członkowskich odnoszących się do rekreacyjnych jednostek pływających"
+  },
+  {
+   "address": "31995L0016",
+   "date": "1995-06-29",
+   "title": "Dyrektywa 95/16/WE Parlamentu Europejskiego i Rady z dnia 29 czerwca 1995 r. w sprawie zbliżenia ustawodawstw Państw Członkowskich dotyczących dźwigów"
+  },
+  {
+   "address": "31997L0023",
+   "date": "1997-05-29",
+   "title": "Dyrektywa 97/23/WE Parlamentu Europejskiego i Rady z dnia 29 maja 1997 r. w sprawie zbliżania ustawodawstw Państw Członkowskich dotyczących urządzeń ciśnieniowych"
+  },
+  {
+   "address": "31998L0034",
+   "date": "1998-06-22",
+   "title": "DYREKTYWA 98/34/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 22 czerwca 1998 r. ustanawiająca procedurę udzielania informacji w zakresie norm i przepisów technicznych"
+  },
+  {
+   "address": "32004D0388",
+   "date": "2004-04-15",
+   "title": "DECYZJA KOMISJI z dnia 15 kwietnia 2004 r. w sprawie dokumentu wewnątrzwspólnotowego przemieszczenia materiałów wybuchowych"
+  },
+  {
+   "address": "32004L0022",
+   "date": "2004-03-31",
+   "title": "Dyrektywa 2004/22/WE Parlamentu Europejskiego i Rady z dnia 31 marca 2004 r. w sprawie przyrządów pomiarowych"
+  },
+  {
+   "address": "32007L0023",
+   "date": "2007-05-23",
+   "title": "DYREKTYWA 2007/23/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 23 maja 2007 r. w sprawie wprowadzania do obrotu wyrobów pirotechnicznych (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32008R0765",
+   "date": "2008-07-09",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (WE) NR 765/2008 z dnia 9 lipca 2008 r. ustanawiające wymagania w zakresie akredytacji i nadzoru rynku odnoszące się do warunków wprowadzania produktów do obrotu i uchylające rozporządzenie (EWG) nr 339/93 (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32009L0023",
+   "date": "2009-04-23",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2009/23/WE z dnia 23 kwietnia 2009 r. w sprawie wag nieautomatycznych (wersja ujednolicona) (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32009L0105",
+   "date": "2009-09-16",
+   "title": "DYREKTYWA 2009/105/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 16 września 2009 r. odnosząca się do prostych zbiorników ciśnieniowych (wersja ujednolicona) (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32012R1025",
+   "date": "2012-10-25",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 1025/2012 z dnia 25 października 2012 r. w sprawie normalizacji europejskiej, zmieniające dyrektywy Rady 89/686/EWG i 93/15/EWG oraz dyrektywy Parlamentu Europejskiego i Rady 94/9/WE, 94/25/WE, 95/16/WE, 97/23/WE, 98/34/WE, 2004/22/WE, 2007/23/WE, 2009/23/WE i 2009/105/WE oraz uchylające decyzję Rady 87/95/EWG i decyzję Parlamentu Europejskiego i Rady nr 1673/2006/WE (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32013L0029",
+   "date": "2013-06-12",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2013/29/UE z dnia 12 czerwca 2013 r. w sprawie harmonizacji ustawodawstw państw członkowskich odnoszących się do udostępniania na rynku wyrobów pirotechnicznych (wersja przekształcona) (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32014L0028",
+   "date": "2014-02-26",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady 2014/28/UE z dnia 26 lutego 2014 r. w sprawie harmonizacji ustawodawstw państw członkowskich odnoszących się do udostępniania na rynku i kontroli materiałów wybuchowych przeznaczonych do użytku cywilnego (wersja przekształcona)  Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32014L0058",
+   "date": "2014-04-16",
+   "title": "Dyrektywa wykonawcza Komisji 2014/58/UE z dnia 16 kwietnia 2014 r. ustanawiająca, zgodnie z dyrektywą 2007/23/WE Parlamentu Europejskiego i Rady, system identyfikowalności wyrobów pirotechnicznych  Tekst mający znaczenie dla EOG"
+  }
+ ],
+ "entryIntoForce": "2016-04-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "badania i certyfikacje",
+  "broń, amunicja i materiały wybuchowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS GOSPODARKI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=275",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/275",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/275",
+   "number": "275",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2005/1081",
+    "date": "2016-04-20"
+   },
+   {
+    "id": "DU/2003/541",
+    "date": "2016-04-20"
+   },
+   {
+    "id": "DU/2002/1634",
+    "date": "2016-04-20"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/981",
+    "date": "2016-04-20"
+   },
+   {
+    "id": "DU/2006/1635",
+    "date": "2016-04-20"
+   },
+   {
+    "id": "DU/2002/1661",
+    "date": "2016-04-20"
+   },
+   {
+    "id": "DU/2002/1007",
+    "date": "2016-04-20"
+   },
+   {
+    "id": "DU/2001/679",
+    "date": "2016-04-20"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2015/882"
+   },
+   {
+    "id": "DU/2010/615"
+   },
+   {
+    "id": "DU/2010/523"
+   },
+   {
+    "id": "DU/2009/1323"
+   },
+   {
+    "id": "DU/2007/948"
+   },
+   {
+    "id": "DU/2006/709"
+   },
+   {
+    "id": "DU/2006/708"
+   },
+   {
+    "id": "DU/2004/899"
+   },
+   {
+    "id": "DU/2004/1807"
+   },
+   {
+    "id": "DU/2002/676"
+   },
+   {
+    "id": "DU/2001/298"
+   },
+   {
+    "id": "DU/1999/1063"
+   },
+   {
+    "id": "DU/1997/926"
+   },
+   {
+    "id": "DU/1991/400"
+   },
+   {
+    "id": "DU/1990/462"
+   },
+   {
+    "id": "DU/1990/179"
+   },
+   {
+    "id": "DU/1967/220"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20160544.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20160544.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20160544L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2016-04-20",
+ "ELI": "DU/2016/544"
+}

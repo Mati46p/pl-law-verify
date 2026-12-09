@@ -1,0 +1,173 @@
+{
+ "address": "WDU20170000768",
+ "announcementDate": "2017-03-23",
+ "changeDate": "2024-04-25T10:02:52",
+ "displayAddress": "Dz.U. 2017 poz. 768",
+ "pos": 768,
+ "promulgation": "2017-04-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 marca 2017 r. o zmianie ustawy - Kodeks karny oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32013L0040",
+   "date": "2013-08-12",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady 2013/40/UE z dnia 12 sierpnia 2013 r. dotycząca ataków na systemy informatyczne i zastępująca decyzję ramową Rady 2005/222/WSiSW"
+  },
+  {
+   "address": "32014L0042",
+   "date": "2014-04-03",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady 2014/42/UE z dnia 3 kwietnia 2014 r. w sprawie zabezpieczenia i konfiskaty narzędzi służących do popełnienia przestępstwa i korzyści pochodzących z przestępstwa w Unii Europejskiej"
+  },
+  {
+   "address": "32014L0042R(01)",
+   "date": "2014-05-13",
+   "title": "Sprostowanie do dyrektywy Parlamentu Europejskiego i Rady 2014/42/UE z dnia 3 kwietnia 2014 r. w sprawie zabezpieczenia i konfiskaty narzędzi służących do popełnienia przestępstwa i korzyści pochodzących z przestępstwa w Unii Europejskiej ( Dz.U. L 127 z 29.4.2014 )"
+  }
+ ],
+ "entryIntoForce": "2017-04-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "kodeks karny",
+  "cywilne postępowanie",
+  "karne postępowanie",
+  "karne skarbowe prawo",
+  "karne prawo"
+ ],
+ "keywordsNames": [
+  "Policja",
+  "Straż Graniczna"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1186",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1186",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1186",
+   "number": "1186",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/1947",
+    "date": "2017-04-27"
+   },
+   {
+    "id": "DU/2015/1844",
+    "date": "2017-04-27"
+   },
+   {
+    "id": "DU/2012/855",
+    "date": "2017-04-27"
+   },
+   {
+    "id": "DU/2006/709",
+    "date": "2017-04-27"
+   },
+   {
+    "id": "DU/2006/708",
+    "date": "2017-04-27"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2017-04-27"
+   },
+   {
+    "id": "DU/2005/1537",
+    "date": "2017-04-27"
+   },
+   {
+    "id": "DU/2004/1546",
+    "date": "2017-04-27"
+   },
+   {
+    "id": "DU/2002/676",
+    "date": "2017-04-27"
+   },
+   {
+    "id": "DU/2001/1353",
+    "date": "2017-04-27"
+   },
+   {
+    "id": "DU/2000/1216",
+    "date": "2017-04-27"
+   },
+   {
+    "id": "DU/2000/1099",
+    "date": "2017-04-27"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2017-04-27"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2017-04-27"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2017-04-27"
+   },
+   {
+    "id": "DU/1997/557",
+    "date": "2017-04-27"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2017-04-27"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2017-04-27"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2017-04-27"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2017-04-27"
+   },
+   {
+    "id": "DU/1982/147",
+    "date": "2017-04-27"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2017-04-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20170768.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20170768.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20170768L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/768"
+}

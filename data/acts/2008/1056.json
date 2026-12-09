@@ -1,0 +1,207 @@
+{
+ "address": "WDU20081711056",
+ "announcementDate": "2008-09-04",
+ "changeDate": "2024-03-15T10:02:57",
+ "displayAddress": "Dz.U. 2008 nr 171 poz. 1056",
+ "pos": 1056,
+ "promulgation": "2008-09-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 września 2008 r. o zmianie ustaw w celu ujednolicenia terminologii informatycznej",
+ "type": "Ustawa",
+ "volume": 171,
+ "year": 2008,
+ "authorizedBody": [],
+ "comments": "art. 12 pkt 5 oraz art. 17 pkt 2 wchodzą w życie z dniem 24 marca 2009 r.",
+ "directives": [],
+ "entryIntoForce": "2008-10-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "elektroniczne nośniki informacji",
+  "telekomunikacja",
+  "rejestry",
+  "elektroniczne urządzenia",
+  "informatyzacja",
+  "dokumenty"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/242.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/242",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/242",
+   "number": "242",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/921",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/2006/708",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/2006/1539",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/2005/68",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/2005/1539",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/2004/872",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/2004/1807",
+    "date": "2009-03-24"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/2003/1590",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/2003/1151",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/2002/1433",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/2002/1385",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/2002/1204",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/2001/499",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/2000/271",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/2000/1216",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/2000/1099",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/1999/95",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2009-03-24"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/1997/604",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/1997/164",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/1996/722",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/1994/591",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/1991/408",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/1990/398",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/1974/85",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/1967/220",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2008-10-08"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2005/565"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20081056.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20081056.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20081056L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2008-10-08",
+ "ELI": "DU/2008/1056"
+}

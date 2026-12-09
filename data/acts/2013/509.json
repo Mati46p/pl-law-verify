@@ -1,0 +1,89 @@
+{
+ "address": "WDU20130000509",
+ "announcementDate": "2013-02-22",
+ "changeDate": "2024-03-14T20:04:37",
+ "displayAddress": "Dz.U. 2013 poz. 509",
+ "pos": 509,
+ "promulgation": "2013-04-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 lutego 2013 r. o zmianie ustawy o pomocy społecznej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [],
+ "comments": "Art. 4 wchodzi w życie z dniem 11 maja 2013 r., z mocą od dnia 31 grudnia 2012 r.",
+ "directives": [],
+ "entryIntoForce": "2013-05-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zakłady karne",
+  "renta socjalna",
+  "pomoc społeczna",
+  "karne postępowanie",
+  "emerytury i renty",
+  "domy pomocy społecznej"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1026",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1026",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1026",
+   "number": "1026",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/1366",
+    "date": "2013-05-11"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2013-05-11"
+   },
+   {
+    "id": "DU/2003/1268",
+    "date": "2013-05-11"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/2135"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20130509.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20130509.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20130509L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20130509L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2013-05-11",
+ "ELI": "DU/2013/509"
+}

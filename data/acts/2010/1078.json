@@ -1,0 +1,82 @@
+{
+ "address": "WDU20101611078",
+ "announcementDate": "2010-08-06",
+ "changeDate": "2024-03-14T20:26:12",
+ "displayAddress": "Dz.U. 2010 nr 161 poz. 1078",
+ "pos": 1078,
+ "promulgation": "2010-09-01",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 sierpnia 2010 r. o zmianie ustawy - Prawo zamówień publicznych oraz ustawy - przepisy wprowadzające ustawę o finansach publicznych",
+ "type": "Ustawa",
+ "volume": 161,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2010-09-16",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finanse publiczne",
+  "zamówienia publiczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3158.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3158",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3158",
+   "number": "3158",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2010/938",
+    "date": "2010-09-16"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/1241",
+    "date": "2010-09-16"
+   },
+   {
+    "id": "DU/2004/177",
+    "date": "2010-09-16"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2009/1240"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20101078.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20101078.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20101078L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2010-09-16",
+ "ELI": "DU/2010/1078"
+}

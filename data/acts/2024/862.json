@@ -1,0 +1,91 @@
+{
+ "address": "WDU20240000862",
+ "announcementDate": "2024-05-15",
+ "changeDate": "2024-06-14T10:45:13",
+ "displayAddress": "Dz.U. 2024 poz. 862",
+ "pos": 862,
+ "promulgation": "2024-06-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 maja 2024 r. o zmianie ustawy o zasadach prowadzenia polityki rozwoju oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32023R0955",
+   "date": "2023-05-10",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2023/955 z dnia 10 maja 2023 r. w sprawie ustanowienia Społecznego Funduszu Klimatycznego i zmieniające rozporządzenie (UE) 2021/1060"
+  },
+  {
+   "address": "32021R1060",
+   "date": "2021-06-24",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2021/1060 z dnia 24 czerwca 2021 r. ustanawiające wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego Plus, Funduszu Spójności, Funduszu na rzecz Sprawiedliwej Transformacji i Europejskiego Funduszu Morskiego, Rybackiego i Akwakultury, a także przepisy finansowe na potrzeby tych funduszy oraz na potrzeby Funduszu Azylu, Migracji i Integracji, Funduszu Bezpieczeństwa Wewnętrznego i Instrumentu Wsparcia Finansowego na rzecz Zarządzania Granicami i Polityki Wizowej"
+  },
+  {
+   "address": "32021R0241",
+   "date": "2021-02-12",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2021/241 z dnia 12 lutego 2021 r. ustanawiające Instrument na rzecz Odbudowy i Zwiększania Odporności"
+  }
+ ],
+ "entryIntoForce": "2024-06-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "regiony",
+  "administracja rządowa",
+  "planowanie społeczno-gospodarcze"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=320",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/320",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/320",
+   "number": "320",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/1378",
+    "date": "2024-06-27"
+   },
+   {
+    "id": "DU/2006/1658",
+    "date": "2024-06-27"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2024-06-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20240862.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20240862.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20240862L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/862"
+}

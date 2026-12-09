@@ -1,0 +1,211 @@
+{
+ "address": "WDU20140000915",
+ "announcementDate": "2014-05-09",
+ "changeDate": "2024-03-14T20:19:27",
+ "displayAddress": "Dz.U. 2014 poz. 915",
+ "pos": 915,
+ "promulgation": "2014-07-10",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 maja 2014 r. o informowaniu o cenach towarów i usług",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "31998L0006",
+   "date": "1998-02-16",
+   "title": "Dyrektywa 98/6/WE Parlamentu Europejskiego i Rady z dnia 16 lutego 1998 r. w sprawie ochrony konsumenta przez podawanie cen produktów oferowanych konsumentom"
+  }
+ ],
+ "entryIntoForce": "2014-07-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "towary i usługi konsumpcyjne",
+  "konsumenci",
+  "ceny",
+  "kary pieniężne i porządkowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS GOSPODARKI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2065",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2065",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2065",
+   "number": "2065",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2013/385",
+    "date": "2014-07-25"
+   },
+   {
+    "id": "DU/2001/1050",
+    "date": "2014-07-25"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2015/568",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2013/1701",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2010/1660",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2007/1828",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2004/2830",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2003/2287",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2002/894",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2002/1428",
+    "date": "2016-01-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2022/2776"
+   },
+   {
+    "id": "DU/2015/2121"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/2581",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2016/1823",
+    "date": "2017-01-10"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/13",
+    "date": "2014-07-25"
+   },
+   {
+    "id": "DU/2007/1033",
+    "date": "2014-07-25"
+   },
+   {
+    "id": "DU/2004/177",
+    "date": "2014-07-25"
+   },
+   {
+    "id": "DU/2002/985",
+    "date": "2014-07-25"
+   },
+   {
+    "id": "DU/2002/558",
+    "date": "2014-07-25"
+   },
+   {
+    "id": "DU/2002/1301",
+    "date": "2014-07-25"
+   },
+   {
+    "id": "DU/2001/1371",
+    "date": "2014-07-25"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2014-07-25"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2014-07-25"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2014-07-25"
+   },
+   {
+    "id": "DU/1991/442",
+    "date": "2014-07-25"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2014-07-25"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2014-07-25"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/168"
+   },
+   {
+    "id": "DU/2019/178"
+   },
+   {
+    "id": "DU/2017/1830"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/1807"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20140915.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20140915.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20140915L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20140915Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2014-07-25",
+ "ELI": "DU/2014/915"
+}

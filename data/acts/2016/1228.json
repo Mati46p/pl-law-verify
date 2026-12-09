@@ -1,0 +1,409 @@
+{
+ "address": "WDU20160001228",
+ "announcementDate": "2016-06-22",
+ "changeDate": "2024-04-25T10:01:54",
+ "displayAddress": "Dz.U. 2016 poz. 1228",
+ "pos": 1228,
+ "promulgation": "2016-08-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 czerwca 2016 r. o zmianie ustawy - Prawo celne oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "directives": [
+  {
+   "address": "32008R0765",
+   "date": "2008-07-09",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (WE) NR 765/2008 z dnia 9 lipca 2008 r. ustanawiające wymagania w zakresie akredytacji i nadzoru rynku odnoszące się do warunków wprowadzania produktów do obrotu i uchylające rozporządzenie (EWG) nr 339/93 (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32013R0952",
+   "date": "2013-10-09",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 952/2013 z dnia 9 października 2013 r. ustanawiające unijny kodeks celny"
+  },
+  {
+   "address": "32015R2446",
+   "date": "2015-07-28",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2015/2446 z dnia 28 lipca 2015 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 952/2013 w odniesieniu do szczegółowych zasad dotyczących niektórych przepisów unijnego kodeksu celnego"
+  },
+  {
+   "address": "32015R2447",
+   "date": "2015-11-24",
+   "title": "Rozporządzenie wykonawcze Komisji (UE) 2015/2447 z dnia 24 listopada 2015 r. ustanawiające szczegółowe zasady wykonania niektórych przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 952/2013 ustanawiającego unijny kodeks celny"
+  },
+  {
+   "address": "32016R0341",
+   "date": "2015-12-17",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2016/341 z dnia 17 grudnia 2015 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 952/2013 w odniesieniu do przepisów przejściowych dotyczących niektórych przepisów unijnego kodeksu celnego w okresie, gdy nie działają jeszcze odpowiednie systemy teleinformatyczne, i zmieniające rozporządzenie delegowane Komisji (UE) 2015/2446"
+  }
+ ],
+ "entryIntoForce": "2016-08-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "celne prawo",
+  "medyczne wyroby",
+  "podatki",
+  "weterynaryjna służba",
+  "działalność gospodarcza",
+  "żywność i żywienie",
+  "bezpieczeństwo produktów",
+  "podatek akcyzowy",
+  "podatek od towarów i usług",
+  "obrót towarowy z zagranicą",
+  "postępowanie egzekucyjne w administracji",
+  "dozór techniczny",
+  "pasze",
+  "ochrona roślin",
+  "izby gospodarcze",
+  "karne skarbowe prawo",
+  "usługi"
+ ],
+ "keywordsNames": [
+  "Służba Celna"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=513",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/513",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/513",
+   "number": "513",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2015/936",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2015/856",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2015/518",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2015/428",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2015/1409",
+    "date": "2016-11-21"
+   },
+   {
+    "id": "DU/2015/138",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2015/1019",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2014/673",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2014/605",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2014/1473",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2013/886",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2013/729",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2013/150",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2013/1475",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2013/1182",
+    "date": "2016-11-21"
+   },
+   {
+    "id": "DU/2013/1103",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2012/766",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2012/743",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2012/582",
+    "date": "2016-11-21"
+   },
+   {
+    "id": "DU/2011/995",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2011/589",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2011/1675",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2011/1358",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2010/469",
+    "date": "2016-11-21"
+   },
+   {
+    "id": "DU/2010/310",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2010/309",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2010/254",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2010/1635",
+    "date": "2017-02-21"
+   },
+   {
+    "id": "DU/2010/1422",
+    "date": "2016-11-21"
+   },
+   {
+    "id": "DU/2009/724",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2009/540",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2009/41",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2008/213",
+    "date": "2017-02-21"
+   },
+   {
+    "id": "DU/2007/321",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2007/1428",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2007/1005",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2006/861",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2005/521",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2005/496",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2004/967",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2004/912",
+    "date": "2016-11-21"
+   },
+   {
+    "id": "DU/2004/829",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2004/828",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2004/827",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2004/824",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2004/1900",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2004/1748",
+    "date": "2016-08-20"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/542",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2011/1175",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2010/679",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2009/1323",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2009/11",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2006/546",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2006/1225",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2006/1045",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2004/963",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2004/94",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2004/622",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2004/535",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2004/1807",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2003/2275",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2003/1590",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2002/1360",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2000/959",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2000/1321",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2000/1250",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/1989/195",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2016-08-20"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2009/1540"
+   },
+   {
+    "id": "DU/2001/1450"
+   },
+   {
+    "id": "DU/2001/1148"
+   },
+   {
+    "id": "DU/1997/883"
+   },
+   {
+    "id": "DU/1996/622"
+   },
+   {
+    "id": "DU/1994/627"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20161228.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20161228.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "2016-08-20",
+ "ELI": "DU/2016/1228"
+}

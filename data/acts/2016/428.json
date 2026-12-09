@@ -1,0 +1,72 @@
+{
+ "address": "WDU20160000428",
+ "announcementDate": "2016-03-11",
+ "changeDate": "2024-03-14T21:29:56",
+ "displayAddress": "Dz.U. 2016 poz. 428",
+ "pos": 428,
+ "promulgation": "2016-03-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 marca 2016 r. o zmianie ustawy - Kodeks karny oraz ustawy - Kodeks karny wykonawczy",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2016-04-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "elektroniczne nośniki informacji",
+  "kodeks karny",
+  "kodeks karny wykonawczy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=218",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/218",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/218",
+   "number": "218",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/557",
+    "date": "2016-04-15"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2016-04-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20160428.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20160428.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20160428L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2016-04-15",
+ "ELI": "DU/2016/428"
+}

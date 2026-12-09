@@ -1,0 +1,113 @@
+{
+ "address": "WDU20130001033",
+ "announcementDate": "2013-07-12",
+ "changeDate": "2024-03-14T20:08:15",
+ "displayAddress": "Dz.U. 2013 poz. 1033",
+ "pos": 1033,
+ "promulgation": "2013-09-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 lipca 2013 r. o zmianie ustawy o transporcie kolejowym oraz ustawy o zmianie ustawy o transporcie kolejowym",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32007R0059",
+   "date": "2007-01-25",
+   "title": "ROZPORZĄDZENIE KOMISJI (WE) NR 59/2007 z dnia 25 stycznia 2007 r. ustanawiające refundacje wywozowe dla syropów i niektórych innych produktów w sektorze cukru wywożonych w stanie nieprzetworzonym"
+  },
+  {
+   "address": "32010R0036",
+   "date": "2009-12-03",
+   "title": "ROZPORZĄDZENIE KOMISJI (UE) NR 36/2010 z dnia 3 grudnia 2009 r. w sprawie wspólnotowych wzorów licencji maszynisty, świadectw uzupełniających, uwierzytelnionych odpisów świadectw uzupełniających oraz wniosków o wydanie licencji maszynisty zgodnie z dyrektywą 2007/59/WE Parlamentu Europejskiego i Rady (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32010R0036R(03)",
+   "date": "2009-12-03",
+   "title": "Sprostowanie do rozporządzenia Komisji (UE) nr 36/2010 z dnia 3 grudnia 2009 r. w sprawie wspólnotowych wzorów licencji maszynisty, świadectw uzupełniających, uwierzytelnionych odpisów świadectw uzupełniających oraz wniosków o wydanie licencji maszynisty zgodnie z dyrektywą 2007/59/WE Parlamentu Europejskiego i Rady (Dziennik Urzędowy Unii Europejskiej L 13 z dnia 19 stycznia 2010 r.)"
+  },
+  {
+   "address": "32010R0036R(05)",
+   "date": "2009-12-03",
+   "title": "Sprostowanie do rozporządzenia Komisji (UE) nr 36/2010 z dnia 3 grudnia 2009 r. w sprawie wspólnotowych wzorów licencji maszynisty, świadectw uzupełniających, uwierzytelnionych odpisów świadectw uzupełniających oraz wniosków o wydanie licencji maszynisty zgodnie z dyrektywą 2007/59/WE Parlamentu Europejskiego i Rady (Dziennik Urzędowy Unii Europejskiej L 13 z dnia 19 stycznia 2010 r.)"
+  }
+ ],
+ "entryIntoForce": "2013-10-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "transport kolejowy",
+  "transport",
+  "koleje"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS TRANSPORTU"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1046",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1046",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1046",
+   "number": "1046",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2011/349",
+    "date": "2015-04-08"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/1658",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/2003/789",
+    "date": "2013-10-07"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/1807"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20131033.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20131033.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20131033L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20131033L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2013-10-07",
+ "ELI": "DU/2013/1033"
+}

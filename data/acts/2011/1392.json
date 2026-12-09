@@ -1,0 +1,96 @@
+{
+ "address": "WDU20112341392",
+ "announcementDate": "2011-09-16",
+ "changeDate": "2024-03-14T21:38:16",
+ "displayAddress": "Dz.U. 2011 nr 234 poz. 1392",
+ "pos": 1392,
+ "promulgation": "2011-11-03",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 września 2011 r. o zmianie ustawy o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 234,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32004L0067",
+   "date": "2004-04-26",
+   "title": "DYREKTYWA RADY 2004/67/WE z dnia 26 kwietnia 2004 r. dotycząca środków zapewniających bezpieczeństwo dostaw gazu ziemnego (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32009L0073",
+   "date": "2009-07-13",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2009/73/WE z dnia 13 lipca 2009 r. dotycząca wspólnych zasad rynku wewnętrznego gazu ziemnego i uchylająca dyrektywę 2003/55/WE (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2011-12-04",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zapasy obowiązkowe",
+  "górnictwo",
+  "energetyczna gospodarka",
+  "gazy techniczne",
+  "energetyczne prawo",
+  "paliwa i smary",
+  "sektor naftowy",
+  "bezpieczeństwo państwa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/4531.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/4531",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/4531",
+   "number": "4531",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/902",
+    "date": "2011-11-04"
+   },
+   {
+    "id": "DU/2007/343",
+    "date": "2011-12-04"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2011-12-04"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2007/331"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20111392.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20111392.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20111392L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2011/1392"
+}

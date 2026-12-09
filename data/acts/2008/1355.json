@@ -1,0 +1,108 @@
+{
+ "address": "WDU20082151355",
+ "announcementDate": "2008-11-07",
+ "changeDate": "2024-04-25T09:57:25",
+ "displayAddress": "Dz.U. 2008 nr 215 poz. 1355",
+ "pos": 1355,
+ "promulgation": "2008-12-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 listopada 2008 r. o zmianie ustawy - Prawo celne oraz ustawy - Kodeks karny skarbowy",
+ "type": "Ustawa",
+ "volume": 215,
+ "year": 2008,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "comments": "art. 1 pkt 14 wchodzi w życie z dniem 1 grudnia 2008 r.",
+ "directives": [
+  {
+   "address": "31996R0384",
+   "date": "1995-12-22",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 384/96 z dnia 22 grudnia 1995 r. w sprawie ochrony przed dumpingowym przywozem z krajów nie będących członkami Wspólnoty Europejskiej"
+  }
+ ],
+ "entryIntoForce": "2009-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "celne prawo",
+  "karne skarbowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/938.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/938",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/938",
+   "number": "938",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2006/862",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2005/810",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2004/1987",
+    "date": "2009-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/622",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2009-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2003/1151"
+   },
+   {
+    "id": "DU/1997/939"
+   },
+   {
+    "id": "DU/1997/926"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20081355.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20081355.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20081355L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-01-01",
+ "ELI": "DU/2008/1355"
+}

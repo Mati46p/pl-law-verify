@@ -1,0 +1,88 @@
+{
+ "address": "WDU20071330922",
+ "announcementDate": "2007-06-29",
+ "changeDate": "2024-03-15T09:51:31",
+ "displayAddress": "Dz.U. 2007 nr 133 poz. 922",
+ "pos": 922,
+ "promulgation": "2007-07-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 czerwca 2007 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+ "type": "Ustawa",
+ "volume": 133,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2007-10-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finanse publiczne",
+  "ubezpieczenia",
+  "finansowanie",
+  "ubezpieczenia zdrowotne",
+  "opieka zdrowotna",
+  "ubezpieczenia komunikacyjne"
+ ],
+ "keywordsNames": [
+  "Polskie Biuro Ubezpieczycieli Komunikacyjnych",
+  "Ubezpieczeniowy Fundusz Gwarancyjny"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1285.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1285",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1285",
+   "number": "1285",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2008/1486",
+    "date": "2009-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/2135",
+    "date": "2007-10-01"
+   },
+   {
+    "id": "DU/2003/1152",
+    "date": "2007-10-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070922.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070922.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20070922L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20070922Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2007-10-01",
+ "ELI": "DU/2007/922"
+}

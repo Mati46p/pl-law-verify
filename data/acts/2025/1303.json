@@ -1,0 +1,69 @@
+{
+ "address": "WDU20250001303",
+ "announcementDate": "2025-09-12",
+ "changeDate": "2025-10-01T14:46:41",
+ "displayAddress": "Dz.U. 2025 poz. 1303",
+ "pos": 1303,
+ "promulgation": "2025-09-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 września 2025 r. o zmianie ustawy o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym oraz ustawy - Prawo energetyczne",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2025-09-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "paliwa",
+  "energetyczna gospodarka",
+  "energetyka",
+  "energetyczne prawo",
+  "sektor naftowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1683",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/1683",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/1683",
+   "number": "1683",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/343",
+    "date": "2025-09-29"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2025-09-29"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20251303.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20251303.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20251303L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/1303"
+}

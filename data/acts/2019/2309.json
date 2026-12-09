@@ -1,0 +1,87 @@
+{
+ "address": "WDU20190002309",
+ "announcementDate": "2019-10-16",
+ "changeDate": "2024-03-14T19:50:34",
+ "displayAddress": "Dz.U. 2019 poz. 2309",
+ "pos": 2309,
+ "promulgation": "2019-11-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 października 2019 r. o zmianie ustawy - Prawo własności przemysłowej oraz ustawy o kosztach sądowych w sprawach cywilnych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2020-02-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "licencje",
+  "patenty",
+  "wzory użytkowe i zdobnicze",
+  "rejestry",
+  "własność przemysłowa",
+  "wynalazczość",
+  "znaki towarowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [
+  "Ustawa z dnia 16 października 2019 r. o zmianie ustawy - Prawo własności przemysłowej"
+ ],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3664",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3664",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3664",
+   "number": "3664",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2020/288",
+    "date": "2020-02-27"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1398",
+    "date": "2020-02-27"
+   },
+   {
+    "id": "DU/2001/508",
+    "date": "2020-02-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20192309.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20192309.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20192309L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20192309Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2019/2309"
+}

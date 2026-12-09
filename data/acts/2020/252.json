@@ -1,0 +1,90 @@
+{
+ "address": "WDU20200000252",
+ "announcementDate": "2020-01-09",
+ "changeDate": "2024-03-14T13:13:15",
+ "displayAddress": "Dz.U. 2020 poz. 252",
+ "pos": 252,
+ "promulgation": "2020-02-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 stycznia 2020 r. o zmianie ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "comments": "art. 7 ust. 2 i art. 9 wchodzą w życie z dniem 18 lutego 2020 r.",
+ "directives": [],
+ "entryIntoForce": "2020-03-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "inwalidzi wojenni i wojskowi",
+  "emerytury i renty",
+  "świadczenia przedemerytalne"
+ ],
+ "keywordsNames": [
+  "Fundusz Ubezpieczeń Społecznych"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=117",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/117",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/117",
+   "number": "117",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2020/197"
+   },
+   {
+    "id": "MP/2020/194"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2019/1622",
+    "date": "2020-03-01"
+   },
+   {
+    "id": "DU/2004/1252",
+    "date": "2020-03-01"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "2020-03-01"
+   },
+   {
+    "id": "DU/1974/117",
+    "date": "2020-03-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20200252.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20200252.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20200252L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/252"
+}

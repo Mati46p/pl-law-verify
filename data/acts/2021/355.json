@@ -1,0 +1,119 @@
+{
+ "address": "WDU20210000355",
+ "announcementDate": "2021-01-21",
+ "changeDate": "2024-03-14T12:34:15",
+ "displayAddress": "Dz.U. 2021 poz. 355",
+ "pos": 355,
+ "promulgation": "2021-02-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 stycznia 2021 r. o zmianie ustawy o obrocie instrumentami finansowymi oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "comments": "1) art. 8 wchodzi w życie z dniem 27 lutego 2021 r., z mocą od dnia 1 stycznia 2021 r.;\n2) art. 4 wchodzi w życie z dniem 13 marca 2021 r.;\n3) art. 3 i art. 6 wchodzą w życie z dniem 1 marca 2021 r.;\n4) art. 5 wchodzi w życie z dniem 30 czerwca 2021 r.",
+ "directives": [
+  {
+   "address": "32014R0600",
+   "date": "2014-05-15",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 600/2014 z dnia 15 maja 2014 r. w sprawie rynków instrumentów finansowych oraz zmieniające rozporządzenie (EU) nr 648/2012  Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32019L2177",
+   "date": "2019-12-18",
+   "title": "Dyrektywa Parlamentu Europejskiego iRady (UE) 2019/2177 z dnia 18 grudnia 2019 r. zmieniająca dyrektywę 2009/138/WE w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II), dyrektywę 2014/65/UE w sprawie rynków instrumentów finansowych oraz dyrektywę (UE) 2015/849 w sprawie zapobiegania wykorzystywaniu bsystemu finansowego do prania pieniędzy lub finansowania terroryzmu (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32015L2366",
+   "date": "2015-11-25",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2015/2366 z dnia 25 listopada 2015 r. w sprawie usług płatniczych w ramach rynku wewnętrznego, zmieniająca dyrektywy 2002/65/WE, 2009/110/WE, 2013/36/UE i rozporządzenie (UE) nr 1093/2010 oraz uchylająca dyrektywę 2007/64/WE (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32010R1094",
+   "date": "2010-11-24",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 1094/2010 z dnia 24 listopada 2010 r. w sprawie ustanowienia Europejskiego Urzędu Nadzoru (Europejskiego Urzędu Nadzoru Ubezpieczeń i Pracowniczych Programów Emerytalnych), zmiany decyzji nr 716/2009/WE i uchylenia decyzji Komisji 2009/79/WE"
+  },
+  {
+   "address": "32009L0138",
+   "date": "2009-11-25",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II) (wersja przekształcona) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2022-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółki",
+  "nadzór",
+  "instrumenty finansowe",
+  "kodeks spółek handlowych",
+  "usługi",
+  "działalność ubezpieczeniowa",
+  "papiery wartościowe",
+  "oferty"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=868",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/868",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/868",
+   "number": "868",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2019/1798",
+    "date": "2021-03-01"
+   },
+   {
+    "id": "DU/2015/1844",
+    "date": "2021-06-30"
+   },
+   {
+    "id": "DU/2011/1175",
+    "date": "2021-03-13"
+   },
+   {
+    "id": "DU/2005/1539",
+    "date": "2021-03-01"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2005/1537",
+    "date": "2022-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20210355.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20210355.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20210355L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/355"
+}

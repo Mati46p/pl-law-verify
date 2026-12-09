@@ -1,0 +1,84 @@
+{
+ "address": "WDU20100030013",
+ "announcementDate": "2009-12-17",
+ "changeDate": "2024-03-14T20:25:24",
+ "displayAddress": "Dz.U. 2010 nr 3 poz. 13",
+ "pos": 13,
+ "promulgation": "2010-01-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 grudnia 2009 r. o zmianie ustawy o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 3,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2010-01-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "najem",
+  "kodeks cywilny",
+  "lokal",
+  "cywilne postępowanie",
+  "kodeks postępowania cywilnego",
+  "lokalowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2250.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2250",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2250",
+   "number": "2250",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/733",
+    "date": "2010-01-28"
+   },
+   {
+    "id": "DU/1998/930",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2010-01-28"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2002/1679"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20100013.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20100013.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20100013L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2010-01-28",
+ "ELI": "DU/2010/13"
+}

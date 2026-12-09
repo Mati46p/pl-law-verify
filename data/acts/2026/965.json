@@ -1,0 +1,78 @@
+{
+ "address": "WDU20260000965",
+ "announcementDate": "2026-06-11",
+ "changeDate": "2026-10-26T10:02:14",
+ "displayAddress": "Dz.U. 2026 poz. 965",
+ "pos": 965,
+ "promulgation": "2026-07-20",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 czerwca 2026 r. o zmianie ustawy o ubezpieczeniach upraw rolnych i zwierząt gospodarskich",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1, 3. 4 i 6 oraz art. 6 wchodzą w życie z dniem 1 września 1026 r.",
+ "directives": [
+  {
+   "address": "32014R0651",
+   "date": "2014-06-17",
+   "title": "Rozporządzenie Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznające niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu Tekst mający znaczenie dla EOG"
+  }
+ ],
+ "entryIntoForce": "2026-08-04",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "składki",
+  "zwierzęta hodowlane",
+  "ubezpieczenia majątkowe i osobowe",
+  "rolnictwo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ROLNICTWA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2581",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2581",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2581",
+   "number": "2581",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2026/1020"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1249",
+    "date": "2026-08-04"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20260965.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20260965.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20260965L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/965"
+}

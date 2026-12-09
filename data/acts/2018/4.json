@@ -1,0 +1,75 @@
+{
+ "address": "WDU20180000004",
+ "announcementDate": "2017-11-09",
+ "changeDate": "2024-03-14T21:14:38",
+ "displayAddress": "Dz.U. 2018 poz. 4",
+ "pos": 4,
+ "promulgation": "2018-01-02",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 listopada 2017 r. o zmianie niektórych ustaw w celu poprawy spójności terminologicznej systemu prawnego",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-01-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "prawo pracy",
+  "tworzenie prawa",
+  "kodeks pracy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1891",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1891",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1891",
+   "number": "1891",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/112",
+    "date": "2018-01-17"
+   },
+   {
+    "id": "DU/1999/688",
+    "date": "2018-01-17"
+   },
+   {
+    "id": "DU/1974/141",
+    "date": "2018-01-17"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20180004.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20180004.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20180004L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/4"
+}

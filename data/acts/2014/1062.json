@@ -1,0 +1,65 @@
+{
+ "address": "WDU20140001062",
+ "announcementDate": "2014-06-10",
+ "changeDate": "2024-03-14T20:22:14",
+ "displayAddress": "Dz.U. 2014 poz. 1062",
+ "pos": 1062,
+ "promulgation": "2014-08-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 czerwca 2014 r. o ochronie Znaku Polski Walczącej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2014-08-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "Znak Polski Walczącej"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1492",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1492",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1492",
+   "number": "1492",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Odesłania": [
+   {
+    "id": "DU/2001/1148"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20141062.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20141062.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20141062L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2014-08-22",
+ "ELI": "DU/2014/1062"
+}

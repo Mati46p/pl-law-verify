@@ -1,0 +1,88 @@
+{
+ "address": "WDU20092231779",
+ "announcementDate": "2009-12-18",
+ "changeDate": "2024-03-15T09:55:03",
+ "displayAddress": "Dz.U. 2009 nr 223 poz. 1779",
+ "pos": 1779,
+ "promulgation": "2009-12-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 grudnia 2009 r. o zmianie ustawy o spółdzielniach mieszkaniowych oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 223,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-12-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółdzielczość mieszkaniowa",
+  "kredyty i pożyczki"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2348.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2348",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2348",
+   "number": "2348",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/873",
+    "date": "2009-12-30"
+   },
+   {
+    "id": "DU/2001/27",
+    "date": "2009-12-30"
+   },
+   {
+    "id": "DU/1996/32",
+    "date": "2009-12-30"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2002/1679"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2018/1237"
+   },
+   {
+    "id": "DU/2012/888"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20091779.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20091779.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20091779L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-12-30",
+ "ELI": "DU/2009/1779"
+}

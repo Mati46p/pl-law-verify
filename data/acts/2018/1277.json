@@ -1,0 +1,71 @@
+{
+ "address": "WDU20180001277",
+ "announcementDate": "2018-06-27",
+ "changeDate": "2024-03-14T21:16:44",
+ "displayAddress": "Dz.U. 2018 poz. 1277",
+ "pos": 1277,
+ "promulgation": "2018-07-02",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 czerwca 2018 r. o zmianie ustawy o Instytucie Pamięci Narodowej - Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu oraz ustawy o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-07-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "karne prawo"
+ ],
+ "keywordsNames": [
+  "Instytut Pamięci Narodowej - Komisja Ścigania Zbrodni przeciwko Narodowi Polskiemu"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2663",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2663",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2663",
+   "number": "2663",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/1661",
+    "date": "2018-07-17"
+   },
+   {
+    "id": "DU/1998/1016",
+    "date": "2018-07-17"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20181277.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20181277.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20181277L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/1277"
+}

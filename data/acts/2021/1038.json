@@ -1,0 +1,91 @@
+{
+ "address": "WDU20210001038",
+ "announcementDate": "2021-04-20",
+ "changeDate": "2024-03-14T12:37:42",
+ "displayAddress": "Dz.U. 2021 poz. 1038",
+ "pos": 1038,
+ "promulgation": "2021-06-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 kwietnia 2021 r. o zmianie ustawy o samorządzie gminnym, ustawy o samorządzie powiatowym, ustawy o samorządzie województwa oraz ustawy o działalności pożytku publicznego i o wolontariacie",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2021-06-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "powiaty",
+  "województwa",
+  "młodzież",
+  "działalność pożytku publicznego",
+  "samorząd terytorialny",
+  "wolontariat",
+  "sejmiki samorządowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1014",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1014",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1014",
+   "number": "1014",
+   "term": 9
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=990",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/990",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/990",
+   "number": "990",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/873",
+    "date": "2021-06-23"
+   },
+   {
+    "id": "DU/1998/578",
+    "date": "2021-06-23"
+   },
+   {
+    "id": "DU/1998/576",
+    "date": "2021-06-23"
+   },
+   {
+    "id": "DU/1990/95",
+    "date": "2021-06-23"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211038.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211038.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211038L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/1038"
+}

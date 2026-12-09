@@ -1,0 +1,104 @@
+{
+ "address": "WDU20110340171",
+ "announcementDate": "2011-01-05",
+ "changeDate": "2024-03-14T21:39:09",
+ "displayAddress": "Dz.U. 2011 nr 34 poz. 171",
+ "pos": 171,
+ "promulgation": "2011-02-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 stycznia 2011 r. o zmianie ustawy o komercjalizacji i prywatyzacji oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 34,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32003L0006",
+   "date": "2003-01-28",
+   "title": "DYREKTYWA 2003/6/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 28 stycznia 2003 r. w sprawie wykorzystywania poufnych informacji i manipulacji na rynku (nadużyć na rynku)"
+  },
+  {
+   "address": "32003R2273",
+   "date": "2003-12-22",
+   "title": "ROZPORZĄDZENIE KOMISJI (WE) NR 2273/2003 z dnia 22 grudnia 2003 r. wykonujące dyrektywę 2003/6/WE Parlamentu Europejskiego i Rady w odniesieniu do zwolnień dla programów odkupu i stabilizacji instrumentów finansowych"
+  },
+  {
+   "address": "32008R0800",
+   "date": "2008-08-06",
+   "title": "ROZPORZĄDZENIE KOMISJI (WE) NR 800/2008 z dnia 6 sierpnia 2008 r. uznające niektóre rodzaje pomocy za zgodne ze wspólnym rynkiem w zastosowaniu art. 87 i 88 Traktatu (ogólne rozporządzenie w sprawie wyłączeń blokowych) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2011-03-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "prywatyzacja",
+  "komercjalizacja"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS SKARBU PAŃSTWA",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3495.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3495",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3495",
+   "number": "3495",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/685",
+    "date": "2011-03-03"
+   },
+   {
+    "id": "DU/1996/561",
+    "date": "2011-03-03"
+   },
+   {
+    "id": "DU/1996/493",
+    "date": "2011-03-03"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2006/1411"
+   },
+   {
+    "id": "DU/2005/1538"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110171.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110171.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110171L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-03-03",
+ "ELI": "DU/2011/171"
+}

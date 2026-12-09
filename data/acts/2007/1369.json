@@ -1,0 +1,78 @@
+{
+ "address": "WDU20071911369",
+ "announcementDate": "2007-09-07",
+ "changeDate": "2024-03-15T09:50:39",
+ "displayAddress": "Dz.U. 2007 nr 191 poz. 1369",
+ "pos": 1369,
+ "promulgation": "2007-10-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 września 2007 r. o zmianie ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 191,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2007-11-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze",
+  "ubezpieczenia społeczne",
+  "emerytury i renty"
+ ],
+ "keywordsNames": [
+  "Karta Nauczyciela"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1733.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1733",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1733",
+   "number": "1733",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1397",
+    "date": "2007-11-02"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "2007-11-02"
+   },
+   {
+    "id": "DU/1982/19",
+    "date": "2007-11-02"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20071369.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20071369.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20071369L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-11-02",
+ "ELI": "DU/2007/1369"
+}

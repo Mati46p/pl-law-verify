@@ -1,0 +1,106 @@
+{
+ "address": "WDU20150000337",
+ "announcementDate": "2015-01-15",
+ "changeDate": "2024-03-14T20:48:02",
+ "displayAddress": "Dz.U. 2015 poz. 337",
+ "pos": 337,
+ "promulgation": "2015-03-10",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 stycznia 2015 r. o przekształcaniu jednoosobowych spółek Skarbu Państwa prowadzących działalność z wykorzystaniem dóbr kultury w państwowe instytucje kultury",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2015-03-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "instytucje artystyczne",
+  "działalność kulturalna",
+  "kultura i sztuka"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2790",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2790",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2790",
+   "number": "2790",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2017/1089",
+    "date": "2017-06-21"
+   },
+   {
+    "id": "DU/2016/2260",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2016/1202",
+    "date": "2016-09-09"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/493",
+    "date": "2015-03-25"
+   },
+   {
+    "id": "DU/1987/127",
+    "date": "2015-03-25"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2017/1357"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2000/306"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20150337.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20150337.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20150337L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20150337Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20150337.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-03-25",
+ "ELI": "DU/2015/337"
+}

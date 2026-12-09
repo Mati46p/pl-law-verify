@@ -1,0 +1,93 @@
+{
+ "address": "WDU20190000675",
+ "announcementDate": "2019-03-15",
+ "changeDate": "2024-03-14T19:58:41",
+ "displayAddress": "Dz.U. 2019 poz. 675",
+ "pos": 675,
+ "promulgation": "2019-04-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 marca 2019 r. o zmianie ustawy o podatku od towarów i usług oraz ustawy - Prawo o miarach",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "directives": [],
+ "entryIntoForce": "2019-05-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kasy rejestrujące",
+  "ewidencja",
+  "podatek od towarów i usług",
+  "miary i narzędzia pomiarowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH",
+  "MIN. WŁAŚCIWY DS GOSPODARKI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2503",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2503",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2503",
+   "number": "2503",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2018/1206",
+    "date": "2021-05-02"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/2707",
+    "date": "2022-12-31"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/535",
+    "date": "2019-05-01"
+   },
+   {
+    "id": "DU/2001/636",
+    "date": "2019-05-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20190675.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20190675.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20190675L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20190675Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2019/675"
+}

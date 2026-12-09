@@ -1,0 +1,137 @@
+{
+ "address": "WDU20180001338",
+ "announcementDate": "2018-06-15",
+ "changeDate": "2024-03-14T21:14:49",
+ "displayAddress": "Dz.U. 2018 poz. 1338",
+ "pos": 1338,
+ "promulgation": "2018-07-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 czerwca 2018 r. o zmianie ustawy o systemach oceny zgodności i nadzoru rynku oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 6 lit. a wchodzi w życie z dniem 12 lipca 2019 r.",
+ "directives": [
+  {
+   "address": "32016R0424",
+   "date": "2016-03-09",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/424 z dnia 9 marca 2016 r. w sprawie urządzeń kolei linowych i uchylenia dyrektywy 2000/9/WE (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32016R0425",
+   "date": "2016-03-09",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/425 z dnia 9 marca 2016 r. w sprawie środków ochrony indywidualnej oraz uchylenia dyrektywy Rady 89/686/EWG (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32016R0426",
+   "date": "2016-03-09",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/426 z dnia 9 marca 2016 r. w sprawie urządzeń spalających paliwa gazowe oraz uchylenia dyrektywy 2009/142/WE (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2018-07-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kontrola",
+  "administracja morska",
+  "dokumenty",
+  "transport kolejowy",
+  "broń, amunicja i materiały wybuchowe",
+  "miary i narzędzia pomiarowe",
+  "morskie prawo",
+  "nadzór",
+  "kary pieniężne i porządkowe",
+  "wyposażenie",
+  "akredytacja",
+  "wyroby",
+  "koleje"
+ ],
+ "keywordsNames": [
+  "Inspekcja Handlowa",
+  "Państwowa Inspekcja Pracy"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2376",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2376",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2376",
+   "number": "2376",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2016/1374",
+    "date": "2018-10-20"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2017/32",
+    "date": "2018-07-19"
+   },
+   {
+    "id": "DU/2016/542",
+    "date": "2018-07-19"
+   },
+   {
+    "id": "DU/2007/589",
+    "date": "2018-07-19"
+   },
+   {
+    "id": "DU/2003/789",
+    "date": "2018-07-19"
+   },
+   {
+    "id": "DU/2002/1360",
+    "date": "2018-07-19"
+   },
+   {
+    "id": "DU/2002/1007",
+    "date": "2018-07-19"
+   },
+   {
+    "id": "DU/2001/636",
+    "date": "2018-07-19"
+   },
+   {
+    "id": "DU/2001/25",
+    "date": "2018-07-19"
+   },
+   {
+    "id": "DU/1991/131",
+    "date": "2018-07-19"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20181338.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20181338.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20181338L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/1338"
+}

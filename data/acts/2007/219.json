@@ -1,0 +1,120 @@
+{
+ "address": "WDU20070350219",
+ "announcementDate": "2007-02-16",
+ "changeDate": "2024-03-15T09:51:08",
+ "displayAddress": "Dz.U. 2007 nr 35 poz. 219",
+ "pos": 219,
+ "promulgation": "2007-02-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 lutego 2007 r. o zmianie ustawy o dodatku pieniężnym dla niektórych emerytów, rencistów i osób pobierających świadczenie przedemerytalne albo zasiłek przedemerytalny oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 35,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2007-02-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zasiłki",
+  "świadczenia pieniężne",
+  "dodatki do wynagrodzeń",
+  "emerytury i renty",
+  "pomoc finansowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1348.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1348",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1348",
+   "number": "1348",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2005/941",
+    "date": "2007-02-27"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/852",
+    "date": "2007-02-27"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2007-02-27"
+   },
+   {
+    "id": "DU/2001/734",
+    "date": "2007-02-27"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2007-02-27"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/1252"
+   },
+   {
+    "id": "DU/2003/1268"
+   },
+   {
+    "id": "DU/2002/1674"
+   },
+   {
+    "id": "DU/2002/1673"
+   },
+   {
+    "id": "DU/2001/539"
+   },
+   {
+    "id": "DU/1998/1118"
+   },
+   {
+    "id": "DU/1994/36"
+   },
+   {
+    "id": "DU/1994/214"
+   },
+   {
+    "id": "DU/1991/24"
+   },
+   {
+    "id": "DU/1974/117"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070219.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070219.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20070219L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-02-27",
+ "ELI": "DU/2007/219"
+}

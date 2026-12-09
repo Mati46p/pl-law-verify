@@ -1,0 +1,112 @@
+{
+ "address": "WDU20190001680",
+ "announcementDate": "2019-07-19",
+ "changeDate": "2024-03-14T20:00:47",
+ "displayAddress": "Dz.U. 2019 poz. 1680",
+ "pos": 1680,
+ "promulgation": "2019-09-03",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 lipca 2019 r. o przeciwdziałaniu marnowaniu żywności",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "art. 5-14 wchodzą w życie z dniem 1 marca 2020",
+ "directives": [
+  {
+   "address": "32002R0178",
+   "date": "2002-01-28",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (WE) NR 178/2002 z dnia 28 stycznia 2002 r. ustalające ogólne zasady i wymagania prawa żywnościowego, ustanawiające Europejski Urząd ds. Bezpieczeństwa Żywności oraz ustanawiające procedury w sprawie bezpieczeństwa żywnościowego"
+  }
+ ],
+ "entryIntoForce": "2019-09-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona środowiska",
+  "żywność i żywienie",
+  "rachunkowość"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ŚRODOWISKA",
+  "PRZEW. KOMITETU DO SPRAW POŻYTKU PUBLICZNEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2431",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2431",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2431",
+   "number": "2431",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2021/500"
+   },
+   {
+    "id": "DU/2020/2246"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2020/284",
+    "date": "2020-02-29"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2017/59",
+    "date": "2019-09-18"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2019-09-18"
+   },
+   {
+    "id": "DU/1994/591",
+    "date": "2020-03-01"
+   },
+   {
+    "id": "DU/1991/335",
+    "date": "2020-03-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2020/1645"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191680.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191680.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191680L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20191680Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2019/1680"
+}

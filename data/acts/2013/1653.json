@@ -1,0 +1,73 @@
+{
+ "address": "WDU20130001653",
+ "announcementDate": "2013-12-06",
+ "changeDate": "2024-03-14T20:13:18",
+ "displayAddress": "Dz.U. 2013 poz. 1653",
+ "pos": 1653,
+ "promulgation": "2013-12-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 grudnia 2013 r. o zmianie ustawy o ustanowieniu programu wieloletniego \"Program budowy Zbiornika Wodnego Świnna Poręba w latach 2006-2013\"",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2013-12-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "budżet",
+  "finanse publiczne",
+  "programy wieloletnie"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1955",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1955",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1955",
+   "number": "1955",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/784",
+    "date": "2013-12-30"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1998/1014"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20131653.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20131653.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20131653L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2013-12-30",
+ "ELI": "DU/2013/1653"
+}

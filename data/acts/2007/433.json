@@ -1,0 +1,141 @@
+{
+ "address": "WDU20070640433",
+ "announcementDate": "2007-03-29",
+ "changeDate": "2024-03-15T09:50:55",
+ "displayAddress": "Dz.U. 2007 nr 64 poz. 433",
+ "pos": 433,
+ "promulgation": "2007-04-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 marca 2007 r. o zmianie ustawy o Krajowym Centrum Szkolenia Kadr Sądów Powszechnych i Prokuratury oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 64,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2008-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sądy powszechne",
+  "prokuratura",
+  "szkolenie pracowników"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1155.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1155",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1155",
+   "number": "1155",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2007/264",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2006/731",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2006/428",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2005/1436",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2005/1435",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2005/1434",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2003/914",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2003/814",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2002/1283",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2001/1159",
+    "date": "2008-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1410",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/1999/1255",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/1998/1125",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/1997/753",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/1985/138",
+    "date": "2008-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2002/1679"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070433.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070433.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20070433L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2008-01-01",
+ "ELI": "DU/2007/433"
+}

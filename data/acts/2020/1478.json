@@ -1,0 +1,74 @@
+{
+ "address": "WDU20200001478",
+ "announcementDate": "2020-08-14",
+ "changeDate": "2024-03-14T13:10:45",
+ "displayAddress": "Dz.U. 2020 poz. 1478",
+ "pos": 1478,
+ "promulgation": "2020-08-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 sierpnia 2020 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych oraz ustawy o zmianie ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 2 wchodzi w życie z dniem 4 września 2020 r.",
+ "directives": [],
+ "entryIntoForce": "2020-09-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "choroby zakaźne",
+  "ochrona zdrowia"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "MIN. KULTURY I DZIEDZICTWA NARODOWEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=550",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/550",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/550",
+   "number": "550",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/568",
+    "date": "2020-09-05"
+   },
+   {
+    "id": "DU/2020/374",
+    "date": "2020-09-05"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20201478.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20201478.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20201478L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/1478"
+}

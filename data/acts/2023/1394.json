@@ -1,0 +1,146 @@
+{
+ "address": "WDU20230001394",
+ "announcementDate": "2023-07-07",
+ "changeDate": "2024-05-17T09:56:24",
+ "displayAddress": "Dz.U. 2023 poz. 1394",
+ "pos": 1394,
+ "promulgation": "2023-07-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 lipca 2023 r. o zmianie niektórych ustaw w celu ograniczania niektórych skutków kradzieży tożsamości",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "comments": "1) art. 8 pkt 1 i pkt 2 w zakresie art. 23a-23d, art. 23e ust. 1, ust. 2 pkt 1 lit. a i pkt 2 i ust. 3-5, art. 23g-23i, art. 23j ust. 1, ust. 2 pkt 1 lit. a i pkt 2 i ust. 3-6, art. 23k ust. 1 pkt 1 i ust. 2-6, art. 23l ust. 1 pkt 1 i ust. 2-5 i art. 23m-23p, wchodzi w życie z dniem 17 listopada 2023 r.;\n2) art. 8 pkt 2 w zakresie art. 23e ust. 2 pkt 1 lit. b, art. 23j ust. 2 pkt 1 lit. b, art. 23k ust. 1 pkt 2 i art. 23l ust. 1 pkt 2 wchodzi w życie z dniem 27 grudnia 2023 r.;\n3) art. 8 pkt 2 w zakresie art. 23f wchodzi w życie z dniem 17 listopada 2023 r.;\n4) art. 2 pkt 8 i art. 18 wchodzą w życie z dniem 1 czerwca 2024 r.;\n5) art. 2 pkt 6 i art. 12 wchodzą w życie z dniem 1 stycznia 2024 r.;\n6) art. 13 wchodzi w życie z dniem określonym w komunikacie, o którym mowa w art. 19 ustawy zmienianej w art. 13;\n7) art. 2 pkt 5 i art. 20 ust. 2 wchodzą w życie z dniem 1 września 2023 r.;\n8) art. 2 pkt 1 lit. b, pkt 2-4, 9 i 10, art. 14-16 i art. 20 ust. 1 wchodzą w życie z dniem 1 stycznia 2024 r.;\n9) art. 1, art. 3, art. 5-7, art. 9, art. 10 i art. 19 wchodzą w życie z dniem 1 czerwca 2024 r.;\n10) art. 11 wchodzi w życie z dniem 1 lipca 2024 r.",
+ "directives": [
+  {
+   "address": "32016R0679",
+   "date": "2016-04-27",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2023-07-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "turystyka",
+  "spółdzielcze kasy oszczędnościowo-kredytowe",
+  "telekomunikacja",
+  "ewidencja ludności",
+  "paliwa alternatywne",
+  "notariat",
+  "prawo o ruchu drogowym",
+  "usługi",
+  "systemy teleinformatyczne",
+  "bankowe prawo",
+  "ubezpieczenia komunikacyjne",
+  "kredyty i pożyczki"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS INFORMATYZACJI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=3251",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/3251",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/3251",
+   "number": "3251",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2024/369"
+   },
+   {
+    "id": "MP/2023/1463"
+   },
+   {
+    "id": "MP/2023/1371"
+   },
+   {
+    "id": "MP/2023/1194"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/1517"
+   },
+   {
+    "id": "DU/2018/317",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2017/2361",
+    "date": "2024-07-01"
+   },
+   {
+    "id": "DU/2012/855",
+    "date": "2024-06-01"
+   },
+   {
+    "id": "DU/2011/715",
+    "date": "2024-06-01"
+   },
+   {
+    "id": "DU/2011/1175",
+    "date": "2024-06-01"
+   },
+   {
+    "id": "DU/2010/530",
+    "date": "2024-06-01"
+   },
+   {
+    "id": "DU/2010/1427",
+    "date": "2023-07-22"
+   },
+   {
+    "id": "DU/2004/1800",
+    "date": "2024-06-01"
+   },
+   {
+    "id": "DU/2003/1152",
+    "date": "2023-07-22"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2024-06-01"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2023-07-22"
+   },
+   {
+    "id": "DU/1991/91",
+    "date": "2024-06-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20231394.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20231394.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20231394L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2023/1394"
+}

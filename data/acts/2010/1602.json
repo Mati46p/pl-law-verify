@@ -1,0 +1,81 @@
+{
+ "address": "WDU20102401602",
+ "announcementDate": "2010-11-26",
+ "changeDate": "2024-03-14T20:26:32",
+ "displayAddress": "Dz.U. 2010 nr 240 poz. 1602",
+ "pos": 1602,
+ "promulgation": "2010-12-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 listopada 2010 r. o zmianie ustawy - Kodeks karny oraz ustawy o Policji",
+ "type": "Ustawa",
+ "volume": 240,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-03-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny",
+  "nieletni",
+  "karne prawo"
+ ],
+ "keywordsNames": [
+  "Policja"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2740.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2740",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2740",
+   "number": "2740",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2986.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2986",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2986",
+   "number": "2986",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/553",
+    "date": "2011-03-22"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2011-03-22"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20101602.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20101602.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20101602L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-03-22",
+ "ELI": "DU/2010/1602"
+}

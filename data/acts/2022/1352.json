@@ -1,0 +1,85 @@
+{
+ "address": "WDU20220001352",
+ "announcementDate": "2022-05-26",
+ "changeDate": "2024-03-14T12:06:25",
+ "displayAddress": "Dz.U. 2022 poz. 1352",
+ "pos": 1352,
+ "promulgation": "2022-06-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 maja 2022 r. o zmianie ustawy o sposobie ustalania najniższego wynagrodzenia zasadniczego niektórych pracowników zatrudnionych w podmiotach leczniczych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2022-06-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lekarze",
+  "wynagrodzenia",
+  "lekarze dentyści",
+  "wynagrodzenia najniższe",
+  "szpitale",
+  "opieka zdrowotna",
+  "służba zdrowia"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2268",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2268",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2268",
+   "number": "2268",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2021/1218",
+    "date": "2022-06-29"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2017/1473",
+    "date": "2022-06-29"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2022-06-29"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "2022-06-29"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20221352.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20221352.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20221352L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/1352"
+}

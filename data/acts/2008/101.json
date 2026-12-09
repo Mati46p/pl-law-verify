@@ -1,0 +1,88 @@
+{
+ "address": "WDU20080170101",
+ "announcementDate": "2008-01-11",
+ "changeDate": "2024-03-15T10:05:10",
+ "displayAddress": "Dz.U. 2008 nr 17 poz. 101",
+ "pos": 101,
+ "promulgation": "2008-01-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 stycznia 2008 r. o zmianie ustawy - Prawo telekomunikacyjne oraz ustawy o Państwowym Ratownictwie Medycznym",
+ "type": "Ustawa",
+ "volume": 17,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32002L0022",
+   "date": "2002-03-07",
+   "title": "DYREKTYWA 2002/22/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 7 marca 2002 r. w sprawie usługi powszechnej i praw użytkowników odnoszących się do sieci i usług łączności elektronicznej (dyrektywa o usłudze powszechnej)"
+  }
+ ],
+ "entryIntoForce": "2008-08-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ratownictwo",
+  "telekomunikacja",
+  "ochrona zdrowia"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/56.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/56",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/56",
+   "number": "56",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2009/59",
+    "date": "2009-02-10"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1410",
+    "date": "2008-08-01"
+   },
+   {
+    "id": "DU/2004/1800",
+    "date": "2008-08-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20080101.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20080101.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20080101L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20080101Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2008-08-01",
+ "ELI": "DU/2008/101"
+}

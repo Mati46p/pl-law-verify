@@ -1,0 +1,68 @@
+{
+ "address": "WDU20210001135",
+ "announcementDate": "2021-06-15",
+ "changeDate": "2024-03-14T12:32:38",
+ "displayAddress": "Dz.U. 2021 poz. 1135",
+ "pos": 1135,
+ "promulgation": "2021-06-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 czerwca 2021 r. o zmianie ustawy o doręczeniach elektronicznych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2021-06-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "elektroniczne nośniki informacji",
+  "doręczenia",
+  "elektroniczne urządzenia",
+  "informatyzacja"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1264",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1264",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1264",
+   "number": "1264",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/2320",
+    "date": "2021-06-25"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211135.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211135.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211135L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/1135"
+}

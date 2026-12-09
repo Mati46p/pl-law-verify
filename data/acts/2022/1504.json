@@ -1,0 +1,81 @@
+{
+ "address": "WDU20220001504",
+ "announcementDate": "2022-06-09",
+ "changeDate": "2024-03-14T12:14:47",
+ "displayAddress": "Dz.U. 2022 poz. 1504",
+ "pos": 1504,
+ "promulgation": "2022-07-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 czerwca 2022 r. o zmianie ustawy - Prawo geologiczne i górnicze oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2022-10-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "górnicze prawo",
+  "ochrona środowiska",
+  "administracja rządowa",
+  "emerytury i renty",
+  "geologiczne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2205",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2205",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2205",
+   "number": "2205",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/981",
+    "date": "2022-10-19"
+   },
+   {
+    "id": "DU/2009/206",
+    "date": "2022-10-19"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2022-10-19"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "2022-10-19"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20221504.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20221504.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20221504L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/1504"
+}

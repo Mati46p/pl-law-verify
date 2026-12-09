@@ -1,0 +1,89 @@
+{
+ "address": "WDU20050140113",
+ "announcementDate": "2004-12-16",
+ "changeDate": "2024-03-15T10:01:08",
+ "displayAddress": "Dz.U. 2005 nr 14 poz. 113",
+ "pos": 113,
+ "promulgation": "2005-01-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 grudnia 2004 r. o zmianie ustawy o podatku od towarów i usług oraz ustawy o zasadach ewidencji i identyfikacji podatników i płatników",
+ "type": "Ustawa",
+ "volume": 14,
+ "year": 2005,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 8 wchodzi w życie z dniem 1 marca 2005 r.",
+ "directives": [
+  {
+   "address": "31977L0388",
+   "date": "1977-05-17",
+   "title": "SZÓSTA DYREKTYWA RADY z dnia 17 maja 1977 roku w sprawie harmonizacji przepisów państw członkowskich, dotyczących podatków obrotowych - Wspólny system podatku od wartości dodanej: ujednolicona podstawa opodatkowania"
+  },
+  {
+   "address": "32003L0092",
+   "date": "2003-10-07",
+   "title": "DYREKTYWA RADY 2003/92/WE z dnia 7 października 2003 r. zmieniająca dyrektywę 77/388/EWG w odniesieniu do zasad dotyczących miejsca dostawy gazu i energii elektrycznej"
+  }
+ ],
+ "entryIntoForce": "2005-02-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "identyfikacja podatkowa",
+  "ewidencja ludności",
+  "podatek od towarów i usług"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/3502.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/3502",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/3502",
+   "number": "3502",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/535",
+    "date": "2005-02-01"
+   },
+   {
+    "id": "DU/1995/702",
+    "date": "2005-02-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/348"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20050113.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20050113.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20050113L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2005-02-01",
+ "ELI": "DU/2005/113"
+}

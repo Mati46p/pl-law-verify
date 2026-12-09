@@ -1,0 +1,91 @@
+{
+ "address": "WDU20110940549",
+ "announcementDate": "2011-03-25",
+ "changeDate": "2024-03-14T21:37:43",
+ "displayAddress": "Dz.U. 2011 nr 94 poz. 549",
+ "pos": 549,
+ "promulgation": "2011-05-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 marca 2011 r. o zmianie ustawy - Kodeks karny oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 94,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32008L0099",
+   "date": "2008-11-19",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2008/99/WE z dnia 19 listopada 2008 r. w sprawie ochrony środowiska poprzez prawo karne (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32009R1005",
+   "date": "2009-09-16",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (WE) NR 1005/2009 z dnia 16 września 2009 r. w sprawie substancji zubożających warstwę ozonową (wersja przekształcona) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2011-06-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny",
+  "odpady",
+  "ochrona środowiska",
+  "ochrona przyrody"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3755.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3755",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3755",
+   "number": "3755",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/880",
+    "date": "2011-06-10"
+   },
+   {
+    "id": "DU/2004/1263",
+    "date": "2011-06-10"
+   },
+   {
+    "id": "DU/2002/1661",
+    "date": "2011-06-10"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2011-06-10"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110549.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110549.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110549L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2011/549"
+}

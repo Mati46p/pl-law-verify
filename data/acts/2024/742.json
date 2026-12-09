@@ -1,0 +1,69 @@
+{
+ "address": "WDU20240000742",
+ "announcementDate": "2024-04-26",
+ "changeDate": "2024-05-27T11:32:07",
+ "displayAddress": "Dz.U. 2024 poz. 742",
+ "pos": 742,
+ "promulgation": "2024-05-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 kwietnia 2024 r. o zmianie ustawy o wspieraniu rodziny i systemie pieczy zastępczej oraz ustawy o promocji zatrudnienia i instytucjach rynku pracy",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2024-06-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "pomoc dla rodzin"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=293",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/293",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/293",
+   "number": "293",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/887",
+    "date": "2024-06-01"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2024-06-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20240742.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20240742.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20240742L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/742"
+}

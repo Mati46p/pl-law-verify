@@ -1,0 +1,92 @@
+{
+ "address": "WDU20170000715",
+ "announcementDate": "2017-02-10",
+ "changeDate": "2024-03-14T20:41:06",
+ "displayAddress": "Dz.U. 2017 poz. 715",
+ "pos": 715,
+ "promulgation": "2017-04-03",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 lutego 2017 r. o zmianie ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2017-04-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rolnicy",
+  "żołnierz zawodowy",
+  "ubezpieczenia społeczne",
+  "emerytury i renty"
+ ],
+ "keywordsNames": [
+  "Agencja Bezpieczeństwa Wewnętrznego",
+  "Policja",
+  "Państwowa Straż Pożarna",
+  "Agencja Wywiadu",
+  "Służba Więzienna",
+  "Centralne Biuro Antykorupcyjne",
+  "Służba Kontrwywiadu Wojskowego",
+  "Biuro Ochrony Rządu",
+  "Fundusz Ubezpieczeń Społecznych",
+  "Straż Graniczna",
+  "Służba Wywiadu Wojskowego"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=778",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/778",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/778",
+   "number": "778",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/1118",
+    "date": "2017-04-18"
+   },
+   {
+    "id": "DU/1994/36",
+    "date": "2017-04-18"
+   },
+   {
+    "id": "DU/1994/214",
+    "date": "2017-04-18"
+   },
+   {
+    "id": "DU/1991/24",
+    "date": "2017-04-18"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20170715.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20170715.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20170715L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/715"
+}

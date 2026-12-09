@@ -1,0 +1,82 @@
+{
+ "address": "WDU20112011180",
+ "announcementDate": "2011-08-19",
+ "changeDate": "2024-03-14T21:38:42",
+ "displayAddress": "Dz.U. 2011 nr 201 poz. 1180",
+ "pos": 1180,
+ "promulgation": "2011-09-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 sierpnia 2011 r. o zmianie ustawy o niektórych formach popierania budownictwa mieszkaniowego oraz ustawy o spółdzielniach mieszkaniowych",
+ "type": "Ustawa",
+ "volume": 201,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-10-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "własność",
+  "budownictwo mieszkaniowe",
+  "spółdzielczość mieszkaniowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/4029.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/4029",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/4029",
+   "number": "4029",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/27",
+    "date": "2011-10-11"
+   },
+   {
+    "id": "DU/1995/654",
+    "date": "2011-10-11"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2002/1922"
+   },
+   {
+    "id": "DU/1997/939"
+   },
+   {
+    "id": "DU/1997/741"
+   },
+   {
+    "id": "DU/1994/388"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20111180.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20111180.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "2011-10-11",
+ "ELI": "DU/2011/1180"
+}

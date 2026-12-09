@@ -1,0 +1,111 @@
+{
+ "address": "WDU20250000637",
+ "announcementDate": "2025-04-24",
+ "changeDate": "2025-05-20T11:33:33",
+ "displayAddress": "Dz.U. 2025 poz. 637",
+ "pos": 637,
+ "promulgation": "2025-05-15",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 kwietnia 2025 r. o zmianie ustawy o Państwowym Ratownictwie Medycznym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "comments": "1) art. 9 wchodzi w życie z dniem 16 maja 2025 r. z mocą od dnia 25 marca 2025 r.;\n2) art. 7 wchodzi w życie z dniem 16 maja 2025 r., z mocą od dnia 31 marca 2025 r.;\n3) art. 1 pkt 3, 5 i 6, art. 12 i art. 13 z dniem 16 sierpnia 2025 r.;\n4) art. 1 pkt 26 w zakresie dodawanego art. 26e wchodzi w życie z dniem 1 stycznia 2026 r.",
+ "directives": [
+  {
+   "address": "32017R0745",
+   "date": "2017-04-05",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2017/745 z dnia 5 kwietnia 2017 r. w sprawie wyrobów medycznych, zmiany dyrektywy 2001/83/WE, rozporządzenia (WE) nr 178/2002 i rozporządzenia (WE) nr 1223/2009 oraz uchylenia dyrektyw Rady 90/385/EWG i 93/42/EWG (Tekst mający znaczenie dla EOG. )"
+  }
+ ],
+ "entryIntoForce": "2025-05-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ratownictwo",
+  "świadczenia lecznicze",
+  "działalność lecznicza",
+  "karty zgonu",
+  "opieka zdrowotna",
+  "pielęgniarstwo"
+ ],
+ "keywordsNames": [
+  "Państwowe Ratownictwo Medyczne"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1058",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/1058",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/1058",
+   "number": "1058",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2024/1221",
+    "date": "2025-05-30"
+   },
+   {
+    "id": "DU/2023/1972",
+    "date": "2025-03-25"
+   },
+   {
+    "id": "DU/2022/2705",
+    "date": "2025-05-30"
+   },
+   {
+    "id": "DU/2018/1115",
+    "date": "2025-03-31"
+   },
+   {
+    "id": "DU/2013/1635",
+    "date": "2025-05-30"
+   },
+   {
+    "id": "DU/2011/654",
+    "date": "2025-05-30"
+   },
+   {
+    "id": "DU/2011/1039",
+    "date": "2025-05-30"
+   },
+   {
+    "id": "DU/2006/1410",
+    "date": "2025-05-30"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2025-05-30"
+   },
+   {
+    "id": "DU/1959/62",
+    "date": "2025-05-30"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20250637.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20250637.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20250637L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/637"
+}

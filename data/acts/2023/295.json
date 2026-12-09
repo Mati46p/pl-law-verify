@@ -1,0 +1,124 @@
+{
+ "address": "WDU20230000295",
+ "announcementDate": "2023-02-08",
+ "changeDate": "2024-03-14T12:40:59",
+ "displayAddress": "Dz.U. 2023 poz. 295",
+ "pos": 295,
+ "promulgation": "2023-02-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 lutego 2023 r. o zmianie ustawy o szczególnych rozwiązaniach w zakresie niektórych źródeł ciepła w związku z sytuacją na rynku paliw oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "comments": "1) art. 3 wchodzi w życie z dniem 1 marca 2023 r;\n2) art. 10 pkt 1, 4-9 wchodzi w życie z dniem 1 marca 2023 r.",
+ "directives": [
+  {
+   "address": "32014R0537",
+   "date": "2014-04-16",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 537/2014 z dnia 16 kwietnia 2014 r. w sprawie szczegółowych wymogów dotyczących ustawowych badań sprawozdań finansowych jednostek interesu publicznego, uchylające decyzję Komisji 2005/909/WE  Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32014R0537R(01)",
+   "date": "2014-06-11",
+   "title": "Sprostowanie do rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 537/2014 z dnia 16 kwietnia 2014 r. w sprawie szczegółowych wymogów dotyczących ustawowych badań sprawozdań finansowych jednostek interesu publicznego, uchylające decyzję Komisji 2005/909/WE ( Dz.U. L 158 z 27.5.2014 )"
+  }
+ ],
+ "entryIntoForce": "2023-02-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "paliwa",
+  "odpady",
+  "energetyka",
+  "energetyczne prawo",
+  "wodne prawo",
+  "rachunkowość"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ENERGII"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2950",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2950",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2950",
+   "number": "2950",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/2687",
+    "date": "2023-02-15"
+   },
+   {
+    "id": "DU/2022/2243",
+    "date": "2023-02-15"
+   },
+   {
+    "id": "DU/2022/2127",
+    "date": "2023-02-15"
+   },
+   {
+    "id": "DU/2022/1967",
+    "date": "2023-02-15"
+   },
+   {
+    "id": "DU/2022/1692",
+    "date": "2023-02-15"
+   },
+   {
+    "id": "DU/2022/1",
+    "date": "2023-02-15"
+   },
+   {
+    "id": "DU/2020/568",
+    "date": "2023-02-15"
+   },
+   {
+    "id": "DU/2017/1566",
+    "date": "2023-02-15"
+   },
+   {
+    "id": "DU/2013/21",
+    "date": "2023-02-15"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2023-03-01"
+   },
+   {
+    "id": "DU/1994/591",
+    "date": "2023-02-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20230295.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20230295.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20230295L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2023/295"
+}

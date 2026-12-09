@@ -1,0 +1,106 @@
+{
+ "address": "WDU20180000810",
+ "announcementDate": "2018-03-22",
+ "changeDate": "2024-03-14T21:21:51",
+ "displayAddress": "Dz.U. 2018 poz. 810",
+ "pos": 810,
+ "promulgation": "2018-04-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 marca 2018 r. o zmianie ustawy o mikroorganizmach i organizmach genetycznie zmodyfikowanych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32003R1829",
+   "date": "2003-09-22",
+   "title": "ROZPORZĄDZENIE (WE) NR 1829/2003 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 22 września 2003 r. w sprawie genetycznie zmodyfikowanej żywności i paszy"
+  },
+  {
+   "address": "32001L0018",
+   "date": "2001-03-12",
+   "title": "DYREKTYWA 2001/18/EC PARLAMENTU EUROPEJSKIEGO I RADY EUROPY z dnia 12 marca 2001 roku w sprawie zamierzonego uwalniania do środowiska organizmów genetycznie zmodyfikowanych oraz uchylenia Dyrektywy 90/220/EWG"
+  },
+  {
+   "address": "32004R0065",
+   "date": "2004-01-14",
+   "title": "ROZPORZĄDZENIE KOMISJI (WE) NR 65/2004 z dnia 14 stycznia 2004 r. ustanawiające system ustanawiania oraz przypisywania niepowtarzalnych identyfikatorów organizmom zmodyfikowanym genetycznie"
+  }
+ ],
+ "entryIntoForce": "2018-07-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rejestry",
+  "ochrona środowiska",
+  "zezwolenia",
+  "genetyka",
+  "rośliny",
+  "nasiennictwo i szkółkarstwo",
+  "administracja rządowa",
+  "opłata skarbowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1424",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1424",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1424",
+   "number": "1424",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2008/1227",
+    "date": "2018-07-28"
+   },
+   {
+    "id": "DU/2006/1635",
+    "date": "2018-07-28"
+   },
+   {
+    "id": "DU/2004/94",
+    "date": "2018-07-28"
+   },
+   {
+    "id": "DU/2001/811",
+    "date": "2018-07-28"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2018-07-28"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20180810.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20180810.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20180810L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/810"
+}

@@ -1,0 +1,82 @@
+{
+ "address": "WDU20200001578",
+ "announcementDate": "2020-08-14",
+ "changeDate": "2024-03-14T13:06:23",
+ "displayAddress": "Dz.U. 2020 poz. 1578",
+ "pos": 1578,
+ "promulgation": "2020-09-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 sierpnia 2020 r. o zmianie ustawy o działaczach opozycji antykomunistycznej oraz osobach represjonowanych z powodów politycznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2020-10-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia pieniężne",
+  "kombatanci",
+  "osoby represjonowane",
+  "opieka zdrowotna",
+  "emerytury i renty",
+  "kodeks postępowania cywilnego"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=535",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/535",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/535",
+   "number": "535",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/693",
+    "date": "2020-10-15"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2020-10-15"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "2020-10-15"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2020-10-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20201578.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20201578.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20201578L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/1578"
+}

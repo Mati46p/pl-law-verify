@@ -1,0 +1,72 @@
+{
+ "address": "WDU20090330253",
+ "announcementDate": "2008-07-10",
+ "changeDate": "2024-03-15T09:53:46",
+ "displayAddress": "Dz.U. 2009 nr 33 poz. 253",
+ "pos": 253,
+ "promulgation": "2009-02-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 lipca 2008 r. o upoważnieniu Prezydenta Rzeczypospolitej Polskiej do złożenia oświadczenia o uznaniu właściwości Trybunału Sprawiedliwości Wspólnot Europejskich na podstawie art. 35 ust. 2 Traktatu o Unii Europejskiej",
+ "type": "Ustawa",
+ "volume": 33,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-03-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "umowy międzynarodowe"
+ ],
+ "keywordsNames": [
+  "Unia Europejska"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/576.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/576",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/576",
+   "number": "576",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Odesłania": [
+   {
+    "id": "DU/2004/864"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "MP/2009/170"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090253.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090253.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20090253L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-03-15",
+ "ELI": "DU/2009/253"
+}

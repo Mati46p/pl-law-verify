@@ -1,0 +1,120 @@
+{
+ "address": "WDU20130000852",
+ "announcementDate": "2013-06-21",
+ "changeDate": "2024-03-14T20:11:56",
+ "displayAddress": "Dz.U. 2013 poz. 852",
+ "pos": 852,
+ "promulgation": "2013-07-29",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 czerwca 2013 r. o zmianie ustawy o urzędzie Ministra Obrony Narodowej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2014-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "powszechny obowiązek obrony",
+  "żołnierz zawodowy",
+  "bezpieczeństwo żeglugi i wypadki morskie",
+  "wojsko",
+  "wypadki w związku z pełnieniem służby",
+  "izby morskie"
+ ],
+ "keywordsNames": [
+  "Siły Zbrojne",
+  "Służba Kontrwywiadu Wojskowego",
+  "Służba Wywiadu Wojskowego"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1236",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1236",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1236",
+   "number": "1236",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/1368",
+    "date": "2014-01-01"
+   },
+   {
+    "id": "DU/2008/1055",
+    "date": "2014-01-01"
+   },
+   {
+    "id": "DU/2006/709",
+    "date": "2014-01-01"
+   },
+   {
+    "id": "DU/2003/760",
+    "date": "2014-01-01"
+   },
+   {
+    "id": "DU/2003/1750",
+    "date": "2014-01-01"
+   },
+   {
+    "id": "DU/1999/1063",
+    "date": "2014-01-01"
+   },
+   {
+    "id": "DU/1996/56",
+    "date": "2014-01-01"
+   },
+   {
+    "id": "DU/1990/461",
+    "date": "2014-01-01"
+   },
+   {
+    "id": "DU/1967/220",
+    "date": "2014-01-01"
+   },
+   {
+    "id": "DU/1961/320",
+    "date": "2014-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2011/1092"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20130852.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20130852.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20130852L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20130852L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2014-01-01",
+ "ELI": "DU/2013/852"
+}

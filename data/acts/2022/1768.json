@@ -1,0 +1,121 @@
+{
+ "address": "WDU20220001768",
+ "announcementDate": "2022-08-05",
+ "changeDate": "2026-08-19T13:37:28",
+ "displayAddress": "Dz.U. 2022 poz. 1768",
+ "pos": 1768,
+ "promulgation": "2022-08-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 sierpnia 2022 r. o zmianie ustawy o Rządowym Funduszu Rozwoju Dróg oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "comments": "art. 2, art. 3 pkt 1, 2, 4, 6-9, 11-25, art. 4-7 i art. 26-30 wchodzą w życie z dniem 21 września 2022 r.\nart. 1 pkt 2, 5, 7-14, art. 11, art. 12 oraz art. 14 wchodzą w życie z dniem 1 stycznia 2023 r.",
+ "directives": [],
+ "entryIntoForce": "2022-08-24",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "czystość i porządek",
+  "finanse publiczne",
+  "drogi publiczne",
+  "budowlane prawo",
+  "inwestycje",
+  "prawo o ruchu drogowym",
+  "wykroczenia",
+  "autostrady"
+ ],
+ "keywordsNames": [
+  "Rządowy Fundusz Rozwoju Dróg"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2398",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2398",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2398",
+   "number": "2398",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/982",
+    "date": "2026-08-06"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/374",
+    "date": "2022-08-24"
+   },
+   {
+    "id": "DU/2018/2161",
+    "date": "2022-08-24"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2022-08-24"
+   },
+   {
+    "id": "DU/2003/721",
+    "date": "2022-08-24"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2022-09-21"
+   },
+   {
+    "id": "DU/1996/622",
+    "date": "2022-09-21"
+   },
+   {
+    "id": "DU/1994/627",
+    "date": "2022-09-21"
+   },
+   {
+    "id": "DU/1994/414",
+    "date": "2022-09-21"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2022-08-24"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2022-09-21"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20221768.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20221768.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20221768L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20221768Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2022/1768"
+}

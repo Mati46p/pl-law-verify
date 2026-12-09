@@ -1,0 +1,193 @@
+{
+ "address": "WDU20230000641",
+ "announcementDate": "2023-03-09",
+ "changeDate": "2024-03-14T12:56:01",
+ "displayAddress": "Dz.U. 2023 poz. 641",
+ "pos": 641,
+ "promulgation": "2023-04-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 marca 2023 r. o zmianie ustawy - Kodeks pracy oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32019L1152",
+   "date": "2019-06-20",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2019/1152 z dnia 20 czerwca 2019 r. w sprawie przejrzystych i przewidywalnych warunków pracy w Unii Europejskiej"
+  },
+  {
+   "address": "32019L1158",
+   "date": "2019-06-20",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2019/1158 z dnia 20 czerwca 2019 r. w sprawie równowagi między życiem zawodowym a prywatnym rodziców i opiekunów oraz uchylająca dyrektywę Rady 2010/18/UE"
+  }
+ ],
+ "entryIntoForce": "2023-04-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "praca",
+  "czas pracy",
+  "pracodawca",
+  "wynagrodzenia",
+  "świadczenia pieniężne",
+  "zasiłek macierzyński",
+  "zasiłek opiekuńczy",
+  "urlopy",
+  "podatek dochodowy od osób fizycznych",
+  "nauczyciele",
+  "świadczenia pieniężne w razie choroby i macierzyństwa",
+  "ubezpieczenia społeczne",
+  "urlopy bezpłatne",
+  "kodeks pracy",
+  "pracownicy"
+ ],
+ "keywordsNames": [
+  "Policja",
+  "Służba Ochrony Państwa",
+  "Państwowa Straż Pożarna",
+  "Straż Marszałkowska",
+  "Służba Więzienna",
+  "Straż Graniczna",
+  "Krajowa Administracja Skarbowa",
+  "Rzecznik Praw Obywatelskich"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2932",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2932",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2932",
+   "number": "2932",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2018/1180",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/2018/1147",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/2018/1070",
+    "date": "2023-04-26"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/655",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/2018/729",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/2018/646",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/2018/138",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/2016/868",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/2016/1947",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/2010/523",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/2010/1700",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/2003/844",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/2003/1608",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/1999/636",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/1997/1080",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/1994/214",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/1991/400",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/1991/24",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/1987/123",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/1982/19",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/1974/141",
+    "date": "2023-04-26"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20230641.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20230641.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20230641L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2023/641"
+}

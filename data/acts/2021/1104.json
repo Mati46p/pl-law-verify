@@ -1,0 +1,75 @@
+{
+ "address": "WDU20210001104",
+ "announcementDate": "2021-05-28",
+ "changeDate": "2024-03-14T12:39:46",
+ "displayAddress": "Dz.U. 2021 poz. 1104",
+ "pos": 1104,
+ "promulgation": "2021-06-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 maja 2021 r. o zmianie ustawy o sposobie ustalania najniższego wynagrodzenia zasadniczego niektórych pracowników zatrudnionych w podmiotach leczniczych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1 wchodzi w życie z dniem 1 stycznia 2022 r.",
+ "directives": [],
+ "entryIntoForce": "2021-06-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wynagrodzenia najniższe",
+  "służba zdrowia"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1202",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1202",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1202",
+   "number": "1202",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/2401",
+    "date": "2021-06-22"
+   },
+   {
+    "id": "DU/2020/2400",
+    "date": "2021-06-22"
+   },
+   {
+    "id": "DU/2017/1473",
+    "date": "2021-06-22"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211104.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211104.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211104L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/1104"
+}

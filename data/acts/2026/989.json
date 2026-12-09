@@ -1,0 +1,65 @@
+{
+ "address": "WDU20260000989",
+ "announcementDate": "2026-05-29",
+ "changeDate": "2026-10-26T10:02:14",
+ "displayAddress": "Dz.U. 2026 poz. 989",
+ "pos": 989,
+ "promulgation": "2026-07-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 maja 2026 r. o zmianie ustawy o pracowniczych planach kapitałowych oraz ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2026-08-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "pracownicze plany kapitałowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2497",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2497",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2497",
+   "number": "2497",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/374",
+    "date": "2026-08-07"
+   },
+   {
+    "id": "DU/2018/2215",
+    "date": "2026-08-07"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20260989.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20260989.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20260989L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/989"
+}

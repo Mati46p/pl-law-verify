@@ -1,0 +1,117 @@
+{
+ "address": "WDU20050850726",
+ "announcementDate": "2005-04-15",
+ "changeDate": "2026-10-06T11:14:46",
+ "displayAddress": "Dz.U. 2005 nr 85 poz. 726",
+ "pos": 726,
+ "promulgation": "2005-05-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 kwietnia 2005 r. o zmianie ustawy o kulturze fizycznej oraz ustawy o żegludze śródlądowej",
+ "type": "Ustawa",
+ "volume": 85,
+ "year": 2005,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2005-05-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "żegluga śródlądowa",
+  "kultura fizyczna"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS KULTURY FIZYCZNEJ I SPORTU"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/3180.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/3180",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/3180",
+   "number": "3180",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2004/1961",
+    "date": "2005-05-31"
+   },
+   {
+    "id": "DU/2003/66",
+    "date": "2005-05-31"
+   },
+   {
+    "id": "DU/2002/646",
+    "date": "2005-12-01"
+   },
+   {
+    "id": "DU/2001/432",
+    "date": "2005-05-31"
+   },
+   {
+    "id": "DU/2001/1624",
+    "date": "2005-05-31"
+   },
+   {
+    "id": "DU/2001/1586",
+    "date": "2005-05-31"
+   },
+   {
+    "id": "DU/2000/940",
+    "date": "2005-05-31"
+   },
+   {
+    "id": "DU/1997/729",
+    "date": "2005-12-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2005/1298",
+    "date": "2005-09-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/43",
+    "date": "2005-05-31"
+   },
+   {
+    "id": "DU/1996/113",
+    "date": "2005-05-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20050726.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20050726.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20050726L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20050726Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2005-05-31",
+ "ELI": "DU/2005/726"
+}

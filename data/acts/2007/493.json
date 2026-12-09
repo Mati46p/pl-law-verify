@@ -1,0 +1,253 @@
+{
+ "address": "WDU20070750493",
+ "announcementDate": "2007-04-13",
+ "changeDate": "2024-03-15T09:50:41",
+ "displayAddress": "Dz.U. 2007 nr 75 poz. 493",
+ "pos": 493,
+ "promulgation": "2007-04-26",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 kwietnia 2007 r. o zapobieganiu szkodom w środowisku i ich naprawie",
+ "type": "Ustawa",
+ "volume": 75,
+ "year": 2007,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS ŚRODOWISKA"
+ ],
+ "directives": [
+  {
+   "address": "32004L0035",
+   "date": "2004-04-21",
+   "title": "Dyrektywa 2004/35/WE Parlamentu Europejskiego i Rady z dnia 21 kwietnia 2004 r. w sprawie odpowiedzialności za środowisko w odniesieniu do zapobiegania i zaradzania szkodom wyrządzonym środowisku naturalnemu"
+  }
+ ],
+ "entryIntoForce": "2007-04-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "odpady",
+  "czystość i porządek",
+  "ochrona środowiska",
+  "zanieczyszczenia",
+  "wodne prawo",
+  "bezpieczeństwo produktów",
+  "ochrona roślin",
+  "towar",
+  "ochrona przyrody",
+  "transport drogowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ŚRODOWISKA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1307.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1307",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1307",
+   "number": "1307",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2019/1383"
+   },
+   {
+    "id": "DU/2016/1399"
+   },
+   {
+    "id": "DU/2016/1398"
+   },
+   {
+    "id": "DU/2016/1396"
+   },
+   {
+    "id": "DU/2008/664"
+   },
+   {
+    "id": "DU/2008/501"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2020/284",
+    "date": "2020-02-29"
+   },
+   {
+    "id": "DU/2020/1337",
+    "date": "2020-08-19"
+   },
+   {
+    "id": "DU/2018/1616",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2017/1566",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2017/1215",
+    "date": "2017-07-25"
+   },
+   {
+    "id": "DU/2015/277",
+    "date": "2015-03-30"
+   },
+   {
+    "id": "DU/2015/1926",
+    "date": "2015-12-05"
+   },
+   {
+    "id": "DU/2014/1101",
+    "date": "2014-09-05"
+   },
+   {
+    "id": "DU/2013/21",
+    "date": "2013-01-23"
+   },
+   {
+    "id": "DU/2013/1238",
+    "date": "2013-11-24"
+   },
+   {
+    "id": "DU/2012/1513",
+    "date": "2013-01-14"
+   },
+   {
+    "id": "DU/2011/897",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2011/322",
+    "date": "2011-04-08"
+   },
+   {
+    "id": "DU/2011/1368",
+    "date": "2012-01-25"
+   },
+   {
+    "id": "DU/2011/1367",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2008/865",
+    "date": "2008-08-15"
+   },
+   {
+    "id": "DU/2008/1227",
+    "date": "2008-11-15"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/880",
+    "date": "2007-04-30"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2007-04-30"
+   },
+   {
+    "id": "DU/2001/1229",
+    "date": "2007-04-30"
+   },
+   {
+    "id": "DU/1995/78",
+    "date": "2007-04-30"
+   },
+   {
+    "id": "DU/1991/335",
+    "date": "2007-04-30"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2020/2187"
+   },
+   {
+    "id": "DU/2019/1862"
+   },
+   {
+    "id": "DU/2018/954"
+   },
+   {
+    "id": "DU/2014/210"
+   },
+   {
+    "id": "DU/2014/1789"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/962"
+   },
+   {
+    "id": "DU/2004/94"
+   },
+   {
+    "id": "DU/2002/558"
+   },
+   {
+    "id": "DU/2002/1671"
+   },
+   {
+    "id": "DU/2002/1433"
+   },
+   {
+    "id": "DU/2001/84"
+   },
+   {
+    "id": "DU/2001/811"
+   },
+   {
+    "id": "DU/2001/628"
+   },
+   {
+    "id": "DU/2001/43"
+   },
+   {
+    "id": "DU/2001/18"
+   },
+   {
+    "id": "DU/2000/1156"
+   },
+   {
+    "id": "DU/1996/622"
+   },
+   {
+    "id": "DU/1991/444"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070493.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070493.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20070493L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20070493Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2007-04-30",
+ "ELI": "DU/2007/493"
+}

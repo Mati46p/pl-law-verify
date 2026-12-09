@@ -1,0 +1,83 @@
+{
+ "address": "WDU20070820557",
+ "announcementDate": "2007-04-13",
+ "changeDate": "2026-05-28T09:00:30",
+ "displayAddress": "Dz.U. 2007 nr 82 poz. 557",
+ "pos": 557,
+ "promulgation": "2007-05-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 kwietnia 2007 r. o zmianie ustawy - Kodeks cywilny oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 82,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2007-08-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "składki",
+  "nadzór",
+  "kodeks cywilny",
+  "ogólne warunki umów",
+  "ubezpieczenia majątkowe i osobowe",
+  "działalność ubezpieczeniowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/353.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/353",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/353",
+   "number": "353",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/1153",
+    "date": "2007-08-10"
+   },
+   {
+    "id": "DU/2003/1152",
+    "date": "2007-08-10"
+   },
+   {
+    "id": "DU/2003/1151",
+    "date": "2007-08-10"
+   },
+   {
+    "id": "DU/1964/93",
+    "date": "2007-08-10"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070557.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070557.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20070557L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-08-10",
+ "ELI": "DU/2007/557"
+}

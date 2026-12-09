@@ -1,0 +1,84 @@
+{
+ "address": "WDU20112361396",
+ "announcementDate": "2011-08-19",
+ "changeDate": "2024-03-14T21:37:49",
+ "displayAddress": "Dz.U. 2011 nr 236 poz. 1396",
+ "pos": 1396,
+ "promulgation": "2011-11-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 sierpnia 2011 r. o zmianie ustawy - Prawo o ustroju sądów wojskowych oraz ustawy o służbie wojskowej żołnierzy zawodowych",
+ "type": "Ustawa",
+ "volume": 236,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2012-01-09",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "służba wojskowa żołnierzy",
+  "sądy wojskowe",
+  "żołnierz zawodowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/4259.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/4259",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/4259",
+   "number": "4259",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2004/490",
+    "date": "2012-01-09"
+   },
+   {
+    "id": "DU/2003/974",
+    "date": "2012-01-09"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/1750",
+    "date": "2012-01-09"
+   },
+   {
+    "id": "DU/1997/753",
+    "date": "2012-01-09"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20111396.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20111396.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20111396L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-01-09",
+ "ELI": "DU/2011/1396"
+}

@@ -1,0 +1,83 @@
+{
+ "address": "WDU20190001210",
+ "announcementDate": "2019-06-13",
+ "changeDate": "2024-03-14T19:51:32",
+ "displayAddress": "Dz.U. 2019 poz. 1210",
+ "pos": 1210,
+ "promulgation": "2019-06-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 czerwca 2019 r. zmieniająca ustawę o zmianie ustawy o podatku akcyzowym oraz niektórych innych ustaw, ustawę o efektywności energetycznej oraz ustawę o biokomponentach i biopaliwach ciekłych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32013R1407",
+   "date": "2013-12-18",
+   "title": "Rozporządzenie Komisji (UE) nr 1407/2013 z dnia 18 grudnia 2013 r. w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej do pomocy de minimis Tekst mający znaczenie dla EOG"
+  }
+ ],
+ "entryIntoForce": "2019-06-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "energetyczna gospodarka",
+  "biopaliwa",
+  "podatek akcyzowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ENERGII"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3498",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3498",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3498",
+   "number": "3498",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/2538",
+    "date": "2019-06-29"
+   },
+   {
+    "id": "DU/2016/831",
+    "date": "2019-06-29"
+   },
+   {
+    "id": "DU/2006/1199",
+    "date": "2019-06-29"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191210.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191210.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191210L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/1210"
+}

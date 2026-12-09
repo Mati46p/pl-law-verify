@@ -1,0 +1,206 @@
+{
+ "address": "WDU20160001997",
+ "announcementDate": "2016-11-30",
+ "changeDate": "2024-03-14T21:26:25",
+ "displayAddress": "Dz.U. 2016 poz. 1997",
+ "pos": 1997,
+ "promulgation": "2016-12-09",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 listopada 2016 r. o zmianie ustawy o usługach płatniczych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "comments": "art. 10 pkt 11 wchodzi w życie z dniem 10 grudnia 2016 r,, z mocą od dnia 9 października 2016 r.\nart. 1 pkt 4, art. 2, art. 3 pkt 2 lit. b, art. 5, art. 7 pkt 3, art. 9 pkt 4 lit. a oraz art. 10 pkt 1-10 wchodzą w życie z dniem 10 grudnia 2016 r.,\nart. 1 pkt 17 w zakresie dodawanego art. 59it, art. 3 pkt 7 i art. 9 pkt 9 wchodzą w życie z dniem 10 sierpnia 2018 r.,\nart. 1 pkt 26 wchodzi w życie z dniem 1 stycznia 2018 r.",
+ "directives": [
+  {
+   "address": "31998L0026",
+   "date": "1998-05-19",
+   "title": "Dyrektywa 98/26/WE Parlamentu Europejskiego i Rady z dnia 19 maja 1998 r. w sprawie zamknięcia rozliczeń w systemach płatności i rozrachunku papierów wartościowych"
+  },
+  {
+   "address": "32001R2560",
+   "date": "2001-12-19",
+   "title": "ROZPORZĄDZENIE (WE) NR 2560/2001 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 19 grudnia 2001 r. w sprawie płatności transgranicznych w euro"
+  },
+  {
+   "address": "32009D0078",
+   "date": "2009-01-23",
+   "title": "DECYZJA KOMISJI z dnia 23 stycznia 2009 r. ustanawiająca Komitet Europejskich Organów Nadzoru Bankowego (Tekst mający znaczenie dla EOG) (2009/78/WE)"
+  },
+  {
+   "address": "32010R1093",
+   "date": "2010-11-24",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 1093/2010 z dnia 24 listopada 2010 r. w sprawie ustanowienia Europejskiego Urzędu Nadzoru (Europejskiego Urzędu Nadzoru Bankowego), zmiany decyzji nr 716/2009/WE oraz uchylenia decyzji Komisji 2009/78/WE"
+  },
+  {
+   "address": "32012R0260",
+   "date": "2012-03-14",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 260/2012 z dnia 14 marca 2012 r. ustanawiające wymogi techniczne i handlowe w odniesieniu do poleceń przelewu i poleceń zapłaty w euro oraz zmieniające rozporządzenie (WE) nr 924/2009 (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32012R0648",
+   "date": "2012-07-04",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 648/2012 z dnia 4 lipca 2012 r. w sprawie instrumentów pochodnych będących przedmiotem obrotu poza rynkiem regulowanym, kontrahentów centralnych i repozytoriów transakcji (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32014L0065",
+   "date": "2014-05-15",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady 2014/65/UE z dnia 15 maja 2014 r. w sprawie rynków instrumentów finansowych oraz zmieniająca dyrektywę 2002/92/WE i dyrektywę 2011/61/UE  Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32014L0065R(06)",
+   "date": "2016-07-13",
+   "title": "Sprostowanie do dyrektywy Parlamentu Europejskiego i Rady 2014/65/UE z dnia 15 maja 2014 r. w sprawie rynków instrumentów finansowych oraz zmieniającej dyrektywę 2002/92/WE i dyrektywę 2011/61/UE (Dz.U. L 173 z 12.6.2014)"
+  },
+  {
+   "address": "32014L0065R(07)",
+   "date": "2016-10-08",
+   "title": "Sprostowanie do dyrektywy Parlamentu Europejskiego i Rady 2014/65/UE z dnia 15 maja 2014 r. w sprawie rynków instrumentów finansowych oraz zmieniającej dyrektywę 2002/92/WE i dyrektywę 2011/61/UE (Dz.U. L 173 z 12.6.2014)"
+  },
+  {
+   "address": "32014L0092",
+   "date": "2014-07-23",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady 2014/92/UE z dnia 23 lipca 2014 r. w sprawie porównywalności opłat związanych z rachunkami płatniczymi, przenoszenia rachunku płatniczego oraz dostępu do podstawowego rachunku płatniczego  Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32014R0909",
+   "date": "2014-07-23",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 909/2014 z dnia 23 lipca 2014 r. w sprawie usprawnienia rozrachunku papierów wartościowych w Unii Europejskiej i w sprawie centralnych depozytów papierów wartościowych, zmieniające dyrektywy 98/26/WE i 2014/65/UE oraz rozporządzenie (UE) nr 236/2012  Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32015R0751",
+   "date": "2015-04-29",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2015/751 z dnia 29 kwietnia 2015 r. w sprawie opłat interchange w odniesieniu do transakcji płatniczych realizowanych w oparciu o kartę (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2017-02-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rachunki bankowe",
+  "usługi",
+  "bankowe prawo"
+ ],
+ "keywordsNames": [
+  "Narodowy Bank Polski"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS INSTYTUCJI FINANSOWYCH",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=626",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/626",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/626",
+   "number": "626",
+   "term": 8
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=785",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/785",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/785",
+   "number": "785",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1998/320",
+    "date": "2018-02-09"
+   },
+   {
+    "id": "DU/2014/1776",
+    "date": "2018-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/996",
+    "date": "2016-12-10"
+   },
+   {
+    "id": "DU/2012/855",
+    "date": "2017-02-08"
+   },
+   {
+    "id": "DU/2011/1175",
+    "date": "2017-02-08"
+   },
+   {
+    "id": "DU/2006/1119",
+    "date": "2017-02-08"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2017-02-08"
+   },
+   {
+    "id": "DU/2004/1807",
+    "date": "2017-02-08"
+   },
+   {
+    "id": "DU/2003/594",
+    "date": "2016-12-10"
+   },
+   {
+    "id": "DU/2001/1351",
+    "date": "2017-02-08"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2017-02-08"
+   },
+   {
+    "id": "DU/1997/938",
+    "date": "2016-12-10"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2011/715"
+   },
+   {
+    "id": "DU/2000/1216"
+   },
+   {
+    "id": "DU/1997/553"
+   },
+   {
+    "id": "DU/1966/151"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20161997.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20161997.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20161997L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20161997Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2017-02-08",
+ "ELI": "DU/2016/1997"
+}

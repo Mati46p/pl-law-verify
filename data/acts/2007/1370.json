@@ -1,0 +1,103 @@
+{
+ "address": "WDU20071911370",
+ "announcementDate": "2007-09-07",
+ "changeDate": "2024-03-15T09:50:38",
+ "displayAddress": "Dz.U. 2007 nr 191 poz. 1370",
+ "pos": 1370,
+ "promulgation": "2007-10-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 września 2007 r. o zmianie ustawy o dochodach jednostek samorządu terytorialnego oraz ustawy o uprawnieniach do ulgowych przejazdów środkami publicznego transportu zbiorowego",
+ "type": "Ustawa",
+ "volume": 191,
+ "year": 2007,
+ "authorizedBody": [],
+ "comments": "art. 3, 4 i 11 wchodzą w życie z dniem 18 października 2007 r. , art. 1 pkt 18 lit. a wchodzi w życie z dniem 1 stycznia 2009 r.",
+ "directives": [],
+ "entryIntoForce": "2008-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "transport zbiorowy",
+  "finansowa gospodarka",
+  "samorząd terytorialny",
+  "ulgi"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1874.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1874",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1874",
+   "number": "1874",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2008/1429",
+    "date": "2008-12-27"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/1966",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/1992/254",
+    "date": "2008-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2005/2104"
+   },
+   {
+    "id": "DU/1997/926"
+   },
+   {
+    "id": "DU/1995/439"
+   },
+   {
+    "id": "DU/1992/86"
+   },
+   {
+    "id": "DU/1989/23"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20071370.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20071370.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20071370L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20071370Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2008-01-01",
+ "ELI": "DU/2007/1370"
+}

@@ -1,0 +1,131 @@
+{
+ "address": "WDU20230000403",
+ "announcementDate": "2023-01-26",
+ "changeDate": "2024-03-14T12:43:43",
+ "displayAddress": "Dz.U. 2023 poz. 403",
+ "pos": 403,
+ "promulgation": "2023-03-02",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 stycznia 2023 r. o zmianie ustawy - Kodeks postępowania cywilnego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "comments": "art. 5 wchodzi w życie z dniem 3 marca 2023 r.",
+ "directives": [
+  {
+   "address": "32019R1111",
+   "date": "2019-06-25",
+   "title": "Rozporządzenie Rady (UE) 2019/1111 z dnia 25 czerwca 2019 r. w sprawie jurysdykcji, uznawania i wykonywania orzeczeń w sprawach małżeńskich i w sprawach dotyczących odpowiedzialności rodzicielskiej oraz w sprawie uprowadzenia dziecka za granicę (przekształcenie)"
+  },
+  {
+   "address": "32012R1215",
+   "date": "2012-12-12",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 1215/2012 z dnia 12 grudnia 2012 r. w sprawie jurysdykcji i uznawania orzeczeń sądowych oraz ich wykonywania w sprawach cywilnych i handlowych (wersja przekształcona)"
+  },
+  {
+   "address": "32004R0805",
+   "date": "2004-04-21",
+   "title": "ROZPORZĄDZENIE(WE) NR 805/2004 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 21 kwietnia 2004 r. w sprawie utworzenia Europejskiego Tytułu Egzekucyjnego dla roszczeń bezspornych"
+  },
+  {
+   "address": "32006R1896",
+   "date": "2006-12-12",
+   "title": "ROZPORZĄDZENIE (WE) NR 1896/2006 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 12 grudnia 2006 r. ustanawiające postępowanie w sprawie europejskiego nakazu zapłaty"
+  },
+  {
+   "address": "32007R0861",
+   "date": "2007-07-11",
+   "title": "ROZPORZĄDZENIE (WE) NR 861/2007 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 11 lipca 2007 r. ustanawiające europejskie postępowanie w sprawie drobnych roszczeń"
+  },
+  {
+   "address": "32009R0004",
+   "date": "2008-12-18",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 4/2009 z dnia 18 grudnia 2008 r. w sprawie jurysdykcji, prawa właściwego, uznawania i wykonywania orzeczeń oraz współpracy w zakresie zobowiązań alimentacyjnych"
+  },
+  {
+   "address": "32009R0004R(02)",
+   "date": "2008-12-18",
+   "title": "Sprostowanie do rozporządzenia Rady (WE) nr 4/2009 z dnia 18 grudnia 2008 r. w sprawie jurysdykcji, prawa właściwego, uznawania i wykonywania orzeczeń oraz współpracy w zakresie zobowiązań alimentacyjnych (Dziennik Urzędowy Unii Europejskiej L 7 z dnia 10 stycznia 2009 r.)"
+  },
+  {
+   "address": "32013R0606",
+   "date": "2013-06-12",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 606/2013 z dnia 12 czerwca 2013 r. w sprawie wzajemnego uznawania środków ochrony w sprawach cywilnych"
+  },
+  {
+   "address": "32003R2201",
+   "date": "2003-11-27",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 2201/2003 z dnia 27 listopada 2003 r. dotyczące jurysdykcji oraz uznawania i wykonywania orzeczeń w sprawach małżeńskich oraz w sprawach dotyczących odpowiedzialności rodzicielskiej, uchylające rozporządzenie (WE) nr 1347/2000"
+  }
+ ],
+ "entryIntoForce": "2023-03-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rodzinne i opiekuńcze prawo",
+  "dzieci",
+  "kodeks postępowania cywilnego",
+  "koszty sądowe w sprawach cywilnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2860",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2860",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2860",
+   "number": "2860",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/2600",
+    "date": "2023-03-03"
+   },
+   {
+    "id": "DU/2018/416",
+    "date": "2023-03-17"
+   },
+   {
+    "id": "DU/2011/887",
+    "date": "2023-03-17"
+   },
+   {
+    "id": "DU/2005/1398",
+    "date": "2023-03-17"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2023-03-17"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20230403.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20230403.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20230403L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2023/403"
+}

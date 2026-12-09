@@ -1,0 +1,77 @@
+{
+ "address": "WDU20111731029",
+ "announcementDate": "2011-07-15",
+ "changeDate": "2024-03-14T21:38:09",
+ "displayAddress": "Dz.U. 2011 nr 173 poz. 1029",
+ "pos": 1029,
+ "promulgation": "2011-08-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 lipca 2011 r. o Ośrodku Studiów Wschodnich im. Marka Karpia",
+ "type": "Ustawa",
+ "volume": 173,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2012-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "osobowość prawna"
+ ],
+ "keywordsNames": [
+  "Ośrodek Studiów Wschodnich"
+ ],
+ "obligated": [
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/4125.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/4125",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/4125",
+   "number": "4125",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2011/1356"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2009/1240"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20111029.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20111029.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20111029L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-01-01",
+ "ELI": "DU/2011/1029"
+}

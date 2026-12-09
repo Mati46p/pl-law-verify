@@ -1,0 +1,231 @@
+{
+ "address": "WDU20071230850",
+ "announcementDate": "2007-06-15",
+ "changeDate": "2026-08-10T00:00:00",
+ "displayAddress": "Dz.U. 2007 nr 123 poz. 850",
+ "pos": 850,
+ "promulgation": "2007-07-09",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 czerwca 2007 r. o licencji doradcy restrukturyzacyjnego",
+ "type": "Ustawa",
+ "volume": 123,
+ "year": 2007,
+ "authorizedBody": [],
+ "comments": "Z dniem 1 stycznia 2016 r. tytuł ustawy otrzymuje brzmienie \"o licencji doradcy restrukturyzacyjnego\" na podstawie Dz. U. z 2015 r. poz. 978 art. 440 pkt 1",
+ "directives": [],
+ "entryIntoForce": "2007-10-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "licencje",
+  "egzaminy",
+  "syndyk",
+  "upadłościowe prawo",
+  "naprawcze postępowanie"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS INSTYTUCJI FINANSOWYCH",
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [
+  "Ustawa z dnia 15 czerwca 2007 r. o licencji syndyka"
+ ],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1060.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1060",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1060",
+   "number": "1060",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2026/1078"
+   },
+   {
+    "id": "DU/2024/950"
+   },
+   {
+    "id": "DU/2019/2527"
+   },
+   {
+    "id": "DU/2015/2255"
+   },
+   {
+    "id": "DU/2015/2221"
+   },
+   {
+    "id": "DU/2015/2216"
+   },
+   {
+    "id": "DU/2015/2188"
+   },
+   {
+    "id": "DU/2015/2187"
+   },
+   {
+    "id": "DU/2014/1928"
+   },
+   {
+    "id": "DU/2013/1631"
+   },
+   {
+    "id": "DU/2012/773"
+   },
+   {
+    "id": "DU/2012/374"
+   },
+   {
+    "id": "DU/2012/1334"
+   },
+   {
+    "id": "DU/2011/435"
+   },
+   {
+    "id": "DU/2011/284"
+   },
+   {
+    "id": "DU/2011/243"
+   },
+   {
+    "id": "DU/2008/640"
+   },
+   {
+    "id": "DU/2008/384"
+   },
+   {
+    "id": "DU/2008/208"
+   },
+   {
+    "id": "DU/2008/207"
+   },
+   {
+    "id": "DU/2008/206"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2021/1080",
+    "date": "2021-12-01"
+   },
+   {
+    "id": "DU/2020/2320",
+    "date": "2021-10-05"
+   },
+   {
+    "id": "DU/2019/912",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2019/55",
+    "date": "2021-12-01"
+   },
+   {
+    "id": "DU/2019/1802",
+    "date": "2020-03-24"
+   },
+   {
+    "id": "DU/2019/1495",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/2018/398",
+    "date": "2018-03-15"
+   },
+   {
+    "id": "DU/2015/978",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2013/829",
+    "date": "2013-08-23"
+   },
+   {
+    "id": "DU/2011/622",
+    "date": "2011-07-01"
+   },
+   {
+    "id": "DU/2010/1590",
+    "date": "2011-01-04"
+   },
+   {
+    "id": "DU/2010/1228",
+    "date": "2011-01-02"
+   },
+   {
+    "id": "DU/2009/1777",
+    "date": "2010-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/535",
+    "date": "2007-10-10"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2007-10-10"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2022/1007"
+   },
+   {
+    "id": "DU/2020/242"
+   },
+   {
+    "id": "DU/2016/883"
+   },
+   {
+    "id": "DU/2014/776"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1960/168"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2013/351"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070850.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070850.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20070850L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20070850Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2007-10-10",
+ "ELI": "DU/2007/850"
+}

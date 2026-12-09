@@ -1,0 +1,80 @@
+{
+ "address": "WDU20160002048",
+ "announcementDate": "2016-10-21",
+ "changeDate": "2024-03-14T21:37:19",
+ "displayAddress": "Dz.U. 2016 poz. 2048",
+ "pos": 2048,
+ "promulgation": "2016-12-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 października 2016 r. o zmianie ustawy o Agencji Restrukturyzacji i Modernizacji Rolnictwa oraz ustawy o podatku dochodowym od osób fizycznych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2016-12-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatek dochodowy od osób fizycznych"
+ ],
+ "keywordsNames": [
+  "Agencja Restrukturyzacji i Modernizacji Rolnictwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=794",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/794",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/794",
+   "number": "794",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2008/634",
+    "date": "2016-12-31"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2016-12-31"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/926"
+   },
+   {
+    "id": "DU/1966/151"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20162048.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20162048.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20162048L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2016-12-31",
+ "ELI": "DU/2016/2048"
+}

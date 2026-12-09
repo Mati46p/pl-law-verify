@@ -1,0 +1,61 @@
+{
+ "address": "WDU20260000636",
+ "announcementDate": "2026-04-17",
+ "changeDate": "2026-10-26T10:02:14",
+ "displayAddress": "Dz.U. 2026 poz. 636",
+ "pos": 636,
+ "promulgation": "2026-05-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 kwietnia 2026 r. o zmianie ustawy o utworzeniu Uniwersytetu Medycznego w Łodzi",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2026-05-14",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2404",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2404",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2404",
+   "number": "2404",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/1184",
+    "date": "2026-05-14"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20260636.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20260636.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20260636L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/636"
+}

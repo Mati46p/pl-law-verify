@@ -1,0 +1,85 @@
+{
+ "address": "WDU20220000218",
+ "announcementDate": "2022-01-13",
+ "changeDate": "2024-03-14T12:16:48",
+ "displayAddress": "Dz.U. 2022 poz. 218",
+ "pos": 218,
+ "promulgation": "2022-01-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 stycznia 2022 r. o zmianie ustawy o zatrudnieniu socjalnym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 4 wchodzi w życie z dniem 1 kwietnia 2022 r.;\n2) art. 1 pkt 12 lit. a, c oraz d wchodzą w życie 15 lutego 2022 r., z mocą od dnia 1 stycznia 2022 r.;\n3) art. 4 pkt 1 wchodzi w życie z dniem 1 lutego 2022 r.;\n4) art. 4 pkt 2 wchodzi w życie z dniem 1 lutego 2022 r., z mocą od dnia 22 grudnia 2021 r.",
+ "directives": [],
+ "entryIntoForce": "2022-02-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przeciwdziałanie alkoholizmowi",
+  "socjalna działalność",
+  "zatrudnianie",
+  "pracownicy socjalni"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1834",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1834",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1834",
+   "number": "1834",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/374",
+    "date": "2022-02-15"
+   },
+   {
+    "id": "DU/2020/1262",
+    "date": "2022-02-15"
+   },
+   {
+    "id": "DU/2019/1622",
+    "date": "2022-02-15"
+   },
+   {
+    "id": "DU/2003/1143",
+    "date": "2022-02-15"
+   },
+   {
+    "id": "DU/1982/230",
+    "date": "2022-02-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20220218.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20220218.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20220218L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/218"
+}

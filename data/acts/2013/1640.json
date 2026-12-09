@@ -1,0 +1,68 @@
+{
+ "address": "WDU20130001640",
+ "announcementDate": "2013-11-22",
+ "changeDate": "2024-03-14T20:05:49",
+ "displayAddress": "Dz.U. 2013 poz. 1640",
+ "pos": 1640,
+ "promulgation": "2013-12-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 listopada 2013 r. o zmianie ustawy o składkach na ubezpieczenie zdrowotne rolników za lata 2012 i 2013",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2014-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "składki",
+  "rolnicy",
+  "ubezpieczenia zdrowotne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1871",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1871",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1871",
+   "number": "1871",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2012/123",
+    "date": "2014-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20131640.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20131640.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20131640L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2014-01-01",
+ "ELI": "DU/2013/1640"
+}

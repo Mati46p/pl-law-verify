@@ -1,0 +1,176 @@
+{
+ "address": "WDU20071661172",
+ "announcementDate": "2007-08-24",
+ "changeDate": "2024-03-15T09:50:41",
+ "displayAddress": "Dz.U. 2007 nr 166 poz. 1172",
+ "pos": 1172,
+ "promulgation": "2007-09-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 sierpnia 2007 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 166,
+ "year": 2007,
+ "authorizedBody": [],
+ "comments": "1)art. 1 pkt 48 lit. c, pkt 60 w zakresie art. 118 ust. 1, ust. 2 pkt 1 lit. a i b, pkt 2 i ust. 3?6, pkt 63 w zakresie art. 124 ust. 1?9, pkt 66 w zakresie art. 129 ust. 1?4 i 6 weszły w życie z dniem 14 września 2007 r.;\n2) art. 1 pkt 48 lit. d, pkt 60 w zakresie art. 118 ust. 2 pkt 1 lit. c, pkt 63 w zakresie art. 124 ust. 10 i 11, pkt 66 w zakresie art. 129 ust. 5 weszły w życie z dniem 1 października 2007 r.;\n3) art. 1 pkt 70 wszedł w życie z dniem 15 grudnia 2007 r.;\n4) art. 1 pkt 13?15, 41, 42 lit. b i c, pkt 48 lit. a, pkt 58, 59 i 88 lit. d weszły w życie z dniem\n1 stycznia 2008 r.;\n5) art. 1 pkt 35 lit. b wszedł w życie z dniem1 stycznia 2009 r.",
+ "directives": [
+  {
+   "address": "31971R1408",
+   "date": "1971-06-14",
+   "title": "Rozporządzenie rady (EWG) nr 1408/71 z dnia 14 czerwca 1971 r. w sprawie stosowania systemów zabezpieczenia społecznego do pracowników najemnych i ich rodzin przemieszczających się we Wspólnocie"
+  },
+  {
+   "address": "31972R0574",
+   "date": "1972-03-21",
+   "title": "ROZPORZĄDZENIE RADY (EWG) NR 574/72 z dnia 21 marca 1972 r. w sprawie wykonywania rozporządzenia (EWG) nr1408/71 w sprawie stosowania systemów zabezpieczenia społecznego do pracowników najemnych i ich rodzin przemieszczających się we Wspólnocie"
+  },
+  {
+   "address": "31989L0105",
+   "date": "1988-12-21",
+   "title": "DYREKTYWA RADY z dnia 21 grudnia 1988 r. dotycząca przejrzystości środków regulujących ustalanie cen na produkty lecznicze przeznaczone do użytku przez człowieka oraz włączenia ich w zakres krajowego systemu ubezpieczeń zdrowotnych"
+  },
+  {
+   "address": "32003R0859",
+   "date": "2003-05-14",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 859/2003 z dnia 14 maja 2003 r. rozszerzające przepisy rozporządzenia (EWG) nr 1408/71 i rozporządzenia (EWG) nr 574/72 na obywateli państw trzecich, którzy nie są jeszcze objęci tymi przepisami wyłącznie ze względu na ich obywatelstwo"
+  }
+ ],
+ "entryIntoForce": "2007-09-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finanse publiczne",
+  "zakłady opieki zdrowotnej"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZDROWIA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1298.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1298",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1298",
+   "number": "1298",
+   "term": 5
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1490.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1490",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1490",
+   "number": "1490",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2007/868",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2006/780",
+    "date": "2008-03-30"
+   },
+   {
+    "id": "DU/2006/1803",
+    "date": "2007-09-29"
+   },
+   {
+    "id": "DU/2006/1756",
+    "date": "2008-03-30"
+   },
+   {
+    "id": "DU/2006/1686",
+    "date": "2008-03-30"
+   },
+   {
+    "id": "DU/2005/1724",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2005/1643",
+    "date": "2008-03-30"
+   },
+   {
+    "id": "DU/2004/2769",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2004/2741",
+    "date": "2008-03-30"
+   },
+   {
+    "id": "DU/2004/2729",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2004/2726",
+    "date": "2008-03-30"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1410",
+    "date": "2007-09-29"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2007-09-29"
+   },
+   {
+    "id": "DU/2002/1661",
+    "date": "2007-09-29"
+   },
+   {
+    "id": "DU/2001/1381",
+    "date": "2007-09-29"
+   },
+   {
+    "id": "DU/2001/1050",
+    "date": "2007-09-29"
+   },
+   {
+    "id": "DU/1997/681",
+    "date": "2007-09-29"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "2007-09-29"
+   },
+   {
+    "id": "DU/1995/439",
+    "date": "2007-09-29"
+   },
+   {
+    "id": "DU/1991/75",
+    "date": "2007-09-29"
+   },
+   {
+    "id": "DU/1991/408",
+    "date": "2007-09-29"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20071172.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20071172.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "2007-09-29",
+ "ELI": "DU/2007/1172"
+}

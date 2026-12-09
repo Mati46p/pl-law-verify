@@ -1,0 +1,67 @@
+{
+ "address": "WDU20062001471",
+ "announcementDate": "2006-09-08",
+ "changeDate": "2024-03-15T09:57:57",
+ "displayAddress": "Dz.U. 2006 nr 200 poz. 1471",
+ "pos": 1471,
+ "promulgation": "2006-11-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 września 2006 r. o zmianie Konstytucji Rzeczypospolitej Polskiej",
+ "type": "Ustawa",
+ "volume": 200,
+ "year": 2006,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2006-11-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ekstradycja",
+  "konstytucja"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/580.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/580",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/580",
+   "number": "580",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/483",
+    "date": "2006-11-07"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20061471.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20061471.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20061471L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2006-11-07",
+ "ELI": "DU/2006/1471"
+}

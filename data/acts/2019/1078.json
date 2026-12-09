@@ -1,0 +1,82 @@
+{
+ "address": "WDU20190001078",
+ "announcementDate": "2019-04-12",
+ "changeDate": "2024-03-14T20:01:43",
+ "displayAddress": "Dz.U. 2019 poz. 1078",
+ "pos": 1078,
+ "promulgation": "2019-06-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 kwietna 2019 r. o opiece zdrowotnej nad uczniami",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "art. 30 pkt 3 i 4 wchodzi w życie z dniem 1 stycznia 2020 r.",
+ "directives": [],
+ "entryIntoForce": "2019-09-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo",
+  "lekarze dentyści",
+  "dzieci",
+  "oświata i wychowanie",
+  "młodzież",
+  "opieka zdrowotna",
+  "pielęgniarstwo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3297",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3297",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3297",
+   "number": "3297",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2009/1133",
+    "date": "2019-09-12"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2017/59",
+    "date": "2019-09-12"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2019-09-12"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191078.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191078.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191078L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/1078"
+}

@@ -1,0 +1,96 @@
+{
+ "address": "WDU20200002345",
+ "announcementDate": "2020-12-10",
+ "changeDate": "2024-03-14T13:12:14",
+ "displayAddress": "Dz.U. 2020 poz. 2345",
+ "pos": 2345,
+ "promulgation": "2020-12-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 grudnia 2020 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1, 2, 3 i 11, art. 5 pkt 1 i 2 wchodzą w życie z dniem 24 grudnia 2020 r.\nart. 8 wchodzi w życie z dniem 31 grudnia 2020 r.",
+ "directives": [],
+ "entryIntoForce": "2021-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia lecznicze",
+  "formularze",
+  "inwestycje",
+  "opieka zdrowotna",
+  "służba zdrowia"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=563",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/563",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/563",
+   "number": "563",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2018/1348",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2018/1347",
+    "date": "2021-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/1291",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2011/657",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2011/654",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "2021-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20202345.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20202345.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20202345L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/2345"
+}

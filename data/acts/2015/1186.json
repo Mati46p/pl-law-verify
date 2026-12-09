@@ -1,0 +1,75 @@
+{
+ "address": "WDU20150001186",
+ "announcementDate": "2015-06-12",
+ "changeDate": "2024-03-14T20:44:37",
+ "displayAddress": "Dz.U. 2015 poz. 1186",
+ "pos": 1186,
+ "promulgation": "2015-08-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 czerwca 2015 r. o zmianie ustawy - Kodeks postępowania karnego oraz ustawy - Kodeks postępowania w sprawach o wykroczenia",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2015-09-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks postępowania w sprawach o wykroczenia",
+  "kodeks postępowania karnego"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2540",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2540",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2540",
+   "number": "2540",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1148",
+    "date": "2015-09-17"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2015-09-17"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151186.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151186.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151186L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151186.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-09-17",
+ "ELI": "DU/2015/1186"
+}

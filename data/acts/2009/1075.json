@@ -1,0 +1,130 @@
+{
+ "address": "WDU20091311075",
+ "announcementDate": "2009-06-26",
+ "changeDate": "2024-03-15T09:53:57",
+ "displayAddress": "Dz.U. 2009 nr 131 poz. 1075",
+ "pos": 1075,
+ "promulgation": "2009-08-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 czerwca 2009 r. o zmianie ustawy o księgach wieczystych i hipotece oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 131,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-02-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "księgi wieczyste i hipoteka",
+  "podatki",
+  "kodeks cywilny",
+  "podatki i opłaty terenowe",
+  "ubezpieczenia społeczne",
+  "kodeks postępowania cywilnego",
+  "papiery wartościowe",
+  "bankowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1562.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1562",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1562",
+   "number": "1562",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/509.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/509",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/509",
+   "number": "509",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/833.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/833",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/833",
+   "number": "833",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2012/827",
+    "date": "2012-07-19"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/535",
+    "date": "2011-02-20"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2011-02-20"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2011-02-20"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2011-02-20"
+   },
+   {
+    "id": "DU/1995/420",
+    "date": "2011-02-20"
+   },
+   {
+    "id": "DU/1982/147",
+    "date": "2011-02-20"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2011-02-20"
+   },
+   {
+    "id": "DU/1964/93",
+    "date": "2011-02-20"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2011-02-20"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2012/827"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20091075.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20091075.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20091075L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-02-20",
+ "ELI": "DU/2009/1075"
+}

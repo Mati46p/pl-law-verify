@@ -1,0 +1,121 @@
+{
+ "address": "WDU20230001088",
+ "announcementDate": "2023-04-14",
+ "changeDate": "2024-03-14T12:43:14",
+ "displayAddress": "Dz.U. 2023 poz. 1088",
+ "pos": 1088,
+ "promulgation": "2023-06-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 kwietnia 2023 r. o zmianie nazw uczelni służb państwowych nadzorowanych przez ministra właściwego do spraw wewnętrznych, o zmianie ustawy o Policji, ustawy o Straży Granicznej, ustawy o Państwowej Straży Pożarnej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "comments": "1) art. 2 pkt 21 i 22  wchodzą w życie z dniem 1 stycznia 2024 r.;\n2) art. 3, art. 7, art. 8 pkt 3 i 4, art. 9, art. 13 ust. 2 i art. 16-26 wchodzą w życie z dniem 1 października 2023 r.;\n3) art. 10, art. 12 i art. 28 wchodzą w życie 27 czerwca 2023 r.",
+ "directives": [],
+ "entryIntoForce": "2023-08-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe",
+  "szkolnictwo zawodowe"
+ ],
+ "keywordsNames": [
+  "Policja",
+  "Państwowa Straż Pożarna",
+  "Straż Graniczna"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=3133",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/3133",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/3133",
+   "number": "3133",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2022/2788",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2022/2711",
+    "date": "2024-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/583",
+    "date": "2023-06-27"
+   },
+   {
+    "id": "DU/2021/2447",
+    "date": "2023-08-01"
+   },
+   {
+    "id": "DU/2021/1992",
+    "date": "2023-06-27"
+   },
+   {
+    "id": "DU/2018/1668",
+    "date": "2023-10-01"
+   },
+   {
+    "id": "DU/2014/616",
+    "date": "2023-08-01"
+   },
+   {
+    "id": "DU/2013/628",
+    "date": "2023-10-01"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2023-08-01"
+   },
+   {
+    "id": "DU/1991/400",
+    "date": "2023-08-01"
+   },
+   {
+    "id": "DU/1991/351",
+    "date": "2023-08-01"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2023-10-01"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2023-08-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20231088.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20231088.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20231088L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2023/1088"
+}

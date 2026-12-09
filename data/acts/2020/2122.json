@@ -1,0 +1,87 @@
+{
+ "address": "WDU20200002122",
+ "announcementDate": "2020-11-28",
+ "changeDate": "2024-04-25T10:05:24",
+ "displayAddress": "Dz.U. 2020 poz. 2122",
+ "pos": 2122,
+ "promulgation": "2020-11-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 listopada 2020 r. o zmianie ustawy o podatku dochodowym od osób prawnych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2021-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "karne skarbowe prawo",
+  "rachunkowość",
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=643",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/643",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/643",
+   "number": "643",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1999/930",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/1994/591",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2021-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20202122.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20202122.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20202122L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/2122"
+}

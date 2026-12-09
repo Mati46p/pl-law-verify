@@ -1,0 +1,100 @@
+{
+ "address": "WDU20210001901",
+ "announcementDate": "2021-10-14",
+ "changeDate": "2024-03-14T12:38:51",
+ "displayAddress": "Dz.U. 2021 poz. 1901",
+ "pos": 1901,
+ "promulgation": "2021-10-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 października 2021 r. o zmianie ustawy o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na rok 2021 oraz ustawy o dochodach jednostek samorządu terytorialnego",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2021-10-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "wynagrodzenia",
+  "budżet",
+  "dodatki do wynagrodzeń",
+  "samorząd terytorialny",
+  "budżetowe prawo"
+ ],
+ "keywordsNames": [
+  "Fundusz Kolejowy",
+  "Polska Agencja Inwestycji i Handlu Spółka Akcyjna",
+  "Rządowy Fundusz Rozwoju Dróg"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1586",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1586",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1586",
+   "number": "1586",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2021/1535",
+    "date": "2021-10-22"
+   },
+   {
+    "id": "DU/2020/2400",
+    "date": "2021-10-22"
+   },
+   {
+    "id": "DU/2018/2161",
+    "date": "2021-10-22"
+   },
+   {
+    "id": "DU/2017/1491",
+    "date": "2021-10-22"
+   },
+   {
+    "id": "DU/2011/235",
+    "date": "2021-10-22"
+   },
+   {
+    "id": "DU/2006/61",
+    "date": "2021-10-22"
+   },
+   {
+    "id": "DU/2003/1966",
+    "date": "2021-10-22"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211901.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211901.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211901L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/1901"
+}

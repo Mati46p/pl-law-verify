@@ -1,0 +1,170 @@
+{
+ "address": "WDU20180001693",
+ "announcementDate": "2018-07-05",
+ "changeDate": "2026-10-02T10:12:56",
+ "displayAddress": "Dz.U. 2018 poz. 1693",
+ "pos": 1693,
+ "promulgation": "2018-09-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 lipca 2018 r. o zmianie ustawy o partnerstwie publiczno-prywatnym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "comments": "art. 3 i art. 25 wchodzą w życie z dniem 5 wrzesnia 2019 r.",
+ "directives": [],
+ "entryIntoForce": "2018-09-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatki",
+  "pomoc społeczna",
+  "podatki i opłaty terenowe",
+  "finanse publiczne",
+  "komunalna gospodarka",
+  "administracja rządowa",
+  "koncesje",
+  "kodeks postępowania cywilnego",
+  "spółki",
+  "szkolnictwo wyższe",
+  "działalność lecznicza",
+  "drogi publiczne",
+  "inwestycje",
+  "podatek dochodowy od osób prawnych",
+  "oferty",
+  "autostrady",
+  "nieruchomości"
+ ],
+ "keywordsNames": [
+  "Centralne Biuro Antykorupcyjne"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2333",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2333",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2333",
+   "number": "2333",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2010/1009",
+    "date": "2018-09-19"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/1920",
+    "date": "2018-09-19"
+   },
+   {
+    "id": "DU/2011/654",
+    "date": "2018-09-19"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2018-09-19"
+   },
+   {
+    "id": "DU/2009/100",
+    "date": "2018-09-19"
+   },
+   {
+    "id": "DU/2007/136",
+    "date": "2018-09-19"
+   },
+   {
+    "id": "DU/2006/708",
+    "date": "2018-09-19"
+   },
+   {
+    "id": "DU/2005/1365",
+    "date": "2018-09-19"
+   },
+   {
+    "id": "DU/2005/114",
+    "date": "2018-09-19"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2018-09-19"
+   },
+   {
+    "id": "DU/2004/177",
+    "date": "2018-09-19"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2018-09-19"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2018-09-19"
+   },
+   {
+    "id": "DU/1997/741",
+    "date": "2018-09-19"
+   },
+   {
+    "id": "DU/1997/43",
+    "date": "2018-09-19"
+   },
+   {
+    "id": "DU/1994/627",
+    "date": "2018-09-19"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2018-09-19"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2018-09-19"
+   },
+   {
+    "id": "DU/1991/31",
+    "date": "2018-09-19"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2019-09-05"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2018-09-19"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20181693.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20181693.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20181693L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20181693Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2018/1693"
+}

@@ -1,0 +1,209 @@
+{
+ "address": "WDU20160002138",
+ "announcementDate": "2016-11-16",
+ "changeDate": "2024-04-25T10:02:18",
+ "displayAddress": "Dz.U. 2016 poz. 2138",
+ "pos": 2138,
+ "promulgation": "2016-12-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 listopada 2016 r. o zmianie ustawy o powszechnym obowiązku obrony Rzeczypospolitej Polskiej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS TRANSPORTU",
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH",
+  "MIN. WŁAŚCIWY DS ŚRODOWISKA",
+  "MIN. OBRONY NARODOWEJ"
+ ],
+ "directives": [],
+ "entryIntoForce": "2017-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "obrona narodowa",
+  "powszechny obowiązek obrony",
+  "karne skarbowe prawo"
+ ],
+ "keywordsNames": [
+  "Siły Zbrojne"
+ ],
+ "obligated": [
+  "MIN. OBRONY NARODOWEJ",
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=966",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/966",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/966",
+   "number": "966",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2015/1424",
+    "date": "2018-01-02"
+   },
+   {
+    "id": "DU/2012/548",
+    "date": "2018-01-02"
+   },
+   {
+    "id": "DU/2011/24",
+    "date": "2018-01-02"
+   },
+   {
+    "id": "DU/2010/1268",
+    "date": "2018-01-02"
+   },
+   {
+    "id": "DU/2009/886",
+    "date": "2018-01-02"
+   },
+   {
+    "id": "DU/2006/1557",
+    "date": "2018-01-02"
+   },
+   {
+    "id": "DU/2004/1595",
+    "date": "2018-01-02"
+   },
+   {
+    "id": "DU/2004/1504",
+    "date": "2018-01-02"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/1474",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2006/709",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2003/789",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2003/760",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2003/1750",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2001/967",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1999/1063",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1997/557",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1996/56",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1995/433",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1994/36",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1991/444",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1991/351",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1974/282",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1974/141",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1974/117",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1967/220",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1960/168",
+    "date": "2017-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20162138.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20162138.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20162138L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2017-01-01",
+ "ELI": "DU/2016/2138"
+}

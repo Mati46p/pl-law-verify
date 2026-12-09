@@ -1,0 +1,129 @@
+{
+ "address": "WDU20150000087",
+ "announcementDate": "2014-11-28",
+ "changeDate": "2024-03-14T20:51:13",
+ "displayAddress": "Dz.U. 2015 poz. 87",
+ "pos": 87,
+ "promulgation": "2015-01-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 listopada 2014 r. o zmianie ustawy o utrzymaniu czystości i porządku w gminach oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS ŚRODOWISKA"
+ ],
+ "comments": "art. 1 pkt 20 i 21 lit. b, art. 6 i art. 7 wchodzą w zycie z dniem 18 kwietnia 2015 r. Dotychczasowe akty prawa miejscowego wydane na podstawie art. 4, art. 6l, art. 6n, art. 6r ust. 3 i 4 ustawy zmienianej w art. 1 zachowują moc na okres na jaki zostały wydane jednak nie dłużej niż do 1 sierpnia 2016 r.",
+ "directives": [
+  {
+   "address": "31992R2913",
+   "date": "1992-10-12",
+   "title": "ROZPORZĄDZENIE RADY (EWG) nr 2913/92 z dnia 12 października 1992 ustanawiające Wspólnotowy Kodeks Celny z późniejszymi zmianami wprowadzonymi przez: 1) rozporządzenie Parlamentu i Rady (WE) Nr 82/97, z dnia 19 grudnia 1996 2) rozporządzenie Parlamentu i Rady (WE) Nr 955/99z dnia 13 kwietnia 1999 r. rozporządzenie Parlamentu i Rady (WE) Nr 2700/2000 z dnia26 listopada 2000r."
+  }
+ ],
+ "entryIntoForce": "2015-02-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "postępowanie egzekucyjne w administracji",
+  "odpady",
+  "czystość i porządek",
+  "ochrona środowiska",
+  "lokalowe prawo",
+  "inspekcja sanitarna",
+  "nieruchomości"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ŚRODOWISKA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2377",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2377",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2377",
+   "number": "2377",
+   "term": 7
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2404",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2404",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2404",
+   "number": "2404",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2013/21",
+    "date": "2015-02-01"
+   },
+   {
+    "id": "DU/1996/622",
+    "date": "2015-02-01"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2015-02-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2012/1529"
+   },
+   {
+    "id": "DU/2009/1540"
+   },
+   {
+    "id": "DU/2004/593"
+   },
+   {
+    "id": "DU/1997/926"
+   },
+   {
+    "id": "DU/1996/622"
+   },
+   {
+    "id": "DU/1994/627"
+   },
+   {
+    "id": "DU/1990/95"
+   },
+   {
+    "id": "DU/1989/163"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20150087.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20150087.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20150087L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20150087.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-02-01",
+ "ELI": "DU/2015/87"
+}

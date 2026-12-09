@@ -1,0 +1,71 @@
+{
+ "address": "WDU20220002414",
+ "announcementDate": "2022-11-04",
+ "changeDate": "2024-03-14T12:10:35",
+ "displayAddress": "Dz.U. 2022 poz. 2414",
+ "pos": 2414,
+ "promulgation": "2022-11-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 listopada 2022 r. o zmianie ustawy o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych oraz ustawy o finansach publicznych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 4 wchodzi w życie z dniem 24 stycznia 2023 r.;\n2) art. 1 pkt 5, 6 i 15 oraz art. 3 ust. 4 i 5 wchodzą w życie z dniem 1 stycznia 2023 r.",
+ "directives": [],
+ "entryIntoForce": "2022-12-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "handel",
+  "finanse publiczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2620",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2620",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2620",
+   "number": "2620",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2013/403",
+    "date": "2022-12-08"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2022-12-08"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20222414.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20222414.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20222414L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/2414"
+}

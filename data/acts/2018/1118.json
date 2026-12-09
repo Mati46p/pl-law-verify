@@ -1,0 +1,88 @@
+{
+ "address": "WDU20180001118",
+ "announcementDate": "2018-05-10",
+ "changeDate": "2024-03-14T21:10:36",
+ "displayAddress": "Dz.U. 2018 poz. 1118",
+ "pos": 1118,
+ "promulgation": "2018-06-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 maja 2018 r. o zmianie ustawy - Prawo telekomunikacyjne oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 3 lit. c tiret drugie, pkt 21-23, art. 4 i art. 5 wchodzą w życie z dniem 12 września 2018 r.; art. 1 pkt 24 i 27, art. 6 i art. 7 wchodzą w życie z dniem 11 czerwca 2018 r.",
+ "directives": [],
+ "entryIntoForce": "2018-12-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "elektroniczne nośniki informacji",
+  "telekomunikacja",
+  "poczta"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS INFORMATYZACJI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2229",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2229",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2229",
+   "number": "2229",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2004/2794",
+    "date": "2018-09-12"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2012/1529",
+    "date": "2018-09-12"
+   },
+   {
+    "id": "DU/2010/675",
+    "date": "2018-12-12"
+   },
+   {
+    "id": "DU/2007/590",
+    "date": "2018-12-12"
+   },
+   {
+    "id": "DU/2004/1800",
+    "date": "2018-12-12"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20181118.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20181118.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20181118L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/1118"
+}

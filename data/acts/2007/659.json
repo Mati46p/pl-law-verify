@@ -1,0 +1,59 @@
+{
+ "address": "WDU20070990659",
+ "announcementDate": "2007-03-30",
+ "changeDate": "2024-03-15T09:50:47",
+ "displayAddress": "Dz.U. 2007 nr 99 poz. 659",
+ "pos": 659,
+ "promulgation": "2007-06-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 marca 2007 r. o nadaniu Śląskiej Akademii Medycznej imienia Ludwika Waryńskiego w Katowicach nazwy \"Śląski Uniwersytet Medyczny w Katowicach\"",
+ "type": "Ustawa",
+ "volume": 99,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2007-06-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1284.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1284",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1284",
+   "number": "1284",
+   "term": 5
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070659.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070659.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20070659L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-06-20",
+ "ELI": "DU/2007/659"
+}

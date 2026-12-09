@@ -1,0 +1,107 @@
+{
+ "address": "WDU20150002365",
+ "announcementDate": "2015-12-29",
+ "changeDate": "2024-03-14T20:44:57",
+ "displayAddress": "Dz.U. 2015 poz. 2365",
+ "pos": 2365,
+ "promulgation": "2015-12-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 grudnia 2015 r. o zmianie ustawy o odnawialnych źródłach energii oraz ustawy - Prawo energetyczne",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32001L0077",
+   "date": "2001-09-27",
+   "title": "DYREKTYWA 2001/77/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 27 września 2001 r. w sprawie wspierania produkcji na rynku wewnętrznym energii elektrycznej wytwarzanej ze źródeł odnawialnych"
+  },
+  {
+   "address": "32003L0030",
+   "date": "2003-08-05",
+   "title": "DYREKTYWA 2003/30/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 8 maja 2003 roku w sprawie wspierania użycia w transporcie biopaliw lub innych paliw odnawialnych"
+  },
+  {
+   "address": "32009L0028",
+   "date": "2009-04-23",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2009/28/WE z dnia 23 kwietnia 2009 r. w sprawie promowania stosowania energii ze źródeł odnawialnych zmieniająca i w następstwie uchylająca dyrektywy 2001/77/WE oraz 2003/30/WE (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32013L0018",
+   "date": "2013-05-13",
+   "title": "DYREKTYWA RADY 2013/18/UE z dnia 13 maja 2013 r. dostosowująca dyrektywę Parlamentu Europejskiego i Rady 2009/28/WE w sprawie promowania stosowania energii ze źródeł odnawialnych, w związku z przystąpieniem Republiki Chorwacji"
+  }
+ ],
+ "entryIntoForce": "2015-12-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "energetyka",
+  "energetyczne prawo",
+  "odnawialne źródła energii"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=134",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/134",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/134",
+   "number": "134",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2015/598",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2015/595",
+    "date": "2018-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/478",
+    "date": "2015-12-31"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2015-12-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20152365.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20152365.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20152365L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20152365.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-12-31",
+ "ELI": "DU/2015/2365"
+}

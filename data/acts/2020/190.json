@@ -1,0 +1,136 @@
+{
+ "address": "WDU20200000190",
+ "announcementDate": "2019-12-20",
+ "changeDate": "2024-03-14T13:03:50",
+ "displayAddress": "Dz.U. 2020 poz. 190",
+ "pos": 190,
+ "promulgation": "2020-02-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 grudnia 2019 r. o zmianie ustawy - Prawo o ustroju sądów powszechnych, ustawy o Sądzie Najwyższym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "comments": "art. 4 pkt 6 i 7 wchodzi w życie z dniem 7 lipca 2020 r.",
+ "directives": [],
+ "entryIntoForce": "2020-02-14",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sądy administracyjne",
+  "sądy powszechne",
+  "sądy wojskowe",
+  "prokuratura"
+ ],
+ "keywordsNames": [
+  "Sąd Najwyższy",
+  "Krajowa Rada Sądownictwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=69",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/69",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/69",
+   "number": "69",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2019/1980",
+    "date": "2020-07-07"
+   },
+   {
+    "id": "DU/2018/1028",
+    "date": "2020-07-07"
+   },
+   {
+    "id": "DU/2015/638",
+    "date": "2020-07-07"
+   },
+   {
+    "id": "DU/2012/772",
+    "date": "2020-07-07"
+   },
+   {
+    "id": "DU/2009/806",
+    "date": "2020-07-07"
+   },
+   {
+    "id": "DU/2006/1776",
+    "date": "2020-07-07"
+   },
+   {
+    "id": "DU/2004/228",
+    "date": "2020-07-07"
+   },
+   {
+    "id": "DU/2004/1928",
+    "date": "2020-07-07"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2020/568",
+    "date": "2020-03-31"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/5",
+    "date": "2020-02-14"
+   },
+   {
+    "id": "DU/2016/177",
+    "date": "2020-02-14"
+   },
+   {
+    "id": "DU/2011/714",
+    "date": "2020-02-14"
+   },
+   {
+    "id": "DU/2002/1269",
+    "date": "2020-02-14"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2020-02-14"
+   },
+   {
+    "id": "DU/1997/753",
+    "date": "2020-02-14"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20200190.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20200190.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20200190L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20200190Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2020/190"
+}

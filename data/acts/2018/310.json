@@ -1,0 +1,72 @@
+{
+ "address": "WDU20180000310",
+ "announcementDate": "2018-01-10",
+ "changeDate": "2024-03-14T21:22:40",
+ "displayAddress": "Dz.U. 2018 poz. 310",
+ "pos": 310,
+ "promulgation": "2018-02-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 stycznia 2018 r. o zmianie ustawy o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi oraz ustawy o bezpieczeństwie imprez masowych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-03-09",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przeciwdziałanie alkoholizmowi",
+  "gminy",
+  "zezwolenia",
+  "imprezy masowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1988",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1988",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1988",
+   "number": "1988",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/504",
+    "date": "2018-03-09"
+   },
+   {
+    "id": "DU/1982/230",
+    "date": "2018-03-09"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20180310.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20180310.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20180310L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/310"
+}

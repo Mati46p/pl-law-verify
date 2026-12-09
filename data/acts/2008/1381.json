@@ -1,0 +1,75 @@
+{
+ "address": "WDU20082171381",
+ "announcementDate": "2008-10-23",
+ "changeDate": "2024-03-15T10:04:34",
+ "displayAddress": "Dz.U. 2008 nr 217 poz. 1381",
+ "pos": 1381,
+ "promulgation": "2008-12-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 października 2008 r. o zmianie ustawy - Kodeks spółek handlowych",
+ "type": "Ustawa",
+ "volume": 217,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-01-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółki",
+  "kodeks spółek handlowych",
+  "handlowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/524.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/524",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/524",
+   "number": "524",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/600.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/600",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/600",
+   "number": "600",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/1037",
+    "date": "2009-01-08"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20081381.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20081381.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20081381L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-01-08",
+ "ELI": "DU/2008/1381"
+}

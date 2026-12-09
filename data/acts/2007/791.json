@@ -1,0 +1,159 @@
+{
+ "address": "WDU20071150791",
+ "announcementDate": "2007-06-15",
+ "changeDate": "2024-03-15T09:50:29",
+ "displayAddress": "Dz.U. 2007 nr 115 poz. 791",
+ "pos": 791,
+ "promulgation": "2007-07-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 czerwca 2007 r. o zmianie ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 115,
+ "year": 2007,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 5 i art. 13 wchodzą w życie z dniem 29 czerwca 2007 r. z mocą od dnia 1 stycznia 2007 r.; art. 1 pkt 14, 15, 17 lit. a i pkt 34 oraz art. 11 i 12 wchodzą w życie z dniem 1 stycznia 2008 r.",
+ "directives": [],
+ "entryIntoForce": "2007-07-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "składki",
+  "pracodawca",
+  "rehabilitacja zawodowa",
+  "finanse publiczne",
+  "inwalidzi",
+  "działalność gospodarcza",
+  "emerytury i renty",
+  "zatrudnianie",
+  "podatek dochodowy od osób fizycznych",
+  "dotacje",
+  "niepełnosprawni",
+  "oświata i wychowanie",
+  "ubezpieczenia społeczne"
+ ],
+ "keywordsNames": [
+  "Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych",
+  "Fundusz Ubezpieczeń Społecznych"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/781.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/781",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/781",
+   "number": "781",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2003/929",
+    "date": "2007-07-30"
+   },
+   {
+    "id": "DU/2000/1341",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2000/1013",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/1999/899",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/1999/148",
+    "date": "2007-07-30"
+   },
+   {
+    "id": "DU/1998/439",
+    "date": "2007-07-30"
+   },
+   {
+    "id": "DU/1998/1190",
+    "date": "2008-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/2104",
+    "date": "2007-07-30"
+   },
+   {
+    "id": "DU/2005/1412",
+    "date": "2007-06-30"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2007-07-30"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/1997/776",
+    "date": "2007-07-30"
+   },
+   {
+    "id": "DU/1991/425",
+    "date": "2007-07-30"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2007-07-30"
+   },
+   {
+    "id": "DU/1991/24",
+    "date": "2007-07-30"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2003/873"
+   },
+   {
+    "id": "DU/2003/535"
+   },
+   {
+    "id": "DU/1998/1118"
+   },
+   {
+    "id": "DU/1997/926"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070791.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070791.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20070791L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-07-30",
+ "ELI": "DU/2007/791"
+}

@@ -1,0 +1,76 @@
+{
+ "address": "WDU20190002005",
+ "announcementDate": "2019-08-30",
+ "changeDate": "2024-03-14T20:01:36",
+ "displayAddress": "Dz.U. 2019 poz. 2005",
+ "pos": 2005,
+ "promulgation": "2019-10-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 sierpnia 2019 r. o zmianie ustawy - Prawo pocztowe oraz ustawy - Prawo telekomunikacyjne",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32018R0644",
+   "date": "2018-04-18",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2018/644 z dnia 18 kwietnia 2018 r. w sprawie transgranicznych usług doręczania paczek (Tekst mający znaczenie dla EOG. )"
+  }
+ ],
+ "entryIntoForce": "2019-10-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "telekomunikacja",
+  "poczta"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3758",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3758",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3758",
+   "number": "3758",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2012/1529",
+    "date": "2019-10-23"
+   },
+   {
+    "id": "DU/2004/1800",
+    "date": "2019-10-23"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20192005.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20192005.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20192005L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/2005"
+}

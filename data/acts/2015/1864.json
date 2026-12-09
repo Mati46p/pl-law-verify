@@ -1,0 +1,95 @@
+{
+ "address": "WDU20150001864",
+ "announcementDate": "2015-10-09",
+ "changeDate": "2024-03-14T20:53:28",
+ "displayAddress": "Dz.U. 2015 poz. 1864",
+ "pos": 1864,
+ "promulgation": "2015-11-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 października 2015 r. o zmianie ustawy - Prawo bankowe oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2016-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółdzielcze kasy oszczędnościowo-kredytowe",
+  "ewidencja ludności",
+  "bankowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3434",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3434",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3434",
+   "number": "3434",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2015/2281",
+    "date": "2016-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2012/855",
+    "date": "2016-07-01"
+   },
+   {
+    "id": "DU/2010/1427",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2016-07-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1964/93"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151864.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151864.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151864L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151864Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20151864.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2016-07-01",
+ "ELI": "DU/2015/1864"
+}

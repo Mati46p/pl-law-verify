@@ -1,0 +1,78 @@
+{
+ "address": "WDU20260001287",
+ "announcementDate": "2026-09-18",
+ "changeDate": "2026-10-29T00:00:00",
+ "displayAddress": "Dz.U. 2026 poz. 1287",
+ "pos": 1287,
+ "promulgation": "2026-10-01",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 września 2026 r. o podatku od nadzwyczajnych zysków osiągniętych w okresie od marca 2026 r. do marca 2027 r. ze zbycia paliw ciekłych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "comments": "art. 11 wchodzi w życie z dniem 2 października 2026 r.",
+ "directives": [],
+ "entryIntoForce": "2026-11-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "paliwa",
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3100",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/3100",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/3100",
+   "number": "3100",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2026/1424"
+   },
+   {
+    "id": "DU/2026/1289"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1992/86",
+    "date": "2026-11-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2026-11-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20261287.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20261287.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20261287L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/1287"
+}

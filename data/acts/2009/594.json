@@ -1,0 +1,70 @@
+{
+ "address": "WDU20090690594",
+ "announcementDate": "2009-03-19",
+ "changeDate": "2024-03-15T09:54:20",
+ "displayAddress": "Dz.U. 2009 nr 69 poz. 594",
+ "pos": 594,
+ "promulgation": "2009-05-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 marca 2009 r. o zmianie ustawy o objęciu poręczeniami Skarbu Państwa spłaty niektórych kredytów mieszkaniowych",
+ "type": "Ustawa",
+ "volume": 69,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-05-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "poręczenia państwowe",
+  "kredyty i pożyczki",
+  "nieruchomości"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1700.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1700",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1700",
+   "number": "1700",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/1310",
+    "date": "2009-05-22"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090594.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090594.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20090594L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-05-22",
+ "ELI": "DU/2009/594"
+}

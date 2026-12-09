@@ -1,0 +1,151 @@
+{
+ "address": "WDU20180002340",
+ "announcementDate": "2018-11-09",
+ "changeDate": "2024-03-14T21:18:35",
+ "displayAddress": "Dz.U. 2018 poz. 2340",
+ "pos": 2340,
+ "promulgation": "2018-12-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 listopada 2018 r. o zmianie ustawy o rybołówstwie morskim oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS RYBOŁÓWSTWA"
+ ],
+ "comments": "1) art. 1 pkt 1, 2, 6, pkt 7 lit. a tiret pierwsze, lit. b i lit. c tiret drugie, pkt 21 lit. b oraz art. 7, art. 8, art. 9 ust. 1?4, art. 10 i art. 11 ust. 1?3 wchodzą w życie z dniem 14 grudnia 2018 r.;\n2) art. 1 pkt 19 i pkt 26 lit. b wchodzą w życie z dniem 28 grudnia 2018 r.;\n3) art. 9 ust. 5 wchodzi w życie z dniem 31 grudnia 2018 r",
+ "directives": [
+  {
+   "address": "32017R1130",
+   "date": "2017-06-14",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2017/1130 z dnia 14 czerwca 2017 r. określające parametry statków rybackich"
+  },
+  {
+   "address": "32017R0218",
+   "date": "2017-02-06",
+   "title": "Rozporządzenie wykonawcze Komisji (UE) 2017/218 z dnia 6 lutego 2017 r. w sprawie rejestru floty rybackiej UE"
+  },
+  {
+   "address": "32016R1139",
+   "date": "2016-07-06",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/1139 z dnia 6 lipca 2016 r. ustanawiające wieloletni plan w odniesieniu do stad dorsza, śledzia i szprota w Morzu Bałtyckim oraz połowów eksploatujących te stada, zmieniające rozporządzenie Rady (WE) nr 2187/2005 i uchylające rozporządzenie Rady (WE) nr 1098/2007"
+  }
+ ],
+ "entryIntoForce": "2019-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona środowiska morskiego",
+  "budżet",
+  "statki rybackie",
+  "administracja rządowa",
+  "rybołówstwo morskie",
+  "ryby",
+  "opłaty",
+  "ochrona przyrody"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS RYBOŁÓWSTWA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2810",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2810",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2810",
+   "number": "2810",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2018/674",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2018/1354",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2017/2436",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2017/1361",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2016/630",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2016/2168",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2016/2010",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2016/1494",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2015/1486",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2013/781",
+    "date": "2019-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/222",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2011/168",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2009/206",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2004/880",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2019-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20182340.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20182340.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20182340L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/2340"
+}

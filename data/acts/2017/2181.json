@@ -1,0 +1,84 @@
+{
+ "address": "WDU20170002181",
+ "announcementDate": "2017-10-12",
+ "changeDate": "2024-03-14T20:38:05",
+ "displayAddress": "Dz.U. 2017 poz. 2181",
+ "pos": 2181,
+ "promulgation": "2017-11-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 października 2017 r. o zmianie ustawy o pracy na morzu oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2017-12-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "morskie prawo",
+  "europejskie rady zakładowe",
+  "zatrudnianie",
+  "statki morskie"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS GOSPODARKI MORSKIEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1833",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1833",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1833",
+   "number": "1833",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2015/2102",
+    "date": "2017-12-28"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/1569",
+    "date": "2017-12-28"
+   },
+   {
+    "id": "DU/2003/844",
+    "date": "2017-12-28"
+   },
+   {
+    "id": "DU/2002/556",
+    "date": "2017-12-28"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20172181.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20172181.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20172181L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/2181"
+}

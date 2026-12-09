@@ -1,0 +1,189 @@
+{
+ "address": "WDU20071731219",
+ "announcementDate": "2007-09-07",
+ "changeDate": "2026-02-27T14:57:38",
+ "displayAddress": "Dz.U. 2007 nr 173 poz. 1219",
+ "pos": 1219,
+ "promulgation": "2007-09-21",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 września 2007 r. o przygotowaniu finałowego turnieju Mistrzostw Europy w Piłce Nożnej UEFA EURO 2012",
+ "type": "Ustawa",
+ "volume": 173,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2007-09-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółki",
+  "budżet",
+  "budownictwo",
+  "budowlane prawo",
+  "drogi publiczne",
+  "porty lotnicze",
+  "finansowanie",
+  "inwestycje",
+  "remonty",
+  "sport",
+  "administracyjne postępowanie",
+  "nieruchomości"
+ ],
+ "keywordsNames": [
+  "Mistrzostwa Europy w Piłce Nożnej UEFA EURO 2012"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/2114.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/2114",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/2114",
+   "number": "2114",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2012/514"
+   },
+   {
+    "id": "DU/2011/399"
+   },
+   {
+    "id": "DU/2011/20"
+   },
+   {
+    "id": "DU/2010/52"
+   },
+   {
+    "id": "DU/2008/818"
+   },
+   {
+    "id": "DU/2007/1385"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/160",
+    "date": "2026-02-27"
+   },
+   {
+    "id": "DU/2020/284",
+    "date": "2020-02-29"
+   },
+   {
+    "id": "DU/2016/2260",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2016/1250",
+    "date": "2016-08-31"
+   },
+   {
+    "id": "DU/2016/1202",
+    "date": "2016-09-09"
+   },
+   {
+    "id": "DU/2012/951",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2012/441",
+    "date": "2012-04-23"
+   },
+   {
+    "id": "DU/2010/857",
+    "date": "2010-10-16"
+   },
+   {
+    "id": "DU/2009/575",
+    "date": "2009-05-21"
+   },
+   {
+    "id": "DU/2009/1281",
+    "date": "2009-10-15"
+   },
+   {
+    "id": "DU/2009/100",
+    "date": "2009-02-27"
+   },
+   {
+    "id": "DU/2008/1058",
+    "date": "2008-10-24"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/464",
+    "date": "2007-09-21"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2020/2008"
+   },
+   {
+    "id": "DU/2017/1372"
+   },
+   {
+    "id": "DU/2010/133"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2005/1420"
+   },
+   {
+    "id": "DU/2004/177"
+   },
+   {
+    "id": "DU/2000/306"
+   },
+   {
+    "id": "DU/2000/1037"
+   },
+   {
+    "id": "DU/1995/792"
+   },
+   {
+    "id": "DU/1994/414"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20071219.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20071219.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20071219L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20071219Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2007-09-21",
+ "ELI": "DU/2007/1219"
+}

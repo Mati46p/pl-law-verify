@@ -1,0 +1,92 @@
+{
+ "address": "WDU20150001707",
+ "announcementDate": "2015-09-11",
+ "changeDate": "2024-03-14T20:54:19",
+ "displayAddress": "Dz.U. 2015 poz. 1707",
+ "pos": 1707,
+ "promulgation": "2015-10-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 września 2015 r. o zmianie ustawy o bezpieczeństwie imprez masowych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2015-11-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "imprezy rozrywkowe",
+  "imprezy sportowe",
+  "imprezy masowe",
+  "sport",
+  "wykroczenia"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS BUDOWNICTWA, LOKALNEGO PLANOWANIA I ZAGOSPODAROWANIA PRZESTRZENNEGO ORAZ MIESZKALNICTWA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2857",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2857",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2857",
+   "number": "2857",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/504",
+    "date": "2015-11-26"
+   },
+   {
+    "id": "DU/2001/1148",
+    "date": "2015-11-26"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2015-11-26"
+   },
+   {
+    "id": "DU/1982/228",
+    "date": "2015-11-26"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2015-11-26"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151707.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151707.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151707L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151707.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-11-26",
+ "ELI": "DU/2015/1707"
+}

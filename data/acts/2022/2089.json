@@ -1,0 +1,73 @@
+{
+ "address": "WDU20220002089",
+ "announcementDate": "2022-09-15",
+ "changeDate": "2024-03-14T12:07:24",
+ "displayAddress": "Dz.U. 2022 poz. 2089",
+ "pos": 2089,
+ "promulgation": "2022-10-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 września 2022 r. o zmianie ustawy - Prawo oświatowe oraz ustawy o finansowaniu zadań oświatowych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "comments": "art. 2 i art. 4 wchodzą w życie z dniem 13 października 2022 r.",
+ "directives": [],
+ "entryIntoForce": "2022-10-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finansowanie",
+  "oświata i wychowanie",
+  "refundacja",
+  "dotacje"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2323",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2323",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2323",
+   "number": "2323",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2017/59",
+    "date": "2022-10-27"
+   },
+   {
+    "id": "DU/2017/2203",
+    "date": "2022-10-13"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20222089.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20222089.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20222089L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/2089"
+}

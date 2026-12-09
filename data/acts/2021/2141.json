@@ -1,0 +1,71 @@
+{
+ "address": "WDU20210002141",
+ "announcementDate": "2021-10-01",
+ "changeDate": "2024-03-14T12:23:30",
+ "displayAddress": "Dz.U. 2021 poz. 2141",
+ "pos": 2141,
+ "promulgation": "2021-11-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 1 października 2021 r. o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce oraz ustawy o szczególnych instrumentach wsparcia w związku z rozprzestrzenianiem się wirusa SARS-CoV-2",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2021-12-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "dyscyplinarne postępowanie",
+  "szkolnictwo wyższe",
+  "ochrona zdrowia"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1398",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1398",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1398",
+   "number": "1398",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/695",
+    "date": "2021-12-10"
+   },
+   {
+    "id": "DU/2018/1668",
+    "date": "2021-12-10"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20212141.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20212141.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20212141L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/2141"
+}

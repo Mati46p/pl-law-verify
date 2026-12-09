@@ -1,0 +1,82 @@
+{
+ "address": "WDU20060120066",
+ "announcementDate": "2005-12-29",
+ "changeDate": "2024-03-15T09:57:45",
+ "displayAddress": "Dz.U. 2006 nr 12 poz. 66",
+ "pos": 66,
+ "promulgation": "2006-01-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 grudnia 2005 r. o zmianie ustawy - Prawo telekomunikacyjne oraz ustawy - Kodeks postępowania cywilnego",
+ "type": "Ustawa",
+ "volume": 12,
+ "year": 2006,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 4 oraz art. 4 wchodzą w życie z dniem 25 stycznia 2006 r.",
+ "directives": [],
+ "entryIntoForce": "2006-02-09",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "telekomunikacja",
+  "cywilne postępowanie"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ŁĄCZNOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/51.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/51",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/51",
+   "number": "51",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/1800",
+    "date": "2006-02-09"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2006-02-09"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2003/1188"
+   },
+   {
+    "id": "DU/1994/591"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20060066.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20060066.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20060066L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2006-02-09",
+ "ELI": "DU/2006/66"
+}

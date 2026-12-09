@@ -1,0 +1,131 @@
+{
+ "address": "WDU20190000050",
+ "announcementDate": "2018-11-09",
+ "changeDate": "2026-11-18T00:00:00",
+ "displayAddress": "Dz.U. 2019 poz. 50",
+ "pos": 50,
+ "promulgation": "2019-01-10",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 listopada 2018 r. o finansowym wspieraniu produkcji audiowizualnej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32014R0651",
+   "date": "2014-06-17",
+   "title": "Rozporządzenie Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznające niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu Tekst mający znaczenie dla EOG"
+  }
+ ],
+ "entryIntoForce": "2019-02-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przedsiębiorstwa",
+  "kultura i sztuka",
+  "kinematografia",
+  "pomoc finansowa"
+ ],
+ "keywordsNames": [
+  "Polski Instytut Sztuki Filmowej"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS KULTURY I OCHRONY DZIEDZICTWA NARODOWEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2794",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2794",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2794",
+   "number": "2794",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2017/2006",
+    "date": "2019-02-11"
+   },
+   {
+    "id": "DU/2011/713",
+    "date": "2019-02-11"
+   },
+   {
+    "id": "DU/1987/127",
+    "date": "2019-02-11"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1987/217",
+    "date": "2019-02-11"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2024/1643"
+   },
+   {
+    "id": "DU/2021/2419"
+   },
+   {
+    "id": "DU/2020/2376"
+   },
+   {
+    "id": "DU/2019/309"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/1522",
+    "date": "2027-01-01"
+   },
+   {
+    "id": "DU/2020/568",
+    "date": "2020-03-31"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1111",
+    "date": "2019-02-11"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2021/198"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20190050.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20190050.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20190050L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20190050Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2019/50"
+}

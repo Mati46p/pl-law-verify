@@ -1,0 +1,261 @@
+{
+ "address": "WDU20140001863",
+ "announcementDate": "2014-12-05",
+ "changeDate": "2026-02-24T00:00:00",
+ "displayAddress": "Dz.U. 2014 poz. 1863",
+ "pos": 1863,
+ "promulgation": "2014-12-23",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 grudnia 2014 r. o Karcie Dużej Rodziny",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2015-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "dzieci",
+  "pomoc dla rodzin",
+  "finansowanie",
+  "dokumenty"
+ ],
+ "keywordsNames": [
+  "Karta Dużej Rodziny"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS RODZINY"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2923",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2923",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2923",
+   "number": "2923",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2026/235"
+   },
+   {
+    "id": "MP/2025/210"
+   },
+   {
+    "id": "MP/2024/177"
+   },
+   {
+    "id": "MP/2023/203"
+   },
+   {
+    "id": "MP/2022/278"
+   },
+   {
+    "id": "MP/2021/221"
+   },
+   {
+    "id": "MP/2020/176"
+   },
+   {
+    "id": "MP/2019/213"
+   },
+   {
+    "id": "MP/2018/190"
+   },
+   {
+    "id": "MP/2017/212"
+   },
+   {
+    "id": "MP/2016/196"
+   },
+   {
+    "id": "DU/2023/2019"
+   },
+   {
+    "id": "DU/2021/1037"
+   },
+   {
+    "id": "DU/2017/2449"
+   },
+   {
+    "id": "DU/2017/1454"
+   },
+   {
+    "id": "DU/2014/1954"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/858",
+    "date": "2024-10-01"
+   },
+   {
+    "id": "DU/2023/1429",
+    "date": "2023-08-10"
+   },
+   {
+    "id": "DU/2023/1234",
+    "date": "2023-07-14"
+   },
+   {
+    "id": "DU/2022/2754",
+    "date": "2022-11-16"
+   },
+   {
+    "id": "DU/2022/2140",
+    "date": "2023-02-01"
+   },
+   {
+    "id": "DU/2021/952",
+    "date": "2021-06-09"
+   },
+   {
+    "id": "DU/2020/2400",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2019/60",
+    "date": "2019-03-04"
+   },
+   {
+    "id": "DU/2019/1907",
+    "date": "2019-10-23"
+   },
+   {
+    "id": "DU/2018/2432",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2018/1669",
+    "date": "2018-10-01"
+   },
+   {
+    "id": "DU/2018/1544",
+    "date": "2018-12-11"
+   },
+   {
+    "id": "DU/2017/777",
+    "date": "2017-07-01"
+   },
+   {
+    "id": "DU/2017/1428",
+    "date": "2017-08-01"
+   },
+   {
+    "id": "DU/2016/195",
+    "date": "2016-04-01"
+   },
+   {
+    "id": "DU/2016/1579",
+    "date": "2016-10-07"
+   },
+   {
+    "id": "DU/2015/1359",
+    "date": "2016-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1635",
+    "date": "2015-01-02"
+   },
+   {
+    "id": "DU/2006/1027",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2004/880",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/1992/254",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2015-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1512"
+   },
+   {
+    "id": "DU/2023/2424"
+   },
+   {
+    "id": "DU/2021/1744"
+   },
+   {
+    "id": "DU/2020/1348"
+   },
+   {
+    "id": "DU/2019/1390"
+   },
+   {
+    "id": "DU/2017/1832"
+   },
+   {
+    "id": "DU/2016/785"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2013/1650"
+   },
+   {
+    "id": "DU/2011/887"
+   },
+   {
+    "id": "DU/2006/1043"
+   },
+   {
+    "id": "DU/2004/593"
+   },
+   {
+    "id": "DU/2003/873"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20141863.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20141863.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20141863L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20141863Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20141863.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-01-01",
+ "ELI": "DU/2014/1863"
+}

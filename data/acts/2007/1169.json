@@ -1,0 +1,67 @@
+{
+ "address": "WDU20071651169",
+ "announcementDate": "2007-08-23",
+ "changeDate": "2024-03-15T09:51:04",
+ "displayAddress": "Dz.U. 2007 nr 165 poz. 1169",
+ "pos": 1169,
+ "promulgation": "2007-09-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 sierpnia 2007 r. o zmianie ustawy o podatku dochodowym od osób prawnych",
+ "type": "Ustawa",
+ "volume": 165,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2007-09-14",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1724.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1724",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1724",
+   "number": "1724",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1992/86",
+    "date": "2007-09-14"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2006/1199"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20071169.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20071169.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "2007-09-14",
+ "ELI": "DU/2007/1169"
+}

@@ -1,0 +1,79 @@
+{
+ "address": "WDU20130001199",
+ "announcementDate": "2013-09-13",
+ "changeDate": "2024-03-14T20:04:37",
+ "displayAddress": "Dz.U. 2013 poz. 1199",
+ "pos": 1199,
+ "promulgation": "2013-10-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 września 2013 r. zmieniająca ustawę o zmianie niektórych ustaw w związku z realizacją ustawy budżetowej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2013-10-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "budżet",
+  "budżetowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS OŚWIATY I WYCHOWANIA"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2012/1456",
+    "date": "2013-10-10"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2013/169"
+   },
+   {
+    "id": "DU/2005/2251"
+   },
+   {
+    "id": "DU/2005/1365"
+   },
+   {
+    "id": "DU/2001/804"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20131199.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20131199.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20131199L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20131199L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2013-10-10",
+ "ELI": "DU/2013/1199"
+}

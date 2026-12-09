@@ -1,0 +1,237 @@
+{
+ "address": "WDU20060120061",
+ "announcementDate": "2005-12-16",
+ "changeDate": "2026-12-03T00:00:00",
+ "displayAddress": "Dz.U. 2006 nr 12 poz. 61",
+ "pos": 61,
+ "promulgation": "2006-01-25",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 grudnia 2005 r. o Funduszu Kolejowym",
+ "type": "Ustawa",
+ "volume": 12,
+ "year": 2006,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2006-02-09",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "prywatyzacja",
+  "finansowanie",
+  "inwestycje",
+  "transport kolejowy",
+  "koleje",
+  "papiery wartościowe",
+  "remonty",
+  "kredyty i pożyczki"
+ ],
+ "keywordsNames": [
+  "Fundusz Kolejowy",
+  "Polskie Koleje Państwowe",
+  "Bank Gospodarstwa Krajowego"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/31.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/31",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/31",
+   "number": "31",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2009/878"
+   },
+   {
+    "id": "MP/2009/289"
+   },
+   {
+    "id": "MP/2008/296"
+   },
+   {
+    "id": "MP/2007/766"
+   },
+   {
+    "id": "MP/2007/230"
+   },
+   {
+    "id": "MP/2006/519"
+   },
+   {
+    "id": "DU/2006/834"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/635",
+    "date": "2026-05-27"
+   },
+   {
+    "id": "DU/2026/1604",
+    "date": "2027-01-01"
+   },
+   {
+    "id": "DU/2024/123",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2023/1720",
+    "date": "2023-09-12"
+   },
+   {
+    "id": "DU/2022/1846",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/2021/802",
+    "date": "2021-06-01"
+   },
+   {
+    "id": "DU/2021/1901",
+    "date": "2021-10-22"
+   },
+   {
+    "id": "DU/2020/462",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2020/2400",
+    "date": "2021-10-22"
+   },
+   {
+    "id": "DU/2020/1747",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2019/1123",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2016/615",
+    "date": "2016-06-04"
+   },
+   {
+    "id": "DU/2016/2260",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2016/1923",
+    "date": "2016-12-30"
+   },
+   {
+    "id": "DU/2015/200",
+    "date": "2015-02-25"
+   },
+   {
+    "id": "DU/2015/1154",
+    "date": "2015-08-14"
+   },
+   {
+    "id": "DU/2014/644",
+    "date": "2014-06-04"
+   },
+   {
+    "id": "DU/2014/1559",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2013/1646",
+    "date": "2013-12-28"
+   },
+   {
+    "id": "DU/2011/1113",
+    "date": "2011-09-23"
+   },
+   {
+    "id": "DU/2010/686",
+    "date": "2010-07-03"
+   },
+   {
+    "id": "DU/2010/1651",
+    "date": "2011-01-11"
+   },
+   {
+    "id": "DU/2009/966",
+    "date": "2009-08-05"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1994/627",
+    "date": "2006-02-09"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1133"
+   },
+   {
+    "id": "DU/2023/21"
+   },
+   {
+    "id": "DU/2022/146"
+   },
+   {
+    "id": "DU/2017/510"
+   },
+   {
+    "id": "DU/2015/2115"
+   },
+   {
+    "id": "DU/2014/1201"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/1546"
+   },
+   {
+    "id": "DU/2003/789"
+   },
+   {
+    "id": "DU/1997/940"
+   },
+   {
+    "id": "DU/1997/484"
+   },
+   {
+    "id": "DU/1996/561"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20060061.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20060061.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20060061L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20060061Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2006-02-09",
+ "ELI": "DU/2006/61"
+}

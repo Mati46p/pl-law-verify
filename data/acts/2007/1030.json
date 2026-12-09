@@ -1,0 +1,67 @@
+{
+ "address": "WDU20071471030",
+ "announcementDate": "2007-07-05",
+ "changeDate": "2024-03-15T09:50:35",
+ "displayAddress": "Dz.U. 2007 nr 147 poz. 1030",
+ "pos": 1030,
+ "promulgation": "2007-08-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 lipca 2007 r. o zmianie ustawy o kształtowaniu wynagrodzeń w państwowej sferze budżetowej oraz o zmianie niektórych ustaw",
+ "type": "Ustawa",
+ "volume": 147,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2008-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wynagrodzenia",
+  "budżet"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1690.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1690",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1690",
+   "number": "1690",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1999/1255",
+    "date": "2008-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20071030.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20071030.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20071030L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2008-01-01",
+ "ELI": "DU/2007/1030"
+}

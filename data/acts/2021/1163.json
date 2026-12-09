@@ -1,0 +1,149 @@
+{
+ "address": "WDU20210001163",
+ "announcementDate": "2021-05-20",
+ "changeDate": "2024-03-14T12:39:12",
+ "displayAddress": "Dz.U. 2021 poz. 1163",
+ "pos": 1163,
+ "promulgation": "2021-06-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 maja 2021 r. o zmianie ustawy o podatku od towarów i usług oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "comments": "a) art. 1:\n- pkt 2 lit. a i lit. b w zakresie pkt 2 lit. c i d,\n- pkt 23,\n- pkt 36 lit. e, f, lit. g tiret pierwszego i drugiego oraz lit. h tiret pierwszego, trzeciego i piątego,\n- pkt 41 lit. d, e, lit. f tiret pierwszego i drugiego oraz lit. g tiret drugiego i czwartego,\n- pkt 44 w zakresie art. 138e ust. 6-8, 10, 11, ust. 12 pkt 1 i 2, ust. 13 i 14,\nb) art. 2, art. 3, art. 6, art. 8, art. 9 i art. 17\n-  wchodzą w życie z dniem 29 czerwca 2021 r.;\n2) art. 11 wchodzi w życie z dniem 31 października 2021 r.",
+ "directives": [
+  {
+   "address": "32017L2455",
+   "date": "2017-12-05",
+   "title": "Dyrektywa Rady (UE) 2017/2455 z dnia 5 grudnia 2017 r. zmieniająca dyrektywę 2006/112/WE i dyrektywę 2009/132/WE w odniesieniu do niektórych obowiązków wynikających z podatku od wartości dodanej w przypadku świadczenia usług i sprzedaży towarów na odległość"
+  },
+  {
+   "address": "32019L1995",
+   "date": "2019-11-21",
+   "title": "Dyrektywa Rady (UE) 2019/1995 z dnia 21 listopada 2019 r. zmieniająca dyrektywę 2006/112/WE w odniesieniu do przepisów dotyczących sprzedaży towarów na odległość oraz niektórych krajowych dostaw towarów"
+  },
+  {
+   "address": "32015R2446",
+   "date": "2015-07-28",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2015/2446 z dnia 28 lipca 2015 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 952/2013 w odniesieniu do szczegółowych zasad dotyczących niektórych przepisów unijnego kodeksu celnego"
+  },
+  {
+   "address": "32015R2446R(01)",
+   "date": "2016-04-02",
+   "title": "Sprostowanie do rozporządzenia delegowanego Komisji (UE) 2015/2446 z dnia 28 lipca 2015 r. uzupełniającego rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 952/2013 w odniesieniu do szczegółowych zasad dotyczących niektórych przepisów unijnego kodeksu celnego (Dz.U. L 343 z 29.12.2015)"
+  },
+  {
+   "address": "32010L0024",
+   "date": "2010-03-16",
+   "title": "DYREKTYWA RADY 2010/24/UE z dnia 16 marca 2010 r. w sprawie wzajemnej pomocy przy odzyskiwaniu wierzytelności dotyczących podatków, ceł i innych obciążeń"
+  },
+  {
+   "address": "32010R0904",
+   "date": "2010-10-07",
+   "title": "ROZPORZĄDZENIE RADY (UE) NR 904/2010 z dnia 7 października 2010 r. w sprawie współpracy administracyjnej oraz zwalczania oszustw w dziedzinie podatku od wartości dodanej (wersja przekształcona)"
+  }
+ ],
+ "entryIntoForce": "2021-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "celne prawo",
+  "ewidencja",
+  "podatek od towarów i usług",
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1114",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1114",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1114",
+   "number": "1114",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2019/1021",
+    "date": "2021-07-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2021/815",
+    "date": "2021-10-31"
+   },
+   {
+    "id": "DU/2020/374",
+    "date": "2021-06-29"
+   },
+   {
+    "id": "DU/2020/2320",
+    "date": "2021-07-01"
+   },
+   {
+    "id": "DU/2018/723",
+    "date": "2021-06-29"
+   },
+   {
+    "id": "DU/2004/622",
+    "date": "2021-07-01"
+   },
+   {
+    "id": "DU/2004/535",
+    "date": "2021-07-01"
+   },
+   {
+    "id": "DU/1998/930",
+    "date": "2021-06-29"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2021-07-01"
+   },
+   {
+    "id": "DU/1995/702",
+    "date": "2021-07-01"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2021-06-29"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2021-06-29"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211163.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211163.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211163L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/1163"
+}

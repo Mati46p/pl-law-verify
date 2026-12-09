@@ -1,0 +1,65 @@
+{
+ "address": "WDU20200001454",
+ "announcementDate": "2020-08-14",
+ "changeDate": "2024-03-14T13:13:16",
+ "displayAddress": "Dz.U. 2020 poz. 1454",
+ "pos": 1454,
+ "promulgation": "2020-08-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 sierpnia 2020 r. o wskazaniu organu prowadzącego punkt kontaktowy do spraw produktów oraz o odpowiedzialności za naruszenie przepisów rozporządzenia w sprawie wzajemnego uznawania towarów zgodnie z prawem wprowadzonych do obrotu w innym państwie członkowskim",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32019R0515",
+   "date": "2019-03-19",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2019/515 z dnia 19 marca 2019 r. w sprawie wzajemnego uznawania towarów zgodnie z prawem wprowadzonych do obrotu w innym państwie członkowskim oraz uchylające rozporządzenie (WE) nr 764/2008 (Tekst mający znaczenie dla EOG.)"
+  }
+ ],
+ "entryIntoForce": "2020-09-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "obrót towarowy z zagranicą",
+  "towar"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=495",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/495",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/495",
+   "number": "495",
+   "term": 9
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20201454.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20201454.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20201454L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/1454"
+}

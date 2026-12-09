@@ -1,0 +1,117 @@
+{
+ "address": "WDU20061431032",
+ "announcementDate": "2006-07-14",
+ "changeDate": "2026-10-07T13:57:54",
+ "displayAddress": "Dz.U. 2006 nr 143 poz. 1032",
+ "pos": 1032,
+ "promulgation": "2006-08-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 lipca 2006 r. o zmianie ustawy o zakładach opieki zdrowotnej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 143,
+ "year": 2006,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 11, 13 i 33 wchodzą w życie z dniem 10 sierpnia 2006 r., pkt 36 i 37 wchodzą w życie z dniem 1 stycznia 2007 r., pkt 43-46 wchodzą w życie z dniem 1 stycznia 2008 r.",
+ "directives": [],
+ "entryIntoForce": "2006-09-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zakłady opieki zdrowotnej",
+  "inspekcja sanitarna"
+ ],
+ "keywordsNames": [
+  "Państwowa Inspekcja Sanitarna"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH",
+  "MIN. WŁAŚCIWY DS ZDROWIA",
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/28.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/28",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/28",
+   "number": "28",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2005/1738",
+    "date": "2008-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/518",
+    "date": "2006-08-10"
+   },
+   {
+    "id": "DU/1991/408",
+    "date": "2006-09-10"
+   },
+   {
+    "id": "DU/1985/49",
+    "date": "2006-09-10"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2005/2104"
+   },
+   {
+    "id": "DU/2004/896"
+   },
+   {
+    "id": "DU/2004/2135"
+   },
+   {
+    "id": "DU/2003/873"
+   },
+   {
+    "id": "DU/1998/887"
+   },
+   {
+    "id": "DU/1998/1118"
+   },
+   {
+    "id": "DU/1997/557"
+   },
+   {
+    "id": "DU/1996/283"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20061032.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20061032.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20061032L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2006-09-10",
+ "ELI": "DU/2006/1032"
+}

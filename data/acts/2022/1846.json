@@ -1,0 +1,204 @@
+{
+ "address": "WDU20220001846",
+ "announcementDate": "2022-07-22",
+ "changeDate": "2024-03-14T12:17:19",
+ "displayAddress": "Dz.U. 2022 poz. 1846",
+ "pos": 1846,
+ "promulgation": "2022-09-01",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 lipca 2022 r. o usprawnieniu procesu inwestycyjnego Centralnego Portu Komunikacyjnego",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "comments": "art. 18 pkt 1-3 i 6, art. 20 i art. 35 wchodzą w życie z dniem 2 września 2022 r.",
+ "directives": [],
+ "entryIntoForce": "2022-10-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lotnicze prawo",
+  "budowlane prawo",
+  "geodezja i kartografia",
+  "komercjalizacja",
+  "transport kolejowy",
+  "planowanie przestrzenne",
+  "podatek dochodowy od osób fizycznych",
+  "księgi wieczyste i hipoteka",
+  "drogi publiczne",
+  "porty lotnicze",
+  "przedsiębiorstwa państwowe",
+  "restrukturyzacja",
+  "podatek od spadków i darowizn",
+  "nieruchomości"
+ ],
+ "keywordsNames": [
+  "Polska Agencja Żeglugi Powietrznej",
+  "Centralny Port Komunikacyjny",
+  "Fundusz Kolejowy",
+  "Krajowy Ośrodek Wsparcia Rolnictwa"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2400",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2400",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2400",
+   "number": "2400",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2017/1902",
+    "date": "2022-10-02"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2023/389",
+    "date": "2025-10-03"
+   },
+   {
+    "id": "DU/2021/225",
+    "date": "2025-10-03"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2019/630",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/2018/2161",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/2018/1089",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/2017/623",
+    "date": "2022-09-02"
+   },
+   {
+    "id": "DU/2015/1265",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/2009/340",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/2008/1227",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/2006/61",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/2006/1829",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/2006/1658",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/2003/789",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/2003/721",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/2003/717",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/2003/592",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/2002/1112",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/2000/948",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/1998/930",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/1997/741",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/1994/473",
+    "date": "2022-09-02"
+   },
+   {
+    "id": "DU/1994/414",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/1991/464",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/1989/163",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/1983/207",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/1982/147",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/1981/122",
+    "date": "2022-10-02"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20221846.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20221846.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20221846L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/1846"
+}

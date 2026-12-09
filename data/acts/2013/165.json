@@ -1,0 +1,124 @@
+{
+ "address": "WDU20130000165",
+ "announcementDate": "2013-01-04",
+ "changeDate": "2024-03-14T20:10:17",
+ "displayAddress": "Dz.U. 2013 poz. 165",
+ "pos": 165,
+ "promulgation": "2013-02-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 stycznia 2013 r. o zmianie ustawy - Prawo wodne oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32008L0056",
+   "date": "2008-06-17",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2008/56/WE z dnia 17 czerwca 2008 r. ustanawiająca ramy działań Wspólnoty w dziedzinie polityki środowiska morskiego (dyrektywa ramowa w sprawie strategii morskiej) (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32009R0401",
+   "date": "2009-04-23",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (WE) NR 401/2009 z dnia 23 kwietnia 2009 r. w sprawie Europejskiej Agencji Środowiska oraz Europejskiej Sieci Informacji i Obserwacji Środowiska (wersja ujednolicona)"
+  },
+  {
+   "address": "32010D0477",
+   "date": "2010-05-19",
+   "title": "DECYZJA NR 477/2010/UE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 19 maja 2010 r. uchylająca decyzję Rady 79/542/EWG ustalającą wykaz państw trzecich lub części państw trzecich i ustanawiającą warunki zdrowia zwierząt i ludzi oraz warunki wystawiania świadectw weterynaryjnych dla przywożonych do Wspólnoty pewnych żywych zwierząt i ich świeżego mięsa"
+  }
+ ],
+ "entryIntoForce": "2013-03-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona środowiska",
+  "administracja morska",
+  "wodne prawo",
+  "ochrona przyrody",
+  "ochrona wód"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "MIN. WŁAŚCIWY DS GOSPODARKI WODNEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=811",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/811",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/811",
+   "number": "811",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2008/1227",
+    "date": "2013-03-07"
+   },
+   {
+    "id": "DU/2004/880",
+    "date": "2013-03-07"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2013-03-07"
+   },
+   {
+    "id": "DU/2001/1229",
+    "date": "2013-03-07"
+   },
+   {
+    "id": "DU/1991/335",
+    "date": "2013-03-07"
+   },
+   {
+    "id": "DU/1991/131",
+    "date": "2013-03-07"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2010/489"
+   },
+   {
+    "id": "DU/2004/880"
+   },
+   {
+    "id": "DU/2000/346"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20130165.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20130165.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20130165L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20130165L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2013-03-07",
+ "ELI": "DU/2013/165"
+}

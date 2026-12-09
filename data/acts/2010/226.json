@@ -1,0 +1,192 @@
+{
+ "address": "WDU20100400226",
+ "announcementDate": "2010-02-12",
+ "changeDate": "2026-12-03T00:00:00",
+ "displayAddress": "Dz.U. 2010 nr 40 poz. 226",
+ "pos": 226,
+ "promulgation": "2010-03-16",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 lutego 2010 r. o rekapitalizacji niektórych instytucji oraz o rządowych instrumentach stabilizacji finansowej",
+ "type": "Ustawa",
+ "volume": 40,
+ "year": 2010,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "directives": [
+  {
+   "address": "32013R0575",
+   "date": "2013-06-26",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) nr 575/2013 z dnia 26 czerwca 2013 r. w sprawie wymogów ostrożnościowych dla instytucji kredytowych i firm inwestycyjnych, zmieniające rozporządzenie (UE) nr 648/2012 (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2010-03-16",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finanse publiczne",
+  "działalność ubezpieczeniowa",
+  "banki",
+  "bankowe prawo",
+  "gwarancja"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS INSTYTUCJI FINANSOWYCH"
+ ],
+ "previousTitle": [
+  "Ustawa z dnia 12 lutego 2010 r. o rekapitalizacji niektórych instytucji finansowych"
+ ],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1691.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1691",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1691",
+   "number": "1691",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2024/511"
+   },
+   {
+    "id": "DU/2016/1728"
+   },
+   {
+    "id": "DU/2016/1624"
+   },
+   {
+    "id": "DU/2010/370"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/176",
+    "date": "2027-02-18"
+   },
+   {
+    "id": "DU/2026/1604",
+    "date": "2027-01-01"
+   },
+   {
+    "id": "DU/2023/825",
+    "date": "2023-10-01"
+   },
+   {
+    "id": "DU/2021/2140",
+    "date": "2021-12-10"
+   },
+   {
+    "id": "DU/2021/1598",
+    "date": "2021-09-15"
+   },
+   {
+    "id": "DU/2019/1798",
+    "date": "2021-03-01"
+   },
+   {
+    "id": "DU/2016/996",
+    "date": "2016-10-09"
+   },
+   {
+    "id": "DU/2016/2260",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2015/1844",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2015/1513",
+    "date": "2015-11-01"
+   },
+   {
+    "id": "DU/2013/1012",
+    "date": "2013-10-04"
+   },
+   {
+    "id": "DU/2011/196",
+    "date": "2011-02-23"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/939",
+    "date": "2010-03-16"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/505"
+   },
+   {
+    "id": "DU/2022/396"
+   },
+   {
+    "id": "DU/2018/124"
+   },
+   {
+    "id": "DU/2016/2009"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2009/1240"
+   },
+   {
+    "id": "DU/2005/1539"
+   },
+   {
+    "id": "DU/2003/1151"
+   },
+   {
+    "id": "DU/2000/1037"
+   },
+   {
+    "id": "DU/1997/484"
+   },
+   {
+    "id": "DU/1996/561"
+   },
+   {
+    "id": "DU/1994/591"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20100226.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20100226.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20100226L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20100226Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2010-03-16",
+ "ELI": "DU/2010/226"
+}

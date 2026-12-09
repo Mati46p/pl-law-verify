@@ -1,0 +1,82 @@
+{
+ "address": "WDU20230001784",
+ "announcementDate": "2023-05-26",
+ "changeDate": "2024-03-14T12:43:53",
+ "displayAddress": "Dz.U. 2023 poz. 1784",
+ "pos": 1784,
+ "promulgation": "2023-09-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 maja 2023 r. o uczestnictwie pracowników w spółce powstałej w wyniku transgranicznego przekształcenia, połączenia lub podziału spółek",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2023-09-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółki",
+  "pracownicy"
+ ],
+ "keywordsNames": [
+  "Bankowy Fundusz Gwarancyjny"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=3184",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/3184",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/3184",
+   "number": "3184",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2019/2384",
+    "date": "2023-09-15"
+   },
+   {
+    "id": "DU/2008/525",
+    "date": "2023-09-15"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/996",
+    "date": "2023-09-15"
+   },
+   {
+    "id": "DU/2003/844",
+    "date": "2023-09-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20231784.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20231784.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20231784L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2023/1784"
+}

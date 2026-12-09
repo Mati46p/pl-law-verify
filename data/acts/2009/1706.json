@@ -1,0 +1,182 @@
+{
+ "address": "WDU20092191706",
+ "announcementDate": "2009-11-19",
+ "changeDate": "2024-03-15T09:54:43",
+ "displayAddress": "Dz.U. 2009 nr 219 poz. 1706",
+ "pos": 1706,
+ "promulgation": "2009-12-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 listopada 2009 r. o zmianie niektórych ustaw związanych z realizacją wydatków budżetowych",
+ "type": "Ustawa",
+ "volume": 219,
+ "year": 2009,
+ "authorizedBody": [],
+ "comments": "art. 19 wszedł w życie z dniem 22 grudnia 2009 r.",
+ "directives": [],
+ "entryIntoForce": "2010-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lekarze",
+  "rehabilitacja zawodowa",
+  "świadczenia",
+  "wynagrodzenia",
+  "budżet",
+  "pomoc społeczna",
+  "sądy powszechne",
+  "służba wojskowa żołnierzy",
+  "finanse publiczne",
+  "zatrudnianie",
+  "prokuratura",
+  "niepełnosprawni",
+  "położne",
+  "sądy administracyjne",
+  "lekarze dentyści",
+  "świadczenia socjalne",
+  "powszechny obowiązek obrony",
+  "pielęgniarstwo",
+  "zamówienia publiczne"
+ ],
+ "keywordsNames": [
+  "Karta Nauczyciela",
+  "Sąd Najwyższy"
+ ],
+ "obligated": [
+  "MIN. FINANSÓW",
+  "MIN. OBRONY NARODOWEJ",
+  "PREZYDENT RZECZYPOSPOLITEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2413.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2413",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2413",
+   "number": "2413",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/2009/867",
+    "date": "2010-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/1375",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/2009/1241",
+    "date": "2009-12-22"
+   },
+   {
+    "id": "DU/2008/1505",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/2005/2259",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/2004/177",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/2003/2255",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/2003/1750",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/2002/2052",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/2002/1269",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/1999/1255",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/1997/776",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/1996/410",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/1985/138",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/1982/19",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/1981/101",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/1967/220",
+    "date": "2010-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2009/1240"
+   },
+   {
+    "id": "DU/1964/59"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20091706.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20091706.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20091706L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2010-01-01",
+ "ELI": "DU/2009/1706"
+}

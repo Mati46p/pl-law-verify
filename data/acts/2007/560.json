@@ -1,0 +1,106 @@
+{
+ "address": "WDU20070820560",
+ "announcementDate": "2007-04-13",
+ "changeDate": "2024-03-15T09:50:36",
+ "displayAddress": "Dz.U. 2007 nr 82 poz. 560",
+ "pos": 560,
+ "promulgation": "2007-05-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 kwietnia 2007 r. o zmianie ustawy - Prawo zamówień publicznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 82,
+ "year": 2007,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 43 lit. b i d oraz lit. e w zakresie art. 154 pkt 17-19, art. 1 pkt 44, art. 1 pkt 48, 49 w zakresie art. 172-176, art. 1 pkt 51, 52 w zakresie art. 184 ust. 2-6, art. 185-193a i art. 1 pkt 53-55 wchodzą w życie z dniem 12 października 2007 r., natomiast art. 1 pkt 49 w zakresie art. 176a i art. 7 ust. 1 wchodzą w życie z dniem 26 maja 2007 r.",
+ "directives": [],
+ "entryIntoForce": "2007-06-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wynagrodzenia",
+  "finanse publiczne",
+  "zamówienia publiczne",
+  "koszty sądowe w sprawach cywilnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1193.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1193",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1193",
+   "number": "1193",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2006/609",
+    "date": "2007-06-11"
+   },
+   {
+    "id": "DU/2006/607",
+    "date": "2007-10-12"
+   },
+   {
+    "id": "DU/2006/603",
+    "date": "2007-10-12"
+   },
+   {
+    "id": "DU/2004/997",
+    "date": "2007-10-12"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/2104",
+    "date": "2007-10-12"
+   },
+   {
+    "id": "DU/2005/1398",
+    "date": "2007-10-12"
+   },
+   {
+    "id": "DU/2004/177",
+    "date": "2007-06-11"
+   },
+   {
+    "id": "DU/1999/1255",
+    "date": "2007-10-12"
+   },
+   {
+    "id": "DU/1997/163",
+    "date": "2007-06-11"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070560.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070560.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20070560L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-06-11",
+ "ELI": "DU/2007/560"
+}

@@ -1,0 +1,112 @@
+{
+ "address": "WDU20070990662",
+ "announcementDate": "2007-05-09",
+ "changeDate": "2024-03-15T09:50:46",
+ "displayAddress": "Dz.U. 2007 nr 99 poz. 662",
+ "pos": 662,
+ "promulgation": "2007-06-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 maja 2007 r. o zmianie ustawy o prawie autorskim i prawach pokrewnych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 99,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "31993L0083",
+   "date": "1993-09-27",
+   "title": "Dyrektywa Rady Wspólnot Europejskich Nr 93/83 z dnia 27 września 1993 r. w sprawie koordynacji określonych przepisów prawa autorskiego oraz praw pokrewnych w odniesieniu do przekazu satelitarnego i rozpowszechniania kablowego"
+  },
+  {
+   "address": "31993L0098",
+   "date": "1993-10-29",
+   "title": "Dyrektywa Rady Wspólnot Europejskich Nr 93/98 z dnia 29 października 1993 r. w sprawie ujednolicenia czasu ochrony prawa autorskiego i niektórych praw pokrewnych"
+  },
+  {
+   "address": "31996L0009",
+   "date": "1996-11-03",
+   "title": "Dyrektywa 96/9/WE Parlamentu Europejskiego i Rady z dnia 11 marca 1996 r. w sprawie ochrony prawnej baz danych"
+  },
+  {
+   "address": "32004L0048",
+   "date": "2004-04-29",
+   "title": "Dyrektywa 2004/48/WE Parlamentu Europejskiego i Rady z dnia 29 kwietnia 2004 r. w sprawie egzekwowania praw własności intelektualnej"
+  }
+ ],
+ "entryIntoForce": "2007-06-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona",
+  "rośliny",
+  "własność przemysłowa",
+  "kodeks postępowania cywilnego",
+  "autorskie prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1241.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1241",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1241",
+   "number": "1241",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/1300",
+    "date": "2007-06-20"
+   },
+   {
+    "id": "DU/2001/508",
+    "date": "2007-06-20"
+   },
+   {
+    "id": "DU/2001/1402",
+    "date": "2007-06-20"
+   },
+   {
+    "id": "DU/1994/83",
+    "date": "2007-06-20"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2007-06-20"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/1800"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070662.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070662.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20070662L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-06-20",
+ "ELI": "DU/2007/662"
+}

@@ -1,0 +1,79 @@
+{
+ "address": "WDU20170001537",
+ "announcementDate": "2017-07-20",
+ "changeDate": "2024-03-14T20:36:25",
+ "displayAddress": "Dz.U. 2017 poz. 1537",
+ "pos": 1537,
+ "promulgation": "2017-08-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 lipca 2017 r. o zmianie ustawy - Ordynacja podatkowa, ustawy o finansach publicznych oraz ustawy - Przepisy wprowadzające ustawę o Krajowej Administracji Skarbowej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "directives": [],
+ "entryIntoForce": "2017-08-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatki",
+  "ordynacja podatkowa",
+  "finanse publiczne"
+ ],
+ "keywordsNames": [
+  "Krajowa Administracja Skarbowa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1677",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1677",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1677",
+   "number": "1677",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/1948",
+    "date": "2017-08-17"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2017-08-17"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2017-08-17"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20171537.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20171537.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20171537L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/1537"
+}

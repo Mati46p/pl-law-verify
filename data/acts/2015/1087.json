@@ -1,0 +1,186 @@
+{
+ "address": "WDU20150001087",
+ "announcementDate": "2015-06-25",
+ "changeDate": "2024-03-14T20:55:43",
+ "displayAddress": "Dz.U. 2015 poz. 1087",
+ "pos": 1087,
+ "promulgation": "2015-07-31",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 czerwca 2015 r. o leczeniu niepłodności",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS ZDROWIA"
+ ],
+ "directives": [
+  {
+   "address": "32004L0023",
+   "date": "2004-03-31",
+   "title": "DYREKTYWA 2004/23/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 31 marca 2004 r. w sprawie ustalenia norm jakości i bezpiecznego oddawania, pobierania, testowania, przetwarzania, konserwowania, przechowywania i dystrybucji tkanek i komórek ludzkich"
+  },
+  {
+   "address": "32006L0017",
+   "date": "2006-02-08",
+   "title": "Dyrektywa Komisji 2006/17/WE z dnia 8 lutego 2006 r. wprowadzająca w życie dyrektywę 2004/23/WE Parlamentu Europejskiego i Rady w odniesieniu do niektórych wymagań technicznych dotyczących dawstwa, pobierania i badania tkanek i komórek ludzkich Tekst mający znaczenie dla EOG."
+  },
+  {
+   "address": "32006L0086",
+   "date": "2006-10-24",
+   "title": "Dyrektywa Komisji 2006/86/WE z dnia 24 października 2006 r. wykonująca dyrektywę 2004/23/WE Parlamentu Europejskiego i Rady w zakresie wymagań dotyczących możliwości śledzenia, powiadamiania o poważnych i niepożądanych reakcjach i zdarzeniach oraz niektórych wymagań technicznych dotyczących kodowania, przetwarzania, konserwowania, przechowywania i dystrybucji tkanek i komórek ludzkich Tekst mający znaczenie dla EOG."
+  },
+  {
+   "address": "32012L0039",
+   "date": "2012-11-26",
+   "title": "DYREKTYWA KOMISJI 2012/39/UE z dnia 26 listopada 2012 r. zmieniająca dyrektywę 2006/17/WE w odniesieniu do niektórych wymagań technicznych dotyczących badania tkanek i komórek ludzkich (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2015-11-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia lecznicze",
+  "działalność lecznicza",
+  "opieka zdrowotna",
+  "ochrona zdrowia",
+  "kodeks rodzinny i opiekuńczy"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZDROWIA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3245",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3245",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3245",
+   "number": "3245",
+   "term": 7
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=608",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/608",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/608",
+   "number": "608",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2024/77"
+   },
+   {
+    "id": "DU/2019/2048"
+   },
+   {
+    "id": "DU/2015/1752"
+   },
+   {
+    "id": "DU/2015/1750"
+   },
+   {
+    "id": "DU/2015/1748"
+   },
+   {
+    "id": "DU/2015/1747"
+   },
+   {
+    "id": "DU/2015/1745"
+   },
+   {
+    "id": "DU/2015/1740"
+   },
+   {
+    "id": "DU/2015/1727"
+   },
+   {
+    "id": "DU/2015/1718"
+   },
+   {
+    "id": "DU/2015/1686"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2019/1590",
+    "date": "2019-09-07"
+   },
+   {
+    "id": "DU/2016/960",
+    "date": "2016-07-15"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2014/1741",
+    "date": "2015-11-01"
+   },
+   {
+    "id": "DU/2001/1083",
+    "date": "2015-11-01"
+   },
+   {
+    "id": "DU/1964/59",
+    "date": "2015-11-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2020/442"
+   },
+   {
+    "id": "DU/2017/865"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2011/654"
+   },
+   {
+    "id": "DU/1997/883"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151087.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151087.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151087L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151087Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20151087.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-11-01",
+ "ELI": "DU/2015/1087"
+}

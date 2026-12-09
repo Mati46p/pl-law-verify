@@ -1,0 +1,163 @@
+{
+ "address": "WDU20190001798",
+ "announcementDate": "2019-08-30",
+ "changeDate": "2026-03-05T14:47:11",
+ "displayAddress": "Dz.U. 2019 poz. 1798",
+ "pos": 1798,
+ "promulgation": "2019-09-20",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 sierpnia 2019 r. o zmianie ustawy - Kodeks spółek handlowych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 1 i 25, art. 6, art. 16-19, art. 21 oraz art. 22 wchodzą w życie z dniem 1 stycznia 2020 r.;\n2) art. 1 pkt 2-4 i 47 oraz art. 21a wchodzą w życie z dniem 1 lipca 2021r.\n3) art. 3 pkt 2 lit. b wchodzi w życie z dniem 30 lipca 2020 r.\n4) art. 20a wchodzi w życie z dniem 30 września 2020 r.",
+ "directives": [],
+ "entryIntoForce": "2021-03-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "postępowanie egzekucyjne w administracji",
+  "obligacje",
+  "kontrola",
+  "instrumenty finansowe",
+  "kodeks spółek handlowych",
+  "inwestycje",
+  "kodeks postępowania cywilnego",
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych",
+  "oferty"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3541",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3541",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3541",
+   "number": "3541",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/176",
+    "date": "2026-02-28"
+   },
+   {
+    "id": "DU/2021/355",
+    "date": "2021-03-01"
+   },
+   {
+    "id": "DU/2021/187",
+    "date": "2021-03-01"
+   },
+   {
+    "id": "DU/2021/1090",
+    "date": "2021-07-01"
+   },
+   {
+    "id": "DU/2020/875",
+    "date": "2020-05-16"
+   },
+   {
+    "id": "DU/2020/288",
+    "date": "2020-03-01"
+   },
+   {
+    "id": "DU/2020/1086",
+    "date": "2020-06-24"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/723",
+    "date": "2021-03-01"
+   },
+   {
+    "id": "DU/2016/996",
+    "date": "2021-03-01"
+   },
+   {
+    "id": "DU/2015/238",
+    "date": "2021-03-01"
+   },
+   {
+    "id": "DU/2015/1272",
+    "date": "2021-03-01"
+   },
+   {
+    "id": "DU/2010/226",
+    "date": "2021-03-01"
+   },
+   {
+    "id": "DU/2005/551",
+    "date": "2021-03-01"
+   },
+   {
+    "id": "DU/2005/1539",
+    "date": "2021-03-01"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2021-03-01"
+   },
+   {
+    "id": "DU/2000/1037",
+    "date": "2021-03-01"
+   },
+   {
+    "id": "DU/1997/769",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2021-02-28"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2021-02-28"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2021-03-01"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2021-02-28"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191798.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191798.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191798L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20191798Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2019/1798"
+}

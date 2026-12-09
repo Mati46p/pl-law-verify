@@ -1,0 +1,181 @@
+{
+ "address": "WDU20160000749",
+ "announcementDate": "2016-04-29",
+ "changeDate": "2024-03-14T21:32:34",
+ "displayAddress": "Dz.U. 2016 poz. 749",
+ "pos": 749,
+ "promulgation": "2016-06-01",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 kwietnia 2016 r. o zmianie ustawy o Instytucie Pamięci Narodowej - Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "comments": "1) art. 13 wchodzi w życie z dniem 1 czerwca 2016 r.;\n2) art. 1 pkt 27 w zakresie art. 53j, art. 53k i art. 53l, art. 10 ust. 1 pkt 1-3, ust. 2 i 3, art. 11, art. 12, art. 15  wchodzą w życie z dniem 1 sierpnia 2016 r.",
+ "directives": [],
+ "entryIntoForce": "2016-06-16",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "konkursy",
+  "organizacja i zakres działania",
+  "informacje niejawne",
+  "dokumenty",
+  "muzea",
+  "administracja rządowa",
+  "lustracja",
+  "cmentarze",
+  "uczczenie pamięci"
+ ],
+ "keywordsNames": [
+  "Instytut Pamięci Narodowej - Komisja Ścigania Zbrodni przeciwko Narodowi Polskiemu",
+  "Krajowa Rada Sądownictwa"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZDROWIA",
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=334",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/334",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/334",
+   "number": "334",
+   "term": 8
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=374",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/374",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/374",
+   "number": "374",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2000/382",
+    "date": "2016-08-01"
+   },
+   {
+    "id": "DU/1988/2",
+    "date": "2016-08-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/2011/233",
+    "date": "2016-06-16"
+   },
+   {
+    "id": "MP/2011/1182",
+    "date": "2016-06-16"
+   },
+   {
+    "id": "DU/2010/622",
+    "date": "2016-06-16"
+   },
+   {
+    "id": "DU/2010/1310",
+    "date": "2016-06-16"
+   },
+   {
+    "id": "DU/2010/1024",
+    "date": "2016-06-16"
+   },
+   {
+    "id": "DU/2008/550",
+    "date": "2016-08-01"
+   },
+   {
+    "id": "DU/2008/530",
+    "date": "2016-08-01"
+   },
+   {
+    "id": "DU/1988/154",
+    "date": "2016-08-01"
+   },
+   {
+    "id": "DU/1936/595",
+    "date": "2016-06-16"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2016/1612"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/714",
+    "date": "2016-06-16"
+   },
+   {
+    "id": "DU/2010/1228",
+    "date": "2016-06-16"
+   },
+   {
+    "id": "DU/2006/1592",
+    "date": "2016-06-16"
+   },
+   {
+    "id": "DU/2005/141",
+    "date": "2016-06-16"
+   },
+   {
+    "id": "DU/1998/1016",
+    "date": "2016-06-16"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2016-06-16"
+   },
+   {
+    "id": "DU/1997/24",
+    "date": "2016-08-01"
+   },
+   {
+    "id": "DU/1959/62",
+    "date": "2016-06-16"
+   },
+   {
+    "id": "DU/1933/311",
+    "date": "2016-06-16"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/741"
+   },
+   {
+    "id": "DU/1997/553"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20160749.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20160749.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20160749L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2016-06-16",
+ "ELI": "DU/2016/749"
+}

@@ -1,0 +1,65 @@
+{
+ "address": "WDU20210000586",
+ "announcementDate": "2021-02-25",
+ "changeDate": "2024-03-14T12:34:05",
+ "displayAddress": "Dz.U. 2021 poz. 586",
+ "pos": 586,
+ "promulgation": "2021-03-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 lutego 2021 r. zmieniająca ustawę o zmianie ustawy - Prawo łowieckie oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2021-03-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "łowieckie prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=932",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/932",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/932",
+   "number": "932",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/651",
+    "date": "2021-03-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20210586.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20210586.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20210586L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/586"
+}

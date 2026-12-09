@@ -1,0 +1,83 @@
+{
+ "address": "WDU20160001926",
+ "announcementDate": "2016-11-29",
+ "changeDate": "2024-03-14T21:28:49",
+ "displayAddress": "Dz.U. 2016 poz. 1926",
+ "pos": 1926,
+ "promulgation": "2016-11-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 listopada 2016 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz ustawy o zmianie ustawy - Ordynacja podatkowa oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "comments": "art. 4 ust. 2 i 3 wchodzi w życie z dniem 30 listopada 2016 r.",
+ "directives": [],
+ "entryIntoForce": "2017-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatki",
+  "ordynacja podatkowa",
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=969",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/969",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/969",
+   "number": "969",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/846",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2017-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/1546"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20161926.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20161926.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20161926L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2017-01-01",
+ "ELI": "DU/2016/1926"
+}

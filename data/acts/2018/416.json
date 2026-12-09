@@ -1,0 +1,115 @@
+{
+ "address": "WDU20180000416",
+ "announcementDate": "2018-01-26",
+ "changeDate": "2024-03-14T21:09:54",
+ "displayAddress": "Dz.U. 2018 poz. 416",
+ "pos": 416,
+ "promulgation": "2018-02-26",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 stycznia 2018 r. o wykonywaniu niektórych czynności organu centralnego w sprawach rodzinnych z zakresu obrotu prawnego na podstawie prawa Unii Europejskiej i umów międzynarodowych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32000R1347",
+   "date": "2000-05-29",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 1347/2000 z dnia 29 maja 2000 r. w sprawie jurysdykcji, uznawania i wykonywania orzeczeń w sprawach małżeńskich i w sprawach dotyczących odpowiedzialności rodzicielskiej za dzieci obojga małżonków"
+  },
+  {
+   "address": "32003R2201",
+   "date": "2003-11-27",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 2201/2003 z dnia 27 listopada 2003 r. dotyczące jurysdykcji oraz uznawania i wykonywania orzeczeń w sprawach małżeńskich oraz w sprawach dotyczących odpowiedzialności rodzicielskiej, uchylające rozporządzenie (WE) nr 1347/2000"
+  }
+ ],
+ "entryIntoForce": "2018-08-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rodzinne i opiekuńcze prawo",
+  "umowy międzynarodowe",
+  "dzieci",
+  "opinie",
+  "kodeks postępowania cywilnego"
+ ],
+ "keywordsNames": [
+  "Policja"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1827",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1827",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1827",
+   "number": "1827",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2018/222",
+    "date": "2018-08-27"
+   },
+   {
+    "id": "DU/2016/1091",
+    "date": "2018-08-27"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/403",
+    "date": "2023-03-17"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/1418",
+    "date": "2018-08-27"
+   },
+   {
+    "id": "DU/2011/887",
+    "date": "2018-08-27"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2018-08-27"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2018-08-27"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/1236"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20180416.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20180416.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20180416Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2018/416"
+}

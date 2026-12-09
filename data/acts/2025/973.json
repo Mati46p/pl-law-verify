@@ -1,0 +1,67 @@
+{
+ "address": "WDU20250000973",
+ "announcementDate": "2025-07-09",
+ "changeDate": "2025-07-28T09:11:39",
+ "displayAddress": "Dz.U. 2025 poz. 973",
+ "pos": 973,
+ "promulgation": "2025-07-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 lipca 2025 r. o zmianie ustawy o kontroli niektórych inwestycji oraz ustawy o dopłatach do oprocentowania kredytów bankowych udzielanych przedsiębiorcom dotkniętym skutkami COVID-19 oraz o uproszczonym postępowaniu o zatwierdzenie układu w związku z wystąpieniem COVID-19",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2025-07-24",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przedsiębiorstwa",
+  "kontrola",
+  "inwestycje"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1383",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/1383",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/1383",
+   "number": "1383",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/1086",
+    "date": "2025-07-24"
+   },
+   {
+    "id": "DU/2015/1272",
+    "date": "2025-07-24"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20250973.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20250973.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20250973L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/973"
+}

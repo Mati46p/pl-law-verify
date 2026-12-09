@@ -1,0 +1,183 @@
+{
+ "address": "WDU20210002328",
+ "announcementDate": "2021-12-02",
+ "changeDate": "2026-06-02T00:00:00",
+ "displayAddress": "Dz.U. 2021 poz. 2328",
+ "pos": 2328,
+ "promulgation": "2021-12-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 2 grudnia 2021 r. o zmianie ustawy - Prawo o ruchu drogowym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 1 i 3 wchodzą w życie z dniem wdrożenia rozwiązań technicznych, o których mowa w komunikacie ministra właściwego do spraw informatyzacji wydanym na podstawie art. 14 ust. 2 ustawy zmienianej w art. 14;\n2) art. 1 pkt 4 wchodzi w życie z dniem wdrożenia rozwiązań technicznych umożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie danych na zasadach określonych w art. 100aa-100aq ustawy z dnia\n20 czerwca 1997 r. - Prawo o ruchu drogowym (Dz. U. z 2021 r. poz. 450, z późn. zm.11), o których mowa w art. 13 ustawy zmienianej w art. 14;\n3) art. 1 pkt 5 w zakresie art. 135 ust. 1 pkt 1 lit. d oraz art. 1 pkt 6 w zakresie art. 135a ust. 1 pkt 1 lit. h, art. 3 pkt 2, art. 10 pkt 5, art. 14, art. 17 i art. 18 wchodzą w życie z dniem 17 września 2022 r.;\n4) art. 8 pkt 1, 2 i 4, art. 13, art. 15 i art. 16 wchodzą w życie z dniem 17 czerwca 2022 r;\n5) art. 12 wchodzi w życie z dniem 24 grudnia 2021 r.",
+ "directives": [
+  {
+   "address": "32006R0561",
+   "date": "2006-03-15",
+   "title": "ROZPORZĄDZENIE (WE) nr 561/2006 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 15 marca 2006 r. w sprawie harmonizacji niektórych przepisów socjalnych odnoszących się do transportu drogowego oraz zmieniające rozporządzenia Rady (EWG) nr 3821/85 i (WE) 2135/98, jak również uchylające rozporządzenie Rady (EWG) nr 3820/85 (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2022-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "koszty i opłaty sądowe",
+  "kodeks postępowania w sprawach o wykroczenia",
+  "ubezpieczenia",
+  "kierowcy",
+  "prawo o ruchu drogowym",
+  "kodeks wykroczeń",
+  "kodeks postępowania cywilnego",
+  "działalność ubezpieczeniowa",
+  "podatek dochodowy od osób fizycznych",
+  "autostrady",
+  "ubezpieczenia komunikacyjne"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1504",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1504",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1504",
+   "number": "1504",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2026/724"
+   },
+   {
+    "id": "DU/2026/144"
+   },
+   {
+    "id": "DU/2023/1897"
+   },
+   {
+    "id": "DU/2023/1253"
+   },
+   {
+    "id": "DU/2022/1951"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2025/1676",
+    "date": "2026-06-03"
+   },
+   {
+    "id": "DU/2023/1723",
+    "date": "2023-09-29"
+   },
+   {
+    "id": "DU/2023/1234",
+    "date": "2023-08-07"
+   },
+   {
+    "id": "DU/2023/1123",
+    "date": "2023-09-17"
+   },
+   {
+    "id": "DU/2022/1715",
+    "date": "2022-08-18"
+   },
+   {
+    "id": "DU/2022/1002",
+    "date": "2022-05-27"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/957",
+    "date": "2022-09-17"
+   },
+   {
+    "id": "DU/2015/541",
+    "date": "2021-12-24"
+   },
+   {
+    "id": "DU/2015/1844",
+    "date": "2022-06-17"
+   },
+   {
+    "id": "DU/2011/887",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2011/151",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2005/1398",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2003/1152",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2001/1148",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/1994/627",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2022-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20212328.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20212328.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20212328L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20212328Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2021/2328"
+}

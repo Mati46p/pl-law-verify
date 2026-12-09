@@ -1,0 +1,91 @@
+{
+ "address": "WDU20170002433",
+ "announcementDate": "2017-11-24",
+ "changeDate": "2026-11-05T14:57:15",
+ "displayAddress": "Dz.U. 2017 poz. 2433",
+ "pos": 2433,
+ "promulgation": "2017-12-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 listopada 2017 r. o zmianie ustawy o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32006R1083",
+   "date": "2006-07-11",
+   "title": "Rozporządzenie Rady (WE) nr 1083/2006 z dnia 11 lipca 2006 r. ustanawiające przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego oraz Funduszu Spójności i uchylające rozporządzenie (WE) nr 1260/1999"
+  },
+  {
+   "address": "32006R1083R(01)",
+   "date": "2006-07-11",
+   "title": "SPROSTOWANIA Sprostowanie do rozporządzenia Rady (WE) nr 1083/2006 z dnia 11 lipca 2006 r. ustanawiającego przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego oraz Funduszu Spójności i uchylającego rozporządzenie (WE) nr 1260/1999"
+  }
+ ],
+ "entryIntoForce": "2018-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finanse publiczne",
+  "poręczenia państwowe",
+  "polityka pieniężna"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa",
+  "Bank Gospodarstwa Krajowego"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1965",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1965",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1965",
+   "number": "1965",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2014/1146",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2003/594",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/1997/484",
+    "date": "2018-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20172433.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20172433.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20172433L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/2433"
+}

@@ -1,0 +1,104 @@
+{
+ "address": "WDU20210001666",
+ "announcementDate": "2021-08-11",
+ "changeDate": "2024-03-14T12:30:13",
+ "displayAddress": "Dz.U. 2021 poz. 1666",
+ "pos": 1666,
+ "promulgation": "2021-09-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 sierpnia 2021 r. o kasach zapomogowo-pożyczkowych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2021-10-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "praca",
+  "zakłady pracy",
+  "kasy zapomogowo-pożyczkowe",
+  "statut",
+  "kredyty i pożyczki",
+  "pomoc finansowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1313",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1313",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1313",
+   "number": "1313",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1992/502",
+    "date": "2021-10-11"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/996",
+    "date": "2021-10-11"
+   },
+   {
+    "id": "DU/2003/1750",
+    "date": "2021-10-11"
+   },
+   {
+    "id": "DU/2000/959",
+    "date": "2021-10-11"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2021-10-11"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2021-10-11"
+   },
+   {
+    "id": "DU/1991/234",
+    "date": "2021-10-11"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2021-10-11"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2021-10-11"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211666.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211666.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211666L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/1666"
+}

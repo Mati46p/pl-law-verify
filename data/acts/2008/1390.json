@@ -1,0 +1,115 @@
+{
+ "address": "WDU20082181390",
+ "announcementDate": "2008-11-07",
+ "changeDate": "2024-03-15T10:05:04",
+ "displayAddress": "Dz.U. 2008 nr 218 poz. 1390",
+ "pos": 1390,
+ "promulgation": "2008-12-09",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 listopada 2008 r. o europejskim ugrupowaniu współpracy terytorialnej",
+ "type": "Ustawa",
+ "volume": 218,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32006R1082",
+   "date": "2006-07-05",
+   "title": "Rozporządzenie (WE) nr 1082/2006 Parlamentu Europejskiego i Rady z dnia 5 lipca 2006 r. w sprawie europejskiego ugrupowania współpracy terytorialnej (EUWT)"
+  },
+  {
+   "address": "32013R1299",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1299/2013 z dnia 17 grudnia 2013 w sprawie przepisów szczegółowych dotyczących wsparcia z Europejskiego Funduszu Rozwoju Regionalnego w ramach celu \"Europejska współpraca terytorialna\""
+  }
+ ],
+ "entryIntoForce": "2009-01-09",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "samorząd terytorialny"
+ ],
+ "keywordsNames": [
+  "Unia Europejska"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZAGRANICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/893.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/893",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/893",
+   "number": "893",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2016/199"
+   },
+   {
+    "id": "DU/2009/875"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2019/2020",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2015/1884",
+    "date": "2015-12-02"
+   },
+   {
+    "id": "DU/2013/1323",
+    "date": "2013-11-30"
+   },
+   {
+    "id": "DU/2011/1378",
+    "date": "2013-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2021/1219"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1994/591"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20081390.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20081390.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20081390L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20081390Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2009-01-09",
+ "ELI": "DU/2008/1390"
+}

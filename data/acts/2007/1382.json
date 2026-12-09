@@ -1,0 +1,117 @@
+{
+ "address": "WDU20071921382",
+ "announcementDate": "2007-09-19",
+ "changeDate": "2024-03-15T09:51:04",
+ "displayAddress": "Dz.U. 2007 nr 192 poz. 1382",
+ "pos": 1382,
+ "promulgation": "2007-10-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 września 2007 r. o zmianie ustawy o podatku od towarów i usług oraz ustawy o zwrocie osobom fizycznym niektórych wydatków związanych z budownictwem mieszkaniowym",
+ "type": "Ustawa",
+ "volume": 192,
+ "year": 2007,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS FINANSÓW"
+ ],
+ "comments": "Art. 1 pkt 4 lit. c, pkt 6 lit. b i pkt 14 lit. b oraz art. 6 wchodzą w życie z dniem 19 października 2007 r.",
+ "directives": [],
+ "entryIntoForce": "2008-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "budownictwo mieszkaniowe",
+  "podatek akcyzowy",
+  "podatek od towarów i usług"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1393.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1393",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1393",
+   "number": "1393",
+   "term": 5
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1507.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1507",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1507",
+   "number": "1507",
+   "term": 5
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1700.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1700",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1700",
+   "number": "1700",
+   "term": 5
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/176.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/176",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/176",
+   "number": "176",
+   "term": 5
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1928.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1928",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1928",
+   "number": "1928",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2006/1759",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2006/1677",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2006/1604",
+    "date": "2008-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1468",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2004/535",
+    "date": "2008-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20071382.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20071382.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20071382L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2008-01-01",
+ "ELI": "DU/2007/1382"
+}

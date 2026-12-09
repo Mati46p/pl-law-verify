@@ -1,0 +1,95 @@
+{
+ "address": "WDU20081951199",
+ "announcementDate": "2008-10-03",
+ "changeDate": "2024-03-15T10:02:40",
+ "displayAddress": "Dz.U. 2008 nr 195 poz. 1199",
+ "pos": 1199,
+ "promulgation": "2008-10-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 3 października 2008 r. o zmianie ustawy o ochronie granicy państwowej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 195,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32004R2007",
+   "date": "2004-10-26",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 2007/2004 z dnia 26 października 2004 r. ustanawiające Europejską Agencję Zarządzania Współpracą Operacyjną na Zewnętrznych Granicach Państw Członkowskich Unii Europejskiej"
+  },
+  {
+   "address": "32006R0562",
+   "date": "2006-03-15",
+   "title": "ROZPORZĄDZENIE (WE) NR 562/2006 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 15 marca 2006 r. ustanawiające wspólnotowy kodeks zasad regulujących przepływ osób przez granice (kodeks graniczny Schengen)"
+  },
+  {
+   "address": "32007R0863",
+   "date": "2007-07-11",
+   "title": "ROZPORZĄDZENIE (WE) NR 863/2007 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 11 lipca 2007 r. ustanawiające mechanizm tworzenia zespołów szybkiej interwencji na granicy oraz zmieniające rozporządzenie Rady (WE) nr 2007/2004 w odniesieniu do tego mechanizmu i określające uprawnienia i zadania zaproszonych funkcjonariuszy"
+  }
+ ],
+ "entryIntoForce": "2008-11-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "granice państwa",
+  "broń, amunicja i materiały wybuchowe"
+ ],
+ "keywordsNames": [
+  "Straż Graniczna"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/811.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/811",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/811",
+   "number": "811",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1999/549",
+    "date": "2008-11-15"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2008-11-15"
+   },
+   {
+    "id": "DU/1990/461",
+    "date": "2008-11-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20081199.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20081199.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20081199L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2008-11-15",
+ "ELI": "DU/2008/1199"
+}

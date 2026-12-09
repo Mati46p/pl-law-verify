@@ -1,0 +1,97 @@
+{
+ "address": "WDU20120001209",
+ "announcementDate": "2012-10-10",
+ "changeDate": "2024-03-14T21:03:41",
+ "displayAddress": "Dz.U. 2012 poz. 1209",
+ "pos": 1209,
+ "promulgation": "2012-11-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 października 2012 r. o zmianie ustawy o radiofonii i telewizji",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2012-11-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółki",
+  "radiofonia i telewizja",
+  "przepisy karne",
+  "opłaty administracyjne",
+  "koncesje",
+  "prasowe prawo",
+  "karne prawo"
+ ],
+ "keywordsNames": [
+  "Krajowa Rada Radiofonii i Telewizji"
+ ],
+ "obligated": [
+  "KRAJOWA RADA RADIOFONII I TELEWIZJI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=640",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/640",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/640",
+   "number": "640",
+   "term": 7
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=641",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/641",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/641",
+   "number": "641",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2011/1330",
+    "date": "2012-11-20"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1993/34",
+    "date": "2012-11-20"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/1800"
+   },
+   {
+    "id": "DU/1997/926"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20121209.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20121209.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20121209L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-11-20",
+ "ELI": "DU/2012/1209"
+}

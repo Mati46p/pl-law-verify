@@ -1,0 +1,270 @@
+{
+ "address": "WDU20082231458",
+ "announcementDate": "2008-11-21",
+ "changeDate": "2026-03-02T00:00:00",
+ "displayAddress": "Dz.U. 2008 nr 223 poz. 1458",
+ "pos": 1458,
+ "promulgation": "2008-12-18",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 listopada 2008 r. o pracownikach samorządowych",
+ "type": "Ustawa",
+ "volume": 223,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "pracownicy samorządowi"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/752.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/752",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/752",
+   "number": "752",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2006/1201",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2001/1593",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/1994/471",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/1990/124",
+    "date": "2009-01-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2007/361",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2003/284",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/1990/336",
+    "date": "2009-01-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2026/246"
+   },
+   {
+    "id": "DU/2025/702"
+   },
+   {
+    "id": "DU/2025/1260"
+   },
+   {
+    "id": "DU/2024/1071"
+   },
+   {
+    "id": "DU/2023/1102"
+   },
+   {
+    "id": "DU/2021/791"
+   },
+   {
+    "id": "DU/2021/1960"
+   },
+   {
+    "id": "DU/2021/1723"
+   },
+   {
+    "id": "DU/2020/268"
+   },
+   {
+    "id": "DU/2018/936"
+   },
+   {
+    "id": "DU/2018/2437"
+   },
+   {
+    "id": "DU/2017/1621"
+   },
+   {
+    "id": "DU/2014/958"
+   },
+   {
+    "id": "DU/2013/1218"
+   },
+   {
+    "id": "DU/2012/190"
+   },
+   {
+    "id": "DU/2011/858"
+   },
+   {
+    "id": "DU/2009/398"
+   },
+   {
+    "id": "DU/2009/1721"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/721",
+    "date": "2024-05-28"
+   },
+   {
+    "id": "DU/2021/1834",
+    "date": "2021-11-01"
+   },
+   {
+    "id": "DU/2018/1669",
+    "date": "2018-09-01"
+   },
+   {
+    "id": "DU/2017/60",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/2017/1930",
+    "date": "2017-11-18"
+   },
+   {
+    "id": "DU/2015/1220",
+    "date": "2016-02-22"
+   },
+   {
+    "id": "DU/2015/1045",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2013/645",
+    "date": "2013-09-01"
+   },
+   {
+    "id": "DU/2011/777",
+    "date": "2011-07-14"
+   },
+   {
+    "id": "DU/2011/1183",
+    "date": "2011-11-26"
+   },
+   {
+    "id": "DU/2010/1494",
+    "date": "2010-12-21"
+   },
+   {
+    "id": "DU/2009/1241",
+    "date": "2011-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/331",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/1998/578",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/1998/576",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/1997/779",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/1997/679",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/1997/43",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/1990/95",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/1967/220",
+    "date": "2009-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1135"
+   },
+   {
+    "id": "DU/2022/530"
+   },
+   {
+    "id": "DU/2019/1282"
+   },
+   {
+    "id": "DU/2018/1260"
+   },
+   {
+    "id": "DU/2016/902"
+   },
+   {
+    "id": "DU/2014/1202"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1974/141"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2014/136"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20081458.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20081458.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20081458L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20081458Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2009-01-01",
+ "ELI": "DU/2008/1458"
+}

@@ -1,0 +1,87 @@
+{
+ "address": "WDU20240001823",
+ "announcementDate": "2024-11-19",
+ "changeDate": "2024-12-16T12:22:51",
+ "displayAddress": "Dz.U. 2024 poz. 1823",
+ "pos": 1823,
+ "promulgation": "2024-12-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 listopada 2024 r. o likwidacji Fundacji Platforma Przemysłu Przyszłości",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "comments": "art. 6 i art. 8 wchodzą w życie z dniem 1 stycznia 2025 r.",
+ "directives": [],
+ "entryIntoForce": "2024-12-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "likwidacja",
+  "przemysł",
+  "fundacje",
+  "planowanie społeczno-gospodarcze"
+ ],
+ "keywordsNames": [
+  "Fundacja Platforma Przemysłu Przyszłości"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=763",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/763",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/763",
+   "number": "763",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2023/489",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2019/229",
+    "date": "2025-01-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2019/460",
+    "date": "2025-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/2259",
+    "date": "2025-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20241823.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20241823.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20241823L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/1823"
+}

@@ -1,0 +1,99 @@
+{
+ "address": "WDU20190000875",
+ "announcementDate": "2019-03-15",
+ "changeDate": "2024-03-14T19:50:08",
+ "displayAddress": "Dz.U. 2019 poz. 875",
+ "pos": 875,
+ "promulgation": "2019-05-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 marca 2019 r. o zmianie ustawy o nadzorze nad rynkiem finansowym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32017R2402",
+   "date": "2017-12-12",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2017/2402 z dnia 12 grudnia 2017 r. w sprawie ustanowienia ogólnych ram dla sekurytyzacji oraz utworzenia szczególnych ram dla prostych, przejrzystych i standardowych sekurytyzacji, a także zmieniające dyrektywy 2009/65/WE, 2009/138/WE i 2011/61/UE oraz rozporządzenia (WE) nr 1060/2009 i (UE) nr 648/2012"
+  }
+ ],
+ "entryIntoForce": "2019-05-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółdzielcze kasy oszczędnościowo-kredytowe",
+  "fundusz inwestycyjny",
+  "instrumenty finansowe",
+  "finanse publiczne",
+  "bankowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3205",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3205",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3205",
+   "number": "3205",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/2243",
+    "date": "2019-05-26"
+   },
+   {
+    "id": "DU/2015/1348",
+    "date": "2019-05-26"
+   },
+   {
+    "id": "DU/2012/855",
+    "date": "2019-05-26"
+   },
+   {
+    "id": "DU/2006/1119",
+    "date": "2019-05-26"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2019-05-26"
+   },
+   {
+    "id": "DU/2004/1546",
+    "date": "2019-05-26"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2019-05-26"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20190875.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20190875.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20190875L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/875"
+}

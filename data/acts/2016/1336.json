@@ -1,0 +1,89 @@
+{
+ "address": "WDU20160001336",
+ "announcementDate": "2016-07-19",
+ "changeDate": "2024-03-14T21:24:41",
+ "displayAddress": "Dz.U. 2016 poz. 1336",
+ "pos": 1336,
+ "promulgation": "2016-08-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 lipca 2016 r. o zmianie ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1 i 6 wchodzi w życie z dniem 25 września 2016 r.",
+ "directives": [],
+ "entryIntoForce": "2016-11-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rehabilitacja zawodowa",
+  "niepełnosprawni"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=564",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/564",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/564",
+   "number": "564",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2007/1695",
+    "date": "2016-11-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/1886",
+    "date": "2016-09-25"
+   },
+   {
+    "id": "DU/2011/1243",
+    "date": "2016-12-01"
+   },
+   {
+    "id": "DU/1997/776",
+    "date": "2016-09-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2015/1240"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20161336.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20161336.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20161336L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2016-11-01",
+ "ELI": "DU/2016/1336"
+}

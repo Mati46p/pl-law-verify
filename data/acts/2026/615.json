@@ -1,0 +1,61 @@
+{
+ "address": "WDU20260000615",
+ "announcementDate": "2026-03-13",
+ "changeDate": "2026-10-26T10:02:14",
+ "displayAddress": "Dz.U. 2026 poz. 615",
+ "pos": 615,
+ "promulgation": "2026-05-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 marca 2026 r. o zmianie ustawy o sporcie",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2026-05-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sport"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2162",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2162",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2162",
+   "number": "2162",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/857",
+    "date": "2026-05-22"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20260615.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20260615.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20260615L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/615"
+}

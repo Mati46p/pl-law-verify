@@ -1,0 +1,97 @@
+{
+ "address": "WDU20150001132",
+ "announcementDate": "2015-06-12",
+ "changeDate": "2024-03-14T20:52:31",
+ "displayAddress": "Dz.U. 2015 poz. 1132",
+ "pos": 1132,
+ "promulgation": "2015-08-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 czerwca 2015 r. o zmianie ustawy o języku polskim oraz ustawy o organizacji i funkcjonowaniu funduszy emerytalnych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2015-11-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "egzaminy",
+  "cudzoziemcy",
+  "fundusze emerytalne",
+  "język państwowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS SZKOLNICTWA WYŻSZEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3324",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3324",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3324",
+   "number": "3324",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2003/1871",
+    "date": "2015-11-12"
+   },
+   {
+    "id": "DU/2003/1870",
+    "date": "2015-11-12"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1999/999",
+    "date": "2015-11-12"
+   },
+   {
+    "id": "DU/1997/934",
+    "date": "2015-11-12"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2005/1365"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151132.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151132.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151132L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151132.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-11-12",
+ "ELI": "DU/2015/1132"
+}

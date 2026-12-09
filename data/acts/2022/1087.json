@@ -1,0 +1,77 @@
+{
+ "address": "WDU20220001087",
+ "announcementDate": "2022-05-12",
+ "changeDate": "2024-03-14T12:18:44",
+ "displayAddress": "Dz.U. 2022 poz. 1087",
+ "pos": 1087,
+ "promulgation": "2022-05-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 maja 2022 r. o zmianie ustawy o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa oraz ustawy o informatyzacji działalności podmiotów realizujących zadania publiczne",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2022-05-24",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "informatyzacja",
+  "systemy teleinformatyczne"
+ ],
+ "keywordsNames": [
+  "Ukraina"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2238",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2238",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2238",
+   "number": "2238",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2022/1161"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/583",
+    "date": "2022-05-24"
+   },
+   {
+    "id": "DU/2005/565",
+    "date": "2022-05-24"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20221087.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20221087.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20221087L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/1087"
+}

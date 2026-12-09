@@ -1,0 +1,175 @@
+{
+ "address": "WDU20140000379",
+ "announcementDate": "2014-01-24",
+ "changeDate": "2024-03-14T20:18:07",
+ "displayAddress": "Dz.U. 2014 poz. 379",
+ "pos": 379,
+ "promulgation": "2014-03-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 stycznia 2014 r. o zmianie ustawy o zasadach prowadzenia polityki rozwoju oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 4 lit. d i pkt 11 lit. a tiret szóste, art. 6 pkt 1 lit. c, art. 7 pkt 2-4 i 7 i art. 22 wchodzą w życie z dniem 25 września 2014 r.;\n2) art. 6 pkt 1 lit. b wchodzi w życie z dniem 25 marca 2017 r.",
+ "directives": [
+  {
+   "address": "32006R1638",
+   "date": "2006-10-24",
+   "title": "ROZPORZĄDZENIE (WE) NR 1638/2006 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 24 października 2006 r. określające przepisy ogólne w sprawie ustanowienia Europejskiego Instrumentu Sąsiedztwa i Partnerstwa"
+  }
+ ],
+ "entryIntoForce": "2014-04-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "postępowanie egzekucyjne w administracji",
+  "powiaty",
+  "województwa",
+  "finanse publiczne",
+  "finansowanie",
+  "rolnictwo",
+  "planowanie przestrzenne",
+  "kodeks postępowania cywilnego",
+  "samorząd terytorialny",
+  "miasta"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ROZWOJU WSI",
+  "MIN. WŁAŚCIWY DS ROZWOJU REGIONALNEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1881",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1881",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1881",
+   "number": "1881",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2017/415"
+   },
+   {
+    "id": "MP/2017/414"
+   },
+   {
+    "id": "MP/2017/413"
+   },
+   {
+    "id": "MP/2017/412"
+   },
+   {
+    "id": "MP/2017/411"
+   },
+   {
+    "id": "MP/2017/410"
+   },
+   {
+    "id": "MP/2017/409"
+   },
+   {
+    "id": "MP/2017/408"
+   },
+   {
+    "id": "MP/2017/407"
+   },
+   {
+    "id": "MP/2017/406"
+   },
+   {
+    "id": "MP/2015/265"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/615",
+    "date": "2014-04-08"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2014-04-08"
+   },
+   {
+    "id": "DU/2006/1658",
+    "date": "2014-04-08"
+   },
+   {
+    "id": "DU/2004/1206",
+    "date": "2014-04-08"
+   },
+   {
+    "id": "DU/2003/717",
+    "date": "2014-04-08"
+   },
+   {
+    "id": "DU/2003/1966",
+    "date": "2014-04-08"
+   },
+   {
+    "id": "DU/1998/578",
+    "date": "2014-04-08"
+   },
+   {
+    "id": "DU/1998/576",
+    "date": "2014-04-08"
+   },
+   {
+    "id": "DU/1990/95",
+    "date": "2014-04-08"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2014-04-08"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2014-04-08"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2008/1227"
+   },
+   {
+    "id": "DU/2004/1291"
+   },
+   {
+    "id": "DU/2001/1198"
+   },
+   {
+    "id": "DU/2001/1080"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20140379.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20140379.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20140379L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2014-04-08",
+ "ELI": "DU/2014/379"
+}

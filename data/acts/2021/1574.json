@@ -1,0 +1,80 @@
+{
+ "address": "WDU20210001574",
+ "announcementDate": "2021-08-11",
+ "changeDate": "2024-03-14T12:31:14",
+ "displayAddress": "Dz.U. 2021 poz. 1574",
+ "pos": 1574,
+ "promulgation": "2021-08-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 sierpnia 2021 r. o zmianie ustawy o Instytucie Solidarności i Męstwa imienia Witolda Pileckiego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2021-09-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "instytuty naukowo-badawcze",
+  "nagrody",
+  "stypendia",
+  "ordery, odznaczenia i odznaki"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1341",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1341",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1341",
+   "number": "1341",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2017/973",
+    "date": "2021-09-11"
+   },
+   {
+    "id": "DU/2017/8",
+    "date": "2021-09-11"
+   },
+   {
+    "id": "DU/2017/2303",
+    "date": "2021-09-11"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2021-09-11"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211574.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211574.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211574L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/1574"
+}

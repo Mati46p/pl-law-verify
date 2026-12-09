@@ -1,0 +1,213 @@
+{
+ "address": "WDU20170001475",
+ "announcementDate": "2017-07-07",
+ "changeDate": "2024-03-14T20:35:51",
+ "displayAddress": "Dz.U. 2017 poz. 1475",
+ "pos": 1475,
+ "promulgation": "2017-08-02",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 lipca 2017 r. o zmianie ustawy o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2014-2020 oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS ROZWOJU REGIONALNEGO"
+ ],
+ "comments": "1) art. 29 wchodzi w życie z dniem 3 sierpnia 2017 r.;\n2) art. 7 pkt 1 lit. b i pkt 2 oraz art. 8 pkt 1 i 2 wchodzą w życie z dniem 1 września 2017 r.;\n3) art. 7 pkt 1 lit. a oraz art. 15 wchodzą w życie z dniem 1 stycznia 2018 r.",
+ "directives": [
+  {
+   "address": "32006R1083",
+   "date": "2006-07-11",
+   "title": "Rozporządzenie Rady (WE) nr 1083/2006 z dnia 11 lipca 2006 r. ustanawiające przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego oraz Funduszu Spójności i uchylające rozporządzenie (WE) nr 1260/1999"
+  },
+  {
+   "address": "32006R1198",
+   "date": "2006-07-27",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 1198/2006 z dnia 27 lipca 2006 r. w sprawie Europejskiego Funduszu Rybackiego"
+  },
+  {
+   "address": "32013R1303",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiające wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiające przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylające rozporządzenie Rady (WE) nr 1083/2006"
+  },
+  {
+   "address": "32013R1304",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1304/2013 z dnia 17 grudnia 2013 r. w sprawie Europejskiego Funduszu Społecznego i uchylające rozporządzenie Rady (WE) nr 1081/2006"
+  }
+ ],
+ "entryIntoForce": "2017-09-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "postępowanie egzekucyjne w administracji",
+  "nauka",
+  "województwa",
+  "konkursy",
+  "pomoc społeczna",
+  "finanse publiczne",
+  "finansowanie",
+  "administracja rządowa",
+  "ubezpieczenia społeczne",
+  "rolnictwo",
+  "kodeks postępowania cywilnego",
+  "pomoc finansowa"
+ ],
+ "keywordsNames": [
+  "Zintegrowany System Kwalifikacji",
+  "Krajowy Rejestr Karny",
+  "Polska Agencja Rozwoju Przedsiębiorczości"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ROZWOJU REGIONALNEGO",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1636",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1636",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1636",
+   "number": "1636",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2017/699",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/2016/441",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/2016/1129",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/2016/1015",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/2015/459",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/2015/1652",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/2015/1511",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/2015/1373",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/2014/119",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/2011/656",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/2010/255",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/2010/1747",
+    "date": "2017-09-02"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/64",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2015/378",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/2015/349",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/2014/1146",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/2010/615",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/2009/206",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/2006/1658",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/2000/580",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/2000/1158",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/1998/576",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2017-09-02"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20171475.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20171475.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20171475L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/1475"
+}

@@ -1,0 +1,108 @@
+{
+ "address": "WDU20081921178",
+ "announcementDate": "2008-09-04",
+ "changeDate": "2024-03-15T10:04:53",
+ "displayAddress": "Dz.U. 2008 nr 192 poz. 1178",
+ "pos": 1178,
+ "promulgation": "2008-10-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 września 2008 r. o zmianie ustawy o izbach morskich",
+ "type": "Ustawa",
+ "volume": 192,
+ "year": 2008,
+ "authorizedBody": [],
+ "comments": "Objęte tekstem jednolitym Dz. U. 2009 nr 69, poz. 599 z dniem 21 kwietnia 2009 r. z wyjątkiem art. 2-4.",
+ "directives": [],
+ "entryIntoForce": "2009-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "morskie prawo",
+  "sędziowie",
+  "kwalifikacje",
+  "regulamin pracy",
+  "izby morskie"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS GOSPODARKI MORSKIEJ",
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/522.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/522",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/522",
+   "number": "522",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2007/31",
+    "date": "2009-07-02"
+   },
+   {
+    "id": "DU/2006/730",
+    "date": "2009-07-02"
+   },
+   {
+    "id": "DU/2005/2192",
+    "date": "2009-07-02"
+   },
+   {
+    "id": "DU/2005/1057",
+    "date": "2009-07-02"
+   },
+   {
+    "id": "DU/2004/1729",
+    "date": "2009-07-02"
+   },
+   {
+    "id": "DU/2003/1879",
+    "date": "2009-07-02"
+   },
+   {
+    "id": "DU/2002/1675",
+    "date": "2009-07-02"
+   },
+   {
+    "id": "DU/2001/853",
+    "date": "2009-07-02"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1961/320",
+    "date": "2009-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20081178.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20081178.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20081178L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-01-01",
+ "ELI": "DU/2008/1178"
+}

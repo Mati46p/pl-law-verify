@@ -1,0 +1,61 @@
+{
+ "address": "WDU20260001517",
+ "announcementDate": "2026-10-22",
+ "changeDate": "2026-11-25T08:48:09",
+ "displayAddress": "Dz.U. 2026 poz. 1517",
+ "pos": 1517,
+ "promulgation": "2026-11-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 października 2026 r. o zmianie ustawy o działaniach antyterrorystycznych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2026-12-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "bezpieczeństwo państwa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2870",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2870",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2870",
+   "number": "2870",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/904",
+    "date": "2026-12-03"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20261517.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20261517.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20261517L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/1517"
+}

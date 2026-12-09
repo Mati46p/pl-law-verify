@@ -1,0 +1,154 @@
+{
+ "address": "WDU20160000188",
+ "announcementDate": "2016-01-15",
+ "changeDate": "2024-03-14T21:32:23",
+ "displayAddress": "Dz.U. 2016 poz. 188",
+ "pos": 188,
+ "promulgation": "2016-02-16",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 stycznia 2016 r. o jednorazowym dodatku pieniężnym dla niektórych emerytów, rencistów i osób pobierających świadczenia przedemerytalne, zasiłki przedemerytalne, emerytury pomostowe albo nauczycielskie świadczenia kompensacyjne w 2016 r.",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2016-03-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia",
+  "zasiłki",
+  "emerytury i renty",
+  "świadczenia przedemerytalne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=80",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/80",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/80",
+   "number": "80",
+   "term": 8
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=81",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/81",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/81",
+   "number": "81",
+   "term": 8
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=82",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/82",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/82",
+   "number": "82",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2016/366",
+    "date": "2016-03-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/350",
+    "date": "2016-03-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2016/2011"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2012/637"
+   },
+   {
+    "id": "DU/2009/800"
+   },
+   {
+    "id": "DU/2008/1656"
+   },
+   {
+    "id": "DU/2008/1507"
+   },
+   {
+    "id": "DU/2006/1824"
+   },
+   {
+    "id": "DU/2004/593"
+   },
+   {
+    "id": "DU/2004/1252"
+   },
+   {
+    "id": "DU/2003/1268"
+   },
+   {
+    "id": "DU/2002/1674"
+   },
+   {
+    "id": "DU/2002/1673"
+   },
+   {
+    "id": "DU/2001/734"
+   },
+   {
+    "id": "DU/2001/1070"
+   },
+   {
+    "id": "DU/1998/1118"
+   },
+   {
+    "id": "DU/1994/36"
+   },
+   {
+    "id": "DU/1994/214"
+   },
+   {
+    "id": "DU/1991/75"
+   },
+   {
+    "id": "DU/1991/24"
+   },
+   {
+    "id": "DU/1974/117"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20160188.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20160188.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20160188L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20160188Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2016-03-01",
+ "ELI": "DU/2016/188"
+}

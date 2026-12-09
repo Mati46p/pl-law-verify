@@ -1,0 +1,77 @@
+{
+ "address": "WDU20110920530",
+ "announcementDate": "2011-04-01",
+ "changeDate": "2024-03-14T21:38:43",
+ "displayAddress": "Dz.U. 2011 nr 92 poz. 530",
+ "pos": 530,
+ "promulgation": "2011-05-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 1 kwietnia 2011 r. o zmianie ustawy - Prawo o ruchu drogowym oraz ustawy o kierujących pojazdami",
+ "type": "Ustawa",
+ "volume": 92,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-05-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kierowcy",
+  "pojazdy mechaniczne",
+  "prawo o ruchu drogowym",
+  "ruch drogowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2771.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2771",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2771",
+   "number": "2771",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/151",
+    "date": "2011-05-21"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2011-05-21"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1982/230"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110530.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110530.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110530L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2011/530"
+}

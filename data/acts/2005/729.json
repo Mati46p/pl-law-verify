@@ -1,0 +1,91 @@
+{
+ "address": "WDU20050850729",
+ "announcementDate": "2005-04-22",
+ "changeDate": "2024-03-15T10:01:23",
+ "displayAddress": "Dz.U. 2005 nr 85 poz. 729",
+ "pos": 729,
+ "promulgation": "2005-05-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 kwietnia 2005 r. o zmianie ustawy o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 85,
+ "year": 2005,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2005-08-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "zaopatrzenie w wodę",
+  "czystość i porządek",
+  "ścieki",
+  "wodne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS BUDOWNICTWA, GOSPODARKI PRZESTRZENNEJ I MIESZKANIOWEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/3191.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/3191",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/3191",
+   "number": "3191",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2002/1718",
+    "date": "2006-08-17"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/747",
+    "date": "2005-08-17"
+   },
+   {
+    "id": "DU/2001/1229",
+    "date": "2005-08-17"
+   },
+   {
+    "id": "DU/1996/622",
+    "date": "2005-08-17"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2001/1148"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20050729.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20050729.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20050729L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2005-08-17",
+ "ELI": "DU/2005/729"
+}

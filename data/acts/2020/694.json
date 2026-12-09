@@ -1,0 +1,142 @@
+{
+ "address": "WDU20200000694",
+ "announcementDate": "2020-04-03",
+ "changeDate": "2024-03-14T13:22:09",
+ "displayAddress": "Dz.U. 2020 poz. 694",
+ "pos": 694,
+ "promulgation": "2020-04-17",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 3 kwietnia 2020 r. o szczególnych rozwiązaniach wspierających realizację programów operacyjnych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS ROZWOJU REGIONALNEGO"
+ ],
+ "comments": "art. 3-30 i art. 33 wchodzą w życie z mocą od dnia 1 lutego 2020 r.\nart. 3-5, art. 6 ust. 1 oraz art. 7 - 33 stosuje się do dnia 31 grudnia 2020 r.",
+ "directives": [
+  {
+   "address": "32013R1303",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiające wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiające przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylające rozporządzenie Rady (WE) nr 1083/2006"
+  }
+ ],
+ "entryIntoForce": "2020-04-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "programy wieloletnie",
+  "planowanie społeczno-gospodarcze",
+  "pomoc finansowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [
+  "Ustawa z dnia 3 kwietnia 2020 r. o szczególnych rozwiązaniach wspierających realizację programów operacyjnych w związku z wystąpieniem COVID-19 w 2020 r.",
+  "Ustawa z dnia 3 kwietnia 2020 r. o szczególnych rozwiązaniach wspierających realizację programów operacyjnych w związku z wystąpieniem COVID-19"
+ ],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=313",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/313",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/313",
+   "number": "313",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2023/59"
+   },
+   {
+    "id": "DU/2023/121"
+   },
+   {
+    "id": "DU/2022/1941"
+   },
+   {
+    "id": "DU/2022/1675"
+   },
+   {
+    "id": "DU/2021/646"
+   },
+   {
+    "id": "DU/2021/645"
+   },
+   {
+    "id": "DU/2021/620"
+   },
+   {
+    "id": "DU/2021/2440"
+   },
+   {
+    "id": "DU/2021/2433"
+   },
+   {
+    "id": "DU/2021/2429"
+   },
+   {
+    "id": "DU/2020/949"
+   },
+   {
+    "id": "DU/2020/783"
+   },
+   {
+    "id": "DU/2020/2324"
+   },
+   {
+    "id": "DU/2020/2323"
+   },
+   {
+    "id": "DU/2020/1997"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/1079",
+    "date": "2022-02-24"
+   },
+   {
+    "id": "DU/2020/2327",
+    "date": "2020-12-23"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2022/1758"
+   },
+   {
+    "id": "DU/2021/986"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20200694.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20200694.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20200694L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20200694Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2020/694"
+}

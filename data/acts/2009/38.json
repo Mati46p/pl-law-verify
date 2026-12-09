@@ -1,0 +1,83 @@
+{
+ "address": "WDU20090080038",
+ "announcementDate": "2008-12-05",
+ "changeDate": "2024-03-15T09:53:40",
+ "displayAddress": "Dz.U. 2009 nr 8 poz. 38",
+ "pos": 38,
+ "promulgation": "2009-01-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 grudnia 2008 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych",
+ "type": "Ustawa",
+ "volume": 8,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-02-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ubezpieczenia społeczne",
+  "emerytury i renty"
+ ],
+ "keywordsNames": [
+  "Fundusz Ubezpieczeń Społecznych"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1109.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1109",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1109",
+   "number": "1109",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2009/133"
+   },
+   {
+    "id": "DU/2009/174"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/887",
+    "date": "2009-03-01"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "2009-02-05"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090038.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090038.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20090038L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-02-05",
+ "ELI": "DU/2009/38"
+}

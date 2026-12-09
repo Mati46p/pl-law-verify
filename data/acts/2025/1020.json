@@ -1,0 +1,67 @@
+{
+ "address": "WDU20250001020",
+ "announcementDate": "2025-07-09",
+ "changeDate": "2025-07-30T12:04:03",
+ "displayAddress": "Dz.U. 2025 poz. 1020",
+ "pos": 1020,
+ "promulgation": "2025-07-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 lipca 2025 r. zmieniająca ustawę o zmianie ustawy o rachunkowości, ustawy o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32025L0794",
+   "date": "2025-04-14",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2025/794 z dnia 14 kwietnia 2025 r. w sprawie zmiany dyrektywy (UE) 2022/2464 i (UE) 2024/1760 w odniesieniu do dat, od których państwa członkowskie mają stosować niektóre wymogi dotyczące sprawozdawczości przedsiębiorstw w zakresie zrównoważonego rozwoju i niektóre wymogi w zakresie należytej staranności przedsiębiorstw w zakresie zrównoważonego rozwoju (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2025-08-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rachunkowość"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1375",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/1375",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/1375",
+   "number": "1375",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2024/1863",
+    "date": "2025-08-12"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20251020.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20251020.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20251020L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/1020"
+}

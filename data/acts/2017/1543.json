@@ -1,0 +1,129 @@
+{
+ "address": "WDU20170001543",
+ "announcementDate": "2017-07-20",
+ "changeDate": "2024-03-14T20:33:34",
+ "displayAddress": "Dz.U. 2017 poz. 1543",
+ "pos": 1543,
+ "promulgation": "2017-08-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 lipca 2017 r. o zmianie ustawy o promocji zatrudnienia i instytucjach rynku pracy oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS PRACY"
+ ],
+ "comments": "1) art.12 wchodzi w życie z dniem 1 września 2017 r.;\n2) art. 1 pkt 15 lit. e w zakresie art. 88j ust. 6 i art. 1 pkt 18 w zakresie art. 88z ust. 9,  wchodzą w życie z dniem 1 lipca 2018 r.",
+ "directives": [
+  {
+   "address": "32014L0036",
+   "date": "2014-02-26",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady 2014/36/UE z dnia 26 lutego 2014 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w celu zatrudnienia w charakterze pracownika sezonowego"
+  }
+ ],
+ "entryIntoForce": "2018-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "praca",
+  "renta socjalna",
+  "świadczenia",
+  "pomoc dla rodzin",
+  "zezwolenia",
+  "zatrudnianie",
+  "urzędy pracy",
+  "cudzoziemcy",
+  "rejestry",
+  "dzieci",
+  "kodeks postępowania w sprawach o wykroczenia",
+  "ubezpieczenia społeczne",
+  "obywatelstwo",
+  "opłata skarbowa",
+  "pracownicy",
+  "systemy teleinformatyczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS PRACY"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1494",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1494",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1494",
+   "number": "1494",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2015/543",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2013/1644",
+    "date": "2018-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/195",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2013/1650",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2006/1635",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2003/2255",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2003/1268",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2001/1148",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2018-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20171543.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20171543.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20171543L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/1543"
+}

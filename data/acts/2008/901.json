@@ -1,0 +1,85 @@
+{
+ "address": "WDU20081440901",
+ "announcementDate": "2008-07-10",
+ "changeDate": "2024-03-15T10:04:54",
+ "displayAddress": "Dz.U. 2008 nr 144 poz. 901",
+ "pos": 901,
+ "promulgation": "2008-08-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 lipca 2008 r. o zmianie ustawy o gospodarowaniu niektórymi składnikami mienia Skarbu Państwa oraz o Agencji Mienia Wojskowego oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 144,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2008-08-22",
+ "inForce": "IN_FORCE",
+ "keywords": [],
+ "keywordsNames": [
+  "Skarb Państwa",
+  "Agencja Mienia Wojskowego"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/147.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/147",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/147",
+   "number": "147",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/1112",
+    "date": "2008-08-22"
+   },
+   {
+    "id": "DU/2001/804",
+    "date": "2008-08-22"
+   },
+   {
+    "id": "DU/1996/405",
+    "date": "2008-08-22"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/741"
+   },
+   {
+    "id": "DU/1996/493"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20080901.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20080901.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20080901L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2008-08-22",
+ "ELI": "DU/2008/901"
+}

@@ -1,0 +1,87 @@
+{
+ "address": "WDU20210002368",
+ "announcementDate": "2021-11-17",
+ "changeDate": "2024-03-14T12:34:21",
+ "displayAddress": "Dz.U. 2021 poz. 2368",
+ "pos": 2368,
+ "promulgation": "2021-12-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 listopada 2021 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "comments": "a) art. 2 i art. 3 pkt 1 wchodzi w życie z dniem 1 stycznia 2022 r.,\nb) art. 3 pkt 2, 4 i 7 wchodzi w życie z dniem 31 grudnia 2021 r.,\nc) art. 3 pkt 6 wchodzi w życie z dniem 1 marca 2022 r.,\nd) art. 4 i art. 6 pkt 1 i 4 wchodzą w życie 5 stycznia 2022 r.; z tym że art. 1 pkt 3 z mocą od dnia 1 października 2021 r.",
+ "directives": [],
+ "entryIntoForce": "2021-12-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "choroby zakaźne",
+  "ochrona zdrowia"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1731",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1731",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1731",
+   "number": "1731",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/568",
+    "date": "2021-12-22"
+   },
+   {
+    "id": "DU/2020/374",
+    "date": "2021-12-22"
+   },
+   {
+    "id": "DU/2020/1262",
+    "date": "2021-12-22"
+   },
+   {
+    "id": "DU/2019/1924",
+    "date": "2022-01-05"
+   },
+   {
+    "id": "DU/2017/1566",
+    "date": "2021-12-22"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2022-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20212368.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20212368.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20212368L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/2368"
+}

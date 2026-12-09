@@ -1,0 +1,89 @@
+{
+ "address": "WDU20170002180",
+ "announcementDate": "2017-10-27",
+ "changeDate": "2024-03-14T20:38:06",
+ "displayAddress": "Dz.U. 2017 poz. 2180",
+ "pos": 2180,
+ "promulgation": "2017-11-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 października 2017 r. o zmianie ustawy o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 8 w zakresie art. 24c ust. 1 pkt 1 lit. b wchodzi w życie z dniem 1 stycznia 2018 r.",
+ "directives": [],
+ "entryIntoForce": "2017-12-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zaopatrzenie w wodę",
+  "ścieki",
+  "wodne prawo",
+  "administracja rządowa",
+  "kodeks postępowania cywilnego",
+  "koszty sądowe w sprawach cywilnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS GOSPODARKI WODNEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1905",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1905",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1905",
+   "number": "1905",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2017/1566",
+    "date": "2017-12-12"
+   },
+   {
+    "id": "DU/2005/1398",
+    "date": "2017-12-12"
+   },
+   {
+    "id": "DU/2001/747",
+    "date": "2017-12-12"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2017-12-12"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2017-12-12"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20172180.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20172180.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20172180L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/2180"
+}

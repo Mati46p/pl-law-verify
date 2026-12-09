@@ -1,0 +1,79 @@
+{
+ "address": "WDU20250001168",
+ "announcementDate": "2025-07-25",
+ "changeDate": "2025-08-26T15:16:39",
+ "displayAddress": "Dz.U. 2025 poz. 1168",
+ "pos": 1168,
+ "promulgation": "2025-08-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 lipca 2025 r. o zmianie niektórych ustaw w celu uproszczenia procedur administracyjnych oraz wsparcia przedsiębiorczości",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "comments": "art. 5 wchodzi w życie z dniem 1 stycznia 2026 r.",
+ "directives": [],
+ "entryIntoForce": "2026-02-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "działalność gospodarcza",
+  "administracyjne postępowanie"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1376",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/1376",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/1376",
+   "number": "1376",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/646",
+    "date": "2026-01-01"
+   },
+   {
+    "id": "DU/2013/455",
+    "date": "2026-02-26"
+   },
+   {
+    "id": "DU/2009/740",
+    "date": "2026-02-26"
+   },
+   {
+    "id": "DU/2007/343",
+    "date": "2026-02-26"
+   },
+   {
+    "id": "DU/2003/1568",
+    "date": "2026-02-26"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20251168.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20251168.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20251168L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/1168"
+}

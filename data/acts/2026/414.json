@@ -1,0 +1,63 @@
+{
+ "address": "WDU20260000414",
+ "announcementDate": "2026-03-27",
+ "changeDate": "2026-10-26T10:02:14",
+ "displayAddress": "Dz.U. 2026 poz. 414",
+ "pos": 414,
+ "promulgation": "2026-03-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 marca 2026 r. o zmianie ustawy o podatku akcyzowym",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2026-03-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatki",
+  "podatek akcyzowy",
+  "akcyza"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2390",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2390",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2390",
+   "number": "2390",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/11",
+    "date": "2026-03-29"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20260414.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20260414.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20260414L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/414"
+}

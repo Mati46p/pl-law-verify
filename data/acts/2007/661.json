@@ -1,0 +1,111 @@
+{
+ "address": "WDU20070990661",
+ "announcementDate": "2007-04-26",
+ "changeDate": "2024-03-15T09:50:46",
+ "displayAddress": "Dz.U. 2007 nr 99 poz. 661",
+ "pos": 661,
+ "promulgation": "2007-06-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 kwietnia 2007 r. o zmianie ustawy o czasie pracy kierowców oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 99,
+ "year": 2007,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 4 wchodzi w życie z dniem 1 stycznia 2009 r., art.3 pkt 2 wchodzi w życie z dniem 6 grudnia 2007 r.",
+ "directives": [
+  {
+   "address": "31985R3820",
+   "date": "1985-12-20",
+   "title": "ROZPORZĄDZENIE RADY (EWG) NR 3820/85 z dnia 20 grudnia 1985 r. w sprawie harmonizacji niektórych przepisów socjalnych odnoszących sie do transportu drogowego"
+  },
+  {
+   "address": "31985R3821",
+   "date": "1985-12-20",
+   "title": "ROZPORZĄDZENIE RADY (EWG) NR 3821/85 z dnia 20 grudnia 1985 r. w sprawie urządzeń rejestrujących stosowanych w transporcie drogowym"
+  },
+  {
+   "address": "31998R2135",
+   "date": "1998-09-24",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 2135/98 z dnia 24 września 1998 r. zmieniające rozporządzenie (EWG) nr 3821/85 w sprawie urządzeń rejestrujących stosowanych w transporcie drogowym oraz dyrektywę 88/599/EWG dotyczącą stosowania rozporządzeń (EWG) nr 3820/85 i (EWG) nr 3821/85"
+  },
+  {
+   "address": "32006R0561",
+   "date": "2006-03-15",
+   "title": "ROZPORZĄDZENIE (WE) nr 561/2006 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 15 marca 2006 r. w sprawie harmonizacji niektórych przepisów socjalnych odnoszących się do transportu drogowego oraz zmieniające rozporządzenia Rady (EWG) nr 3821/85 i (WE) 2135/98, jak również uchylające rozporządzenie Rady (EWG) nr 3820/85 (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2007-06-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "czas pracy",
+  "kierowcy",
+  "maszyny i urządzenia",
+  "prawo o ruchu drogowym",
+  "transport drogowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS TRANSPORTU"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1639.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1639",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1639",
+   "number": "1639",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1494",
+    "date": "2007-06-20"
+   },
+   {
+    "id": "DU/2004/879",
+    "date": "2007-06-20"
+   },
+   {
+    "id": "DU/2001/1371",
+    "date": "2007-06-20"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2007-06-20"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1999/1086"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070661.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070661.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20070661L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-06-20",
+ "ELI": "DU/2007/661"
+}

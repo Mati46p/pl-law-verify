@@ -1,0 +1,67 @@
+{
+ "address": "WDU20180002092",
+ "announcementDate": "2018-10-23",
+ "changeDate": "2024-03-14T21:16:48",
+ "displayAddress": "Dz.U. 2018 poz. 2092",
+ "pos": 2092,
+ "promulgation": "2018-11-02",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 października 2018 r. zmieniająca ustawę o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-11-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia lecznicze",
+  "opieka zdrowotna"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2919",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2919",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2919",
+   "number": "2919",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/652",
+    "date": "2018-09-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20182092.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20182092.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20182092L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2018-09-01",
+ "ELI": "DU/2018/2092"
+}

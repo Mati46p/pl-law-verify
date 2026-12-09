@@ -1,0 +1,142 @@
+{
+ "address": "WDU20160002074",
+ "announcementDate": "2016-12-13",
+ "changeDate": "2024-04-10T10:16:11",
+ "displayAddress": "Dz.U. 2016 poz. 2074",
+ "pos": 2074,
+ "promulgation": "2016-12-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 grudnia 2016 r. - Przepisy wprowadzające ustawę o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym oraz ustawę o statusie sędziów Trybunału Konstytucyjnego",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "comments": "art. 1-3, art. 12 oraz art. 16-22 wchodzą w życie z dniem 20 grudnia 2016 r.\nart. 4, art. 5 i art. 8 wchodzą w życie z dniem 1 stycznia 2018 r.",
+ "directives": [],
+ "entryIntoForce": "2017-01-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sędziowie",
+  "konstytucja",
+  "status"
+ ],
+ "keywordsNames": [
+  "Prezes Trybunału Konstytucyjnego",
+  "Trybunał Konstytucyjny"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1059",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1059",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1059",
+   "number": "1059",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2016/1157",
+    "date": "2016-12-20"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2016/1229"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2018/849",
+    "date": "2018-05-23"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/1125",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/1997/679",
+    "date": "2017-01-03"
+   },
+   {
+    "id": "DU/1997/604",
+    "date": "2017-01-03"
+   },
+   {
+    "id": "DU/1996/350",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/1982/214",
+    "date": "2018-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2016/2073"
+   },
+   {
+    "id": "DU/2016/2072"
+   },
+   {
+    "id": "DU/2015/1064"
+   },
+   {
+    "id": "DU/2003/844"
+   },
+   {
+    "id": "DU/1982/214"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2017/2001"
+   }
+  ],
+  "Przepisy wprowadzane": [
+   {
+    "id": "DU/2016/2073"
+   },
+   {
+    "id": "DU/2016/2072"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20162074.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20162074.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20162074L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20162074Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2017-01-03",
+ "ELI": "DU/2016/2074"
+}

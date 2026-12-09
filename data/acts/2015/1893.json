@@ -1,0 +1,315 @@
+{
+ "address": "WDU20150001893",
+ "announcementDate": "2015-09-25",
+ "changeDate": "2024-03-14T20:45:54",
+ "displayAddress": "Dz.U. 2015 poz. 1893",
+ "pos": 1893,
+ "promulgation": "2015-11-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 września 2015 r. o zmianie ustawy o swobodzie działalności gospodarczej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "comments": "Art. 8 pkt 1 i 2, art. 22 pkt 1, art. 27 oraz art. 58 pkt 1 wchodzą w życie z dniem 19 listopada 2015 r.",
+ "directives": [],
+ "entryIntoForce": "2016-05-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przedsiębiorstwa",
+  "podatki",
+  "ewidencja",
+  "ewidencja ludności",
+  "działalność gospodarcza",
+  "ubezpieczenia",
+  "energetyczne prawo",
+  "ubezpieczenia społeczne",
+  "prawo o ruchu drogowym",
+  "rachunkowość"
+ ],
+ "keywordsNames": [
+  "Krajowy Rejestr Sądowy"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3761",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3761",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3761",
+   "number": "3761",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2014/359",
+    "date": "2016-05-19"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2012/1512",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2011/789",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2011/690",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2011/529",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2011/151",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2011/1385",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2011/1367",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2011/13",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2011/1175",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2011/1039",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2010/278",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2009/11",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2007/1033",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2006/1635",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2006/1539",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2006/127",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2006/1225",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2006/1045",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2005/1494",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2005/1485",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2005/1414",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2005/1411",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2004/95",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2004/897",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2004/872",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2004/622",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2004/386",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2004/1807",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2004/1800",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2003/789",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2003/1154",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2002/2052",
+    "date": "2015-11-19"
+   },
+   {
+    "id": "DU/2002/1178",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2002/1112",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2002/110",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2002/1007",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2001/86",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2001/761",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2001/747",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2001/679",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2001/44",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2001/353",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2001/18",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2001/1450",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2001/1371",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2001/1083",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/1998/930",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/1997/769",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/1995/702",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/1995/439",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/1994/591",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/1982/230",
+    "date": "2016-05-19"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151893.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151893.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151893.docx",
+   "type": "W"
+  }
+ ],
+ "ELI": "DU/2015/1893"
+}

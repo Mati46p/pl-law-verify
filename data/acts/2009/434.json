@@ -1,0 +1,89 @@
+{
+ "address": "WDU20090530434",
+ "announcementDate": "2009-03-06",
+ "changeDate": "2024-03-15T09:54:11",
+ "displayAddress": "Dz.U. 2009 nr 53 poz. 434",
+ "pos": 434,
+ "promulgation": "2009-04-01",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 marca 2009 r. o zmianie ustawy - Prawo upadłościowe i naprawcze, ustawy o Bankowym Funduszu Gwarancyjnym oraz ustawy o Krajowym Rejestrze Sądowym",
+ "type": "Ustawa",
+ "volume": 53,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-05-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "upadłościowe prawo",
+  "naprawcze postępowanie"
+ ],
+ "keywordsNames": [
+  "Bankowy Fundusz Gwarancyjny",
+  "Krajowy Rejestr Sądowy"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/437.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/437",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/437",
+   "number": "437",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/654.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/654",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/654",
+   "number": "654",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/535",
+    "date": "2009-05-02"
+   },
+   {
+    "id": "DU/1997/769",
+    "date": "2009-05-02"
+   },
+   {
+    "id": "DU/1995/18",
+    "date": "2009-05-02"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1964/93"
+   },
+   {
+    "id": "DU/1964/59"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090434.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090434.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "2009-05-02",
+ "ELI": "DU/2009/434"
+}

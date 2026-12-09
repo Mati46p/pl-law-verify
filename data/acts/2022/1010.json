@@ -1,0 +1,69 @@
+{
+ "address": "WDU20220001010",
+ "announcementDate": "2022-04-07",
+ "changeDate": "2024-03-14T12:12:30",
+ "displayAddress": "Dz.U. 2022 poz. 1010",
+ "pos": 1010,
+ "promulgation": "2022-05-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 kwietnia 2022 r. o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce oraz ustawy - Przepisy wprowadzające ustawę - Prawo o szkolnictwie wyższym i nauce",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2022-05-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2109",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2109",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2109",
+   "number": "2109",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/1669",
+    "date": "2022-05-28"
+   },
+   {
+    "id": "DU/2018/1668",
+    "date": "2022-05-28"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20221010.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20221010.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20221010L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/1010"
+}

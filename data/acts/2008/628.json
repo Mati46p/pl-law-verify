@@ -1,0 +1,59 @@
+{
+ "address": "WDU20080970628",
+ "announcementDate": "2008-04-25",
+ "changeDate": "2024-03-15T10:02:53",
+ "displayAddress": "Dz.U. 2008 nr 97 poz. 628",
+ "pos": 628,
+ "promulgation": "2008-06-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 kwietnia 2008 r. o nadaniu nowej nazwy Akademii Muzycznej im. Fryderyka Chopina w Warszawie",
+ "type": "Ustawa",
+ "volume": 97,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2008-06-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo artystyczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/348.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/348",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/348",
+   "number": "348",
+   "term": 6
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20080628.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20080628.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20080628L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2008-06-21",
+ "ELI": "DU/2008/628"
+}

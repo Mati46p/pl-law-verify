@@ -1,0 +1,115 @@
+{
+ "address": "WDU20230001588",
+ "announcementDate": "2023-07-07",
+ "changeDate": "2024-04-04T12:32:08",
+ "displayAddress": "Dz.U. 2023 poz. 1588",
+ "pos": 1588,
+ "promulgation": "2023-08-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 lipca 2023 r. o zmianie ustawy o żegludze śródlądowej oraz ustawy o czasie pracy na statkach żeglugi śródlądowej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS ŻEGLUGI ŚRÓDLĄDOWEJ"
+ ],
+ "directives": [
+  {
+   "address": "32017L2397",
+   "date": "2017-12-12",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2017/2397 z dnia 12 grudnia 2017 r. w sprawie uznawania kwalifikacji zawodowych w żegludze śródlądowej oraz uchylająca dyrektywy Rady 91/672/EWG i 96/50/WE (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32020L0012",
+   "date": "2019-08-02",
+   "title": "Dyrektywa delegowana Komisji (UE) 2020/12 z dnia 2 sierpnia 2019 r. uzupełniająca dyrektywę Parlamentu Europejskiego i Rady (UE) 2017/2397 w odniesieniu do standardów dotyczących: kompetencji oraz odpowiadających im wiedzy i umiejętności, egzaminów praktycznych, zatwierdzania symulatorów oraz stanu zdrowia (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32020R0182",
+   "date": "2020-01-14",
+   "title": "Rozporządzenie wykonawcze Komisji (UE) 2020/182 z dnia 14 stycznia 2020 r. w sprawie wzorów stosowanych w dziedzinie kwalifikacji zawodowych w żegludze śródlądowej (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32020R0473",
+   "date": "2020-01-20",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2020/473 z dnia 20 stycznia 2019 r. uzupełniające dyrektywę Parlamentu Europejskiego i Rady (UE) 2017/2397 w odniesieniu do norm dotyczących baz danych na temat unijnych świadectw kwalifikacji, żeglarskich książeczek pracy i dzienników pokładowych"
+  },
+  {
+   "address": "32021L1233",
+   "date": "2021-07-14",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2021/1233 z dnia 14 lipca 2021 r. w sprawie zmiany dyrektywy (UE) 2017/2397 w odniesieniu do środków przejściowych dotyczących uznawania świadectw wydanych przez państwa trzecie (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2023-08-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "żegluga śródlądowa",
+  "czas pracy",
+  "statki żeglugi śródlądowej"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ŻEGLUGI ŚRÓDLĄDOWEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=3098",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/3098",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/3098",
+   "number": "3098",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2013/1249",
+    "date": "2023-08-25"
+   },
+   {
+    "id": "DU/2003/1949",
+    "date": "2023-08-25"
+   },
+   {
+    "id": "DU/2002/651",
+    "date": "2023-08-25"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2017/993",
+    "date": "2023-08-25"
+   },
+   {
+    "id": "DU/2001/43",
+    "date": "2023-08-25"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20231588.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20231588.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20231588L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2023/1588"
+}

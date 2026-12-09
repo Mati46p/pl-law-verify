@@ -1,0 +1,123 @@
+{
+ "address": "WDU20200000782",
+ "announcementDate": "2020-04-16",
+ "changeDate": "2024-03-14T13:07:06",
+ "displayAddress": "Dz.U. 2020 poz. 782",
+ "pos": 782,
+ "promulgation": "2020-04-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 kwietnia 2020 r. o zmianie ustawy - Prawo geodezyjne i kartograficzne oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 35 lit. c tiret pierwsze wchodzi w życie z dniem 1 stycznia 2021 r.",
+ "directives": [],
+ "entryIntoForce": "2020-07-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rolnicy",
+  "budowlane prawo",
+  "geodezja i kartografia",
+  "zabytki",
+  "wodne prawo",
+  "ubezpieczenia społeczne",
+  "planowanie przestrzenne",
+  "nieruchomości"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=130",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/130",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/130",
+   "number": "130",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2019/1846",
+    "date": "2020-07-31"
+   },
+   {
+    "id": "DU/2014/914",
+    "date": "2020-07-31"
+   },
+   {
+    "id": "DU/2011/1642",
+    "date": "2021-08-01"
+   },
+   {
+    "id": "DU/1995/133",
+    "date": "2020-07-31"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/471",
+    "date": "2020-07-31"
+   },
+   {
+    "id": "DU/2017/1566",
+    "date": "2020-07-31"
+   },
+   {
+    "id": "DU/2011/1385",
+    "date": "2020-07-31"
+   },
+   {
+    "id": "DU/2003/717",
+    "date": "2020-11-01"
+   },
+   {
+    "id": "DU/2003/1568",
+    "date": "2020-07-31"
+   },
+   {
+    "id": "DU/1997/741",
+    "date": "2020-07-31"
+   },
+   {
+    "id": "DU/1994/414",
+    "date": "2020-07-31"
+   },
+   {
+    "id": "DU/1991/24",
+    "date": "2020-07-31"
+   },
+   {
+    "id": "DU/1989/163",
+    "date": "2020-07-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20200782.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20200782.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20200782L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/782"
+}

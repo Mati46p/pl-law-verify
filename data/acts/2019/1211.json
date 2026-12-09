@@ -1,0 +1,88 @@
+{
+ "address": "WDU20190001211",
+ "announcementDate": "2019-06-13",
+ "changeDate": "2024-03-14T19:51:31",
+ "displayAddress": "Dz.U. 2019 poz. 1211",
+ "pos": 1211,
+ "promulgation": "2019-06-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 czerwca 2019 r. o zmianie ustawy - Prawo ochrony środowiska oraz ustawy o zarządzaniu kryzysowym",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 2 lit. f i pkt 8?15 oraz art. 3 i art. 4 wchodzą w życie z dniem 13 lipca 2019 r.",
+ "directives": [
+  {
+   "address": "32008L0050",
+   "date": "2008-05-21",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2008/50/WE z dnia 21 maja 2008 r. w sprawie jakości powietrza i czystszego powietrza dla Europy"
+  }
+ ],
+ "entryIntoForce": "2019-06-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona środowiska",
+  "powietrze atmosferyczne",
+  "zanieczyszczenia"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3476",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3476",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3476",
+   "number": "3476",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2020/568",
+    "date": "2020-03-31"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/590",
+    "date": "2019-06-29"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2019-06-29"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191211.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191211.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191211L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20191211Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2019/1211"
+}

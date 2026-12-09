@@ -1,0 +1,93 @@
+{
+ "address": "WDU20091110918",
+ "announcementDate": "2009-06-24",
+ "changeDate": "2024-03-15T09:53:36",
+ "displayAddress": "Dz.U. 2009 nr 111 poz. 918",
+ "pos": 918,
+ "promulgation": "2009-07-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 czerwca 2009 r. o zmianie ustawy o uposażeniu posłów do Parlamentu Europejskiego wybranych w Rzeczypospolitej Polskiej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 111,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "31971R1408",
+   "date": "1971-06-14",
+   "title": "Rozporządzenie rady (EWG) nr 1408/71 z dnia 14 czerwca 1971 r. w sprawie stosowania systemów zabezpieczenia społecznego do pracowników najemnych i ich rodzin przemieszczających się we Wspólnocie"
+  }
+ ],
+ "entryIntoForce": "2009-07-14",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "posłowie",
+  "wynagrodzenia"
+ ],
+ "keywordsNames": [
+  "Parlament Europejski"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1995.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1995",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1995",
+   "number": "1995",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2006/4",
+    "date": "2009-07-14"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/2135",
+    "date": "2009-07-14"
+   },
+   {
+    "id": "DU/2004/1925",
+    "date": "2009-07-14"
+   },
+   {
+    "id": "DU/2002/1673",
+    "date": "2009-07-14"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2009-07-14"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090918.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090918.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20090918L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-07-14",
+ "ELI": "DU/2009/918"
+}

@@ -1,0 +1,76 @@
+{
+ "address": "WDU20110340170",
+ "announcementDate": "2010-12-17",
+ "changeDate": "2024-03-14T21:39:10",
+ "displayAddress": "Dz.U. 2011 nr 34 poz. 170",
+ "pos": 170,
+ "promulgation": "2011-02-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 grudnia 2010 r. o zmianie ustawy o lasach oraz ustawy o ochronie przyrody",
+ "type": "Ustawa",
+ "volume": 34,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-03-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lasy",
+  "ochrona przyrody"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3422.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3422",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3422",
+   "number": "3422",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/880",
+    "date": "2011-03-03"
+   },
+   {
+    "id": "DU/1991/444",
+    "date": "2011-03-03"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1964/93"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110170.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110170.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110170L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-03-03",
+ "ELI": "DU/2011/170"
+}

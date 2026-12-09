@@ -1,0 +1,79 @@
+{
+ "address": "WDU20170000859",
+ "announcementDate": "2017-04-21",
+ "changeDate": "2024-03-14T20:28:50",
+ "displayAddress": "Dz.U. 2017 poz. 859",
+ "pos": 859,
+ "promulgation": "2017-04-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 kwietnia 2017 r. o zmianie ustawy o stopniach naukowych i tytule naukowym oraz o stopniach i tytule w zakresie sztuki oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2017-04-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "stopnie i tytuły naukowe",
+  "szkolnictwo wyższe",
+  "szkolnictwo artystyczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1287",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1287",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1287",
+   "number": "1287",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/615",
+    "date": "2017-04-29"
+   },
+   {
+    "id": "DU/2005/1365",
+    "date": "2017-04-29"
+   },
+   {
+    "id": "DU/2003/595",
+    "date": "2017-04-29"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2017-04-29"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20170859.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20170859.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20170859L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/859"
+}

@@ -1,0 +1,93 @@
+{
+ "address": "WDU20102291497",
+ "announcementDate": "2010-10-29",
+ "changeDate": "2024-03-14T20:26:21",
+ "displayAddress": "Dz.U. 2010 nr 229 poz. 1497",
+ "pos": 1497,
+ "promulgation": "2010-12-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 października 2010 r. o zmianie ustawy o ochronie danych osobowych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 229,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-03-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona danych osobowych",
+  "postępowanie egzekucyjne w administracji"
+ ],
+ "keywordsNames": [
+  "Krajowy Rejestr Karny"
+ ],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/488.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/488",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/488",
+   "number": "488",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2006/1494",
+    "date": "2011-03-07"
+   },
+   {
+    "id": "DU/2001/534",
+    "date": "2011-03-07"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1189",
+    "date": "2011-03-07"
+   },
+   {
+    "id": "DU/2000/580",
+    "date": "2011-03-07"
+   },
+   {
+    "id": "DU/1997/883",
+    "date": "2011-03-07"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2011-03-07"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20101497.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20101497.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20101497L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-03-07",
+ "ELI": "DU/2010/1497"
+}

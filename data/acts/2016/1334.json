@@ -1,0 +1,79 @@
+{
+ "address": "WDU20160001334",
+ "announcementDate": "2016-07-22",
+ "changeDate": "2024-03-14T21:24:41",
+ "displayAddress": "Dz.U. 2016 poz. 1334",
+ "pos": 1334,
+ "promulgation": "2016-08-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 lipca 2016 r. o zmianie ustawy o usługach turystycznych oraz ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1, pkt 2 lit. d w zakresie ust. 3e pkt 1 i ust. 3f, pkt 2 lit. e i f, pkt 4 lit. a tiret drugie i lit. c, pkt 7 w zakresie art. 10c-10e oraz art. 2-5, wchodzą w życie z dniem 9 września 2016 r.",
+ "directives": [],
+ "entryIntoForce": "2016-11-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "turystyka",
+  "działalność gospodarcza",
+  "ubezpieczenia",
+  "usługi"
+ ],
+ "keywordsNames": [
+  "Polskie Biuro Ubezpieczycieli Komunikacyjnych",
+  "Ubezpieczeniowy Fundusz Gwarancyjny"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS TURYSTYKI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=629",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/629",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/629",
+   "number": "629",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/1152",
+    "date": "2016-09-09"
+   },
+   {
+    "id": "DU/1997/884",
+    "date": "2016-11-26"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20161334.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20161334.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20161334L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2016-11-26",
+ "ELI": "DU/2016/1334"
+}

@@ -1,0 +1,206 @@
+{
+ "address": "WDU20100400230",
+ "announcementDate": "2010-02-12",
+ "changeDate": "2024-03-14T20:25:41",
+ "displayAddress": "Dz.U. 2010 nr 40 poz. 230",
+ "pos": 230,
+ "promulgation": "2010-03-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 lutego 2010 r. o zmianie ustawy o informatyzacji działalności podmiotów realizujących zadania publiczne oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 40,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2010-06-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "elektroniczne nośniki informacji",
+  "telekomunikacja",
+  "podatki",
+  "powiaty",
+  "województwa",
+  "informatyzacja",
+  "podpis elektroniczny",
+  "administracja rządowa",
+  "prawo o ruchu drogowym",
+  "archiwa państwowe",
+  "kodeks postępowania administracyjnego"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "PREZ. RADY MINISTRÓW",
+  "MIN. WŁAŚCIWY DS INFORMATYZACJI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2110.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2110",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2110",
+   "number": "2110",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2007/415",
+    "date": "2010-06-17"
+   },
+   {
+    "id": "DU/2007/1078",
+    "date": "2010-06-17"
+   },
+   {
+    "id": "DU/2006/885",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/2006/1664",
+    "date": "2010-06-17"
+   },
+   {
+    "id": "DU/2005/1781",
+    "date": "2010-12-17"
+   },
+   {
+    "id": "DU/2005/1766",
+    "date": "2010-12-17"
+   },
+   {
+    "id": "DU/2005/1656",
+    "date": "2010-06-17"
+   },
+   {
+    "id": "DU/2005/1655",
+    "date": "2010-06-17"
+   },
+   {
+    "id": "DU/2005/1651",
+    "date": "2010-12-17"
+   },
+   {
+    "id": "DU/2005/1072",
+    "date": "2010-06-17"
+   },
+   {
+    "id": "DU/2003/636",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/2001/1244",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/2001/1243",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/1999/1319",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/1999/1192",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/1999/1187",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/1998/1074",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/1998/1073",
+    "date": "2011-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/206",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/2005/565",
+    "date": "2010-06-17"
+   },
+   {
+    "id": "DU/2001/1450",
+    "date": "2010-06-17"
+   },
+   {
+    "id": "DU/1998/578",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/1998/576",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2010-06-17"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2010-06-17"
+   },
+   {
+    "id": "DU/1990/95",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/1983/173",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/1960/168",
+    "date": "2010-06-17"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/1800"
+   },
+   {
+    "id": "DU/2002/676"
+   },
+   {
+    "id": "DU/2002/1679"
+   },
+   {
+    "id": "DU/2002/1204"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20100230.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20100230.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20100230L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2010-06-17",
+ "ELI": "DU/2010/230"
+}

@@ -1,0 +1,135 @@
+{
+ "address": "WDU20150000200",
+ "announcementDate": "2015-01-15",
+ "changeDate": "2024-03-14T20:47:06",
+ "displayAddress": "Dz.U. 2015 poz. 200",
+ "pos": 200,
+ "promulgation": "2015-02-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 stycznia 2015 r. o zmianie ustawy o transporcie kolejowym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 14 wchodzi w życie z dniem 21 maja 2015 r.",
+ "directives": [
+  {
+   "address": "32009R0352",
+   "date": "2009-04-24",
+   "title": "ROZPORZĄDZENIE KOMISJI (WE) NR 352/2009 z dnia 24 kwietnia 2009 r. w sprawie przyjęcia wspólnej metody oceny bezpieczeństwa w zakresie wyceny i oceny ryzyka, o której mowa w art. 6 ust. 3 lit. a) dyrektywy 2004/49/WE Parlamentu Europejskiego i Rady (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32013R0402",
+   "date": "2013-04-30",
+   "title": "ROZPORZĄDZENIE WYKONAWCZE KOMISJI (UE) NR 402/2013 z dnia 30 kwietnia 2013 r. w sprawie wspólnej metody oceny bezpieczeństwa w zakresie wyceny i oceny ryzyka i uchylające rozporządzenie (WE) nr 352/2009 (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2015-02-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przedsiębiorstwa",
+  "ochrona",
+  "ochrona środowiska",
+  "budowlane prawo",
+  "prywatyzacja",
+  "komercjalizacja",
+  "transport kolejowy",
+  "grunty rolne i leśne",
+  "restrukturyzacja"
+ ],
+ "keywordsNames": [
+  "Fundusz Kolejowy"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2791",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2791",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2791",
+   "number": "2791",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2008/1227",
+    "date": "2015-02-25"
+   },
+   {
+    "id": "DU/2006/61",
+    "date": "2015-02-25"
+   },
+   {
+    "id": "DU/2003/789",
+    "date": "2015-02-25"
+   },
+   {
+    "id": "DU/2000/948",
+    "date": "2015-02-25"
+   },
+   {
+    "id": "DU/1995/78",
+    "date": "2015-02-25"
+   },
+   {
+    "id": "DU/1994/414",
+    "date": "2015-02-25"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2009/1240"
+   },
+   {
+    "id": "DU/2006/1658"
+   },
+   {
+    "id": "DU/2004/880"
+   },
+   {
+    "id": "DU/2001/733"
+   },
+   {
+    "id": "DU/2001/1229"
+   },
+   {
+    "id": "DU/1991/444"
+   },
+   {
+    "id": "DU/1985/60"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20150200.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20150200.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20150200L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20150200.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-02-25",
+ "ELI": "DU/2015/200"
+}

@@ -1,0 +1,70 @@
+{
+ "address": "WDU20220001725",
+ "announcementDate": "2022-08-05",
+ "changeDate": "2024-03-14T12:14:33",
+ "displayAddress": "Dz.U. 2022 poz. 1725",
+ "pos": 1725,
+ "promulgation": "2022-08-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 sierpnia 2022 r. o zmianie ustawy o obronie Ojczyzny oraz ustawy o finansach publicznych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2022-09-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "obrona narodowa",
+  "finanse publiczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2399",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2399",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2399",
+   "number": "2399",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/655",
+    "date": "2022-09-01"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2022-09-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20221725.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20221725.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20221725L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/1725"
+}

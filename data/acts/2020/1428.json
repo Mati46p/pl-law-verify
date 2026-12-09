@@ -1,0 +1,92 @@
+{
+ "address": "WDU20200001428",
+ "announcementDate": "2020-08-14",
+ "changeDate": "2024-03-14T13:10:38",
+ "displayAddress": "Dz.U. 2020 poz. 1428",
+ "pos": 1428,
+ "promulgation": "2020-08-21",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 sierpnia 2020 r. o świadczeniu pieniężnym przysługującym osobom zesłanym lub deportowanym przez władze Związku Socjalistycznych Republik Radzieckich",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2020-09-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia",
+  "świadczenia pieniężne",
+  "kombatanci",
+  "osoby represjonowane",
+  "obywatelstwo",
+  "deportowani",
+  "administracyjne postępowanie"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [
+  "Ustawa z dnia 14 sierpnia 2020 r. o świadczeniu pieniężnym przysługującym osobom zesłanym lub deportowanym przez władze Związku Socjalistycznych Republik Radzieckich w latach 1936-1956"
+ ],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=452",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/452",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/452",
+   "number": "452",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2021/794",
+    "date": "2021-05-30"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/350",
+    "date": "2020-09-21"
+   },
+   {
+    "id": "DU/1991/149",
+    "date": "2020-09-21"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2021/2029"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20201428.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20201428.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20201428L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20201428Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2020/1428"
+}

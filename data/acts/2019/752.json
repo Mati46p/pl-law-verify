@@ -1,0 +1,152 @@
+{
+ "address": "WDU20190000752",
+ "announcementDate": "2019-03-15",
+ "changeDate": "2024-03-14T19:48:28",
+ "displayAddress": "Dz.U. 2019 poz. 752",
+ "pos": 752,
+ "promulgation": "2019-04-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 marca 2019 r. o zmianie ustawy o kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt. 10 i art. 6 wchodzą w życie z dniem 26 lipca 2019 r.",
+ "directives": [],
+ "entryIntoForce": "2019-05-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "inwalidzi wojenni i wojskowi",
+  "żołnierz zawodowy",
+  "kombatanci",
+  "wojsko"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1888",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1888",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1888",
+   "number": "1888",
+   "term": 8
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2523",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2523",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2523",
+   "number": "2523",
+   "term": 8
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2671",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2671",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2671",
+   "number": "2671",
+   "term": 8
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=428",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/428",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/428",
+   "number": "428",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2014/967",
+    "date": "2019-05-10"
+   },
+   {
+    "id": "DU/2013/1085",
+    "date": "2019-05-10"
+   },
+   {
+    "id": "DU/2012/422",
+    "date": "2019-05-10"
+   },
+   {
+    "id": "DU/2000/537",
+    "date": "2019-05-10"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/693",
+    "date": "2019-05-10"
+   },
+   {
+    "id": "DU/2006/1824",
+    "date": "2019-05-10"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2019-05-10"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2019-05-10"
+   },
+   {
+    "id": "DU/2003/2255",
+    "date": "2019-05-10"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "2019-05-10"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2019-07-26"
+   },
+   {
+    "id": "DU/1996/395",
+    "date": "2019-05-10"
+   },
+   {
+    "id": "DU/1994/537",
+    "date": "2019-05-10"
+   },
+   {
+    "id": "DU/1991/75",
+    "date": "2019-05-10"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2019-05-10"
+   },
+   {
+    "id": "DU/1974/117",
+    "date": "2019-05-10"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20190752.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20190752.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20190752L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/752"
+}

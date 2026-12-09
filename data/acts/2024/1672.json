@@ -1,0 +1,72 @@
+{
+ "address": "WDU20240001672",
+ "announcementDate": "2024-10-11",
+ "changeDate": "2024-11-18T14:42:16",
+ "displayAddress": "Dz.U. 2024 poz. 1672",
+ "pos": 1672,
+ "promulgation": "2024-11-15",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 października 2024 r. o zmianie ustawy o rozwoju lokalnym z udziałem lokalnej społeczności",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2024-11-16",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "fundusze",
+  "regiony",
+  "rolnictwo",
+  "planowanie społeczno-gospodarcze",
+  "pomoc finansowa"
+ ],
+ "keywordsNames": [
+  "Europejski Fundusz Rolny na rzecz Rozwoju Obszarów Wiejskich"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=496",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/496",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/496",
+   "number": "496",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/378",
+    "date": "2024-11-16"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20241672.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20241672.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20241672L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/1672"
+}

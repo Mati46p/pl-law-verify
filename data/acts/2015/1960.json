@@ -1,0 +1,104 @@
+{
+ "address": "WDU20150001960",
+ "announcementDate": "2015-11-19",
+ "changeDate": "2024-03-14T20:57:39",
+ "displayAddress": "Dz.U. 2015 poz. 1960",
+ "pos": 1960,
+ "promulgation": "2015-11-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 listopada 2015 r. o zmianie ustawy o działach administracji rządowej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2015-11-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "górnictwo",
+  "żegluga śródlądowa",
+  "węgiel",
+  "wynagrodzenia",
+  "województwa",
+  "energetyczne prawo",
+  "administracja rządowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=10",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/10",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/10",
+   "number": "10",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/206",
+    "date": "2015-11-27"
+   },
+   {
+    "id": "DU/2007/1379",
+    "date": "2015-11-27"
+   },
+   {
+    "id": "DU/2001/43",
+    "date": "2015-11-27"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2015-11-27"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2015-11-27"
+   },
+   {
+    "id": "DU/1981/101",
+    "date": "2015-11-27"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1996/493"
+   },
+   {
+    "id": "DU/1996/492"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151960.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151960.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151960L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151960.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-11-27",
+ "ELI": "DU/2015/1960"
+}

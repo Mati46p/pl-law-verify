@@ -1,0 +1,134 @@
+{
+ "address": "WDU20120001101",
+ "announcementDate": "2012-08-31",
+ "changeDate": "2024-03-14T20:57:55",
+ "displayAddress": "Dz.U. 2012 poz. 1101",
+ "pos": 1101,
+ "promulgation": "2012-10-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 31 sierpnia 2012 r. o zmianie ustawy - Kodeks postępowania karnego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2012-11-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "obrona narodowa",
+  "wynagrodzenia",
+  "biegli",
+  "podatki",
+  "kodeks postępowania w sprawach o wykroczenia",
+  "sądowe koszty i opłaty",
+  "kodeks postępowania karnego",
+  "koszty sądowe w sprawach cywilnych",
+  "służba zastępcza",
+  "kodeks postępowania administracyjnego",
+  "świadkowie"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=270",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/270",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/270",
+   "number": "270",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2009/1739",
+    "date": "2012-11-05"
+   },
+   {
+    "id": "DU/1950/445",
+    "date": "2012-11-05"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2000/774",
+    "date": "2013-05-06"
+   },
+   {
+    "id": "DU/1991/159",
+    "date": "2013-05-06"
+   },
+   {
+    "id": "DU/1990/284",
+    "date": "2013-05-06"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1398",
+    "date": "2012-11-05"
+   },
+   {
+    "id": "DU/2004/177",
+    "date": "2012-11-05"
+   },
+   {
+    "id": "DU/2003/2217",
+    "date": "2012-11-05"
+   },
+   {
+    "id": "DU/2002/1270",
+    "date": "2012-11-05"
+   },
+   {
+    "id": "DU/2001/1148",
+    "date": "2012-11-05"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2012-11-05"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2012-11-05"
+   },
+   {
+    "id": "DU/1967/220",
+    "date": "2012-11-05"
+   },
+   {
+    "id": "DU/1960/168",
+    "date": "2012-11-05"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20121101.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20121101.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20121101L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-11-05",
+ "ELI": "DU/2012/1101"
+}

@@ -1,0 +1,145 @@
+{
+ "address": "WDU20180000357",
+ "announcementDate": "2018-01-10",
+ "changeDate": "2024-03-14T21:12:46",
+ "displayAddress": "Dz.U. 2018 poz. 357",
+ "pos": 357,
+ "promulgation": "2018-02-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 stycznia 2018 r. o zmianie niektórych ustaw w związku ze skróceniem okresu przechowywania akt pracowniczych oraz ich elektronizacją",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "comments": "art. 11 i art. 12 wchodzą w życie z dniem 13 lutego 2018 r.",
+ "directives": [],
+ "entryIntoForce": "2019-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "elektroniczne nośniki informacji",
+  "elektroniczny instrument płatniczy",
+  "informatyzacja",
+  "dokumenty",
+  "ubezpieczenia społeczne",
+  "kodeks pracy",
+  "emerytury i renty",
+  "archiwa państwowe"
+ ],
+ "keywordsNames": [
+  "Fundusz Ubezpieczeń Społecznych"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1995",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1995",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1995",
+   "number": "1995",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2018/804",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2017/894",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2017/319",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2015/2005",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2015/1996",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2014/1957",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2013/1101",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2011/633",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2009/971",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2009/1444",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2006/869",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2003/2293",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2002/1812",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1996/286",
+    "date": "2019-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/887",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1983/173",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1974/141",
+    "date": "2019-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20180357.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20180357.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20180357L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/357"
+}

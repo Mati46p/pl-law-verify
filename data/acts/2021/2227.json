@@ -1,0 +1,67 @@
+{
+ "address": "WDU20210002227",
+ "announcementDate": "2021-10-01",
+ "changeDate": "2024-03-14T12:35:23",
+ "displayAddress": "Dz.U. 2021 poz. 2227",
+ "pos": 2227,
+ "promulgation": "2021-12-02",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 1 października 2021 r. o zmianie ustawy o zwrocie podatku akcyzowego zawartego w cenie oleju napędowego wykorzystywanego do produkcji rolnej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2022-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "produkty rolne",
+  "podatek akcyzowy",
+  "oleje"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1451",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1451",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1451",
+   "number": "1451",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/379",
+    "date": "2022-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20212227.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20212227.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20212227L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/2227"
+}

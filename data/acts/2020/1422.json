@@ -1,0 +1,73 @@
+{
+ "address": "WDU20200001422",
+ "announcementDate": "2020-07-16",
+ "changeDate": "2024-03-14T13:07:00",
+ "displayAddress": "Dz.U. 2020 poz. 1422",
+ "pos": 1422,
+ "promulgation": "2020-08-20",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 lipca 2020 r. o wsparciu rynku ubezpieczeń należności handlowych w związku z przeciwdziałaniem skutkom gospodarczym COVID-19",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2020-08-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ubezpieczenia",
+  "choroby zakaźne"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa",
+  "Polska Agencja Inwestycji i Handlu Spółka Akcyjna"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=431",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/431",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/431",
+   "number": "431",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/374",
+    "date": "2020-08-21"
+   },
+   {
+    "id": "DU/2017/1491",
+    "date": "2020-08-21"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20201422.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20201422.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20201422L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/1422"
+}

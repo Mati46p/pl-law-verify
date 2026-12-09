@@ -1,0 +1,105 @@
+{
+ "address": "WDU20180000538",
+ "announcementDate": "2018-02-08",
+ "changeDate": "2026-11-05T10:33:44",
+ "displayAddress": "Dz.U. 2018 poz. 538",
+ "pos": 538,
+ "promulgation": "2018-03-14",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 lutego 2018 r. o Instytucie Współpracy Polsko-Węgierskiej im. Wacława Felczaka",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-03-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "instytuty naukowo-badawcze",
+  "przyjaźń i współpraca",
+  "dokumenty",
+  "osobowość prawna"
+ ],
+ "keywordsNames": [
+  "Węgry"
+ ],
+ "obligated": [
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2213",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2213",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2213",
+   "number": "2213",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2018/758"
+   },
+   {
+    "id": "DU/2018/2169"
+   },
+   {
+    "id": "DU/2018/2168"
+   },
+   {
+    "id": "DU/2018/1164"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/1586",
+    "date": "2023-08-11"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/2259",
+    "date": "2018-03-29"
+   },
+   {
+    "id": "DU/2006/1592",
+    "date": "2018-03-29"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/251"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20180538.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20180538.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20180538L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20180538Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2018/538"
+}

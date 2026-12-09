@@ -1,0 +1,79 @@
+{
+ "address": "WDU20071711207",
+ "announcementDate": "2007-08-23",
+ "changeDate": "2024-03-15T09:51:35",
+ "displayAddress": "Dz.U. 2007 nr 171 poz. 1207",
+ "pos": 1207,
+ "promulgation": "2007-09-20",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 sierpnia 2007 r. o zniesieniu Wojewódzkich Kolegiów Skarbowych",
+ "type": "Ustawa",
+ "volume": 171,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2007-10-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kolegia",
+  "kontrola skarbowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1779.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1779",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1779",
+   "number": "1779",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2003/1302",
+    "date": "2007-10-05"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2003/1866",
+    "date": "2007-10-05"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/442",
+    "date": "2007-10-05"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20071207.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20071207.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20071207L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-10-05",
+ "ELI": "DU/2007/1207"
+}

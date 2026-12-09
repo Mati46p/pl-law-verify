@@ -1,0 +1,79 @@
+{
+ "address": "WDU20111330768",
+ "announcementDate": "2011-06-09",
+ "changeDate": "2024-03-14T21:38:04",
+ "displayAddress": "Dz.U. 2011 nr 133 poz. 768",
+ "pos": 768,
+ "promulgation": "2011-06-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 czerwca 2011 r. o zmianie ustawy o dowodach osobistych i ustawy o ewidencji ludności",
+ "type": "Ustawa",
+ "volume": 133,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-06-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "dowody osobiste",
+  "elektroniczne nośniki informacji",
+  "ewidencja",
+  "ewidencja ludności"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/4202.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/4202",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/4202",
+   "number": "4202",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/1427",
+    "date": "2011-06-30"
+   },
+   {
+    "id": "DU/2010/1131",
+    "date": "2011-06-30"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/2135"
+   },
+   {
+    "id": "DU/2002/676"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110768.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110768.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "2011-06-30",
+ "ELI": "DU/2011/768"
+}

@@ -1,0 +1,68 @@
+{
+ "address": "WDU20190002496",
+ "announcementDate": "2019-12-12",
+ "changeDate": "2024-03-14T19:51:37",
+ "displayAddress": "Dz.U. 2019 poz. 2496",
+ "pos": 2496,
+ "promulgation": "2019-12-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 grudnia 2019 r. zmieniająca ustawę o zmianie ustawy o podatku akcyzowym oraz ustawy - Prawo celne",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2019-12-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "celne prawo",
+  "podatki",
+  "podatek akcyzowy",
+  "akcyza"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=51",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/51",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/51",
+   "number": "51",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/1697",
+    "date": "2019-12-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20192496.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20192496.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20192496L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/2496"
+}

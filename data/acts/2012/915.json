@@ -1,0 +1,60 @@
+{
+ "address": "WDU20120000915",
+ "announcementDate": "2012-06-28",
+ "changeDate": "2024-03-14T21:05:53",
+ "displayAddress": "Dz.U. 2012 poz. 915",
+ "pos": 915,
+ "promulgation": "2012-08-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 czerwca 2012 r. o nadaniu Akademii Medycznej im. Piastów Śląskich we Wrocławiu nazwy \"Uniwersytet Medyczny im. Piastów Śląskich we Wrocławiu\"",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2012-08-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe",
+  "szkolnictwo medyczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=430",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/430",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/430",
+   "number": "430",
+   "term": 7
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20120915.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20120915.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20120915L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-08-25",
+ "ELI": "DU/2012/915"
+}

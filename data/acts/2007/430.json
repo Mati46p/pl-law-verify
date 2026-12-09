@@ -1,0 +1,68 @@
+{
+ "address": "WDU20070640430",
+ "announcementDate": "2007-03-07",
+ "changeDate": "2024-03-15T09:50:54",
+ "displayAddress": "Dz.U. 2007 nr 64 poz. 430",
+ "pos": 430,
+ "promulgation": "2007-04-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 marca 2007 r. o zmianie ustawy o przekazaniu środków finansowych świadczeniodawcom na wzrost wynagrodzeń",
+ "type": "Ustawa",
+ "volume": 64,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2007-04-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wynagrodzenia",
+  "finansowanie",
+  "opieka zdrowotna"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1320.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1320",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1320",
+   "number": "1320",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1076",
+    "date": "2007-04-26"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070430.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070430.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20070430L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-04-26",
+ "ELI": "DU/2007/430"
+}

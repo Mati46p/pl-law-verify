@@ -1,0 +1,154 @@
+{
+ "address": "WDU20112171280",
+ "announcementDate": "2011-08-31",
+ "changeDate": "2024-03-14T21:37:48",
+ "displayAddress": "Dz.U. 2011 nr 217 poz. 1280",
+ "pos": 1280,
+ "promulgation": "2011-10-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 31 sierpnia 2011 r. o zmianie ustawy o bezpieczeństwie imprez masowych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 217,
+ "year": 2011,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1-5, 7-16, 18 i 20-26 wchodzą w życie z dniem 13 stycznia 2012 r.; art. 1 pkt 17, 19, 27 i 28, art. 5 pkt 1, 2, 4 i 5 wchodzą w życie z dniem 1 stycznia 2012 r.",
+ "directives": [],
+ "entryIntoForce": "2011-11-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "imprezy artystyczne",
+  "kodeks karny",
+  "kodeks karny wykonawczy",
+  "kodeks postępowania w sprawach o wykroczenia",
+  "ochrona osób i mienia",
+  "kodeks postępowania karnego",
+  "ochrona",
+  "imprezy rozrywkowe",
+  "imprezy sportowe",
+  "karne postępowanie",
+  "imprezy masowe",
+  "wykroczenia"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH",
+  "MIN. WŁAŚCIWY DS ZDROWIA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/4280.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/4280",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/4280",
+   "number": "4280",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/4281.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/4281",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/4281",
+   "number": "4281",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2011/1106",
+    "date": "2012-05-13"
+   },
+   {
+    "id": "DU/2008/1187",
+    "date": "2012-05-13"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/504",
+    "date": "2011-11-12"
+   },
+   {
+    "id": "DU/2007/1366",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2001/1148",
+    "date": "2011-11-12"
+   },
+   {
+    "id": "DU/1999/549",
+    "date": "2011-11-12"
+   },
+   {
+    "id": "DU/1997/557",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2011-11-12"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2011-11-12"
+   },
+   {
+    "id": "DU/1990/461",
+    "date": "2011-11-12"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2011-11-12"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2011-11-12"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/2702"
+   },
+   {
+    "id": "DU/2004/177"
+   },
+   {
+    "id": "DU/2002/1112"
+   },
+   {
+    "id": "DU/1997/883"
+   },
+   {
+    "id": "DU/1991/400"
+   },
+   {
+    "id": "DU/1982/230"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20111280.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20111280.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20111280L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-11-12",
+ "ELI": "DU/2011/1280"
+}

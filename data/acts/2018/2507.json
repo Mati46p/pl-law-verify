@@ -1,0 +1,74 @@
+{
+ "address": "WDU20180002507",
+ "announcementDate": "2018-11-21",
+ "changeDate": "2024-03-14T21:17:40",
+ "displayAddress": "Dz.U. 2018 poz. 2507",
+ "pos": 2507,
+ "promulgation": "2018-12-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 listopada 2018 r. o zmianie ustawy o Sądzie Najwyższym",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2019-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sądy powszechne"
+ ],
+ "keywordsNames": [
+  "Sąd Najwyższy"
+ ],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3013",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3013",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3013",
+   "number": "3013",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2019/236"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/5",
+    "date": "2019-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20182507.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20182507.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20182507L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/2507"
+}

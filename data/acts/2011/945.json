@@ -1,0 +1,91 @@
+{
+ "address": "WDU20111590945",
+ "announcementDate": "2011-07-01",
+ "changeDate": "2024-03-14T21:38:17",
+ "displayAddress": "Dz.U. 2011 nr 159 poz. 945",
+ "pos": 945,
+ "promulgation": "2011-08-01",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 1 lipca 2011 r. o zmianie ustawy o transporcie drogowym oraz ustawy o drogach publicznych",
+ "type": "Ustawa",
+ "volume": 159,
+ "year": 2011,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 2 i 15 wchodzą w życie z dniem 1 września 2011 r.",
+ "directives": [],
+ "entryIntoForce": "2011-08-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ewidencja",
+  "mundury",
+  "drogi publiczne",
+  "informatyzacja",
+  "transport",
+  "ruch drogowy",
+  "opłaty",
+  "transport drogowy"
+ ],
+ "keywordsNames": [
+  "Generalna Dyrekcja Dróg Krajowych i Autostrad",
+  "Inspekcja Transportu Drogowego"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/4101.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/4101",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/4101",
+   "number": "4101",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2011/892",
+    "date": "2012-08-02"
+   },
+   {
+    "id": "DU/2011/783",
+    "date": "2012-08-02"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1371",
+    "date": "2011-08-01"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2011-08-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110945.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110945.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110945L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-08-01",
+ "ELI": "DU/2011/945"
+}

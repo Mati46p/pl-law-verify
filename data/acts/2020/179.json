@@ -1,0 +1,70 @@
+{
+ "address": "WDU20200000179",
+ "announcementDate": "2020-01-09",
+ "changeDate": "2024-03-14T13:07:22",
+ "displayAddress": "Dz.U. 2020 poz. 179",
+ "pos": 179,
+ "promulgation": "2020-02-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 stycznia 2020 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2020-02-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ryczałt podatkowy",
+  "podatek dochodowy od osób fizycznych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=115",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/115",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/115",
+   "number": "115",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/930",
+    "date": "2020-02-15"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2020-02-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20200179.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20200179.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20200179L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/179"
+}

@@ -1,0 +1,318 @@
+{
+ "address": "WDU20100960616",
+ "announcementDate": "2010-04-30",
+ "changeDate": "2026-02-27T00:00:00",
+ "displayAddress": "Dz.U. 2010 nr 96 poz. 616",
+ "pos": 616,
+ "promulgation": "2010-06-04",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 kwietnia 2010 r. o Narodowym Centrum Badań i Rozwoju",
+ "type": "Ustawa",
+ "volume": 96,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2010-10-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "badawczo-rozwojowe jednostki",
+  "nauka",
+  "organizacja i zakres działania",
+  "innowacyjno-wdrożeniowe jednostki"
+ ],
+ "keywordsNames": [
+  "Narodowe Centrum Badań i Rozwoju"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS NAUKI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1636.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1636",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1636",
+   "number": "1636",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2026/240"
+   },
+   {
+    "id": "DU/2025/1475"
+   },
+   {
+    "id": "DU/2024/970"
+   },
+   {
+    "id": "DU/2024/946"
+   },
+   {
+    "id": "DU/2024/895"
+   },
+   {
+    "id": "DU/2024/510"
+   },
+   {
+    "id": "DU/2023/71"
+   },
+   {
+    "id": "DU/2023/408"
+   },
+   {
+    "id": "DU/2023/2627"
+   },
+   {
+    "id": "DU/2023/2231"
+   },
+   {
+    "id": "DU/2023/187"
+   },
+   {
+    "id": "DU/2022/2645"
+   },
+   {
+    "id": "DU/2020/1495"
+   },
+   {
+    "id": "DU/2020/1456"
+   },
+   {
+    "id": "DU/2019/386"
+   },
+   {
+    "id": "DU/2019/2454"
+   },
+   {
+    "id": "DU/2018/2293"
+   },
+   {
+    "id": "DU/2015/299"
+   },
+   {
+    "id": "DU/2014/99"
+   },
+   {
+    "id": "DU/2014/844"
+   },
+   {
+    "id": "DU/2014/1323"
+   },
+   {
+    "id": "DU/2012/834"
+   },
+   {
+    "id": "DU/2011/91"
+   },
+   {
+    "id": "DU/2011/44"
+   },
+   {
+    "id": "DU/2011/1085"
+   },
+   {
+    "id": "DU/2010/1411"
+   },
+   {
+    "id": "DU/2010/1361"
+   },
+   {
+    "id": "DU/2010/1242"
+   },
+   {
+    "id": "DU/2010/1222"
+   },
+   {
+    "id": "DU/2010/1200"
+   },
+   {
+    "id": "DU/2010/1199"
+   },
+   {
+    "id": "DU/2010/1153"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/834",
+    "date": "2024-07-01"
+   },
+   {
+    "id": "DU/2024/227",
+    "date": "2024-03-07"
+   },
+   {
+    "id": "DU/2022/807",
+    "date": "2022-08-01"
+   },
+   {
+    "id": "DU/2022/1117",
+    "date": "2022-06-10"
+   },
+   {
+    "id": "DU/2022/1079",
+    "date": "2022-06-04"
+   },
+   {
+    "id": "DU/2020/695",
+    "date": "2020-04-18"
+   },
+   {
+    "id": "DU/2020/284",
+    "date": "2020-02-29"
+   },
+   {
+    "id": "DU/2019/534",
+    "date": "2019-04-01"
+   },
+   {
+    "id": "DU/2019/2020",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2018/1669",
+    "date": "2018-10-01"
+   },
+   {
+    "id": "DU/2017/2201",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2017/1556",
+    "date": "2017-09-05"
+   },
+   {
+    "id": "DU/2017/1089",
+    "date": "2017-06-21"
+   },
+   {
+    "id": "DU/2016/1954",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/2016/1933",
+    "date": "2016-12-31"
+   },
+   {
+    "id": "DU/2016/1250",
+    "date": "2016-08-31"
+   },
+   {
+    "id": "DU/2015/249",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2015/2281",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2014/1198",
+    "date": "2014-10-01"
+   },
+   {
+    "id": "DU/2014/1146",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/2012/951",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2011/455",
+    "date": "2011-10-01"
+   },
+   {
+    "id": "DU/2011/1092",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2010/1726",
+    "date": "2011-05-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1170"
+   },
+   {
+    "id": "DU/2022/2279"
+   },
+   {
+    "id": "DU/2020/1861"
+   },
+   {
+    "id": "DU/2019/1770"
+   },
+   {
+    "id": "DU/2018/1249"
+   },
+   {
+    "id": "DU/2017/1447"
+   },
+   {
+    "id": "DU/2016/900"
+   },
+   {
+    "id": "DU/2014/1788"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2010/615"
+   },
+   {
+    "id": "DU/2008/1505"
+   },
+   {
+    "id": "DU/2004/177"
+   },
+   {
+    "id": "DU/2003/873"
+   },
+   {
+    "id": "DU/1994/83"
+   },
+   {
+    "id": "DU/1964/93"
+   }
+  ],
+  "Przepisy wprowadzające": [
+   {
+    "id": "DU/2010/620"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20100616.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20100616.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20100616L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20100616Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2010-10-01",
+ "ELI": "DU/2010/616"
+}

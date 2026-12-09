@@ -1,0 +1,102 @@
+{
+ "address": "WDU20170000973",
+ "announcementDate": "2017-04-07",
+ "changeDate": "2024-03-14T20:34:44",
+ "displayAddress": "Dz.U. 2017 poz. 973",
+ "pos": 973,
+ "promulgation": "2017-05-18",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 kwietnia 2017 r. o ustanowieniu Krzyża Zachodniego",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "comments": "art. 8 wchodzi w życie z dniem 4 lipca 2017 r.",
+ "directives": [],
+ "entryIntoForce": "2017-11-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ordery, odznaczenia i odznaki"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "PREZYDENT RZECZYPOSPOLITEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1294",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1294",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1294",
+   "number": "1294",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2017/1885"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2021/1574",
+    "date": "2021-09-11"
+   },
+   {
+    "id": "DU/2018/1567",
+    "date": "2018-08-29"
+   },
+   {
+    "id": "DU/2017/2303",
+    "date": "2017-12-20"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2017/8",
+    "date": "2017-07-04"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2022/510"
+   },
+   {
+    "id": "DU/2019/1024"
+   },
+   {
+    "id": "DU/2018/1379"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20170973.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20170973.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20170973L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20170973Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2017/973"
+}

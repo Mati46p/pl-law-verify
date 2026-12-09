@@ -1,0 +1,72 @@
+{
+ "address": "WDU20081450915",
+ "announcementDate": "2008-07-10",
+ "changeDate": "2024-03-15T10:04:46",
+ "displayAddress": "Dz.U. 2008 nr 145 poz. 915",
+ "pos": 915,
+ "promulgation": "2008-08-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 lipca 2008 r. o zmianie ustawy o podatku akcyzowym oraz ustawy o wyrobie i rozlewie wyrobów winiarskich, obrocie tymi wyrobami i organizacji rynku wina",
+ "type": "Ustawa",
+ "volume": 145,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2008-08-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wino",
+  "alkohol",
+  "podatek akcyzowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/709.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/709",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/709",
+   "number": "709",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/292",
+    "date": "2008-08-08"
+   },
+   {
+    "id": "DU/2004/257",
+    "date": "2008-08-08"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20080915.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20080915.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20080915L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2008-08-08",
+ "ELI": "DU/2008/915"
+}

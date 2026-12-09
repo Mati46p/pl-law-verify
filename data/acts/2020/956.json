@@ -1,0 +1,95 @@
+{
+ "address": "WDU20200000956",
+ "announcementDate": "2020-04-30",
+ "changeDate": "2024-03-14T13:10:58",
+ "displayAddress": "Dz.U. 2020 poz. 956",
+ "pos": 956,
+ "promulgation": "2020-05-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 kwietnia 2020 r. o zmianie ustawy - Kodeks postępowania cywilnego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2020-11-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "koszty i opłaty sądowe",
+  "cywilne postępowanie",
+  "kodeks wykroczeń",
+  "kodeks postępowania cywilnego"
+ ],
+ "keywordsNames": [
+  "Policja",
+  "Żandarmeria Wojskowa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=279",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/279",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/279",
+   "number": "279",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1493",
+    "date": "2020-11-30"
+   },
+   {
+    "id": "DU/2005/1398",
+    "date": "2020-11-30"
+   },
+   {
+    "id": "DU/2001/1353",
+    "date": "2020-11-30"
+   },
+   {
+    "id": "DU/2001/1148",
+    "date": "2020-11-30"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2020-11-30"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2020-11-30"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2020-11-30"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20200956.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20200956.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20200956L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/956"
+}

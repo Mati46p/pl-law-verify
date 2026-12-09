@@ -1,0 +1,157 @@
+{
+ "address": "WDU20150001767",
+ "announcementDate": "2015-09-25",
+ "changeDate": "2024-03-14T20:44:15",
+ "displayAddress": "Dz.U. 2015 poz. 1767",
+ "pos": 1767,
+ "promulgation": "2015-11-02",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 września 2015 r. o zmianie niektórych ustaw w związku ze wspieraniem innowacyjności",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "comments": "Skreślony art. 6 dotyczący zmiany ustawy Dz. U. z 2005 r. Nr 164 poz. 1365 - zmiana w Dz. U. z 2016 r. poz. 1311 art. 8 pkt 1",
+ "directives": [
+  {
+   "address": "32013R1303",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiające wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiające przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylające rozporządzenie Rady (WE) nr 1083/2006"
+  }
+ ],
+ "entryIntoForce": "2016-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "instytuty naukowo-badawcze",
+  "cudzoziemcy",
+  "stopnie i tytuły naukowe",
+  "szkolnictwo wyższe",
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [
+  "Krajowy Fundusz Kapitałowy",
+  "Polska Akademia Nauk"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3286",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3286",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3286",
+   "number": "3286",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2016/2293"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2018/2159",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2017/2201",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2016/1933",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2016/1311",
+    "date": "2016-10-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2014/1146",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2013/1650",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2010/619",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2010/618",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2005/491",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2005/1365",
+    "date": "2016-10-01"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2003/595",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2016-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2010/615"
+   },
+   {
+    "id": "DU/2005/1538"
+   },
+   {
+    "id": "DU/1996/493"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151767.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151767.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151767L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151767Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2016-01-01",
+ "ELI": "DU/2015/1767"
+}

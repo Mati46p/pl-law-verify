@@ -1,0 +1,101 @@
+{
+ "address": "WDU20210000922",
+ "announcementDate": "2021-04-20",
+ "changeDate": "2024-03-14T12:38:02",
+ "displayAddress": "Dz.U. 2021 poz. 922",
+ "pos": 922,
+ "promulgation": "2021-05-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 kwietnia 2021 r. o zmianie ustaw regulujących przygotowanie i realizację kluczowych inwestycji w zakresie strategicznej infrastruktury energetycznej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2021-05-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "paliwa",
+  "informacja publiczna",
+  "gazociągi i sieci gazowe",
+  "ochrona środowiska",
+  "geodezja i kartografia",
+  "inwestycje",
+  "planowanie przestrzenne",
+  "administracyjne postępowanie",
+  "nieruchomości"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=916",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/916",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/916",
+   "number": "916",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2019/630",
+    "date": "2021-05-27"
+   },
+   {
+    "id": "DU/2018/1590",
+    "date": "2021-05-27"
+   },
+   {
+    "id": "DU/2018/1496",
+    "date": "2021-05-27"
+   },
+   {
+    "id": "DU/2015/1265",
+    "date": "2021-05-27"
+   },
+   {
+    "id": "DU/2009/700",
+    "date": "2021-05-27"
+   },
+   {
+    "id": "DU/2008/1227",
+    "date": "2021-05-27"
+   },
+   {
+    "id": "DU/2003/717",
+    "date": "2021-05-27"
+   },
+   {
+    "id": "DU/1989/163",
+    "date": "2021-05-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20210922.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20210922.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20210922L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/922"
+}

@@ -1,0 +1,89 @@
+{
+ "address": "WDU20250000222",
+ "announcementDate": "2025-01-24",
+ "changeDate": "2025-03-06T14:49:46",
+ "displayAddress": "Dz.U. 2025 poz. 222",
+ "pos": 222,
+ "promulgation": "2025-02-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 stycznia 2025 r. o zmianie ustawy o podatku od towarów i usług, ustawy o podatku akcyzowym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 3 wchodzi w życie z dniem 28 lutego 2025 r.",
+ "directives": [],
+ "entryIntoForce": "2025-04-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatki",
+  "podatek od towarów i usług",
+  "podatek akcyzowy",
+  "podatek dochodowy od osób fizycznych",
+  "akcyza",
+  "bankowe prawo"
+ ],
+ "keywordsNames": [
+  "Krajowa Informacja Skarbowa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=896",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/896",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/896",
+   "number": "896",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2021/2105",
+    "date": "2025-04-01"
+   },
+   {
+    "id": "DU/2016/1947",
+    "date": "2025-04-01"
+   },
+   {
+    "id": "DU/2009/11",
+    "date": "2025-04-01"
+   },
+   {
+    "id": "DU/2004/535",
+    "date": "2025-04-01"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2025-04-01"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2025-04-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20250222.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20250222.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20250222L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/222"
+}

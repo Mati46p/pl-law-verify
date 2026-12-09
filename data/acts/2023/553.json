@@ -1,0 +1,111 @@
+{
+ "address": "WDU20230000553",
+ "announcementDate": "2023-03-09",
+ "changeDate": "2026-12-01T11:25:57",
+ "displayAddress": "Dz.U. 2023 poz. 553",
+ "pos": 553,
+ "promulgation": "2023-03-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 marca 2023 r. o zmianie ustawy o inwestycjach w zakresie elektrowni wiatrowych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 10 w zakresie art. 6g wchodzi w życie z dniem 20 października 2026 r.",
+ "directives": [],
+ "entryIntoForce": "2023-04-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "dozór techniczny",
+  "ochrona środowiska",
+  "energetyczna gospodarka",
+  "budowlane prawo",
+  "energetyka",
+  "budownictwo mieszkaniowe",
+  "planowanie przestrzenne",
+  "odnawialne źródła energii"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2938",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2938",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2938",
+   "number": "2938",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/1347",
+    "date": "2026-10-17"
+   },
+   {
+    "id": "DU/2025/759",
+    "date": "2025-06-11"
+   },
+   {
+    "id": "DU/2024/859",
+    "date": "2024-06-13"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/1496",
+    "date": "2023-04-23"
+   },
+   {
+    "id": "DU/2016/961",
+    "date": "2023-04-23"
+   },
+   {
+    "id": "DU/2008/1227",
+    "date": "2023-04-23"
+   },
+   {
+    "id": "DU/2003/717",
+    "date": "2023-04-23"
+   },
+   {
+    "id": "DU/2000/1321",
+    "date": "2023-04-23"
+   },
+   {
+    "id": "DU/1994/414",
+    "date": "2023-04-23"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20230553.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20230553.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20230553L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20230553Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2023/553"
+}

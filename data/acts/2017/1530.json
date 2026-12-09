@@ -1,0 +1,178 @@
+{
+ "address": "WDU20170001530",
+ "announcementDate": "2017-07-07",
+ "changeDate": "2026-06-16T12:08:37",
+ "displayAddress": "Dz.U. 2017 poz. 1530",
+ "pos": 1530,
+ "promulgation": "2017-08-11",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 lipca 2017 r. o Narodowej Agencji Wymiany Akademickiej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "comments": "art. 35 pkt 2 lit. c oraz pkt 4, art. 36 pkt 1 lit. a, b, d, pkt 3 lit. b i c, pkt 8 lit. c oraz art. 48 wchodzą w życie z dniem 1 stycznia 2018 r.\nart. 2 ust. 3 pkt 5, art. 35 pkt 2 lit. a oraz pkt 3 i art. 36 pkt 7 i pkt 8 lit. b wchodzą w życie z dniem 1 lutego 2018 r.",
+ "directives": [],
+ "entryIntoForce": "2017-10-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "stypendia",
+  "szkolnictwo wyższe",
+  "studia w szkołach wyższych",
+  "studenci"
+ ],
+ "keywordsNames": [
+  "Narodowa Agencja Wymiany Akademickiej"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS SZKOLNICTWA WYŻSZEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1550",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1550",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1550",
+   "number": "1550",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/2015/1051",
+    "date": "2017-10-01"
+   },
+   {
+    "id": "DU/2017/271",
+    "date": "2018-02-01"
+   },
+   {
+    "id": "DU/2016/1586",
+    "date": "2018-02-01"
+   },
+   {
+    "id": "DU/2016/1501",
+    "date": "2017-10-01"
+   },
+   {
+    "id": "DU/2015/1715",
+    "date": "2017-10-01"
+   },
+   {
+    "id": "DU/2015/1112",
+    "date": "2017-10-01"
+   },
+   {
+    "id": "DU/2009/1365",
+    "date": "2017-10-01"
+   },
+   {
+    "id": "DU/2006/1743",
+    "date": "2017-10-01"
+   },
+   {
+    "id": "DU/2006/1406",
+    "date": "2017-10-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2021/96"
+   },
+   {
+    "id": "DU/2017/1771"
+   },
+   {
+    "id": "DU/2017/1755"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/676",
+    "date": "2027-01-01"
+   },
+   {
+    "id": "DU/2025/622",
+    "date": "2025-07-01"
+   },
+   {
+    "id": "DU/2023/212",
+    "date": "2023-02-15"
+   },
+   {
+    "id": "DU/2022/583",
+    "date": "2022-02-24"
+   },
+   {
+    "id": "DU/2018/1669",
+    "date": "2018-10-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/615",
+    "date": "2017-10-01"
+   },
+   {
+    "id": "DU/2006/1592",
+    "date": "2017-10-01"
+   },
+   {
+    "id": "DU/2005/1365",
+    "date": "2017-10-01"
+   },
+   {
+    "id": "DU/2003/595",
+    "date": "2017-10-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2017-10-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2025/1643"
+   },
+   {
+    "id": "DU/2023/843"
+   },
+   {
+    "id": "DU/2022/2401"
+   },
+   {
+    "id": "DU/2019/1582"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20171530.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20171530.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20171530L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20171530Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2017/1530"
+}

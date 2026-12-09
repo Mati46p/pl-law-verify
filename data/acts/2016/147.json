@@ -1,0 +1,163 @@
+{
+ "address": "WDU20160000147",
+ "announcementDate": "2016-01-15",
+ "changeDate": "2024-03-14T21:34:25",
+ "displayAddress": "Dz.U. 2016 poz. 147",
+ "pos": 147,
+ "promulgation": "2016-02-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 stycznia 2016 r. o zmianie ustawy o Policji oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2016-02-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "elektroniczne nośniki informacji",
+  "telekomunikacja",
+  "sądy powszechne",
+  "informacje niejawne",
+  "informatyzacja",
+  "sądy wojskowe",
+  "kontrola skarbowa"
+ ],
+ "keywordsNames": [
+  "Agencja Bezpieczeństwa Wewnętrznego",
+  "Policja",
+  "Żandarmeria Wojskowa",
+  "Służba Celna",
+  "Centralne Biuro Antykorupcyjne",
+  "Służba Kontrwywiadu Wojskowego",
+  "Straż Graniczna",
+  "Służba Wywiadu Wojskowego"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=154",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/154",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/154",
+   "number": "154",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2013/1201",
+    "date": "2016-02-07"
+   },
+   {
+    "id": "DU/2013/1071",
+    "date": "2016-02-07"
+   },
+   {
+    "id": "DU/2013/1048",
+    "date": "2016-02-07"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/1323",
+    "date": "2016-02-07"
+   },
+   {
+    "id": "DU/2006/709",
+    "date": "2016-02-07"
+   },
+   {
+    "id": "DU/2006/708",
+    "date": "2016-02-07"
+   },
+   {
+    "id": "DU/2004/1800",
+    "date": "2016-02-07"
+   },
+   {
+    "id": "DU/2002/676",
+    "date": "2016-02-07"
+   },
+   {
+    "id": "DU/2002/1204",
+    "date": "2016-02-07"
+   },
+   {
+    "id": "DU/2001/1353",
+    "date": "2016-02-07"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2016-02-07"
+   },
+   {
+    "id": "DU/1997/753",
+    "date": "2016-02-07"
+   },
+   {
+    "id": "DU/1991/442",
+    "date": "2016-02-07"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2016-02-07"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2016-02-07"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2012/1529"
+   },
+   {
+    "id": "DU/2005/1485"
+   },
+   {
+    "id": "DU/2005/1411"
+   },
+   {
+    "id": "DU/1997/555"
+   },
+   {
+    "id": "DU/1997/554"
+   },
+   {
+    "id": "DU/1997/553"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20160147.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20160147.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20160147L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20160147.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2016-02-07",
+ "ELI": "DU/2016/147"
+}

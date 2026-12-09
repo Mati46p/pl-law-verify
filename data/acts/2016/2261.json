@@ -1,0 +1,450 @@
+{
+ "address": "WDU20160002261",
+ "announcementDate": "2016-12-15",
+ "changeDate": "2026-08-13T00:00:00",
+ "displayAddress": "Dz.U. 2016 poz. 2261",
+ "pos": 2261,
+ "promulgation": "2016-12-30",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 grudnia 2016 r. o Prokuratorii Generalnej Rzeczypospolitej Polskiej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "comments": "art. 4 ust. 1 pkt 6 i ust. 4 pkt 3, art. 12-14, art. 18-20, art. 26, art. 27, art. 32 ust. 5 i 6 oraz art. 35 wchodzą w życie z dniem 1 lipca 2017 r.",
+ "directives": [
+  {
+   "address": "32016R0679",
+   "date": "2016-04-27",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2017-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wynagrodzenia",
+  "podatki",
+  "organizacja i zakres działania",
+  "sądy powszechne",
+  "działalność gospodarcza",
+  "referendarz sądowy",
+  "tajemnica państwowa i służbowa",
+  "notariat",
+  "pracownicy urzędów państwowych",
+  "kodeks postępowania cywilnego",
+  "prokuratura",
+  "księgi wieczyste i hipoteka",
+  "sądy administracyjne",
+  "adwokatura",
+  "dyscyplinarne postępowanie",
+  "komornicy",
+  "kodeks postępowania karnego",
+  "mienie",
+  "sądy wojskowe",
+  "kontrola skarbowa",
+  "radcy prawni",
+  "upadłościowe prawo",
+  "kodeks postępowania administracyjnego"
+ ],
+ "keywordsNames": [
+  "Najwyższa Izba Kontroli",
+  "Sąd Najwyższy",
+  "Prokuratoria Generalna Rzeczypospolitej Polskiej",
+  "Komitet do Spraw Europejskich",
+  "System Informacyjny Schengen",
+  "Krajowa Rada Sądownictwa"
+ ],
+ "obligated": [
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1055",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1055",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1055",
+   "number": "1055",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2016/1313",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2009/660",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2005/2205",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2005/1417",
+    "date": "2017-01-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/2016/595",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "MP/2014/585",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "MP/2013/13",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "MP/2009/319",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "MP/2008/519",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "MP/2007/518",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "MP/2006/947",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "MP/2006/205",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "MP/2006/178",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "MP/2006/16",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "MP/2005/967",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2016/355",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2016/228",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2010/539",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2009/272",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2006/277",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2006/276",
+    "date": "2017-01-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2022/1164"
+   },
+   {
+    "id": "MP/2020/738"
+   },
+   {
+    "id": "MP/2019/397"
+   },
+   {
+    "id": "MP/2017/38"
+   },
+   {
+    "id": "DU/2026/1089"
+   },
+   {
+    "id": "DU/2026/1080"
+   },
+   {
+    "id": "DU/2023/1196"
+   },
+   {
+    "id": "DU/2022/206"
+   },
+   {
+    "id": "DU/2020/387"
+   },
+   {
+    "id": "DU/2020/2019"
+   },
+   {
+    "id": "DU/2020/1590"
+   },
+   {
+    "id": "DU/2019/324"
+   },
+   {
+    "id": "DU/2019/1796"
+   },
+   {
+    "id": "DU/2019/1711"
+   },
+   {
+    "id": "DU/2018/324"
+   },
+   {
+    "id": "DU/2018/1523"
+   },
+   {
+    "id": "DU/2017/99"
+   },
+   {
+    "id": "DU/2017/98"
+   },
+   {
+    "id": "DU/2017/939"
+   },
+   {
+    "id": "DU/2017/938"
+   },
+   {
+    "id": "DU/2017/2287"
+   },
+   {
+    "id": "DU/2017/111"
+   },
+   {
+    "id": "DU/2017/104"
+   },
+   {
+    "id": "DU/2017/102"
+   },
+   {
+    "id": "DU/2017/101"
+   },
+   {
+    "id": "DU/2017/100"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/370",
+    "date": "2026-04-03"
+   },
+   {
+    "id": "DU/2025/1172",
+    "date": "2026-03-01"
+   },
+   {
+    "id": "DU/2023/614",
+    "date": "2023-07-01"
+   },
+   {
+    "id": "DU/2023/1860",
+    "date": "2023-09-28"
+   },
+   {
+    "id": "DU/2022/872",
+    "date": "2022-05-07"
+   },
+   {
+    "id": "DU/2022/807",
+    "date": "2022-08-01"
+   },
+   {
+    "id": "DU/2021/1598",
+    "date": "2021-09-15"
+   },
+   {
+    "id": "DU/2020/2320",
+    "date": "2021-10-05"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2019/60",
+    "date": "2019-03-04"
+   },
+   {
+    "id": "DU/2019/2020",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2019/1309",
+    "date": "2019-08-15"
+   },
+   {
+    "id": "DU/2018/723",
+    "date": "2018-07-13"
+   },
+   {
+    "id": "DU/2018/1669",
+    "date": "2018-10-01"
+   },
+   {
+    "id": "DU/2018/1544",
+    "date": "2018-09-11"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/177",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2011/714",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2009/1277",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2007/1170",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2006/1592",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2003/535",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2002/2052",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2002/1270",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2002/1269",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1997/882",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1997/753",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1997/679",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1995/59",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1991/91",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1991/442",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1982/214",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1982/147",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1982/145",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1982/124",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1981/101",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2017-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1192"
+   },
+   {
+    "id": "DU/2023/1109"
+   },
+   {
+    "id": "DU/2022/2100"
+   },
+   {
+    "id": "DU/2021/2180"
+   },
+   {
+    "id": "DU/2020/762"
+   },
+   {
+    "id": "DU/2019/1265"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20162261.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20162261.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20162261L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20162261Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2017-01-01",
+ "ELI": "DU/2016/2261"
+}

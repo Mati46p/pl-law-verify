@@ -1,0 +1,177 @@
+{
+ "address": "WDU20112031192",
+ "announcementDate": "2011-08-18",
+ "changeDate": "2024-03-14T21:39:20",
+ "displayAddress": "Dz.U. 2011 nr 203 poz. 1192",
+ "pos": 1192,
+ "promulgation": "2011-09-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 sierpnia 2011 r. o zmianie ustawy - Prawo o ustroju sądów powszechnych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 203,
+ "year": 2011,
+ "authorizedBody": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "comments": "art. 1 pkt 47-49, pkt 52, pkt 54, pkt 55, pkt 56 lit. c, pkt 57 i 58, pkt 63, pkt 69 lit. a w zakresie dodawanych par. 2d-2l, art. 2 pkt 7-9, art. 7 pkt 1-2, pkt 3 lit. b, pkt 4-5, pkt 8-11 wchodzą w życie z dniem 12 października 2011 r.\nart. 1 pkt 14, pkt 15 lit. a i c, pkt 21-24, pkt 25 w zakresie art. 34 pkt 4, pkt 77-79, art. 7 pkt 3 lit. a wchodzą w życie z dniem 1 stycznia 2013 r.",
+ "directives": [],
+ "entryIntoForce": "2012-03-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sądy apelacyjne",
+  "kwalifikacje",
+  "sądy powszechne",
+  "referendarz sądowy",
+  "skargi i wnioski",
+  "siedziba",
+  "sądy gospodarcze",
+  "prokuratura",
+  "terytorialny zakres działania",
+  "sądy pracy i ubezpieczeń społecznych",
+  "sądy administracyjne",
+  "nadzór",
+  "sądy okręgowe",
+  "sędziowie",
+  "sądy wojskowe"
+ ],
+ "keywordsNames": [
+  "Sąd Najwyższy",
+  "Krajowa Szkoła Sądownictwa i Prokuratury",
+  "Krajowa Rada Sądownictwa"
+ ],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3361.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3361",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3361",
+   "number": "3361",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3655.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3655",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3655",
+   "number": "3655",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2010/298",
+    "date": "2012-03-28"
+   },
+   {
+    "id": "DU/2009/895",
+    "date": "2011-10-12"
+   },
+   {
+    "id": "DU/2009/1745",
+    "date": "2012-03-28"
+   },
+   {
+    "id": "DU/2007/1213",
+    "date": "2011-10-12"
+   },
+   {
+    "id": "DU/2003/993",
+    "date": "2012-03-28"
+   },
+   {
+    "id": "DU/2002/1564",
+    "date": "2012-03-28"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/714",
+    "date": "2012-03-28"
+   },
+   {
+    "id": "DU/2009/157",
+    "date": "2012-03-28"
+   },
+   {
+    "id": "DU/2002/2052",
+    "date": "2012-03-28"
+   },
+   {
+    "id": "DU/2002/1269",
+    "date": "2012-03-28"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2012-03-28"
+   },
+   {
+    "id": "DU/1998/1125",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/1997/753",
+    "date": "2012-03-28"
+   },
+   {
+    "id": "DU/1985/138",
+    "date": "2012-03-28"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2009/1240"
+   },
+   {
+    "id": "DU/2005/1417"
+   },
+   {
+    "id": "DU/2005/114"
+   },
+   {
+    "id": "DU/2003/1750"
+   },
+   {
+    "id": "DU/1991/91"
+   },
+   {
+    "id": "DU/1982/145"
+   },
+   {
+    "id": "DU/1982/124"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2013/1433"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20111192.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20111192.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "2012-03-28",
+ "ELI": "DU/2011/1192"
+}

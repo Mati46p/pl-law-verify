@@ -1,0 +1,84 @@
+{
+ "address": "WDU20120001398",
+ "announcementDate": "2012-10-12",
+ "changeDate": "2024-03-14T21:04:48",
+ "displayAddress": "Dz.U. 2012 poz. 1398",
+ "pos": 1398,
+ "promulgation": "2012-12-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 października 2012 r. o uchyleniu dekretu o obszarach szczególnie ważnych dla obrony kraju oraz o zmianie ustawy - Kodeks morski",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2012-12-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks morski",
+  "obrona narodowa",
+  "obszary szczególnie ważne dla obrony kraju"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=663",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/663",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/663",
+   "number": "663",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1951/341",
+    "date": "2012-12-27"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1952/328",
+    "date": "2012-12-27"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1545",
+    "date": "2012-12-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20121398.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20121398.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20121398L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20121398L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2012-12-27",
+ "ELI": "DU/2012/1398"
+}

@@ -1,0 +1,121 @@
+{
+ "address": "WDU20071400984",
+ "announcementDate": "2007-06-29",
+ "changeDate": "2024-03-15T09:51:24",
+ "displayAddress": "Dz.U. 2007 nr 140 poz. 984",
+ "pos": 984,
+ "promulgation": "2007-08-03",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 czerwca 2007 r. o zmianie ustawy o zasadach prowadzenia polityki rozwoju oraz ustawy o finansach publicznych",
+ "type": "Ustawa",
+ "volume": 140,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "31999R1260",
+   "date": "1999-06-21",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 1260/1999 z dnia 21 czerwca 1999 r. ustanawiające przepisy ogólne w sprawie funduszy strukturalnych"
+  },
+  {
+   "address": "32006R1083",
+   "date": "2006-07-11",
+   "title": "Rozporządzenie Rady (WE) nr 1083/2006 z dnia 11 lipca 2006 r. ustanawiające przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego oraz Funduszu Spójności i uchylające rozporządzenie (WE) nr 1260/1999"
+  }
+ ],
+ "entryIntoForce": "2007-08-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finanse publiczne",
+  "planowanie społeczno-gospodarcze"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1290.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1290",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1290",
+   "number": "1290",
+   "term": 5
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1291.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1291",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1291",
+   "number": "1291",
+   "term": 5
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1292.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1292",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1292",
+   "number": "1292",
+   "term": 5
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1694.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1694",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1694",
+   "number": "1694",
+   "term": 5
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1780.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1780",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1780",
+   "number": "1780",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1658",
+    "date": "2007-08-18"
+   },
+   {
+    "id": "DU/2005/2104",
+    "date": "2007-08-18"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2005/2104"
+   },
+   {
+    "id": "DU/2004/177"
+   },
+   {
+    "id": "DU/1998/576"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070984.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070984.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20070984L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-08-18",
+ "ELI": "DU/2007/984"
+}

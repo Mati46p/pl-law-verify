@@ -1,0 +1,135 @@
+{
+ "address": "WDU20140001533",
+ "announcementDate": "2014-09-26",
+ "changeDate": "2026-04-09T12:33:49",
+ "displayAddress": "Dz.U. 2014 poz. 1533",
+ "pos": 1533,
+ "promulgation": "2014-11-06",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 września 2014 r. o Polskiej Agencji Kosmicznej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "comments": "art. 22 wchodzi w życie z dniem 6 listopada 2014 r.",
+ "directives": [],
+ "entryIntoForce": "2015-02-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kosmonautyka"
+ ],
+ "keywordsNames": [
+  "Polska Agencja Kosmiczna"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2287",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2287",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2287",
+   "number": "2287",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2025/1890"
+   },
+   {
+    "id": "DU/2021/2248"
+   },
+   {
+    "id": "DU/2015/861"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/465",
+    "date": "2026-04-18"
+   },
+   {
+    "id": "DU/2020/284",
+    "date": "2020-02-29"
+   },
+   {
+    "id": "DU/2019/1248",
+    "date": "2019-07-20"
+   },
+   {
+    "id": "DU/2018/1669",
+    "date": "2018-10-01"
+   },
+   {
+    "id": "DU/2017/1089",
+    "date": "2017-06-21"
+   },
+   {
+    "id": "DU/2015/2281",
+    "date": "2016-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/943",
+    "date": "2015-02-07"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2020/1957"
+   },
+   {
+    "id": "DU/2019/1793"
+   },
+   {
+    "id": "DU/2018/601"
+   },
+   {
+    "id": "DU/2016/759"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2001/1198"
+   },
+   {
+    "id": "DU/1994/591"
+   },
+   {
+    "id": "DU/1979/22"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20141533.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20141533.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20141533L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20141533Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2015-02-07",
+ "ELI": "DU/2014/1533"
+}

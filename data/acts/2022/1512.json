@@ -1,0 +1,99 @@
+{
+ "address": "WDU20220001512",
+ "announcementDate": "2022-07-07",
+ "changeDate": "2024-03-14T12:15:16",
+ "displayAddress": "Dz.U. 2022 poz. 1512",
+ "pos": 1512,
+ "promulgation": "2022-07-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 lipca 2022 r. o zmianie ustawy o Centrum Polsko-Rosyjskiego Dialogu i Porozumienia oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2022-07-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatki i opłaty terenowe",
+  "mienie",
+  "podatek dochodowy od osób fizycznych"
+ ],
+ "keywordsNames": [
+  "Centrum Polsko-Rosyjskiego Dialogu i Porozumienia"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2121",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2121",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2121",
+   "number": "2121",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2011/1335",
+    "date": "2022-07-27"
+   },
+   {
+    "id": "DU/2011/1334",
+    "date": "2022-07-27"
+   },
+   {
+    "id": "DU/2011/1089",
+    "date": "2022-07-27"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/2259",
+    "date": "2022-07-27"
+   },
+   {
+    "id": "DU/2011/408",
+    "date": "2022-07-27"
+   },
+   {
+    "id": "DU/2006/1592",
+    "date": "2022-07-27"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2022-07-27"
+   },
+   {
+    "id": "DU/1991/31",
+    "date": "2022-07-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20221512.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20221512.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20221512L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/1512"
+}

@@ -1,0 +1,67 @@
+{
+ "address": "WDU20112241338",
+ "announcementDate": "2011-08-30",
+ "changeDate": "2024-03-14T21:38:35",
+ "displayAddress": "Dz.U. 2011 nr 224 poz. 1338",
+ "pos": 1338,
+ "promulgation": "2011-10-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 sierpnia 2011 r. o zmianie ustawy o rencie socjalnej",
+ "type": "Ustawa",
+ "volume": 224,
+ "year": 2011,
+ "authorizedBody": [],
+ "comments": "Objęte tekstem jednolitym z dniem 27 sierpnia 2013 r. (Dz. U. 2013 r. poz. 982)",
+ "directives": [],
+ "entryIntoForce": "2012-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "renta socjalna"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/4316.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/4316",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/4316",
+   "number": "4316",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/1268",
+    "date": "2012-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20111338.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20111338.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20111338L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-01-01",
+ "ELI": "DU/2011/1338"
+}

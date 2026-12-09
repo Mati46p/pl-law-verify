@@ -1,0 +1,66 @@
+{
+ "address": "WDU20170001836",
+ "announcementDate": "2017-09-15",
+ "changeDate": "2024-03-14T20:41:09",
+ "displayAddress": "Dz.U. 2017 poz. 1836",
+ "pos": 1836,
+ "promulgation": "2017-10-03",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 września 2017 r. zmieniająca ustawę o zmianie ustawy o ochronie zdrowia zwierząt oraz zwalczaniu chorób zakaźnych zwierząt",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2017-10-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona zwierząt",
+  "choroby zwierząt"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1807",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1807",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1807",
+   "number": "1807",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/470",
+    "date": "2017-10-11"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20171836.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20171836.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20171836L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/1836"
+}

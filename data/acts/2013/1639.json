@@ -1,0 +1,73 @@
+{
+ "address": "WDU20130001639",
+ "announcementDate": "2013-11-22",
+ "changeDate": "2024-03-14T20:05:49",
+ "displayAddress": "Dz.U. 2013 poz. 1639",
+ "pos": 1639,
+ "promulgation": "2013-12-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 listopada 2013 r. o zmianie ustawy o systemie informacji oświatowej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2014-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "informatyzacja",
+  "oświata i wychowanie",
+  "systemy teleinformatyczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1794",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1794",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1794",
+   "number": "1794",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/814",
+    "date": "2014-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/463"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20131639.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20131639.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20131639L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2014-01-01",
+ "ELI": "DU/2013/1639"
+}

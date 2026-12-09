@@ -1,0 +1,97 @@
+{
+ "address": "WDU20170001027",
+ "announcementDate": "2017-05-11",
+ "changeDate": "2024-03-14T20:29:30",
+ "displayAddress": "Dz.U. 2017 poz. 1027",
+ "pos": 1027,
+ "promulgation": "2017-05-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 maja 2017 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz ustawy o zmianie ustawy - Kodeks pracy oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 1 lit. c, pkt 9 i art. 3 wchodzą w życie z dniem 1 października 2017 r.;\n2) art. 1 pkt 6, 8, pkt 10 lit. a-f, pkt 11 i art. 6 wchodzą w życie z dniem 1 stycznia 2018 r.",
+ "directives": [],
+ "entryIntoForce": "2017-06-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "składki",
+  "ubezpieczenia społeczne",
+  "kodeks pracy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1256",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1256",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1256",
+   "number": "1256",
+   "term": 8
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1306",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1306",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1306",
+   "number": "1306",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2009/1711",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2009/1561",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2009/1181",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2008/465",
+    "date": "2018-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2013/675",
+    "date": "2017-06-13"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2017-06-13"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20171027.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20171027.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20171027L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/1027"
+}

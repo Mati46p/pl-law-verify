@@ -1,0 +1,76 @@
+{
+ "address": "WDU20130000914",
+ "announcementDate": "2013-07-11",
+ "changeDate": "2024-03-14T20:11:08",
+ "displayAddress": "Dz.U. 2013 poz. 914",
+ "pos": 914,
+ "promulgation": "2013-08-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 lipca 2013 r. zmieniająca ustawę o zmianie ustawy o transporcie drogowym oraz ustawy o czasie pracy kierowców",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2013-08-14",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "czas pracy",
+  "transport",
+  "transport drogowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1491",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1491",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1491",
+   "number": "1491",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2013/567",
+    "date": "2013-08-14"
+   },
+   {
+    "id": "DU/2001/1371",
+    "date": "2013-08-14"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20130914.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20130914.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20130914L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20130914L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2013-08-14",
+ "ELI": "DU/2013/914"
+}

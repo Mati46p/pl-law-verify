@@ -1,0 +1,59 @@
+{
+ "address": "WDU20101551040",
+ "announcementDate": "2010-07-23",
+ "changeDate": "2024-03-14T20:26:35",
+ "displayAddress": "Dz.U. 2010 nr 155 poz. 1040",
+ "pos": 1040,
+ "promulgation": "2010-08-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 lipca 2010 r. o nadaniu nowej nazwy Akademii Podlaskiej",
+ "type": "Ustawa",
+ "volume": 155,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2010-10-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3210.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3210",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3210",
+   "number": "3210",
+   "term": 6
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20101040.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20101040.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20101040L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2010-10-01",
+ "ELI": "DU/2010/1040"
+}

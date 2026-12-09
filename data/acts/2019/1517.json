@@ -1,0 +1,73 @@
+{
+ "address": "WDU20190001517",
+ "announcementDate": "2019-07-19",
+ "changeDate": "2024-03-14T19:50:25",
+ "displayAddress": "Dz.U. 2019 poz. 1517",
+ "pos": 1517,
+ "promulgation": "2019-08-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 lipca 2019 r. o zmianie ustawy o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym oraz ustawy - Prawo energetyczne",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 2 lit. a, pkt 3 lit. b, pkt 6 i 9 wchodzą w życie z dniem 1 stycznia 2020 r.\nart. 1 pkt 7 wchodzi w życie z dniem 30 czerwca 2029 r.",
+ "directives": [],
+ "entryIntoForce": "2019-08-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "energetyczna gospodarka",
+  "energetyka",
+  "energetyczne prawo",
+  "paliwa i smary"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3621",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3621",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3621",
+   "number": "3621",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/343",
+    "date": "2019-08-13"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2019-08-13"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191517.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191517.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191517L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/1517"
+}

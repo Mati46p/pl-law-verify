@@ -1,0 +1,79 @@
+{
+ "address": "WDU20190002227",
+ "announcementDate": "2019-10-16",
+ "changeDate": "2024-03-14T19:53:45",
+ "displayAddress": "Dz.U. 2019 poz. 2227",
+ "pos": 2227,
+ "promulgation": "2019-11-15",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 października 2019 r. o zmianie ustawy o Polskiej Akademii Nauk oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2019-11-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "instytuty naukowo-badawcze"
+ ],
+ "keywordsNames": [
+  "Polska Akademia Nauk"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3667",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3667",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3667",
+   "number": "3667",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2019/534",
+    "date": "2019-11-30"
+   },
+   {
+    "id": "DU/2010/619",
+    "date": "2019-11-30"
+   },
+   {
+    "id": "DU/2010/618",
+    "date": "2019-11-30"
+   },
+   {
+    "id": "DU/1997/674",
+    "date": "2019-11-30"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20192227.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20192227.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20192227L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/2227"
+}

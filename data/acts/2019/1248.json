@@ -1,0 +1,79 @@
+{
+ "address": "WDU20190001248",
+ "announcementDate": "2019-06-13",
+ "changeDate": "2024-03-14T20:01:54",
+ "displayAddress": "Dz.U. 2019 poz. 1248",
+ "pos": 1248,
+ "promulgation": "2019-07-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 czerwca 2019 r. o zmianie ustawy o Polskiej Agencji Kosmicznej oraz ustawy o działach administracji rządowej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2019-07-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "administracja rządowa"
+ ],
+ "keywordsNames": [
+  "Polska Agencja Kosmiczna"
+ ],
+ "obligated": [
+  "PREZ. RADY MINISTRÓW",
+  "MIN. WŁAŚCIWY DS GOSPODARKI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3086",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3086",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3086",
+   "number": "3086",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2019/1729"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2014/1533",
+    "date": "2019-07-20"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2019-07-20"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191248.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191248.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191248L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/1248"
+}

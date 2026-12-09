@@ -1,0 +1,117 @@
+{
+ "address": "WDU20210002389",
+ "announcementDate": "2021-12-02",
+ "changeDate": "2024-03-14T12:30:43",
+ "displayAddress": "Dz.U. 2021 poz. 2389",
+ "pos": 2389,
+ "promulgation": "2021-12-22",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 2 grudnia 2021 r. o wsparciu przygotowania III Igrzysk Europejskich w 2023 roku",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2021-12-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółki",
+  "turystyka",
+  "ochrona środowiska",
+  "imprezy masowe",
+  "imprezy sportowe",
+  "obiekty sportowe",
+  "sport",
+  "zamówienia publiczne"
+ ],
+ "keywordsNames": [
+  "Polska Organizacja Turystyczna"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1727",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1727",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1727",
+   "number": "1727",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2022/1820"
+   },
+   {
+    "id": "DU/2022/145"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/1053",
+    "date": "2023-06-03"
+   },
+   {
+    "id": "DU/2022/616",
+    "date": "2022-03-17"
+   },
+   {
+    "id": "DU/2022/2666",
+    "date": "2023-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2008/1227",
+    "date": "2021-12-23"
+   },
+   {
+    "id": "DU/1999/689",
+    "date": "2021-12-23"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/75"
+   },
+   {
+    "id": "DU/2023/851"
+   },
+   {
+    "id": "DU/2022/1550"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20212389.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20212389.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20212389L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20212389Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2021/2389"
+}

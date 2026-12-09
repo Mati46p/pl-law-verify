@@ -1,0 +1,152 @@
+{
+ "address": "WDU20230000535",
+ "announcementDate": "2023-03-09",
+ "changeDate": "2024-03-14T12:58:40",
+ "displayAddress": "Dz.U. 2023 poz. 535",
+ "pos": 535,
+ "promulgation": "2023-03-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 marca 2023 r. o zmianie ustawy o przeciwdziałaniu przemocy w rodzinie oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "comments": "1) art. 12 wchodzi w życie z dniem 22 marca 2023 r., z mocą od dnia 1 marca 2023 r.;\n2) art. 13 wchodzi w życie z dniem 15 sierpnia 2023 r.",
+ "directives": [],
+ "entryIntoForce": "2023-06-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przeciwdziałanie alkoholizmowi",
+  "pomoc dla rodzin",
+  "pomoc społeczna",
+  "kodeks postępowania karnego",
+  "kodeks wykroczeń",
+  "broń palna",
+  "kodeks postępowania cywilnego"
+ ],
+ "keywordsNames": [
+  "Policja",
+  "Żandarmeria Wojskowa"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZDROWIA",
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO",
+  "RADA MINISTRÓW",
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH",
+  "MIN. OBRONY NARODOWEJ",
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2799",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2799",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2799",
+   "number": "2799",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2022/150",
+    "date": "2023-12-23"
+   },
+   {
+    "id": "DU/2020/2066",
+    "date": "2023-12-23"
+   },
+   {
+    "id": "DU/2020/2060",
+    "date": "2023-12-23"
+   },
+   {
+    "id": "DU/2020/1994",
+    "date": "2023-12-23"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2023/289",
+    "date": "2023-08-15"
+   },
+   {
+    "id": "DU/2019/1622",
+    "date": "2023-03-01"
+   },
+   {
+    "id": "DU/2011/887",
+    "date": "2023-06-22"
+   },
+   {
+    "id": "DU/2005/1493",
+    "date": "2023-06-22"
+   },
+   {
+    "id": "DU/2005/1398",
+    "date": "2023-08-15"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2023-06-22"
+   },
+   {
+    "id": "DU/2004/535",
+    "date": "2023-06-22"
+   },
+   {
+    "id": "DU/2001/1353",
+    "date": "2023-06-22"
+   },
+   {
+    "id": "DU/1999/549",
+    "date": "2023-06-22"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2023-06-22"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2023-06-22"
+   },
+   {
+    "id": "DU/1982/230",
+    "date": "2023-06-22"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2023-06-22"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2023-06-22"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20230535.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20230535.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20230535L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2023/535"
+}

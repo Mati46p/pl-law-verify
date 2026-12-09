@@ -1,0 +1,85 @@
+{
+ "address": "WDU20240001684",
+ "announcementDate": "2024-10-18",
+ "changeDate": "2024-11-25T09:45:04",
+ "displayAddress": "Dz.U. 2024 poz. 1684",
+ "pos": 1684,
+ "promulgation": "2024-11-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 października 2024 r. o zmianie ustawy o działaniach antyterrorystycznych i ustawy o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32021R0784",
+   "date": "2021-04-29",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2021/784 z dnia 29 kwietnia 2021 r. w sprawie przeciwdziałania rozpowszechnianiu w internecie treści o charakterze terrorystycznym (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32017L0541",
+   "date": "2017-03-15",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2017/541 z dnia 15 marca 2017 r. w sprawie zwalczania terroryzmu i zastępująca decyzję ramową Rady 2002/475/WSiSW oraz zmieniająca decyzję Rady 2005/671/WSiSW"
+  }
+ ],
+ "entryIntoForce": "2024-12-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "bezpieczeństwo państwa"
+ ],
+ "keywordsNames": [
+  "Agencja Bezpieczeństwa Wewnętrznego",
+  "Agencja Wywiadu"
+ ],
+ "obligated": [
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=661",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/661",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/661",
+   "number": "661",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/904",
+    "date": "2024-12-03"
+   },
+   {
+    "id": "DU/2002/676",
+    "date": "2024-12-03"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20241684.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20241684.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20241684L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/1684"
+}

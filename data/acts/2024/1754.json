@@ -1,0 +1,67 @@
+{
+ "address": "WDU20240001754",
+ "announcementDate": "2024-11-08",
+ "changeDate": "2024-12-02T12:15:18",
+ "displayAddress": "Dz.U. 2024 poz. 1754",
+ "pos": 1754,
+ "promulgation": "2024-11-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 listopada 2024 r. o zmianie ustawy budżetowej na rok 2024",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2024-11-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "budżet",
+  "finanse publiczne",
+  "budżetowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=754",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/754",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/754",
+   "number": "754",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2024/122",
+    "date": "2024-11-30"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20241754.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20241754.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20241754L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/1754"
+}

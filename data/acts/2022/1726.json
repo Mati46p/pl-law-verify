@@ -1,0 +1,107 @@
+{
+ "address": "WDU20220001726",
+ "announcementDate": "2022-07-22",
+ "changeDate": "2024-03-14T12:14:32",
+ "displayAddress": "Dz.U. 2022 poz. 1726",
+ "pos": 1726,
+ "promulgation": "2022-08-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 lipca 2022 r. o zmianie niektórych ustaw w celu przeciwdziałania przestępczości środowiskowej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2022-09-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "grzywny",
+  "odpady",
+  "ochrona środowiska",
+  "drogi publiczne",
+  "budowlane prawo",
+  "zanieczyszczenia",
+  "lasy",
+  "koncesje",
+  "wykroczenia",
+  "ochrona przyrody",
+  "karne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2371",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2371",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2371",
+   "number": "2371",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/1920",
+    "date": "2022-09-01"
+   },
+   {
+    "id": "DU/2013/21",
+    "date": "2022-09-01"
+   },
+   {
+    "id": "DU/2004/880",
+    "date": "2022-09-01"
+   },
+   {
+    "id": "DU/2002/1661",
+    "date": "2022-09-01"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2022-09-01"
+   },
+   {
+    "id": "DU/1994/627",
+    "date": "2022-09-01"
+   },
+   {
+    "id": "DU/1991/444",
+    "date": "2022-09-01"
+   },
+   {
+    "id": "DU/1991/335",
+    "date": "2022-09-01"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2020-09-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20221726.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20221726.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20221726L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/1726"
+}

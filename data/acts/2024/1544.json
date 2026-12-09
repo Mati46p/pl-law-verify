@@ -1,0 +1,86 @@
+{
+ "address": "WDU20240001544",
+ "announcementDate": "2024-09-25",
+ "changeDate": "2026-05-15T08:38:27",
+ "displayAddress": "Dz.U. 2024 poz. 1544",
+ "pos": 1544,
+ "promulgation": "2024-10-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 września 2024 r. o zmianie ustawy o delegowaniu kierowców w transporcie drogowym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "comments": "art. 4 wchodzi w życie z dniem 17 września 2024 r., z mocą od dnia 1 września 2024 r.",
+ "directives": [],
+ "entryIntoForce": "2024-11-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kierowcy",
+  "pojazdy mechaniczne",
+  "prawo o ruchu drogowym",
+  "wykroczenia",
+  "transport drogowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=602",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/602",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/602",
+   "number": "602",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2023/1523",
+    "date": "2024-11-01"
+   },
+   {
+    "id": "DU/2017/708",
+    "date": "2024-11-01"
+   },
+   {
+    "id": "DU/2011/151",
+    "date": "2024-09-01"
+   },
+   {
+    "id": "DU/2001/1371",
+    "date": "2024-11-01"
+   },
+   {
+    "id": "DU/2001/1148",
+    "date": "2024-11-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20241544.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20241544.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20241544L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/1544"
+}

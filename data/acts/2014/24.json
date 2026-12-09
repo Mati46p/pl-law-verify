@@ -1,0 +1,204 @@
+{
+ "address": "WDU20140000024",
+ "announcementDate": "2013-11-22",
+ "changeDate": "2024-03-14T20:22:16",
+ "displayAddress": "Dz.U. 2014 poz. 24",
+ "pos": 24,
+ "promulgation": "2014-01-07",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 listopada 2013 r. o postępowaniu wobec osób z zaburzeniami psychicznymi stwarzających zagrożenie życia, zdrowia lub wolności seksualnej innych osób",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2014-01-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zakłady karne",
+  "przymus bezpośredni",
+  "działalność lecznicza",
+  "kodeks karny wykonawczy",
+  "ochrona zdrowia",
+  "ochrona zdrowia psychicznego"
+ ],
+ "keywordsNames": [
+  "Policja",
+  "Służba Więzienna",
+  "Krajowy Ośrodek Zapobiegania Zachowaniom Dyssocjalnym"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZDROWIA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1577",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1577",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1577",
+   "number": "1577",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2013/769",
+    "date": "2014-07-23"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2022/192"
+   },
+   {
+    "id": "DU/2020/1567"
+   },
+   {
+    "id": "DU/2018/2186"
+   },
+   {
+    "id": "DU/2018/1734"
+   },
+   {
+    "id": "DU/2015/1347"
+   },
+   {
+    "id": "DU/2014/89"
+   },
+   {
+    "id": "DU/2014/88"
+   },
+   {
+    "id": "DU/2014/87"
+   },
+   {
+    "id": "DU/2014/86"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/974",
+    "date": "2022-05-26"
+   },
+   {
+    "id": "DU/2021/931",
+    "date": "2021-06-20"
+   },
+   {
+    "id": "DU/2020/278",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/2020/2400",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2018/2435",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2016/2205",
+    "date": "2016-12-29"
+   },
+   {
+    "id": "DU/2015/396",
+    "date": "2015-07-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2013/628",
+    "date": "2014-01-22"
+   },
+   {
+    "id": "DU/2011/654",
+    "date": "2014-01-22"
+   },
+   {
+    "id": "DU/2005/1398",
+    "date": "2014-01-22"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2014-01-22"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2014-01-22"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2022/1689"
+   },
+   {
+    "id": "DU/2021/1638"
+   },
+   {
+    "id": "DU/2020/1346"
+   },
+   {
+    "id": "DU/2019/2203"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2011/654"
+   },
+   {
+    "id": "DU/2010/679"
+   },
+   {
+    "id": "DU/2010/523"
+   },
+   {
+    "id": "DU/2004/2135"
+   },
+   {
+    "id": "DU/1997/740"
+   },
+   {
+    "id": "DU/1994/535"
+   },
+   {
+    "id": "DU/1964/296"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2016/2205"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20140024.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20140024.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20140024L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20140024Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2014-01-22",
+ "ELI": "DU/2014/24"
+}

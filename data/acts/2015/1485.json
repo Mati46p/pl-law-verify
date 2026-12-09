@@ -1,0 +1,156 @@
+{
+ "address": "WDU20150001485",
+ "announcementDate": "2015-07-24",
+ "changeDate": "2024-03-14T20:54:38",
+ "displayAddress": "Dz.U. 2015 poz. 1485",
+ "pos": 1485,
+ "promulgation": "2015-09-29",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 lipca 2015 r. - Prawo o zgromadzeniach",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2015-10-14",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zgromadzenia",
+  "wyznania",
+  "partie polityczne",
+  "kodeks wykroczeń",
+  "referendum"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3518",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3518",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3518",
+   "number": "3518",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2013/397",
+    "date": "2015-10-14"
+   },
+   {
+    "id": "DU/2012/1115",
+    "date": "2015-10-14"
+   },
+   {
+    "id": "DU/1990/297",
+    "date": "2015-10-14"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/655",
+    "date": "2022-04-23"
+   },
+   {
+    "id": "DU/2018/138",
+    "date": "2018-02-01"
+   },
+   {
+    "id": "DU/2018/1000",
+    "date": "2018-05-25"
+   },
+   {
+    "id": "DU/2017/579",
+    "date": "2017-04-02"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/590",
+    "date": "2015-10-14"
+   },
+   {
+    "id": "DU/2000/985",
+    "date": "2015-10-14"
+   },
+   {
+    "id": "DU/1999/412",
+    "date": "2015-10-14"
+   },
+   {
+    "id": "DU/1997/604",
+    "date": "2015-10-14"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2015-10-14"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2022/1389"
+   },
+   {
+    "id": "DU/2019/631"
+   },
+   {
+    "id": "DU/2018/408"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2003/1750"
+   },
+   {
+    "id": "DU/2002/1204"
+   },
+   {
+    "id": "DU/1997/883"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "MP/2017/265"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151485.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151485.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151485L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151485Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20151485.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-10-14",
+ "ELI": "DU/2015/1485"
+}

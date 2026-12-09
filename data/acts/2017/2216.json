@@ -1,0 +1,77 @@
+{
+ "address": "WDU20170002216",
+ "announcementDate": "2017-10-27",
+ "changeDate": "2024-03-14T20:42:02",
+ "displayAddress": "Dz.U. 2017 poz. 2216",
+ "pos": 2216,
+ "promulgation": "2017-11-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 października 2017 r. o zmianie ustawy o podatku akcyzowym oraz ustawy o organizacji niektórych rynków rolnych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 4-7 wchodzi w życie z dniem 1 czerwca 2018 r.",
+ "directives": [
+  {
+   "address": "32017R1185",
+   "date": "2017-04-20",
+   "title": "Rozporządzenie wykonawcze Komisji (UE) 2017/1185 z dnia 20 kwietnia 2017 r. ustanawiające zasady stosowania rozporządzeń Parlamentu Europejskiego i Rady (UE) nr 1307/2013 i (UE) nr 1308/2013 w odniesieniu do przekazywanych Komisji powiadomień o informacjach i dokumentach oraz zmieniające i uchylające niektóre rozporządzenia Komisji (Tekst mający znaczenie dla EOG. )"
+  }
+ ],
+ "entryIntoForce": "2017-12-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rolnictwo",
+  "podatek akcyzowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1865",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1865",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1865",
+   "number": "1865",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/11",
+    "date": "2017-12-15"
+   },
+   {
+    "id": "DU/2004/386",
+    "date": "2017-12-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20172216.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20172216.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20172216L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/2216"
+}

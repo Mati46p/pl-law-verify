@@ -1,0 +1,62 @@
+{
+ "address": "WDU20250000565",
+ "announcementDate": "2025-04-23",
+ "changeDate": "2025-05-06T13:30:35",
+ "displayAddress": "Dz.U. 2025 poz. 565",
+ "pos": 565,
+ "promulgation": "2025-04-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 kwietnia 2025 r. o zmianie ustawy o szczególnych rozwiązaniach służących ochronie odbiorców energii elektrycznej w 2023 roku oraz w 2024 roku w związku z sytuacją na rynku energii elektrycznej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2025-04-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "energetyczna gospodarka",
+  "energetyka"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1175",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/1175",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/1175",
+   "number": "1175",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/2127",
+    "date": "2025-04-30"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20250565.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20250565.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20250565L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/565"
+}

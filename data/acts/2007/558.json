@@ -1,0 +1,129 @@
+{
+ "address": "WDU20070820558",
+ "announcementDate": "2007-04-13",
+ "changeDate": "2024-03-15T09:50:35",
+ "displayAddress": "Dz.U. 2007 nr 82 poz. 558",
+ "pos": 558,
+ "promulgation": "2007-05-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 kwietnia 2007 r. o zmianie ustawy o Straży Granicznej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 82,
+ "year": 2007,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1 lit. a tiret drugie w części dotyczącej pkt 5c, pkt 14 wchodzą w życie z dniem 12 listopada 2007 r.",
+ "directives": [],
+ "entryIntoForce": "2007-06-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "czas pracy",
+  "oświadczenie o stanie majątkowym",
+  "badania lekarskie",
+  "emerytury i renty",
+  "oświadczenie",
+  "podróże służbowe",
+  "wykroczenia",
+  "karne prawo"
+ ],
+ "keywordsNames": [
+  "Straż Graniczna"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/928.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/928",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/928",
+   "number": "928",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2002/902",
+    "date": "2008-06-12"
+   },
+   {
+    "id": "DU/2002/748",
+    "date": "2008-06-12"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1485",
+    "date": "2007-06-11"
+   },
+   {
+    "id": "DU/2002/1112",
+    "date": "2007-11-12"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "2007-06-11"
+   },
+   {
+    "id": "DU/1994/214",
+    "date": "2007-06-11"
+   },
+   {
+    "id": "DU/1992/254",
+    "date": "2007-11-12"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2007-06-11"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2007-08-12"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2005/1538"
+   },
+   {
+    "id": "DU/2004/177"
+   },
+   {
+    "id": "DU/1997/553"
+   },
+   {
+    "id": "DU/1990/179"
+   },
+   {
+    "id": "DU/1967/220"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070558.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070558.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20070558L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-06-11",
+ "ELI": "DU/2007/558"
+}

@@ -1,0 +1,200 @@
+{
+ "address": "WDU20200001747",
+ "announcementDate": "2020-10-07",
+ "changeDate": "2024-03-14T13:09:03",
+ "displayAddress": "Dz.U. 2020 poz. 1747",
+ "pos": 1747,
+ "promulgation": "2020-10-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 października 2020 r. o zmianie niektórych ustaw w celu przeciwdziałania społeczno-gospodarczym skutkom COVID-19",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "comments": "1) art. 17 pkt 15 w zakresie art. 31zy13 ust. 1 wchodzi w życie z dniem 9 października 2020 r., z mocą od dnia 31 marca 2020 r.;\n2) art. 17 pkt 15 w zakresie art. 31zy13 ust. 2 wchodzi w życie z dniem 9 października 2020 r., z mocą od dnia 24 czerwca 2020 r.;\n3) art. 17 pkt 15 w zakresie art. 31zy13 ust. 3 wchodzi w życie z dniem 9 października 2020 r., z mocą od dnia 26 sierpnia 2020 r.;\n4) art. 17 pkt 6 wchodzi w życie z dniem 9 października 2020 r., z mocą od dnia 1 września 2020 r.;\n5) art. 14 i art. 17 pkt 14 wchodzą w życie z dniem 9 października 2020 r., z mocą od dnia 1 października 2020 r.;\n6) art. 1 pkt 3, art. 6 oraz art. 8 wchodzą w życie z dniem 1 stycznia 2021 r.;\n7) art. 1 pkt 1 oraz art. 13 pkt 1, 3-5 i 7 wchodzą w życie z dniem 1 stycznia 2022 r.",
+ "directives": [
+  {
+   "address": "32013R0549",
+   "date": "2013-05-21",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 549/2013 z dnia 21 maja 2013 r. w sprawie europejskiego systemu rachunków narodowych i regionalnych w Unii Europejskiej (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2020-10-09",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "dzieci",
+  "porty morskie",
+  "poręczenia państwowe",
+  "komercjalizacja",
+  "transport",
+  "restrukturyzacja",
+  "podatek od towarów i usług",
+  "podatek akcyzowy",
+  "autostrady"
+ ],
+ "keywordsNames": [
+  "Fundusz Kolejowy",
+  "Krajowy Rejestr Sądowy",
+  "Fundusz Dróg Samorządowych",
+  "Krajowy Rejestr Zadłużonych"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=590",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/590",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/590",
+   "number": "590",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2020/1035",
+    "date": "2020-10-09"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2020/2422"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/568",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/2020/567",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/2020/374",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/2019/55",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/2019/1924",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/2019/1820",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/2019/1180",
+    "date": "2020-10-01"
+   },
+   {
+    "id": "DU/2019/1123",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/2018/398",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/2018/2161",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/2011/235",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/2009/11",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2006/61",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2005/2251",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/2005/1398",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/2004/535",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/2003/535",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/2002/110",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/2002/1007",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/2000/948",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/1997/769",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/1997/484",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/1997/44",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/1994/627",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/1983/173",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/1967/220",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2020-10-09"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20201747.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20201747.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20201747L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/1747"
+}

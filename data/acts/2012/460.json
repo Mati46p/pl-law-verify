@@ -1,0 +1,112 @@
+{
+ "address": "WDU20120000460",
+ "announcementDate": "2012-04-13",
+ "changeDate": "2024-03-14T21:02:01",
+ "displayAddress": "Dz.U. 2012 poz. 460",
+ "pos": 460,
+ "promulgation": "2012-04-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 kwietnia 2012 r. o zmianie ustawy - Prawo ochrony środowiska oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 14 i 18 wchodzą w życie z dniem 1 maja 2012 r., art. 1 pkt 3 w zakresie art. 86b i art. 1 pkt 11 w zakresie art. 92b ust. 1 wchodzą w życie z dniem 1 stycznia 2013 r.",
+ "directives": [
+  {
+   "address": "32008L0050",
+   "date": "2008-05-21",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2008/50/WE z dnia 21 maja 2008 r. w sprawie jakości powietrza i czystszego powietrza dla Europy"
+  }
+ ],
+ "entryIntoForce": "2012-05-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona środowiska",
+  "kary pieniężne i porządkowe",
+  "gazy techniczne",
+  "powietrze atmosferyczne",
+  "zanieczyszczenia",
+  "transport kolejowy"
+ ],
+ "keywordsNames": [
+  "Państwowa Inspekcja Sanitarna"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ŚRODOWISKA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=175",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/175",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/175",
+   "number": "175",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/1576",
+    "date": "2022-07-28"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/1070",
+    "date": "2012-05-28"
+   },
+   {
+    "id": "DU/2008/1227",
+    "date": "2012-05-28"
+   },
+   {
+    "id": "DU/2007/590",
+    "date": "2012-05-28"
+   },
+   {
+    "id": "DU/2003/789",
+    "date": "2012-05-28"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2012-05-28"
+   },
+   {
+    "id": "DU/1985/49",
+    "date": "2012-05-28"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20120460.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20120460.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20120460L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20120460Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2012-05-28",
+ "ELI": "DU/2012/460"
+}

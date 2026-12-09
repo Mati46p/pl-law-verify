@@ -1,0 +1,105 @@
+{
+ "address": "WDU20160001001",
+ "announcementDate": "2016-06-10",
+ "changeDate": "2024-03-14T21:30:14",
+ "displayAddress": "Dz.U. 2016 poz. 1001",
+ "pos": 1001,
+ "promulgation": "2016-07-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 czerwca 2016 r. o zmianie ustawy o rejestracji i ochronie nazw i oznaczeń produktów rolnych i środków spożywczych oraz o produktach tradycyjnych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "31989R1576",
+   "date": "1989-05-29",
+   "title": "ROZPORZĄDZENIE RADY (EWG) nr 1576/89 z 29 maja 1989 r. ustalające ogólne zasady stosowane dla definicji, opisu i prezentowania napojów alkoholowych"
+  },
+  {
+   "address": "32008R0110",
+   "date": "2008-01-15",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (WE) nr 110/2008 z dnia 15 stycznia 2008 r. w sprawie definicji, opisu, prezentacji, etykietowania i ochrony oznaczeń geograficznych napojów spirytusowych oraz uchylające rozporządzenie Rady (EWG) nr 1576/89"
+  },
+  {
+   "address": "32012R1151",
+   "date": "2012-11-21",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 1151/2012 z dnia 21 listopada 2012 r. w sprawie systemów jakości produktów rolnych i środków spożywczych"
+  },
+  {
+   "address": "32014R0668",
+   "date": "2013-07-12",
+   "title": "Rozporządzenie Komisji (UE) nr 668/2013 z dnia 12 lipca 2013 r. zmieniające załączniki II i III do rozporządzenia (WE) nr 396/2005 Parlamentu Europejskiego i Rady w odniesieniu do najwyższych dopuszczalnych poziomów pozostałości 2,4-DB, dimetomorfu, indoksakarbu i piraklostrobiny w określonych produktach oraz na ich powierzchni Tekst mający znaczenie dla EOG"
+  }
+ ],
+ "entryIntoForce": "2016-07-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "produkty rolne",
+  "ekologia",
+  "artykuły spożywcze",
+  "znak jakości",
+  "rejestry",
+  "rolnicy",
+  "ochrona",
+  "rolnictwo",
+  "znaki towarowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS RYNKÓW ROLNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=385",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/385",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/385",
+   "number": "385",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/975",
+    "date": "2016-07-26"
+   },
+   {
+    "id": "DU/2005/68",
+    "date": "2016-07-26"
+   },
+   {
+    "id": "DU/2001/44",
+    "date": "2016-07-26"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20161001.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20161001.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20161001L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2016-07-26",
+ "ELI": "DU/2016/1001"
+}

@@ -1,0 +1,218 @@
+{
+ "address": "WDU20110920529",
+ "announcementDate": "2011-04-01",
+ "changeDate": "2024-03-14T21:38:42",
+ "displayAddress": "Dz.U. 2011 nr 92 poz. 529",
+ "pos": 529,
+ "promulgation": "2011-05-06",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 1 kwietnia 2011 r. Prawo probiercze",
+ "type": "Ustawa",
+ "volume": 92,
+ "year": 2011,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS GOSPODARKI"
+ ],
+ "comments": "art. 24 ust. 1 pkt 1 lit. a i c, pkt  2 lit. a, pkt 3 lit. a i pkt 4 lit. a wchodzą w życie z dniem 7 maja 2012 r.",
+ "directives": [
+  {
+   "address": "31998L0034",
+   "date": "1998-06-22",
+   "title": "DYREKTYWA 98/34/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 22 czerwca 1998 r. ustanawiająca procedurę udzielania informacji w zakresie norm i przepisów technicznych"
+  }
+ ],
+ "entryIntoForce": "2011-11-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "badania i certyfikacje",
+  "złoto",
+  "metale",
+  "normalizacja",
+  "normy",
+  "probiercze prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH",
+  "MIN. WŁAŚCIWY DS GOSPODARKI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3359.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3359",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3359",
+   "number": "3359",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2003/1664",
+    "date": "2011-11-07"
+   },
+   {
+    "id": "DU/1993/249",
+    "date": "2011-11-07"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2007/599",
+    "date": "2012-12-07"
+   },
+   {
+    "id": "DU/2004/914",
+    "date": "2011-11-07"
+   },
+   {
+    "id": "DU/2004/715",
+    "date": "2011-11-07"
+   },
+   {
+    "id": "DU/2004/47",
+    "date": "2012-11-08"
+   },
+   {
+    "id": "DU/2004/2377",
+    "date": "2011-11-07"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2020/2185"
+   },
+   {
+    "id": "DU/2020/1954"
+   },
+   {
+    "id": "DU/2019/800"
+   },
+   {
+    "id": "DU/2016/1199"
+   },
+   {
+    "id": "DU/2016/1198"
+   },
+   {
+    "id": "DU/2012/998"
+   },
+   {
+    "id": "DU/2012/93"
+   },
+   {
+    "id": "DU/2012/694"
+   },
+   {
+    "id": "DU/2012/681"
+   },
+   {
+    "id": "DU/2012/127"
+   },
+   {
+    "id": "DU/2012/115"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/974",
+    "date": "2022-05-26"
+   },
+   {
+    "id": "DU/2022/2185",
+    "date": "2022-11-10"
+   },
+   {
+    "id": "DU/2019/1495",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2015/1893",
+    "date": "2016-05-19"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/206",
+    "date": "2011-11-07"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/536"
+   },
+   {
+    "id": "DU/2022/1800"
+   },
+   {
+    "id": "DU/2020/1365"
+   },
+   {
+    "id": "DU/2019/129"
+   },
+   {
+    "id": "DU/2017/886"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2010/679"
+   },
+   {
+    "id": "DU/2009/100"
+   },
+   {
+    "id": "DU/2008/1505"
+   },
+   {
+    "id": "DU/2004/1807"
+   },
+   {
+    "id": "DU/2001/636"
+   },
+   {
+    "id": "DU/2001/1148"
+   },
+   {
+    "id": "DU/1992/450"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110529.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110529.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110529L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20110529Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2011/529"
+}

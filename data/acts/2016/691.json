@@ -1,0 +1,84 @@
+{
+ "address": "WDU20160000691",
+ "announcementDate": "2016-04-29",
+ "changeDate": "2024-03-14T21:37:15",
+ "displayAddress": "Dz.U. 2016 poz. 691",
+ "pos": 691,
+ "promulgation": "2016-05-20",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 kwietnia 2016 r. o zmianie ustawy o promocji zatrudnienia i instytucjach rynku pracy, ustawy o Państwowej Inspekcji Pracy oraz ustawy o wdrożeniu niektórych przepisów Unii Europejskiej w zakresie równego traktowania",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32011R0492",
+   "date": "2011-04-05",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 492/2011 z dnia 5 kwietnia 2011 r. w sprawie swobodnego przepływu pracowników wewnątrz Unii Tekst mający znaczenie dla EOG"
+  }
+ ],
+ "entryIntoForce": "2016-06-04",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "praca",
+  "zatrudnianie"
+ ],
+ "keywordsNames": [
+  "Unia Europejska",
+  "Państwowa Inspekcja Pracy"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=431",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/431",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/431",
+   "number": "431",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/1700",
+    "date": "2016-06-04"
+   },
+   {
+    "id": "DU/2007/589",
+    "date": "2016-06-04"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2016-06-04"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20160691.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20160691.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20160691L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2016-06-04",
+ "ELI": "DU/2016/691"
+}

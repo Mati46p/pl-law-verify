@@ -1,0 +1,93 @@
+{
+ "address": "WDU20150001753",
+ "announcementDate": "2015-09-11",
+ "changeDate": "2024-03-14T20:54:50",
+ "displayAddress": "Dz.U. 2015 poz. 1753",
+ "pos": 1753,
+ "promulgation": "2015-10-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 września 2015 r. o zmianie ustawy o transporcie kolejowym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "comments": "Art. 3 wchodzi w życie z dniem 14 listopada 2015 r.",
+ "directives": [
+  {
+   "address": "32004R0881",
+   "date": "2004-04-29",
+   "title": "ROZPORZĄDZENIE nr 881/2004 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 29 kwietnia 2004r. ustanawiające Europejską Agencję Kolejową"
+  },
+  {
+   "address": "32012L0034",
+   "date": "2012-11-21",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2012/34/UE z dnia 21 listopada 2012 r. w sprawie utworzenia jednolitego europejskiego obszaru kolejowego (wersja przekształcona) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2016-01-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "inwestycje",
+  "transport kolejowy",
+  "transport",
+  "koleje"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3427",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3427",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3427",
+   "number": "3427",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/1265",
+    "date": "2015-11-14"
+   },
+   {
+    "id": "DU/2011/13",
+    "date": "2016-01-31"
+   },
+   {
+    "id": "DU/2003/789",
+    "date": "2016-01-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151753.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151753.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151753L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151753.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2016-01-31",
+ "ELI": "DU/2015/1753"
+}

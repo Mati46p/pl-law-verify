@@ -1,0 +1,124 @@
+{
+ "address": "WDU20090860720",
+ "announcementDate": "2009-05-22",
+ "changeDate": "2024-03-15T09:53:40",
+ "displayAddress": "Dz.U. 2009 nr 86 poz. 720",
+ "pos": 720,
+ "promulgation": "2009-06-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 maja 2009 r. o zmianie ustawy o autostradach płatnych oraz o Krajowym Funduszu Drogowym oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 86,
+ "year": 2009,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 7 wchodzi w życie z dniem 9 lipca 2009 r.",
+ "directives": [],
+ "entryIntoForce": "2009-06-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze",
+  "autostrady"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1828.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1828",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1828",
+   "number": "1828",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2009/637",
+    "date": "2009-07-09"
+   },
+   {
+    "id": "DU/2009/452",
+    "date": "2009-07-09"
+   },
+   {
+    "id": "DU/2009/191",
+    "date": "2009-07-09"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/136",
+    "date": "2009-07-09"
+   },
+   {
+    "id": "DU/2001/1371",
+    "date": "2009-07-09"
+   },
+   {
+    "id": "DU/1997/934",
+    "date": "2009-07-09"
+   },
+   {
+    "id": "DU/1994/627",
+    "date": "2009-07-09"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2009-07-09"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2009/101"
+   },
+   {
+    "id": "DU/2009/100"
+   },
+   {
+    "id": "DU/2005/2104"
+   },
+   {
+    "id": "DU/2004/177"
+   },
+   {
+    "id": "DU/1997/484"
+   }
+  ],
+  "Sprostowanie": [
+   {
+    "id": "DU/2009/877"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090720.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090720.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20090720L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20090720Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2009-06-08",
+ "ELI": "DU/2009/720"
+}

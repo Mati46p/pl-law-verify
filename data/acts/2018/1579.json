@@ -1,0 +1,69 @@
+{
+ "address": "WDU20180001579",
+ "announcementDate": "2018-07-20",
+ "changeDate": "2024-03-14T21:09:09",
+ "displayAddress": "Dz.U. 2018 poz. 1579",
+ "pos": 1579,
+ "promulgation": "2018-08-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 lipca 2018 r. o zmianie ustawy o referendum lokalnym oraz ustawy o referendum ogólnokrajowym",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-09-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "referendum"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2434",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2434",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2434",
+   "number": "2434",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/507",
+    "date": "2018-09-01"
+   },
+   {
+    "id": "DU/2000/985",
+    "date": "2018-09-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20181579.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20181579.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20181579L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/1579"
+}

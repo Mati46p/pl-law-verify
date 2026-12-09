@@ -1,0 +1,92 @@
+{
+ "address": "WDU20200002157",
+ "announcementDate": "2020-11-27",
+ "changeDate": "2024-03-14T13:09:33",
+ "displayAddress": "Dz.U. 2020 poz. 2157",
+ "pos": 2157,
+ "promulgation": "2020-12-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 listopada 2020 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2020-12-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "powszechny obowiązek obrony",
+  "choroby zakaźne",
+  "sprzedaż"
+ ],
+ "keywordsNames": [
+  "Rada Dialogu Społecznego"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=772",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/772",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/772",
+   "number": "772",
+   "term": 9
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=773",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/773",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/773",
+   "number": "773",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/568",
+    "date": "2020-12-05"
+   },
+   {
+    "id": "DU/2020/374",
+    "date": "2020-12-05"
+   },
+   {
+    "id": "DU/2018/305",
+    "date": "2020-12-05"
+   },
+   {
+    "id": "DU/2015/1240",
+    "date": "2020-12-05"
+   },
+   {
+    "id": "DU/1967/220",
+    "date": "2020-12-05"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20202157.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20202157.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20202157L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/2157"
+}

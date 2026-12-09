@@ -1,0 +1,90 @@
+{
+ "address": "WDU20230001532",
+ "announcementDate": "2023-06-16",
+ "changeDate": "2024-03-14T12:46:30",
+ "displayAddress": "Dz.U. 2023 poz. 1532",
+ "pos": 1532,
+ "promulgation": "2023-08-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 czerwca 2023 r. o zmianie ustawy o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeństwo wewnętrzne Rzeczypospolitej Polskiej w latach 2007-2022 oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2023-08-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "informacje niejawne",
+  "komisje",
+  "broń, amunicja i materiały wybuchowe",
+  "bezpieczeństwo państwa"
+ ],
+ "keywordsNames": [
+  "Sąd Najwyższy"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=3318",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/3318",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/3318",
+   "number": "3318",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2023/1030",
+    "date": "2023-08-08"
+   },
+   {
+    "id": "DU/2018/5",
+    "date": "2023-08-08"
+   },
+   {
+    "id": "DU/2010/1228",
+    "date": "2023-08-08"
+   },
+   {
+    "id": "DU/2005/1398",
+    "date": "2023-08-08"
+   },
+   {
+    "id": "DU/2005/114",
+    "date": "2023-08-08"
+   },
+   {
+    "id": "DU/1999/549",
+    "date": "2023-08-08"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20231532.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20231532.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20231532L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2023/1532"
+}

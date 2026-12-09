@@ -1,0 +1,72 @@
+{
+ "address": "WDU20240000492",
+ "announcementDate": "2024-03-07",
+ "changeDate": "2024-08-02T00:00:00",
+ "displayAddress": "Dz.U. 2024 poz. 492",
+ "pos": 492,
+ "promulgation": "2024-04-02",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 marca 2024 r. o zmianie zakresu obowiązywania Traktatu o konwencjonalnych siłach zbrojnych w Europie, podpisanego w Paryżu dnia 19 listopada 1990 r.",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2024-04-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "umowy międzynarodowe"
+ ],
+ "keywordsNames": [
+  "Siły Zbrojne"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=204",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/204",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/204",
+   "number": "204",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2024/1172"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1995/73",
+    "date": "2024-04-03"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20240492.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20240492.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20240492L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/492"
+}

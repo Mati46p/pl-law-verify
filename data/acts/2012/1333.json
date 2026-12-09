@@ -1,0 +1,77 @@
+{
+ "address": "WDU20120001333",
+ "announcementDate": "2012-10-10",
+ "changeDate": "2024-03-14T21:03:51",
+ "displayAddress": "Dz.U. 2012 poz. 1333",
+ "pos": 1333,
+ "promulgation": "2012-11-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 października 2012 r. o zmianie zakresu obowiązywania Konwencji o prawach dziecka, przyjętej dnia 20 listopada 1989 r. w Nowym Jorku",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2012-12-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "dzieci",
+  "umowy międzynarodowe",
+  "prawa człowieka"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=490",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/490",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/490",
+   "number": "490",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2013/677"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/526",
+    "date": "2012-12-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20121333.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20121333.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20121333L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20121333L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2012-12-15",
+ "ELI": "DU/2012/1333"
+}

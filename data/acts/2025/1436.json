@@ -1,0 +1,66 @@
+{
+ "address": "WDU20250001436",
+ "announcementDate": "2025-09-12",
+ "changeDate": "2025-10-24T09:36:52",
+ "displayAddress": "Dz.U. 2025 poz. 1436",
+ "pos": 1436,
+ "promulgation": "2025-10-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 września 2025 r. o zmianie ustawy o samorządzie gminnym oraz ustawy o funduszu sołeckim",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2026-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "samorząd terytorialny"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=610",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/610",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/610",
+   "number": "610",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2014/301",
+    "date": "2026-01-01"
+   },
+   {
+    "id": "DU/1990/95",
+    "date": "2026-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20251436.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20251436.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20251436L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/1436"
+}

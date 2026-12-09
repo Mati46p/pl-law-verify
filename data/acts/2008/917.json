@@ -1,0 +1,151 @@
+{
+ "address": "WDU20081450917",
+ "announcementDate": "2008-07-25",
+ "changeDate": "2024-03-15T10:04:46",
+ "displayAddress": "Dz.U. 2008 nr 145 poz. 917",
+ "pos": 917,
+ "promulgation": "2008-08-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 lipca 2008 r. o zmianie ustawy o systemie oświaty, ustawy - Karta Nauczyciela oraz ustawy o postępowaniu w sprawach nieletnich",
+ "type": "Ustawa",
+ "volume": 145,
+ "year": 2008,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS OŚWIATY I WYCHOWANIA"
+ ],
+ "comments": "Art. 1 pkt 25, pkt 36 i pkt 37 wchodzą w życie z dniem 1 września 2008 r., art. 1 pkt 6, pkt 13 lit. b, pkt 30 i pkt 35 oraz art. 2 pkt 5 i pkt 6 wchodzą w życie z dniem 1 stycznia 2009 r., art. 1 pkt 1, pkt 2 lit. a i pkt 24 lit. b wchodzą w życie z dniem 1 września 2009 r., art. 2 pkt 7 wchodzi w życie 9 sierpnia 2009 r.",
+ "directives": [],
+ "entryIntoForce": "2008-08-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo",
+  "nauczyciele",
+  "nieletni",
+  "oświata i wychowanie"
+ ],
+ "keywordsNames": [
+  "Karta Nauczyciela"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "MIN. WŁAŚCIWY DS OŚWIATY I WYCHOWANIA",
+  "MIN. WŁAŚCIWY DS KULTURY I OCHRONY DZIEDZICTWA NARODOWEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/128.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/128",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/128",
+   "number": "128",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/246.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/246",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/246",
+   "number": "246",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/247.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/247",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/247",
+   "number": "247",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/248.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/248",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/248",
+   "number": "248",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2006/1703",
+    "date": "2009-08-24"
+   },
+   {
+    "id": "DU/2005/203",
+    "date": "2009-08-24"
+   },
+   {
+    "id": "DU/2004/1768",
+    "date": "2008-11-24"
+   },
+   {
+    "id": "DU/2003/826",
+    "date": "2009-08-24"
+   },
+   {
+    "id": "DU/2003/779",
+    "date": "2009-08-24"
+   },
+   {
+    "id": "DU/2003/1854",
+    "date": "2009-08-24"
+   },
+   {
+    "id": "DU/2002/409",
+    "date": "2008-08-23"
+   },
+   {
+    "id": "DU/2001/1093",
+    "date": "2009-01-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2009/458",
+    "date": "2009-04-22"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/425",
+    "date": "2008-08-23"
+   },
+   {
+    "id": "DU/1982/228",
+    "date": "2008-08-23"
+   },
+   {
+    "id": "DU/1982/19",
+    "date": "2008-08-23"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20080917.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20080917.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20080917L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20080917Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2008-08-23",
+ "ELI": "DU/2008/917"
+}

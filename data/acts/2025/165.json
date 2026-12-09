@@ -1,0 +1,56 @@
+{
+ "address": "WDU20250000165",
+ "announcementDate": "2025-01-09",
+ "changeDate": "2025-02-14T09:33:20",
+ "displayAddress": "Dz.U. 2025 poz. 165",
+ "pos": 165,
+ "promulgation": "2025-02-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 stycznia 2025 r. o ustanowieniu Narodowego Dnia Pamięci Żołnierzy Armii Krajowej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2025-02-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ordery, odznaczenia i odznaki"
+ ],
+ "keywordsNames": [
+  "Armia Krajowa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=925",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/925",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/925",
+   "number": "925",
+   "term": 10
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20250165.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20250165.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20250165L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/165"
+}

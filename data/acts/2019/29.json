@@ -1,0 +1,72 @@
+{
+ "address": "WDU20190000029",
+ "announcementDate": "2018-11-23",
+ "changeDate": "2024-03-14T19:49:57",
+ "displayAddress": "Dz.U. 2019 poz. 29",
+ "pos": 29,
+ "promulgation": "2019-01-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 listopada 2018 r. o świadczeniu rekompensacyjnym z tytułu utraty prawa do bezpłatnego węgla oraz z tytułu zaprzestania pobierania bezpłatnego węgla przez osoby niebędące pracownikami przedsiębiorstwa górniczego",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2019-01-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przedsiębiorstwa",
+  "górnictwo",
+  "górnicy",
+  "węgiel",
+  "górnicze prawo",
+  "rekompensaty pieniężne"
+ ],
+ "keywordsNames": [
+  "Agencja Rozwoju Przemysłu S.A."
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2958",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2958",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2958",
+   "number": "2958",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/350",
+    "date": "2019-01-22"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20190029.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20190029.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20190029L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/29"
+}

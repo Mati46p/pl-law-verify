@@ -1,0 +1,86 @@
+{
+ "address": "WDU20190000371",
+ "announcementDate": "2019-02-22",
+ "changeDate": "2024-03-14T19:58:19",
+ "displayAddress": "Dz.U. 2019 poz. 371",
+ "pos": 371,
+ "promulgation": "2019-02-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 lutego 2019 r. o zmianie ustawy o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne oraz ustawy o Narodowym Banku Polskim",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2019-02-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "działalność gospodarcza",
+  "funkcje publiczne"
+ ],
+ "keywordsNames": [
+  "Narodowy Bank Polski"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3158",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3158",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3158",
+   "number": "3158",
+   "term": 8
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3159",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3159",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3159",
+   "number": "3159",
+   "term": 8
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3160",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3160",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3160",
+   "number": "3160",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/938",
+    "date": "2019-02-27"
+   },
+   {
+    "id": "DU/1997/679",
+    "date": "2019-02-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20190371.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20190371.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20190371L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/371"
+}

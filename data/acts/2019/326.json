@@ -1,0 +1,176 @@
+{
+ "address": "WDU20190000326",
+ "announcementDate": "2019-01-17",
+ "changeDate": "2024-03-14T19:55:09",
+ "displayAddress": "Dz.U. 2019 poz. 326",
+ "pos": 326,
+ "promulgation": "2019-02-20",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 stycznia 2019 r. o zmianie ustawy o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32009L0044",
+   "date": "2009-05-06",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2009/44/WE z dnia 6 maja 2009 r. zmieniająca dyrektywę 98/26/WE w sprawie zamknięcia rozliczeń w systemach płatności i rozrachunku papierów wartościowych oraz dyrektywę 2002/47/WE w sprawie uzgodnień dotyczących zabezpieczeń finansowych w odniesieniu do systemów powiązanych i do wierzytelności kredytowych (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32009L0138",
+   "date": "2009-11-25",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II) (wersja przekształcona) (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32013R0575",
+   "date": "2013-06-26",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) nr 575/2013 z dnia 26 czerwca 2013 r. w sprawie wymogów ostrożnościowych dla instytucji kredytowych i firm inwestycyjnych, zmieniające rozporządzenie (UE) nr 648/2012 (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32014L0049",
+   "date": "2014-04-16",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady 2014/49/UE z dnia 16 kwietnia 2014 r. w sprawie systemów gwarancji depozytów Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32014R0596",
+   "date": "2014-04-16",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 596/2014 z dnia 16 kwietnia 2014 r. w sprawie nadużyć na rynku (rozporządzenie w sprawie nadużyć na rynku) oraz uchylające dyrektywę 2003/6/WE Parlamentu Europejskiego i Rady i dyrektywy Komisji 2003/124/WE, 2003/125/WE i 2004/72/WE  Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32014R0596R(03)",
+   "date": "2016-10-21",
+   "title": "Sprostowanie do rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 596/2014 z dnia 16 kwietnia 2014 r. w sprawie nadużyć na rynku (rozporządzenia w sprawie nadużyć na rynku) oraz uchylającego dyrektywę 2003/6/WE Parlamentu Europejskiego i Rady i dyrektywy Komisji 2003/124/WE, 2003/125/WE i 2004/72/WE (Dz.U. L 173 z 12.6.2014)"
+  },
+  {
+   "address": "32014L0059",
+   "date": "2014-05-15",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady 2014/59/UE z dnia 15 maja 2014 r. ustanawiająca ramy na potrzeby prowadzenia działań naprawczych oraz restrukturyzacji i uporządkowanej likwidacji w odniesieniu do instytucji kredytowych i firm inwestycyjnych oraz zmieniająca dyrektywę Rady 82/891/EWG i dyrektywy Parlamentu Europejskiego i Rady 2001/24/WE, 2002/47/WE, 2004/25/WE, 2005/56/WE, 2007/36/WE, 2011/35/UE, 2012/30/UE i 2013/36/EU oraz rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1093/2010 i (UE) nr 648/2012  Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32014L0059R(01)",
+   "date": "2014-12-05",
+   "title": "Sprostowanie do dyrektywy Parlamentu Europejskiego i Rady 2014/59/UE z dnia 15 maja 2014 r. ustanawiającej ramy na potrzeby prowadzenia działań naprawczych oraz restrukturyzacji i uporządkowanej likwidacji w odniesieniu do instytucji kredytowych i firm inwestycyjnych oraz zmieniającej dyrektywę Rady 82/891/EWG i dyrektywy Parlamentu Europejskiego i Rady 2001/24/WE, 2002/47/WE, 2004/25/WE, 2005/56/WE, 2007/36/WE, 2011/35/UE, 2012/30/UE i 2013/36/EU oraz rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1093/2010 i (UE) nr 648/2012 ( Dz.U. L 173 z 12.6.2014 )"
+  },
+  {
+   "address": "32016R1075",
+   "date": "2016-03-23",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2016/1075 z dnia 23 marca 2016 r. uzupełniające dyrektywę Parlamentu Europejskiego i Rady 2014/59/UE w odniesieniu do regulacyjnych standardów technicznych określających treść planów naprawy, planów restrukturyzacji i uporządkowanej likwidacji oraz grupowych planów restrukturyzacji i uporządkowanej likwidacji, minimalne kryteria, które właściwy organ ma poddać ocenie w odniesieniu do planów naprawy i grupowych planów naprawy, warunki udzielenia wsparcia fin"
+  },
+  {
+   "address": "32017L2399",
+   "date": "2017-12-12",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2017/2399 z dnia 12 grudnia 2017 r. zmieniająca dyrektywę 2014/59/UE w odniesieniu do stopnia uprzywilejowania niezabezpieczonych instrumentów dłużnych w hierarchii roszczeń w postępowaniu upadłościowym"
+  },
+  {
+   "address": "32014R0600",
+   "date": "2014-05-15",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 600/2014 z dnia 15 maja 2014 r. w sprawie rynków instrumentów finansowych oraz zmieniające rozporządzenie (EU) nr 648/2012  Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32014R0600R(03)",
+   "date": "2015-10-15",
+   "title": "Sprostowanie do rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 600/2014 z dnia 15 maja 2014 r. w sprawie rynków instrumentów finansowych oraz zmieniającego rozporządzenie (EU) nr 648/2012 (Dz.U. L 173 z 12.6.2014)"
+  },
+  {
+   "address": "32016R1011",
+   "date": "2016-06-08",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/1011 z dnia 8 czerwca 2016 r. w sprawie indeksów stosowanych jako wskaźniki referencyjne w instrumentach finansowych i umowach finansowych lub do pomiaru wyników funduszy inwestycyjnych i zmieniające dyrektywy 2008/48/WE i 2014/17/UE oraz rozporządzenie (UE) nr 596/2014 (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32013R0549",
+   "date": "2013-05-21",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 549/2013 z dnia 21 maja 2013 r. w sprawie europejskiego systemu rachunków narodowych i regionalnych w Unii Europejskiej (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2019-03-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółdzielcze kasy oszczędnościowo-kredytowe",
+  "finanse publiczne",
+  "depozyty",
+  "restrukturyzacja",
+  "upadłościowe prawo",
+  "podatek dochodowy od osób prawnych",
+  "bankowe prawo"
+ ],
+ "keywordsNames": [
+  "Bankowy Fundusz Gwarancyjny"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2877",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2877",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2877",
+   "number": "2877",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/996",
+    "date": "2019-03-07"
+   },
+   {
+    "id": "DU/2015/978",
+    "date": "2019-03-07"
+   },
+   {
+    "id": "DU/2012/855",
+    "date": "2019-03-07"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2019-03-07"
+   },
+   {
+    "id": "DU/2006/1119",
+    "date": "2019-03-07"
+   },
+   {
+    "id": "DU/2004/871",
+    "date": "2019-03-07"
+   },
+   {
+    "id": "DU/2003/535",
+    "date": "2019-03-07"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2019-03-07"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2019-03-07"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20190326.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20190326.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20190326L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/326"
+}

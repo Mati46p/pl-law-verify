@@ -1,0 +1,113 @@
+{
+ "address": "WDU20130001165",
+ "announcementDate": "2013-08-30",
+ "changeDate": "2024-03-14T20:10:35",
+ "displayAddress": "Dz.U. 2013 poz. 1165",
+ "pos": 1165,
+ "promulgation": "2013-10-01",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 sierpnia 2013 r. o zmianie ustawy o postępowaniu w sprawach nieletnich oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 23 wchodzi w życie z dniem 8 października 2013 r.",
+ "directives": [],
+ "entryIntoForce": "2014-01-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przymus bezpośredni",
+  "kodeks karny",
+  "sądy powszechne",
+  "kodeks postępowania karnego",
+  "nieletni"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1130",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1130",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1130",
+   "number": "1130",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2012/228",
+    "date": "2014-07-03"
+   },
+   {
+    "id": "DU/2005/635",
+    "date": "2014-01-02"
+   },
+   {
+    "id": "DU/2002/104",
+    "date": "2014-01-02"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2013/628",
+    "date": "2014-01-02"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2014-01-02"
+   },
+   {
+    "id": "DU/1982/228",
+    "date": "2014-01-02"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/555"
+   },
+   {
+    "id": "DU/1997/553"
+   },
+   {
+    "id": "DU/1982/228"
+   },
+   {
+    "id": "DU/1964/296"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20131165.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20131165.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20131165L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20131165L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2014-01-02",
+ "ELI": "DU/2013/1165"
+}

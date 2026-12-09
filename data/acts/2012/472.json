@@ -1,0 +1,118 @@
+{
+ "address": "WDU20120000472",
+ "announcementDate": "2012-04-13",
+ "changeDate": "2024-03-14T20:59:40",
+ "displayAddress": "Dz.U. 2012 poz. 472",
+ "pos": 472,
+ "promulgation": "2012-04-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 kwietnia 2012 r. o zmianie ustawy o drogach publicznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32008L0096",
+   "date": "2008-11-19",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2008/96/WE z dnia 19 listopada 2008 r. w sprawie zarządzania bezpieczeństwem infrastruktury drogowej"
+  },
+  {
+   "address": "32010D0661",
+   "date": "2010-07-07",
+   "title": "DECYZJA PARLAMENTU EUROPEJSKIEGO I RADY NR 661/2010/UE z dnia 7 lipca 2010 r. w sprawie unijnych wytycznych dotyczących rozwoju transeuropejskiej sieci transportowej (wersja przekształcona) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2012-05-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółki",
+  "budżet",
+  "audyt",
+  "ochrona środowiska",
+  "budowlane prawo",
+  "drogi publiczne",
+  "inwestycje",
+  "prawo o ruchu drogowym",
+  "ruch drogowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS TRANSPORTU"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=104",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/104",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/104",
+   "number": "104",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2008/1227",
+    "date": "2012-05-31"
+   },
+   {
+    "id": "DU/2007/136",
+    "date": "2012-05-31"
+   },
+   {
+    "id": "DU/2003/721",
+    "date": "2012-05-31"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2012-05-31"
+   },
+   {
+    "id": "DU/1994/414",
+    "date": "2012-05-31"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2012-05-31"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2010/618"
+   },
+   {
+    "id": "DU/2005/1365"
+   },
+   {
+    "id": "DU/1997/553"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20120472.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20120472.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20120472L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-05-31",
+ "ELI": "DU/2012/472"
+}

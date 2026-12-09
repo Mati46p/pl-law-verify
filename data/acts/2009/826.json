@@ -1,0 +1,68 @@
+{
+ "address": "WDU20090990826",
+ "announcementDate": "2009-06-18",
+ "changeDate": "2024-03-15T09:55:16",
+ "displayAddress": "Dz.U. 2009 nr 99 poz. 826",
+ "pos": 826,
+ "promulgation": "2009-06-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 czerwca 2009 r. zmieniająca ustawę o zmianie niektórych ustaw w związku ze zmianami w organizacji i podziale zadań administracji publicznej w województwie",
+ "type": "Ustawa",
+ "volume": 99,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "województwa",
+  "organizacja i zakres działania",
+  "administracja rządowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2091.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2091",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2091",
+   "number": "2091",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/753",
+    "date": "2009-07-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090826.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090826.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20090826L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-07-01",
+ "ELI": "DU/2009/826"
+}

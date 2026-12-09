@@ -1,0 +1,161 @@
+{
+ "address": "WDU20190001091",
+ "announcementDate": "2019-05-16",
+ "changeDate": "2024-03-14T20:00:57",
+ "displayAddress": "Dz.U. 2019 poz. 1091",
+ "pos": 1091,
+ "promulgation": "2019-06-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 maja 2019 r. o zmianie ustawy o Policji oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "1) art. 10 wchodzi w życie z dniem 12 lipca 2019 r.;\n2) art. 9 pkt 1 i art. 11 pkt 2 wchodzą w życie z dniem 13 października 2019 r.;\n3) art. 7 pkt 1 i 2 wchodzą w życie z dniem 23 stycznia 2020 r.",
+ "directives": [],
+ "entryIntoForce": "2019-06-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "dyscyplinarne postępowanie",
+  "dokumenty"
+ ],
+ "keywordsNames": [
+  "Policja",
+  "Agencja Bezpieczeństwa Wewnętrznego",
+  "Służba Ochrony Państwa",
+  "Państwowa Straż Pożarna",
+  "Straż Marszałkowska",
+  "Agencja Wywiadu",
+  "Służba Więzienna",
+  "Centralne Biuro Antykorupcyjne",
+  "Straż Graniczna"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2185",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2185",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2185",
+   "number": "2185",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2018/2098",
+    "date": "2019-10-13"
+   },
+   {
+    "id": "DU/2014/60",
+    "date": "2020-06-28"
+   },
+   {
+    "id": "DU/2013/1420",
+    "date": "2020-06-28"
+   },
+   {
+    "id": "DU/2012/750",
+    "date": "2020-06-28"
+   },
+   {
+    "id": "DU/2011/175",
+    "date": "2020-06-28"
+   },
+   {
+    "id": "DU/2009/723",
+    "date": "2020-06-28"
+   },
+   {
+    "id": "DU/2009/722",
+    "date": "2020-06-28"
+   },
+   {
+    "id": "DU/2006/342",
+    "date": "2020-06-28"
+   },
+   {
+    "id": "DU/2004/2690",
+    "date": "2020-06-28"
+   },
+   {
+    "id": "DU/2003/1557",
+    "date": "2020-06-28"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2019/53",
+    "date": "2019-06-27"
+   },
+   {
+    "id": "DU/2018/729",
+    "date": "2019-06-27"
+   },
+   {
+    "id": "DU/2018/2399",
+    "date": "2019-06-27"
+   },
+   {
+    "id": "DU/2018/138",
+    "date": "2019-06-27"
+   },
+   {
+    "id": "DU/2010/523",
+    "date": "2019-06-27"
+   },
+   {
+    "id": "DU/2006/710",
+    "date": "2019-06-27"
+   },
+   {
+    "id": "DU/2006/708",
+    "date": "2019-06-27"
+   },
+   {
+    "id": "DU/2002/676",
+    "date": "2019-06-27"
+   },
+   {
+    "id": "DU/1991/400",
+    "date": "2019-06-27"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2019-06-27"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2019-06-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191091.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191091.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191091L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/1091"
+}

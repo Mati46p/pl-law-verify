@@ -1,0 +1,76 @@
+{
+ "address": "WDU20111420830",
+ "announcementDate": "2011-06-10",
+ "changeDate": "2024-03-14T21:38:13",
+ "displayAddress": "Dz.U. 2011 nr 142 poz. 830",
+ "pos": 830,
+ "promulgation": "2011-07-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 czerwca 2011 r. o zmianie ustawy - Prawo o adwokaturze, ustawy o radcach prawnych oraz ustawy - Prawo o notariacie",
+ "type": "Ustawa",
+ "volume": 142,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-07-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "adwokatura",
+  "notariat",
+  "radcy prawni"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/4274.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/4274",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/4274",
+   "number": "4274",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/91",
+    "date": "2011-07-23"
+   },
+   {
+    "id": "DU/1982/145",
+    "date": "2011-07-23"
+   },
+   {
+    "id": "DU/1982/124",
+    "date": "2011-07-23"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110830.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110830.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110830L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-07-23",
+ "ELI": "DU/2011/830"
+}

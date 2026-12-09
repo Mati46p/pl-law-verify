@@ -1,0 +1,92 @@
+{
+ "address": "WDU20180002529",
+ "announcementDate": "2018-11-22",
+ "changeDate": "2024-03-14T21:17:33",
+ "displayAddress": "Dz.U. 2018 poz. 2529",
+ "pos": 2529,
+ "promulgation": "2018-12-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 listopada 2018 r. o grobach weteranów walk o wolność i niepodległość Polski",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2019-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "pomoc społeczna",
+  "budownictwo mieszkaniowe",
+  "cmentarze",
+  "weterani",
+  "podatek dochodowy od osób fizycznych",
+  "dotacje"
+ ],
+ "keywordsNames": [
+  "Instytut Pamięci Narodowej - Komisja Ścigania Zbrodni przeciwko Narodowi Polskiemu"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2902",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2902",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2902",
+   "number": "2902",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/593",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2001/734",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1998/1016",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1996/32",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1995/654",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2019-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20182529.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20182529.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20182529L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/2529"
+}

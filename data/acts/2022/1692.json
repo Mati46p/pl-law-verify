@@ -1,0 +1,191 @@
+{
+ "address": "WDU20220001692",
+ "announcementDate": "2022-08-05",
+ "changeDate": "2024-09-04T13:57:32",
+ "displayAddress": "Dz.U. 2022 poz. 1692",
+ "pos": 1692,
+ "promulgation": "2022-08-11",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 sierpnia 2022 r. o dodatku węglowym",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2022-08-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "pomoc społeczna",
+  "finanse publiczne",
+  "energetyka",
+  "kodeks postępowania cywilnego",
+  "podatek dochodowy od osób fizycznych",
+  "bankowe prawo",
+  "gminy",
+  "paliwa",
+  "pomoc publiczna",
+  "postępowanie egzekucyjne w administracji",
+  "węgiel",
+  "dodatek osłonowy",
+  "energetyczna gospodarka"
+ ],
+ "keywordsNames": [
+  "Bank Gospodarstwa Krajowego"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ENERGII"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2471",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2471",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2471",
+   "number": "2471",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2022/1712"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/859",
+    "date": "2024-06-13"
+   },
+   {
+    "id": "DU/2023/295",
+    "date": "2023-02-15"
+   },
+   {
+    "id": "DU/2023/1234",
+    "date": "2023-07-14"
+   },
+   {
+    "id": "DU/2022/2687",
+    "date": "2022-12-21"
+   },
+   {
+    "id": "DU/2022/2236",
+    "date": "2022-11-03"
+   },
+   {
+    "id": "DU/2022/1967",
+    "date": "2022-09-20"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/583",
+    "date": "2022-08-12"
+   },
+   {
+    "id": "DU/2022/202",
+    "date": "2022-08-12"
+   },
+   {
+    "id": "DU/2022/1477",
+    "date": "2022-08-12"
+   },
+   {
+    "id": "DU/2022/1",
+    "date": "2022-08-12"
+   },
+   {
+    "id": "DU/2020/568",
+    "date": "2022-08-12"
+   },
+   {
+    "id": "DU/2019/1622",
+    "date": "2022-08-12"
+   },
+   {
+    "id": "DU/2018/2538",
+    "date": "2022-08-12"
+   },
+   {
+    "id": "DU/2017/2203",
+    "date": "2022-08-12"
+   },
+   {
+    "id": "DU/2016/996",
+    "date": "2022-08-12"
+   },
+   {
+    "id": "DU/2009/308",
+    "date": "2022-08-12"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2022-08-12"
+   },
+   {
+    "id": "DU/2006/1119",
+    "date": "2022-08-12"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2022-08-12"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2022-08-12"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2022-08-12"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2022-08-12"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2022-08-12"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1207"
+   },
+   {
+    "id": "DU/2023/1630"
+   },
+   {
+    "id": "DU/2023/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20221692.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20221692.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20221692L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20221692Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2022/1692"
+}

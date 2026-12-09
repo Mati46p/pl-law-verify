@@ -1,0 +1,116 @@
+{
+ "address": "WDU20230000212",
+ "announcementDate": "2023-01-13",
+ "changeDate": "2024-03-14T12:42:55",
+ "displayAddress": "Dz.U. 2023 poz. 212",
+ "pos": 212,
+ "promulgation": "2023-01-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 stycznia 2023 r. o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 1, pkt 9 lit. a, pkt 20, 21, 26, 33, 34, 37, 43, 48, 50, 53, pkt 55 lit. c, pkt 57, 58, 63, 64 i 68 oraz art. 7, art. 11\ni art. 12 wchodzą w życie z dniem 1 lutego 2023 r.;\n2) art. 1 pkt 49 lit. a wchodzi w życie z dniem 1 maja 2023 r.;\n3) art. 1 pkt 23, 24 i 65 wchodzą w życie z dniem 1 sierpnia 2023 r.;\n4) art. 1 pkt 7, 14, 15, 28, 31, pkt 45 lit. a i lit. b w zakresie dodawanego ust. 9b, pkt 46, 47, pkt 49 lit. c, pkt 54,\npkt 55 lit. b, pkt 56 i 60 oraz art. 10 wchodzą w życie z dniem 1 października 2023 r.",
+ "directives": [],
+ "entryIntoForce": "2023-02-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "nauka",
+  "szkolnictwo wyższe",
+  "budżet",
+  "finansowanie",
+  "studia w szkołach wyższych",
+  "świadectwa i dyplomy",
+  "klasyfikacja",
+  "studenci",
+  "dotacje"
+ ],
+ "keywordsNames": [
+  "Narodowa Agencja Wymiany Akademickiej"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS SZKOLNICTWA WYŻSZEGO I NAUKI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2781",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2781",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2781",
+   "number": "2781",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2021/676",
+    "date": "2023-08-01"
+   },
+   {
+    "id": "DU/2020/554",
+    "date": "2023-08-01"
+   },
+   {
+    "id": "DU/2020/418",
+    "date": "2023-08-01"
+   },
+   {
+    "id": "DU/2018/1837",
+    "date": "2023-08-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/1669",
+    "date": "2023-02-15"
+   },
+   {
+    "id": "DU/2018/1668",
+    "date": "2023-02-15"
+   },
+   {
+    "id": "DU/2017/1530",
+    "date": "2023-02-15"
+   },
+   {
+    "id": "DU/2006/650",
+    "date": "2023-02-15"
+   },
+   {
+    "id": "DU/2006/649",
+    "date": "2023-02-15"
+   },
+   {
+    "id": "DU/2006/648",
+    "date": "2023-02-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20230212.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20230212.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20230212L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2023/212"
+}

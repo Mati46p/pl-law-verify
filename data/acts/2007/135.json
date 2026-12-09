@@ -1,0 +1,59 @@
+{
+ "address": "WDU20070230135",
+ "announcementDate": "2006-12-14",
+ "changeDate": "2024-03-15T09:51:47",
+ "displayAddress": "Dz.U. 2007 nr 23 poz. 135",
+ "pos": 135,
+ "promulgation": "2007-02-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 grudnia 2006 r. o nadaniu Akademii Medycznej im. Karola Marcinkowskiego w Poznaniu nazwy \"Uniwersytet Medyczny im. Karola Marcinkowskiego w Poznaniu\"",
+ "type": "Ustawa",
+ "volume": 23,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2007-02-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1114.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1114",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1114",
+   "number": "1114",
+   "term": 5
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070135.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070135.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20070135L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-02-27",
+ "ELI": "DU/2007/135"
+}

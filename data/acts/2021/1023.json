@@ -1,0 +1,88 @@
+{
+ "address": "WDU20210001023",
+ "announcementDate": "2021-04-20",
+ "changeDate": "2024-03-14T12:37:55",
+ "displayAddress": "Dz.U. 2021 poz. 1023",
+ "pos": 1023,
+ "promulgation": "2021-06-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 kwietnia 2021 r. o zmianie ustawy - Kodeks karny oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2021-06-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny",
+  "kodeks postępowania karnego",
+  "karne postępowanie",
+  "choroby zakaźne",
+  "kodeks wykroczeń",
+  "karne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=867",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/867",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/867",
+   "number": "867",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2004/1023",
+    "date": "2021-06-22"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/374",
+    "date": "2021-06-22"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2021-06-22"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2021-06-22"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2021-06-22"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211023.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211023.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211023L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/1023"
+}

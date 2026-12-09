@@ -1,0 +1,176 @@
+{
+ "address": "WDU20071471031",
+ "announcementDate": "2007-07-06",
+ "changeDate": "2026-01-20T00:00:00",
+ "displayAddress": "Dz.U. 2007 nr 147 poz. 1031",
+ "pos": 1031,
+ "promulgation": "2007-08-14",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 lipca 2007 r. o ekwiwalencie pieniężnym z tytułu prawa do bezpłatnego węgla dla osób uprawnionych z przedsiębiorstw robót górniczych",
+ "type": "Ustawa",
+ "volume": 147,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2007-08-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "węgiel",
+  "ekwiwalent pieniężny"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1479.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1479",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1479",
+   "number": "1479",
+   "term": 5
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1525.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1525",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1525",
+   "number": "1525",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2026/98"
+   },
+   {
+    "id": "MP/2025/71"
+   },
+   {
+    "id": "MP/2024/77"
+   },
+   {
+    "id": "MP/2023/164"
+   },
+   {
+    "id": "MP/2022/155"
+   },
+   {
+    "id": "MP/2020/95"
+   },
+   {
+    "id": "MP/2019/152"
+   },
+   {
+    "id": "MP/2018/100"
+   },
+   {
+    "id": "MP/2017/91"
+   },
+   {
+    "id": "MP/2016/281"
+   },
+   {
+    "id": "MP/2015/104"
+   },
+   {
+    "id": "MP/2014/45"
+   },
+   {
+    "id": "MP/2013/50"
+   },
+   {
+    "id": "MP/2012/52"
+   },
+   {
+    "id": "MP/2011/100"
+   },
+   {
+    "id": "MP/2010/124"
+   },
+   {
+    "id": "MP/2009/79"
+   },
+   {
+    "id": "MP/2008/114"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/834",
+    "date": "2024-07-01"
+   },
+   {
+    "id": "DU/2021/2071",
+    "date": "2021-12-01"
+   },
+   {
+    "id": "DU/2016/266",
+    "date": "2016-03-03"
+   },
+   {
+    "id": "DU/2015/1179",
+    "date": "2015-08-29"
+   },
+   {
+    "id": "DU/2011/856",
+    "date": "2011-07-28"
+   },
+   {
+    "id": "DU/2009/1241",
+    "date": "2010-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1376"
+   },
+   {
+    "id": "DU/2022/406"
+   },
+   {
+    "id": "DU/2016/1192"
+   },
+   {
+    "id": "DU/2015/1797"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2005/2104"
+   },
+   {
+    "id": "DU/1998/1118"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20071031.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20071031.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20071031L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20071031Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2007-08-29",
+ "ELI": "DU/2007/1031"
+}

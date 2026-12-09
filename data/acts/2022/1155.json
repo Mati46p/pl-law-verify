@@ -1,0 +1,75 @@
+{
+ "address": "WDU20220001155",
+ "announcementDate": "2022-04-28",
+ "changeDate": "2024-03-14T12:09:17",
+ "displayAddress": "Dz.U. 2022 poz. 1155",
+ "pos": 1155,
+ "promulgation": "2022-05-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 kwietnia 2022 r. o zmianie ustawy o ubezpieczeniu społecznym rolników",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 14 wchodzi w życie z dniem 1 stycznia 2023 r.",
+ "directives": [],
+ "entryIntoForce": "2022-06-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rolne prawo",
+  "rolnicy",
+  "ubezpieczenia społeczne",
+  "rolnictwo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2185",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2185",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2185",
+   "number": "2185",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2013/860",
+    "date": "2023-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/24",
+    "date": "2022-06-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20221155.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20221155.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20221155L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/1155"
+}

@@ -1,0 +1,81 @@
+{
+ "address": "WDU20102121385",
+ "announcementDate": "2010-10-08",
+ "changeDate": "2024-03-14T20:26:22",
+ "displayAddress": "Dz.U. 2010 nr 212 poz. 1385",
+ "pos": 1385,
+ "promulgation": "2010-11-09",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 października 2010 r. o zmianie ustawy - Ordynacja wyborcza do Sejmu Rzeczypospolitej Polskiej i do Senatu Rzeczypospolitej Polskiej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 212,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2010-11-24",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ordynacja wyborcza"
+ ],
+ "keywordsNames": [
+  "Sejm",
+  "Senat"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2711.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2711",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2711",
+   "number": "2711",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/219",
+    "date": "2010-11-24"
+   },
+   {
+    "id": "DU/2001/499",
+    "date": "2010-11-24"
+   },
+   {
+    "id": "DU/2000/580",
+    "date": "2010-11-24"
+   },
+   {
+    "id": "DU/1990/398",
+    "date": "2010-11-24"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20101385.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20101385.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20101385L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2010-11-24",
+ "ELI": "DU/2010/1385"
+}

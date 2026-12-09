@@ -1,0 +1,65 @@
+{
+ "address": "WDU20240001558",
+ "announcementDate": "2024-09-27",
+ "changeDate": "2024-10-22T10:37:18",
+ "displayAddress": "Dz.U. 2024 poz. 1558",
+ "pos": 1558,
+ "promulgation": "2024-10-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 września 2024 r. o zmianie ustawy o paszach",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2025-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "pasze"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=606",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/606",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/606",
+   "number": "606",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1045",
+    "date": "2025-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20241558.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20241558.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20241558L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/1558"
+}

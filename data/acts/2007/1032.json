@@ -1,0 +1,61 @@
+{
+ "address": "WDU20071471032",
+ "announcementDate": "2007-07-10",
+ "changeDate": "2024-03-15T09:50:34",
+ "displayAddress": "Dz.U. 2007 nr 147 poz. 1032",
+ "pos": 1032,
+ "promulgation": "2007-08-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 lipca 2007 r. o dotacji przeznaczonej dla przedsiębiorstwa państwowego Zakłady Chemiczne \"Tarnowskie Góry\" w Tarnowskich Górach w likwidacji",
+ "type": "Ustawa",
+ "volume": 147,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2007-08-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "chemiczne wyroby",
+  "przedsiębiorstwa państwowe",
+  "dotacje"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1947.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1947",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1947",
+   "number": "1947",
+   "term": 5
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20071032.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20071032.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20071032L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-08-29",
+ "ELI": "DU/2007/1032"
+}

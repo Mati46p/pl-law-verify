@@ -1,0 +1,68 @@
+{
+ "address": "WDU20240001961",
+ "announcementDate": "2024-12-05",
+ "changeDate": "2025-01-03T14:16:51",
+ "displayAddress": "Dz.U. 2024 poz. 1961",
+ "pos": 1961,
+ "promulgation": "2024-12-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 grudnia 2024 r. o zmianie ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 2 wchodzi w życie z dniem 1 stycznia 2025 r.",
+ "directives": [],
+ "entryIntoForce": "2024-12-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rehabilitacja zawodowa",
+  "niepełnosprawni"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=852",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/852",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/852",
+   "number": "852",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/776",
+    "date": "2024-07-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20241961.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20241961.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20241961L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2024-07-01",
+ "ELI": "DU/2024/1961"
+}

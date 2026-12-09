@@ -1,0 +1,120 @@
+{
+ "address": "WDU20140001171",
+ "announcementDate": "2014-07-25",
+ "changeDate": "2024-03-14T20:14:35",
+ "displayAddress": "Dz.U. 2014 poz. 1171",
+ "pos": 1171,
+ "promulgation": "2014-09-03",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 lipca 2014 r. o zmianie ustawy o podatku od towarów i usług oraz ustawy - Ordynacja podatkowa",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1 lit. a wchodzi w życie z dniem 3 września 2014 r. z mocą od dnia 1 stycznia 2014 r.;\n art. 3 i art. 4 wchodzą w życie z dniem 1 października 2014 r.",
+ "directives": [
+  {
+   "address": "32006L0112",
+   "date": "2006-11-28",
+   "title": "Dyrektywa Rady 2006/112/WE z dnia 28 listopada 2006 r. w sprawie wspólnego systemu podatku od wartości dodanej"
+  },
+  {
+   "address": "32008L0008",
+   "date": "2008-02-12",
+   "title": "DYREKTYWA RADY 2008/8/WE z dnia 12 lutego 2008 r. zmieniająca dyrektywę 2006/112/WE w odniesieniu do miejsca świadczenia usług"
+  },
+  {
+   "address": "32008L0118",
+   "date": "2008-12-16",
+   "title": "DYREKTYWA RADY 2008/118/WE z dnia 16 grudnia 2008 r. w sprawie ogólnych zasad dotyczących podatku akcyzowego, uchylająca dyrektywę 92/12/EWG"
+  },
+  {
+   "address": "32010R0904",
+   "date": "2010-10-07",
+   "title": "ROZPORZĄDZENIE RADY (UE) NR 904/2010 z dnia 7 października 2010 r. w sprawie współpracy administracyjnej oraz zwalczania oszustw w dziedzinie podatku od wartości dodanej (wersja przekształcona)"
+  },
+  {
+   "address": "32011R0282",
+   "date": "2011-03-15",
+   "title": "ROZPORZĄDZENIE WYKONAWCZE RADY (UE) NR 282/2011 z dnia 15 marca 2011 r. ustanawiające środki wykonawcze do dyrektywy 2006/112/WE w sprawie wspólnego systemu podatku od wartości dodanej (wersja przekształcona)"
+  },
+  {
+   "address": "32012R0815",
+   "date": "2012-09-13",
+   "title": "ROZPORZĄDZENIE WYKONAWCZE KOMISJI (UE) NR 815/2012 z dnia 13 września 2012 r. ustanawiające szczegółowe zasady stosowania rozporządzenia Rady (UE) nr 904/2010 w odniesieniu do procedur szczególnych dotyczących podatników niemających siedziby, którzy świadczą usługi telekomunikacyjne, usługi nadawcze lub usługi elektroniczne na rzecz osób niebędących podatnikami"
+  },
+  {
+   "address": "32013L0061",
+   "date": "2013-12-17",
+   "title": "Dyrektywa Rady 2013/61/UE z dnia 17 grudnia 2013 r. zmieniająca dyrektywy 2006/112/WE i 2008/118/WE w odniesieniu do francuskich regionów najbardziej oddalonych, a w szczególności Majotty"
+  }
+ ],
+ "entryIntoForce": "2015-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatki",
+  "ordynacja podatkowa",
+  "podatek od towarów i usług"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2507",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2507",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2507",
+   "number": "2507",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2011/797",
+    "date": "2015-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/535",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2015-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1995/702"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20141171.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20141171.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20141171L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2015-01-01",
+ "ELI": "DU/2014/1171"
+}

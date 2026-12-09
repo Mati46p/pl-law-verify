@@ -1,0 +1,116 @@
+{
+ "address": "WDU20140000301",
+ "announcementDate": "2014-02-21",
+ "changeDate": "2026-02-05T09:57:36",
+ "displayAddress": "Dz.U. 2014 poz. 301",
+ "pos": 301,
+ "promulgation": "2014-03-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 lutego 2014 r. o funduszu sołeckim",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2014-03-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze",
+  "gminy",
+  "klęski żywiołowe",
+  "budżet",
+  "finanse publiczne",
+  "sołtysi",
+  "planowanie społeczno-gospodarcze"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ADMINISTRACJI PUBLICZNEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1755",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1755",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1755",
+   "number": "1755",
+   "term": 7
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2102",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2102",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2102",
+   "number": "2102",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2009/420",
+    "date": "2014-03-20"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2015/1389"
+   },
+   {
+    "id": "DU/2014/916"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2025/1436",
+    "date": "2026-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/1427",
+    "date": "2014-03-20"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2009/1240"
+   },
+   {
+    "id": "DU/2002/558"
+   },
+   {
+    "id": "DU/1995/439"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20140301.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20140301.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20140301L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20140301Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2014-03-20",
+ "ELI": "DU/2014/301"
+}

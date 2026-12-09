@@ -1,0 +1,76 @@
+{
+ "address": "WDU20150001782",
+ "announcementDate": "2015-09-25",
+ "changeDate": "2024-03-14T20:51:17",
+ "displayAddress": "Dz.U. 2015 poz. 1782",
+ "pos": 1782,
+ "promulgation": "2015-11-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 września 2015 r. o zmianie ustawy o rzemiośle",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2015-12-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rzemiosło",
+  "rzemieślnicy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3775",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3775",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3775",
+   "number": "3775",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1989/92",
+    "date": "2015-12-05"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/1807"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151782.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151782.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151782L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151782.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-12-05",
+ "ELI": "DU/2015/1782"
+}

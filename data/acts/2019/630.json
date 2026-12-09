@@ -1,0 +1,162 @@
+{
+ "address": "WDU20190000630",
+ "announcementDate": "2019-02-22",
+ "changeDate": "2024-12-27T11:11:19",
+ "displayAddress": "Dz.U. 2019 poz. 630",
+ "pos": 630,
+ "promulgation": "2019-04-03",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 lutego 2019 r. o przygotowaniu i realizacji strategicznych inwestycji w sektorze naftowym",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2019-04-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gazociągi i sieci gazowe",
+  "ochrona środowiska",
+  "budowlane prawo",
+  "inwestycje",
+  "paliwa i smary",
+  "sektor naftowy"
+ ],
+ "keywordsNames": [
+  "Centralny Port Komunikacyjny"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3198",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3198",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3198",
+   "number": "3198",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/834",
+    "date": "2024-07-01"
+   },
+   {
+    "id": "DU/2023/2029",
+    "date": "2023-10-28"
+   },
+   {
+    "id": "DU/2023/1688",
+    "date": "2023-09-24"
+   },
+   {
+    "id": "DU/2022/483",
+    "date": "2022-03-15"
+   },
+   {
+    "id": "DU/2022/1846",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/2021/922",
+    "date": "2021-05-27"
+   },
+   {
+    "id": "DU/2021/784",
+    "date": "2021-05-13"
+   },
+   {
+    "id": "DU/2021/234",
+    "date": "2021-02-18"
+   },
+   {
+    "id": "DU/2020/471",
+    "date": "2020-09-19"
+   },
+   {
+    "id": "DU/2020/284",
+    "date": "2020-02-29"
+   },
+   {
+    "id": "DU/2020/1378",
+    "date": "2020-11-13"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/1496",
+    "date": "2019-04-18"
+   },
+   {
+    "id": "DU/2018/1089",
+    "date": "2019-04-18"
+   },
+   {
+    "id": "DU/2015/1265",
+    "date": "2019-04-18"
+   },
+   {
+    "id": "DU/2009/700",
+    "date": "2019-04-18"
+   },
+   {
+    "id": "DU/2008/1227",
+    "date": "2019-04-18"
+   },
+   {
+    "id": "DU/1994/414",
+    "date": "2019-04-18"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/405"
+   },
+   {
+    "id": "DU/2024/1839"
+   },
+   {
+    "id": "DU/2023/1687"
+   },
+   {
+    "id": "DU/2022/1275"
+   },
+   {
+    "id": "DU/2021/1902"
+   },
+   {
+    "id": "DU/2020/2309"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20190630.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20190630.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20190630L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20190630Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2019/630"
+}

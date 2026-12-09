@@ -1,0 +1,127 @@
+{
+ "address": "WDU20220002339",
+ "announcementDate": "2022-10-06",
+ "changeDate": "2024-03-14T12:20:42",
+ "displayAddress": "Dz.U. 2022 poz. 2339",
+ "pos": 2339,
+ "promulgation": "2022-11-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 października 2022 r. o zmianie ustaw w celu przeciwdziałania lichwie",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "comments": "1) art. 1, art. 2, art. 4, art. 6 oraz art. 7 pkt 1, 3-7, 10 i 11 wchodzą w życie z dniem 18 grudnia 2022 r.;\n2) art. 7 pkt 13 wchodzi w życie z dniem 1 stycznia 2024 r.",
+ "directives": [
+  {
+   "address": "32015L1535",
+   "date": "2015-09-09",
+   "title": "Dyrektywa (UE) 2015/1535 Parlamentu Europejskiego i Rady z dnia 9 września 2015 r. ustanawiająca procedurę udzielania informacji w dziedzinie przepisów technicznych oraz zasad dotyczących usług społeczeństwa informacyjnego (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32008R1126",
+   "date": "2008-11-03",
+   "title": "ROZPORZĄDZENIE KOMISJI (WE) Nr 1126/2008 z dnia 3 listopada 2008 r. przyjmujące określone międzynarodowe standardy rachunkowości zgodnie z rozporządzeniem (WE) nr 1606/2002 Parlamentu Europejskiego i Rady (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2023-05-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółdzielcze kasy oszczędnościowo-kredytowe",
+  "kodeks karny",
+  "kodeks cywilny",
+  "kodeks postępowania cywilnego",
+  "bankowe prawo",
+  "kredyty i pożyczki"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS INSTYTUCJI FINANSOWYCH",
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1911",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1911",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1911",
+   "number": "1911",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/1723",
+    "date": "2024-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2017/819",
+    "date": "2023-05-18"
+   },
+   {
+    "id": "DU/2014/1585",
+    "date": "2023-05-18"
+   },
+   {
+    "id": "DU/2012/855",
+    "date": "2022-12-18"
+   },
+   {
+    "id": "DU/2011/715",
+    "date": "2023-05-18"
+   },
+   {
+    "id": "DU/2006/1119",
+    "date": "2023-05-18"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2022-12-18"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2023-05-18"
+   },
+   {
+    "id": "DU/1964/93",
+    "date": "2022-12-18"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2022-12-18"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20222339.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20222339.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20222339L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20222339Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2022/2339"
+}

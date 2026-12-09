@@ -1,0 +1,59 @@
+{
+ "address": "WDU20120000969",
+ "announcementDate": "2012-07-27",
+ "changeDate": "2024-03-14T21:06:34",
+ "displayAddress": "Dz.U. 2012 poz. 969",
+ "pos": 969,
+ "promulgation": "2012-08-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 lipca 2012 r. o nadaniu Politechnice Radomskiej im. Kazimierza Pułaskiego nazwy \"Uniwersytet Technologiczno-Humanistyczny im. Kazimierza Pułaskiego w Radomiu\"",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2012-09-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=495",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/495",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/495",
+   "number": "495",
+   "term": 7
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20120969.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20120969.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20120969L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-09-13",
+ "ELI": "DU/2012/969"
+}

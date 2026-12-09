@@ -1,0 +1,126 @@
+{
+ "address": "WDU20170001051",
+ "announcementDate": "2017-04-21",
+ "changeDate": "2024-03-14T20:37:56",
+ "displayAddress": "Dz.U. 2017 poz. 1051",
+ "pos": 1051,
+ "promulgation": "2017-05-31",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 kwietnia 2017 r. o zwalczaniu dopingu w sporcie",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "comments": "art. 58 ust. 1 wszedł w życie z dniem 1 czerwca 2017 r.",
+ "directives": [
+  {
+   "address": "32016R0679",
+   "date": "2016-04-27",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2017-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "doping",
+  "sport"
+ ],
+ "keywordsNames": [
+  "Polska Agencja Antydopingowa",
+  "Komisja do Zwalczania Dopingu w Sporcie"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS KULTURY FIZYCZNEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1184",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1184",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1184",
+   "number": "1184",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2019/143"
+   },
+   {
+    "id": "DU/2017/1266"
+   },
+   {
+    "id": "DU/2017/1256"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2021/2438",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2020/2391",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2018/2320",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2018/2245",
+    "date": "2019-09-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/857",
+    "date": "2017-07-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2022/1258"
+   },
+   {
+    "id": "DU/2021/2153"
+   },
+   {
+    "id": "DU/2019/1872"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20171051.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20171051.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20171051L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20171051Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2017/1051"
+}

@@ -1,0 +1,90 @@
+{
+ "address": "WDU20210000619",
+ "announcementDate": "2021-02-25",
+ "changeDate": "2024-03-14T12:30:12",
+ "displayAddress": "Dz.U. 2021 poz. 619",
+ "pos": 619,
+ "promulgation": "2021-04-02",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 lutego 2021 r. o zmianie ustawy - Prawo oświatowe oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "comments": "1) art. 3 pkt 2 wchodzi w życie z dniem 1 września 2021 r.;\n2) art. 1 pkt 2-4, art. 3 pkt 3 i pkt 5 lit. b oraz art. 4 wchodzą w życie z dniem 17 kwietnia 2021 r.",
+ "directives": [],
+ "entryIntoForce": "2021-04-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "nadzór",
+  "szkolnictwo wyższe",
+  "informatyzacja",
+  "finansowanie",
+  "oświata i wychowanie",
+  "ubezpieczenia społeczne",
+  "monitoring",
+  "uczniowie i absolwenci szkół",
+  "systemy teleinformatyczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=917",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/917",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/917",
+   "number": "917",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/1668",
+    "date": "2021-04-03"
+   },
+   {
+    "id": "DU/2017/59",
+    "date": "2021-04-03"
+   },
+   {
+    "id": "DU/2017/2203",
+    "date": "2021-04-17"
+   },
+   {
+    "id": "DU/2011/814",
+    "date": "2021-04-03"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2021-04-03"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20210619.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20210619.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20210619L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/619"
+}

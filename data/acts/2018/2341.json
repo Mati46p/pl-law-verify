@@ -1,0 +1,79 @@
+{
+ "address": "WDU20180002341",
+ "announcementDate": "2018-11-09",
+ "changeDate": "2024-03-14T21:18:36",
+ "displayAddress": "Dz.U. 2018 poz. 2341",
+ "pos": 2341,
+ "promulgation": "2018-12-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 listopada 2018 r. o zmianie ustawy o funkcjonowaniu górnictwa węgla kamiennego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-12-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "górnictwo",
+  "węgiel",
+  "dotacje"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2907",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2907",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2907",
+   "number": "2907",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/1592",
+    "date": "2018-12-28"
+   },
+   {
+    "id": "DU/2015/143",
+    "date": "2018-12-28"
+   },
+   {
+    "id": "DU/2013/1160",
+    "date": "2018-12-28"
+   },
+   {
+    "id": "DU/2007/1379",
+    "date": "2018-12-28"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20182341.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20182341.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20182341L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/2341"
+}

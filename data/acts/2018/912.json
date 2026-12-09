@@ -1,0 +1,123 @@
+{
+ "address": "WDU20180000912",
+ "announcementDate": "2018-03-22",
+ "changeDate": "2024-03-14T21:22:20",
+ "displayAddress": "Dz.U. 2018 poz. 912",
+ "pos": 912,
+ "promulgation": "2018-05-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 marca 2018 r. o zmianie ustawy o Służbie Więziennej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 10 i 12 oraz art. 5 wchodzą w życie z dniem 1 stycznia 2019 r.",
+ "directives": [],
+ "entryIntoForce": "2018-05-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zakłady karne",
+  "więziennictwo"
+ ],
+ "keywordsNames": [
+  "Służba Więzienna"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2155",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2155",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2155",
+   "number": "2155",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2010/988",
+    "date": "2018-05-31"
+   },
+   {
+    "id": "DU/2010/970",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2010/1247",
+    "date": "2018-05-31"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/2176",
+    "date": "2018-05-31"
+   },
+   {
+    "id": "DU/2014/1822",
+    "date": "2018-05-31"
+   },
+   {
+    "id": "DU/2013/628",
+    "date": "2018-05-31"
+   },
+   {
+    "id": "DU/2010/523",
+    "date": "2018-05-31"
+   },
+   {
+    "id": "DU/2005/1365",
+    "date": "2018-05-31"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2018-05-31"
+   },
+   {
+    "id": "DU/2003/2255",
+    "date": "2018-05-31"
+   },
+   {
+    "id": "DU/1999/1255",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "2018-05-31"
+   },
+   {
+    "id": "DU/1994/214",
+    "date": "2018-05-31"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2018-05-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20180912.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20180912.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20180912L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/912"
+}

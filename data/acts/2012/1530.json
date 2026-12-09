@@ -1,0 +1,75 @@
+{
+ "address": "WDU20120001530",
+ "announcementDate": "2012-12-12",
+ "changeDate": "2024-03-14T21:03:17",
+ "displayAddress": "Dz.U. 2012 poz. 1530",
+ "pos": 1530,
+ "promulgation": "2012-12-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 grudnia 2012 r. o zmianie ustawy o finansach publicznych oraz ustawy o podatku od towarów i usług",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2013-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finanse publiczne",
+  "podatek od towarów i usług"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=927",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/927",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/927",
+   "number": "927",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/1240",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2004/535",
+    "date": "2013-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20121530.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20121530.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20121530L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20121530L.rtf",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2013-01-01",
+ "ELI": "DU/2012/1530"
+}

@@ -1,0 +1,212 @@
+{
+ "address": "WDU20140000567",
+ "announcementDate": "2014-04-04",
+ "changeDate": "2024-08-14T00:00:00",
+ "displayAddress": "Dz.U. 2014 poz. 567",
+ "pos": 567,
+ "promulgation": "2014-04-30",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 kwietnia 2014 r. o ustaleniu i wypłacie zasiłków dla opiekunów",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "comments": "Art. 17 pkt 2 lit. a, w zakresie art. 16a ust. 1 pkt 1  wchodzi w życie z dniem 1 stycznia 2015 r. W przypadku gdy Trójstronna Komisja do Spraw Społeczno-Gospodarczych nie uzgodni w terminie, o którym mowa w art. 19 ust. 2 ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych wysokości zasiłku dla opiekuna, Rada Ministrów ustala jego wysokość w drodze rozporządzenia.",
+ "directives": [],
+ "entryIntoForce": "2014-05-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zasiłki",
+  "zasiłek pielęgnacyjny"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS RODZINY"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1766",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1766",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1766",
+   "number": "1766",
+   "term": 7
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1767",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1767",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1767",
+   "number": "1767",
+   "term": 7
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2252",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2252",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2252",
+   "number": "2252",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2024/1238"
+   },
+   {
+    "id": "DU/2021/1481"
+   },
+   {
+    "id": "DU/2018/1497"
+   },
+   {
+    "id": "DU/2017/1810"
+   },
+   {
+    "id": "DU/2015/2315"
+   },
+   {
+    "id": "DU/2015/1238"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/1429",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2019/1818",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/2017/1428",
+    "date": "2017-08-01"
+   },
+   {
+    "id": "DU/2016/972",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2015/1359",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2015/1240",
+    "date": "2015-09-11"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/1378",
+    "date": "2014-05-15"
+   },
+   {
+    "id": "DU/2005/728",
+    "date": "2014-05-15"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2014-05-15"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2014-05-15"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2014-05-15"
+   },
+   {
+    "id": "DU/2003/2255",
+    "date": "2014-05-15"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2014-05-15"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "2014-05-15"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2014-05-15"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2014-05-15"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2014-05-15"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2014-05-15"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/246"
+   },
+   {
+    "id": "DU/2020/1297"
+   },
+   {
+    "id": "DU/2017/2092"
+   },
+   {
+    "id": "DU/2016/162"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2012/1548"
+   },
+   {
+    "id": "DU/2009/1240"
+   },
+   {
+    "id": "DU/2003/2255"
+   },
+   {
+    "id": "DU/2002/1679"
+   },
+   {
+    "id": "DU/1991/24"
+   },
+   {
+    "id": "DU/1964/59"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20140567.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20140567.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20140567L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20140567Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2014-05-15",
+ "ELI": "DU/2014/567"
+}

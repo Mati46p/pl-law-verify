@@ -1,0 +1,84 @@
+{
+ "address": "WDU20150001824",
+ "announcementDate": "2015-09-11",
+ "changeDate": "2024-03-14T20:52:36",
+ "displayAddress": "Dz.U. 2015 poz. 1824",
+ "pos": 1824,
+ "promulgation": "2015-11-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 września 2015 r. o uprawnieniach do mienia Funduszu Wczasów Pracowniczych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2015-12-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze",
+  "spółki",
+  "kodeks spółek handlowych",
+  "mienie"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=571",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/571",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/571",
+   "number": "571",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Odesłania": [
+   {
+    "id": "DU/2015/1240"
+   },
+   {
+    "id": "DU/2001/1080"
+   },
+   {
+    "id": "DU/2000/1037"
+   },
+   {
+    "id": "DU/1988/84"
+   },
+   {
+    "id": "DU/1964/93"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151824.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151824.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151824L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151824.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-12-07",
+ "ELI": "DU/2015/1824"
+}

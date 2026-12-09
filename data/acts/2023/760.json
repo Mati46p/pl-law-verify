@@ -1,0 +1,132 @@
+{
+ "address": "WDU20230000760",
+ "announcementDate": "2023-04-14",
+ "changeDate": "2024-03-14T12:43:00",
+ "displayAddress": "Dz.U. 2023 poz. 760",
+ "pos": 760,
+ "promulgation": "2023-04-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 kwietnia 2023 r. o zmianie ustawy o drogach publicznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32019L0520",
+   "date": "2019-03-19",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2019/520 z dnia 19 marca 2019 r. w sprawie interoperacyjności systemów elektronicznego poboru opłat drogowych i ułatwiania transgranicznej wymiany informacji na temat przypadków nieuiszczenia opłat drogowych w Unii (przekształcenie) (Tekst mający znaczenie dla EOG.)"
+  },
+  {
+   "address": "32020R0203",
+   "date": "2019-11-28",
+   "title": "Rozporządzenie Delegowane Komisji (UE) 2020/203 z dnia 28 listopada 2019 r. w sprawie klasyfikacji pojazdów, obowiązków użytkowników europejskiej usługi opłaty elektronicznej, wymogów dotyczących składników interoperacyjności oraz minimalnych kryteriów kwalifikowalności jednostek notyfikowanych (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32020R0204",
+   "date": "2019-11-28",
+   "title": "Rozporządzenie Wykonawcze Komisji (UE) 2020/204 z dnia 28 listopada 2019 r. w sprawie szczegółowych obowiązków dostawców europejskiej usługi opłaty elektronicznej, minimalnej treści informacji o obszarze europejskiej usługi opłaty elektronicznej, interfejsów elektronicznych, wymogów dotyczących składników interoperacyjności oraz uchylenia decyzji 2009/750/WE"
+  },
+  {
+   "address": "32004L0052",
+   "date": "2004-04-29",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2004/52/WE z dnia 29 kwietnia 2004 r. w sprawie interoperacyjności systemów elektronicznych opłat drogowych we Wspólnocie"
+  },
+  {
+   "address": "32021R0696",
+   "date": "2021-04-28",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2021/696 z dnia 28 kwietnia 2021 r. ustanawiające Unijny program kosmiczny i Agencję Unii Europejskiej ds. Programu Kosmicznego oraz uchylające rozporządzenia (UE) nr 912/2010, (UE) nr 1285/2013 i (UE) nr 377/2014 oraz decyzję nr 541/2014/UE"
+  },
+  {
+   "address": "32016R1191",
+   "date": "2016-07-06",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/1191 z dnia 6 lipca 2016 r. w sprawie promowania swobodnego przepływu obywateli poprzez uproszczenie wymogów dotyczących przedkładania określonych dokumentów urzędowych w Unii Europejskiej i zmieniające rozporządzenie (UE) nr 1024/2012"
+  }
+ ],
+ "entryIntoForce": "2023-05-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "drogi publiczne",
+  "prawo o ruchu drogowym",
+  "autostrady",
+  "transport drogowy"
+ ],
+ "keywordsNames": [
+  "Krajowy Fundusz Drogowy",
+  "Krajowa Administracja Skarbowa",
+  "Rządowy Fundusz Rozwoju Dróg"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS TRANSPORTU",
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=3010",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/3010",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/3010",
+   "number": "3010",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2021/1246",
+    "date": "2023-05-06"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/2161",
+    "date": "2023-05-06"
+   },
+   {
+    "id": "DU/2016/1947",
+    "date": "2023-05-06"
+   },
+   {
+    "id": "DU/2001/1371",
+    "date": "2023-05-06"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2023-05-06"
+   },
+   {
+    "id": "DU/1994/627",
+    "date": "2023-05-06"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2023-05-06"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20230760.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20230760.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20230760L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2023/760"
+}

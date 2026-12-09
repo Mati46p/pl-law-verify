@@ -1,0 +1,99 @@
+{
+ "address": "WDU20150000122",
+ "announcementDate": "2015-01-15",
+ "changeDate": "2024-03-14T20:51:47",
+ "displayAddress": "Dz.U. 2015 poz. 122",
+ "pos": 122,
+ "promulgation": "2015-01-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 stycznia 2015 r. o zmianie ustawy o odpadach oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS ŚRODOWISKA"
+ ],
+ "comments": "art. 1:\n1) pkt 11 i 13 wchodzą w życie z dniem 22 stycznia 2015 r. z mocą od dnia 23 stycznia 2015 r.;\n2) pkt 3 lit. a i lit. b w zakresie art. 35 ust. 4a oraz pkt 6 lit. a wchodzą w życie z dniem 1 lipca 2018 r.",
+ "directives": [
+  {
+   "address": "31994L0062",
+   "date": "1994-12-20",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 94/62/WE z dnia 20 grudnia 1994 r. w sprawie opakowań i odpadów opakowaniowych"
+  },
+  {
+   "address": "31999L0031",
+   "date": "1999-04-26",
+   "title": "Dyrektywa Rady 1999/31/WE z dnia 26 kwietnia 1999 r. w sprawie składowania odpadów"
+  },
+  {
+   "address": "32008L0098",
+   "date": "2008-11-19",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2008/98/WE z dnia 19 listopada 2008 r. w sprawie odpadów oraz uchylająca niektóre dyrektywy (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2015-02-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "utylizacyjne zakłady",
+  "odpady",
+  "czystość i porządek",
+  "ochrona środowiska"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ŚRODOWISKA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2769",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2769",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2769",
+   "number": "2769",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2013/21",
+    "date": "2015-02-06"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2015-02-06"
+   },
+   {
+    "id": "DU/1996/622",
+    "date": "2015-02-06"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2011/897"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20150122.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20150122.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "2015-02-06",
+ "ELI": "DU/2015/122"
+}

@@ -1,0 +1,99 @@
+{
+ "address": "WDU20190001589",
+ "announcementDate": "2019-07-19",
+ "changeDate": "2024-03-14T19:55:56",
+ "displayAddress": "Dz.U. 2019 poz. 1589",
+ "pos": 1589,
+ "promulgation": "2019-08-23",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 lipca 2019 r. o inwestycjach w zakresie budowy Muzeum Westerplatte i Wojny 1939 - Oddziału Muzeum II Wojny Światowej w Gdańsku",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2019-09-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "muzea"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3454",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3454",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3454",
+   "number": "3454",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/1688",
+    "date": "2023-09-24"
+   },
+   {
+    "id": "DU/2021/784",
+    "date": "2021-05-13"
+   },
+   {
+    "id": "DU/2020/471",
+    "date": "2020-09-19"
+   },
+   {
+    "id": "DU/2019/2020",
+    "date": "2021-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2008/1227",
+    "date": "2019-09-07"
+   },
+   {
+    "id": "DU/1997/741",
+    "date": "2019-09-07"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/100"
+   },
+   {
+    "id": "DU/2021/1280"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191589.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191589.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191589L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20191589Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2019/1589"
+}

@@ -1,0 +1,1016 @@
+{
+ "address": "WDU20140001146",
+ "announcementDate": "2014-07-11",
+ "changeDate": "2024-03-14T20:22:59",
+ "displayAddress": "Dz.U. 2014 poz. 1146",
+ "pos": 1146,
+ "promulgation": "2014-08-29",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2014-2020",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS ROZWOJU REGIONALNEGO"
+ ],
+ "directives": [
+  {
+   "address": "32006R1083",
+   "date": "2006-07-11",
+   "title": "Rozporządzenie Rady (WE) nr 1083/2006 z dnia 11 lipca 2006 r. ustanawiające przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego oraz Funduszu Spójności i uchylające rozporządzenie (WE) nr 1260/1999"
+  },
+  {
+   "address": "32012R0360",
+   "date": "2012-04-25",
+   "title": "ROZPORZĄDZENIE KOMISJI (UE) NR 360/2012 z dnia 25 kwietnia 2012 r. w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej do pomocy de minimis przyznawanej przedsiębiorstwom wykonującym usługi świadczone w ogólnym interesie gospodarczym (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32012R0966",
+   "date": "2012-10-25",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE, EURATOM) NR 966/2012 z dnia 25 października 2012 r. w sprawie zasad finansowych mających zastosowanie do budżetu ogólnego Unii oraz uchylające rozporządzenie Rady (WE, Euratom) nr 1605/2002"
+  },
+  {
+   "address": "32013R1299",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1299/2013 z dnia 17 grudnia 2013 w sprawie przepisów szczegółowych dotyczących wsparcia z Europejskiego Funduszu Rozwoju Regionalnego w ramach celu \"Europejska współpraca terytorialna\""
+  },
+  {
+   "address": "32013R1300",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1300/2013 z dnia 17 grudnia 2013 r. w sprawie Funduszu Spójności i uchylające rozporządzenie (WE) nr 1084/2006"
+  },
+  {
+   "address": "32013R1301",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1301/2013 z dnia 17 grudnia 2013 r. w sprawie Europejskiego Funduszu Rozwoju Regionalnego i przepisów szczególnych dotyczących celu \"Inwestycje na rzecz wzrostu i zatrudnienia\" oraz w sprawie uchylenia rozporządzenia (WE) nr 1080/2006"
+  },
+  {
+   "address": "32013R1303",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiające wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiające przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylające rozporządzenie Rady (WE) nr 1083/2006"
+  },
+  {
+   "address": "32013R1304",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1304/2013 z dnia 17 grudnia 2013 r. w sprawie Europejskiego Funduszu Społecznego i uchylające rozporządzenie Rady (WE) nr 1081/2006"
+  },
+  {
+   "address": "32013R1407",
+   "date": "2013-12-18",
+   "title": "Rozporządzenie Komisji (UE) nr 1407/2013 z dnia 18 grudnia 2013 r. w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej do pomocy de minimis Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32006R1083R(01)",
+   "date": "2006-07-11",
+   "title": "SPROSTOWANIA Sprostowanie do rozporządzenia Rady (WE) nr 1083/2006 z dnia 11 lipca 2006 r. ustanawiającego przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego oraz Funduszu Spójności i uchylającego rozporządzenie (WE) nr 1260/1999"
+  },
+  {
+   "address": "32016R0679",
+   "date": "2016-04-27",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2014-09-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze",
+  "finansowa gospodarka",
+  "instrumenty finansowe",
+  "finanse publiczne",
+  "finansowanie",
+  "polityka spójności",
+  "polityka pieniężna",
+  "systemy teleinformatyczne",
+  "pomoc finansowa"
+ ],
+ "keywordsNames": [
+  "Unia Europejska",
+  "Bank Gospodarstwa Krajowego"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2450",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2450",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2450",
+   "number": "2450",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2023/249"
+   },
+   {
+    "id": "MP/2022/9"
+   },
+   {
+    "id": "MP/2022/20"
+   },
+   {
+    "id": "MP/2021/781"
+   },
+   {
+    "id": "MP/2021/375"
+   },
+   {
+    "id": "MP/2021/1189"
+   },
+   {
+    "id": "MP/2020/731"
+   },
+   {
+    "id": "MP/2020/727"
+   },
+   {
+    "id": "MP/2020/354"
+   },
+   {
+    "id": "MP/2020/1209"
+   },
+   {
+    "id": "MP/2019/933"
+   },
+   {
+    "id": "MP/2019/814"
+   },
+   {
+    "id": "MP/2019/796"
+   },
+   {
+    "id": "MP/2019/754"
+   },
+   {
+    "id": "MP/2019/741"
+   },
+   {
+    "id": "MP/2019/723"
+   },
+   {
+    "id": "MP/2019/573"
+   },
+   {
+    "id": "MP/2019/55"
+   },
+   {
+    "id": "MP/2019/416"
+   },
+   {
+    "id": "MP/2018/666"
+   },
+   {
+    "id": "MP/2018/63"
+   },
+   {
+    "id": "MP/2018/464"
+   },
+   {
+    "id": "MP/2018/463"
+   },
+   {
+    "id": "MP/2018/371"
+   },
+   {
+    "id": "MP/2018/358"
+   },
+   {
+    "id": "MP/2018/289"
+   },
+   {
+    "id": "MP/2018/266"
+   },
+   {
+    "id": "MP/2018/248"
+   },
+   {
+    "id": "MP/2018/19"
+   },
+   {
+    "id": "MP/2018/1285"
+   },
+   {
+    "id": "MP/2018/1242"
+   },
+   {
+    "id": "MP/2018/1047"
+   },
+   {
+    "id": "MP/2017/92"
+   },
+   {
+    "id": "MP/2017/89"
+   },
+   {
+    "id": "MP/2017/850"
+   },
+   {
+    "id": "MP/2017/828"
+   },
+   {
+    "id": "MP/2017/822"
+   },
+   {
+    "id": "MP/2017/821"
+   },
+   {
+    "id": "MP/2017/820"
+   },
+   {
+    "id": "MP/2017/762"
+   },
+   {
+    "id": "MP/2017/754"
+   },
+   {
+    "id": "MP/2017/701"
+   },
+   {
+    "id": "MP/2017/7"
+   },
+   {
+    "id": "MP/2017/698"
+   },
+   {
+    "id": "MP/2017/693"
+   },
+   {
+    "id": "MP/2017/627"
+   },
+   {
+    "id": "MP/2017/6"
+   },
+   {
+    "id": "MP/2017/459"
+   },
+   {
+    "id": "MP/2017/458"
+   },
+   {
+    "id": "MP/2017/453"
+   },
+   {
+    "id": "MP/2017/452"
+   },
+   {
+    "id": "MP/2017/426"
+   },
+   {
+    "id": "MP/2017/370"
+   },
+   {
+    "id": "MP/2017/302"
+   },
+   {
+    "id": "MP/2017/301"
+   },
+   {
+    "id": "MP/2017/291"
+   },
+   {
+    "id": "MP/2017/28"
+   },
+   {
+    "id": "MP/2017/257"
+   },
+   {
+    "id": "MP/2017/207"
+   },
+   {
+    "id": "MP/2017/202"
+   },
+   {
+    "id": "MP/2017/2"
+   },
+   {
+    "id": "MP/2017/124"
+   },
+   {
+    "id": "MP/2017/123"
+   },
+   {
+    "id": "MP/2017/1216"
+   },
+   {
+    "id": "MP/2017/1215"
+   },
+   {
+    "id": "MP/2017/1197"
+   },
+   {
+    "id": "MP/2017/1190"
+   },
+   {
+    "id": "MP/2017/1"
+   },
+   {
+    "id": "MP/2016/984"
+   },
+   {
+    "id": "MP/2016/912"
+   },
+   {
+    "id": "MP/2016/889"
+   },
+   {
+    "id": "MP/2016/823"
+   },
+   {
+    "id": "MP/2016/822"
+   },
+   {
+    "id": "MP/2016/820"
+   },
+   {
+    "id": "MP/2016/780"
+   },
+   {
+    "id": "MP/2016/774"
+   },
+   {
+    "id": "MP/2016/639"
+   },
+   {
+    "id": "MP/2016/60"
+   },
+   {
+    "id": "MP/2016/589"
+   },
+   {
+    "id": "MP/2016/582"
+   },
+   {
+    "id": "MP/2016/581"
+   },
+   {
+    "id": "MP/2016/52"
+   },
+   {
+    "id": "MP/2016/506"
+   },
+   {
+    "id": "MP/2016/418"
+   },
+   {
+    "id": "MP/2016/41"
+   },
+   {
+    "id": "MP/2016/265"
+   },
+   {
+    "id": "MP/2016/264"
+   },
+   {
+    "id": "MP/2016/263"
+   },
+   {
+    "id": "MP/2016/239"
+   },
+   {
+    "id": "MP/2016/238"
+   },
+   {
+    "id": "MP/2016/237"
+   },
+   {
+    "id": "MP/2016/236"
+   },
+   {
+    "id": "MP/2016/195"
+   },
+   {
+    "id": "MP/2016/163"
+   },
+   {
+    "id": "MP/2016/151"
+   },
+   {
+    "id": "MP/2016/1228"
+   },
+   {
+    "id": "MP/2016/1202"
+   },
+   {
+    "id": "MP/2016/1189"
+   },
+   {
+    "id": "MP/2016/1169"
+   },
+   {
+    "id": "MP/2016/1150"
+   },
+   {
+    "id": "MP/2016/114"
+   },
+   {
+    "id": "MP/2016/1137"
+   },
+   {
+    "id": "MP/2016/111"
+   },
+   {
+    "id": "MP/2015/993"
+   },
+   {
+    "id": "MP/2015/992"
+   },
+   {
+    "id": "MP/2015/810"
+   },
+   {
+    "id": "MP/2015/708"
+   },
+   {
+    "id": "MP/2015/700"
+   },
+   {
+    "id": "MP/2015/699"
+   },
+   {
+    "id": "MP/2015/601"
+   },
+   {
+    "id": "MP/2015/595"
+   },
+   {
+    "id": "MP/2015/594"
+   },
+   {
+    "id": "MP/2015/593"
+   },
+   {
+    "id": "MP/2015/592"
+   },
+   {
+    "id": "MP/2015/567"
+   },
+   {
+    "id": "MP/2015/566"
+   },
+   {
+    "id": "MP/2015/564"
+   },
+   {
+    "id": "MP/2015/555"
+   },
+   {
+    "id": "MP/2015/553"
+   },
+   {
+    "id": "MP/2015/552"
+   },
+   {
+    "id": "MP/2015/463"
+   },
+   {
+    "id": "MP/2015/460"
+   },
+   {
+    "id": "MP/2015/459"
+   },
+   {
+    "id": "MP/2015/429"
+   },
+   {
+    "id": "MP/2015/395"
+   },
+   {
+    "id": "MP/2015/394"
+   },
+   {
+    "id": "MP/2015/393"
+   },
+   {
+    "id": "MP/2015/349"
+   },
+   {
+    "id": "MP/2015/348"
+   },
+   {
+    "id": "MP/2015/306"
+   },
+   {
+    "id": "MP/2015/303"
+   },
+   {
+    "id": "MP/2015/271"
+   },
+   {
+    "id": "MP/2015/216"
+   },
+   {
+    "id": "MP/2015/1181"
+   },
+   {
+    "id": "MP/2015/1180"
+   },
+   {
+    "id": "MP/2015/1179"
+   },
+   {
+    "id": "MP/2015/1175"
+   },
+   {
+    "id": "MP/2015/1173"
+   },
+   {
+    "id": "MP/2015/1172"
+   },
+   {
+    "id": "MP/2015/1170"
+   },
+   {
+    "id": "MP/2015/1168"
+   },
+   {
+    "id": "MP/2015/1021"
+   },
+   {
+    "id": "MP/2015/1014"
+   },
+   {
+    "id": "DU/2021/702"
+   },
+   {
+    "id": "DU/2021/665"
+   },
+   {
+    "id": "DU/2021/621"
+   },
+   {
+    "id": "DU/2021/2437"
+   },
+   {
+    "id": "DU/2021/2432"
+   },
+   {
+    "id": "DU/2021/2428"
+   },
+   {
+    "id": "DU/2021/2421"
+   },
+   {
+    "id": "DU/2021/2390"
+   },
+   {
+    "id": "DU/2021/2387"
+   },
+   {
+    "id": "DU/2021/2386"
+   },
+   {
+    "id": "DU/2021/2384"
+   },
+   {
+    "id": "DU/2021/2381"
+   },
+   {
+    "id": "DU/2021/2367"
+   },
+   {
+    "id": "DU/2021/2363"
+   },
+   {
+    "id": "DU/2020/773"
+   },
+   {
+    "id": "DU/2020/670"
+   },
+   {
+    "id": "DU/2020/2411"
+   },
+   {
+    "id": "DU/2020/2393"
+   },
+   {
+    "id": "DU/2020/2371"
+   },
+   {
+    "id": "DU/2020/2358"
+   },
+   {
+    "id": "DU/2020/2357"
+   },
+   {
+    "id": "DU/2020/2318"
+   },
+   {
+    "id": "DU/2020/2293"
+   },
+   {
+    "id": "DU/2020/2278"
+   },
+   {
+    "id": "DU/2020/2254"
+   },
+   {
+    "id": "DU/2020/2253"
+   },
+   {
+    "id": "DU/2020/2252"
+   },
+   {
+    "id": "DU/2020/2251"
+   },
+   {
+    "id": "DU/2020/2206"
+   },
+   {
+    "id": "DU/2020/2197"
+   },
+   {
+    "id": "DU/2020/2002"
+   },
+   {
+    "id": "DU/2020/185"
+   },
+   {
+    "id": "DU/2020/1264"
+   },
+   {
+    "id": "DU/2019/2385"
+   },
+   {
+    "id": "DU/2019/2034"
+   },
+   {
+    "id": "DU/2018/59"
+   },
+   {
+    "id": "DU/2018/58"
+   },
+   {
+    "id": "DU/2018/57"
+   },
+   {
+    "id": "DU/2018/53"
+   },
+   {
+    "id": "DU/2018/52"
+   },
+   {
+    "id": "DU/2018/494"
+   },
+   {
+    "id": "DU/2018/44"
+   },
+   {
+    "id": "DU/2018/1589"
+   },
+   {
+    "id": "DU/2018/1101"
+   },
+   {
+    "id": "DU/2017/710"
+   },
+   {
+    "id": "DU/2017/615"
+   },
+   {
+    "id": "DU/2017/2413"
+   },
+   {
+    "id": "DU/2017/2269"
+   },
+   {
+    "id": "DU/2017/2025"
+   },
+   {
+    "id": "DU/2017/192"
+   },
+   {
+    "id": "DU/2017/1800"
+   },
+   {
+    "id": "DU/2017/1209"
+   },
+   {
+    "id": "DU/2016/899"
+   },
+   {
+    "id": "DU/2016/866"
+   },
+   {
+    "id": "DU/2016/2220"
+   },
+   {
+    "id": "DU/2016/200"
+   },
+   {
+    "id": "DU/2016/1944"
+   },
+   {
+    "id": "DU/2016/1941"
+   },
+   {
+    "id": "DU/2016/1924"
+   },
+   {
+    "id": "DU/2016/1648"
+   },
+   {
+    "id": "DU/2016/1481"
+   },
+   {
+    "id": "DU/2015/787"
+   },
+   {
+    "id": "DU/2015/488"
+   },
+   {
+    "id": "DU/2015/2067"
+   },
+   {
+    "id": "DU/2015/2022"
+   },
+   {
+    "id": "DU/2015/2021"
+   },
+   {
+    "id": "DU/2015/2011"
+   },
+   {
+    "id": "DU/2015/2010"
+   },
+   {
+    "id": "DU/2015/1810"
+   },
+   {
+    "id": "DU/2015/1803"
+   },
+   {
+    "id": "DU/2015/1802"
+   },
+   {
+    "id": "DU/2015/1760"
+   },
+   {
+    "id": "DU/2015/1756"
+   },
+   {
+    "id": "DU/2015/1466"
+   },
+   {
+    "id": "DU/2015/1420"
+   },
+   {
+    "id": "DU/2015/1417"
+   },
+   {
+    "id": "DU/2015/1416"
+   },
+   {
+    "id": "DU/2015/1377"
+   },
+   {
+    "id": "DU/2015/1364"
+   },
+   {
+    "id": "DU/2015/1363"
+   },
+   {
+    "id": "DU/2015/1237"
+   },
+   {
+    "id": "DU/2015/1213"
+   },
+   {
+    "id": "DU/2015/1208"
+   },
+   {
+    "id": "DU/2015/1075"
+   },
+   {
+    "id": "DU/2015/1073"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2020/568",
+    "date": "2020-03-31"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2019/2020",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2019/1572",
+    "date": "2019-09-05"
+   },
+   {
+    "id": "DU/2018/1544",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/2017/2433",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2017/1475",
+    "date": "2017-09-02"
+   },
+   {
+    "id": "DU/2016/1948",
+    "date": "2017-03-01"
+   },
+   {
+    "id": "DU/2016/1579",
+    "date": "2016-10-07"
+   },
+   {
+    "id": "DU/2015/378",
+    "date": "2015-04-02"
+   },
+   {
+    "id": "DU/2015/1767",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2015/1240",
+    "date": "2015-09-11"
+   },
+   {
+    "id": "DU/2015/1130",
+    "date": "2015-08-25"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/654",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/2010/617",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/2010/616",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/2009/100",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/2006/1658",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/2005/1365",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/2004/386",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/2004/1807",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/2004/177",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/2003/873",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/2003/594",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/2001/44",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/2001/1229",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/2000/1158",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/1996/405",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2014-09-13"
+   },
+   {
+    "id": "DU/1991/425",
+    "date": "2014-09-13"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2020/818"
+   },
+   {
+    "id": "DU/2018/1431"
+   },
+   {
+    "id": "DU/2017/1460"
+   },
+   {
+    "id": "DU/2016/217"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2007/427"
+   },
+   {
+    "id": "DU/2005/565"
+   },
+   {
+    "id": "DU/2004/1291"
+   },
+   {
+    "id": "DU/2002/1270"
+   },
+   {
+    "id": "DU/2001/1450"
+   },
+   {
+    "id": "DU/2001/1198"
+   },
+   {
+    "id": "DU/2001/1080"
+   },
+   {
+    "id": "DU/1997/883"
+   },
+   {
+    "id": "DU/1990/95"
+   },
+   {
+    "id": "DU/1966/151"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20141146.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20141146.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20141146L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20141146Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2014-09-13",
+ "ELI": "DU/2014/1146"
+}

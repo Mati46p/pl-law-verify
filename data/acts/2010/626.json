@@ -1,0 +1,86 @@
+{
+ "address": "WDU20100980626",
+ "announcementDate": "2010-05-20",
+ "changeDate": "2024-03-14T20:26:47",
+ "displayAddress": "Dz.U. 2010 nr 98 poz. 626",
+ "pos": 626,
+ "promulgation": "2010-06-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 maja 2010 r. o zmianie ustawy - Kodeks karny, ustawy o Policji, ustawy - Przepisy wprowadzające Kodeks karny oraz ustawy - Kodeks postępowania karnego",
+ "type": "Ustawa",
+ "volume": 98,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2010-09-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny",
+  "kodeks postępowania karnego"
+ ],
+ "keywordsNames": [
+  "Policja"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2387.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2387",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2387",
+   "number": "2387",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/555",
+    "date": "2010-09-08"
+   },
+   {
+    "id": "DU/1997/554",
+    "date": "2010-09-08"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2010-09-08"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2010-09-08"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2003/708"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20100626.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20100626.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20100626L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2010-09-08",
+ "ELI": "DU/2010/626"
+}

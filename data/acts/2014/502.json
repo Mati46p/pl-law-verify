@@ -1,0 +1,154 @@
+{
+ "address": "WDU20140000502",
+ "announcementDate": "2014-01-24",
+ "changeDate": "2024-03-14T20:19:57",
+ "displayAddress": "Dz.U. 2014 poz. 502",
+ "pos": 502,
+ "promulgation": "2014-04-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 stycznia 2014 r. o zmianie ustawy o Policji, ustawy o Straży Granicznej, ustawy o Państwowej Straży Pożarnej, ustawy o Biurze Ochrony Rządu, ustawy o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu, ustawy o służbie wojskowej żołnierzy zawodowych, ustawy o Centralnym Biurze Antykorupcyjnym, ustawy o służbie funkcjonariuszy Służby Kontrwywiadu Wojskowego oraz Służby Wywiadu Wojskowego, ustawy o Służbie Więziennej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH"
+ ],
+ "directives": [],
+ "entryIntoForce": "2014-06-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "nagrody",
+  "dodatki do wynagrodzeń",
+  "świadczenia pieniężne w razie choroby i macierzyństwa",
+  "urlopy",
+  "komisje lekarskie"
+ ],
+ "keywordsNames": [
+  "Agencja Bezpieczeństwa Wewnętrznego",
+  "Policja",
+  "Państwowa Straż Pożarna",
+  "Agencja Wywiadu",
+  "Służba Więzienna",
+  "Centralne Biuro Antykorupcyjne",
+  "Służba Kontrwywiadu Wojskowego",
+  "Biuro Ochrony Rządu",
+  "Straż Graniczna",
+  "Służba Wywiadu Wojskowego"
+ ],
+ "obligated": [
+  "PREZ. RADY MINISTRÓW",
+  "MIN. OBRONY NARODOWEJ",
+  "MIN. SPRAWIEDLIWOŚCI",
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1497",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1497",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1497",
+   "number": "1497",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2011/118",
+    "date": "2014-06-01"
+   },
+   {
+    "id": "DU/2006/1276",
+    "date": "2014-12-02"
+   },
+   {
+    "id": "DU/2006/1275",
+    "date": "2014-12-02"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/523",
+    "date": "2014-06-01"
+   },
+   {
+    "id": "DU/2006/710",
+    "date": "2014-06-01"
+   },
+   {
+    "id": "DU/2006/709",
+    "date": "2014-06-01"
+   },
+   {
+    "id": "DU/2006/708",
+    "date": "2014-06-01"
+   },
+   {
+    "id": "DU/2003/1750",
+    "date": "2014-06-01"
+   },
+   {
+    "id": "DU/2002/676",
+    "date": "2014-06-01"
+   },
+   {
+    "id": "DU/2001/298",
+    "date": "2014-06-01"
+   },
+   {
+    "id": "DU/1994/36",
+    "date": "2014-06-01"
+   },
+   {
+    "id": "DU/1994/214",
+    "date": "2014-06-01"
+   },
+   {
+    "id": "DU/1991/400",
+    "date": "2014-06-01"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2014-06-01"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2014-06-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1999/636"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20140502.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20140502.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20140502L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2014-06-01",
+ "ELI": "DU/2014/502"
+}

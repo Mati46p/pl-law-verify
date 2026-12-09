@@ -1,0 +1,180 @@
+{
+ "address": "WDU20240001897",
+ "announcementDate": "2024-11-27",
+ "changeDate": "2025-04-08T10:20:07",
+ "displayAddress": "Dz.U. 2024 poz. 1897",
+ "pos": 1897,
+ "promulgation": "2024-12-20",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 listopada 2024 r. o zmianie ustawy o Centrum Medycznym Kształcenia Podyplomowego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "comments": "1) art. 12, art. 15, art. 19 i art. 40 wchodzą w życie z dniem 30 grudnia 2024 r.;\n2) art. 9 pkt 14 i 15 oraz art. 28 ust. 5 i 6 wchodzą w życie z dniem 16 stycznia 2025 r.;\n3) art. 2 pkt 3 i 4 oraz art. 35 wchodzą w życie z dniem 1 września 2025 r.;\n4) art. 9 pkt 7 lit. b-e i pkt 9 wchodzą w życie z dniem 1 stycznia 2027 r.",
+ "directives": [
+  {
+   "address": "32023R2831",
+   "date": "2023-12-13",
+   "title": "Rozporządzenie Komisji (UE) 2023/2831 z dnia 13 grudnia 2023 r. w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej do pomocy de minimis"
+  }
+ ],
+ "entryIntoForce": "2025-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lekarze",
+  "dokumenty",
+  "farmaceuci",
+  "choroby zakaźne",
+  "ochrona zdrowia",
+  "ratownictwo",
+  "położne",
+  "lekarze dentyści",
+  "szkolnictwo wyższe",
+  "działalność lecznicza",
+  "mienie",
+  "szkolnictwo medyczne",
+  "atomowe prawo",
+  "zakłady opieki zdrowotnej",
+  "opieka zdrowotna",
+  "pielęgniarstwo",
+  "służba zdrowia"
+ ],
+ "keywordsNames": [
+  "Państwowy Instytut Medyczny"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=757",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/757",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/757",
+   "number": "757",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2024/1147",
+    "date": "2024-12-30"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2023/1972",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2023/1831",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2022/2731",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2022/2705",
+    "date": "2024-12-30"
+   },
+   {
+    "id": "DU/2022/2280",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2021/97",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2021/2469",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2020/1291",
+    "date": "2024-12-30"
+   },
+   {
+    "id": "DU/2019/447",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2018/2024",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2018/1668",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2017/599",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2017/2217",
+    "date": "2024-12-30"
+   },
+   {
+    "id": "DU/2016/2259",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2011/657",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2011/654",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2011/1039",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2009/419",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2008/1570",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2006/1592",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2001/18",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "2025-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20241897.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20241897.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20241897L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/1897"
+}

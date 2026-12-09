@@ -1,0 +1,75 @@
+{
+ "address": "WDU20150001062",
+ "announcementDate": "2015-06-25",
+ "changeDate": "2024-03-14T20:54:07",
+ "displayAddress": "Dz.U. 2015 poz. 1062",
+ "pos": 1062,
+ "promulgation": "2015-07-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 czerwca 2015 r. o zmianie ustawy - Kodeks rodzinny i opiekuńczy oraz ustawy - Kodeks postępowania cywilnego",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2015-08-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks postępowania cywilnego",
+  "kodeks rodzinny i opiekuńczy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3104",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3104",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3104",
+   "number": "3104",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1964/59",
+    "date": "2015-08-29"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2015-08-29"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151062.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151062.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151062L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151062.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-08-29",
+ "ELI": "DU/2015/1062"
+}

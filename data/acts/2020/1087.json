@@ -1,0 +1,143 @@
+{
+ "address": "WDU20200001087",
+ "announcementDate": "2020-05-06",
+ "changeDate": "2024-03-14T13:16:04",
+ "displayAddress": "Dz.U. 2020 poz. 1087",
+ "pos": 1087,
+ "promulgation": "2020-06-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 maja 2020 r. o zmianie ustawy o drogach publicznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "31999L0062",
+   "date": "1999-06-17",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY z dnia 17 czerwca 1999 r. w sprawie pobierania opłat za użytkowanie niektórych typów infrastruktury przez pojazdy ciężarowe"
+  },
+  {
+   "address": "32004L0052",
+   "date": "2004-04-29",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2004/52/WE z dnia 29 kwietnia 2004 r. w sprawie interoperacyjności systemów elektronicznych opłat drogowych we Wspólnocie"
+  }
+ ],
+ "entryIntoForce": "2020-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "drogi publiczne",
+  "administracja rządowa",
+  "prawo o ruchu drogowym",
+  "autostrady",
+  "transport drogowy"
+ ],
+ "keywordsNames": [
+  "Krajowa Administracja Skarbowa"
+ ],
+ "obligated": [
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=342",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/342",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/342",
+   "number": "342",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2019/2525",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2018/2063",
+    "date": "2020-07-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2021/707"
+   },
+   {
+    "id": "MP/2021/587"
+   },
+   {
+    "id": "DU/2020/1909"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2021/1005",
+    "date": "2021-06-17"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/12",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2016/781",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2016/1947",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2001/1371",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/1994/627",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2020-07-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20201087.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20201087.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20201087L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20201087Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2020/1087"
+}

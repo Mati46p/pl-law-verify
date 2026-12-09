@@ -1,0 +1,64 @@
+{
+ "address": "WDU20260001349",
+ "announcementDate": "2026-09-04",
+ "changeDate": "2026-10-26T10:02:14",
+ "displayAddress": "Dz.U. 2026 poz. 1349",
+ "pos": 1349,
+ "promulgation": "2026-10-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 września 2026 r. o zmianie ustawy o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na rok 2026",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2026-10-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finansowa gospodarka",
+  "budżet",
+  "finanse publiczne",
+  "budżetowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3028",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/3028",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/3028",
+   "number": "3028",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2025/1840",
+    "date": "2026-10-17"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20261349.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20261349.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20261349L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/1349"
+}

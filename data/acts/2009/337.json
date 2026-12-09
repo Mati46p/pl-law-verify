@@ -1,0 +1,79 @@
+{
+ "address": "WDU20090420337",
+ "announcementDate": "2009-01-23",
+ "changeDate": "2024-03-15T09:54:30",
+ "displayAddress": "Dz.U. 2009 nr 42 poz. 337",
+ "pos": 337,
+ "promulgation": "2009-03-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 stycznia 2009 r. o zmianie ustawy o Radzie Ministrów oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 42,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-04-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lobbing",
+  "ministrowie",
+  "organizacja i zakres działania",
+  "naczelne i centralne organy administracji"
+ ],
+ "keywordsNames": [
+  "Rada Ministrów"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1344.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1344",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1344",
+   "number": "1344",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1414",
+    "date": "2009-04-01"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2009-04-01"
+   },
+   {
+    "id": "DU/1996/492",
+    "date": "2009-04-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090337.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090337.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20090337L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-04-01",
+ "ELI": "DU/2009/337"
+}

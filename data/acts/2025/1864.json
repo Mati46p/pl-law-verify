@@ -1,0 +1,63 @@
+{
+ "address": "WDU20250001864",
+ "announcementDate": "2025-12-04",
+ "changeDate": "2026-01-02T12:43:55",
+ "displayAddress": "Dz.U. 2025 poz. 1864",
+ "pos": 1864,
+ "promulgation": "2025-12-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 grudnia 2025 r. o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2026-10-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "stypendia",
+  "nauka",
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1308",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/1308",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/1308",
+   "number": "1308",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/1668",
+    "date": "2026-10-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20251864.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20251864.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20251864L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/1864"
+}

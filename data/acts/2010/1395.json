@@ -1,0 +1,96 @@
+{
+ "address": "WDU20102131395",
+ "announcementDate": "2010-10-08",
+ "changeDate": "2024-10-08T09:19:30",
+ "displayAddress": "Dz.U. 2010 nr 213 poz. 1395",
+ "pos": 1395,
+ "promulgation": "2010-11-12",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 października 2010 r. o współpracy Rady Ministrów z Prezydentem Rzeczypospolitej Polskiej oraz Sejmem i Senatem w sprawach związanych z członkostwem Rzeczypospolitej Polskiej w Unii Europejskiej",
+ "type": "Ustawa",
+ "volume": 213,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-02-13",
+ "inForce": "IN_FORCE",
+ "keywords": [],
+ "keywordsNames": [
+  "Sejm",
+  "Unia Europejska",
+  "Rada Ministrów",
+  "Senat"
+ ],
+ "obligated": [],
+ "previousTitle": [
+  "Ustawa z dnia 8 października 2010 r. o współpracy Rady Ministrów z Sejmem i Senatem w sprawach związanych z członkostwem Rzeczypospolitej Polskiej w Unii Europejskiej"
+ ],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3000.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3000",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3000",
+   "number": "3000",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2005/1342",
+    "date": "2011-02-13"
+   },
+   {
+    "id": "DU/2004/515",
+    "date": "2011-02-13"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/1914",
+    "date": "2023-10-04"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/443",
+    "date": "2011-02-13"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1379"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20101395.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20101395.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20101395L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20101395Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2011-02-13",
+ "ELI": "DU/2010/1395"
+}

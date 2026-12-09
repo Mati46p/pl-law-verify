@@ -1,0 +1,115 @@
+{
+ "address": "WDU20210000054",
+ "announcementDate": "2020-12-18",
+ "changeDate": "2024-03-14T12:24:45",
+ "displayAddress": "Dz.U. 2021 poz. 54",
+ "pos": 54,
+ "promulgation": "2021-01-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 grudnia 2020 r. o zmianie ustawy o drogach publicznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "comments": "art. 2, art. 4, art. 18 i art. 19,które wchodzą w życie z dniem 26 stycznia 2021 r.",
+ "directives": [
+  {
+   "address": "32013R1315",
+   "date": "2013-12-11",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1315/2013 z dnia 11 grudnia 2013 r. w sprawie unijnych wytycznych dotyczących rozwoju transeuropejskiej sieci transportowej i uchylające decyzję nr 661/2010/UE Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "31996L0096",
+   "date": "1996-12-20",
+   "title": "DYREKTYWA RADY Nr 96/96/WE z dnia 20 grudnia 1996 roku w sprawie ujednolicenia przepisów prawnych państw członkowskich dotyczących nadzoru technicznego nad pojazdami mechanicznymi i przyczepami pojazdów mechanicznych"
+  },
+  {
+   "address": "32016R0399",
+   "date": "2016-03-09",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/399 z dnia 9 marca 2016 r. w sprawie unijnego kodeksu zasad regulujących przepływ osób przez granice (kodeks graniczny Schengen)"
+  },
+  {
+   "address": "31996L0053",
+   "date": "1996-07-25",
+   "title": "DYREKTYWA RADY nr 96/53/WE z dnia 25 lipca 1996 roku w sprawie określenia maksymalnych wymiarów poszczególnych pojazdów kołowych w ruchu krajowym i ponadgranicznym na obszarze Wspólnoty oraz określenia maksymalnych ciężarów w ruchu ponadgranicznym"
+  }
+ ],
+ "entryIntoForce": "2021-03-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sądy administracyjne",
+  "drogi publiczne",
+  "prawo o ruchu drogowym",
+  "administracyjne postępowanie",
+  "kodeks postępowania administracyjnego"
+ ],
+ "keywordsNames": [
+  "Rządowy Fundusz Rozwoju Dróg"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=719",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/719",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/719",
+   "number": "719",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2017/878",
+    "date": "2021-03-13"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/2161",
+    "date": "2021-03-13"
+   },
+   {
+    "id": "DU/2002/1270",
+    "date": "2021-01-26"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2021-03-13"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2021-03-13"
+   },
+   {
+    "id": "DU/1960/168",
+    "date": "2021-01-26"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20210054.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20210054.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20210054L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/54"
+}

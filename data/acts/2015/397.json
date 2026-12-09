@@ -1,0 +1,142 @@
+{
+ "address": "WDU20150000397",
+ "announcementDate": "2015-02-20",
+ "changeDate": "2026-06-17T14:38:37",
+ "displayAddress": "Dz.U. 2015 poz. 397",
+ "pos": 397,
+ "promulgation": "2015-03-20",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 lutego 2015 r. o rzeczach znalezionych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2015-06-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kultura i sztuka",
+  "rejestry",
+  "kodeks cywilny",
+  "zabytki",
+  "dokumenty",
+  "złoto",
+  "papiery wartościowe",
+  "znalezione rzeczy"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS KULTURY I OCHRONY DZIEDZICTWA NARODOWEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2064",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2064",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2064",
+   "number": "2064",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1967/312",
+    "date": "2015-06-21"
+   },
+   {
+    "id": "DU/1991/156",
+    "date": "2015-06-21"
+   },
+   {
+    "id": "DU/1966/141",
+    "date": "2015-06-21"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2015/979"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/184",
+    "date": "2026-05-19"
+   },
+   {
+    "id": "DU/2022/2375",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2018/1599",
+    "date": "2018-09-05"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/1568",
+    "date": "2015-06-21"
+   },
+   {
+    "id": "DU/1964/93",
+    "date": "2015-06-21"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/501"
+   },
+   {
+    "id": "DU/2019/908"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/539"
+   },
+   {
+    "id": "DU/1997/24"
+   },
+   {
+    "id": "DU/1983/173"
+   },
+   {
+    "id": "DU/1966/151"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20150397.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20150397.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20150397L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20150397Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20150397.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-06-21",
+ "ELI": "DU/2015/397"
+}

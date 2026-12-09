@@ -1,0 +1,67 @@
+{
+ "address": "WDU20112241336",
+ "announcementDate": "2011-08-18",
+ "changeDate": "2024-03-14T21:38:36",
+ "displayAddress": "Dz.U. 2011 nr 224 poz. 1336",
+ "pos": 1336,
+ "promulgation": "2011-10-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 sierpnia 2011 r. o dotacji dla Fundacji Auschwitz-Birkenau przeznaczonej na uzupełnienie Kapitału Wieczystego",
+ "type": "Ustawa",
+ "volume": 224,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-11-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "budżet",
+  "fundacje",
+  "dotacje"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/4462.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/4462",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/4462",
+   "number": "4462",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Odesłania": [
+   {
+    "id": "DU/1992/86"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20111336.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20111336.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20111336L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-11-03",
+ "ELI": "DU/2011/1336"
+}

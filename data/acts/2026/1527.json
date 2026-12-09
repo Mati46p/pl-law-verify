@@ -1,0 +1,77 @@
+{
+ "address": "WDU20260001527",
+ "announcementDate": "2026-10-22",
+ "changeDate": "2026-11-24T15:53:56",
+ "displayAddress": "Dz.U. 2026 poz. 1527",
+ "pos": 1527,
+ "promulgation": "2026-11-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 października 2026 r. zmieniająca niektóre ustawy w celu wychowania patriotycznego",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 5 wchodzi w życie z dniem 1 września 2027 r.;\n2) art. 2 wchodzi w życie z dniem 1 stycznia 2028 r.",
+ "directives": [],
+ "entryIntoForce": "2027-03-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "instytuty naukowo-badawcze",
+  "oświata i wychowanie"
+ ],
+ "keywordsNames": [
+  "Karta Nauczyciela"
+ ],
+ "obligated": [
+  "MIN. OBRONY NARODOWEJ",
+  "RADA MINISTRÓW",
+  "MIN. WŁAŚCIWY DS GOSPODARKI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=671",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/671",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/671",
+   "number": "671",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2025/1088",
+    "date": "2027-03-01"
+   },
+   {
+    "id": "DU/2017/59",
+    "date": "2027-03-01"
+   },
+   {
+    "id": "DU/1982/19",
+    "date": "2028-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20261527.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20261527.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20261527L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/1527"
+}

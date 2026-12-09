@@ -1,0 +1,67 @@
+{
+ "address": "WDU20110170078",
+ "announcementDate": "2010-11-25",
+ "changeDate": "2024-03-14T21:38:50",
+ "displayAddress": "Dz.U. 2011 nr 17 poz. 78",
+ "pos": 78,
+ "promulgation": "2011-01-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 listopada 2010 r. o zmianie ustawy - Kodeks karny",
+ "type": "Ustawa",
+ "volume": 17,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-02-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny",
+  "pojazdy mechaniczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3207.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3207",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3207",
+   "number": "3207",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/553",
+    "date": "2011-02-25"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110078.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110078.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110078L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-02-25",
+ "ELI": "DU/2011/78"
+}

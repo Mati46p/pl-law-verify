@@ -1,0 +1,71 @@
+{
+ "address": "WDU20120000490",
+ "announcementDate": "2012-04-13",
+ "changeDate": "2024-03-14T21:06:31",
+ "displayAddress": "Dz.U. 2012 poz. 490",
+ "pos": 490,
+ "promulgation": "2012-05-09",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 kwietnia 2012 r. o zmianie ustawy o godle, barwach i hymnie Rzeczypospolitej Polskiej oraz o pieczęciach państwowych oraz ustawy o sporcie",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2012-06-09",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sport",
+  "godło i barwy państwa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=80",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/80",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/80",
+   "number": "80",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/857",
+    "date": "2012-06-09"
+   },
+   {
+    "id": "DU/1980/18",
+    "date": "2012-06-09"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20120490.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20120490.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20120490L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-06-09",
+ "ELI": "DU/2012/490"
+}

@@ -1,0 +1,112 @@
+{
+ "address": "WDU20150001434",
+ "announcementDate": "2015-07-23",
+ "changeDate": "2024-03-14T20:53:35",
+ "displayAddress": "Dz.U. 2015 poz. 1434",
+ "pos": 1434,
+ "promulgation": "2015-09-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 lipca 2015 r. o zmianie ustawy - Prawo ochrony środowiska oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "31996L0082",
+   "date": "1996-09-12",
+   "title": "Dyrektywa Rady(96/82/WE) z dnia 9 grudnia 1996 r. w sprawie kontroli niebezpieczeństwa poważnych awarii związanych z substancjami niebezpiecznymi"
+  },
+  {
+   "address": "32012L0018",
+   "date": "2012-07-04",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2012/18/UE z dnia 4 lipca 2012 r. w sprawie kontroli zagrożeń poważnymi awariami związanymi z substancjami niebezpiecznymi, zmieniająca, a następnie uchylająca dyrektywę Rady 96/82/WE (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2015-10-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona środowiska"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ŚRODOWISKA",
+  "MIN. WŁAŚCIWY DS GOSPODARKI",
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3523",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3523",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3523",
+   "number": "3523",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2008/1227",
+    "date": "2015-10-06"
+   },
+   {
+    "id": "DU/2003/717",
+    "date": "2015-10-06"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2015-10-06"
+   },
+   {
+    "id": "DU/1991/400",
+    "date": "2015-10-06"
+   },
+   {
+    "id": "DU/1991/335",
+    "date": "2015-10-06"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2006/1635"
+   },
+   {
+    "id": "DU/1998/1118"
+   },
+   {
+    "id": "DU/1991/351"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151434.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151434.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151434L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151434.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-10-06",
+ "ELI": "DU/2015/1434"
+}

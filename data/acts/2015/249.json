@@ -1,0 +1,211 @@
+{
+ "address": "WDU20150000249",
+ "announcementDate": "2015-01-15",
+ "changeDate": "2024-03-14T20:45:38",
+ "displayAddress": "Dz.U. 2015 poz. 249",
+ "pos": 249,
+ "promulgation": "2015-02-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 stycznia 2015 r. o zmianie ustawy o zasadach finansowania nauki oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32014R0651",
+   "date": "2014-06-17",
+   "title": "Rozporządzenie Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznające niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu Tekst mający znaczenie dla EOG"
+  }
+ ],
+ "entryIntoForce": "2015-05-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "instytuty naukowo-badawcze",
+  "stopnie i tytuły naukowe",
+  "nauka",
+  "finansowanie"
+ ],
+ "keywordsNames": [
+  "Polska Akademia Nauk",
+  "Narodowe Centrum Nauki",
+  "Narodowe Centrum Badań i Rozwoju"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS NAUKI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2086",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2086",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2086",
+   "number": "2086",
+   "term": 7
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2829",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2829",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2829",
+   "number": "2829",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2014/98",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2014/90",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2014/422",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2013/6",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2012/532",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2011/92",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2011/753",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2011/610",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2011/609",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2011/445",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2011/1639",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2011/1380",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2011/1287",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2011/103",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2010/1438",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2010/1379",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2010/1324",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2010/1206",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2010/1204",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2010/1198",
+    "date": "2015-05-25"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/619",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2010/618",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2010/617",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2010/616",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2010/615",
+    "date": "2015-05-25"
+   },
+   {
+    "id": "DU/2003/595",
+    "date": "2015-05-25"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2009/1240"
+   },
+   {
+    "id": "DU/2005/1365"
+   },
+   {
+    "id": "DU/2004/1291"
+   },
+   {
+    "id": "DU/2003/535"
+   },
+   {
+    "id": "DU/1997/539"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20150249.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20150249.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20150249L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20150249.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-05-25",
+ "ELI": "DU/2015/249"
+}

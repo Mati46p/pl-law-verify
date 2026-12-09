@@ -1,0 +1,114 @@
+{
+ "address": "WDU20140000312",
+ "announcementDate": "2014-02-07",
+ "changeDate": "2024-04-25T10:00:20",
+ "displayAddress": "Dz.U. 2014 poz. 312",
+ "pos": 312,
+ "promulgation": "2014-03-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 lutego 2014 r. o zmianie ustawy o podatku od towarów i usług oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "comments": "Art. 1 pkt 7 i 8 wchodzą w życie z dniem 1 stycznia 2015 r.",
+ "directives": [
+  {
+   "address": "32006L0112",
+   "date": "2006-11-28",
+   "title": "Dyrektywa Rady 2006/112/WE z dnia 28 listopada 2006 r. w sprawie wspólnego systemu podatku od wartości dodanej"
+  }
+ ],
+ "entryIntoForce": "2014-04-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "samochody",
+  "karne skarbowe prawo",
+  "opłata skarbowa",
+  "prawo o ruchu drogowym",
+  "podatek od towarów i usług",
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2095",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2095",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2095",
+   "number": "2095",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2012/781",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2012/777",
+    "date": "2015-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1635",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2004/535",
+    "date": "2014-04-01"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2014-05-01"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2014-04-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2014-04-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20140312.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20140312.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20140312L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2014-04-01",
+ "ELI": "DU/2014/312"
+}

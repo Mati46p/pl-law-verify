@@ -1,0 +1,165 @@
+{
+ "address": "WDU20240001717",
+ "announcementDate": "2024-11-21",
+ "changeDate": "2024-12-02T09:22:54",
+ "displayAddress": "Dz.U. 2024 poz. 1717",
+ "pos": 1717,
+ "promulgation": "2024-11-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 listopada 2024 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "comments": "art. 19 pkt 7 wchodzi w życie z dniem 25 listopada 2024 r., z mocą od 9 września 2024 r.",
+ "directives": [
+  {
+   "address": "32014R0651",
+   "date": "2014-06-17",
+   "title": "Rozporządzenie Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznające niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32022R2472",
+   "date": "2022-12-14",
+   "title": "Rozporządzenie Komisji (UE) 2022/2472 z dnia 14 grudnia 2022 r. uznające niektóre kategorie pomocy w sektorach rolnym i leśnym oraz na obszarach wiejskich za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2024-11-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "klęski żywiołowe",
+  "czystość i porządek",
+  "finanse publiczne",
+  "drogi publiczne",
+  "poczta",
+  "remonty",
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych",
+  "planowanie społeczno-gospodarcze"
+ ],
+ "keywordsNames": [
+  "Policja",
+  "Straż Pożarna"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=802",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/802",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/802",
+   "number": "802",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2024/1572",
+    "date": "2024-11-26"
+   },
+   {
+    "id": "DU/2024/1473",
+    "date": "2024-11-26"
+   },
+   {
+    "id": "DU/2023/511",
+    "date": "2024-11-26"
+   },
+   {
+    "id": "DU/2023/1234",
+    "date": "2024-11-26"
+   },
+   {
+    "id": "DU/2022/1079",
+    "date": "2024-11-26"
+   },
+   {
+    "id": "DU/2020/374",
+    "date": "2024-11-26"
+   },
+   {
+    "id": "DU/2018/2161",
+    "date": "2024-11-26"
+   },
+   {
+    "id": "DU/2012/1529",
+    "date": "2024-11-26"
+   },
+   {
+    "id": "DU/2011/1385",
+    "date": "2024-11-26"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2024-11-26"
+   },
+   {
+    "id": "DU/2006/1658",
+    "date": "2024-11-26"
+   },
+   {
+    "id": "DU/2005/565",
+    "date": "2024-11-26"
+   },
+   {
+    "id": "DU/2002/558",
+    "date": "2024-11-26"
+   },
+   {
+    "id": "DU/2001/906",
+    "date": "2024-11-26"
+   },
+   {
+    "id": "DU/1997/741",
+    "date": "2024-11-26"
+   },
+   {
+    "id": "DU/1996/622",
+    "date": "2024-11-26"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2024-11-26"
+   },
+   {
+    "id": "DU/1991/400",
+    "date": "2024-11-26"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2024-11-26"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2024-11-26"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20241717.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20241717.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20241717L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/1717"
+}

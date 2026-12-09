@@ -1,0 +1,79 @@
+{
+ "address": "WDU20200000150",
+ "announcementDate": "2020-01-23",
+ "changeDate": "2024-03-14T13:16:17",
+ "displayAddress": "Dz.U. 2020 poz. 150",
+ "pos": 150,
+ "promulgation": "2020-01-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 stycznia 2020 r. o zmianie ustawy o odpadach oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2020-01-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "odpady",
+  "czystość i porządek",
+  "elektroniczne urządzenia",
+  "elektroniczne wyroby",
+  "baterie i akumulatory",
+  "systemy teleinformatyczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=119",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/119",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/119",
+   "number": "119",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/1688",
+    "date": "2020-01-31"
+   },
+   {
+    "id": "DU/2013/21",
+    "date": "2020-01-31"
+   },
+   {
+    "id": "DU/2009/666",
+    "date": "2020-01-31"
+   },
+   {
+    "id": "DU/1996/622",
+    "date": "2020-01-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20200150.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20200150.pdf",
+   "type": "I"
+  }
+ ],
+ "ELI": "DU/2020/150"
+}

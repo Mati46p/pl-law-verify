@@ -1,0 +1,116 @@
+{
+ "address": "WDU20100070044",
+ "announcementDate": "2009-12-17",
+ "changeDate": "2024-10-08T09:46:13",
+ "displayAddress": "Dz.U. 2010 nr 7 poz. 44",
+ "pos": 44,
+ "promulgation": "2010-01-18",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 grudnia 2009 r. o dochodzeniu roszczeń w postępowaniu grupowym",
+ "type": "Ustawa",
+ "volume": 7,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32020L1828",
+   "date": "2020-11-25",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2020/1828 z dnia 25 listopada 2020 r. w sprawie powództw przedstawicielskich wytaczanych w celu ochrony zbiorowych interesów konsumentów i uchylająca dyrektywę 2009/22/WE (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2010-07-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "konsumenci",
+  "sądy okręgowe",
+  "cywilne postępowanie",
+  "koszty sądowe w sprawach cywilnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1829.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1829",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1829",
+   "number": "1829",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/1237",
+    "date": "2024-08-29"
+   },
+   {
+    "id": "DU/2022/2640",
+    "date": "2023-03-16"
+   },
+   {
+    "id": "DU/2019/1469",
+    "date": "2019-11-07"
+   },
+   {
+    "id": "DU/2017/933",
+    "date": "2017-06-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1398",
+    "date": "2010-07-19"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1485"
+   },
+   {
+    "id": "DU/2023/1212"
+   },
+   {
+    "id": "DU/2020/446"
+   },
+   {
+    "id": "DU/2018/573"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1964/296"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20100044.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20100044.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20100044L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20100044Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2010-07-19",
+ "ELI": "DU/2010/44"
+}

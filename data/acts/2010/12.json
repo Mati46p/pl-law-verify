@@ -1,0 +1,75 @@
+{
+ "address": "WDU20100030012",
+ "announcementDate": "2009-11-19",
+ "changeDate": "2024-03-14T20:25:24",
+ "displayAddress": "Dz.U. 2010 nr 3 poz. 12",
+ "pos": 12,
+ "promulgation": "2010-01-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 listopada 2009 r. o zmianie ustawy o udzielaniu przez Skarb Państwa wsparcia instytucjom finansowym",
+ "type": "Ustawa",
+ "volume": 3,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2010-01-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółdzielcze kasy oszczędnościowo-kredytowe",
+  "fundusz inwestycyjny",
+  "instrumenty finansowe",
+  "pożyczki państwowe",
+  "działalność ubezpieczeniowa",
+  "papiery wartościowe",
+  "banki",
+  "emerytalne programy"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2470.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2470",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2470",
+   "number": "2470",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/308",
+    "date": "2010-01-13"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20100012.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20100012.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20100012L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2010-01-13",
+ "ELI": "DU/2010/12"
+}

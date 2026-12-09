@@ -1,0 +1,82 @@
+{
+ "address": "WDU20070820559",
+ "announcementDate": "2007-04-13",
+ "changeDate": "2024-03-15T09:50:35",
+ "displayAddress": "Dz.U. 2007 nr 82 poz. 559",
+ "pos": 559,
+ "promulgation": "2007-05-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 kwietnia 2007 r. o zmianie ustawy o zaopatrzeniu emerytalnym żołnierzy zawodowych oraz ich rodzin oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 82,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2007-05-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "inwalidzi wojenni i wojskowi",
+  "świadczenia lecznicze",
+  "żołnierz zawodowy",
+  "emerytury i renty"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1281.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1281",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1281",
+   "number": "1281",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/2135",
+    "date": "2007-05-26"
+   },
+   {
+    "id": "DU/1994/36",
+    "date": "2007-05-26"
+   },
+   {
+    "id": "DU/1974/117",
+    "date": "2007-05-26"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1998/1117"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070559.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070559.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20070559L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-05-26",
+ "ELI": "DU/2007/559"
+}

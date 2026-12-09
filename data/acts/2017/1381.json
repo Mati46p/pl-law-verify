@@ -1,0 +1,68 @@
+{
+ "address": "WDU20170001381",
+ "announcementDate": "2017-05-25",
+ "changeDate": "2024-03-14T20:40:33",
+ "displayAddress": "Dz.U. 2017 poz. 1381",
+ "pos": 1381,
+ "promulgation": "2017-07-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 maja 2017 r. o zmianie ustawy o szczególnych zasadach przygotowania do realizacji inwestycji w zakresie budowli przeciwpowodziowych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2017-08-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "klęski żywiołowe",
+  "budowlane prawo",
+  "inwestycje",
+  "powodzie"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1495",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1495",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1495",
+   "number": "1495",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/963",
+    "date": "2017-08-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20171381.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20171381.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20171381L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/1381"
+}

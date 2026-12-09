@@ -1,0 +1,133 @@
+{
+ "address": "WDU20071711206",
+ "announcementDate": "2007-08-23",
+ "changeDate": "2026-10-29T14:37:10",
+ "displayAddress": "Dz.U. 2007 nr 171 poz. 1206",
+ "pos": 1206,
+ "promulgation": "2007-09-20",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 sierpnia 2007 r. o przeciwdziałaniu nieuczciwym praktykom rynkowym",
+ "type": "Ustawa",
+ "volume": 171,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32005L0029",
+   "date": "2005-05-11",
+   "title": "Dyrektywa 2005/29/WE Parlamentu Europejskiego i Rady z dnia 11 maja 2005 r. dotycząca nieuczciwych praktyk handlowych stosowanych przez przedsiębiorstwa wobec konsumentów na rynku wewnętrznym oraz zmieniająca dyrektywę Rady 84/450/EWG, dyrektywy 97/7/WE, 98/27/WE i 2002/65/WE Parlamentu Europejskiego i Rady oraz rozporządzenie (WE) nr 2006/2004 Parlamentu Europejskiego i Rady (\"Dyrektywa o nieuczciwych praktykach handlowych\") (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2007-12-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "konsumenci",
+  "działalność gospodarcza",
+  "konkurencja"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1682.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1682",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1682",
+   "number": "1682",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/1353",
+    "date": "2027-09-27"
+   },
+   {
+    "id": "DU/2022/2581",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2016/1823",
+    "date": "2016-11-24"
+   },
+   {
+    "id": "DU/2015/1348",
+    "date": "2015-10-11"
+   },
+   {
+    "id": "DU/2014/827",
+    "date": "2014-12-25"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/331",
+    "date": "2007-12-21"
+   },
+   {
+    "id": "DU/2003/1153",
+    "date": "2007-12-21"
+   },
+   {
+    "id": "DU/1993/211",
+    "date": "2007-12-21"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/845"
+   },
+   {
+    "id": "DU/2017/2070"
+   },
+   {
+    "id": "DU/2016/3"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2001/1148"
+   },
+   {
+    "id": "DU/2000/271"
+   },
+   {
+    "id": "DU/1964/93"
+   },
+   {
+    "id": "DU/1964/296"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20071206.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20071206.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20071206L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20071206Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2007-12-21",
+ "ELI": "DU/2007/1206"
+}

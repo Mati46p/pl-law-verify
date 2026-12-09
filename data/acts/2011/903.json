@@ -1,0 +1,142 @@
+{
+ "address": "WDU20111530903",
+ "announcementDate": "2011-06-30",
+ "changeDate": "2024-12-13T10:13:43",
+ "displayAddress": "Dz.U. 2011 nr 153 poz. 903",
+ "pos": 903,
+ "promulgation": "2011-07-26",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 czerwca 2011 r. o wdrożeniu naziemnej telewizji cyfrowej",
+ "type": "Ustawa",
+ "volume": 153,
+ "year": 2011,
+ "authorizedBody": [
+  "KRAJOWA RADA RADIOFONII I TELEWIZJI",
+  "MIN. WŁAŚCIWY DS ŁĄCZNOŚCI"
+ ],
+ "comments": "art 6 oraz art. 19 wchodzą w życie z dniem 27 sierpnia 2011 r.",
+ "directives": [
+  {
+   "address": "32002L0022",
+   "date": "2002-03-07",
+   "title": "DYREKTYWA 2002/22/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 7 marca 2002 r. w sprawie usługi powszechnej i praw użytkowników odnoszących się do sieci i usług łączności elektronicznej (dyrektywa o usłudze powszechnej)"
+  },
+  {
+   "address": "32002L0058",
+   "date": "2002-07-12",
+   "title": "DYREKTYWA 2002/58/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 12 lipca 2002 r. w sprawie przetwarzania danych osobowych i ochrony prywatności w sektorze łączności elektronicznej"
+  },
+  {
+   "address": "32004R2006",
+   "date": "2004-10-27",
+   "title": "ROZPORZĄDZENIE (WE) NR 2006/2004 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 27 października 2004 r. w sprawie współpracy między organami krajowymi odpowiedzialnymi za egzekwowanie przepisów prawa w zakresie ochrony konsumentów (\"Rozporządzenie w sprawie współpracy w dziedzinie ochrony konsumentów\") (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32009L0136",
+   "date": "2009-11-25",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2009/136/WE z dnia 25 listopada 2009 r. zmieniająca dyrektywę 2002/22/WE w sprawie usługi powszechnej i związanych z sieciami i usługami łączności elektronicznej praw użytkowników, dyrektywę 2002/58/WE dotyczącą przetwarzania danych osobowych i ochrony prywatności w sektorze łączności elektronicznej oraz rozporządzenie (WE) nr 2006/2004 w sprawie współpracy między organami krajowymi odpowiedzialnymi za egzekwowanie przepisów prawa w zakresie ochrony konsumentów (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2011-08-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "radiofonia i telewizja",
+  "elektroniczne nośniki informacji",
+  "telekomunikacja",
+  "kary pieniężne i porządkowe",
+  "łączność"
+ ],
+ "keywordsNames": [
+  "Inspekcja Handlowa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/4016.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/4016",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/4016",
+   "number": "4016",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2009/1742",
+    "date": "2014-08-11"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/1222",
+    "date": "2024-11-10"
+   },
+   {
+    "id": "DU/2015/2281",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2012/1456",
+    "date": "2013-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/1800",
+    "date": "2011-08-10"
+   },
+   {
+    "id": "DU/2001/25",
+    "date": "2011-08-10"
+   },
+   {
+    "id": "DU/1993/34",
+    "date": "2011-08-10"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1772"
+   },
+   {
+    "id": "DU/2016/649"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1994/83"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110903.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110903.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110903L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20110903Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2011-08-10",
+ "ELI": "DU/2011/903"
+}

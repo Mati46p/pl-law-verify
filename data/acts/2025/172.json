@@ -1,0 +1,73 @@
+{
+ "address": "WDU20250000172",
+ "announcementDate": "2025-01-09",
+ "changeDate": "2025-02-14T09:34:04",
+ "displayAddress": "Dz.U. 2025 poz. 172",
+ "pos": 172,
+ "promulgation": "2025-02-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 stycznia 2025 r. o zmianie ustawy o szczególnych rozwiązaniach w zakresie przeciwdziałania wspieraniu agresji na Ukrainę oraz służących ochronie bezpieczeństwa narodowego, ustawy o Krajowej Administracji Skarbowej oraz ustawy o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2025-02-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatki",
+  "bezpieczeństwo państwa"
+ ],
+ "keywordsNames": [
+  "Ukraina",
+  "Krajowa Administracja Skarbowa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=878",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/878",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/878",
+   "number": "878",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/835",
+    "date": "2025-02-26"
+   },
+   {
+    "id": "DU/2018/723",
+    "date": "2025-02-26"
+   },
+   {
+    "id": "DU/2016/1947",
+    "date": "2025-02-26"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20250172.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20250172.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20250172L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/172"
+}

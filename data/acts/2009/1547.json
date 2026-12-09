@@ -1,0 +1,95 @@
+{
+ "address": "WDU20092021547",
+ "announcementDate": "2009-02-12",
+ "changeDate": "2024-03-15T09:55:06",
+ "displayAddress": "Dz.U. 2009 nr 202 poz. 1547",
+ "pos": 1547,
+ "promulgation": "2009-12-01",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 lutego 2009 r. o zmianie ustawy o wyborze Prezydenta Rzeczypospolitej Polskiej, ustawy o referendum ogólnokrajowym oraz ustawy - Ordynacja wyborcza do Parlamentu Europejskiego",
+ "type": "Ustawa",
+ "volume": 202,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-12-16",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ordynacja wyborcza",
+  "wybory",
+  "referendum"
+ ],
+ "keywordsNames": [
+  "Parlament Europejski"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1391.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1391",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1391",
+   "number": "1391",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2000/764",
+    "date": "2009-12-16"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/219",
+    "date": "2009-12-16"
+   },
+   {
+    "id": "DU/2003/507",
+    "date": "2009-12-16"
+   },
+   {
+    "id": "DU/1990/398",
+    "date": "2009-12-16"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2001/1198"
+   },
+   {
+    "id": "DU/1997/776"
+   },
+   {
+    "id": "DU/1997/604"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20091547.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20091547.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20091547L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-12-16",
+ "ELI": "DU/2009/1547"
+}

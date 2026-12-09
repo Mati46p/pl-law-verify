@@ -1,0 +1,86 @@
+{
+ "address": "WDU20091441176",
+ "announcementDate": "2009-07-16",
+ "changeDate": "2024-03-15T09:54:55",
+ "displayAddress": "Dz.U. 2009 nr 144 poz. 1176",
+ "pos": 1176,
+ "promulgation": "2009-09-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 lipca 2009 r. o zmianie ustawy o Bankowym Funduszu Gwarancyjnym oraz ustawy - Prawo bankowe",
+ "type": "Ustawa",
+ "volume": 144,
+ "year": 2009,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "directives": [
+  {
+   "address": "31994L0019",
+   "date": "1994-05-30",
+   "title": "Dyrektywa 94/19/WE Parlamentu Europejskiego i Rady z dnia 30 maja 1994 r. w sprawie systemów gwarancji depozytów"
+  },
+  {
+   "address": "32009L0014",
+   "date": "2009-03-11",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2009/14/WE z dnia 11 marca 2009 r. zmieniająca dyrektywę 94/19/WE w sprawie systemów gwarancji depozytów w odniesieniu do poziomu gwarancji oraz terminu wypłaty (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2009-09-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze",
+  "bankowe prawo"
+ ],
+ "keywordsNames": [
+  "Bankowy Fundusz Gwarancyjny"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2150.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2150",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2150",
+   "number": "2150",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/939",
+    "date": "2009-09-19"
+   },
+   {
+    "id": "DU/1995/18",
+    "date": "2009-09-19"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20091176.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20091176.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20091176L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-09-19",
+ "ELI": "DU/2009/1176"
+}

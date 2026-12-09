@@ -1,0 +1,94 @@
+{
+ "address": "WDU20091251036",
+ "announcementDate": "2009-07-16",
+ "changeDate": "2024-03-15T09:55:15",
+ "displayAddress": "Dz.U. 2009 nr 125 poz. 1036",
+ "pos": 1036,
+ "promulgation": "2009-08-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 lipca 2009 r. o zmianie ustawy o wykonywaniu działalności gospodarczej w zakresie wytwarzania i obrotu materiałami wybuchowymi, bronią, amunicją oraz wyrobami i technologią o przeznaczeniu wojskowym lub policyjnym oraz ustawy o materiałach wybuchowych przeznaczonych do użytku cywilnego",
+ "type": "Ustawa",
+ "volume": 125,
+ "year": 2009,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1, 2 i 4 wchodzą w życie z dniem 5 kwietnia 2012 r.",
+ "directives": [
+  {
+   "address": "32008L0043",
+   "date": "2008-04-04",
+   "title": "DYREKTYWA KOMISJI 2008/43/WE z dnia 4 kwietnia 2008 r. w sprawie ustanowienia systemu oznaczania i śledzenia materiałów wybuchowych przeznaczonych do użytku cywilnego, zgodnie z dyrektywą Rady 93/15/EWG (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2009-08-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "działalność gospodarcza",
+  "broń, amunicja i materiały wybuchowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS GOSPODARKI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1955.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1955",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1955",
+   "number": "1955",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2005/1328",
+    "date": "2010-02-23"
+   },
+   {
+    "id": "DU/2005/1166",
+    "date": "2010-02-23"
+   },
+   {
+    "id": "DU/2002/1589",
+    "date": "2010-02-23"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/1007",
+    "date": "2009-08-22"
+   },
+   {
+    "id": "DU/2001/679",
+    "date": "2009-08-22"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20091036.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20091036.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20091036L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-08-22",
+ "ELI": "DU/2009/1036"
+}

@@ -1,0 +1,82 @@
+{
+ "address": "WDU20140001306",
+ "announcementDate": "2014-08-29",
+ "changeDate": "2024-03-14T20:24:43",
+ "displayAddress": "Dz.U. 2014 poz. 1306",
+ "pos": 1306,
+ "promulgation": "2014-09-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 sierpnia 2014 r. o zmianie ustawy - Prawo upadłościowe i naprawcze, ustawy o Krajowym Rejestrze Sądowym oraz ustawy o kosztach sądowych w sprawach cywilnych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2014-12-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "upadłościowe prawo",
+  "koszty sądowe w sprawach cywilnych",
+  "naprawcze postępowanie"
+ ],
+ "keywordsNames": [
+  "Krajowy Rejestr Sądowy"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2265",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2265",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2265",
+   "number": "2265",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1398",
+    "date": "2014-12-31"
+   },
+   {
+    "id": "DU/2003/535",
+    "date": "2014-12-31"
+   },
+   {
+    "id": "DU/1997/769",
+    "date": "2014-12-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20141306.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20141306.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20141306L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20141306.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2014-12-31",
+ "ELI": "DU/2014/1306"
+}

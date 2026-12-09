@@ -1,0 +1,72 @@
+{
+ "address": "WDU20120000979",
+ "announcementDate": "2012-07-27",
+ "changeDate": "2024-03-14T21:01:57",
+ "displayAddress": "Dz.U. 2012 poz. 979",
+ "pos": 979,
+ "promulgation": "2012-08-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 lipca 2012 r. o zmianie ustawy o systemie oświaty oraz ustawy o zmianie ustawy o systemie oświaty oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1 lit. b i pkt 2 lit. b-e wchodzą w życie z dniem 1 stycznia 2013 r.",
+ "directives": [],
+ "entryIntoForce": "2012-08-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "oświata i wychowanie",
+  "dotacje"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=589",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/589",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/589",
+   "number": "589",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/1206",
+    "date": "2012-08-31"
+   },
+   {
+    "id": "DU/1991/425",
+    "date": "2012-08-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20120979.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20120979.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20120979L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-08-31",
+ "ELI": "DU/2012/979"
+}

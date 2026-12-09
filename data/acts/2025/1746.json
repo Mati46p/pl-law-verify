@@ -1,0 +1,68 @@
+{
+ "address": "WDU20250001746",
+ "announcementDate": "2025-11-21",
+ "changeDate": "2025-12-15T10:53:37",
+ "displayAddress": "Dz.U. 2025 poz. 1746",
+ "pos": 1746,
+ "promulgation": "2025-12-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 listopada 2025 r. o zmianie ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych oraz ustawy o rynku pracy i służbach zatrudnienia",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2025-12-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "praca",
+  "rehabilitacja zawodowa",
+  "zatrudnianie",
+  "niepełnosprawni"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1886",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/1886",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/1886",
+   "number": "1886",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2025/620",
+    "date": "2025-12-11"
+   },
+   {
+    "id": "DU/1997/776",
+    "date": "2025-12-11"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20251746.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20251746.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20251746L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/1746"
+}

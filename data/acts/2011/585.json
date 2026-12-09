@@ -1,0 +1,106 @@
+{
+ "address": "WDU20111020585",
+ "announcementDate": "2011-04-15",
+ "changeDate": "2024-03-14T21:37:51",
+ "displayAddress": "Dz.U. 2011 nr 102 poz. 585",
+ "pos": 585,
+ "promulgation": "2011-05-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 kwietnia 2011 r. o zmianie ustawy o rachunkowości oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 102,
+ "year": 2011,
+ "authorizedBody": [],
+ "comments": "art. 2 pkt 1 lit. a i pkt 2, art. 3 pkt 1 lit. a i pkt 2, art. 4, art. 6  oraz art. 7 wchodzą w życie z dniem 18 maja 2011 r. z mocą od dnia 1 stycznia 2011 r.; art. 2 pkt 1 lit. b i pkt 3 oraz art. 3 pkt 1 lit. b i pkt 3, wchodzą w życie z dniem 1 stycznia 2013 r.",
+ "directives": [],
+ "entryIntoForce": "2011-06-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks spółek handlowych",
+  "prawo o ruchu drogowym",
+  "podatek od towarów i usług",
+  "rachunkowość",
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych",
+  "transport drogowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2566.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2566",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2566",
+   "number": "2566",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2013/1027",
+    "date": "2013-12-31"
+   },
+   {
+    "id": "DU/2012/1456",
+    "date": "2013-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/1652",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/2000/1037",
+    "date": "2011-06-02"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/1994/591",
+    "date": "2011-06-02"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2011-06-02"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2011-06-02"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110585.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110585.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110585L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20110585Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2011/585"
+}

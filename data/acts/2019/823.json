@@ -1,0 +1,125 @@
+{
+ "address": "WDU20190000823",
+ "announcementDate": "2019-04-04",
+ "changeDate": "2026-12-03T00:00:00",
+ "displayAddress": "Dz.U. 2019 poz. 823",
+ "pos": 823,
+ "promulgation": "2019-05-06",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 kwietnia 2019 r. o wspieraniu działalności naukowej z Funduszu Polskiej Nauki",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32013R0575",
+   "date": "2013-06-26",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) nr 575/2013 z dnia 26 czerwca 2013 r. w sprawie wymogów ostrożnościowych dla instytucji kredytowych i firm inwestycyjnych, zmieniające rozporządzenie (UE) nr 648/2012 (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32012R0648",
+   "date": "2012-07-04",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 648/2012 z dnia 4 lipca 2012 r. w sprawie instrumentów pochodnych będących przedmiotem obrotu poza rynkiem regulowanym, kontrahentów centralnych i repozytoriów transakcji (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2019-05-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "nauka",
+  "dotacje"
+ ],
+ "keywordsNames": [
+  "Bank Gospodarstwa Krajowego",
+  "Fundusz Polskiej Nauki"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3200",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3200",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3200",
+   "number": "3200",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/635",
+    "date": "2026-05-27"
+   },
+   {
+    "id": "DU/2026/1604",
+    "date": "2027-01-01"
+   },
+   {
+    "id": "DU/2024/1089",
+    "date": "2024-07-23"
+   },
+   {
+    "id": "DU/2021/2140",
+    "date": "2021-12-10"
+   },
+   {
+    "id": "DU/2019/2020",
+    "date": "2021-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/1668",
+    "date": "2019-05-21"
+   },
+   {
+    "id": "DU/2016/2259",
+    "date": "2019-05-21"
+   },
+   {
+    "id": "DU/2003/594",
+    "date": "2019-05-21"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1554"
+   },
+   {
+    "id": "DU/2022/1409"
+   },
+   {
+    "id": "DU/2021/1060"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20190823.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20190823.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20190823L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20190823Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2019/823"
+}

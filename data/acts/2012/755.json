@@ -1,0 +1,73 @@
+{
+ "address": "WDU20120000755",
+ "announcementDate": "2012-05-11",
+ "changeDate": "2024-03-14T21:00:04",
+ "displayAddress": "Dz.U. 2012 poz. 755",
+ "pos": 755,
+ "promulgation": "2012-07-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 maja 2012 r. o zmianie zakresu obowiązywania Umowy o utworzeniu Europejskiego Banku Odbudowy i Rozwoju, sporządzonej w Paryżu dnia 29 maja 1990 r.",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2012-07-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "umowy międzynarodowe"
+ ],
+ "keywordsNames": [
+  "Europejski Bank Odbudowy i Rozwoju"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=194",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/194",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/194",
+   "number": "194",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2018/1641"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1994/483",
+    "date": "2012-07-19"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20120755.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20120755.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20120755L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-07-19",
+ "ELI": "DU/2012/755"
+}

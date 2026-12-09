@@ -1,0 +1,102 @@
+{
+ "address": "WDU20180002432",
+ "announcementDate": "2018-12-06",
+ "changeDate": "2024-03-14T21:20:59",
+ "displayAddress": "Dz.U. 2018 poz. 2432",
+ "pos": 2432,
+ "promulgation": "2018-12-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 grudnia 2018 r. o zmianie niektórych ustaw w celu poprawy skuteczności egzekucji świadczeń alimentacyjnych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "comments": "1) art. 3 wchodzi w życie z dniem 1 grudnia 2020 r.;\n2) art. 5 pkt 3 wchodzi w życie 28 grudnia 2019;\n3) art. 7 pkt 2 wchodzi w życie z dniem 1 lipca 2019 r.;\n4) art. 8 i art. 9 wchodzą w życie 28 grudnia 2018 r., z mocą od dnia 1 stycznia 2019 r.",
+ "directives": [],
+ "entryIntoForce": "2019-01-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "alimenty",
+  "świadczenia",
+  "cywilne prawo",
+  "postępowanie egzekucyjne",
+  "cywilne postępowanie"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2987",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2987",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2987",
+   "number": "2987",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/2245",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2014/1863",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2007/1378",
+    "date": "2019-01-11"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2019-01-11"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2019-01-11"
+   },
+   {
+    "id": "DU/1997/557",
+    "date": "2019-01-11"
+   },
+   {
+    "id": "DU/1974/141",
+    "date": "2020-12-01"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2019-01-11"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2019-01-11"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20182432.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20182432.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20182432L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/2432"
+}

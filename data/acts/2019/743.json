@@ -1,0 +1,81 @@
+{
+ "address": "WDU20190000743",
+ "announcementDate": "2019-04-04",
+ "changeDate": "2024-03-14T19:50:43",
+ "displayAddress": "Dz.U. 2019 poz. 743",
+ "pos": 743,
+ "promulgation": "2019-04-24",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 kwietnia 2019 r. o jednorazowym świadczeniu pieniężnym dla emerytów i rencistów w 2019 r.",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2019-04-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia pieniężne",
+  "emerytury i renty"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3311",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3311",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3311",
+   "number": "3311",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2021/1162",
+    "date": "2021-07-13"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/1001",
+    "date": "2019-04-25"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2022/1535"
+   }
+  ]
+ },
+ "releasedBy": [
+  "MARSZAŁEK SEJMU"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20190743.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20190743.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20190743L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20190743Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2019/743"
+}

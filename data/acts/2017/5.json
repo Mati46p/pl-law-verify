@@ -1,0 +1,116 @@
+{
+ "address": "WDU20170000005",
+ "announcementDate": "2016-12-15",
+ "changeDate": "2024-03-14T20:35:53",
+ "displayAddress": "Dz.U. 2017 poz. 5",
+ "pos": 5,
+ "promulgation": "2017-01-03",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 grudnia 2016 r. o zmianie ustawy o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014-2020 oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32013R1303",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiające wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiające przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylające rozporządzenie Rady (WE) nr 1083/2006"
+  },
+  {
+   "address": "32013R1305",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1305/2013 z dnia 17 grudnia 2013 r. w sprawie wsparcia rozwoju obszarów wiejskich przez Europejski Fundusz Rolny na rzecz Rozwoju Obszarów Wiejskich (EFRROW) i uchylające rozporządzenie Rady (WE) nr 1698/2005"
+  }
+ ],
+ "entryIntoForce": "2017-01-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze",
+  "gospodarstwa rolne",
+  "ewidencja",
+  "produkcja",
+  "rozwój obszarów wiejskich"
+ ],
+ "keywordsNames": [
+  "Europejski Fundusz Rolny na rzecz Rozwoju Obszarów Wiejskich"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ROZWOJU WSI"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2015/727",
+    "date": "2017-01-18"
+   },
+   {
+    "id": "DU/2015/1552",
+    "date": "2017-01-18"
+   },
+   {
+    "id": "DU/2014/1964",
+    "date": "2017-07-19"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2017/1503",
+    "date": "2017-08-22"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/378",
+    "date": "2017-01-18"
+   },
+   {
+    "id": "DU/2015/349",
+    "date": "2017-01-18"
+   },
+   {
+    "id": "DU/2015/308",
+    "date": "2017-01-18"
+   },
+   {
+    "id": "DU/2007/427",
+    "date": "2017-01-18"
+   },
+   {
+    "id": "DU/2006/1658",
+    "date": "2017-01-18"
+   },
+   {
+    "id": "DU/2004/76",
+    "date": "2017-01-18"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20170005.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20170005.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20170005L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/5"
+}

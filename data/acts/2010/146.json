@@ -1,0 +1,202 @@
+{
+ "address": "WDU20100280146",
+ "announcementDate": "2010-01-22",
+ "changeDate": "2024-03-14T20:25:20",
+ "displayAddress": "Dz.U. 2010 nr 28 poz. 146",
+ "pos": 146,
+ "promulgation": "2010-02-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 stycznia 2010 r. o zmianie ustawy o działalności pożytku publicznego i o wolontariacie oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 28,
+ "year": 2010,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 27 wchodzi w życie z dniem 1 września 2010 r., art. 3 pkt 2 wchodzi w życie z dniem 1 stycznia 2011 r.",
+ "directives": [],
+ "entryIntoForce": "2010-03-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rehabilitacja zawodowa",
+  "województwa",
+  "pomoc społeczna",
+  "finanse publiczne",
+  "administracja rządowa",
+  "zatrudnianie",
+  "podatek dochodowy od osób fizycznych",
+  "niepełnosprawni",
+  "gminy",
+  "spółdzielnie socjalne",
+  "radiofonia i telewizja",
+  "powiaty",
+  "ryczałt podatkowy",
+  "narkomania",
+  "działalność pożytku publicznego",
+  "koszty sądowe w sprawach cywilnych",
+  "wolontariat",
+  "nieruchomości"
+ ],
+ "keywordsNames": [
+  "Krajowy Rejestr Sądowy"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1727.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1727",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1727",
+   "number": "1727",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2005/545",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/2005/428",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/2005/427",
+    "date": "2010-03-12"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/1240",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/2006/651",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/2005/1493",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/2005/1485",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/2005/1398",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/2003/873",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/1998/930",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/1998/578",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/1998/576",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/1997/776",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/1997/769",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/1997/741",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/1993/34",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/1990/95",
+    "date": "2010-03-12"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2006/1658"
+   },
+   {
+    "id": "DU/2002/558"
+   },
+   {
+    "id": "DU/2001/1148"
+   },
+   {
+    "id": "DU/1996/113"
+   },
+   {
+    "id": "DU/1992/86"
+   },
+   {
+    "id": "DU/1991/425"
+   },
+   {
+    "id": "DU/1991/351"
+   },
+   {
+    "id": "DU/1974/141"
+   },
+   {
+    "id": "DU/1964/93"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20100146.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20100146.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20100146L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2010-03-12",
+ "ELI": "DU/2010/146"
+}

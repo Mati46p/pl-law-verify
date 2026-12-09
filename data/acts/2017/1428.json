@@ -1,0 +1,171 @@
+{
+ "address": "WDU20170001428",
+ "announcementDate": "2017-07-07",
+ "changeDate": "2024-03-14T20:41:28",
+ "displayAddress": "Dz.U. 2017 poz. 1428",
+ "pos": 1428,
+ "promulgation": "2017-07-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 lipca 2017 r. o zmianie niektórych ustaw związanych z systemami wsparcia rodzin",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "comments": "art. 1, art. 2 pkt 2, art. 3-5, art. 6 pkt 10, 11, 12 lit. d, g i lit. h w zakresie dodawanego w art. 23 ust. 10a, pkt 13, pkt 20 lit. a i b, pkt 21 i 22, art. 7-10, art. 11 pkt 3 lit. e, art. 12 pkt 1-42 i 44-46, art. 13 pkt 2 lit. a-c, art. 14 pkt 1, 3, pkt 4 w zakresie zmienianego w art. 6 ust. 2, pkt 5 lit. a, pkt 7-10, pkt 13, 14 i pkt 15 lit. a w zakresie zmienianego w art. 29 ust. 5 i 6 i lit. b, art. 15 pkt 5, 6, 8 lit. b w zakresie dodawanego w art. 14 ust. 4b, pkt 9, 10, 17, 18 lit. a, b i c w zakresie zmienianego w art. 30 ust. 2, pkt 19 i 20 oraz art. 16 wchodzą w życie z dniem 1 stycznia 2018 r.; art. 14 pkt 2 i pkt 4 w zakresie zmienianego w art. 6 ust. 3, pkt 5 lit. b, pkt 6 i pkt 15 lit. a w zakresie zmienianego\nw art. 29 ust. 4 wchodzą w życie z dniem 1 stycznia 2019 r.",
+ "directives": [],
+ "entryIntoForce": "2017-08-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rehabilitacja zawodowa",
+  "świadczenia",
+  "podatki",
+  "pomoc społeczna",
+  "podatki i opłaty terenowe",
+  "zatrudnianie",
+  "podatek dochodowy od osób fizycznych",
+  "niepełnosprawni",
+  "alimenty",
+  "szkolnictwo wyższe",
+  "rodzinne i opiekuńcze prawo",
+  "ubezpieczenia społeczne",
+  "opieka zdrowotna",
+  "systemy teleinformatyczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS RODZINY"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1625",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1625",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1625",
+   "number": "1625",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2016/212",
+    "date": "2017-08-01"
+   },
+   {
+    "id": "DU/2015/2335",
+    "date": "2017-08-01"
+   },
+   {
+    "id": "DU/2015/2324",
+    "date": "2017-08-01"
+   },
+   {
+    "id": "DU/2015/2315",
+    "date": "2017-08-01"
+   },
+   {
+    "id": "DU/2014/193",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2011/1035",
+    "date": "2018-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2017/777",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2016/195",
+    "date": "2017-08-01"
+   },
+   {
+    "id": "DU/2014/567",
+    "date": "2017-08-01"
+   },
+   {
+    "id": "DU/2014/1863",
+    "date": "2017-08-01"
+   },
+   {
+    "id": "DU/2011/814",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2011/235",
+    "date": "2017-08-01"
+   },
+   {
+    "id": "DU/2007/1378",
+    "date": "2017-08-01"
+   },
+   {
+    "id": "DU/2005/1365",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2003/2255",
+    "date": "2017-08-01"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/1997/776",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2017-08-01"
+   },
+   {
+    "id": "DU/1991/31",
+    "date": "2018-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20171428.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20171428.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20171428L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/1428"
+}

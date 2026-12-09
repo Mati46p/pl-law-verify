@@ -1,0 +1,67 @@
+{
+ "address": "WDU20170000628",
+ "announcementDate": "2017-03-09",
+ "changeDate": "2024-03-14T20:32:31",
+ "displayAddress": "Dz.U. 2017 poz. 628",
+ "pos": 628,
+ "promulgation": "2017-03-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 marca 2017 r. o zmianie ustawy o funkcjonowaniu górnictwa węgla kamiennego",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2017-03-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "górnictwo",
+  "węgiel",
+  "urlopy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1364",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1364",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1364",
+   "number": "1364",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/1379",
+    "date": "2017-03-25"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20170628.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20170628.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20170628L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/628"
+}

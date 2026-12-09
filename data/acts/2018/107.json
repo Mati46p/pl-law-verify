@@ -1,0 +1,145 @@
+{
+ "address": "WDU20180000107",
+ "announcementDate": "2017-11-24",
+ "changeDate": "2024-03-14T21:07:48",
+ "displayAddress": "Dz.U. 2018 poz. 107",
+ "pos": 107,
+ "promulgation": "2018-01-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 listopada 2017 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH"
+ ],
+ "comments": "1) art. 1 pkt 28 lit. b i e, pkt 29, 31 lit. b, pkt 35, 38, 40, 44 w zakresie art. 139b i art. 139f ust. 1 pkt 5, pkt 46, 47,\n72 lit. a tiret czwarte w zakresie art. 195 ust. 1 pkt 6 lit. c i pkt 72 lit. c, art. 4 pkt 1, 2 lit. a tiret pierwsze i pkt 3 oraz\nart. 7 pkt  wchodzą w życie z dniem 1 stycznia 2019 r.;\n2) art. 1 pkt 149 wchodzi w życie z dniem 1 stycznia 2020 r.",
+ "directives": [
+  {
+   "address": "32014L0066",
+   "date": "2014-05-15",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady 2014/66/UE z dnia 15 maja 2014 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w ramach przeniesienia wewnątrz przedsiębiorstwa"
+  },
+  {
+   "address": "32002R1030",
+   "date": "2002-06-13",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 1030/2002 z dnia 13 czerwca 2002 r. ustanawiające jednolity wzór dokumentów pobytowych dla obywateli państw trzecich"
+  },
+  {
+   "address": "32008R0767",
+   "date": "2008-07-09",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (WE) NR 767/2008 z dnia 9 lipca 2008 r. w sprawie Wizowego Systemu Informacyjnego (VIS) oraz wymiany danych pomiędzy państwami członkowskimi na temat wiz krótkoterminowych (rozporządzenie w sprawie VIS)"
+  },
+  {
+   "address": "32016R0399",
+   "date": "2016-03-09",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/399 z dnia 9 marca 2016 r. w sprawie unijnego kodeksu zasad regulujących przepływ osób przez granice (kodeks graniczny Schengen)"
+  },
+  {
+   "address": "32008L0115",
+   "date": "2008-12-16",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2008/115/WE z dnia 16 grudnia 2008 r. w sprawie wspólnych norm i procedur stosowanych przez państwa członkowskie w odniesieniu do powrotów nielegalnie przebywających obywateli państw trzecich"
+  }
+ ],
+ "entryIntoForce": "2018-02-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cudzoziemcy",
+  "świadczenia",
+  "pomoc dla rodzin",
+  "działalność gospodarcza",
+  "opieka zdrowotna",
+  "obywatelstwo",
+  "zatrudnianie"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS SZKOLNICTWA WYŻSZEGO",
+  "MIN. SPRAW WEWNĘTRZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2016/1832",
+    "date": "2018-02-12"
+   },
+   {
+    "id": "DU/2014/535",
+    "date": "2018-02-12"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/868",
+    "date": "2018-02-12"
+   },
+   {
+    "id": "DU/2016/195",
+    "date": "2018-02-12"
+   },
+   {
+    "id": "DU/2013/1650",
+    "date": "2018-02-12"
+   },
+   {
+    "id": "DU/2012/161",
+    "date": "2018-02-12"
+   },
+   {
+    "id": "DU/2011/887",
+    "date": "2018-02-12"
+   },
+   {
+    "id": "DU/2006/1635",
+    "date": "2018-02-12"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2018-02-12"
+   },
+   {
+    "id": "DU/2004/1807",
+    "date": "2018-02-12"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2018-02-12"
+   },
+   {
+    "id": "DU/2003/2255",
+    "date": "2018-02-12"
+   },
+   {
+    "id": "DU/2003/1176",
+    "date": "2018-02-12"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20180107.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20180107.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20180107L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/107"
+}

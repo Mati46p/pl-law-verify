@@ -1,0 +1,108 @@
+{
+ "address": "WDU20091611281",
+ "announcementDate": "2009-08-28",
+ "changeDate": "2024-03-15T09:54:11",
+ "displayAddress": "Dz.U. 2009 nr 161 poz. 1281",
+ "pos": 1281,
+ "promulgation": "2009-09-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 sierpnia 2009 r. o zmianie ustawy o przygotowaniu finałowego turnieju Mistrzostw Europy w Piłce Nożnej UEFA EURO 2012 oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 161,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-10-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "budżet",
+  "inwestycje",
+  "imprezy sportowe",
+  "remonty",
+  "sport"
+ ],
+ "keywordsNames": [
+  "Mistrzostwa Europy w Piłce Nożnej UEFA EURO 2012"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1947.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1947",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1947",
+   "number": "1947",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/340",
+    "date": "2009-10-15"
+   },
+   {
+    "id": "DU/2007/1219",
+    "date": "2009-10-15"
+   },
+   {
+    "id": "DU/1997/741",
+    "date": "2009-10-15"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2008/1227"
+   },
+   {
+    "id": "DU/2005/1399"
+   },
+   {
+    "id": "DU/2004/880"
+   },
+   {
+    "id": "DU/2003/721"
+   },
+   {
+    "id": "DU/2003/1568"
+   },
+   {
+    "id": "DU/2002/1112"
+   },
+   {
+    "id": "DU/2001/1229"
+   },
+   {
+    "id": "DU/1997/741"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20091281.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20091281.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20091281L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-10-15",
+ "ELI": "DU/2009/1281"
+}

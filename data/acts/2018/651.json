@@ -1,0 +1,137 @@
+{
+ "address": "WDU20180000651",
+ "announcementDate": "2018-03-22",
+ "changeDate": "2024-03-14T21:22:14",
+ "displayAddress": "Dz.U. 2018 poz. 651",
+ "pos": 651,
+ "promulgation": "2018-03-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 marca 2018 r. o zmianie ustawy - Prawo łowieckie oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-04-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "informacja publiczna",
+  "łowieckie prawo",
+  "izby rolnicze",
+  "lasy",
+  "broń, amunicja i materiały wybuchowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ŚRODOWISKA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1042",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1042",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1042",
+   "number": "1042",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2016/1082",
+    "date": "2018-04-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2017/1486",
+    "date": "2018-04-01"
+   },
+   {
+    "id": "DU/2014/1900",
+    "date": "2018-04-01"
+   },
+   {
+    "id": "DU/2013/95",
+    "date": "2018-04-01"
+   },
+   {
+    "id": "DU/2010/272",
+    "date": "2018-10-02"
+   },
+   {
+    "id": "DU/2007/1646",
+    "date": "2018-04-01"
+   },
+   {
+    "id": "DU/2006/420",
+    "date": "2018-04-01"
+   },
+   {
+    "id": "DU/2002/1791",
+    "date": "2018-04-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2021/586",
+    "date": "2021-03-31"
+   },
+   {
+    "id": "DU/2020/148",
+    "date": "2020-01-31"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1592",
+    "date": "2018-04-01"
+   },
+   {
+    "id": "DU/1999/549",
+    "date": "2018-04-01"
+   },
+   {
+    "id": "DU/1996/3",
+    "date": "2018-04-01"
+   },
+   {
+    "id": "DU/1995/713",
+    "date": "2018-04-01"
+   },
+   {
+    "id": "DU/1991/444",
+    "date": "2018-04-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20180651.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20180651.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20180651L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20180651Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2018/651"
+}

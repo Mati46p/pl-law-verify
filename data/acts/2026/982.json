@@ -1,0 +1,107 @@
+{
+ "address": "WDU20260000982",
+ "announcementDate": "2026-05-29",
+ "changeDate": "2026-10-26T10:02:14",
+ "displayAddress": "Dz.U. 2026 poz. 982",
+ "pos": 982,
+ "promulgation": "2026-07-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 maja 2026 r. o zmianie ustawy o drogach publicznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "comments": "1) art. 2 i art. 7 pkt 1 wchodzą w życie z dniem określonym w komunikacie, o którym mowa w art. 21 ustawy zmienianej w art. 7;\n2) art. 4, art. 5, art. 6 oraz art. 8 wchodzą w życie 6 sierpnia 2026 r.;\n3) art. 3, art. 7 pkt 2 i 3, art. 9 oraz art. 10 wchodzą w życie z dniem 23 lipca 2026 r.",
+ "directives": [],
+ "entryIntoForce": "2026-09-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona środowiska",
+  "drogi publiczne",
+  "kierowcy",
+  "prawo o ruchu drogowym",
+  "transport drogowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2551",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2551",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2551",
+   "number": "2551",
+   "term": 10
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2552",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2552",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2552",
+   "number": "2552",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2025/1676",
+    "date": "2026-07-23"
+   },
+   {
+    "id": "DU/2023/1123",
+    "date": "2026-07-23"
+   },
+   {
+    "id": "DU/2022/1768",
+    "date": "2026-08-06"
+   },
+   {
+    "id": "DU/2021/1997"
+   },
+   {
+    "id": "DU/2017/59",
+    "date": "2026-08-06"
+   },
+   {
+    "id": "DU/2011/151",
+    "date": "2026-08-06"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2026-07-23"
+   },
+   {
+    "id": "DU/2001/1371",
+    "date": "2026-08-06"
+   },
+   {
+    "id": "DU/1997/602"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2026-09-21"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20260982.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20260982.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20260982L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/982"
+}

@@ -1,0 +1,67 @@
+{
+ "address": "WDU20170001774",
+ "announcementDate": "2017-09-15",
+ "changeDate": "2024-03-14T20:30:39",
+ "displayAddress": "Dz.U. 2017 poz. 1774",
+ "pos": 1774,
+ "promulgation": "2017-09-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 września 2017 r. o szczególnych rozwiązaniach zapewniających poprawę jakości i dostępności świadczeń opieki zdrowotnej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2017-09-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia lecznicze",
+  "opieka zdrowotna",
+  "ochrona zdrowia"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1820",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1820",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1820",
+   "number": "1820",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/2173",
+    "date": "2017-09-26"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20171774.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20171774.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20171774L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/1774"
+}

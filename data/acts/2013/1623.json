@@ -1,0 +1,99 @@
+{
+ "address": "WDU20130001623",
+ "announcementDate": "2013-11-08",
+ "changeDate": "2024-03-14T20:05:49",
+ "displayAddress": "Dz.U. 2013 poz. 1623",
+ "pos": 1623,
+ "promulgation": "2013-12-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 listopada 2013 r. o zmianie niektórych ustaw w związku z wdrożeniem Systemu Elektronicznej Wymiany Informacji dotyczących Zabezpieczenia Społecznego na terytorium Rzeczypospolitej Polskiej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [],
+ "comments": "Art. 9 pkt 1-3, art. 10-13 wchodzą w życie z dniem 1.01.2014 r.",
+ "directives": [],
+ "entryIntoForce": "2014-05-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ubezpieczenia społeczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1795",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1795",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1795",
+   "number": "1795",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/2135",
+    "date": "2014-05-01"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2014-05-01"
+   },
+   {
+    "id": "DU/2003/2255",
+    "date": "2014-05-01"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2014-05-01"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2014-05-01"
+   },
+   {
+    "id": "DU/1994/36",
+    "date": "2014-05-01"
+   },
+   {
+    "id": "DU/1994/214",
+    "date": "2014-05-01"
+   },
+   {
+    "id": "DU/1991/24",
+    "date": "2014-05-01"
+   },
+   {
+    "id": "DU/1985/138",
+    "date": "2014-05-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20131623.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20131623.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20131623L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2014-05-01",
+ "ELI": "DU/2013/1623"
+}

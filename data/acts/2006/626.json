@@ -1,0 +1,68 @@
+{
+ "address": "WDU20060900626",
+ "announcementDate": "2006-05-12",
+ "changeDate": "2024-03-15T09:58:24",
+ "displayAddress": "Dz.U. 2006 nr 90 poz. 626",
+ "pos": 626,
+ "promulgation": "2006-05-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 maja 2006 r. zmieniająca ustawę o zmianie ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych oraz ustawy o systemie ubezpieczeń społecznych",
+ "type": "Ustawa",
+ "volume": 90,
+ "year": 2006,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2006-05-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "emerytury i renty"
+ ],
+ "keywordsNames": [
+  "Fundusz Ubezpieczeń Społecznych"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/513.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/513",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/513",
+   "number": "513",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1412",
+    "date": "2006-05-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20060626.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20060626.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20060626L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2006-05-31",
+ "ELI": "DU/2006/626"
+}

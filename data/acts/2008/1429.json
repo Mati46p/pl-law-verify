@@ -1,0 +1,69 @@
+{
+ "address": "WDU20082201429",
+ "announcementDate": "2008-10-23",
+ "changeDate": "2024-03-15T10:05:19",
+ "displayAddress": "Dz.U. 2008 nr 220 poz. 1429",
+ "pos": 1429,
+ "promulgation": "2008-12-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 października 2008 r. zmieniająca ustawę o zmianie ustawy o dochodach jednostek samorządu terytorialnego oraz ustawy o uprawnieniach do ulgowych przejazdów środkami publicznego transportu zbiorowego",
+ "type": "Ustawa",
+ "volume": 220,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2008-12-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "transport zbiorowy",
+  "samorząd terytorialny",
+  "dochód",
+  "ulgi"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1042.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1042",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1042",
+   "number": "1042",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/1370",
+    "date": "2008-12-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20081429.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20081429.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20081429L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2008-12-27",
+ "ELI": "DU/2008/1429"
+}

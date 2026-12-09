@@ -1,0 +1,74 @@
+{
+ "address": "WDU20180000927",
+ "announcementDate": "2018-03-22",
+ "changeDate": "2024-03-14T21:11:39",
+ "displayAddress": "Dz.U. 2018 poz. 927",
+ "pos": 927,
+ "promulgation": "2018-05-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 marca 2018 r. o zmianie ustawy o komercjalizacji i restrukturyzacji przedsiębiorstwa państwowego \"Polskie Koleje Państwowe\" oraz ustawy o transporcie kolejowym",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-06-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "komercjalizacja",
+  "transport kolejowy",
+  "restrukturyzacja",
+  "koleje"
+ ],
+ "keywordsNames": [
+  "Polskie Koleje Państwowe"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2263",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2263",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2263",
+   "number": "2263",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/789",
+    "date": "2018-06-01"
+   },
+   {
+    "id": "DU/2000/948",
+    "date": "2018-06-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20180927.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20180927.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20180927L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/927"
+}

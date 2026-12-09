@@ -1,0 +1,127 @@
+{
+ "address": "WDU20112401431",
+ "announcementDate": "2011-09-16",
+ "changeDate": "2024-04-25T09:59:12",
+ "displayAddress": "Dz.U. 2011 nr 240 poz. 1431",
+ "pos": 1431,
+ "promulgation": "2011-11-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 września 2011 r. o zmianie ustawy - Kodeks karny wykonawczy oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 240,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2012-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "kodeks karny",
+  "kodeks karny wykonawczy",
+  "kodeks postępowania w sprawach o wykroczenia",
+  "kodeks postępowania karnego",
+  "narkomania",
+  "karne skarbowe prawo",
+  "kodeks wykroczeń",
+  "opłaty",
+  "koszty sądowe w sprawach cywilnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3961.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3961",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3961",
+   "number": "3961",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2002/812",
+    "date": "2013-01-02"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2015/703",
+    "date": "2015-05-21"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1485",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2005/1398",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2001/1148",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/1997/557",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/1973/152",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2012-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/738"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2015/703"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20111431.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20111431.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "2012-01-01",
+ "ELI": "DU/2011/1431"
+}

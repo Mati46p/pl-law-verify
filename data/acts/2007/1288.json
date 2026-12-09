@@ -1,0 +1,81 @@
+{
+ "address": "WDU20071811288",
+ "announcementDate": "2007-08-24",
+ "changeDate": "2024-03-15T09:50:23",
+ "displayAddress": "Dz.U. 2007 nr 181 poz. 1288",
+ "pos": 1288,
+ "promulgation": "2007-10-01",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 sierpnia 2007 r. o zmianie ustawy - Kodeks pracy oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 181,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2007-10-16",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "telepraca",
+  "kontrola",
+  "pracodawca",
+  "bhp",
+  "kodeks pracy",
+  "zatrudnianie",
+  "pracownicy",
+  "podatek dochodowy od osób fizycznych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1684.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1684",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1684",
+   "number": "1684",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/776",
+    "date": "2007-10-16"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2007-10-16"
+   },
+   {
+    "id": "DU/1974/141",
+    "date": "2007-10-16"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20071288.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20071288.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20071288L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-10-16",
+ "ELI": "DU/2007/1288"
+}

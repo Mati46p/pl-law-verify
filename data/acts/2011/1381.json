@@ -1,0 +1,139 @@
+{
+ "address": "WDU20112331381",
+ "announcementDate": "2011-09-16",
+ "changeDate": "2024-03-14T21:39:13",
+ "displayAddress": "Dz.U. 2011 nr 233 poz. 1381",
+ "pos": 1381,
+ "promulgation": "2011-11-02",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 września 2011 r. o zmianie ustawy - Kodeks postępowania cywilnego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 233,
+ "year": 2011,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 24 wchodzi w życie z dniem 17 listopada 2011 r.",
+ "directives": [
+  {
+   "address": "32008L0052",
+   "date": "2008-05-21",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2008/52/WE z dnia 21 maja 2008 r. w sprawie niektórych aspektów mediacji w sprawach cywilnych i handlowych"
+  }
+ ],
+ "entryIntoForce": "2012-05-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "organizacje pozarządowe",
+  "komornicy",
+  "kodeks postępowania cywilnego"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH",
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/4332.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/4332",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/4332",
+   "number": "4332",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2011/462",
+    "date": "2012-05-03"
+   },
+   {
+    "id": "DU/2009/189",
+    "date": "2012-05-03"
+   },
+   {
+    "id": "DU/2005/704",
+    "date": "2012-05-03"
+   },
+   {
+    "id": "DU/2003/1527",
+    "date": "2012-05-03"
+   },
+   {
+    "id": "DU/2002/728",
+    "date": "2012-05-03"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/905",
+    "date": "2012-05-03"
+   },
+   {
+    "id": "DU/2004/1800",
+    "date": "2012-05-03"
+   },
+   {
+    "id": "DU/2004/1291",
+    "date": "2012-05-03"
+   },
+   {
+    "id": "DU/2003/789",
+    "date": "2012-05-03"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2012-05-03"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2012-05-03"
+   },
+   {
+    "id": "DU/1989/175",
+    "date": "2012-05-03"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2012-05-03"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2005/1538"
+   },
+   {
+    "id": "DU/2003/1188"
+   },
+   {
+    "id": "DU/2000/718"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20111381.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20111381.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20111381L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-05-03",
+ "ELI": "DU/2011/1381"
+}

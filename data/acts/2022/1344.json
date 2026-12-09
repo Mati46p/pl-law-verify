@@ -1,0 +1,70 @@
+{
+ "address": "WDU20220001344",
+ "announcementDate": "2022-05-12",
+ "changeDate": "2024-03-14T12:04:40",
+ "displayAddress": "Dz.U. 2022 poz. 1344",
+ "pos": 1344,
+ "promulgation": "2022-06-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 maja 2022 r. o zmianie ustawy - Prawo farmaceutyczne oraz ustawy o zawodzie farmaceuty",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2022-07-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "farmaceutyczne prawo",
+  "farmaceuci"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2114",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2114",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2114",
+   "number": "2114",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2021/97",
+    "date": "2022-07-12"
+   },
+   {
+    "id": "DU/2001/1381",
+    "date": "2022-07-12"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20221344.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20221344.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20221344L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/1344"
+}

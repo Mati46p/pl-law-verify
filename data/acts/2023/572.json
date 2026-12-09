@@ -1,0 +1,83 @@
+{
+ "address": "WDU20230000572",
+ "announcementDate": "2023-03-09",
+ "changeDate": "2024-03-14T12:46:17",
+ "displayAddress": "Dz.U. 2023 poz. 572",
+ "pos": 572,
+ "promulgation": "2023-03-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 marca 2023 r. o zmianie ustawy o samorządzie gminnym, ustawy o samorządzie powiatowym oraz ustawy o samorządzie województwa",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2023-04-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "powiaty",
+  "województwa",
+  "samorząd terytorialny"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=243",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/243",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/243",
+   "number": "243",
+   "term": 9
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2919",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2919",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2919",
+   "number": "2919",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/578",
+    "date": "2023-04-11"
+   },
+   {
+    "id": "DU/1998/576",
+    "date": "2023-04-11"
+   },
+   {
+    "id": "DU/1990/95",
+    "date": "2023-04-11"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20230572.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20230572.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20230572L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2023/572"
+}

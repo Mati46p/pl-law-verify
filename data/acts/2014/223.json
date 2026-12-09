@@ -1,0 +1,92 @@
+{
+ "address": "WDU20140000223",
+ "announcementDate": "2014-01-24",
+ "changeDate": "2024-03-14T20:23:55",
+ "displayAddress": "Dz.U. 2014 poz. 223",
+ "pos": 223,
+ "promulgation": "2014-02-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 stycznia 2014 r. o zmianie ustawy o działalności pożytku publicznego i o wolontariacie oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "directives": [],
+ "entryIntoForce": "2014-03-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ryczałt podatkowy",
+  "działalność pożytku publicznego",
+  "podatek dochodowy od osób fizycznych",
+  "wolontariat"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1727",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1727",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1727",
+   "number": "1727",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2011/474",
+    "date": "2014-08-31"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/873",
+    "date": "2014-03-22"
+   },
+   {
+    "id": "DU/1998/930",
+    "date": "2014-03-22"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2014-03-22"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1995/702"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20140223.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20140223.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20140223L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2014-03-22",
+ "ELI": "DU/2014/223"
+}

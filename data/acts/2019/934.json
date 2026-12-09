@@ -1,0 +1,80 @@
+{
+ "address": "WDU20190000934",
+ "announcementDate": "2019-04-12",
+ "changeDate": "2024-03-14T20:02:10",
+ "displayAddress": "Dz.U. 2019 poz. 934",
+ "pos": 934,
+ "promulgation": "2019-05-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 kwietnia 2019 r. o zmianie ustawy - Prawo o postępowaniu przed sądami administracyjnymi oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2019-05-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sądy administracyjne",
+  "elektroniczne nośniki informacji",
+  "dowody osobiste",
+  "informatyzacja"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3260",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3260",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3260",
+   "number": "3260",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2019/60",
+    "date": "2019-05-31"
+   },
+   {
+    "id": "DU/2018/1544",
+    "date": "2019-05-31"
+   },
+   {
+    "id": "DU/2014/183",
+    "date": "2019-05-31"
+   },
+   {
+    "id": "DU/2002/1270",
+    "date": "2019-05-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20190934.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20190934.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20190934L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/934"
+}

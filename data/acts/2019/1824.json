@@ -1,0 +1,94 @@
+{
+ "address": "WDU20190001824",
+ "announcementDate": "2019-08-30",
+ "changeDate": "2024-03-14T20:02:06",
+ "displayAddress": "Dz.U. 2019 poz. 1824",
+ "pos": 1824,
+ "promulgation": "2019-09-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 sierpnia 2019 r. o zmianie niektórych ustaw w celu usprawnienia procesu wydatkowania środków finansowych w ramach systemów wsparcia bezpośredniego oraz w ramach działań objętych zintegrowanym systemem zarządzania i kontroli",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2019-10-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gospodarstwa rolne",
+  "rejestry",
+  "zwierzęta",
+  "dotacje"
+ ],
+ "keywordsNames": [
+  "Europejski Fundusz Rolny na rzecz Rozwoju Obszarów Wiejskich"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3752",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3752",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3752",
+   "number": "3752",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/349",
+    "date": "2019-10-01"
+   },
+   {
+    "id": "DU/2015/308",
+    "date": "2019-10-01"
+   },
+   {
+    "id": "DU/2009/975",
+    "date": "2019-10-01"
+   },
+   {
+    "id": "DU/2009/799",
+    "date": "2019-10-01"
+   },
+   {
+    "id": "DU/2007/427",
+    "date": "2019-10-01"
+   },
+   {
+    "id": "DU/2004/872",
+    "date": "2020-02-01"
+   },
+   {
+    "id": "DU/2004/76",
+    "date": "2019-10-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191824.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191824.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191824L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/1824"
+}

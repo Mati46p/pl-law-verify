@@ -1,0 +1,135 @@
+{
+ "address": "WDU20190001649",
+ "announcementDate": "2019-07-19",
+ "changeDate": "2024-03-14T19:57:23",
+ "displayAddress": "Dz.U. 2019 poz. 1649",
+ "pos": 1649,
+ "promulgation": "2019-08-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 lipca 2019 r. o zmianie niektórych ustaw w celu ograniczenia zatorów płatniczych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "art. 11 wchodzi w życie z dniem 31 grudnia 2019 r.",
+ "directives": [
+  {
+   "address": "32014R0651",
+   "date": "2014-06-17",
+   "title": "Rozporządzenie Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznające niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu Tekst mający znaczenie dla EOG"
+  }
+ ],
+ "entryIntoForce": "2020-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przedsiębiorstwa",
+  "spółdzielcze kasy oszczędnościowo-kredytowe",
+  "podatki",
+  "ryczałt podatkowy",
+  "ewidencja",
+  "finanse publiczne",
+  "konkurencja",
+  "kodeks postępowania cywilnego",
+  "zamówienia publiczne",
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych",
+  "bankowe prawo"
+ ],
+ "keywordsNames": [
+  "Centralna Ewidencja i Informacja o Działalności Gospodarczej"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS GOSPODARKI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3475",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3475",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3475",
+   "number": "3475",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/647",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/2017/67",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/2016/1020",
+    "date": "2019-12-31"
+   },
+   {
+    "id": "DU/2013/403",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/2012/855",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/1998/930",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/1993/211",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2020-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191649.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191649.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191649L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/1649"
+}

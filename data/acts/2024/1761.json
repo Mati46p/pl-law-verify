@@ -1,0 +1,72 @@
+{
+ "address": "WDU20240001761",
+ "announcementDate": "2024-11-08",
+ "changeDate": "2024-12-09T08:14:38",
+ "displayAddress": "Dz.U. 2024 poz. 1761",
+ "pos": 1761,
+ "promulgation": "2024-12-02",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 listopada 2024 r. o zmianie ustawy o działalności pożytku publicznego i o wolontariacie oraz ustawy o kołach gospodyń wiejskich",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "comments": "art. 3 wchodzi w życie z dniem 1 stycznia 2025 r.",
+ "directives": [],
+ "entryIntoForce": "2026-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "koła gospodyń wiejskich",
+  "działalność pożytku publicznego",
+  "wolontariat"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=445",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/445",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/445",
+   "number": "445",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/2212",
+    "date": "2026-01-01"
+   },
+   {
+    "id": "DU/2003/873",
+    "date": "2026-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20241761.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20241761.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20241761L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/1761"
+}

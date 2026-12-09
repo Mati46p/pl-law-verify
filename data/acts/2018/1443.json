@@ -1,0 +1,133 @@
+{
+ "address": "WDU20180001443",
+ "announcementDate": "2018-07-20",
+ "changeDate": "2024-03-14T21:15:48",
+ "displayAddress": "Dz.U. 2018 poz. 1443",
+ "pos": 1443,
+ "promulgation": "2018-07-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 lipca 2018 r. o zmianie ustawy - Prawo o ustroju sądów powszechnych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "comments": "art. 5, art. 8 i art. 22 wchodzą w życie z dniem 27 lipca 2018 r.; art. 9 wchodzi w życie z dniem 1 stycznia 2019 r.",
+ "directives": [],
+ "entryIntoForce": "2018-08-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sądy administracyjne",
+  "sędziowie",
+  "sądy powszechne",
+  "komornicy",
+  "sądy wojskowe",
+  "prokuratura"
+ ],
+ "keywordsNames": [
+  "Sąd Najwyższy",
+  "Krajowa Szkoła Sądownictwa i Prokuratury",
+  "Krajowa Rada Sądownictwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2731",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2731",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2731",
+   "number": "2731",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2018/935",
+    "date": "2018-08-10"
+   },
+   {
+    "id": "DU/2015/1594",
+    "date": "2020-08-11"
+   },
+   {
+    "id": "DU/2014/1683",
+    "date": "2020-08-11"
+   },
+   {
+    "id": "DU/2014/1404",
+    "date": "2020-08-11"
+   },
+   {
+    "id": "DU/2012/1121",
+    "date": "2020-08-11"
+   },
+   {
+    "id": "DU/2003/2187",
+    "date": "2020-08-11"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/771",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2018/5",
+    "date": "2018-07-27"
+   },
+   {
+    "id": "DU/2017/1139",
+    "date": "2018-08-10"
+   },
+   {
+    "id": "DU/2016/177",
+    "date": "2018-08-10"
+   },
+   {
+    "id": "DU/2011/714",
+    "date": "2018-07-27"
+   },
+   {
+    "id": "DU/2009/157",
+    "date": "2018-08-10"
+   },
+   {
+    "id": "DU/2002/1269",
+    "date": "2018-08-10"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2018-08-10"
+   },
+   {
+    "id": "DU/1997/753",
+    "date": "2018-08-10"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20181443.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20181443.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20181443L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/1443"
+}

@@ -1,0 +1,71 @@
+{
+ "address": "WDU20140001478",
+ "announcementDate": "2014-10-21",
+ "changeDate": "2024-03-14T20:21:55",
+ "displayAddress": "Dz.U. 2014 poz. 1478",
+ "pos": 1478,
+ "promulgation": "2014-10-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 października 2014 r. zmieniająca ustawę o zmianie ustawy o podatku dochodowym od osób prawnych, ustawy o podatku dochodowym od osób fizycznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2014-10-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2787",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2787",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2787",
+   "number": "2787",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2014/1328",
+    "date": "2014-10-30"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20141478.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20141478.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20141478L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20141478.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2014-10-30",
+ "ELI": "DU/2014/1478"
+}

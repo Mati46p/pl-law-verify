@@ -1,0 +1,81 @@
+{
+ "address": "WDU20160000906",
+ "announcementDate": "2016-05-20",
+ "changeDate": "2024-03-14T21:32:27",
+ "displayAddress": "Dz.U. 2016 poz. 906",
+ "pos": 906,
+ "promulgation": "2016-06-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 maja 2016 r. o utworzeniu Akademii Sztuki Wojennej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "comments": "art. 8 wchodzi w życie z dniem 30 września 2016 r.",
+ "directives": [],
+ "entryIntoForce": "2016-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "obrona narodowa",
+  "szkolnictwo wyższe",
+  "szkolnictwo wojskowe",
+  "wojsko"
+ ],
+ "keywordsNames": [
+  "Siły Zbrojne",
+  "Akademia Sztuki Wojennej"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=460",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/460",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/460",
+   "number": "460",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2003/496",
+    "date": "2016-09-30"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2010/615"
+   },
+   {
+    "id": "DU/2005/1365"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20160906.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20160906.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20160906L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2016-07-01",
+ "ELI": "DU/2016/906"
+}

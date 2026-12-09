@@ -1,0 +1,72 @@
+{
+ "address": "WDU20071911363",
+ "announcementDate": "2007-09-07",
+ "changeDate": "2024-03-15T09:50:39",
+ "displayAddress": "Dz.U. 2007 nr 191 poz. 1363",
+ "pos": 1363,
+ "promulgation": "2007-10-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 września 2007 r. o czasowym posługiwaniu się dowodami osobistymi wydanymi przed dniem 1 stycznia 2001 r.",
+ "type": "Ustawa",
+ "volume": 191,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2007-12-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "dowody osobiste"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/2057.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/2057",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/2057",
+   "number": "2057",
+   "term": 5
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/2058.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/2058",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/2058",
+   "number": "2058",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Odesłania": [
+   {
+    "id": "DU/1997/733"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20071363.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20071363.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20071363L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-12-31",
+ "ELI": "DU/2007/1363"
+}

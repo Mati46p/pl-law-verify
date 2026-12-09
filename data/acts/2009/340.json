@@ -1,0 +1,206 @@
+{
+ "address": "WDU20090420340",
+ "announcementDate": "2009-02-12",
+ "changeDate": "2024-10-09T10:17:41",
+ "displayAddress": "Dz.U. 2009 nr 42 poz. 340",
+ "pos": 340,
+ "promulgation": "2009-03-17",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 lutego 2009 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie lotnisk użytku publicznego",
+ "type": "Ustawa",
+ "volume": 42,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-04-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lotnicze prawo",
+  "porty lotnicze",
+  "inwestycje",
+  "lasy",
+  "lotnictwo cywilne",
+  "planowanie przestrzenne",
+  "ochrona przyrody"
+ ],
+ "keywordsNames": [
+  "Polska Agencja Żeglugi Powietrznej"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1148.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1148",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1148",
+   "number": "1148",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/2029",
+    "date": "2023-10-28"
+   },
+   {
+    "id": "DU/2022/1846",
+    "date": "2022-10-02"
+   },
+   {
+    "id": "DU/2021/784",
+    "date": "2021-05-13"
+   },
+   {
+    "id": "DU/2021/11",
+    "date": "2021-01-05"
+   },
+   {
+    "id": "DU/2020/471",
+    "date": "2020-09-19"
+   },
+   {
+    "id": "DU/2020/2380",
+    "date": "2020-12-31"
+   },
+   {
+    "id": "DU/2017/1566",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2016/1573",
+    "date": "2016-10-14"
+   },
+   {
+    "id": "DU/2016/1250",
+    "date": "2016-08-31"
+   },
+   {
+    "id": "DU/2015/1777",
+    "date": "2015-11-18"
+   },
+   {
+    "id": "DU/2015/1322",
+    "date": "2015-10-01"
+   },
+   {
+    "id": "DU/2012/951",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2009/1281",
+    "date": "2009-10-15"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2008/1227",
+    "date": "2009-04-17"
+   },
+   {
+    "id": "DU/2002/1112",
+    "date": "2009-04-17"
+   },
+   {
+    "id": "DU/1997/741",
+    "date": "2009-04-17"
+   },
+   {
+    "id": "DU/1991/464",
+    "date": "2009-04-17"
+   },
+   {
+    "id": "DU/1991/444",
+    "date": "2009-04-17"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1464"
+   },
+   {
+    "id": "DU/2023/979"
+   },
+   {
+    "id": "DU/2021/1079"
+   },
+   {
+    "id": "DU/2018/1380"
+   },
+   {
+    "id": "DU/2017/1122"
+   },
+   {
+    "id": "DU/2015/2143"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2008/901"
+   },
+   {
+    "id": "DU/2007/1219"
+   },
+   {
+    "id": "DU/2005/1399"
+   },
+   {
+    "id": "DU/2004/880"
+   },
+   {
+    "id": "DU/2003/717"
+   },
+   {
+    "id": "DU/2001/1229"
+   },
+   {
+    "id": "DU/1996/405"
+   },
+   {
+    "id": "DU/1995/78"
+   },
+   {
+    "id": "DU/1994/414"
+   },
+   {
+    "id": "DU/1991/131"
+   },
+   {
+    "id": "DU/1966/151"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090340.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090340.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20090340L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20090340Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2009-04-17",
+ "ELI": "DU/2009/340"
+}

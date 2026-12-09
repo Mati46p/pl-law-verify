@@ -1,0 +1,70 @@
+{
+ "address": "WDU20250001203",
+ "announcementDate": "2025-08-05",
+ "changeDate": "2025-09-04T11:31:57",
+ "displayAddress": "Dz.U. 2025 poz. 1203",
+ "pos": 1203,
+ "promulgation": "2025-09-01",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 sierpnia 2025 r. o zmianie ustawy o podatku od towarów i usług oraz ustawy o zmianie ustawy o podatku od towarów i usług oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1-4 wchodzi w życie z dniem 1 lutego 2026 r.",
+ "directives": [],
+ "entryIntoForce": "2025-09-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatek od towarów i usług"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1407",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/1407",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/1407",
+   "number": "1407",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2023/1598",
+    "date": "2025-09-02"
+   },
+   {
+    "id": "DU/2004/535",
+    "date": "2025-09-02"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2025-09-02"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20251203.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20251203.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20251203L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/1203"
+}

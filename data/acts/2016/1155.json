@@ -1,0 +1,151 @@
+{
+ "address": "WDU20160001155",
+ "announcementDate": "2016-07-06",
+ "changeDate": "2024-03-14T21:34:37",
+ "displayAddress": "Dz.U. 2016 poz. 1155",
+ "pos": 1155,
+ "promulgation": "2016-08-01",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 lipca 2016 r. o podatku od sprzedaży detalicznej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2016-09-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatki",
+  "sprzedaż"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=615",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/615",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/615",
+   "number": "615",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2020/2333"
+   },
+   {
+    "id": "DU/2016/1365"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/2707",
+    "date": "2022-12-31"
+   },
+   {
+    "id": "DU/2022/2180",
+    "date": "2022-10-31"
+   },
+   {
+    "id": "DU/2022/1488",
+    "date": "2022-07-31"
+   },
+   {
+    "id": "DU/2022/1137",
+    "date": "2022-05-28"
+   },
+   {
+    "id": "DU/2021/2349",
+    "date": "2021-12-18"
+   },
+   {
+    "id": "DU/2020/568",
+    "date": "2020-03-31"
+   },
+   {
+    "id": "DU/2019/2497",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/2018/2402",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2017/2178",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2016/2099",
+    "date": "2016-12-22"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/148"
+   },
+   {
+    "id": "DU/2022/761"
+   },
+   {
+    "id": "DU/2020/1293"
+   },
+   {
+    "id": "DU/2019/1433"
+   },
+   {
+    "id": "DU/2018/1325"
+   },
+   {
+    "id": "DU/2017/1918"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2014/827"
+   },
+   {
+    "id": "DU/2009/11"
+   },
+   {
+    "id": "DU/2006/1200"
+   },
+   {
+    "id": "DU/2004/535"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20161155.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20161155.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20161155L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20161155Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2016-09-01",
+ "ELI": "DU/2016/1155"
+}

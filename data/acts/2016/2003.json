@@ -1,0 +1,156 @@
+{
+ "address": "WDU20160002003",
+ "announcementDate": "2016-11-16",
+ "changeDate": "2024-03-14T21:23:06",
+ "displayAddress": "Dz.U. 2016 poz. 2003",
+ "pos": 2003,
+ "promulgation": "2016-12-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 listopada 2016 r. o zmianie niektórych ustaw w związku z utworzeniem Ministerstwa Spraw Wewnętrznych i Administracji",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "comments": "art. 24 ust. 2 i 3 wchodzą w życie z dniem 13 grudnia 2016 r.",
+ "directives": [],
+ "entryIntoForce": "2017-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [],
+ "keywordsNames": [
+  "Ministerstwo Spraw Wewnętrznych i Administracji"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS INFORMATYZACJI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=930",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/930",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/930",
+   "number": "930",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2008/830",
+    "date": "2017-01-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2017/817"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/1926",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2015/1916",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2015/1322",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2011/322",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2010/675",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2010/489",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2008/1570",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2008/1227",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2005/1485",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2004/1800",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2003/1176",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2001/811",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2001/18",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2001/1381",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1996/356",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1995/433",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1985/49",
+    "date": "2017-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2008/1505"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20162003.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20162003.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20162003L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2017-01-01",
+ "ELI": "DU/2016/2003"
+}

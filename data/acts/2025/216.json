@@ -1,0 +1,67 @@
+{
+ "address": "WDU20250000216",
+ "announcementDate": "2025-01-24",
+ "changeDate": "2025-02-24T15:18:20",
+ "displayAddress": "Dz.U. 2025 poz. 216",
+ "pos": 216,
+ "promulgation": "2025-02-20",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 stycznia 2025 r. zmieniająca ustawę - Prawo wodne oraz ustawę o zmianie ustawy - Prawo wodne oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2025-03-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "instytuty naukowo-badawcze",
+  "wodne prawo",
+  "wody"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=895",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/895",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/895",
+   "number": "895",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2019/2170",
+    "date": "2025-03-07"
+   },
+   {
+    "id": "DU/2017/1566",
+    "date": "2025-03-07"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20250216.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20250216.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20250216L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/216"
+}

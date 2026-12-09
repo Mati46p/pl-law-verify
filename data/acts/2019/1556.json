@@ -1,0 +1,143 @@
+{
+ "address": "WDU20190001556",
+ "announcementDate": "2019-07-19",
+ "changeDate": "2024-04-25T10:04:33",
+ "displayAddress": "Dz.U. 2019 poz. 1556",
+ "pos": 1556,
+ "promulgation": "2019-08-20",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 lipca 2019 r. o zmianie ustawy o systemie monitorowania drogowego i kolejowego przewozu towarów oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 15-18, pkt 22 lit. b i pkt 23, art. 9 pkt 1 lit. a, lit. b, lit. c tiret drugie i lit. d oraz pkt 2-5, art. 14 oraz art. 18 wchodzą w życie z dniem 4 września 2019 r.\nart. 11 pkt 1,  pkt 2 lit. a i pkt 3-6 oraz art. 16 wchodzą w życie z dniem 21 sierpnia 2019 r.",
+ "directives": [],
+ "entryIntoForce": "2019-09-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "transport kolejowy",
+  "transport",
+  "towar",
+  "karne skarbowe prawo",
+  "transport drogowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3474",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3474",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3474",
+   "number": "3474",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2019/1418",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/2018/2546",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/2018/1849",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/2018/1839",
+    "date": "2019-09-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2020/568",
+    "date": "2020-03-31"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2017/708",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/2016/1947",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/2009/11",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/2006/1635",
+    "date": "2019-08-21"
+   },
+   {
+    "id": "DU/2001/1381",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/2001/1371",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/2001/1148",
+    "date": "2019-09-01"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2019-08-21"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2019-08-21"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2019-08-21"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2019-09-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191556.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191556.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191556L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20191556Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2019/1556"
+}

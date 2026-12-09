@@ -1,0 +1,143 @@
+{
+ "address": "WDU20120000742",
+ "announcementDate": "2012-06-14",
+ "changeDate": "2024-03-14T21:02:18",
+ "displayAddress": "Dz.U. 2012 poz. 742",
+ "pos": 742,
+ "promulgation": "2012-06-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 czerwca 2012 r. o zmianie ustawy o działalności leczniczej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2012-06-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ratownictwo",
+  "szkolnictwo wyższe",
+  "działalność lecznicza",
+  "krwiodawstwo",
+  "leki i artykuły sanitarne",
+  "uzdrowiska"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=388",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/388",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/388",
+   "number": "388",
+   "term": 7
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=449",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/449",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/449",
+   "number": "449",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2011/954",
+    "date": "2013-07-02"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2016/960",
+    "date": "2016-07-15"
+   },
+   {
+    "id": "DU/2015/1887",
+    "date": "2015-12-02"
+   },
+   {
+    "id": "DU/2013/1290",
+    "date": "2013-11-21"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/696",
+    "date": "2012-06-30"
+   },
+   {
+    "id": "DU/2011/654",
+    "date": "2012-06-30"
+   },
+   {
+    "id": "DU/2009/417",
+    "date": "2012-06-30"
+   },
+   {
+    "id": "DU/2006/1410",
+    "date": "2012-06-30"
+   },
+   {
+    "id": "DU/2005/1399",
+    "date": "2012-06-30"
+   },
+   {
+    "id": "DU/2005/1365",
+    "date": "2012-06-30"
+   },
+   {
+    "id": "DU/1997/681",
+    "date": "2012-06-30"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2009/418"
+   },
+   {
+    "id": "DU/2004/2135"
+   },
+   {
+    "id": "DU/2003/873"
+   },
+   {
+    "id": "DU/2002/558"
+   },
+   {
+    "id": "DU/1994/591"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20120742.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20120742.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20120742L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20120742Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2012-06-30",
+ "ELI": "DU/2012/742"
+}

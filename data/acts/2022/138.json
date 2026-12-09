@@ -1,0 +1,88 @@
+{
+ "address": "WDU20220000138",
+ "announcementDate": "2021-12-15",
+ "changeDate": "2024-03-14T12:18:48",
+ "displayAddress": "Dz.U. 2022 poz. 138",
+ "pos": 138,
+ "promulgation": "2022-01-20",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 grudnia 2021 r. o zmianie niektórych ustaw w celu ułatwienia prowadzenia przez rolników rolniczego handlu detalicznego",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS ROLNICTWA"
+ ],
+ "directives": [
+  {
+   "address": "32002R0178",
+   "date": "2002-01-28",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (WE) NR 178/2002 z dnia 28 stycznia 2002 r. ustalające ogólne zasady i wymagania prawa żywnościowego, ustanawiające Europejski Urząd ds. Bezpieczeństwa Żywności oraz ustanawiające procedury w sprawie bezpieczeństwa żywnościowego"
+  },
+  {
+   "address": "32015L1535",
+   "date": "2015-09-09",
+   "title": "Dyrektywa (UE) 2015/1535 Parlamentu Europejskiego i Rady z dnia 9 września 2015 r. ustanawiająca procedurę udzielania informacji w dziedzinie przepisów technicznych oraz zasad dotyczących usług społeczeństwa informacyjnego (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2022-02-04",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "handel",
+  "rolnicy",
+  "żywność i żywienie",
+  "bezpieczeństwo produktów",
+  "podatek dochodowy od osób fizycznych"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ROLNICTWA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1516",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1516",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1516",
+   "number": "1516",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1225",
+    "date": "2022-02-04"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2022-02-04"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20220138.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20220138.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20220138L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/138"
+}

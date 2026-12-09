@@ -1,0 +1,164 @@
+{
+ "address": "WDU20150001925",
+ "announcementDate": "2015-10-09",
+ "changeDate": "2026-10-08T13:18:28",
+ "displayAddress": "Dz.U. 2015 poz. 1925",
+ "pos": 1925,
+ "promulgation": "2015-11-20",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 października 2015 r. o wsparciu kredytobiorców, którzy zaciągnęli kredyt mieszkaniowy i znajdują się w trudnej sytuacji finansowej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "comments": "art. 14, 15 i 25 wchodzą w życie z dniem 5 grudnia 2015 r.",
+ "directives": [],
+ "entryIntoForce": "2016-02-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatek dochodowy od osób fizycznych",
+  "kredyty i pożyczki"
+ ],
+ "keywordsNames": [
+  "Bank Gospodarstwa Krajowego"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS INSTYTUCJI FINANSOWYCH"
+ ],
+ "previousTitle": [
+  "Ustawa z dnia 9 października 2015 r. o wsparciu kredytobiorców znajdujących się w trudnej sytuacji finansowej, którzy zaciągnęli kredyt mieszkaniowy"
+ ],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3859",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3859",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3859",
+   "number": "3859",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2019/2474"
+   },
+   {
+    "id": "DU/2016/196"
+   },
+   {
+    "id": "DU/2016/134"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/635",
+    "date": "2026-05-27"
+   },
+   {
+    "id": "DU/2026/1206",
+    "date": "2027-01-11"
+   },
+   {
+    "id": "DU/2024/696",
+    "date": "2024-05-15"
+   },
+   {
+    "id": "DU/2022/1488",
+    "date": "2022-07-29"
+   },
+   {
+    "id": "DU/2021/1535",
+    "date": "2021-08-21"
+   },
+   {
+    "id": "DU/2021/11",
+    "date": "2021-01-19"
+   },
+   {
+    "id": "DU/2019/1358",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/2018/2243",
+    "date": "2018-12-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/350",
+    "date": "2016-02-19"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1385"
+   },
+   {
+    "id": "DU/2022/298"
+   },
+   {
+    "id": "DU/2022/2452"
+   },
+   {
+    "id": "DU/2021/1516"
+   },
+   {
+    "id": "DU/2019/2138"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/593"
+   },
+   {
+    "id": "DU/1997/939"
+   },
+   {
+    "id": "DU/1997/938"
+   },
+   {
+    "id": "DU/1994/414"
+   },
+   {
+    "id": "DU/1994/388"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151925.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151925.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151925L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151925Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20151925.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2016-02-19",
+ "ELI": "DU/2015/1925"
+}

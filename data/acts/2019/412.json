@@ -1,0 +1,99 @@
+{
+ "address": "WDU20190000412",
+ "announcementDate": "2019-02-21",
+ "changeDate": "2024-03-14T19:52:33",
+ "displayAddress": "Dz.U. 2019 poz. 412",
+ "pos": 412,
+ "promulgation": "2019-03-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 lutego 2019 r. zmieniająca ustawę o zmianie ustawy o podatku akcyzowym oraz niektórych innych ustaw, ustawę - Prawo ochrony środowiska, ustawę o systemie zarządzania emisjami gazów cieplarnianych i innych substancji, ustawę o zmianie ustawy o biokomponentach i biopaliwach ciekłych oraz niektórych innych ustaw oraz ustawę o promowaniu energii elektrycznej z wysokosprawnej kogeneracji",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "art. 1 wchodzi w życie z dniem 6 marca 2019 r.",
+ "directives": [
+  {
+   "address": "32014R0651",
+   "date": "2014-06-17",
+   "title": "Rozporządzenie Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznające niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32013R1407",
+   "date": "2013-12-18",
+   "title": "Rozporządzenie Komisji (UE) nr 1407/2013 z dnia 18 grudnia 2013 r. w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej do pomocy de minimis Tekst mający znaczenie dla EOG"
+  }
+ ],
+ "entryIntoForce": "2019-03-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona środowiska",
+  "energetyczna gospodarka",
+  "energetyka",
+  "biopaliwa",
+  "podatek akcyzowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ENERGII"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3217",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3217",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3217",
+   "number": "3217",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2019/42",
+    "date": "2019-03-20"
+   },
+   {
+    "id": "DU/2018/2538",
+    "date": "2019-03-06"
+   },
+   {
+    "id": "DU/2018/1356",
+    "date": "2019-03-20"
+   },
+   {
+    "id": "DU/2009/1070",
+    "date": "2019-03-20"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2019-03-20"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20190412.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20190412.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20190412L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/412"
+}

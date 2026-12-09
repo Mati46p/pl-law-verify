@@ -1,0 +1,99 @@
+{
+ "address": "WDU20090010004",
+ "announcementDate": "2008-12-19",
+ "changeDate": "2024-03-15T09:54:01",
+ "displayAddress": "Dz.U. 2009 nr 1 poz. 4",
+ "pos": 4,
+ "promulgation": "2009-01-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 grudnia 2008 r. o zmianie ustawy - Prawo o ustroju sądów powszechnych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 1,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-01-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sędziowie",
+  "wynagrodzenia",
+  "sądy powszechne",
+  "prokuratura"
+ ],
+ "keywordsNames": [
+  "Krajowa Rada Sądownictwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/851.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/851",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/851",
+   "number": "851",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2012/562",
+    "date": "2012-05-22"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1082",
+    "date": "2009-01-22"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2009-01-22"
+   },
+   {
+    "id": "DU/1985/138",
+    "date": "2009-01-22"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2007/959"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2012/562"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090004.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090004.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20090004L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20090004Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2009-01-22",
+ "ELI": "DU/2009/4"
+}

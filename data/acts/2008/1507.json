@@ -1,0 +1,162 @@
+{
+ "address": "WDU20082281507",
+ "announcementDate": "2008-11-21",
+ "changeDate": "2024-03-15T10:04:47",
+ "displayAddress": "Dz.U. 2008 nr 228 poz. 1507",
+ "pos": 1507,
+ "promulgation": "2008-12-24",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 listopada 2008 r. o emeryturach kapitałowych",
+ "type": "Ustawa",
+ "volume": 228,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-01-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "emerytury i renty",
+  "emerytalne programy"
+ ],
+ "keywordsNames": [
+  "Zakład Ubezpieczeń Społecznych"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/743.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/743",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/743",
+   "number": "743",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2011/1745"
+   },
+   {
+    "id": "DU/2009/34"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2017/38",
+    "date": "2017-10-01"
+   },
+   {
+    "id": "DU/2013/1717",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/2012/637",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2011/398",
+    "date": "2011-05-01"
+   },
+   {
+    "id": "DU/2010/1726",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/2010/1700",
+    "date": "2011-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1119",
+    "date": "2009-01-08"
+   },
+   {
+    "id": "DU/2003/1153",
+    "date": "2009-01-08"
+   },
+   {
+    "id": "DU/2002/1673",
+    "date": "2009-01-08"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2009-01-08"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2009-01-08"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "2009-01-08"
+   },
+   {
+    "id": "DU/1997/934",
+    "date": "2009-01-08"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2009-01-08"
+   },
+   {
+    "id": "DU/1991/24",
+    "date": "2009-01-08"
+   },
+   {
+    "id": "DU/1974/117",
+    "date": "2009-01-08"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2009-01-08"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2018/926"
+   },
+   {
+    "id": "DU/2014/1097"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/1205"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20081507.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20081507.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20081507L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20081507Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2009-01-08",
+ "ELI": "DU/2008/1507"
+}

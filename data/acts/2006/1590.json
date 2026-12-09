@@ -1,0 +1,95 @@
+{
+ "address": "WDU20062171590",
+ "announcementDate": "2006-11-16",
+ "changeDate": "2024-03-15T09:57:24",
+ "displayAddress": "Dz.U. 2006 nr 217 poz. 1590",
+ "pos": 1590,
+ "promulgation": "2006-11-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 listopada 2006 r. o zmianie ustawy - Ordynacja podatkowa oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 217,
+ "year": 2006,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH",
+  "RADA MINISTRÓW"
+ ],
+ "comments": "Art. 1 pkt 2, pkt 4-7, pkt 13, pkt 22, art. 4 wchodzą w życie z dniem 1 lipca 2007 r.",
+ "directives": [],
+ "entryIntoForce": "2007-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ministrowie",
+  "podatki",
+  "porządkowanie prawa",
+  "ordynacja podatkowa",
+  "ulgi podatkowe",
+  "urzędy i izby skarbowe",
+  "naczelne i centralne organy administracji"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/731.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/731",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/731",
+   "number": "731",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/1270",
+    "date": "2007-07-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2007-01-01"
+   },
+   {
+    "id": "DU/1991/442",
+    "date": "2007-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1996/489"
+   },
+   {
+    "id": "DU/1991/350"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20061590.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20061590.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20061590L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-01-01",
+ "ELI": "DU/2006/1590"
+}

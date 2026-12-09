@@ -1,0 +1,82 @@
+{
+ "address": "WDU20140000538",
+ "announcementDate": "2014-04-04",
+ "changeDate": "2024-03-14T20:17:55",
+ "displayAddress": "Dz.U. 2014 poz. 538",
+ "pos": 538,
+ "promulgation": "2014-04-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 kwietnia 2014 r. o zmianie ustawy - Kodeks karny oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2014-05-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny",
+  "oświata i wychowanie",
+  "karne prawo"
+ ],
+ "keywordsNames": [
+  "Policja"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2016",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2016",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2016",
+   "number": "2016",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/1661",
+    "date": "2014-05-26"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2014-05-26"
+   },
+   {
+    "id": "DU/1991/425",
+    "date": "2014-05-26"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2014-05-26"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20140538.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20140538.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20140538L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2014-05-26",
+ "ELI": "DU/2014/538"
+}

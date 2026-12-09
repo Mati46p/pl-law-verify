@@ -1,0 +1,71 @@
+{
+ "address": "WDU20180001942",
+ "announcementDate": "2018-09-13",
+ "changeDate": "2024-03-14T21:12:22",
+ "displayAddress": "Dz.U. 2018 poz. 1942",
+ "pos": 1942,
+ "promulgation": "2018-10-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 września 2018 r. o zmianie ustawy o sposobie ustalania najniższego wynagrodzenia zasadniczego pracowników wykonujących zawody medyczne zatrudnionych w podmiotach leczniczych oraz ustawy o zmianie ustawy o Państwowym Ratownictwie Medycznym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-10-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ratownictwo",
+  "lekarze",
+  "wynagrodzenia najniższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2793",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2793",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2793",
+   "number": "2793",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/1115",
+    "date": "2018-10-25"
+   },
+   {
+    "id": "DU/2017/1473",
+    "date": "2018-10-25"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20181942.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20181942.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20181942L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/1942"
+}

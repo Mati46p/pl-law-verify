@@ -1,0 +1,67 @@
+{
+ "address": "WDU20260001607",
+ "announcementDate": "2026-10-22",
+ "changeDate": "2026-12-07T14:36:10",
+ "displayAddress": "Dz.U. 2026 poz. 1607",
+ "pos": 1607,
+ "promulgation": "2026-12-03",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 października 2026 r. o zmianie ustawy o działalności leczniczej oraz ustawy o systemie informacji w ochronie zdrowia",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2027-01-04",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "działalność lecznicza",
+  "ochrona zdrowia",
+  "systemy teleinformatyczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3144",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/3144",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/3144",
+   "number": "3144",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/657",
+    "date": "2027-01-04"
+   },
+   {
+    "id": "DU/2011/654",
+    "date": "2027-01-04"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20261607.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20261607.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20261607L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/1607"
+}

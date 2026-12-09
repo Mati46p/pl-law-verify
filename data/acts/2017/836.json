@@ -1,0 +1,83 @@
+{
+ "address": "WDU20170000836",
+ "announcementDate": "2017-03-23",
+ "changeDate": "2024-03-14T20:36:50",
+ "displayAddress": "Dz.U. 2017 poz. 836",
+ "pos": 836,
+ "promulgation": "2017-04-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 marca 2017 r. o zmianie ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2017-05-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "samorząd zawodowy",
+  "izby lekarskie",
+  "ochrona zdrowia"
+ ],
+ "keywordsNames": [
+  "Rzecznik Praw Pacjenta"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1218",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1218",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1218",
+   "number": "1218",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2010/611",
+    "date": "2018-05-12"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/1038",
+    "date": "2017-05-11"
+   },
+   {
+    "id": "DU/2009/417",
+    "date": "2017-05-11"
+   },
+   {
+    "id": "DU/2009/1708",
+    "date": "2017-05-11"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20170836.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20170836.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20170836L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/836"
+}

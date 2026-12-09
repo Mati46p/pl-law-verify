@@ -1,0 +1,56 @@
+{
+ "address": "WDU20260000971",
+ "announcementDate": "2026-05-29",
+ "changeDate": "2026-10-26T10:02:14",
+ "displayAddress": "Dz.U. 2026 poz. 971",
+ "pos": 971,
+ "promulgation": "2026-07-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 maja 2026 r. o szczególnych rozwiązaniach związanych z wynikami ewaluacji jakości działalności naukowej za lata 2022-2025",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2026-08-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "stopnie i tytuły naukowe",
+  "nauka",
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2500",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2500",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2500",
+   "number": "2500",
+   "term": 10
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20260971.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20260971.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20260971L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/971"
+}

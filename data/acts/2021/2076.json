@@ -1,0 +1,78 @@
+{
+ "address": "WDU20210002076",
+ "announcementDate": "2021-10-29",
+ "changeDate": "2024-03-14T12:34:28",
+ "displayAddress": "Dz.U. 2021 poz. 2076",
+ "pos": 2076,
+ "promulgation": "2021-11-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 października 2021 r. o zmianie ustawy o podatku od towarów i usług oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2022-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatki",
+  "podatek od towarów i usług"
+ ],
+ "keywordsNames": [
+  "Krajowa Administracja Skarbowa"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1547",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1547",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1547",
+   "number": "1547",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/1947",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2004/535",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2022-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20212076.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20212076.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20212076L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/2076"
+}

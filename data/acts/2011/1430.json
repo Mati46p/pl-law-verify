@@ -1,0 +1,79 @@
+{
+ "address": "WDU20112401430",
+ "announcementDate": "2011-09-16",
+ "changeDate": "2024-03-14T21:39:03",
+ "displayAddress": "Dz.U. 2011 nr 240 poz. 1430",
+ "pos": 1430,
+ "promulgation": "2011-11-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 września 2011 r. o zmianie ustawy - Kodeks postępowania karnego, ustawy o prokuraturze oraz ustawy o Krajowym Rejestrze Karnym",
+ "type": "Ustawa",
+ "volume": 240,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2012-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks postępowania karnego",
+  "prokuratura"
+ ],
+ "keywordsNames": [
+  "Krajowy Rejestr Karny"
+ ],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/4583.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/4583",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/4583",
+   "number": "4583",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/580",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/1985/138",
+    "date": "2012-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20111430.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20111430.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20111430L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-01-01",
+ "ELI": "DU/2011/1430"
+}

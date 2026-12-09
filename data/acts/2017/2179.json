@@ -1,0 +1,67 @@
+{
+ "address": "WDU20170002179",
+ "announcementDate": "2017-10-27",
+ "changeDate": "2024-03-14T20:38:04",
+ "displayAddress": "Dz.U. 2017 poz. 2179",
+ "pos": 2179,
+ "promulgation": "2017-11-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 października 2017 r. o zmianie ustawy o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "choroby zawodowe",
+  "wypadki przy pracy",
+  "ubezpieczenia społeczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1799",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1799",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1799",
+   "number": "1799",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/1673",
+    "date": "2018-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20172179.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20172179.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20172179L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/2179"
+}

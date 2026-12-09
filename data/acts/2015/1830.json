@@ -1,0 +1,358 @@
+{
+ "address": "WDU20150001830",
+ "announcementDate": "2015-10-09",
+ "changeDate": "2024-03-14T20:53:44",
+ "displayAddress": "Dz.U. 2015 poz. 1830",
+ "pos": 1830,
+ "promulgation": "2015-11-09",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 października 2015 r. o zmianie ustawy o terminach zapłaty w transakcjach handlowych, ustawy - Kodeks cywilny oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "comments": "Art. 50, art. 51 i art. 54 wchodzą w życie z dniem 10 listopada 2015 r.",
+ "directives": [
+  {
+   "address": "32011L0007",
+   "date": "2011-02-16",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2011/7/UE z dnia 16 lutego 2011 r. w sprawie zwalczania opóźnień w płatnościach w transakcjach handlowych (wersja przekształcona) (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32011L0007R(01)",
+   "date": "2011-02-16",
+   "title": "Sprostowanie do dyrektywy Parlamentu Europejskiego i Rady 2011/7/UE z dnia 16 lutego 2011 r. w sprawie zwalczania opóźnień w płatnościach w transakcjach handlowych (Dziennik Urzędowy Unii Europejskiej L 48 z dnia 23 lutego 2011 r.)"
+  }
+ ],
+ "entryIntoForce": "2016-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "czeki",
+  "gospodarstwa rolne",
+  "pracodawca",
+  "świadczenia",
+  "finanse publiczne",
+  "izby rolnicze",
+  "służba wojskowa",
+  "farmaceuci",
+  "leki i artykuły sanitarne",
+  "poczta",
+  "kinematografia",
+  "emerytury i renty",
+  "planowanie przestrzenne",
+  "zakwaterowanie sił zbrojnych",
+  "bankowe prawo",
+  "radiofonia i telewizja",
+  "świadczenia lecznicze",
+  "nadzór",
+  "rodzinne i opiekuńcze prawo",
+  "handlowe prawo",
+  "narkomania",
+  "ubezpieczenia społeczne",
+  "prawo o ruchu drogowym",
+  "kodeks cywilny",
+  "pomoc społeczna",
+  "żołnierz zawodowy",
+  "alimenty",
+  "wekslowe prawo",
+  "kodeks spółek handlowych",
+  "komornicy",
+  "drogi publiczne",
+  "powszechny obowiązek obrony",
+  "powodzie",
+  "rośliny",
+  "restrukturyzacja",
+  "usługi",
+  "weksle",
+  "czekowe prawo",
+  "kredyty i pożyczki"
+ ],
+ "keywordsNames": [
+  "Służba Celna",
+  "Służba Więzienna",
+  "Agencja Mienia Wojskowego",
+  "Straż Graniczna",
+  "Centrum Polsko-Rosyjskiego Dialogu i Porozumienia"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3760",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3760",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3760",
+   "number": "3760",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2014/1858",
+    "date": "2016-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/978",
+    "date": "2015-11-10"
+   },
+   {
+    "id": "DU/2015/875",
+    "date": "2015-11-10"
+   },
+   {
+    "id": "DU/2015/1357",
+    "date": "2015-11-10"
+   },
+   {
+    "id": "DU/2015/1348",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2015/1322",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2013/403",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2012/855",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2012/1529",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2011/887",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2011/696",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2011/408",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2011/1385",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2011/1240",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2011/1175",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2010/992",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2010/523",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2009/964",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2009/1540",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2009/1474",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2009/1323",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2007/1378",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2006/1121",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2005/1111",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2004/1291",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2003/717",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2003/2255",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2003/1750",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2003/1300",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2003/1153",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2001/906",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2001/1381",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2000/1037",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1997/882",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1996/32",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1996/3",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1995/433",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1994/36",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1994/214",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1993/34",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1991/464",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1974/282",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1967/220",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1964/93",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1936/283",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1936/282",
+    "date": "2016-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/177"
+   },
+   {
+    "id": "DU/2003/535"
+   },
+   {
+    "id": "DU/1997/926"
+   },
+   {
+    "id": "DU/1964/296"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151830.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151830.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151830L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151830.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2016-01-01",
+ "ELI": "DU/2015/1830"
+}

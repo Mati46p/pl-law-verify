@@ -1,0 +1,79 @@
+{
+ "address": "WDU20170002400",
+ "announcementDate": "2017-11-09",
+ "changeDate": "2024-03-14T20:38:26",
+ "displayAddress": "Dz.U. 2017 poz. 2400",
+ "pos": 2400,
+ "promulgation": "2017-12-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 listopada 2017 r. o zmianie ustawy - Kodeks postępowania w sprawach o wykroczenia oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "koszty i opłaty sądowe",
+  "kodeks postępowania w sprawach o wykroczenia",
+  "wykroczenia"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1814",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1814",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1814",
+   "number": "1814",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1148",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/1997/557",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/1982/145",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/1982/124",
+    "date": "2018-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20172400.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20172400.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20172400L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/2400"
+}

@@ -1,0 +1,68 @@
+{
+ "address": "WDU20120000176",
+ "announcementDate": "2012-01-27",
+ "changeDate": "2024-03-14T21:04:44",
+ "displayAddress": "Dz.U. 2012 poz. 176",
+ "pos": 176,
+ "promulgation": "2012-02-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 stycznia 2012 r. zmieniająca ustawę o zmianie ustawy o systemie oświaty oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2012-03-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "dzieci",
+  "oświata i wychowanie",
+  "przedszkola"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=102",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/102",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/102",
+   "number": "102",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/458",
+    "date": "2012-03-02"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20120176.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20120176.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20120176L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-03-02",
+ "ELI": "DU/2012/176"
+}

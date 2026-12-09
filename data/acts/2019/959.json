@@ -1,0 +1,88 @@
+{
+ "address": "WDU20190000959",
+ "announcementDate": "2019-04-26",
+ "changeDate": "2024-03-14T19:51:46",
+ "displayAddress": "Dz.U. 2019 poz. 959",
+ "pos": 959,
+ "promulgation": "2019-05-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 kwietnia 2019 r. o zmianie ustawy - Prawo farmaceutyczne oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 2 i 3 wchodzą w życie z dniem 23 sierpnia 2019 r.;\n2) art. 3 wchodzi w życie z dniem 1 lipca 2019 r.",
+ "directives": [
+  {
+   "address": "32015L1535",
+   "date": "2015-09-09",
+   "title": "Dyrektywa (UE) 2015/1535 Parlamentu Europejskiego i Rady z dnia 9 września 2015 r. ustanawiająca procedurę udzielania informacji w dziedzinie przepisów technicznych oraz zasad dotyczących usług społeczeństwa informacyjnego (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2019-06-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "farmaceutyczne prawo",
+  "kontrola",
+  "medyczne wyroby",
+  "działalność lecznicza",
+  "apteki",
+  "leki i artykuły sanitarne",
+  "administracyjne postępowanie"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3303",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3303",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3303",
+   "number": "3303",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/1515",
+    "date": "2019-07-01"
+   },
+   {
+    "id": "DU/2011/654",
+    "date": "2019-06-06"
+   },
+   {
+    "id": "DU/2001/1381",
+    "date": "2019-06-06"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20190959.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20190959.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20190959L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/959"
+}

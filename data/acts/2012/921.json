@@ -1,0 +1,81 @@
+{
+ "address": "WDU20120000921",
+ "announcementDate": "2012-07-13",
+ "changeDate": "2024-03-14T21:05:18",
+ "displayAddress": "Dz.U. 2012 poz. 921",
+ "pos": 921,
+ "promulgation": "2012-08-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 lipca 2012 r. o zmianie ustawy o ewidencji ludności i dowodach osobistych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2012-08-16",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "dowody osobiste",
+  "ewidencja ludności",
+  "paszporty"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=486",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/486",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/486",
+   "number": "486",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/1427",
+    "date": "2012-08-16"
+   },
+   {
+    "id": "DU/2006/1027",
+    "date": "2012-08-16"
+   },
+   {
+    "id": "DU/1974/85",
+    "date": "2012-08-16"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2012/161"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20120921.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20120921.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20120921L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-08-16",
+ "ELI": "DU/2012/921"
+}

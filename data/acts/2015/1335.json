@@ -1,0 +1,88 @@
+{
+ "address": "WDU20150001335",
+ "announcementDate": "2015-07-24",
+ "changeDate": "2024-03-14T20:52:49",
+ "displayAddress": "Dz.U. 2015 poz. 1335",
+ "pos": 1335,
+ "promulgation": "2015-09-09",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 lipca 2015 r. o zmianie ustawy - Prawo o ruchu drogowym oraz ustawy o strażach gminnych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2016-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "straż gminna",
+  "prawo o ruchu drogowym"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2973",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2973",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2973",
+   "number": "2973",
+   "term": 7
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3222",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3222",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3222",
+   "number": "3222",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2013/366",
+    "date": "2016-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/779",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2016-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151335.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151335.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151335L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151335.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2016-01-01",
+ "ELI": "DU/2015/1335"
+}

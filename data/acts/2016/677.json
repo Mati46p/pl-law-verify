@@ -1,0 +1,92 @@
+{
+ "address": "WDU20160000677",
+ "announcementDate": "2016-03-18",
+ "changeDate": "2024-03-14T21:33:23",
+ "displayAddress": "Dz.U. 2016 poz. 677",
+ "pos": 677,
+ "promulgation": "2016-05-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 marca 2016 r. o zmianie ustawy o Rzeczniku Praw Obywatelskich oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2016-06-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona danych osobowych",
+  "mandaty poselskie i senatorskie"
+ ],
+ "keywordsNames": [
+  "Instytut Pamięci Narodowej - Komisja Ścigania Zbrodni przeciwko Narodowi Polskiemu",
+  "Najwyższa Izba Kontroli",
+  "Rzecznik Praw Dziecka",
+  "Rzecznik Praw Obywatelskich"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=77",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/77",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/77",
+   "number": "77",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/69",
+    "date": "2016-06-01"
+   },
+   {
+    "id": "DU/1998/1016",
+    "date": "2016-06-01"
+   },
+   {
+    "id": "DU/1997/883",
+    "date": "2016-06-01"
+   },
+   {
+    "id": "DU/1996/350",
+    "date": "2016-06-01"
+   },
+   {
+    "id": "DU/1995/59",
+    "date": "2016-06-01"
+   },
+   {
+    "id": "DU/1987/123",
+    "date": "2016-06-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20160677.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20160677.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20160677L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2016-06-01",
+ "ELI": "DU/2016/677"
+}

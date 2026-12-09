@@ -1,0 +1,216 @@
+{
+ "address": "WDU20180002192",
+ "announcementDate": "2018-10-23",
+ "changeDate": "2026-11-25T00:00:00",
+ "displayAddress": "Dz.U. 2018 poz. 2192",
+ "pos": 2192,
+ "promulgation": "2018-11-23",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 października 2018 r. o Funduszu Solidarnościowym",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO"
+ ],
+ "directives": [],
+ "entryIntoForce": "2019-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze",
+  "kodeks karny skarbowy",
+  "pomoc społeczna",
+  "karne skarbowe prawo",
+  "niepełnosprawni"
+ ],
+ "keywordsNames": [
+  "Fundusz Solidarnościowy"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO"
+ ],
+ "previousTitle": [
+  "Ustawa z dnia 23 października 2018 r. o Solidarnościowym Funduszu Wsparcia Osób Niepełnosprawnych"
+ ],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2848",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2848",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2848",
+   "number": "2848",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2026/749"
+   },
+   {
+    "id": "MP/2025/676"
+   },
+   {
+    "id": "MP/2024/824"
+   },
+   {
+    "id": "MP/2023/898"
+   },
+   {
+    "id": "MP/2021/30"
+   },
+   {
+    "id": "MP/2020/856"
+   },
+   {
+    "id": "DU/2019/646"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/986",
+    "date": "2026-08-07"
+   },
+   {
+    "id": "DU/2026/1556",
+    "date": "2026-12-10"
+   },
+   {
+    "id": "DU/2024/863",
+    "date": "2024-11-01"
+   },
+   {
+    "id": "DU/2024/1615",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2024/1572",
+    "date": "2024-10-25"
+   },
+   {
+    "id": "DU/2024/1089",
+    "date": "2024-07-23"
+   },
+   {
+    "id": "DU/2023/1429",
+    "date": "2023-08-10"
+   },
+   {
+    "id": "DU/2023/1407",
+    "date": "2023-08-08"
+   },
+   {
+    "id": "DU/2022/1812",
+    "date": "2022-10-30"
+   },
+   {
+    "id": "DU/2020/321",
+    "date": "2020-02-28"
+   },
+   {
+    "id": "DU/2019/2473",
+    "date": "2019-12-22"
+   },
+   {
+    "id": "DU/2019/1696",
+    "date": "2019-09-20"
+   },
+   {
+    "id": "DU/2019/1622",
+    "date": "2019-10-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/1860",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2006/1121",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2005/114",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1997/776",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2019-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/296"
+   },
+   {
+    "id": "DU/2024/1848"
+   },
+   {
+    "id": "DU/2023/647"
+   },
+   {
+    "id": "DU/2020/1787"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20182192.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20182192.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20182192L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20182192Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2018/2192"
+}

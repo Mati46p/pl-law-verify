@@ -1,0 +1,157 @@
+{
+ "address": "WDU20160001823",
+ "announcementDate": "2016-09-23",
+ "changeDate": "2024-03-14T21:25:27",
+ "displayAddress": "Dz.U. 2016 poz. 1823",
+ "pos": 1823,
+ "promulgation": "2016-11-09",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 września 2016 r. o pozasądowym rozwiązywaniu sporów konsumenckich",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [
+  "MIN. SPRAWIEDLIWOŚCI",
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "comments": "art. 70 wchodzi w życie z dniem 10 listopada 2016 r.",
+ "directives": [
+  {
+   "address": "32013L0011",
+   "date": "2013-05-21",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady 2013/11/UE z dnia 21 maja 2013 r. w sprawie alternatywnych metod rozstrzygania sporów konsumenckich oraz zmiany rozporządzenia (WE) nr 2006/2004 i dyrektywy 2009/22/WE (dyrektywa w sprawie ADR w sporach konsumenckich)"
+  }
+ ],
+ "entryIntoForce": "2017-01-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ceny",
+  "telekomunikacja",
+  "poczta",
+  "transport kolejowy",
+  "konkurencja",
+  "kodeks postępowania cywilnego",
+  "konsumenci",
+  "nadzór",
+  "rejestry",
+  "mediacje",
+  "ochrona",
+  "pozasądowe rozwiązywanie sporów",
+  "sądy polubowne",
+  "energetyczne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "PREZ. RADY MINISTRÓW",
+  "MIN. WŁAŚCIWY DS INFORMATYZACJI",
+  "MIN. WŁAŚCIWY DS TRANSPORTU",
+  "MIN. SPRAWIEDLIWOŚCI",
+  "MIN. WŁAŚCIWY DS ENERGII"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=630",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/630",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/630",
+   "number": "630",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2016/92",
+    "date": "2017-01-10"
+   },
+   {
+    "id": "DU/2001/1214",
+    "date": "2017-07-11"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/1348",
+    "date": "2017-01-10"
+   },
+   {
+    "id": "DU/2014/915",
+    "date": "2017-01-10"
+   },
+   {
+    "id": "DU/2014/827",
+    "date": "2016-11-24"
+   },
+   {
+    "id": "DU/2012/1529",
+    "date": "2017-01-10"
+   },
+   {
+    "id": "DU/2007/331",
+    "date": "2017-01-10"
+   },
+   {
+    "id": "DU/2007/1206",
+    "date": "2016-11-24"
+   },
+   {
+    "id": "DU/2006/1119",
+    "date": "2017-01-10"
+   },
+   {
+    "id": "DU/2004/1800",
+    "date": "2017-01-10"
+   },
+   {
+    "id": "DU/2003/789",
+    "date": "2017-01-10"
+   },
+   {
+    "id": "DU/2001/25",
+    "date": "2017-01-10"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2017-01-10"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2017-01-10"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2014/827"
+   },
+   {
+    "id": "DU/1964/93"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20161823.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20161823.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20161823L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2017-01-10",
+ "ELI": "DU/2016/1823"
+}

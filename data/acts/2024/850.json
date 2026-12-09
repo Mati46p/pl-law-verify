@@ -1,0 +1,110 @@
+{
+ "address": "WDU20240000850",
+ "announcementDate": "2024-05-09",
+ "changeDate": "2024-06-12T10:52:35",
+ "displayAddress": "Dz.U. 2024 poz. 850",
+ "pos": 850,
+ "promulgation": "2024-06-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 maja 2024 r. o zmianie ustawy o Krajowej Administracji Skarbowej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "comments": "art. 3 pkt 2 wchodzi w życie z dniem 11 września 2024 r.",
+ "directives": [
+  {
+   "address": "32017R0821",
+   "date": "2017-05-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2017/821 z dnia 17 maja 2017 r. ustanawiające obowiązki w zakresie należytej staranności w łańcuchu dostaw unijnych importerów cyny, tantalu i wolframu, ich rud oraz złota pochodzących z obszarów dotkniętych konfliktami i obszarów wysokiego ryzyka"
+  },
+  {
+   "address": "32018R1672",
+   "date": "2018-10-23",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2018/1672 z dnia 23 października 2018 r. w sprawie kontroli środków pieniężnych wwożonych do Unii lub wywożonych z Unii oraz uchylające rozporządzenie (WE) nr 1889/2005"
+  }
+ ],
+ "entryIntoForce": "2024-06-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "dewizowe prawo"
+ ],
+ "keywordsNames": [
+  "Krajowa Administracja Skarbowa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=268",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/268",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/268",
+   "number": "268",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2019/64",
+    "date": "2024-06-25"
+   },
+   {
+    "id": "DU/2014/1068",
+    "date": "2024-06-25"
+   },
+   {
+    "id": "DU/2013/1084",
+    "date": "2024-06-25"
+   },
+   {
+    "id": "DU/2007/875",
+    "date": "2024-06-25"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/723",
+    "date": "2024-06-25"
+   },
+   {
+    "id": "DU/2016/1947",
+    "date": "2024-06-25"
+   },
+   {
+    "id": "DU/2002/1178",
+    "date": "2024-06-25"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2024-06-25"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20240850.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20240850.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20240850L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/850"
+}

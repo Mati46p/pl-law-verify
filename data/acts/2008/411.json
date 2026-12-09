@@ -1,0 +1,84 @@
+{
+ "address": "WDU20080670411",
+ "announcementDate": "2008-03-28",
+ "changeDate": "2024-03-15T10:04:40",
+ "displayAddress": "Dz.U. 2008 nr 67 poz. 411",
+ "pos": 411,
+ "promulgation": "2008-04-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 marca 2008 r. o zmianie ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 67,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2008-05-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ubezpieczenia społeczne",
+  "emerytury i renty"
+ ],
+ "keywordsNames": [
+  "Fundusz Ubezpieczeń Społecznych"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/243.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/243",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/243",
+   "number": "243",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/244.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/244",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/244",
+   "number": "244",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/887",
+    "date": "2008-05-08"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "2008-05-08"
+   },
+   {
+    "id": "DU/1991/24",
+    "date": "2008-05-08"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20080411.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20080411.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20080411L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2008-05-08",
+ "ELI": "DU/2008/411"
+}

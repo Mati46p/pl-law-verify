@@ -1,0 +1,104 @@
+{
+ "address": "WDU20210001292",
+ "announcementDate": "2021-05-20",
+ "changeDate": "2024-03-14T12:26:32",
+ "displayAddress": "Dz.U. 2021 poz. 1292",
+ "pos": 1292,
+ "promulgation": "2021-07-15",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 maja 2021 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "comments": "art. 5 wchodzi w życie z dniem 30 maja 2021 r.\nart. 1 pkt 1, 4, 7, 8, 13-15  i 19, art. 3 i 4 wchodzą w życie z dniem 1 stycznia 2022 r.",
+ "directives": [],
+ "entryIntoForce": "2021-07-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia lecznicze",
+  "świadczenia",
+  "informatyzacja",
+  "opieka zdrowotna",
+  "ochrona zdrowia"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1013",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1013",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1013",
+   "number": "1013",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2021/252",
+    "date": "2021-12-31"
+   },
+   {
+    "id": "DU/2021/249",
+    "date": "2021-12-31"
+   },
+   {
+    "id": "DU/2018/469",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2015/458",
+    "date": "2021-07-30"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2019/399",
+    "date": "2021-05-30"
+   },
+   {
+    "id": "DU/2015/1916",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2011/696",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2011/657",
+    "date": "2021-07-30"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2021-07-30"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211292.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211292.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211292L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/1292"
+}

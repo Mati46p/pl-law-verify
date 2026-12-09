@@ -1,0 +1,81 @@
+{
+ "address": "WDU20240001674",
+ "announcementDate": "2024-10-18",
+ "changeDate": "2026-02-18T00:00:00",
+ "displayAddress": "Dz.U. 2024 poz. 1674",
+ "pos": 1674,
+ "promulgation": "2024-11-15",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 października 2024 r. o świadczeniu honorowym z tytułu ukończenia 100 lat życia",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2025-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia honorowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=607",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/607",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/607",
+   "number": "607",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2026/226"
+   },
+   {
+    "id": "MP/2025/138"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2024/1243",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/1991/24",
+    "date": "2025-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20241674.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20241674.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20241674L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/1674"
+}

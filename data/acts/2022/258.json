@@ -1,0 +1,75 @@
+{
+ "address": "WDU20220000258",
+ "announcementDate": "2022-01-13",
+ "changeDate": "2024-03-14T12:21:08",
+ "displayAddress": "Dz.U. 2022 poz. 258",
+ "pos": 258,
+ "promulgation": "2022-02-03",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 stycznia 2022 r. o zmianie ustawy - Prawo wodne oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2022-02-04",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona środowiska",
+  "budowlane prawo",
+  "wodne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1843",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1843",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1843",
+   "number": "1843",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/471",
+    "date": "2022-02-04"
+   },
+   {
+    "id": "DU/2019/1712",
+    "date": "2022-02-04"
+   },
+   {
+    "id": "DU/2017/1566",
+    "date": "2022-02-04"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20220258.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20220258.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20220258L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/258"
+}

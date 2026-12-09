@@ -1,0 +1,85 @@
+{
+ "address": "WDU20071090747",
+ "announcementDate": "2007-05-24",
+ "changeDate": "2024-03-15T09:51:15",
+ "displayAddress": "Dz.U. 2007 nr 109 poz. 747",
+ "pos": 747,
+ "promulgation": "2007-06-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 maja 2007 r. o zmianie ustawy o świadczeniach rodzinnych oraz ustawy o podatku rolnym",
+ "type": "Ustawa",
+ "volume": 109,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "31971R1408",
+   "date": "1971-06-14",
+   "title": "Rozporządzenie rady (EWG) nr 1408/71 z dnia 14 czerwca 1971 r. w sprawie stosowania systemów zabezpieczenia społecznego do pracowników najemnych i ich rodzin przemieszczających się we Wspólnocie"
+  }
+ ],
+ "entryIntoForce": "2007-07-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia",
+  "podatek rolny"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1444.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1444",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1444",
+   "number": "1444",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/2255",
+    "date": "2007-07-06"
+   },
+   {
+    "id": "DU/1984/268",
+    "date": "2007-07-06"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2003/1175"
+   },
+   {
+    "id": "DU/1974/157"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070747.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070747.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20070747L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-07-06",
+ "ELI": "DU/2007/747"
+}

@@ -1,0 +1,211 @@
+{
+ "address": "WDU20130001717",
+ "announcementDate": "2013-12-06",
+ "changeDate": "2024-03-14T20:10:56",
+ "displayAddress": "Dz.U. 2013 poz. 1717",
+ "pos": 1717,
+ "promulgation": "2013-12-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 grudnia 2013 r. o zmianie niektórych ustaw w związku z określeniem zasad wypłaty emerytur ze środków zgromadzonych w otwartych funduszach emerytalnych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "comments": "art. 11, 23, 29, 31, 36 wchodzą w życie z dniem 15 stycznia 2014 r.",
+ "directives": [],
+ "entryIntoForce": "2014-02-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "nadzór",
+  "fundusze emerytalne",
+  "ubezpieczenia społeczne",
+  "emerytury i renty"
+ ],
+ "keywordsNames": [
+  "Fundusz Ubezpieczeń Społecznych"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO",
+  "RADA MINISTRÓW",
+  "MIN. WŁAŚCIWY DS INSTYTUCJI FINANSOWYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1946",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1946",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1946",
+   "number": "1946",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2013/1658",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/2013/1042",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/2011/522",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/2011/520",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/2011/516",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/2011/1745",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/2011/1708",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/2011/1670",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/2011/1537",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/2009/757",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/2004/545",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/2004/455",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/2001/711",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/2000/190",
+    "date": "2014-02-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2014/753"
+   },
+   {
+    "id": "DU/2014/140"
+   },
+   {
+    "id": "DU/2014/117"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/398",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/2008/1507",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/2004/1205",
+    "date": "2014-01-15"
+   },
+   {
+    "id": "DU/2003/1153",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/1997/934",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/1994/36",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/1994/214",
+    "date": "2014-02-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2014-01-15"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2012/1529"
+   },
+   {
+    "id": "DU/2008/1507"
+   },
+   {
+    "id": "DU/2005/565"
+   },
+   {
+    "id": "DU/2003/1151"
+   },
+   {
+    "id": "DU/2001/1450"
+   },
+   {
+    "id": "DU/1995/420"
+   },
+   {
+    "id": "DU/1992/86"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2015/1917"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20131717.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20131717.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20131717L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2014-02-01",
+ "ELI": "DU/2013/1717"
+}

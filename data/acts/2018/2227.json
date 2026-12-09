@@ -1,0 +1,261 @@
+{
+ "address": "WDU20180002227",
+ "announcementDate": "2018-10-04",
+ "changeDate": "2024-04-25T10:04:02",
+ "displayAddress": "Dz.U. 2018 poz. 2227",
+ "pos": 2227,
+ "promulgation": "2018-11-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 października 2018 r. o produktach kosmetycznych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "comments": "art. 62 ust. 1 wchodzi w życie z dniem 12 lipca 2020 r.",
+ "directives": [
+  {
+   "address": "32009R1223",
+   "date": "2009-11-30",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (WE) NR 1223/2009 z dnia 30 listopada 2009 r. dotyczące produktów kosmetycznych (wersja przekształcona) (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32015L1535",
+   "date": "2015-09-09",
+   "title": "Dyrektywa (UE) 2015/1535 Parlamentu Europejskiego i Rady z dnia 9 września 2015 r. ustanawiająca procedurę udzielania informacji w dziedzinie przepisów technicznych oraz zasad dotyczących usług społeczeństwa informacyjnego (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2019-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "celne prawo",
+  "kosmetyki",
+  "żywność i żywienie",
+  "administracja rządowa",
+  "bezpieczeństwo produktów",
+  "ochrona zdrowia",
+  "podatek akcyzowy",
+  "farmaceutyczne prawo",
+  "chemiczne wyroby",
+  "atomowe prawo",
+  "genetyka",
+  "karne skarbowe prawo",
+  "tytoń"
+ ],
+ "keywordsNames": [
+  "Państwowa Inspekcja Sanitarna",
+  "Inspekcja Handlowa"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZDROWIA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2556",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2556",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2556",
+   "number": "2556",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2013/475",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2004/2158",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2003/659",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2003/2019",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2001/473",
+    "date": "2019-01-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2013/540",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2012/1175",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2011/1743",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2010/536",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2010/1030",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2009/898",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2009/1772",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2008/520",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2007/743",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2007/316",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2007/1504",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2006/593",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2005/642",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2005/2228",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2005/1536",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2005/1521",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2004/2106",
+    "date": "2020-01-02"
+   },
+   {
+    "id": "DU/2004/1471",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2003/1168",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2003/107",
+    "date": "2020-01-02"
+   },
+   {
+    "id": "DU/2002/644",
+    "date": "2019-01-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2020/931"
+   },
+   {
+    "id": "DU/2019/435"
+   },
+   {
+    "id": "DU/2019/417"
+   },
+   {
+    "id": "DU/2019/350"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/322",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2009/11",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2006/1225",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2004/622",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2001/811",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2001/25",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2001/18",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2001/1381",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1996/55",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/1985/49",
+    "date": "2019-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20182227.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20182227.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20182227L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/2227"
+}

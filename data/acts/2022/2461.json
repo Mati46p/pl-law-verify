@@ -1,0 +1,91 @@
+{
+ "address": "WDU20220002461",
+ "announcementDate": "2022-10-27",
+ "changeDate": "2026-10-30T13:39:19",
+ "displayAddress": "Dz.U. 2022 poz. 2461",
+ "pos": 2461,
+ "promulgation": "2022-11-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 października 2022 r. o zmianie ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "comments": "art. 10 wchodzi w życie z dniem 1 grudnia 2022 r.",
+ "directives": [],
+ "entryIntoForce": "2023-03-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "inwalidzi wojenni i wojskowi",
+  "emerytury i renty",
+  "świadczenia przedemerytalne"
+ ],
+ "keywordsNames": [
+  "Fundusz Ubezpieczeń Społecznych"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2720",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2720",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2720",
+   "number": "2720",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2023/209"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2019/1622",
+    "date": "2023-03-01"
+   },
+   {
+    "id": "DU/2015/693",
+    "date": "2023-03-01"
+   },
+   {
+    "id": "DU/2004/1252",
+    "date": "2023-03-01"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "2023-03-01"
+   },
+   {
+    "id": "DU/1974/117",
+    "date": "2023-03-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20222461.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20222461.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20222461L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/2461"
+}

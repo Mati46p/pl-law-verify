@@ -1,0 +1,166 @@
+{
+ "address": "WDU20110760408",
+ "announcementDate": "2011-03-25",
+ "changeDate": "2025-04-08T00:00:00",
+ "displayAddress": "Dz.U. 2011 nr 76 poz. 408",
+ "pos": 408,
+ "promulgation": "2011-04-11",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 marca 2011 r. o Centrum Dialogu im. Juliusza Mieroszewskiego",
+ "type": "Ustawa",
+ "volume": 76,
+ "year": 2011,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS KULTURY I OCHRONY DZIEDZICTWA NARODOWEGO",
+  "RADA MINISTRÓW"
+ ],
+ "directives": [],
+ "entryIntoForce": "2011-04-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "współpraca zagraniczna",
+  "osobowość prawna"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS KULTURY I OCHRONY DZIEDZICTWA NARODOWEGO"
+ ],
+ "previousTitle": [
+  "Ustawa z dnia 25 marca 2011 r. o Centrum Polsko-Rosyjskiego Dialogu i Porozumienia"
+ ],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3682.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3682",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3682",
+   "number": "3682",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2025/456"
+   },
+   {
+    "id": "DU/2023/2109"
+   },
+   {
+    "id": "DU/2023/1447"
+   },
+   {
+    "id": "DU/2011/709"
+   },
+   {
+    "id": "DU/2011/1335"
+   },
+   {
+    "id": "DU/2011/1334"
+   },
+   {
+    "id": "DU/2011/1089"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/1089",
+    "date": "2024-07-23"
+   },
+   {
+    "id": "DU/2022/1512",
+    "date": "2022-07-27"
+   },
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2018/1669",
+    "date": "2018-10-01"
+   },
+   {
+    "id": "DU/2015/1830",
+    "date": "2016-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1592",
+    "date": "2011-04-19"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1374"
+   },
+   {
+    "id": "DU/2023/96"
+   },
+   {
+    "id": "DU/2019/640"
+   },
+   {
+    "id": "DU/2016/494"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2010/617"
+   },
+   {
+    "id": "DU/2010/615"
+   },
+   {
+    "id": "DU/2009/1240"
+   },
+   {
+    "id": "DU/2005/114"
+   },
+   {
+    "id": "DU/2004/1807"
+   },
+   {
+    "id": "DU/2000/306"
+   },
+   {
+    "id": "DU/1994/591"
+   },
+   {
+    "id": "DU/1994/163"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110408.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110408.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110408L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20110408Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2011-04-19",
+ "ELI": "DU/2011/408"
+}

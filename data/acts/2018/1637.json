@@ -1,0 +1,130 @@
+{
+ "address": "WDU20180001637",
+ "announcementDate": "2018-07-05",
+ "changeDate": "2024-03-14T21:16:04",
+ "displayAddress": "Dz.U. 2018 poz. 1637",
+ "pos": 1637,
+ "promulgation": "2018-08-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 lipca 2018 r. o zmianie ustawy o zwalczaniu nieuczciwej konkurencji oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-09-04",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "farmaceutyczne prawo",
+  "konsumenci",
+  "górnictwo",
+  "lotnicze prawo",
+  "chemiczne wyroby",
+  "energetyczne prawo",
+  "konkurencja",
+  "rolnictwo",
+  "depozyty",
+  "kodeks postępowania cywilnego",
+  "produkty biobójcze",
+  "geologiczne prawo"
+ ],
+ "keywordsNames": [
+  "Bankowy Fundusz Gwarancyjny"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2549",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2549",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2549",
+   "number": "2549",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/319",
+    "date": "2018-09-04"
+   },
+   {
+    "id": "DU/2017/67",
+    "date": "2018-09-04"
+   },
+   {
+    "id": "DU/2016/996",
+    "date": "2018-09-04"
+   },
+   {
+    "id": "DU/2015/1926",
+    "date": "2018-09-04"
+   },
+   {
+    "id": "DU/2015/1348",
+    "date": "2018-09-04"
+   },
+   {
+    "id": "DU/2011/981",
+    "date": "2018-09-04"
+   },
+   {
+    "id": "DU/2011/322",
+    "date": "2018-09-04"
+   },
+   {
+    "id": "DU/2007/331",
+    "date": "2018-09-04"
+   },
+   {
+    "id": "DU/2003/592",
+    "date": "2018-09-04"
+   },
+   {
+    "id": "DU/2002/1112",
+    "date": "2018-09-04"
+   },
+   {
+    "id": "DU/2001/1381",
+    "date": "2018-09-04"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2018-09-04"
+   },
+   {
+    "id": "DU/1993/211",
+    "date": "2018-09-04"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2018-09-04"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20181637.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20181637.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20181637L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/1637"
+}

@@ -1,0 +1,72 @@
+{
+ "address": "WDU20210000149",
+ "announcementDate": "2021-01-20",
+ "changeDate": "2024-03-14T12:27:00",
+ "displayAddress": "Dz.U. 2021 poz. 149",
+ "pos": 149,
+ "promulgation": "2021-01-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 stycznia 2021 r. o zmianie zakresu obowiązywania Konwencji Rady Europy o zapobieganiu i zwalczaniu przemocy wobec kobiet i przemocy domowej, sporządzonej w Stambule dnia 11 maja 2011 r.",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2021-01-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kobiety",
+  "umowy międzynarodowe",
+  "prawa człowieka"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=822",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/822",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/822",
+   "number": "822",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2021/844"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/961",
+    "date": "2021-02-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20210149.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20210149.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20210149L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/149"
+}

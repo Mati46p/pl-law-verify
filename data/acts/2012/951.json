@@ -1,0 +1,330 @@
+{
+ "address": "WDU20120000951",
+ "announcementDate": "2012-07-13",
+ "changeDate": "2024-03-14T21:04:50",
+ "displayAddress": "Dz.U. 2012 poz. 951",
+ "pos": 951,
+ "promulgation": "2012-08-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 lipca 2012 r. o zmianie ustawy o działach administracji rządowej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "comments": "art. 54 ust. 2, art. 55 ust. 2 oraz art. 57 ust. 2 i 3 wchodza w życie z dniem 23 sierpnia 2012 r.",
+ "directives": [],
+ "entryIntoForce": "2013-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "telekomunikacja",
+  "kodeks wyborczy",
+  "lotnicze prawo",
+  "morza",
+  "odpady",
+  "finanse publiczne",
+  "budowlane prawo",
+  "energetyka",
+  "samorząd zawodowy",
+  "administracja rządowa",
+  "poczta",
+  "planowanie przestrzenne",
+  "inżynierowie",
+  "pomoc finansowa",
+  "gminy",
+  "gazociągi i sieci gazowe",
+  "ochrona środowiska",
+  "energetyczna gospodarka",
+  "wyroby",
+  "energetyczne prawo",
+  "budownictwo mieszkaniowe",
+  "prawo o ruchu drogowym",
+  "autostrady",
+  "nieruchomości",
+  "imprezy artystyczne",
+  "pomoc dla rodzin",
+  "wodne prawo",
+  "transport kolejowy",
+  "imprezy sportowe",
+  "cmentarze",
+  "broń, amunicja i materiały wybuchowe",
+  "czystość i porządek",
+  "budownictwo",
+  "drogi publiczne",
+  "imprezy rozrywkowe",
+  "inwestycje",
+  "zamówienia publiczne",
+  "dodatki mieszkaniowe",
+  "kredyty i pożyczki",
+  "spółdzielcze prawo"
+ ],
+ "keywordsNames": [
+  "Policja",
+  "Służba Więzienna",
+  "Mistrzostwa Europy w Piłce Nożnej UEFA EURO 2012",
+  "Bank Gospodarstwa Krajowego",
+  "Straż Graniczna"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS GOSPODARKI MORSKIEJ",
+  "MIN. WŁAŚCIWY DS ŚRODOWISKA",
+  "PREZ. RADY MINISTRÓW",
+  "MIN. SPRAWIEDLIWOŚCI",
+  "MIN. WŁAŚCIWY DS ROZWOJU REGIONALNEGO",
+  "MIN. WŁAŚCIWY DS TRANSPORTU",
+  "MIN. WŁAŚCIWY DS BUDOWNICTWA, LOKALNEGO PLANOWANIA I ZAGOSPODAROWANIA PRZESTRZENNEGO ORAZ MIESZKALNICTWA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=375",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/375",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/375",
+   "number": "375",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2004/1309",
+    "date": "2014-01-02"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/789",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2011/551",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2011/112",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2010/963",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2010/675",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2010/616",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2010/523",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2010/489",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2010/1496",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2009/700",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2009/504",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2009/340",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2009/1070",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2008/1459",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2008/1227",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2007/590",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2007/1219",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2006/1844",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2006/1354",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2005/1468",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2005/114",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2004/881",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2004/177",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2003/789",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2003/721",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2003/717",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2003/594",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2003/1188",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2002/253",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2002/1922",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2002/1112",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2002/1007",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2001/747",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2001/734",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2001/733",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2001/628",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2001/42",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2001/1229",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/1997/741",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/1996/622",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/1996/32",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/1995/654",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/1994/627",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/1994/414",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/1991/131",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/1982/210",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/1959/62",
+    "date": "2013-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20120951.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20120951.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20120951L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2013-01-01",
+ "ELI": "DU/2012/951"
+}

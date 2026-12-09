@@ -1,0 +1,203 @@
+{
+ "address": "WDU20071200818",
+ "announcementDate": "2007-05-24",
+ "changeDate": "2024-03-15T09:51:45",
+ "displayAddress": "Dz.U. 2007 nr 120 poz. 818",
+ "pos": 818,
+ "promulgation": "2007-07-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 maja 2007 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 120,
+ "year": 2007,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH"
+ ],
+ "comments": "Odesłanie do przepisów UE (Dz. Urz. UE L 105 z 13.04.2006), (Dz. Urz. WE L 203 z 01.08.2002), (Dz. Urz. UE L 157 z 15.06.2002), (Dz. Urz. WE L 327 z 12.12.2001, str. 1), (DZ. Urz. WE L 81 z 21.03.2001, str. 1), (Dz. Urz. UE L 69 z 13.03.2003, str. 10).",
+ "directives": [
+  {
+   "address": "32001R0539",
+   "date": "2001-03-15",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 539/2001 z dnia 15 marca 2001 r. wymieniające państwa trzecie, których obywatele muszą posiadać wizy podczas przekraczania granic zewnętrznych oraz te, których obywatele są zwolnieni z tego wymogu"
+  },
+  {
+   "address": "32001R2414",
+   "date": "2001-12-07",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 2414/2001 z dnia 7 grudnia 2001 r. zmieniające rozporządzenie (WE) nr 539/2001 wymieniające państwa trzecie, których obywatele muszą posiadać wizy podczas przekraczania granic zewnętrznych Państw Członkowskich oraz te, których obywatele są zwolnieni z tego wymogu"
+  },
+  {
+   "address": "32002R1030",
+   "date": "2002-06-13",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 1030/2002 z dnia 13 czerwca 2002 r. ustanawiające jednolity wzór dokumentów pobytowych dla obywateli państw trzecich"
+  },
+  {
+   "address": "32003R0453",
+   "date": "2003-03-06",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 453/2003 z dnia 6 marca 2003 r. zmieniające rozporządzenie (WE) nr 539/2001 wymieniające państwa trzecie, których obywatele muszą posiadać wizy podczas przekraczania granic zewnętrznych oraz te, których obywatele są zwolnieni z tego wymogu"
+  },
+  {
+   "address": "32004L0114",
+   "date": "2004-12-13",
+   "title": "DYREKTYWA RADY 2004/114/WE z dnia 13 grudnia 2004 r. w sprawie warunków przyjmowania obywateli państw trzecich w celu odbywania studiów, udziału w wymianie młodzieży szkolnej, szkoleniu bez wynagrodzenia lub wolontariacie"
+  },
+  {
+   "address": "32005L0071",
+   "date": "2005-10-12",
+   "title": "Dyrektywa Rady 2005/71/WE z dnia 12 października 2005 r. w sprawie szczególnej procedury przyjmowania obywateli państw trzecich w celu prowadzenia badań naukowych"
+  },
+  {
+   "address": "32006R0562",
+   "date": "2006-03-15",
+   "title": "ROZPORZĄDZENIE (WE) NR 562/2006 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 15 marca 2006 r. ustanawiające wspólnotowy kodeks zasad regulujących przepływ osób przez granice (kodeks graniczny Schengen)"
+  }
+ ],
+ "entryIntoForce": "2007-07-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cudzoziemcy",
+  "ewidencja ludności",
+  "wizy",
+  "zezwolenia",
+  "działalność gospodarcza",
+  "dokumenty",
+  "zatrudnianie",
+  "repatrianci"
+ ],
+ "keywordsNames": [
+  "Unia Europejska"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH",
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1338.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1338",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1338",
+   "number": "1338",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2004/1858",
+    "date": "2007-07-20"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1043",
+    "date": "2007-07-20"
+   },
+   {
+    "id": "DU/2005/1365",
+    "date": "2007-07-20"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2007-07-20"
+   },
+   {
+    "id": "DU/2004/1842",
+    "date": "2007-07-20"
+   },
+   {
+    "id": "DU/2004/1807",
+    "date": "2007-07-20"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2007-07-20"
+   },
+   {
+    "id": "DU/2003/1268",
+    "date": "2007-07-20"
+   },
+   {
+    "id": "DU/2003/1176",
+    "date": "2007-07-20"
+   },
+   {
+    "id": "DU/2003/1175",
+    "date": "2007-07-20"
+   },
+   {
+    "id": "DU/2002/1270",
+    "date": "2007-07-20"
+   },
+   {
+    "id": "DU/2001/1189",
+    "date": "2007-07-20"
+   },
+   {
+    "id": "DU/2000/1118",
+    "date": "2007-07-20"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2007-07-20"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2007-07-20"
+   },
+   {
+    "id": "DU/1991/425",
+    "date": "2007-07-20"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2007-07-20"
+   },
+   {
+    "id": "DU/1962/49",
+    "date": "2007-07-20"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2005/1484"
+   },
+   {
+    "id": "DU/2004/2390"
+   },
+   {
+    "id": "DU/2004/2135"
+   },
+   {
+    "id": "DU/1999/67"
+   },
+   {
+    "id": "DU/1966/151"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070818.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070818.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "2007-07-20",
+ "ELI": "DU/2007/818"
+}

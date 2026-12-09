@@ -1,0 +1,89 @@
+{
+ "address": "WDU20160001991",
+ "announcementDate": "2016-11-30",
+ "changeDate": "2024-03-14T21:26:21",
+ "displayAddress": "Dz.U. 2016 poz. 1991",
+ "pos": 1991,
+ "promulgation": "2016-12-09",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 listopada 2016 r. o zmianie ustawy o funkcjonowaniu górnictwa węgla kamiennego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2016-12-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "górnictwo",
+  "węgiel",
+  "górnicze prawo",
+  "ochrona środowiska",
+  "kopalnie",
+  "wydobywanie kopalin",
+  "geologiczne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=996",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/996",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/996",
+   "number": "996",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2014/1133",
+    "date": "2016-12-10"
+   },
+   {
+    "id": "DU/2011/981",
+    "date": "2016-12-10"
+   },
+   {
+    "id": "DU/2007/1379",
+    "date": "2016-12-10"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2016-12-10"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2010/618"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20161991.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20161991.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20161991L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2016-12-10",
+ "ELI": "DU/2016/1991"
+}

@@ -1,0 +1,88 @@
+{
+ "address": "WDU20140000805",
+ "announcementDate": "2014-04-24",
+ "changeDate": "2024-03-14T20:19:15",
+ "displayAddress": "Dz.U. 2014 poz. 805",
+ "pos": 805,
+ "promulgation": "2014-06-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 kwietnia 2014 r. o zmianie ustawy o autostradach płatnych oraz o Krajowym Funduszu Drogowym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2014-07-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "autostrady",
+  "nieruchomości",
+  "transport drogowy"
+ ],
+ "keywordsNames": [
+  "Rada do Spraw Autostrad"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2241",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2241",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2241",
+   "number": "2241",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2007/865",
+    "date": "2014-07-03"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/880",
+    "date": "2014-07-03"
+   },
+   {
+    "id": "DU/2001/1371",
+    "date": "2014-07-03"
+   },
+   {
+    "id": "DU/1997/741",
+    "date": "2014-07-03"
+   },
+   {
+    "id": "DU/1994/627",
+    "date": "2014-07-03"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20140805.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20140805.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20140805L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2014-07-03",
+ "ELI": "DU/2014/805"
+}

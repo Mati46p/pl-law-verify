@@ -1,0 +1,173 @@
+{
+ "address": "WDU20240001635",
+ "announcementDate": "2024-10-18",
+ "changeDate": "2024-11-15T09:32:22",
+ "displayAddress": "Dz.U. 2024 poz. 1635",
+ "pos": 1635,
+ "promulgation": "2024-11-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 października 2024 r. o zmianie niektórych ustaw związanych z udzielaniem pomocy de minimis",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2024-11-09",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "klęski żywiołowe",
+  "energetyka",
+  "grunty",
+  "podatek dochodowy od osób fizycznych",
+  "pomoc finansowa",
+  "pomoc publiczna",
+  "podatek rolny",
+  "termomodernizacja",
+  "energetyczna gospodarka",
+  "powodzie",
+  "rolnictwo",
+  "rybołówstwo morskie",
+  "budownictwo mieszkaniowe",
+  "podatek leśny",
+  "banki"
+ ],
+ "keywordsNames": [
+  "Polska Agencja Rozwoju Przedsiębiorczości"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=600",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/600",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/600",
+   "number": "600",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2023/28",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/2022/2687",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/2022/1812",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/2019/229",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/2018/2073",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/2018/1716",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/2017/59",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/2013/1291",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/2011/1385",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/2010/992",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/2009/666",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/2008/1459",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/2006/651",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/2006/1121",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/2004/1291",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/2003/1143",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/2002/1682",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/2000/1252",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/2000/1158",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/1995/654",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/1991/31",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/1990/461",
+    "date": "2024-11-09"
+   },
+   {
+    "id": "DU/1984/268",
+    "date": "2024-11-09"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20241635.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20241635.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20241635L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/1635"
+}

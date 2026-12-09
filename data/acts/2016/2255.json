@@ -1,0 +1,192 @@
+{
+ "address": "WDU20160002255",
+ "announcementDate": "2016-12-16",
+ "changeDate": "2024-03-14T21:35:55",
+ "displayAddress": "Dz.U. 2016 poz. 2255",
+ "pos": 2255,
+ "promulgation": "2016-12-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 grudnia 2016 r. o zmianie niektórych ustaw w celu poprawy otoczenia prawnego przedsiębiorców",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "comments": "1) art. 14 oraz art. 15 pkt 4 lit. a tiret trzecie i czwarte wchodzą w życie z dniem 1 kwietnia 2017 r.;\n2) art. 13 pkt 2 i pkt 3 lit. b oraz art. 17 wchodzą w życie z dniem 1 stycznia 2019 r.;\n3) art. 19 i art. 20 wchodzą w życie z dniem 1 marca 2017 r.",
+ "directives": [],
+ "entryIntoForce": "2017-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "opakowania",
+  "podatki",
+  "kodeks cywilny",
+  "ochrona osób i mienia",
+  "budowlane prawo",
+  "działalność gospodarcza",
+  "rachunkowość",
+  "świadczenia socjalne",
+  "choroby zawodowe",
+  "dozór techniczny",
+  "kodeks spółek handlowych",
+  "ryczałt podatkowy",
+  "ochrona środowiska",
+  "drogi publiczne",
+  "wypadki przy pracy",
+  "ubezpieczenia społeczne",
+  "kodeks pracy"
+ ],
+ "keywordsNames": [
+  "Centralne Biuro Antykorupcyjne",
+  "Krajowa Administracja Skarbowa"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ŚRODOWISKA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=994",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/994",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/994",
+   "number": "994",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2011/1509",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2003/2289",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2002/1809",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1996/282",
+    "date": "2017-01-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2017/1566",
+    "date": "2019-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/1948",
+    "date": "2017-03-01"
+   },
+   {
+    "id": "DU/2016/1947",
+    "date": "2017-03-01"
+   },
+   {
+    "id": "DU/2013/888",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2009/1070",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2006/708",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2004/1807",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2002/1673",
+    "date": "2017-04-01"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2000/1321",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2000/1037",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1998/930",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1997/740",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1994/591",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1994/414",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1994/163",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1974/141",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/1964/93",
+    "date": "2017-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20162255.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20162255.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20162255L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20162255Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2017-01-01",
+ "ELI": "DU/2016/2255"
+}

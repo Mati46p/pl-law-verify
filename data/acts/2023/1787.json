@@ -1,0 +1,71 @@
+{
+ "address": "WDU20230001787",
+ "announcementDate": "2023-08-17",
+ "changeDate": "2024-03-14T12:43:54",
+ "displayAddress": "Dz.U. 2023 poz. 1787",
+ "pos": 1787,
+ "promulgation": "2023-09-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 sierpnia 2023 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz ustawy o podatku dochodowym od osób prawnych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "comments": "art. 1 w zakresie art. 22j ust. 12 i art. 2 w zakresie art. 16j ust. 12 wchodzą w życie z dniem 5 września 2023 r.",
+ "directives": [],
+ "entryIntoForce": "2024-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=3129",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/3129",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/3129",
+   "number": "3129",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1992/86",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2024-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20231787.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20231787.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20231787L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2023/1787"
+}

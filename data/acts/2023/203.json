@@ -1,0 +1,107 @@
+{
+ "address": "WDU20230000203",
+ "announcementDate": "2023-01-13",
+ "changeDate": "2026-06-22T11:10:21",
+ "displayAddress": "Dz.U. 2023 poz. 203",
+ "pos": 203,
+ "promulgation": "2023-01-30",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 stycznia 2023 r. o Funduszu Transformacji Województwa Śląskiego Spółce Akcyjnej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "directives": [
+  {
+   "address": "32014R0651",
+   "date": "2014-06-17",
+   "title": "Rozporządzenie Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznające niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu Tekst mający znaczenie dla EOG"
+  }
+ ],
+ "entryIntoForce": "2023-02-14",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przedsiębiorstwa",
+  "mienie",
+  "planowanie społeczno-gospodarcze"
+ ],
+ "keywordsNames": [
+  "Fundusz Transformacji Województwa Śląskiego"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2772",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2772",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2772",
+   "number": "2772",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/834",
+    "date": "2024-07-01"
+   },
+   {
+    "id": "DU/2024/1473",
+    "date": "2024-10-05"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2019/1572",
+    "date": "2023-02-14"
+   },
+   {
+    "id": "DU/2016/2259",
+    "date": "2023-02-14"
+   },
+   {
+    "id": "DU/2009/100",
+    "date": "2023-02-14"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2026/713"
+   },
+   {
+    "id": "DU/2024/1386"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20230203.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20230203.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20230203L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20230203Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2023/203"
+}

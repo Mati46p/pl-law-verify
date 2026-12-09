@@ -1,0 +1,73 @@
+{
+ "address": "WDU20081380863",
+ "announcementDate": "2008-06-12",
+ "changeDate": "2024-03-15T10:04:29",
+ "displayAddress": "Dz.U. 2008 nr 138 poz. 863",
+ "pos": 863,
+ "promulgation": "2008-07-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 czerwca 2008 r. uchylająca ustawę o klasyfikacji drewna surowego nieodrobionego",
+ "type": "Ustawa",
+ "volume": 138,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "drewno",
+  "klasyfikacja"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/521.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/521",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/521",
+   "number": "521",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2004/886",
+    "date": "2009-01-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2004/2126",
+    "date": "2009-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20080863.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20080863.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20080863L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-01-01",
+ "ELI": "DU/2008/863"
+}

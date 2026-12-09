@@ -1,0 +1,67 @@
+{
+ "address": "WDU20102261476",
+ "announcementDate": "2010-10-29",
+ "changeDate": "2024-03-14T20:25:58",
+ "displayAddress": "Dz.U. 2010 nr 226 poz. 1476",
+ "pos": 1476,
+ "promulgation": "2010-11-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 października 2010 r. o zmianie ustawy o podatku od towarów i usług",
+ "type": "Ustawa",
+ "volume": 226,
+ "year": 2010,
+ "authorizedBody": [],
+ "comments": "art. 2 wchodzi w życie z dniem 30 listopada 2010 r.",
+ "directives": [],
+ "entryIntoForce": "2011-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatek od towarów i usług"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3205.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3205",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3205",
+   "number": "3205",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/535",
+    "date": "2011-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20101476.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20101476.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20101476L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-01-01",
+ "ELI": "DU/2010/1476"
+}

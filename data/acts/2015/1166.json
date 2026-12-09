@@ -1,0 +1,132 @@
+{
+ "address": "WDU20150001166",
+ "announcementDate": "2015-06-25",
+ "changeDate": "2024-03-14T20:57:07",
+ "displayAddress": "Dz.U. 2015 poz. 1166",
+ "pos": 1166,
+ "promulgation": "2015-08-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 czerwca 2015 r. o zmianie ustawy o funkcjonowaniu banków spółdzielczych, ich zrzeszaniu się i bankach zrzeszających oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 9 w zakresie dodawanego art. 10b wchodzi w życie z dniem 14 listopada 2015 r.",
+ "directives": [
+  {
+   "address": "32013R0575",
+   "date": "2013-06-26",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) nr 575/2013 z dnia 26 czerwca 2013 r. w sprawie wymogów ostrożnościowych dla instytucji kredytowych i firm inwestycyjnych, zmieniające rozporządzenie (UE) nr 648/2012 (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32013R1407",
+   "date": "2013-12-18",
+   "title": "Rozporządzenie Komisji (UE) nr 1407/2013 z dnia 18 grudnia 2013 r. w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej do pomocy de minimis Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32015R0061",
+   "date": "2014-10-10",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2015/61 z dnia 10 października 2014 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 575/2013 w odniesieniu do wymogu pokrycia wypływów netto dla instytucji kredytowych Tekst mający znaczenie dla EOG"
+  }
+ ],
+ "entryIntoForce": "2015-09-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rachunkowość",
+  "upadłościowe prawo",
+  "podatek dochodowy od osób prawnych",
+  "banki",
+  "bankowe prawo",
+  "spółdzielcze prawo"
+ ],
+ "keywordsNames": [
+  "Bankowy Fundusz Gwarancyjny"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3150",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3150",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3150",
+   "number": "3150",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/535",
+    "date": "2015-09-13"
+   },
+   {
+    "id": "DU/2000/1252",
+    "date": "2015-09-13"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2015-09-13"
+   },
+   {
+    "id": "DU/1995/18",
+    "date": "2015-09-13"
+   },
+   {
+    "id": "DU/1994/591",
+    "date": "2015-09-13"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2015-09-13"
+   },
+   {
+    "id": "DU/1982/210",
+    "date": "2015-09-13"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2011/1175"
+   },
+   {
+    "id": "DU/2009/649"
+   },
+   {
+    "id": "DU/2006/1119"
+   },
+   {
+    "id": "DU/2000/1037"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151166.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151166.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151166L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151166.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-09-13",
+ "ELI": "DU/2015/1166"
+}

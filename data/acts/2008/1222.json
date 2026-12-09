@@ -1,0 +1,59 @@
+{
+ "address": "WDU20081971222",
+ "announcementDate": "2008-10-03",
+ "changeDate": "2024-03-15T10:04:28",
+ "displayAddress": "Dz.U. 2008 nr 197 poz. 1222",
+ "pos": 1222,
+ "promulgation": "2008-11-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 3 października 2008 r. o nadaniu nowej nazwy Akademii Pedagogicznej im. Komisji Edukacji Narodowej w Krakowie",
+ "type": "Ustawa",
+ "volume": 197,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2008-11-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/884.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/884",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/884",
+   "number": "884",
+   "term": 6
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20081222.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20081222.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20081222L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2008-11-20",
+ "ELI": "DU/2008/1222"
+}

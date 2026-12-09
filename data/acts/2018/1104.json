@@ -1,0 +1,82 @@
+{
+ "address": "WDU20180001104",
+ "announcementDate": "2018-04-13",
+ "changeDate": "2024-03-14T21:06:58",
+ "displayAddress": "Dz.U. 2018 poz. 1104",
+ "pos": 1104,
+ "promulgation": "2018-06-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 kwietnia 2018 r. o zmianie ustawy - Kodeks cywilny oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "comments": "art. 4 pkt 2-4 wchodzą w życie z dniem 9 września 2018 r.",
+ "directives": [],
+ "entryIntoForce": "2018-07-09",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "postępowanie egzekucyjne w administracji",
+  "kodeks cywilny",
+  "przedawnienie",
+  "informacje gospodarcze",
+  "kodeks postępowania cywilnego"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2216",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2216",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2216",
+   "number": "2216",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/530",
+    "date": "2018-07-09"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2018-07-09"
+   },
+   {
+    "id": "DU/1964/93",
+    "date": "2018-07-09"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2018-07-09"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20181104.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20181104.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20181104L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/1104"
+}

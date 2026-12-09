@@ -1,0 +1,176 @@
+{
+ "address": "WDU20240001871",
+ "announcementDate": "2024-12-06",
+ "changeDate": "2024-12-23T11:09:04",
+ "displayAddress": "Dz.U. 2024 poz. 1871",
+ "pos": 1871,
+ "promulgation": "2024-12-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 grudnia 2024 r. o zmianie ustawy - Kodeks pracy oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2025-03-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "praca",
+  "nauczyciele",
+  "pracodawca",
+  "rolnicy",
+  "zasiłek macierzyński",
+  "urlopy",
+  "kodeks pracy",
+  "pracownicy",
+  "funkcje publiczne"
+ ],
+ "keywordsNames": [
+  "Karta Nauczyciela",
+  "Policja",
+  "Służba Ochrony Państwa",
+  "Państwowa Straż Pożarna",
+  "Straż Marszałkowska",
+  "Straż Graniczna"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=762",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/762",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/762",
+   "number": "762",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/655",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/2018/729",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/2018/646",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/2018/1668",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/2018/138",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/2016/1947",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/2010/523",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/2010/1700",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/2006/710",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/2006/708",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/2006/1121",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/2003/844",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/2003/2255",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/2003/1608",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/2002/676",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/1999/636",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/1997/1080",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/1994/214",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/1991/400",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/1991/24",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/1982/19",
+    "date": "2025-03-19"
+   },
+   {
+    "id": "DU/1974/141",
+    "date": "2025-03-19"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20241871.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20241871.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20241871L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/1871"
+}

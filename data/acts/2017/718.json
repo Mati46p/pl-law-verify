@@ -1,0 +1,159 @@
+{
+ "address": "WDU20170000718",
+ "announcementDate": "2017-03-09",
+ "changeDate": "2025-05-15T00:00:00",
+ "displayAddress": "Dz.U. 2017 poz. 718",
+ "pos": 718,
+ "promulgation": "2017-04-04",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 marca 2017 r. o szczególnych zasadach usuwania skutków prawnych decyzji reprywatyzacyjnych dotyczących nieruchomości warszawskich, wydanych z naruszeniem prawa",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32016L0680",
+   "date": "2016-04-27",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2016/680 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych przez właściwe organy do celów zapobiegania przestępczości, prowadzenia postępowań przygotowawczych, wykrywania i ścigania czynów zabronionych i wykonywania kar, w sprawie swobodnego przepływu takich danych oraz uchylająca decyzję ramową Rady 2008/977/WSiSW"
+  },
+  {
+   "address": "32002R1606",
+   "date": "2002-07-19",
+   "title": "ROZPORZĄDZENIE (WE) NR 1606/2002 PARLAMENTU EUROPEJSKIEGO I Rady z dnia 19 lipca 2002 r. w sprawie stosowania międzynarodowych standardów rachunkowości"
+  }
+ ],
+ "entryIntoForce": "2017-05-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "komisje",
+  "nieruchomości",
+  "reprywatyzacja"
+ ],
+ "keywordsNames": [
+  "Warszawa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1056",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1056",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1056",
+   "number": "1056",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2025/454"
+   },
+   {
+    "id": "MP/2024/421"
+   },
+   {
+    "id": "MP/2024/420"
+   },
+   {
+    "id": "MP/2024/419"
+   },
+   {
+    "id": "MP/2024/418"
+   },
+   {
+    "id": "MP/2024/417"
+   },
+   {
+    "id": "MP/2024/322"
+   },
+   {
+    "id": "MP/2024/321"
+   },
+   {
+    "id": "MP/2024/320"
+   },
+   {
+    "id": "MP/2019/685"
+   },
+   {
+    "id": "MP/2019/2"
+   },
+   {
+    "id": "MP/2017/593"
+   },
+   {
+    "id": "MP/2017/537"
+   },
+   {
+    "id": "MP/2017/536"
+   },
+   {
+    "id": "MP/2017/535"
+   },
+   {
+    "id": "MP/2017/534"
+   },
+   {
+    "id": "MP/2017/533"
+   },
+   {
+    "id": "MP/2017/532"
+   },
+   {
+    "id": "MP/2017/531"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2020/1709",
+    "date": "2020-10-20"
+   },
+   {
+    "id": "DU/2018/431",
+    "date": "2018-03-14"
+   },
+   {
+    "id": "DU/2018/1716",
+    "date": "2018-10-05"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2021/795"
+   },
+   {
+    "id": "DU/2018/2267"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20170718.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20170718.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20170718L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20170718Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2017/718"
+}

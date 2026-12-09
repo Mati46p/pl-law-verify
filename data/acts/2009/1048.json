@@ -1,0 +1,71 @@
+{
+ "address": "WDU20091271048",
+ "announcementDate": "2009-06-26",
+ "changeDate": "2024-03-15T09:54:49",
+ "displayAddress": "Dz.U. 2009 nr 127 poz. 1048",
+ "pos": 1048,
+ "promulgation": "2009-08-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 czerwca 2009 r. o zmianie ustawy o organizacji i funkcjonowaniu funduszy emerytalnych oraz ustawy o zmianie ustawy o organizacji i funkcjonowaniu funduszy emerytalnych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 127,
+ "year": 2009,
+ "authorizedBody": [],
+ "comments": "Art. 3 wchodzi w życie z dniem 28 sierpnia 2009 r.",
+ "directives": [],
+ "entryIntoForce": "2010-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze emerytalne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1830.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1830",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1830",
+   "number": "1830",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/1651",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/1997/934",
+    "date": "2010-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20091048.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20091048.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20091048L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2010-01-01",
+ "ELI": "DU/2009/1048"
+}

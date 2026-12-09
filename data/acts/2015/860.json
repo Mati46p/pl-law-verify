@@ -1,0 +1,85 @@
+{
+ "address": "WDU20150000860",
+ "announcementDate": "2015-04-24",
+ "changeDate": "2024-03-14T20:48:43",
+ "displayAddress": "Dz.U. 2015 poz. 860",
+ "pos": 860,
+ "promulgation": "2015-06-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 kwietnia 2015 r. o zmianie ustawy - Prawo o szkolnictwie wyższym oraz ustawy o podatku dochodowym od osób fizycznych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2015-07-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe",
+  "podatek dochodowy od osób fizycznych"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3221",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3221",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3221",
+   "number": "3221",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1365",
+    "date": "2015-07-08"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2015-07-08"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2006/1043"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20150860.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20150860.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20150860L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20150860.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-07-08",
+ "ELI": "DU/2015/860"
+}

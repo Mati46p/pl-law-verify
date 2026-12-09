@@ -1,0 +1,108 @@
+{
+ "address": "WDU20090130070",
+ "announcementDate": "2008-12-19",
+ "changeDate": "2024-03-15T09:53:51",
+ "displayAddress": "Dz.U. 2009 nr 13 poz. 70",
+ "pos": 70,
+ "promulgation": "2009-01-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 grudnia 2008 r. o zmianie ustawy o komercjalizacji i prywatyzacji oraz ustawy o zasadach nabywania od Skarbu Państwa akcji w procesie konsolidacji spółek sektora elektroenergetycznego",
+ "type": "Ustawa",
+ "volume": 13,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-02-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "prywatyzacja",
+  "energetyka",
+  "komercjalizacja",
+  "papiery wartościowe",
+  "konsolidacja"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "MIN. WŁAŚCIWY DS SKARBU PAŃSTWA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1124.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1124",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1124",
+   "number": "1124",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1135.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1135",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1135",
+   "number": "1135",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2008/487",
+    "date": "2009-02-12"
+   },
+   {
+    "id": "DU/2004/2599",
+    "date": "2009-02-12"
+   },
+   {
+    "id": "DU/2003/1430",
+    "date": "2009-02-12"
+   },
+   {
+    "id": "DU/1999/866",
+    "date": "2009-02-12"
+   },
+   {
+    "id": "DU/1997/408",
+    "date": "2009-02-12"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/1367",
+    "date": "2009-02-12"
+   },
+   {
+    "id": "DU/1996/561",
+    "date": "2009-02-12"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090070.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090070.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20090070L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-02-12",
+ "ELI": "DU/2009/70"
+}

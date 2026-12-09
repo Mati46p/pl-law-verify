@@ -1,0 +1,70 @@
+{
+ "address": "WDU20240000696",
+ "announcementDate": "2024-04-12",
+ "changeDate": "2024-05-13T13:17:09",
+ "displayAddress": "Dz.U. 2024 poz. 696",
+ "pos": 696,
+ "promulgation": "2024-05-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 kwietnia 2024 r. o zmianie ustawy o wsparciu kredytobiorców, którzy zaciągnęli kredyt mieszkaniowy i znajdują się w trudnej sytuacji finansowej oraz ustawy o finansowaniu społecznościowym dla przedsięwzięć gospodarczych i pomocy kredytobiorcom",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2024-05-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kredyt mieszkaniowy",
+  "pomoc finansowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=248",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/248",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/248",
+   "number": "248",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/1488",
+    "date": "2024-05-15"
+   },
+   {
+    "id": "DU/2015/1925",
+    "date": "2024-05-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20240696.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20240696.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20240696L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/696"
+}

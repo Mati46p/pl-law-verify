@@ -1,0 +1,190 @@
+{
+ "address": "WDU20120001068",
+ "announcementDate": "2012-08-31",
+ "changeDate": "2026-09-10T13:23:57",
+ "displayAddress": "Dz.U. 2012 poz. 1068",
+ "pos": 1068,
+ "promulgation": "2012-09-26",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 31 sierpnia 2012 r. o Państwowej Komisji Badania Wypadków Morskich",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "comments": "art. 56 pkt 12 i 13 wchodzą w życie z dniem 27 września 2013 r.",
+ "directives": [
+  {
+   "address": "32009L0018",
+   "date": "2009-04-23",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2009/18/WE z dnia 23 kwietnia 2009 r. ustanawiająca podstawowe zasady regulujące dochodzenia w sprawach wypadków w sektorze transportu morskiego i zmieniająca dyrektywę Rady 1999/35/WE oraz dyrektywę 2002/59/WE Parlamentu Europejskiego i Rady (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32011R0651",
+   "date": "2011-07-05",
+   "title": "ROZPORZĄDZENIE WYKONAWCZE KOMISJI (UE) NR 651/2011 z dnia 5 lipca 2011 r. przyjmujące reguły stałej współpracy ustanowione przez państwa członkowskie we współpracy z Komisją zgodnie z art. 10 dyrektywy 2009/18/WE Parlamentu Europejskiego i Rady (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32016R0679",
+   "date": "2016-04-27",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32011R1286",
+   "date": "2011-12-09",
+   "title": "Rozporządzenie Komisji (UE) nr 1286/2011 z dnia 9 grudnia 2011 r. w sprawie przyjęcia wspólnej metodologii badań w sprawie wypadków i incydentów morskich opracowanej zgodnie z art. 5 ust. 4 dyrektywy 2009/18/WE Parlamentu Europejskiego i Rady Tekst mający znaczenie dla EOG"
+  }
+ ],
+ "entryIntoForce": "2012-10-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks morski",
+  "komisje",
+  "bezpieczeństwo żeglugi i wypadki morskie",
+  "izby morskie"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS GOSPODARKI MORSKIEJ",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=454",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/454",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/454",
+   "number": "454",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2012/209",
+    "date": "2013-10-28"
+   },
+   {
+    "id": "DU/2005/594",
+    "date": "2012-10-27"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2012/1176"
+   },
+   {
+    "id": "DU/2012/1163"
+   },
+   {
+    "id": "DU/2012/1159"
+   },
+   {
+    "id": "DU/2012/1157"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/1079",
+    "date": "2026-09-10"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2018/1669",
+    "date": "2018-10-01"
+   },
+   {
+    "id": "DU/2017/60",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/2017/1215",
+    "date": "2017-07-25"
+   },
+   {
+    "id": "DU/2015/1320",
+    "date": "2015-12-08"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/1368",
+    "date": "2012-10-27"
+   },
+   {
+    "id": "DU/2001/1545",
+    "date": "2012-10-27"
+   },
+   {
+    "id": "DU/1961/320",
+    "date": "2012-10-27"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2019/1374"
+   },
+   {
+    "id": "DU/2018/925"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2008/1173"
+   },
+   {
+    "id": "DU/2005/1365"
+   },
+   {
+    "id": "DU/1984/320"
+   },
+   {
+    "id": "DU/1984/318"
+   },
+   {
+    "id": "DU/1984/201"
+   },
+   {
+    "id": "DU/1982/214"
+   },
+   {
+    "id": "DU/1974/141"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20121068.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20121068.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20121068L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20121068Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2012-10-27",
+ "ELI": "DU/2012/1068"
+}

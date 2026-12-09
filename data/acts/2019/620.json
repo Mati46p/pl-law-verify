@@ -1,0 +1,63 @@
+{
+ "address": "WDU20190000620",
+ "announcementDate": "2019-03-15",
+ "changeDate": "2024-03-14T19:52:35",
+ "displayAddress": "Dz.U. 2019 poz. 620",
+ "pos": 620,
+ "promulgation": "2019-04-02",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 marca 2019 r. o zasadach prowadzenia działalności przez niektóre podmioty rynku finansowego w związku z wystąpieniem Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii Północnej z Unii Europejskiej bez zawarcia umowy, o której mowa w art. 50 ust. 2 Traktatu o Unii Europejskiej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "Ustawa wchodzi w życie z dniem wystąpienia Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii Północnej z Unii Europejskiej bez zawarcia umowy, o której mowa w art. 50 ust. 2 zdanie drugie Traktatu o Unii Europejskiej",
+ "directives": [],
+ "entryIntoForce": "2020-02-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "umowy międzynarodowe"
+ ],
+ "keywordsNames": [
+  "Wielka Brytania",
+  "Wielka Brytania i Irlandia Północna",
+  "Unia Europejska"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3258",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3258",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3258",
+   "number": "3258",
+   "term": 8
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20190620.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20190620.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20190620L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/620"
+}

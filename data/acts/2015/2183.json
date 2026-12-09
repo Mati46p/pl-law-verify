@@ -1,0 +1,121 @@
+{
+ "address": "WDU20150002183",
+ "announcementDate": "2015-12-16",
+ "changeDate": "2024-03-14T20:57:35",
+ "displayAddress": "Dz.U. 2015 poz. 2183",
+ "pos": 2183,
+ "promulgation": "2015-12-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 grudnia 2015 r. o zmianie ustawy - Prawo o ruchu drogowym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2015-12-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia",
+  "kodeks karny",
+  "podatki",
+  "powszechny obowiązek obrony",
+  "kierowcy",
+  "prawo o ruchu drogowym"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=68",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/68",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/68",
+   "number": "68",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2016/2001",
+    "date": "2017-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/541",
+    "date": "2015-12-31"
+   },
+   {
+    "id": "DU/2015/1649",
+    "date": "2015-12-31"
+   },
+   {
+    "id": "DU/2015/1359",
+    "date": "2015-12-31"
+   },
+   {
+    "id": "DU/2015/1273",
+    "date": "2015-12-31"
+   },
+   {
+    "id": "DU/2014/970",
+    "date": "2015-12-31"
+   },
+   {
+    "id": "DU/2013/1446",
+    "date": "2015-12-31"
+   },
+   {
+    "id": "DU/2011/151",
+    "date": "2015-12-31"
+   },
+   {
+    "id": "DU/2001/1371",
+    "date": "2015-12-31"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2015-12-31"
+   },
+   {
+    "id": "DU/1967/220",
+    "date": "2018-06-04"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20152183.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20152183.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20152183L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20152183Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20152183.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-12-31",
+ "ELI": "DU/2015/2183"
+}

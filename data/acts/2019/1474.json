@@ -1,0 +1,102 @@
+{
+ "address": "WDU20190001474",
+ "announcementDate": "2019-06-13",
+ "changeDate": "2024-03-14T20:00:18",
+ "displayAddress": "Dz.U. 2019 poz. 1474",
+ "pos": 1474,
+ "promulgation": "2019-08-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 czerwca 2019 r. o zmianie ustawy o organizacji i funkcjonowaniu funduszy emerytalnych oraz ustawy o pracowniczych programach emerytalnych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 3 w zakresie art. 26a-26f, pkt 4, 5, 12, 18 i 19 i art. 2 pkt 6 wchodzą w życie z dniem 7 lutego 2020 r.",
+ "directives": [
+  {
+   "address": "32016L2341",
+   "date": "2016-12-14",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2016/2341 z dnia 14 grudnia 2016 r. w sprawie działalności instytucji pracowniczych programów emerytalnych oraz nadzoru nad takimi instytucjami (IORP) (Tekst mający znaczenie dla EOG )"
+  },
+  {
+   "address": "32016R0679",
+   "date": "2016-04-27",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32015R0760",
+   "date": "2015-04-29",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2015/760 z dnia 29 kwietnia 2015 r. w sprawie europejskich długoterminowych funduszy inwestycyjnych (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32013R0346",
+   "date": "2013-04-17",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 346/2013 z dnia 17 kwietnia 2013 r. w sprawie europejskich funduszy na rzecz przedsiębiorczości społecznej (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32013R0345",
+   "date": "2013-04-17",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 345/2013 z dnia 17 kwietnia 2013 r. w sprawie europejskich funduszy venture capital (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32015R1017",
+   "date": "2015-06-25",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2015/1017 z dnia 25 czerwca 2015 r. w sprawie Europejskiego Funduszu na rzecz Inwestycji Strategicznych, Europejskiego Centrum Doradztwa Inwestycyjnego i Europejskiego Portalu Projektów Inwestycyjnych oraz zmieniającego rozporządzenia (UE) nr 1291/2013 i (UE) nr 1316/2013 - Europejski Fundusz na rzecz Inwestycji Strategicznych"
+  }
+ ],
+ "entryIntoForce": "2019-08-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze emerytalne",
+  "pracownicze programy emerytalne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3413",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3413",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3413",
+   "number": "3413",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/1207",
+    "date": "2019-08-21"
+   },
+   {
+    "id": "DU/1997/934",
+    "date": "2019-08-21"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20191474.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20191474.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20191474L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/1474"
+}

@@ -1,0 +1,62 @@
+{
+ "address": "WDU20260000825",
+ "announcementDate": "2026-05-29",
+ "changeDate": "2026-10-26T10:02:14",
+ "displayAddress": "Dz.U. 2026 poz. 825",
+ "pos": 825,
+ "promulgation": "2026-06-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 maja 2026 r. o zmianie ustawy - Ordynacja podatkowa",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2026-09-24",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ordynacja podatkowa",
+  "podatki"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2352",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2352",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2352",
+   "number": "2352",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/926",
+    "date": "2026-09-24"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20260825.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20260825.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20260825L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/825"
+}

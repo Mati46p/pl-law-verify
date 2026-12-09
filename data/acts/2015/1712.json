@@ -1,0 +1,182 @@
+{
+ "address": "WDU20150001712",
+ "announcementDate": "2015-10-09",
+ "changeDate": "2024-09-12T10:49:33",
+ "displayAddress": "Dz.U. 2015 poz. 1712",
+ "pos": 1712,
+ "promulgation": "2015-10-27",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 października 2015 r. o wykonywaniu Umowy między Rządem Rzeczypospolitej Polskiej a Rządem Stanów Zjednoczonych Ameryki w sprawie poprawy wypełniania międzynarodowych obowiązków podatkowych oraz wdrożenia ustawodawstwa FATCA",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "directives": [
+  {
+   "address": "32016R0679",
+   "date": "2016-04-27",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2015-12-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "podatki",
+  "umowy międzynarodowe",
+  "finanse publiczne",
+  "karne skarbowe prawo",
+  "informacje gospodarcze"
+ ],
+ "keywordsNames": [
+  "Stany Zjednoczone Ameryki"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3860",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3860",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3860",
+   "number": "3860",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2021/1322"
+   },
+   {
+    "id": "DU/2021/1321"
+   },
+   {
+    "id": "DU/2017/435"
+   },
+   {
+    "id": "DU/2017/394"
+   },
+   {
+    "id": "DU/2017/2460"
+   },
+   {
+    "id": "DU/2016/554"
+   },
+   {
+    "id": "DU/2016/123"
+   },
+   {
+    "id": "DU/2015/2306"
+   },
+   {
+    "id": "DU/2015/2201"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/879",
+    "date": "2024-07-01"
+   },
+   {
+    "id": "DU/2022/1301",
+    "date": "2022-07-07"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2019/694",
+    "date": "2019-04-30"
+   },
+   {
+    "id": "DU/2017/648",
+    "date": "2017-05-01"
+   },
+   {
+    "id": "DU/2016/1948",
+    "date": "2017-03-01"
+   },
+   {
+    "id": "DU/2016/1579",
+    "date": "2016-10-07"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/1807",
+    "date": "2015-12-01"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2015-12-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1185"
+   },
+   {
+    "id": "DU/2023/41"
+   },
+   {
+    "id": "DU/2020/166"
+   },
+   {
+    "id": "DU/2017/1858"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2015/1647"
+   },
+   {
+    "id": "DU/2005/1538"
+   },
+   {
+    "id": "DU/1999/930"
+   },
+   {
+    "id": "DU/1997/926"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151712.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151712.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151712L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151712Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20151712.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-12-01",
+ "ELI": "DU/2015/1712"
+}

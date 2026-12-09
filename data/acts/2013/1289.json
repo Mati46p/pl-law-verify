@@ -1,0 +1,226 @@
+{
+ "address": "WDU20130001289",
+ "announcementDate": "2013-10-11",
+ "changeDate": "2024-04-09T11:08:53",
+ "displayAddress": "Dz.U. 2013 poz. 1289",
+ "pos": 1289,
+ "promulgation": "2013-11-06",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 października 2013 r. o wzajemnej pomocy przy dochodzeniu podatków, należności celnych i innych należności pieniężnych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2013,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "comments": "Art. 11 pkt 6 wchodzi w życie z dniem 7 listopada 2014 r.",
+ "directives": [
+  {
+   "address": "32016R0679",
+   "date": "2016-04-27",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2013-11-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cło",
+  "celne prawo",
+  "podatki",
+  "celne postępowanie"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1490",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1490",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1490",
+   "number": "1490",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2008/1665",
+    "date": "2013-11-21"
+   },
+   {
+    "id": "DU/2006/1419",
+    "date": "2013-11-21"
+   },
+   {
+    "id": "DU/2004/79",
+    "date": "2014-05-22"
+   },
+   {
+    "id": "DU/2003/106",
+    "date": "2014-05-22"
+   },
+   {
+    "id": "DU/2001/1541",
+    "date": "2014-05-22"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2024/214"
+   },
+   {
+    "id": "DU/2020/2102"
+   },
+   {
+    "id": "DU/2017/300"
+   },
+   {
+    "id": "DU/2013/1356"
+   },
+   {
+    "id": "DU/2013/1296"
+   },
+   {
+    "id": "DU/2013/1295"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/556",
+    "date": "2024-03-25"
+   },
+   {
+    "id": "DU/2020/2320",
+    "date": "2021-10-05"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2019/1553",
+    "date": "2021-02-20"
+   },
+   {
+    "id": "DU/2016/1948",
+    "date": "2017-03-01"
+   },
+   {
+    "id": "DU/2015/211",
+    "date": "2015-04-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2012/855",
+    "date": "2013-11-21"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2013-11-21"
+   },
+   {
+    "id": "DU/2004/1546",
+    "date": "2013-11-21"
+   },
+   {
+    "id": "DU/2004/1207",
+    "date": "2013-11-21"
+   },
+   {
+    "id": "DU/2004/1205",
+    "date": "2013-11-21"
+   },
+   {
+    "id": "DU/2003/1151",
+    "date": "2013-11-21"
+   },
+   {
+    "id": "DU/2000/1099",
+    "date": "2013-11-21"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2013-11-21"
+   },
+   {
+    "id": "DU/1997/934",
+    "date": "2013-11-21"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2013-11-21"
+   },
+   {
+    "id": "DU/1982/147",
+    "date": "2013-11-21"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2013-11-21"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2013-11-21"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/2009"
+   },
+   {
+    "id": "DU/2021/2157"
+   },
+   {
+    "id": "DU/2020/765"
+   },
+   {
+    "id": "DU/2018/425"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2001/1450"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20131289.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20131289.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20131289L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20131289Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20131289L.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2013-11-21",
+ "ELI": "DU/2013/1289"
+}

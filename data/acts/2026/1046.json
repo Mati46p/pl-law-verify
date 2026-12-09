@@ -1,0 +1,66 @@
+{
+ "address": "WDU20260001046",
+ "announcementDate": "2026-06-19",
+ "changeDate": "2026-10-26T10:02:14",
+ "displayAddress": "Dz.U. 2026 poz. 1046",
+ "pos": 1046,
+ "promulgation": "2026-08-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 czerwca 2026 r. o zmianie ustawy - Kodeks pracy oraz ustawy - Kodeks postępowania cywilnego",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2026-11-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks pracy",
+  "kodeks postępowania cywilnego"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2289",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2289",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2289",
+   "number": "2289",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1974/141",
+    "date": "2026-11-05"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2026-11-05"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20261046.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20261046.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20261046L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/1046"
+}

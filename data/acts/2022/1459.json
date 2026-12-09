@@ -1,0 +1,112 @@
+{
+ "address": "WDU20220001459",
+ "announcementDate": "2022-04-28",
+ "changeDate": "2024-04-05T14:23:39",
+ "displayAddress": "Dz.U. 2022 poz. 1459",
+ "pos": 1459,
+ "promulgation": "2022-07-11",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 kwietnia 2022 r. o Akademii Kopernikańskiej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "comments": "art. 36-42, art. 61 i art. 65-68 wchodzą w życie z dniem 1 marca 2023 r.",
+ "directives": [],
+ "entryIntoForce": "2022-09-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo",
+  "stypendia",
+  "nagrody",
+  "nauka",
+  "szkolnictwo wyższe",
+  "konkursy"
+ ],
+ "keywordsNames": [
+  "Akademia Kopernikańska"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2070",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2070",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2070",
+   "number": "2070",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2023/231"
+   },
+   {
+    "id": "MP/2023/157"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/1369",
+    "date": "2023-07-19"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/1668",
+    "date": "2022-09-01"
+   },
+   {
+    "id": "DU/2016/2259",
+    "date": "2022-09-01"
+   },
+   {
+    "id": "DU/2006/1592",
+    "date": "2022-09-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2022-09-01"
+   },
+   {
+    "id": "DU/1981/101",
+    "date": "2022-09-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/463"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20221459.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20221459.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20221459L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20221459Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2022/1459"
+}

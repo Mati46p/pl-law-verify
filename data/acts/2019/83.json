@@ -1,0 +1,95 @@
+{
+ "address": "WDU20190000083",
+ "announcementDate": "2018-11-22",
+ "changeDate": "2024-03-14T20:02:59",
+ "displayAddress": "Dz.U. 2019 poz. 83",
+ "pos": 83,
+ "promulgation": "2019-01-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 listopada 2018 r. o zmianie ustawy o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014-2020 oraz ustawy o lasach",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32013R1305",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1305/2013 z dnia 17 grudnia 2013 r. w sprawie wsparcia rozwoju obszarów wiejskich przez Europejski Fundusz Rolny na rzecz Rozwoju Obszarów Wiejskich (EFRROW) i uchylające rozporządzenie Rady (WE) nr 1698/2005"
+  },
+  {
+   "address": "32014R0640",
+   "date": "2014-03-11",
+   "title": "Rozporządzenie delegowane Komisji (UE) nr 640/2014 z dnia 11 marca 2014 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1306/2013 w odniesieniu do zintegrowanego systemu zarządzania i kontroli oraz warunków odmowy lub wycofania płatności oraz do kar administracyjnych mających zastosowanie do płatności bezpośrednich, wsparcia rozwoju obszarów wiejskich oraz zasady wzajemnej zgodności"
+  }
+ ],
+ "entryIntoForce": "2019-01-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lasy",
+  "rolnictwo",
+  "rozwój obszarów wiejskich"
+ ],
+ "keywordsNames": [
+  "Program Rozwoju Obszarów Wiejskich",
+  "Europejski Fundusz Rolny na rzecz Rozwoju Obszarów Wiejskich"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=2998",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/2998",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/2998",
+   "number": "2998",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2017/1571",
+    "date": "2019-01-31"
+   },
+   {
+    "id": "DU/2016/1858",
+    "date": "2019-01-31"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/349",
+    "date": "2019-01-31"
+   },
+   {
+    "id": "DU/1991/444",
+    "date": "2019-01-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20190083.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20190083.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20190083L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/83"
+}

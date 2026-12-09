@@ -1,0 +1,152 @@
+{
+ "address": "WDU20090560459",
+ "announcementDate": "2009-03-20",
+ "changeDate": "2024-03-15T09:54:44",
+ "displayAddress": "Dz.U. 2009 nr 56 poz. 459",
+ "pos": 459,
+ "promulgation": "2009-04-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 marca 2009 r. o zmianie ustawy - Prawo o ustroju sądów powszechnych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 56,
+ "year": 2009,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 2 lit. g oraz art. 3 pkt 3 lit. h wchozą w życie z dniem 8 maja 2009 r.",
+ "directives": [],
+ "entryIntoForce": "2009-04-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sędziowie",
+  "wynagrodzenia",
+  "sądy powszechne",
+  "sądy wojskowe",
+  "kierownicze stanowiska państwowe",
+  "prokuratura"
+ ],
+ "keywordsNames": [
+  "Sąd Najwyższy",
+  "Krajowa Szkoła Sądownictwa i Prokuratury",
+  "Trybunał Konstytucyjny"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1226.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1226",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1226",
+   "number": "1226",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1461.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1461",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1461",
+   "number": "1461",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2008/714",
+    "date": "2009-05-08"
+   },
+   {
+    "id": "DU/2006/399",
+    "date": "2009-05-08"
+   },
+   {
+    "id": "DU/2005/1500",
+    "date": "2009-05-08"
+   },
+   {
+    "id": "DU/2004/2427",
+    "date": "2009-05-08"
+   },
+   {
+    "id": "DU/2004/1538",
+    "date": "2009-05-08"
+   },
+   {
+    "id": "DU/2004/104",
+    "date": "2009-05-08"
+   },
+   {
+    "id": "DU/2003/761",
+    "date": "2009-05-08"
+   },
+   {
+    "id": "DU/2003/344",
+    "date": "2009-04-22"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2009/157",
+    "date": "2009-04-22"
+   },
+   {
+    "id": "DU/2002/2052",
+    "date": "2009-04-22"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2009-04-22"
+   },
+   {
+    "id": "DU/1997/753",
+    "date": "2009-04-22"
+   },
+   {
+    "id": "DU/1997/643",
+    "date": "2009-04-22"
+   },
+   {
+    "id": "DU/1985/138",
+    "date": "2009-04-22"
+   },
+   {
+    "id": "DU/1981/101",
+    "date": "2009-04-22"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2003/1750"
+   },
+   {
+    "id": "DU/1998/1118"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090459.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090459.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20090459L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-04-22",
+ "ELI": "DU/2009/459"
+}

@@ -1,0 +1,101 @@
+{
+ "address": "WDU20220002433",
+ "announcementDate": "2022-11-04",
+ "changeDate": "2024-03-14T12:04:35",
+ "displayAddress": "Dz.U. 2022 poz. 2433",
+ "pos": 2433,
+ "promulgation": "2022-11-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 listopada 2022 r. o zmianie ustawy o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014-2020 oraz ustawy o podatku dochodowym od osób fizycznych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "comments": "art. 2 i art. 3 wchodzą wżycie z dniem 1 stycznia 2023 r.",
+ "directives": [
+  {
+   "address": "32013R1305",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1305/2013 z dnia 17 grudnia 2013 r. w sprawie wsparcia rozwoju obszarów wiejskich przez Europejski Fundusz Rolny na rzecz Rozwoju Obszarów Wiejskich (EFRROW) i uchylające rozporządzenie Rady (WE) nr 1698/2005"
+  },
+  {
+   "address": "32014R0809",
+   "date": "2014-07-17",
+   "title": "Rozporządzenie wykonawcze Komisji (UE) nr 809/2014 z dnia 17 lipca 2014 r. ustanawiające zasady stosowania rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1306/2013 w odniesieniu do zintegrowanego systemu zarządzania i kontroli, środków rozwoju obszarów wiejskich oraz zasady wzajemnej zgodności"
+  }
+ ],
+ "entryIntoForce": "2022-11-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rolnictwo",
+  "rozwój obszarów wiejskich",
+  "podatek dochodowy od osób fizycznych",
+  "pomoc finansowa"
+ ],
+ "keywordsNames": [
+  "Program Rozwoju Obszarów Wiejskich",
+  "Europejski Fundusz Rolny na rzecz Rozwoju Obszarów Wiejskich"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2736",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2736",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2736",
+   "number": "2736",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2022/587",
+    "date": "2022-11-26"
+   },
+   {
+    "id": "DU/2020/356",
+    "date": "2022-11-26"
+   },
+   {
+    "id": "DU/2019/485",
+    "date": "2022-11-26"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2015/349",
+    "date": "2022-11-26"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2023-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20222433.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20222433.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20222433L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/2433"
+}

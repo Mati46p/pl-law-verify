@@ -1,0 +1,140 @@
+{
+ "address": "WDU20230000347",
+ "announcementDate": "2023-01-26",
+ "changeDate": "2024-03-14T12:48:00",
+ "displayAddress": "Dz.U. 2023 poz. 347",
+ "pos": 347,
+ "promulgation": "2023-02-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 stycznia 2023 r. o zmianie niektórych ustaw w związku z wprowadzeniem świadczenia za długoletnią służbę",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "comments": "art. 14 wchodzi w życie z dniem 1 stycznia 2024 r.",
+ "directives": [],
+ "entryIntoForce": "2023-03-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wynagrodzenia",
+  "świadczenia",
+  "dodatki do wynagrodzeń",
+  "wysługa lat",
+  "emerytury i renty"
+ ],
+ "keywordsNames": [
+  "Policja",
+  "Państwowa Straż Pożarna",
+  "Straż Marszałkowska",
+  "Służba Kontrwywiadu Wojskowego",
+  "Agencja Bezpieczeństwa Wewnętrznego",
+  "Służba Ochrony Państwa",
+  "Agencja Wywiadu",
+  "Służba Więzienna",
+  "Centralne Biuro Antykorupcyjne",
+  "Służba Celno-Skarbowa",
+  "Straż Graniczna",
+  "Krajowa Administracja Skarbowa",
+  "Służba Wywiadu Wojskowego"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2949",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2949",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2949",
+   "number": "2949",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/655",
+    "date": "2023-03-01"
+   },
+   {
+    "id": "DU/2020/1610",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2019/1635",
+    "date": "2023-03-01"
+   },
+   {
+    "id": "DU/2018/729",
+    "date": "2023-03-01"
+   },
+   {
+    "id": "DU/2018/138",
+    "date": "2023-03-01"
+   },
+   {
+    "id": "DU/2016/1947",
+    "date": "2023-03-01"
+   },
+   {
+    "id": "DU/2010/523",
+    "date": "2023-03-01"
+   },
+   {
+    "id": "DU/2006/710",
+    "date": "2023-03-01"
+   },
+   {
+    "id": "DU/2006/708",
+    "date": "2023-03-01"
+   },
+   {
+    "id": "DU/2002/676",
+    "date": "2023-03-01"
+   },
+   {
+    "id": "DU/1994/36",
+    "date": "2023-03-01"
+   },
+   {
+    "id": "DU/1994/214",
+    "date": "2023-03-01"
+   },
+   {
+    "id": "DU/1991/400",
+    "date": "2023-03-01"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2023-03-01"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2023-03-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20230347.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20230347.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20230347L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2023/347"
+}

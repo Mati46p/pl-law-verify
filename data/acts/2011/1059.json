@@ -1,0 +1,68 @@
+{
+ "address": "WDU20111781059",
+ "announcementDate": "2011-07-01",
+ "changeDate": "2024-03-14T21:38:18",
+ "displayAddress": "Dz.U. 2011 nr 178 poz. 1059",
+ "pos": 1059,
+ "promulgation": "2011-08-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 1 lipca 2011 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz ustawy o podatku dochodowym od osób prawnych",
+ "type": "Ustawa",
+ "volume": 178,
+ "year": 2011,
+ "authorizedBody": [],
+ "comments": "art. 2 pkt 1 i art. 3 wchodzą w życie z dniem 29 sierpnia 2011 r.",
+ "directives": [],
+ "entryIntoForce": "2012-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3869.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3869",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3869",
+   "number": "3869",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1992/86",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2012-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20111059.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20111059.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "2012-01-01",
+ "ELI": "DU/2011/1059"
+}

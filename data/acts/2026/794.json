@@ -1,0 +1,63 @@
+{
+ "address": "WDU20260000794",
+ "announcementDate": "2026-04-30",
+ "changeDate": "2026-10-26T10:02:14",
+ "displayAddress": "Dz.U. 2026 poz. 794",
+ "pos": 794,
+ "promulgation": "2026-06-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 kwietnia 2026 r. o zmianie ustawy o kuratorach sądowych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1 i 7 wchodzi w życie z dniem 1 kwietnia 2027 r.",
+ "directives": [],
+ "entryIntoForce": "2026-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sądy powszechne",
+  "kuratorzy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2294",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2294",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2294",
+   "number": "2294",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1071",
+    "date": "2026-07-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20260794.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20260794.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20260794L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/794"
+}

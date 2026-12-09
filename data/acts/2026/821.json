@@ -1,0 +1,87 @@
+{
+ "address": "WDU20260000821",
+ "announcementDate": "2026-05-29",
+ "changeDate": "2026-10-26T10:02:14",
+ "displayAddress": "Dz.U. 2026 poz. 821",
+ "pos": 821,
+ "promulgation": "2026-06-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 maja 2026 r. o utworzeniu Wojskowej Akademii Medycznej",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "comments": "art. 20, art. 22 i art. 24 ust. 1 wchodzą w życie z dniem 1 października 2026 r.",
+ "directives": [],
+ "entryIntoForce": "2026-06-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lekarze",
+  "szkolnictwo wyższe",
+  "szkolnictwo medyczne"
+ ],
+ "keywordsNames": [
+  "Siły Zbrojne",
+  "Wojskowa Akademia Medyczna"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2458",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2458",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2458",
+   "number": "2458",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/1668",
+    "date": "2026-07-01"
+   },
+   {
+    "id": "DU/2018/138",
+    "date": "2026-06-23"
+   },
+   {
+    "id": "DU/2002/1184",
+    "date": "2026-07-01"
+   },
+   {
+    "id": "DU/1991/400",
+    "date": "2026-06-23"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2026-06-23"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2026-06-23"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20260821.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20260821.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20260821L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/821"
+}

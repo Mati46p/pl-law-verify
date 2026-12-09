@@ -1,0 +1,85 @@
+{
+ "address": "WDU20180000201",
+ "announcementDate": "2018-01-10",
+ "changeDate": "2024-04-25T10:03:08",
+ "displayAddress": "Dz.U. 2018 poz. 201",
+ "pos": 201,
+ "promulgation": "2018-01-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 stycznia 2018 r. o zmianie ustawy - Kodeks postępowania karnego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32014L0041",
+   "date": "2014-04-03",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady nr 2014/41/UE z dnia 3 kwietnia 2014 r. w sprawie europejskiego nakazu dochodzeniowego w sprawach karnych"
+  }
+ ],
+ "entryIntoForce": "2018-02-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "kodeks postępowania karnego",
+  "karne skarbowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1931",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1931",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1931",
+   "number": "1931",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1148",
+    "date": "2018-02-08"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2018-02-08"
+   },
+   {
+    "id": "DU/1997/557",
+    "date": "2018-02-08"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2018-02-08"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20180201.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20180201.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20180201L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/201"
+}

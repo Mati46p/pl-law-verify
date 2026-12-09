@@ -1,0 +1,69 @@
+{
+ "address": "WDU20091441174",
+ "announcementDate": "2009-07-02",
+ "changeDate": "2024-03-15T09:54:55",
+ "displayAddress": "Dz.U. 2009 nr 144 poz. 1174",
+ "pos": 1174,
+ "promulgation": "2009-09-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 2 lipca 2009 r. o zmianie ustawy o ustanowieniu \"Programu modernizacji Policji, Straży Granicznej, Państwowej Straży Pożarnej i Biura Ochrony Rządu w latach 2007-2009\"",
+ "type": "Ustawa",
+ "volume": 144,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-09-19",
+ "inForce": "IN_FORCE",
+ "keywords": [],
+ "keywordsNames": [
+  "Policja",
+  "Państwowa Straż Pożarna",
+  "Biuro Ochrony Rządu",
+  "Straż Graniczna"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2061.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2061",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2061",
+   "number": "2061",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/213",
+    "date": "2009-09-19"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20091174.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20091174.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20091174L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-09-19",
+ "ELI": "DU/2009/1174"
+}

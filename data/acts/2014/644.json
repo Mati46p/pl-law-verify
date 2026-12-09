@@ -1,0 +1,79 @@
+{
+ "address": "WDU20140000644",
+ "announcementDate": "2014-04-24",
+ "changeDate": "2024-03-14T20:14:02",
+ "displayAddress": "Dz.U. 2014 poz. 644",
+ "pos": 644,
+ "promulgation": "2014-05-20",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 kwietnia 2014 r. o zmianie ustawy o transporcie kolejowym, ustawy o komercjalizacji, restrukturyzacji i prywatyzacji przedsiębiorstwa państwowego \"Polskie Koleje Państwowe\" oraz ustawy o Funduszu Kolejowym",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2014-06-04",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "prywatyzacja",
+  "komercjalizacja",
+  "transport kolejowy",
+  "przedsiębiorstwa państwowe"
+ ],
+ "keywordsNames": [
+  "Fundusz Kolejowy"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2191",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2191",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2191",
+   "number": "2191",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/61",
+    "date": "2014-06-04"
+   },
+   {
+    "id": "DU/2003/789",
+    "date": "2014-06-04"
+   },
+   {
+    "id": "DU/2000/948",
+    "date": "2014-06-04"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20140644.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20140644.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20140644L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2014-06-04",
+ "ELI": "DU/2014/644"
+}

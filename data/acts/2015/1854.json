@@ -1,0 +1,122 @@
+{
+ "address": "WDU20150001854",
+ "announcementDate": "2015-09-25",
+ "changeDate": "2024-03-14T20:56:45",
+ "displayAddress": "Dz.U. 2015 poz. 1854",
+ "pos": 1854,
+ "promulgation": "2015-11-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 września 2015 r. o zmianie ustawy - Prawo bankowe oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2015-11-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "restrukturyzacja",
+  "bankowe prawo",
+  "kredyty i pożyczki"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1441",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1441",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1441",
+   "number": "1441",
+   "term": 7
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3425",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3425",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3425",
+   "number": "3425",
+   "term": 7
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3426",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3426",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3426",
+   "number": "3426",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2014/827",
+    "date": "2015-11-27"
+   },
+   {
+    "id": "DU/2012/855",
+    "date": "2015-11-27"
+   },
+   {
+    "id": "DU/2009/1240",
+    "date": "2015-11-27"
+   },
+   {
+    "id": "DU/2005/684",
+    "date": "2015-11-27"
+   },
+   {
+    "id": "DU/2005/1398",
+    "date": "2015-11-27"
+   },
+   {
+    "id": "DU/2000/1310",
+    "date": "2015-11-27"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2015-11-27"
+   },
+   {
+    "id": "DU/1997/484",
+    "date": "2015-11-27"
+   },
+   {
+    "id": "DU/1996/32",
+    "date": "2015-11-27"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2015-11-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151854.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151854.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151854L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151854.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-11-27",
+ "ELI": "DU/2015/1854"
+}

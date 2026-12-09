@@ -1,0 +1,83 @@
+{
+ "address": "WDU20060940650",
+ "announcementDate": "2006-04-05",
+ "changeDate": "2024-07-12T12:02:55",
+ "displayAddress": "Dz.U. 2006 nr 94 poz. 650",
+ "pos": 650,
+ "promulgation": "2006-06-05",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 kwietnia 2006 r. o finansowaniu Akademii Ignatianum w Krakowie z budżetu państwa",
+ "type": "Ustawa",
+ "volume": 94,
+ "year": 2006,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2006-10-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kościół katolicki",
+  "budżet"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [
+  "Ustawa z dnia 5 kwietnia 2006 r. o finansowaniu Wyższej Szkoły Filozoficzno-Pedagogicznej \"Ignatianum\" w Krakowie z budżetu państwa"
+ ],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/212.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/212",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/212",
+   "number": "212",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/212",
+    "date": "2023-02-15"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/942"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2009/1702"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20060650.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20060650.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20060650L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20060650Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2006-10-01",
+ "ELI": "DU/2006/650"
+}

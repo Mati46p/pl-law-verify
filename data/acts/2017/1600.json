@@ -1,0 +1,100 @@
+{
+ "address": "WDU20170001600",
+ "announcementDate": "2017-07-20",
+ "changeDate": "2024-03-14T20:41:18",
+ "displayAddress": "Dz.U. 2017 poz. 1600",
+ "pos": 1600,
+ "promulgation": "2017-08-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 lipca 2017 r. o zmianie ustawy o sporcie oraz ustawy o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944-1990 oraz treści tych dokumentów",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 6-10 wchodzą w życie z dniem 29 listopada 2017 r.",
+ "directives": [],
+ "entryIntoForce": "2017-09-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "nagrody",
+  "dyscyplinarne postępowanie",
+  "dokumenty",
+  "ustrój państwa",
+  "sport"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1410",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1410",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1410",
+   "number": "1410",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2017/217",
+    "date": "2017-11-28"
+   },
+   {
+    "id": "DU/2017/1899",
+    "date": "2017-11-28"
+   },
+   {
+    "id": "DU/2016/1551",
+    "date": "2017-11-28"
+   },
+   {
+    "id": "DU/2016/1308",
+    "date": "2017-11-28"
+   },
+   {
+    "id": "DU/2012/1130",
+    "date": "2017-11-28"
+   },
+   {
+    "id": "DU/2012/1126",
+    "date": "2017-11-28"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/857",
+    "date": "2017-09-12"
+   },
+   {
+    "id": "DU/2006/1592",
+    "date": "2017-09-12"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20171600.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20171600.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20171600L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/1600"
+}

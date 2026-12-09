@@ -1,0 +1,72 @@
+{
+ "address": "WDU20150000262",
+ "announcementDate": "2015-02-06",
+ "changeDate": "2024-03-14T20:46:39",
+ "displayAddress": "Dz.U. 2015 poz. 262",
+ "pos": 262,
+ "promulgation": "2015-02-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 lutego 2015 r. o zmianie ustawy - Prawo o aktach stanu cywilnego",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2015-03-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cudzoziemcy",
+  "akta stanu cywilnego",
+  "dokumenty"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3101",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3101",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3101",
+   "number": "3101",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2014/1741",
+    "date": "2015-03-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20150262.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20150262.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20150262L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20150262.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-03-01",
+ "ELI": "DU/2015/262"
+}

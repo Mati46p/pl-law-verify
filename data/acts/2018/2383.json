@@ -1,0 +1,68 @@
+{
+ "address": "WDU20180002383",
+ "announcementDate": "2018-12-06",
+ "changeDate": "2024-03-14T21:10:26",
+ "displayAddress": "Dz.U. 2018 poz. 2383",
+ "pos": 2383,
+ "promulgation": "2018-12-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 grudnia 2018 r. o zmianie ustawy o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na rok 2018",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2018,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2018-12-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finansowa gospodarka",
+  "budżet",
+  "finanse publiczne",
+  "naczelne i centralne organy administracji"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3054",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3054",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3054",
+   "number": "3054",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2017/2371",
+    "date": "2018-12-22"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20182383.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20182383.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20182383L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2018/2383"
+}

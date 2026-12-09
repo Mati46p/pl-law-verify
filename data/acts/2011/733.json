@@ -1,0 +1,67 @@
+{
+ "address": "WDU20111290733",
+ "announcementDate": "2011-04-15",
+ "changeDate": "2024-04-25T09:58:58",
+ "displayAddress": "Dz.U. 2011 nr 129 poz. 733",
+ "pos": 733,
+ "promulgation": "2011-06-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 kwietnia 2011 r. o zmianie ustawy - Kodeks karny skarbowy",
+ "type": "Ustawa",
+ "volume": 129,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-07-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "karne skarbowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3858.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3858",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3858",
+   "number": "3858",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1999/930",
+    "date": "2011-07-06"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20110733.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20110733.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20110733L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-07-06",
+ "ELI": "DU/2011/733"
+}

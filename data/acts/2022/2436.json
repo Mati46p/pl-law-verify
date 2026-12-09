@@ -1,0 +1,82 @@
+{
+ "address": "WDU20220002436",
+ "announcementDate": "2022-11-04",
+ "changeDate": "2024-03-14T12:04:31",
+ "displayAddress": "Dz.U. 2022 poz. 2436",
+ "pos": 2436,
+ "promulgation": "2022-11-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 listopada 2022 r. o zmianie ustawy o Krajowym Rejestrze Sądowym, ustawy - Kodeks postępowania cywilnego oraz ustawy - Kodeks spółek handlowych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32021R1042",
+   "date": "2021-06-18",
+   "title": "Rozporządzenie wykonawcze Komisji (UE) 2021/1042 z dnia 18 czerwca 2021 r. ustanawiające zasady stosowania dyrektywy Parlamentu Europejskiego i Rady (UE) 2017/1132 w odniesieniu do specyfikacji technicznych i procedur dotyczących systemu integracji rejestrów oraz uchylające rozporządzenie wykonawcze Komisji (UE) 2020/2244 (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2022-12-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks spółek handlowych",
+  "kodeks postępowania cywilnego"
+ ],
+ "keywordsNames": [
+  "Krajowy Rejestr Sądowy"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2537",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2537",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2537",
+   "number": "2537",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/1037",
+    "date": "2022-12-15"
+   },
+   {
+    "id": "DU/1997/769",
+    "date": "2022-12-15"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2022-12-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20222436.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20222436.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20222436L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/2436"
+}

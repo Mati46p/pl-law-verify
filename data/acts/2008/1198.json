@@ -1,0 +1,99 @@
+{
+ "address": "WDU20081951198",
+ "announcementDate": "2008-10-03",
+ "changeDate": "2024-03-15T10:02:40",
+ "displayAddress": "Dz.U. 2008 nr 195 poz. 1198",
+ "pos": 1198,
+ "promulgation": "2008-10-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 3 października 2008 r. o zmianie ustawy o ewidencji ludności i dowodach osobistych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 195,
+ "year": 2008,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 2, 4, 5, 15, 17 i 18 wchodzi w życie z dniem 1 stycznia 2009 r.",
+ "directives": [],
+ "entryIntoForce": "2008-11-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "dowody osobiste",
+  "ewidencja ludności",
+  "akta stanu cywilnego",
+  "opłata skarbowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/827.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/827",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/827",
+   "number": "827",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2002/564",
+    "date": "2008-11-15"
+   },
+   {
+    "id": "DU/2002/1999",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/2002/1702",
+    "date": "2008-11-15"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/1170",
+    "date": "2008-11-15"
+   },
+   {
+    "id": "DU/2006/1635",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/1986/180",
+    "date": "2008-10-31"
+   },
+   {
+    "id": "DU/1974/85",
+    "date": "2008-11-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20081198.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20081198.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20081198L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2008-11-15",
+ "ELI": "DU/2008/1198"
+}

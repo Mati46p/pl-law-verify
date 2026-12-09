@@ -1,0 +1,201 @@
+{
+ "address": "WDU20210000159",
+ "announcementDate": "2021-01-21",
+ "changeDate": "2025-03-27T11:09:01",
+ "displayAddress": "Dz.U. 2021 poz. 159",
+ "pos": 159,
+ "promulgation": "2021-01-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 stycznia 2021 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "comments": "1) art. 30 wchodzi w życie z dniem 26 stycznia 2021 r. z mocą od dnia 1 października 2020 r.;\n2) art. 12 pkt 1 i art. 13 pkt 1 i 2 wchodzą w życie z dniem 26 stycznia 2021 r. z mocą od dnia 27 grudnia 2020 r.;\n3) art. 1 pkt 22-24, pkt 25 w zakresie art. 15zzzzl5 i pkt 27 oraz art. 9, art. 14, art. 21, art. 28 i art. 31 wchodzą w życie z dniem 26 stycznia 2021 r. z mocą od dnia 1 stycznia 2021 r.;\n4) art. 5, art. 8, art. 11, art. 16 oraz art. 36 wchodzą w życie z dniem 9 lutego 2021 r.;\n5) art. 19 wchodzi w życie z dniem 1 marca 2021 r.",
+ "directives": [
+  {
+   "address": "31993R0095",
+   "date": "1995-08-16",
+   "title": "ROZPORZĄDZENIE RADY (EWG) NR 95/93 z dnia 18 stycznia 1993 r. w sprawie wspólnych zasad przydzielania czasu na start lub lądowanie w portach lotniczych Wspólnoty"
+  },
+  {
+   "address": "32008R0300",
+   "date": "2008-04-07",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (WE) NR 300/2008 z dnia 11 marca 2008 r. w sprawie wspólnych zasad w dziedzinie ochrony lotnictwa cywilnego i uchylające rozporządzenie (WE) nr 2320/2002 (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2021-01-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lekarze",
+  "rehabilitacja zawodowa",
+  "świadczenia",
+  "służba wojskowa żołnierzy",
+  "wizy",
+  "choroby zakaźne",
+  "leki i artykuły sanitarne",
+  "pomoc prawna",
+  "zatrudnianie",
+  "ochrona zdrowia",
+  "niepełnosprawni",
+  "pomoc finansowa",
+  "turystyka",
+  "sądy administracyjne",
+  "cudzoziemcy",
+  "lekarze dentyści",
+  "szkolnictwo wyższe",
+  "kodeks spółek handlowych",
+  "krwiodawstwo",
+  "opieka zdrowotna",
+  "kredyty i pożyczki"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZDROWIA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=828",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/828",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/828",
+   "number": "828",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2021/152",
+    "date": "2021-02-27"
+   },
+   {
+    "id": "DU/2020/1835",
+    "date": "2021-02-27"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/875",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2020/695",
+    "date": "2021-01-26"
+   },
+   {
+    "id": "DU/2020/374",
+    "date": "2021-01-26"
+   },
+   {
+    "id": "DU/2020/2112",
+    "date": "2021-01-26"
+   },
+   {
+    "id": "DU/2020/1262",
+    "date": "2021-01-26"
+   },
+   {
+    "id": "DU/2020/1086",
+    "date": "2021-01-26"
+   },
+   {
+    "id": "DU/2019/1655",
+    "date": "2021-03-01"
+   },
+   {
+    "id": "DU/2018/1668",
+    "date": "2021-01-26"
+   },
+   {
+    "id": "DU/2015/1255",
+    "date": "2021-01-26"
+   },
+   {
+    "id": "DU/2013/1650",
+    "date": "2021-02-09"
+   },
+   {
+    "id": "DU/2011/887",
+    "date": "2021-01-26"
+   },
+   {
+    "id": "DU/2011/696",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2011/657",
+    "date": "2021-01-26"
+   },
+   {
+    "id": "DU/2008/1570",
+    "date": "2021-01-26"
+   },
+   {
+    "id": "DU/2007/590",
+    "date": "2021-01-26"
+   },
+   {
+    "id": "DU/2007/1170",
+    "date": "2021-02-09"
+   },
+   {
+    "id": "DU/2006/1410",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2006/1043",
+    "date": "2021-02-09"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2021-01-26"
+   },
+   {
+    "id": "DU/2003/1750",
+    "date": "2021-01-26"
+   },
+   {
+    "id": "DU/2002/1270",
+    "date": "2021-02-09"
+   },
+   {
+    "id": "DU/1997/776",
+    "date": "2021-01-26"
+   },
+   {
+    "id": "DU/1997/681",
+    "date": "2021-01-26"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "2021-01-26"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20210159.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20210159.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20210159L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/159"
+}

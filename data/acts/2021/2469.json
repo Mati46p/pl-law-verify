@@ -1,0 +1,118 @@
+{
+ "address": "WDU20210002469",
+ "announcementDate": "2021-12-17",
+ "changeDate": "2025-01-16T09:45:17",
+ "displayAddress": "Dz.U. 2021 poz. 2469",
+ "pos": 2469,
+ "promulgation": "2021-12-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 grudnia 2021 r. o zmianie ustawy o zdrowiu publicznym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "comments": "art. 18 wchodzi w życie z dniem 31 stycznia 2021 r.",
+ "directives": [],
+ "entryIntoForce": "2022-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przeciwdziałanie alkoholizmowi",
+  "narkomania",
+  "administracja rządowa",
+  "ochrona zdrowia",
+  "podatek dochodowy od osób fizycznych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1631",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1631",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1631",
+   "number": "1631",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/2006/31",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2020/2210",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2019/767",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2019/766",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2019/689",
+    "date": "2024-01-02"
+   },
+   {
+    "id": "DU/2006/455",
+    "date": "2022-01-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/1897",
+    "date": "2025-01-01"
+   },
+   {
+    "id": "DU/2023/1972",
+    "date": "2023-10-10"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2021/2105",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2015/1916",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2005/1485",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/1982/230",
+    "date": "2022-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20212469.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20212469.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20212469Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2021/2469"
+}

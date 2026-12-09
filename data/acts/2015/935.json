@@ -1,0 +1,84 @@
+{
+ "address": "WDU20150000935",
+ "announcementDate": "2015-05-15",
+ "changeDate": "2024-03-14T20:54:45",
+ "displayAddress": "Dz.U. 2015 poz. 935",
+ "pos": 935,
+ "promulgation": "2015-07-02",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 maja 2015 r. o zmianie ustawy o cmentarzach i chowaniu zmarłych, ustawy o grobach i cmentarzach wojennych oraz ustawy o Instytucie Pamięci Narodowej - Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2015-08-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cmentarze"
+ ],
+ "keywordsNames": [
+  "Instytut Pamięci Narodowej - Komisja Ścigania Zbrodni przeciwko Narodowi Polskiemu"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3027",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3027",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3027",
+   "number": "3027",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/1016",
+    "date": "2015-08-02"
+   },
+   {
+    "id": "DU/1959/62",
+    "date": "2015-08-02"
+   },
+   {
+    "id": "DU/1933/311",
+    "date": "2015-08-02"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2003/1568"
+   },
+   {
+    "id": "DU/1997/741"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20150935.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20150935.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20150935.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-08-02",
+ "ELI": "DU/2015/935"
+}

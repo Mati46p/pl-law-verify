@@ -1,0 +1,88 @@
+{
+ "address": "WDU20210001676",
+ "announcementDate": "2021-08-11",
+ "changeDate": "2024-03-14T12:34:56",
+ "displayAddress": "Dz.U. 2021 poz. 1676",
+ "pos": 1676,
+ "promulgation": "2021-09-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 sierpnia 2021 r. o zmianie ustawy o radiofonii i telewizji oraz ustawy o kinematografii",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [
+  "KRAJOWA RADA RADIOFONII I TELEWIZJI"
+ ],
+ "comments": "art. 1 pkt 10, 31, pkt 32 w zakresie art. 47g i pkt 33 lit. b, art. 2 oraz art. 4 wchodzą w życie z dniem 1 stycznia 2022 r.",
+ "directives": [
+  {
+   "address": "32018L1808",
+   "date": "2018-11-14",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2018/1808 z dnia 14 listopada 2018 r. zmieniająca dyrektywę 2010/13/UE w sprawie koordynacji niektórych przepisów ustawowych, wykonawczych i administracyjnych państw członkowskich dotyczących świadczenia audiowizualnych usług medialnych (dyrektywa o audiowizualnych usługach medialnych) ze względu na zmianę sytuacji na rynku"
+  }
+ ],
+ "entryIntoForce": "2021-11-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "radiofonia i telewizja",
+  "kinematografia",
+  "usługi"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "KRAJOWA RADA RADIOFONII I TELEWIZJI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1340",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1340",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1340",
+   "number": "1340",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2018/2261",
+    "date": "2021-11-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1111",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/1993/34",
+    "date": "2021-11-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211676.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211676.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211676L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/1676"
+}

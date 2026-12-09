@@ -1,0 +1,62 @@
+{
+ "address": "WDU20260001608",
+ "announcementDate": "2026-10-08",
+ "changeDate": "2026-12-07T14:38:40",
+ "displayAddress": "Dz.U. 2026 poz. 1608",
+ "pos": 1608,
+ "promulgation": "2026-12-03",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 października 2026 r. o zmianie ustawy - Kodeks postępowania cywilnego",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2027-01-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cywilne postępowanie",
+  "kodeks postępowania cywilnego"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3011",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/3011",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/3011",
+   "number": "3011",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1964/296",
+    "date": "2027-01-03"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20261608.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20261608.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20261608L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2026/1608"
+}

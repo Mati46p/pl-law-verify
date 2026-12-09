@@ -1,0 +1,97 @@
+{
+ "address": "WDU20220000209",
+ "announcementDate": "2022-01-26",
+ "changeDate": "2024-03-14T12:17:52",
+ "displayAddress": "Dz.U. 2022 poz. 209",
+ "pos": 209,
+ "promulgation": "2022-01-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 stycznia 2022 r. o zmianie ustawy o transporcie drogowym, ustawy o czasie pracy kierowców oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 8 wchodzi w życie z dniem 21 lutego 2022 r.;\n2) art. 1 pkt 19 i art. 16 wchodzą w życie z dniem 5 lutego 2022 r.;\n3) art. 2 pkt 1-3 wchodzą w życie z dniem 2 lutego 2022 r.;\n4) art. 2 pkt 5 wchodzi w życie z dniem 29 maja 2022 r.;\n5) art. 1 pkt 32 w zakresie art. 82h ust. 1 pkt 21 wchodzi w życie po upływie 14 miesięcy od dnia wejścia w życie aktu wykonawczego dotyczącego wspólnego wzoru służącego obliczeniu stopnia ryzyka przedsiębiorstwa, o którym mowa w art. 9 ust. 1 dyrektywy 2006/22/WE Parlamentu Europejskiego i Rady z dnia 15 marca 2006 r. w sprawie minimalnych warunków wykonania rozporządzeń (WE) nr 561/2006 i (UE) nr 165/2014 oraz dyrektywy 2002/15/WE w odniesieniu do przepisów socjalnych dotyczących działalności w transporcie drogowym oraz uchylającej dyrektywę Rady 88/599/EWG",
+ "directives": [],
+ "entryIntoForce": "2022-03-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "tachografy",
+  "towary niebezpieczne",
+  "czas pracy",
+  "kierowcy",
+  "transport",
+  "transport drogowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1835",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1835",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1835",
+   "number": "1835",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2019/2209",
+    "date": "2023-03-02"
+   },
+   {
+    "id": "DU/2019/2123",
+    "date": "2023-03-02"
+   },
+   {
+    "id": "DU/2019/1825",
+    "date": "2023-03-02"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/1480",
+    "date": "2022-03-01"
+   },
+   {
+    "id": "DU/2011/1367",
+    "date": "2022-03-01"
+   },
+   {
+    "id": "DU/2004/879",
+    "date": "2022-03-01"
+   },
+   {
+    "id": "DU/2001/1371",
+    "date": "2022-03-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20220209.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20220209.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20220209L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/209"
+}

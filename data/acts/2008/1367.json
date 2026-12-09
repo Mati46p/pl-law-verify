@@ -1,0 +1,215 @@
+{
+ "address": "WDU20082161367",
+ "announcementDate": "2008-10-24",
+ "changeDate": "2024-03-15T10:04:23",
+ "displayAddress": "Dz.U. 2008 nr 216 poz. 1367",
+ "pos": 1367,
+ "promulgation": "2008-12-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 października 2008 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 216,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32001L0040",
+   "date": "2001-05-28",
+   "title": "Dyrektywa Rady 2001/40/WE z dnia 28 maja 2001 r. w sprawie wzajemnego uznawania decyzji o wydalaniu obywateli państw trzecich"
+  },
+  {
+   "address": "32001R0539",
+   "date": "2001-03-15",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 539/2001 z dnia 15 marca 2001 r. wymieniające państwa trzecie, których obywatele muszą posiadać wizy podczas przekraczania granic zewnętrznych oraz te, których obywatele są zwolnieni z tego wymogu"
+  },
+  {
+   "address": "32003R0415",
+   "date": "2003-02-27",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 415/2003 z dnia 27 lutego 2003 r. w sprawie wydawania wiz na granicy, w tym wydawania takich wiz marynarzom podróżującym tranzytem"
+  },
+  {
+   "address": "32006R0562",
+   "date": "2006-03-15",
+   "title": "ROZPORZĄDZENIE (WE) NR 562/2006 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 15 marca 2006 r. ustanawiające wspólnotowy kodeks zasad regulujących przepływ osób przez granice (kodeks graniczny Schengen)"
+  },
+  {
+   "address": "32006R1931",
+   "date": "2006-12-20",
+   "title": "Rozporządzenie (WE) nr 1931/2006 Parlamentu Europejskiego i Rady z dnia 20 grudnia 2006 r. ustanawiające przepisy dotyczące małego ruchu granicznego na zewnętrznych granicach lądowych państw członkowskich i zmieniające postanowienia Konwencji z Schengen"
+  },
+  {
+   "address": "32006R1931R(01)",
+   "date": "2006-12-20",
+   "title": "Sprostowanie do rozporządzenia (WE) nr 1931/2006 Parlamentu Europejskiego i Rady z dnia 20 grudnia 2006 r. ustanawiającego przepisy dotyczące małego ruchu granicznego na zewnętrznych granicach lądowych państw członkowskich i zmieniającego postanowienia Konwencji z Schengen (Dziennik Urzędowy Unii Europejskiej L 405 z dnia 30 grudnia 2006 r.)"
+  }
+ ],
+ "entryIntoForce": "2009-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "pomoc społeczna",
+  "wizy",
+  "działalność gospodarcza",
+  "cmentarze",
+  "zatrudnianie",
+  "cudzoziemcy",
+  "konsularne prawo",
+  "ochrona",
+  "granice państwa",
+  "opieka zdrowotna",
+  "opłata skarbowa",
+  "repatrianci",
+  "nieruchomości"
+ ],
+ "keywordsNames": [
+  "Karta Polaka",
+  "Straż Graniczna"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "MIN. WŁAŚCIWY DS ZAGRANICZNYCH",
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH",
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/778.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/778",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/778",
+   "number": "778",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2008/1019",
+    "date": "2010-01-02"
+   },
+   {
+    "id": "DU/2007/1616",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2004/1733",
+    "date": "2010-01-02"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/1280",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2007/1170",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2006/1635",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2006/1043",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2004/593",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2004/1807",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2003/1176",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2003/1175",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2002/1270",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2000/1118",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/1990/461",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/1984/34",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/1959/62",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/1920/178",
+    "date": "2009-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2007/1170"
+   },
+   {
+    "id": "DU/2006/1043"
+   },
+   {
+    "id": "DU/2004/1001"
+   },
+   {
+    "id": "DU/2001/1384"
+   },
+   {
+    "id": "DU/1997/555"
+   },
+   {
+    "id": "DU/1969/236"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20081367.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20081367.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20081367L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-01-01",
+ "ELI": "DU/2008/1367"
+}

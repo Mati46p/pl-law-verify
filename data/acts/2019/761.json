@@ -1,0 +1,72 @@
+{
+ "address": "WDU20190000761",
+ "announcementDate": "2019-04-25",
+ "changeDate": "2024-03-14T19:52:05",
+ "displayAddress": "Dz.U. 2019 poz. 761",
+ "pos": 761,
+ "promulgation": "2019-04-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 kwietnia 2019 r. o zmianie ustawy o systemie oświaty i ustawy - Prawo oświatowe",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2019-04-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "egzaminy",
+  "nauczyciele",
+  "oświata i wychowanie",
+  "klasyfikacja"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3398",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3398",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3398",
+   "number": "3398",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2017/59",
+    "date": "2019-04-27"
+   },
+   {
+    "id": "DU/1991/425",
+    "date": "2019-04-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20190761.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20190761.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20190761L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/761"
+}

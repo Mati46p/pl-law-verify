@@ -1,0 +1,96 @@
+{
+ "address": "WDU20111681006",
+ "announcementDate": "2011-07-15",
+ "changeDate": "2024-03-14T21:38:29",
+ "displayAddress": "Dz.U. 2011 nr 168 poz. 1006",
+ "pos": 1006,
+ "promulgation": "2011-08-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 lipca 2011 r. o zmianie ustawy o finansowym wsparciu rodzin w nabywaniu własnego mieszkania oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 168,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-08-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "pomoc dla rodzin",
+  "oprocentowanie",
+  "budownictwo mieszkaniowe",
+  "podatek dochodowy od osób fizycznych",
+  "kredyty i pożyczki",
+  "pomoc finansowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3899.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3899",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3899",
+   "number": "3899",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1354",
+    "date": "2011-08-31"
+   },
+   {
+    "id": "DU/2002/1922",
+    "date": "2011-08-31"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2011-08-31"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2005/1365"
+   },
+   {
+    "id": "DU/2001/733"
+   },
+   {
+    "id": "DU/1997/939"
+   },
+   {
+    "id": "DU/1994/414"
+   },
+   {
+    "id": "DU/1991/425"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20111006.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20111006.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20111006L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-08-31",
+ "ELI": "DU/2011/1006"
+}

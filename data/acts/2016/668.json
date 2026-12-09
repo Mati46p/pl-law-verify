@@ -1,0 +1,112 @@
+{
+ "address": "WDU20160000668",
+ "announcementDate": "2016-03-18",
+ "changeDate": "2024-03-14T21:23:03",
+ "displayAddress": "Dz.U. 2016 poz. 668",
+ "pos": 668,
+ "promulgation": "2016-05-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 marca 2016 r. o zmianie ustawy - Karta Nauczyciela oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 5, pkt 6 w zakresie art. 85w-85z ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą, pkt 8 lit. a w zakresie art. 91b ust. 2 pkt 1 i 2 ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą, oraz art. 4 wchodzą w życie z dniem 1 września 2016 r.;\n2) art. 1 pkt 4 i pkt 6 w zakresie art. 85p ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą wchodzą w życie z dniem 1 stycznia 2017 r.",
+ "directives": [],
+ "entryIntoForce": "2016-05-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "dyscyplinarne postępowanie",
+  "dyscyplina pracy",
+  "oświata i wychowanie",
+  "karne postępowanie"
+ ],
+ "keywordsNames": [
+  "Karta Nauczyciela"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS OŚWIATY I WYCHOWANIA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=280",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/280",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/280",
+   "number": "280",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2015/1831",
+    "date": "2016-05-31"
+   },
+   {
+    "id": "DU/2012/1547",
+    "date": "2016-09-01"
+   },
+   {
+    "id": "DU/1998/64",
+    "date": "2016-05-31"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/35",
+    "date": "2016-05-31"
+   },
+   {
+    "id": "DU/2014/1198",
+    "date": "2016-05-31"
+   },
+   {
+    "id": "DU/2011/814",
+    "date": "2016-09-01"
+   },
+   {
+    "id": "DU/2009/458",
+    "date": "2016-05-31"
+   },
+   {
+    "id": "DU/1991/425",
+    "date": "2016-05-31"
+   },
+   {
+    "id": "DU/1982/19",
+    "date": "2016-05-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20160668.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20160668.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20160668L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20160668.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2016-05-31",
+ "ELI": "DU/2016/668"
+}

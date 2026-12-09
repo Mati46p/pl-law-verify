@@ -1,0 +1,164 @@
+{
+ "address": "WDU20170000791",
+ "announcementDate": "2017-03-09",
+ "changeDate": "2024-03-14T20:37:03",
+ "displayAddress": "Dz.U. 2017 poz. 791",
+ "pos": 791,
+ "promulgation": "2017-04-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 marca 2017 r. o zmianie ustawy o obrocie instrumentami finansowymi oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2017,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32013L0036",
+   "date": "2013-06-26",
+   "title": "\"DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2013/36/UE z dnia 26 czerwca 2013 r. w sprawie warunków dopuszczenia instytucji kredytowych do dzia!alno\"\"ci oraz nadzoru ostro\""
+  },
+  {
+   "address": "32014L0059",
+   "date": "2014-05-15",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady 2014/59/UE z dnia 15 maja 2014 r. ustanawiająca ramy na potrzeby prowadzenia działań naprawczych oraz restrukturyzacji i uporządkowanej likwidacji w odniesieniu do instytucji kredytowych i firm inwestycyjnych oraz zmieniająca dyrektywę Rady 82/891/EWG i dyrektywy Parlamentu Europejskiego i Rady 2001/24/WE, 2002/47/WE, 2004/25/WE, 2005/56/WE, 2007/36/WE, 2011/35/UE, 2012/30/UE i 2013/36/EU oraz rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1093/2010 i (UE) nr 648/2012  Tekst mający znaczenie dla EOG"
+  }
+ ],
+ "entryIntoForce": "2017-04-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusz inwestycyjny",
+  "instrumenty finansowe",
+  "kodeks spółek handlowych",
+  "energetyczne prawo",
+  "giełdy",
+  "rachunkowość",
+  "upadłościowe prawo",
+  "autostrady",
+  "bankowe prawo"
+ ],
+ "keywordsNames": [
+  "Bankowy Fundusz Gwarancyjny"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=991",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/991",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/991",
+   "number": "991",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2017/855",
+    "date": "2018-04-30"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2016/860",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2014/133",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2012/397",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2009/259",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2009/1080",
+    "date": "2018-04-30"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/996",
+    "date": "2017-04-29"
+   },
+   {
+    "id": "DU/2006/1119",
+    "date": "2017-04-29"
+   },
+   {
+    "id": "DU/2005/1539",
+    "date": "2017-04-29"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2017-04-29"
+   },
+   {
+    "id": "DU/2004/1546",
+    "date": "2017-04-29"
+   },
+   {
+    "id": "DU/2003/535",
+    "date": "2017-04-29"
+   },
+   {
+    "id": "DU/2001/1351",
+    "date": "2017-04-29"
+   },
+   {
+    "id": "DU/2000/1216",
+    "date": "2017-04-29"
+   },
+   {
+    "id": "DU/2000/1099",
+    "date": "2017-04-29"
+   },
+   {
+    "id": "DU/2000/1037",
+    "date": "2017-04-29"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2017-04-29"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2017-04-29"
+   },
+   {
+    "id": "DU/1994/627",
+    "date": "2017-04-29"
+   },
+   {
+    "id": "DU/1994/591",
+    "date": "2017-04-29"
+   }
+  ]
+ },
+ "releasedBy": [],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20170791.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20170791.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20170791L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2017/791"
+}

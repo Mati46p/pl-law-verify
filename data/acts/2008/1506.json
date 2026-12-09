@@ -1,0 +1,71 @@
+{
+ "address": "WDU20082281506",
+ "announcementDate": "2008-10-23",
+ "changeDate": "2024-03-15T10:04:47",
+ "displayAddress": "Dz.U. 2008 nr 228 poz. 1506",
+ "pos": 1506,
+ "promulgation": "2008-12-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 października 2008 r. o zmianie ustawy - Kodeks cywilny oraz ustawy - Prawo dewizowe",
+ "type": "Ustawa",
+ "volume": 228,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-01-24",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "dewizowe prawo",
+  "kodeks cywilny"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/470.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/470",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/470",
+   "number": "470",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/1178",
+    "date": "2009-01-24"
+   },
+   {
+    "id": "DU/1964/93",
+    "date": "2009-01-24"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20081506.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20081506.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20081506L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-01-24",
+ "ELI": "DU/2008/1506"
+}

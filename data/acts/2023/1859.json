@@ -1,0 +1,180 @@
+{
+ "address": "WDU20230001859",
+ "announcementDate": "2023-07-13",
+ "changeDate": "2024-03-14T12:49:05",
+ "displayAddress": "Dz.U. 2023 poz. 1859",
+ "pos": 1859,
+ "promulgation": "2023-09-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 lipca 2023 r. o zmianie ustawy o gwarantowanych przez Skarb Państwa ubezpieczeniach eksportowych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2023-09-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "farmaceutyczne prawo",
+  "mienie",
+  "ubezpieczenia",
+  "inwestycje",
+  "eksport"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa",
+  "Bank Gospodarstwa Krajowego"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=3458",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/3458",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/3458",
+   "number": "3458",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2019/208",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2001/762",
+    "date": "2024-01-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2022/1449",
+    "date": "2023-09-28"
+   },
+   {
+    "id": "DU/2017/1415",
+    "date": "2024-03-29"
+   },
+   {
+    "id": "DU/2016/479",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2016/1109",
+    "date": "2024-03-29"
+   },
+   {
+    "id": "DU/2015/682",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2011/1268",
+    "date": "2024-03-29"
+   },
+   {
+    "id": "DU/2010/873",
+    "date": "2023-09-28"
+   },
+   {
+    "id": "DU/2007/1046",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2005/650",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2005/589",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2005/1446",
+    "date": "2024-03-29"
+   },
+   {
+    "id": "DU/2004/210",
+    "date": "2023-09-28"
+   },
+   {
+    "id": "DU/2003/1762",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2003/1743",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2003/1742",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2001/1751",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2001/1750",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2001/1518",
+    "date": "2024-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/835",
+    "date": "2023-09-14"
+   },
+   {
+    "id": "DU/2018/1130",
+    "date": "2023-09-28"
+   },
+   {
+    "id": "DU/2016/2259",
+    "date": "2023-09-28"
+   },
+   {
+    "id": "DU/2009/700",
+    "date": "2023-09-28"
+   },
+   {
+    "id": "DU/2003/594",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2001/1381",
+    "date": "2023-09-28"
+   },
+   {
+    "id": "DU/1994/398",
+    "date": "2023-09-28"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20231859.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20231859.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20231859L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2023/1859"
+}

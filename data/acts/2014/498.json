@@ -1,0 +1,195 @@
+{
+ "address": "WDU20140000498",
+ "announcementDate": "2014-03-14",
+ "changeDate": "2026-11-05T10:51:52",
+ "displayAddress": "Dz.U. 2014 poz. 498",
+ "pos": 498,
+ "promulgation": "2014-04-17",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 marca 2014 r. o zasadach prowadzenia zbiórek publicznych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2014-07-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zbiórki publiczne",
+  "działalność pożytku publicznego"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ADMINISTRACJI PUBLICZNEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1726",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1726",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1726",
+   "number": "1726",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2013/732",
+    "date": "2014-07-18"
+   },
+   {
+    "id": "DU/1948/250",
+    "date": "2014-07-18"
+   },
+   {
+    "id": "DU/1933/162",
+    "date": "2014-07-18"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2004/491",
+    "date": "2014-07-18"
+   },
+   {
+    "id": "DU/2003/1947",
+    "date": "2014-07-18"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2014/833"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2019/60",
+    "date": "2019-03-04"
+   },
+   {
+    "id": "DU/2019/2294",
+    "date": "2019-12-22"
+   },
+   {
+    "id": "DU/2018/1544",
+    "date": "2018-09-11"
+   },
+   {
+    "id": "DU/2016/1579",
+    "date": "2016-10-07"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/873",
+    "date": "2014-07-18"
+   },
+   {
+    "id": "DU/2002/985",
+    "date": "2014-07-18"
+   },
+   {
+    "id": "DU/2002/1301",
+    "date": "2014-07-18"
+   },
+   {
+    "id": "DU/1999/688",
+    "date": "2014-07-18"
+   },
+   {
+    "id": "DU/1997/254",
+    "date": "2014-07-18"
+   },
+   {
+    "id": "DU/1997/253",
+    "date": "2014-07-18"
+   },
+   {
+    "id": "DU/1997/252",
+    "date": "2014-07-18"
+   },
+   {
+    "id": "DU/1997/251",
+    "date": "2014-07-18"
+   },
+   {
+    "id": "DU/1995/482",
+    "date": "2014-07-18"
+   },
+   {
+    "id": "DU/1995/481",
+    "date": "2014-07-18"
+   },
+   {
+    "id": "DU/1995/480",
+    "date": "2014-07-18"
+   },
+   {
+    "id": "DU/1995/479",
+    "date": "2014-07-18"
+   },
+   {
+    "id": "DU/1994/324",
+    "date": "2014-07-18"
+   },
+   {
+    "id": "DU/1994/323",
+    "date": "2014-07-18"
+   },
+   {
+    "id": "DU/1991/287",
+    "date": "2014-07-18"
+   },
+   {
+    "id": "DU/1989/154",
+    "date": "2014-07-18"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2014-07-18"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2020/1672"
+   },
+   {
+    "id": "DU/2019/756"
+   },
+   {
+    "id": "DU/2017/1223"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20140498.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20140498.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20140498L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20140498Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2014-07-18",
+ "ELI": "DU/2014/498"
+}

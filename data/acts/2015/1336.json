@@ -1,0 +1,167 @@
+{
+ "address": "WDU20150001336",
+ "announcementDate": "2015-07-09",
+ "changeDate": "2024-03-14T20:52:48",
+ "displayAddress": "Dz.U. 2015 poz. 1336",
+ "pos": 1336,
+ "promulgation": "2015-09-09",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 lipca 2015 r. o zmianie ustawy o Straży Granicznej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt. 9 i 10 wchodzą w życie z dniem 1 kwietnia 2016 r.",
+ "directives": [
+  {
+   "address": "32004R2007",
+   "date": "2004-10-26",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 2007/2004 z dnia 26 października 2004 r. ustanawiające Europejską Agencję Zarządzania Współpracą Operacyjną na Zewnętrznych Granicach Państw Członkowskich Unii Europejskiej"
+  },
+  {
+   "address": "32006R0562",
+   "date": "2006-03-15",
+   "title": "ROZPORZĄDZENIE (WE) NR 562/2006 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 15 marca 2006 r. ustanawiające wspólnotowy kodeks zasad regulujących przepływ osób przez granice (kodeks graniczny Schengen)"
+  },
+  {
+   "address": "32007R0863",
+   "date": "2007-07-11",
+   "title": "ROZPORZĄDZENIE (WE) NR 863/2007 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 11 lipca 2007 r. ustanawiające mechanizm tworzenia zespołów szybkiej interwencji na granicy oraz zmieniające rozporządzenie Rady (WE) nr 2007/2004 w odniesieniu do tego mechanizmu i określające uprawnienia i zadania zaproszonych funkcjonariuszy"
+  },
+  {
+   "address": "32011R1168",
+   "date": "2011-10-25",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1168/2011 z dnia 25 października 2011 r. zmieniające rozporządzenie Rady (WE) nr 2007/2004 ustanawiające Europejską Agencję Zarządzania Współpracą Operacyjną na Zewnętrznych Granicach Państw Członkowskich Unii Europejskiej"
+  },
+  {
+   "address": "32013R1052",
+   "date": "2013-10-22",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1052/2013 z dnia 22 października 2013 r. ustanawiające europejski system nadzorowania granic (EUROSUR)"
+  }
+ ],
+ "entryIntoForce": "2015-10-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cudzoziemcy",
+  "granice państwa",
+  "przejścia graniczne",
+  "bezpieczeństwo państwa"
+ ],
+ "keywordsNames": [
+  "Straż Graniczna"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3464",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3464",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3464",
+   "number": "3464",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2015/989",
+    "date": "2016-04-01"
+   },
+   {
+    "id": "DU/2015/1065",
+    "date": "2016-04-01"
+   },
+   {
+    "id": "DU/2014/30",
+    "date": "2016-04-01"
+   },
+   {
+    "id": "DU/2013/1216",
+    "date": "2016-04-01"
+   },
+   {
+    "id": "DU/2013/1117",
+    "date": "2016-04-01"
+   },
+   {
+    "id": "DU/2011/375",
+    "date": "2016-04-01"
+   },
+   {
+    "id": "DU/2011/374",
+    "date": "2016-04-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/1368",
+    "date": "2015-10-10"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2015-10-10"
+   },
+   {
+    "id": "DU/1990/461",
+    "date": "2015-10-10"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2015-10-10"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2012/769"
+   },
+   {
+    "id": "DU/2004/1001"
+   },
+   {
+    "id": "DU/2002/1679"
+   },
+   {
+    "id": "DU/1997/553"
+   },
+   {
+    "id": "DU/1990/179"
+   },
+   {
+    "id": "DU/1967/220"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151336.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151336.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151336L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151336.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-10-10",
+ "ELI": "DU/2015/1336"
+}

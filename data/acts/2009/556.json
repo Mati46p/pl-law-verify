@@ -1,0 +1,60 @@
+{
+ "address": "WDU20090660556",
+ "announcementDate": "2009-03-19",
+ "changeDate": "2024-03-15T09:54:59",
+ "displayAddress": "Dz.U. 2009 nr 66 poz. 556",
+ "pos": 556,
+ "promulgation": "2009-05-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 marca 2009 r. o nadaniu Akademii Medycznej w Gdańsku nazwy \"Gdański Uniwersytet Medyczny\"",
+ "type": "Ustawa",
+ "volume": 66,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-05-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe",
+  "szkolnictwo medyczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1659.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1659",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1659",
+   "number": "1659",
+   "term": 6
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090556.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090556.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20090556L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-05-19",
+ "ELI": "DU/2009/556"
+}

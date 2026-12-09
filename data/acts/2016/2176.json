@@ -1,0 +1,87 @@
+{
+ "address": "WDU20160002176",
+ "announcementDate": "2016-12-15",
+ "changeDate": "2024-03-14T21:31:28",
+ "displayAddress": "Dz.U. 2016 poz. 2176",
+ "pos": 2176,
+ "promulgation": "2016-12-28",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 grudnia 2016 r. o ustanowieniu \"Programu modernizacji Służby Więziennej w latach 2017-2020\"",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2017-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [],
+ "keywordsNames": [
+  "Służba Więzienna"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1060",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1060",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1060",
+   "number": "1060",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2019/1526",
+    "date": "2019-08-15"
+   },
+   {
+    "id": "DU/2018/912",
+    "date": "2018-05-31"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2020/829"
+   },
+   {
+    "id": "DU/2019/614"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2009/1240"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20162176.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20162176.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20162176L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20162176Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2017-01-01",
+ "ELI": "DU/2016/2176"
+}

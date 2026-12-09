@@ -1,0 +1,84 @@
+{
+ "address": "WDU20210000180",
+ "announcementDate": "2021-01-21",
+ "changeDate": "2024-03-14T12:33:48",
+ "displayAddress": "Dz.U. 2021 poz. 180",
+ "pos": 180,
+ "promulgation": "2021-01-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 stycznia 2021 r. o zmianie ustawy o Służbie Więziennej, ustawy o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi oraz ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1 wchodzi w życie z dniem 1 stycznia 2022 r.",
+ "directives": [],
+ "entryIntoForce": "2021-02-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "choroby zakaźne",
+  "więziennictwo",
+  "ochrona zdrowia"
+ ],
+ "keywordsNames": [
+  "Służba Więzienna"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=801",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/801",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/801",
+   "number": "801",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2012/413",
+    "date": "2022-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/374",
+    "date": "2021-02-12"
+   },
+   {
+    "id": "DU/2010/523",
+    "date": "2021-02-12"
+   },
+   {
+    "id": "DU/2008/1570",
+    "date": "2021-02-12"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20210180.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20210180.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20210180L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/180"
+}

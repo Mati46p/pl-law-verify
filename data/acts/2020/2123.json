@@ -1,0 +1,110 @@
+{
+ "address": "WDU20200002123",
+ "announcementDate": "2020-11-28",
+ "changeDate": "2024-03-14T13:09:20",
+ "displayAddress": "Dz.U. 2020 poz. 2123",
+ "pos": 2123,
+ "promulgation": "2020-11-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 listopada 2020 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych, ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2020,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 21-33, art. 2 pkt 25-35, art. 3 pkt 9-13, art. 9, art. 10, art. 12, art. 18, art. 19 oraz art. 23 ust. 3 i 4 wchodzą w życie z dniem 1 grudnia 2020 r.;\n2) art. 4 i art. 8 wchodzą w życie z dniem 1 marca 2021 r.",
+ "directives": [],
+ "entryIntoForce": "2021-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatki",
+  "kodeks spółek handlowych",
+  "rachunkowość",
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=642",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/642",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/642",
+   "number": "642",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/374",
+    "date": "2020-12-01"
+   },
+   {
+    "id": "DU/2020/1106",
+    "date": "2020-12-01"
+   },
+   {
+    "id": "DU/2020/1065",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2019/1655",
+    "date": "2021-03-01"
+   },
+   {
+    "id": "DU/2016/1206",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2006/1353",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/1998/930",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/1994/591",
+    "date": "2021-03-01"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2021-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20202123.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20202123.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20202123L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2020/2123"
+}

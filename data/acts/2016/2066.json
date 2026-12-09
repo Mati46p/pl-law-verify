@@ -1,0 +1,75 @@
+{
+ "address": "WDU20160002066",
+ "announcementDate": "2016-11-15",
+ "changeDate": "2024-03-14T21:34:03",
+ "displayAddress": "Dz.U. 2016 poz. 2066",
+ "pos": 2066,
+ "promulgation": "2016-12-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 listopada 2016 r. o zmianie ustawy o Karcie Polaka oraz ustawy o cudzoziemcach",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 6 w zakresie art. 23 ust. 2d oraz art. 2 wchodzą w życie z dniem 1 stycznia 2018 r.",
+ "directives": [],
+ "entryIntoForce": "2017-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cudzoziemcy"
+ ],
+ "keywordsNames": [
+  "Karta Polaka"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=904",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/904",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/904",
+   "number": "904",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2013/1650",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2007/1280",
+    "date": "2017-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20162066.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20162066.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20162066L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2017-01-01",
+ "ELI": "DU/2016/2066"
+}

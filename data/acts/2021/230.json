@@ -1,0 +1,71 @@
+{
+ "address": "WDU20210000230",
+ "announcementDate": "2020-12-16",
+ "changeDate": "2024-03-14T12:32:51",
+ "displayAddress": "Dz.U. 2021 poz. 230",
+ "pos": 230,
+ "promulgation": "2021-02-03",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 grudnia 2020 r. o zasadach współpracy prawnej w sprawach karnych między Rzecząpospolitą Polską i terytorium, do którego stosuje się prawo karne należące do właściwości Ministra Sprawiedliwości Tajwanu",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2021-02-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "umowy międzynarodowe",
+  "współpraca zagraniczna",
+  "karne prawo"
+ ],
+ "keywordsNames": [
+  "Tajwan"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=831",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/831",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/831",
+   "number": "831",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2021/298"
+   },
+   {
+    "id": "MP/2021/297"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20210230.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20210230.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20210230L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/230"
+}

@@ -1,0 +1,70 @@
+{
+ "address": "WDU20081270817",
+ "announcementDate": "2008-06-13",
+ "changeDate": "2024-03-15T10:04:56",
+ "displayAddress": "Dz.U. 2008 nr 127 poz. 817",
+ "pos": 817,
+ "promulgation": "2008-07-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 czerwca 2008 r. o zmianie ustawy o informatyzacji działalności podmiotów realizujących zadania publiczne",
+ "type": "Ustawa",
+ "volume": 127,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2008-07-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "elektroniczne nośniki informacji",
+  "informatyzacja",
+  "dokumenty"
+ ],
+ "keywordsNames": [
+  "Zakład Ubezpieczeń Społecznych"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/561.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/561",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/561",
+   "number": "561",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/565",
+    "date": "2008-07-17"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20080817.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20080817.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20080817L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2008-07-17",
+ "ELI": "DU/2008/817"
+}

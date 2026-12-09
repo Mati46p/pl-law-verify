@@ -1,0 +1,117 @@
+{
+ "address": "WDU20210002052",
+ "announcementDate": "2021-10-01",
+ "changeDate": "2024-03-14T12:30:28",
+ "displayAddress": "Dz.U. 2021 poz. 2052",
+ "pos": 2052,
+ "promulgation": "2021-11-15",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 1 października 2021 r. o zmianie niektórych ustaw w celu poprawy spójności terminologicznej systemu prawnego",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2021-11-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "tworzenie prawa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=744",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/744",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/744",
+   "number": "744",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2016/177",
+    "date": "2021-11-30"
+   },
+   {
+    "id": "DU/2012/161",
+    "date": "2021-11-30"
+   },
+   {
+    "id": "DU/2008/1055",
+    "date": "2021-11-30"
+   },
+   {
+    "id": "DU/2006/1700",
+    "date": "2021-11-30"
+   },
+   {
+    "id": "DU/2000/1037",
+    "date": "2021-11-30"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2021-11-30"
+   },
+   {
+    "id": "DU/1993/78",
+    "date": "2021-11-30"
+   },
+   {
+    "id": "DU/1982/145",
+    "date": "2021-11-30"
+   },
+   {
+    "id": "DU/1982/124",
+    "date": "2021-11-30"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2021-11-30"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2021-11-30"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2021-11-30"
+   },
+   {
+    "id": "DU/1963/169",
+    "date": "2021-11-30"
+   },
+   {
+    "id": "DU/1960/168",
+    "date": "2021-11-30"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20212052.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20212052.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20212052L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/2052"
+}

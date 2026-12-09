@@ -1,0 +1,71 @@
+{
+ "address": "WDU20220002411",
+ "announcementDate": "2022-10-27",
+ "changeDate": "2024-03-14T12:10:37",
+ "displayAddress": "Dz.U. 2022 poz. 2411",
+ "pos": 2411,
+ "promulgation": "2022-11-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 października 2022 r. o zmianie ustawy o biokomponentach i biopaliwach ciekłych oraz ustawy o systemie monitorowania i kontrolowania jakości paliw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2023-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "paliwa",
+  "kontrola",
+  "biopaliwa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2541",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2541",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2541",
+   "number": "2541",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2006/1200",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2006/1199",
+    "date": "2023-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20222411.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20222411.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20222411L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/2411"
+}

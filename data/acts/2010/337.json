@@ -1,0 +1,82 @@
+{
+ "address": "WDU20100560337",
+ "announcementDate": "2010-03-04",
+ "changeDate": "2024-03-14T20:26:43",
+ "displayAddress": "Dz.U. 2010 nr 56 poz. 337",
+ "pos": 337,
+ "promulgation": "2010-04-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 marca 2010 r. o zasadach obsadzenia w kadencji trwającej w latach 2009-2014 dodatkowego mandatu posła do Parlamentu Europejskiego",
+ "type": "Ustawa",
+ "volume": 56,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2010-04-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "mandaty poselskie i senatorskie"
+ ],
+ "keywordsNames": [
+  "Parlament Europejski"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2574.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2574",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2574",
+   "number": "2574",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2011/1617"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2011/113",
+    "date": "2011-08-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/219"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20100337.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20100337.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20100337L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20100337Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2010-04-23",
+ "ELI": "DU/2010/337"
+}

@@ -1,0 +1,82 @@
+{
+ "address": "WDU20140000696",
+ "announcementDate": "2014-04-04",
+ "changeDate": "2024-03-14T20:14:47",
+ "displayAddress": "Dz.U. 2014 poz. 696",
+ "pos": 696,
+ "promulgation": "2014-05-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 kwietnia 2014 r. o zmianie ustawy o zaopatrzeniu emerytalnym żołnierzy zawodowych oraz ich rodzin oraz ustawy o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Biura Ochrony Rządu, Państwowej Straży Pożarnej i Służby Więziennej oraz ich rodzin",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2014-06-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "żołnierz zawodowy",
+  "emerytury i renty"
+ ],
+ "keywordsNames": [
+  "Agencja Bezpieczeństwa Wewnętrznego",
+  "Policja",
+  "Państwowa Straż Pożarna",
+  "Agencja Wywiadu",
+  "Służba Więzienna",
+  "Centralne Biuro Antykorupcyjne",
+  "Służba Kontrwywiadu Wojskowego",
+  "Biuro Ochrony Rządu",
+  "Straż Graniczna",
+  "Służba Wywiadu Wojskowego"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=2049",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/2049",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/2049",
+   "number": "2049",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1994/36",
+    "date": "2014-06-12"
+   },
+   {
+    "id": "DU/1994/214",
+    "date": "2014-06-12"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20140696.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20140696.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20140696L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2014-06-12",
+ "ELI": "DU/2014/696"
+}

@@ -1,0 +1,67 @@
+{
+ "address": "WDU20112881689",
+ "announcementDate": "2011-12-15",
+ "changeDate": "2024-03-14T21:38:05",
+ "displayAddress": "Dz.U. 2011 nr 288 poz. 1689",
+ "pos": 1689,
+ "promulgation": "2011-12-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 grudnia 2011 r. o zmianie ustawy o ewidencji ludności",
+ "type": "Ustawa",
+ "volume": 288,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-12-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ewidencja",
+  "ewidencja ludności"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=70",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/70",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/70",
+   "number": "70",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/1427",
+    "date": "2011-12-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20111689.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20111689.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20111689L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-12-31",
+ "ELI": "DU/2011/1689"
+}

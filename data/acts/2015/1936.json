@@ -1,0 +1,148 @@
+{
+ "address": "WDU20150001936",
+ "announcementDate": "2015-10-09",
+ "changeDate": "2020-02-21T00:00:00",
+ "displayAddress": "Dz.U. 2015 poz. 1936",
+ "pos": 1936,
+ "promulgation": "2015-11-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 października 2015 r. o zmianie ustawy o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 34 lit. a-f, pkt 35 lit. a, pkt 38, 45 i 53 oraz art. 7 ust. 1 wchodzą w życie z dniem 24 grudnia 2015 r.",
+ "directives": [
+  {
+   "address": "31992L0043",
+   "date": "1992-05-21",
+   "title": "DYREKTYWA RADY 92/43/EWG z dnia 21 maja 1992 r. w sprawie ochrony siedlisk naturalnych oraz dzikiej fauny i flory"
+  },
+  {
+   "address": "31997R0338",
+   "date": "1996-12-09",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 338/97 z dnia 9 grudnia 1996 r. w sprawie ochrony gatunków dzikiej fauny i flory w drodze regulacji handlu nimi"
+  },
+  {
+   "address": "32001L0042",
+   "date": "2001-06-27",
+   "title": "Dyrektywa 2001/42/WE Parlamentu Europejskiego i Rady z dnia 27 czerwca 2001 r. w sprawie oceny wpływu niektórych planów i programów na środowisko"
+  },
+  {
+   "address": "32003L0004",
+   "date": "2003-01-28",
+   "title": "Dyrektywa 2003/4/WE Parlamentu Europejskiego i Rady z dnia 28 stycznia 2003 r. w sprawie publicznego dostępu do informacji dotyczących środowiska i uchylająca dyrektywę Rady 90/313/EWG"
+  },
+  {
+   "address": "32003L0035",
+   "date": "2003-05-26",
+   "title": "DYREKTYWA 2003/35/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 26 maja 2003 r. przewidująca udział społeczeństwa w odniesieniu do sporządzania niektórych planów i programów w zakresie środowiska oraz zmieniająca w odniesieniu do udziału społeczeństwa i dostępu do wymiaru sprawiedliwości dyrektywy Rady 85/337/EWG i 96/61/WE"
+  },
+  {
+   "address": "32010L0075",
+   "date": "2010-11-24",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2010/75/UE z dnia 24 listopada 2010 r. w sprawie emisji przemysłowych (zintegrowane zapobieganie zanieczyszczeniom i ich kontrola) (wersja przekształcona) (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32014L0052",
+   "date": "2014-04-16",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY 2014/52/UE z dnia 16 kwietnia 2014 r. zmieniająca dyrektywę 2011/52/UE w sprawie oceny wpływu wywieranego przez niektóre przedsięwzięcia publiczne i prywatne na środowisko (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2017-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "informacja publiczna",
+  "odpady",
+  "informacje niejawne",
+  "ochrona",
+  "ochrona środowiska",
+  "energetyczna gospodarka",
+  "kary pieniężne i porządkowe",
+  "dokumenty",
+  "ochrona przyrody"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ŚRODOWISKA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3677",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3677",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3677",
+   "number": "3677",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2015/2171",
+    "date": "2015-12-23"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2013/21",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2011/789",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2008/1227",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2004/880",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2017-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1990/95"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151936.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151936.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151936L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151936Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20151936.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2017-01-01",
+ "ELI": "DU/2015/1936"
+}

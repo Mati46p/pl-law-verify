@@ -1,0 +1,77 @@
+{
+ "address": "WDU20160002246",
+ "announcementDate": "2016-12-16",
+ "changeDate": "2024-03-14T21:35:59",
+ "displayAddress": "Dz.U. 2016 poz. 2246",
+ "pos": 2246,
+ "promulgation": "2016-12-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 grudnia 2016 r. o zmianie ustawy o nasiennictwie oraz ustawy o ochronie roślin",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS ROLNICTWA"
+ ],
+ "directives": [
+  {
+   "address": "31993L0079",
+   "date": "1993-09-21",
+   "title": "DYREKTYWA KOMISJI 93/79/EWG z dnia 21 września 1993 r. określająca dodatkowe przepisy wykonawcze dla wykazów odmian materiału rozmnożeniowego roślin owocowych oraz roślin owocowych przechowywanych przez dostawców zgodnie z dyrektywą Rady 92/34/EWG"
+  }
+ ],
+ "entryIntoForce": "2017-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "nasiennictwo i szkółkarstwo",
+  "ochrona roślin"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=1043",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/1043",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/1043",
+   "number": "1043",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2012/1512",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2004/94",
+    "date": "2017-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20162246.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20162246.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "2017-01-01",
+ "ELI": "DU/2016/2246"
+}

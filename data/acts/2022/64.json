@@ -1,0 +1,90 @@
+{
+ "address": "WDU20220000064",
+ "announcementDate": "2021-12-17",
+ "changeDate": "2024-03-14T12:06:43",
+ "displayAddress": "Dz.U. 2022 poz. 64",
+ "pos": 64,
+ "promulgation": "2022-01-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 grudnia 2021 r. o zmianie ustawy o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1 w zakresie dodawanego art. 17c wchodzi w życie z dniem 1 stycznia 2023 r.",
+ "directives": [],
+ "entryIntoForce": "2022-01-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "odszkodowania",
+  "świadczenia lecznicze",
+  "surowice i szczepionki",
+  "choroby zakaźne",
+  "podatek dochodowy od osób fizycznych",
+  "dokumentacja medyczna"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa",
+  "Rzecznik Praw Pacjenta"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1818",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1818",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1818",
+   "number": "1818",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/568",
+    "date": "2022-01-27"
+   },
+   {
+    "id": "DU/2009/417",
+    "date": "2022-01-27"
+   },
+   {
+    "id": "DU/2008/1570",
+    "date": "2022-01-27"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2022-01-27"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2022-01-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20220064.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20220064.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20220064L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2022/64"
+}

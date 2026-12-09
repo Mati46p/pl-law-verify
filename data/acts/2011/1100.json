@@ -1,0 +1,74 @@
+{
+ "address": "WDU20111861100",
+ "announcementDate": "2011-07-15",
+ "changeDate": "2024-03-14T21:38:01",
+ "displayAddress": "Dz.U. 2011 nr 186 poz. 1100",
+ "pos": 1100,
+ "promulgation": "2011-09-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 lipca 2011 r. o zmianie ustawy - Kodeks postępowania administracyjnego oraz ustawy - Ordynacja podatkowa",
+ "type": "Ustawa",
+ "volume": 186,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2012-03-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatki",
+  "ordynacja podatkowa",
+  "kodeks postępowania administracyjnego"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3362.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3362",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3362",
+   "number": "3362",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/926",
+    "date": "2012-03-07"
+   },
+   {
+    "id": "DU/1960/168",
+    "date": "2012-03-07"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20111100.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20111100.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20111100L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-03-07",
+ "ELI": "DU/2011/1100"
+}

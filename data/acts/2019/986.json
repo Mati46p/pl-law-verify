@@ -1,0 +1,71 @@
+{
+ "address": "WDU20190000986",
+ "announcementDate": "2019-04-26",
+ "changeDate": "2024-03-14T19:58:51",
+ "displayAddress": "Dz.U. 2019 poz. 986",
+ "pos": 986,
+ "promulgation": "2019-05-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 kwietnia 2019 r. o zmianie ustawy o promocji zatrudnienia i instytucjach rynku pracy",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2019,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2019-06-14",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zatrudnianie"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=3363",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/3363",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/3363",
+   "number": "3363",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2014/631",
+    "date": "2019-06-14"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/1001",
+    "date": "2019-06-14"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20190986.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20190986.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20190986L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2019/986"
+}

@@ -1,0 +1,73 @@
+{
+ "address": "WDU20090420336",
+ "announcementDate": "2009-01-23",
+ "changeDate": "2024-03-15T09:54:30",
+ "displayAddress": "Dz.U. 2009 nr 42 poz. 336",
+ "pos": 336,
+ "promulgation": "2009-03-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 stycznia 2009 r. o zmianie ustawy o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej",
+ "type": "Ustawa",
+ "volume": 42,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-04-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zakwaterowanie sił zbrojnych"
+ ],
+ "keywordsNames": [
+  "Siły Zbrojne"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1293.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1293",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1293",
+   "number": "1293",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1995/433",
+    "date": "2009-04-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/593"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090336.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090336.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20090336L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-04-01",
+ "ELI": "DU/2009/336"
+}

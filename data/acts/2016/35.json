@@ -1,0 +1,111 @@
+{
+ "address": "WDU20160000035",
+ "announcementDate": "2015-12-29",
+ "changeDate": "2024-03-14T21:26:53",
+ "displayAddress": "Dz.U. 2016 poz. 35",
+ "pos": 35,
+ "promulgation": "2016-01-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 grudnia 2015 r. o zmianie ustawy o systemie oświaty oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2016,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 2 lit. a i b w zakresie art. 14 ust. 3 i 3a, art. 1 pkt 3 lit. b oraz pkt 4-6 wchodzą w życie z dniem 1 września 2016 r.;\n2) art. 1 pkt 2 lit. b w zakresie art. 14 ust. 3b wchodzi w życie z dniem 1 września 2017 r.;\n3) art. 1 pkt 3 lit. a wchodzi w życie z dniem 1 września 2019 r.",
+ "directives": [],
+ "entryIntoForce": "2016-01-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo",
+  "nauczyciele",
+  "konkursy",
+  "oświata i wychowanie",
+  "przedszkola",
+  "uczniowie i absolwenci szkół",
+  "niepełnosprawni"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm8.nsf/PrzebiegProc.xsp?nr=106",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term8/prints/106",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term8/processes/106",
+   "number": "106",
+   "term": 8
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2017/60",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/2016/668",
+    "date": "2016-05-31"
+   },
+   {
+    "id": "DU/2016/1010",
+    "date": "2016-09-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2014/7",
+    "date": "2016-01-23"
+   },
+   {
+    "id": "DU/2014/1198",
+    "date": "2016-01-23"
+   },
+   {
+    "id": "DU/2013/827",
+    "date": "2016-01-23"
+   },
+   {
+    "id": "DU/2013/1265",
+    "date": "2016-01-23"
+   },
+   {
+    "id": "DU/1991/425",
+    "date": "2016-01-23"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20160035.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20160035.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20160035L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20160035Lj.pdf",
+   "type": "U"
+  },
+  {
+   "fileName": "D20160035.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2016-01-23",
+ "ELI": "DU/2016/35"
+}

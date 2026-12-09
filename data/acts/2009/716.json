@@ -1,0 +1,141 @@
+{
+ "address": "WDU20090850716",
+ "announcementDate": "2009-04-24",
+ "changeDate": "2024-03-15T09:54:11",
+ "displayAddress": "Dz.U. 2009 nr 85 poz. 716",
+ "pos": 716,
+ "promulgation": "2009-06-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 kwietnia 2009 r. o zmianie ustawy - Prawo telekomunikacyjne oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 85,
+ "year": 2009,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 41 w zakresie art. 180a ust. 3 wchodzi w życie z dniem 1 stycznia 2010 r.",
+ "directives": [
+  {
+   "address": "32002L0058",
+   "date": "2002-07-12",
+   "title": "DYREKTYWA 2002/58/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 12 lipca 2002 r. w sprawie przetwarzania danych osobowych i ochrony prywatności w sektorze łączności elektronicznej"
+  },
+  {
+   "address": "32006L0024",
+   "date": "2006-03-15",
+   "title": "Dyrektywa 2006/24/WE Parlamentu Europejskiego i Rady z dnia 15 marca 2006 r. w sprawie zatrzymywania generowanych lub przetwarzanych danych w związku ze świadczeniem ogólnie dostępnych usług łączności elektronicznej lub udostępnianiem publicznych sieci łączności oraz zmieniająca dyrektywę 2002/58/WE"
+  }
+ ],
+ "entryIntoForce": "2009-07-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "telekomunikacja",
+  "działalność gospodarcza"
+ ],
+ "keywordsNames": [
+  "Wspólnoty Europejskie"
+ ],
+ "obligated": [
+  "PREZ. RADY MINISTRÓW",
+  "MIN. WŁAŚCIWY DS ŁĄCZNOŚCI",
+  "MIN. SPRAWIEDLIWOŚCI",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1448.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1448",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1448",
+   "number": "1448",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2004/2420",
+    "date": "2009-07-06"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/590",
+    "date": "2009-07-06"
+   },
+   {
+    "id": "DU/2006/709",
+    "date": "2009-07-06"
+   },
+   {
+    "id": "DU/2006/708",
+    "date": "2009-07-06"
+   },
+   {
+    "id": "DU/2004/1800",
+    "date": "2009-07-06"
+   },
+   {
+    "id": "DU/2003/535",
+    "date": "2009-07-06"
+   },
+   {
+    "id": "DU/2002/676",
+    "date": "2009-07-06"
+   },
+   {
+    "id": "DU/2001/298",
+    "date": "2009-07-06"
+   },
+   {
+    "id": "DU/2001/1353",
+    "date": "2009-07-06"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2009-07-06"
+   },
+   {
+    "id": "DU/1991/442",
+    "date": "2009-07-06"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2009-07-06"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2009-07-06"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090716.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090716.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20090716L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-07-06",
+ "ELI": "DU/2009/716"
+}

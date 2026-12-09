@@ -1,0 +1,75 @@
+{
+ "address": "WDU20090690589",
+ "announcementDate": "2009-03-05",
+ "changeDate": "2024-03-15T09:54:18",
+ "displayAddress": "Dz.U. 2009 nr 69 poz. 589",
+ "pos": 589,
+ "promulgation": "2009-05-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 marca 2009 r. o zmianie ustawy o Narodowym Banku Polskim oraz ustawy - Prawo dewizowe",
+ "type": "Ustawa",
+ "volume": 69,
+ "year": 2009,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2009-11-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "dewizowe prawo",
+  "elektroniczne nośniki informacji"
+ ],
+ "keywordsNames": [
+  "Narodowy Bank Polski"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS INSTYTUCJI FINANSOWYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1620.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1620",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1620",
+   "number": "1620",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/1178",
+    "date": "2009-11-08"
+   },
+   {
+    "id": "DU/1997/938",
+    "date": "2009-11-08"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20090589.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20090589.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20090589L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-11-08",
+ "ELI": "DU/2009/589"
+}

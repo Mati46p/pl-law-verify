@@ -1,0 +1,100 @@
+{
+ "address": "WDU20091411149",
+ "announcementDate": "2009-07-17",
+ "changeDate": "2024-03-15T09:54:27",
+ "displayAddress": "Dz.U. 2009 nr 141 poz. 1149",
+ "pos": 1149,
+ "promulgation": "2009-08-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 lipca 2009 r. o zmianie ustawy o pobieraniu, przechowywaniu i przeszczepianiu komórek, tkanek i narządów oraz o zmianie ustawy - Przepisy wprowadzające Kodeks karny",
+ "type": "Ustawa",
+ "volume": 141,
+ "year": 2009,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 2 wchodzi w życie z dniem 1 stycznia 2010 r.",
+ "directives": [
+  {
+   "address": "32004L0023",
+   "date": "2004-03-31",
+   "title": "DYREKTYWA 2004/23/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 31 marca 2004 r. w sprawie ustalenia norm jakości i bezpiecznego oddawania, pobierania, testowania, przetwarzania, konserwowania, przechowywania i dystrybucji tkanek i komórek ludzkich"
+  },
+  {
+   "address": "32006L0017",
+   "date": "2006-02-08",
+   "title": "Dyrektywa Komisji 2006/17/WE z dnia 8 lutego 2006 r. wprowadzająca w życie dyrektywę 2004/23/WE Parlamentu Europejskiego i Rady w odniesieniu do niektórych wymagań technicznych dotyczących dawstwa, pobierania i badania tkanek i komórek ludzkich Tekst mający znaczenie dla EOG."
+  },
+  {
+   "address": "32006L0086",
+   "date": "2006-10-24",
+   "title": "Dyrektywa Komisji 2006/86/WE z dnia 24 października 2006 r. wykonująca dyrektywę 2004/23/WE Parlamentu Europejskiego i Rady w zakresie wymagań dotyczących możliwości śledzenia, powiadamiania o poważnych i niepożądanych reakcjach i zdarzeniach oraz niektórych wymagań technicznych dotyczących kodowania, przetwarzania, konserwowania, przechowywania i dystrybucji tkanek i komórek ludzkich Tekst mający znaczenie dla EOG."
+  }
+ ],
+ "entryIntoForce": "2009-09-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny",
+  "transplantacja"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZDROWIA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1657.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1657",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1657",
+   "number": "1657",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2009/203",
+    "date": "2010-03-16"
+   },
+   {
+    "id": "DU/2006/1722",
+    "date": "2010-03-16"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1411",
+    "date": "2009-09-15"
+   },
+   {
+    "id": "DU/1997/554",
+    "date": "2009-09-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20091149.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20091149.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20091149L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2009-09-15",
+ "ELI": "DU/2009/1149"
+}

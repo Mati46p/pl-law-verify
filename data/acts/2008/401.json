@@ -1,0 +1,59 @@
+{
+ "address": "WDU20080660401",
+ "announcementDate": "2008-03-18",
+ "changeDate": "2024-03-15T10:05:03",
+ "displayAddress": "Dz.U. 2008 nr 66 poz. 401",
+ "pos": 401,
+ "promulgation": "2008-04-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 marca 2008 r. o nadaniu nowej nazwy Akademii Ekonomicznej im. Oskara Langego we Wrocławiu",
+ "type": "Ustawa",
+ "volume": 66,
+ "year": 2008,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2008-05-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/215.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/215",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/215",
+   "number": "215",
+   "term": 6
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20080401.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20080401.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20080401L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2008-05-06",
+ "ELI": "DU/2008/401"
+}

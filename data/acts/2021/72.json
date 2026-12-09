@@ -1,0 +1,119 @@
+{
+ "address": "WDU20210000072",
+ "announcementDate": "2020-12-10",
+ "changeDate": "2024-03-14T12:30:24",
+ "displayAddress": "Dz.U. 2021 poz. 72",
+ "pos": 72,
+ "promulgation": "2021-01-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 grudnia 2020 r. o zmianie ustawy o podatku akcyzowym oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "comments": "art. 4 wchodzi w życie z dniem 31 stycznia 2021 r.; art. 5 wchodzi w życie z dniem 1 lipca 2021 r.",
+ "directives": [
+  {
+   "address": "32009R0684",
+   "date": "2009-07-24",
+   "title": "ROZPORZĄDZENIE KOMISJI (WE) NR 684/2009 z dnia 24 lipca 2009 r. w sprawie wykonania dyrektywy Rady 2008/118/WE w odniesieniu do skomputeryzowanych procedur przemieszczania wyrobów akcyzowych w procedurze zawieszenia poboru akcyzy"
+  }
+ ],
+ "entryIntoForce": "2021-02-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatki",
+  "doręczenia",
+  "opłata skarbowa",
+  "podatek akcyzowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=720",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/720",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/720",
+   "number": "720",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2020/2248",
+    "date": "2021-02-01"
+   },
+   {
+    "id": "DU/2020/2046",
+    "date": "2021-02-01"
+   },
+   {
+    "id": "DU/2019/404",
+    "date": "2021-02-01"
+   },
+   {
+    "id": "DU/2019/1892",
+    "date": "2021-02-01"
+   },
+   {
+    "id": "DU/2018/2442",
+    "date": "2021-02-01"
+   },
+   {
+    "id": "DU/2018/2379",
+    "date": "2021-02-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/2320",
+    "date": "2021-07-01"
+   },
+   {
+    "id": "DU/2018/1697",
+    "date": "2021-01-31"
+   },
+   {
+    "id": "DU/2009/11",
+    "date": "2021-02-01"
+   },
+   {
+    "id": "DU/2006/1635",
+    "date": "2021-02-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2021-02-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20210072.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20210072.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20210072L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/72"
+}

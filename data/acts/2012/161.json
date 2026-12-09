@@ -1,0 +1,219 @@
+{
+ "address": "WDU20120000161",
+ "announcementDate": "2009-04-02",
+ "changeDate": "2025-11-27T14:42:24",
+ "displayAddress": "Dz.U. 2012 poz. 161",
+ "pos": 161,
+ "promulgation": "2012-02-14",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 2 kwietnia 2009 r. o obywatelstwie polskim",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "comments": "rozdział 5 i art. 65 wchodzą w życie z dniem 15 maja 2012 r.",
+ "directives": [
+  {
+   "address": "32016R0679",
+   "date": "2016-04-27",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2012-08-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cudzoziemcy",
+  "konsularne prawo",
+  "rejestry",
+  "ewidencja",
+  "ewidencja ludności",
+  "rodzinne i opiekuńcze prawo",
+  "nieletni",
+  "obywatelstwo",
+  "administracyjne postępowanie",
+  "repatrianci"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH",
+  "PREZYDENT RZECZYPOSPOLITEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/1481.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/1481",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/1481",
+   "number": "1481",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2000/353",
+    "date": "2012-08-15"
+   },
+   {
+    "id": "DU/1962/49",
+    "date": "2012-08-15"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2002/15",
+    "date": "2012-08-15"
+   },
+   {
+    "id": "DU/2000/231",
+    "date": "2012-08-15"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2012/928"
+   },
+   {
+    "id": "DU/2012/927"
+   },
+   {
+    "id": "DU/2012/925"
+   },
+   {
+    "id": "DU/2012/916"
+   },
+   {
+    "id": "DU/2012/501"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2025/921",
+    "date": "2025-08-01"
+   },
+   {
+    "id": "DU/2025/622",
+    "date": "2025-07-01"
+   },
+   {
+    "id": "DU/2022/2185",
+    "date": "2022-11-10"
+   },
+   {
+    "id": "DU/2021/2052",
+    "date": "2021-11-30"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2018/107",
+    "date": "2018-02-12"
+   },
+   {
+    "id": "DU/2016/753",
+    "date": "2016-09-02"
+   },
+   {
+    "id": "DU/2015/1274",
+    "date": "2015-11-01"
+   },
+   {
+    "id": "DU/2013/1650",
+    "date": "2014-05-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1984/34",
+    "date": "2012-08-15"
+   },
+   {
+    "id": "DU/1974/85",
+    "date": "2012-08-15"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2025/1611"
+   },
+   {
+    "id": "DU/2023/1989"
+   },
+   {
+    "id": "DU/2022/465"
+   },
+   {
+    "id": "DU/2020/347"
+   },
+   {
+    "id": "DU/2018/1829"
+   },
+   {
+    "id": "DU/2017/1462"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2003/1175"
+   },
+   {
+    "id": "DU/2002/1270"
+   },
+   {
+    "id": "DU/2000/1118"
+   },
+   {
+    "id": "DU/1999/999"
+   },
+   {
+    "id": "DU/1997/883"
+   },
+   {
+    "id": "DU/1960/168"
+   },
+   {
+    "id": "DU/1951/25"
+   },
+   {
+    "id": "DU/1920/44"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "MP/2012/39"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20120161.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20120161.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20120161L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20120161Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2012-08-15",
+ "ELI": "DU/2012/161"
+}

@@ -1,0 +1,121 @@
+{
+ "address": "WDU20230000547",
+ "announcementDate": "2023-03-09",
+ "changeDate": "2024-03-14T12:43:10",
+ "displayAddress": "Dz.U. 2023 poz. 547",
+ "pos": 547,
+ "promulgation": "2023-03-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 marca 2023 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 1 w zakresie art. 15c, art. 1 pkt 23, art. 4 pkt 1 w zakresie art. 11c oraz art. 30 wchodzą w życie 24 czerwca 2023 r.;\n2) art. 1 pkt 26 lit. b i c oraz pkt 27 wchodzą w życie 23 kwietnia 2023 r.;\n3) art. 1 pkt 30-33 wchodzą w życie z dniem 1 czerwca 2023 r.;\n4) art. 1 pkt 60 i 74 oraz art. 29 wchodzą w życie 24 września 2023 r.;\n5) art. 9 i art. 31 pkt 3 wchodzą w życie z dniem określonym w komunikacie ogłoszonym na podstawie art. 32;\n6) art. 3 wchodzi w życie 24 marca 2024 r.;\n7) art. 17 i art. 18 wchodzą w życie 24 marca 2023 r., z mocą od dnia 7 marca 2023 r.",
+ "directives": [
+  {
+   "address": "32018R1860",
+   "date": "2018-11-28",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2018/1860 z dnia 28 listopada 2018 r. w sprawie użytkowania Systemu Informacyjnego Schengen do celów powrotu nielegalnie przebywających obywateli państw trzecich"
+  },
+  {
+   "address": "32018R1861",
+   "date": "2018-11-28",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2018/1861 z dnia 28 listopada 2018 r. w sprawie utworzenia, funkcjonowania i użytkowania Systemu Informacyjnego Schengen (SIS) w dziedzinie odpraw granicznych, zmiany konwencji wykonawczej do układu z Schengen oraz zmiany i uchylenia rozporządzenia (WE) nr 1987/2006"
+  }
+ ],
+ "entryIntoForce": "2023-04-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cudzoziemcy",
+  "konsularne prawo",
+  "przymus bezpośredni",
+  "ubezpieczenia społeczne",
+  "broń palna",
+  "paszporty"
+ ],
+ "keywordsNames": [
+  "Ukraina",
+  "Straż Graniczna"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2865",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2865",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2865",
+   "number": "2865",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2023/548"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/583"
+   },
+   {
+    "id": "DU/2022/350",
+    "date": "2023-04-07"
+   },
+   {
+    "id": "DU/2015/1274",
+    "date": "2023-04-07"
+   },
+   {
+    "id": "DU/2013/628",
+    "date": "2023-04-07"
+   },
+   {
+    "id": "DU/2013/1650",
+    "date": "2023-04-07"
+   },
+   {
+    "id": "DU/2006/1043",
+    "date": "2023-04-07"
+   },
+   {
+    "id": "DU/2003/1176",
+    "date": "2023-04-07"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2024-03-24"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2023-04-07"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20230547.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20230547.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20230547L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2023/547"
+}

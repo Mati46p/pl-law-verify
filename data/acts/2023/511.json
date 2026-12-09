@@ -1,0 +1,82 @@
+{
+ "address": "WDU20230000511",
+ "announcementDate": "2023-03-09",
+ "changeDate": "2024-12-09T14:11:32",
+ "displayAddress": "Dz.U. 2023 poz. 511",
+ "pos": 511,
+ "promulgation": "2023-03-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 marca 2023 r. o zmianie ustawy o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych oraz ustawy - Ordynacja podatkowa",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "comments": "1) art. 2 i art. 3 wchodzą w życie z dniem 1 kwietnia 2023 r.;\n2) art. 4 wchodzi w życie z dniem 18 marca 2023 r., z mocą od dnia 28 lutego 2023 r.",
+ "directives": [],
+ "entryIntoForce": "2023-04-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cyfryzacja",
+  "ordynacja podatkowa",
+  "internet"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2948",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2948",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2948",
+   "number": "2948",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/1717",
+    "date": "2024-11-26"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2019/848",
+    "date": "2023-04-17"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2023-04-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20230511.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20230511.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20230511L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20230511Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2023/511"
+}

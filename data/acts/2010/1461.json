@@ -1,0 +1,67 @@
+{
+ "address": "WDU20102251461",
+ "announcementDate": "2010-09-24",
+ "changeDate": "2024-03-14T20:25:27",
+ "displayAddress": "Dz.U. 2010 nr 225 poz. 1461",
+ "pos": 1461,
+ "promulgation": "2010-11-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 września 2010 r. o zmianie ustawy o podatkach i opłatach lokalnych",
+ "type": "Ustawa",
+ "volume": 225,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatki",
+  "opłaty lokalne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2876.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2876",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2876",
+   "number": "2876",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/31",
+    "date": "2011-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20101461.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20101461.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20101461L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-01-01",
+ "ELI": "DU/2010/1461"
+}

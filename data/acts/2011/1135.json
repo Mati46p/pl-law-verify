@@ -1,0 +1,84 @@
+{
+ "address": "WDU20111911135",
+ "announcementDate": "2011-07-29",
+ "changeDate": "2024-03-14T21:38:45",
+ "displayAddress": "Dz.U. 2011 nr 191 poz. 1135",
+ "pos": 1135,
+ "promulgation": "2011-09-13",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Kodeks karny, ustawy - Kodeks postępowania karnego oraz ustawy o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary",
+ "type": "Ustawa",
+ "volume": 191,
+ "year": 2011,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32008D0913",
+   "date": "2008-11-28",
+   "title": "DECYZJA RAMOWA RADY 2008/913/WSiSW z dnia 28 listopada 2008 r. w sprawie zwalczania pewnych form i przejawów rasizmu i ksenofobii za pomocą środków prawnokarnych"
+  },
+  {
+   "address": "32008D0919",
+   "date": "2008-11-28",
+   "title": "DECYZJA RAMOWA RADY 2008/919/WSiSW z dnia 28 listopada 2008 r. zmieniająca decyzję ramową 2002/475/WSiSW w sprawie zwalczania terroryzmu"
+  }
+ ],
+ "entryIntoForce": "2011-11-14",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny",
+  "kodeks postępowania karnego",
+  "karne postępowanie",
+  "karne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/4342.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/4342",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/4342",
+   "number": "4342",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/1661",
+    "date": "2011-11-14"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2011-11-14"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2011-11-14"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20111135.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20111135.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "2011-11-14",
+ "ELI": "DU/2011/1135"
+}

@@ -1,0 +1,107 @@
+{
+ "address": "WDU20210001243",
+ "announcementDate": "2021-05-28",
+ "changeDate": "2024-03-14T12:32:44",
+ "displayAddress": "Dz.U. 2021 poz. 1243",
+ "pos": 1243,
+ "promulgation": "2021-07-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 maja 2021 r. o zmianie ustawy o niektórych formach popierania budownictwa mieszkaniowego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2021,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2021-07-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "podatki",
+  "budownictwo",
+  "budownictwo mieszkaniowe",
+  "działalność pożytku publicznego",
+  "podatek dochodowy od osób prawnych",
+  "podatek dochodowy od osób fizycznych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1070",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/1070",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/1070",
+   "number": "1070",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2018/1540",
+    "date": "2021-07-23"
+   },
+   {
+    "id": "DU/2008/1459",
+    "date": "2021-07-23"
+   },
+   {
+    "id": "DU/2004/535",
+    "date": "2021-07-23"
+   },
+   {
+    "id": "DU/2003/873",
+    "date": "2021-07-23"
+   },
+   {
+    "id": "DU/2002/1922",
+    "date": "2021-07-23"
+   },
+   {
+    "id": "DU/2001/733",
+    "date": "2021-07-23"
+   },
+   {
+    "id": "DU/1998/930",
+    "date": "2021-07-23"
+   },
+   {
+    "id": "DU/1995/654",
+    "date": "2021-07-23"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2021-07-23"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2021-07-23"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20211243.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20211243.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20211243L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2021/1243"
+}

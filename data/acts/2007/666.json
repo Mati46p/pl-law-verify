@@ -1,0 +1,87 @@
+{
+ "address": "WDU20070990666",
+ "announcementDate": "2007-05-11",
+ "changeDate": "2024-03-15T09:50:47",
+ "displayAddress": "Dz.U. 2007 nr 99 poz. 666",
+ "pos": 666,
+ "promulgation": "2007-06-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 maja 2007 r. o zmianie ustawy o podatku akcyzowym oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 99,
+ "year": 2007,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2007-07-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "biopaliwa",
+  "podatek akcyzowy",
+  "autostrady"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1502.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1502",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1502",
+   "number": "1502",
+   "term": 5
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1503.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1503",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1503",
+   "number": "1503",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/217",
+    "date": "2007-07-06"
+   },
+   {
+    "id": "DU/2006/1199",
+    "date": "2007-07-06"
+   },
+   {
+    "id": "DU/2004/257",
+    "date": "2007-07-06"
+   },
+   {
+    "id": "DU/1994/627",
+    "date": "2007-07-06"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20070666.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20070666.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20070666L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2007-07-06",
+ "ELI": "DU/2007/666"
+}

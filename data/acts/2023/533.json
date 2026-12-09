@@ -1,0 +1,86 @@
+{
+ "address": "WDU20230000533",
+ "announcementDate": "2023-03-09",
+ "changeDate": "2024-03-14T12:58:43",
+ "displayAddress": "Dz.U. 2023 poz. 533",
+ "pos": 533,
+ "promulgation": "2023-03-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 marca 2023 r. o zmianie ustawy o organizacji rynków owoców i warzyw oraz rynku chmielu",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32013R1308",
+   "date": "2013-12-17",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1308/2013 z dnia 17 grudnia 2013 r. ustanawiające wspólną organizację rynków produktów rolnych oraz uchylające rozporządzenia Rady (EWG) nr 922/72, (EWG) nr 234/79, (WE) nr 1037/2001 i (WE) nr 1234/2007"
+  },
+  {
+   "address": "32017R0891",
+   "date": "2017-03-13",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2017/891 z dnia 13 marca 2017 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1308/2013 w odniesieniu do sektora owoców i warzyw oraz sektora przetworzonych owoców i warzyw, uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1306/2013 w odniesieniu do kar, które mają być stosowane w tych sektorach, a także zmieniające rozporządzenie wykonawcze Komisji (UE) nr 543/2011"
+  },
+  {
+   "address": "32017R0892",
+   "date": "2017-03-13",
+   "title": "Rozporządzenie wykonawcze Komisji (UE) 2017/892 z dnia 13 marca 2017 r. ustanawiające zasady stosowania rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1308/2013 w odniesieniu do sektora owoców i warzyw oraz sektora przetworzonych owoców i warzyw"
+  },
+  {
+   "address": "32021R2117",
+   "date": "2021-12-02",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2021/2117 z dnia 2 grudnia 2021 r. zmieniające rozporządzenia (UE) nr 1308/2013 ustanawiające wspólną organizację rynków produktów rolnych, (UE) nr 1151/2012 w sprawie systemów jakości produktów rolnych i środków spożywczych, (UE) nr 251/2014 w sprawie definicji, opisu, prezentacji, etykietowania i ochrony oznaczeń geograficznych aromatyzowanych produktów sektora wina i (UE) nr 228/2013 ustanawiające szczególne środki w dziedzinie rolnictwa na rzecz regionów najbardziej oddalonych w Unii Europejskiej"
+  }
+ ],
+ "entryIntoForce": "2023-04-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "owoce i warzywa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2900",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2900",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2900",
+   "number": "2900",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/2221",
+    "date": "2023-04-21"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20230533.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20230533.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20230533L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2023/533"
+}

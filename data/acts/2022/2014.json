@@ -1,0 +1,105 @@
+{
+ "address": "WDU20220002014",
+ "announcementDate": "2022-09-02",
+ "changeDate": "2024-03-14T12:05:30",
+ "displayAddress": "Dz.U. 2022 poz. 2014",
+ "pos": 2014,
+ "promulgation": "2022-09-29",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 2 września 2022 r. o szczególnym wsparciu podmiotów poszkodowanych w związku z sytuacją ekologiczną na rzece Odrze",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2022-09-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia",
+  "wody",
+  "ubezpieczenia społeczne",
+  "świadczenia odszkodowawcze"
+ ],
+ "keywordsNames": [
+  "Odra"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2548",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2548",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2548",
+   "number": "2548",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2022/2020"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/2015",
+    "date": "2022-08-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2020/1262",
+    "date": "2022-09-30"
+   },
+   {
+    "id": "DU/1998/930",
+    "date": "2022-08-01"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2022-08-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2022-08-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/1392"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20222014.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20222014.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20222014L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20222014Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2022-08-01",
+ "ELI": "DU/2022/2014"
+}

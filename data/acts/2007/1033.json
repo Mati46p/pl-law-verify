@@ -1,0 +1,327 @@
+{
+ "address": "WDU20071471033",
+ "announcementDate": "2007-07-10",
+ "changeDate": "2026-03-30T16:11:19",
+ "displayAddress": "Dz.U. 2007 nr 147 poz. 1033",
+ "pos": 1033,
+ "promulgation": "2007-08-14",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 lipca 2007 r. o nawozach i nawożeniu",
+ "type": "Ustawa",
+ "volume": 147,
+ "year": 2007,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS GOSPODARKI",
+  "MIN. WŁAŚCIWY DS ŚRODOWISKA"
+ ],
+ "comments": "wchodzi w życie z dniem 1 stycznia 2011 r., art. 25 ust. 2 wchodzi w życie z dniem 1 stycznia 2009 r.",
+ "directives": [
+  {
+   "address": "32002R1774",
+   "date": "2002-10-03",
+   "title": "ROZPORZĄDZENIE (WE) NR 1774/2002 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 3 października 2002 r. ustanawiające przepisy sanitarne dotyczące produktów pochodzenia zwierzęcego nieprzeznaczonych do spożycia przez ludzi"
+  },
+  {
+   "address": "32003R2003",
+   "date": "2003-10-13",
+   "title": "ROZPORZĄDZENIE (WE) NR 2003/2003 PARLAMENTU EUROPEJSKIEGO I RADY z dnia 13 października 2003 r. w sprawie nawozów"
+  },
+  {
+   "address": "32006R0181",
+   "date": "2006-02-01",
+   "title": "ROZPORZĄDZENIE KOMISJI (WE) NR 181/2006 z dnia 1 lutego 2006 r. w sprawie wykonania rozporządzenia (WE) nr 1774/2002 w odniesieniu do nawozów organicznych i dodatków do wzbogacania gleby innych niż nawóz naturalny oraz zmieniające to rozporządzenie (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32019R1009",
+   "date": "2019-06-05",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2019/1009 z dnia 5 czerwca 2019 r. ustanawiające przepisy dotyczące udostępniania na rynku produktów nawozowych UE, zmieniające rozporządzenia (WE) nr 1069/2009 i (WE) nr 1107/2009 oraz uchylające rozporządzenie (WE) nr 2003/2003 (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32009R1069",
+   "date": "2009-10-21",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (WE) nr 1069/2009 z dnia 21 października 2009 r. określające przepisy sanitarne dotyczące produktów ubocznych pochodzenia zwierzęcego, nieprzeznaczonych do spożycia przez ludzi, i uchylające rozporządzenie (WE) nr 1774/2002 (rozporządzenie o produktach ubocznych pochodzenia zwierzęcego)"
+  },
+  {
+   "address": "32009R1069R(03)",
+   "date": "2012-10-21",
+   "title": "Sprostowanie do rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1069/2009 z dnia 21 października 2009 r. określającego przepisy sanitarne dotyczące produktów ubocznych pochodzenia zwierzęcego, nieprzeznaczonych do spożycia przez ludzi, i uchylającego rozporządzenie (WE) nr 1774/2002 (rozporządzenie o produktach ubocznych pochodzenia zwierzęcego) (Dziennik Urzędowy Unii Europejskiej L 300 z dnia 14 listopada 2009 r.)"
+  },
+  {
+   "address": "32011R0142",
+   "date": "2011-02-25",
+   "title": "ROZPORZĄDZENIE KOMISJI (UE) NR 142/2011 z dnia 25 lutego 2011 r. w sprawie wykonania rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1069/2009 określającego przepisy sanitarne dotyczące produktów ubocznych pochodzenia zwierzęcego, nieprzeznaczonych do spożycia przez ludzi, oraz w sprawie wykonania dyrektywy Rady 97/78/WE w odniesieniu do niektórych próbek i przedmiotów zwolnionych z kontroli weterynaryjnych na granicach w myśl tej dyrektywy (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2007-11-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "opakowania",
+  "badania i certyfikacje",
+  "celne prawo",
+  "kontrola",
+  "nadzór",
+  "rolnicy",
+  "nawozy",
+  "rośliny",
+  "rolnictwo",
+  "opłaty"
+ ],
+ "keywordsNames": [
+  "Inspekcja Jakości Handlowej Artykułów Rolno-Spożywczych",
+  "Państwowa Inspekcja Ochrony Środowiska"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS GOSPODARKI",
+  "MIN. WŁAŚCIWY DS ROLNICTWA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/1336.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/1336",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/1336",
+   "number": "1336",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2005/2103",
+    "date": "2007-11-15"
+   },
+   {
+    "id": "DU/2004/876",
+    "date": "2007-11-15"
+   },
+   {
+    "id": "DU/2000/991",
+    "date": "2007-11-15"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2004/1384",
+    "date": "2009-11-16"
+   },
+   {
+    "id": "DU/2001/1016",
+    "date": "2009-11-16"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2014/357"
+   },
+   {
+    "id": "MP/2010/788"
+   },
+   {
+    "id": "MP/2007/1057"
+   },
+   {
+    "id": "DU/2025/1867"
+   },
+   {
+    "id": "DU/2025/1866"
+   },
+   {
+    "id": "DU/2024/1261"
+   },
+   {
+    "id": "DU/2023/888"
+   },
+   {
+    "id": "DU/2022/2490"
+   },
+   {
+    "id": "DU/2020/1301"
+   },
+   {
+    "id": "DU/2018/1438"
+   },
+   {
+    "id": "DU/2014/1210"
+   },
+   {
+    "id": "DU/2014/1131"
+   },
+   {
+    "id": "DU/2013/1039"
+   },
+   {
+    "id": "DU/2012/745"
+   },
+   {
+    "id": "DU/2010/1229"
+   },
+   {
+    "id": "DU/2009/1804"
+   },
+   {
+    "id": "DU/2008/765"
+   },
+   {
+    "id": "DU/2008/479"
+   },
+   {
+    "id": "DU/2008/174"
+   },
+   {
+    "id": "DU/2008/108"
+   },
+   {
+    "id": "DU/2007/1716"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2025/1795",
+    "date": "2026-03-18"
+   },
+   {
+    "id": "DU/2023/1597",
+    "date": "2023-09-11"
+   },
+   {
+    "id": "DU/2022/2364",
+    "date": "2022-12-03"
+   },
+   {
+    "id": "DU/2022/1370",
+    "date": "2022-07-07"
+   },
+   {
+    "id": "DU/2020/284",
+    "date": "2020-02-29"
+   },
+   {
+    "id": "DU/2020/1069",
+    "date": "2020-06-23"
+   },
+   {
+    "id": "DU/2019/2170",
+    "date": "2019-11-23"
+   },
+   {
+    "id": "DU/2019/1501",
+    "date": "2019-08-24"
+   },
+   {
+    "id": "DU/2019/1495",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2017/1566",
+    "date": "2017-08-24"
+   },
+   {
+    "id": "DU/2015/211",
+    "date": "2015-04-01"
+   },
+   {
+    "id": "DU/2015/1893",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2014/915",
+    "date": "2014-07-25"
+   },
+   {
+    "id": "DU/2014/29",
+    "date": "2014-01-24"
+   },
+   {
+    "id": "DU/2011/622",
+    "date": "2011-07-01"
+   },
+   {
+    "id": "DU/2011/1016",
+    "date": "2011-09-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2005/1399",
+    "date": "2007-11-15"
+   },
+   {
+    "id": "DU/2004/898",
+    "date": "2007-11-15"
+   },
+   {
+    "id": "DU/2001/747",
+    "date": "2007-11-15"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2007-11-15"
+   },
+   {
+    "id": "DU/2001/25",
+    "date": "2007-11-15"
+   },
+   {
+    "id": "DU/2001/1229",
+    "date": "2007-11-15"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/105"
+   },
+   {
+    "id": "DU/2023/569"
+   },
+   {
+    "id": "DU/2021/76"
+   },
+   {
+    "id": "DU/2020/796"
+   },
+   {
+    "id": "DU/2018/1259"
+   },
+   {
+    "id": "DU/2017/668"
+   },
+   {
+    "id": "DU/2015/625"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20071033.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20071033.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20071033L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20071033Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2007-11-15",
+ "ELI": "DU/2007/1033"
+}

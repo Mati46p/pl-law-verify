@@ -1,0 +1,67 @@
+{
+ "address": "WDU20100940601",
+ "announcementDate": "2010-04-29",
+ "changeDate": "2024-03-14T20:26:05",
+ "displayAddress": "Dz.U. 2010 nr 94 poz. 601",
+ "pos": 601,
+ "promulgation": "2010-05-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 kwietnia 2010 r. o utworzeniu Akademii Sztuki w Szczecinie",
+ "type": "Ustawa",
+ "volume": 94,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2010-06-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kultura i sztuka",
+  "szkolnictwo wyższe",
+  "szkolnictwo artystyczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2724.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2724",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2724",
+   "number": "2724",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Odesłania": [
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20100601.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20100601.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20100601L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2010-06-15",
+ "ELI": "DU/2010/601"
+}

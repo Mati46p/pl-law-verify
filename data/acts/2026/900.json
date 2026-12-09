@@ -1,0 +1,108 @@
+{
+ "address": "WDU20260000900",
+ "announcementDate": "2026-06-11",
+ "changeDate": "2026-10-29T14:47:50",
+ "displayAddress": "Dz.U. 2026 poz. 900",
+ "pos": 900,
+ "promulgation": "2026-07-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 czerwca 2026 r. o zmianie niektórych ustaw w celu dokonania deregulacji w zakresie energetyki",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2026,
+ "authorizedBody": [],
+ "comments": "1) art. 1 pkt 2 i 4 oraz art. 10 wchodzą w życie z dniem 30 czerwca 2027 r.;\n2) art. 1 pkt 10 lit. a tiret pierwsze i lit. b oraz pkt 11 lit. a i lit. b tiret pierwsze wchodzą w życie 7 stycznia 2028 r.;\n3) art. 7 i art. 8 wchodzą w życie z dniem 7 lipca 2026 r.",
+ "directives": [],
+ "entryIntoForce": "2026-07-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "paliwa",
+  "energetyczna gospodarka",
+  "energetyka",
+  "energetyczne prawo",
+  "odnawialne źródła energii"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2578",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2578",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2578",
+   "number": "2578",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/1348",
+    "date": "2026-10-17"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2026/516",
+    "date": "2026-07-21"
+   },
+   {
+    "id": "DU/2025/1302",
+    "date": "2026-07-07"
+   },
+   {
+    "id": "DU/2024/1881",
+    "date": "2026-07-07"
+   },
+   {
+    "id": "DU/2023/1762",
+    "date": "2026-07-21"
+   },
+   {
+    "id": "DU/2023/1681",
+    "date": "2026-07-21"
+   },
+   {
+    "id": "DU/2019/42",
+    "date": "2026-07-21"
+   },
+   {
+    "id": "DU/2015/478",
+    "date": "2026-07-21"
+   },
+   {
+    "id": "DU/2007/343",
+    "date": "2026-07-21"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2026-07-21"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20260900.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20260900.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20260900L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20260900Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2026/900"
+}

@@ -1,0 +1,70 @@
+{
+ "address": "WDU20250001176",
+ "announcementDate": "2025-08-05",
+ "changeDate": "2025-09-03T10:02:22",
+ "displayAddress": "Dz.U. 2025 poz. 1176",
+ "pos": 1176,
+ "promulgation": "2025-08-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 sierpnia 2025 r. o zmianie ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych oraz ustawy o ewidencji ludności",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2025-11-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ewidencja ludności",
+  "ubezpieczenia",
+  "działalność ubezpieczeniowa"
+ ],
+ "keywordsNames": [
+  "Ubezpieczeniowy Fundusz Gwarancyjny",
+  "Polskie Biuro Ubezpieczycieli Komunikacyjnych"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1343",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/1343",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/1343",
+   "number": "1343",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2010/1427",
+    "date": "2025-11-27"
+   },
+   {
+    "id": "DU/2003/1152",
+    "date": "2025-11-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20251176.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20251176.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20251176L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/1176"
+}

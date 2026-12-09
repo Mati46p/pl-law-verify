@@ -1,0 +1,167 @@
+{
+ "address": "WDU20230000289",
+ "announcementDate": "2023-01-13",
+ "changeDate": "2025-03-04T14:56:40",
+ "displayAddress": "Dz.U. 2023 poz. 289",
+ "pos": 289,
+ "promulgation": "2023-02-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 stycznia 2023 r. o zmianie ustawy - Kodeks postępowania cywilnego oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2023,
+ "authorizedBody": [],
+ "comments": "art. 3 pkt 16 wchodzi w życie 1 marca 2023 r.\nart. 6 pkt 2, 3, pkt 4 lit. d, pkt 8, 9 i 11, art. 11 pkt 3 oraz art. 13 wchodzą w życie 15 lutego 2024 r.",
+ "directives": [],
+ "entryIntoForce": "2023-08-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "koszty i opłaty sądowe",
+  "kodeks karny",
+  "sądy powszechne",
+  "kodeks postępowania karnego",
+  "resocjalizacja",
+  "cywilne postępowanie",
+  "karne postępowanie",
+  "kodeks wykroczeń",
+  "kodeks postępowania cywilnego",
+  "wykroczenia"
+ ],
+ "keywordsNames": [
+  "Policja",
+  "Żandarmeria Wojskowa",
+  "Straż Graniczna"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2615",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2615",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2615",
+   "number": "2615",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2023/1083",
+    "date": "2024-02-15"
+   },
+   {
+    "id": "DU/2020/2105",
+    "date": "2023-08-15"
+   },
+   {
+    "id": "DU/2020/1987",
+    "date": "2023-08-15"
+   },
+   {
+    "id": "DU/2020/1986",
+    "date": "2023-08-15"
+   },
+   {
+    "id": "DU/2020/1985",
+    "date": "2023-08-15"
+   },
+   {
+    "id": "DU/2020/1951",
+    "date": "2023-08-15"
+   },
+   {
+    "id": "DU/2020/1691",
+    "date": "2024-02-15"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/1248",
+    "date": "2024-08-17"
+   },
+   {
+    "id": "DU/2023/535",
+    "date": "2023-08-15"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/1700",
+    "date": "2023-08-15"
+   },
+   {
+    "id": "DU/2005/1493",
+    "date": "2023-08-15"
+   },
+   {
+    "id": "DU/2005/1398",
+    "date": "2023-08-15"
+   },
+   {
+    "id": "DU/2001/1353",
+    "date": "2023-08-15"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2023-08-15"
+   },
+   {
+    "id": "DU/1999/549",
+    "date": "2023-08-15"
+   },
+   {
+    "id": "DU/1997/555",
+    "date": "2023-08-15"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2023-08-15"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2022-08-15"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2023-08-15"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2023-08-15"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2023-08-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20230289.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20230289.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20230289L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20230289Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/2023/289"
+}

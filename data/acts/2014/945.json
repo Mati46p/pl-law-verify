@@ -1,0 +1,116 @@
+{
+ "address": "WDU20140000945",
+ "announcementDate": "2014-06-10",
+ "changeDate": "2024-03-14T20:21:57",
+ "displayAddress": "Dz.U. 2014 poz. 945",
+ "pos": 945,
+ "promulgation": "2014-07-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 czerwca 2014 r. o zmianie ustawy o ochronie konkurencji i konsumentów oraz ustawy - Kodeks postępowania cywilnego",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2014,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32003R0001",
+   "date": "2002-12-16",
+   "title": "Rozporządzenie Rady (WE) nr 1/2003 z dnia 16 grudnia 2002 r. w sprawie wprowadzenia w życie przepisów o konkurencji ustanowionych w art. 81 i 82 Traktatu"
+  },
+  {
+   "address": "32004R0139",
+   "date": "2004-01-20",
+   "title": "ROZPORZĄDZENIE RADY (WE) Nr 139/2004 z dnia 20 stycznia 2004 r. w sprawie kontroli koncentracji przedsiębiorstw ( rozporządzenie WE w sprawie kontroli łączenia przedsiębiorstw)"
+  }
+ ],
+ "entryIntoForce": "2015-01-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "konsumenci",
+  "konkurencja",
+  "kodeks postępowania cywilnego"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1383",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1383",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1383",
+   "number": "1383",
+   "term": 7
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=1703",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/1703",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/1703",
+   "number": "1703",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2009/109",
+    "date": "2015-01-18"
+   },
+   {
+    "id": "DU/2007/935",
+    "date": "2015-01-18"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2007/331",
+    "date": "2015-01-18"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2015-01-18"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/1807"
+   },
+   {
+    "id": "DU/1997/926"
+   },
+   {
+    "id": "DU/1997/555"
+   },
+   {
+    "id": "DU/1994/591"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20140945.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20140945.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20140945L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2015-01-18",
+ "ELI": "DU/2014/945"
+}

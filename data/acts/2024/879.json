@@ -1,0 +1,117 @@
+{
+ "address": "WDU20240000879",
+ "announcementDate": "2024-05-23",
+ "changeDate": "2024-06-27T19:34:58",
+ "displayAddress": "Dz.U. 2024 poz. 879",
+ "pos": 879,
+ "promulgation": "2024-06-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 maja 2024 r. o zmianie ustawy o wymianie informacji podatkowych z innymi państwami oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2024,
+ "authorizedBody": [],
+ "comments": "1) art. 6 pkt 1 wchodzi w życie z dniem 1 września 2024 r.;\n2) art. 1 pkt 25 w zakresie art. 75b ust. 5 i art. 75u ust. 10 wchodzi w życie z dniem 1 lipca 2025 r.",
+ "directives": [
+  {
+   "address": "32010R0904",
+   "date": "2010-10-07",
+   "title": "ROZPORZĄDZENIE RADY (UE) NR 904/2010 z dnia 7 października 2010 r. w sprawie współpracy administracyjnej oraz zwalczania oszustw w dziedzinie podatku od wartości dodanej (wersja przekształcona)"
+  },
+  {
+   "address": "32021L0514",
+   "date": "2021-03-22",
+   "title": "Dyrektywa Rady (UE) 2021/514 z dnia 22 marca 2021 r. zmieniająca dyrektywę 2011/16/UE w sprawie współpracy administracyjnej w dziedzinie opodatkowania"
+  },
+  {
+   "address": "32011L0016",
+   "date": "2011-02-15",
+   "title": "DYREKTYWA RADY 2011/16/UE z dnia 15 lutego 2011 r. w sprawie współpracy administracyjnej w dziedzinie opodatkowania i uchylająca dyrektywę 77/799/EWG"
+  },
+  {
+   "address": "32011L0016R(01)",
+   "date": "2011-02-15",
+   "title": "Sprostowanie do dyrektywy Rady 2011/16/UE z dnia 15 lutego 2011 r. w sprawie współpracy administracyjnej w dziedzinie opodatkowania i uchylającej dyrektywę 77/799/EWG (Dziennik Urzędowy Unii Europejskiej L 64 z dnia 11 marca 2011 r.)"
+  }
+ ],
+ "entryIntoForce": "2024-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółdzielcze kasy oszczędnościowo-kredytowe",
+  "podatki",
+  "ordynacja podatkowa",
+  "współpraca zagraniczna",
+  "bankowe prawo"
+ ],
+ "keywordsNames": [
+  "Krajowa Administracja Skarbowa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=311",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/311",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/311",
+   "number": "311",
+   "term": 10
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2017/648",
+    "date": "2024-07-01"
+   },
+   {
+    "id": "DU/2016/1947",
+    "date": "2024-07-01"
+   },
+   {
+    "id": "DU/2015/1712",
+    "date": "2024-07-01"
+   },
+   {
+    "id": "DU/2012/855",
+    "date": "2024-07-01"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2024-07-01"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2024-07-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2024-07-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20240879.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20240879.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20240879L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2024/879"
+}

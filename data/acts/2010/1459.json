@@ -1,0 +1,75 @@
+{
+ "address": "WDU20102241459",
+ "announcementDate": "2010-09-24",
+ "changeDate": "2024-03-14T20:25:43",
+ "displayAddress": "Dz.U. 2010 nr 224 poz. 1459",
+ "pos": 1459,
+ "promulgation": "2010-11-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 września 2010 r. o zmianie ustawy - Kodeks pracy oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 224,
+ "year": 2010,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2011-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks pracy",
+  "dni wolne od pracy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2992.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2992",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2992",
+   "number": "2992",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1989/154",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/1974/141",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/1951/28",
+    "date": "2011-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20101459.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20101459.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20101459L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2011-01-01",
+ "ELI": "DU/2010/1459"
+}

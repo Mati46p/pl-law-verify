@@ -1,0 +1,75 @@
+{
+ "address": "WDU20220000683",
+ "announcementDate": "2022-03-23",
+ "changeDate": "2024-03-14T12:21:30",
+ "displayAddress": "Dz.U. 2022 poz. 683",
+ "pos": 683,
+ "promulgation": "2022-03-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 marca 2022 r. o zmianie ustawy o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2022,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32016R0679",
+   "date": "2016-04-27",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2022-03-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cudzoziemcy",
+  "ewidencja"
+ ],
+ "keywordsNames": [
+  "Ukraina"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=2100",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term9/prints/2100",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term9/processes/2100",
+   "number": "2100",
+   "term": 9
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2022/583",
+    "date": "2022-02-24"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20220683.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20220683.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20220683L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2022-02-24",
+ "ELI": "DU/2022/683"
+}

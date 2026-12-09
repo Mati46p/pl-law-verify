@@ -1,0 +1,102 @@
+{
+ "address": "WDU20120000095",
+ "announcementDate": "2012-01-13",
+ "changeDate": "2024-03-14T20:58:11",
+ "displayAddress": "Dz.U. 2012 poz. 95",
+ "pos": 95,
+ "promulgation": "2012-01-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 stycznia 2012 r. o zmianie ustawy o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2012,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2012-02-09",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "felczerzy",
+  "lekarze",
+  "ceny",
+  "medyczne wyroby",
+  "ceny detaliczne",
+  "finansowanie",
+  "żywność i żywienie",
+  "farmaceuci",
+  "leki i artykuły sanitarne",
+  "marże",
+  "administracyjne postępowanie",
+  "farmaceutyczne prawo",
+  "lekarze dentyści",
+  "kary pieniężne i porządkowe",
+  "apteki",
+  "ceny urzędowe",
+  "refundacja"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=110",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/110",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/110",
+   "number": "110",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2011/696",
+    "date": "2012-02-09"
+   },
+   {
+    "id": "DU/2011/451",
+    "date": "2012-02-09"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "2012-02-09"
+   },
+   {
+    "id": "DU/1950/336",
+    "date": "2012-02-09"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/2135"
+   },
+   {
+    "id": "DU/2001/1381"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20120095.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20120095.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20120095L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2012-02-09",
+ "ELI": "DU/2012/95"
+}

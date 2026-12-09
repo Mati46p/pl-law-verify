@@ -1,0 +1,134 @@
+{
+ "address": "WDU20112091243",
+ "announcementDate": "2011-08-19",
+ "changeDate": "2024-03-14T21:39:18",
+ "displayAddress": "Dz.U. 2011 nr 209 poz. 1243",
+ "pos": 1243,
+ "promulgation": "2011-10-03",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 sierpnia 2011 r. o języku migowym i innych środkach komunikowania się",
+ "type": "Ustawa",
+ "volume": 209,
+ "year": 2011,
+ "authorizedBody": [],
+ "comments": "art. 7 i art. 8 wchodzą w życie z dniem 18 października 2011 r.",
+ "directives": [],
+ "entryIntoForce": "2012-04-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "tłumacze",
+  "rehabilitacja zawodowa",
+  "rejestry",
+  "informacje niejawne",
+  "szkolenie zawodowe",
+  "administracja państwowa",
+  "niepełnosprawni",
+  "pomoc finansowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/4324.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/4324",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/4324",
+   "number": "4324",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2023/532"
+   },
+   {
+    "id": "DU/2012/687"
+   },
+   {
+    "id": "DU/2012/652"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/830",
+    "date": "2022-02-24"
+   },
+   {
+    "id": "DU/2022/583",
+    "date": "2022-02-24"
+   },
+   {
+    "id": "DU/2016/1336",
+    "date": "2016-12-01"
+   },
+   {
+    "id": "DU/2012/986",
+    "date": "2012-09-15"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/776",
+    "date": "2012-04-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/20"
+   },
+   {
+    "id": "DU/2017/1824"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2011/654"
+   },
+   {
+    "id": "DU/2010/1228"
+   },
+   {
+    "id": "DU/2006/1410"
+   },
+   {
+    "id": "DU/1998/1118"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20111243.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20111243.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20111243L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20111243Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2012-04-01",
+ "ELI": "DU/2011/1243"
+}

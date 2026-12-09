@@ -1,0 +1,80 @@
+{
+ "address": "WDU20150001211",
+ "announcementDate": "2015-07-24",
+ "changeDate": "2024-03-14T20:50:32",
+ "displayAddress": "Dz.U. 2015 poz. 1211",
+ "pos": 1211,
+ "promulgation": "2015-08-20",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 lipca 2015 r. o zmianie ustawy o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko oraz ustawy o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2015,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2015-09-04",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona środowiska",
+  "drogi publiczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm7.nsf/PrzebiegProc.xsp?nr=3388",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term7/prints/3388",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term7/processes/3388",
+   "number": "3388",
+   "term": 7
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2008/1227",
+    "date": "2015-09-04"
+   },
+   {
+    "id": "DU/2003/721",
+    "date": "2015-09-04"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2001/627"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20151211.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20151211.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20151211L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20151211.docx",
+   "type": "W"
+  }
+ ],
+ "validFrom": "2015-09-04",
+ "ELI": "DU/2015/1211"
+}

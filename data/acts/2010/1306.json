@@ -1,0 +1,127 @@
+{
+ "address": "WDU20101971306",
+ "announcementDate": "2010-09-24",
+ "changeDate": "2024-03-14T20:25:51",
+ "displayAddress": "Dz.U. 2010 nr 197 poz. 1306",
+ "pos": 1306,
+ "promulgation": "2010-10-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 września 2010 r. o zmianie ustawy - Ordynacja podatkowa oraz ustawy o zasadach ewidencji i identyfikacji podatników i płatników",
+ "type": "Ustawa",
+ "volume": 197,
+ "year": 2010,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1 wchodzi w życie 1 stycznia 2011 r., art. 1 pkt 11 wchodzi w życie 1 sierpnia 2011 r.",
+ "directives": [],
+ "entryIntoForce": "2010-11-09",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółki",
+  "zobowiązania podatkowe",
+  "podatki",
+  "ordynacja podatkowa",
+  "ewidencja",
+  "ulgi podatkowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/2923.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/2923",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/2923",
+   "number": "2923",
+   "term": 6
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc6.nsf/opisy/3106.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term6/prints/3106",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term6/processes/3106",
+   "number": "3106",
+   "term": 6
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2010/1378",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/2009/9",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/2009/469",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/2009/1808",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/2009/1425",
+    "date": "2014-01-01"
+   },
+   {
+    "id": "DU/2009/10",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/2008/734",
+    "date": "2014-01-01"
+   },
+   {
+    "id": "DU/2008/727",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/2008/336",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/2007/1820",
+    "date": "2011-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/926",
+    "date": "2010-11-09"
+   },
+   {
+    "id": "DU/1995/702",
+    "date": "2011-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20101306.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20101306.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20101306L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2010-11-09",
+ "ELI": "DU/2010/1306"
+}

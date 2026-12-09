@@ -1,0 +1,66 @@
+{
+ "address": "WDU20250001169",
+ "announcementDate": "2025-08-05",
+ "changeDate": "2025-08-26T15:18:57",
+ "displayAddress": "Dz.U. 2025 poz. 1169",
+ "pos": 1169,
+ "promulgation": "2025-08-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": false,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 sierpnia 2025 r. o ustalaniu wysokości emerytur z Funduszu Ubezpieczeń Społecznych ustalonych w czerwcu w latach 2009-2019 oraz rent rodzinnych po ubezpieczonych, którym ustalono emerytury w czerwcu w latach 2009-2019",
+ "type": "Ustawa",
+ "volume": 0,
+ "year": 2025,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2026-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "renta rodzinna",
+  "ubezpieczenia społeczne",
+  "emerytury i renty",
+  "emerytalne programy"
+ ],
+ "keywordsNames": [
+  "Fundusz Ubezpieczeń Społecznych"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1523",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/1523",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/1523",
+   "number": "1523",
+   "term": 10
+  },
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=909",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/909",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/909",
+   "number": "909",
+   "term": 10
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "D20251169.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20251169.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20251169L.pdf",
+   "type": "T"
+  }
+ ],
+ "ELI": "DU/2025/1169"
+}
