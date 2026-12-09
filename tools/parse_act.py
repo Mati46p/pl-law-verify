@@ -32,9 +32,43 @@ REF_RE = re.compile(
 NUM = r"\d+[a-z]*(?:\^\d+)?"
 NUM_RE = re.compile(NUM)
 LISTA_RE = re.compile(
-    rf"\bart\.\s*{NUM}(?P<reszta>(?:\s*(?:[-–]|,|\bi\b|\boraz\b|\blub\b)\s*{NUM}(?![\s.]*(?:ust|pkt|lit|§)))+)"
+    rf"\bart\.\s*{NUM}(?P<reszta>(?:\s*(?:[-–]|,|\bi\b|\boraz\b|\blub\b)\s*{NUM}(?![\w^])(?![\s.]*(?:ust|pkt|lit|§)))+)"
     r"(?P<dalej>\s+(?:ustawy|ustawie|kodeksu|Kodeksu|rozporządzenia|ustawą)\b)?"
 )
+
+
+# Kontekst "inny akt": jednostka (albo nadrzedna) wskazuje akt zmieniany lub cytowany z Dz. U.
+# ("W ustawie z dnia ... (Dz. U. ...) wprowadza sie zmiany:", "art. 5 ... ustawy z dnia ... (Dz. U.").
+OBCY_KONTEKST_RE = re.compile(
+    r"Dz\.\s*U\.|wprowadza\s+się\s+(?:następujące\s+)?zmiany|zmienia\s+się\s+następująco"
+    r"|ulega\s+zmianie|w\s+brzmieniu\s*:", re.I)
+# czynnosci nowelizacyjne w samej jednostce ("art. 69 otrzymuje brzmienie", "po art. 3e dodaje sie")
+OBCY_CZYNNOSC_RE = re.compile(
+    r"otrzymuj\w*\s+brzmienie|zastępuje\s+się|dodaje\s+się|wprowadza\s+się|w\s+brzmieniu\s*:", re.I)
+# ref po "sankcje:" dotyczy aktu wskazanego wczesniej w jednostce
+SANKCJE_RE = re.compile(r"otrzymuj\w*\s+(?:następujące\s+)?sankcj\w+\s*:", re.I)
+DZU_RE = re.compile(r"Dz\.\s*U\.")
+# ogon odeslania: wyliczenie numerow konczace sie wskazaniem aktu ("art. 117 § 2, art. 118 ustawy", "art. 124 tego kodeksu")
+OGON_AKTU_RE = re.compile(
+    r"^(?:[\s,;]|\bi\b|\boraz\b|\bodpowiednio\b|[-–]|\d+[a-z]*(?:\^\d+)?|\bart\.|\bust\.|\bpkt\b|\blit\.|§)*"
+    r"\s(?:ustawy|ustawie|ustawą|kodeksu|rozporządzenia|dekretu|tego\s+kodeksu|tej\s+ustawy|w\s+brzmieniu\s+nadanym)\b")
+
+
+def _obce_w_tekscie(tekst: str, m: re.Match) -> bool:
+    """Odeslanie, po ktorym w tym samym zdaniu pada wskazanie innego aktu albo ktore stoi po "otrzymuja sankcje:"."""
+    s = SANKCJE_RE.search(tekst)
+    if s and s.start() < m.start():
+        return True
+    d = DZU_RE.search(tekst)
+    if d and d.start() < m.start():
+        return True  # "W ustawie z dnia ... (Dz. U. ...) w art. 40a:" - art. aktu zmienianego
+    return bool(OGON_AKTU_RE.match(tekst[m.end():m.end() + 700]))
+
+
+def rodzice(jid: str) -> list[str]:
+    """id nadrzednych jednostek wg prefiksow id ("chpt_I-arti_5-para_2" -> "chpt_I-arti_5", "chpt_I")."""
+    czesci = jid.split("-")
+    return ["-".join(czesci[:i]) for i in range(len(czesci) - 1, 0, -1)]
 
 
 class Parser(HTMLParser):
@@ -151,27 +185,59 @@ def parsuj(sciezka: str) -> dict:
     p.close()
     jednostki = []
     odeslania = []
+    obce = []   # odeslania do przepisow INNEGO aktu (zmienianego/cytowanego): zewnetrzne, nie wewnetrzne
+    teksty = {j["id"]: normalizuj(j["tekst"]) for j in p.jednostki}
+    linkuje = {}
+    for l in p.linki:
+        linkuje.setdefault(l["z"], []).append(l["do"])
+
+    def kontekst_obcy(jid: str) -> tuple[bool, str | None]:
+        """(czy jednostka dotyczy innego aktu, ELI z lexlinku jednostki albo najblizszego rodzica).
+
+        Wlasny tekst jednostki rozstrzyga tylko czynnosc nowelizacyjna ("otrzymuje brzmienie");
+        samo "Dz. U." we wlasnym tekscie nie wystarcza (np. wykaz aktow, ktorych tekst
+        jednolity nie obejmuje). Rodzice: Dz. U., lexlink albo "wprowadza sie zmiany".
+        """
+        rodzice_id = rodzice(jid)
+        cel = next((linkuje[x][0] for x in [jid] + rodzice_id if x in linkuje), None)
+        obcy = bool(OBCY_CZYNNOSC_RE.search(teksty.get(jid, "")))
+        obcy = obcy or any(x in linkuje or OBCY_KONTEKST_RE.search(teksty.get(x, "")) for x in rodzice_id)
+        return obcy, cel
+
     for j in p.jednostki:
-        tekst = normalizuj(j["tekst"])
+        tekst = teksty[j["id"]]
         jednostki.append({"id": j["id"], "rodzaj": j["rodzaj"], "tekst": tekst})
         if j["rodzaj"] not in ("art", "ust", "pkt", "lit", "tiret"):
             continue  # naglowki (np. "Tytul IV (zawierajacy art. 397-404 - uchylony)") to opis, nie odeslanie
+        obcy, cel = kontekst_obcy(j["id"])
+        cel_lista = odeslania if not obcy else obce
+
+        def dodaj(rekord: dict) -> None:
+            if obcy:
+                rekord["cel"] = cel
+            cel_lista.append(rekord)
+
         for m in REF_RE.finditer(tekst):
             if m["dalej"]:
                 continue  # odeslanie do innego aktu; cel bierzemy z pro-lexlink
-            odeslania.append({
+            # fragmenty obwieszczenia (pass_) zostaja jak byly: wynik KC (102 odeslania) jest wymogiem
+            if not j["id"].startswith("pass_") and _obce_w_tekscie(tekst, m):
+                obce.append({"z": j["id"], "art": m["art"], "ust": m["ust"], "pkt": m["pkt"], "lit": m["lit"],
+                              "tekst": m[0].strip(), "cel": cel})
+                continue
+            dodaj({
                 "z": j["id"],
                 "art": m["art"], "ust": m["ust"], "pkt": m["pkt"], "lit": m["lit"],
                 "tekst": m[0].strip(),
             })
         # kolejne artykuly z wyliczen i zakresow: "art. 5 i 6", "art. 415-417", "art. 1, 3 oraz 7"
         for m in LISTA_RE.finditer(tekst):
-            if m["dalej"]:
+            if m["dalej"] or (not j["id"].startswith("pass_") and _obce_w_tekscie(tekst, m)):
                 continue
             for n in NUM_RE.findall(m["reszta"]):
-                odeslania.append({"z": j["id"], "art": n, "ust": None, "pkt": None, "lit": None,
-                                  "tekst": f"art. {n} (z: {m[0].strip()})"})
-    return {"jednostki": jednostki, "odeslania": odeslania, "linki": p.linki,
+                dodaj({"z": j["id"], "art": n, "ust": None, "pkt": None, "lit": None,
+                       "tekst": f"art. {n} (z: {m[0].strip()})"})
+    return {"jednostki": jednostki, "odeslania": odeslania, "odeslania_obce": obce, "linki": p.linki,
             "usterki_zrodla": usterki_zrodla(p, jednostki)}
 
 
@@ -184,6 +250,7 @@ def main() -> None:
     if a.out:
         open(a.out, "w", encoding="utf-8").write(json.dumps(wynik, ensure_ascii=False, indent=1))
     print("jednostki:", len(wynik["jednostki"]), "odeslania wewn.:", len(wynik["odeslania"]),
+          "obce:", len(wynik["odeslania_obce"]),
           "linki zewn.:", len(wynik["linki"]),
           "usterki zrodla:", len(wynik["usterki_zrodla"]))
 

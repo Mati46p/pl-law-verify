@@ -53,5 +53,31 @@ class TestOdpornosc(unittest.TestCase):
                 os.unlink(f.name)
 
 
+class TestAktZmieniany(unittest.TestCase):
+    """Odeslania w ustawie zmieniajacej dotycza aktu zmienianego, nie wewnetrznego (#9)."""
+
+    def _parsuj(self, html: str) -> dict:
+        import tempfile
+        with tempfile.NamedTemporaryFile(suffix=".html", delete=False, mode="w", encoding="utf-8") as f:
+            f.write(html)
+        try:
+            return parse_act.parsuj(f.name)
+        finally:
+            os.unlink(f.name)
+
+    def test_zmiana_cudzego_aktu_nie_jest_wewnetrzna(self):
+        w = self._parsuj(
+            "<div class='unit unit_arti pro-text' id='arti_1'>Art. 1. W ustawie z dnia 1 stycznia 2000 r. "
+            "o x (Dz. U. Nr 1, poz. 2) wprowadza się zmiany:"
+            "<div class='unit unit_pint pro-text' id='arti_1-pint_1'>1) w art. 39 ust. 1 skreśla się wyrazy;</div>"
+            "<div class='unit unit_pint pro-text' id='arti_1-pint_2'>2) art. 5 otrzymuje brzmienie:</div></div>")
+        self.assertEqual(w["odeslania"], [])
+        self.assertEqual({o["art"] for o in w["odeslania_obce"]}, {"39", "5"})
+
+    def test_wewnetrzne_zostaje(self):
+        w = self._parsuj("<div class='unit unit_arti pro-text' id='arti_1'>Art. 1. Przepis art. 2 stosuje się.</div>")
+        self.assertEqual([o["art"] for o in w["odeslania"]], ["2"])
+
+
 if __name__ == "__main__":
     unittest.main()

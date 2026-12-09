@@ -10,9 +10,9 @@ open PlLaw
 def act : Act where
   eli := "DU/2002/1033"
   title := "Ustawa z dnia 5 lipca 2002 r. zmieniająca ustawę o zmianie ustawy - Kodeks karny wykonawczy."
-  addrs := #["art. 1", "art. 2", "art. 1 pkt 1"]
+  addrs := #["art. 1", "art. 2"]
   units := [⟨0, .art⟩, ⟨1, .art⟩]
-  refs := [⟨0, 1⟩]
+  refs := []
 
 /-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
 theorem refs_valid : act.refsValid := by decide +kernel
@@ -24,9 +24,7 @@ def own : List Nat := [0, 1]
 theorem own_nodup : strictInc own = true := by decide +kernel
 
 /-- Odesłania do jednostek, których w akcie nie ma. -/
-def faults : List Ref := [⟨0, 2⟩, ⟨0, 2⟩]
--- usterka: art. 1 -> art. 1 pkt 1
--- usterka: art. 1 -> art. 1 pkt 1
+def faults : List Ref := []
 
 theorem faults_broken : ∀ r ∈ faults, act.broken r := by decide +kernel
 

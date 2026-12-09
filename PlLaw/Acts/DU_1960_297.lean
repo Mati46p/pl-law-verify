@@ -10,7 +10,7 @@ open PlLaw
 def act : Act where
   eli := "DU/1960/297"
   title := "Ustawa z dnia 16 listopada 1960 r. o zmianie ustawy o dniach wolnych od pracy."
-  addrs := #["art. 1", "art. 2", "art. 1 pkt 1"]
+  addrs := #["art. 1", "art. 2"]
   units := [⟨0, .art⟩, ⟨1, .art⟩]
   refs := []
 
@@ -24,8 +24,7 @@ def own : List Nat := [0, 1]
 theorem own_nodup : strictInc own = true := by decide +kernel
 
 /-- Odesłania do jednostek, których w akcie nie ma. -/
-def faults : List Ref := [⟨0, 2⟩]
--- usterka: art. 1 -> art. 1 pkt 1
+def faults : List Ref := []
 
 theorem faults_broken : ∀ r ∈ faults, act.broken r := by decide +kernel
 

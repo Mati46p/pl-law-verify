@@ -10,9 +10,9 @@ open PlLaw
 def act : Act where
   eli := "DU/1992/74"
   title := "Ustawa z dnia 30 stycznia 1992 r. o zmianie ustawy o waloryzacji udziałów członkowskich w spółdzielniach i zmianie niektórych ustaw."
-  addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 1 pkt 3", "art. 1 pkt 4", "art. 1 pkt 5", "art. 1 pkt 6", "art. 1 pkt 7", "art. 2", "art. 2 ust. 3", "art. 6", "art. 9"]
+  addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 1 pkt 3", "art. 1 pkt 4", "art. 1 pkt 5", "art. 1 pkt 6", "art. 1 pkt 7", "art. 2"]
   units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .art⟩]
-  refs := [⟨1, 0⟩, ⟨2, 0⟩, ⟨4, 8⟩]
+  refs := []
 
 /-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
 theorem refs_valid : act.refsValid := by decide +kernel
@@ -24,11 +24,7 @@ def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8]
 theorem own_nodup : strictInc own = true := by decide +kernel
 
 /-- Odesłania do jednostek, których w akcie nie ma. -/
-def faults : List Ref := [⟨3, 9⟩, ⟨5, 10⟩, ⟨6, 10⟩, ⟨7, 11⟩]
--- usterka: art. 1 pkt 3 -> art. 2 ust. 3
--- usterka: art. 1 pkt 5 -> art. 6
--- usterka: art. 1 pkt 6 -> art. 6
--- usterka: art. 1 pkt 7 -> art. 9
+def faults : List Ref := []
 
 theorem faults_broken : ∀ r ∈ faults, act.broken r := by decide +kernel
 
