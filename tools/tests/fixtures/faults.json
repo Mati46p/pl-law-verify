@@ -1,2 +1,3 @@
 [{"eli":"DU/2024/1061","przepis":"art. 5 ust. 2","cytat":"Kto <script>alert(1)</script> podlega karze","link":"https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001061","twierdzenie":"art5_ust2_sprzeczny","kategoria":"prawo","rodzaj":"sprzecznosc"},
-{"eli":"DU/2024/1061","przepis":"art. 9","cytat":"Pominiety przecinek","link":"javascript:alert(1)","twierdzenie":"art9_zrodlo","kategoria":"zrodlo","rodzaj":"usterka_zrodla"}]
+{"eli":"DU/2024/1061","przepis":"art. 9","cytat":"Pominiety przecinek","link":"javascript:alert(1)","twierdzenie":"art9_zrodlo","kategoria":"zrodlo","rodzaj":"usterka_zrodla"},
+{"eli":"DU/2024/1061","przepis":"art. 7","cytat":"Odsyla do <b>art. 3</b>","cel_cytat":"art. 3 uchylony","link":"https://isap.sejm.gov.pl/x","twierdzenie":"art7_odesl_uchylony","kategoria":"prawo","rodzaj":"odeslanie_do_uchylonego"}]
