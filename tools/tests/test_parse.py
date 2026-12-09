@@ -37,7 +37,8 @@ class TestKC(unittest.TestCase):
 class TestOdpornosc(unittest.TestCase):
     def test_pliki_html_bez_wyjatku(self):
         d = znajdz("data", "html")
-        pliki = sorted(glob.glob(os.path.join(d, "*.html"))) if d else []
+        # pelny zbior (tysiace aktow) sprawdza tools/diagnose.py; tu stala probka 30
+        pliki = sorted(glob.glob(os.path.join(d, "*.html")))[:30] if d else []
         if not pliki:
             self.skipTest("brak data/html")
         for f in pliki:
