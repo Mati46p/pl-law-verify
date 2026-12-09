@@ -24,7 +24,7 @@ jobs:
             ~/.elan/toolchains
           key: lake-${{ runner.os }}-${{ hashFiles('lean-toolchain', 'lakefile.toml', 'lake-manifest.json') }}
       - name: Przebieg
-        run: ./run.sh --offline
+        run: ./run.sh --samples
       - uses: actions/upload-artifact@v4
         if: always()
         with:
