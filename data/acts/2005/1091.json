@@ -1,0 +1,88 @@
+{
+ "address": "WDU20051311091",
+ "announcementDate": "2005-06-17",
+ "changeDate": "2024-03-15T10:02:21",
+ "displayAddress": "Dz.U. 2005 nr 131 poz. 1091",
+ "pos": 1091,
+ "promulgation": "2005-07-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 czerwca 2005 r. o zmianie ustawy o organizowaniu i prowadzeniu działalności kulturalnej oraz o zmianie ustawy o systemie oświaty",
+ "type": "Ustawa",
+ "volume": 131,
+ "year": 2005,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2005-08-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "działalność kulturalna",
+  "kultura i sztuka",
+  "oświata i wychowanie",
+  "ordery, odznaczenia i odznaki",
+  "dotacje"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/3641.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/3641",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/3641",
+   "number": "3641",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1993/83",
+    "date": "2005-08-02"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/493",
+    "date": "2005-08-02"
+   },
+   {
+    "id": "DU/1991/425",
+    "date": "2005-08-02"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/741"
+   },
+   {
+    "id": "DU/1990/464"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20051091.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20051091.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20051091L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2005-08-02",
+ "ELI": "DU/2005/1091"
+}

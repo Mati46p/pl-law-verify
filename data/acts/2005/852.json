@@ -1,0 +1,128 @@
+{
+ "address": "WDU20051020852",
+ "announcementDate": "2005-05-20",
+ "changeDate": "2024-03-15T10:01:24",
+ "displayAddress": "Dz.U. 2005 nr 102 poz. 852",
+ "pos": 852,
+ "promulgation": "2005-06-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 maja 2005 r. o dodatku pieniężnym dla niektórych emerytów, rencistów i osób pobierających świadczenie przedemerytalne albo zasiłek przedemerytalny",
+ "type": "Ustawa",
+ "volume": 102,
+ "year": 2005,
+ "authorizedBody": [],
+ "comments": "art. 23 wchodzi w życie z dniem 10 czerwca 2005 r.",
+ "directives": [],
+ "entryIntoForce": "2005-06-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "świadczenia",
+  "emerytury i renty"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/3699.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/3699",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/3699",
+   "number": "3699",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2005/941"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2007/219",
+    "date": "2007-02-27"
+   },
+   {
+    "id": "DU/2006/711",
+    "date": "2006-10-01"
+   },
+   {
+    "id": "DU/2006/708",
+    "date": "2006-07-24"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/350",
+    "date": "2005-06-25"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2004/1252"
+   },
+   {
+    "id": "DU/2003/2255"
+   },
+   {
+    "id": "DU/2003/1268"
+   },
+   {
+    "id": "DU/2002/1674"
+   },
+   {
+    "id": "DU/2002/1673"
+   },
+   {
+    "id": "DU/1998/1118"
+   },
+   {
+    "id": "DU/1994/36"
+   },
+   {
+    "id": "DU/1994/214"
+   },
+   {
+    "id": "DU/1991/75"
+   },
+   {
+    "id": "DU/1991/24"
+   },
+   {
+    "id": "DU/1974/117"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20050852.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20050852.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20050852L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20050852Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2005-06-25",
+ "ELI": "DU/2005/852"
+}

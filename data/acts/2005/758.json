@@ -1,0 +1,89 @@
+{
+ "address": "WDU20050900758",
+ "announcementDate": "2005-04-22",
+ "changeDate": "2024-03-15T10:01:12",
+ "displayAddress": "Dz.U. 2005 nr 90 poz. 758",
+ "pos": 758,
+ "promulgation": "2005-05-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 kwietnia 2005 r. o zmianie ustawy - Prawo geologiczne i górnicze oraz ustawy o odpadach",
+ "type": "Ustawa",
+ "volume": 90,
+ "year": 2005,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "31999L0031",
+   "date": "1999-04-26",
+   "title": "Dyrektywa Rady 1999/31/WE z dnia 26 kwietnia 1999 r. w sprawie składowania odpadów"
+  },
+  {
+   "address": "32003L0033",
+   "date": "2003-05-26",
+   "title": "DYREKTYWA 2003/33/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 26 maja 2003 r. w sprawie dostosowania przepisów ustawowych, wykonawczych i administracyjnych Państw Członkowskich związanych z reklamą i sponsorowaniem produktów tytoniowych"
+  }
+ ],
+ "entryIntoForce": "2005-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "odpady",
+  "górnicze prawo",
+  "koncesje",
+  "geologiczne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/3497.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/3497",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/3497",
+   "number": "3497",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2005/1947"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/628",
+    "date": "2005-07-01"
+   },
+   {
+    "id": "DU/1994/96",
+    "date": "2005-07-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20050758.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20050758.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20050758L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2005-07-01",
+ "ELI": "DU/2005/758"
+}

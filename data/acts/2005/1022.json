@@ -1,0 +1,71 @@
+{
+ "address": "WDU20051221022",
+ "announcementDate": "2005-06-03",
+ "changeDate": "2024-03-15T10:01:46",
+ "displayAddress": "Dz.U. 2005 nr 122 poz. 1022",
+ "pos": 1022,
+ "promulgation": "2005-07-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 3 czerwca 2005 r. o ustanowieniu programu wieloletniego \"Wymiana śmigłowców Samodzielnego Publicznego Zakładu Opieki Zdrowotnej -Lotnicze Pogotowie Ratunkowe w latach 2005-2010\"",
+ "type": "Ustawa",
+ "volume": 122,
+ "year": 2005,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2005-07-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ratownictwo",
+  "raki",
+  "zakłady opieki zdrowotnej",
+  "programy wieloletnie"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/3792.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/3792",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/3792",
+   "number": "3792",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Odesłania": [
+   {
+    "id": "DU/2004/177"
+   },
+   {
+    "id": "DU/2002/1112"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20051022.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20051022.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20051022L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2005-07-22",
+ "ELI": "DU/2005/1022"
+}

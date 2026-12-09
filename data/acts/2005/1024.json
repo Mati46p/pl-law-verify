@@ -1,0 +1,88 @@
+{
+ "address": "WDU20051221024",
+ "announcementDate": "2005-06-03",
+ "changeDate": "2024-03-15T10:01:46",
+ "displayAddress": "Dz.U. 2005 nr 122 poz. 1024",
+ "pos": 1024,
+ "promulgation": "2005-07-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 3 czerwca 2005 r. o zmianie ustawy o spółdzielniach mieszkaniowych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 122,
+ "year": 2005,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2005-07-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółdzielczość",
+  "spółdzielczość mieszkaniowa",
+  "kodeks postępowania cywilnego"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2521.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2521",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2521",
+   "number": "2521",
+   "term": 4
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2522.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2522",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2522",
+   "number": "2522",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/27",
+    "date": "2005-07-22"
+   },
+   {
+    "id": "DU/1982/210",
+    "date": "2005-07-22"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2005-07-22"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2002/1679"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20051024.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20051024.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20051024L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2005-07-22",
+ "ELI": "DU/2005/1024"
+}
