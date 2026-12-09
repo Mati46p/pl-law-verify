@@ -7,7 +7,7 @@ KATALOG = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(KATALOG))
 import parse_act  # noqa: E402
 
-KORZEN = os.environ.get("LEAN_PL_LAW_ROOT", r"C:\Users\mati0\lean-pl-law")
+KORZEN = os.environ.get("LEAN_PL_LAW_ROOT", os.path.dirname(os.path.dirname(KATALOG)))
 
 
 def znajdz(*segmenty: str) -> str | None:
