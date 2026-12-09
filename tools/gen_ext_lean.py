@@ -81,7 +81,7 @@ def main() -> None:
         rok, poz = p.stem.split("_")
         eli = f"DU/{rok}/{poz}"
         w = ext_refs.parse_act.parsuj(str(p))
-        odesl = ext_refs.z_wyniku(w, meta)
+        odesl = ext_refs.z_wyniku(w, meta, eli)
         razem += len(odesl)
         tekst, zle = generuj(eli, odesl)
         (KORZEN / "PlLaw" / "ExtActs" / f"DU_{rok}_{poz}.lean").write_text(tekst, encoding="utf-8", newline="\n")
