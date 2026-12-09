@@ -1,0 +1,62 @@
+{
+ "address": "WDU19940860395",
+ "announcementDate": "1994-06-10",
+ "changeDate": "2024-03-15T11:33:35",
+ "displayAddress": "Dz.U. 1994 nr 86 poz. 395",
+ "pos": 395,
+ "promulgation": "1994-08-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 czerwca 1994 r. o uregulowaniu niektórych praw majątkowych Polskiej Akademii Nauk.",
+ "type": "Ustawa",
+ "volume": 86,
+ "year": 1994,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1994-08-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "użytkowanie wieczyste",
+  "opłaty administracyjne",
+  "działalność gospodarcza",
+  "nieruchomości"
+ ],
+ "keywordsNames": [
+  "Polska Akademia Nauk"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Odesłania": [
+   {
+    "id": "DU/1990/464"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19940395.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19940395.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19940395L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1994-08-19",
+ "ELI": "DU/1994/395"
+}

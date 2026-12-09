@@ -1,0 +1,64 @@
+{
+ "address": "WDU19860390193",
+ "announcementDate": "1986-10-24",
+ "changeDate": "2024-03-15T11:18:45",
+ "displayAddress": "Dz.U. 1986 nr 39 poz. 193",
+ "pos": 193,
+ "promulgation": "1986-10-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 października 1986 r. o zmianie niektórych przepisów prawa o wykroczeniach.",
+ "type": "Ustawa",
+ "volume": 39,
+ "year": 1986,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1986-10-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wykroczenia"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2001/1149",
+    "date": "2001-10-17"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1971/116",
+    "date": "1986-10-31"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "1986-10-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19860193.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19860193.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1986-10-31",
+ "ELI": "DU/1986/193"
+}

@@ -1,0 +1,121 @@
+{
+ "address": "WDU19940040017",
+ "announcementDate": "1993-12-29",
+ "changeDate": "2024-03-15T11:33:19",
+ "displayAddress": "Dz.U. 1994 nr 4 poz. 17",
+ "pos": 17,
+ "promulgation": "1994-01-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 grudnia 1993 r. o zmianie ustawy - Prawo o publicznym obrocie papierami wartościowymi i funduszach powierniczych oraz o zmianie niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 4,
+ "year": 1994,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "directives": [],
+ "entryIntoForce": "1994-02-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "budżet",
+  "fundusze powiernicze",
+  "giełdy",
+  "tajemnica państwowa i służbowa",
+  "ubezpieczenia majątkowe i osobowe",
+  "papiery wartościowe",
+  "bankowe prawo",
+  "fundusze",
+  "prywatyzacja",
+  "handlowe prawo",
+  "księgowość",
+  "upadłościowe prawo",
+  "karne prawo",
+  "przepisy karne",
+  "wynagrodzenia",
+  "dokumenty",
+  "bilanse",
+  "spółki",
+  "cywilne prawo",
+  "opłaty administracyjne",
+  "wekslowe prawo",
+  "maklerzy",
+  "kary pieniężne i porządkowe",
+  "depozyty",
+  "główni księgowi"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "MIN. FINANSÓW",
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1994/239"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/1994/592",
+    "date": "1995-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/480",
+    "date": "1994-02-13"
+   },
+   {
+    "id": "DU/1991/155",
+    "date": "1994-02-13"
+   },
+   {
+    "id": "DU/1990/344",
+    "date": "1994-02-13"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1993/202"
+   },
+   {
+    "id": "DU/1990/298"
+   },
+   {
+    "id": "DU/1964/93"
+   },
+   {
+    "id": "DU/1934/502"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19940017.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19940017.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19940017L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1994-02-13",
+ "ELI": "DU/1994/17"
+}

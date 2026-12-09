@@ -1,0 +1,49 @@
+{
+ "address": "WDU19500360325",
+ "announcementDate": "1950-07-18",
+ "changeDate": "2024-03-15T11:02:24",
+ "displayAddress": "Dz.U. 1950 nr 36 poz. 325",
+ "pos": 325,
+ "promulgation": "1950-08-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 lipca 1950 r. o przystąpieniu Rzeczypospolitej Polskiej do konwencji z dnia 9 grudnia 1948 r. o zapobieganiu i karaniu zbrodni ludobójstwa.",
+ "type": "Ustawa",
+ "volume": 36,
+ "year": 1950,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1950-08-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "umowy międzynarodowe",
+  "karne postępowanie",
+  "karne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19500325.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19500325.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1950-08-26",
+ "ELI": "DU/1950/325"
+}

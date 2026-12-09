@@ -1,0 +1,65 @@
+{
+ "address": "WDU19911070461",
+ "announcementDate": "1991-10-16",
+ "changeDate": "2024-03-15T11:32:00",
+ "displayAddress": "Dz.U. 1991 nr 107 poz. 461",
+ "pos": 461,
+ "promulgation": "1991-11-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 października 1991 r. o zmianie ustawy o Policji oraz ustawy o Urzędzie Ochrony Państwa.",
+ "type": "Ustawa",
+ "volume": 107,
+ "year": 1991,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1991-12-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lokalowe prawo"
+ ],
+ "keywordsNames": [
+  "Policja",
+  "Urząd Ochrony Państwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1990/180",
+    "date": "1991-12-07"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "1991-12-07"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19910461.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19910461.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19910461L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1991-12-07",
+ "ELI": "DU/1991/461"
+}

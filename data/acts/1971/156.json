@@ -1,0 +1,71 @@
+{
+ "address": "WDU19710160156",
+ "announcementDate": "1971-06-23",
+ "changeDate": "2024-03-15T11:11:51",
+ "displayAddress": "Dz.U. 1971 nr 16 poz. 156",
+ "pos": 156,
+ "promulgation": "1971-06-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 czerwca 1971 r. o przejściu na osoby prawne Kościoła Rzymskokatolickiego oraz innych kościołów i związków wyznaniowych własności niektórych nieruchomości położonych na Ziemiach Zachodnich i Północnych.",
+ "type": "Ustawa",
+ "volume": 16,
+ "year": 1971,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "directives": [],
+ "entryIntoForce": "1971-06-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wyznania",
+  "nieruchomości"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "DYR. URZĘDU DO SPRAW WYZNAŃ"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1973/325"
+   },
+   {
+    "id": "MP/1973/324"
+   },
+   {
+    "id": "MP/1973/262"
+   },
+   {
+    "id": "MP/1971/284"
+   },
+   {
+    "id": "DU/1973/175"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19710156.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19710156.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1971-06-29",
+ "ELI": "DU/1971/156"
+}

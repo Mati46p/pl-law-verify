@@ -1,0 +1,111 @@
+{
+ "address": "WDU19940790363",
+ "announcementDate": "1994-06-10",
+ "changeDate": "2024-09-04T12:01:41",
+ "displayAddress": "Dz.U. 1994 nr 79 poz. 363",
+ "pos": 363,
+ "promulgation": "1994-07-08",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 czerwca 1994 r. o zagospodarowaniu nieruchomości Skarbu Państwa przejętych od wojsk Federacji Rosyjskiej.",
+ "type": "Ustawa",
+ "volume": 79,
+ "year": 1994,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1994-07-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przejęcie mienia na własność państwa",
+  "nieruchomości"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa",
+  "Federacja Rosyjska"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/1688",
+    "date": "2023-09-24"
+   },
+   {
+    "id": "DU/2004/39",
+    "date": "2004-01-30"
+   },
+   {
+    "id": "DU/2004/2703",
+    "date": "2005-01-01"
+   },
+   {
+    "id": "DU/2002/984",
+    "date": "2002-10-27"
+   },
+   {
+    "id": "DU/2002/1683",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2000/700",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/668",
+    "date": "1999-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1180"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1994/3"
+   },
+   {
+    "id": "DU/1991/464"
+   },
+   {
+    "id": "DU/1991/446"
+   },
+   {
+    "id": "DU/1991/444"
+   },
+   {
+    "id": "DU/1990/191"
+   },
+   {
+    "id": "DU/1985/99"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19940363.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19940363.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19940363Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1994-07-22",
+ "ELI": "DU/1994/363"
+}

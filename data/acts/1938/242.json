@@ -1,0 +1,48 @@
+{
+ "address": "WDU19380270242",
+ "announcementDate": "1938-04-09",
+ "changeDate": "2024-03-15T10:52:16",
+ "displayAddress": "Dz.U. 1938 nr 27 poz. 242",
+ "pos": 242,
+ "promulgation": "1938-04-20",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 kwietnia 1938 r. o nadaniu Katolickiemu Uniwersytetowi Lubelskiemu pełnych praw państwowych szkół akademickich.",
+ "type": "Ustawa",
+ "volume": 27,
+ "year": 1938,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1938-04-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kościół katolicki",
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19380242.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19380242.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1938-04-20",
+ "ELI": "DU/1938/242"
+}

@@ -1,0 +1,153 @@
+{
+ "address": "WDU19950960478",
+ "announcementDate": "1995-06-08",
+ "changeDate": "2024-03-15T11:31:25",
+ "displayAddress": "Dz.U. 1995 nr 96 nr 478",
+ "pos": 478,
+ "promulgation": "1995-08-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 czerwca 1995 r. o zmianie ustawy o działalności ubezpieczeniowej, o zmianie rozporządzenia Prezydenta Rzeczypospolitej - Kodeks handlowy oraz o zmianie ustawy o podatku dochodowym od osób prawnych.",
+ "type": "Ustawa",
+ "volume": 96,
+ "year": 1995,
+ "authorizedBody": [
+  "MIN. FINANSÓW"
+ ],
+ "comments": "przepis art.1 pkt 39 i 40 wchodzi w życie z dniem 1 stycznia 1999 r. a przepis art.1 pkt 74 wchodzi w życie z dniem 22 sierpnia 1995 r.",
+ "directives": [],
+ "entryIntoForce": "1995-10-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sądy powszechne",
+  "fundusze powiernicze",
+  "rękojmia",
+  "działalność gospodarcza",
+  "tajemnica państwowa i służbowa",
+  "ubezpieczenia majątkowe i osobowe",
+  "dokumenty",
+  "opłaty",
+  "papiery wartościowe",
+  "spółki",
+  "fundusze",
+  "rejestry",
+  "handlowe prawo",
+  "depozyty",
+  "upadłościowe prawo",
+  "podatek dochodowy od osób prawnych",
+  "karne prawo"
+ ],
+ "keywordsNames": [
+  "Ubezpieczeniowy Fundusz Gwarancyjny"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "MIN. FINANSÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1994/549",
+    "date": "1995-10-22"
+   },
+   {
+    "id": "MP/1994/403",
+    "date": "1995-10-22"
+   },
+   {
+    "id": "MP/1994/320",
+    "date": "1995-10-22"
+   },
+   {
+    "id": "MP/1993/593",
+    "date": "1995-10-22"
+   },
+   {
+    "id": "MP/1993/502",
+    "date": "1995-10-22"
+   },
+   {
+    "id": "MP/1992/202",
+    "date": "1995-10-22"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1996/62"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2000/1037",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/1015",
+    "date": "1999-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1992/86",
+    "date": "1995-10-21"
+   },
+   {
+    "id": "DU/1990/344",
+    "date": "1995-10-21"
+   },
+   {
+    "id": "DU/1934/502",
+    "date": "1995-10-21"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1990/298"
+   },
+   {
+    "id": "DU/1988/324"
+   },
+   {
+    "id": "DU/1964/93"
+   },
+   {
+    "id": "DU/1960/168"
+   },
+   {
+    "id": "DU/1934/834"
+   }
+  ],
+  "Sprostowanie": [
+   {
+    "id": "DU/1995/574"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19950478.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19950478.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19950478L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1995-10-20",
+ "ELI": "DU/1995/478"
+}

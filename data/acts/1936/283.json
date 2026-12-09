@@ -1,0 +1,99 @@
+{
+ "address": "WDU19360370283",
+ "announcementDate": "1936-04-28",
+ "changeDate": "2024-03-15T10:54:22",
+ "displayAddress": "Dz.U. 1936 nr 37 poz. 283",
+ "pos": 283,
+ "promulgation": "1936-05-11",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 kwietnia 1936 r. - Prawo czekowe.",
+ "type": "Ustawa",
+ "volume": 37,
+ "year": 1936,
+ "authorizedBody": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "directives": [],
+ "entryIntoForce": "1936-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przedawnienie",
+  "notariat",
+  "czekowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1924/927",
+    "date": "1936-07-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1936/627"
+   },
+   {
+    "id": "DU/1936/625"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2015/1830",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2006/501",
+    "date": "2006-05-13"
+   },
+   {
+    "id": "DU/1997/554",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1938/604",
+    "date": "1938-11-22"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1934/509",
+    "date": "1936-07-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2016/462"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19360283.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19360283.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19360283Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1936-07-01",
+ "ELI": "DU/1936/283"
+}

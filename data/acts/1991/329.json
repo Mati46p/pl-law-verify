@@ -1,0 +1,102 @@
+{
+ "address": "WDU19910750329",
+ "announcementDate": "1991-07-19",
+ "changeDate": "2024-03-15T11:31:53",
+ "displayAddress": "Dz.U. 1991 nr 75 poz. 329",
+ "pos": 329,
+ "promulgation": "1991-08-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 lipca 1991 r. o zmianie ustaw o przedsiębiorstwach państwowych oraz o gospodarce finansowej przedsiębiorstw państwowych.",
+ "type": "Ustawa",
+ "volume": 75,
+ "year": 1991,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1991-09-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks cywilny",
+  "konkursy",
+  "sądy powszechne",
+  "prawo pracy",
+  "zarząd przymusowy",
+  "fundusze przedsiębiorstw",
+  "finansowa gospodarka",
+  "cywilne prawo",
+  "dywidendy",
+  "prywatyzacja",
+  "przedsiębiorstwa państwowe",
+  "rejestry sądowe",
+  "budżetowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. PRZEMYSŁU I HANDLU",
+  "RADA MINISTRÓW",
+  "MIN. FINANSÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1992/27"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1989/10",
+    "date": "1991-09-01"
+   },
+   {
+    "id": "DU/1981/122",
+    "date": "1991-09-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1991/18"
+   },
+   {
+    "id": "DU/1990/298"
+   },
+   {
+    "id": "DU/1989/10"
+   },
+   {
+    "id": "DU/1985/99"
+   },
+   {
+    "id": "DU/1981/122"
+   },
+   {
+    "id": "DU/1974/141"
+   },
+   {
+    "id": "DU/1964/93"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19910329.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19910329.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1991-09-01",
+ "ELI": "DU/1991/329"
+}

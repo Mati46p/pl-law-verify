@@ -1,0 +1,100 @@
+{
+ "address": "WDU19830440203",
+ "announcementDate": "1983-07-28",
+ "changeDate": "2024-11-25T09:48:06",
+ "displayAddress": "Dz.U. 1983 nr 44 poz. 203",
+ "pos": 203,
+ "promulgation": "1983-08-01",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 lipca 1983 r. o zmianie niektórych przepisów z zakresu prawa karnego i prawa o wykroczeniach.",
+ "type": "Ustawa",
+ "volume": 44,
+ "year": 1983,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1983-08-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ewidencja ludności",
+  "tajemnica państwowa i służbowa",
+  "morskie urzędy",
+  "ochrona zdrowia",
+  "rodzinne i opiekuńcze prawo",
+  "sądowe koszty i opłaty",
+  "karne prawo wykonawcze",
+  "handlowe prawo",
+  "dyplomatyczne przedstawicielstwa",
+  "wybory",
+  "karne prawo",
+  "obrona narodowa",
+  "pieniężny system",
+  "pomoc dla rodzin",
+  "kodeks karny wykonawczy",
+  "tytuły na okaziciela",
+  "przedawnienie",
+  "karne postępowanie",
+  "wykroczenia",
+  "miary i narzędzia pomiarowe",
+  "zagraniczne przedstawicielstwa w Polsce",
+  "górnicze urzędy",
+  "wyznania",
+  "leśnictwo",
+  "sądy wojskowe",
+  "rejestr skazanych"
+ ],
+ "keywordsNames": [
+  "Inspekcja Pracy",
+  "Policja"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2001/1149",
+    "date": "2001-10-17"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1971/116",
+    "date": "1983-08-01"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "1983-08-01"
+   },
+   {
+    "id": "DU/1969/96",
+    "date": "1983-08-01"
+   },
+   {
+    "id": "DU/1969/94",
+    "date": "1983-08-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19830203.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19830203.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1983-08-01",
+ "ELI": "DU/1983/203"
+}

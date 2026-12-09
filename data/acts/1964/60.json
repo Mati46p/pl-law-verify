@@ -1,0 +1,106 @@
+{
+ "address": "WDU19640090060",
+ "announcementDate": "1964-02-25",
+ "changeDate": "2024-03-15T11:09:31",
+ "displayAddress": "Dz.U. 1964 nr 9 poz. 60",
+ "pos": 60,
+ "promulgation": "1964-03-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 lutego 1964 r. - Przepisy wprowadzające kodeks rodzinny i opiekuńczy.",
+ "type": "Ustawa",
+ "volume": 9,
+ "year": 1964,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1965-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przepisy karne",
+  "lotnicze prawo",
+  "obrona narodowa",
+  "morskie prawo",
+  "imiona i nazwiska",
+  "cudzoziemcy",
+  "konsularne prawo",
+  "cywilne prawo",
+  "rodzinne i opiekuńcze prawo",
+  "akta stanu cywilnego",
+  "statki powietrzne",
+  "statki morskie",
+  "karne prawo",
+  "kodeks rodzinny i opiekuńczy"
+ ],
+ "keywordsNames": [
+  "Siły Zbrojne"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1953/124",
+    "date": "1965-01-01"
+   },
+   {
+    "id": "DU/1950/309",
+    "date": "1965-01-01"
+   },
+   {
+    "id": "DU/1950/308",
+    "date": "1965-01-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/1986/180",
+    "date": "1987-03-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1955/151",
+    "date": "1965-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1964/59"
+   },
+   {
+    "id": "DU/1959/434"
+   }
+  ],
+  "Przepisy wprowadzane": [
+   {
+    "id": "DU/1964/59"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19640060.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19640060.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19640060L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1965-01-01",
+ "ELI": "DU/1964/60"
+}

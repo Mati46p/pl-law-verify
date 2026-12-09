@@ -1,0 +1,59 @@
+{
+ "address": "WDU19911190514",
+ "announcementDate": "1991-10-18",
+ "changeDate": "2024-03-15T11:32:12",
+ "displayAddress": "Dz.U. 1991 nr 119 poz. 514",
+ "pos": 514,
+ "promulgation": "1991-12-20",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 października 1991 r. o zmianie Konstytucji Rzeczypospolitej Polskiej.",
+ "type": "Ustawa",
+ "volume": 119,
+ "year": 1991,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1992-01-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cudzoziemcy",
+  "konstytucja"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1952/232",
+    "date": "1992-01-02"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19910514.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19910514.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19910514L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1992-01-02",
+ "ELI": "DU/1991/514"
+}

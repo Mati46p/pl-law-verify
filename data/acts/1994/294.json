@@ -1,0 +1,63 @@
+{
+ "address": "WDU19940680294",
+ "announcementDate": "1994-04-22",
+ "changeDate": "2024-03-15T11:33:24",
+ "displayAddress": "Dz.U. 1994 nr 68 poz. 294",
+ "pos": 294,
+ "promulgation": "1994-06-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 kwietnia 1994 r. o zmianie ustawy o zmianach w organizacji i działalności spółdzielczości.",
+ "type": "Ustawa",
+ "volume": 68,
+ "year": 1994,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1994-06-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finansowa gospodarka",
+  "rejestry",
+  "spółdzielczość",
+  "depozyty"
+ ],
+ "keywordsNames": [
+  "Naczelna Rada Spółdzielcza"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1990/36",
+    "date": "1994-06-25"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19940294.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19940294.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19940294L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1994-06-25",
+ "ELI": "DU/1994/294"
+}

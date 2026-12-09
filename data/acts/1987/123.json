@@ -1,0 +1,297 @@
+{
+ "address": "WDU19870210123",
+ "announcementDate": "1987-07-15",
+ "changeDate": "2026-07-28T00:00:00",
+ "displayAddress": "Dz.U. 1987 nr 21 poz. 123",
+ "pos": 123,
+ "promulgation": "1987-07-25",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 lipca 1987 r. o Rzeczniku Praw Obywatelskich.",
+ "type": "Ustawa",
+ "volume": 21,
+ "year": 1987,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32000L0043",
+   "date": "2000-06-29",
+   "title": "DYREKTYWA RADY NR 2000/43/WE z dnia 29 czerwca 2000 roku w sprawie wdrożenia zasady równego traktowania osób bez względu na pochodzenie rasowe lub etniczne"
+  },
+  {
+   "address": "32004L0113",
+   "date": "2004-12-13",
+   "title": "DYREKTYWA RADY 2004/113/WE z dnia 13 grudnia 2004 r. wprowadzająca w życie zasadę równego traktowania mężczyzn i kobiet w zakresie dostępu do towarów i usług oraz dostarczania towarów i usług"
+  },
+  {
+   "address": "32006L0054",
+   "date": "2006-07-05",
+   "title": "Dyrektywa 2006/54/WE Parlamentu Europejskiego i Rady z dnia 5 lipca 2006 r. w sprawie wprowadzenia w życie zasady równości szans oraz równego traktowania kobiet i mężczyzn w dziedzinie zatrudnienia i pracy (wersja przeredagowana)"
+  },
+  {
+   "address": "32016R0679",
+   "date": "2016-04-27",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32019L1158",
+   "date": "2019-06-20",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2019/1158 z dnia 20 czerwca 2019 r. w sprawie równowagi między życiem zawodowym a prywatnym rodziców i opiekunów oraz uchylająca dyrektywę Rady 2010/18/UE"
+  }
+ ],
+ "entryIntoForce": "1988-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "prawa obywatelskie",
+  "kierownicze stanowiska państwowe",
+  "cywilne postępowanie",
+  "karne postępowanie",
+  "wynalazczość",
+  "pracownicy urzędów państwowych",
+  "administracyjne postępowanie",
+  "naczelne i centralne organy administracji"
+ ],
+ "keywordsNames": [
+  "Sejm",
+  "Trybunał Konstytucyjny",
+  "Rzecznik Praw Obywatelskich"
+ ],
+ "obligated": [
+  "PREZ. SEJMU"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2026/737"
+   },
+   {
+    "id": "MP/2026/736"
+   },
+   {
+    "id": "MP/2021/677"
+   },
+   {
+    "id": "MP/2021/481"
+   },
+   {
+    "id": "MP/2015/727"
+   },
+   {
+    "id": "MP/2015/726"
+   },
+   {
+    "id": "MP/2010/670"
+   },
+   {
+    "id": "MP/2010/656"
+   },
+   {
+    "id": "MP/2007/430"
+   },
+   {
+    "id": "MP/2006/118"
+   },
+   {
+    "id": "MP/2006/114"
+   },
+   {
+    "id": "MP/2005/467"
+   },
+   {
+    "id": "MP/2004/649"
+   },
+   {
+    "id": "MP/2000/401"
+   },
+   {
+    "id": "MP/1996/306"
+   },
+   {
+    "id": "MP/1987/293"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2024/928",
+    "date": "2024-09-25"
+   },
+   {
+    "id": "DU/2023/641",
+    "date": "2023-04-26"
+   },
+   {
+    "id": "DU/2021/696",
+    "date": "2021-07-16"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2016/677",
+    "date": "2016-06-01"
+   },
+   {
+    "id": "DU/2015/1064",
+    "date": "2015-08-30"
+   },
+   {
+    "id": "DU/2011/1320",
+    "date": "2011-11-18"
+   },
+   {
+    "id": "DU/2011/1004",
+    "date": "2011-08-31"
+   },
+   {
+    "id": "DU/2010/1700",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/2010/1343",
+    "date": "2011-10-30"
+   },
+   {
+    "id": "DU/2010/1307",
+    "date": "2010-11-09"
+   },
+   {
+    "id": "DU/2010/1228",
+    "date": "2011-01-02"
+   },
+   {
+    "id": "DU/2007/162",
+    "date": "2007-03-15"
+   },
+   {
+    "id": "DU/2000/69",
+    "date": "2000-01-01"
+   },
+   {
+    "id": "DU/2000/552",
+    "date": "2000-07-15"
+   },
+   {
+    "id": "DU/1999/483",
+    "date": "1999-07-01"
+   },
+   {
+    "id": "DU/1998/668",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1991/371",
+    "date": "1991-09-19"
+   },
+   {
+    "id": "DU/1990/198",
+    "date": "1990-05-27"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1985/98",
+    "date": "1988-01-01"
+   },
+   {
+    "id": "DU/1981/101",
+    "date": "1988-01-01"
+   },
+   {
+    "id": "DU/1972/272",
+    "date": "1988-01-01"
+   },
+   {
+    "id": "DU/1969/96",
+    "date": "1988-01-01"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "1988-01-01"
+   },
+   {
+    "id": "DU/1960/168",
+    "date": "1988-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1264"
+   },
+   {
+    "id": "DU/2023/1058"
+   },
+   {
+    "id": "DU/2020/627"
+   },
+   {
+    "id": "DU/2018/2179"
+   },
+   {
+    "id": "DU/2017/958"
+   },
+   {
+    "id": "DU/2014/1648"
+   },
+   {
+    "id": "DU/2001/147"
+   },
+   {
+    "id": "DU/1991/471"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1985/98"
+   },
+   {
+    "id": "DU/1982/214"
+   },
+   {
+    "id": "DU/1952/232"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2021/696"
+   },
+   {
+    "id": "DU/2010/1343"
+   },
+   {
+    "id": "DU/2007/571"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19870123.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19870123.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19870123Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1988-01-01",
+ "ELI": "DU/1987/123"
+}

@@ -1,0 +1,131 @@
+{
+ "address": "WDU19360370282",
+ "announcementDate": "1936-04-28",
+ "changeDate": "2024-03-15T10:54:22",
+ "displayAddress": "Dz.U. 1936 nr 37 poz. 282",
+ "pos": 282,
+ "promulgation": "1936-05-11",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 kwietnia 1936 r. - Prawo wekslowe.",
+ "type": "Ustawa",
+ "volume": 37,
+ "year": 1936,
+ "authorizedBody": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "directives": [],
+ "entryIntoForce": "1936-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wekslowe prawo",
+  "przedawnienie",
+  "notariat"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1924/926",
+    "date": "1936-07-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1965/282"
+   },
+   {
+    "id": "DU/1949/214"
+   },
+   {
+    "id": "DU/1945/199"
+   },
+   {
+    "id": "DU/1939/443"
+   },
+   {
+    "id": "DU/1937/623"
+   },
+   {
+    "id": "DU/1937/161"
+   },
+   {
+    "id": "DU/1936/627"
+   },
+   {
+    "id": "DU/1936/625"
+   },
+   {
+    "id": "DU/1936/358"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2021/1655",
+    "date": "2021-09-24"
+   },
+   {
+    "id": "DU/2015/978",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2015/1830",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2012/1529",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2006/501",
+    "date": "2006-05-13"
+   },
+   {
+    "id": "DU/1938/604",
+    "date": "1938-11-22"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1934/509",
+    "date": "1936-07-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2022/282"
+   },
+   {
+    "id": "DU/2016/160"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19360282.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19360282.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19360282Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1936-07-01",
+ "ELI": "DU/1936/282"
+}

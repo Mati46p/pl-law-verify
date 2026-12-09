@@ -1,0 +1,47 @@
+{
+ "address": "WDU19840050026",
+ "announcementDate": "1984-01-26",
+ "changeDate": "2024-03-15T11:18:33",
+ "displayAddress": "Dz.U. 1984 nr 5 poz. 26",
+ "pos": 26,
+ "promulgation": "1984-02-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 stycznia 1984 r. o nadaniu Akademii Medycznej w Poznaniu imienia Karola Marcinkowskiego.",
+ "type": "Ustawa",
+ "volume": 5,
+ "year": 1984,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1984-02-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19840026.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19840026.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1984-02-07",
+ "ELI": "DU/1984/26"
+}

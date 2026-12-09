@@ -1,0 +1,59 @@
+{
+ "address": "WDU19640150086",
+ "announcementDate": "1964-04-22",
+ "changeDate": "2024-03-15T11:09:34",
+ "displayAddress": "Dz.U. 1964 nr 15 poz. 86",
+ "pos": 86,
+ "promulgation": "1964-04-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 kwietnia 1964 r. w sprawie wstrzymania biegu przedawnienia w stosunku do sprawców najcięższych zbrodni hitlerowskich popełnionych w okresie drugiej wojny światowej.",
+ "type": "Ustawa",
+ "volume": 15,
+ "year": 1964,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1964-04-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przepisy karne",
+  "karne prawo"
+ ],
+ "keywordsNames": [
+  "Komisja Badania Zbrodni przeciwko Narodowi Polskiemu"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Odesłania": [
+   {
+    "id": "DU/1944/16"
+   },
+   {
+    "id": "DU/1932/571"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19640086.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19640086.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1964-04-27",
+ "ELI": "DU/1964/86"
+}

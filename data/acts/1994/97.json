@@ -1,0 +1,60 @@
+{
+ "address": "WDU19940280097",
+ "announcementDate": "1994-01-21",
+ "changeDate": "2024-03-15T11:33:40",
+ "displayAddress": "Dz.U. 1994 nr 28 poz. 97",
+ "pos": 97,
+ "promulgation": "1994-03-02",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 stycznia 1994 r. o zmianie ustawy o utracie mocy obowiązującej przez ustawę z dnia 22 grudnia 1990 r. o opodatkowaniu wzrostu wynagrodzeń.",
+ "type": "Ustawa",
+ "volume": 28,
+ "year": 1994,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1994-03-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatki",
+  "porządkowanie prawa",
+  "opodatkowanie wzrostu wynagrodzeń"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1993/648",
+    "date": "1994-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19940097.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19940097.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19940097L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1994-01-01",
+ "ELI": "DU/1994/97"
+}

@@ -1,0 +1,67 @@
+{
+ "address": "WDU19900280159",
+ "announcementDate": "1990-04-06",
+ "changeDate": "2024-03-15T11:36:31",
+ "displayAddress": "Dz.U. 1990 nr 28 poz. 159",
+ "pos": 159,
+ "promulgation": "1990-04-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 kwietnia 1990 r. o zniesieniu 22 lipca jako Narodowego Święta Odrodzenia Polski.",
+ "type": "Ustawa",
+ "volume": 28,
+ "year": 1990,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1990-04-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "czas pracy",
+  "uroczystości państwowe i branżowe",
+  "święta",
+  "dni wolne od pracy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1945/194",
+    "date": "1990-04-28"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1951/28",
+    "date": "1990-04-28"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19900159.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19900159.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19900159L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1990-04-28",
+ "ELI": "DU/1990/159"
+}

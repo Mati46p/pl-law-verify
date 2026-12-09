@@ -1,0 +1,102 @@
+{
+ "address": "WDU19890340180",
+ "announcementDate": "1989-05-29",
+ "changeDate": "2024-03-15T11:17:39",
+ "displayAddress": "Dz.U. 1989 nr 34 poz. 180",
+ "pos": 180,
+ "promulgation": "1989-06-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 maja 1989 r. o zmianie niektórych przepisów prawa karnego, prawa o wykroczeniach oraz innych ustaw.",
+ "type": "Ustawa",
+ "volume": 34,
+ "year": 1989,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1989-06-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "karne postępowanie w sprawach o wykroczenia",
+  "wykroczenia",
+  "karne prawo",
+  "naczelne i centralne organy administracji"
+ ],
+ "keywordsNames": [
+  "Policja"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2001/1149",
+    "date": "2001-10-17"
+   },
+   {
+    "id": "DU/1990/181",
+    "date": "1990-05-10"
+   },
+   {
+    "id": "DU/1990/180",
+    "date": "1990-05-10"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1985/181",
+    "date": "1989-06-06"
+   },
+   {
+    "id": "DU/1983/172",
+    "date": "1989-06-06"
+   },
+   {
+    "id": "DU/1971/116",
+    "date": "1989-06-06"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "1989-06-06"
+   },
+   {
+    "id": "DU/1969/96",
+    "date": "1989-06-06"
+   },
+   {
+    "id": "DU/1969/94",
+    "date": "1989-06-06"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1969/96"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19890180.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19890180.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19890180L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1989-06-06",
+ "ELI": "DU/1989/180"
+}

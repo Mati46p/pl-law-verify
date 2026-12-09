@@ -1,0 +1,69 @@
+{
+ "address": "WDU19910610259",
+ "announcementDate": "1991-06-14",
+ "changeDate": "2024-03-15T11:32:18",
+ "displayAddress": "Dz.U. 1991 nr 61 poz. 259",
+ "pos": 259,
+ "promulgation": "1991-07-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 czerwca 1991 r. o finansowaniu Katolickiego Uniwersytetu Lubelskiego z budżetu państwa.",
+ "type": "Ustawa",
+ "volume": 61,
+ "year": 1991,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1991-07-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "budżet",
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [
+  "Katolicki Uniwersytet Lubelski"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2008/1268",
+    "date": "2008-12-02"
+   },
+   {
+    "id": "DU/2005/1365",
+    "date": "2005-09-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19910259.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19910259.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19910259L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19910259Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1992-01-01",
+ "ELI": "DU/1991/259"
+}

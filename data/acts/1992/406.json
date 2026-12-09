@@ -1,0 +1,64 @@
+{
+ "address": "WDU19920800406",
+ "announcementDate": "1992-10-07",
+ "changeDate": "2024-03-15T11:30:47",
+ "displayAddress": "Dz.U. 1992 nr 80 poz. 406",
+ "pos": 406,
+ "promulgation": "1992-11-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 października 1992 r. o zmianie ustawy o zmianach w organizacji i działalności spółdzielczości oraz ustawy o waloryzacji udziałów członkowskich w spółdzielniach.",
+ "type": "Ustawa",
+ "volume": 80,
+ "year": 1992,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1992-11-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusz zasobowy",
+  "spółdzielczość",
+  "waloryzacja świadczeń"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/373",
+    "date": "1992-11-20"
+   },
+   {
+    "id": "DU/1990/36",
+    "date": "1992-11-20"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19920406.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19920406.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19920406L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1992-11-20",
+ "ELI": "DU/1992/406"
+}

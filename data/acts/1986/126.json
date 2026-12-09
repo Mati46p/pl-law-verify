@@ -1,0 +1,59 @@
+{
+ "address": "WDU19860260126",
+ "announcementDate": "1986-07-17",
+ "changeDate": "2024-03-15T11:18:42",
+ "displayAddress": "Dz.U. 1986 nr 26 poz. 126",
+ "pos": 126,
+ "promulgation": "1986-07-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 lipca 1986 r. o szczególnym postępowaniu wobec sprawców niektórych przestępstw.",
+ "type": "Ustawa",
+ "volume": 26,
+ "year": 1986,
+ "authorizedBody": [
+  "PROKURATOR GENERALNY"
+ ],
+ "directives": [],
+ "entryIntoForce": "1986-07-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "karne postępowanie",
+  "amnestia",
+  "karne prawo"
+ ],
+ "keywordsNames": [
+  "Komisja Badania Zbrodni przeciwko Narodowi Polskiemu"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Odesłania": [
+   {
+    "id": "DU/1969/94"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19860126.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19860126.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1986-07-23",
+ "ELI": "DU/1986/126"
+}

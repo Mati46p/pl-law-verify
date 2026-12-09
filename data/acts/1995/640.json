@@ -1,0 +1,92 @@
+{
+ "address": "WDU19951320640",
+ "announcementDate": "1995-09-22",
+ "changeDate": "2024-03-15T11:31:19",
+ "displayAddress": "Dz.U. 1995 nr 132 poz. 640",
+ "pos": 640,
+ "promulgation": "1995-11-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 września 1995 r. o zmianie ustawy - Ordynacja wyborcza do Sejmu Rzeczypospolitej Polskiej oraz niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 132,
+ "year": 1995,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1995-12-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "ordynacja wyborcza",
+  "finansowa gospodarka",
+  "pracownicy urzędów państwowych",
+  "wybory",
+  "budżetowe prawo",
+  "dotacje"
+ ],
+ "keywordsNames": [
+  "Sejm",
+  "Krajowe Biuro Wyborcze",
+  "Państwowa Komisja Wyborcza"
+ ],
+ "obligated": [
+  "KIER. KRAJOWEGO BIURA WYBORCZEGO"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2001/499",
+    "date": "2001-05-31"
+   },
+   {
+    "id": "DU/1998/1014",
+    "date": "1999-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1993/205",
+    "date": "1995-12-01"
+   },
+   {
+    "id": "DU/1991/18",
+    "date": "1995-12-01"
+   },
+   {
+    "id": "DU/1990/96",
+    "date": "1995-12-01"
+   },
+   {
+    "id": "DU/1982/214",
+    "date": "1995-12-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19950640.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19950640.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19950640L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1995-12-01",
+ "ELI": "DU/1995/640"
+}

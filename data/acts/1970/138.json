@@ -1,0 +1,64 @@
+{
+ "address": "WDU19700160138",
+ "announcementDate": "1970-06-30",
+ "changeDate": "2024-03-15T11:12:19",
+ "displayAddress": "Dz.U. 1970 nr 16 poz. 138",
+ "pos": 138,
+ "promulgation": "1970-07-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 czerwca 1970 r. o zmianie dekretu o świadczeniach w celu zwalczania klęsk żywiołowych.",
+ "type": "Ustawa",
+ "volume": 16,
+ "year": 1970,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1970-08-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przepisy karne",
+  "klęski żywiołowe",
+  "ochrona przed powodzią",
+  "drogi publiczne",
+  "wodne prawo",
+  "powodzie",
+  "emerytury i renty",
+  "świadczenia z tytułu wypadków przy pracy i chorób zawodowych",
+  "świadczenia osobiste i rzeczowe",
+  "wykroczenia",
+  "budowa i utrzymanie dróg"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1953/93",
+    "date": "1970-08-07"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19700138.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19700138.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1970-08-07",
+ "ELI": "DU/1970/138"
+}

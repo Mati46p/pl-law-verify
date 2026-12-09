@@ -1,0 +1,263 @@
+{
+ "address": "WDU19940730323",
+ "announcementDate": "1994-05-13",
+ "changeDate": "2025-12-08T00:00:00",
+ "displayAddress": "Dz.U. 1994 nr 73 poz. 323",
+ "pos": 323,
+ "promulgation": "1994-06-27",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 maja 1994 r. o stosunku Państwa do Kościoła Ewangelicko-Augsburskiego w Rzeczypospolitej Polskiej.",
+ "type": "Ustawa",
+ "volume": 73,
+ "year": 1994,
+ "authorizedBody": [
+  "MIN. SZEF URZĘDU RADY MINISTRÓW"
+ ],
+ "directives": [],
+ "entryIntoForce": "1994-07-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wywłaszczenia",
+  "darowizny",
+  "stowarzyszenia",
+  "cmentarze",
+  "administracyjne postępowanie",
+  "domy pomocy społecznej",
+  "księgi wieczyste i hipoteka",
+  "wyznania",
+  "oświata i wychowanie",
+  "święta",
+  "grunty rolne i leśne",
+  "podatek dochodowy od osób prawnych",
+  "nieruchomości"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1947/272",
+    "date": "1994-07-12"
+   },
+   {
+    "id": "DU/1936/613",
+    "date": "1994-07-12"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1995/743"
+   },
+   {
+    "id": "MP/1994/461"
+   },
+   {
+    "id": "DU/2025/1726"
+   },
+   {
+    "id": "DU/2024/241"
+   },
+   {
+    "id": "DU/2024/1873"
+   },
+   {
+    "id": "DU/2023/2658"
+   },
+   {
+    "id": "DU/2022/2479"
+   },
+   {
+    "id": "DU/2021/2277"
+   },
+   {
+    "id": "DU/2021/201"
+   },
+   {
+    "id": "DU/2020/2312"
+   },
+   {
+    "id": "DU/2019/2394"
+   },
+   {
+    "id": "DU/2018/2427"
+   },
+   {
+    "id": "DU/2016/2187"
+   },
+   {
+    "id": "DU/2015/2228"
+   },
+   {
+    "id": "DU/2014/1938"
+   },
+   {
+    "id": "DU/2013/18"
+   },
+   {
+    "id": "DU/2013/1740"
+   },
+   {
+    "id": "DU/2012/17"
+   },
+   {
+    "id": "DU/2010/1740"
+   },
+   {
+    "id": "DU/2009/855"
+   },
+   {
+    "id": "DU/2009/1750"
+   },
+   {
+    "id": "DU/2008/739"
+   },
+   {
+    "id": "DU/2008/1642"
+   },
+   {
+    "id": "DU/2008/112"
+   },
+   {
+    "id": "DU/2006/1815"
+   },
+   {
+    "id": "DU/2005/1814"
+   },
+   {
+    "id": "DU/2004/1591"
+   },
+   {
+    "id": "DU/2003/2311"
+   },
+   {
+    "id": "DU/2003/1517"
+   },
+   {
+    "id": "DU/2002/167"
+   },
+   {
+    "id": "DU/2002/119"
+   },
+   {
+    "id": "DU/2001/1410"
+   },
+   {
+    "id": "DU/1999/178"
+   },
+   {
+    "id": "DU/1998/18"
+   },
+   {
+    "id": "DU/1994/644"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/1700",
+    "date": "2022-09-01"
+   },
+   {
+    "id": "DU/2014/498",
+    "date": "2014-07-18"
+   },
+   {
+    "id": "DU/2011/654",
+    "date": "2011-07-01"
+   },
+   {
+    "id": "DU/2010/673",
+    "date": "2010-07-01"
+   },
+   {
+    "id": "DU/2004/623",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1998/668",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1998/375",
+    "date": "1998-05-30"
+   },
+   {
+    "id": "DU/1997/557",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1997/153",
+    "date": "1999-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1985/99",
+    "date": "1994-07-12"
+   },
+   {
+    "id": "DU/1945/271",
+    "date": "1994-07-12"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/509"
+   },
+   {
+    "id": "DU/2015/43"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1992/86"
+   },
+   {
+    "id": "DU/1990/191"
+   },
+   {
+    "id": "DU/1989/155"
+   },
+   {
+    "id": "DU/1952/172"
+   },
+   {
+    "id": "DU/1950/87"
+   },
+   {
+    "id": "DU/1945/279"
+   },
+   {
+    "id": "DU/1936/613"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19940323.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19940323.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19940323Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "ELI": "DU/1994/323"
+}

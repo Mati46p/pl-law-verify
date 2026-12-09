@@ -1,0 +1,58 @@
+{
+ "address": "WDU19930500226",
+ "announcementDate": "1993-01-07",
+ "changeDate": "2024-03-15T11:33:45",
+ "displayAddress": "Dz.U. 1993 nr 50 poz. 226",
+ "pos": 226,
+ "promulgation": "1993-06-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 stycznia 1993 r. o nadaniu Wyższej Szkole Rolniczo-Pedagogicznej imienia Georgi Dymitrowa w Siedlcach nazwy \"Wyższa Szkoła Rolniczo-Pedagogiczna w Siedlcach\".",
+ "type": "Ustawa",
+ "volume": 50,
+ "year": 1993,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1993-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1984/39",
+    "date": "1993-07-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19930226.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19930226.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19930226L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1993-07-01",
+ "ELI": "DU/1993/226"
+}

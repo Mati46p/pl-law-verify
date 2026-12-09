@@ -1,0 +1,96 @@
+{
+ "address": "WDU19951380681",
+ "announcementDate": "1995-09-29",
+ "changeDate": "2024-03-15T11:31:20",
+ "displayAddress": "Dz.U. 1995 nr 138 poz. 681",
+ "pos": 681,
+ "promulgation": "1995-12-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 września 1995 r. o zmianie ustawy o rewaloryzacji emerytur i rent, o zasadach ustalania emerytur i rent oraz o zmianie niektórych ustaw.",
+ "type": "Ustawa",
+ "volume": 138,
+ "year": 1995,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1996-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zasiłek rodzinny",
+  "inwalidzi wojenni i wojskowi",
+  "nauczyciele",
+  "rewaloryzacja",
+  "kombatanci",
+  "podstawa wymiaru",
+  "emerytury i renty",
+  "służba zastępcza",
+  "zasiłek pielęgnacyjny"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2003/2255",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "1999-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1995/17",
+    "date": "1996-01-01"
+   },
+   {
+    "id": "DU/1994/537",
+    "date": "1996-01-01"
+   },
+   {
+    "id": "DU/1991/75",
+    "date": "1996-01-01"
+   },
+   {
+    "id": "DU/1991/450",
+    "date": "1996-01-01"
+   },
+   {
+    "id": "DU/1982/19",
+    "date": "1996-01-01"
+   },
+   {
+    "id": "DU/1974/117",
+    "date": "1996-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19950681.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19950681.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19950681L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1996-01-01",
+ "ELI": "DU/1995/681"
+}

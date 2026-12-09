@@ -1,0 +1,285 @@
+{
+ "address": "WDU19610580320",
+ "announcementDate": "1961-12-01",
+ "changeDate": "2024-03-15T11:10:10",
+ "displayAddress": "Dz.U. 1961 nr 58 poz. 320",
+ "pos": 320,
+ "promulgation": "1961-12-05",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 1 grudnia 1961 r. o izbach morskich.",
+ "type": "Ustawa",
+ "volume": 58,
+ "year": 1961,
+ "authorizedBody": [
+  "MIN. ŻEGLUGI",
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "directives": [],
+ "entryIntoForce": "1962-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "morskie prawo",
+  "ławnicy",
+  "bezpieczeństwo żeglugi i wypadki morskie",
+  "izby morskie"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1949/295",
+    "date": "1962-01-01"
+   },
+   {
+    "id": "DU/1933/117",
+    "date": "1962-01-01"
+   },
+   {
+    "id": "DU/1930/600",
+    "date": "1962-01-01"
+   },
+   {
+    "id": "DU/1930/126",
+    "date": "1962-01-01"
+   },
+   {
+    "id": "DU/1925/243",
+    "date": "1962-01-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2020/2425"
+   },
+   {
+    "id": "DU/2018/2151"
+   },
+   {
+    "id": "DU/2014/531"
+   },
+   {
+    "id": "DU/2009/888"
+   },
+   {
+    "id": "DU/2009/1393"
+   },
+   {
+    "id": "DU/2007/31"
+   },
+   {
+    "id": "DU/2006/730"
+   },
+   {
+    "id": "DU/2005/594"
+   },
+   {
+    "id": "DU/2005/593"
+   },
+   {
+    "id": "DU/2005/2192"
+   },
+   {
+    "id": "DU/2005/1057"
+   },
+   {
+    "id": "DU/2004/2437"
+   },
+   {
+    "id": "DU/2004/2436"
+   },
+   {
+    "id": "DU/2004/2394"
+   },
+   {
+    "id": "DU/2004/1729"
+   },
+   {
+    "id": "DU/2004/1603"
+   },
+   {
+    "id": "DU/2003/1879"
+   },
+   {
+    "id": "DU/2002/1675"
+   },
+   {
+    "id": "DU/2001/853"
+   },
+   {
+    "id": "DU/2000/967"
+   },
+   {
+    "id": "DU/2000/647"
+   },
+   {
+    "id": "DU/1999/1082"
+   },
+   {
+    "id": "DU/1998/1055"
+   },
+   {
+    "id": "DU/1992/420"
+   },
+   {
+    "id": "DU/1990/426"
+   },
+   {
+    "id": "DU/1989/71"
+   },
+   {
+    "id": "DU/1984/232"
+   },
+   {
+    "id": "DU/1977/16"
+   },
+   {
+    "id": "DU/1975/178"
+   },
+   {
+    "id": "DU/1973/259"
+   },
+   {
+    "id": "DU/1966/330"
+   },
+   {
+    "id": "DU/1962/38"
+   },
+   {
+    "id": "DU/1962/160"
+   },
+   {
+    "id": "DU/1962/100"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2016/178",
+    "date": "2016-04-04"
+   },
+   {
+    "id": "DU/2015/1320",
+    "date": "2015-12-08"
+   },
+   {
+    "id": "DU/2013/852",
+    "date": "2014-01-01"
+   },
+   {
+    "id": "DU/2012/1068",
+    "date": "2012-10-27"
+   },
+   {
+    "id": "DU/2011/1368",
+    "date": "2012-01-25"
+   },
+   {
+    "id": "DU/2010/1228",
+    "date": "2011-01-02"
+   },
+   {
+    "id": "DU/2008/1178",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2007/1238",
+    "date": "2007-10-10"
+   },
+   {
+    "id": "DU/2004/575",
+    "date": "2004-05-15"
+   },
+   {
+    "id": "DU/2000/1268",
+    "date": "2001-03-30"
+   },
+   {
+    "id": "DU/1989/192",
+    "date": "1989-07-01"
+   },
+   {
+    "id": "DU/1989/175",
+    "date": "1989-06-02"
+   },
+   {
+    "id": "DU/1975/91",
+    "date": "1975-06-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1934/976",
+    "date": "1962-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2020/159"
+   },
+   {
+    "id": "DU/2016/1207"
+   },
+   {
+    "id": "DU/2015/735"
+   },
+   {
+    "id": "DU/2009/599"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1961/205"
+   },
+   {
+    "id": "DU/1960/309"
+   },
+   {
+    "id": "DU/1959/185"
+   },
+   {
+    "id": "DU/1949/39"
+   },
+   {
+    "id": "DU/1928/313"
+   },
+   {
+    "id": "DU/1925/243"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19610320.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19610320.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19610320Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1962-01-01",
+ "ELI": "DU/1961/320"
+}

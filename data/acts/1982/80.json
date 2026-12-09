@@ -1,0 +1,215 @@
+{
+ "address": "WDU19820110080",
+ "announcementDate": "1982-03-26",
+ "changeDate": "2024-03-15T11:19:11",
+ "displayAddress": "Dz.U. 1982 nr 11 poz. 80",
+ "pos": 80,
+ "promulgation": "1982-04-06",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 marca 1982 r. o scalaniu i wymianie gruntów.",
+ "type": "Ustawa",
+ "volume": 11,
+ "year": 1982,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1982-04-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wspólnoty gruntowe",
+  "scalanie i wymiana gruntów",
+  "księgi wieczyste i hipoteka",
+  "mienie komunalne",
+  "grunty rolne i leśne",
+  "opłata melioracyjna"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [
+  "Ustawa z dnia 26 marca 1982 r. o scalaniu gruntów."
+ ],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1968/13",
+    "date": "1982-04-06"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1973/237",
+    "date": "1982-04-06"
+   },
+   {
+    "id": "DU/1975/206",
+    "date": "1982-04-06"
+   },
+   {
+    "id": "DU/1962/226",
+    "date": "1982-04-06"
+   },
+   {
+    "id": "DU/1962/169",
+    "date": "1982-04-06"
+   },
+   {
+    "id": "DU/1949/367",
+    "date": "1982-04-06"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/412",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2022/32",
+    "date": "2022-02-10"
+   },
+   {
+    "id": "DU/2021/784",
+    "date": "2021-05-13"
+   },
+   {
+    "id": "DU/2019/861",
+    "date": "2019-05-10"
+   },
+   {
+    "id": "DU/2017/624",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/2017/1566",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2015/349",
+    "date": "2015-03-15"
+   },
+   {
+    "id": "DU/2013/1157",
+    "date": "2013-10-16"
+   },
+   {
+    "id": "DU/2011/1097",
+    "date": "2011-09-21"
+   },
+   {
+    "id": "DU/2009/753",
+    "date": "2009-08-01"
+   },
+   {
+    "id": "DU/2007/427",
+    "date": "2007-04-11"
+   },
+   {
+    "id": "DU/2006/1658",
+    "date": "2007-01-01"
+   },
+   {
+    "id": "DU/2004/1206",
+    "date": "2004-06-08"
+   },
+   {
+    "id": "DU/2003/592",
+    "date": "2003-07-16"
+   },
+   {
+    "id": "DU/2002/253",
+    "date": "2002-04-01"
+   },
+   {
+    "id": "DU/2001/875",
+    "date": "2001-08-22"
+   },
+   {
+    "id": "DU/2000/136",
+    "date": "2000-02-23"
+   },
+   {
+    "id": "DU/1998/668",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1994/627",
+    "date": "1995-01-01"
+   },
+   {
+    "id": "DU/1990/198",
+    "date": "1990-05-27"
+   },
+   {
+    "id": "DU/1989/55",
+    "date": "1989-06-01"
+   },
+   {
+    "id": "DU/1989/163",
+    "date": "1989-07-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1963/169",
+    "date": "1982-04-06"
+   },
+   {
+    "id": "DU/1960/67",
+    "date": "1982-04-06"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/1197"
+   },
+   {
+    "id": "DU/2022/1223"
+   },
+   {
+    "id": "DU/2021/1912"
+   },
+   {
+    "id": "DU/2018/908"
+   },
+   {
+    "id": "DU/2014/700"
+   },
+   {
+    "id": "DU/2003/1749"
+   },
+   {
+    "id": "DU/1989/349"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2019/861"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19820080.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19820080.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19820080Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1982-04-06",
+ "ELI": "DU/1982/80"
+}

@@ -1,0 +1,220 @@
+{
+ "address": "WDU19850200085",
+ "announcementDate": "1985-04-18",
+ "changeDate": "2024-03-15T11:19:00",
+ "displayAddress": "Dz.U. 1985 nr 20 poz. 85",
+ "pos": 85,
+ "promulgation": "1985-05-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 kwietnia 1985 r. o rozpoznawaniu przez sądy spraw z zakresu prawa pracy i ubezpieczeń społecznych.",
+ "type": "Ustawa",
+ "volume": 20,
+ "year": 1985,
+ "authorizedBody": [
+  "MIN. PRACY, PŁAC I SPRAW SOCJALNYCH",
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "directives": [],
+ "entryIntoForce": "1985-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "prawo pracy",
+  "młodociani",
+  "ordery, odznaczenia i odznaki",
+  "emerytury i renty",
+  "administracyjne postępowanie",
+  "dni wolne od pracy",
+  "naczelne i centralne organy administracji",
+  "sądy pracy i ubezpieczeń społecznych",
+  "praktyki zawodowe",
+  "oświata i wychowanie",
+  "cywilne postępowanie",
+  "ubezpieczenia społeczne",
+  "odprawy",
+  "święta",
+  "opinie pracownicze",
+  "urlopy pracownicze",
+  "czas pracy",
+  "wynagrodzenia",
+  "obrona narodowa",
+  "kobiety",
+  "sądy powszechne",
+  "dyscyplina pracy",
+  "przedawnienie",
+  "bhp",
+  "legitymacje pracownicze",
+  "zatrudnianie",
+  "więziennictwo",
+  "lokalowe prawo",
+  "wykroczenia",
+  "odzież ochronna, robocza i sprzęt ochrony osobistej",
+  "morskie prawo",
+  "choroby zawodowe",
+  "materialna odpowiedzialność pracowników",
+  "wypadki przy pracy",
+  "wysługa lat",
+  "związki zawodowe",
+  "koleje",
+  "przeciwpożarowa ochrona",
+  "układy zbiorowe pracy"
+ ],
+ "keywordsNames": [
+  "Inspekcja Pracy",
+  "Policja"
+ ],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1982/163",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1976/153",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1974/231",
+    "date": "1985-07-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1983/282",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1976/183",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1975/101",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1975/100",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1974/243",
+    "date": "1985-07-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1985/123"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2003/760",
+    "date": "2003-05-28"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2001-10-01"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1996/110",
+    "date": "1996-06-02"
+   },
+   {
+    "id": "DU/1994/36",
+    "date": "1994-02-25"
+   },
+   {
+    "id": "DU/1994/214",
+    "date": "1994-05-25"
+   },
+   {
+    "id": "DU/1986/202",
+    "date": "1987-01-01"
+   },
+   {
+    "id": "DU/1985/137",
+    "date": "1985-09-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1983/99",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1975/91",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1974/141",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1972/345",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1972/342",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1972/341",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1960/119",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1959/70",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1928/93",
+    "date": "1985-07-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1974/141"
+   },
+   {
+    "id": "DU/1964/296"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19850085.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19850085.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19850085Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1985-07-01",
+ "ELI": "DU/1985/85"
+}

@@ -1,0 +1,70 @@
+{
+ "address": "WDU19890100055",
+ "announcementDate": "1989-02-24",
+ "changeDate": "2024-03-15T11:17:05",
+ "displayAddress": "Dz.U. 1989 nr 10 poz. 55",
+ "pos": 55,
+ "promulgation": "1989-02-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 lutego 1989 r. o zmianie ustawy o scalaniu gruntów.",
+ "type": "Ustawa",
+ "volume": 10,
+ "year": 1989,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1989-06-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "scalanie i wymiana gruntów",
+  "grunty rolne i leśne"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. ROLNICTWA, LEŚNICTWA I GOSPODARKI ŻYWNOŚCIOWEJ"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1989/349"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1982/80",
+    "date": "1989-06-01"
+   },
+   {
+    "id": "DU/1960/67",
+    "date": "1989-06-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19890055.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19890055.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19890055L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1989-06-01",
+ "ELI": "DU/1989/55"
+}

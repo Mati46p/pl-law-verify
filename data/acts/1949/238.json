@@ -1,0 +1,119 @@
+{
+ "address": "WDU19490320238",
+ "announcementDate": "1949-04-27",
+ "changeDate": "2024-03-15T10:57:59",
+ "displayAddress": "Dz.U. 1949 nr 32 poz. 238",
+ "pos": 238,
+ "promulgation": "1949-05-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 kwietnia 1949 r. o zmianie przepisów postępowania karnego.",
+ "type": "Ustawa",
+ "volume": 32,
+ "year": 1949,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1949-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przepisy karne",
+  "karne prawo"
+ ],
+ "keywordsNames": [
+  "Najwyższy Trybunał Narodowy",
+  "Sąd Najwyższy",
+  "Komisja Badania Zbrodni przeciwko Narodowi Polskiemu"
+ ],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1946/324",
+    "date": "1949-07-01"
+   },
+   {
+    "id": "DU/1929/383",
+    "date": "1949-07-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1949/243"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1947/73",
+    "date": "1949-07-01"
+   },
+   {
+    "id": "DU/1947/140",
+    "date": "1949-07-01"
+   },
+   {
+    "id": "DU/1946/64",
+    "date": "1949-07-01"
+   },
+   {
+    "id": "DU/1946/45",
+    "date": "1949-07-01"
+   },
+   {
+    "id": "DU/1946/310",
+    "date": "1949-07-01"
+   },
+   {
+    "id": "DU/1946/192",
+    "date": "1949-07-01"
+   },
+   {
+    "id": "DU/1944/16",
+    "date": "1949-07-01"
+   },
+   {
+    "id": "DU/1928/314",
+    "date": "1949-07-01"
+   },
+   {
+    "id": "DU/1928/313",
+    "date": "1949-07-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1946/45"
+   },
+   {
+    "id": "DU/1946/237"
+   },
+   {
+    "id": "DU/1946/192"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19490238.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19490238.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1949-07-01",
+ "ELI": "DU/1949/238"
+}

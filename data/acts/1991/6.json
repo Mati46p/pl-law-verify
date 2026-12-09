@@ -1,0 +1,78 @@
+{
+ "address": "WDU19910020006",
+ "announcementDate": "1990-12-20",
+ "changeDate": "2024-03-15T11:32:17",
+ "displayAddress": "Dz.U. 1991 nr 2 poz. 6",
+ "pos": 6,
+ "promulgation": "1991-01-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 grudnia 1990 r. o zmianie ustawy o przedsiębiorstwach państwowych oraz o zmianie niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 2,
+ "year": 1991,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1991-01-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "samorząd załogi",
+  "rejestry",
+  "przedsiębiorstwa mieszane",
+  "mienie komunalne",
+  "przedsiębiorstwa państwowe",
+  "rady pracownicze"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1990/99",
+    "date": "1991-01-07"
+   },
+   {
+    "id": "DU/1981/123",
+    "date": "1991-01-07"
+   },
+   {
+    "id": "DU/1981/122",
+    "date": "1991-01-07"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1949/494"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19910006.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19910006.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19910006L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1991-01-07",
+ "ELI": "DU/1991/6"
+}

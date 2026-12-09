@@ -1,0 +1,78 @@
+{
+ "address": "WDU19951420701",
+ "announcementDate": "1995-06-29",
+ "changeDate": "2024-03-15T11:31:30",
+ "displayAddress": "Dz.U. 1995 nr 142 poz. 701",
+ "pos": 701,
+ "promulgation": "1995-12-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 czerwca 1995 r. o zmianie ustawy o radiofonii i telewizji oraz o zmianie niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 142,
+ "year": 1995,
+ "authorizedBody": [
+  "KRAJOWA RADA RADIOFONII I TELEWIZJI"
+ ],
+ "directives": [],
+ "entryIntoForce": "1995-12-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "radiofonia i telewizja",
+  "wynagrodzenia",
+  "kary pieniężne i porządkowe",
+  "kierownicze stanowiska państwowe",
+  "opłaty"
+ ],
+ "keywordsNames": [
+  "Krajowa Rada Radiofonii i Telewizji"
+ ],
+ "obligated": [
+  "KRAJOWA RADA RADIOFONII I TELEWIZJI"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1993/284",
+    "date": "1995-12-27"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1993/34",
+    "date": "1995-12-27"
+   },
+   {
+    "id": "DU/1981/101",
+    "date": "1995-12-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19950701.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19950701.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19950701L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1995-12-27",
+ "ELI": "DU/1995/701"
+}

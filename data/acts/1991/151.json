@@ -1,0 +1,62 @@
+{
+ "address": "WDU19910340151",
+ "announcementDate": "1991-03-22",
+ "changeDate": "2024-03-15T11:32:03",
+ "displayAddress": "Dz.U. 1991 nr 34 poz. 151",
+ "pos": 151,
+ "promulgation": "1991-04-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 marca 1991 r. o zmianie ustawy - Przepisy wprowadzające ustawę o samorządzie terytorialnym i ustawę o pracownikach samorządowych.",
+ "type": "Ustawa",
+ "volume": 34,
+ "year": 1991,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1991-04-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "terenowe organy administracji rządowej",
+  "samorząd terytorialny",
+  "sejmiki samorządowe",
+  "pracownicy samorządowi"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1990/191",
+    "date": "1991-04-23"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19910151.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19910151.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19910151L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1991-04-23",
+ "ELI": "DU/1991/151"
+}

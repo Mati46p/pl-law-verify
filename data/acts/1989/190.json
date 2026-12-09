@@ -1,0 +1,169 @@
+{
+ "address": "WDU19890350190",
+ "announcementDate": "1989-05-30",
+ "changeDate": "2024-03-15T11:17:46",
+ "displayAddress": "Dz.U. 1989 nr 35 poz. 190",
+ "pos": 190,
+ "promulgation": "1989-06-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 maja 1989 r. o zmianie niektórych przepisów o zaopatrzeniu emerytalnym i o świadczeniach z ubezpieczenia społecznego.",
+ "type": "Ustawa",
+ "volume": 35,
+ "year": 1989,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "directives": [],
+ "entryIntoForce": "1989-06-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rolnicze spółdzielnie produkcyjne",
+  "rolnicy",
+  "twórcy",
+  "żołnierz zawodowy",
+  "ubezpieczenia społeczne",
+  "umowa zlecenia",
+  "emerytury i renty"
+ ],
+ "keywordsNames": [
+  "Policja"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "MP/1987/312",
+    "date": "1989-06-08"
+   },
+   {
+    "id": "DU/1985/95",
+    "date": "1989-06-08"
+   },
+   {
+    "id": "DU/1984/14",
+    "date": "1989-06-08"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1987/211",
+    "date": "1989-06-08"
+   },
+   {
+    "id": "MP/1986/231",
+    "date": "1989-06-08"
+   },
+   {
+    "id": "DU/1988/252",
+    "date": "1989-06-08"
+   },
+   {
+    "id": "DU/1988/15",
+    "date": "1989-06-08"
+   },
+   {
+    "id": "DU/1987/144",
+    "date": "1989-06-08"
+   },
+   {
+    "id": "DU/1986/47",
+    "date": "1989-06-08"
+   },
+   {
+    "id": "DU/1985/197",
+    "date": "1989-06-08"
+   },
+   {
+    "id": "DU/1983/80",
+    "date": "1989-06-08"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2002/1673",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1994/36",
+    "date": "1994-02-25"
+   },
+   {
+    "id": "DU/1994/214",
+    "date": "1994-05-25"
+   },
+   {
+    "id": "DU/1991/24",
+    "date": "1991-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1982/268",
+    "date": "1989-06-08"
+   },
+   {
+    "id": "DU/1982/267",
+    "date": "1989-06-08"
+   },
+   {
+    "id": "DU/1976/54",
+    "date": "1989-06-08"
+   },
+   {
+    "id": "DU/1975/232",
+    "date": "1989-06-08"
+   },
+   {
+    "id": "DU/1973/225",
+    "date": "1989-06-08"
+   },
+   {
+    "id": "DU/1972/341",
+    "date": "1989-06-08"
+   },
+   {
+    "id": "DU/1959/70",
+    "date": "1989-06-08"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1985/98"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19890190.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19890190.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1989-06-08",
+ "ELI": "DU/1989/190"
+}

@@ -1,0 +1,105 @@
+{
+ "address": "WDU19920240101",
+ "announcementDate": "1992-02-28",
+ "changeDate": "2024-03-15T11:30:45",
+ "displayAddress": "Dz.U. 1992 nr 24 poz. 101",
+ "pos": 101,
+ "promulgation": "1992-03-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 lutego 1992 r. o zmianie niektórych przepisów prawa karnego, prawa o wykroczeniach i o postępowaniu w sprawach nieletnich.",
+ "type": "Ustawa",
+ "volume": 24,
+ "year": 1992,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1992-04-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "nieletni",
+  "karne postępowanie",
+  "wykroczenia",
+  "karne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2011/1143"
+   },
+   {
+    "id": "DU/1994/663"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2015/1269",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2001/1149",
+    "date": "2001-10-17"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1982/228",
+    "date": "1992-04-02"
+   },
+   {
+    "id": "DU/1971/116",
+    "date": "1992-04-02"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "1992-04-02"
+   },
+   {
+    "id": "DU/1969/96",
+    "date": "1992-04-02"
+   },
+   {
+    "id": "DU/1969/95",
+    "date": "1992-04-02"
+   },
+   {
+    "id": "DU/1969/94",
+    "date": "1992-04-02"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19920101.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19920101.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19920101L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19920101Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1992-04-02",
+ "ELI": "DU/1992/101"
+}

@@ -1,0 +1,77 @@
+{
+ "address": "WDU19940860396",
+ "announcementDate": "1994-06-24",
+ "changeDate": "2024-03-15T11:33:35",
+ "displayAddress": "Dz.U. 1994 nr 86 poz. 396",
+ "pos": 396,
+ "promulgation": "1994-08-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 czerwca 1994 r. o przedłużeniu kadencji kolegiów odwoławczych przy sejmikach samorządowych oraz o zmianie ustawy o ustroju miasta stołecznego Warszawy.",
+ "type": "Ustawa",
+ "volume": 86,
+ "year": 1994,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1994-08-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "terenowe organy administracji rządowej",
+  "samorząd terytorialny",
+  "sejmiki samorządowe"
+ ],
+ "keywordsNames": [
+  "Warszawa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2002/361",
+    "date": "2002-10-27"
+   },
+   {
+    "id": "DU/1994/593",
+    "date": "1994-12-05"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1994/195",
+    "date": "1994-08-05"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1990/95"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19940396.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19940396.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19940396Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1994-08-05",
+ "ELI": "DU/1994/396"
+}

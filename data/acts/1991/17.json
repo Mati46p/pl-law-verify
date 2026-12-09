@@ -1,0 +1,111 @@
+{
+ "address": "WDU19910040017",
+ "announcementDate": "1990-10-25",
+ "changeDate": "2024-03-15T11:31:55",
+ "displayAddress": "Dz.U. 1991 nr 4 poz. 17",
+ "pos": 17,
+ "promulgation": "1991-01-18",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 października 1990 r. o zwrocie majątku utraconego przez związki zawodowe i organizacje społeczne w wyniku wprowadzenia stanu wojennego.",
+ "type": "Ustawa",
+ "volume": 4,
+ "year": 1991,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1991-01-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "stan wojenny",
+  "postępowanie egzekucyjne w administracji",
+  "organizacje społeczne",
+  "działalność gospodarcza",
+  "administracyjne postępowanie",
+  "związki zawodowe",
+  "naczelne i centralne organy administracji"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. PRACY I POLITYKI SOCJALNEJ"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1999/51"
+   },
+   {
+    "id": "DU/1992/279"
+   },
+   {
+    "id": "DU/1991/101"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2009/1316",
+    "date": "2009-10-21"
+   },
+   {
+    "id": "DU/2002/1271",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1998/1113",
+    "date": "1998-12-30"
+   },
+   {
+    "id": "DU/1997/518",
+    "date": "1997-08-08"
+   },
+   {
+    "id": "DU/1996/355",
+    "date": "1996-08-04"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/1996/661"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1982/216"
+   },
+   {
+    "id": "DU/1981/154"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2006/1569"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19910017.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19910017.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19910017Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1991-01-31",
+ "ELI": "DU/1991/17"
+}

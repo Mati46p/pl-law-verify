@@ -1,0 +1,85 @@
+{
+ "address": "WDU19931290602",
+ "announcementDate": "1993-12-10",
+ "changeDate": "2024-03-15T11:33:51",
+ "displayAddress": "Dz.U. 1993 nr 129 poz. 602",
+ "pos": 602,
+ "promulgation": "1993-12-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 grudnia 1993 r. o zmianie niektórych ustaw dotyczących zaopatrzenia emerytalnego.",
+ "type": "Ustawa",
+ "volume": 129,
+ "year": 1993,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1994-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze",
+  "inwalidzi wojenni i wojskowi",
+  "nauczyciele",
+  "waloryzacja świadczeń",
+  "inwalidzi",
+  "kombatanci",
+  "podstawa wymiaru",
+  "emerytury i renty"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "PREZ. ZAKŁADU UBEZPIECZEŃ SPOŁECZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/1998/1118",
+    "date": "1999-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/75",
+    "date": "1994-01-01"
+   },
+   {
+    "id": "DU/1991/450",
+    "date": "1994-01-01"
+   },
+   {
+    "id": "DU/1982/19",
+    "date": "1994-01-01"
+   },
+   {
+    "id": "DU/1974/117",
+    "date": "1994-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19930602.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19930602.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19930602L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1994-01-01",
+ "ELI": "DU/1993/602"
+}

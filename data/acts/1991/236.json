@@ -1,0 +1,167 @@
+{
+ "address": "WDU19910550236",
+ "announcementDate": "1991-05-23",
+ "changeDate": "2026-04-02T14:36:33",
+ "displayAddress": "Dz.U. 1991 nr 55 poz. 236",
+ "pos": 236,
+ "promulgation": "1991-06-26",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 maja 1991 r. o rozwiązywaniu sporów zbiorowych.",
+ "type": "Ustawa",
+ "volume": 55,
+ "year": 1991,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1991-07-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "arbitraż",
+  "przepisy karne",
+  "spory zbiorowe",
+  "strajki",
+  "związki zawodowe",
+  "wykroczenia",
+  "karne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2004/2673"
+   },
+   {
+    "id": "DU/2001/756"
+   },
+   {
+    "id": "DU/1997/1092"
+   },
+   {
+    "id": "DU/1991/324"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2025/1661",
+    "date": "2025-12-13"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2018/730",
+    "date": "2018-04-20"
+   },
+   {
+    "id": "DU/2018/1608",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2018/138",
+    "date": "2018-02-01"
+   },
+   {
+    "id": "DU/2016/1948",
+    "date": "2017-03-01"
+   },
+   {
+    "id": "DU/2015/1240",
+    "date": "2015-09-11"
+   },
+   {
+    "id": "DU/2006/711",
+    "date": "2006-10-01"
+   },
+   {
+    "id": "DU/2006/708",
+    "date": "2006-07-24"
+   },
+   {
+    "id": "DU/2004/2407",
+    "date": "2004-11-23"
+   },
+   {
+    "id": "DU/2002/676",
+    "date": "2002-06-29"
+   },
+   {
+    "id": "DU/2000/1127",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1999/802",
+    "date": "1999-09-15"
+   },
+   {
+    "id": "DU/1997/554",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1997/518",
+    "date": "1997-08-08"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1974/141",
+    "date": "1991-07-27"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2026/437"
+   },
+   {
+    "id": "DU/2020/123"
+   },
+   {
+    "id": "DU/2019/174"
+   },
+   {
+    "id": "DU/2018/399"
+   },
+   {
+    "id": "DU/2015/295"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1991/234"
+   },
+   {
+    "id": "DU/1964/93"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19910236.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19910236.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19910236Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1991-07-27",
+ "ELI": "DU/1991/236"
+}

@@ -1,0 +1,217 @@
+{
+ "address": "WDU19910630266",
+ "announcementDate": "1991-06-14",
+ "changeDate": "2026-11-17T00:00:00",
+ "displayAddress": "Dz.U. 1991 nr 63 poz. 266",
+ "pos": 266,
+ "promulgation": "1991-07-15",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 czerwca 1991 r. o Krajowej Szkole Administracji Publicznej im. Prezydenta Rzeczypospolitej Polskiej Lecha Kaczyńskiego",
+ "type": "Ustawa",
+ "volume": 63,
+ "year": 1991,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1991-07-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finansowa gospodarka",
+  "szkolnictwo wyższe",
+  "nauczyciele akademiccy"
+ ],
+ "keywordsNames": [
+  "Krajowa Szkoła Administracji Publicznej"
+ ],
+ "obligated": [
+  "MIN. SZEF URZĘDU RADY MINISTRÓW"
+ ],
+ "previousTitle": [
+  "Ustawa z dnia 14 czerwca 1991 r. o Krajowej Szkole Administracji Publicznej."
+ ],
+ "prints": [],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1990/167",
+    "date": "1991-07-15"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2026/1513"
+   },
+   {
+    "id": "DU/2023/2666"
+   },
+   {
+    "id": "DU/2023/2632"
+   },
+   {
+    "id": "DU/2021/2417"
+   },
+   {
+    "id": "DU/2021/1011"
+   },
+   {
+    "id": "DU/2018/517"
+   },
+   {
+    "id": "DU/2017/66"
+   },
+   {
+    "id": "DU/2016/1556"
+   },
+   {
+    "id": "DU/2011/1158"
+   },
+   {
+    "id": "DU/2011/1157"
+   },
+   {
+    "id": "DU/2006/1322"
+   },
+   {
+    "id": "DU/2003/1390"
+   },
+   {
+    "id": "DU/2001/108"
+   },
+   {
+    "id": "DU/2000/17"
+   },
+   {
+    "id": "DU/1999/920"
+   },
+   {
+    "id": "DU/1999/1004"
+   },
+   {
+    "id": "DU/1996/26"
+   },
+   {
+    "id": "DU/1994/655"
+   },
+   {
+    "id": "DU/1993/436"
+   },
+   {
+    "id": "DU/1993/122"
+   },
+   {
+    "id": "DU/1992/345"
+   },
+   {
+    "id": "DU/1992/312"
+   },
+   {
+    "id": "DU/1991/499"
+   },
+   {
+    "id": "DU/1991/479"
+   },
+   {
+    "id": "DU/1991/348"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/635",
+    "date": "2026-05-27"
+   },
+   {
+    "id": "DU/2023/1195",
+    "date": "2023-09-27"
+   },
+   {
+    "id": "DU/2018/1669",
+    "date": "2018-10-01"
+   },
+   {
+    "id": "DU/2016/1807",
+    "date": "2016-11-19"
+   },
+   {
+    "id": "DU/2016/1344",
+    "date": "2016-09-10"
+   },
+   {
+    "id": "DU/2011/315",
+    "date": "2011-03-22"
+   },
+   {
+    "id": "DU/2011/1093",
+    "date": "2011-09-23"
+   },
+   {
+    "id": "DU/2000/1268",
+    "date": "2001-03-30"
+   },
+   {
+    "id": "DU/1999/483",
+    "date": "1999-07-01"
+   },
+   {
+    "id": "DU/1997/153",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1996/496",
+    "date": "1997-01-01"
+   },
+   {
+    "id": "DU/1991/450",
+    "date": "1991-11-15"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/1952"
+   },
+   {
+    "id": "DU/2019/1388"
+   },
+   {
+    "id": "DU/2017/1411"
+   },
+   {
+    "id": "DU/2015/248"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1985/170"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2011/315"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19910266.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19910266.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19910266Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1991-07-15",
+ "ELI": "DU/1991/266"
+}

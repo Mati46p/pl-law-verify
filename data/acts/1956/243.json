@@ -1,0 +1,80 @@
+{
+ "address": "WDU19560540243",
+ "announcementDate": "1956-11-15",
+ "changeDate": "2024-03-15T11:01:46",
+ "displayAddress": "Dz.U. 1956 nr 54 poz. 243",
+ "pos": 243,
+ "promulgation": "1956-11-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 listopada 1956 r. o odpowiedzialności Państwa za szkody wyrządzone przez funkcjonariuszów państwowych.",
+ "type": "Ustawa",
+ "volume": 54,
+ "year": 1956,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1956-11-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cywilne prawo",
+  "pracownicy urzędów państwowych",
+  "administracyjne postępowanie"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/1964/94",
+    "date": "1964-05-18"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1945/216",
+    "date": "1956-11-28"
+   },
+   {
+    "id": "DU/1928/313",
+    "date": "1956-11-28"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1955/83"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2004/1761"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19560243.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19560243.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19560243Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1956-11-28",
+ "ELI": "DU/1956/243"
+}

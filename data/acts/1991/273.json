@@ -1,0 +1,76 @@
+{
+ "address": "WDU19910640273",
+ "announcementDate": "1991-06-28",
+ "changeDate": "2024-03-15T11:31:38",
+ "displayAddress": "Dz.U. 1991 nr 64 poz. 273",
+ "pos": 273,
+ "promulgation": "1991-07-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 czerwca 1991 r. o uchyleniu ustawy o Narodowej Radzie Kultury.",
+ "type": "Ustawa",
+ "volume": 64,
+ "year": 1991,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1991-07-18",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kultura i sztuka"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1982/111",
+    "date": "1991-07-18"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1990/517",
+    "date": "1991-07-18"
+   },
+   {
+    "id": "DU/1990/198",
+    "date": "1991-07-18"
+   },
+   {
+    "id": "DU/1989/33",
+    "date": "1991-07-18"
+   },
+   {
+    "id": "DU/1988/132",
+    "date": "1991-07-18"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19910273.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19910273.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19910273L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1991-07-18",
+ "ELI": "DU/1991/273"
+}

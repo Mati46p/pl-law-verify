@@ -1,0 +1,191 @@
+{
+ "address": "WDU19830050033",
+ "announcementDate": "1983-02-01",
+ "changeDate": "2024-03-15T11:17:54",
+ "displayAddress": "Dz.U. 1983 nr 5 poz. 33",
+ "pos": 33,
+ "promulgation": "1983-02-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 1 lutego 1983 r. o zmianie niektórych przepisów o świadczeniach z ubezpieczenia społecznego i o zaopatrzeniu emerytalnym.",
+ "type": "Ustawa",
+ "volume": 5,
+ "year": 1983,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "directives": [],
+ "entryIntoForce": "1983-02-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "socjalna działalność",
+  "nagrody jubileuszowe",
+  "biblioteki",
+  "szczególne uprawnienia do urlopów",
+  "aplikacja",
+  "samorząd zawodowy",
+  "ordery, odznaczenia i odznaki",
+  "emerytury i renty",
+  "bankowe prawo",
+  "naczelne i centralne organy administracji",
+  "stopnie i tytuły naukowe",
+  "organizacje społeczne",
+  "szkolnictwo wyższe",
+  "rodzinne i opiekuńcze prawo",
+  "sądowe koszty i opłaty",
+  "cywilne postępowanie",
+  "szkolnictwo artystyczne",
+  "ubezpieczenia społeczne",
+  "odprawy",
+  "pracownicy",
+  "absolwenci",
+  "statki morskie",
+  "wybory",
+  "zgromadzenia",
+  "fundusze zakładowe: nagród, mieszkaniowy i socjalny",
+  "urlopy pracownicze",
+  "czas pracy",
+  "wynagrodzenia",
+  "zatrudnianie",
+  "lokalowe prawo",
+  "bony oszczędnościowe",
+  "morskie prawo",
+  "alimenty",
+  "nauczyciele",
+  "adwokatura",
+  "dyscyplinarne postępowanie",
+  "komornicy",
+  "mieszkania funkcyjne",
+  "świadectwa i dyplomy",
+  "wysługa lat",
+  "samorząd studencki"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "MIN. PRACY, PŁAC I SPRAW SOCJALNYCH",
+  "MIN. ZDROWIA I OPIEKI SPOŁECZNEJ"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1983/147"
+   },
+   {
+    "id": "DU/1983/146"
+   },
+   {
+    "id": "DU/1983/145"
+   },
+   {
+    "id": "DU/1983/144"
+   },
+   {
+    "id": "DU/1983/143"
+   },
+   {
+    "id": "DU/1983/135"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/1984/12",
+    "date": "1984-01-30"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1982/19",
+    "date": "1983-01-01"
+   },
+   {
+    "id": "DU/1982/124",
+    "date": "1983-01-01"
+   },
+   {
+    "id": "DU/1982/113",
+    "date": "1983-01-01"
+   },
+   {
+    "id": "DU/1976/54",
+    "date": "1983-01-01"
+   },
+   {
+    "id": "DU/1976/235",
+    "date": "1983-01-01"
+   },
+   {
+    "id": "DU/1975/232",
+    "date": "1983-01-01"
+   },
+   {
+    "id": "DU/1975/105",
+    "date": "1983-01-01"
+   },
+   {
+    "id": "DU/1974/280",
+    "date": "1983-01-01"
+   },
+   {
+    "id": "DU/1973/225",
+    "date": "1983-01-01"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "1983-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1982/268"
+   },
+   {
+    "id": "DU/1982/267"
+   },
+   {
+    "id": "DU/1976/54"
+   },
+   {
+    "id": "DU/1976/235"
+   },
+   {
+    "id": "DU/1975/232"
+   },
+   {
+    "id": "DU/1975/105"
+   },
+   {
+    "id": "DU/1974/280"
+   },
+   {
+    "id": "DU/1974/141"
+   },
+   {
+    "id": "DU/1973/225"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19830033.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19830033.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1983-01-01",
+ "ELI": "DU/1983/33"
+}

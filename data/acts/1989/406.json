@@ -1,0 +1,51 @@
+{
+ "address": "WDU19890670406",
+ "announcementDate": "1989-11-30",
+ "changeDate": "2024-03-15T11:17:45",
+ "displayAddress": "Dz.U. 1989 nr 67 poz. 406",
+ "pos": 406,
+ "promulgation": "1989-12-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 listopada 1989 r. o Funduszu Daru Narodowego.",
+ "type": "Ustawa",
+ "volume": 67,
+ "year": 1989,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1989-12-16",
+ "inForce": "IN_FORCE",
+ "keywords": [],
+ "keywordsNames": [
+  "Fundusz Daru Narodowego"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19890406.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19890406.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19890406L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1989-12-16",
+ "ELI": "DU/1989/406"
+}

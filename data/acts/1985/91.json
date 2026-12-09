@@ -1,0 +1,362 @@
+{
+ "address": "WDU19850210091",
+ "announcementDate": "1985-04-18",
+ "changeDate": "2026-04-21T13:28:19",
+ "displayAddress": "Dz.U. 1985 nr 21 poz. 91",
+ "pos": 91,
+ "promulgation": "1985-05-09",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 kwietnia 1985 r. o rybactwie śródlądowym.",
+ "type": "Ustawa",
+ "volume": 21,
+ "year": 1985,
+ "authorizedBody": [
+  "MIN. LEŚNICTWA I PRZEMYSŁU DRZEWNEGO",
+  "MIN. ROLNICTWA I GOSPODARKI ŻYWNOŚCIOWEJ"
+ ],
+ "directives": [
+  {
+   "address": "32007R0708",
+   "date": "2007-06-11",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 708/2007 z dnia 11 czerwca 2007 r. w sprawie wykorzystania w akwakulturze gatunków obcych i niewystępujących miejscowo"
+  },
+  {
+   "address": "32007R1100",
+   "date": "2007-09-18",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 1100/2007 z dnia 18 września 2007 r. ustanawiające środki służące odbudowie zasobów węgorza europejskiego"
+  }
+ ],
+ "entryIntoForce": "1985-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona środowiska morskiego",
+  "karty wędkarskie",
+  "rybactwo śródlądowe",
+  "ochrona środowiska",
+  "wędkarstwo",
+  "raki",
+  "wykroczenia",
+  "strażnicy rybaccy",
+  "ochrona wód"
+ ],
+ "keywordsNames": [
+  "Państwowa Straż Rybacka"
+ ],
+ "obligated": [
+  "MIN. SPRAW WEWNĘTRZNYCH",
+  "MIN. ROLNICTWA I GOSPODARKI ŻYWNOŚCIOWEJ",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1932/357",
+    "date": "1985-07-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1950/42",
+    "date": "1985-07-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2024/606"
+   },
+   {
+    "id": "DU/2024/1856"
+   },
+   {
+    "id": "DU/2023/1456"
+   },
+   {
+    "id": "DU/2023/1373"
+   },
+   {
+    "id": "DU/2020/1661"
+   },
+   {
+    "id": "DU/2020/1595"
+   },
+   {
+    "id": "DU/2017/1510"
+   },
+   {
+    "id": "DU/2014/756"
+   },
+   {
+    "id": "DU/2014/495"
+   },
+   {
+    "id": "DU/2013/676"
+   },
+   {
+    "id": "DU/2013/326"
+   },
+   {
+    "id": "DU/2013/103"
+   },
+   {
+    "id": "DU/2012/1355"
+   },
+   {
+    "id": "DU/2011/842"
+   },
+   {
+    "id": "DU/2011/743"
+   },
+   {
+    "id": "DU/2010/654"
+   },
+   {
+    "id": "DU/2009/780"
+   },
+   {
+    "id": "DU/2006/224"
+   },
+   {
+    "id": "DU/2003/1766"
+   },
+   {
+    "id": "DU/2003/1765"
+   },
+   {
+    "id": "DU/2003/160"
+   },
+   {
+    "id": "DU/2002/55"
+   },
+   {
+    "id": "DU/2002/414"
+   },
+   {
+    "id": "DU/2001/390"
+   },
+   {
+    "id": "DU/2001/1559"
+   },
+   {
+    "id": "DU/2000/147"
+   },
+   {
+    "id": "DU/2000/1159"
+   },
+   {
+    "id": "DU/1999/489"
+   },
+   {
+    "id": "DU/1999/370"
+   },
+   {
+    "id": "DU/1999/339"
+   },
+   {
+    "id": "DU/1998/924"
+   },
+   {
+    "id": "DU/1998/12"
+   },
+   {
+    "id": "DU/1997/372"
+   },
+   {
+    "id": "DU/1997/354"
+   },
+   {
+    "id": "DU/1997/1010"
+   },
+   {
+    "id": "DU/1991/384"
+   },
+   {
+    "id": "DU/1985/229"
+   },
+   {
+    "id": "DU/1985/212"
+   },
+   {
+    "id": "DU/1985/211"
+   },
+   {
+    "id": "DU/1985/151"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2025/1795",
+    "date": "2026-03-18"
+   },
+   {
+    "id": "DU/2021/1718",
+    "date": "2021-12-18"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2019/125",
+    "date": "2019-02-06"
+   },
+   {
+    "id": "DU/2018/1137",
+    "date": "2020-08-01"
+   },
+   {
+    "id": "DU/2017/60",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/2017/1566",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2013/628",
+    "date": "2013-06-05"
+   },
+   {
+    "id": "DU/2013/1158",
+    "date": "2013-11-01"
+   },
+   {
+    "id": "DU/2010/1322",
+    "date": "2010-11-27"
+   },
+   {
+    "id": "DU/2010/1228",
+    "date": "2011-01-02"
+   },
+   {
+    "id": "DU/2009/753",
+    "date": "2009-08-01"
+   },
+   {
+    "id": "DU/2007/125",
+    "date": "2007-02-24"
+   },
+   {
+    "id": "DU/2005/1462",
+    "date": "2006-01-01"
+   },
+   {
+    "id": "DU/2005/1087",
+    "date": "2005-07-30"
+   },
+   {
+    "id": "DU/2004/880",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2001/875",
+    "date": "2001-08-22"
+   },
+   {
+    "id": "DU/2001/1229",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/2001/1189",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2000/1268",
+    "date": "2001-03-30"
+   },
+   {
+    "id": "DU/1999/1178",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1998/668",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1997/554",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1996/602",
+    "date": "1997-01-30"
+   },
+   {
+    "id": "DU/1996/496",
+    "date": "1997-01-01"
+   },
+   {
+    "id": "DU/1990/198",
+    "date": "1990-05-27"
+   },
+   {
+    "id": "DU/1989/192",
+    "date": "1989-07-01"
+   },
+   {
+    "id": "DU/1988/132",
+    "date": "1989-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1961/33",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1951/110",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1934/976",
+    "date": "1985-07-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2022/883"
+   },
+   {
+    "id": "DU/2019/2168"
+   },
+   {
+    "id": "DU/2018/1476"
+   },
+   {
+    "id": "DU/2015/652"
+   },
+   {
+    "id": "DU/2009/1471"
+   },
+   {
+    "id": "DU/1999/750"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19850091.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19850091.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19850091Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1985-07-01",
+ "ELI": "DU/1985/91"
+}

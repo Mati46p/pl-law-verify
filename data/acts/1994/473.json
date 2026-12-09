@@ -1,0 +1,259 @@
+{
+ "address": "WDU19940980473",
+ "announcementDate": "1994-08-26",
+ "changeDate": "2024-03-15T11:33:16",
+ "displayAddress": "Dz.U. 1994 nr 98 poz. 473",
+ "pos": 473,
+ "promulgation": "1994-09-16",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 sierpnia 1994 r. o przekształceniach własnościowych w przemyśle cukrowniczym",
+ "type": "Ustawa",
+ "volume": 98,
+ "year": 1994,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32001L0034",
+   "date": "2001-05-28",
+   "title": "DYREKTYWA 2001/34/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 28 maja 2001 r. w sprawie dopuszczenia papierów wartościowych do publicznych notowań giełdowych oraz zakresu informacji dotyczących papierów wartościowych podlegających obowiązkowi publikacji"
+  },
+  {
+   "address": "32003L0006",
+   "date": "2003-01-28",
+   "title": "DYREKTYWA 2003/6/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 28 stycznia 2003 r. w sprawie wykorzystywania poufnych informacji i manipulacji na rynku (nadużyć na rynku)"
+  },
+  {
+   "address": "32003L0071",
+   "date": "2003-11-04",
+   "title": "DYREKTYWA 2003/71/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 4 listopada 2003 r. w sprawie prospektu emisyjnego publikowanego w związku z publiczną ofertą lub dopuszczeniem do obrotu papierów wartościowych i zmieniająca dyrektywę 2001/34/WE"
+  },
+  {
+   "address": "32003L0124",
+   "date": "2003-12-22",
+   "title": "DYREKTYWA KOMISJI 2003/124/WE z dnia 22 grudnia 2003 r. wykonująca dyrektywę 2003/6/WE Parlamentu Europejskiego i Rady w zakresie definicji i publicznego ujawniania informacji wewnętrznych oraz definicji manipulacji na rynku"
+  }
+ ],
+ "entryIntoForce": "1994-09-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatki",
+  "budżet",
+  "handel zagraniczny",
+  "odsetki ustawowe",
+  "żywność i żywienie",
+  "administracyjne postępowanie",
+  "papiery wartościowe",
+  "spółki",
+  "postępowanie egzekucyjne w administracji",
+  "cukrownictwo",
+  "opłaty administracyjne",
+  "ceny i stawki taryfowe",
+  "prywatyzacja",
+  "handlowe prawo",
+  "eksport"
+ ],
+ "keywordsNames": [
+  "Agencja Restrukturyzacji i Modernizacji Rolnictwa"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [
+  "Ustawa z dnia 26 sierpnia 1994 r. o regulacji rynku cukru i przekształceniach własnościowych w przemyśle cukrowniczym."
+ ],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2011/888"
+   },
+   {
+    "id": "DU/2007/258"
+   },
+   {
+    "id": "DU/2005/1648"
+   },
+   {
+    "id": "DU/2004/2628"
+   },
+   {
+    "id": "DU/2001/878"
+   },
+   {
+    "id": "DU/2001/859"
+   },
+   {
+    "id": "DU/2000/726"
+   },
+   {
+    "id": "DU/2000/725"
+   },
+   {
+    "id": "DU/2000/1229"
+   },
+   {
+    "id": "DU/1999/731"
+   },
+   {
+    "id": "DU/1999/730"
+   },
+   {
+    "id": "DU/1999/650"
+   },
+   {
+    "id": "DU/1999/1275"
+   },
+   {
+    "id": "DU/1999/1069"
+   },
+   {
+    "id": "DU/1998/619"
+   },
+   {
+    "id": "DU/1998/617"
+   },
+   {
+    "id": "DU/1998/615"
+   },
+   {
+    "id": "DU/1998/1132"
+   },
+   {
+    "id": "DU/1997/587"
+   },
+   {
+    "id": "DU/1997/560"
+   },
+   {
+    "id": "DU/1997/559"
+   },
+   {
+    "id": "DU/1997/311"
+   },
+   {
+    "id": "DU/1997/179"
+   },
+   {
+    "id": "DU/1997/178"
+   },
+   {
+    "id": "DU/1997/1090"
+   },
+   {
+    "id": "DU/1996/655"
+   },
+   {
+    "id": "DU/1996/627"
+   },
+   {
+    "id": "DU/1996/552"
+   },
+   {
+    "id": "DU/1996/515"
+   },
+   {
+    "id": "DU/1995/668"
+   },
+   {
+    "id": "DU/1995/644"
+   },
+   {
+    "id": "DU/1995/523"
+   },
+   {
+    "id": "DU/1995/511"
+   },
+   {
+    "id": "DU/1995/375"
+   },
+   {
+    "id": "DU/1995/165"
+   },
+   {
+    "id": "DU/1994/560"
+   },
+   {
+    "id": "DU/1994/559"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/1846",
+    "date": "2022-09-02"
+   },
+   {
+    "id": "DU/2021/1139",
+    "date": "2021-06-26"
+   },
+   {
+    "id": "DU/2008/634",
+    "date": "2008-06-24"
+   },
+   {
+    "id": "DU/2005/1539",
+    "date": "2005-10-24"
+   },
+   {
+    "id": "DU/2004/386",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2001/810",
+    "date": "2001-08-25"
+   },
+   {
+    "id": "DU/1997/770",
+    "date": "1997-10-22"
+   },
+   {
+    "id": "DU/1996/724",
+    "date": "1997-01-07"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1994/2",
+    "date": "1994-09-30"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2022/765"
+   },
+   {
+    "id": "DU/2022/2612"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1934/502"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19940473.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19940473.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19940473Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1994-09-29",
+ "ELI": "DU/1994/473"
+}

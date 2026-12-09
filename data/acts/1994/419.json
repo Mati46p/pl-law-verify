@@ -1,0 +1,143 @@
+{
+ "address": "WDU19940900419",
+ "announcementDate": "1994-07-07",
+ "changeDate": "2024-03-15T11:33:21",
+ "displayAddress": "Dz.U. 1994 nr 90 poz. 419",
+ "pos": 419,
+ "promulgation": "1994-08-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 lipca 1994 r. o zmianie ustawy - Prawo spółdzielcze oraz o zmianie niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 90,
+ "year": 1994,
+ "authorizedBody": [],
+ "comments": "Art.3 i 6 wchodzą w życie z dniem 1 stycznia 1995r.",
+ "directives": [],
+ "entryIntoForce": "1994-09-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "monopolistyczne praktyki",
+  "spółdzielczość",
+  "prawo pracy",
+  "działalność gospodarcza",
+  "dokumenty",
+  "bilanse",
+  "administracyjne postępowanie",
+  "podatek dochodowy od osób fizycznych",
+  "fundusze",
+  "finansowa gospodarka",
+  "zakładowy fundusz świadczeń socjalnych",
+  "rejestry",
+  "grunty rolne i leśne",
+  "budownictwo mieszkaniowe",
+  "upadłościowe prawo",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI",
+  "MIN. FINANSÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1983/96",
+    "date": "1994-09-26"
+   },
+   {
+    "id": "DU/1983/87",
+    "date": "1994-09-26"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1995/288"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/1995/25",
+    "date": "1995-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1994/163",
+    "date": "1994-09-25"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "1994-09-25"
+   },
+   {
+    "id": "DU/1991/464",
+    "date": "1994-09-25"
+   },
+   {
+    "id": "DU/1991/373",
+    "date": "1994-09-25"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "1994-09-25"
+   },
+   {
+    "id": "DU/1990/88",
+    "date": "1994-09-25"
+   },
+   {
+    "id": "DU/1990/36",
+    "date": "1994-09-25"
+   },
+   {
+    "id": "DU/1982/210",
+    "date": "1994-09-25"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1991/480"
+   },
+   {
+    "id": "DU/1989/21"
+   },
+   {
+    "id": "DU/1980/26"
+   },
+   {
+    "id": "DU/1974/141"
+   },
+   {
+    "id": "DU/1964/93"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19940419.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19940419.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19940419L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1994-09-26",
+ "ELI": "DU/1994/419"
+}

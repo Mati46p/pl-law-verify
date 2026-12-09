@@ -1,0 +1,55 @@
+{
+ "address": "WDU19310380294",
+ "announcementDate": "1931-03-17",
+ "changeDate": "2024-03-15T10:53:31",
+ "displayAddress": "Dz.U. 1931 nr 38 poz. 294",
+ "pos": 294,
+ "promulgation": "1931-04-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 marca 1931 r. w sprawie przystąpienia Polski do traktatu, dotyczącego Spitsbergu, podpisanego w Paryżu dnia 9 lutego 1920 r.",
+ "type": "Ustawa",
+ "volume": 38,
+ "year": 1931,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1931-04-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "umowy międzynarodowe"
+ ],
+ "keywordsNames": [
+  "Spitsbergen"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1931/747"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19310294.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19310294.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1931-04-25",
+ "ELI": "DU/1931/294"
+}

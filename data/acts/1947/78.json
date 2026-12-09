@@ -1,0 +1,86 @@
+{
+ "address": "WDU19470200078",
+ "announcementDate": "1947-02-22",
+ "changeDate": "2026-10-14T14:13:23",
+ "displayAddress": "Dz.U. 1947 nr 20 poz. 78",
+ "pos": 78,
+ "promulgation": "1947-02-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 lutego 1947 r. o amnestii.",
+ "type": "Ustawa",
+ "volume": 20,
+ "year": 1947,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1947-02-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "więziennictwo",
+  "amnestia"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1947/417"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1946/46"
+   },
+   {
+    "id": "DU/1946/237"
+   },
+   {
+    "id": "DU/1946/192"
+   },
+   {
+    "id": "DU/1945/172"
+   },
+   {
+    "id": "DU/1944/85"
+   },
+   {
+    "id": "DU/1944/49"
+   },
+   {
+    "id": "DU/1944/27"
+   },
+   {
+    "id": "DU/1944/16"
+   },
+   {
+    "id": "DU/1932/571"
+   },
+   {
+    "id": "DU/1928/313"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19470078.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19470078.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1947-02-25",
+ "ELI": "DU/1947/78"
+}

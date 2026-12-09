@@ -1,0 +1,64 @@
+{
+ "address": "WDU19910410177",
+ "announcementDate": "1991-04-05",
+ "changeDate": "2024-03-15T11:32:24",
+ "displayAddress": "Dz.U. 1991 nr 41 poz. 177",
+ "pos": 177,
+ "promulgation": "1991-05-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 kwietnia 1991 r. o zmianie nazw niektórych szkół wyższych.",
+ "type": "Ustawa",
+ "volume": 41,
+ "year": 1991,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1991-05-14",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1949/368",
+    "date": "1991-05-14"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1972/267",
+    "date": "1991-05-14"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19910177.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19910177.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19910177L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1991-05-14",
+ "ELI": "DU/1991/177"
+}

@@ -1,0 +1,51 @@
+{
+ "address": "WDU19890340185",
+ "announcementDate": "1989-05-29",
+ "changeDate": "2024-03-15T11:17:41",
+ "displayAddress": "Dz.U. 1989 nr 34 poz. 185",
+ "pos": 185,
+ "promulgation": "1989-06-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 maja 1989 r. o nadaniu Akademii Rolniczo-Technicznej w Olsztynie imienia Michała Oczapowskiego.",
+ "type": "Ustawa",
+ "volume": 34,
+ "year": 1989,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1989-06-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19890185.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19890185.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D9890185.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1989-06-06",
+ "ELI": "DU/1989/185"
+}

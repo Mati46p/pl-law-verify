@@ -1,0 +1,177 @@
+{
+ "address": "WDU19890170092",
+ "announcementDate": "1989-03-22",
+ "changeDate": "2026-01-27T09:20:59",
+ "displayAddress": "Dz.U. 1989 nr 17 poz. 92",
+ "pos": 92,
+ "promulgation": "1989-03-30",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 marca 1989 r. o rzemiośle.",
+ "type": "Ustawa",
+ "volume": 17,
+ "year": 1989,
+ "authorizedBody": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "directives": [],
+ "entryIntoForce": "1989-05-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rzemiosło",
+  "cechy rzemieślnicze",
+  "działalność gospodarcza",
+  "samorząd zawodowy"
+ ],
+ "keywordsNames": [
+  "Związek Rzemiosła Polskiego"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2025/1346"
+   },
+   {
+    "id": "DU/2024/600"
+   },
+   {
+    "id": "DU/2019/2468"
+   },
+   {
+    "id": "DU/2017/89"
+   },
+   {
+    "id": "DU/2017/1607"
+   },
+   {
+    "id": "DU/2012/39"
+   },
+   {
+    "id": "DU/2012/1117"
+   },
+   {
+    "id": "DU/2005/1820"
+   },
+   {
+    "id": "DU/2003/171"
+   },
+   {
+    "id": "DU/1989/196"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2025/769",
+    "date": "2025-07-13"
+   },
+   {
+    "id": "DU/2019/1495",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2018/2245",
+    "date": "2021-09-01"
+   },
+   {
+    "id": "DU/2017/60",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/2016/64",
+    "date": "2016-01-15"
+   },
+   {
+    "id": "DU/2015/1782",
+    "date": "2015-12-05"
+   },
+   {
+    "id": "DU/2011/1230",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2011/1206",
+    "date": "2012-09-01"
+   },
+   {
+    "id": "DU/2009/33",
+    "date": "2009-02-01"
+   },
+   {
+    "id": "DU/2003/1304",
+    "date": "2003-08-21"
+   },
+   {
+    "id": "DU/2001/1445",
+    "date": "2002-02-13"
+   },
+   {
+    "id": "DU/1997/770",
+    "date": "1997-10-22"
+   },
+   {
+    "id": "DU/1997/769",
+    "date": "2001-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2026/46"
+   },
+   {
+    "id": "DU/2020/2159"
+   },
+   {
+    "id": "DU/2018/1267"
+   },
+   {
+    "id": "DU/2016/1285"
+   },
+   {
+    "id": "DU/2015/1182"
+   },
+   {
+    "id": "DU/2002/979"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1988/324"
+   },
+   {
+    "id": "DU/1982/210"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19890092.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19890092.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19890092Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1989-05-01",
+ "ELI": "DU/1989/92"
+}

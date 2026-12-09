@@ -1,0 +1,133 @@
+{
+ "address": "WDU19640410276",
+ "announcementDate": "1964-11-16",
+ "changeDate": "2024-03-15T11:09:31",
+ "displayAddress": "Dz.U. 1964 nr 41 poz. 276",
+ "pos": 276,
+ "promulgation": "1964-11-21",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 listopada 1964 r. o Polskim Czerwonym Krzyżu.",
+ "type": "Ustawa",
+ "volume": 41,
+ "year": 1964,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1964-11-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "celne prawo",
+  "przepisy karne",
+  "obrona narodowa",
+  "organizacje społeczne",
+  "pomoc społeczna",
+  "kombatanci",
+  "łączność",
+  "taryfy celne, wywóz i przywóz",
+  "ochrona zdrowia",
+  "wykroczenia"
+ ],
+ "keywordsNames": [
+  "Polski Czerwony Krzyż"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1938/12",
+    "date": "1964-11-21"
+   },
+   {
+    "id": "DU/1927/688",
+    "date": "1964-11-21"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2012/845"
+   },
+   {
+    "id": "DU/2011/1284"
+   },
+   {
+    "id": "DU/2004/2372"
+   },
+   {
+    "id": "DU/1999/425"
+   },
+   {
+    "id": "DU/1996/182"
+   },
+   {
+    "id": "DU/1994/257"
+   },
+   {
+    "id": "DU/1993/458"
+   },
+   {
+    "id": "DU/1990/432"
+   },
+   {
+    "id": "DU/1985/73"
+   },
+   {
+    "id": "DU/1979/148"
+   },
+   {
+    "id": "DU/1966/91"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/1989/104",
+    "date": "1989-04-10"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1932/808",
+    "date": "1964-11-21"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2019/179"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19640276.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19640276.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19640276L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19640276Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1964-11-21",
+ "ELI": "DU/1964/276"
+}

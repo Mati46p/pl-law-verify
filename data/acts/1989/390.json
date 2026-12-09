@@ -1,0 +1,75 @@
+{
+ "address": "WDU19890640390",
+ "announcementDate": "1989-12-07",
+ "changeDate": "2024-11-25T09:48:06",
+ "displayAddress": "Dz.U. 1989 nr 64 poz. 390",
+ "pos": 390,
+ "promulgation": "1989-12-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 grudnia 1989 r. o amnestii.",
+ "type": "Ustawa",
+ "volume": 64,
+ "year": 1989,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1989-12-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny wykonawczy",
+  "karne prawo wykonawcze",
+  "więziennictwo",
+  "amnestia",
+  "karne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. OBRONY NARODOWEJ",
+  "MIN. SPRAW WEWNĘTRZNYCH",
+  "PROKURATOR GENERALNY",
+  "MIN. SPRAWIEDLIWOŚCI",
+  "MIN. FINANSÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Odesłania": [
+   {
+    "id": "DU/1969/94"
+   },
+   {
+    "id": "DU/1946/377"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/1990/384"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19890390.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19890390.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19890390L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1989-12-11",
+ "ELI": "DU/1989/390"
+}

@@ -1,0 +1,240 @@
+{
+ "address": "WDU19941220593",
+ "announcementDate": "1994-10-12",
+ "changeDate": "2026-03-27T00:00:00",
+ "displayAddress": "Dz.U. 1994 nr 122 poz. 593",
+ "pos": 593,
+ "promulgation": "1994-11-19",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 października 1994 r. o samorządowych kolegiach odwoławczych.",
+ "type": "Ustawa",
+ "volume": 122,
+ "year": 1994,
+ "authorizedBody": [],
+ "comments": "Tekst jednolity (Dz. U. 2001 nr79, poz. 856) nie obejmuje art. 25-28, art. 29 ust. 2 i 3 i art. 32.",
+ "directives": [],
+ "entryIntoForce": "1994-12-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "sądy administracyjne",
+  "dyscyplinarne postępowanie",
+  "wynagrodzenia",
+  "konkursy",
+  "dokumenty",
+  "wypadki przy pracy",
+  "emerytury i renty",
+  "administracyjne postępowanie",
+  "samorząd terytorialny",
+  "sejmiki samorządowe"
+ ],
+ "keywordsNames": [
+  "Trybunał Konstytucyjny",
+  "Zakład Ubezpieczeń Społecznych"
+ ],
+ "obligated": [
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1998/253"
+   },
+   {
+    "id": "MP/1994/612"
+   },
+   {
+    "id": "DU/2026/409"
+   },
+   {
+    "id": "DU/2025/744"
+   },
+   {
+    "id": "DU/2024/614"
+   },
+   {
+    "id": "DU/2022/2136"
+   },
+   {
+    "id": "DU/2016/432"
+   },
+   {
+    "id": "DU/2005/956"
+   },
+   {
+    "id": "DU/2005/1708"
+   },
+   {
+    "id": "DU/2005/1463"
+   },
+   {
+    "id": "DU/2004/1739"
+   },
+   {
+    "id": "DU/2003/1925"
+   },
+   {
+    "id": "DU/2003/1072"
+   },
+   {
+    "id": "DU/2002/960"
+   },
+   {
+    "id": "DU/2002/1202"
+   },
+   {
+    "id": "DU/2001/125"
+   },
+   {
+    "id": "DU/2001/1019"
+   },
+   {
+    "id": "DU/2000/756"
+   },
+   {
+    "id": "DU/1999/828"
+   },
+   {
+    "id": "DU/1999/521"
+   },
+   {
+    "id": "DU/1999/462"
+   },
+   {
+    "id": "DU/1998/349"
+   },
+   {
+    "id": "DU/1994/783"
+   },
+   {
+    "id": "DU/1994/782"
+   },
+   {
+    "id": "DU/1994/781"
+   },
+   {
+    "id": "DU/1994/780"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2017/935",
+    "date": "2017-06-01"
+   },
+   {
+    "id": "DU/2015/1224",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2011/1092",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2005/288",
+    "date": "2005-03-11"
+   },
+   {
+    "id": "DU/2005/1020",
+    "date": "2005-08-07"
+   },
+   {
+    "id": "DU/2002/1271",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2001/474",
+    "date": "2001-06-11"
+   },
+   {
+    "id": "DU/2001/1799",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1998/1124",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1997/679",
+    "date": "1998-01-01"
+   },
+   {
+    "id": "DU/1997/643",
+    "date": "1997-10-17"
+   },
+   {
+    "id": "DU/1997/604",
+    "date": "1997-12-20"
+   },
+   {
+    "id": "DU/1995/368",
+    "date": "1995-10-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1994/396",
+    "date": "1994-12-05"
+   },
+   {
+    "id": "DU/1990/95",
+    "date": "1994-12-05"
+   },
+   {
+    "id": "DU/1985/98",
+    "date": "1994-12-05"
+   },
+   {
+    "id": "DU/1980/8",
+    "date": "1994-12-05"
+   },
+   {
+    "id": "DU/1960/168",
+    "date": "1994-12-05"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2018/570"
+   },
+   {
+    "id": "DU/2015/1659"
+   },
+   {
+    "id": "DU/2001/856"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2002/517"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19940593.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19940593.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19940593Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1994-12-05",
+ "ELI": "DU/1994/593"
+}

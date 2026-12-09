@@ -1,0 +1,69 @@
+{
+ "address": "WDU19911070462",
+ "announcementDate": "1991-10-19",
+ "changeDate": "2024-03-15T11:32:01",
+ "displayAddress": "Dz.U. 1991 nr 107 poz. 462",
+ "pos": 462,
+ "promulgation": "1991-11-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 października 1991 r. o zmianie ustawy o kolejach i ustawy - Prawo przewozowe.",
+ "type": "Ustawa",
+ "volume": 107,
+ "year": 1991,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1991-12-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przewozowe prawo",
+  "koleje"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/1997/591",
+    "date": "1997-11-14"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1984/272",
+    "date": "1991-12-07"
+   },
+   {
+    "id": "DU/1960/311",
+    "date": "1991-12-07"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19910462.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19910462.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19910462L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1991-12-07",
+ "ELI": "DU/1991/462"
+}

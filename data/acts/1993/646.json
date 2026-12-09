@@ -1,0 +1,148 @@
+{
+ "address": "WDU19931340646",
+ "announcementDate": "1993-12-16",
+ "changeDate": "2024-03-15T11:34:00",
+ "displayAddress": "Dz.U. 1993 nr 134 poz. 646",
+ "pos": 646,
+ "promulgation": "1993-12-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 grudnia 1993 r. o zmianie niektórych ustaw regulujących zasady opodatkowania i niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 134,
+ "year": 1993,
+ "authorizedBody": [
+  "MIN. FINANSÓW"
+ ],
+ "directives": [],
+ "entryIntoForce": "1994-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "obrót oszczędnościowy",
+  "podatki",
+  "spółdzielczość",
+  "darowizny",
+  "fundusze powiernicze",
+  "działalność gospodarcza",
+  "odsetki ustawowe",
+  "terenowe organy administracji rządowej",
+  "pojazdy mechaniczne",
+  "notariat",
+  "wynalazczość",
+  "emerytury i renty",
+  "papiery wartościowe",
+  "podatek dochodowy od osób fizycznych",
+  "bankowe prawo",
+  "fundusze",
+  "rodzinne i opiekuńcze prawo",
+  "ryczałt podatkowy",
+  "ceny i stawki taryfowe",
+  "urzędy i izby skarbowe",
+  "oświata i wychowanie",
+  "księgi przychodów i rozchodów",
+  "środki trwałe",
+  "upadłościowe prawo",
+  "podatek dochodowy od osób prawnych",
+  "karne prawo",
+  "przepisy karne",
+  "pomoc dla rodzin",
+  "inwalidzi",
+  "podatek od towarów i usług",
+  "autorskie prawo",
+  "spółki",
+  "gry losowe i zakłady wzajemne",
+  "wyznania",
+  "ulgi podatkowe",
+  "usługi",
+  "przeciwpożarowa ochrona",
+  "kredyty i pożyczki"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. FINANSÓW",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1994/511"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/1999/1178",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "1998-01-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "1998-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1992/86",
+    "date": "1994-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "1994-01-01"
+   },
+   {
+    "id": "DU/1991/253",
+    "date": "1994-01-01"
+   },
+   {
+    "id": "DU/1989/21",
+    "date": "1994-01-01"
+   },
+   {
+    "id": "DU/1988/324",
+    "date": "1994-01-01"
+   },
+   {
+    "id": "DU/1982/289",
+    "date": "1994-01-01"
+   },
+   {
+    "id": "DU/1980/111",
+    "date": "1994-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1993/127"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19930646.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19930646.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19930646L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1994-01-01",
+ "ELI": "DU/1993/646"
+}

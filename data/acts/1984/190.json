@@ -1,0 +1,55 @@
+{
+ "address": "WDU19840360190",
+ "announcementDate": "1984-07-21",
+ "changeDate": "2024-03-15T11:18:38",
+ "displayAddress": "Dz.U. 1984 nr 36 poz. 190",
+ "pos": 190,
+ "promulgation": "1984-07-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 lipca 1984 r. o utworzeniu Uniwersytetu Szczecińskiego.",
+ "type": "Ustawa",
+ "volume": 36,
+ "year": 1984,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1984-07-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. NAUKI, SZKOLNICTWA WYŻSZEGO I TECHNIKI"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1985/172"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19840190.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19840190.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1984-07-23",
+ "ELI": "DU/1984/190"
+}

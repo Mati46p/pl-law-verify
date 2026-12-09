@@ -1,0 +1,74 @@
+{
+ "address": "WDU19890320169",
+ "announcementDate": "1989-05-24",
+ "changeDate": "2024-03-15T11:17:21",
+ "displayAddress": "Dz.U. 1989 nr 32 poz. 169",
+ "pos": 169,
+ "promulgation": "1989-05-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 maja 1989 r. o zmianie ustawy o ubezpieczeniu społecznym rzemieślników i niektórych innych osób prowadzących działalność zarobkową na własny rachunek oraz ich rodzin.",
+ "type": "Ustawa",
+ "volume": 32,
+ "year": 1989,
+ "authorizedBody": [
+  "MIN. PRACY I POLITYKI SOCJALNEJ"
+ ],
+ "directives": [],
+ "entryIntoForce": "1989-05-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rzemieślnicy",
+  "działalność gospodarcza",
+  "ubezpieczenia społeczne",
+  "emerytury i renty"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. PRACY I POLITYKI SOCJALNEJ"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1989/250"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1976/235",
+    "date": "1989-05-31"
+   },
+   {
+    "id": "DU/1975/232",
+    "date": "1989-05-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19890169.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19890169.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19890169L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1989-05-31",
+ "ELI": "DU/1989/169"
+}

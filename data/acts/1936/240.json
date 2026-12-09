@@ -1,0 +1,75 @@
+{
+ "address": "WDU19360300240",
+ "announcementDate": "1936-04-21",
+ "changeDate": "2024-03-15T10:54:29",
+ "displayAddress": "Dz.U. 1936 nr 30 poz. 240",
+ "pos": 240,
+ "promulgation": "1936-04-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 kwietnia 1936 r. o stosunku Państwa do Muzułmańskiego Związku Religijnego w Rzeczypospolitej Polskiej.",
+ "type": "Ustawa",
+ "volume": 30,
+ "year": 1936,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1936-04-24",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wyznania"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1936/517"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/1997/557",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1945/273",
+    "date": "1946-01-01"
+   },
+   {
+    "id": "DU/1945/271",
+    "date": "1946-01-01"
+   },
+   {
+    "id": "DU/1938/612",
+    "date": "1938-11-23"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19360240.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19360240.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19360240Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1936-04-24",
+ "ELI": "DU/1936/240"
+}

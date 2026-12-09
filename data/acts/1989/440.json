@@ -1,0 +1,132 @@
+{
+ "address": "WDU19890740440",
+ "announcementDate": "1989-12-28",
+ "changeDate": "2024-03-15T11:17:36",
+ "displayAddress": "Dz.U. 1989 nr 74 poz. 440",
+ "pos": 440,
+ "promulgation": "1989-12-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 grudnia 1989 r. o uporządkowaniu stosunków kredytowych.",
+ "type": "Ustawa",
+ "volume": 74,
+ "year": 1989,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "directives": [],
+ "entryIntoForce": "1990-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "dewizowe prawo",
+  "pieniężny system",
+  "banki",
+  "bankowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1987/61",
+    "date": "1990-01-01"
+   },
+   {
+    "id": "MP/1987/339",
+    "date": "1990-01-01"
+   },
+   {
+    "id": "MP/1986/33",
+    "date": "1990-01-01"
+   },
+   {
+    "id": "MP/1984/189",
+    "date": "1990-01-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1993/268"
+   },
+   {
+    "id": "DU/1993/267"
+   },
+   {
+    "id": "DU/1992/480"
+   },
+   {
+    "id": "DU/1992/257"
+   },
+   {
+    "id": "DU/1991/423"
+   },
+   {
+    "id": "DU/1991/217"
+   },
+   {
+    "id": "DU/1990/69"
+   },
+   {
+    "id": "DU/1990/424"
+   },
+   {
+    "id": "DU/1990/345"
+   },
+   {
+    "id": "DU/1990/277"
+   },
+   {
+    "id": "DU/1990/154"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/1996/32",
+    "date": "1996-01-01"
+   },
+   {
+    "id": "DU/1993/181",
+    "date": "1992-04-01"
+   },
+   {
+    "id": "DU/1992/85",
+    "date": "1992-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1989/21",
+    "date": "1990-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19890440.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19890440.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19890440Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1990-01-01",
+ "ELI": "DU/1989/440"
+}

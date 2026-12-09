@@ -1,0 +1,134 @@
+{
+ "address": "WDU19730270152",
+ "announcementDate": "1973-06-23",
+ "changeDate": "2024-03-15T11:12:12",
+ "displayAddress": "Dz.U. 1973 nr 27 poz. 152",
+ "pos": 152,
+ "promulgation": "1973-06-30",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 czerwca 1973 r. o opłatach w sprawach karnych.",
+ "type": "Ustawa",
+ "volume": 27,
+ "year": 1973,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "directives": [],
+ "entryIntoForce": "1973-07-14",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sądowe koszty i opłaty",
+  "karne postępowanie",
+  "karne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1971/124",
+    "date": "1973-07-14"
+   },
+   {
+    "id": "DU/1969/326",
+    "date": "1973-07-14"
+   },
+   {
+    "id": "DU/1958/57",
+    "date": "1973-07-14"
+   },
+   {
+    "id": "DU/1947/73",
+    "date": "1973-07-14"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1996/779"
+   },
+   {
+    "id": "DU/1993/270"
+   },
+   {
+    "id": "DU/1991/261"
+   },
+   {
+    "id": "DU/1989/363"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/655",
+    "date": "2022-04-23"
+   },
+   {
+    "id": "DU/2022/2600",
+    "date": "2023-10-01"
+   },
+   {
+    "id": "DU/2013/1247",
+    "date": "2015-07-01"
+   },
+   {
+    "id": "DU/2011/1431",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2003/2272",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1995/443",
+    "date": "1996-01-01"
+   },
+   {
+    "id": "DU/1982/290",
+    "date": "1983-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/123"
+   },
+   {
+    "id": "DU/1983/223"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1969/98"
+   },
+   {
+    "id": "DU/1969/94"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19730152.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19730152.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19730152Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1973-07-14",
+ "ELI": "DU/1973/152"
+}

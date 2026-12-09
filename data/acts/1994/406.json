@@ -1,0 +1,68 @@
+{
+ "address": "WDU19940870406",
+ "announcementDate": "1994-05-28",
+ "changeDate": "2024-03-15T11:33:41",
+ "displayAddress": "Dz.U. 1994 nr 87 poz. 406",
+ "pos": 406,
+ "promulgation": "1994-08-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 maja 1994 r. o zmianie ustawy o podatku dochodowym od osób prawnych oraz o zmianie ustawy o zmianie niektórych ustaw regulujących zasady opodatkowania oraz niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 87,
+ "year": 1994,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1994-08-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cywilne prawo",
+  "poręczenia państwowe",
+  "papiery wartościowe",
+  "upadłościowe prawo",
+  "podatek dochodowy od osób prawnych",
+  "bankowe prawo",
+  "kredyty i pożyczki"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1993/127",
+    "date": "1994-01-01"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "1994-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19940406.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19940406.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19940406L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1994-01-01",
+ "ELI": "DU/1994/406"
+}

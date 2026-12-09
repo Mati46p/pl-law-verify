@@ -1,0 +1,51 @@
+{
+ "address": "WDU19890640386",
+ "announcementDate": "1989-11-23",
+ "changeDate": "2024-03-15T11:17:34",
+ "displayAddress": "Dz.U. 1989 nr 64 poz. 386",
+ "pos": 386,
+ "promulgation": "1989-12-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 listopada 1989 r. o nadaniu Akademii Medycznej we Wrocławiu imienia Piastów Śląskich.",
+ "type": "Ustawa",
+ "volume": 64,
+ "year": 1989,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1989-12-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19890386.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19890386.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19890386L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1989-12-11",
+ "ELI": "DU/1989/386"
+}

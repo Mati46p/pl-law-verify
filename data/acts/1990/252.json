@@ -1,0 +1,47 @@
+{
+ "address": "WDU19900430252",
+ "announcementDate": "1990-06-08",
+ "changeDate": "2024-03-15T11:36:45",
+ "displayAddress": "Dz.U. 1990 nr 43 poz. 252",
+ "pos": 252,
+ "promulgation": "1990-07-03",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 czerwca 1990 r. o przywróceniu Akademii Wychowania Fizycznego nazwy \"Akademia Wychowania Fizycznego Józefa Piłsudskiego w Warszawie\".",
+ "type": "Ustawa",
+ "volume": 43,
+ "year": 1990,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1990-07-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19900252.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19900252.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1990-07-03",
+ "ELI": "DU/1990/252"
+}

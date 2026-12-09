@@ -1,0 +1,72 @@
+{
+ "address": "WDU19480570456",
+ "announcementDate": "1948-11-18",
+ "changeDate": "2024-03-15T10:58:26",
+ "displayAddress": "Dz.U. 1948 nr 57 poz. 456",
+ "pos": 456,
+ "promulgation": "1948-12-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 listopada 1948 r. o przejściu na własność Państwa niektórych lasów i innych gruntów samorządowych.",
+ "type": "Ustawa",
+ "volume": 57,
+ "year": 1948,
+ "authorizedBody": [
+  "RADA PAŃSTWA",
+  "MIN. LEŚNICTWA"
+ ],
+ "directives": [],
+ "entryIntoForce": "1948-12-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wywłaszczenia",
+  "leśnictwo",
+  "grunty rolne i leśne",
+  "przejęcie mienia na własność państwa"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. LEŚNICTWA"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/1990/321",
+    "date": "1990-10-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1944/82",
+    "date": "1948-12-11"
+   },
+   {
+    "id": "DU/1936/533",
+    "date": "1948-12-11"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19480456.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19480456.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1948-12-11",
+ "ELI": "DU/1948/456"
+}

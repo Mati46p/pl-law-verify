@@ -1,0 +1,83 @@
+{
+ "address": "WDU19890350194",
+ "announcementDate": "1989-05-30",
+ "changeDate": "2024-03-15T11:17:47",
+ "displayAddress": "Dz.U. 1989 nr 35 poz. 194",
+ "pos": 194,
+ "promulgation": "1989-06-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 maja 1989 r. o samorządzie zawodowym niektórych podmiotów gospodarczych.",
+ "type": "Ustawa",
+ "volume": 35,
+ "year": 1989,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1989-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gastronomiczne zakłady",
+  "transport drogowy i spedycja",
+  "działalność gospodarcza",
+  "taksówki",
+  "samorząd zawodowy",
+  "krajowy transport drogowy",
+  "handel wewnętrzny"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1989/307"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/1997/770",
+    "date": "1997-10-22"
+   },
+   {
+    "id": "DU/1997/769",
+    "date": "2001-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1988/324"
+   },
+   {
+    "id": "DU/1964/296"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19890194.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19890194.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19890194Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1989-07-01",
+ "ELI": "DU/1989/194"
+}

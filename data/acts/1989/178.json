@@ -1,0 +1,251 @@
+{
+ "address": "WDU19890340178",
+ "announcementDate": "1989-05-29",
+ "changeDate": "2024-03-15T11:17:41",
+ "displayAddress": "Dz.U. 1989 nr 34 poz. 178",
+ "pos": 178,
+ "promulgation": "1989-06-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 maja 1989 r. o przekazaniu dotychczasowych kompetencji Rady Państwa Prezydentowi Polskiej Rzeczypospolitej Ludowej i innym organom państwowym.",
+ "type": "Ustawa",
+ "volume": 34,
+ "year": 1989,
+ "authorizedBody": [
+  "PREZYDENT RZECZYPOSPOLITEJ"
+ ],
+ "directives": [],
+ "entryIntoForce": "1989-07-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "stan wojenny",
+  "wydawnictwa i publikacje",
+  "kierownicze stanowiska państwowe",
+  "pracownicy urzędów państwowych",
+  "planowanie przestrzenne",
+  "budżetowe prawo",
+  "naczelne i centralne organy administracji"
+ ],
+ "keywordsNames": [
+  "Sejm",
+  "Najwyższa Izba Kontroli",
+  "Rada Ochrony Pracy",
+  "Rada Państwa",
+  "Senat"
+ ],
+ "obligated": [
+  "PREZYDIUM SEJMU",
+  "MARSZAŁEK SEJMU",
+  "PREZYDENT RZECZYPOSPOLITEJ"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1992/115"
+   },
+   {
+    "id": "MP/1991/71"
+   },
+   {
+    "id": "MP/1991/56"
+   },
+   {
+    "id": "MP/1991/332"
+   },
+   {
+    "id": "MP/1991/278"
+   },
+   {
+    "id": "MP/1991/275"
+   },
+   {
+    "id": "MP/1990/84"
+   },
+   {
+    "id": "MP/1990/8"
+   },
+   {
+    "id": "MP/1990/7"
+   },
+   {
+    "id": "MP/1990/146"
+   },
+   {
+    "id": "MP/1990/122"
+   },
+   {
+    "id": "MP/1989/352"
+   },
+   {
+    "id": "MP/1989/289"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2007/589",
+    "date": "2007-07-01"
+   },
+   {
+    "id": "DU/2005/1439",
+    "date": "2005-09-24"
+   },
+   {
+    "id": "DU/2003/1750",
+    "date": "2004-07-01"
+   },
+   {
+    "id": "DU/2002/985",
+    "date": "2003-01-21"
+   },
+   {
+    "id": "DU/2002/1301",
+    "date": "2002-10-26"
+   },
+   {
+    "id": "DU/1999/95",
+    "date": "1999-03-11"
+   },
+   {
+    "id": "DU/1997/469",
+    "date": "1997-10-15"
+   },
+   {
+    "id": "DU/1995/59",
+    "date": "1995-08-16"
+   },
+   {
+    "id": "DU/1994/509",
+    "date": "1994-11-12"
+   },
+   {
+    "id": "DU/1994/415",
+    "date": "1995-01-01"
+   },
+   {
+    "id": "DU/1993/154",
+    "date": "1993-04-30"
+   },
+   {
+    "id": "DU/1991/18",
+    "date": "1991-01-01"
+   },
+   {
+    "id": "DU/1990/191",
+    "date": "1990-05-27"
+   },
+   {
+    "id": "DU/1990/173",
+    "date": "1990-06-05"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1985/98",
+    "date": "1989-07-19"
+   },
+   {
+    "id": "DU/1984/283",
+    "date": "1989-07-19"
+   },
+   {
+    "id": "DU/1984/185",
+    "date": "1989-07-19"
+   },
+   {
+    "id": "DU/1983/297",
+    "date": "1989-07-19"
+   },
+   {
+    "id": "DU/1983/185",
+    "date": "1989-07-19"
+   },
+   {
+    "id": "DU/1983/173",
+    "date": "1989-07-19"
+   },
+   {
+    "id": "DU/1982/271",
+    "date": "1989-07-19"
+   },
+   {
+    "id": "DU/1982/214",
+    "date": "1989-07-19"
+   },
+   {
+    "id": "DU/1981/99",
+    "date": "1989-07-19"
+   },
+   {
+    "id": "DU/1981/23",
+    "date": "1989-07-19"
+   },
+   {
+    "id": "DU/1981/154",
+    "date": "1989-07-19"
+   },
+   {
+    "id": "DU/1981/101",
+    "date": "1989-07-19"
+   },
+   {
+    "id": "DU/1980/82",
+    "date": "1989-07-19"
+   },
+   {
+    "id": "DU/1974/84",
+    "date": "1989-07-19"
+   },
+   {
+    "id": "DU/1970/134",
+    "date": "1989-07-19"
+   },
+   {
+    "id": "DU/1967/220",
+    "date": "1989-07-19"
+   },
+   {
+    "id": "DU/1960/64",
+    "date": "1989-07-19"
+   },
+   {
+    "id": "DU/1955/315",
+    "date": "1989-07-19"
+   },
+   {
+    "id": "DU/1955/314",
+    "date": "1989-07-19"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1982/214"
+   },
+   {
+    "id": "DU/1952/232"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19890178.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19890178.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1989-07-19",
+ "ELI": "DU/1989/178"
+}

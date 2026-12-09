@@ -1,0 +1,137 @@
+{
+ "address": "WDU19890350195",
+ "announcementDate": "1989-05-30",
+ "changeDate": "2024-03-15T11:17:47",
+ "displayAddress": "Dz.U. 1989 nr 35 poz. 195",
+ "pos": 195,
+ "promulgation": "1989-06-08",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 maja 1989 r. o izbach gospodarczych.",
+ "type": "Ustawa",
+ "volume": 35,
+ "year": 1989,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "directives": [],
+ "entryIntoForce": "1989-06-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "targi i wystawy",
+  "działalność gospodarcza",
+  "izby gospodarcze",
+  "handel wewnętrzny"
+ ],
+ "keywordsNames": [
+  "Polska Izba Handlu Zagranicznego"
+ ],
+ "obligated": [
+  "MIN. WSPÓŁPRACY GOSPODARCZEJ Z ZAGRANICĄ",
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1949/403",
+    "date": "1989-06-08"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1989/283"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2016/1228",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2014/1662",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2008/1369",
+    "date": "2009-01-27"
+   },
+   {
+    "id": "DU/2000/983",
+    "date": "2000-11-21"
+   },
+   {
+    "id": "DU/1997/934",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1997/770",
+    "date": "1997-10-22"
+   },
+   {
+    "id": "DU/1997/769",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1996/189",
+    "date": "1996-07-01"
+   },
+   {
+    "id": "DU/1992/368",
+    "date": "1992-10-27"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1966/86",
+    "date": "1989-06-08"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2019/579"
+   },
+   {
+    "id": "DU/2017/1218"
+   },
+   {
+    "id": "DU/2009/710"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1964/296"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19890195.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19890195.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19890195Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1989-06-08",
+ "ELI": "DU/1989/195"
+}

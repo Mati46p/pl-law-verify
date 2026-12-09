@@ -1,0 +1,95 @@
+{
+ "address": "WDU19940840385",
+ "announcementDate": "1994-06-30",
+ "changeDate": "2024-03-15T11:33:34",
+ "displayAddress": "Dz.U. 1994 nr 84 poz. 385",
+ "pos": 385,
+ "promulgation": "1994-07-25",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 czerwca 1994 r. o zmianie ustawy o zaopatrzeniu emerytalnym górników i ich rodzin oraz o zmianie niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 84,
+ "year": 1994,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1994-11-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "czas pracy",
+  "górnicy",
+  "górnicze prawo",
+  "ubezpieczenia społeczne",
+  "emerytury i renty"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. PRACY I POLITYKI SOCJALNEJ"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1995/154"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/1998/887",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1997/164",
+    "date": "1997-04-12"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1993/202",
+    "date": "1994-11-01"
+   },
+   {
+    "id": "DU/1991/450",
+    "date": "1994-11-01"
+   },
+   {
+    "id": "DU/1986/202",
+    "date": "1994-11-01"
+   },
+   {
+    "id": "DU/1983/32",
+    "date": "1994-11-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19940385.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19940385.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19940385L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1994-11-01",
+ "ELI": "DU/1994/385"
+}

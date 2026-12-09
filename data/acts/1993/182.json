@@ -1,0 +1,58 @@
+{
+ "address": "WDU19930400182",
+ "announcementDate": "1993-04-02",
+ "changeDate": "2024-03-15T11:33:46",
+ "displayAddress": "Dz.U. 1993 nr 40 poz. 182",
+ "pos": 182,
+ "promulgation": "1993-05-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 2 kwietnia 1993 r. o zmianie ustawy o zmianach w organizacji i działalności spółdzielczości.",
+ "type": "Ustawa",
+ "volume": 40,
+ "year": 1993,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1993-06-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółdzielczość"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1990/36",
+    "date": "1993-06-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19930182.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19930182.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19930182L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1993-06-01",
+ "ELI": "DU/1993/182"
+}

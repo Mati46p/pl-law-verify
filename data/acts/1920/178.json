@@ -1,0 +1,211 @@
+{
+ "address": "WDU19200310178",
+ "announcementDate": "1920-03-24",
+ "changeDate": "2026-11-23T00:00:00",
+ "displayAddress": "Dz.U. 1920 nr 31 poz. 178",
+ "pos": 178,
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 marca 1920 r. o nabywaniu nieruchomości przez cudzoziemców",
+ "type": "Ustawa",
+ "volume": 31,
+ "year": 1920,
+ "authorizedBody": [],
+ "comments": "Z dniem 10 grudnia 1932 r, tytuł ustawy otrzymał brzmienie - Ustawa z dnia 24 marca 1920 r. o nabywaniu nieruchomości przez cudzoziemców (na podst. Dz. U. z 1932 Nr 109, poz. 897)",
+ "directives": [],
+ "entryIntoForce": "1920-04-20",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cudzoziemcy",
+  "nieruchomości"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [
+  "Ustawa z dnia 24 marca 1920 r. o nabywaniu nieruchomości przez obcokrajowców."
+ ],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2026/1449"
+   },
+   {
+    "id": "DU/2021/235"
+   },
+   {
+    "id": "DU/2017/232"
+   },
+   {
+    "id": "DU/2012/729"
+   },
+   {
+    "id": "DU/2006/1653"
+   },
+   {
+    "id": "DU/2004/925"
+   },
+   {
+    "id": "DU/2004/2556"
+   },
+   {
+    "id": "DU/1999/112"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/1542",
+    "date": "2027-12-31"
+   },
+   {
+    "id": "DU/2026/1099",
+    "date": "2026-11-19"
+   },
+   {
+    "id": "DU/2016/615",
+    "date": "2016-06-04"
+   },
+   {
+    "id": "DU/2016/2175",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2015/1433",
+    "date": "2016-05-01"
+   },
+   {
+    "id": "DU/2013/1650",
+    "date": "2014-05-01"
+   },
+   {
+    "id": "DU/2011/458",
+    "date": "2011-10-23"
+   },
+   {
+    "id": "DU/2008/1367",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2008/1112",
+    "date": "2008-10-25"
+   },
+   {
+    "id": "DU/2005/788",
+    "date": "2005-10-01"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2005-10-24"
+   },
+   {
+    "id": "DU/2004/466",
+    "date": "2004-04-26"
+   },
+   {
+    "id": "DU/2004/1546",
+    "date": "2004-07-01"
+   },
+   {
+    "id": "DU/2003/1175",
+    "date": "2003-09-01"
+   },
+   {
+    "id": "DU/2002/984",
+    "date": "2002-10-27"
+   },
+   {
+    "id": "DU/2001/166",
+    "date": "2001-03-24"
+   },
+   {
+    "id": "DU/1998/668",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "1998-01-01"
+   },
+   {
+    "id": "DU/1996/198",
+    "date": "1996-05-04"
+   },
+   {
+    "id": "DU/1994/600",
+    "date": "1994-12-23"
+   },
+   {
+    "id": "DU/1990/466",
+    "date": "1990-11-20"
+   },
+   {
+    "id": "DU/1988/325",
+    "date": "1989-01-01"
+   },
+   {
+    "id": "DU/1938/585",
+    "date": "1938-11-16"
+   },
+   {
+    "id": "DU/1938/534",
+    "date": "1938-10-11"
+   },
+   {
+    "id": "DU/1932/897",
+    "date": "1932-12-10"
+   },
+   {
+    "id": "DU/1923/943",
+    "date": "1923-11-22"
+   },
+   {
+    "id": "DU/1923/1001",
+    "date": "1923-12-04"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2017/2278"
+   },
+   {
+    "id": "DU/2016/1061"
+   },
+   {
+    "id": "DU/2014/1380"
+   },
+   {
+    "id": "DU/2004/1758"
+   },
+   {
+    "id": "DU/1996/245"
+   },
+   {
+    "id": "DU/1933/202"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19200178.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19200178.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19200178Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1920-04-20",
+ "ELI": "DU/1920/178"
+}

@@ -1,0 +1,138 @@
+{
+ "address": "WDU19920200078",
+ "announcementDate": "1992-02-14",
+ "changeDate": "2024-03-15T11:30:55",
+ "displayAddress": "Dz.U. 1992 nr 20 poz. 78",
+ "pos": 78,
+ "promulgation": "1992-03-09",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 lutego 1992 r. o zmianie ustawy - Prawo bankowe i niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 20,
+ "year": 1992,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1992-04-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przepisy karne",
+  "budżet",
+  "pieniężny system",
+  "bilanse",
+  "bankowe rachunki dewizowe",
+  "administracyjne postępowanie",
+  "papiery wartościowe",
+  "bankowe prawo",
+  "fundusze",
+  "spółki",
+  "postępowanie egzekucyjne w administracji",
+  "depozyty",
+  "karne prawo",
+  "kredyty i pożyczki"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI",
+  "RADA MINISTRÓW",
+  "PREZ. NARODOWEGO BANKU POLSKIEGO",
+  "MIN. FINANSÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1960/121",
+    "date": "1975-06-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1970/112",
+    "date": "1991-12-31"
+   },
+   {
+    "id": "MP/1969/65",
+    "date": "1991-12-31"
+   },
+   {
+    "id": "MP/1957/43",
+    "date": "1991-12-31"
+   },
+   {
+    "id": "MP/1951/1227",
+    "date": "1991-12-31"
+   },
+   {
+    "id": "DU/1990/100",
+    "date": "1992-04-07"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1992/88"
+   },
+   {
+    "id": "MP/1992/79"
+   },
+   {
+    "id": "MP/1992/73"
+   },
+   {
+    "id": "MP/1992/144"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/155",
+    "date": "1992-04-07"
+   },
+   {
+    "id": "DU/1989/22",
+    "date": "1992-04-07"
+   },
+   {
+    "id": "DU/1989/21",
+    "date": "1992-04-07"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "1992-04-07"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1991/155"
+   },
+   {
+    "id": "DU/1990/298"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19920078.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19920078.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19920078L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1992-04-07",
+ "ELI": "DU/1992/78"
+}

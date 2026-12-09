@@ -1,0 +1,89 @@
+{
+ "address": "WDU19890640388",
+ "announcementDate": "1989-11-23",
+ "changeDate": "2024-03-15T11:17:38",
+ "displayAddress": "Dz.U. 1989 nr 64 poz. 388",
+ "pos": 388,
+ "promulgation": "1989-12-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 listopada 1989 r. o rozwiązaniu Ochotniczej Rezerwy Milicji Obywatelskiej.",
+ "type": "Ustawa",
+ "volume": 64,
+ "year": 1989,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1989-12-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "porządkowanie prawa"
+ ],
+ "keywordsNames": [
+  "Policja"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1987/94",
+    "date": "1989-12-11"
+   },
+   {
+    "id": "DU/1967/108",
+    "date": "1989-12-11"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1987/190",
+    "date": "1989-12-11"
+   },
+   {
+    "id": "DU/1987/134",
+    "date": "1989-12-11"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1990/97"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1987/191",
+    "date": "1989-12-11"
+   },
+   {
+    "id": "DU/1983/172",
+    "date": "1989-12-11"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19890388.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19890388.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D9890388.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1989-12-11",
+ "ELI": "DU/1989/388"
+}

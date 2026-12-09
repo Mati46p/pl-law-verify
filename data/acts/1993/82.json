@@ -1,0 +1,207 @@
+{
+ "address": "WDU19930180082",
+ "announcementDate": "1993-02-03",
+ "changeDate": "2024-03-15T11:33:46",
+ "displayAddress": "Dz.U. 1993 nr 18 poz. 82",
+ "pos": 82,
+ "promulgation": "1993-03-04",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 3 lutego 1993 r. o restrukturyzacji finansowej przedsiębiorstw i banków oraz o zmianie niektórych ustaw.",
+ "type": "Ustawa",
+ "volume": 18,
+ "year": 1993,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32001L0034",
+   "date": "2001-05-28",
+   "title": "DYREKTYWA 2001/34/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 28 maja 2001 r. w sprawie dopuszczenia papierów wartościowych do publicznych notowań giełdowych oraz zakresu informacji dotyczących papierów wartościowych podlegających obowiązkowi publikacji"
+  },
+  {
+   "address": "32003L0006",
+   "date": "2003-01-28",
+   "title": "DYREKTYWA 2003/6/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 28 stycznia 2003 r. w sprawie wykorzystywania poufnych informacji i manipulacji na rynku (nadużyć na rynku)"
+  },
+  {
+   "address": "32003L0071",
+   "date": "2003-11-04",
+   "title": "DYREKTYWA 2003/71/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 4 listopada 2003 r. w sprawie prospektu emisyjnego publikowanego w związku z publiczną ofertą lub dopuszczeniem do obrotu papierów wartościowych i zmieniająca dyrektywę 2001/34/WE"
+  },
+  {
+   "address": "32003L0124",
+   "date": "2003-12-22",
+   "title": "DYREKTYWA KOMISJI 2003/124/WE z dnia 22 grudnia 2003 r. wykonująca dyrektywę 2003/6/WE Parlamentu Europejskiego i Rady w zakresie definicji i publicznego ujawniania informacji wewnętrznych oraz definicji manipulacji na rynku"
+  }
+ ],
+ "entryIntoForce": "1993-03-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "podatki",
+  "kodeks cywilny",
+  "sądy gospodarcze",
+  "bilanse",
+  "administracyjne postępowanie",
+  "papiery wartościowe",
+  "bankowe prawo",
+  "spółki",
+  "fundusze",
+  "postępowanie egzekucyjne w administracji",
+  "finansowa gospodarka",
+  "cywilne prawo",
+  "prywatyzacja",
+  "cywilne postępowanie",
+  "przedsiębiorstwa państwowe"
+ ],
+ "keywordsNames": [
+  "Agencja Własności Rolnej Skarbu Państwa"
+ ],
+ "obligated": [
+  "MIN. FINANSÓW",
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1995/224"
+   },
+   {
+    "id": "DU/1994/595"
+   },
+   {
+    "id": "DU/1994/575"
+   },
+   {
+    "id": "DU/1994/182"
+   },
+   {
+    "id": "DU/1994/143"
+   },
+   {
+    "id": "DU/1993/643"
+   },
+   {
+    "id": "DU/1993/578"
+   },
+   {
+    "id": "DU/1993/332"
+   },
+   {
+    "id": "DU/1993/314"
+   },
+   {
+    "id": "DU/1993/313"
+   },
+   {
+    "id": "DU/1993/152"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2017/624",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/2005/1539",
+    "date": "2005-10-24"
+   },
+   {
+    "id": "DU/2001/637",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "1999-04-01"
+   },
+   {
+    "id": "DU/1997/603",
+    "date": "1997-07-08"
+   },
+   {
+    "id": "DU/1996/561",
+    "date": "1997-10-22"
+   },
+   {
+    "id": "DU/1996/496",
+    "date": "1997-01-01"
+   },
+   {
+    "id": "DU/1996/235",
+    "date": "1996-05-22"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1989/10",
+    "date": "1993-03-17"
+   },
+   {
+    "id": "DU/1981/122",
+    "date": "1993-03-17"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2018/1439"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1991/350"
+   },
+   {
+    "id": "DU/1991/155"
+   },
+   {
+    "id": "DU/1990/298"
+   },
+   {
+    "id": "DU/1989/21"
+   },
+   {
+    "id": "DU/1980/111"
+   },
+   {
+    "id": "DU/1966/151"
+   },
+   {
+    "id": "DU/1964/93"
+   },
+   {
+    "id": "DU/1964/296"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/1996/235"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19930082.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19930082.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19930082Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1993-03-17",
+ "ELI": "DU/1993/82"
+}

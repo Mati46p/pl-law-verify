@@ -1,0 +1,125 @@
+{
+ "address": "WDU19820110081",
+ "announcementDate": "1982-03-26",
+ "changeDate": "2024-03-15T11:19:11",
+ "displayAddress": "Dz.U. 1982 nr 11 poz. 81",
+ "pos": 81,
+ "promulgation": "1982-04-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 marca 1982 r. o zmianie ustawy - Kodeks cywilny oraz o uchyleniu ustawy o uregulowaniu własności gospodarstw rolnych.",
+ "type": "Ustawa",
+ "volume": 11,
+ "year": 1982,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1982-04-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rolnicze spółdzielnie produkcyjne",
+  "chłodnictwo",
+  "darowizny",
+  "czynsze",
+  "budowlano-montażowe przedsiębiorstwa",
+  "ogólne warunki umów",
+  "ubezpieczenia majątkowe i osobowe",
+  "komunalna gospodarka",
+  "bankowe prawo",
+  "gwarancja",
+  "noclegowe zakłady",
+  "handlowe prawo",
+  "pracownicy",
+  "nieruchomości",
+  "skup i kontraktacja",
+  "komis",
+  "kodeks cywilny",
+  "przedawnienie",
+  "służebności gruntowe",
+  "spółki",
+  "ajenci",
+  "cywilne prawo",
+  "transport drogowy i spedycja",
+  "komunikacja",
+  "umowa zlecenia",
+  "grunty rolne i leśne",
+  "roboty budowlane",
+  "reforma rolna",
+  "znalezione rzeczy"
+ ],
+ "keywordsNames": [
+  "Państwowy Fundusz Ziemi"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1971/250",
+    "date": "1982-04-06"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1974/275",
+    "date": "1982-04-06"
+   },
+   {
+    "id": "DU/1971/334",
+    "date": "1982-04-06"
+   },
+   {
+    "id": "DU/1971/331",
+    "date": "1982-04-06"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/1991/464",
+    "date": "1992-01-01"
+   },
+   {
+    "id": "DU/1990/198",
+    "date": "1990-05-27"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1975/91",
+    "date": "1982-04-06"
+   },
+   {
+    "id": "DU/1964/93",
+    "date": "1982-04-06"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19820081.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19820081.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1982-04-06",
+ "ELI": "DU/1982/81"
+}

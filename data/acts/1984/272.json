@@ -1,0 +1,444 @@
+{
+ "address": "WDU19840530272",
+ "announcementDate": "1984-11-15",
+ "changeDate": "2026-08-03T10:25:16",
+ "displayAddress": "Dz.U. 1984 nr 53 poz. 272",
+ "pos": 272,
+ "promulgation": "1984-11-28",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 listopada 1984 r. Prawo przewozowe.",
+ "type": "Ustawa",
+ "volume": 53,
+ "year": 1984,
+ "authorizedBody": [
+  "MIN. KOMUNIKACJI",
+  "MIN. WŁAŚCIWY DS TRANSPORTU",
+  "MIN. WŁAŚCIWY DS ŻEGLUGI ŚRÓDLĄDOWEJ",
+  "RADA MINISTRÓW"
+ ],
+ "directives": [
+  {
+   "address": "32010R1177",
+   "date": "2010-11-24",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 1177/2010 z dnia 24 listopada 2010 r. o prawach pasażerów podróżujących drogą morską i drogą wodną śródlądową oraz zmieniające rozporządzenie (WE) nr 2006/2004 (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "31996L0075",
+   "date": "1996-11-19",
+   "title": "Dyrektywa Rady 96/75/WE z dnia 19 listopada 1996 r. w sprawie systemów czarterowania i wyznaczania stawek przewozowych w krajowej i międzynarodowej żegludze śródlądowej we Wspólnocie"
+  }
+ ],
+ "entryIntoForce": "1985-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przepisy karne",
+  "żegluga śródlądowa",
+  "terenowe organy administracji rządowej",
+  "przedawnienie",
+  "komunalna gospodarka",
+  "transport kolejowy",
+  "szybownictwo i sport lotniczy",
+  "świadczenia osobiste i rzeczowe",
+  "wykroczenia",
+  "przewozowe prawo",
+  "cywilne prawo",
+  "transport drogowy i spedycja",
+  "transport lotniczy",
+  "ceny i stawki taryfowe",
+  "kary pieniężne i porządkowe",
+  "taksówki",
+  "granice państwa",
+  "komunikacja",
+  "koleje",
+  "pracownicy",
+  "karne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS TRANSPORTU",
+  "MIN. WŁAŚCIWY DS ŻEGLUGI ŚRÓDLĄDOWEJ",
+  "MIN. KOMUNIKACJI"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1953/7",
+    "date": "1985-07-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1982/261",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "MP/1967/187",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "MP/1965/50",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "MP/1963/301",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "MP/1963/141",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "MP/1962/227",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1962/282",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1960/174",
+    "date": "1985-07-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1997/329"
+   },
+   {
+    "id": "MP/1997/249"
+   },
+   {
+    "id": "MP/1997/145"
+   },
+   {
+    "id": "MP/1992/229"
+   },
+   {
+    "id": "MP/1991/131"
+   },
+   {
+    "id": "MP/1989/55"
+   },
+   {
+    "id": "MP/1989/179"
+   },
+   {
+    "id": "MP/1988/333"
+   },
+   {
+    "id": "MP/1987/81"
+   },
+   {
+    "id": "MP/1987/174"
+   },
+   {
+    "id": "MP/1986/95"
+   },
+   {
+    "id": "MP/1986/176"
+   },
+   {
+    "id": "DU/2017/2406"
+   },
+   {
+    "id": "DU/2016/2279"
+   },
+   {
+    "id": "DU/2012/451"
+   },
+   {
+    "id": "DU/2006/79"
+   },
+   {
+    "id": "DU/2006/746"
+   },
+   {
+    "id": "DU/2006/266"
+   },
+   {
+    "id": "DU/2005/117"
+   },
+   {
+    "id": "DU/2003/2332"
+   },
+   {
+    "id": "DU/2000/933"
+   },
+   {
+    "id": "DU/2000/130"
+   },
+   {
+    "id": "DU/1999/376"
+   },
+   {
+    "id": "DU/1998/785"
+   },
+   {
+    "id": "DU/1998/489"
+   },
+   {
+    "id": "DU/1998/1054"
+   },
+   {
+    "id": "DU/1997/142"
+   },
+   {
+    "id": "DU/1996/312"
+   },
+   {
+    "id": "DU/1995/508"
+   },
+   {
+    "id": "DU/1995/28"
+   },
+   {
+    "id": "DU/1992/25"
+   },
+   {
+    "id": "DU/1991/362"
+   },
+   {
+    "id": "DU/1990/81"
+   },
+   {
+    "id": "DU/1990/365"
+   },
+   {
+    "id": "DU/1989/352"
+   },
+   {
+    "id": "DU/1988/72"
+   },
+   {
+    "id": "DU/1988/34"
+   },
+   {
+    "id": "DU/1987/169"
+   },
+   {
+    "id": "DU/1985/306"
+   },
+   {
+    "id": "DU/1985/305"
+   },
+   {
+    "id": "DU/1985/292"
+   },
+   {
+    "id": "DU/1985/130"
+   },
+   {
+    "id": "DU/1985/129"
+   },
+   {
+    "id": "DU/1985/128"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/912",
+    "date": "2026-07-31"
+   },
+   {
+    "id": "DU/2023/1720",
+    "date": "2023-09-28"
+   },
+   {
+    "id": "DU/2018/2244",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2016/2260",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2016/1954",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/2014/1051",
+    "date": "2014-08-06"
+   },
+   {
+    "id": "DU/2013/1014",
+    "date": "2013-09-19"
+   },
+   {
+    "id": "DU/2012/1529",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2011/1454",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2011/13",
+    "date": "2011-03-01"
+   },
+   {
+    "id": "DU/2009/753",
+    "date": "2009-08-01"
+   },
+   {
+    "id": "DU/2008/1408",
+    "date": "2008-12-11"
+   },
+   {
+    "id": "DU/2006/935",
+    "date": "2006-08-05"
+   },
+   {
+    "id": "DU/2004/962",
+    "date": "2004-05-16"
+   },
+   {
+    "id": "DU/2004/2780",
+    "date": "2005-01-31"
+   },
+   {
+    "id": "DU/2004/1678",
+    "date": "2005-01-31"
+   },
+   {
+    "id": "DU/2003/2049",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2003/1452",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2002/984",
+    "date": "2002-10-27"
+   },
+   {
+    "id": "DU/2002/1112",
+    "date": "2002-11-17"
+   },
+   {
+    "id": "DU/2001/1371",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/2000/136",
+    "date": "2000-02-23"
+   },
+   {
+    "id": "DU/1998/758",
+    "date": "1998-09-24"
+   },
+   {
+    "id": "DU/1998/668",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1997/942",
+    "date": "1998-04-01"
+   },
+   {
+    "id": "DU/1997/629",
+    "date": "1997-11-29"
+   },
+   {
+    "id": "DU/1997/591",
+    "date": "1997-11-14"
+   },
+   {
+    "id": "DU/1997/117",
+    "date": "1998-01-01"
+   },
+   {
+    "id": "DU/1994/536",
+    "date": "1995-01-21"
+   },
+   {
+    "id": "DU/1991/462",
+    "date": "1991-12-07"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1962/153",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1961/297",
+    "date": "1985-07-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1262"
+   },
+   {
+    "id": "DU/2020/8"
+   },
+   {
+    "id": "DU/2017/1983"
+   },
+   {
+    "id": "DU/2015/915"
+   },
+   {
+    "id": "DU/2012/1173"
+   },
+   {
+    "id": "DU/2000/601"
+   },
+   {
+    "id": "DU/1995/575"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1964/93"
+   },
+   {
+    "id": "DU/1961/318"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2014/1051"
+   },
+   {
+    "id": "DU/2008/1408"
+   },
+   {
+    "id": "DU/2004/1678"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19840272.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19840272.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19840272L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19840272Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1985-07-01",
+ "ELI": "DU/1984/272"
+}

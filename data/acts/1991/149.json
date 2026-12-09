@@ -1,0 +1,162 @@
+{
+ "address": "WDU19910340149",
+ "announcementDate": "1991-02-23",
+ "changeDate": "2024-04-03T14:34:12",
+ "displayAddress": "Dz.U. 1991 nr 34 poz. 149",
+ "pos": 149,
+ "promulgation": "1991-04-23",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne orzeczeń wydanych wobec osób represjonowanych za działalność na rzecz niepodległego bytu Państwa Polskiego.",
+ "type": "Ustawa",
+ "volume": 34,
+ "year": 1991,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1991-05-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "obrona narodowa",
+  "sądy powszechne",
+  "sądowe koszty i opłaty",
+  "sądy wojskowe",
+  "karne postępowanie",
+  "osoby represjonowane",
+  "bezpieczeństwo państwa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/1860",
+    "date": "2023-09-28"
+   },
+   {
+    "id": "DU/2021/794",
+    "date": "2021-05-30"
+   },
+   {
+    "id": "DU/2020/1428",
+    "date": "2020-09-21"
+   },
+   {
+    "id": "DU/2019/1952",
+    "date": "2019-10-29"
+   },
+   {
+    "id": "DU/2018/727",
+    "date": "2018-04-28"
+   },
+   {
+    "id": "DU/2016/2260",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2015/1188",
+    "date": "2015-09-01"
+   },
+   {
+    "id": "DU/2011/277",
+    "date": "2011-03-10"
+   },
+   {
+    "id": "DU/2009/74",
+    "date": "2009-01-29"
+   },
+   {
+    "id": "DU/2007/1372",
+    "date": "2007-11-18"
+   },
+   {
+    "id": "DU/2004/2703",
+    "date": "2005-01-01"
+   },
+   {
+    "id": "DU/2002/2055",
+    "date": "2003-01-15"
+   },
+   {
+    "id": "DU/1998/604",
+    "date": "1998-08-14"
+   },
+   {
+    "id": "DU/1995/143",
+    "date": "1995-03-31"
+   },
+   {
+    "id": "DU/1993/159",
+    "date": "1993-05-19"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/442"
+   },
+   {
+    "id": "DU/2021/1693"
+   },
+   {
+    "id": "DU/2020/1820"
+   },
+   {
+    "id": "DU/2018/2099"
+   },
+   {
+    "id": "DU/2017/1987"
+   },
+   {
+    "id": "DU/2015/1583"
+   },
+   {
+    "id": "DU/2014/1851"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1969/96"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2012/887"
+   },
+   {
+    "id": "DU/2011/277"
+   },
+   {
+    "id": "DU/2009/878"
+   },
+   {
+    "id": "DU/2003/2011"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19910149.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19910149.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19910149Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1991-05-22",
+ "ELI": "DU/1991/149"
+}

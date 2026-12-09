@@ -1,0 +1,70 @@
+{
+ "address": "WDU19911140494",
+ "announcementDate": "1991-10-25",
+ "changeDate": "2024-03-15T11:31:31",
+ "displayAddress": "Dz.U. 1991 nr 114 poz. 494",
+ "pos": 494,
+ "promulgation": "1991-12-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 października 1991 r. o zmianie ustawy o podatku rolnym i ustawy o ochronie gruntów rolnych i leśnych.",
+ "type": "Ustawa",
+ "volume": 114,
+ "year": 1991,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1992-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "podatek rolny",
+  "grunty rolne i leśne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/1995/78",
+    "date": "1995-03-24"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1984/268",
+    "date": "1992-01-01"
+   },
+   {
+    "id": "DU/1982/79",
+    "date": "1992-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19910494.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19910494.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19910494L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1992-01-01",
+ "ELI": "DU/1991/494"
+}

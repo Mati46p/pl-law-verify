@@ -1,0 +1,59 @@
+{
+ "address": "WDU19930400180",
+ "announcementDate": "1992-12-12",
+ "changeDate": "2024-03-15T11:33:45",
+ "displayAddress": "Dz.U. 1993 nr 40 poz. 180",
+ "pos": 180,
+ "promulgation": "1993-05-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 grudnia 1992 r. o zmianie ustawy - Przepisy wprowadzające ustawę o samorządzie terytorialnym i ustawę o pracownikach samorządowych.",
+ "type": "Ustawa",
+ "volume": 40,
+ "year": 1993,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1993-05-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "samorząd terytorialny",
+  "pracownicy samorządowi"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1990/191",
+    "date": "1993-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19930180.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19930180.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19930180L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1993-01-01",
+ "ELI": "DU/1993/180"
+}

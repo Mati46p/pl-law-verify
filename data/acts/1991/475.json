@@ -1,0 +1,83 @@
+{
+ "address": "WDU19911100475",
+ "announcementDate": "1991-10-19",
+ "changeDate": "2024-03-15T11:32:26",
+ "displayAddress": "Dz.U. 1991 nr 110 poz. 475",
+ "pos": 475,
+ "promulgation": "1991-11-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 października 1991 r. o zmianie ustawy o dochodach gmin i zasadach ich subwencjonowania w 1991 r. oraz o zmianie ustawy o samorządzie terytorialnym, a także o zmianie niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 110,
+ "year": 1991,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1992-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "opłaty administracyjne",
+  "budżet",
+  "podatki",
+  "podatki i opłaty terenowe",
+  "odsetki ustawowe",
+  "podatek dochodowy",
+  "podatek od środków transportowych",
+  "samorząd terytorialny",
+  "dotacje"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. FINANSÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/1993/600",
+    "date": "1994-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/18",
+    "date": "1992-01-01"
+   },
+   {
+    "id": "DU/1990/518",
+    "date": "1992-01-01"
+   },
+   {
+    "id": "DU/1980/111",
+    "date": "1992-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19910475.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19910475.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19910475L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1992-01-01",
+ "ELI": "DU/1991/475"
+}

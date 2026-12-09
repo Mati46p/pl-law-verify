@@ -1,0 +1,80 @@
+{
+ "address": "WDU19850200086",
+ "announcementDate": "1985-04-18",
+ "changeDate": "2024-09-30T13:23:40",
+ "displayAddress": "Dz.U. 1985 nr 20 poz. 86",
+ "pos": 86,
+ "promulgation": "1985-05-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 kwietnia 1985 r. o zmianie ustawy - Kodeks postępowania cywilnego.",
+ "type": "Ustawa",
+ "volume": 20,
+ "year": 1985,
+ "authorizedBody": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "directives": [],
+ "entryIntoForce": "1985-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "alimenty",
+  "komornicy",
+  "rodzinne i opiekuńcze prawo",
+  "sądowe koszty i opłaty",
+  "cywilne postępowanie",
+  "emerytury i renty",
+  "kodeks postępowania cywilnego",
+  "bankowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1991/155"
+   },
+   {
+    "id": "MP/1985/167"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1964/297",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "1985-07-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1964/59"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19850086.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19850086.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1985-07-01",
+ "ELI": "DU/1985/86"
+}

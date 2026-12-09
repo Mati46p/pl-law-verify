@@ -1,0 +1,78 @@
+{
+ "address": "WDU19570310137",
+ "announcementDate": "1957-05-29",
+ "changeDate": "2024-03-15T11:02:01",
+ "displayAddress": "Dz.U. 1957 nr 31 poz. 137",
+ "pos": 137,
+ "promulgation": "1957-06-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 maja 1957 r. o uregulowaniu spraw własności niektórych nieruchomości nierolniczych na Ziemiach Odzyskanych i na terenie b. W. M. Gdańska.",
+ "type": "Ustawa",
+ "volume": 31,
+ "year": 1957,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1957-06-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "majątki opuszczone i poniemieckie",
+  "nieruchomości"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. GOSPODARKI KOMUNALNEJ",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1958/89"
+   },
+   {
+    "id": "DU/1958/86"
+   },
+   {
+    "id": "DU/1957/207"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/1998/668",
+    "date": "1999-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1957/131"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19570137.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19570137.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19570137Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1957-06-11",
+ "ELI": "DU/1957/137"
+}

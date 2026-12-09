@@ -1,0 +1,529 @@
+{
+ "address": "WDU19830380173",
+ "announcementDate": "1983-07-14",
+ "changeDate": "2026-11-26T15:10:58",
+ "displayAddress": "Dz.U. 1983 nr 38 poz. 173",
+ "pos": 173,
+ "promulgation": "1983-07-19",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach.",
+ "type": "Ustawa",
+ "volume": 38,
+ "year": 1983,
+ "authorizedBody": [
+  "MIN. KULTURY I SZTUKI"
+ ],
+ "directives": [
+  {
+   "address": "32016R0679",
+   "date": "2016-04-27",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "1984-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wywłaszczenia",
+  "celne prawo",
+  "przepisy karne",
+  "kultura i sztuka",
+  "biblioteki",
+  "handel zagraniczny",
+  "budowlane prawo",
+  "zabytki",
+  "ordery, odznaczenia i odznaki",
+  "remonty",
+  "wykroczenia",
+  "naczelne i centralne organy administracji",
+  "księgi wieczyste i hipoteka",
+  "twórczość artystyczna i literacka",
+  "urbanistyka i architektura",
+  "inwestycje",
+  "muzea",
+  "taryfy celne, wywóz i przywóz",
+  "wywóz dóbr kultury za granicę",
+  "eksport",
+  "archiwa państwowe",
+  "karne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAW ZAGRANICZNYCH",
+  "SZEF KANCELARII SEJMU",
+  "SZEF KANCELARII RADY PAŃSTWA",
+  "MIN. OBRONY NARODOWEJ",
+  "MIN. NAUKI, SZKOLNICTWA WYŻSZEGO I TECHNIKI",
+  "NACZELNY DYREKTOR ARCHIWÓW PAŃSTWOWYCH",
+  "MIN. KULTURY I SZTUKI",
+  "MIN. SPRAW WEWNĘTRZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1951/149",
+    "date": "1984-01-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1963/144",
+    "date": "1984-01-01"
+   },
+   {
+    "id": "MP/1952/86",
+    "date": "1984-01-01"
+   },
+   {
+    "id": "MP/1951/723",
+    "date": "1984-01-01"
+   },
+   {
+    "id": "MP/1951/722",
+    "date": "1984-01-01"
+   },
+   {
+    "id": "DU/1959/12",
+    "date": "1984-01-01"
+   },
+   {
+    "id": "DU/1957/66",
+    "date": "1984-01-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2019/1103"
+   },
+   {
+    "id": "MP/2016/399"
+   },
+   {
+    "id": "MP/2016/251"
+   },
+   {
+    "id": "MP/2016/247"
+   },
+   {
+    "id": "MP/2012/77"
+   },
+   {
+    "id": "MP/2012/570"
+   },
+   {
+    "id": "MP/2010/201"
+   },
+   {
+    "id": "MP/2009/3"
+   },
+   {
+    "id": "MP/2007/843"
+   },
+   {
+    "id": "MP/2001/563"
+   },
+   {
+    "id": "MP/1997/723"
+   },
+   {
+    "id": "MP/1997/722"
+   },
+   {
+    "id": "MP/1988/145"
+   },
+   {
+    "id": "DU/2026/138"
+   },
+   {
+    "id": "DU/2023/2470"
+   },
+   {
+    "id": "DU/2018/1566"
+   },
+   {
+    "id": "DU/2017/1974"
+   },
+   {
+    "id": "DU/2017/1973"
+   },
+   {
+    "id": "DU/2015/1743"
+   },
+   {
+    "id": "DU/2015/1733"
+   },
+   {
+    "id": "DU/2013/650"
+   },
+   {
+    "id": "DU/2012/1410"
+   },
+   {
+    "id": "DU/2011/67"
+   },
+   {
+    "id": "DU/2011/1161"
+   },
+   {
+    "id": "DU/2010/181"
+   },
+   {
+    "id": "DU/2008/970"
+   },
+   {
+    "id": "DU/2008/679"
+   },
+   {
+    "id": "DU/2008/167"
+   },
+   {
+    "id": "DU/2006/681"
+   },
+   {
+    "id": "DU/2006/680"
+   },
+   {
+    "id": "DU/2006/1519"
+   },
+   {
+    "id": "DU/2006/1518"
+   },
+   {
+    "id": "DU/2006/1517"
+   },
+   {
+    "id": "DU/2005/596"
+   },
+   {
+    "id": "DU/2005/595"
+   },
+   {
+    "id": "DU/2005/284"
+   },
+   {
+    "id": "DU/2005/240"
+   },
+   {
+    "id": "DU/2005/2016"
+   },
+   {
+    "id": "DU/2005/1847"
+   },
+   {
+    "id": "DU/2004/1503"
+   },
+   {
+    "id": "DU/2003/901"
+   },
+   {
+    "id": "DU/2003/1270"
+   },
+   {
+    "id": "DU/2003/1016"
+   },
+   {
+    "id": "DU/2002/1375"
+   },
+   {
+    "id": "DU/2001/116"
+   },
+   {
+    "id": "DU/1995/125"
+   },
+   {
+    "id": "DU/1994/785"
+   },
+   {
+    "id": "DU/1994/437"
+   },
+   {
+    "id": "DU/1994/328"
+   },
+   {
+    "id": "DU/1993/378"
+   },
+   {
+    "id": "DU/1991/67"
+   },
+   {
+    "id": "DU/1991/476"
+   },
+   {
+    "id": "DU/1989/237"
+   },
+   {
+    "id": "DU/1985/64"
+   },
+   {
+    "id": "DU/1984/218"
+   },
+   {
+    "id": "DU/1984/217"
+   },
+   {
+    "id": "DU/1984/216"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2025/1173",
+    "date": "2026-01-01"
+   },
+   {
+    "id": "DU/2020/1747",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2019/55",
+    "date": "2021-12-01"
+   },
+   {
+    "id": "DU/2019/2020",
+    "date": "2021-01-01"
+   },
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2018/398",
+    "date": "2021-07-01"
+   },
+   {
+    "id": "DU/2018/357",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2017/1086",
+    "date": "2017-06-20"
+   },
+   {
+    "id": "DU/2016/352",
+    "date": "2016-06-16"
+   },
+   {
+    "id": "DU/2016/1948",
+    "date": "2017-03-01"
+   },
+   {
+    "id": "DU/2016/1020",
+    "date": "2016-07-28"
+   },
+   {
+    "id": "DU/2015/978",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2015/566",
+    "date": "2015-11-01"
+   },
+   {
+    "id": "DU/2014/822",
+    "date": "2014-12-25"
+   },
+   {
+    "id": "DU/2011/1016",
+    "date": "2011-09-01"
+   },
+   {
+    "id": "DU/2010/278",
+    "date": "2010-04-10"
+   },
+   {
+    "id": "DU/2010/230",
+    "date": "2011-01-01"
+   },
+   {
+    "id": "DU/2010/1228",
+    "date": "2011-01-02"
+   },
+   {
+    "id": "DU/2009/307",
+    "date": "2009-04-13"
+   },
+   {
+    "id": "DU/2009/1317",
+    "date": "2009-10-22"
+   },
+   {
+    "id": "DU/2008/1505",
+    "date": "2009-03-24"
+   },
+   {
+    "id": "DU/2007/426",
+    "date": "2007-04-26"
+   },
+   {
+    "id": "DU/2006/708",
+    "date": "2006-07-24"
+   },
+   {
+    "id": "DU/2006/1600",
+    "date": "2007-01-01"
+   },
+   {
+    "id": "DU/2006/1217",
+    "date": "2006-10-27"
+   },
+   {
+    "id": "DU/2005/69",
+    "date": "2005-02-01"
+   },
+   {
+    "id": "DU/2005/565",
+    "date": "2005-11-21"
+   },
+   {
+    "id": "DU/2005/1462",
+    "date": "2006-01-01"
+   },
+   {
+    "id": "DU/2005/1362",
+    "date": "2005-09-01"
+   },
+   {
+    "id": "DU/2004/2703",
+    "date": "2005-01-01"
+   },
+   {
+    "id": "DU/2004/2065",
+    "date": "2004-10-01"
+   },
+   {
+    "id": "DU/2004/1808",
+    "date": "2004-08-21"
+   },
+   {
+    "id": "DU/2003/1302",
+    "date": "2003-09-01"
+   },
+   {
+    "id": "DU/2002/676",
+    "date": "2002-06-29"
+   },
+   {
+    "id": "DU/2002/2074",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2001/806",
+    "date": "2001-08-09"
+   },
+   {
+    "id": "DU/2000/546",
+    "date": "2000-06-29"
+   },
+   {
+    "id": "DU/2000/1268",
+    "date": "2001-03-30"
+   },
+   {
+    "id": "DU/1998/668",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1998/1016",
+    "date": "1999-01-19"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "1999-04-01"
+   },
+   {
+    "id": "DU/1997/554",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1996/775",
+    "date": "1997-01-01"
+   },
+   {
+    "id": "DU/1996/496",
+    "date": "1997-01-01"
+   },
+   {
+    "id": "DU/1989/178",
+    "date": "1989-07-19"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1975/91",
+    "date": "1984-01-01"
+   },
+   {
+    "id": "DU/1962/48",
+    "date": "1984-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2026/1519"
+   },
+   {
+    "id": "DU/2020/164"
+   },
+   {
+    "id": "DU/2019/553"
+   },
+   {
+    "id": "DU/2018/217"
+   },
+   {
+    "id": "DU/2016/1506"
+   },
+   {
+    "id": "DU/2015/1446"
+   },
+   {
+    "id": "DU/2011/698"
+   },
+   {
+    "id": "DU/2006/673"
+   },
+   {
+    "id": "DU/2002/1396"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1964/93"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19830173.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19830173.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19830173L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19830173Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1984-01-01",
+ "ELI": "DU/1983/173"
+}

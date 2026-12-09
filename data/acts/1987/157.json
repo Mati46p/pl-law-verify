@@ -1,0 +1,47 @@
+{
+ "address": "WDU19870280157",
+ "announcementDate": "1987-09-25",
+ "changeDate": "2024-03-15T11:16:47",
+ "displayAddress": "Dz.U. 1987 nr 28 poz. 157",
+ "pos": 157,
+ "promulgation": "1987-09-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 września 1987 r. o nadaniu Państwowej Wyższej Szkole Sztuk Plastycznych w Łodzi imienia Władysława Strzemińskiego.",
+ "type": "Ustawa",
+ "volume": 28,
+ "year": 1987,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1987-10-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19870157.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19870157.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1987-10-01",
+ "ELI": "DU/1987/157"
+}

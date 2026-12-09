@@ -1,0 +1,58 @@
+{
+ "address": "WDU19490180118",
+ "announcementDate": "1949-03-09",
+ "changeDate": "2024-03-15T10:58:00",
+ "displayAddress": "Dz.U. 1949 nr 18 poz. 118",
+ "pos": 118,
+ "promulgation": "1949-04-04",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 marca 1949 r. o zakładaniu rejestrów spółdzielni, których rejestry zaginęły lub uległy zniszczeniu.",
+ "type": "Ustawa",
+ "volume": 18,
+ "year": 1949,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1949-04-04",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "opłaty rejestrowe",
+  "rejestry",
+  "spółdzielczość",
+  "sądowe koszty i opłaty",
+  "sądy powszechne",
+  "rejestry sądowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Odesłania": [
+   {
+    "id": "DU/1945/169"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19490118.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19490118.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1949-04-04",
+ "ELI": "DU/1949/118"
+}

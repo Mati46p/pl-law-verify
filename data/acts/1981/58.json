@@ -1,0 +1,162 @@
+{
+ "address": "WDU19810120058",
+ "announcementDate": "1981-05-06",
+ "changeDate": "2024-03-15T11:18:54",
+ "displayAddress": "Dz.U. 1981 nr 12 poz. 58",
+ "pos": 58,
+ "promulgation": "1981-05-12",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 maja 1981 r. o pracowniczych ogrodach działkowych.",
+ "type": "Ustawa",
+ "volume": 12,
+ "year": 1981,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "directives": [],
+ "entryIntoForce": "1981-05-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ogrody działkowe",
+  "socjalna działalność",
+  "organizacje społeczne",
+  "pracownicze ogrody działkowe"
+ ],
+ "keywordsNames": [
+  "Polski Związek Działkowców"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1949/117",
+    "date": "1981-05-12"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1983/96"
+   },
+   {
+    "id": "MP/1982/57"
+   },
+   {
+    "id": "MP/1982/56"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2014/40",
+    "date": "2014-01-19"
+   },
+   {
+    "id": "DU/2005/1419",
+    "date": "2005-09-21"
+   },
+   {
+    "id": "DU/2003/1039",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2002/984",
+    "date": "2002-10-27"
+   },
+   {
+    "id": "DU/2002/253",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2002/184",
+    "date": "2002-03-06"
+   },
+   {
+    "id": "DU/2002/1683",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2000/581",
+    "date": "2000-07-06"
+   },
+   {
+    "id": "DU/1999/965",
+    "date": "1999-10-22"
+   },
+   {
+    "id": "DU/1998/668",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "1999-04-01"
+   },
+   {
+    "id": "DU/1995/486",
+    "date": "1995-09-08"
+   },
+   {
+    "id": "DU/1990/198",
+    "date": "1990-05-27"
+   },
+   {
+    "id": "DU/1989/192",
+    "date": "1989-07-01"
+   },
+   {
+    "id": "DU/1985/50",
+    "date": "1985-04-01"
+   },
+   {
+    "id": "DU/1985/162",
+    "date": "1985-08-10"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/1996/390"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1971/249"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2002/184"
+   },
+   {
+    "id": "DU/1999/965"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19810058.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19810058.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19810058Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1981-05-12",
+ "ELI": "DU/1981/58"
+}

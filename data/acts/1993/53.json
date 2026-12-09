@@ -1,0 +1,59 @@
+{
+ "address": "WDU19930120053",
+ "announcementDate": "1992-12-16",
+ "changeDate": "2024-03-15T11:33:44",
+ "displayAddress": "Dz.U. 1993 nr 12 poz. 53",
+ "pos": 53,
+ "promulgation": "1993-02-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 grudnia 1992 r. o zmianie ustawy - Kodeks postępowania cywilnego.",
+ "type": "Ustawa",
+ "volume": 12,
+ "year": 1993,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1993-03-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cywilne postępowanie",
+  "kodeks postępowania cywilnego"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1964/296",
+    "date": "1993-03-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19930053.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19930053.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19930053L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1993-03-01",
+ "ELI": "DU/1993/53"
+}

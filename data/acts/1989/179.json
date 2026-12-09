@@ -1,0 +1,59 @@
+{
+ "address": "WDU19890340179",
+ "announcementDate": "1989-05-29",
+ "changeDate": "2024-03-15T11:17:40",
+ "displayAddress": "Dz.U. 1989 nr 34 poz. 179",
+ "pos": 179,
+ "promulgation": "1989-06-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 maja 1989 r. o przebaczeniu i puszczeniu w niepamięć niektórych przestępstw i wykroczeń.",
+ "type": "Ustawa",
+ "volume": 34,
+ "year": 1989,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1989-06-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "więziennictwo",
+  "wykroczenia",
+  "amnestia"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Orzeczenie TK": [
+   {
+    "id": "DU/1990/189"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19890179.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19890179.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19890179L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1989-06-06",
+ "ELI": "DU/1989/179"
+}

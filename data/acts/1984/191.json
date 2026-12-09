@@ -1,0 +1,55 @@
+{
+ "address": "WDU19840360191",
+ "announcementDate": "1984-07-21",
+ "changeDate": "2024-03-15T11:18:37",
+ "displayAddress": "Dz.U. 1984 nr 36 poz. 191",
+ "pos": 191,
+ "promulgation": "1984-07-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 lipca 1984 r. o utworzeniu Akademii Medycznej w Bydgoszczy.",
+ "type": "Ustawa",
+ "volume": 36,
+ "year": 1984,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1984-07-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. ZDROWIA I OPIEKI SPOŁECZNEJ"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1984/313"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19840191.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19840191.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1984-07-23",
+ "ELI": "DU/1984/191"
+}

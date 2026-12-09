@@ -1,0 +1,75 @@
+{
+ "address": "WDU19560410188",
+ "announcementDate": "1956-09-11",
+ "changeDate": "2024-11-25T09:48:07",
+ "displayAddress": "Dz.U. 1956 nr 41 poz. 188",
+ "pos": 188,
+ "promulgation": "1956-10-01",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 września 1956 r. o przejściu więziennictwa do zakresu działania Ministra Sprawiedliwości.",
+ "type": "Ustawa",
+ "volume": 41,
+ "year": 1956,
+ "authorizedBody": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "directives": [],
+ "entryIntoForce": "1956-11-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny wykonawczy",
+  "karne prawo wykonawcze",
+  "więziennictwo",
+  "naczelne i centralne organy administracji"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1981/257"
+   },
+   {
+    "id": "MP/1959/418"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/1983/172",
+    "date": "1983-07-19"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1954/269",
+    "date": "1956-11-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19560188.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19560188.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1956-11-01",
+ "ELI": "DU/1956/188"
+}

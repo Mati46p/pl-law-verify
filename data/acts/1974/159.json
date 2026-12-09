@@ -1,0 +1,60 @@
+{
+ "address": "WDU19740270159",
+ "announcementDate": "1974-07-18",
+ "changeDate": "2024-03-15T11:12:02",
+ "displayAddress": "Dz.U. 1974 nr 27 poz. 159",
+ "pos": 159,
+ "promulgation": "1974-07-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 lipca 1974 r. o amnestii.",
+ "type": "Ustawa",
+ "volume": 27,
+ "year": 1974,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1974-07-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "więziennictwo",
+  "amnestia"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Odesłania": [
+   {
+    "id": "DU/1971/260"
+   },
+   {
+    "id": "DU/1971/114"
+   },
+   {
+    "id": "DU/1969/94"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19740159.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19740159.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1974-07-22",
+ "ELI": "DU/1974/159"
+}

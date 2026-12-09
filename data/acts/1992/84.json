@@ -1,0 +1,119 @@
+{
+ "address": "WDU19920210084",
+ "announcementDate": "1992-02-15",
+ "changeDate": "2024-03-15T11:30:50",
+ "displayAddress": "Dz.U. 1992 nr 21 poz. 84",
+ "pos": 84,
+ "promulgation": "1992-03-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 lutego 1992 r. o zmianie niektórych ustaw dotyczących zatrudnienia oraz zaopatrzenia emerytalnego.",
+ "type": "Ustawa",
+ "volume": 21,
+ "year": 1992,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "directives": [],
+ "entryIntoForce": "1992-03-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "inwalidzi wojenni i wojskowi",
+  "wynagrodzenia",
+  "waloryzacja świadczeń",
+  "prawo pracy",
+  "zasiłek dla bezrobotnych",
+  "bezrobocie",
+  "odprawy",
+  "emerytury i renty",
+  "zatrudnianie",
+  "pracownicy",
+  "szkolenie pracowników"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1990/102",
+    "date": "1992-03-10"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1993/58"
+   },
+   {
+    "id": "MP/1992/61"
+   },
+   {
+    "id": "MP/1992/112"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2003/844",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1995/1",
+    "date": "1995-01-01"
+   },
+   {
+    "id": "DU/1992/231",
+    "date": "1992-07-16"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/457",
+    "date": "1992-03-10"
+   },
+   {
+    "id": "DU/1991/450",
+    "date": "1992-03-10"
+   },
+   {
+    "id": "DU/1990/19",
+    "date": "1992-03-10"
+   },
+   {
+    "id": "DU/1982/267",
+    "date": "1992-03-10"
+   },
+   {
+    "id": "DU/1974/117",
+    "date": "1992-03-10"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19920084.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19920084.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1992-03-10",
+ "ELI": "DU/1992/84"
+}

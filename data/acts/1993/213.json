@@ -1,0 +1,126 @@
+{
+ "address": "WDU19930470213",
+ "announcementDate": "1993-05-15",
+ "changeDate": "2024-03-15T11:33:54",
+ "displayAddress": "Dz.U. 1993 nr 47 poz. 213",
+ "pos": 213,
+ "promulgation": "1993-06-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 maja 1993 r. o zmianie ustaw - Prawo o ustroju sądów powszechnych, o prokuraturze, o Sądzie Najwyższym, o Trybunale Konstytucyjnym, o Krajowej Radzie Sądownictwa i o powołaniu sądów apelacyjnych.",
+ "type": "Ustawa",
+ "volume": 47,
+ "year": 1993,
+ "authorizedBody": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "directives": [],
+ "entryIntoForce": "1993-09-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "urlopy pracownicze",
+  "sąd apelacyjny",
+  "dyscyplinarne postępowanie",
+  "sędziowie",
+  "sądy powszechne",
+  "szczególne uprawnienia do urlopów",
+  "aplikacja",
+  "notariat",
+  "rejestry sądowe",
+  "prokuratura",
+  "rejestr skazanych",
+  "samorząd terytorialny"
+ ],
+ "keywordsNames": [
+  "Sąd Najwyższy",
+  "Trybunał Konstytucyjny",
+  "Krajowa Rada Sądownictwa"
+ ],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1994/70"
+   },
+   {
+    "id": "DU/1994/48"
+   },
+   {
+    "id": "DU/1994/25"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2001/1082",
+    "date": "2001-10-01"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2001-10-01"
+   },
+   {
+    "id": "DU/1997/643",
+    "date": "1997-10-17"
+   },
+   {
+    "id": "DU/1994/355",
+    "date": "1994-07-20"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1990/306",
+    "date": "1993-09-08"
+   },
+   {
+    "id": "DU/1989/435",
+    "date": "1993-09-08"
+   },
+   {
+    "id": "DU/1985/98",
+    "date": "1993-09-08"
+   },
+   {
+    "id": "DU/1985/138",
+    "date": "1993-09-08"
+   },
+   {
+    "id": "DU/1985/137",
+    "date": "1993-09-08"
+   },
+   {
+    "id": "DU/1984/241",
+    "date": "1993-09-08"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19930213.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19930213.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19930213L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1993-09-08",
+ "ELI": "DU/1993/213"
+}

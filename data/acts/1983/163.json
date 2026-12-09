@@ -1,0 +1,129 @@
+{
+ "address": "WDU19830350163",
+ "announcementDate": "1983-06-24",
+ "changeDate": "2024-03-15T11:17:55",
+ "displayAddress": "Dz.U. 1983 nr 35 poz. 163",
+ "pos": 163,
+ "promulgation": "1983-06-30",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 czerwca 1983 r. o społecznej inspekcji pracy.",
+ "type": "Ustawa",
+ "volume": 35,
+ "year": 1983,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1983-06-30",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przepisy karne",
+  "wynagrodzenia",
+  "prawo pracy",
+  "kontrola społeczna",
+  "związki zawodowe",
+  "wykroczenia"
+ ],
+ "keywordsNames": [
+  "Inspekcja Pracy"
+ ],
+ "obligated": [
+  "RADA PAŃSTWA"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1955/134",
+    "date": "1983-06-30"
+   },
+   {
+    "id": "DU/1950/52",
+    "date": "1983-06-30"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1983/128"
+   },
+   {
+    "id": "MP/1983/127"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2018/830",
+    "date": "2018-05-02"
+   },
+   {
+    "id": "DU/2010/1228",
+    "date": "2011-01-02"
+   },
+   {
+    "id": "DU/2001/1405",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1998/717",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1996/110",
+    "date": "1996-06-02"
+   },
+   {
+    "id": "DU/1985/162",
+    "date": "1985-08-11"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1965/91",
+    "date": "1983-06-30"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2015/567"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1982/216"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2018/830"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19830163.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19830163.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19830163Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1983-06-30",
+ "ELI": "DU/1983/163"
+}

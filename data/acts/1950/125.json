@@ -1,0 +1,61 @@
+{
+ "address": "WDU19500130125",
+ "announcementDate": "1950-03-20",
+ "changeDate": "2024-03-15T11:02:18",
+ "displayAddress": "Dz.U. 1950 nr 13 poz. 125",
+ "pos": 125,
+ "promulgation": "1950-04-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 marca 1950 r. w sprawie zmiany dekretu o pomocy sąsiedzkiej w rolnictwie.",
+ "type": "Ustawa",
+ "volume": 13,
+ "year": 1950,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1950-04-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przepisy karne",
+  "pomoc sąsiedzka",
+  "świadczenia osobiste i rzeczowe",
+  "wykroczenia"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1947/320",
+    "date": "1950-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19500125.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19500125.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D9500125.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1950-01-01",
+ "ELI": "DU/1950/125"
+}

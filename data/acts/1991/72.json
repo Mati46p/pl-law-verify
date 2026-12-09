@@ -1,0 +1,94 @@
+{
+ "address": "WDU19910160072",
+ "announcementDate": "1990-11-09",
+ "changeDate": "2024-03-15T11:31:49",
+ "displayAddress": "Dz.U. 1991 nr 16 poz. 72",
+ "pos": 72,
+ "promulgation": "1991-02-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 9 listopada 1990 r. o przejęciu majątku byłej Polskiej Zjednoczonej Partii Robotniczej.",
+ "type": "Ustawa",
+ "volume": 16,
+ "year": 1991,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1991-02-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wywłaszczenia",
+  "sądy powszechne",
+  "terenowe organy administracji rządowej",
+  "partie polityczne",
+  "nieruchomości"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2005/801"
+   },
+   {
+    "id": "MP/2001/701"
+   },
+   {
+    "id": "MP/2001/624"
+   },
+   {
+    "id": "MP/2000/345"
+   },
+   {
+    "id": "MP/1998/50"
+   },
+   {
+    "id": "MP/1994/619"
+   },
+   {
+    "id": "MP/1994/23"
+   },
+   {
+    "id": "MP/1993/463"
+   },
+   {
+    "id": "MP/1992/65"
+   },
+   {
+    "id": "MP/1991/79"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/1996/139",
+    "date": "1993-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19910072.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19910072.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19910072Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1991-02-27",
+ "ELI": "DU/1991/72"
+}

@@ -1,0 +1,134 @@
+{
+ "address": "WDU19750450234",
+ "announcementDate": "1975-12-19",
+ "changeDate": "2024-11-25T09:48:06",
+ "displayAddress": "Dz.U. 1975 nr 45 poz. 234",
+ "pos": 234,
+ "promulgation": "1975-12-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 grudnia 1975 r. o zmianie ustawy Kodeks rodzinny i opiekuńczy.",
+ "type": "Ustawa",
+ "volume": 45,
+ "year": 1975,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1976-03-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lotnicze prawo",
+  "szkolnictwo zawodowe",
+  "morskie urzędy",
+  "emerytury i renty",
+  "bankowe prawo",
+  "organizacje społeczne",
+  "rodzinne i opiekuńcze prawo",
+  "sądowe koszty i opłaty",
+  "karne prawo wykonawcze",
+  "oświata i wychowanie",
+  "szkolnictwo artystyczne",
+  "cywilne postępowanie",
+  "przedszkola",
+  "szkolenie pracowników",
+  "statki morskie",
+  "karne prawo",
+  "kodeks rodzinny i opiekuńczy",
+  "przepisy karne",
+  "obrona narodowa",
+  "pomoc dla rodzin",
+  "kodeks karny wykonawczy",
+  "karne postępowanie",
+  "więziennictwo",
+  "wykroczenia",
+  "morskie prawo",
+  "górnicze urzędy",
+  "imiona i nazwiska",
+  "konsularne prawo",
+  "alimenty",
+  "cudzoziemcy",
+  "cywilne prawo",
+  "komornicy",
+  "świetlice dziecięce",
+  "akta stanu cywilnego",
+  "sądy wojskowe",
+  "statki powietrzne",
+  "kuratorzy"
+ ],
+ "keywordsNames": [
+  "Policja",
+  "Siły Zbrojne"
+ ],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2001/1149",
+    "date": "2001-10-17"
+   },
+   {
+    "id": "DU/1999/931",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1986/180",
+    "date": "1987-03-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1971/260",
+    "date": "1976-03-01"
+   },
+   {
+    "id": "DU/1971/116",
+    "date": "1976-03-01"
+   },
+   {
+    "id": "DU/1969/98",
+    "date": "1976-03-01"
+   },
+   {
+    "id": "DU/1964/59",
+    "date": "1976-03-01"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "1976-03-01"
+   },
+   {
+    "id": "DU/1961/160",
+    "date": "1976-03-01"
+   },
+   {
+    "id": "DU/1955/151",
+    "date": "1976-03-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19750234.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19750234.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1976-03-01",
+ "ELI": "DU/1975/234"
+}

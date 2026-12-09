@@ -1,0 +1,66 @@
+{
+ "address": "WDU19570390173",
+ "announcementDate": "1957-07-13",
+ "changeDate": "2024-03-15T11:01:58",
+ "displayAddress": "Dz.U. 1957 nr 39 poz. 173",
+ "pos": 173,
+ "promulgation": "1957-07-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 lipca 1957 r. o uchyleniu dekretu z dnia 9 lutego 1953 r. o całkowitym zagospodarowaniu użytków rolnych.",
+ "type": "Ustawa",
+ "volume": 39,
+ "year": 1957,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1957-07-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wywłaszczenia",
+  "grunty rolne i leśne",
+  "reforma rolna"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1953/40",
+    "date": "1957-07-26"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1954/316",
+    "date": "1957-07-26"
+   },
+   {
+    "id": "DU/1954/26",
+    "date": "1957-07-26"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19570173.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19570173.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1957-07-26",
+ "ELI": "DU/1957/173"
+}

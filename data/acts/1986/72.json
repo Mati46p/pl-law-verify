@@ -1,0 +1,59 @@
+{
+ "address": "WDU19860120072",
+ "announcementDate": "1986-04-10",
+ "changeDate": "2024-03-15T11:18:43",
+ "displayAddress": "Dz.U. 1986 nr 12 poz. 72",
+ "pos": 72,
+ "promulgation": "1986-04-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 kwietnia 1986 r. o zmianie ustawy o przedsiębiorstwach mieszanych.",
+ "type": "Ustawa",
+ "volume": 12,
+ "year": 1986,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1986-04-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finansowa gospodarka",
+  "samorząd załogi",
+  "spółdzielczość",
+  "przedsiębiorstwa mieszane",
+  "przedsiębiorstwa państwowe",
+  "upadłościowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1985/142",
+    "date": "1986-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19860072.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19860072.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1986-01-01",
+ "ELI": "DU/1986/72"
+}

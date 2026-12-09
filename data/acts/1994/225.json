@@ -1,0 +1,60 @@
+{
+ "address": "WDU19940550225",
+ "announcementDate": "1994-03-10",
+ "changeDate": "2024-03-15T11:33:13",
+ "displayAddress": "Dz.U. 1994 nr 55 poz. 225",
+ "pos": 225,
+ "promulgation": "1994-04-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 marca 1994 r. o utworzeniu Uniwersytetu Opolskiego.",
+ "type": "Ustawa",
+ "volume": 55,
+ "year": 1994,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1994-04-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finansowa gospodarka",
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [
+  "Kościół Katolicki"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Odesłania": [
+   {
+    "id": "DU/1990/385"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19940225.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19940225.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19940225L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1994-04-29",
+ "ELI": "DU/1994/225"
+}

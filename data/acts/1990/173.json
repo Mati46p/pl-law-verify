@@ -1,0 +1,150 @@
+{
+ "address": "WDU19900290173",
+ "announcementDate": "1990-04-11",
+ "changeDate": "2024-03-15T11:36:35",
+ "displayAddress": "Dz.U. 1990 nr 29 poz. 173",
+ "pos": 173,
+ "promulgation": "1990-05-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 kwietnia 1990 r. o uchyleniu ustawy o kontroli publikacji i widowisk, zniesieniu organów tej kontroli oraz o zmianie ustawy - Prawo prasowe.",
+ "type": "Ustawa",
+ "volume": 29,
+ "year": 1990,
+ "authorizedBody": [
+  "PREZ. RADY MINISTRÓW",
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "directives": [],
+ "entryIntoForce": "1990-06-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wydawnictwa i publikacje",
+  "prasowe prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1989/186",
+    "date": "1990-06-05"
+   },
+   {
+    "id": "DU/1987/209",
+    "date": "1990-06-05"
+   },
+   {
+    "id": "DU/1983/204",
+    "date": "1990-06-05"
+   },
+   {
+    "id": "DU/1981/99",
+    "date": "1990-06-05"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1989/38",
+    "date": "1990-06-05"
+   },
+   {
+    "id": "MP/1988/246",
+    "date": "1990-06-05"
+   },
+   {
+    "id": "MP/1987/45",
+    "date": "1990-06-05"
+   },
+   {
+    "id": "MP/1987/323",
+    "date": "1990-06-05"
+   },
+   {
+    "id": "MP/1987/315",
+    "date": "1990-06-07"
+   },
+   {
+    "id": "MP/1987/151",
+    "date": "1990-06-05"
+   },
+   {
+    "id": "MP/1985/122",
+    "date": "1990-06-05"
+   },
+   {
+    "id": "MP/1983/89",
+    "date": "1990-06-05"
+   },
+   {
+    "id": "MP/1981/217",
+    "date": "1990-06-05"
+   },
+   {
+    "id": "DU/1984/60",
+    "date": "1990-06-05"
+   },
+   {
+    "id": "DU/1984/213",
+    "date": "1990-06-05"
+   },
+   {
+    "id": "DU/1984/210",
+    "date": "1990-06-05"
+   },
+   {
+    "id": "DU/1981/126",
+    "date": "1990-06-05"
+   },
+   {
+    "id": "DU/1981/125",
+    "date": "1990-06-05"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1989/178",
+    "date": "1990-06-05"
+   },
+   {
+    "id": "DU/1984/24",
+    "date": "1990-06-05"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1964/296"
+   },
+   {
+    "id": "DU/1952/232"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19900173.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19900173.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19900173L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1990-06-05",
+ "ELI": "DU/1990/173"
+}

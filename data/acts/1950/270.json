@@ -1,0 +1,65 @@
+{
+ "address": "WDU19500290270",
+ "announcementDate": "1950-07-20",
+ "changeDate": "2024-03-15T11:02:15",
+ "displayAddress": "Dz.U. 1950 nr 29 poz. 270",
+ "pos": 270,
+ "promulgation": "1950-07-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 lipca 1950 r. o zniesieniu sankcji oraz ograniczeń w stosunku do obywateli, którzy zgłosili swą przynależność do narodowości niemieckiej.",
+ "type": "Ustawa",
+ "volume": 29,
+ "year": 1950,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "directives": [],
+ "entryIntoForce": "1950-07-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przepisy karne",
+  "karne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1950/294"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1944/16"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19500270.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19500270.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D9500270.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1950-07-22",
+ "ELI": "DU/1950/270"
+}

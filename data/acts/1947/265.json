@@ -1,0 +1,72 @@
+{
+ "address": "WDU19470520265",
+ "announcementDate": "1947-07-02",
+ "changeDate": "2024-03-15T10:58:06",
+ "displayAddress": "Dz.U. 1947 nr 52 poz. 265",
+ "pos": 265,
+ "promulgation": "1947-08-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 2 lipca 1947 r. o upamiętnieniu męczeństwa Narodu Polskiego i innych Narodów w Oświęcimiu.",
+ "type": "Ustawa",
+ "volume": 52,
+ "year": 1947,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1947-08-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "muzea",
+  "pomniki walki i męczeństwa"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. KULTURY I SZTUKI"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1958/543"
+   },
+   {
+    "id": "MP/1950/132"
+   },
+   {
+    "id": "DU/1958/20"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/1999/412",
+    "date": "1999-05-25"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19470265.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19470265.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19470265Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1947-08-08",
+ "ELI": "DU/1947/265"
+}

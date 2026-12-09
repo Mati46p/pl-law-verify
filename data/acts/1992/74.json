@@ -1,0 +1,61 @@
+{
+ "address": "WDU19920180074",
+ "announcementDate": "1992-01-30",
+ "changeDate": "2024-03-15T11:30:59",
+ "displayAddress": "Dz.U. 1992 nr 18 poz. 74",
+ "pos": 74,
+ "promulgation": "1992-02-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 stycznia 1992 r. o zmianie ustawy o waloryzacji udziałów członkowskich w spółdzielniach i zmianie niektórych ustaw.",
+ "type": "Ustawa",
+ "volume": 18,
+ "year": 1992,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1992-03-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "finansowa gospodarka",
+  "spółdzielczość",
+  "waloryzacja świadczeń",
+  "nieruchomości"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/373",
+    "date": "1992-03-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19920074.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19920074.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19920074L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1992-03-15",
+ "ELI": "DU/1992/74"
+}

@@ -1,0 +1,75 @@
+{
+ "address": "WDU19910020007",
+ "announcementDate": "1990-12-20",
+ "changeDate": "2024-03-15T11:32:17",
+ "displayAddress": "Dz.U. 1991 nr 2 poz. 7",
+ "pos": 7,
+ "promulgation": "1991-01-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 grudnia 1990 r. o uchyleniu ustawy o jednostkach innowacyjno-wdrożeniowych.",
+ "type": "Ustawa",
+ "volume": 2,
+ "year": 1991,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1991-01-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "badawczo-rozwojowe jednostki",
+  "rejestry",
+  "innowacyjno-wdrożeniowe jednostki",
+  "postęp naukowo-techniczny"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1987/126",
+    "date": "1991-01-07"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1989/443",
+    "date": "1991-01-07"
+   },
+   {
+    "id": "DU/1989/33",
+    "date": "1991-01-07"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19910007.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19910007.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19910007L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19910007Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1991-01-07",
+ "ELI": "DU/1991/7"
+}

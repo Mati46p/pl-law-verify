@@ -1,0 +1,220 @@
+{
+ "address": "WDU19840210097",
+ "announcementDate": "1984-04-06",
+ "changeDate": "2026-03-25T11:44:37",
+ "displayAddress": "Dz.U. 1984 nr 21 poz. 97",
+ "pos": 97,
+ "promulgation": "1984-04-14",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 kwietnia 1984 r. o fundacjach.",
+ "type": "Ustawa",
+ "volume": 21,
+ "year": 1984,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1984-04-14",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "cywilne prawo",
+  "sądy powszechne",
+  "fundacje",
+  "rejestry sądowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1957/3",
+    "date": "1984-04-14"
+   },
+   {
+    "id": "DU/1952/172",
+    "date": "1984-04-14"
+   },
+   {
+    "id": "DU/1947/400",
+    "date": "1984-04-14"
+   },
+   {
+    "id": "DU/1928/372",
+    "date": "1984-04-14"
+   },
+   {
+    "id": "DU/1919/215",
+    "date": "1984-04-14"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1952/1040",
+    "date": "1984-04-14"
+   },
+   {
+    "id": "MP/1950/684",
+    "date": "1984-04-14"
+   },
+   {
+    "id": "MP/1950/460",
+    "date": "1984-04-14"
+   },
+   {
+    "id": "DU/1949/343",
+    "date": "1984-04-14"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1994/616"
+   },
+   {
+    "id": "MP/1991/156"
+   },
+   {
+    "id": "DU/2022/2791"
+   },
+   {
+    "id": "DU/2018/2458"
+   },
+   {
+    "id": "DU/2011/1291"
+   },
+   {
+    "id": "DU/2001/529"
+   },
+   {
+    "id": "DU/1991/278"
+   },
+   {
+    "id": "DU/1990/20"
+   },
+   {
+    "id": "DU/1989/274"
+   },
+   {
+    "id": "DU/1989/235"
+   },
+   {
+    "id": "DU/1989/16"
+   },
+   {
+    "id": "DU/1985/293"
+   },
+   {
+    "id": "DU/1984/139"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/316",
+    "date": "2026-03-27"
+   },
+   {
+    "id": "DU/2022/2185",
+    "date": "2023-01-01"
+   },
+   {
+    "id": "DU/2020/695",
+    "date": "2020-04-18"
+   },
+   {
+    "id": "DU/2020/1086",
+    "date": "2020-06-24"
+   },
+   {
+    "id": "DU/2018/723",
+    "date": "2018-07-13"
+   },
+   {
+    "id": "DU/2017/1909",
+    "date": "2017-10-28"
+   },
+   {
+    "id": "DU/2015/1339",
+    "date": "2015-11-09"
+   },
+   {
+    "id": "DU/2005/1462",
+    "date": "2006-01-01"
+   },
+   {
+    "id": "DU/2005/1398",
+    "date": "2006-03-02"
+   },
+   {
+    "id": "DU/2003/1568",
+    "date": "2003-11-17"
+   },
+   {
+    "id": "DU/2000/1268",
+    "date": "2001-03-30"
+   },
+   {
+    "id": "DU/1997/769",
+    "date": "2001-01-01"
+   },
+   {
+    "id": "DU/1991/82",
+    "date": "1991-03-11"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1964/94",
+    "date": "1984-04-14"
+   },
+   {
+    "id": "DU/1952/172",
+    "date": "1984-04-14"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/166"
+   },
+   {
+    "id": "DU/2020/2167"
+   },
+   {
+    "id": "DU/2018/1491"
+   },
+   {
+    "id": "DU/2016/40"
+   },
+   {
+    "id": "DU/1991/203"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19840097.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19840097.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19840097Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1984-04-14",
+ "ELI": "DU/1984/97"
+}

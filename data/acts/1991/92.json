@@ -1,0 +1,150 @@
+{
+ "address": "WDU19910220092",
+ "announcementDate": "1991-02-14",
+ "changeDate": "2024-03-15T11:32:25",
+ "displayAddress": "Dz.U. 1991 nr 22 poz. 92",
+ "pos": 92,
+ "promulgation": "1991-03-21",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 lutego 1991 r. Przepisy wprowadzające ustawę - Prawo o notariacie oraz o zmianie Kodeksu postępowania cywilnego i ustawy o księgach wieczystych.",
+ "type": "Ustawa",
+ "volume": 22,
+ "year": 1991,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1991-04-22",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wymiar sprawiedliwości",
+  "księgi wieczyste i hipoteka",
+  "cywilne prawo",
+  "dyscyplinarne postępowanie",
+  "sędziowie",
+  "wynagrodzenia",
+  "kodeks cywilny",
+  "sądy powszechne",
+  "cywilne postępowanie",
+  "notariat",
+  "zatrudnianie",
+  "kodeks postępowania cywilnego"
+ ],
+ "keywordsNames": [
+  "Krajowa Rada Notarialna"
+ ],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "MP/1990/262",
+    "date": "1991-04-22"
+   },
+   {
+    "id": "DU/1989/176",
+    "date": "1991-04-22"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1991/94",
+    "date": "1993-04-22"
+   },
+   {
+    "id": "MP/1991/93",
+    "date": "1991-04-22"
+   },
+   {
+    "id": "DU/1991/94",
+    "date": "1991-04-22"
+   },
+   {
+    "id": "DU/1990/377",
+    "date": "1991-04-22"
+   },
+   {
+    "id": "DU/1990/273",
+    "date": "1991-04-22"
+   },
+   {
+    "id": "DU/1989/358",
+    "date": "1991-04-22"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1993/22"
+   },
+   {
+    "id": "MP/1992/199"
+   },
+   {
+    "id": "MP/1991/94"
+   },
+   {
+    "id": "MP/1991/93"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1989/436",
+    "date": "1991-04-22"
+   },
+   {
+    "id": "DU/1982/147",
+    "date": "1991-04-22"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "1991-04-22"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1991/91"
+   },
+   {
+    "id": "DU/1989/176"
+   },
+   {
+    "id": "DU/1985/137"
+   },
+   {
+    "id": "DU/1964/93"
+   }
+  ],
+  "Przepisy wprowadzane": [
+   {
+    "id": "DU/1991/91"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19910092.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19910092.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19910092L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1991-04-22",
+ "ELI": "DU/1991/92"
+}

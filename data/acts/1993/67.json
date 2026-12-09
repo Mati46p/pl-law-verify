@@ -1,0 +1,60 @@
+{
+ "address": "WDU19930160067",
+ "announcementDate": "1992-12-29",
+ "changeDate": "2024-03-15T11:34:02",
+ "displayAddress": "Dz.U. 1993 nr 16 poz. 67",
+ "pos": 67,
+ "promulgation": "1993-02-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 grudnia 1992 r. o zmianie ustawy o zwrocie korzyści uzyskanych niesłusznie kosztem Skarbu Państwa lub innych państwowych osób prawnych.",
+ "type": "Ustawa",
+ "volume": 16,
+ "year": 1993,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1993-02-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "obrót między jgu",
+  "cywilne prawo",
+  "należności państwowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1990/255",
+    "date": "1993-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19930067.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19930067.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19930067L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1993-01-01",
+ "ELI": "DU/1993/67"
+}

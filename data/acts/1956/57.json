@@ -1,0 +1,90 @@
+{
+ "address": "WDU19560110057",
+ "announcementDate": "1956-04-27",
+ "changeDate": "2024-03-15T11:01:42",
+ "displayAddress": "Dz.U. 1956 nr 11 poz. 57",
+ "pos": 57,
+ "promulgation": "1956-04-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 kwietnia 1956 r. o amnestii.",
+ "type": "Ustawa",
+ "volume": 11,
+ "year": 1956,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1956-04-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "więziennictwo",
+  "amnestia"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Odesłania": [
+   {
+    "id": "DU/1956/51"
+   },
+   {
+    "id": "DU/1950/521"
+   },
+   {
+    "id": "DU/1950/46"
+   },
+   {
+    "id": "DU/1950/270"
+   },
+   {
+    "id": "DU/1949/437"
+   },
+   {
+    "id": "DU/1949/334"
+   },
+   {
+    "id": "DU/1946/46"
+   },
+   {
+    "id": "DU/1946/237"
+   },
+   {
+    "id": "DU/1946/192"
+   },
+   {
+    "id": "DU/1945/216"
+   },
+   {
+    "id": "DU/1944/27"
+   },
+   {
+    "id": "DU/1944/16"
+   },
+   {
+    "id": "DU/1932/571"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19560057.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19560057.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1956-04-28",
+ "ELI": "DU/1956/57"
+}

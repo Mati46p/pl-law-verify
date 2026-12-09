@@ -1,0 +1,72 @@
+{
+ "address": "WDU19910750331",
+ "announcementDate": "1991-07-26",
+ "changeDate": "2024-03-15T11:31:51",
+ "displayAddress": "Dz.U. 1991 nr 75 poz. 331",
+ "pos": 331,
+ "promulgation": "1991-08-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 lipca 1991 r. o zmianie ustawy o zwrocie korzyści uzyskanych niesłusznie kosztem Skarbu Państwa lub innych państwowych osób prawnych.",
+ "type": "Ustawa",
+ "volume": 75,
+ "year": 1991,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1991-08-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "obrót między jgu",
+  "samorząd załogi",
+  "cywilne prawo",
+  "cywilne postępowanie",
+  "przedsiębiorstwa państwowe",
+  "należności państwowe",
+  "administracyjne postępowanie",
+  "prokuratura",
+  "samorząd terytorialny",
+  "związki zawodowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1990/255",
+    "date": "1991-08-27"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1964/296"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19910331.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19910331.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19910331L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1991-08-27",
+ "ELI": "DU/1991/331"
+}

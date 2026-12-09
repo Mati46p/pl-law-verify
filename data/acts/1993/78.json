@@ -1,0 +1,198 @@
+{
+ "address": "WDU19930170078",
+ "announcementDate": "1993-01-07",
+ "changeDate": "2026-07-20T00:00:00",
+ "displayAddress": "Dz.U. 1993 nr 17 poz. 78",
+ "pos": 78,
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 stycznia 1993 r. o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży.",
+ "type": "Ustawa",
+ "volume": 17,
+ "year": 1993,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1993-03-14",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lekarze",
+  "ciąża",
+  "cywilne prawo",
+  "kobiety",
+  "kodeks cywilny",
+  "oświata i wychowanie",
+  "ochrona zdrowia",
+  "pracownicy",
+  "samorząd terytorialny",
+  "służba zdrowia",
+  "karne prawo"
+ ],
+ "keywordsNames": [
+  "Kościół Katolicki"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "MIN. EDUKACJI NARODOWEJ"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1956/61",
+    "date": "1993-03-14"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1990/178",
+    "date": "1993-03-14"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2026/966"
+   },
+   {
+    "id": "DU/2025/467"
+   },
+   {
+    "id": "DU/2017/1117"
+   },
+   {
+    "id": "DU/2012/300"
+   },
+   {
+    "id": "DU/2009/1079"
+   },
+   {
+    "id": "DU/2002/1037"
+   },
+   {
+    "id": "DU/2001/845"
+   },
+   {
+    "id": "DU/1999/983"
+   },
+   {
+    "id": "DU/1999/756"
+   },
+   {
+    "id": "DU/1998/369"
+   },
+   {
+    "id": "DU/1997/49"
+   },
+   {
+    "id": "DU/1997/104"
+   },
+   {
+    "id": "DU/1996/577"
+   },
+   {
+    "id": "DU/1994/172"
+   },
+   {
+    "id": "DU/1993/441"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2021/2052",
+    "date": "2021-11-30"
+   },
+   {
+    "id": "DU/2021/175",
+    "date": "2021-01-27"
+   },
+   {
+    "id": "DU/2001/1792",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/1999/32",
+    "date": "1999-06-01"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "1999-04-01"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "1997-09-27"
+   },
+   {
+    "id": "DU/1997/1040",
+    "date": "1997-12-23"
+   },
+   {
+    "id": "DU/1996/646",
+    "date": "1997-01-04"
+   },
+   {
+    "id": "DU/1995/334",
+    "date": "1995-07-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1990/95",
+    "date": "1993-03-14"
+   },
+   {
+    "id": "DU/1969/95",
+    "date": "1993-03-14"
+   },
+   {
+    "id": "DU/1969/94",
+    "date": "1993-03-14"
+   },
+   {
+    "id": "DU/1964/93",
+    "date": "1993-03-14"
+   },
+   {
+    "id": "DU/1950/458",
+    "date": "1993-03-14"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2022/1575"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2021/175"
+   },
+   {
+    "id": "DU/1997/1040"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19930078.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19930078.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19930078Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1993-03-14",
+ "ELI": "DU/1993/78"
+}

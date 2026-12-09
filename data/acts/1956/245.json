@@ -1,0 +1,65 @@
+{
+ "address": "WDU19560540245",
+ "announcementDate": "1956-11-15",
+ "changeDate": "2024-03-15T11:01:45",
+ "displayAddress": "Dz.U. 1956 nr 54 poz. 245",
+ "pos": 245,
+ "promulgation": "1956-11-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 listopada 1956 r. o zmianie organizacji współpracy kulturalnej z zagranicą.",
+ "type": "Ustawa",
+ "volume": 54,
+ "year": 1956,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1957-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kultura i sztuka",
+  "naczelne i centralne organy administracji"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1950/324",
+    "date": "1957-01-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1952/444",
+    "date": "1957-01-01"
+   },
+   {
+    "id": "MP/1951/458",
+    "date": "1957-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19560245.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19560245.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1957-01-01",
+ "ELI": "DU/1956/245"
+}

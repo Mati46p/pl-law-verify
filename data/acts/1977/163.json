@@ -1,0 +1,110 @@
+{
+ "address": "WDU19770370163",
+ "announcementDate": "1977-12-17",
+ "changeDate": "2024-03-15T11:12:16",
+ "displayAddress": "Dz.U. 1977 nr 37 poz. 163",
+ "pos": 163,
+ "promulgation": "1977-12-22",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 grudnia 1977 r. o polskiej strefie rybołówstwa morskiego.",
+ "type": "Ustawa",
+ "volume": 37,
+ "year": 1977,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "directives": [],
+ "entryIntoForce": "1978-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "morskie prawo",
+  "ochrona środowiska morskiego",
+  "przepisy karne",
+  "ochrona środowiska",
+  "wędkarstwo",
+  "granice państwa",
+  "rybołówstwo morskie",
+  "wykroczenia",
+  "karne prawo",
+  "ochrona wód"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. HANDLU ZAGRANICZNEGO I GOSPODARKI MORSKIEJ"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1970/14",
+    "date": "1978-01-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1979/56"
+   },
+   {
+    "id": "DU/1978/7"
+   },
+   {
+    "id": "DU/1978/57"
+   },
+   {
+    "id": "DU/1977/175"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/1996/145",
+    "date": "1996-06-22"
+   },
+   {
+    "id": "DU/1991/131",
+    "date": "1991-07-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1963/115",
+    "date": "1978-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2018/2357"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19770163.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19770163.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19770163Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1978-01-01",
+ "ELI": "DU/1977/163"
+}

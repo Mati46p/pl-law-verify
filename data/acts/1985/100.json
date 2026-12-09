@@ -1,0 +1,172 @@
+{
+ "address": "WDU19850230100",
+ "announcementDate": "1985-05-10",
+ "changeDate": "2024-11-25T09:48:06",
+ "displayAddress": "Dz.U. 1985 nr 23 poz. 100",
+ "pos": 100,
+ "promulgation": "1985-05-20",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 maja 1985 r. o zmianie niektórych przepisów prawa karnego i prawa o wykroczeniach.",
+ "type": "Ustawa",
+ "volume": 23,
+ "year": 1985,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1985-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "celne prawo",
+  "hymn",
+  "lotnicze prawo",
+  "podatki",
+  "budżet",
+  "ewidencja ludności",
+  "tajemnica państwowa i służbowa",
+  "morskie urzędy",
+  "ochrona zdrowia",
+  "naczelne i centralne organy administracji",
+  "rejestry",
+  "rodzinne i opiekuńcze prawo",
+  "sądowe koszty i opłaty",
+  "karne prawo wykonawcze",
+  "handlowe prawo",
+  "karne skarbowe prawo",
+  "dyplomatyczne przedstawicielstwa",
+  "godło i barwy państwa",
+  "wybory",
+  "karne prawo",
+  "obrona narodowa",
+  "pieniężny system",
+  "sądy powszechne",
+  "kodeks karny wykonawczy",
+  "przedawnienie",
+  "karne postępowanie",
+  "więziennictwo",
+  "wykroczenia",
+  "miary i narzędzia pomiarowe",
+  "dewizowe prawo",
+  "górnicze urzędy",
+  "morskie prawo",
+  "bandery",
+  "gry losowe i zakłady wzajemne",
+  "wyznania",
+  "leśnictwo",
+  "sądy wojskowe",
+  "pieczęcie urzędowe",
+  "przeciwpożarowa ochrona",
+  "handel wewnętrzny"
+ ],
+ "keywordsNames": [
+  "Policja",
+  "Inspekcja Pracy"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1982/284",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1971/343",
+    "date": "1985-07-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2005/1439",
+    "date": "2005-09-24"
+   },
+   {
+    "id": "DU/2001/1149",
+    "date": "2001-10-17"
+   },
+   {
+    "id": "DU/1999/931",
+    "date": "1999-10-17"
+   },
+   {
+    "id": "DU/1990/258",
+    "date": "1990-07-10"
+   },
+   {
+    "id": "DU/1985/137",
+    "date": "1985-09-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1981/124",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1980/18",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1971/260",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1971/117",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1971/116",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1969/98",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1969/96",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1969/95",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1969/94",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1955/314",
+    "date": "1985-07-01"
+   },
+   {
+    "id": "DU/1928/93",
+    "date": "1985-07-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19850100.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19850100.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1985-07-01",
+ "ELI": "DU/1985/100"
+}

@@ -1,0 +1,339 @@
+{
+ "address": "WDU19941110535",
+ "announcementDate": "1994-08-19",
+ "changeDate": "2026-03-12T10:11:43",
+ "displayAddress": "Dz.U. 1994 nr 111 poz. 535",
+ "pos": 535,
+ "promulgation": "1994-10-20",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 sierpnia 1994 r. o ochronie zdrowia psychicznego.",
+ "type": "Ustawa",
+ "volume": 111,
+ "year": 1994,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32016R0679",
+   "date": "2016-04-27",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "1995-01-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kontrola",
+  "przepisy karne",
+  "pomoc społeczna",
+  "sądy powszechne",
+  "nieletni",
+  "terenowe organy administracji rządowej",
+  "dokumenty",
+  "tajemnica państwowa i służbowa",
+  "ochrona zdrowia",
+  "domy pomocy społecznej",
+  "ochrona zdrowia psychicznego",
+  "farmaceutyczne środki",
+  "rehabilitacja lecznicza",
+  "zakłady opieki zdrowotnej",
+  "oświata i wychowanie",
+  "opieka zdrowotna",
+  "badania lekarskie",
+  "samorząd terytorialny",
+  "karne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. PRACY I POLITYKI SOCJALNEJ",
+  "MIN. SPRAWIEDLIWOŚCI",
+  "MIN. ZDROWIA I OPIEKI SPOŁECZNEJ",
+  "MIN. EDUKACJI NARODOWEJ",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2023/2480"
+   },
+   {
+    "id": "DU/2022/1135"
+   },
+   {
+    "id": "DU/2018/2475"
+   },
+   {
+    "id": "DU/2018/2459"
+   },
+   {
+    "id": "DU/2018/2281"
+   },
+   {
+    "id": "DU/2017/458"
+   },
+   {
+    "id": "DU/2014/522"
+   },
+   {
+    "id": "DU/2014/250"
+   },
+   {
+    "id": "DU/2013/529"
+   },
+   {
+    "id": "DU/2012/854"
+   },
+   {
+    "id": "DU/2012/740"
+   },
+   {
+    "id": "DU/2012/494"
+   },
+   {
+    "id": "DU/2012/1147"
+   },
+   {
+    "id": "DU/2011/128"
+   },
+   {
+    "id": "DU/2010/552"
+   },
+   {
+    "id": "DU/2006/126"
+   },
+   {
+    "id": "DU/2005/1871"
+   },
+   {
+    "id": "DU/1999/594"
+   },
+   {
+    "id": "DU/1997/76"
+   },
+   {
+    "id": "DU/1996/537"
+   },
+   {
+    "id": "DU/1996/38"
+   },
+   {
+    "id": "DU/1995/736"
+   },
+   {
+    "id": "DU/1995/653"
+   },
+   {
+    "id": "DU/1995/614"
+   },
+   {
+    "id": "DU/1995/514"
+   },
+   {
+    "id": "DU/1995/503"
+   },
+   {
+    "id": "DU/1995/460"
+   },
+   {
+    "id": "DU/1995/128"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/187",
+    "date": "2028-05-19"
+   },
+   {
+    "id": "DU/2023/1972",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2022/974",
+    "date": "2022-05-26"
+   },
+   {
+    "id": "DU/2022/1700",
+    "date": "2022-09-01"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2019/1690",
+    "date": "2019-10-04"
+   },
+   {
+    "id": "DU/2018/138",
+    "date": "2018-02-01"
+   },
+   {
+    "id": "DU/2017/2439",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2017/2245",
+    "date": "2018-01-05"
+   },
+   {
+    "id": "DU/2016/960",
+    "date": "2016-07-15"
+   },
+   {
+    "id": "DU/2016/1245",
+    "date": "2016-08-16"
+   },
+   {
+    "id": "DU/2015/1916",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2011/696",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2011/654",
+    "date": "2011-07-01"
+   },
+   {
+    "id": "DU/2011/19",
+    "date": "2011-02-11"
+   },
+   {
+    "id": "DU/2010/679",
+    "date": "2010-09-18"
+   },
+   {
+    "id": "DU/2010/1228",
+    "date": "2011-01-02"
+   },
+   {
+    "id": "DU/2009/817",
+    "date": "2009-07-10"
+   },
+   {
+    "id": "DU/2009/641",
+    "date": "2009-06-05"
+   },
+   {
+    "id": "DU/2008/1108",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2007/831",
+    "date": "2007-10-07"
+   },
+   {
+    "id": "DU/2007/766",
+    "date": "2007-07-28"
+   },
+   {
+    "id": "DU/2005/1462",
+    "date": "2006-01-01"
+   },
+   {
+    "id": "DU/2005/1398",
+    "date": "2006-03-02"
+   },
+   {
+    "id": "DU/2005/1183",
+    "date": "2005-08-13"
+   },
+   {
+    "id": "DU/2000/1268",
+    "date": "2001-03-30"
+   },
+   {
+    "id": "DU/1999/95",
+    "date": "1999-03-11"
+   },
+   {
+    "id": "DU/1998/668",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1997/731",
+    "date": "1997-10-26"
+   },
+   {
+    "id": "DU/1997/554",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1997/153",
+    "date": "1999-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/422",
+    "date": "1995-01-21"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/917"
+   },
+   {
+    "id": "DU/2022/2123"
+   },
+   {
+    "id": "DU/2020/685"
+   },
+   {
+    "id": "DU/2018/1878"
+   },
+   {
+    "id": "DU/2017/882"
+   },
+   {
+    "id": "DU/2016/546"
+   },
+   {
+    "id": "DU/2011/1375"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1990/506"
+   },
+   {
+    "id": "DU/1964/296"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2016/1245"
+   },
+   {
+    "id": "DU/2011/1436"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19940535.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19940535.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19940535Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1995-01-21",
+ "ELI": "DU/1994/535"
+}

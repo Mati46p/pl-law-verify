@@ -1,0 +1,114 @@
+{
+ "address": "WDU19890200106",
+ "announcementDate": "1989-04-07",
+ "changeDate": "2024-07-15T11:02:14",
+ "displayAddress": "Dz.U. 1989 nr 20 poz. 106",
+ "pos": 106,
+ "promulgation": "1989-04-10",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 kwietnia 1989 r. o związkach zawodowych rolników indywidualnych.",
+ "type": "Ustawa",
+ "volume": 20,
+ "year": 1989,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1989-04-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rolne prawo",
+  "sądy powszechne",
+  "rejestry sądowe",
+  "związki zawodowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/1450",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2021/1579",
+    "date": "2021-09-11"
+   },
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2015/838",
+    "date": "2015-07-03"
+   },
+   {
+    "id": "DU/2014/434",
+    "date": "2014-04-18"
+   },
+   {
+    "id": "DU/2008/876",
+    "date": "2008-08-16"
+   },
+   {
+    "id": "DU/2006/1472",
+    "date": "2006-11-07"
+   },
+   {
+    "id": "DU/1997/769",
+    "date": "2001-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/908"
+   },
+   {
+    "id": "DU/2022/99"
+   },
+   {
+    "id": "DU/2019/210"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1952/232"
+   }
+  ],
+  "Sprostowanie": [
+   {
+    "id": "DU/1989/115"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19890106.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19890106.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19890106L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19890106Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1989-04-10",
+ "ELI": "DU/1989/106"
+}

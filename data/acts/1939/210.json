@@ -1,0 +1,70 @@
+{
+ "address": "WDU19390330210",
+ "announcementDate": "1939-04-05",
+ "changeDate": "2024-03-15T10:55:26",
+ "displayAddress": "Dz.U. 1939 nr 33 poz. 210",
+ "pos": 210,
+ "promulgation": "1939-04-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 kwietnia 1939 r. o pożyczkach premiowych.",
+ "type": "Ustawa",
+ "volume": 33,
+ "year": 1939,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1939-05-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "pożyczki państwowe",
+  "tytuły na okaziciela",
+  "papiery wartościowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1939/363"
+   },
+   {
+    "id": "DU/1939/311"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1936/249"
+   },
+   {
+    "id": "DU/1928/321"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19390210.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19390210.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19390210L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1939-05-15",
+ "ELI": "DU/1939/210"
+}

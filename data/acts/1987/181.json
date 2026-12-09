@@ -1,0 +1,195 @@
+{
+ "address": "WDU19870330181",
+ "announcementDate": "1987-10-23",
+ "changeDate": "2024-03-15T11:16:51",
+ "displayAddress": "Dz.U. 1987 nr 33 poz. 181",
+ "pos": 181,
+ "promulgation": "1987-10-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 października 1987 r. o zmianie niektórych ustaw regulujących zasady funkcjonowania gospodarki narodowej.",
+ "type": "Ustawa",
+ "volume": 33,
+ "year": 1987,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1987-10-24",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "samorząd załogi",
+  "celne prawo",
+  "wynagrodzenia",
+  "spółdzielczość",
+  "handel zagraniczny",
+  "terenowe organy administracji rządowej",
+  "koncesje",
+  "wynalazczość",
+  "bankowe prawo",
+  "fundusze",
+  "jakość wyrobów",
+  "rzemiosło",
+  "spółki",
+  "finansowa gospodarka",
+  "reforma gospodarcza",
+  "przedsiębiorstwa państwowe",
+  "konsultacje społeczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "PRZEW. KOMISJI PLANOWANIA RADY MINISTRÓW",
+  "RADA MINISTRÓW",
+  "MIN. WSPÓŁPRACY GOSPODARCZEJ Z ZAGRANICĄ"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1989/17"
+   },
+   {
+    "id": "MP/1988/207"
+   },
+   {
+    "id": "DU/1987/201"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/1994/547",
+    "date": "1994-11-25"
+   },
+   {
+    "id": "DU/1993/250",
+    "date": "1994-01-01"
+   },
+   {
+    "id": "DU/1991/18",
+    "date": "1991-01-01"
+   },
+   {
+    "id": "DU/1990/505",
+    "date": "1990-12-17"
+   },
+   {
+    "id": "DU/1989/445",
+    "date": "1990-01-01"
+   },
+   {
+    "id": "DU/1989/21",
+    "date": "1989-02-10"
+   },
+   {
+    "id": "DU/1989/134",
+    "date": "1989-05-01"
+   },
+   {
+    "id": "DU/1989/10",
+    "date": "1989-01-01"
+   },
+   {
+    "id": "DU/1988/325",
+    "date": "1989-01-01"
+   },
+   {
+    "id": "DU/1988/324",
+    "date": "1989-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1986/88",
+    "date": "1987-10-24"
+   },
+   {
+    "id": "DU/1985/297",
+    "date": "1987-10-24"
+   },
+   {
+    "id": "DU/1985/142",
+    "date": "1987-10-24"
+   },
+   {
+    "id": "DU/1985/11",
+    "date": "1987-10-24"
+   },
+   {
+    "id": "DU/1984/283",
+    "date": "1987-10-24"
+   },
+   {
+    "id": "DU/1984/25",
+    "date": "1987-10-24"
+   },
+   {
+    "id": "DU/1983/185",
+    "date": "1987-10-24"
+   },
+   {
+    "id": "DU/1982/59",
+    "date": "1987-10-24"
+   },
+   {
+    "id": "DU/1982/56",
+    "date": "1987-10-24"
+   },
+   {
+    "id": "DU/1982/54",
+    "date": "1987-10-24"
+   },
+   {
+    "id": "DU/1982/51",
+    "date": "1987-10-24"
+   },
+   {
+    "id": "DU/1982/210",
+    "date": "1987-10-24"
+   },
+   {
+    "id": "DU/1981/123",
+    "date": "1987-10-24"
+   },
+   {
+    "id": "DU/1981/122",
+    "date": "1987-10-24"
+   },
+   {
+    "id": "DU/1979/7",
+    "date": "1987-10-24"
+   },
+   {
+    "id": "DU/1975/56",
+    "date": "1987-10-24"
+   },
+   {
+    "id": "DU/1972/272",
+    "date": "1987-10-24"
+   },
+   {
+    "id": "DU/1972/164",
+    "date": "1987-10-24"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19870181.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19870181.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1987-10-24",
+ "ELI": "DU/1987/181"
+}

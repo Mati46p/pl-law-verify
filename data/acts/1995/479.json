@@ -1,0 +1,149 @@
+{
+ "address": "WDU19950970479",
+ "announcementDate": "1995-06-30",
+ "changeDate": "2024-03-15T11:31:26",
+ "displayAddress": "Dz.U. 1995 nr 97 poz. 479",
+ "pos": 479,
+ "promulgation": "1995-08-23",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 czerwca 1995 r. o stosunku Państwa do Kościoła Ewangelicko-Metodystycznego w Rzeczypospolitej Polskiej.",
+ "type": "Ustawa",
+ "volume": 97,
+ "year": 1995,
+ "authorizedBody": [
+  "MIN. SZEF URZĘDU RADY MINISTRÓW"
+ ],
+ "directives": [],
+ "entryIntoForce": "1995-09-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "celne prawo",
+  "biblioteki",
+  "ewidencja gruntów i budynków",
+  "podatki",
+  "darowizny",
+  "zabytki",
+  "administracyjne postępowanie",
+  "ochrona zdrowia",
+  "rejestry",
+  "szkolnictwo wyższe",
+  "muzea",
+  "oświata i wychowanie",
+  "cywilne postępowanie",
+  "ubezpieczenia społeczne",
+  "święta",
+  "kościoły",
+  "nieruchomości",
+  "obrona narodowa",
+  "cmentarze",
+  "użytkowanie wieczyste",
+  "księgi wieczyste i hipoteka",
+  "nauczyciele",
+  "wyznania",
+  "fundacje",
+  "świadectwa i dyplomy"
+ ],
+ "keywordsNames": [
+  "Kościół Ewangelicko-Metodystyczny"
+ ],
+ "obligated": [
+  "MIN. ZDROWIA I OPIEKI SPOŁECZNEJ",
+  "MIN. EDUKACJI NARODOWEJ",
+  "MIN. SZEF URZĘDU RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1945/259",
+    "date": "1995-09-06"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1996/389"
+   },
+   {
+    "id": "DU/1996/630"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/1700",
+    "date": "2022-09-01"
+   },
+   {
+    "id": "DU/2014/498",
+    "date": "2014-07-18"
+   },
+   {
+    "id": "DU/2011/654",
+    "date": "2011-07-01"
+   },
+   {
+    "id": "DU/2010/673",
+    "date": "2010-07-01"
+   },
+   {
+    "id": "DU/2004/623",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1998/668",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1998/375",
+    "date": "1998-05-30"
+   },
+   {
+    "id": "DU/1997/557",
+    "date": "1998-09-01"
+   },
+   {
+    "id": "DU/1997/153",
+    "date": "1999-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/85"
+   },
+   {
+    "id": "DU/2014/1712"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1990/191"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19950479.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19950479.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19950479Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1995-09-06",
+ "ELI": "DU/1995/479"
+}

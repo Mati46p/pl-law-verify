@@ -1,0 +1,98 @@
+{
+ "address": "WDU19910830371",
+ "announcementDate": "1991-08-24",
+ "changeDate": "2024-03-15T11:31:42",
+ "displayAddress": "Dz.U. 1991 nr 83 poz. 371",
+ "pos": 371,
+ "promulgation": "1991-09-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 sierpnia 1991 r. o zmianie ustawy o Rzeczniku Praw Obywatelskich oraz ustaw - Kodeks postępowania karnego, o Sądzie Najwyższym i o Trybunale Konstytucyjnym.",
+ "type": "Ustawa",
+ "volume": 83,
+ "year": 1991,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1991-09-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "prawa obywatelskie",
+  "prawo pracy",
+  "kierownicze stanowiska państwowe",
+  "wykładnia prawa",
+  "cywilne postępowanie",
+  "karne postępowanie",
+  "pracownicy urzędów państwowych",
+  "administracyjne postępowanie",
+  "prokuratura"
+ ],
+ "keywordsNames": [
+  "Sejm",
+  "Sąd Najwyższy",
+  "Rzecznik Praw Obywatelskich",
+  "Trybunał Konstytucyjny",
+  "Senat"
+ ],
+ "obligated": [
+  "MARSZAŁEK SEJMU"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1991/471"
+   },
+   {
+    "id": "DU/1991/470"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1987/123",
+    "date": "1991-09-19"
+   },
+   {
+    "id": "DU/1985/98",
+    "date": "1991-09-19"
+   },
+   {
+    "id": "DU/1984/241",
+    "date": "1991-09-19"
+   },
+   {
+    "id": "DU/1969/96",
+    "date": "1991-09-19"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19910371.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19910371.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19910371L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D19910371Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1991-09-19",
+ "ELI": "DU/1991/371"
+}

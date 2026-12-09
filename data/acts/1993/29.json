@@ -1,0 +1,98 @@
+{
+ "address": "WDU19930060029",
+ "announcementDate": "1992-12-19",
+ "changeDate": "2024-03-15T11:34:01",
+ "displayAddress": "Dz.U. 1993 nr 6 poz. 29",
+ "pos": 29,
+ "promulgation": "1993-01-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 grudnia 1992 r. o zmianie ustawy - Prawo bankowe i niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 6,
+ "year": 1993,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1993-02-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółki",
+  "papiery wartościowe",
+  "banki",
+  "bankowe prawo",
+  "kredyty i pożyczki"
+ ],
+ "keywordsNames": [
+  "Bank Gospodarstwa Krajowego"
+ ],
+ "obligated": [
+  "PREZ. NARODOWEGO BANKU POLSKIEGO"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/1997/939",
+    "date": "1998-01-01"
+   },
+   {
+    "id": "DU/1997/938",
+    "date": "1998-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1991/464",
+    "date": "1993-02-10"
+   },
+   {
+    "id": "DU/1989/22",
+    "date": "1993-02-10"
+   },
+   {
+    "id": "DU/1989/21",
+    "date": "1993-02-10"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1991/155"
+   },
+   {
+    "id": "DU/1951/279"
+   },
+   {
+    "id": "DU/1948/411"
+   },
+   {
+    "id": "DU/1948/410"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19930029.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19930029.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19930029L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1993-02-10",
+ "ELI": "DU/1993/29"
+}

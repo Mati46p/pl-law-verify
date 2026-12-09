@@ -1,0 +1,76 @@
+{
+ "address": "WDU19840360192",
+ "announcementDate": "1984-07-21",
+ "changeDate": "2024-03-15T11:18:38",
+ "displayAddress": "Dz.U. 1984 nr 36 poz. 192",
+ "pos": 192,
+ "promulgation": "1984-07-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 lipca 1984 r. o amnestii.",
+ "type": "Ustawa",
+ "volume": 36,
+ "year": 1984,
+ "authorizedBody": [
+  "PROKURATOR GENERALNY",
+  "MIN. SPRAWIEDLIWOŚCI",
+  "MIN. SPRAW WEWNĘTRZNYCH",
+  "MIN. SPRAW ZAGRANICZNYCH",
+  "MIN. OBRONY NARODOWEJ"
+ ],
+ "directives": [],
+ "entryIntoForce": "1984-07-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "więziennictwo",
+  "wykroczenia",
+  "amnestia",
+  "karne prawo"
+ ],
+ "keywordsNames": [
+  "Trybunał Stanu"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Odesłania": [
+   {
+    "id": "DU/1982/84"
+   },
+   {
+    "id": "DU/1981/154"
+   },
+   {
+    "id": "DU/1981/124"
+   },
+   {
+    "id": "DU/1971/260"
+   },
+   {
+    "id": "DU/1969/94"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19840192.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19840192.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1984-07-23",
+ "ELI": "DU/1984/192"
+}

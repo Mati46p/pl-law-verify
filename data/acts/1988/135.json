@@ -1,0 +1,94 @@
+{
+ "address": "WDU19880200135",
+ "announcementDate": "1988-06-17",
+ "changeDate": "2024-11-25T09:48:06",
+ "displayAddress": "Dz.U. 1988 nr 20 poz. 135",
+ "pos": 135,
+ "promulgation": "1988-06-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 czerwca 1988 r. o zmianie niektórych przepisów prawa karnego i prawa o wykroczeniach.",
+ "type": "Ustawa",
+ "volume": 20,
+ "year": 1988,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1988-07-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny wykonawczy",
+  "karne prawo wykonawcze",
+  "karne postępowanie",
+  "wykroczenia",
+  "karne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2001/1149",
+    "date": "2001-10-17"
+   },
+   {
+    "id": "DU/1990/258",
+    "date": "1990-07-10"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1985/101",
+    "date": "1988-07-01"
+   },
+   {
+    "id": "DU/1981/124",
+    "date": "1988-07-01"
+   },
+   {
+    "id": "DU/1971/116",
+    "date": "1988-07-01"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "1988-07-01"
+   },
+   {
+    "id": "DU/1969/98",
+    "date": "1988-07-01"
+   },
+   {
+    "id": "DU/1969/96",
+    "date": "1988-07-01"
+   },
+   {
+    "id": "DU/1969/94",
+    "date": "1988-07-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19880135.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19880135.pdf",
+   "type": "I"
+  }
+ ],
+ "validFrom": "1988-07-01",
+ "ELI": "DU/1988/135"
+}

@@ -1,0 +1,52 @@
+{
+ "address": "WDU19890030014",
+ "announcementDate": "1989-01-31",
+ "changeDate": "2024-03-15T11:17:22",
+ "displayAddress": "Dz.U. 1989 nr 3 poz. 14",
+ "pos": 14,
+ "promulgation": "1989-02-07",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 31 stycznia 1989 r. o nadaniu Akademii Medycznej w Bydgoszczy imienia Ludwika Rydygiera.",
+ "type": "Ustawa",
+ "volume": 3,
+ "year": 1989,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1989-02-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe",
+  "szkolnictwo medyczne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19890014.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19890014.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19890014L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "1989-02-07",
+ "ELI": "DU/1989/14"
+}

@@ -1,0 +1,211 @@
+{
+ "address": "WDU19941110537",
+ "announcementDate": "1994-09-02",
+ "changeDate": "2026-02-18T00:00:00",
+ "displayAddress": "Dz.U. 1994 nr 111 poz. 537",
+ "pos": 537,
+ "promulgation": "1994-10-20",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 2 września 1994 r. o świadczeniu pieniężnym i uprawnieniach przysługujących żołnierzom zastępczej służby wojskowej przymusowo zatrudnianym w kopalniach węgla, kamieniołomach, zakładach rud uranu i batalionach budowlanych",
+ "type": "Ustawa",
+ "volume": 111,
+ "year": 1994,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1994-11-19",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wynagrodzenia",
+  "górnicze prawo",
+  "inwalidzi",
+  "wydobywanie kopalin",
+  "emerytury i renty",
+  "służba zastępcza"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. OBRONY NARODOWEJ"
+ ],
+ "previousTitle": [
+  "Ustawa z dnia 2 września 1994 r. o dodatku i uprawnieniach przysługujących żołnierzom zastępczej służby wojskowej przymusowo zatrudnianym w kopalniach węgla, kamieniołomach i zakładach wydobywania rud uranu."
+ ],
+ "prints": [],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2026/229"
+   },
+   {
+    "id": "MP/2025/149"
+   },
+   {
+    "id": "MP/2024/121"
+   },
+   {
+    "id": "MP/2022/256"
+   },
+   {
+    "id": "MP/2018/221"
+   },
+   {
+    "id": "MP/2016/175"
+   },
+   {
+    "id": "MP/2014/161"
+   },
+   {
+    "id": "MP/2013/92"
+   },
+   {
+    "id": "MP/2011/160"
+   },
+   {
+    "id": "MP/2010/107"
+   },
+   {
+    "id": "MP/2009/186"
+   },
+   {
+    "id": "MP/2008/209"
+   },
+   {
+    "id": "MP/2006/163"
+   },
+   {
+    "id": "MP/2004/166"
+   },
+   {
+    "id": "MP/2003/158"
+   },
+   {
+    "id": "MP/2001/266"
+   },
+   {
+    "id": "MP/2000/318"
+   },
+   {
+    "id": "MP/1999/260"
+   },
+   {
+    "id": "DU/2019/859"
+   },
+   {
+    "id": "DU/2012/422"
+   },
+   {
+    "id": "DU/2002/484"
+   },
+   {
+    "id": "DU/2000/537"
+   },
+   {
+    "id": "DU/1999/1253"
+   },
+   {
+    "id": "DU/1996/266"
+   },
+   {
+    "id": "DU/1994/707"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2021/794",
+    "date": "2021-05-30"
+   },
+   {
+    "id": "DU/2019/752",
+    "date": "2019-05-10"
+   },
+   {
+    "id": "DU/2014/496",
+    "date": "2014-05-18"
+   },
+   {
+    "id": "DU/2005/725",
+    "date": "2005-06-01"
+   },
+   {
+    "id": "DU/2004/1264",
+    "date": "2004-07-01"
+   },
+   {
+    "id": "DU/2001/968",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/2001/1788",
+    "date": "2002-01-01"
+   },
+   {
+    "id": "DU/2000/1181",
+    "date": "2000-12-15"
+   },
+   {
+    "id": "DU/1999/902",
+    "date": "2000-01-01"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1995/681",
+    "date": "1996-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2021/1774"
+   },
+   {
+    "id": "DU/2020/619"
+   },
+   {
+    "id": "DU/2014/1373"
+   },
+   {
+    "id": "DU/2001/622"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1982/267"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2000/1181"
+   },
+   {
+    "id": "DU/1995/699"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19940537.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19940537.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19940537Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1994-11-19",
+ "ELI": "DU/1994/537"
+}

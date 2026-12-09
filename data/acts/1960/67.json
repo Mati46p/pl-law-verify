@@ -1,0 +1,126 @@
+{
+ "address": "WDU19600110067",
+ "announcementDate": "1960-02-17",
+ "changeDate": "2024-08-02T09:25:23",
+ "displayAddress": "Dz.U. 1960 nr 11 poz. 67",
+ "pos": 67,
+ "promulgation": "1960-03-01",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 lutego 1960 r. o utracie mocy prawnej niektórych ksiąg wieczystych.",
+ "type": "Ustawa",
+ "volume": 11,
+ "year": 1960,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1960-03-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "scalanie i wymiana gruntów",
+  "księgi wieczyste i hipoteka",
+  "grunty rolne i leśne"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1932/392",
+    "date": "1960-03-01"
+   },
+   {
+    "id": "DU/1931/340",
+    "date": "1960-03-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/1970/33"
+   },
+   {
+    "id": "DU/1969/139"
+   },
+   {
+    "id": "DU/1963/24"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2022/32",
+    "date": "2022-02-10"
+   },
+   {
+    "id": "DU/2002/984",
+    "date": "2002-10-27"
+   },
+   {
+    "id": "DU/1998/668",
+    "date": "1999-01-01"
+   },
+   {
+    "id": "DU/1989/55",
+    "date": "1989-06-01"
+   },
+   {
+    "id": "DU/1982/80",
+    "date": "1982-04-06"
+   },
+   {
+    "id": "DU/1968/13",
+    "date": "1968-01-27"
+   },
+   {
+    "id": "DU/1962/169",
+    "date": "1962-06-29"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1949/367",
+    "date": "1960-03-01"
+   },
+   {
+    "id": "DU/1949/339",
+    "date": "1960-03-01"
+   },
+   {
+    "id": "DU/1923/718",
+    "date": "1960-03-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1118"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19600067.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19600067.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19600067Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1960-03-01",
+ "ELI": "DU/1960/67"
+}

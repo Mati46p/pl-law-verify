@@ -1,0 +1,205 @@
+{
+ "address": "WDU19580170071",
+ "announcementDate": "1958-03-12",
+ "changeDate": "2024-03-15T11:00:56",
+ "displayAddress": "Dz.U. 1958 nr 17 poz. 71",
+ "pos": 71,
+ "promulgation": "1958-04-05",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 marca 1958 r. o sprzedaży państwowych nieruchomości rolnych oraz uporządkowaniu niektórych spraw, związanych z przeprowadzeniem reformy rolnej i osadnictwa rolnego.",
+ "type": "Ustawa",
+ "volume": 17,
+ "year": 1958,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "1958-04-05",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wywłaszczenia",
+  "księgi wieczyste i hipoteka",
+  "kombatanci",
+  "grunty rolne i leśne",
+  "przejęcie mienia na własność państwa",
+  "reforma rolna",
+  "bankowe prawo"
+ ],
+ "keywordsNames": [
+  "Państwowy Fundusz Ziemi"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "MIN. PRACY I OPIEKI SPOŁECZNEJ",
+  "MIN. ROLNICTWA"
+ ],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1945/321",
+    "date": "1958-04-05"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/1989/141"
+   },
+   {
+    "id": "MP/1985/80"
+   },
+   {
+    "id": "MP/1982/205"
+   },
+   {
+    "id": "MP/1979/114"
+   },
+   {
+    "id": "MP/1974/54"
+   },
+   {
+    "id": "MP/1972/217"
+   },
+   {
+    "id": "MP/1969/424"
+   },
+   {
+    "id": "MP/1965/219"
+   },
+   {
+    "id": "MP/1963/248"
+   },
+   {
+    "id": "MP/1962/335"
+   },
+   {
+    "id": "MP/1961/360"
+   },
+   {
+    "id": "MP/1961/359"
+   },
+   {
+    "id": "MP/1960/116"
+   },
+   {
+    "id": "MP/1959/92"
+   },
+   {
+    "id": "MP/1959/4"
+   },
+   {
+    "id": "MP/1958/143"
+   },
+   {
+    "id": "DU/1958/88"
+   },
+   {
+    "id": "DU/1958/211"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/1991/464",
+    "date": "1992-01-01"
+   },
+   {
+    "id": "DU/1990/198",
+    "date": "1990-05-27"
+   },
+   {
+    "id": "DU/1989/56",
+    "date": "1989-06-01"
+   },
+   {
+    "id": "DU/1971/250",
+    "date": "1971-11-04"
+   },
+   {
+    "id": "DU/1968/6",
+    "date": "1968-01-01"
+   },
+   {
+    "id": "DU/1963/168",
+    "date": "1963-07-05"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1955/107",
+    "date": "1958-04-05"
+   },
+   {
+    "id": "DU/1949/339",
+    "date": "1958-04-05"
+   },
+   {
+    "id": "DU/1946/279",
+    "date": "1958-04-05"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/1989/348"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1957/173"
+   },
+   {
+    "id": "DU/1957/172"
+   },
+   {
+    "id": "DU/1957/132"
+   },
+   {
+    "id": "DU/1949/339"
+   },
+   {
+    "id": "DU/1949/197"
+   },
+   {
+    "id": "DU/1946/279"
+   },
+   {
+    "id": "DU/1945/321"
+   },
+   {
+    "id": "DU/1945/13"
+   },
+   {
+    "id": "DU/1944/17"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/1991/88"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D19580071.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D19580071.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D19580071Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "1958-04-05",
+ "ELI": "DU/1958/71"
+}
