@@ -1,4 +1,4 @@
-"""Pobiera tekst HTML ustaw z data/acts/ do data/html/ (z api.sejm.gov.pl, 1 zapytanie na 3 s).
+"""Pobiera tekst HTML ustaw z data/acts/ do data/html/ (z eli.gov.pl, 1 zapytanie na 3 s; akty z TJ pomijane).
 
 Uzycie: python tools/fetch_texts.py
 Pomija akty bez tekstu HTML i pliki juz pobrane. data/html/ nie trafia do gita.
@@ -16,6 +16,9 @@ HTML = ROOT / "data" / "html"
 def main() -> None:
     HTML.mkdir(parents=True, exist_ok=True)
     pliki = sorted(p for p in ACTS.glob("*/*.json"))
+    # akty z tekstem jednolitym analizujemy na TJ (fetch_tj.py), tekst pierwotny zbedny
+    akt_plik = ROOT / "data" / "aktualnosc.json"
+    aktualnosc = json.loads(akt_plik.read_text(encoding="utf-8")) if akt_plik.exists() else {}
     ok = brak = blad = 0
     for p in pliki:
         akt = json.loads(p.read_text(encoding="utf-8"))
@@ -26,8 +29,10 @@ def main() -> None:
         if not akt.get("textHTML"):
             brak += 1
             continue
-        # api.sejm.gov.pl, bo eli.gov.pl obsluguje rownolegle fetch_acts.py (WAF)
-        url = f"https://api.sejm.gov.pl/eli/acts/DU/{akt['year']}/{akt['pos']}/text.html"
+        if aktualnosc.get(f"DU/{akt['year']}/{akt['pos']}", {}).get("tj"):
+            continue
+        # eli.gov.pl, bo api.sejm.gov.pl obsluguje rownolegle fetch_tj.py
+        url = f"https://eli.gov.pl/api/acts/DU/{akt['year']}/{akt['pos']}/text.html"
         try:
             time.sleep(3)
             req = urllib.request.Request(url, headers={"User-Agent": "lean-pl-law/0.1"})
