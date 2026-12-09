@@ -1,0 +1,1 @@
+{"nodes":120,"edges":[["1","2"],["2","3"]],"cycles":[["10","11","10"]],"hubs":[{"art":"166","odeslan_do":4},{"art":"49","odeslan_do":3}],"orphans":["77","78"],"longest_chain":["764^9","761^2","761"],"stats":{"ustawy":2,"przepisy":300,"odeslania":150}}
