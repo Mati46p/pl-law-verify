@@ -14,6 +14,7 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import aktualnosc  # noqa: E402
 from gen_lean import generuj_pelny  # noqa: E402
 from parse_act import parsuj  # noqa: E402
 
@@ -32,6 +33,25 @@ def znajdz_html() -> dict[str, pathlib.Path]:
                 if NAZWA_RE.match(p.stem):
                     wynik[p.stem] = p
     return wynik
+
+
+def znajdz_tj() -> dict[str, pathlib.Path]:
+    """RRRR_POZ aktu -> plik tekstu jednolitego (data/html_tj); TJ ma pierwszenstwo przed pierwotnym."""
+    k = DATA / "html_tj"
+    return {p.stem: p for p in k.glob("*.html") if NAZWA_RE.match(p.stem)} if k.is_dir() else {}
+
+
+def status_aktu(meta: dict, plik_tj: pathlib.Path | None) -> dict:
+    """Aktualnosc tekstu: TJ liczy sie tylko gdy plik faktycznie pobrany (inaczej jak brak TJ)."""
+    if not meta.get("references") and not meta.get("ELI"):
+        return {"status": "brak_metadanych", "tj": None, "zmiany_po_tj": []}  # np. samples/ bez data/acts
+    tj = aktualnosc.najnowszy_tj(meta) if plik_tj else None
+    return aktualnosc.ocena(meta, tj)
+
+
+def kategoria_prawa(status: str) -> str:
+    """Usterki ze starego tekstu zmienionej ustawy nie sa dowodem na usterke prawa."""
+    return "niepewne" if status == "pierwotny_zmieniony" else "prawo"
 
 
 def klucz(stem: str) -> tuple[int, int]:
@@ -74,13 +94,18 @@ def czasy_z_logu(log: str) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--times", metavar="LOG", help="zamiast budowac: wyciagnij czasy z logu lake build")
+    ap.add_argument("--limit", type=int, help="oprocz samples: tylko tyle pierwszych aktow z data/html (do prob)")
     ap.add_argument("--samples-only", action="store_true")
     a = ap.parse_args()
     if a.times:
         return czasy_z_logu(a.times)
     html = znajdz_html()
+    tj_pliki = znajdz_tj()
     if a.samples_only:
         html = {k: v for k, v in html.items() if v.parent.name == "samples"}
+    if a.limit is not None:
+        dane = sorted((k for k, v in html.items() if v.parent.name != "samples"), key=klucz)[: a.limit]
+        html = {k: v for k, v in html.items() if v.parent.name == "samples" or k in dane}
     if not html:
         sys.exit("Brak plikow HTML (samples/ ani data/html/)")
 
@@ -97,26 +122,36 @@ def main() -> None:
         meta = metadane(rok, poz)
         tytul = meta.get("title") or eli
         lnk = link(rok, poz, meta)
-        sciezka = str(html[stem])
+        plik_tj = tj_pliki.get(stem)
+        st = status_aktu(meta, plik_tj)
+        sciezka = str(plik_tj or html[stem])
+        akt = {"aktualnosc": st["status"]}
+        if st["status"] == "tj_nieaktualny":
+            akt["do_weryfikacji"] = True  # zmiany ogloszone po TJ: tekst moze byc nieaktualny
+        kat = kategoria_prawa(st["status"])
         w = parsuj(sciezka)
         for u in w["usterki_zrodla"]:
             usterki.append({"eli": eli, "przepis": u["id_html"], "cytat": u["cytat"], "link": lnk,
-                            "twierdzenie": "", "kategoria": "zrodlo", "rodzaj": u["rodzaj"]})
+                            "twierdzenie": "", "kategoria": "zrodlo", "rodzaj": u["rodzaj"], **akt})
         if not w["jednostki"]:
             print(f"{eli}: 0 jednostek, bez pliku Lean")
             continue
         kod, ok, zle, szczegoly, uchylone = generuj_pelny(sciezka, eli, tytul)
+        if plik_tj:
+            nota = (f"-- Tekst zrodlowy: tekst jednolity {st['tj']} (obwieszczenie), aktualnosc: {st['status']}; "
+                    "ELI aktu = akt pierwotny." + chr(10) + chr(10))
+            kod = kod.replace("-/" + chr(10) + chr(10) + "namespace ", "-/" + chr(10) + chr(10) + nota + "namespace ", 1)
         nazwa = f"DU_{rok}_{poz}"
         (acts_dir / f"{nazwa}.lean").write_text(kod, encoding="utf-8", newline="\n")
         moduly.append(nazwa)
         for s in szczegoly:
             usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
-                            "twierdzenie": f"PlLaw.Acts.{nazwa}.faults_broken", "kategoria": "prawo",
-                            "rodzaj": "odeslanie_do_nieistniejacej_jednostki"})
+                            "twierdzenie": f"PlLaw.Acts.{nazwa}.faults_broken", "kategoria": kat,
+                            "rodzaj": "odeslanie_do_nieistniejacej_jednostki", **akt})
         for s in uchylone:
             usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
-                            "twierdzenie": f"PlLaw.Acts.{nazwa}.dead_faults", "kategoria": "prawo",
-                            "rodzaj": "odeslanie_do_uchylonego"})
+                            "twierdzenie": f"PlLaw.Acts.{nazwa}.dead_faults", "kategoria": kat,
+                            "rodzaj": "odeslanie_do_uchylonego", **akt})
         print(f"{eli}: odeslania poprawne {ok}, usterki prawa {zle}, usterki zrodla {len(w['usterki_zrodla'])}")
 
     agregat = [f"import PlLaw.Acts.{m}" for m in moduly]
@@ -129,7 +164,8 @@ def main() -> None:
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(usterki, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     pr = sum(1 for u in usterki if u["kategoria"] == "prawo")
-    print(f"akty z Lean: {len(moduly)}, usterki prawa: {pr}, usterki zrodla: {len(usterki) - pr}")
+    nie = sum(1 for u in usterki if u["kategoria"] == "niepewne")
+    print(f"akty z Lean: {len(moduly)}, usterki prawa: {pr}, niepewne: {nie}, usterki zrodla: {len(usterki) - pr - nie}")
 
 
 if __name__ == "__main__":
