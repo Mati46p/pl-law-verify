@@ -26,7 +26,11 @@ class TestKC(unittest.TestCase):
             self.skipTest("brak samples/2024_1061.html")
         w = parse_act.parsuj(p)
         self.assertEqual(len(w["jednostki"]), 2916)
-        self.assertEqual(len(w["odeslania"]), 102)
+        # 102 -> 99: trzy odeslania w obwieszczeniu ("art. 16 i art. 26 ustawy z dnia 13 lipca 2023 r.") dotycza
+        # obcych ustaw zmieniajacych, nie KC (#10)
+        self.assertEqual(len(w["odeslania"]), 99)
+        self.assertEqual(sorted(o["z"] for o in w["odeslania_obce"] if o["z"].startswith("pass_")),
+                         ["pass_2-pint_1", "pass_2-pint_2", "pass_2-pint_3"])
         self.assertEqual(w["usterki_zrodla"], [])
 
 
@@ -77,6 +81,21 @@ class TestAktZmieniany(unittest.TestCase):
     def test_wewnetrzne_zostaje(self):
         w = self._parsuj("<div class='unit unit_arti pro-text' id='arti_1'>Art. 1. Przepis art. 2 stosuje się.</div>")
         self.assertEqual([o["art"] for o in w["odeslania"]], ["2"])
+
+
+class TestUstepPass(unittest.TestCase):
+    """Ustep w artykule zapisany jako unit_pass ("arti_5-pass_1") jest ustepem (#10)."""
+
+    def test_pass_w_artykule_to_ustep(self):
+        w = TestAktZmieniany._parsuj(None, (
+            "<div class='unit unit_arti pro-text' id='arti_5'>Art. 5."
+            "<div class='unit unit_pass pro-text' id='arti_5-pass_1'>1. Tekst."
+            "<div class='unit unit_pint pro-text' id='arti_5-pass_1-pint_1'>1) punkt.</div></div>"
+            "<div class='unit unit_pass pro-text' id='arti_5-pass_2'>2. Zob. art. 5 ust. 1 pkt 1.</div></div>"
+            "<div class='unit unit_pass pro-text' id='pass_9'>fragment obwieszczenia</div>"))
+        self.assertEqual([(j["id"], j["rodzaj"]) for j in w["jednostki"]],
+                         [("arti_5", "art"), ("arti_5-para_1", "ust"), ("arti_5-para_1-pint_1", "pkt"),
+                          ("arti_5-para_2", "ust"), ("pass_9", "fragment")])
 
 
 if __name__ == "__main__":
