@@ -19,7 +19,7 @@ def get_json(url: str):
     for proba in range(5):
         try:
             time.sleep(3)
-            req = urllib.request.Request(url, headers={"User-Agent": "lean-pl-law/0.1"})
+            req = urllib.request.Request(url, headers={"User-Agent": "pl-law-verify/0.1"})
             with urllib.request.urlopen(req, timeout=60) as r:
                 return json.load(r)
         except Exception as e:

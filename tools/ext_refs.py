@@ -17,7 +17,7 @@ Zrodla odesłań (pole "sposob"):
     Odeslanie tekstowe pomijamy, gdy ten sam cel (albo ta sama pozycja "poz. N") ma lexlink
     w tej samej jednostce.
 
-Dane (--dane, env PLLAW_DANE, ./data, ~/lean-pl-law/data; wybierany katalog z najwieksza liczba metadanych):
+Dane (--dane, env PLLAW_DANE, ./data, ~/pl-law-verify/data; wybierany katalog z najwieksza liczba metadanych):
   - data/acts/RRRR/POZ.json – metadane ustaw (fetch_acts.py zapisuje TYLKO akty w mocy),
   - data/lists/DU_RRRR.json – pelna lista rocznika, wszystkie statusy (jesli pobrana).
 
@@ -96,7 +96,7 @@ def _katalog_danych(jawny: str | None) -> pathlib.Path:
         return pathlib.Path(jawny)
     if os.environ.get("PLLAW_DANE"):
         return pathlib.Path(os.environ["PLLAW_DANE"])
-    kand = [pathlib.Path(__file__).resolve().parent.parent / "data", pathlib.Path.home() / "lean-pl-law" / "data"]
+    kand = [pathlib.Path(__file__).resolve().parent.parent / "data", pathlib.Path.home() / "pl-law-verify" / "data"]
     return max(kand, key=lambda k: len(list((k / "acts").glob("*/*.json"))) if (k / "acts").exists() else -1)
 
 

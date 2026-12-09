@@ -74,7 +74,7 @@ def unpack(a):
         tmp = tempfile.NamedTemporaryFile(suffix=".zip", delete=False)
         tmp.close()
         print(f"pobieranie {zrodlo}")
-        req = urllib.request.Request(zrodlo, headers={"User-Agent": "lean-pl-law-snapshot"})
+        req = urllib.request.Request(zrodlo, headers={"User-Agent": "pl-law-verify-snapshot"})
         with urllib.request.urlopen(req, timeout=120) as r, open(tmp.name, "wb") as f:
             shutil.copyfileobj(r, f)
         zrodlo = tmp.name

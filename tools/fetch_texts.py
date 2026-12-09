@@ -35,7 +35,7 @@ def main() -> None:
         url = f"https://eli.gov.pl/api/acts/DU/{akt['year']}/{akt['pos']}/text.html"
         try:
             time.sleep(3)
-            req = urllib.request.Request(url, headers={"User-Agent": "lean-pl-law/0.1"})
+            req = urllib.request.Request(url, headers={"User-Agent": "pl-law-verify/0.1"})
             with urllib.request.urlopen(req, timeout=120) as r:
                 tresc = r.read()
             if b"Request Rejected" in tresc[:500]:

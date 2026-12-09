@@ -11,7 +11,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 import ext_refs  # noqa: E402
 import parse_act  # noqa: E402
 
-DANE = str(pathlib.Path.home() / "lean-pl-law" / "data")
+DANE = str(pathlib.Path.home() / "pl-law-verify" / "data")
 
 
 CACHE = pathlib.Path(__file__).resolve().parent / ".cache_parse"

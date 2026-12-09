@@ -18,7 +18,7 @@ from graph import najdluzszy_lancuch, silnie_spojne  # noqa: E402
 from parse_act import parsuj  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-GLOWNE_REPO = pathlib.Path(r"C:\Users\mati0\lean-pl-law")
+GLOWNE_REPO = pathlib.Path(r"C:\Users\mati0\pl-law-verify")
 
 
 def katalog_danych(jawny=None):

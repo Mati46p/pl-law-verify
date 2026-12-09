@@ -110,7 +110,7 @@ def _slownik() -> list:
     import glob
     import os
     kat = [os.environ.get("LEAN_PL_LAW_DATA"), os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data"),
-           os.path.join(os.path.expanduser("~"), "lean-pl-law", "data")]
+           os.path.join(os.path.expanduser("~"), "pl-law-verify", "data")]
     wpisy: dict[tuple, tuple] = {}
     tyt = re.compile(r"^Ustawa z dnia \d+ \w+ \d{4} r\.?\s*[-–]?\s*((?:Kodeks|Prawo|Ordynacja)\s[^.]+?)\.?$", re.I)
     for k in kat:

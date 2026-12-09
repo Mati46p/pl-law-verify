@@ -331,8 +331,8 @@ def zbuduj(katalog):
     cialo = "".join('<section id="%s"><h2>%s</h2>%s</section>' % (i, e(t), h) for i, t, h in sekcje)
     return ('<!doctype html><html lang="pl"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1">'
-            '<title>Raport lean-pl-law</title><style>%s</style></head><body><main>'
-            '<h1>Raport lean-pl-law</h1>%s%s</main><script>%s</script></body></html>' % (CSS, ramka_uczciwosci(faults), cialo, JS))
+            '<title>Raport pl-law-verify</title><style>%s</style></head><body><main>'
+            '<h1>Raport pl-law-verify</h1>%s%s</main><script>%s</script></body></html>' % (CSS, ramka_uczciwosci(faults), cialo, JS))
 
 
 def main():

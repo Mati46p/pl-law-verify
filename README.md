@@ -1,4 +1,4 @@
-# lean-pl-law
+# pl-law-verify
 
 Polskie prawo w mocy zapisane w Lean 4, żeby sprawdzarka dowodów wykazała, gdzie tekst przeczy sam sobie.
 Wzorzec: [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law).

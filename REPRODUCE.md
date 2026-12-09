@@ -8,7 +8,7 @@
 
 ## Kroki
 
-1. `git clone https://github.com/Mati46p/lean-pl-law && cd lean-pl-law`
+1. `git clone https://github.com/Mati46p/pl-law-verify && cd pl-law-verify`
 2. Uruchom przebieg: `./run.sh [tryb]` (Linux/macOS) albo `./run.ps1 [tryb]` (Windows).
 3. Przebieg wykonuje po kolei: (opcjonalnie pobranie danych), `tools/build_all.py` (teksty aktów → `PlLaw/Acts/*.lean`, `results/faults.json`), `tools/gen_ext_lean.py` (odesłania zewnętrzne → `PlLaw/ExtActs`), `tools/graph_all.py` (graf wszystkich aktów → `results/graph.json`), `tools/gen_cycles_lean.py` (pętle → `PlLaw/Cycles.lean`), `lake build`, `tools/graph.py` (graf Kodeksu cywilnego), `results/meta.json` (data, wersja Lean, commit, data migawki, liczba aktów, czasy kroków) i `tools/report.py` (`results/report.html`).
 
