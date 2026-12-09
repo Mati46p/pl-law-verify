@@ -103,3 +103,20 @@ class TestUstepPass(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestWydajnosc20(unittest.TestCase):
+    """Regresja #20: katastrofalny backtracking w OGON_AKTU_RE (1997_555 wisial minutami)."""
+
+    def test_czas_i_wynik(self):
+        import time
+        pliki = [znajdz("samples", "2024_1061.html")] + [
+            znajdz("data", "html", f"{n}.html") for n in ("1997_555", "1998_668", "2008_1505", "2001_627", "2011_112")]
+        pliki = [p for p in pliki if p]
+        if not pliki:
+            self.skipTest("brak plikow")
+        for p in pliki:
+            t = time.time()
+            w = parse_act.parsuj(p)
+            self.assertLess(time.time() - t, 20, p)
+            self.assertTrue(w["jednostki"], p)

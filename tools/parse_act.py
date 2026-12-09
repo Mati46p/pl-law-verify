@@ -54,7 +54,7 @@ SANKCJE_RE = re.compile(r"otrzymuj\w*\s+(?:następujące\s+)?sankcj\w+\s*:", re.
 DZU_RE = re.compile(r"Dz\.\s*U\.")
 # ogon odeslania: wyliczenie numerow konczace sie wskazaniem aktu ("art. 117 § 2, art. 118 ustawy", "art. 124 tego kodeksu")
 OGON_AKTU_RE = re.compile(
-    r"^(?:[\s,;]|\bi\b|\boraz\b|\bodpowiednio\b|[-–]|\d+[a-z]*(?:\^\d+)?|\bart\.|\bust\.|\bpkt\b|\blit\.|§)*"
+    r"^(?:[\s,;]|\bi\b|\boraz\b|\bodpowiednio\b|[-–]|\d+[a-z]*(?:\^\d+)?(?!\d)|\bart\.|\bust\.|\bpkt\b|\blit\.|§)*"
     r"\s(?:ustawy|ustawie|ustawą|kodeksu|rozporządzenia|dekretu|tego\s+kodeksu|tej\s+ustawy|w\s+brzmieniu\s+nadanym)\b")
 
 
