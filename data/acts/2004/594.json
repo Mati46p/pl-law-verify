@@ -1,0 +1,105 @@
+{
+ "address": "WDU20040640594",
+ "announcementDate": "2004-03-12",
+ "changeDate": "2024-03-15T09:56:50",
+ "displayAddress": "Dz.U. 2004 nr 64 poz. 594",
+ "pos": 594,
+ "promulgation": "2004-04-15",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 marca 2004 r. o zmianie ustawy - Prawo o publicznym obrocie papierami wartościowymi oraz o zmianie innych ustaw",
+ "type": "Ustawa",
+ "volume": 64,
+ "year": 2004,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 17, 85 i 86 oraz 87, w zakresie dotyczącym ustanawiania zarządu własnego, pkt 105, oraz art. 8, weszły w życie z dniem 30 kwietnia 2004 r.",
+ "directives": [],
+ "entryIntoForce": "2004-05-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "egzaminy",
+  "kwalifikacje",
+  "zezwolenia",
+  "giełdy",
+  "tajemnica państwowa i służbowa",
+  "karne postępowanie",
+  "opłaty",
+  "papiery wartościowe",
+  "bankowe prawo",
+  "spółki",
+  "postępowanie egzekucyjne w administracji",
+  "nadzór",
+  "maklerzy",
+  "inwestycje",
+  "kontrola skarbowa",
+  "usługi",
+  "banki"
+ ],
+ "keywordsNames": [
+  "Komisja Papierów Wartościowych i Giełd"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2175.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2175",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2175",
+   "number": "2175",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1351",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2000/1315",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2000/1099",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1997/754",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1991/442",
+    "date": "2004-05-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20040594.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20040594.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20040594L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2004-05-01",
+ "ELI": "DU/2004/594"
+}

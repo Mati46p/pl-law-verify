@@ -1,0 +1,248 @@
+{
+ "address": "WDU20051801493",
+ "announcementDate": "2005-07-29",
+ "changeDate": "2026-09-16T00:00:00",
+ "displayAddress": "Dz.U. 2005 nr 180 poz. 1493",
+ "pos": 1493,
+ "promulgation": "2005-09-20",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 lipca 2005 r. o przeciwdziałaniu przemocy domowej",
+ "type": "Ustawa",
+ "volume": 180,
+ "year": 2005,
+ "authorizedBody": [],
+ "comments": "art. 6 ust. 4 i 5 wchodzi w życie z dniem 1 stycznia 2006 r.",
+ "directives": [],
+ "entryIntoForce": "2005-11-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "przeciwdziałanie alkoholizmowi",
+  "kodeks karny",
+  "pomoc dla rodzin",
+  "pomoc społeczna",
+  "karne postępowanie"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO"
+ ],
+ "previousTitle": [
+  "Ustawa z dnia 29 lipca 2005 r. o przeciwdziałaniu przemocy w rodzinie"
+ ],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/3639.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/3639",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/3639",
+   "number": "3639",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2026/912"
+   },
+   {
+    "id": "MP/2025/1017"
+   },
+   {
+    "id": "MP/2024/823"
+   },
+   {
+    "id": "MP/2023/1232"
+   },
+   {
+    "id": "MP/2023/1000"
+   },
+   {
+    "id": "MP/2022/1259"
+   },
+   {
+    "id": "MP/2021/235"
+   },
+   {
+    "id": "MP/2021/1204"
+   },
+   {
+    "id": "MP/2014/445"
+   },
+   {
+    "id": "DU/2025/213"
+   },
+   {
+    "id": "DU/2023/1870"
+   },
+   {
+    "id": "DU/2023/1827"
+   },
+   {
+    "id": "DU/2023/1807"
+   },
+   {
+    "id": "DU/2023/1166"
+   },
+   {
+    "id": "DU/2023/1165"
+   },
+   {
+    "id": "DU/2023/1164"
+   },
+   {
+    "id": "DU/2023/1163"
+   },
+   {
+    "id": "DU/2023/1161"
+   },
+   {
+    "id": "DU/2023/1159"
+   },
+   {
+    "id": "DU/2023/1158"
+   },
+   {
+    "id": "DU/2021/1107"
+   },
+   {
+    "id": "DU/2019/2080"
+   },
+   {
+    "id": "DU/2011/718"
+   },
+   {
+    "id": "DU/2011/448"
+   },
+   {
+    "id": "DU/2011/259"
+   },
+   {
+    "id": "DU/2011/146"
+   },
+   {
+    "id": "DU/2011/1245"
+   },
+   {
+    "id": "DU/2010/1334"
+   },
+   {
+    "id": "DU/2006/890"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/160",
+    "date": "2026-02-27"
+   },
+   {
+    "id": "DU/2024/834",
+    "date": "2024-07-01"
+   },
+   {
+    "id": "DU/2023/535",
+    "date": "2023-06-22"
+   },
+   {
+    "id": "DU/2023/289",
+    "date": "2023-08-15"
+   },
+   {
+    "id": "DU/2023/1606",
+    "date": "2024-02-15"
+   },
+   {
+    "id": "DU/2020/956",
+    "date": "2020-11-30"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2019/1818",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/2011/887",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2010/842",
+    "date": "2010-08-01"
+   },
+   {
+    "id": "DU/2010/146",
+    "date": "2010-03-12"
+   },
+   {
+    "id": "DU/2009/1589",
+    "date": "2010-06-08"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/593",
+    "date": "2005-11-21"
+   },
+   {
+    "id": "DU/1997/553",
+    "date": "2005-11-21"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/424"
+   },
+   {
+    "id": "DU/2024/1673"
+   },
+   {
+    "id": "DU/2021/1249"
+   },
+   {
+    "id": "DU/2020/218"
+   },
+   {
+    "id": "DU/2015/1390"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2003/873"
+   },
+   {
+    "id": "DU/1997/555"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20051493.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20051493.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20051493L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20051493Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2005-11-21",
+ "ELI": "DU/2005/1493"
+}

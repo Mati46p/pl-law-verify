@@ -1,0 +1,136 @@
+{
+ "address": "WDU20040910873",
+ "announcementDate": "2004-04-02",
+ "changeDate": "2024-03-15T09:56:53",
+ "displayAddress": "Dz.U. 2004 nr 91 poz. 873",
+ "pos": 873,
+ "promulgation": "2004-04-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 2 kwietnia 2004 r. o zmianie ustawy o ubezpieczeniu społecznym rolników oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 91,
+ "year": 2004,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 65, pkt 66 i pkt 67 weszły w życie z dniem 1 stycznia 2005 r.",
+ "directives": [],
+ "entryIntoForce": "2004-05-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze",
+  "odszkodowania",
+  "składki",
+  "zasiłek chorobowy",
+  "rolnicy",
+  "orzeczenie",
+  "administracja rządowa",
+  "ubezpieczenia społeczne",
+  "emerytury i renty",
+  "oświadczenie",
+  "komisje lekarskie"
+ ],
+ "keywordsNames": [
+  "Unia Europejska",
+  "Agencja Restrukturyzacji i Modernizacji Rolnictwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1489.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1489",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1489",
+   "number": "1489",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1999/236",
+    "date": "2004-05-02"
+   },
+   {
+    "id": "DU/1994/120",
+    "date": "2005-05-02"
+   },
+   {
+    "id": "DU/1991/449",
+    "date": "2005-05-02"
+   },
+   {
+    "id": "DU/1991/186",
+    "date": "2004-05-02"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2006/947",
+    "date": "2006-07-25"
+   },
+   {
+    "id": "DU/2006/335",
+    "date": "2006-03-21"
+   },
+   {
+    "id": "DU/2005/1248",
+    "date": "2005-08-24"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/539",
+    "date": "2004-05-02"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2004-05-02"
+   },
+   {
+    "id": "DU/1996/585",
+    "date": "2004-05-02"
+   },
+   {
+    "id": "DU/1991/449",
+    "date": "2004-05-02"
+   },
+   {
+    "id": "DU/1991/24",
+    "date": "2004-05-02"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2006/947"
+   },
+   {
+    "id": "DU/2006/335"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20040873.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20040873.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20040873Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2004-05-02",
+ "ELI": "DU/2004/873"
+}

@@ -1,0 +1,67 @@
+{
+ "address": "WDU20052672254",
+ "announcementDate": "2005-12-16",
+ "changeDate": "2024-03-15T10:02:10",
+ "displayAddress": "Dz.U. 2005 nr 267 poz. 2254",
+ "pos": 2254,
+ "promulgation": "2005-12-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 grudnia 2005 r. zmieniająca ustawę o zmianie ustawy o ewidencji ludności i dowodach osobistych oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 267,
+ "year": 2005,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2006-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "dowody osobiste",
+  "ewidencja ludności"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc5.nsf/opisy/64.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term5/prints/64",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term5/processes/64",
+   "number": "64",
+   "term": 5
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/476",
+    "date": "2006-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20052254.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20052254.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20052254L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2006-01-01",
+ "ELI": "DU/2005/2254"
+}

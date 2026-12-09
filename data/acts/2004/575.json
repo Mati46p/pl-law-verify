@@ -1,0 +1,80 @@
+{
+ "address": "WDU20040620575",
+ "announcementDate": "2004-03-05",
+ "changeDate": "2024-03-15T09:55:50",
+ "displayAddress": "Dz.U. 2004 nr 62 poz. 575",
+ "pos": 575,
+ "promulgation": "2004-04-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 marca 2004 r. o zmianie ustawy o izbach morskich",
+ "type": "Ustawa",
+ "volume": 62,
+ "year": 2004,
+ "authorizedBody": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "comments": "Objęte tekstem jednolitym Dz. U. 2009 nr 69, poz. 599 z wyjątkiem art. 2 i 3",
+ "directives": [],
+ "entryIntoForce": "2004-05-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "morskie prawo",
+  "ławnicy",
+  "bezpieczeństwo żeglugi i wypadki morskie",
+  "izby morskie"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS GOSPODARKI",
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2033.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2033",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2033",
+   "number": "2033",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1961/320",
+    "date": "2004-05-15"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/555"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20040575.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20040575.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20040575L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2004-05-15",
+ "ELI": "DU/2004/575"
+}

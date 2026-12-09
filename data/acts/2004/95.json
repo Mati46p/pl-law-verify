@@ -1,0 +1,199 @@
+{
+ "address": "WDU20040110095",
+ "announcementDate": "2003-12-18",
+ "changeDate": "2026-11-18T08:41:38",
+ "displayAddress": "Dz.U. 2004 nr 11 poz. 95",
+ "pos": 95,
+ "promulgation": "2004-01-27",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 grudnia 2003 r. o zakładach leczniczych dla zwierząt",
+ "type": "Ustawa",
+ "volume": 11,
+ "year": 2004,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2004-02-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "nadzór",
+  "kodeks postępowania w sprawach o wykroczenia",
+  "weterynaryjna służba",
+  "zwierzęta hodowlane",
+  "lekarze weterynarii",
+  "zwierzęta",
+  "kodeks wykroczeń",
+  "usługi",
+  "wykroczenia"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ROLNICTWA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/627.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/627",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/627",
+   "number": "627",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1949/297",
+    "date": "2004-02-11"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1978/19",
+    "date": "2004-02-11"
+   },
+   {
+    "id": "MP/1975/188",
+    "date": "2004-02-11"
+   },
+   {
+    "id": "MP/1966/196",
+    "date": "2004-02-11"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2005/1453"
+   },
+   {
+    "id": "DU/2004/1996"
+   },
+   {
+    "id": "DU/2004/1995"
+   },
+   {
+    "id": "DU/2004/1994"
+   },
+   {
+    "id": "DU/2004/1993"
+   },
+   {
+    "id": "DU/2004/1992"
+   },
+   {
+    "id": "DU/2004/1991"
+   },
+   {
+    "id": "DU/2004/1990"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2025/1795",
+    "date": "2026-03-18"
+   },
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2018/1669",
+    "date": "2018-10-01"
+   },
+   {
+    "id": "DU/2017/60",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/2015/1893",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2014/822",
+    "date": "2014-12-25"
+   },
+   {
+    "id": "DU/2011/622",
+    "date": "2011-07-01"
+   },
+   {
+    "id": "DU/2008/1433",
+    "date": "2008-12-27"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/450",
+    "date": "2004-02-11"
+   },
+   {
+    "id": "DU/1998/668",
+    "date": "2004-02-11"
+   },
+   {
+    "id": "DU/1991/27",
+    "date": "2004-02-11"
+   },
+   {
+    "id": "DU/1990/198",
+    "date": "2004-02-11"
+   },
+   {
+    "id": "DU/1988/324",
+    "date": "2004-02-11"
+   },
+   {
+    "id": "DU/1971/114",
+    "date": "2004-02-11"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2026/1458"
+   },
+   {
+    "id": "DU/2019/24"
+   },
+   {
+    "id": "DU/2017/188"
+   },
+   {
+    "id": "DU/2015/1047"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1999/1178"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20040095.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20040095.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20040095L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20040095Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2004-02-11",
+ "ELI": "DU/2004/95"
+}

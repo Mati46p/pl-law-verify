@@ -1,0 +1,204 @@
+{
+ "address": "WDU20040910871",
+ "announcementDate": "2004-04-02",
+ "changeDate": "2024-03-15T09:56:53",
+ "displayAddress": "Dz.U. 2004 nr 91 poz. 871",
+ "pos": 871,
+ "promulgation": "2004-04-30",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 2 kwietnia 2004 r. o niektórych zabezpieczeniach finansowych",
+ "type": "Ustawa",
+ "volume": 91,
+ "year": 2004,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32002L0047",
+   "date": "2002-06-06",
+   "title": "DYREKTYWA 2002/47/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 6 czerwca 2002 r. w sprawie uzgodnień dotyczących zabezpieczeń finansowych"
+  },
+  {
+   "address": "32006L0048",
+   "date": "2006-06-14",
+   "title": "Dyrektywa 2006/48/WE Parlamentu Europejskiego i Rady z dnia 14 czerwca 2006 r. w sprawie podejmowania i prowadzenia działalności przez instytucje kredytowe (wersja przeredagowana) Tekst mający znaczenie dla EOG."
+  },
+  {
+   "address": "32006L0048R(02)",
+   "date": "2006-06-14",
+   "title": "Sprostowanie do dyrektywy 2006/48/WE Parlamentu Europejskiego i Rady z dnia 14 czerwca 2006 r. w sprawie podejmowania i prowadzenia działalności przez instytucje kredytowe (Dziennik Urzędowy Unii Europejskiej L 177 z dnia 30 czerwca 2006 r.)"
+  }
+ ],
+ "entryIntoForce": "2004-05-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "postępowanie egzekucyjne w administracji",
+  "nadzór",
+  "elektroniczny instrument płatniczy",
+  "fundusze emerytalne",
+  "finansowanie",
+  "działalność ubezpieczeniowa",
+  "kodeks postępowania cywilnego",
+  "papiery wartościowe",
+  "upadłościowe prawo",
+  "bankowe prawo",
+  "zabezpieczenia"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2680.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2680",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2680",
+   "number": "2680",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/1723",
+    "date": "2023-09-29"
+   },
+   {
+    "id": "DU/2021/1598",
+    "date": "2021-09-15"
+   },
+   {
+    "id": "DU/2019/326",
+    "date": "2019-03-07"
+   },
+   {
+    "id": "DU/2016/615",
+    "date": "2016-06-04"
+   },
+   {
+    "id": "DU/2015/1844",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2013/1036",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/2012/855",
+    "date": "2012-10-27"
+   },
+   {
+    "id": "DU/2012/173",
+    "date": "2012-03-02"
+   },
+   {
+    "id": "DU/2012/1166",
+    "date": "2012-10-25"
+   },
+   {
+    "id": "DU/2011/1391",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2009/341",
+    "date": "2009-06-18"
+   },
+   {
+    "id": "DU/2005/719",
+    "date": "2005-06-13"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2005-10-24"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/535",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1997/754",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2004-05-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/294"
+   },
+   {
+    "id": "DU/2022/133"
+   },
+   {
+    "id": "DU/2020/103"
+   },
+   {
+    "id": "DU/2016/891"
+   },
+   {
+    "id": "DU/2012/942"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2003/1151"
+   },
+   {
+    "id": "DU/2002/1385"
+   },
+   {
+    "id": "DU/2001/1351"
+   },
+   {
+    "id": "DU/1997/939"
+   },
+   {
+    "id": "DU/1997/934"
+   },
+   {
+    "id": "DU/1997/933"
+   },
+   {
+    "id": "DU/1997/754"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20040871.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20040871.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20040871L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20040871Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2004-05-01",
+ "ELI": "DU/2004/871"
+}

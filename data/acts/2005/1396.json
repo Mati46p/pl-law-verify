@@ -1,0 +1,76 @@
+{
+ "address": "WDU20051671396",
+ "announcementDate": "2005-07-08",
+ "changeDate": "2024-03-15T10:00:54",
+ "displayAddress": "Dz.U. 2005 nr 167 poz. 1396",
+ "pos": 1396,
+ "promulgation": "2005-09-01",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 lipca 2005 r. o zmianie ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych, ustawy o działalności ubezpieczeniowej oraz ustawy o pośrednictwie ubezpieczeniowym",
+ "type": "Ustawa",
+ "volume": 167,
+ "year": 2005,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 21, 23 i 24 wchodzą w życie z dniem 26 marca 2006 r.",
+ "directives": [],
+ "entryIntoForce": "2006-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "działalność ubezpieczeniowa",
+  "ubezpieczenia komunikacyjne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/3416.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/3416",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/3416",
+   "number": "3416",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/1154",
+    "date": "2006-01-01"
+   },
+   {
+    "id": "DU/2003/1152",
+    "date": "2006-01-01"
+   },
+   {
+    "id": "DU/2003/1151",
+    "date": "2006-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20051396.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20051396.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20051396L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2006-01-01",
+ "ELI": "DU/2005/1396"
+}

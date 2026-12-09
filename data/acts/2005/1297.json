@@ -1,0 +1,78 @@
+{
+ "address": "WDU20051551297",
+ "announcementDate": "2005-07-28",
+ "changeDate": "2024-03-15T10:01:14",
+ "displayAddress": "Dz.U. 2005 nr 155 poz. 1297",
+ "pos": 1297,
+ "promulgation": "2005-08-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 lipca 2005 r. o zmianie ustawy o autostradach płatnych oraz o Krajowym Funduszu Drogowym oraz ustawy o transporcie drogowym",
+ "type": "Ustawa",
+ "volume": 155,
+ "year": 2005,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "31999L0062",
+   "date": "1999-06-17",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY z dnia 17 czerwca 1999 r. w sprawie pobierania opłat za użytkowanie niektórych typów infrastruktury przez pojazdy ciężarowe"
+  }
+ ],
+ "entryIntoForce": "2005-09-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "drogi publiczne",
+  "autostrady",
+  "transport drogowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/4120.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/4120",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/4120",
+   "number": "4120",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1371",
+    "date": "2005-09-01"
+   },
+   {
+    "id": "DU/1994/627",
+    "date": "2005-09-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20051297.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20051297.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20051297L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2005-09-01",
+ "ELI": "DU/2005/1297"
+}

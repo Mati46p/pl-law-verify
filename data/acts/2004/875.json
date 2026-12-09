@@ -1,0 +1,81 @@
+{
+ "address": "WDU20040910875",
+ "announcementDate": "2004-04-02",
+ "changeDate": "2024-03-15T09:56:54",
+ "displayAddress": "Dz.U. 2004 nr 91 poz. 875",
+ "pos": 875,
+ "promulgation": "2004-04-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 2 kwietnia 2004 r. o zmianie ustawy - Prawo energetyczne oraz ustawy - Prawo ochrony środowiska",
+ "type": "Ustawa",
+ "volume": 91,
+ "year": 2004,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 1, 2 i 11 oraz art. 2 weszły w życie z dniem 1 stycznia 2005 r.",
+ "directives": [
+  {
+   "address": "32001L0077",
+   "date": "2001-09-27",
+   "title": "DYREKTYWA 2001/77/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 27 września 2001 r. w sprawie wspierania produkcji na rynku wewnętrznym energii elektrycznej wytwarzanej ze źródeł odnawialnych"
+  }
+ ],
+ "entryIntoForce": "2004-05-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona środowiska",
+  "energetyka",
+  "energetyczne prawo"
+ ],
+ "keywordsNames": [
+  "Unia Europejska"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2559.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2559",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2559",
+   "number": "2559",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/627",
+    "date": "2005-01-01"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2004-05-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20040875.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20040875.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20040875L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2004-05-01",
+ "ELI": "DU/2004/875"
+}

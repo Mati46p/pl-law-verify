@@ -1,0 +1,122 @@
+{
+ "address": "WDU20040920882",
+ "announcementDate": "2004-04-20",
+ "changeDate": "2024-03-15T09:56:27",
+ "displayAddress": "Dz.U. 2004 nr 92 poz. 882",
+ "pos": 882,
+ "promulgation": "2004-04-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 kwietnia 2004 r. o zmianie ustawy - Prawo farmaceutyczne, ustawy o zawodzie lekarza oraz ustawy - Przepisy wprowadzające ustawę - Prawo farmaceutyczne, ustawę o wyrobach medycznych oraz ustawę o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych",
+ "type": "Ustawa",
+ "volume": 92,
+ "year": 2004,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 29 lit. a, c, d oraz art. 6, 8 i 9 weszły w życie z dniem 30 kwietnia 2004 r.",
+ "directives": [],
+ "entryIntoForce": "2004-05-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "farmaceutyczne środki",
+  "lekarze",
+  "medyczne wyroby",
+  "import",
+  "weterynaryjna służba",
+  "leki i artykuły sanitarne",
+  "ochrona zdrowia"
+ ],
+ "keywordsNames": [
+  "Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZDROWIA",
+  "MIN. WŁAŚCIWY DS INSTYTUCJI FINANSOWYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2088.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2088",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2088",
+   "number": "2088",
+   "term": 4
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2633.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2633",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2633",
+   "number": "2633",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2003/1531",
+    "date": "2005-05-02"
+   },
+   {
+    "id": "DU/2003/1169",
+    "date": "2005-05-02"
+   },
+   {
+    "id": "DU/2002/1844",
+    "date": "2005-05-02"
+   },
+   {
+    "id": "DU/2002/1783",
+    "date": "2005-05-02"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1382",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2001/1381",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "2004-05-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2000/1319"
+   },
+   {
+    "id": "DU/1997/152"
+   },
+   {
+    "id": "DU/1991/28"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20040882.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20040882.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20040882L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2004-05-01",
+ "ELI": "DU/2004/882"
+}

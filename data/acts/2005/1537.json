@@ -1,0 +1,482 @@
+{
+ "address": "WDU20051831537",
+ "announcementDate": "2005-07-29",
+ "changeDate": "2026-10-09T09:23:12",
+ "displayAddress": "Dz.U. 2005 nr 183 poz. 1537",
+ "pos": 1537,
+ "promulgation": "2005-09-23",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 lipca 2005 r. o nadzorze nad rynkiem kapitałowym",
+ "type": "Ustawa",
+ "volume": 183,
+ "year": 2005,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32013R0575",
+   "date": "2013-06-26",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) nr 575/2013 z dnia 26 czerwca 2013 r. w sprawie wymogów ostrożnościowych dla instytucji kredytowych i firm inwestycyjnych, zmieniające rozporządzenie (UE) nr 648/2012 (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32014R0909",
+   "date": "2014-07-23",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 909/2014 z dnia 23 lipca 2014 r. w sprawie usprawnienia rozrachunku papierów wartościowych w Unii Europejskiej i w sprawie centralnych depozytów papierów wartościowych, zmieniające dyrektywy 98/26/WE i 2014/65/UE oraz rozporządzenie (UE) nr 236/2012  Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32014R0596",
+   "date": "2014-04-16",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 596/2014 z dnia 16 kwietnia 2014 r. w sprawie nadużyć na rynku (rozporządzenie w sprawie nadużyć na rynku) oraz uchylające dyrektywę 2003/6/WE Parlamentu Europejskiego i Rady i dyrektywy Komisji 2003/124/WE, 2003/125/WE i 2004/72/WE  Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32014R0596R(03)",
+   "date": "2016-10-21",
+   "title": "Sprostowanie do rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 596/2014 z dnia 16 kwietnia 2014 r. w sprawie nadużyć na rynku (rozporządzenia w sprawie nadużyć na rynku) oraz uchylającego dyrektywę 2003/6/WE Parlamentu Europejskiego i Rady i dyrektywy Komisji 2003/124/WE, 2003/125/WE i 2004/72/WE (Dz.U. L 173 z 12.6.2014)"
+  },
+  {
+   "address": "32014R0600",
+   "date": "2014-05-15",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 600/2014 z dnia 15 maja 2014 r. w sprawie rynków instrumentów finansowych oraz zmieniające rozporządzenie (EU) nr 648/2012  Tekst mający znaczenie dla EOG"
+  },
+  {
+   "address": "32014R0600R(03)",
+   "date": "2015-10-15",
+   "title": "Sprostowanie do rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 600/2014 z dnia 15 maja 2014 r. w sprawie rynków instrumentów finansowych oraz zmieniającego rozporządzenie (EU) nr 648/2012 (Dz.U. L 173 z 12.6.2014)"
+  },
+  {
+   "address": "32010R1095",
+   "date": "2010-11-24",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 1095/2010 z dnia 24 listopada 2010 r. w sprawie ustanowienia Europejskiego Urzędu Nadzoru (Europejskiego Urzędu Nadzoru Giełd i Papierów Wartościowych), zmiany decyzji nr 716/2009/WE i uchylenia decyzji Komisji 2009/77/WE"
+  },
+  {
+   "address": "32016R1011",
+   "date": "2016-06-08",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/1011 z dnia 8 czerwca 2016 r. w sprawie indeksów stosowanych jako wskaźniki referencyjne w instrumentach finansowych i umowach finansowych lub do pomiaru wyników funduszy inwestycyjnych i zmieniające dyrektywy 2008/48/WE i 2014/17/UE oraz rozporządzenie (UE) nr 596/2014 (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32013R0149",
+   "date": "2012-12-19",
+   "title": "ROZPORZĄDZENIE DELEGOWANE KOMISJI (UE) NR 149/2013 z dnia 19 grudnia 2012 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 648/2012 w odniesieniu do regulacyjnych standardów technicznych dotyczących pośrednich uzgodnień rozliczeniowych, obowiązku rozliczania, rejestru publicznego, dostępu do systemu obrotu, kontrahentów niefinansowych, technik ograniczania ryzyka związanego z kontraktami pochodnymi będącymi przedmiotem obrotu poza rynkiem regulowanym, które nie są rozliczane przez kontrahenta centralnego (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32013R0345",
+   "date": "2013-04-17",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 345/2013 z dnia 17 kwietnia 2013 r. w sprawie europejskich funduszy venture capital (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32013R0346",
+   "date": "2013-04-17",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 346/2013 z dnia 17 kwietnia 2013 r. w sprawie europejskich funduszy na rzecz przedsiębiorczości społecznej (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "31993L0006",
+   "date": "1993-03-15",
+   "title": "DYREKTYWA RADY 93/6/EWG z dnia 15 marca 1993 r. w sprawie adekwatności kapitałowej przedsiębiorstw inwestycyjnych i instytucji kredytowych"
+  },
+  {
+   "address": "31993L0022",
+   "date": "1993-05-10",
+   "title": "DYREKTYWA RADY 93/22/EWG z dnia 10 maja 1993 r. w sprawie usług inwestycyjnych w zakresie papierów wartościowych"
+  },
+  {
+   "address": "32000L0064",
+   "date": "2000-11-07",
+   "title": "DYREKTYWA 2000/64/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 7 listopada 2000 r. zmieniająca dyrektywy Rady 85/611/EWG, 92/49/EWG, 92/96/EWG oraz 93/22/EWG w odniesieniu do wymiany informacji z państwami trzecimi"
+  },
+  {
+   "address": "32003L0006",
+   "date": "2003-01-28",
+   "title": "DYREKTYWA 2003/6/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 28 stycznia 2003 r. w sprawie wykorzystywania poufnych informacji i manipulacji na rynku (nadużyć na rynku)"
+  },
+  {
+   "address": "32002L0087",
+   "date": "2002-12-16",
+   "title": "DYREKTYWA 2002/87/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 16 grudnia 2002 r. w sprawie dodatkowego nadzoru nad instytucjami kredytowymi, zakładami ubezpieczeń oraz przedsiębiorstwami inwestycyjnymi konglomeratu finansowego i zmieniająca dyrektywy Rady 73/239/EWG, 79/267/EWG, 92/49/EWG, 92/96/EWG, 93/6/EWG i 93/22/EWG oraz dyrektywy 98/78/WE i 2000/12/WE Parlamentu Europejskiego i Rady"
+  },
+  {
+   "address": "32003L0071",
+   "date": "2003-11-04",
+   "title": "DYREKTYWA 2003/71/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 4 listopada 2003 r. w sprawie prospektu emisyjnego publikowanego w związku z publiczną ofertą lub dopuszczeniem do obrotu papierów wartościowych i zmieniająca dyrektywę 2001/34/WE"
+  },
+  {
+   "address": "32004L0072",
+   "date": "2004-04-29",
+   "title": "DYREKTYWA KOMISJI 2004/72/WE z dnia 29 kwietnia 2004 r. wykonująca dyrektywę 2003/6/WE Parlamentu Europejskiego i Rady w zakresie dopuszczalnych praktyk rynkowych, definicji informacji wewnętrznej w odniesieniu do towarowych instrumentów pochodnych, sporządzania list osób mających dostęp do informacji wewnętrznych, powiadamiania o transakcjach związanych z zarządem oraz powiadamiania o podejrzanych transakcjach"
+  },
+  {
+   "address": "32012R0236",
+   "date": "2012-03-14",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 236/2012 z dnia 14 marca 2012 r. w sprawie krótkiej sprzedaży i wybranych aspektów dotyczących swapów ryzyka kredytowego (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32012R0648",
+   "date": "2012-07-04",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 648/2012 z dnia 4 lipca 2012 r. w sprawie instrumentów pochodnych będących przedmiotem obrotu poza rynkiem regulowanym, kontrahentów centralnych i repozytoriów transakcji (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32010R1031",
+   "date": "2010-11-12",
+   "title": "ROZPORZĄDZENIE KOMISJI (UE) nr 1031/2010 z dnia 12 listopada 2010 r. w sprawie harmonogramu, kwestii administracyjnych oraz pozostałych aspektów sprzedaży na aukcji uprawnień do emisji gazów cieplarnianych na mocy dyrektywy 2003/87/WE Parlamentu Europejskiego i Rady ustanawiającej system handlu przydziałami emisji gazów cieplarnianych we Wspólnocie (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32014L0065",
+   "date": "2014-05-15",
+   "title": "Dyrektywa Parlamentu Europejskiego i Rady 2014/65/UE z dnia 15 maja 2014 r. w sprawie rynków instrumentów finansowych oraz zmieniająca dyrektywę 2002/92/WE i dyrektywę 2011/61/UE  Tekst mający znaczenie dla EOG"
+  }
+ ],
+ "entryIntoForce": "2005-10-24",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kapitał akcyjny",
+  "instrumenty finansowe",
+  "kodeks karny",
+  "zezwolenia",
+  "finansowanie",
+  "dokumenty",
+  "giełdy",
+  "administracyjne postępowanie",
+  "papiery wartościowe",
+  "nadzór",
+  "rachunki bankowe",
+  "fundusz inwestycyjny",
+  "kontrola skarbowa",
+  "banki",
+  "karne prawo"
+ ],
+ "keywordsNames": [
+  "Komisja Papierów Wartościowych i Giełd",
+  "Unia Europejska",
+  "Krajowy Rejestr Karny"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS INSTYTUCJI FINANSOWYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/3969.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/3969",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/3969",
+   "number": "3969",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2005/640",
+    "date": "2006-04-25"
+   },
+   {
+    "id": "DU/2004/903",
+    "date": "2006-04-25"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2024/1844"
+   },
+   {
+    "id": "DU/2023/184"
+   },
+   {
+    "id": "DU/2022/2748"
+   },
+   {
+    "id": "DU/2022/1760"
+   },
+   {
+    "id": "DU/2021/2466"
+   },
+   {
+    "id": "DU/2020/1078"
+   },
+   {
+    "id": "DU/2019/2486"
+   },
+   {
+    "id": "DU/2019/2364"
+   },
+   {
+    "id": "DU/2018/1262"
+   },
+   {
+    "id": "DU/2017/879"
+   },
+   {
+    "id": "DU/2016/2291"
+   },
+   {
+    "id": "DU/2016/2288"
+   },
+   {
+    "id": "DU/2015/2347"
+   },
+   {
+    "id": "DU/2013/794"
+   },
+   {
+    "id": "DU/2010/364"
+   },
+   {
+    "id": "DU/2006/485"
+   },
+   {
+    "id": "DU/2006/188"
+   },
+   {
+    "id": "DU/2005/1726"
+   },
+   {
+    "id": "DU/2005/1725"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/644",
+    "date": "2030-01-10"
+   },
+   {
+    "id": "DU/2026/340",
+    "date": "2026-03-31"
+   },
+   {
+    "id": "DU/2026/1206",
+    "date": "2026-09-29"
+   },
+   {
+    "id": "DU/2025/146",
+    "date": "2025-02-19"
+   },
+   {
+    "id": "DU/2025/1069",
+    "date": "2025-08-07"
+   },
+   {
+    "id": "DU/2024/1222",
+    "date": "2024-11-10"
+   },
+   {
+    "id": "DU/2023/1723",
+    "date": "2023-09-29"
+   },
+   {
+    "id": "DU/2022/1488",
+    "date": "2022-07-29"
+   },
+   {
+    "id": "DU/2021/355",
+    "date": "2022-01-01"
+   },
+   {
+    "id": "DU/2021/2447",
+    "date": "2022-01-12"
+   },
+   {
+    "id": "DU/2021/2140",
+    "date": "2021-12-10"
+   },
+   {
+    "id": "DU/2020/2320",
+    "date": "2021-10-05"
+   },
+   {
+    "id": "DU/2019/2217",
+    "date": "2019-11-30"
+   },
+   {
+    "id": "DU/2018/685",
+    "date": "2018-04-21"
+   },
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2018/2243",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2017/768",
+    "date": "2017-04-27"
+   },
+   {
+    "id": "DU/2017/724",
+    "date": "2017-05-06"
+   },
+   {
+    "id": "DU/2017/2486",
+    "date": "2017-12-30"
+   },
+   {
+    "id": "DU/2016/996",
+    "date": "2016-10-09"
+   },
+   {
+    "id": "DU/2016/615",
+    "date": "2016-06-04"
+   },
+   {
+    "id": "DU/2015/73",
+    "date": "2015-01-30"
+   },
+   {
+    "id": "DU/2015/1513",
+    "date": "2015-11-01"
+   },
+   {
+    "id": "DU/2015/1357",
+    "date": "2015-10-11"
+   },
+   {
+    "id": "DU/2015/1260",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2015/1223",
+    "date": "2015-09-09"
+   },
+   {
+    "id": "DU/2012/1385",
+    "date": "2012-12-26"
+   },
+   {
+    "id": "DU/2011/1391",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2009/97",
+    "date": "2009-03-07"
+   },
+   {
+    "id": "DU/2009/1316",
+    "date": "2009-10-21"
+   },
+   {
+    "id": "DU/2007/331",
+    "date": "2007-04-21"
+   },
+   {
+    "id": "DU/2006/1217",
+    "date": "2006-10-27"
+   },
+   {
+    "id": "DU/2006/1119",
+    "date": "2006-09-19"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/1546",
+    "date": "2005-10-24"
+   },
+   {
+    "id": "DU/2001/1189",
+    "date": "2005-10-24"
+   },
+   {
+    "id": "DU/2000/580",
+    "date": "2005-10-24"
+   },
+   {
+    "id": "DU/2000/1099",
+    "date": "2005-10-24"
+   },
+   {
+    "id": "DU/1997/754",
+    "date": "2005-10-24"
+   },
+   {
+    "id": "DU/1991/442",
+    "date": "2005-10-24"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1161"
+   },
+   {
+    "id": "DU/2023/188"
+   },
+   {
+    "id": "DU/2022/837"
+   },
+   {
+    "id": "DU/2020/1400"
+   },
+   {
+    "id": "DU/2019/1871"
+   },
+   {
+    "id": "DU/2018/1417"
+   },
+   {
+    "id": "DU/2017/1480"
+   },
+   {
+    "id": "DU/2016/1289"
+   },
+   {
+    "id": "DU/2014/1537"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2005/719"
+   },
+   {
+    "id": "DU/2005/1539"
+   },
+   {
+    "id": "DU/2005/1538"
+   },
+   {
+    "id": "DU/2004/1546"
+   },
+   {
+    "id": "DU/2000/1319"
+   },
+   {
+    "id": "DU/1997/555"
+   },
+   {
+    "id": "DU/1985/138"
+   },
+   {
+    "id": "DU/1964/93"
+   },
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20051537.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20051537.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20051537L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20051537Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2005-10-24",
+ "ELI": "DU/2005/1537"
+}

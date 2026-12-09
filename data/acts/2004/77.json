@@ -1,0 +1,70 @@
+{
+ "address": "WDU20040100077",
+ "announcementDate": "2003-12-18",
+ "changeDate": "2024-03-15T09:55:35",
+ "displayAddress": "Dz.U. 2004 nr 10 poz. 77",
+ "pos": 77,
+ "promulgation": "2004-01-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 grudnia 2003 r. o zmianie ustawy - Przepisy wprowadzające ustawę - Prawo farmaceutyczne, ustawę o wyrobach medycznych oraz ustawę o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych",
+ "type": "Ustawa",
+ "volume": 10,
+ "year": 2004,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2004-01-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "farmaceutyczne środki",
+  "medyczne wyroby",
+  "leki i artykuły sanitarne"
+ ],
+ "keywordsNames": [
+  "Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2091.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2091",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2091",
+   "number": "2091",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1382",
+    "date": "2004-01-23"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20040077.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20040077.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20040077L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2004-01-23",
+ "ELI": "DU/2004/77"
+}

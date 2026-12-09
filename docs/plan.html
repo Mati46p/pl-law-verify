@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan lean-pl-law</title>
+<style>
+:root{--bg:#fafaf7;--fg:#1d1d1b;--mut:#6b6b66;--line:#e2e0d8;--ok:#2f7d4f;--now:#b5760a;--todo:#5a6b85;--own:#a33a3a;--card:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151514;--fg:#ecebe6;--mut:#9a9890;--line:#33322e;--ok:#5cc28a;--now:#e3a63a;--todo:#8ea3c4;--own:#e07070;--card:#1d1d1b}}
+body{background:var(--bg);color:var(--fg);font:15px/1.55 system-ui,sans-serif;margin:0;padding:24px 16px}
+main{max-width:980px;margin:auto}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:19px;margin:32px 0 10px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.sub{color:var(--mut);margin:0 0 20px}
+table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}th{background:color-mix(in srgb,var(--line) 45%,transparent)}
+.tag{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;font-weight:600;color:#fff}
+.ok{background:var(--ok)}.now{background:var(--now)}.todo{background:var(--todo)}.own{background:var(--own)}
+.box{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--now);padding:10px 14px;margin:12px 0}
+code{font-size:13px}
+.wrap{overflow-x:auto}
+</style>
+</head>
+<body><main>
+<h1>Plan projektu lean-pl-law</h1>
+<p class="sub">Polskie prawo w mocy w Lean 4: dowody spójności, graf odesłań, sprzeczności norm. Repo publiczne do uruchomienia w domu, wyniki na z-dykty.pl. Stan na 2026-12-09.</p>
+
+<div class="box"><b>Cel końcowy:</b> jedno polecenie (<code>./run</code>) pobiera prawo z API Sejmu, buduje Lean, sprawdza dowody i generuje <code>results/</code> (usterki, graf, raport). Te same pliki zasilają stronę na z-dykty.pl.</div>
+
+<h2>Gdzie jesteśmy</h2>
+<div class="wrap"><table>
+<tr><th>Element</th><th>Stan</th><th>Dowód</th></tr>
+<tr><td>Pobieranie metadanych ustaw (ELI)</td><td><span class="tag now">w toku</span></td><td>632+ ustaw, w tle, rok 2001+</td></tr>
+<tr><td>Parser HTML → jednostki i odesłania</td><td><span class="tag ok">działa</span></td><td>KC: 2916 jednostek, 102 odesłania</td></tr>
+<tr><td>Lean: odesłania wewnętrzne</td><td><span class="tag ok">działa</span></td><td>KC: <code>refs_valid</code> dowiedzione jądrem</td></tr>
+<tr><td>Lean: brak dubli numeracji</td><td><span class="tag ok">działa</span></td><td>KC: <code>own_nodup</code>, 23 s</td></tr>
+<tr><td>Usterki źródła (HTML ISAP)</td><td><span class="tag now">częściowo</span></td><td>4 paragrafy bez numeru w KC, jeszcze nie w raporcie</td></tr>
+</table></div>
+
+<h2>Etapy</h2>
+<div class="wrap"><table>
+<tr><th>#</th><th>Etap</th><th>Wynik</th><th>Gotowe, gdy</th><th>Czas</th></tr>
+<tr><td>1</td><td><b>Dane</b>: metadane + teksty HTML wszystkich ustaw w mocy</td><td><code>data/acts</code>, <code>data/lists</code>, <code>data/html</code></td><td>liczba ustaw zgodna z ISAP, lista nieudanych pusta lub wyjaśniona</td><td>~4 h maszyny</td></tr>
+<tr><td>2</td><td><b>Lean dla wszystkich ustaw</b>: generator na całości, <code>lake build</code></td><td><code>PlLaw/Acts/*.lean</code>, <code>results/faults.json</code></td><td>zielony build; każda usterka ma twierdzenie</td><td>1–2 dni</td></tr>
+<tr><td>3</td><td><b>Odesłania między ustawami</b>: linki ELI + „ustawy z dnia…” → czy cel obowiązuje</td><td>usterki: odesłanie do aktu uchylonego / nieistniejącego</td><td>twierdzenia w Lean na statusach z <code>data/lists</code></td><td>2–3 dni</td></tr>
+<tr><td>4</td><td><b>Graf</b>: węzły = przepisy i ustawy, krawędzie = odesłania i zmiany</td><td><code>results/graph.json</code>; pętle, sieroty, najdłuższe łańcuchy, „huby”</td><td>pętle dowiedzione w Lean (cykl = lista krawędzi)</td><td>1–2 dni</td></tr>
+<tr><td>5</td><td><b>Pilot norm + Z3</b>: KC, umowa sprzedaży (art. 535–602)</td><td>normy typowane (obowiązek, zakaz, uprawnienie, warunek); kandydaci sprzeczności z Z3</td><td>próbka 50 norm sprawdzona ręcznie; każda sprzeczność potwierdzona w Lean</td><td>1 tydz.</td></tr>
+<tr><td>6</td><td><b>Samowystarczalne repo</b></td><td><code>run.ps1</code> / <code>run.sh</code>, <code>REPRODUCE.md</code>, CI GitHub Actions, licencja</td><td>czysty klon na innym komputerze daje te same <code>results/</code></td><td>1 dzień</td></tr>
+<tr><td>7</td><td><b>Publikacja repo</b></td><td>repo publiczne</td><td>decyzja właściciela po przeglądzie</td><td><span class="tag own">właściciel</span></td></tr>
+<tr><td>8</td><td><b>Strona na z-dykty.pl</b></td><td>interaktywny graf + wnioski + liczby</td><td>wdrożona w projekcie z-dykty</td><td>2–3 dni</td></tr>
+<tr><td>9</td><td><b>Skala norm</b>: Z3 na kolejnych kodeksach</td><td>pełna lista sprzeczności</td><td>osobny plan po pilocie</td><td>miesiące</td></tr>
+</table></div>
+
+<h2>Samowystarczalne repo: założenia</h2>
+<div class="wrap"><table>
+<tr><th>Wymóg</th><th>Rozwiązanie</th></tr>
+<tr><td>Zero zależności poza dwoma narzędziami</td><td>Python 3.11+ (tylko biblioteka standardowa) i <code>elan</code>; Z3 jako <code>pip install z3-solver</code> tylko dla etapu 5</td></tr>
+<tr><td>Bez pobierania 4 h</td><td>migawka danych jako GitHub Release (zip); <code>run --offline</code> używa migawki, <code>run --fresh</code> pobiera z API</td></tr>
+<tr><td>Jedno polecenie</td><td><code>run.sh</code> / <code>run.ps1</code>: dane → parser → generator → <code>lake build</code> → <code>results/</code> → raport HTML</td></tr>
+<tr><td>Powtarzalność</td><td>wersja Lean w <code>lean-toolchain</code>; data migawki w <code>results/meta.json</code>; CI buduje na każdym commicie</td></tr>
+<tr><td>Uczciwość wyników</td><td>każda usterka: przepis, cytat, link ELI, nazwa twierdzenia; osobno „usterki źródła” (HTML ISAP) od „usterek prawa”</td></tr>
+<tr><td>Licencja</td><td>kod: MIT; teksty prawa nie są utworem (art. 4 pr. aut.), dane z API Sejmu</td></tr>
+</table></div>
+
+<h2>Strona na z-dykty.pl</h2>
+<div class="wrap"><table>
+<tr><th>Sekcja</th><th>Treść</th></tr>
+<tr><td>Hak</td><td>„Polskie prawo jako kod: N usterek znalezionych i udowodnionych”</td></tr>
+<tr><td>Liczby</td><td>ustawy, przepisy, odesłania, usterki wg typu</td></tr>
+<tr><td>Graf</td><td>interaktywny graf ustaw (zoom do przepisów), pętle i huby podświetlone</td></tr>
+<tr><td>Przykłady</td><td>10 najciekawszych usterek z cytatem i linkiem do ISAP</td></tr>
+<tr><td>Jak to działa</td><td>prosto: tekst → dane → twierdzenie → dowód; link do repo</td></tr>
+</table></div>
+<p>Kontrakt danych: strona czyta tylko <code>results/*.json</code> z ostatniego Release repo. Zmiana w z-dykty idzie przez issue w tamtym projekcie (zasada: inny projekt dostaje słowa, nie edycję).</p>
+
+<h2>Dla właściciela</h2>
+<div class="wrap"><table>
+<tr><th>Co</th><th>Kiedy</th></tr>
+<tr><td>Upublicznienie repo (publikacja na zewnątrz)</td><td>po etapie 6, po przeglądzie wyników</td></tr>
+<tr><td>Publikacja strony na z-dykty.pl</td><td>po etapie 8</td></tr>
+<tr><td>Akceptacja próbki norm w pilocie Z3</td><td>etap 5</td></tr>
+</table></div>
+
+<h2>Ryzyka</h2>
+<div class="wrap"><table>
+<tr><th>Ryzyko</th><th>Skutek</th><th>Środek</th></tr>
+<tr><td>Parser źle czyta tekst</td><td>fałszywe usterki z „dowodem”</td><td>osobna kategoria usterek źródła; ręczny przegląd 50 losowych usterek przed publikacją</td></tr>
+<tr><td>Blokady API Sejmu</td><td>wolne pobieranie</td><td><code>eli.gov.pl</code>, 3 s między zapytaniami, migawka w Release</td></tr>
+<tr><td>Teksty jednolite nieaktualne</td><td>usterki już naprawione nowelizacją</td><td>raport podaje datę tekstu i listę późniejszych zmian</td></tr>
+<tr><td>LLM źle typuje normy</td><td>fałszywe sprzeczności</td><td>Z3 tylko wskazuje kandydata; publikujemy wyłącznie potwierdzone ręcznie</td></tr>
+</table></div>
+</main></body></html>

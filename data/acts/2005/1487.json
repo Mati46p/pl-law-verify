@@ -1,0 +1,74 @@
+{
+ "address": "WDU20051791487",
+ "announcementDate": "2005-07-29",
+ "changeDate": "2024-03-15T10:02:22",
+ "displayAddress": "Dz.U. 2005 nr 179 poz. 1487",
+ "pos": 1487,
+ "promulgation": "2005-09-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 29 lipca 2005 r. o zmianie ustawy o pomocy społecznej oraz ustawy - Karta Nauczyciela",
+ "type": "Ustawa",
+ "volume": 179,
+ "year": 2005,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 5 oraz art. 3 wchodzą w życie z dniem 19 września 2005 r. z mocą od dnia 1 maja 2005 r.;\nart. 1 pkt 12 wchodzi w życie z dniem 1 stycznia 2006 r.",
+ "directives": [],
+ "entryIntoForce": "2005-10-04",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "nauczyciele",
+  "pomoc społeczna"
+ ],
+ "keywordsNames": [
+  "Karta Nauczyciela"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/4107.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/4107",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/4107",
+   "number": "4107",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/593",
+    "date": "2005-10-04"
+   },
+   {
+    "id": "DU/1982/19",
+    "date": "2005-10-04"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20051487.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20051487.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20051487L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2005-10-04",
+ "ELI": "DU/2005/1487"
+}

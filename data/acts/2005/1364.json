@@ -1,0 +1,90 @@
+{
+ "address": "WDU20051631364",
+ "announcementDate": "2005-07-28",
+ "changeDate": "2024-03-15T10:02:26",
+ "displayAddress": "Dz.U. 2005 nr 163 poz. 1364",
+ "pos": 1364,
+ "promulgation": "2005-08-26",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 lipca 2005 r. o zmianie ustawy - Prawo budowlane oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 163,
+ "year": 2005,
+ "authorizedBody": [],
+ "comments": "przepis art. 1 pkt 3 wchodzi w życie z dniem 1 stycznia 2006 r.",
+ "directives": [],
+ "entryIntoForce": "2005-09-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "budownictwo",
+  "budowlane prawo",
+  "drogi publiczne",
+  "geodezja i kartografia",
+  "budowlane materiały",
+  "rzeczoznawcy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/3529.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/3529",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/3529",
+   "number": "3529",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2005/2251",
+    "date": "2006-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/780",
+    "date": "2005-09-26"
+   },
+   {
+    "id": "DU/1994/414",
+    "date": "2005-09-26"
+   },
+   {
+    "id": "DU/1989/163",
+    "date": "2005-09-26"
+   },
+   {
+    "id": "DU/1985/60",
+    "date": "2005-09-26"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20051364.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20051364.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20051364L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2005-09-26",
+ "ELI": "DU/2005/1364"
+}

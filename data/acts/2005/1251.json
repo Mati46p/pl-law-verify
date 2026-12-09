@@ -1,0 +1,67 @@
+{
+ "address": "WDU20051501251",
+ "announcementDate": "2005-07-07",
+ "changeDate": "2024-03-15T10:01:36",
+ "displayAddress": "Dz.U. 2005 nr 150 poz. 1251",
+ "pos": 1251,
+ "promulgation": "2005-08-09",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 7 lipca 2005 r. zmieniająca ustawę o zmianie ustawy o gospodarce nieruchomościami oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 150,
+ "year": 2005,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2005-08-24",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "licencje",
+  "nieruchomości"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/4046.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/4046",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/4046",
+   "number": "4046",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/1492",
+    "date": "2005-08-24"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20051251.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20051251.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20051251L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2005-08-24",
+ "ELI": "DU/2005/1251"
+}

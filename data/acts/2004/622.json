@@ -1,0 +1,1223 @@
+{
+ "address": "WDU20040680622",
+ "announcementDate": "2004-03-19",
+ "changeDate": "2026-12-04T00:00:00",
+ "displayAddress": "Dz.U. 2004 nr 68 poz. 622",
+ "pos": 622,
+ "promulgation": "2004-04-20",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 marca 2004 r. Prawo celne",
+ "type": "Ustawa",
+ "volume": 68,
+ "year": 2004,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "directives": [
+  {
+   "address": "32013R0952",
+   "date": "2013-10-09",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 952/2013 z dnia 9 października 2013 r. ustanawiające unijny kodeks celny"
+  },
+  {
+   "address": "32013R0952R(01)",
+   "date": "2013-10-09",
+   "title": "Sprostowanie do rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 952/2013 z dnia 9 października 2013 r. ustanawiającego unijny kodeks celny (wersja przekształcona)"
+  },
+  {
+   "address": "32015R2447",
+   "date": "2015-11-24",
+   "title": "Rozporządzenie wykonawcze Komisji (UE) 2015/2447 z dnia 24 listopada 2015 r. ustanawiające szczegółowe zasady wykonania niektórych przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 952/2013 ustanawiającego unijny kodeks celny"
+  },
+  {
+   "address": "32015R2447R(01)",
+   "date": "2016-04-02",
+   "title": "Sprostowanie do rozporządzenia wykonawczego Komisji (UE) 2015/2447 z dnia 24 listopada 2015 r. ustanawiającego szczegółowe zasady wykonania niektórych przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 952/2013 ustanawiającego unijny kodeks celny (Dz.U. L 343 z 29.12.2015)"
+  },
+  {
+   "address": "32015R2446",
+   "date": "2015-07-28",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2015/2446 z dnia 28 lipca 2015 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 952/2013 w odniesieniu do szczegółowych zasad dotyczących niektórych przepisów unijnego kodeksu celnego"
+  },
+  {
+   "address": "32015R2446R(01)",
+   "date": "2016-04-02",
+   "title": "Sprostowanie do rozporządzenia delegowanego Komisji (UE) 2015/2446 z dnia 28 lipca 2015 r. uzupełniającego rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 952/2013 w odniesieniu do szczegółowych zasad dotyczących niektórych przepisów unijnego kodeksu celnego (Dz.U. L 343 z 29.12.2015)"
+  },
+  {
+   "address": "32009R1186",
+   "date": "2009-11-16",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 1186/2009 z dnia 16 listopada 2009 r. ustanawiające wspólnotowy system zwolnień celnych (wersja ujednolicona)"
+  },
+  {
+   "address": "32016R0341",
+   "date": "2015-12-17",
+   "title": "Rozporządzenie delegowane Komisji (UE) 2016/341 z dnia 17 grudnia 2015 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 952/2013 w odniesieniu do przepisów przejściowych dotyczących niektórych przepisów unijnego kodeksu celnego w okresie, gdy nie działają jeszcze odpowiednie systemy teleinformatyczne, i zmieniające rozporządzenie delegowane Komisji (UE) 2015/2446"
+  },
+  {
+   "address": "32016R0341R(01)",
+   "date": "2016-04-16",
+   "title": "Sprostowanie do rozporządzenia delegowanego Komisji (UE) 2016/341 z dnia 17 grudnia 2015 r. uzupełniającego rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 952/2013 w odniesieniu do przepisów przejściowych dotyczących niektórych przepisów unijnego kodeksu celnego w okresie, gdy nie działają jeszcze odpowiednie systemy teleinformatyczne, i zmieniającego rozporządzenie delegowane Komisji (UE) 2015/2446 (Dz.U. L 69 z 15.3.2016)"
+  },
+  {
+   "address": "32009R1225",
+   "date": "2009-11-30",
+   "title": "ROZPORZĄDZENIE RADY (WE) nr 1225/2009 z dnia 30 listopada 2009 r. w sprawie ochrony przed przywozem produktów po cenach dumpingowych z krajów niebędących członkami Wspólnoty Europejskiej (wersja ujednolicona)"
+  },
+  {
+   "address": "32009R1225R(01)",
+   "date": "2009-11-30",
+   "title": "Sprostowanie do rozporządzenia Rady (WE) nr 1225/2009 z dnia 30 listopada 2009 r. w sprawie ochrony przed przywozem produktów po cenach dumpingowych z krajów niebędących członkami Wspólnoty Europejskiej (wersja ujednolicona) (Dziennik Urzędowy Unii Europejskiej L 343 z dnia 22 grudnia 2009 r.)"
+  },
+  {
+   "address": "32001R1488",
+   "date": "2001-07-19",
+   "title": "ROZPORZĄDZENIE KOMISJI (EWG) NR 1488/2001 z dnia 19 lipca 2001 r. ustanawiające zasady stosowania rozporządzenia Rady (WE) nr 3448/93 w odniesieniu do obejmowania pewnych ilości niektórych produktów podstawowych wymienionych w załączniku I do Traktatu ustanawiającego Wspólnotę Europejską ustaleniami dotyczącymi przetwórstwa wewnętrznego bez uprzedniego badania warunków gospodarczych"
+  }
+ ],
+ "entryIntoForce": "2004-05-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "celne prawo",
+  "kodeks celny",
+  "umowy międzynarodowe",
+  "dług celny",
+  "dokumenty",
+  "urzędy celne",
+  "kontrola celna",
+  "towar",
+  "wolne obszary celne",
+  "ulgi celne"
+ ],
+ "keywordsNames": [
+  "Unia Europejska"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS NAUKI",
+  "MIN. WŁAŚCIWY DS ZDROWIA",
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO",
+  "MIN. WŁAŚCIWY DS SZKOLNICTWA WYŻSZEGO",
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2555.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2555",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2555",
+   "number": "2555",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2004/529",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2004/200",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2002/481",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2002/381",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2002/1928",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2001/1726",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2001/1250",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1999/870",
+    "date": "2004-05-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2006/880"
+   },
+   {
+    "id": "DU/2026/853"
+   },
+   {
+    "id": "DU/2026/837"
+   },
+   {
+    "id": "DU/2026/71"
+   },
+   {
+    "id": "DU/2026/539"
+   },
+   {
+    "id": "DU/2026/1614"
+   },
+   {
+    "id": "DU/2026/1333"
+   },
+   {
+    "id": "DU/2026/1331"
+   },
+   {
+    "id": "DU/2026/1069"
+   },
+   {
+    "id": "DU/2025/904"
+   },
+   {
+    "id": "DU/2025/708"
+   },
+   {
+    "id": "DU/2025/402"
+   },
+   {
+    "id": "DU/2025/377"
+   },
+   {
+    "id": "DU/2024/93"
+   },
+   {
+    "id": "DU/2024/926"
+   },
+   {
+    "id": "DU/2024/1766"
+   },
+   {
+    "id": "DU/2023/373"
+   },
+   {
+    "id": "DU/2023/257"
+   },
+   {
+    "id": "DU/2023/2545"
+   },
+   {
+    "id": "DU/2023/1267"
+   },
+   {
+    "id": "DU/2022/343"
+   },
+   {
+    "id": "DU/2022/2865"
+   },
+   {
+    "id": "DU/2022/1580"
+   },
+   {
+    "id": "DU/2022/1310"
+   },
+   {
+    "id": "DU/2021/600"
+   },
+   {
+    "id": "DU/2021/538"
+   },
+   {
+    "id": "DU/2021/522"
+   },
+   {
+    "id": "DU/2021/48"
+   },
+   {
+    "id": "DU/2021/2392"
+   },
+   {
+    "id": "DU/2021/2258"
+   },
+   {
+    "id": "DU/2021/215"
+   },
+   {
+    "id": "DU/2021/1585"
+   },
+   {
+    "id": "DU/2021/1187"
+   },
+   {
+    "id": "DU/2021/1184"
+   },
+   {
+    "id": "DU/2021/1109"
+   },
+   {
+    "id": "DU/2021/1055"
+   },
+   {
+    "id": "DU/2020/969"
+   },
+   {
+    "id": "DU/2020/2063"
+   },
+   {
+    "id": "DU/2020/1"
+   },
+   {
+    "id": "DU/2019/2099"
+   },
+   {
+    "id": "DU/2019/1865"
+   },
+   {
+    "id": "DU/2019/1685"
+   },
+   {
+    "id": "DU/2018/904"
+   },
+   {
+    "id": "DU/2018/743"
+   },
+   {
+    "id": "DU/2018/453"
+   },
+   {
+    "id": "DU/2018/314"
+   },
+   {
+    "id": "DU/2018/2093"
+   },
+   {
+    "id": "DU/2018/2045"
+   },
+   {
+    "id": "DU/2017/433"
+   },
+   {
+    "id": "DU/2017/416"
+   },
+   {
+    "id": "DU/2017/391"
+   },
+   {
+    "id": "DU/2017/375"
+   },
+   {
+    "id": "DU/2017/373"
+   },
+   {
+    "id": "DU/2017/372"
+   },
+   {
+    "id": "DU/2017/359"
+   },
+   {
+    "id": "DU/2017/350"
+   },
+   {
+    "id": "DU/2017/347"
+   },
+   {
+    "id": "DU/2017/312"
+   },
+   {
+    "id": "DU/2017/258"
+   },
+   {
+    "id": "DU/2017/228"
+   },
+   {
+    "id": "DU/2017/214"
+   },
+   {
+    "id": "DU/2017/2130"
+   },
+   {
+    "id": "DU/2017/1815"
+   },
+   {
+    "id": "DU/2017/1807"
+   },
+   {
+    "id": "DU/2017/1806"
+   },
+   {
+    "id": "DU/2016/801"
+   },
+   {
+    "id": "DU/2016/671"
+   },
+   {
+    "id": "DU/2016/670"
+   },
+   {
+    "id": "DU/2016/643"
+   },
+   {
+    "id": "DU/2016/626"
+   },
+   {
+    "id": "DU/2016/521"
+   },
+   {
+    "id": "DU/2016/516"
+   },
+   {
+    "id": "DU/2016/1946"
+   },
+   {
+    "id": "DU/2016/1890"
+   },
+   {
+    "id": "DU/2016/1865"
+   },
+   {
+    "id": "DU/2016/1774"
+   },
+   {
+    "id": "DU/2016/1498"
+   },
+   {
+    "id": "DU/2016/1442"
+   },
+   {
+    "id": "DU/2016/1307"
+   },
+   {
+    "id": "DU/2016/1299"
+   },
+   {
+    "id": "DU/2016/1294"
+   },
+   {
+    "id": "DU/2016/1293"
+   },
+   {
+    "id": "DU/2016/1292"
+   },
+   {
+    "id": "DU/2016/1291"
+   },
+   {
+    "id": "DU/2016/1290"
+   },
+   {
+    "id": "DU/2016/1006"
+   },
+   {
+    "id": "DU/2015/974"
+   },
+   {
+    "id": "DU/2015/936"
+   },
+   {
+    "id": "DU/2015/916"
+   },
+   {
+    "id": "DU/2015/792"
+   },
+   {
+    "id": "DU/2015/768"
+   },
+   {
+    "id": "DU/2015/737"
+   },
+   {
+    "id": "DU/2015/706"
+   },
+   {
+    "id": "DU/2015/665"
+   },
+   {
+    "id": "DU/2015/646"
+   },
+   {
+    "id": "DU/2015/504"
+   },
+   {
+    "id": "DU/2015/426"
+   },
+   {
+    "id": "DU/2015/1579"
+   },
+   {
+    "id": "DU/2015/1430"
+   },
+   {
+    "id": "DU/2015/1411"
+   },
+   {
+    "id": "DU/2015/1409"
+   },
+   {
+    "id": "DU/2015/1120"
+   },
+   {
+    "id": "DU/2015/1057"
+   },
+   {
+    "id": "DU/2015/1032"
+   },
+   {
+    "id": "DU/2015/1024"
+   },
+   {
+    "id": "DU/2015/1006"
+   },
+   {
+    "id": "DU/2014/673"
+   },
+   {
+    "id": "DU/2014/605"
+   },
+   {
+    "id": "DU/2014/604"
+   },
+   {
+    "id": "DU/2014/358"
+   },
+   {
+    "id": "DU/2014/1702"
+   },
+   {
+    "id": "DU/2013/886"
+   },
+   {
+    "id": "DU/2013/748"
+   },
+   {
+    "id": "DU/2013/729"
+   },
+   {
+    "id": "DU/2013/715"
+   },
+   {
+    "id": "DU/2013/655"
+   },
+   {
+    "id": "DU/2013/635"
+   },
+   {
+    "id": "DU/2013/562"
+   },
+   {
+    "id": "DU/2013/462"
+   },
+   {
+    "id": "DU/2013/210"
+   },
+   {
+    "id": "DU/2013/1475"
+   },
+   {
+    "id": "DU/2013/1230"
+   },
+   {
+    "id": "DU/2013/1103"
+   },
+   {
+    "id": "DU/2013/1070"
+   },
+   {
+    "id": "DU/2012/930"
+   },
+   {
+    "id": "DU/2012/929"
+   },
+   {
+    "id": "DU/2012/885"
+   },
+   {
+    "id": "DU/2012/766"
+   },
+   {
+    "id": "DU/2012/743"
+   },
+   {
+    "id": "DU/2012/582"
+   },
+   {
+    "id": "DU/2012/304"
+   },
+   {
+    "id": "DU/2012/164"
+   },
+   {
+    "id": "DU/2012/160"
+   },
+   {
+    "id": "DU/2012/1495"
+   },
+   {
+    "id": "DU/2012/1274"
+   },
+   {
+    "id": "DU/2012/1145"
+   },
+   {
+    "id": "DU/2012/1089"
+   },
+   {
+    "id": "DU/2011/995"
+   },
+   {
+    "id": "DU/2011/817"
+   },
+   {
+    "id": "DU/2011/816"
+   },
+   {
+    "id": "DU/2011/738"
+   },
+   {
+    "id": "DU/2011/60"
+   },
+   {
+    "id": "DU/2011/589"
+   },
+   {
+    "id": "DU/2011/554"
+   },
+   {
+    "id": "DU/2011/427"
+   },
+   {
+    "id": "DU/2011/420"
+   },
+   {
+    "id": "DU/2011/411"
+   },
+   {
+    "id": "DU/2011/310"
+   },
+   {
+    "id": "DU/2011/28"
+   },
+   {
+    "id": "DU/2011/194"
+   },
+   {
+    "id": "DU/2011/1581"
+   },
+   {
+    "id": "DU/2011/1579"
+   },
+   {
+    "id": "DU/2011/1540"
+   },
+   {
+    "id": "DU/2011/1398"
+   },
+   {
+    "id": "DU/2011/1358"
+   },
+   {
+    "id": "DU/2010/749"
+   },
+   {
+    "id": "DU/2010/661"
+   },
+   {
+    "id": "DU/2010/660"
+   },
+   {
+    "id": "DU/2010/5"
+   },
+   {
+    "id": "DU/2010/469"
+   },
+   {
+    "id": "DU/2010/306"
+   },
+   {
+    "id": "DU/2010/256"
+   },
+   {
+    "id": "DU/2010/254"
+   },
+   {
+    "id": "DU/2010/1758"
+   },
+   {
+    "id": "DU/2010/1738"
+   },
+   {
+    "id": "DU/2010/1737"
+   },
+   {
+    "id": "DU/2010/1663"
+   },
+   {
+    "id": "DU/2010/1629"
+   },
+   {
+    "id": "DU/2010/1628"
+   },
+   {
+    "id": "DU/2010/1610"
+   },
+   {
+    "id": "DU/2010/1422"
+   },
+   {
+    "id": "DU/2010/1336"
+   },
+   {
+    "id": "DU/2010/101"
+   },
+   {
+    "id": "DU/2009/885"
+   },
+   {
+    "id": "DU/2009/743"
+   },
+   {
+    "id": "DU/2009/731"
+   },
+   {
+    "id": "DU/2009/724"
+   },
+   {
+    "id": "DU/2009/540"
+   },
+   {
+    "id": "DU/2009/524"
+   },
+   {
+    "id": "DU/2009/454"
+   },
+   {
+    "id": "DU/2009/41"
+   },
+   {
+    "id": "DU/2009/1451"
+   },
+   {
+    "id": "DU/2009/1401"
+   },
+   {
+    "id": "DU/2009/1400"
+   },
+   {
+    "id": "DU/2008/656"
+   },
+   {
+    "id": "DU/2008/630"
+   },
+   {
+    "id": "DU/2008/467"
+   },
+   {
+    "id": "DU/2008/421"
+   },
+   {
+    "id": "DU/2008/1630"
+   },
+   {
+    "id": "DU/2008/1593"
+   },
+   {
+    "id": "DU/2008/1578"
+   },
+   {
+    "id": "DU/2008/1373"
+   },
+   {
+    "id": "DU/2008/1300"
+   },
+   {
+    "id": "DU/2008/1299"
+   },
+   {
+    "id": "DU/2008/1191"
+   },
+   {
+    "id": "DU/2008/1124"
+   },
+   {
+    "id": "DU/2008/1044"
+   },
+   {
+    "id": "DU/2007/909"
+   },
+   {
+    "id": "DU/2007/908"
+   },
+   {
+    "id": "DU/2007/907"
+   },
+   {
+    "id": "DU/2007/734"
+   },
+   {
+    "id": "DU/2007/321"
+   },
+   {
+    "id": "DU/2007/26"
+   },
+   {
+    "id": "DU/2007/1529"
+   },
+   {
+    "id": "DU/2007/1428"
+   },
+   {
+    "id": "DU/2007/1388"
+   },
+   {
+    "id": "DU/2007/1302"
+   },
+   {
+    "id": "DU/2007/1064"
+   },
+   {
+    "id": "DU/2007/1063"
+   },
+   {
+    "id": "DU/2007/1062"
+   },
+   {
+    "id": "DU/2007/1005"
+   },
+   {
+    "id": "DU/2006/879"
+   },
+   {
+    "id": "DU/2006/862"
+   },
+   {
+    "id": "DU/2006/861"
+   },
+   {
+    "id": "DU/2006/618"
+   },
+   {
+    "id": "DU/2006/552"
+   },
+   {
+    "id": "DU/2006/544"
+   },
+   {
+    "id": "DU/2006/392"
+   },
+   {
+    "id": "DU/2006/227"
+   },
+   {
+    "id": "DU/2006/1765"
+   },
+   {
+    "id": "DU/2006/1515"
+   },
+   {
+    "id": "DU/2006/1458"
+   },
+   {
+    "id": "DU/2006/1457"
+   },
+   {
+    "id": "DU/2005/810"
+   },
+   {
+    "id": "DU/2005/720"
+   },
+   {
+    "id": "DU/2005/687"
+   },
+   {
+    "id": "DU/2005/553"
+   },
+   {
+    "id": "DU/2005/521"
+   },
+   {
+    "id": "DU/2005/496"
+   },
+   {
+    "id": "DU/2005/416"
+   },
+   {
+    "id": "DU/2005/2154"
+   },
+   {
+    "id": "DU/2005/147"
+   },
+   {
+    "id": "DU/2005/146"
+   },
+   {
+    "id": "DU/2005/1301"
+   },
+   {
+    "id": "DU/2005/1300"
+   },
+   {
+    "id": "DU/2005/1147"
+   },
+   {
+    "id": "DU/2005/1139"
+   },
+   {
+    "id": "DU/2005/1138"
+   },
+   {
+    "id": "DU/2004/972"
+   },
+   {
+    "id": "DU/2004/968"
+   },
+   {
+    "id": "DU/2004/967"
+   },
+   {
+    "id": "DU/2004/913"
+   },
+   {
+    "id": "DU/2004/912"
+   },
+   {
+    "id": "DU/2004/911"
+   },
+   {
+    "id": "DU/2004/902"
+   },
+   {
+    "id": "DU/2004/847"
+   },
+   {
+    "id": "DU/2004/846"
+   },
+   {
+    "id": "DU/2004/832"
+   },
+   {
+    "id": "DU/2004/831"
+   },
+   {
+    "id": "DU/2004/830"
+   },
+   {
+    "id": "DU/2004/829"
+   },
+   {
+    "id": "DU/2004/828"
+   },
+   {
+    "id": "DU/2004/827"
+   },
+   {
+    "id": "DU/2004/824"
+   },
+   {
+    "id": "DU/2004/823"
+   },
+   {
+    "id": "DU/2004/2824"
+   },
+   {
+    "id": "DU/2004/2809"
+   },
+   {
+    "id": "DU/2004/2694"
+   },
+   {
+    "id": "DU/2004/2693"
+   },
+   {
+    "id": "DU/2004/2633"
+   },
+   {
+    "id": "DU/2004/2511"
+   },
+   {
+    "id": "DU/2004/2331"
+   },
+   {
+    "id": "DU/2004/2221"
+   },
+   {
+    "id": "DU/2004/2035"
+   },
+   {
+    "id": "DU/2004/1987"
+   },
+   {
+    "id": "DU/2004/1900"
+   },
+   {
+    "id": "DU/2004/1780"
+   },
+   {
+    "id": "DU/2004/1771"
+   },
+   {
+    "id": "DU/2004/1769"
+   },
+   {
+    "id": "DU/2004/1748"
+   },
+   {
+    "id": "DU/2004/1661"
+   },
+   {
+    "id": "DU/2004/1616"
+   },
+   {
+    "id": "DU/2004/1602"
+   },
+   {
+    "id": "DU/2004/1485"
+   },
+   {
+    "id": "DU/2004/1463"
+   },
+   {
+    "id": "DU/2004/1462"
+   },
+   {
+    "id": "DU/2004/1223"
+   },
+   {
+    "id": "DU/2004/1038"
+   },
+   {
+    "id": "DU/2004/1031"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/1598",
+    "date": "2024-01-01"
+   },
+   {
+    "id": "DU/2023/1059",
+    "date": "2023-07-01"
+   },
+   {
+    "id": "DU/2022/1301",
+    "date": "2022-07-07"
+   },
+   {
+    "id": "DU/2021/802",
+    "date": "2021-06-01"
+   },
+   {
+    "id": "DU/2021/1163",
+    "date": "2021-07-01"
+   },
+   {
+    "id": "DU/2019/60",
+    "date": "2019-03-04"
+   },
+   {
+    "id": "DU/2019/2070",
+    "date": "2020-01-01"
+   },
+   {
+    "id": "DU/2018/2244",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2018/2227",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2018/1697",
+    "date": "2018-09-19"
+   },
+   {
+    "id": "DU/2018/1669",
+    "date": "2018-10-01"
+   },
+   {
+    "id": "DU/2018/1544",
+    "date": "2018-09-11"
+   },
+   {
+    "id": "DU/2017/1086",
+    "date": "2017-06-20"
+   },
+   {
+    "id": "DU/2016/65",
+    "date": "2016-01-18"
+   },
+   {
+    "id": "DU/2016/1948",
+    "date": "2017-03-01"
+   },
+   {
+    "id": "DU/2016/1579",
+    "date": "2016-10-07"
+   },
+   {
+    "id": "DU/2016/1228",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2015/211",
+    "date": "2015-04-01"
+   },
+   {
+    "id": "DU/2015/1893",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2015/1844",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2015/1649",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2014/768",
+    "date": "2014-08-10"
+   },
+   {
+    "id": "DU/2014/1662",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2013/1149",
+    "date": "2013-10-15"
+   },
+   {
+    "id": "DU/2012/908",
+    "date": "2012-09-08"
+   },
+   {
+    "id": "DU/2012/1529",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2012/1116",
+    "date": "2012-10-25"
+   },
+   {
+    "id": "DU/2011/622",
+    "date": "2011-07-01"
+   },
+   {
+    "id": "DU/2011/1529",
+    "date": "2012-11-25"
+   },
+   {
+    "id": "DU/2010/673",
+    "date": "2010-07-01"
+   },
+   {
+    "id": "DU/2009/1323",
+    "date": "2009-10-31"
+   },
+   {
+    "id": "DU/2008/1355",
+    "date": "2009-01-01"
+   },
+   {
+    "id": "DU/2008/1320",
+    "date": "2008-12-01"
+   },
+   {
+    "id": "DU/2004/2703",
+    "date": "2005-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1373"
+   },
+   {
+    "id": "DU/2023/1590"
+   },
+   {
+    "id": "DU/2022/2073"
+   },
+   {
+    "id": "DU/2021/1856"
+   },
+   {
+    "id": "DU/2020/1382"
+   },
+   {
+    "id": "DU/2019/1169"
+   },
+   {
+    "id": "DU/2018/167"
+   },
+   {
+    "id": "DU/2016/1880"
+   },
+   {
+    "id": "DU/2015/858"
+   },
+   {
+    "id": "DU/2013/727"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2003/1611"
+   },
+   {
+    "id": "DU/2000/257"
+   },
+   {
+    "id": "DU/1999/802"
+   },
+   {
+    "id": "DU/1997/926"
+   },
+   {
+    "id": "DU/1985/245"
+   },
+   {
+    "id": "DU/1982/98"
+   },
+   {
+    "id": "DU/1966/151"
+   },
+   {
+    "id": "DU/1965/232"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2011/1529"
+   }
+  ],
+  "Przepisy wprowadzające": [
+   {
+    "id": "DU/2004/623"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20040622.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20040622.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20040622L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20040622Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2004-05-01",
+ "ELI": "DU/2004/622"
+}
