@@ -9,13 +9,33 @@
 ## Kroki
 
 1. `git clone https://github.com/Mati46p/lean-pl-law && cd lean-pl-law`
-2. Uruchom przebieg:
-   - Linux/macOS: `./run.sh --offline`
-   - Windows: `./run.ps1 --offline`
-3. Przebieg wykonuje po kolei: `tools/gen_lean.py` (tekst aktu → `PlLaw/Acts/*.lean`), `lake build`, `tools/graph.py` (graf odesłań → `results/graph/*.json`) i zapisuje `results/meta.json` (data, wersja Lean, commit, czasy kroków).
-4. Tryb `--offline` (domyślny) korzysta z tekstów w `samples/` albo `data/html/`. Tryb `--fresh` najpierw pobiera akty i teksty z API Sejmu (`tools/fetch_acts.py`, `tools/fetch_texts.py`).
+2. Uruchom przebieg: `./run.sh [tryb]` (Linux/macOS) albo `./run.ps1 [tryb]` (Windows).
+3. Przebieg wykonuje po kolei: (opcjonalnie pobranie danych), `tools/build_all.py` (teksty aktów → `PlLaw/Acts/*.lean`, `results/faults.json`), `tools/gen_ext_lean.py` (odesłania zewnętrzne → `PlLaw/ExtActs`), `tools/graph_all.py` (graf wszystkich aktów → `results/graph.json`), `tools/gen_cycles_lean.py` (pętle → `PlLaw/Cycles.lean`), `lake build`, `tools/graph.py` (graf Kodeksu cywilnego), `results/meta.json` (data, wersja Lean, commit, data migawki, liczba aktów, czasy kroków) i `tools/report.py` (`results/report.html`).
 
 Błąd dowolnego kroku kończy przebieg kodem różnym od zera.
+
+## Trzy tryby
+
+| Tryb | Dane | Kiedy |
+|---|---|---|
+| `--samples` | tylko `samples/` (jeden akt) + metadane z `data/acts` | CI, szybki test; nic nie jest pobierane |
+| `--offline` (domyślny) | `data/html` z migawki | pełne odtworzenie wyników bez kontaktu z API Sejmu |
+| `--fresh` | pobiera akty i teksty z API Sejmu (`tools/fetch_acts.py`, `tools/fetch_texts.py`) | odświeżenie danych; trwa długo |
+
+Katalog danych to `LEAN_PL_LAW_DATA` (domyślnie `./data`).
+
+## Migawka danych
+
+Migawka to zamrożony stan pobranych tekstów (`data/html`) i list (`data/lists`): plik `snapshot-RRRR-MM-DD.zip` z `manifest.json` (sha256 każdego pliku, liczba aktów, data). Dzięki niej wynik da się odtworzyć bez ponownego pobierania z API, które się zmienia.
+
+- Utworzenie: `python tools/snapshot.py pack` → `dist/snapshot-RRRR-MM-DD.zip` (katalog `dist/` jest poza gitem; zip dołącza się do wydania ręcznie).
+- Użycie: `python tools/snapshot.py unpack <zip lub URL>` weryfikuje sumy sha256 przed zapisem i rozpakowuje do `data/`.
+- Tryb `--offline`, gdy brak `data/html`, sam pobiera migawkę z adresu w zmiennej `LEAN_PL_LAW_SNAPSHOT_URL` albo z pierwszej linii pliku `SNAPSHOT_URL` w repozytorium. Gdy nie ma żadnego z nich, kończy się czytelnym błędem.
+- Data migawki i liczba aktów trafiają do `results/meta.json`.
+
+## Determinizm
+
+`python tools/check_determinism.py` uruchamia `run.sh --samples` dwa razy (z różnym `PYTHONHASHSEED`) i porównuje `results/*.json` bez `meta.json` i `build_times.json` (czasy budowy z natury się różnią).
 
 ## Uwaga prawna
 

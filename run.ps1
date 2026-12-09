@@ -1,5 +1,10 @@
-# Szkielet przebiegu: gen_lean -> lake build -> graph -> results/meta.json.
-# Uzycie: ./run.ps1 [--offline|--fresh]   (domyslnie --offline)
+# Przebieg: [fetch] -> build_all -> gen_ext_lean -> graph_all -> gen_cycles_lean -> lake build
+#           -> graph (Kodeks cywilny) -> report -> results/meta.json.
+# Uzycie: ./run.ps1 [--samples|--offline|--fresh]   (domyslnie --offline)
+#   --samples  tylko samples/ (bez pobierania; uzywane w CI)
+#   --offline  gdy brak data/html, pobiera migawke z LEAN_PL_LAW_SNAPSHOT_URL albo pliku SNAPSHOT_URL
+#   --fresh    pobiera akty i teksty z API Sejmu (tools/fetch_*.py)
+# Katalog danych: LEAN_PL_LAW_DATA (domyslnie ./data). Kod != 0 przy bledzie dowolnego kroku.
 $ErrorActionPreference = 'Stop'
 Set-Location $PSScriptRoot
 $env:PATH = (Join-Path $HOME '.elan/bin') + [IO.Path]::PathSeparator + $env:PATH
@@ -15,9 +20,15 @@ foreach ($a in $args) {
     switch ($a) {
         '--offline' { $tryb = 'offline' }
         '--fresh' { $tryb = 'fresh' }
+        '--samples' { $tryb = 'samples' }
         default { Write-Host "Nieznana flaga: $a" -ForegroundColor Red; exit 2 }
     }
 }
+
+if (-not $env:LEAN_PL_LAW_DATA) { $env:LEAN_PL_LAW_DATA = Join-Path $PSScriptRoot 'data' }
+$dane = $env:LEAN_PL_LAW_DATA
+$sm = @(); $ba = @()
+if ($tryb -eq 'samples') { $sm = @('--samples'); $ba = @('--samples-only') }
 
 # graf odeslan: tylko Kodeks cywilny; plik html | ELI | tytul
 $akty = @(, @('2024_1061', 'DU/2024/1061', 'Kodeks cywilny (t.j.)'))
@@ -32,34 +43,56 @@ function Krok([string]$nazwa, [string]$exe, [string[]]$argumenty) {
     $czasy[$nazwa] = [int]((Get-Date) - $t0).TotalSeconds
 }
 function Html([string]$plik) {
-    foreach ($k in "samples/$plik.html", "data/html/$plik.html") { if (Test-Path $k) { return $k } }
+    foreach ($k in "samples/$plik.html", (Join-Path $dane "html/$plik.html")) { if (Test-Path $k) { return $k } }
     throw "Brak tekstu aktu $plik (samples/ ani data/html/)"
+}
+function PobierzMigawke {
+    $url = $env:LEAN_PL_LAW_SNAPSHOT_URL
+    if (-not $url -and (Test-Path SNAPSHOT_URL)) { $url = ((Get-Content SNAPSHOT_URL -TotalCount 1) | Out-String).Trim() }
+    if (-not $url) {
+        throw 'Brak data/html i brak adresu migawki: ustaw LEAN_PL_LAW_SNAPSHOT_URL albo wpisz URL do pliku SNAPSHOT_URL (patrz REPRODUCE.md); albo uzyj --samples / --fresh'
+    }
+    & $py tools/snapshot.py unpack $url
+    if ($LASTEXITCODE -ne 0) { throw "Pobranie migawki zakonczone kodem $LASTEXITCODE" }
 }
 
 try {
     if ($tryb -eq 'fresh') {
         Krok 'fetch_acts' $py @('tools/fetch_acts.py')
         Krok 'fetch_texts' $py @('tools/fetch_texts.py')
+    } elseif ($tryb -eq 'offline' -and -not (Get-ChildItem (Join-Path $dane 'html') -Filter *.html -ErrorAction SilentlyContinue | Select-Object -First 1)) {
+        Write-Host '== migawka'
+        PobierzMigawke
     }
-    # wszystkie akty z data/html (+ samples) -> PlLaw/Acts/*.lean, results/faults.json
-    Krok 'build_all' $py @('tools/build_all.py')
+    Krok 'build_all' $py (@('tools/build_all.py') + $ba)
+    Krok 'gen_ext_lean' $py (@('tools/gen_ext_lean.py') + $sm)
+    Krok 'graph_all' $py (@('tools/graph_all.py') + $sm)
+    Krok 'gen_cycles_lean' $py @('tools/gen_cycles_lean.py')
     Krok 'lake_build' 'pwsh' @('-NoProfile', '-Command', 'lake build 2>&1 | Tee-Object results/lake.log; exit $LASTEXITCODE')
     Krok 'build_times' $py @('tools/build_all.py', '--times', 'results/lake.log')
     foreach ($w in $akty) {
         Krok "graph_$($w[0])" $py @('tools/graph.py', (Html $w[0]), '--eli', $w[1])
     }
+
+    $commit = (git rev-parse HEAD 2>$null); if (-not $commit) { $commit = 'nieznany' }
+    $infoArgs = @('tools/snapshot.py', 'info'); if ($tryb -eq 'samples') { $infoArgs += '--samples' }
+    $info = (& $py @infoArgs | Out-String) | ConvertFrom-Json
+    if ($LASTEXITCODE -ne 0) { throw 'snapshot.py info zakonczony bledem' }
+    $meta = [ordered]@{
+        data         = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
+        lean         = (Get-Content lean-toolchain -Raw).Trim()
+        git_commit   = $commit
+        tryb         = $tryb
+        migawka      = $info.migawka
+        liczba_aktow = $info.liczba_aktow
+        czasy_s      = $czasy
+    }
+    $meta | ConvertTo-Json -Depth 3 | Set-Content results/meta.json -Encoding utf8
+    # raport czyta meta.json, wiec powstaje po nim
+    & $py tools/report.py
+    if ($LASTEXITCODE -ne 0) { throw "report.py zakonczony kodem $LASTEXITCODE" }
 } catch {
     Write-Host $_ -ForegroundColor Red
     exit 1
 }
-
-$commit = (git rev-parse HEAD 2>$null); if (-not $commit) { $commit = 'nieznany' }
-$meta = [ordered]@{
-    data       = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
-    lean       = (Get-Content lean-toolchain -Raw).Trim()
-    git_commit = $commit
-    tryb       = $tryb
-    czasy_s    = $czasy
-}
-$meta | ConvertTo-Json -Depth 3 | Set-Content results/meta.json -Encoding utf8
-Write-Host 'Gotowe: results/meta.json'
+Write-Host 'Gotowe: results/meta.json, results/report.html'

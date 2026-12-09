@@ -92,9 +92,10 @@ def main() -> None:
 
     petle = [sorted(sk) for sk in silnie_spojne(wezly, kraw) if len(sk) > 1]
     w_petli = {v for p in petle for v in p}
-    wejscia = collections.Counter(d for s in kraw for d in kraw[s])
-    huby = [{"art": v, "odeslan_do": n} for v, n in wejscia.most_common(10)]
-    lancuch = najdluzszy_lancuch(wezly, kraw, w_petli)
+    wejscia = collections.Counter(d for s in sorted(kraw) for d in sorted(kraw[s]))
+    # remisy rozstrzyga nazwa artykulu (kolejnosc zbiorow zalezy od losowego hasha)
+    huby = [{"art": v, "odeslan_do": n} for v, n in sorted(wejscia.items(), key=lambda x: (-x[1], x[0]))[:10]]
+    lancuch = najdluzszy_lancuch(wezly, {v: sorted(kraw[v]) for v in kraw}, w_petli)
 
     wynik = {
         "eli": a.eli,

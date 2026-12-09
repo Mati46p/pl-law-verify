@@ -9,6 +9,7 @@ sprawdzane przez `decide +kernel`. `src` = numer jednostki w kolejnosci tekstu (
 Odeslania bez ustalonego celu (dst = null) nie wchodza do Leana, zostaja w ext_refs.py.
 """
 import argparse
+import os
 import json
 import pathlib
 import sys
@@ -66,9 +67,14 @@ end PlLaw.ExtActs.{nazwa}
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dane")
+    ap.add_argument("--samples", action="store_true", help="tylko samples/ (bez data/html), metadane z repo/data")
     a = ap.parse_args()
-    meta = ext_refs.Metadane(a.dane)
-    pliki = [KORZEN / "samples" / "2024_1061.html"] + sorted((meta.kat / "html").glob("*.html"))
+    dane = a.dane or os.environ.get("LEAN_PL_LAW_DATA")
+    if a.samples:
+        dane = str(KORZEN / "data")
+    meta = ext_refs.Metadane(dane)
+    html = [] if a.samples else sorted((meta.kat / "html").glob("*.html"))
+    pliki = [KORZEN / "samples" / "2024_1061.html"] + html
     (KORZEN / "PlLaw" / "ExtActs").mkdir(parents=True, exist_ok=True)
     usterki, razem = [], 0
     for p in pliki:

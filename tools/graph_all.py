@@ -128,14 +128,16 @@ def graf(akty, teksty):
     }
 
 
-def wczytaj(baza):
+def wczytaj(baza, dane=None, bez_html=False):
+    """dane: katalog data (domyslnie baza/data); bez_html: tylko samples/ (tryb --samples)."""
+    dane = pathlib.Path(dane) if dane else baza / "data"
     akty = {}
-    for f in sorted(glob.glob(str(baza / "data" / "acts" / "*" / "*.json"))):
+    for f in sorted(glob.glob(str(dane / "acts" / "*" / "*.json"))):
         d = json.load(open(f, encoding="utf-8", errors="replace"))
         eli = d.get("ELI") or f"DU/{d.get('year')}/{d.get('pos')}"
         akty[eli] = {"tytul": (d.get("title") or "")[:120], "references": d.get("references")}
     teksty = {}
-    for f in sorted(glob.glob(str(baza / "data" / "html" / "*.html"))):
+    for f in sorted([] if bez_html else glob.glob(str(dane / "html" / "*.html"))):
         rok, poz = os.path.basename(f)[:-5].split("_")
         teksty[f"DU/{rok}/{poz}"] = parsuj(f)
     smp = baza / "samples" / "2024_1061.html"
@@ -147,12 +149,19 @@ def wczytaj(baza):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dane")
+    ap.add_argument("--samples", action="store_true", help="tylko samples/ (bez data/html), katalog danych = repo/data")
     ap.add_argument("--out", default=str(ROOT / "results" / "graph.json"))
     a = ap.parse_args()
-    baza = katalog_danych(a.dane)
+    dane = os.environ.get("LEAN_PL_LAW_DATA")
+    if a.samples:
+        baza, dane = ROOT, ROOT / "data"
+    elif a.dane or not dane:
+        baza, dane = katalog_danych(a.dane), None
+    else:
+        baza = ROOT
     if not baza:
         sys.exit("brak katalogu data/")
-    akty, teksty = wczytaj(baza)
+    akty, teksty = wczytaj(baza, dane, a.samples)
     g = graf(akty, teksty)
     out = pathlib.Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)

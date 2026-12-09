@@ -5,3 +5,4 @@ data/html/
 samples/*.usterki.json
 results/meta.json
 results/lake.log
+dist/
