@@ -1,0 +1,113 @@
+{
+ "address": "WDU20031991939",
+ "announcementDate": "2003-10-17",
+ "changeDate": "2024-03-15T09:52:31",
+ "displayAddress": "Dz.U. 2003 nr 199 poz. 1939",
+ "pos": 1939,
+ "promulgation": "2003-11-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 października 2003 r. o zmianie ustawy o Biurze Ochrony Rządu i niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 199,
+ "year": 2003,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2004-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wynagrodzenia",
+  "cywilne postępowanie",
+  "kontrola skarbowa",
+  "broń, amunicja i materiały wybuchowe"
+ ],
+ "keywordsNames": [
+  "Biuro Ochrony Rządu"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1265.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1265",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1265",
+   "number": "1265",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2002/1623",
+    "date": "2004-01-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2002/233",
+    "date": "2004-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/298",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1999/549",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1999/1255",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1997/1080",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1991/442",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2004-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1999/95"
+   },
+   {
+    "id": "DU/1959/70"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20031939.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20031939.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20031939L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2004-01-01",
+ "ELI": "DU/2003/1939"
+}

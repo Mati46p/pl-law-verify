@@ -1,0 +1,99 @@
+{
+ "address": "WDU20032232215",
+ "announcementDate": "2003-11-26",
+ "changeDate": "2024-03-15T09:52:44",
+ "displayAddress": "Dz.U. 2003 nr 223 poz. 2215",
+ "pos": 2215,
+ "promulgation": "2003-12-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 listopada 2003 r. o zmianie ustawy o publicznej służbie krwi oraz o zmianie ustawy o zakładach opieki zdrowotnej",
+ "type": "Ustawa",
+ "volume": 223,
+ "year": 2003,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2004-01-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zakłady opieki zdrowotnej",
+  "krwiodawstwo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZDROWIA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1175.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1175",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1175",
+   "number": "1175",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1999/652",
+    "date": "2004-07-14"
+   },
+   {
+    "id": "DU/1998/825",
+    "date": "2004-07-14"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2004/1666"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/681",
+    "date": "2004-01-13"
+   },
+   {
+    "id": "DU/1991/408",
+    "date": "2004-01-13"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2001/1381"
+   },
+   {
+    "id": "DU/1985/170"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20032215.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20032215.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20032215L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2004-01-13",
+ "ELI": "DU/2003/2215"
+}

@@ -1,0 +1,87 @@
+{
+ "address": "WDU20032292276",
+ "announcementDate": "2003-12-12",
+ "changeDate": "2024-03-15T09:52:50",
+ "displayAddress": "Dz.U. 2003 nr 229 poz. 2276",
+ "pos": 2276,
+ "promulgation": "2003-12-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 grudnia 2003 r. o zmianie ustawy - Kodeks spółek handlowych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 229,
+ "year": 2003,
+ "authorizedBody": [],
+ "comments": "Art. 3 pkt 2 wszedł w życie z dniem 1 stycznia 2005 r.",
+ "directives": [],
+ "entryIntoForce": "2004-01-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółki",
+  "rejestry",
+  "kodeks spółek handlowych",
+  "oświadczenie",
+  "papiery wartościowe",
+  "rachunkowość",
+  "bankowe prawo"
+ ],
+ "keywordsNames": [
+  "Krajowy Rejestr Sądowy"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1666.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1666",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1666",
+   "number": "1666",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/1037",
+    "date": "2004-01-15"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2004-01-15"
+   },
+   {
+    "id": "DU/1997/769",
+    "date": "2004-01-15"
+   },
+   {
+    "id": "DU/1994/591",
+    "date": "2004-01-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20032276.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20032276.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20032276L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2004-01-15",
+ "ELI": "DU/2003/2276"
+}

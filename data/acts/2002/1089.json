@@ -1,0 +1,108 @@
+{
+ "address": "WDU20021271089",
+ "announcementDate": "2002-07-26",
+ "changeDate": "2024-03-15T10:06:00",
+ "displayAddress": "Dz.U. 2002 nr 127 poz. 1089",
+ "pos": 1089,
+ "promulgation": "2002-08-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 lipca 2002 r. o zmianie ustawy - Ordynacja wyborcza do rad gmin, rad powiatów i sejmików województw oraz o zmianie niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 127,
+ "year": 2002,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 27 wchodzi w życie z dniem 1 stycznia 2003 r.",
+ "directives": [],
+ "entryIntoForce": "2002-08-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "powiaty",
+  "finansowanie",
+  "komitety",
+  "administracja rządowa",
+  "partie polityczne",
+  "sejmiki samorządowe",
+  "wybory"
+ ],
+ "keywordsNames": [
+  "Sejm",
+  "Senat"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH",
+  "KRAJOWA RADA RADIOFONII I TELEWIZJI",
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/642.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/642",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/642",
+   "number": "642",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2001/1201",
+    "date": "2002-08-10"
+   },
+   {
+    "id": "DU/1998/817",
+    "date": "2002-08-10"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/984",
+    "date": "2002-08-10"
+   },
+   {
+    "id": "DU/2001/499",
+    "date": "2002-08-10"
+   },
+   {
+    "id": "DU/1998/602",
+    "date": "2002-08-10"
+   },
+   {
+    "id": "DU/1997/604",
+    "date": "2002-08-10"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2001/1198"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20021089.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20021089.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20021089L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2002-08-10",
+ "ELI": "DU/2002/1089"
+}

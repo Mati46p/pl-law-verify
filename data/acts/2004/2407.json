@@ -1,0 +1,117 @@
+{
+ "address": "WDU20042402407",
+ "announcementDate": "2004-10-08",
+ "changeDate": "2024-03-15T09:56:52",
+ "displayAddress": "Dz.U. 2004 nr 240 poz. 2407",
+ "pos": 2407,
+ "promulgation": "2004-11-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 października 2004 r. o zmianie ustawy o Trójstronnej Komisji do Spraw Społeczno-Gospodarczych i wojewódzkich komisjach dialogu społecznego oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 240,
+ "year": 2004,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2004-11-23",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "pracodawca",
+  "rehabilitacja zawodowa",
+  "województwa",
+  "terenowe organy administracji rządowej",
+  "dokumenty",
+  "zatrudnianie",
+  "klasyfikacja",
+  "niepełnosprawni",
+  "wynagrodzenia minimalne",
+  "mediacje",
+  "kodeks pracy",
+  "samorząd terytorialny",
+  "związki zawodowe",
+  "związki pracodawców"
+ ],
+ "keywordsNames": [
+  "Unia Europejska"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2426.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2426",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2426",
+   "number": "2426",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/1679",
+    "date": "2004-11-23"
+   },
+   {
+    "id": "DU/2001/1198",
+    "date": "2004-11-23"
+   },
+   {
+    "id": "DU/2001/1080",
+    "date": "2004-11-23"
+   },
+   {
+    "id": "DU/1999/1255",
+    "date": "2004-11-23"
+   },
+   {
+    "id": "DU/1997/776",
+    "date": "2004-11-23"
+   },
+   {
+    "id": "DU/1995/2",
+    "date": "2004-11-23"
+   },
+   {
+    "id": "DU/1991/236",
+    "date": "2004-11-23"
+   },
+   {
+    "id": "DU/1991/235",
+    "date": "2004-11-23"
+   },
+   {
+    "id": "DU/1991/234",
+    "date": "2004-11-23"
+   },
+   {
+    "id": "DU/1974/141",
+    "date": "2004-11-23"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20042407.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20042407.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20042407L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2004-11-23",
+ "ELI": "DU/2004/2407"
+}

@@ -1,0 +1,377 @@
+{
+ "address": "WDU20021971661",
+ "announcementDate": "2002-10-28",
+ "changeDate": "2026-05-08T09:12:19",
+ "displayAddress": "Dz.U. 2002 nr 197 poz. 1661",
+ "pos": 1661,
+ "promulgation": "2002-11-27",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 października 2002 r. o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary.",
+ "type": "Ustawa",
+ "volume": 197,
+ "year": 2002,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2003-11-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "subwencje",
+  "odpady",
+  "działalność gospodarcza",
+  "konkurencja",
+  "papiery wartościowe",
+  "dotacje",
+  "spółki",
+  "rejestry",
+  "chemiczne wyroby",
+  "kary pieniężne i porządkowe",
+  "karne skarbowe prawo",
+  "samorząd terytorialny",
+  "zamówienia publiczne",
+  "karne prawo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/706.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/706",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/706",
+   "number": "706",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/516",
+    "date": "2026-04-30"
+   },
+   {
+    "id": "DU/2024/1222",
+    "date": "2024-11-10"
+   },
+   {
+    "id": "DU/2022/2600",
+    "date": "2023-10-01"
+   },
+   {
+    "id": "DU/2022/1726",
+    "date": "2022-09-01"
+   },
+   {
+    "id": "DU/2022/1488",
+    "date": "2022-07-29"
+   },
+   {
+    "id": "DU/2021/1177",
+    "date": "2022-07-01"
+   },
+   {
+    "id": "DU/2019/1214",
+    "date": "2019-08-01"
+   },
+   {
+    "id": "DU/2018/369",
+    "date": "2018-03-01"
+   },
+   {
+    "id": "DU/2018/1277",
+    "date": "2018-07-17"
+   },
+   {
+    "id": "DU/2017/933",
+    "date": "2018-01-01"
+   },
+   {
+    "id": "DU/2017/724",
+    "date": "2017-05-06"
+   },
+   {
+    "id": "DU/2016/544",
+    "date": "2016-04-20"
+   },
+   {
+    "id": "DU/2016/437",
+    "date": "2016-04-15"
+   },
+   {
+    "id": "DU/2016/1165",
+    "date": "2016-09-02"
+   },
+   {
+    "id": "DU/2016/1020",
+    "date": "2016-07-28"
+   },
+   {
+    "id": "DU/2015/881",
+    "date": "2015-07-10"
+   },
+   {
+    "id": "DU/2015/396",
+    "date": "2015-07-01"
+   },
+   {
+    "id": "DU/2015/28",
+    "date": "2015-02-08"
+   },
+   {
+    "id": "DU/2015/277",
+    "date": "2015-03-30"
+   },
+   {
+    "id": "DU/2015/238",
+    "date": "2015-07-01"
+   },
+   {
+    "id": "DU/2015/1855",
+    "date": "2016-02-13"
+   },
+   {
+    "id": "DU/2015/1844",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2014/538",
+    "date": "2014-05-26"
+   },
+   {
+    "id": "DU/2013/1247",
+    "date": "2015-07-01"
+   },
+   {
+    "id": "DU/2013/1245",
+    "date": "2013-11-25"
+   },
+   {
+    "id": "DU/2012/769",
+    "date": "2012-07-21"
+   },
+   {
+    "id": "DU/2012/1193",
+    "date": "2012-11-14"
+   },
+   {
+    "id": "DU/2011/715",
+    "date": "2011-12-18"
+   },
+   {
+    "id": "DU/2011/622",
+    "date": "2011-07-01"
+   },
+   {
+    "id": "DU/2011/549",
+    "date": "2011-06-10"
+   },
+   {
+    "id": "DU/2011/322",
+    "date": "2011-04-08"
+   },
+   {
+    "id": "DU/2011/1135",
+    "date": "2011-11-14"
+   },
+   {
+    "id": "DU/2011/1094",
+    "date": "2011-10-07"
+   },
+   {
+    "id": "DU/2010/857",
+    "date": "2010-10-16"
+   },
+   {
+    "id": "DU/2010/530",
+    "date": "2010-06-14"
+   },
+   {
+    "id": "DU/2009/504",
+    "date": "2009-08-01"
+   },
+   {
+    "id": "DU/2009/1540",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/2009/1317",
+    "date": "2009-10-22"
+   },
+   {
+    "id": "DU/2009/106",
+    "date": "2009-02-24"
+   },
+   {
+    "id": "DU/2008/1344",
+    "date": "2008-12-18"
+   },
+   {
+    "id": "DU/2007/492",
+    "date": "2007-05-01"
+   },
+   {
+    "id": "DU/2007/1172",
+    "date": "2007-09-29"
+   },
+   {
+    "id": "DU/2006/826",
+    "date": "2006-07-21"
+   },
+   {
+    "id": "DU/2005/1538",
+    "date": "2005-10-24"
+   },
+   {
+    "id": "DU/2005/1492",
+    "date": "2005-10-05"
+   },
+   {
+    "id": "DU/2005/1479",
+    "date": "2005-12-17"
+   },
+   {
+    "id": "DU/2005/1316",
+    "date": "2006-02-20"
+   },
+   {
+    "id": "DU/2004/889",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2004/2442",
+    "date": "2005-06-30"
+   },
+   {
+    "id": "DU/2004/1956",
+    "date": "2004-10-02"
+   },
+   {
+    "id": "DU/2004/177",
+    "date": "2004-03-02"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/580",
+    "date": "2003-11-28"
+   },
+   {
+    "id": "DU/1994/344",
+    "date": "2003-11-28"
+   },
+   {
+    "id": "DU/1993/211",
+    "date": "2003-11-28"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1822"
+   },
+   {
+    "id": "DU/2023/659"
+   },
+   {
+    "id": "DU/2020/358"
+   },
+   {
+    "id": "DU/2019/628"
+   },
+   {
+    "id": "DU/2018/703"
+   },
+   {
+    "id": "DU/2016/1541"
+   },
+   {
+    "id": "DU/2015/1212"
+   },
+   {
+    "id": "DU/2014/1417"
+   },
+   {
+    "id": "DU/2012/768"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2001/84"
+   },
+   {
+    "id": "DU/2001/811"
+   },
+   {
+    "id": "DU/2001/679"
+   },
+   {
+    "id": "DU/2001/628"
+   },
+   {
+    "id": "DU/2001/508"
+   },
+   {
+    "id": "DU/2000/1250"
+   },
+   {
+    "id": "DU/2000/1037"
+   },
+   {
+    "id": "DU/1997/940"
+   },
+   {
+    "id": "DU/1997/754"
+   },
+   {
+    "id": "DU/1997/553"
+   },
+   {
+    "id": "DU/1995/420"
+   },
+   {
+    "id": "DU/1994/83"
+   },
+   {
+    "id": "DU/1990/344"
+   },
+   {
+    "id": "DU/1990/19"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2004/2442"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20021661.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20021661.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20021661L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20021661Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2003-11-28",
+ "ELI": "DU/2002/1661"
+}

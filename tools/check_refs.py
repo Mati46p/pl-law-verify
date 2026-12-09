@@ -21,7 +21,7 @@ def adres(jid: str) -> tuple:
 
 
 def norm(n: str | None) -> str | None:
-    return n.replace("^", "").replace("_", "").lower() if n else n
+    return n.replace("_", "^").lower() if n else n
 
 
 def main() -> None:

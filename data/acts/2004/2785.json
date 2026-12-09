@@ -1,0 +1,87 @@
+{
+ "address": "WDU20042812785",
+ "announcementDate": "2004-12-22",
+ "changeDate": "2024-03-15T09:56:15",
+ "displayAddress": "Dz.U. 2004 nr 281 poz. 2785",
+ "pos": 2785,
+ "promulgation": "2004-12-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 22 grudnia 2004 r. o zmianie ustawy o utworzeniu Polskiej Agencji Rozwoju Przedsiębiorczości oraz ustawy o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne",
+ "type": "Ustawa",
+ "volume": 281,
+ "year": 2004,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32001R0070",
+   "date": "2001-01-12",
+   "title": "ROZPORZĄDZENIE KOMISJI (WE) NR 70/2001 z dnia 12 stycznia 2001 r. w sprawie zastosowania art. 87 i 88 Traktatu WE w odniesieniu do pomocy państwa dla małych i średnich przedsiębiorstw"
+  },
+  {
+   "address": "32004R0364",
+   "date": "2004-02-25",
+   "title": "ROZPORZĄDZENIE KOMISJI (WE) NR 364/2004 z dnia 25 lutego 2004 r. zmieniające rozporządzenie (WE) nr 70/2001 i rozszerzające jego zakres w celu włączenia pomocy dla badań i rozwoju"
+  }
+ ],
+ "entryIntoForce": "2005-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółki",
+  "poręczenia państwowe",
+  "papiery wartościowe",
+  "gwarancja"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa",
+  "Polska Agencja Rozwoju Przedsiębiorczości"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/3469.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/3469",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/3469",
+   "number": "3469",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/1158",
+    "date": "2005-01-01"
+   },
+   {
+    "id": "DU/1997/484",
+    "date": "2005-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20042785.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20042785.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20042785L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2005-01-01",
+ "ELI": "DU/2004/2785"
+}

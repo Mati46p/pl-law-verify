@@ -1,0 +1,69 @@
+{
+ "address": "WDU20032222201",
+ "announcementDate": "2003-12-10",
+ "changeDate": "2024-03-15T09:52:30",
+ "displayAddress": "Dz.U. 2003 nr 222 poz. 2201",
+ "pos": 2201,
+ "promulgation": "2003-12-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 grudnia 2003 r. zmieniająca ustawę o zmianie ustawy o podatku dochodowym od osób fizycznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 222,
+ "year": 2003,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2003-12-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "działalność gospodarcza",
+  "amortyzacja",
+  "dochód",
+  "podatek dochodowy od osób fizycznych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2280.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2280",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2280",
+   "number": "2280",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/1956",
+    "date": "2003-12-29"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20032201.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20032201.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20032201L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2003-12-29",
+ "ELI": "DU/2003/2201"
+}

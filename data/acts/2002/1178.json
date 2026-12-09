@@ -1,0 +1,395 @@
+{
+ "address": "WDU20021411178",
+ "announcementDate": "2002-07-27",
+ "changeDate": "2026-10-08T16:02:47",
+ "displayAddress": "Dz.U. 2002 nr 141 poz. 1178",
+ "pos": 1178,
+ "promulgation": "2002-09-05",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 lipca 2002 r. Prawo dewizowe.",
+ "type": "Ustawa",
+ "volume": 141,
+ "year": 2002,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "comments": "Z dniem 1 maja 2004 r. traci moc art. 10: 1) ust. 2 - w zakresie, w jakim dotyczy art. 10 ust. 1 pkt 2, 2) ust. 3 - w zakresie, w jakim dotyczy art. 10 ust. 1 pkt 4.",
+ "directives": [],
+ "entryIntoForce": "2002-10-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "celne prawo",
+  "zezwolenia",
+  "papiery wartościowe",
+  "bankowe prawo",
+  "bezpieczeństwo państwa",
+  "dewizowe prawo",
+  "spółki",
+  "postępowanie egzekucyjne w administracji",
+  "fundusz inwestycyjny",
+  "sprawozdawczość",
+  "waluta",
+  "karne skarbowe prawo",
+  "kontrola skarbowa",
+  "opłata skarbowa",
+  "banki"
+ ],
+ "keywordsNames": [
+  "Narodowy Bank Polski"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/367.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/367",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/367",
+   "number": "367",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1998/1063",
+    "date": "2002-10-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2026/147"
+   },
+   {
+    "id": "MP/2025/294"
+   },
+   {
+    "id": "MP/2024/809"
+   },
+   {
+    "id": "MP/2023/522"
+   },
+   {
+    "id": "MP/2020/680"
+   },
+   {
+    "id": "MP/2018/398"
+   },
+   {
+    "id": "MP/2018/1210"
+   },
+   {
+    "id": "MP/2017/264"
+   },
+   {
+    "id": "MP/2015/148"
+   },
+   {
+    "id": "MP/2014/154"
+   },
+   {
+    "id": "MP/2011/203"
+   },
+   {
+    "id": "MP/2008/202"
+   },
+   {
+    "id": "MP/2006/531"
+   },
+   {
+    "id": "MP/2002/649"
+   },
+   {
+    "id": "DU/2024/1510"
+   },
+   {
+    "id": "DU/2023/1279"
+   },
+   {
+    "id": "DU/2021/250"
+   },
+   {
+    "id": "DU/2021/1507"
+   },
+   {
+    "id": "DU/2017/1548"
+   },
+   {
+    "id": "DU/2013/1084"
+   },
+   {
+    "id": "DU/2009/597"
+   },
+   {
+    "id": "DU/2009/1437"
+   },
+   {
+    "id": "DU/2008/317"
+   },
+   {
+    "id": "DU/2007/875"
+   },
+   {
+    "id": "DU/2007/355"
+   },
+   {
+    "id": "DU/2007/1308"
+   },
+   {
+    "id": "DU/2007/1178"
+   },
+   {
+    "id": "DU/2006/490"
+   },
+   {
+    "id": "DU/2005/370"
+   },
+   {
+    "id": "DU/2004/658"
+   },
+   {
+    "id": "DU/2004/2220"
+   },
+   {
+    "id": "DU/2004/1934"
+   },
+   {
+    "id": "DU/2004/1668"
+   },
+   {
+    "id": "DU/2004/1322"
+   },
+   {
+    "id": "DU/2004/1321"
+   },
+   {
+    "id": "DU/2002/1835"
+   },
+   {
+    "id": "DU/2002/1277"
+   },
+   {
+    "id": "DU/2002/1276"
+   },
+   {
+    "id": "DU/2002/1275"
+   },
+   {
+    "id": "DU/2002/1274"
+   },
+   {
+    "id": "DU/2002/1273"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/1206",
+    "date": "2027-01-11"
+   },
+   {
+    "id": "DU/2024/850",
+    "date": "2024-06-25"
+   },
+   {
+    "id": "DU/2021/815",
+    "date": "2021-11-01"
+   },
+   {
+    "id": "DU/2020/284",
+    "date": "2020-02-29"
+   },
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2018/1629",
+    "date": "2018-11-25"
+   },
+   {
+    "id": "DU/2016/2260",
+    "date": "2017-01-01"
+   },
+   {
+    "id": "DU/2016/1948",
+    "date": "2017-03-01"
+   },
+   {
+    "id": "DU/2015/855",
+    "date": "2015-07-23"
+   },
+   {
+    "id": "DU/2015/1893",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2013/1036",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/2011/1175",
+    "date": "2011-10-24"
+   },
+   {
+    "id": "DU/2011/1016",
+    "date": "2011-09-01"
+   },
+   {
+    "id": "DU/2009/97",
+    "date": "2009-03-07"
+   },
+   {
+    "id": "DU/2009/589",
+    "date": "2009-11-08"
+   },
+   {
+    "id": "DU/2008/1506",
+    "date": "2009-01-24"
+   },
+   {
+    "id": "DU/2007/410",
+    "date": "2007-04-21"
+   },
+   {
+    "id": "DU/2006/1119",
+    "date": "2006-09-19"
+   },
+   {
+    "id": "DU/2004/870",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2004/1808",
+    "date": "2004-08-21"
+   },
+   {
+    "id": "DU/2004/1546",
+    "date": "2004-07-01"
+   },
+   {
+    "id": "DU/2004/1207",
+    "date": "2004-06-01"
+   },
+   {
+    "id": "DU/2003/2260",
+    "date": "2004-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/676",
+    "date": "2002-10-01"
+   },
+   {
+    "id": "DU/2001/640",
+    "date": "2002-10-01"
+   },
+   {
+    "id": "DU/2000/960",
+    "date": "2002-10-01"
+   },
+   {
+    "id": "DU/2000/1252",
+    "date": "2002-10-01"
+   },
+   {
+    "id": "DU/2000/1216",
+    "date": "2002-10-01"
+   },
+   {
+    "id": "DU/2000/1099",
+    "date": "2002-10-01"
+   },
+   {
+    "id": "DU/1999/931",
+    "date": "2002-10-01"
+   },
+   {
+    "id": "DU/1999/930",
+    "date": "2002-10-01"
+   },
+   {
+    "id": "DU/1997/939",
+    "date": "2002-10-01"
+   },
+   {
+    "id": "DU/1997/938",
+    "date": "2002-10-01"
+   },
+   {
+    "id": "DU/1997/933",
+    "date": "2002-10-01"
+   },
+   {
+    "id": "DU/1997/932",
+    "date": "2002-10-01"
+   },
+   {
+    "id": "DU/1997/117",
+    "date": "2002-10-01"
+   },
+   {
+    "id": "DU/1991/442",
+    "date": "2002-10-01"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2002-10-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1131"
+   },
+   {
+    "id": "DU/2022/309"
+   },
+   {
+    "id": "DU/2020/1708"
+   },
+   {
+    "id": "DU/2019/160"
+   },
+   {
+    "id": "DU/2017/679"
+   },
+   {
+    "id": "DU/2012/826"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1994/703"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20021178.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20021178.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20021178Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2002-10-01",
+ "ELI": "DU/2002/1178"
+}

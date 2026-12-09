@@ -1,0 +1,66 @@
+{
+ "address": "WDU20041671746",
+ "announcementDate": "2004-07-02",
+ "changeDate": "2024-03-15T09:56:37",
+ "displayAddress": "Dz.U. 2004 nr 167 poz. 1746",
+ "pos": 1746,
+ "promulgation": "2004-07-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 2 lipca 2004 r. o zmianie ustawy o nadmiernych zapasach produktów rolnych i produktów cukrowych",
+ "type": "Ustawa",
+ "volume": 167,
+ "year": 2004,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2004-07-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "produkty rolne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/3035.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/3035",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/3035",
+   "number": "3035",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/964",
+    "date": "2004-07-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20041746.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20041746.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20041746L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2004-07-27",
+ "ELI": "DU/2004/1746"
+}

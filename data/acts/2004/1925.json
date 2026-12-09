@@ -1,0 +1,102 @@
+{
+ "address": "WDU20041871925",
+ "announcementDate": "2004-07-30",
+ "changeDate": "2024-10-02T09:59:10",
+ "displayAddress": "Dz.U. 2004 nr 187 poz. 1925",
+ "pos": 1925,
+ "promulgation": "2004-08-27",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 lipca 2004 r. o uposażeniu posłów do Parlamentu Europejskiego wybranych w Rzeczypospolitej Polskiej",
+ "type": "Ustawa",
+ "volume": 187,
+ "year": 2004,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2004-08-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "posłowie",
+  "wynagrodzenia"
+ ],
+ "keywordsNames": [
+  "Parlament Europejski"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/3073.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/3073",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/3073",
+   "number": "3073",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2006/4"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2009/918",
+    "date": "2009-07-14"
+   },
+   {
+    "id": "DU/2006/708",
+    "date": "2006-07-24"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2004-10-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/391",
+    "date": "2004-08-27"
+   },
+   {
+    "id": "DU/2002/1673",
+    "date": "2004-08-27"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2004-08-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20041925.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20041925.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20041925L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20041925Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2004-08-27",
+ "ELI": "DU/2004/1925"
+}

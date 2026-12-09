@@ -1,0 +1,177 @@
+{
+ "address": "WDU20021130985",
+ "announcementDate": "2002-06-21",
+ "changeDate": "2024-03-15T10:06:33",
+ "displayAddress": "Dz.U. 2002 nr 113 poz. 985",
+ "pos": 985,
+ "promulgation": "2002-07-20",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 21 czerwca 2002 r. o stanie wyjątkowym.",
+ "type": "Ustawa",
+ "volume": 113,
+ "year": 2002,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2003-01-21",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "stan wyjątkowy",
+  "kontrola",
+  "prawa obywatelskie",
+  "przepisy karne",
+  "powszechny obowiązek obrony",
+  "łączność",
+  "prawa człowieka",
+  "prasowe prawo",
+  "wykroczenia",
+  "naczelne i centralne organy administracji"
+ ],
+ "keywordsNames": [
+  "Agencja Bezpieczeństwa Wewnętrznego",
+  "Policja",
+  "Siły Zbrojne",
+  "Prezydent RP"
+ ],
+ "obligated": [
+  "PREZYDENT RZECZYPOSPOLITEJ",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/15.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/15",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/15",
+   "number": "15",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1997/512",
+    "date": "2003-01-21"
+   },
+   {
+    "id": "DU/1983/297",
+    "date": "2003-01-21"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2021/1799"
+   },
+   {
+    "id": "DU/2021/1798"
+   },
+   {
+    "id": "DU/2021/1788"
+   },
+   {
+    "id": "DU/2021/1614"
+   },
+   {
+    "id": "DU/2021/1613"
+   },
+   {
+    "id": "DU/2021/1612"
+   },
+   {
+    "id": "DU/2013/1733"
+   },
+   {
+    "id": "DU/2003/821"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2016/1954",
+    "date": "2016-12-17"
+   },
+   {
+    "id": "DU/2015/2281",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2014/915",
+    "date": "2014-07-25"
+   },
+   {
+    "id": "DU/2014/498",
+    "date": "2014-07-18"
+   },
+   {
+    "id": "DU/2013/628",
+    "date": "2013-06-05"
+   },
+   {
+    "id": "DU/2011/1323",
+    "date": "2011-11-02"
+   },
+   {
+    "id": "DU/2006/711",
+    "date": "2006-10-01"
+   },
+   {
+    "id": "DU/2002/1271",
+    "date": "2004-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/554",
+    "date": "2003-01-21"
+   },
+   {
+    "id": "DU/1989/178",
+    "date": "2003-01-21"
+   },
+   {
+    "id": "DU/1967/220",
+    "date": "2003-01-21"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2017/1928"
+   },
+   {
+    "id": "DU/2016/886"
+   },
+   {
+    "id": "DU/2014/1191"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20020985.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20020985.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20020985L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20020985Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2003-01-21",
+ "ELI": "DU/2002/985"
+}

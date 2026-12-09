@@ -1,0 +1,80 @@
+{
+ "address": "WDU20030900845",
+ "announcementDate": "2003-04-10",
+ "changeDate": "2024-03-15T09:52:35",
+ "displayAddress": "Dz.U. 2003 nr 90 poz. 845",
+ "pos": 845,
+ "promulgation": "2003-05-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 kwietnia 2003 r. o zmianie ustawy o zawodzie lekarza oraz ustawy o zmianie ustawy o zawodzie lekarza oraz o zmianie innych ustaw",
+ "type": "Ustawa",
+ "volume": 90,
+ "year": 2003,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS ZDROWIA"
+ ],
+ "comments": "art. 1 pkt 1-7, 9, 10, 11, lit. a, pkt 12, 14 i 15 oraz art. 3-6 stosuje się z dniem 1 maja 2004 r.",
+ "directives": [],
+ "entryIntoForce": "2003-06-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lekarze",
+  "kwalifikacje",
+  "szkolenie zawodowe",
+  "lekarze stomatolodzy"
+ ],
+ "keywordsNames": [
+  "Unia Europejska"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZDROWIA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1224.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1224",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1224",
+   "number": "1224",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1383",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1997/152",
+    "date": "2003-06-06"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20030845.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20030845.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20030845L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2003-06-06",
+ "ELI": "DU/2003/845"
+}

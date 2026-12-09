@@ -1,0 +1,257 @@
+{
+ "address": "WDU20040970963",
+ "announcementDate": "2004-04-16",
+ "changeDate": "2024-04-25T09:55:09",
+ "displayAddress": "Dz.U. 2004 nr 97 poz. 963",
+ "pos": 963,
+ "promulgation": "2004-05-01",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 16 kwietnia 2004 r. o administrowaniu obrotem towarowym z zagranicą",
+ "type": "Ustawa",
+ "volume": 97,
+ "year": 2004,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS GOSPODARKI",
+  "MIN. WŁAŚCIWY DS RYNKÓW ROLNYCH"
+ ],
+ "directives": [
+  {
+   "address": "31969R2603",
+   "date": "1969-12-20",
+   "title": "ROZPORZĄDZENIE RADY (EWG) NR 2603/69 z dnia 20 grudnia 1969 r. ustanawiające wspólne reguły wywozu"
+  },
+  {
+   "address": "31991R3918",
+   "date": "1991-12-19",
+   "title": "ROZPORZĄDZENIE RADY(EWG) NR 3918/91 z dnia 19 grudnia 1991 r. zmieniające rozporządzenie (EWG) nr 2603/69 ustanawiające wspólne reguły wywozu"
+  },
+  {
+   "address": "31992R2913",
+   "date": "1992-10-12",
+   "title": "ROZPORZĄDZENIE RADY (EWG) nr 2913/92 z dnia 12 października 1992 ustanawiające Wspólnotowy Kodeks Celny z późniejszymi zmianami wprowadzonymi przez: 1) rozporządzenie Parlamentu i Rady (WE) Nr 82/97, z dnia 19 grudnia 1996 2) rozporządzenie Parlamentu i Rady (WE) Nr 955/99z dnia 13 kwietnia 1999 r. rozporządzenie Parlamentu i Rady (WE) Nr 2700/2000 z dnia26 listopada 2000r."
+  },
+  {
+   "address": "31993R3030",
+   "date": "1993-10-12",
+   "title": "ROZPORZĄDZENIE RADY (EWG) NR 3030/93 z dnia 12 października 1993 r. w sprawie wspólnych reguł przywozu niektórych wyrobów włókienniczych z państw trzecich"
+  },
+  {
+   "address": "31994R0517",
+   "date": "1994-03-07",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 517/94 z dnia 7 marca 1994 r. w sprawie wspólnych reguł dotyczących przywozu wyrobów włókienniczych z niektórych państw trzecich, nieobjętych umowami dwustronnymi, protokołami, innymi ustaleniami lub innymi szczegółowymi normami Wspólnoty dotyczącymi przywozu"
+  },
+  {
+   "address": "31994R0519",
+   "date": "1994-03-07",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 519/94 z dnia 7 marca 1994 r. w sprawie wspólnych reguł przywozu z niektórych państw trzecich i uchylające rozporządzenia (EWG) nr 1765/82, (EWG) nr 1766/82 oraz (EWG) nr 3420/83"
+  },
+  {
+   "address": "31994R3285",
+   "date": "1994-12-22",
+   "title": "ROZPORZĄDZENIE RADY NR 3285/94/WE z dnia 22 grudnia 1994 dotyczące wspólnych zasad importu oraz uchylające Rozporządzenie Nr 518/94/WE"
+  },
+  {
+   "address": "32000R2474",
+   "date": "2000-11-09",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 2474/2000 z dnia 9 listopada 2000 r. ustanawiające, na podstawie art. 1 ust. 7 rozporządzenia (EWG) nr 3030/93 wykaz wyrobów włókienniczych i odzieżowych, które zostaną włączone do GATT 1994 dnia 1 stycznia 2002 r. oraz zmieniające załącznik X do rozporządzenia (EWG) nr 3030/93 i załącznik II do rozporządzenia (WE) nr 3285/94"
+  },
+  {
+   "address": "32003R0427",
+   "date": "2003-03-03",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 427/2003 z dnia 3 marca 2003 r. w sprawie mechanizmu tymczasowych środków ochronnych przy przywozie określonych towarów pochodzących z Chińskiej Republiki Ludowej i zmieniające rozporządzenie (WE) nr 519/94 w sprawie wspólnych reguł przywozu z niektórych państw trzecich"
+  }
+ ],
+ "entryIntoForce": "2004-05-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "obrót towarowy z zagranicą",
+  "kodeks karny skarbowy",
+  "kontyngenty celne",
+  "kontyngenty taryfowe",
+  "import",
+  "zezwolenia",
+  "eksport",
+  "karne skarbowe prawo"
+ ],
+ "keywordsNames": [
+  "Unia Europejska"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS GOSPODARKI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2704.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2704",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2704",
+   "number": "2704",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2023/840"
+   },
+   {
+    "id": "DU/2023/812"
+   },
+   {
+    "id": "DU/2023/751"
+   },
+   {
+    "id": "DU/2023/717"
+   },
+   {
+    "id": "DU/2023/1898"
+   },
+   {
+    "id": "DU/2020/921"
+   },
+   {
+    "id": "DU/2019/703"
+   },
+   {
+    "id": "DU/2017/1518"
+   },
+   {
+    "id": "DU/2017/1506"
+   },
+   {
+    "id": "DU/2017/1366"
+   },
+   {
+    "id": "DU/2017/1211"
+   },
+   {
+    "id": "DU/2016/256"
+   },
+   {
+    "id": "DU/2016/255"
+   },
+   {
+    "id": "DU/2013/1664"
+   },
+   {
+    "id": "DU/2010/1714"
+   },
+   {
+    "id": "DU/2006/806"
+   },
+   {
+    "id": "DU/2005/971"
+   },
+   {
+    "id": "DU/2005/199"
+   },
+   {
+    "id": "DU/2005/198"
+   },
+   {
+    "id": "DU/2005/197"
+   },
+   {
+    "id": "DU/2004/2480"
+   },
+   {
+    "id": "DU/2004/1835"
+   },
+   {
+    "id": "DU/2004/1405"
+   },
+   {
+    "id": "DU/2004/1404"
+   },
+   {
+    "id": "DU/2004/1403"
+   },
+   {
+    "id": "DU/2004/1402"
+   },
+   {
+    "id": "DU/2004/1383"
+   },
+   {
+    "id": "DU/2004/1043"
+   },
+   {
+    "id": "DU/2004/1042"
+   },
+   {
+    "id": "DU/2004/1041"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2018/2244",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2017/624",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/2016/1228",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2006/546",
+    "date": "2006-07-30"
+   },
+   {
+    "id": "DU/2005/115",
+    "date": "2005-02-09"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1999/930",
+    "date": "2004-05-02"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2019/1606"
+   },
+   {
+    "id": "DU/2017/1021"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1960/168"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20040963.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20040963.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20040963L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20040963Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2004-05-01",
+ "ELI": "DU/2004/963"
+}

@@ -1,0 +1,170 @@
+{
+ "address": "WDU20031661609",
+ "announcementDate": "2003-07-23",
+ "changeDate": "2024-03-15T09:52:17",
+ "displayAddress": "Dz.U. 2003 nr 166 poz. 1609",
+ "pos": 1609,
+ "promulgation": "2003-09-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 lipca 2003 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 166,
+ "year": 2003,
+ "authorizedBody": [],
+ "comments": "art. 1 pkt 11 wchodzi w życie z dniem 22 września 2003 r.",
+ "directives": [],
+ "entryIntoForce": "2003-10-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze emerytalne",
+  "ubezpieczenia społeczne",
+  "wojsko",
+  "emerytury i renty"
+ ],
+ "keywordsNames": [
+  "Agencja Bezpieczeństwa Wewnętrznego",
+  "Policja",
+  "Państwowa Straż Pożarna",
+  "Służba Więzienna",
+  "Narodowy Fundusz Zdrowia",
+  "Biuro Ochrony Rządu",
+  "Straż Graniczna"
+ ],
+ "obligated": [
+  "PREZ. RADY MINISTRÓW",
+  "RADA MINISTRÓW",
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO",
+  "MIN. OBRONY NARODOWEJ",
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH",
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1160.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1160",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1160",
+   "number": "1160",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2002/1402",
+    "date": "2003-10-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2004/67"
+   },
+   {
+    "id": "DU/2004/66"
+   },
+   {
+    "id": "DU/2003/2173"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2004/2135",
+    "date": "2004-10-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/391",
+    "date": "2003-10-01"
+   },
+   {
+    "id": "DU/2002/676",
+    "date": "2003-10-01"
+   },
+   {
+    "id": "DU/2001/298",
+    "date": "2003-10-01"
+   },
+   {
+    "id": "DU/1999/1255",
+    "date": "2003-10-01"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2003-10-01"
+   },
+   {
+    "id": "DU/1998/1118",
+    "date": "2003-10-01"
+   },
+   {
+    "id": "DU/1997/934",
+    "date": "2003-10-01"
+   },
+   {
+    "id": "DU/1996/283",
+    "date": "2003-10-01"
+   },
+   {
+    "id": "DU/1994/36",
+    "date": "2003-10-01"
+   },
+   {
+    "id": "DU/1994/214",
+    "date": "2003-10-01"
+   },
+   {
+    "id": "DU/1991/400",
+    "date": "2003-10-01"
+   },
+   {
+    "id": "DU/1990/462",
+    "date": "2003-10-01"
+   },
+   {
+    "id": "DU/1990/179",
+    "date": "2003-10-01"
+   },
+   {
+    "id": "DU/1974/282",
+    "date": "2003-10-01"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2010/110"
+   }
+  ],
+  "Sprostowanie": [
+   {
+    "id": "DU/2003/2048"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20031609.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20031609.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20031609L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2003-10-01",
+ "ELI": "DU/2003/1609"
+}

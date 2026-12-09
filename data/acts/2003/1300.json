@@ -1,0 +1,129 @@
+{
+ "address": "WDU20031371300",
+ "announcementDate": "2003-06-26",
+ "changeDate": "2026-01-30T10:46:02",
+ "displayAddress": "Dz.U. 2003 nr 137 poz. 1300",
+ "pos": 1300,
+ "promulgation": "2003-08-06",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 26 czerwca 2003 r. o ochronie prawnej odmian roślin",
+ "type": "Ustawa",
+ "volume": 137,
+ "year": 2003,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2004-05-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "licencje",
+  "nasiennictwo i szkółkarstwo",
+  "rośliny",
+  "rolnictwo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ROLNICTWA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1287.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1287",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1287",
+   "number": "1287",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2015/2166"
+   },
+   {
+    "id": "DU/2004/569"
+   },
+   {
+    "id": "DU/2004/568"
+   },
+   {
+    "id": "DU/2004/567"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2025/1709",
+    "date": "2026-01-05"
+   },
+   {
+    "id": "DU/2020/288",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2017/1238",
+    "date": "2017-07-11"
+   },
+   {
+    "id": "DU/2015/1830",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2011/1099",
+    "date": "2011-09-21"
+   },
+   {
+    "id": "DU/2007/662",
+    "date": "2007-06-20"
+   },
+   {
+    "id": "DU/2006/877",
+    "date": "2006-09-13"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2021/213"
+   },
+   {
+    "id": "DU/2018/432"
+   },
+   {
+    "id": "DU/2016/843"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1961/76"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20031300.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20031300.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20031300L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20031300Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2004-05-01",
+ "ELI": "DU/2003/1300"
+}

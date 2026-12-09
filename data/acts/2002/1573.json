@@ -1,0 +1,71 @@
+{
+ "address": "WDU20021881573",
+ "announcementDate": "2002-10-11",
+ "changeDate": "2024-03-15T10:06:02",
+ "displayAddress": "Dz.U. 2002 nr 188 poz. 1573",
+ "pos": 1573,
+ "promulgation": "2002-11-14",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 października 2002 r. o uchyleniu ustawy o likwidacji Robotniczej Spółdzielni Wydawniczej \"Prasa-Książka-Ruch\".",
+ "type": "Ustawa",
+ "volume": 188,
+ "year": 2002,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2002-11-29",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "wydawnictwa i publikacje",
+  "spółdzielczość wydawnicza"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/498.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/498",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/498",
+   "number": "498",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1997/630",
+    "date": "2002-11-29"
+   },
+   {
+    "id": "DU/1990/125",
+    "date": "2002-11-29"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20021573.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20021573.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20021573L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2002-11-29",
+ "ELI": "DU/2002/1573"
+}

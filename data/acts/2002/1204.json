@@ -1,0 +1,230 @@
+{
+ "address": "WDU20021441204",
+ "announcementDate": "2002-07-18",
+ "changeDate": "2026-10-16T12:16:01",
+ "displayAddress": "Dz.U. 2002 nr 144 poz. 1204",
+ "pos": 1204,
+ "promulgation": "2002-09-09",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną.",
+ "type": "Ustawa",
+ "volume": 144,
+ "year": 2002,
+ "authorizedBody": [],
+ "comments": "Art. 5 ust. 5 stosuje sie od dnia 1 maja 2004 r.",
+ "directives": [
+  {
+   "address": "32000L0031",
+   "date": "2000-06-08",
+   "title": "Dyrektywa 2000/31/WE Parlamentu Europejskiego i Rady z dnia 8 czerwca 2000 r. w sprawie niektórych aspektów prawnych usług społeczeństwa informacyjnego, w szczególności handlu elektronicznego, w ramach rynku wewnętrznego (dyrektywa o handlu elektronicznym)"
+  },
+  {
+   "address": "32016R0679",
+   "date": "2016-04-27",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2003-03-10",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ochrona danych osobowych",
+  "przepisy karne",
+  "elektroniczne nośniki informacji",
+  "elektroniczne urządzenia",
+  "informatyzacja",
+  "usługi"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/409.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/409",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/409",
+   "number": "409",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2010/1152"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/1296",
+    "date": "2026-11-06"
+   },
+   {
+    "id": "DU/2024/1222",
+    "date": "2024-11-10"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2016/615",
+    "date": "2016-06-04"
+   },
+   {
+    "id": "DU/2016/1579",
+    "date": "2016-10-07"
+   },
+   {
+    "id": "DU/2016/147",
+    "date": "2016-02-07"
+   },
+   {
+    "id": "DU/2015/1844",
+    "date": "2016-01-01"
+   },
+   {
+    "id": "DU/2013/1036",
+    "date": "2013-10-07"
+   },
+   {
+    "id": "DU/2012/1445",
+    "date": "2013-01-21"
+   },
+   {
+    "id": "DU/2011/779",
+    "date": "2011-07-14"
+   },
+   {
+    "id": "DU/2011/459",
+    "date": "2011-05-23"
+   },
+   {
+    "id": "DU/2009/1540",
+    "date": "2010-01-01"
+   },
+   {
+    "id": "DU/2008/1371",
+    "date": "2008-12-20"
+   },
+   {
+    "id": "DU/2008/1056",
+    "date": "2008-10-08"
+   },
+   {
+    "id": "DU/2007/331",
+    "date": "2007-04-21"
+   },
+   {
+    "id": "DU/2004/959",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2004/1808",
+    "date": "2004-08-21"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1050",
+    "date": "2003-03-10"
+   },
+   {
+    "id": "DU/2000/271",
+    "date": "2003-03-10"
+   },
+   {
+    "id": "DU/2000/1216",
+    "date": "2003-03-10"
+   },
+   {
+    "id": "DU/1999/999",
+    "date": "2003-03-10"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2024/1513"
+   },
+   {
+    "id": "DU/2020/344"
+   },
+   {
+    "id": "DU/2019/123"
+   },
+   {
+    "id": "DU/2017/1219"
+   },
+   {
+    "id": "DU/2016/1030"
+   },
+   {
+    "id": "DU/2013/1422"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2001/1450"
+   },
+   {
+    "id": "DU/2000/852"
+   },
+   {
+    "id": "DU/2000/1319"
+   },
+   {
+    "id": "DU/1999/1178"
+   },
+   {
+    "id": "DU/1997/939"
+   },
+   {
+    "id": "DU/1997/883"
+   },
+   {
+    "id": "DU/1993/34"
+   },
+   {
+    "id": "DU/1993/211"
+   },
+   {
+    "id": "DU/1992/341"
+   },
+   {
+    "id": "DU/1964/93"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20021204.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20021204.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20021204L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20021204Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2003-03-10",
+ "ELI": "DU/2002/1204"
+}

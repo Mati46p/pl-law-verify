@@ -1,0 +1,84 @@
+{
+ "address": "WDU20042132157",
+ "announcementDate": "2004-08-27",
+ "changeDate": "2024-03-15T09:57:06",
+ "displayAddress": "Dz.U. 2004 nr 213 poz. 2157",
+ "pos": 2157,
+ "promulgation": "2004-09-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 sierpnia 2004 r. o zmianie ustawy o niektórych formach popierania budownictwa mieszkaniowego oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 213,
+ "year": 2004,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2004-10-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze",
+  "premie",
+  "najem",
+  "grunty",
+  "inwestycje",
+  "budownictwo mieszkaniowe",
+  "spółdzielczość mieszkaniowa",
+  "dodatki mieszkaniowe",
+  "banki",
+  "kredyty i pożyczki",
+  "nieruchomości"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2387.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2387",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2387",
+   "number": "2387",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/1121",
+    "date": "2004-10-15"
+   },
+   {
+    "id": "DU/1996/32",
+    "date": "2004-10-15"
+   },
+   {
+    "id": "DU/1995/654",
+    "date": "2004-10-15"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20042157.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20042157.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20042157L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2004-10-15",
+ "ELI": "DU/2004/2157"
+}

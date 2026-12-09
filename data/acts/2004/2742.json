@@ -1,0 +1,83 @@
+{
+ "address": "WDU20042772742",
+ "announcementDate": "2004-11-25",
+ "changeDate": "2024-03-15T09:56:05",
+ "displayAddress": "Dz.U. 2004 nr 277 poz. 2742",
+ "pos": 2742,
+ "promulgation": "2004-12-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 listopada 2004 r. o zmianie ustawy o Policji oraz ustawy o powszechnym obowiązku obrony Rzeczypospolitej Polskiej",
+ "type": "Ustawa",
+ "volume": 277,
+ "year": 2004,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2005-01-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "powszechny obowiązek obrony"
+ ],
+ "keywordsNames": [
+  "Policja",
+  "Siły Zbrojne"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/3001.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/3001",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/3001",
+   "number": "3001",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1996/297",
+    "date": "2005-01-13"
+   },
+   {
+    "id": "DU/1991/104",
+    "date": "2005-01-13"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1990/179",
+    "date": "2005-01-13"
+   },
+   {
+    "id": "DU/1967/220",
+    "date": "2005-01-13"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20042742.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20042742.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20042742L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2005-01-13",
+ "ELI": "DU/2004/2742"
+}

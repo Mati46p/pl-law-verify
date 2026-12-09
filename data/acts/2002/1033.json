@@ -1,0 +1,67 @@
+{
+ "address": "WDU20021211033",
+ "announcementDate": "2002-07-05",
+ "changeDate": "2024-03-15T10:06:57",
+ "displayAddress": "Dz.U. 2002 nr 121 poz. 1033",
+ "pos": 1033,
+ "promulgation": "2002-07-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 lipca 2002 r. zmieniająca ustawę o zmianie ustawy - Kodeks karny wykonawczy.",
+ "type": "Ustawa",
+ "volume": 121,
+ "year": 2002,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2002-07-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny wykonawczy",
+  "karne prawo wykonawcze"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/612.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/612",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/612",
+   "number": "612",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/701",
+    "date": "2002-07-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20021033.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20021033.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20021033L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2002-07-31",
+ "ELI": "DU/2002/1033"
+}

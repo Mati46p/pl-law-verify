@@ -1,0 +1,83 @@
+{
+ "address": "WDU20032292277",
+ "announcementDate": "2003-12-12",
+ "changeDate": "2024-03-15T09:52:50",
+ "displayAddress": "Dz.U. 2003 nr 229 poz. 2277",
+ "pos": 2277,
+ "promulgation": "2003-12-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 grudnia 2003 r. o zmianie ustawy - Kodeks morski, ustawy o pracy na morskich statkach handlowych oraz ustawy o bezpieczeństwie morskim",
+ "type": "Ustawa",
+ "volume": 229,
+ "year": 2003,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 1 wszedł w życie z dniem 1 maja 2004 r.",
+ "directives": [],
+ "entryIntoForce": "2004-04-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks morski",
+  "bezpieczeństwo żeglugi i wypadki morskie",
+  "kultura fizyczna",
+  "statki morskie"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1835.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1835",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1835",
+   "number": "1835",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1545",
+    "date": "2004-04-01"
+   },
+   {
+    "id": "DU/2000/1156",
+    "date": "2004-04-01"
+   },
+   {
+    "id": "DU/1991/258",
+    "date": "2004-04-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1996/113"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20032277.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20032277.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20032277L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2004-04-01",
+ "ELI": "DU/2003/2277"
+}

@@ -1,0 +1,226 @@
+{
+ "address": "WDU20032021956",
+ "announcementDate": "2003-11-12",
+ "changeDate": "2026-11-23T00:00:00",
+ "displayAddress": "Dz.U. 2003 nr 202 poz. 1956",
+ "pos": 1956,
+ "promulgation": "2003-11-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 listopada 2003 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 202,
+ "year": 2003,
+ "authorizedBody": [],
+ "comments": "1). Art. 1 pkt 20 lit. d w części dotyczącej ust. 11, art. 4, art. 5, art. 7, art. 8, art. 13 ust. 5-7, art. 22 oraz art. 23 , wchodzą w życie z dniem 28 listopada 2003 r.  2).  Art. 1 pkt 10 lit. a w części dotyczącej pkt 47c  wchodzi w życie z dniem 1 stycznia 2005 r.",
+ "directives": [],
+ "entryIntoForce": "2004-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "odszkodowania",
+  "spółki",
+  "zasiłek rodzinny",
+  "zasiłek wychowawczy",
+  "najem",
+  "działalność gospodarcza",
+  "ryczałt",
+  "ubezpieczenia zdrowotne",
+  "ubezpieczenia społeczne",
+  "papiery wartościowe",
+  "podatek dochodowy od osób fizycznych",
+  "zasiłek pielęgnacyjny"
+ ],
+ "keywordsNames": [
+  "Narodowy Fundusz Zdrowia"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1645.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1645",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1645",
+   "number": "1645",
+   "term": 4
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1712.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1712",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1712",
+   "number": "1712",
+   "term": 4
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1853.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1853",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1853",
+   "number": "1853",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2002/1691",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2001/1812",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2000/1152",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1998/876",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1996/788",
+    "date": "2004-01-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2006/1594"
+   },
+   {
+    "id": "DU/2005/1952"
+   },
+   {
+    "id": "DU/2004/2530"
+   },
+   {
+    "id": "DU/2003/1972"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/1542",
+    "date": "2027-01-01"
+   },
+   {
+    "id": "DU/2019/674",
+    "date": "2019-04-10"
+   },
+   {
+    "id": "DU/2004/2619",
+    "date": "2004-12-31"
+   },
+   {
+    "id": "DU/2004/2135",
+    "date": "2004-10-01"
+   },
+   {
+    "id": "DU/2003/2255",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2003/2201",
+    "date": "2003-12-29"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/874",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2003/391",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2002/1287",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2001/1509",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2000/1104",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1995/17",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2004-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2003/873"
+   },
+   {
+    "id": "DU/2003/1151"
+   },
+   {
+    "id": "DU/2003/1143"
+   },
+   {
+    "id": "DU/2002/1177"
+   },
+   {
+    "id": "DU/1998/930"
+   },
+   {
+    "id": "DU/1998/887"
+   },
+   {
+    "id": "DU/1997/754"
+   },
+   {
+    "id": "DU/1996/638"
+   },
+   {
+    "id": "DU/1996/350"
+   },
+   {
+    "id": "DU/1994/600"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2019/674"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20031956.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20031956.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20031956L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20031956Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2004-01-01",
+ "ELI": "DU/2003/1956"
+}

@@ -1,0 +1,95 @@
+{
+ "address": "WDU20032232220",
+ "announcementDate": "2003-12-18",
+ "changeDate": "2024-03-15T09:52:45",
+ "displayAddress": "Dz.U. 2003 nr 223 poz. 2220",
+ "pos": 2220,
+ "promulgation": "2003-12-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 grudnia 2003 r. o zmianie ustawy o jakości handlowej artykułów rolno-spożywczych oraz o zmianie innych ustaw",
+ "type": "Ustawa",
+ "volume": 223,
+ "year": 2003,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS RYNKÓW ROLNYCH"
+ ],
+ "comments": "art. 3 pkt 9 i art. 13 ust. 5 i 6 ustawy, o której mowa w art 1 weszły w życie z dniem 1 maja 2004 r.;\nart. 20 ust. 7 i 8 ustawy, o której mowa w art. 1 weszły w życie z dniem 1 stycznia 2006 r.",
+ "directives": [],
+ "entryIntoForce": "2004-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "jakość wyrobów",
+  "artykuły spożywcze",
+  "rolnictwo"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS RYNKÓW ROLNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1990.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1990",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1990",
+   "number": "1990",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2003/1423",
+    "date": "2004-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/1163",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2001/452",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2001/44",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2001/25",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1990/461",
+    "date": "2004-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20032220.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20032220.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20032220L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2004-01-01",
+ "ELI": "DU/2003/2220"
+}

@@ -1,0 +1,121 @@
+{
+ "address": "WDU20032282261",
+ "announcementDate": "2003-12-18",
+ "changeDate": "2024-03-15T09:52:24",
+ "displayAddress": "Dz.U. 2003 nr 228 poz. 2261",
+ "pos": 2261,
+ "promulgation": "2003-12-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 grudnia 2003 r. o zmianie ustawy - Przepisy wprowadzające ustawę - Prawo o ustroju sądów administracyjnych i ustawę - Prawo o postępowaniu przed sądami administracyjnymi",
+ "type": "Ustawa",
+ "volume": 228,
+ "year": 2003,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2003-12-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sądy administracyjne"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2143.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2143",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2143",
+   "number": "2143",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2004/1291",
+    "date": "2004-05-31"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/1301",
+    "date": "2003-12-31"
+   },
+   {
+    "id": "DU/2002/1271",
+    "date": "2003-12-31"
+   },
+   {
+    "id": "DU/2002/1177",
+    "date": "2003-12-31"
+   },
+   {
+    "id": "DU/2002/1063",
+    "date": "2003-12-31"
+   },
+   {
+    "id": "DU/2001/477",
+    "date": "2003-12-31"
+   },
+   {
+    "id": "DU/2001/1352",
+    "date": "2003-12-31"
+   },
+   {
+    "id": "DU/2001/1188",
+    "date": "2003-12-31"
+   },
+   {
+    "id": "DU/2000/704",
+    "date": "2003-12-31"
+   },
+   {
+    "id": "DU/1997/739",
+    "date": "2003-12-31"
+   },
+   {
+    "id": "DU/1997/153",
+    "date": "2003-12-31"
+   },
+   {
+    "id": "DU/1996/584",
+    "date": "2003-12-31"
+   },
+   {
+    "id": "DU/1990/344",
+    "date": "2003-12-31"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2002/1270"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20032261.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20032261.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20032261L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2003-12-31",
+ "ELI": "DU/2003/2261"
+}

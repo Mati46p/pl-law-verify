@@ -1,0 +1,387 @@
+{
+ "address": "WDU20020410361",
+ "announcementDate": "2002-03-15",
+ "changeDate": "2024-04-05T00:00:00",
+ "displayAddress": "Dz.U. 2002 nr 41 poz. 361",
+ "pos": 361,
+ "promulgation": "2002-04-19",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 15 marca 2002 r. o ustroju miasta stołecznego Warszawy.",
+ "type": "Ustawa",
+ "volume": 41,
+ "year": 2002,
+ "authorizedBody": [],
+ "comments": "art. 28 i art. 29 wchodzą w życie z dniem 4 maja 2002 r.",
+ "directives": [],
+ "entryIntoForce": "2002-10-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "herby miast i województw",
+  "podatki",
+  "radni",
+  "administracja rządowa",
+  "komunalna gospodarka",
+  "planowanie przestrzenne",
+  "ochrona zdrowia",
+  "miasta",
+  "gminy",
+  "finansowa gospodarka",
+  "podatek rolny",
+  "podatek od nieruchomości",
+  "opłaty lokalne",
+  "inwestycje",
+  "oświata i wychowanie",
+  "podatek leśny",
+  "samorząd terytorialny",
+  "statut",
+  "wybory"
+ ],
+ "keywordsNames": [
+  "Warszawa"
+ ],
+ "obligated": [
+  "PREZ. RADY MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/164.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/164",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/164",
+   "number": "164",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/1999/1044",
+    "date": "2002-10-27"
+   },
+   {
+    "id": "DU/1998/847",
+    "date": "2002-10-27"
+   },
+   {
+    "id": "DU/1994/195",
+    "date": "2002-10-27"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/2002/251",
+    "date": "2002-10-27"
+   },
+   {
+    "id": "MP/2000/802",
+    "date": "2002-10-27"
+   },
+   {
+    "id": "MP/1996/516",
+    "date": "2002-10-27"
+   },
+   {
+    "id": "MP/1995/251",
+    "date": "2002-10-27"
+   },
+   {
+    "id": "DU/1996/9",
+    "date": "2002-10-27"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2024/98"
+   },
+   {
+    "id": "MP/2024/278"
+   },
+   {
+    "id": "MP/2024/258"
+   },
+   {
+    "id": "MP/2015/923"
+   },
+   {
+    "id": "MP/2015/916"
+   },
+   {
+    "id": "MP/2014/882"
+   },
+   {
+    "id": "MP/2011/87"
+   },
+   {
+    "id": "MP/2011/86"
+   },
+   {
+    "id": "MP/2011/85"
+   },
+   {
+    "id": "MP/2010/997"
+   },
+   {
+    "id": "MP/2010/962"
+   },
+   {
+    "id": "MP/2010/949"
+   },
+   {
+    "id": "MP/2010/948"
+   },
+   {
+    "id": "MP/2010/946"
+   },
+   {
+    "id": "MP/2010/928"
+   },
+   {
+    "id": "MP/2010/927"
+   },
+   {
+    "id": "MP/2010/926"
+   },
+   {
+    "id": "MP/2010/924"
+   },
+   {
+    "id": "MP/2010/923"
+   },
+   {
+    "id": "MP/2010/857"
+   },
+   {
+    "id": "MP/2010/17"
+   },
+   {
+    "id": "MP/2007/67"
+   },
+   {
+    "id": "MP/2007/21"
+   },
+   {
+    "id": "MP/2007/19"
+   },
+   {
+    "id": "MP/2007/171"
+   },
+   {
+    "id": "MP/2007/170"
+   },
+   {
+    "id": "MP/2006/851"
+   },
+   {
+    "id": "MP/2006/850"
+   },
+   {
+    "id": "MP/2006/791"
+   },
+   {
+    "id": "MP/2006/739"
+   },
+   {
+    "id": "MP/2006/738"
+   },
+   {
+    "id": "MP/2006/717"
+   },
+   {
+    "id": "MP/2006/716"
+   },
+   {
+    "id": "MP/2006/710"
+   },
+   {
+    "id": "MP/2006/701"
+   },
+   {
+    "id": "MP/2006/699"
+   },
+   {
+    "id": "MP/2006/678"
+   },
+   {
+    "id": "MP/2004/449"
+   },
+   {
+    "id": "MP/2003/300"
+   },
+   {
+    "id": "MP/2002/734"
+   },
+   {
+    "id": "MP/2002/714"
+   },
+   {
+    "id": "MP/2002/706"
+   },
+   {
+    "id": "MP/2002/695"
+   },
+   {
+    "id": "MP/2002/694"
+   },
+   {
+    "id": "MP/2002/681"
+   },
+   {
+    "id": "MP/2002/677"
+   },
+   {
+    "id": "MP/2002/676"
+   },
+   {
+    "id": "MP/2002/675"
+   },
+   {
+    "id": "MP/2002/640"
+   },
+   {
+    "id": "MP/2002/609"
+   },
+   {
+    "id": "MP/2002/608"
+   },
+   {
+    "id": "MP/2002/588"
+   },
+   {
+    "id": "DU/2024/109"
+   },
+   {
+    "id": "DU/2018/1561"
+   },
+   {
+    "id": "DU/2014/1640"
+   },
+   {
+    "id": "DU/2014/1134"
+   },
+   {
+    "id": "DU/2010/1454"
+   },
+   {
+    "id": "DU/2010/1151"
+   },
+   {
+    "id": "DU/2006/1530"
+   },
+   {
+    "id": "DU/2006/1149"
+   },
+   {
+    "id": "DU/2002/1568"
+   },
+   {
+    "id": "DU/2002/1125"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2018/130",
+    "date": "2018-01-31"
+   },
+   {
+    "id": "DU/2011/113",
+    "date": "2011-08-01"
+   },
+   {
+    "id": "DU/2009/787",
+    "date": "2009-07-04"
+   },
+   {
+    "id": "DU/2006/1828",
+    "date": "2008-01-01"
+   },
+   {
+    "id": "DU/2006/1826",
+    "date": "2007-01-13"
+   },
+   {
+    "id": "DU/2002/1087",
+    "date": "2002-08-25"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/497",
+    "date": "2002-10-27"
+   },
+   {
+    "id": "DU/2000/306",
+    "date": "2002-10-27"
+   },
+   {
+    "id": "DU/1995/601",
+    "date": "2002-10-27"
+   },
+   {
+    "id": "DU/1994/396",
+    "date": "2002-10-27"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2018/1817"
+   },
+   {
+    "id": "DU/2015/1438"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1998/983"
+   },
+   {
+    "id": "DU/1998/602"
+   },
+   {
+    "id": "DU/1997/43"
+   },
+   {
+    "id": "DU/1994/195"
+   },
+   {
+    "id": "DU/1991/31"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "MP/2005/1148"
+   },
+   {
+    "id": "DU/2005/502"
+   },
+   {
+    "id": "DU/2003/334"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20020361.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20020361.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20020361Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2002-10-27",
+ "ELI": "DU/2002/361"
+}

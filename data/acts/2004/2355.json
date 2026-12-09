@@ -1,0 +1,72 @@
+{
+ "address": "WDU20042362355",
+ "announcementDate": "2004-09-10",
+ "changeDate": "2024-03-15T09:55:35",
+ "displayAddress": "Dz.U. 2004 nr 236 poz. 2355",
+ "pos": 2355,
+ "promulgation": "2004-10-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 10 września 2004 r. o zmianie ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych oraz o zmianie ustawy o ubezpieczeniu społecznym rolników",
+ "type": "Ustawa",
+ "volume": 236,
+ "year": 2004,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2004-11-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "rolnicy",
+  "ubezpieczenia społeczne",
+  "emerytury i renty"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2964.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2964",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2964",
+   "number": "2964",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/1118",
+    "date": "2004-11-13"
+   },
+   {
+    "id": "DU/1991/24",
+    "date": "2004-11-13"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20042355.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20042355.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20042355L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2004-11-13",
+ "ELI": "DU/2004/2355"
+}

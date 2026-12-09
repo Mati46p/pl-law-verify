@@ -52,4 +52,13 @@ instance (a : Act) : Decidable a.refsValid :=
 abbrev Act.broken (a : Act) (r : Ref) : Prop :=
   r.valid a = false
 
+/-- Lista ściśle rosnąca (liniowo, żeby jądro sprawdzało tysiące jednostek szybko). -/
+def strictInc : List Nat → Bool
+  | a :: b :: t => a < b && strictInc (b :: t)
+  | _ => true
+
+/-- Brak dubli: posortowana lista adresów jest ściśle rosnąca. -/
+def noDupSorted (xs : List Nat) : Bool :=
+  strictInc (xs.mergeSort (· ≤ ·))
+
 end PlLaw

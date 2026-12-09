@@ -1,0 +1,78 @@
+{
+ "address": "WDU20021411179",
+ "announcementDate": "2002-07-27",
+ "changeDate": "2024-03-15T10:06:37",
+ "displayAddress": "Dz.U. 2002 nr 141 poz. 1179",
+ "pos": 1179,
+ "promulgation": "2002-09-05",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 lipca 2002 r. o zmianie ustawy o podatku dochodowym od osób prawnych.",
+ "type": "Ustawa",
+ "volume": 141,
+ "year": 2002,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 15 wchodzi w życie z dniem 5 września 2002 r.",
+ "directives": [],
+ "entryIntoForce": "2003-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze",
+  "spółki",
+  "najem",
+  "finanse publiczne",
+  "inwestycje",
+  "amortyzacja",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/411.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/411",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/411",
+   "number": "411",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1992/86",
+    "date": "2003-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1998/1014"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20021179.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20021179.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20021179L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2003-01-01",
+ "ELI": "DU/2002/1179"
+}

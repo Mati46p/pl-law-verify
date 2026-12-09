@@ -1,0 +1,141 @@
+{
+ "address": "WDU20032021957",
+ "announcementDate": "2003-11-12",
+ "changeDate": "2024-03-15T09:52:43",
+ "displayAddress": "Dz.U. 2003 nr 202 poz. 1957",
+ "pos": 1957,
+ "promulgation": "2003-11-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 listopada 2003 r. o zmianie ustawy o podatku dochodowym od osób prawnych oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 202,
+ "year": 2003,
+ "authorizedBody": [],
+ "comments": "Art. 8 wchodzi w życie z dniem 28 listopada 2003 r.  Przepisy art. 10 ust. 5 pkt 3 i art. 22 ust. 4 i 5 ustawy z dnia 15 lutego 1992 r. (Dz. U. z 2000 r. Nr 54, poz. 654), w brzmieniu nadanym niniejszą ustawą mają zastosowanie do dochodów osiągniętych od dnia 1 maja 2004 r.",
+ "directives": [
+  {
+   "address": "31990L0435",
+   "date": "1990-07-23",
+   "title": "Dyrektywa Rady 90/435/EWG z dnia 23 lipca 1990 r. w sprawie wspólnego systemu opodatkowania stosowanego w przypadku spółek dominujących i spółek zależnych różnych Państw Członkowskich"
+  },
+  {
+   "address": "32003L0049",
+   "date": "2003-03-06",
+   "title": "Dyrektywa Rady 2003/49/WE z dnia 3 czerwca 2003 r. w sprawie wspólnego systemu opodatkowania stosowanego do odsetek oraz należności licencyjnych między powiązanymi spółkami różnych Państw Członkowskich"
+  },
+  {
+   "address": "32003L0123",
+   "date": "2003-12-22",
+   "title": "DYREKTYWA RADY 2003/123/WE z dnia 22 grudnia 2003 r. zmieniająca dyrektywę 90/435/EWG w sprawie wspólnego systemu opodatkowania stosowanego w przypadku spółek dominujących i spółek zależnych różnych Państw Członkowskich"
+  },
+  {
+   "address": "32004L0076",
+   "date": "2004-04-29",
+   "title": "DYREKTYWA RADY 2004/76/WE z dnia 29 kwietnia 2004 r. zmieniająca dyrektywę 2003/49/WE w odniesieniu do możliwości stosowania przez niektóre Państwa Członkowskie okresów przejściowych dla stosowania wspólnego systemu opodatkowania stosowanego do odsetek oraz należności licencyjnych między powiązanymi spółkami różnych Państw Członkowskich"
+  }
+ ],
+ "entryIntoForce": "2004-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółki",
+  "specjalna strefa ekonomiczna",
+  "darowizny",
+  "papiery wartościowe",
+  "podatek dochodowy od osób prawnych"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1051.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1051",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1051",
+   "number": "1051",
+   "term": 4
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1852.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1852",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1852",
+   "number": "1852",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1998/29",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1997/747",
+    "date": "2007-01-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2004/2533",
+    "date": "2004-12-31"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/79",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1997/777",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2004-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2003/873"
+   },
+   {
+    "id": "DU/2003/1151"
+   },
+   {
+    "id": "DU/2002/1177"
+   },
+   {
+    "id": "DU/1994/600"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20031957.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20031957.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20031957L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20031957Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2004-01-01",
+ "ELI": "DU/2003/1957"
+}

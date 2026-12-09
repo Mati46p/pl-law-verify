@@ -1,0 +1,92 @@
+{
+ "address": "WDU20022131802",
+ "announcementDate": "2002-11-23",
+ "changeDate": "2024-03-15T10:05:45",
+ "displayAddress": "Dz.U. 2002 nr 213 poz. 1802",
+ "pos": 1802,
+ "promulgation": "2002-12-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 listopada 2002 r. o zmianie ustawy - Prawo o ustroju sądów powszechnych oraz niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 213,
+ "year": 2002,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2002-12-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "sędziowie",
+  "wynagrodzenia",
+  "sądy powszechne",
+  "finanse publiczne",
+  "jednostki budżetowe",
+  "kuratorzy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/931.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/931",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/931",
+   "number": "931",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1071",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/2001/1070",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1999/1255",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1998/1014",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1985/138",
+    "date": "2002-12-31"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2004/304"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20021802.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20021802.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20021802L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2002-12-31",
+ "ELI": "DU/2002/1802"
+}

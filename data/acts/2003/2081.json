@@ -1,0 +1,151 @@
+{
+ "address": "WDU20032132081",
+ "announcementDate": "2003-11-14",
+ "changeDate": "2024-03-15T09:52:29",
+ "displayAddress": "Dz.U. 2003 nr 213 poz. 2081",
+ "pos": 2081,
+ "promulgation": "2003-12-15",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 listopada 2003 r. o zmianie ustawy - Kodeks pracy oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 213,
+ "year": 2003,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 10, 17, 55, 56, 58 i 72 oraz art. 2 (dotyczy zmiany ustawy z dnia 6 marca 1981 r, Dz. U. 1981 nr 6 poz. 23 o Państwowej Inspekcji Pracy) i art. 12 pkt 1 lit. a stosuje się od dnia 1 maja 2004 r.",
+ "directives": [],
+ "entryIntoForce": "2004-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "czas pracy",
+  "urlopy",
+  "bhp",
+  "kodeks pracy",
+  "zatrudnianie",
+  "układy zbiorowe pracy"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZDROWIA",
+  "MIN. WŁAŚCIWY DS PRACY"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1162.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1162",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1162",
+   "number": "1162",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2003/314",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2003/180",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1996/571",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1996/394",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1996/274",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1977/165",
+    "date": "2004-01-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2005/1365",
+    "date": "2005-09-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/844",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2001/1148",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2000/1127",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1997/590",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1994/163",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1991/493",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1991/408",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1991/234",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1990/385",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1982/19",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/1981/23",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1974/141",
+    "date": "2004-01-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20032081.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20032081.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20032081L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2004-01-01",
+ "ELI": "DU/2003/2081"
+}

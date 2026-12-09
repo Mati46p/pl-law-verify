@@ -1,0 +1,95 @@
+{
+ "address": "WDU20020370329",
+ "announcementDate": "2002-03-01",
+ "changeDate": "2024-03-15T10:05:38",
+ "displayAddress": "Dz.U. 2002 nr 37 poz. 329",
+ "pos": 329,
+ "promulgation": "2002-04-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 1 marca 2002 r. o zmianie ustawy o Inspekcji Sanitarnej oraz zmianie innych ustaw.",
+ "type": "Ustawa",
+ "volume": 37,
+ "year": 2002,
+ "authorizedBody": [],
+ "comments": "Art. 3 pkt 1 i 3 wchodzi w życie z dniem 12 kwietnia 2002 r. z mocą od dnia 1 stycznia 2002 r. Art. 1 pkt 8 i 10, w części dotyczącej państwowych granicznych inspektorów sanitarnych, wchodzi w życie z dniem 1 stycznia 2003 r.",
+ "directives": [],
+ "entryIntoForce": "2002-04-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kwalifikacje",
+  "województwa",
+  "finanse publiczne",
+  "porty morskie",
+  "administracja rządowa",
+  "inspekcja sanitarna"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/166.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/166",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/166",
+   "number": "166",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2000/541",
+    "date": "2002-04-27"
+   },
+   {
+    "id": "DU/2000/220",
+    "date": "2002-04-27"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1407",
+    "date": "2002-04-27"
+   },
+   {
+    "id": "DU/1998/577",
+    "date": "2002-04-27"
+   },
+   {
+    "id": "DU/1985/49",
+    "date": "2002-04-27"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1998/1014"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20020329.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20020329.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20020329L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2002-04-27",
+ "ELI": "DU/2002/329"
+}

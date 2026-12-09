@@ -1,0 +1,81 @@
+{
+ "address": "WDU20021521267",
+ "announcementDate": "2002-09-12",
+ "changeDate": "2024-03-15T10:06:52",
+ "displayAddress": "Dz.U. 2002 nr 152 poz. 1267",
+ "pos": 1267,
+ "promulgation": "2002-09-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 września 2002 r. zmieniająca ustawę o zmianie ustawy - Karta Nauczyciela oraz o zmianie niektórych innych ustaw, ustawę o kształtowaniu wynagrodzeń w państwowej sferze budżetowej oraz o zmianie niektórych ustaw oraz ustawę o zmianie ustawy o kształtowaniu wynagrodzeń w państwowej sferze budżetowej oraz o zmianie niektórych ustaw.",
+ "type": "Ustawa",
+ "volume": 152,
+ "year": 2002,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2002-10-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "nauczyciele",
+  "wynagrodzenia",
+  "jednostki budżetowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/868.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/868",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/868",
+   "number": "868",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1799",
+    "date": "2002-10-01"
+   },
+   {
+    "id": "DU/2000/239",
+    "date": "2002-10-01"
+   },
+   {
+    "id": "DU/1999/1255",
+    "date": "2002-10-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1982/19"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20021267.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20021267.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20021267L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2002-10-01",
+ "ELI": "DU/2002/1267"
+}

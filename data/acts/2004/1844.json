@@ -1,0 +1,63 @@
+{
+ "address": "WDU20041791844",
+ "announcementDate": "2004-07-01",
+ "changeDate": "2024-03-15T09:56:02",
+ "displayAddress": "Dz.U. 2004 nr 179 poz. 1844",
+ "pos": 1844,
+ "promulgation": "2004-08-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 1 lipca 2004 r. o nadaniu Wyższej Szkole Pedagogicznej w Częstochowie nazwy \"Akademia im. Jana Długosza w Częstochowie\"",
+ "type": "Ustawa",
+ "volume": 179,
+ "year": 2004,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2004-10-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "szkolnictwo wyższe"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1643.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1643",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1643",
+   "number": "1643",
+   "term": 4
+  }
+ ],
+ "references": {},
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20041844.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20041844.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20041844L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20041844Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2004-10-01",
+ "ELI": "DU/2004/1844"
+}

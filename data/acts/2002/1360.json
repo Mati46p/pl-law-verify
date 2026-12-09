@@ -1,0 +1,1243 @@
+{
+ "address": "WDU20021661360",
+ "announcementDate": "2002-08-30",
+ "changeDate": "2026-09-17T00:00:00",
+ "displayAddress": "Dz.U. 2002 nr 166 poz. 1360",
+ "pos": 1360,
+ "promulgation": "2002-10-07",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 sierpnia 2002 r. o systemie oceny zgodności.",
+ "type": "Ustawa",
+ "volume": 166,
+ "year": 2002,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "directives": [
+  {
+   "address": "31995L0016",
+   "date": "1995-06-29",
+   "title": "Dyrektywa 95/16/WE Parlamentu Europejskiego i Rady z dnia 29 czerwca 1995 r. w sprawie zbliżenia ustawodawstw Państw Członkowskich dotyczących dźwigów"
+  },
+  {
+   "address": "31996L0048",
+   "date": "1996-07-23",
+   "title": "DYREKTYWA RADY 96/48/WE z dnia 23 lipca 1996 r. w sprawie interoperacyjności transeuropejskiego systemu kolei dużych prędkości"
+  },
+  {
+   "address": "31996L0057",
+   "date": "1996-09-03",
+   "title": "DYREKTYWA 96/57/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 3 września 1996 r. w sprawie wymagań efektywności energetycznej chłodziarek, chłodziarko-zamrażarek i zamrażarek typu domowego"
+  },
+  {
+   "address": "31996L0058",
+   "date": "1996-09-03",
+   "title": "DYREKTYWA 96/58/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 3 września 1996 r. zmieniająca dyrektywę 89/686/EWG w sprawie zbliżenia ustawodawstw Państw Członkowskich odnoszących się do wyposażenia ochrony osobistej"
+  },
+  {
+   "address": "31996L0098",
+   "date": "1996-12-20",
+   "title": "DYREKTYWA RADY 96/98/WE z dnia 20 grudnia 1996 r. w sprawie wyposażenia statków"
+  },
+  {
+   "address": "31997L0023",
+   "date": "1997-05-29",
+   "title": "Dyrektywa 97/23/WE Parlamentu Europejskiego i Rady z dnia 29 maja 1997 r. w sprawie zbliżania ustawodawstw Państw Członkowskich dotyczących urządzeń ciśnieniowych"
+  },
+  {
+   "address": "31997L0068",
+   "date": "1997-12-16",
+   "title": "DYREKTYWA 97/68/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 16 grudnia 1997 r. sprawie zbliżenia ustawodawstw Państw Członkowskich odnoszących się do środków dotyczących ograniczenia emisji zanieczyszczeń gazowych i pyłowych z silników spalinowych montowanych w maszynach samojezdnych nieporuszających się po drogach"
+  },
+  {
+   "address": "31994L0025",
+   "date": "1994-06-16",
+   "title": "DYREKTYWA 94/25/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 16 czerwca 1994 r. w sprawie zbliżenia przepisów ustawowych, wykonawczych i administracyjnych Państw Członkowskich odnoszących się do rekreacyjnych jednostek pływających"
+  },
+  {
+   "address": "31998L0037",
+   "date": "1998-06-22",
+   "title": "Dyrektywa 98/37/WE PARLAMENTU EUROPEJSKIEGO I Rady z dnia 22 czerwca 1998 roku w sprawie zbliżenia przepisów prawnych państw członkowskich dotyczących maszyn"
+  },
+  {
+   "address": "31999L0005",
+   "date": "1999-03-09",
+   "title": "DYREKTYWA PARLAMENTU EUROPEJSKIEGO I RADY NR 1999/5/WE z dnia 9 marca 1999 r. w sprawie urządzeń radiokomunikacyjnych i telekomunikacyjnych urządzeń końcowych oraz wzajemnego uznawania ich zgodności"
+  },
+  {
+   "address": "31999L0036",
+   "date": "1999-04-29",
+   "title": "Dyrektywa Rady 1999/36/WE z dnia 29 kwietnia 1999 r. w sprawie przewoźnych urządzeń ciśnieniowych"
+  },
+  {
+   "address": "32000L0009",
+   "date": "2000-03-20",
+   "title": "Dyrektywa nr 2000/9/WE Parlamentu Europejskiego i Rady z dnia 20 marca 2000 r. odnosząca się do urządzeń kolei linowych przeznaczonych do przewozu osób"
+  },
+  {
+   "address": "32000L0014",
+   "date": "2000-05-08",
+   "title": "DYREKTYWA 2000/14/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 8 maja 2000 r. w sprawie zbliżenia ustawodawstw Państw Członkowskich odnoszących się do emisji hałasu do środowiska przez urządzenia używane na zewnątrz pomieszczeń"
+  },
+  {
+   "address": "32000L0055",
+   "date": "2000-09-18",
+   "title": "Dyrektywa 2000/55/WE Parlamentu Europejskiego i Rady z dnia 18 września 2000 r. w sprawie wymogów efektywności energetycznej stateczników do oświetlenia fluorescencyjnego"
+  },
+  {
+   "address": "32001L0002",
+   "date": "2001-04-01",
+   "title": "DYREKTYWA KOMISJI 2001/2/WE z dnia 4 stycznia 2001 r. dostosowująca do postępu technicznego dyrektywę Rady 1999/36/WE w sprawie przewoźnych urządzeń ciśnieniowych"
+  },
+  {
+   "address": "32001L0016",
+   "date": "2001-03-19",
+   "title": "DYREKTYWA 2001/16/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 19 marca 2001 r. w sprawie interoperacyjności transeuropejskiego systemu kolei konwencjonalnych"
+  },
+  {
+   "address": "32001L0063",
+   "date": "2001-08-17",
+   "title": "DYREKTYWA KOMISJI 2001/63/WE z dnia 17 sierpnia 2001 r. dostosowująca do postępu technicznego dyrektywę 97/68/WE Parlamentu Europejskiego i Rady w sprawie zbliżenia ustawodawstw Państw Członkowskich odnoszących się do środków dotyczących ograniczenia emisji zanieczyszczeń gazowych i pyłowych z silników spalinowych montowanych w maszynach samojezdnych nieporusząjących się po drogach"
+  },
+  {
+   "address": "32002L0050",
+   "date": "2002-06-06",
+   "title": "Dyrektywa Komisji 2002/50/WE z dnia 6 czerwca 2002 r. dostosowująca do postępu technicznego dyrektywę Rady 1999/36/WE w sprawie przewoźnych urządzeń ciśnieniowych"
+  },
+  {
+   "address": "32002L0088",
+   "date": "2002-12-09",
+   "title": "DYREKTYWA 2002/88/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 9 grudnia 2002 r. zmieniająca dyrektywę 97/68/WE w sprawie zbliżenia ustawodawstw Państw Członkowskich odnoszących się do środków dotyczących ograniczenia emisji zanieczyszczeń gazowych i pyłowych z silników spalinowych montowanych w maszynach samojezdnych nieporuszających się po drogach"
+  },
+  {
+   "address": "32003L0044",
+   "date": "2003-06-16",
+   "title": "DYREKTYWA 2003/44/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 16 czerwca 2003 r. zmieniająca dyrektywę 94/25/WE w sprawie zbliżenia przepisów ustawowych, wykonawczych i administracyjnych Państw Członkowskich odnoszących się do łodzi rekreacyjnych"
+  },
+  {
+   "address": "32004L0022",
+   "date": "2004-03-31",
+   "title": "Dyrektywa 2004/22/WE Parlamentu Europejskiego i Rady z dnia 31 marca 2004 r. w sprawie przyrządów pomiarowych"
+  },
+  {
+   "address": "32004L0026",
+   "date": "2004-04-21",
+   "title": "SPROSTOWANIA Sprostowanie do dyrektywy 2004/26/WE Parlamentu Europejskiego i Rady z dnia 21 kwietnia 2004 zmieniającej dyrektywę 97/68/WE w sprawie zbliżenia ustawodawstw Państw Członkowskich odnoszących się do środków dotyczących ograniczenia emisji zanieczyszczeń gazowych i pyłowych z silników spalinowych montowanych w maszynach samojezdnych nieporuszających się po drogach"
+  },
+  {
+   "address": "32004L0050",
+   "date": "2004-04-29",
+   "title": "DYREKTYWA 2004/50/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 29 kwietnia 2004 r. zmieniająca dyrektywę Rady 96/48/WE w sprawie interoperacyjności transeuropejskiego systemu kolei dużych prędkościi dyrektywę 2001/16/WE Parlamentu Europejskiego i Rady w sprawie interoperacyjności transeuropejskiego systemu kolei konwencjonalnej"
+  },
+  {
+   "address": "32008R0765",
+   "date": "2008-07-09",
+   "title": "ROZPORZĄDZENIE PARLAMENTU EUROPEJSKIEGO I RADY (WE) NR 765/2008 z dnia 9 lipca 2008 r. ustanawiające wymagania w zakresie akredytacji i nadzoru rynku odnoszące się do warunków wprowadzania produktów do obrotu i uchylające rozporządzenie (EWG) nr 339/93 (Tekst mający znaczenie dla EOG)"
+  },
+  {
+   "address": "32009R0125",
+   "date": "2009-02-11",
+   "title": "ROZPORZĄDZENIE KOMISJI (WE) NR 125/2009 z dnia 11 lutego 2009 r. ustanawiające standardowe wartości celne w przywozie dla ustalania ceny wejścia niektórych owoców i warzyw"
+  },
+  {
+   "address": "31973L0023",
+   "date": "1973-02-19",
+   "title": "Dyrektywa Rady 73/23/EWG z dnia 19 lutego 1973 w sprawie harmonizacji ustawodawstw Państw Członkowskich odnoszących się do wyposażenia elektrycznego przewidzianego do stosowania w niektórych granicach napięcia"
+  },
+  {
+   "address": "31987L0404",
+   "date": "1987-07-29",
+   "title": "Dyrektywa Komisji 87/441/EWG z dnia 29 lipca 1987 r. w sprawie oszczędzania zasobów ropy naftowej poprzez stosowanie zastępczych komponentów paliwowyh w benzynie"
+  },
+  {
+   "address": "31988L0378",
+   "date": "1988-05-03",
+   "title": "Dyrektywa Rady 88/378/EWG z dnia 3 maja 1988 r. w sprawie zbliżenia ustawodawstw Państw Członkowskich dotyczących bezpieczeństwa zabawek"
+  },
+  {
+   "address": "31989L0106",
+   "date": "1988-12-21",
+   "title": "DYREKTYWA RADY 89/106/EWG z dnia 21 grudnia 1988 r. w sprawie zbliżenia ustaw, rozporządzeń i przepisów administracyjnych państw członkowskich dotyczących wyrobów budowlanych"
+  },
+  {
+   "address": "31989L0336",
+   "date": "1989-05-03",
+   "title": "DYREKTYWA RADY 89/336/EWG z dnia 3 maja 1989 r. w sprawie ujednolicenia przepisów prawnych Krajów Członkowskich w zakresie kompatybilności elektromagnetycznej"
+  },
+  {
+   "address": "31989L0686",
+   "date": "1989-12-21",
+   "title": "Dyrektywa Rady 89/686/EWG z dnia 21 grudnia 1989 r. w sprawie zbliżenia ustawodawstw Państw Członkowskich odnoszących się do wyposażenia ochrony osobistej"
+  },
+  {
+   "address": "31990L0384",
+   "date": "1990-06-20",
+   "title": "Dyrektywa Rady 90/384/EWG z dnia 20 czerwca 1990 r. w sprawie harmonizacji ustawodawstw Państw Członkowskich odnoszących się do wag nieautomatycznych"
+  },
+  {
+   "address": "31990L0396",
+   "date": "1990-06-29",
+   "title": "Dyrektywa Rady 90/396/EWG z dnia 29 czerwca 1990 w sprawie zbliżenia ustawodawstw Państw Członkowskich odnoszących się do urządzeń spalania paliw gazowych"
+  },
+  {
+   "address": "31990L0488",
+   "date": "1990-09-17",
+   "title": "Dyrektywa Rady z dnia 17 września 1990 r. zmieniająca dyrektywę 87/404/EWG w sprawie harmonizacji ustawodawstw Państw Członkowskich odnoszących się do prostych zbiorników ciśnieniowych"
+  },
+  {
+   "address": "31992L0031",
+   "date": "1992-04-28",
+   "title": "DYREKTYWA RADY 92/31/EWG z dnia 28 kwietnia 1992 zmieniająca dyrektywę 89/336/EWG w sprawie dostosowania przepisów państw członkowskich w zakresie kompatybilności elektromagnetycznej"
+  },
+  {
+   "address": "31992L0042",
+   "date": "1992-05-21",
+   "title": "Dyrektywa Rady 92/42/EWG z dnia 21 maja 1992 r. w sprawie wymogów sprawności dla nowych kotłów wody gorącej opalanych paliwem płynnym lub gazowym"
+  },
+  {
+   "address": "31993L0015",
+   "date": "1993-04-05",
+   "title": "Dyrektywa Rady 93/15/EWG z dnia 5 kwietnia 1993 r. w sprawie harmonizacji przepisów dotyczących wprowadzania do obrotu i kontroli materiałów wybuchowych przeznaczonych do użytku cywilnego"
+  },
+  {
+   "address": "31993L0068",
+   "date": "1993-07-22",
+   "title": "DYREKTYWA RADY 93/68/EWG z dnia 22 lipca 1993 r. zmieniająca dyrektywy 87/404/EWG (zbiorniki ciśnieniowe zwykłe), 88/378/EWG (bezpieczeństwo zabawek), 89/106/EWG (materiały budowlane), 89/336/EWG (kompatybilność elektromagnetyczna), 89/392/EWG (maszyny), 89/686/EWG (sprzęt ochrony osobistej), 90/384/EWG (wagi nieautomatyczne), 90/385/EWG (czynne implanty medyczne), 90/396/EWG (urządzenia gazowe), 91/263/EWG (terminale telekomunikacyjne), 92/42/EWG (nowe kotły wodne zasilane paliwem ciekłym lub gazowym) i 73/23/EWG (urządzenia elektryczne do ograniczonego zakresu napięć)"
+  },
+  {
+   "address": "31993L0095",
+   "date": "1993-10-29",
+   "title": "Dyrektywa Rady 93/95/EWG z dnia 29 października 1993 r. zmieniająca dyrektywę 89/686/EWG w sprawie zbliżenia ustawodawstw Państw Członkowskich odnoszących się do wyposażenia ochrony osobistej"
+  },
+  {
+   "address": "31994L0009",
+   "date": "1994-03-23",
+   "title": "DYREKTYWA 94/9/WE PARLAMENTU EUROPEJSKIEGO I RADY z dnia 23 marca 1994 r. w sprawie zbliżenia ustawodawstw Państw Członkowskich dotyczących urządzeń i systemów ochronnych przeznaczonych do użytku w przestrzeniach zagrożonych wybuchem"
+  }
+ ],
+ "entryIntoForce": "2003-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "badania i certyfikacje",
+  "nadzór",
+  "akredytacja",
+  "normalizacja",
+  "opłaty"
+ ],
+ "keywordsNames": [
+  "Polskie Centrum Akredytacji"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ŁĄCZNOŚCI",
+  "MIN. WŁAŚCIWY DS GOSPODARKI",
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH",
+  "MIN. OBRONY NARODOWEJ",
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/517.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/517",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/517",
+   "number": "517",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2000/489",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1999/776",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1993/250",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1949/311",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1946/44",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1939/342",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1928/343",
+    "date": "2003-01-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2002/657",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2002/546",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2002/37",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2002/335",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2002/3",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2002/200",
+    "date": "2004-01-02"
+   },
+   {
+    "id": "DU/2002/1948",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2002/1947",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2002/1946",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2002/1945",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2002/1944",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2002/1943",
+    "date": "2004-01-02"
+   },
+   {
+    "id": "DU/2002/1942",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2002/1941",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2002/1442",
+    "date": "2004-01-02"
+   },
+   {
+    "id": "DU/2002/1365",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2002/1307",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2002/129",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2002/1008",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2001/483",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2001/453",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2001/434",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2001/240",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2001/1617",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2001/1391",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2001/1277",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2001/1276",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2001/1213",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2000/661",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2000/58",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2000/53",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2000/507",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2000/505",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2000/426",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2000/219",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2000/1329",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2000/1328",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1998/330",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1994/370",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1958/275",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1953/30",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1949/288",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1938/239",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1936/490",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1933/128",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1930/493",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1930/45",
+    "date": "2003-01-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2026/916"
+   },
+   {
+    "id": "MP/2026/297"
+   },
+   {
+    "id": "MP/2025/910"
+   },
+   {
+    "id": "MP/2025/352"
+   },
+   {
+    "id": "MP/2024/870"
+   },
+   {
+    "id": "MP/2024/325"
+   },
+   {
+    "id": "MP/2023/902"
+   },
+   {
+    "id": "MP/2023/276"
+   },
+   {
+    "id": "MP/2022/912"
+   },
+   {
+    "id": "MP/2022/421"
+   },
+   {
+    "id": "MP/2021/339"
+   },
+   {
+    "id": "MP/2021/1075"
+   },
+   {
+    "id": "MP/2020/913"
+   },
+   {
+    "id": "MP/2020/407"
+   },
+   {
+    "id": "MP/2019/940"
+   },
+   {
+    "id": "MP/2019/219"
+   },
+   {
+    "id": "MP/2018/870"
+   },
+   {
+    "id": "MP/2018/288"
+   },
+   {
+    "id": "MP/2017/818"
+   },
+   {
+    "id": "MP/2017/253"
+   },
+   {
+    "id": "MP/2016/786"
+   },
+   {
+    "id": "MP/2016/193"
+   },
+   {
+    "id": "MP/2015/194"
+   },
+   {
+    "id": "MP/2015/1102"
+   },
+   {
+    "id": "MP/2015/1001"
+   },
+   {
+    "id": "MP/2014/141"
+   },
+   {
+    "id": "MP/2014/1052"
+   },
+   {
+    "id": "MP/2014/1050"
+   },
+   {
+    "id": "MP/2013/548"
+   },
+   {
+    "id": "MP/2013/328"
+   },
+   {
+    "id": "MP/2013/1009"
+   },
+   {
+    "id": "MP/2012/658"
+   },
+   {
+    "id": "MP/2012/612"
+   },
+   {
+    "id": "MP/2012/58"
+   },
+   {
+    "id": "MP/2011/746"
+   },
+   {
+    "id": "MP/2011/7"
+   },
+   {
+    "id": "MP/2011/182"
+   },
+   {
+    "id": "MP/2010/852"
+   },
+   {
+    "id": "MP/2010/119"
+   },
+   {
+    "id": "MP/2009/698"
+   },
+   {
+    "id": "MP/2009/139"
+   },
+   {
+    "id": "MP/2008/520"
+   },
+   {
+    "id": "MP/2008/204"
+   },
+   {
+    "id": "MP/2007/785"
+   },
+   {
+    "id": "MP/2007/625"
+   },
+   {
+    "id": "MP/2007/238"
+   },
+   {
+    "id": "MP/2007/237"
+   },
+   {
+    "id": "MP/2006/706"
+   },
+   {
+    "id": "MP/2006/576"
+   },
+   {
+    "id": "MP/2006/424"
+   },
+   {
+    "id": "MP/2006/201"
+   },
+   {
+    "id": "MP/2006/200"
+   },
+   {
+    "id": "MP/2005/643"
+   },
+   {
+    "id": "MP/2005/636"
+   },
+   {
+    "id": "MP/2005/369"
+   },
+   {
+    "id": "MP/2005/309"
+   },
+   {
+    "id": "MP/2005/19"
+   },
+   {
+    "id": "MP/2005/1053"
+   },
+   {
+    "id": "MP/2004/858"
+   },
+   {
+    "id": "MP/2004/758"
+   },
+   {
+    "id": "MP/2004/551"
+   },
+   {
+    "id": "MP/2004/297"
+   },
+   {
+    "id": "MP/2004/117"
+   },
+   {
+    "id": "MP/2003/693"
+   },
+   {
+    "id": "DU/2026/877"
+   },
+   {
+    "id": "DU/2026/606"
+   },
+   {
+    "id": "DU/2025/654"
+   },
+   {
+    "id": "DU/2024/1932"
+   },
+   {
+    "id": "DU/2024/188"
+   },
+   {
+    "id": "DU/2024/117"
+   },
+   {
+    "id": "DU/2024/1138"
+   },
+   {
+    "id": "DU/2023/369"
+   },
+   {
+    "id": "DU/2023/1761"
+   },
+   {
+    "id": "DU/2022/937"
+   },
+   {
+    "id": "DU/2022/2017"
+   },
+   {
+    "id": "DU/2022/1361"
+   },
+   {
+    "id": "DU/2021/564"
+   },
+   {
+    "id": "DU/2021/1924"
+   },
+   {
+    "id": "DU/2021/1224"
+   },
+   {
+    "id": "DU/2020/785"
+   },
+   {
+    "id": "DU/2020/1475"
+   },
+   {
+    "id": "DU/2020/1434"
+   },
+   {
+    "id": "DU/2019/966"
+   },
+   {
+    "id": "DU/2019/947"
+   },
+   {
+    "id": "DU/2019/1277"
+   },
+   {
+    "id": "DU/2018/1617"
+   },
+   {
+    "id": "DU/2017/7"
+   },
+   {
+    "id": "DU/2017/1103"
+   },
+   {
+    "id": "DU/2015/244"
+   },
+   {
+    "id": "DU/2015/198"
+   },
+   {
+    "id": "DU/2014/934"
+   },
+   {
+    "id": "DU/2014/588"
+   },
+   {
+    "id": "DU/2014/394"
+   },
+   {
+    "id": "DU/2014/345"
+   },
+   {
+    "id": "DU/2013/547"
+   },
+   {
+    "id": "DU/2012/711"
+   },
+   {
+    "id": "DU/2012/385"
+   },
+   {
+    "id": "DU/2012/1226"
+   },
+   {
+    "id": "DU/2012/1186"
+   },
+   {
+    "id": "DU/2011/717"
+   },
+   {
+    "id": "DU/2011/701"
+   },
+   {
+    "id": "DU/2011/454"
+   },
+   {
+    "id": "DU/2011/366"
+   },
+   {
+    "id": "DU/2011/32"
+   },
+   {
+    "id": "DU/2010/843"
+   },
+   {
+    "id": "DU/2010/174"
+   },
+   {
+    "id": "DU/2010/1480"
+   },
+   {
+    "id": "DU/2010/1103"
+   },
+   {
+    "id": "DU/2009/1460"
+   },
+   {
+    "id": "DU/2008/703"
+   },
+   {
+    "id": "DU/2008/215"
+   },
+   {
+    "id": "DU/2008/1540"
+   },
+   {
+    "id": "DU/2008/1270"
+   },
+   {
+    "id": "DU/2008/1228"
+   },
+   {
+    "id": "DU/2007/718"
+   },
+   {
+    "id": "DU/2007/27"
+   },
+   {
+    "id": "DU/2007/1089"
+   },
+   {
+    "id": "DU/2007/1071"
+   },
+   {
+    "id": "DU/2007/1070"
+   },
+   {
+    "id": "DU/2007/1057"
+   },
+   {
+    "id": "DU/2007/1047"
+   },
+   {
+    "id": "DU/2006/223"
+   },
+   {
+    "id": "DU/2006/177"
+   },
+   {
+    "id": "DU/2006/1741"
+   },
+   {
+    "id": "DU/2006/1070"
+   },
+   {
+    "id": "DU/2005/929"
+   },
+   {
+    "id": "DU/2005/841"
+   },
+   {
+    "id": "DU/2005/2227"
+   },
+   {
+    "id": "DU/2005/2203"
+   },
+   {
+    "id": "DU/2005/2202"
+   },
+   {
+    "id": "DU/2005/2201"
+   },
+   {
+    "id": "DU/2005/2200"
+   },
+   {
+    "id": "DU/2005/2199"
+   },
+   {
+    "id": "DU/2005/2198"
+   },
+   {
+    "id": "DU/2005/2173"
+   },
+   {
+    "id": "DU/2005/2172"
+   },
+   {
+    "id": "DU/2005/2171"
+   },
+   {
+    "id": "DU/2005/2170"
+   },
+   {
+    "id": "DU/2005/1846"
+   },
+   {
+    "id": "DU/2005/1682"
+   },
+   {
+    "id": "DU/2005/1681"
+   },
+   {
+    "id": "DU/2004/813"
+   },
+   {
+    "id": "DU/2004/812"
+   },
+   {
+    "id": "DU/2004/811"
+   },
+   {
+    "id": "DU/2004/659"
+   },
+   {
+    "id": "DU/2004/636"
+   },
+   {
+    "id": "DU/2004/2606"
+   },
+   {
+    "id": "DU/2004/2584"
+   },
+   {
+    "id": "DU/2004/23"
+   },
+   {
+    "id": "DU/2004/1818"
+   },
+   {
+    "id": "DU/2004/130"
+   },
+   {
+    "id": "DU/2003/913"
+   },
+   {
+    "id": "DU/2003/912"
+   },
+   {
+    "id": "DU/2003/899"
+   },
+   {
+    "id": "DU/2003/898"
+   },
+   {
+    "id": "DU/2003/881"
+   },
+   {
+    "id": "DU/2003/859"
+   },
+   {
+    "id": "DU/2003/858"
+   },
+   {
+    "id": "DU/2003/857"
+   },
+   {
+    "id": "DU/2003/848"
+   },
+   {
+    "id": "DU/2003/725"
+   },
+   {
+    "id": "DU/2003/414"
+   },
+   {
+    "id": "DU/2003/2180"
+   },
+   {
+    "id": "DU/2003/217"
+   },
+   {
+    "id": "DU/2003/2157"
+   },
+   {
+    "id": "DU/2003/2045"
+   },
+   {
+    "id": "DU/2003/1625"
+   },
+   {
+    "id": "DU/2003/1393"
+   },
+   {
+    "id": "DU/2003/1316"
+   },
+   {
+    "id": "DU/2003/1228"
+   },
+   {
+    "id": "DU/2003/1107"
+   },
+   {
+    "id": "DU/2003/1086"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2025/1826",
+    "date": "2026-01-03"
+   },
+   {
+    "id": "DU/2022/974",
+    "date": "2022-05-26"
+   },
+   {
+    "id": "DU/2020/1339",
+    "date": "2020-09-04"
+   },
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2018/1338",
+    "date": "2018-07-19"
+   },
+   {
+    "id": "DU/2017/32",
+    "date": "2017-01-06"
+   },
+   {
+    "id": "DU/2016/542",
+    "date": "2016-04-20"
+   },
+   {
+    "id": "DU/2016/1228",
+    "date": "2016-08-20"
+   },
+   {
+    "id": "DU/2015/1918",
+    "date": "2016-02-20"
+   },
+   {
+    "id": "DU/2015/1223",
+    "date": "2015-09-09"
+   },
+   {
+    "id": "DU/2014/822",
+    "date": "2014-12-25"
+   },
+   {
+    "id": "DU/2014/1662",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2013/898",
+    "date": "2013-08-23"
+   },
+   {
+    "id": "DU/2012/1529",
+    "date": "2013-01-01"
+   },
+   {
+    "id": "DU/2011/586",
+    "date": "2011-06-02"
+   },
+   {
+    "id": "DU/2011/1367",
+    "date": "2012-01-01"
+   },
+   {
+    "id": "DU/2010/760",
+    "date": "2010-12-30"
+   },
+   {
+    "id": "DU/2010/679",
+    "date": "2010-09-18"
+   },
+   {
+    "id": "DU/2009/97",
+    "date": "2009-03-07"
+   },
+   {
+    "id": "DU/2008/976",
+    "date": "2008-12-31"
+   },
+   {
+    "id": "DU/2008/1505",
+    "date": "2009-03-24"
+   },
+   {
+    "id": "DU/2007/589",
+    "date": "2007-07-01"
+   },
+   {
+    "id": "DU/2007/331",
+    "date": "2007-04-21"
+   },
+   {
+    "id": "DU/2007/1381",
+    "date": "2007-11-03"
+   },
+   {
+    "id": "DU/2007/124",
+    "date": "2007-02-24"
+   },
+   {
+    "id": "DU/2006/1834",
+    "date": "2007-01-07"
+   },
+   {
+    "id": "DU/2006/1832",
+    "date": "2006-12-29"
+   },
+   {
+    "id": "DU/2006/1700",
+    "date": "2007-01-01"
+   },
+   {
+    "id": "DU/2006/1217",
+    "date": "2006-10-27"
+   },
+   {
+    "id": "DU/2005/565",
+    "date": "2005-07-21"
+   },
+   {
+    "id": "DU/2005/2258",
+    "date": "2006-01-14"
+   },
+   {
+    "id": "DU/2004/959",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2004/899",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2004/896",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2004/881",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2004/631",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2004/1800",
+    "date": "2004-09-03"
+   },
+   {
+    "id": "DU/2003/718",
+    "date": "2003-07-11"
+   },
+   {
+    "id": "DU/2003/2275",
+    "date": "2004-01-31"
+   },
+   {
+    "id": "DU/2003/1652",
+    "date": "2003-10-15"
+   },
+   {
+    "id": "DU/2003/1188",
+    "date": "2003-08-24"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/636",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2001/44",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2001/25",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2000/852",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2000/489",
+    "date": "2002-10-07"
+   },
+   {
+    "id": "DU/2000/179",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/2000/1319",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1994/96",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1981/23",
+    "date": "2003-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/215"
+   },
+   {
+    "id": "DU/2021/1344"
+   },
+   {
+    "id": "DU/2019/155"
+   },
+   {
+    "id": "DU/2017/1226"
+   },
+   {
+    "id": "DU/2016/655"
+   },
+   {
+    "id": "DU/2014/1645"
+   },
+   {
+    "id": "DU/2010/935"
+   },
+   {
+    "id": "DU/2004/2087"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20021360.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20021360.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20021360Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2003-01-01",
+ "ELI": "DU/2002/1360"
+}

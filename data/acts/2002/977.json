@@ -1,0 +1,101 @@
+{
+ "address": "WDU20021120977",
+ "announcementDate": "2002-06-20",
+ "changeDate": "2024-03-15T10:06:16",
+ "displayAddress": "Dz.U. 2002 nr 112 poz. 977",
+ "pos": 977,
+ "promulgation": "2002-07-20",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 czerwca 2002 r. o zmianie ustawy o uprawnieniach do ulgowych przejazdów środkami publicznego transportu zbiorowego.",
+ "type": "Ustawa",
+ "volume": 112,
+ "year": 2002,
+ "authorizedBody": [],
+ "comments": "objęte tekstem jednolitym Dz. U. z 2002 r. Nr 175, poz. 1440",
+ "directives": [],
+ "entryIntoForce": "2002-08-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "dzieci",
+  "komunikacja",
+  "młodzież",
+  "przewodnicy",
+  "transport kolejowy",
+  "studenci",
+  "niepełnosprawni",
+  "ulgi"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS TRANSPORTU",
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/390.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/390",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/390",
+   "number": "390",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2002/74",
+    "date": "2002-10-31"
+   },
+   {
+    "id": "DU/2002/297",
+    "date": "2002-10-31"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2002/1440"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/297",
+    "date": "2002-10-31"
+   },
+   {
+    "id": "DU/1992/254",
+    "date": "2002-08-04"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1991/425"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20020977.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20020977.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20020977L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2002-08-01",
+ "ELI": "DU/2002/977"
+}

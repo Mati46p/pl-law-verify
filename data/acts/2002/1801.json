@@ -1,0 +1,80 @@
+{
+ "address": "WDU20022131801",
+ "announcementDate": "2002-11-13",
+ "changeDate": "2024-03-15T10:05:44",
+ "displayAddress": "Dz.U. 2002 nr 213 poz. 1801",
+ "pos": 1801,
+ "promulgation": "2002-12-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 13 listopada 2002 r. o zmianie ustawy - Przepisy wprowadzające Kodeks postępowania karnego.",
+ "type": "Ustawa",
+ "volume": 213,
+ "year": 2002,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2002-12-31",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks postępowania karnego"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1005.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1005",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1005",
+   "number": "1005",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1999/823",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1999/821",
+    "date": "2002-12-31"
+   },
+   {
+    "id": "DU/1999/820",
+    "date": "2002-12-31"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/556",
+    "date": "2002-12-31"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20021801.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20021801.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20021801L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2002-12-31",
+ "ELI": "DU/2002/1801"
+}

@@ -1,0 +1,76 @@
+{
+ "address": "WDU20020320300",
+ "announcementDate": "2002-03-20",
+ "changeDate": "2024-03-15T10:06:58",
+ "displayAddress": "Dz.U. 2002 nr 32 poz. 300",
+ "pos": 300,
+ "promulgation": "2002-03-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 marca 2002 r. o zmianie ustawy - Przepisy wprowadzające ustawę - Prawo farmaceutyczne, ustawę o wyrobach medycznych oraz ustawę o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych.",
+ "type": "Ustawa",
+ "volume": 32,
+ "year": 2002,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2002-04-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "farmaceutyczne środki",
+  "lekarze",
+  "medyczne wyroby",
+  "rejestry",
+  "ubezpieczenia zdrowotne"
+ ],
+ "keywordsNames": [
+  "Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/318.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/318",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/318",
+   "number": "318",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1801",
+    "date": "2002-04-01"
+   },
+   {
+    "id": "DU/2001/1382",
+    "date": "2002-04-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20020300.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20020300.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20020300L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2002-04-01",
+ "ELI": "DU/2002/300"
+}

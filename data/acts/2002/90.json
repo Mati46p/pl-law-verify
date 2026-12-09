@@ -1,0 +1,67 @@
+{
+ "address": "WDU20020100090",
+ "announcementDate": "2002-01-25",
+ "changeDate": "2024-03-15T10:06:34",
+ "displayAddress": "Dz.U. 2002 nr 10 poz. 90",
+ "pos": 90,
+ "promulgation": "2002-02-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 stycznia 2002 r. o zmianie ustawy o szczególnych rozwiązaniach prawnych związanych z usuwaniem skutków powodzi z lipca i sierpnia 2001 r. oraz o zmianie niektórych ustaw.",
+ "type": "Ustawa",
+ "volume": 10,
+ "year": 2002,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2002-02-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "klęski żywiołowe",
+  "powodzie"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/194.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/194",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/194",
+   "number": "194",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/907",
+    "date": "2002-02-08"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20020090.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20020090.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20020090L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2002-02-08",
+ "ELI": "DU/2002/90"
+}

@@ -1,0 +1,117 @@
+{
+ "address": "WDU20032021958",
+ "announcementDate": "2003-11-12",
+ "changeDate": "2024-03-15T09:52:42",
+ "displayAddress": "Dz.U. 2003 nr 202 poz. 1958",
+ "pos": 1958,
+ "promulgation": "2003-11-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 12 listopada 2003 r. o zmianie ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne oraz ustawy - Przepisy wprowadzające ustawę o działalności pożytku publicznego i o wolontariacie",
+ "type": "Ustawa",
+ "volume": 202,
+ "year": 2003,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 17  oraz art. 10  wchodzą w życie z dniem 28 listopada 2003 r.  Art. 3 ust. 2 ma zastosowanie do przychodów uzyskanych przed dniem wejścia w życie niniejszej ustawy tj. przed 1 stycznia 2004 r.",
+ "directives": [],
+ "entryIntoForce": "2004-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "włókiennictwo",
+  "ryczałt podatkowy",
+  "karta podatkowa",
+  "działalność gospodarcza",
+  "podatek dochodowy od osób fizycznych",
+  "wolontariat",
+  "nieruchomości"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS FINANSÓW PUBLICZNYCH"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1843.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1843",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1843",
+   "number": "1843",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2006/1595"
+   },
+   {
+    "id": "DU/2005/1951"
+   },
+   {
+    "id": "DU/2004/2529"
+   },
+   {
+    "id": "DU/2003/1971"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2004/2619",
+    "date": "2004-12-31"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/874",
+    "date": "2003-11-28"
+   },
+   {
+    "id": "DU/1998/930",
+    "date": "2004-01-01"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2003/1956"
+   },
+   {
+    "id": "DU/2001/1509"
+   },
+   {
+    "id": "DU/2000/1104"
+   },
+   {
+    "id": "DU/1991/350"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20031958.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20031958.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20031958L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20031958Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2004-01-01",
+ "ELI": "DU/2003/1958"
+}

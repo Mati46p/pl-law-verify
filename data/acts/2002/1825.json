@@ -1,0 +1,79 @@
+{
+ "address": "WDU20022161825",
+ "announcementDate": "2002-11-23",
+ "changeDate": "2024-03-15T10:06:09",
+ "displayAddress": "Dz.U. 2002 nr 216 poz. 1825",
+ "pos": 1825,
+ "promulgation": "2002-12-17",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 23 listopada 2002 r. o zmianie ustawy - Prawo o ruchu drogowym oraz o zmianie ustawy o zmianie ustawy - Prawo o ruchu drogowym.",
+ "type": "Ustawa",
+ "volume": 216,
+ "year": 2002,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS TRANSPORTU"
+ ],
+ "comments": "Art. 1 pkt 3 lit. a) wchodzi w życie z dniem 1 stycznia 2003 r.",
+ "directives": [],
+ "entryIntoForce": "2003-01-17",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "badania i certyfikacje",
+  "rejestry",
+  "pojazdy mechaniczne",
+  "świadectwa i dyplomy",
+  "samochody",
+  "prawo o ruchu drogowym",
+  "ruch drogowy"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/786.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/786",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/786",
+   "number": "786",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1444",
+    "date": "2003-01-17"
+   },
+   {
+    "id": "DU/1997/602",
+    "date": "2003-01-17"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20021825.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20021825.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20021825L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2003-01-17",
+ "ELI": "DU/2002/1825"
+}

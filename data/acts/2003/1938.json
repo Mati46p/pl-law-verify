@@ -1,0 +1,103 @@
+{
+ "address": "WDU20031991938",
+ "announcementDate": "2003-10-17",
+ "changeDate": "2024-03-15T09:52:31",
+ "displayAddress": "Dz.U. 2003 nr 199 poz. 1938",
+ "pos": 1938,
+ "promulgation": "2003-11-24",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 października 2003 r. o zmianie ustawy o służbie medycyny pracy oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 199,
+ "year": 2003,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2003-12-25",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "lekarze",
+  "służba medycyny pracy",
+  "pielęgniarstwo",
+  "ochrona zdrowia"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. ZDROWIA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1024.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1024",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1024",
+   "number": "1024",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2003/551",
+    "date": "2003-12-25"
+   },
+   {
+    "id": "DU/2002/1975",
+    "date": "2003-12-25"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2006/1225",
+    "date": "2006-10-28"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/634",
+    "date": "2003-12-25"
+   },
+   {
+    "id": "DU/2001/1384",
+    "date": "2003-12-25"
+   },
+   {
+    "id": "DU/1997/593",
+    "date": "2003-12-25"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1997/628"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20031938.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20031938.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20031938L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2003-12-25",
+ "ELI": "DU/2003/1938"
+}

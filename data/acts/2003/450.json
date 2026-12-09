@@ -1,0 +1,147 @@
+{
+ "address": "WDU20030520450",
+ "announcementDate": "2003-02-14",
+ "changeDate": "2024-03-15T09:53:11",
+ "displayAddress": "Dz.U. 2003 nr 52 poz. 450",
+ "pos": 450,
+ "promulgation": "2003-03-28",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 lutego 2003 r. o zmianie ustawy o zwalczaniu chorób zakaźnych zwierząt, badaniu zwierząt rzeźnych i mięsa oraz o Inspekcji Weterynaryjnej oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 52,
+ "year": 2003,
+ "authorizedBody": [],
+ "comments": "Przepis art. 1 pkt 3 lit. a pierwsze tiret wszedł w życie z dniem 28 marca 2003 r. Przepisy art. 1 pkt 3 lit. d oraz lit. e, pkt 23 lit. b, pkt 31 lit. c oraz lit d, weszły w życie z dniem 1 maja 2004 r. Przepis art. 1 pkt 4 w zakresie dotyczącym art. 7 ust. 5b pkt 2, wszedł w życie z dniem 1 stycznia 2005 r. Przepisy art. 1 pkt 20 lit. b oraz pkt 21 w zakresie dotyczącym art. 29b i 29c, weszły w życie  z dniem 29 kwietnia 2003 r. Przepis art. 1 pkt 21 w zakresie dotyczącym art. 29a, wszedł w życie z dniem 1 stycznia 2008 r. Przepis art. 8 wszedł w życie z dniem 12 kwietnia 2003 r.  Przepis art. 7 ustawy z dnia 24 kwietnia 1997 r. (Dz.U. 1999 Nr 66 poz. 752), w brzmieniu nadanym niniejszą ustawą, w odniesieniu do bydła, utracił moc z dniem 1 maja 2004 r. Przepisy art. 9 ust. 10 pkt 1, art. 29 ust. 4a, 4b, 5 i 5a ustawy z 24 kwietnia 1997 r. (Dz.U. z 1999 r. Nr 66 poz. 752), w brzmieniu nadanym niniejszą ustawą, utraciły moc z dniem 1 maja 2004 r. Przepis art. 29 ust. 3 ustawy z dnia 24 kwietnia 1997 r. (Dz.U. z 1999 r. Nr 66 poz. 752), w brzmieniu nadanym niniejszą ustawą, utracił moc z dniem  31 grudnia 2007 r.",
+ "directives": [],
+ "entryIntoForce": "2003-04-28",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "badanie zwierząt rzeźnych",
+  "izby lekarsko-weterynaryjne",
+  "finanse publiczne",
+  "weterynaryjna służba",
+  "lekarze weterynarii",
+  "żywność i żywienie",
+  "administracja rządowa",
+  "choroby zakaźne",
+  "mięso",
+  "choroby zwierząt"
+ ],
+ "keywordsNames": [
+  "Inspekcja Weterynaryjna",
+  "Agencja Restrukturyzacji i Modernizacji Rolnictwa"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ROLNICTWA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1012.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1012",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1012",
+   "number": "1012",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2003/36",
+    "date": "2003-04-28"
+   },
+   {
+    "id": "DU/2003/1001",
+    "date": "2004-05-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2003/778"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2008/634",
+    "date": "2008-06-24"
+   },
+   {
+    "id": "DU/2006/1225",
+    "date": "2006-10-28"
+   },
+   {
+    "id": "DU/2004/95",
+    "date": "2004-02-11"
+   },
+   {
+    "id": "DU/2004/625",
+    "date": "2004-05-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/1618",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2001/634",
+    "date": "2003-04-28"
+   },
+   {
+    "id": "DU/2001/1438",
+    "date": "2003-04-28"
+   },
+   {
+    "id": "DU/1998/577",
+    "date": "2003-04-28"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2003-04-28"
+   },
+   {
+    "id": "DU/1997/369",
+    "date": "2003-04-28"
+   },
+   {
+    "id": "DU/1994/2",
+    "date": "2003-04-28"
+   },
+   {
+    "id": "DU/1949/297",
+    "date": "2003-04-28"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1998/1014"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20030450.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20030450.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20030450L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2003-04-28",
+ "ELI": "DU/2003/450"
+}

@@ -1,0 +1,81 @@
+{
+ "address": "WDU20042022067",
+ "announcementDate": "2004-07-30",
+ "changeDate": "2024-03-15T09:56:56",
+ "displayAddress": "Dz.U. 2004 nr 202 poz. 2067",
+ "pos": 2067,
+ "promulgation": "2004-09-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 lipca 2004 r. o zmianie ustawy - Prawo o adwokaturze, ustawy o radcach prawnych, ustawy - Prawo o notariacie oraz ustawy o komornikach sądowych i egzekucji",
+ "type": "Ustawa",
+ "volume": 202,
+ "year": 2004,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2004-10-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "adwokatura",
+  "komornicy",
+  "notariat",
+  "radcy prawni"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2798.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2798",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2798",
+   "number": "2798",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/882",
+    "date": "2004-10-01"
+   },
+   {
+    "id": "DU/1991/91",
+    "date": "2004-10-01"
+   },
+   {
+    "id": "DU/1982/145",
+    "date": "2004-10-01"
+   },
+   {
+    "id": "DU/1982/124",
+    "date": "2004-10-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20042067.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20042067.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20042067L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2004-10-01",
+ "ELI": "DU/2004/2067"
+}

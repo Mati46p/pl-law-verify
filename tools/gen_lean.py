@@ -7,6 +7,7 @@ Wynik: PlLaw/Acts/DU_RRRR_POZ.lean
 """
 import argparse
 import json
+import re
 import pathlib
 import sys
 
@@ -20,7 +21,7 @@ KIND = {1: "art", 2: "ust", 3: "pkt", 4: "lit"}
 
 
 def tekst_adresu(a: tuple) -> str:
-    return " ".join(f"{p} {n}" for p, n in zip(POZIOMY, a))
+    return " ".join(f"{dict(zip(('art', 'ust', 'pkt', 'lit'), POZIOMY))[k]} {n}" for k, n in a)
 
 
 def lean_str(s: str) -> str:
@@ -34,31 +35,46 @@ def generuj(html: str, eli: str, title: str) -> tuple[str, int, int]:
     def nr(a: tuple) -> int:
         return numery.setdefault(a, len(numery))
 
+    # adres = krotka par (poziom, numer), np. (("art","5"),("pkt","1")); poziom chroni przed
+    # pomyleniem "art. 5 § 1" z "art. 5 pkt 1", gdy artykul nie ma ustepow
+    def oznacz(wartosci) -> tuple:
+        return tuple((k, norm(v)) for k, v in zip(("art", "ust", "pkt", "lit"), wartosci) if v is not None)
+
+    def src(jid: str) -> tuple:
+        return oznacz(adres(jid))
+
     istniejace = set()
+    wlasne = []  # adres kazdej jednostki art./ust./pkt/lit. z osobna, w kolejnosci tekstu
+    bez_numeru = []  # jednostki, ktorym zrodlowy HTML nie nadal numeru (np. "arti_263-para_")
     for j in w["jednostki"]:
-        a = tuple(norm(x) for x in adres(j["id"]) if x is not None)
+        if re.search(r"_(-|$)", j["id"]):
+            bez_numeru.append(j["id"])
+            continue
+        a = src(j["id"])
+        if j["rodzaj"] in ("art", "ust", "pkt", "lit") and a and a[0][0] == "art":
+            wlasne.append(a)
+            nr(a)  # numeracja w kolejnosci tekstu: bez dubli lista `own` jest scisle rosnaca
         for i in range(1, len(a) + 1):
             istniejace.add(a[:i])
     for a in sorted(istniejace):
         nr(a)
 
-    def src(jid: str) -> tuple:
-        return tuple(norm(x) for x in adres(jid) if x is not None)
-
     dobre, zle = [], []
     for o in w["odeslania"]:
-        cel = tuple(x for x in (norm(o[k]) for k in ("art", "ust", "pkt", "lit")) if x is not None)
+        cel = oznacz([o[k] for k in ("art", "ust", "pkt", "lit")])
         s = src(o["z"])
         if not s:
             continue
         para = (nr(s), nr(cel), o["tekst"])
         (dobre if cel in istniejace else zle).append(para)
 
+    import collections
+    duble = [a for a, n in collections.Counter(wlasne).items() if n > 1]
     nazwa = eli.replace("/", "_")
     adresy = [None] * len(numery)
     for a, n in numery.items():
         adresy[n] = tekst_adresu(a)
-    units = [f"⟨{numery[a]}, .{KIND[len(a)]}⟩" for a in sorted(istniejace)]
+    units = [f"⟨{numery[a]}, .{a[-1][0]}⟩" for a in sorted(istniejace)]
 
     l = [
         "import PlLaw.Basic", "", "set_option maxRecDepth 1000000",
@@ -77,6 +93,16 @@ def generuj(html: str, eli: str, title: str) -> tuple[str, int, int]:
         "",
         "/-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/",
         "theorem refs_valid : act.refsValid := by decide +kernel",
+        "",
+        "/-- Adres każdej jednostki z osobna, w kolejności tekstu. -/",
+        "def own : List Nat := [" + ", ".join(str(numery[a]) for a in wlasne) + "]",
+        "",
+        *(["/-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/",
+           "theorem own_nodup : strictInc own = true := by decide +kernel"] if not duble else []),
+        # dla kazdego dubla: dwie rozne pozycje w tekscie z tym samym adresem
+        *[f"/-- dubel: {tekst_adresu(a)} -/\ntheorem dup_{k} : own[{i}]! = own[{j}]! := by decide +kernel"
+          for k, (a, i, j) in enumerate(
+              (a, wlasne.index(a), wlasne.index(a, wlasne.index(a) + 1)) for a in duble)],
         "",
         "/-- Odesłania do jednostek, których w akcie nie ma. -/",
         "def faults : List Ref := [" + ", ".join(f"⟨{s}, {d}⟩" for s, d, _ in zle) + "]",

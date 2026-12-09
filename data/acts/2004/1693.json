@@ -1,0 +1,74 @@
+{
+ "address": "WDU20041621693",
+ "announcementDate": "2004-06-17",
+ "changeDate": "2024-03-15T09:56:11",
+ "displayAddress": "Dz.U. 2004 nr 162 poz. 1693",
+ "pos": 1693,
+ "promulgation": "2004-07-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 czerwca 2004 r. o zmianie ustawy o zwalczaniu nieuczciwej konkurencji oraz ustawy o kredycie konsumenckim",
+ "type": "Ustawa",
+ "volume": 162,
+ "year": 2004,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2004-08-03",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "konsumenci",
+  "działalność gospodarcza",
+  "konkurencja",
+  "karne prawo",
+  "kredyty i pożyczki"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2162.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2162",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2162",
+   "number": "2162",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1081",
+    "date": "2004-08-03"
+   },
+   {
+    "id": "DU/1993/211",
+    "date": "2004-08-03"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20041693.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20041693.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20041693L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2004-08-03",
+ "ELI": "DU/2004/1693"
+}

@@ -1,0 +1,117 @@
+{
+ "address": "WDU20031801759",
+ "announcementDate": "2003-09-11",
+ "changeDate": "2024-03-15T09:52:05",
+ "displayAddress": "Dz.U. 2003 nr 180 poz. 1759",
+ "pos": 1759,
+ "promulgation": "2003-10-23",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 11 września 2003 r. o zmianie ustawy o gospodarowaniu niektórymi składnikami mienia Skarbu Państwa oraz o Agencji Mienia Wojskowego oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 180,
+ "year": 2003,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2003-11-07",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "nieruchomości"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa",
+  "Agencja Mienia Wojskowego"
+ ],
+ "obligated": [
+  "RADA MINISTRÓW",
+  "MIN. OBRONY NARODOWEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1390.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1390",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1390",
+   "number": "1390",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1997/622",
+    "date": "2003-11-07"
+   },
+   {
+    "id": "DU/1997/620",
+    "date": "2003-11-07"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/804",
+    "date": "2003-11-07"
+   },
+   {
+    "id": "DU/2000/306",
+    "date": "2003-11-07"
+   },
+   {
+    "id": "DU/1996/405",
+    "date": "2003-11-07"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2003-11-07"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2001/804"
+   },
+   {
+    "id": "DU/2000/1250"
+   },
+   {
+    "id": "DU/1998/1014"
+   },
+   {
+    "id": "DU/1997/741"
+   },
+   {
+    "id": "DU/1994/344"
+   },
+   {
+    "id": "DU/1981/122"
+   },
+   {
+    "id": "DU/1970/134"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20031759.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20031759.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20031759L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2003-11-07",
+ "ELI": "DU/2003/1759"
+}

@@ -1,0 +1,103 @@
+{
+ "address": "WDU20041621692",
+ "announcementDate": "2004-06-17",
+ "changeDate": "2024-03-15T09:56:12",
+ "displayAddress": "Dz.U. 2004 nr 162 poz. 1692",
+ "pos": 1692,
+ "promulgation": "2004-07-19",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 czerwca 2004 r. o zmianie ustawy - Kodeks cywilny oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 162,
+ "year": 2004,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2004-09-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "odszkodowania",
+  "podatki",
+  "kodeks cywilny",
+  "administracyjne postępowanie",
+  "samorząd terytorialny",
+  "kodeks postępowania administracyjnego"
+ ],
+ "keywordsNames": [
+  "Skarb Państwa"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2007.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2007",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2007",
+   "number": "2007",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2009/1675",
+    "date": "2009-12-18"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/1270",
+    "date": "2004-09-01"
+   },
+   {
+    "id": "DU/1997/926",
+    "date": "2004-09-01"
+   },
+   {
+    "id": "DU/1964/93",
+    "date": "2004-09-01"
+   },
+   {
+    "id": "DU/1960/168",
+    "date": "2004-09-01"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2014/607"
+   },
+   {
+    "id": "DU/2009/1675"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20041692.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20041692.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20041692L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20041692Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2004-09-01",
+ "ELI": "DU/2004/1692"
+}

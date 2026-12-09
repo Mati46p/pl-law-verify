@@ -1,0 +1,75 @@
+{
+ "address": "WDU20032252230",
+ "announcementDate": "2003-10-17",
+ "changeDate": "2024-03-15T09:53:31",
+ "displayAddress": "Dz.U. 2003 nr 225 poz. 2230",
+ "pos": 2230,
+ "promulgation": "2003-12-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 17 października 2003 r. o ustanowieniu Krzyża Zesłańców Sybiru",
+ "type": "Ustawa",
+ "volume": 225,
+ "year": 2003,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2004-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "ordery, odznaczenia i odznaki"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "PREZYDENT RZECZYPOSPOLITEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/530.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/530",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/530",
+   "number": "530",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2011/1103"
+   },
+   {
+    "id": "DU/2004/112"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1992/450"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20032230.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20032230.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20032230L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2004-01-01",
+ "ELI": "DU/2003/2230"
+}

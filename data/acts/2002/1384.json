@@ -1,0 +1,110 @@
+{
+ "address": "WDU20021691384",
+ "announcementDate": "2002-08-30",
+ "changeDate": "2024-03-15T10:06:53",
+ "displayAddress": "Dz.U. 2002 nr 169 poz. 1384",
+ "pos": 1384,
+ "promulgation": "2002-10-11",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 sierpnia 2002 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne.",
+ "type": "Ustawa",
+ "volume": 169,
+ "year": 2002,
+ "authorizedBody": [],
+ "comments": "Art. 2 pkt 1-4 i art. 6 wchodzą w życie z dniem 1 stycznia 2003 r.",
+ "directives": [],
+ "entryIntoForce": "2002-10-26",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przedsiębiorstwa",
+  "ulgi podatkowe",
+  "działalność gospodarcza",
+  "restrukturyzacja",
+  "papiery wartościowe",
+  "podatek dochodowy od osób fizycznych",
+  "podatek dochodowy od osób prawnych",
+  "banki",
+  "kredyty i pożyczki"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/757.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/757",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/757",
+   "number": "757",
+   "term": 4
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/759.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/759",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/759",
+   "number": "759",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/1998/930",
+    "date": "2002-10-26"
+   },
+   {
+    "id": "DU/1992/86",
+    "date": "2002-10-26"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2002-10-26"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2001/1196"
+   },
+   {
+    "id": "DU/2000/948"
+   },
+   {
+    "id": "DU/2000/856"
+   },
+   {
+    "id": "DU/1999/932"
+   },
+   {
+    "id": "DU/1998/1112"
+   },
+   {
+    "id": "DU/1997/939"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20021384.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20021384.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20021384L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2002-10-26",
+ "ELI": "DU/2002/1384"
+}

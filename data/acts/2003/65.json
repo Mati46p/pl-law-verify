@@ -1,0 +1,116 @@
+{
+ "address": "WDU20030060065",
+ "announcementDate": "2002-12-20",
+ "changeDate": "2024-03-15T09:52:10",
+ "displayAddress": "Dz.U. 2003 nr 6 poz. 65",
+ "pos": 65,
+ "promulgation": "2003-01-22",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 grudnia 2002 r. o zmianie ustawy o zatrudnieniu i przeciwdziałaniu bezrobociu oraz ustawy o systemie oświaty",
+ "type": "Ustawa",
+ "volume": 6,
+ "year": 2003,
+ "authorizedBody": [],
+ "comments": "Art. 1 pkt 7, 15 i 26 w części dotyczącej art. 43 ust. 2 wszedł w życie z dniem 1 czerwca 2003 r.\nz dniem 1 czerwca 2004 r. utraciła moc w zakresie ustawy o zatrudnieniu i przeciwdziałaniu bezrobociu",
+ "directives": [],
+ "entryIntoForce": "2003-02-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "zasiłki",
+  "oświata i wychowanie",
+  "ubezpieczenia społeczne",
+  "bezrobocie",
+  "zatrudnianie",
+  "samorząd terytorialny",
+  "absolwenci"
+ ],
+ "keywordsNames": [
+  "Fundusz Pracy"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/981.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/981",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/981",
+   "number": "981",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2002/123",
+    "date": "2003-02-06"
+   },
+   {
+    "id": "DU/2000/420",
+    "date": "2003-02-06"
+   },
+   {
+    "id": "DU/1999/781",
+    "date": "2003-02-06"
+   },
+   {
+    "id": "DU/1997/529",
+    "date": "2003-02-06"
+   },
+   {
+    "id": "DU/1997/130",
+    "date": "2003-02-06"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2006/1222",
+    "date": "2006-09-26"
+   },
+   {
+    "id": "DU/2004/1001",
+    "date": "2004-06-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1995/1",
+    "date": "2003-02-06"
+   },
+   {
+    "id": "DU/1991/425",
+    "date": "2003-02-06"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2006/1222"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20030065.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20030065.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20030065L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2003-02-06",
+ "ELI": "DU/2003/65"
+}

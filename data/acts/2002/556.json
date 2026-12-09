@@ -1,0 +1,145 @@
+{
+ "address": "WDU20020620556",
+ "announcementDate": "2002-04-05",
+ "changeDate": "2024-03-15T10:06:25",
+ "displayAddress": "Dz.U. 2002 nr 62 poz. 556",
+ "pos": 556,
+ "promulgation": "2002-05-22",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 5 kwietnia 2002 r. o europejskich radach zakładowych.",
+ "type": "Ustawa",
+ "volume": 62,
+ "year": 2002,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "31994L0045",
+   "date": "1994-09-22",
+   "title": "DYREKTYWA RADY 94/45/WE z dnia 22 września 1994 r. w sprawie ustanowienia Europejskiej Rady Zakładowej lub trybu informowania i konsultowania pracowników w przedsiębiorstwach lub w grupach przedsiębiorstw o zasięgu wspólnotowym"
+  },
+  {
+   "address": "31997L0074",
+   "date": "1997-12-15",
+   "title": "DYREKTYWA RADY 97/74/WE z dnia 15 grudnia 1997 r. rozszerzająca na Zjednoczone Królestwo Wielkiej Brytanii i Irlandii Północnej dyrektywę 94/45/WE w sprawie ustanowienia Europejskiej Rady Zakładowej lub trybu informowania i konsultowania pracowników w przedsiębiorstwach lub w grupach przedsiębiorstw o zasięgu wspólnotowym"
+  }
+ ],
+ "entryIntoForce": "2004-05-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "przedsiębiorstwa",
+  "europejskie rady zakładowe",
+  "tajemnica państwowa i służbowa",
+  "związki zawodowe"
+ ],
+ "keywordsNames": [
+  "Unia Europejska"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/51.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/51",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/51",
+   "number": "51",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2018/1608",
+    "date": "2019-01-01"
+   },
+   {
+    "id": "DU/2017/2181",
+    "date": "2017-12-28"
+   },
+   {
+    "id": "DU/2015/1240",
+    "date": "2015-09-11"
+   },
+   {
+    "id": "DU/2011/1265",
+    "date": "2011-10-22"
+   },
+   {
+    "id": "DU/2007/1238",
+    "date": "2007-10-10"
+   },
+   {
+    "id": "DU/2006/1077",
+    "date": "2006-08-18"
+   },
+   {
+    "id": "DU/2005/551",
+    "date": "2005-05-19"
+   },
+   {
+    "id": "DU/2004/959",
+    "date": "2004-05-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1990/19",
+    "date": "2004-05-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2019/1832"
+   },
+   {
+    "id": "DU/2018/1247"
+   },
+   {
+    "id": "DU/2012/1146"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2001/1148"
+   },
+   {
+    "id": "DU/2001/1080"
+   },
+   {
+    "id": "DU/1974/141"
+   },
+   {
+    "id": "DU/1964/296"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20020556.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20020556.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20020556L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20020556Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2004-05-01",
+ "ELI": "DU/2002/556"
+}

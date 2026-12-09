@@ -1,0 +1,853 @@
+{
+ "address": "WDU20032232221",
+ "announcementDate": "2003-12-19",
+ "changeDate": "2026-09-09T11:50:13",
+ "displayAddress": "Dz.U. 2003 nr 223 poz. 2221",
+ "pos": 2221,
+ "promulgation": "2003-12-29",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 grudnia 2003 r. o organizacji rynków owoców i warzyw oraz rynku chmielu",
+ "type": "Ustawa",
+ "volume": 223,
+ "year": 2003,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "31968R0827",
+   "date": "1968-06-28",
+   "title": "ROZPORZĄDZENIE RADY (EWG) NR 827/68 z dnia 28 czerwca 1968 r. w sprawie wspólnej organizacji rynku niektórych produktów wymienionych w załączniku II do Traktatu"
+  },
+  {
+   "address": "31971R1696",
+   "date": "1971-07-26",
+   "title": "ROZPORZĄDZENIE RADY (EWG) NR 1696/71 z dnia 26 lipca 1971 r. w sprawie wspólnej organizacji rynku chmielu"
+  },
+  {
+   "address": "31971R2358",
+   "date": "1971-10-26",
+   "title": "ROZPORZĄDZENIE RADY (EWG) NR 2358/71 z dnia 26 października 1971 r. w sprawie wspólnej organizacji rynku nasion"
+  },
+  {
+   "address": "31972R1037",
+   "date": "1972-05-18",
+   "title": "ROZPORZĄDZENIE (EWG) NR 1037/72 RADY z dnia 18 maja 1972 r. ustanawiające ogólne zasady przyznawania i finansowania pomocy dla producentów chmielu"
+  },
+  {
+   "address": "31982R1981",
+   "date": "1982-07-19",
+   "title": "ROZPORZĄDZENIE RADY (EWG) NR 1981/82 z dnia 19 lipca 1982 r. ustanawiające wykaz wspólnotowych regionów, w których pomoc produkcyjna w odniesieniu do chmielu przyznawana jest wyłącznie uznanym grupom producentów"
+  },
+  {
+   "address": "31993R2019",
+   "date": "1993-07-19",
+   "title": "ROZPORZĄDZENIE RADY (EWG) NR 2019/93 z dnia 19 lipca 1993 r. wprowadzające szczególne środki dla mniejszych wysp Morza Egejskiego dotyczące niektórych produktów rolnych"
+  },
+  {
+   "address": "31994R1868",
+   "date": "1994-07-27",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 1868/94 z dnia 27 lipca 1994 r. ustanawiające system kwot na produkcję skrobi ziemniaczanej"
+  },
+  {
+   "address": "31996R2200",
+   "date": "1996-10-28",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 2200/96 z dnia 28 października 1996 r. w sprawie wspólnej organizacji rynku owoców i warzyw"
+  },
+  {
+   "address": "31996R2201",
+   "date": "1996-10-28",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 2201/96 z dnia 28 października 1996 r. w sprawie wspólnej organizacji rynków przetworów owocowych i warzywnych"
+  },
+  {
+   "address": "31996R2202",
+   "date": "1996-10-28",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 2202/96 z dnia 28 października 1996 r. wprowadzające program pomocy wspólnotowej dla producentów niektórych owoców cytrusowych"
+  },
+  {
+   "address": "31999R1251",
+   "date": "1999-05-17",
+   "title": "ROZPORZĄDZENIE RADY (WE) Nr 1251/1999 z dnia 17 maja 1999 r. ustanawiające system wsparcia producentów niektórych upraw roślinnych"
+  },
+  {
+   "address": "31999R1254",
+   "date": "1999-05-17",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 1254/1999 z dnia 17 maja 1999 r. w sprawie wspólnej organizacji rynku wołowiny i cielęciny"
+  },
+  {
+   "address": "32000R1673",
+   "date": "2000-07-27",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 1673/2000 z dnia 27 lipca 2000 r. w sprawie wspólnej organizacji rynków lnu i konopi uprawianych na włókno"
+  },
+  {
+   "address": "32000R2826",
+   "date": "2000-12-19",
+   "title": "ROZPORZĄDZENIE RADY NR 2826/2000/WE z dnia 19 grudnia 2000 r. w sprawie działań informacyjnych i promocyjnych dotyczących produktów rolnych na rynku wewnętrznym"
+  },
+  {
+   "address": "32001L0112",
+   "date": "2001-12-20",
+   "title": "Dyrektywa Rady 2001/112/WE z dnia 20 grudnia 2001 r. odnosząca się do soków owocowych i niektórych podobnych produktów przeznaczonych do spożycia przez ludzi"
+  },
+  {
+   "address": "32001L0113",
+   "date": "2001-12-20",
+   "title": "DYREKTYWA RADY 2001/113/WE z dnia 20 grudnia 2001 r. odnosząca się do dżemów owocowych, galaretek i marmolady oraz słodzonego purée z kasztanów przeznaczonych do spożycia przez ludzi"
+  },
+  {
+   "address": "32001R1452",
+   "date": "2001-06-28",
+   "title": "Rozporządzenie Rady (EWG) nr 1452/2001 z dnia 28 czerwca 2001 r. wprowadzające specjalne środki dla niektórych płodów rolnych dla francuskich departamentów zamorskich, zmieniajace dyrektywę 72/462/EWG i uchylające rozporządzenia nr 525/77/EWG oraz nr 3763/81/EWG (Poseidom)"
+  },
+  {
+   "address": "32001R1453",
+   "date": "2001-06-28",
+   "title": "ROZPORZĄDZENIE KOMISJI (WE) NR 1453/2001 z dnia 28 czerwca 2001 r. wprowadzające szczególne środki dla niektórych produktów rolnych z Azorów i Madery oraz uchylające rozporządzenie (WE) nr 1600/92 (Poseima)"
+  },
+  {
+   "address": "32001R1454",
+   "date": "2001-06-28",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 1454/2001 z dnia 28 czerwca 2001 r. wprowadzające szczególne środki dla niektórych produktów rolnych z Wysp Kanaryjskich oraz uchylające rozporządzenie (EWG) nr 1601/92 (Poseican)"
+  },
+  {
+   "address": "32001R2529",
+   "date": "2001-12-19",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 2529/2001 z dnia 19 grudnia 2001 r. w sprawie wspólnej organizacji rynku mięsa baraniego i koziego"
+  },
+  {
+   "address": "32003R1782",
+   "date": "2003-09-29",
+   "title": "ROZPORZĄDZENIE RADY (WE) Nr 1782/2003 z dnia 29 września 2003 r. ustanawiające wspólne zasady dla systemów wsparcia bezpośredniego w ramach wspólnej polityki rolnej i ustanawiające określone systemy wsparcia dla rolników oraz zmieniające rozporządzenia (EWG) nr 2019/93, (WE) nr 1452/2001, (WE) nr 1453/2001, (WE) nr 1454/2001, (WE) nr 1868/94, (WE) nr 1251/1999, (WE) nr 1254/1999, (WE) nr 1673/2000, (EWG) nr 2358/71 i (WE) nr 2529/2001"
+  },
+  {
+   "address": "32003R1786",
+   "date": "2003-09-29",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 1786/2003 z dnia 29 września 2003 r. w sprawie wspólnej organizacji rynku suszu paszowego"
+  },
+  {
+   "address": "32004R1973",
+   "date": "2004-10-29",
+   "title": "ROZPORZĄDZENIA KOMISJI (WE) NR 1973/2004 z dnia 29 października 2004 r. ustanowienia szczegółowych zasad zastosowania rozporządzenia Komisji (WE) nr 1782/2003 w sprawie systemów wsparcia przewidzianych w tytułach IV i IVa tego rozporządzenia oraz wykorzystania gruntów zarezerwowanych do produkcji surowców"
+  },
+  {
+   "address": "32005R0382",
+   "date": "2005-03-07",
+   "title": "ROZPORZĄDZENIE KOMISJI (WE) NR 382/2005 z dnia 7 marca 2005 r. ustanawiające szczegółowe zasady stosowania rozporządzenia Rady (WE) nr 1786/2003 w sprawie wspólnej organizacji rynku suszu paszowego"
+  },
+  {
+   "address": "32005R1952",
+   "date": "2005-11-23",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 1952/2005 z dnia 23 listopada 2005 r. w sprawie wspólnej organizacji rynków chmielu i uchylające rozporządzenia (EWG) nr 1696/71, (EWG) nr 1037/72, (EWG) nr 879/73 i (EWG) nr 1981/82"
+  },
+  {
+   "address": "32005R1952R(01)",
+   "date": "2005-11-23",
+   "title": "Sprostowanie do rozporządzenia Rady (WE) nr 1952/2005 z dnia 23 listopada 2005 r. w sprawie wspólnej organizacji rynków chmielu i uchylające rozporządzenia (EWG) nr 1696/71, (EWG) nr 1037/72, (EWG) nr 1981/82 i (EWG) nr 879/73 (Niniejszy tekst uchyla i zastępuje tekst opublikowany w Dzienniku Urzędowym L 314 z dnia 30 listopada 2005 r.)"
+  },
+  {
+   "address": "32006R0318",
+   "date": "2006-02-20",
+   "title": "ROZPORZĄDZENIE RADY (WE) NR 318/2006 z dnia 20 lutego 2006 r. w sprawie wspólnej organizacji rynków w sektorze cukru"
+  },
+  {
+   "address": "32006R0318R(01)",
+   "date": "2006-02-20",
+   "title": "Sprostowanie do rozporządzenia Rady (WE) nr 318/2006 z dnia 20 lutego 2006 r. w sprawie wspólnej organizacji rynków w sektorze cukru"
+  },
+  {
+   "address": "32006R1557",
+   "date": "2006-10-18",
+   "title": "ROZPORZĄDZENIE KOMISJI (WE) NR 1557/2006 z dnia 18 października 2006 r. ustanawiające szczegółowe zasady stosowania rozporządzenia Rady (WE) nr 1952/2005 w odniesieniu do rejestracji umów i przekazywania danych odnoszących się do chmielu"
+  },
+  {
+   "address": "32006R1850",
+   "date": "2006-12-14",
+   "title": "ROZPORZĄDZENIE KOMISJI (WE) NR 1850/2006 z dnia 14 grudnia 2006 r. ustanawiające szczegółowe zasady certyfikacji chmielu i produktów chmielowych"
+  },
+  {
+   "address": "32007R1182",
+   "date": "2007-09-26",
+   "title": "ROZPORZĄDZENIE RADY (WE) nr 1182/2007 z dnia 26 września 2007 r. ustanawiające przepisy szczegółowe dotyczące sektora owoców i warzyw, zmieniające dyrektywy 2001/112/WE, 2001/113/WE i rozporządzenia (EWG) nr 827/68, (WE) nr 2200/96, (WE) nr 2201/96, (WE) nr 2826/2000, (WE) nr 1782/2003, (WE) nr 318/2006 oraz uchylające rozporządzenie (WE) nr 2202/96"
+  },
+  {
+   "address": "32007R1234",
+   "date": "2007-10-22",
+   "title": "ROZPORZĄDZENIE RADY (WE) nr 1234/2007 z dnia 22 października 2007 r. ustanawiające wspólną organizację rynków rolnych oraz przepisy szczegółowe dotyczące niektórych produktów rolnych (\"rozporządzenie o jednolitej wspólnej organizacji rynku\")"
+  },
+  {
+   "address": "32007R1234R(02)",
+   "date": "2007-10-22",
+   "title": "Sprostowanie do rozporządzenia Rady (WE) nr 1234/2007 z dnia 22 października 2007 r. ustanawiającego wspólną organizację rynków rolnych oraz przepisy szczegółowe dotyczące niektórych produktów rolnych (\"rozporządzenie o jednolitej wspólnej organizacji rynku\") (Dziennik Urzędowy Unii Europejskiej L 299 z dnia 16 listopada 2007 r.)"
+  },
+  {
+   "address": "32007R1234R(03)",
+   "date": "2007-10-22",
+   "title": "Sprostowanie do rozporządzenia Rady (WE) nr 1234/2007 z dnia 22 października 2007 r. ustanawiającego wspólną organizację rynków rolnych oraz przepisy szczegółowe dotyczące niektórych produktów rolnych (\"rozporządzenia o jednolitej wspólnej organizacji rynku\") (Dziennik Urzędowy Unii Europejskiej L 299 z dnia 16 listopada 2007 r.)"
+  },
+  {
+   "address": "32007R1580",
+   "date": "2007-12-21",
+   "title": "ROZPORZĄDZENIE KOMISJI (WE) NR 1580/2007 z dnia 21 grudnia 2007 r. ustanawiające przepisy wykonawcze do rozporządzeń Rady (WE) nr 2200/96, (WE) nr 2201/96 i (WE) nr 1182/2007 w sektorze owoców i warzyw"
+  }
+ ],
+ "entryIntoForce": "2004-05-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "badania i certyfikacje",
+  "kontrola",
+  "rejestry",
+  "województwa",
+  "pasze",
+  "organizacje i grupy producentów",
+  "owoce i warzywa",
+  "tytoń"
+ ],
+ "keywordsNames": [
+  "Agencja Rynku Rolnego",
+  "Unia Europejska",
+  "Agencja Restrukturyzacji i Modernizacji Rolnictwa",
+  "Inspekcja Jakości Handlowej Artykułów Rolno-Spożywczych"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS RYNKÓW ROLNYCH"
+ ],
+ "previousTitle": [
+  "Ustawa z dnia 19 grudnia 2003 r. o organizacji rynków owoców i warzyw, rynku chmielu, rynku tytoniu oraz rynku suszu paszowego",
+  "Ustawa z dnia 19 grudnia 2003 r. o organizacji rynków owoców i warzyw, rynku chmielu, rynku tytoniu, rynku suszu paszowego oraz rynków lnu i konopi uprawianych na włókno",
+  "Ustawa z dnia 19 grudnia 2003 r. o organizacji rynków owoców i warzyw, rynku chmielu, rynku suszu paszowego oraz rynków lnu i konopi uprawianych na włókno"
+ ],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2086.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2086",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2086",
+   "number": "2086",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2001/19",
+    "date": "2004-05-01"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2002/943",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2002/489",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2002/488",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2001/865",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2001/864",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2001/1560",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2001/1466",
+    "date": "2004-05-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2024/27"
+   },
+   {
+    "id": "DU/2023/1979"
+   },
+   {
+    "id": "DU/2022/691"
+   },
+   {
+    "id": "DU/2020/2078"
+   },
+   {
+    "id": "DU/2020/11"
+   },
+   {
+    "id": "DU/2019/1974"
+   },
+   {
+    "id": "DU/2019/1939"
+   },
+   {
+    "id": "DU/2017/1825"
+   },
+   {
+    "id": "DU/2017/1754"
+   },
+   {
+    "id": "DU/2017/1744"
+   },
+   {
+    "id": "DU/2017/1682"
+   },
+   {
+    "id": "DU/2016/569"
+   },
+   {
+    "id": "DU/2016/303"
+   },
+   {
+    "id": "DU/2016/203"
+   },
+   {
+    "id": "DU/2016/1795"
+   },
+   {
+    "id": "DU/2016/1463"
+   },
+   {
+    "id": "DU/2016/1457"
+   },
+   {
+    "id": "DU/2015/886"
+   },
+   {
+    "id": "DU/2015/2298"
+   },
+   {
+    "id": "DU/2015/2151"
+   },
+   {
+    "id": "DU/2014/1909"
+   },
+   {
+    "id": "DU/2014/130"
+   },
+   {
+    "id": "DU/2014/1158"
+   },
+   {
+    "id": "DU/2014/1151"
+   },
+   {
+    "id": "DU/2013/872"
+   },
+   {
+    "id": "DU/2013/800"
+   },
+   {
+    "id": "DU/2013/74"
+   },
+   {
+    "id": "DU/2013/430"
+   },
+   {
+    "id": "DU/2013/338"
+   },
+   {
+    "id": "DU/2013/300"
+   },
+   {
+    "id": "DU/2013/149"
+   },
+   {
+    "id": "DU/2013/1178"
+   },
+   {
+    "id": "DU/2013/1065"
+   },
+   {
+    "id": "DU/2013/1017"
+   },
+   {
+    "id": "DU/2012/961"
+   },
+   {
+    "id": "DU/2012/85"
+   },
+   {
+    "id": "DU/2012/1000"
+   },
+   {
+    "id": "DU/2011/813"
+   },
+   {
+    "id": "DU/2011/812"
+   },
+   {
+    "id": "DU/2011/785"
+   },
+   {
+    "id": "DU/2011/758"
+   },
+   {
+    "id": "DU/2011/744"
+   },
+   {
+    "id": "DU/2011/742"
+   },
+   {
+    "id": "DU/2011/636"
+   },
+   {
+    "id": "DU/2011/635"
+   },
+   {
+    "id": "DU/2011/619"
+   },
+   {
+    "id": "DU/2011/618"
+   },
+   {
+    "id": "DU/2011/611"
+   },
+   {
+    "id": "DU/2011/598"
+   },
+   {
+    "id": "DU/2011/594"
+   },
+   {
+    "id": "DU/2011/1651"
+   },
+   {
+    "id": "DU/2011/1471"
+   },
+   {
+    "id": "DU/2011/1266"
+   },
+   {
+    "id": "DU/2011/1149"
+   },
+   {
+    "id": "DU/2011/1012"
+   },
+   {
+    "id": "DU/2010/367"
+   },
+   {
+    "id": "DU/2010/1771"
+   },
+   {
+    "id": "DU/2010/1770"
+   },
+   {
+    "id": "DU/2010/1567"
+   },
+   {
+    "id": "DU/2010/1330"
+   },
+   {
+    "id": "DU/2009/92"
+   },
+   {
+    "id": "DU/2009/822"
+   },
+   {
+    "id": "DU/2009/29"
+   },
+   {
+    "id": "DU/2009/28"
+   },
+   {
+    "id": "DU/2009/27"
+   },
+   {
+    "id": "DU/2009/213"
+   },
+   {
+    "id": "DU/2009/182"
+   },
+   {
+    "id": "DU/2009/166"
+   },
+   {
+    "id": "DU/2009/1636"
+   },
+   {
+    "id": "DU/2009/1635"
+   },
+   {
+    "id": "DU/2009/1358"
+   },
+   {
+    "id": "DU/2009/1256"
+   },
+   {
+    "id": "DU/2009/1255"
+   },
+   {
+    "id": "DU/2008/979"
+   },
+   {
+    "id": "DU/2008/961"
+   },
+   {
+    "id": "DU/2008/933"
+   },
+   {
+    "id": "DU/2008/635"
+   },
+   {
+    "id": "DU/2008/1602"
+   },
+   {
+    "id": "DU/2007/1132"
+   },
+   {
+    "id": "DU/2007/1115"
+   },
+   {
+    "id": "DU/2007/1025"
+   },
+   {
+    "id": "DU/2006/173"
+   },
+   {
+    "id": "DU/2006/172"
+   },
+   {
+    "id": "DU/2006/1624"
+   },
+   {
+    "id": "DU/2006/1608"
+   },
+   {
+    "id": "DU/2006/1547"
+   },
+   {
+    "id": "DU/2006/149"
+   },
+   {
+    "id": "DU/2006/1466"
+   },
+   {
+    "id": "DU/2006/1465"
+   },
+   {
+    "id": "DU/2006/1384"
+   },
+   {
+    "id": "DU/2006/1376"
+   },
+   {
+    "id": "DU/2006/1374"
+   },
+   {
+    "id": "DU/2006/137"
+   },
+   {
+    "id": "DU/2006/122"
+   },
+   {
+    "id": "DU/2006/121"
+   },
+   {
+    "id": "DU/2006/1140"
+   },
+   {
+    "id": "DU/2006/1117"
+   },
+   {
+    "id": "DU/2005/82"
+   },
+   {
+    "id": "DU/2005/2030"
+   },
+   {
+    "id": "DU/2005/2029"
+   },
+   {
+    "id": "DU/2005/2028"
+   },
+   {
+    "id": "DU/2005/2021"
+   },
+   {
+    "id": "DU/2005/1752"
+   },
+   {
+    "id": "DU/2005/1483"
+   },
+   {
+    "id": "DU/2005/1291"
+   },
+   {
+    "id": "DU/2005/1083"
+   },
+   {
+    "id": "DU/2004/806"
+   },
+   {
+    "id": "DU/2004/762"
+   },
+   {
+    "id": "DU/2004/708"
+   },
+   {
+    "id": "DU/2004/707"
+   },
+   {
+    "id": "DU/2004/684"
+   },
+   {
+    "id": "DU/2004/683"
+   },
+   {
+    "id": "DU/2004/682"
+   },
+   {
+    "id": "DU/2004/628"
+   },
+   {
+    "id": "DU/2004/2379"
+   },
+   {
+    "id": "DU/2004/2378"
+   },
+   {
+    "id": "DU/2004/2214"
+   },
+   {
+    "id": "DU/2004/2149"
+   },
+   {
+    "id": "DU/2004/2028"
+   },
+   {
+    "id": "DU/2004/1959"
+   },
+   {
+    "id": "DU/2004/1906"
+   },
+   {
+    "id": "DU/2004/1905"
+   },
+   {
+    "id": "DU/2004/1830"
+   },
+   {
+    "id": "DU/2004/1732"
+   },
+   {
+    "id": "DU/2004/1708"
+   },
+   {
+    "id": "DU/2004/1671"
+   },
+   {
+    "id": "DU/2004/1525"
+   },
+   {
+    "id": "DU/2004/1524"
+   },
+   {
+    "id": "DU/2004/1523"
+   },
+   {
+    "id": "DU/2004/1522"
+   },
+   {
+    "id": "DU/2004/1521"
+   },
+   {
+    "id": "DU/2004/1420"
+   },
+   {
+    "id": "DU/2004/1300"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2026/1154",
+    "date": "2026-09-16"
+   },
+   {
+    "id": "DU/2023/588",
+    "date": "2023-04-28"
+   },
+   {
+    "id": "DU/2023/533",
+    "date": "2023-04-21"
+   },
+   {
+    "id": "DU/2023/412",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2022/1370",
+    "date": "2022-07-07"
+   },
+   {
+    "id": "DU/2020/285",
+    "date": "2020-07-01"
+   },
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2018/1633",
+    "date": "2018-09-09"
+   },
+   {
+    "id": "DU/2017/624",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/2017/1503",
+    "date": "2017-08-22"
+   },
+   {
+    "id": "DU/2015/308",
+    "date": "2015-03-15"
+   },
+   {
+    "id": "DU/2015/1419",
+    "date": "2015-10-03"
+   },
+   {
+    "id": "DU/2014/1662",
+    "date": "2015-01-01"
+   },
+   {
+    "id": "DU/2012/243",
+    "date": "2012-03-15"
+   },
+   {
+    "id": "DU/2012/1258",
+    "date": "2012-11-15"
+   },
+   {
+    "id": "DU/2011/622",
+    "date": "2011-07-01"
+   },
+   {
+    "id": "DU/2010/1486",
+    "date": "2010-12-17"
+   },
+   {
+    "id": "DU/2008/989",
+    "date": "2008-09-13"
+   },
+   {
+    "id": "DU/2008/303",
+    "date": "2008-04-11"
+   },
+   {
+    "id": "DU/2007/366",
+    "date": "2007-04-01"
+   },
+   {
+    "id": "DU/2006/638",
+    "date": "2006-06-01"
+   },
+   {
+    "id": "DU/2006/473",
+    "date": "2006-04-29"
+   },
+   {
+    "id": "DU/2006/1774",
+    "date": "2007-01-12"
+   },
+   {
+    "id": "DU/2005/64",
+    "date": "2005-02-01"
+   },
+   {
+    "id": "DU/2005/1462",
+    "date": "2006-01-01"
+   },
+   {
+    "id": "DU/2005/1182",
+    "date": "2005-08-13"
+   },
+   {
+    "id": "DU/2005/115",
+    "date": "2005-02-09"
+   },
+   {
+    "id": "DU/2004/959",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2004/572",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2004/386",
+    "date": "2004-05-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/1238",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2001/44",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2001/19",
+    "date": "2004-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/1318"
+   },
+   {
+    "id": "DU/2022/2101"
+   },
+   {
+    "id": "DU/2021/618"
+   },
+   {
+    "id": "DU/2019/935"
+   },
+   {
+    "id": "DU/2018/1131"
+   },
+   {
+    "id": "DU/2016/58"
+   },
+   {
+    "id": "DU/2011/868"
+   },
+   {
+    "id": "DU/2008/70"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20032221.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20032221.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20032221Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2004-05-01",
+ "ELI": "DU/2003/2221"
+}

@@ -1,0 +1,124 @@
+{
+ "address": "WDU20022131803",
+ "announcementDate": "2002-12-04",
+ "changeDate": "2024-04-25T09:53:59",
+ "displayAddress": "Dz.U. 2002 nr 213 poz. 1803",
+ "pos": 1803,
+ "promulgation": "2002-12-16",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 4 grudnia 2002 r. zmieniająca ustawę o podatku od towarów i usług oraz o podatku akcyzowym, ustawę o oznaczaniu wyrobów znakami skarbowymi akcyzy oraz ustawę - Kodeks karny skarbowy.",
+ "type": "Ustawa",
+ "volume": 213,
+ "year": 2002,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2003-01-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "kodeks karny skarbowy",
+  "oleje jadalne",
+  "alkohol",
+  "nawozy",
+  "zboża",
+  "owoce i warzywa",
+  "ryby",
+  "podatek akcyzowy",
+  "podatek od towarów i usług",
+  "remonty",
+  "klasyfikacja",
+  "maszyny i urządzenia",
+  "karne skarbowe prawo",
+  "paliwa i smary",
+  "usługi",
+  "akcyza"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/848.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/848",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/848",
+   "number": "848",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "MP/1996/229",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "MP/1996/106",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "MP/1995/691",
+    "date": "2003-01-01"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2004/535",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2004/257",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2004/1162",
+    "date": "2004-05-12"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1999/930",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1993/584",
+    "date": "2003-01-01"
+   },
+   {
+    "id": "DU/1993/50",
+    "date": "2003-01-01"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2004/1162"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20021803.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20021803.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20021803L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2003-01-01",
+ "ELI": "DU/2002/1803"
+}

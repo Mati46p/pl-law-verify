@@ -1,0 +1,145 @@
+{
+ "address": "WDU20031701651",
+ "announcementDate": "2003-08-27",
+ "changeDate": "2026-10-06T10:45:28",
+ "displayAddress": "Dz.U. 2003 nr 170 poz. 1651",
+ "pos": 1651,
+ "promulgation": "2003-09-30",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 sierpnia 2003 r. o zmianie ustawy o organizacji i funkcjonowaniu funduszy emerytalnych oraz innych ustaw",
+ "type": "Ustawa",
+ "volume": 170,
+ "year": 2003,
+ "authorizedBody": [
+  "RADA MINISTRÓW"
+ ],
+ "comments": "daty wejścia w życie poszczególnych artykułów patrz art. 16",
+ "directives": [],
+ "entryIntoForce": "2003-10-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "nadzór",
+  "fundusze emerytalne",
+  "ubezpieczenia społeczne",
+  "opłata skarbowa",
+  "papiery wartościowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ZABEZPIECZENIA SPOŁECZNEGO",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1047.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1047",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1047",
+   "number": "1047",
+   "term": 4
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/852.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/852",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/852",
+   "number": "852",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/1998/776",
+    "date": "2003-10-15"
+   },
+   {
+    "id": "DU/1998/507",
+    "date": "2004-04-01"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2005/866"
+   },
+   {
+    "id": "MP/2005/363"
+   },
+   {
+    "id": "MP/2004/761"
+   },
+   {
+    "id": "DU/2004/1667"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2009/1048",
+    "date": "2010-01-01"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/1153",
+    "date": "2003-10-15"
+   },
+   {
+    "id": "DU/2000/960",
+    "date": "2003-10-15"
+   },
+   {
+    "id": "DU/2000/157",
+    "date": "2003-10-15"
+   },
+   {
+    "id": "DU/1998/887",
+    "date": "2003-10-15"
+   },
+   {
+    "id": "DU/1997/934",
+    "date": "2003-10-15"
+   },
+   {
+    "id": "DU/1997/754",
+    "date": "2003-10-15"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1999/999"
+   },
+   {
+    "id": "DU/1994/591"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20031651.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20031651.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20031651L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20031651Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2003-10-15",
+ "ELI": "DU/2003/1651"
+}

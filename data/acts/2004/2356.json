@@ -1,0 +1,110 @@
+{
+ "address": "WDU20042362356",
+ "announcementDate": "2004-09-24",
+ "changeDate": "2024-03-15T09:55:35",
+ "displayAddress": "Dz.U. 2004 nr 236 poz. 2356",
+ "pos": 2356,
+ "promulgation": "2004-10-29",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 24 września 2004 r. o zmianie ustawy o komornikach sądowych i egzekucji oraz o zmianie ustawy - Kodeks postępowania cywilnego",
+ "type": "Ustawa",
+ "volume": 236,
+ "year": 2004,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2004-11-13",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "komornicy",
+  "sądy powszechne",
+  "kodeks postępowania cywilnego"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1823.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1823",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1823",
+   "number": "1823",
+   "term": 4
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2309.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2309",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2309",
+   "number": "2309",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2009/879",
+    "date": "2009-07-02"
+   },
+   {
+    "id": "DU/2006/585",
+    "date": "2006-05-18"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/1997/882",
+    "date": "2004-11-13"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2004-11-13"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1994/163"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2012/512"
+   },
+   {
+    "id": "DU/2012/1328"
+   },
+   {
+    "id": "DU/2009/879"
+   },
+   {
+    "id": "DU/2006/585"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20042356.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20042356.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20042356L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2004-11-13",
+ "ELI": "DU/2004/2356"
+}

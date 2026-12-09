@@ -1,0 +1,92 @@
+{
+ "address": "WDU20030460392",
+ "announcementDate": "2003-02-14",
+ "changeDate": "2024-03-15T09:52:33",
+ "displayAddress": "Dz.U. 2003 nr 46 poz. 392",
+ "pos": 392,
+ "promulgation": "2003-03-18",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 14 lutego 2003 r. o zmianie ustawy o przeznaczeniu gruntów rolnych do zalesienia oraz ustawy - Prawo ochrony środowiska",
+ "type": "Ustawa",
+ "volume": 46,
+ "year": 2003,
+ "authorizedBody": [],
+ "comments": "Art. 3 wszedł w życie z dniem 18 marca 2003 r., z mocą od dnia 31 stycznia 2003 r.",
+ "directives": [],
+ "entryIntoForce": "2003-04-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gospodarstwa rolne",
+  "ochrona środowiska",
+  "lasy",
+  "grunty rolne i leśne",
+  "ekwiwalent pieniężny"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/363.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/363",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/363",
+   "number": "363",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2003/2273",
+    "date": "2004-01-15"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/764",
+    "date": "2003-04-02"
+   },
+   {
+    "id": "DU/2001/627",
+    "date": "2003-04-02"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2001/764"
+   },
+   {
+    "id": "DU/1995/78"
+   },
+   {
+    "id": "DU/1991/464"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20030392.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20030392.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20030392L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2003-04-02",
+ "ELI": "DU/2003/392"
+}

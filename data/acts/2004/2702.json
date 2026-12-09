@@ -1,0 +1,193 @@
+{
+ "address": "WDU20042732702",
+ "announcementDate": "2004-11-25",
+ "changeDate": "2024-03-15T09:56:41",
+ "displayAddress": "Dz.U. 2004 nr 273 poz. 2702",
+ "pos": 2702,
+ "promulgation": "2004-12-27",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 25 listopada 2004 r. o zawodzie tłumacza przysięgłego",
+ "type": "Ustawa",
+ "volume": 273,
+ "year": 2004,
+ "authorizedBody": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "directives": [],
+ "entryIntoForce": "2005-01-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "tłumacze",
+  "egzaminy",
+  "świadectwa i dyplomy",
+  "odpowiedzialność zawodowa",
+  "opłaty"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. SPRAWIEDLIWOŚCI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/2481.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/2481",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/2481",
+   "number": "2481",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2023/2316"
+   },
+   {
+    "id": "DU/2019/1975"
+   },
+   {
+    "id": "DU/2018/2138"
+   },
+   {
+    "id": "DU/2009/1746"
+   },
+   {
+    "id": "DU/2007/265"
+   },
+   {
+    "id": "DU/2005/132"
+   },
+   {
+    "id": "DU/2005/131"
+   },
+   {
+    "id": "DU/2005/130"
+   },
+   {
+    "id": "DU/2005/129"
+   },
+   {
+    "id": "DU/2005/128"
+   },
+   {
+    "id": "DU/2005/127"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2018/1669",
+    "date": "2018-10-01"
+   },
+   {
+    "id": "DU/2016/65",
+    "date": "2016-01-18"
+   },
+   {
+    "id": "DU/2016/1579",
+    "date": "2016-10-07"
+   },
+   {
+    "id": "DU/2015/1505",
+    "date": "2015-11-30"
+   },
+   {
+    "id": "DU/2014/1741",
+    "date": "2015-03-01"
+   },
+   {
+    "id": "DU/2013/1247",
+    "date": "2015-07-01"
+   },
+   {
+    "id": "DU/2011/622",
+    "date": "2011-07-01"
+   },
+   {
+    "id": "DU/2010/1228",
+    "date": "2011-01-02"
+   },
+   {
+    "id": "DU/2006/722",
+    "date": "2006-07-12"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1070",
+    "date": "2005-01-27"
+   },
+   {
+    "id": "DU/1997/943",
+    "date": "2005-01-27"
+   },
+   {
+    "id": "DU/1950/445",
+    "date": "2005-01-27"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2019/1326"
+   },
+   {
+    "id": "DU/2017/1505"
+   },
+   {
+    "id": "DU/2016/1222"
+   },
+   {
+    "id": "DU/2015/487"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1999/930"
+   },
+   {
+    "id": "DU/1997/555"
+   },
+   {
+    "id": "DU/1997/553"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2008/561"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20042702.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20042702.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20042702L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20042702Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2005-01-27",
+ "ELI": "DU/2004/2702"
+}

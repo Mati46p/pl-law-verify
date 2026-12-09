@@ -1,0 +1,125 @@
+{
+ "address": "WDU20030800718",
+ "announcementDate": "2003-03-27",
+ "changeDate": "2024-03-15T09:52:18",
+ "displayAddress": "Dz.U. 2003 nr 80 poz. 718",
+ "pos": 718,
+ "promulgation": "2003-05-10",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 27 marca 2003 r. o zmianie ustawy - Prawo budowlane oraz o zmianie niektórych ustaw",
+ "type": "Ustawa",
+ "volume": 80,
+ "year": 2003,
+ "authorizedBody": [
+  "MIN. WŁAŚCIWY DS BUDOWNICTWA, GOSPODARKI PRZESTRZENNEJ I MIESZKANIOWEJ"
+ ],
+ "comments": "przepisy art. 1 pkt 50, w części dotyczącej obowiązku przeprowadzania kontroli weszły w życie z dniem 1 stycznia 2004 r.",
+ "directives": [],
+ "entryIntoForce": "2003-07-11",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "postępowanie egzekucyjne w administracji",
+  "budowlane prawo",
+  "energetyczne prawo",
+  "budownictwo mieszkaniowe",
+  "broń, amunicja i materiały wybuchowe"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS BUDOWNICTWA, GOSPODARKI PRZESTRZENNEJ I MIESZKANIOWEJ"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/493.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/493",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/493",
+   "number": "493",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2002/1256",
+    "date": "2003-07-11"
+   },
+   {
+    "id": "DU/1998/625",
+    "date": "2003-07-11"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2006/1430",
+    "date": "2006-10-25"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/1360",
+    "date": "2003-07-11"
+   },
+   {
+    "id": "DU/1999/549",
+    "date": "2003-07-11"
+   },
+   {
+    "id": "DU/1997/348",
+    "date": "2003-07-11"
+   },
+   {
+    "id": "DU/1995/433",
+    "date": "2003-07-11"
+   },
+   {
+    "id": "DU/1994/414",
+    "date": "2003-07-11"
+   },
+   {
+    "id": "DU/1966/151",
+    "date": "2003-07-11"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1998/578"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2006/1430"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20030718.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20030718.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20030718L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20030718Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2003-07-11",
+ "ELI": "DU/2003/718"
+}

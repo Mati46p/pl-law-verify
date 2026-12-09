@@ -1,0 +1,264 @@
+{
+ "address": "WDU20020120110",
+ "announcementDate": "2001-07-06",
+ "changeDate": "2024-03-15T10:06:42",
+ "displayAddress": "Dz.U. 2002 nr 12 poz. 110",
+ "pos": 110,
+ "promulgation": "2002-02-15",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 6 lipca 2001 r. o usługach detektywistycznych.",
+ "type": "Ustawa",
+ "volume": 12,
+ "year": 2002,
+ "authorizedBody": [],
+ "directives": [
+  {
+   "address": "32016R0679",
+   "date": "2016-04-27",
+   "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Tekst mający znaczenie dla EOG)"
+  }
+ ],
+ "entryIntoForce": "2002-03-02",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "egzaminy",
+  "kontrola",
+  "kwalifikacje",
+  "zezwolenia",
+  "działalność gospodarcza",
+  "detektywi",
+  "dokumenty",
+  "koncesje",
+  "opłaty",
+  "licencje",
+  "spółki",
+  "rejestry",
+  "sprawozdawczość",
+  "usługi",
+  "badania lekarskie",
+  "karne prawo"
+ ],
+ "keywordsNames": [
+  "Policja"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS INSTYTUCJI FINANSOWYCH",
+  "MIN. WŁAŚCIWY DS WEWNĘTRZNYCH",
+  "MIN. WŁAŚCIWY DS ZDROWIA"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc3.nsf/opisy/2412.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term3/prints/2412",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term3/processes/2412",
+   "number": "2412",
+   "term": 3
+  }
+ ],
+ "references": {
+  "Akty wykonawcze": [
+   {
+    "id": "DU/2023/1275"
+   },
+   {
+    "id": "DU/2021/671"
+   },
+   {
+    "id": "DU/2019/2304"
+   },
+   {
+    "id": "DU/2013/1672"
+   },
+   {
+    "id": "DU/2013/1638"
+   },
+   {
+    "id": "DU/2011/848"
+   },
+   {
+    "id": "DU/2011/834"
+   },
+   {
+    "id": "DU/2011/1511"
+   },
+   {
+    "id": "DU/2005/394"
+   },
+   {
+    "id": "DU/2004/2020"
+   },
+   {
+    "id": "DU/2004/1879"
+   },
+   {
+    "id": "DU/2003/2283"
+   },
+   {
+    "id": "DU/2003/1563"
+   },
+   {
+    "id": "DU/2002/629"
+   },
+   {
+    "id": "DU/2002/1587"
+   },
+   {
+    "id": "DU/2002/1559"
+   },
+   {
+    "id": "DU/2002/1558"
+   },
+   {
+    "id": "DU/2002/1557"
+   },
+   {
+    "id": "DU/2002/1556"
+   },
+   {
+    "id": "DU/2002/1302"
+   },
+   {
+    "id": "DU/2002/1160"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "MP/2001/739",
+    "date": "2001-12-14"
+   },
+   {
+    "id": "DU/2020/1747",
+    "date": "2020-10-09"
+   },
+   {
+    "id": "DU/2019/730",
+    "date": "2019-05-04"
+   },
+   {
+    "id": "DU/2019/55",
+    "date": "2021-12-01"
+   },
+   {
+    "id": "DU/2018/650",
+    "date": "2018-04-30"
+   },
+   {
+    "id": "DU/2018/398",
+    "date": "2021-07-01"
+   },
+   {
+    "id": "DU/2018/1629",
+    "date": "2018-11-25"
+   },
+   {
+    "id": "DU/2018/138",
+    "date": "2018-02-01"
+   },
+   {
+    "id": "DU/2017/60",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/2015/1893",
+    "date": "2016-05-19"
+   },
+   {
+    "id": "DU/2014/822",
+    "date": "2014-12-25"
+   },
+   {
+    "id": "DU/2013/829",
+    "date": "2014-01-01"
+   },
+   {
+    "id": "DU/2011/17",
+    "date": "2011-07-11"
+   },
+   {
+    "id": "DU/2011/1016",
+    "date": "2011-09-01"
+   },
+   {
+    "id": "DU/2010/278",
+    "date": "2010-04-10"
+   },
+   {
+    "id": "DU/2008/1112",
+    "date": "2008-10-25"
+   },
+   {
+    "id": "DU/2004/1808",
+    "date": "2004-08-21"
+   },
+   {
+    "id": "DU/2004/1265",
+    "date": "2004-06-16"
+   },
+   {
+    "id": "DU/2003/1152",
+    "date": "2004-01-01"
+   },
+   {
+    "id": "DU/2002/2021",
+    "date": "2003-01-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2020/129"
+   },
+   {
+    "id": "DU/2018/2163"
+   },
+   {
+    "id": "DU/2017/556"
+   },
+   {
+    "id": "DU/2014/273"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1999/1178"
+   },
+   {
+    "id": "DU/1997/883"
+   },
+   {
+    "id": "DU/1997/555"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "MP/2001/739"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20020110.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20020110.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20020110Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2002-03-02",
+ "ELI": "DU/2002/110"
+}

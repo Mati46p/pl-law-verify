@@ -1,0 +1,102 @@
+{
+ "address": "WDU20041021055",
+ "announcementDate": "2004-04-20",
+ "changeDate": "2024-03-15T09:55:46",
+ "displayAddress": "Dz.U. 2004 nr 102 poz. 1055",
+ "pos": 1055,
+ "promulgation": "2004-05-01",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 kwietnia 2004 r. o zmianie ustawy - Ordynacja wyborcza do rad gmin, rad powiatów i sejmików województw oraz niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 102,
+ "year": 2004,
+ "authorizedBody": [],
+ "comments": "przepisy ustaw: Dz. U. z 1998 r. , Nr 95, poz. 602, Dz. U. z 1990 r. Nr 16, poz. 95, Dz. U. z 1998 r. Nr 91, poz. 576 i 578 oraz Dz. U. z 2002 r. Nr 113, poz. 984 mają zastosowanie do kadencji następujących po kadencji, w czasie której ustawa weszła w życie",
+ "directives": [
+  {
+   "address": "31994L0080",
+   "date": "1994-12-19",
+   "title": "DYREKTYWA RADY 94/80/WE z dnia 19 grudnia 1994 r. ustanawiająca szczegółowe zasady korzystania z prawa głosowania i kandydowania w wyborach lokalnych przez obywateli Unii zamieszkałych w Państwie Członkowskim, którego nie są obywatelami"
+  }
+ ],
+ "entryIntoForce": "2004-05-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "gminy",
+  "ordynacja wyborcza",
+  "powiaty",
+  "województwa"
+ ],
+ "keywordsNames": [],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ADMINISTRACJI"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1749.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1749",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1749",
+   "number": "1749",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2002/984",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/2000/985",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1998/602",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1998/578",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1998/576",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1990/95",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1989/104",
+    "date": "2004-05-01"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20041055.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20041055.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20041055L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2004-05-01",
+ "ELI": "DU/2004/1055"
+}

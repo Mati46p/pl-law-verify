@@ -1,0 +1,60 @@
+{
+ "address": "WDU20042402408",
+ "announcementDate": "2004-10-08",
+ "changeDate": "2024-03-15T09:56:51",
+ "displayAddress": "Dz.U. 2004 nr 240 poz. 2408",
+ "pos": 2408,
+ "promulgation": "2004-11-08",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 8 października 2004 r. zmieniająca ustawę o zmianie ustawy o gospodarce nieruchomościami oraz o zmianie niektórych innych ustaw",
+ "type": "Ustawa",
+ "volume": 240,
+ "year": 2004,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2004-11-08",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "budownictwo",
+  "budownictwo mieszkaniowe",
+  "nieruchomości"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2004/1492",
+    "date": "2004-09-21"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20042408.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20042408.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20042408L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2004-09-21",
+ "ELI": "DU/2004/2408"
+}

@@ -1,0 +1,126 @@
+{
+ "address": "WDU20022402058",
+ "announcementDate": "2002-12-19",
+ "changeDate": "2024-03-15T10:05:55",
+ "displayAddress": "Dz.U. 2002 nr 240 poz. 2058",
+ "pos": 2058,
+ "promulgation": "2002-12-31",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 19 grudnia 2002 r. o zmianie ustawy o spółdzielniach mieszkaniowych oraz niektórych innych ustaw.",
+ "type": "Ustawa",
+ "volume": 240,
+ "year": 2002,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2003-01-15",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "spółdzielczość mieszkaniowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/315.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/315",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/315",
+   "number": "315",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmieniające": [
+   {
+    "id": "DU/2005/643",
+    "date": "2005-04-28"
+   },
+   {
+    "id": "DU/2005/1993",
+    "date": "2005-11-30"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/27",
+    "date": "2003-01-15"
+   },
+   {
+    "id": "DU/1997/741",
+    "date": "2003-01-15"
+   },
+   {
+    "id": "DU/1996/32",
+    "date": "2003-01-15"
+   },
+   {
+    "id": "DU/1995/654",
+    "date": "2003-01-15"
+   },
+   {
+    "id": "DU/1991/350",
+    "date": "2003-01-15"
+   },
+   {
+    "id": "DU/1982/210",
+    "date": "2003-01-15"
+   },
+   {
+    "id": "DU/1964/296",
+    "date": "2003-01-15"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/2001/733"
+   },
+   {
+    "id": "DU/1994/344"
+   },
+   {
+    "id": "DU/1982/147"
+   },
+   {
+    "id": "DU/1974/141"
+   }
+  ],
+  "Orzeczenie TK": [
+   {
+    "id": "DU/2005/643"
+   },
+   {
+    "id": "DU/2005/1993"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20022058.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20022058.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20022058L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20022058Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2003-01-15",
+ "ELI": "DU/2002/2058"
+}

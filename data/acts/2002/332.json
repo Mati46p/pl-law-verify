@@ -1,0 +1,75 @@
+{
+ "address": "WDU20020370332",
+ "announcementDate": "2002-03-20",
+ "changeDate": "2024-03-15T10:05:38",
+ "displayAddress": "Dz.U. 2002 nr 37 poz. 332",
+ "pos": 332,
+ "promulgation": "2002-04-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 20 marca 2002 r. o zmianie ustawy o ustanowieniu programu wieloletniego \"Wyposażenie Sił Zbrojnych Rzeczypospolitej Polskiej w samoloty wielozadaniowe\" i zapewnieniu warunków jego realizacji oraz ustawy o niektórych umowach kompensacyjnych zawieranych w związku z umowami dostaw na potrzeby obronności i bezpieczeństwa państwa.",
+ "type": "Ustawa",
+ "volume": 37,
+ "year": 2002,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2002-04-27",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "obrona narodowa",
+  "wyposażenie",
+  "programy wieloletnie",
+  "bezpieczeństwo państwa"
+ ],
+ "keywordsNames": [
+  "Siły Zbrojne"
+ ],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/266.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/266",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/266",
+   "number": "266",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/972",
+    "date": "2002-04-27"
+   },
+   {
+    "id": "DU/1999/903",
+    "date": "2002-04-27"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20020332.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20020332.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20020332L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2002-04-27",
+ "ELI": "DU/2002/332"
+}

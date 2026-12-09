@@ -1,0 +1,392 @@
+{
+ "address": "WDU20032292273",
+ "announcementDate": "2003-11-28",
+ "changeDate": "2026-04-17T00:00:00",
+ "displayAddress": "Dz.U. 2003 nr 229 poz. 2273",
+ "pos": 2273,
+ "promulgation": "2003-12-31",
+ "publisher": "DU",
+ "status": "akt posiada tekst jednolity",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 28 listopada 2003 r. o wspieraniu rozwoju obszarów wiejskich ze środków pochodzących z Sekcji Gwarancji Europejskiego Funduszu Orientacji i Gwarancji Rolnej",
+ "type": "Ustawa",
+ "volume": 229,
+ "year": 2003,
+ "authorizedBody": [],
+ "comments": "art. 2-4, art. 13, art. 14 ust. 2 i 3 oraz art. 15, weszły w życie z dniem 15 stycznia 2004 r.",
+ "directives": [],
+ "entryIntoForce": "2004-05-01",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "fundusze",
+  "rolnicy",
+  "lasy",
+  "ubezpieczenia społeczne",
+  "grunty rolne i leśne",
+  "rolnictwo",
+  "emerytury i renty",
+  "ekwiwalent pieniężny",
+  "rozwój obszarów wiejskich",
+  "gwarancja"
+ ],
+ "keywordsNames": [
+  "Unia Europejska"
+ ],
+ "obligated": [
+  "MIN. WŁAŚCIWY DS ROZWOJU WSI",
+  "RADA MINISTRÓW"
+ ],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/1849.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/1849",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/1849",
+   "number": "1849",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty uchylone": [
+   {
+    "id": "DU/2001/764",
+    "date": "2004-01-15"
+   }
+  ],
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2002/410",
+    "date": "2004-01-15"
+   },
+   {
+    "id": "DU/2002/121",
+    "date": "2004-01-15"
+   }
+  ],
+  "Akty wykonawcze": [
+   {
+    "id": "MP/2004/958"
+   },
+   {
+    "id": "DU/2026/534"
+   },
+   {
+    "id": "DU/2023/855"
+   },
+   {
+    "id": "DU/2022/1284"
+   },
+   {
+    "id": "DU/2022/1281"
+   },
+   {
+    "id": "DU/2021/1148"
+   },
+   {
+    "id": "DU/2017/1551"
+   },
+   {
+    "id": "DU/2015/333"
+   },
+   {
+    "id": "DU/2011/287"
+   },
+   {
+    "id": "DU/2010/829"
+   },
+   {
+    "id": "DU/2010/210"
+   },
+   {
+    "id": "DU/2010/1625"
+   },
+   {
+    "id": "DU/2010/158"
+   },
+   {
+    "id": "DU/2009/982"
+   },
+   {
+    "id": "DU/2009/255"
+   },
+   {
+    "id": "DU/2009/1468"
+   },
+   {
+    "id": "DU/2008/55"
+   },
+   {
+    "id": "DU/2008/1160"
+   },
+   {
+    "id": "DU/2007/302"
+   },
+   {
+    "id": "DU/2007/1850"
+   },
+   {
+    "id": "DU/2007/141"
+   },
+   {
+    "id": "DU/2006/951"
+   },
+   {
+    "id": "DU/2006/645"
+   },
+   {
+    "id": "DU/2006/522"
+   },
+   {
+    "id": "DU/2006/521"
+   },
+   {
+    "id": "DU/2006/424"
+   },
+   {
+    "id": "DU/2006/278"
+   },
+   {
+    "id": "DU/2006/1791"
+   },
+   {
+    "id": "DU/2006/1625"
+   },
+   {
+    "id": "DU/2006/1578"
+   },
+   {
+    "id": "DU/2006/1501"
+   },
+   {
+    "id": "DU/2006/1016"
+   },
+   {
+    "id": "DU/2005/892"
+   },
+   {
+    "id": "DU/2005/891"
+   },
+   {
+    "id": "DU/2005/781"
+   },
+   {
+    "id": "DU/2005/780"
+   },
+   {
+    "id": "DU/2005/770"
+   },
+   {
+    "id": "DU/2005/423"
+   },
+   {
+    "id": "DU/2005/324"
+   },
+   {
+    "id": "DU/2005/259"
+   },
+   {
+    "id": "DU/2005/179"
+   },
+   {
+    "id": "DU/2005/1759"
+   },
+   {
+    "id": "DU/2005/153"
+   },
+   {
+    "id": "DU/2005/142"
+   },
+   {
+    "id": "DU/2005/120"
+   },
+   {
+    "id": "DU/2005/1095"
+   },
+   {
+    "id": "DU/2005/100"
+   },
+   {
+    "id": "DU/2004/657"
+   },
+   {
+    "id": "DU/2004/523"
+   },
+   {
+    "id": "DU/2004/2870"
+   },
+   {
+    "id": "DU/2004/2554"
+   },
+   {
+    "id": "DU/2004/2464"
+   },
+   {
+    "id": "DU/2004/2391"
+   },
+   {
+    "id": "DU/2004/2362"
+   },
+   {
+    "id": "DU/2004/2160"
+   },
+   {
+    "id": "DU/2004/2159"
+   },
+   {
+    "id": "DU/2004/2150"
+   },
+   {
+    "id": "DU/2004/2036"
+   },
+   {
+    "id": "DU/2004/1958"
+   },
+   {
+    "id": "DU/2004/1941"
+   },
+   {
+    "id": "DU/2004/1929"
+   },
+   {
+    "id": "DU/2004/1892"
+   },
+   {
+    "id": "DU/2004/1878"
+   },
+   {
+    "id": "DU/2004/1809"
+   },
+   {
+    "id": "DU/2004/1684"
+   },
+   {
+    "id": "DU/2004/1652"
+   },
+   {
+    "id": "DU/2004/1511"
+   },
+   {
+    "id": "DU/2004/1191"
+   }
+  ],
+  "Akty zmieniające": [
+   {
+    "id": "DU/2023/412",
+    "date": "2023-03-15"
+   },
+   {
+    "id": "DU/2022/1270",
+    "date": "2022-06-18"
+   },
+   {
+    "id": "DU/2017/624",
+    "date": "2017-09-01"
+   },
+   {
+    "id": "DU/2016/1579",
+    "date": "2016-10-07"
+   },
+   {
+    "id": "DU/2011/1202",
+    "date": "2011-10-14"
+   },
+   {
+    "id": "DU/2010/197",
+    "date": "2010-03-15"
+   },
+   {
+    "id": "DU/2009/753",
+    "date": "2009-08-01"
+   },
+   {
+    "id": "DU/2008/1655",
+    "date": "2009-01-15"
+   },
+   {
+    "id": "DU/2007/427",
+    "date": "2007-04-11"
+   },
+   {
+    "id": "DU/2005/64",
+    "date": "2005-02-01"
+   },
+   {
+    "id": "DU/2004/386",
+    "date": "2004-03-15"
+   },
+   {
+    "id": "DU/2004/1551",
+    "date": "2004-06-29"
+   }
+  ],
+  "Akty zmienione": [
+   {
+    "id": "DU/2003/392",
+    "date": "2004-01-15"
+   },
+   {
+    "id": "DU/2001/539",
+    "date": "2004-01-15"
+   },
+   {
+    "id": "DU/2000/983",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1991/444",
+    "date": "2004-05-01"
+   },
+   {
+    "id": "DU/1991/24",
+    "date": "2004-05-01"
+   }
+  ],
+  "Inf. o tekście jednolitym": [
+   {
+    "id": "DU/2023/922"
+   },
+   {
+    "id": "DU/2022/2026"
+   },
+   {
+    "id": "DU/2017/1867"
+   },
+   {
+    "id": "DU/2014/1613"
+   }
+  ],
+  "Sprostowanie": [
+   {
+    "id": "DU/2004/1709"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20032273.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20032273.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20032273L.pdf",
+   "type": "T"
+  },
+  {
+   "fileName": "D20032273Lj.pdf",
+   "type": "U"
+  }
+ ],
+ "validFrom": "2004-05-01",
+ "ELI": "DU/2003/2273"
+}

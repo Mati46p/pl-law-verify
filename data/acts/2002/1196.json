@@ -1,0 +1,79 @@
+{
+ "address": "WDU20021431196",
+ "announcementDate": "2002-07-18",
+ "changeDate": "2024-03-15T10:06:41",
+ "displayAddress": "Dz.U. 2002 nr 143 poz. 1196",
+ "pos": 1196,
+ "promulgation": "2002-09-06",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 18 lipca 2002 r. o zmianie ustawy o wprowadzeniu ustawy - Prawo ochrony środowiska, ustawy o odpadach oraz o zmianie niektórych ustaw.",
+ "type": "Ustawa",
+ "volume": 143,
+ "year": 2002,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2002-09-06",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "odpady",
+  "ochrona środowiska"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/468.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/468",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/468",
+   "number": "468",
+   "term": 4
+  },
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/579.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/579",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/579",
+   "number": "579",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2001/1085",
+    "date": "2002-09-06"
+   }
+  ],
+  "Odesłania": [
+   {
+    "id": "DU/1996/622"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20021196.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20021196.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20021196L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2002-09-06",
+ "ELI": "DU/2002/1196"
+}

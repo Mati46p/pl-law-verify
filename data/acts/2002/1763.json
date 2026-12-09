@@ -1,0 +1,66 @@
+{
+ "address": "WDU20022081763",
+ "announcementDate": "2002-10-30",
+ "changeDate": "2024-03-15T10:06:06",
+ "displayAddress": "Dz.U. 2002 nr 208 poz. 1763",
+ "pos": 1763,
+ "promulgation": "2002-12-12",
+ "publisher": "DU",
+ "status": "obowiązujący",
+ "textHTML": true,
+ "textPDF": true,
+ "title": "Ustawa z dnia 30 października 2002 r. zmieniająca ustawę o zmianie niektórych ustaw związanych z funkcjonowaniem administracji publicznej.",
+ "type": "Ustawa",
+ "volume": 208,
+ "year": 2002,
+ "authorizedBody": [],
+ "directives": [],
+ "entryIntoForce": "2002-12-12",
+ "inForce": "IN_FORCE",
+ "keywords": [
+  "administracja rządowa"
+ ],
+ "keywordsNames": [],
+ "obligated": [],
+ "previousTitle": [],
+ "prints": [
+  {
+   "link": "https://orka.sejm.gov.pl/proc4.nsf/opisy/929.htm",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term4/prints/929",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term4/processes/929",
+   "number": "929",
+   "term": 4
+  }
+ ],
+ "references": {
+  "Akty zmienione": [
+   {
+    "id": "DU/2000/136",
+    "date": "2002-12-12"
+   }
+  ]
+ },
+ "releasedBy": [
+  "SEJM"
+ ],
+ "texts": [
+  {
+   "fileName": "text.html",
+   "type": "H"
+  },
+  {
+   "fileName": "D20021763.pdf",
+   "type": "O"
+  },
+  {
+   "fileName": "D20021763.pdf",
+   "type": "I"
+  },
+  {
+   "fileName": "D20021763L.pdf",
+   "type": "T"
+  }
+ ],
+ "validFrom": "2002-12-12",
+ "ELI": "DU/2002/1763"
+}
