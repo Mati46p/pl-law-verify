@@ -22,6 +22,17 @@ class TestReport(unittest.TestCase):
         self.assertNotIn(EM, h)
         self.assertNotIn("http://cdn", h)
 
+    def test_nowe_sekcje(self):
+        h = report.zbuduj(FIX)
+        for s in ("Normy (pilot Z3)", "Sprzeczności (1)", "<details>", "lex specialis", "Jakość danych",
+                  "3688", "odeslanie_do_uchylonego", 'id="f-art7_odesl_uchylony"',
+                  'href="#f-art7_odesl_uchylony"', "Uczciwość raportu", "błędy HTML w ISAP",
+                  "usterek prawa: 2, usterek źródła: 1", "Norma &lt;i&gt;A&lt;/i&gt;",
+                  "cel: art. 3 uchylony", "Odsyla do &lt;b&gt;art. 3&lt;/b&gt;"):
+            self.assertIn(s, h)
+        self.assertNotIn("<i>A</i>", h)
+        self.assertNotIn(EM, h)
+
     def test_brak_danych(self):
         with tempfile.TemporaryDirectory() as d:
             h = report.zbuduj(pathlib.Path(d))

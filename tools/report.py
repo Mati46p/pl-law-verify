@@ -1,7 +1,7 @@
 """Raport HTML z wynikow przebiegu: jeden samodzielny plik results/report.html.
 
 Uzycie: python tools/report.py [--results results] [--out results/report.html]
-Wejscia (kazde opcjonalne): faults.json, ext_faults.json, graph.json, meta.json.
+Wejscia (kazde opcjonalne): faults.json, norm_candidates.json, diagnostics.json, ext_faults.json, graph.json, meta.json.
 """
 import argparse
 import html
@@ -30,6 +30,10 @@ td.cyt{min-width:220px}
 input.filtr{width:100%;max-width:360px;padding:6px 8px;margin:0 0 8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);font:inherit}
 code{font-family:ui-monospace,Consolas,monospace;font-size:.85em}
 a{color:var(--accent)}
+.ramka{border:2px solid var(--warn);border-radius:8px;padding:10px 12px;margin:0 0 12px;background:var(--card)}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:12px;padding:2px 10px;margin:0 6px 6px 0}
+select.rodzaj{padding:6px;margin:0 0 8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);font:inherit}
+details{margin:6px 0}
 dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:0}dt{color:var(--muted)}dd{margin:0;overflow-wrap:anywhere}
 """
 
@@ -42,6 +46,14 @@ document.querySelectorAll('table.sort').forEach(function(t){
    Array.from(body.rows).sort(function(a,b){
     return d*a.cells[i].textContent.localeCompare(b.cells[i].textContent,'pl',{numeric:true});
    }).forEach(function(r){body.appendChild(r)});
+  });
+ });
+});
+document.querySelectorAll('select.rodzaj').forEach(function(sel){
+ sel.addEventListener('change',function(){
+  var t=document.getElementById(sel.dataset.t);
+  Array.from(t.tBodies[0].rows).forEach(function(r){
+   var s=r.querySelector('[data-rodzaj]');r.hidden=sel.value&&(!s||s.dataset.rodzaj!==sel.value);
   });
  });
 });
@@ -133,16 +145,103 @@ def sekcja_liczby(faults, ext, graph):
     return '<div class="cards">%s</div>' % "".join(karty)
 
 
+def kotwica(tw):
+    """Id kotwicy z nazwy twierdzenia; tylko znaki bezpieczne."""
+    return "f-" + "".join(c if (c.isalnum() or c in "_-") else "_" for c in str(tw or ""))
+
+
 def sekcja_usterki(faults, kategoria, tid):
     if faults is None:
         return brak("faults.json")
     f = [x for x in lista_lub(faults) if isinstance(x, dict) and x.get("kategoria") == kategoria]
     if not f:
         return '<p class="brak">Brak usterek tej kategorii.</p>'
-    wiersze = [[e(x.get("eli")), e(x.get("przepis")), e(x.get("rodzaj")),
-                '<span class="cyt">%s</span>' % e(x.get("cytat")),
-                link_isap(x.get("link")), "<code>%s</code>" % e(x.get("twierdzenie"))] for x in f]
-    return tabela(tid, ["Ustawa", "Przepis", "Rodzaj", "Cytat", "Link", "Twierdzenie"], wiersze)
+    rodzaje = {}
+    for x in f:
+        rodzaje.setdefault(str(x.get("rodzaj") or "(brak)"), []).append(x)
+    out = ['<p class="rodzaje">']
+    out.append(" ".join('<span class="chip">%s: <b>%d</b></span>' % (e(r), len(v))
+                        for r, v in sorted(rodzaje.items())))
+    out.append("</p>")
+    out.append('<select class="rodzaj" data-t="%s" aria-label="Filtr rodzaju"><option value="">Wszystkie rodzaje</option>%s</select>'
+               % (tid, "".join('<option value="%s">%s</option>' % (e(r), e(r)) for r in sorted(rodzaje))))
+    wiersze = []
+    for r, v in sorted(rodzaje.items()):
+        for x in v:
+            cyt = '<span class="cyt">%s</span>' % e(x.get("cytat"))
+            if x.get("cel_cytat"):
+                cyt += '<br><span class="cyt brak">cel: %s</span>' % e(x.get("cel_cytat"))
+            k = e(kotwica(x.get("twierdzenie")))
+            wiersze.append([e(x.get("eli")), e(x.get("przepis")),
+                            '<span data-rodzaj="%s">%s</span>' % (e(r), e(r)), cyt,
+                            link_isap(x.get("link")),
+                            '<a id="%s" href="#%s"><code>%s</code></a>' % (k, k, e(x.get("twierdzenie")))])
+    out.append(tabela(tid, ["Ustawa", "Przepis", "Rodzaj", "Cytat", "Link", "Twierdzenie"], wiersze))
+    return "".join(out)
+
+
+OPIS_KLAS = {
+    "sprzecznosc": "Sprzeczność: model Z3 znalazł stan faktyczny, w którym obie normy nakazują sprzeczne rzeczy.",
+    "pozorna_lex_specialis": "Pozorna: jedna norma jest szczególna wobec drugiej, więc kolizja znika (lex specialis).",
+    "pozorna_wyjatek": "Pozorna: jedna norma jest wyjątkiem od drugiej, więc kolizja znika.",
+}
+
+
+def _cytaty(c):
+    if isinstance(c, dict):
+        c = [c.get("a"), c.get("b")]
+    return lista_lub(c)
+
+
+def _norma(x):
+    mod = x.get("model")
+    m = ""
+    if isinstance(mod, dict) and mod:
+        m = "<br><code>%s</code>" % e(", ".join("%s=%s" % kv for kv in mod.items()))
+    cyt = "".join('<br><span class="cyt">%s</span>' % e(c) for c in _cytaty(x.get("cytaty")))
+    return "<li><b>%s</b> / <b>%s</b>%s%s</li>" % (e(x.get("a")), e(x.get("b")), cyt, m)
+
+
+def sekcja_normy(nc):
+    if not isinstance(nc, list):
+        return brak("norm_candidates.json")
+    n = [x for x in nc if isinstance(x, dict)]
+    if not n:
+        return '<p class="brak">Brak kandydatów.</p>'
+    out = []
+    spr = [x for x in n if x.get("klasa") == "sprzecznosc"]
+    out.append("<h3>Sprzeczności (%d)</h3>" % len(spr))
+    out.append("<ul>%s</ul>" % "".join(_norma(x) for x in spr) if spr
+               else '<p class="brak">Brak sprzeczności.</p>')
+    for kl in sorted({str(x.get("klasa")) for x in n if x.get("klasa") != "sprzecznosc"}):
+        g = [x for x in n if str(x.get("klasa")) == kl]
+        out.append("<details><summary>%s (%d)</summary><p>%s</p><ul>%s</ul></details>" % (
+            e(kl), len(g), e(OPIS_KLAS.get(kl, "Klasa pozorna.")), "".join(_norma(x) for x in g)))
+    return "".join(out)
+
+
+def sekcja_jakosc(d):
+    if not isinstance(d, dict):
+        return brak("diagnostics.json")
+    pola = (("akty", "Liczba aktów"), ("wywrotki_parsera", "Wywrotki parsera"),
+            ("akty_bez_tekstu", "Akty bez tekstu"))
+    karty = []
+    for k, n in pola:
+        v = d.get(k)
+        if isinstance(v, list):
+            v = len(v)
+        if v is not None:
+            karty.append(karta(v, n, k != "akty" and bool(v)))
+    return '<div class="cards">%s</div>' % "".join(karty) if karty else brak("diagnostics.json")
+
+
+def ramka_uczciwosci(faults):
+    if faults is None:
+        return ""
+    f = [x for x in lista_lub(faults) if isinstance(x, dict)]
+    prawo = sum(1 for x in f if x.get("kategoria") == "prawo")
+    return ('<aside class="ramka"><b>Uczciwość raportu:</b> usterek prawa: %d, usterek źródła: %d. '
+            'Usterki źródła to błędy HTML w ISAP, nie błędy prawa.</aside>' % (prawo, len(f) - prawo))
 
 
 def sekcja_ext(ext):
@@ -217,19 +316,23 @@ def zbuduj(katalog):
     ext = wczytaj(katalog, "ext_faults.json")
     graph = wczytaj(katalog, "graph.json")
     meta = wczytaj(katalog, "meta.json")
+    nc = wczytaj(katalog, "norm_candidates.json")
+    diag = wczytaj(katalog, "diagnostics.json")
     sekcje = [
         ("liczby", "Liczby", sekcja_liczby(faults, ext, graph)),
         ("usterki-prawa", "Usterki prawa", sekcja_usterki(faults, "prawo", "t-prawo")),
         ("usterki-zrodla", "Usterki źródła", sekcja_usterki(faults, "zrodlo", "t-zrodlo")),
+        ("normy", "Normy (pilot Z3)", sekcja_normy(nc)),
         ("odeslania", "Odesłania między ustawami", sekcja_ext(ext)),
         ("graf", "Graf odesłań", sekcja_graf(graph)),
+        ("jakosc", "Jakość danych", sekcja_jakosc(diag)),
         ("meta", "Metadane przebiegu", sekcja_meta(meta)),
     ]
     cialo = "".join('<section id="%s"><h2>%s</h2>%s</section>' % (i, e(t), h) for i, t, h in sekcje)
     return ('<!doctype html><html lang="pl"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1">'
             '<title>Raport lean-pl-law</title><style>%s</style></head><body><main>'
-            '<h1>Raport lean-pl-law</h1>%s</main><script>%s</script></body></html>' % (CSS, cialo, JS))
+            '<h1>Raport lean-pl-law</h1>%s%s</main><script>%s</script></body></html>' % (CSS, ramka_uczciwosci(faults), cialo, JS))
 
 
 def main():
