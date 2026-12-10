@@ -46,6 +46,19 @@ class TestNietypoweAdresy(unittest.TestCase):
         self.assertIn("theorem refs_live_except_faults", kod)
         self.assertEqual(ok, 1)  # art. 3 (zywy)
 
+    def test_przepis_koncowy_do_uchylonego_to_historia(self):
+        html = (
+            '<div class="unit unit_arti pro-text" id="arti_1"><div>Art. 1. Zgodnie z art. 2.</div></div>'
+            '<div class="unit unit_arti pro-text" id="arti_2"><div>Art. 2. (uchylony)</div></div>'
+            '<div class="unit unit_arti pro-text" id="arti_3"><div>Art. 3. Ustawa wchodzi w życie z dniem'
+            ' ogłoszenia, z wyjątkiem art. 2.</div></div>'
+        )
+        with tempfile.TemporaryDirectory() as d:
+            p = os.path.join(d, "a.html")
+            open(p, "w", encoding="utf-8").write(html)
+            kod, ok, zle, szcz, uch = gen_lean.generuj_pelny(p, "DU/2000/1", "T")
+        self.assertEqual([u["przepis"] for u in uch], ["art. 1"])  # art. 3 (koncowy) nie jest usterka
+
     def test_komentarz(self):
         self.assertNotIn("-/", gen_lean.bezpieczny_komentarz("a -/ b\n"))
 

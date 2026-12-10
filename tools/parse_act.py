@@ -27,14 +27,14 @@ USTEP_PASS_RE = re.compile(r"(arti_[^-]+)-pass_")
 ELI_RE = re.compile(r"/eli/acts/(DU|MP)/(\d{4})/(\d+)")
 # art. 12, art. 12a, art. 649^1 (indeks gorny zapisujemy jako ^), z opcjonalnym ust./§/pkt/lit.
 REF_RE = re.compile(
-    r"\bart\.\s*(?P<art>\d+[a-z]*(?:\^\d+[a-z]*)?)"
-    r"(?:\s*(?:ust\.|§)\s*(?P<ust>\d+[a-z]*(?:\^\d+[a-z]*)?))?"
-    r"(?:\s*pkt\s*(?P<pkt>\d+[a-z]*(?:\^\d+[a-z]*)?))?"
+    r"\bart\.\s*(?P<art>\d+[a-z]*(?:\^\d+(?:(?!ust\.|iart\.|iust\.|oraz|lub|pkt|lit\.)[a-z])*)?)"
+    r"(?:\s*(?:ust\.|§)\s*(?P<ust>\d+[a-z]*(?:\^\d+(?:(?!ust\.|iart\.|iust\.|oraz|lub|pkt|lit\.)[a-z])*)?))?"
+    r"(?:\s*pkt\s*(?P<pkt>\d+[a-z]*(?:\^\d+(?:(?!ust\.|iart\.|iust\.|oraz|lub|pkt|lit\.)[a-z])*)?))?"
     r"(?:\s*lit\.\s*(?P<lit>[a-z]+))?"
     r"(?P<dalej>\s+(?:ustawy|ustawie|kodeksu|Kodeksu|rozporządzenia|ustawą)\b)?"
 )
 
-NUM = r"\d+[a-z]*(?:\^\d+[a-z]*)?"
+NUM = r"\d+[a-z]*(?:\^\d+(?:(?!ust\.|iart\.|iust\.|oraz|lub|pkt|lit\.)[a-z])*)?"
 NUM_RE = re.compile(NUM)
 LISTA_RE = re.compile(
     rf"\bart\.\s*{NUM}(?P<reszta>(?:\s*(?:[-–]|,|\bi\b|\boraz\b|\blub\b)\s*{NUM}(?![\w^])(?![,.]\d)(?![\s.]*(?:ust|pkt|lit|§)))+)"
@@ -57,19 +57,21 @@ DZU_RE = re.compile(r"Dz\.\s*U\.")
 # "art. 60, 62 i 63 Kodeksu karnego", "art. 92 i 93 Traktatu ..."). Nazwa wlasna aktu (wielka litera) moze stac bez spacji
 # po indeksie gornym ("art. 77^4Kodeksu"). Grupa `nazwa`: poczatek nazwy do rozpoznania w slowniku (#21).
 _NAZWY_WLASNE = (r"Wspólnotow\w+\s+Kodeks\w*|Kodeks\w*|Prawa\s+o|Konstytucj\w*|Ordynacj\w*|Prawa|Prawie|Prawem|Prawo|Traktat\w*|Konwencj\w*|Kart[aęy]|Układ\w*"
-                 r"|Protokoł\w*|Dyrektyw\w*|Rozporządzeni\w*|Regulamin\w*|Statut\w*|Umow\w*|Ustaw[aąęy]|Dekret\w*|Pakt\w*")
+                 r"|TFUE|TUE|Kpa|Kpc|Kpk|Kkw|Kks|Kro|Protokoł\w*|Dyrektyw\w*|Rozporządzeni\w*|Regulamin\w*|Statut\w*|Umow\w*|Ustaw[aąęy]|Dekret\w*|Pakt\w*")
 _PRZERWNIK = (r"[\s,;]|\bi\b|\boraz\b|\blub\b|\balbo\b|\bodpowiednio\b|[-–]|\d+[a-z]*(?:\^\d+[a-z]*)?(?!\d)|\bart\.|\bust\.|\bpkt\b|§"
               r"|\blit\.|\b(?![iw]\b)[a-z]\b|\)|\([ivx]+\)|\bw\b|\bprzepis\w*|\bwydan\w+"
-              r"|\bzdani\w+|\b(?:pierwsz|drugi|trzeci|czwart|piąt|ostatni)\w+|\btiret\b"
+              r"|\bzdani\w+|\bakapit\w*|\b(?:dział|rozdział|oddział|tytuł|księg|część|części)\w*|\b[IVX]+[a-z]*\b|\b(?:pierwsz|drugi|trzeci|czwart|piąt|ostatni)\w+|\btiret\b"
               r"|\btymi\s+przepis\w+|\btego\s+artykułu"
               r"|\bna\s+podstawie\b|\bw\s+związku\s+z\b|\bw\s+zw\.\s+z\b")
 # akty wskazywane slowem pospolitym (nie nazwa wlasna): "art. 7 lit. b rozporzadzenia 2137/85", "art. 5 ust. 1 dyrektywy Rady"
 _AKT_POSPOLITY = (r"tego\s+rozporządzenia|tej\s+dyrektywy|wymienion\w+\s+ustaw\w+|prawa\s+o|ustawy|ustawie|ustawą|kodeksu|rozporządzenia|rozporządzeniu|dekretu|dyrektywy|dyrektywie|decyzji\s+(?:Rady|Komisji)"
                   r"|konwencji|traktatu|umowy|porozumienia|protokołu|statutu|karty|tego\s+kodeksu|tej\s+ustawy|w\s+brzmieniu\s+nadanym")
+# przymiotnik przed nazwa aktu: "art. 9 unijnego kodeksu celnego"
+_PRZYMIOTNIK_AKTU = r"(?:(?:unijn|wspólnotow|europejsk)\w+\s+)?"
 OGON_AKTU_RE = re.compile(
     rf"^(?:{_PRZERWNIK})*"
-    rf"(?:\s(?:{_AKT_POSPOLITY})\b"
-    rf"|\s*(?:tego\s+)?(?P<nazwa>(?:{_NAZWY_WLASNE})\b(?:\s+[a-ząćęłńóśźż]+){{0,3}}))")
+    rf"(?:\s{_PRZYMIOTNIK_AKTU}(?:{_AKT_POSPOLITY})\b"
+    rf"|\s*(?:tego\s+)?{_PRZYMIOTNIK_AKTU}(?P<nazwa>(?:{_NAZWY_WLASNE})\b(?:\s+[a-ząćęłńóśźż]+){{0,3}}))")
 # odeslanie poprzedzone "w zakresie/czesci dotyczacym ..." (przepisy wchodzace w zycie): dotyczy aktu zmienianego
 DOTYCZACYM_RE = re.compile(r"dotycząc\w+\s+(?:przepis\w+\s+)?$")
 # nazwa aktu stoi PRZED odeslaniem: "przepisy Kodeksu postepowania ... z wyjatkiem art. 647", "W Kodeksie cywilnym
@@ -314,7 +316,8 @@ def usterki_zrodla(p: Parser, jednostki: list[dict]) -> list[dict]:
 
 
 def _norm(n: str | None) -> str | None:
-    return n.replace("_", "^").lower() if n else n
+    # "152^6^a" (id jednostki) i "152^6a" (tekst) to ten sam numer
+    return re.sub(r"\^(?=[a-z])", "", n.replace("_", "^").lower()) if n else n
 
 
 def _adres(jid: str) -> tuple:

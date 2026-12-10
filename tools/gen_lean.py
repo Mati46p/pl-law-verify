@@ -13,7 +13,7 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from check_refs import adres, norm  # noqa: E402
-from parse_act import parsuj  # noqa: E402
+from parse_act import KONCOWE_RE, parsuj, rodzice  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 POZIOMY = ("art.", "ust.", "pkt", "lit.")
@@ -99,6 +99,8 @@ def generuj_pelny(html: str, eli: str, title: str) -> tuple[str, int, int, list[
         if not s:
             continue
         para = (nr(s), nr(cel), o["tekst"])
+        if cel in istniejace and cel in martwe and any(KONCOWE_RE.search(teksty.get(x, "")) for x in [o["z"]] + rodzice(o["z"])):
+            continue  # przepis koncowy ("wchodzi w zycie") wskazujacy pozniej uchylony artykul: historia, nie usterka
         if cel in istniejace and cel in martwe:
             martwe_ref.append(para)
             szczegoly_uch.append({"przepis": tekst_adresu(s), "odeslanie": o["tekst"],

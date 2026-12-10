@@ -189,3 +189,41 @@ class TestPrecyzja21(unittest.TestCase):
         w = self._art("Przepisy wydane na podstawie art. 15 ust. 2 zachowują moc.")
         self.assertEqual(w["odeslania"], [])
         self.assertEqual(w["odeslania_obce"][0]["powod"], "brak_celu:koncowe")
+
+
+class TestPrzymiotnikAktu(unittest.TestCase):
+    def test_unijny_kodeks_celny_to_obce(self):
+        import tempfile
+        html = ('<div class="unit unit_arti pro-text" id="arti_1"><div>Art. 1. Tekst.</div></div>'
+                '<div class="unit unit_arti pro-text" id="arti_2"><div>Art. 2. Zgodnie z art. 9 unijnego kodeksu celnego'
+                ' stosuje się art. 1.</div></div>')
+        with tempfile.TemporaryDirectory() as d:
+            p = os.path.join(d, "a.html")
+            open(p, "w", encoding="utf-8").write(html)
+            w = parse_act.parsuj(p)
+        self.assertEqual([o["art"] for o in w["odeslania"]], ["1"])
+        self.assertEqual([o["art"] for o in w["odeslania_obce"]], ["9"])
+
+    def _parsuj(self, html):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            p = os.path.join(d, "a.html")
+            open(p, "w", encoding="utf-8").write(html)
+            return parse_act.parsuj(p)
+
+    def test_tfue_i_akapit_to_obce(self):
+        u = '<div class="unit unit_arti pro-text" id="arti_%s"><div>Art. %s. %s</div></div>'
+        w = self._parsuj(u % ("1", "1", "Tekst.") + u % ("2", "2", "Zakaz z art. 101 lub art. 102 TFUE oraz art. 23 akapit pierwszy rozporządzenia 2019/203."))
+        self.assertEqual(w["odeslania"], [])
+
+    def test_indeks_gorny_zlepiony_ze_slowem(self):
+        u = '<div class="unit unit_arti pro-text" id="arti_%s"><div>Art. %s. %s</div></div>'
+        w = self._parsuj(u % ("129^1", "129^1", "X.") + u % ("152^6^a", "152^6^a", "Y.")
+                         + u % ("2", "2", "Zgodnie z art. 129^1ust. 4 oraz art. 152^6a ust. 1."))
+        self.assertEqual(sorted(o["art"] for o in w["odeslania"]), ["129^1", "152^6a"])
+        self.assertEqual(w["odeslania_obce"], [])
+
+    def test_dzialy_i_rozdzialy_w_ogonie_odeslania(self):
+        u = '<div class="unit unit_arti pro-text" id="arti_%s"><div>Art. %s. %s</div></div>'
+        w = self._parsuj(u % ("1", "1", "Tekst.") + u % ("2", "2", "Stosuje się odpowiednio przepisy art. 29 oraz działu III rozdziałów 14 i 15 oraz działów IV i VIIIa ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa."))
+        self.assertEqual(w["odeslania"], [])
