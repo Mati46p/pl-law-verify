@@ -72,6 +72,13 @@
               "string",
               "null"
             ]
+          },
+          "plik_lean": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "URL pliku PlLaw/Acts/DU_<rok>_<poz>.lean w repo (na zrodlo.commit) albo null, gdy pliku nie ma"
           }
         }
       }

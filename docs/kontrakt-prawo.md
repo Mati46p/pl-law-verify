@@ -8,11 +8,28 @@ Schematy JSON Schema (2020-12): `schema/prawo/*.schema.json`. Pliki są płaskie
 | `indeks.json` | `indeks.schema.json` | `wersja`, `wygenerowano`, `zrodlo{repo,commit}`, `statystyki{akty,wnioski,wg_kategorii,wg_rodzaju}`, `akty[{eli,tytul,wnioski}]` | `/prawo` |
 | `wnioski.json` | `wnioski.schema.json` | `wersja`, `wnioski[]` – wszystkie wnioski | `/prawo/wnioski` |
 | `akt_<eli z / → _>.json` | `akt.schema.json` | `wersja`, `eli`, `tytul`, `wnioski[]` (np. `akt_DU_2001_1382.json`) | `/prawo/akt/[eli]` |
+| `sprzecznosci.json` | `sprzecznosci.schema.json` | `wersja`, `sprzecznosci[]` – kandydaci na sprzeczność norm (z `norm_candidates.json`) | `/prawo/sprzecznosci` |
+| `akty_nazwy.json` | `akty_nazwy.schema.json` | tablica `[{eli,tytul,skroty[]}]` – nazwy i skróty aktów (do przypisów czatu) | – |
 | `graf.json` | `graf.schema.json` | `wersja`, `wezly[{id,etykieta,wnioski}]`, `krawedzie[{z,do,rodzaj}]` | `/prawo/graf` |
 
 Wniosek: `id` (sha1[:12] z eli+przepis+rodzaj+cytat, stabilny), `eli`, `przepis`, `kategoria`, `rodzaj`,
 `werdykt|null`, `typ|null`, `twierdzenie`, `cytat`, `link`, `uwaga|null`. Werdykt dołączany po (eli, przepis)
 z `results/werdykty_usterek.json`; brak werdyktu = `null`.
+
+Pole opcjonalne wniosku: `plik_lean` – URL `https://github.com/Mati46p/pl-law-verify/blob/<commit>/PlLaw/Acts/DU_<rok>_<poz>.lean`
+(`<commit>` = `zrodlo.commit` z indeksu) albo `null`, gdy pliku `.lean` aktu nie ma w repo.
+
+Sprzeczność: `id` (sha1[:12] z a+b+klasa+czynnosc, stabilny), `a`, `b` (id norm), `klasa`, `czynnosc`, `podmiot`,
+`modalnosci[]`, `przepisy[]`, `cytaty[]`, `model_z3` (obiekt `{warunek: bool}` – model znaleziony przez Z3),
+`eli` (akt; dziś zawsze Kodeks cywilny `DU/1964/93`, bo kandydaci pochodzą z `data/norms/kc_535_602.json`; `null`
+dozwolone, gdy aktu nie da się ustalić). Indeks ma opcjonalne `statystyki.sprzecznosci` (liczba).
+
+`akty_nazwy.json`: `eli`, `tytul` (z `data/acts`, w drugiej kolejności etykieta węzła grafu, ostatecznie samo `eli`),
+`skroty[]` – z małego słownika w kodzie (KC, KPC, KK, KPK, KP, KRO, KSH, KPA, Ordynacja podatkowa) po tytule
+„… r. - Kodeks …” (nowelizacje i kodeksy pokrewne, np. karny skarbowy, nie dostają skrótu); reszta `[]`.
+Zakres: akty z wnioskami, akty ze sprzecznościami i akty tytułowane w grafie.
+
+Zmiana jest addytywna: `wersja` zostaje `"1"` (nowe pola opcjonalne, nowe pliki).
 
 ## Wersjonowanie
 `wersja` podbijamy (np. "2") przy każdej zmianie łamiącej: usunięcie lub zmiana typu/znaczenia pola, zmiana

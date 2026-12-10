@@ -12,15 +12,37 @@ Wejscie (brak pliku = pusta sekcja):
   (z=src, do=dst, rodzaj=typ); wnioski wezla = liczba usterek aktu o tym eli.
   Tytul aktu = etykieta wezla typu "akt", o ile rozni sie od samego eli, inaczej null.
 
-Wyjscie: indeks.json, wnioski.json, graf.json oraz plaskie pliki akt_<eli z '/' -> '_'>.json.
+- norm_candidates.json: kandydaci na sprzecznosc norm -> sprzecznosci.json (eli = Kodeks cywilny, stala
+  ELI_KC = DU/1964/93, bo kandydaci pochodza z data/norms/kc_535_602.json).
+- ../data/acts/RRRR/POZ.json (obok katalogu wejscia): tytuly aktow dla akty_nazwy.json.
+- PlLaw/Acts/DU_RRRR_POZ.lean w korzeniu repo: istnienie pliku -> `plik_lean` we wnioskach.
+
+Wyjscie: indeks.json, wnioski.json, graf.json, sprzecznosci.json, akty_nazwy.json oraz plaskie pliki
+akt_<eli z '/' -> '_'>.json.
 Tylko stdlib.
 """
 import argparse
 import hashlib
 import json
 import subprocess
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from baza.dane import ELI_KC, normalizuj_eli  # noqa: E402
+
+KORZEN = Path(__file__).resolve().parent.parent
+# Skroty dopasowywane po tytule (male litery, bez kropki koncowej): tytul konczy sie ' r. - <fraza>' i nie jest nowelizacja.
+SKROTY = [
+    ("kodeks postepowania cywilnego", "KPC"), ("kodeks postępowania cywilnego", "KPC"),
+    ("kodeks postepowania karnego", "KPK"), ("kodeks postępowania karnego", "KPK"),
+    ("kodeks postepowania administracyjnego", "KPA"), ("kodeks postępowania administracyjnego", "KPA"),
+    ("kodeks rodzinny i opiekunczy", "KRO"), ("kodeks rodzinny i opiekuńczy", "KRO"),
+    ("kodeks spolek handlowych", "KSH"), ("kodeks spółek handlowych", "KSH"),
+    ("kodeks cywilny", "KC"), ("kodeks karny", "KK"), ("kodeks pracy", "KP"),
+    ("ordynacja podatkowa", "Ordynacja podatkowa"),
+]
 
 WERSJA = "1"
 REPO = "Mati46p/pl-law-verify"
@@ -36,6 +58,66 @@ def wczytaj(sciezka, domyslne):
 def id_wniosku(u):
     surowe = "|".join(str(u.get(k, "")) for k in ("eli", "przepis", "rodzaj", "cytat"))
     return hashlib.sha1(surowe.encode("utf-8")).hexdigest()[:12]
+
+
+def url_lean(eli, commit_hash, korzen):
+    n = normalizuj_eli(eli)
+    if not n or commit_hash in ("", "nieznany"):
+        return None
+    nazwa = "DU_" + n[3:].replace("/", "_") + ".lean"
+    if not (Path(korzen) / "PlLaw" / "Acts" / nazwa).is_file():
+        return None
+    return f"https://github.com/{REPO}/blob/{commit_hash}/PlLaw/Acts/{nazwa}"
+
+
+def id_sprzecznosci(c):
+    surowe = "|".join(str(c.get(k, "")) for k in ("a", "b", "klasa", "czynnosc"))
+    return hashlib.sha1(surowe.encode("utf-8")).hexdigest()[:12]
+
+
+def zbuduj_sprzecznosci(kandydaci):
+    wynik, widziane = [], set()
+    for c in kandydaci if isinstance(kandydaci, list) else []:
+        rek = {"id": id_sprzecznosci(c), "a": c.get("a", ""), "b": c.get("b", ""), "klasa": c.get("klasa", ""),
+               "czynnosc": c.get("czynnosc", ""), "podmiot": c.get("podmiot", ""),
+               "modalnosci": list(c.get("modalnosci") or []), "przepisy": list(c.get("przepisy") or []),
+               "cytaty": list(c.get("cytaty") or []),
+               "model_z3": {k: bool(v) for k, v in (c.get("model") or {}).items()},
+               "eli": c.get("eli") or ELI_KC}
+        if rek["id"] not in widziane:
+            widziane.add(rek["id"])
+            wynik.append(rek)
+    return wynik
+
+
+def skroty_dla(tytul):
+    t = (tytul or "").lower().strip().rstrip(".").strip()
+    for fraza, sk in SKROTY:
+        if t.endswith(" r. - " + fraza) and "o zmianie" not in t:
+            return [sk]
+    return []
+
+
+def zbuduj_akty_nazwy(elis, tytuly_graf, dane_akty):
+    wynik = []
+    for eli in sorted(elis):
+        tytul = dane_akty.get(eli) or tytuly_graf.get(eli) or eli
+        wynik.append({"eli": eli, "tytul": tytul, "skroty": skroty_dla(tytul)})
+    return wynik
+
+
+def tytuly_z_data(katalog):
+    wynik = {}
+    for p in sorted(Path(katalog).glob("*/*.json")):
+        try:
+            d = json.loads(p.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if isinstance(d, dict) and d.get("title"):
+            eli = normalizuj_eli(d.get("ELI") or f"DU/{p.parent.name}/{p.stem}")
+            if eli:
+                wynik[eli] = d["title"]
+    return wynik
 
 
 def indeks_werdyktow(werdykty):
@@ -55,7 +137,7 @@ def wybierz_werdykt(lista, cytat):
     return lista[0]
 
 
-def zbuduj_wnioski(usterki, werdykty):
+def zbuduj_wnioski(usterki, werdykty, commit_hash="", korzen=KORZEN):
     idx = indeks_werdyktow(werdykty)
     wynik, widziane = [], set()
     for u in usterki:
@@ -66,6 +148,7 @@ def zbuduj_wnioski(usterki, werdykty):
             "werdykt": w.get("werdykt") if w else None, "typ": w.get("typ") if w else None,
             "twierdzenie": u.get("twierdzenie", ""), "cytat": u.get("cytat", ""),
             "link": u.get("link", ""), "uwaga": w.get("uwaga") if w else None,
+            "plik_lean": url_lean(u.get("eli", ""), commit_hash, korzen),
         }
         if rek["id"] in widziane:
             continue
@@ -93,10 +176,13 @@ def zapisz(sciezka, obj):
     Path(sciezka).write_text(json.dumps(obj, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
-def eksportuj(wejscie, wyjscie):
+def eksportuj(wejscie, wyjscie, korzen=KORZEN, dane_akty=None):
     wejscie, wyjscie = Path(wejscie), Path(wyjscie)
     wyjscie.mkdir(parents=True, exist_ok=True)
-    wnioski = zbuduj_wnioski(wczytaj(wejscie / "faults.json", []), wczytaj(wejscie / "werdykty_usterek.json", []))
+    hash_commit = commit(korzen)
+    wnioski = zbuduj_wnioski(wczytaj(wejscie / "faults.json", []), wczytaj(wejscie / "werdykty_usterek.json", []),
+                             hash_commit, korzen)
+    sprzecznosci = zbuduj_sprzecznosci(wczytaj(wejscie / "norm_candidates.json", []))
     graf = wczytaj(wejscie / "graph.json", {})
     po_akcie = {}
     for w in wnioski:
@@ -115,11 +201,19 @@ def eksportuj(wejscie, wyjscie):
     wg = lambda k: {x: sum(1 for w in wnioski if w[k] == x) for x in sorted({w[k] for w in wnioski})}
     zapisz(wyjscie / "indeks.json", {
         "wersja": WERSJA, "wygenerowano": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "zrodlo": {"repo": REPO, "commit": commit(Path(__file__).resolve().parent.parent)},
+        "zrodlo": {"repo": REPO, "commit": hash_commit},
         "statystyki": {"akty": len(elis), "wnioski": len(wnioski),
-                       "wg_kategorii": wg("kategoria"), "wg_rodzaju": wg("rodzaj")},
+                       "wg_kategorii": wg("kategoria"), "wg_rodzaju": wg("rodzaj"),
+                       "sprzecznosci": len(sprzecznosci)},
         "akty": [{"eli": e, "tytul": tytuly.get(e), "wnioski": len(po_akcie[e])} for e in elis]})
     zapisz(wyjscie / "wnioski.json", {"wersja": WERSJA, "wnioski": wnioski})
+    zapisz(wyjscie / "sprzecznosci.json", {"wersja": WERSJA, "sprzecznosci": sprzecznosci})
+    tytuly_graf = {n["id"]: n["etykieta"] for n in graf.get("nodes", [])
+                   if n.get("typ") == "akt" and n.get("etykieta") and n["etykieta"] != n["id"]}
+    if dane_akty is None:
+        dane_akty = tytuly_z_data(wejscie.parent / "data" / "acts")
+    nazwane = set(elis) | {s["eli"] for s in sprzecznosci} | set(tytuly_graf)
+    zapisz(wyjscie / "akty_nazwy.json", zbuduj_akty_nazwy(nazwane, tytuly_graf, dane_akty))
     zapisz(wyjscie / "graf.json", {"wersja": WERSJA, "wezly": wezly, "krawedzie": kraw})
     return len(elis), len(wnioski), len(wezly), len(kraw)
 

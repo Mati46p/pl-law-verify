@@ -63,6 +63,10 @@
           "additionalProperties": {
             "type": "integer"
           }
+        },
+        "sprzecznosci": {
+          "type": "integer",
+          "minimum": 0
         }
       }
     },
