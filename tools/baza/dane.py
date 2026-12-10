@@ -141,6 +141,8 @@ class Baza:
 
     def usterki(self, eli=None, rodzaj=None, kategoria=None, limit=50, offset=0):
         eli_n = normalizuj_eli(eli) if eli else None
+        if eli and not eli_n:
+            return []  # niepoprawne ELI nie wyłącza filtra
         wery = {}
         for w in self._lista("werdykty_usterek"):
             wery[(w.get("stem"), w.get("przepis"), w.get("odeslanie"))] = w
