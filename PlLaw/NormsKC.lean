@@ -172,7 +172,7 @@ def n_kc_546_1_2b : Norma :=
 /-- art. 546^1 § 3: zapewnienie_warunkow_wyboru_i_sprawdzenia_rzeczy (czynnosc 150) -/
 def n_kc_546_1_3 : Norma :=
   { id := 32, podmiot := 10, modalnosc := obowiazek, czynnosc := 150,
-    warunki := [119, 30], bez := [], wyjatkiOd := [],
+    warunki := [119], bez := [], wyjatkiOd := [],
     szczegolnaWobec := [] }
 /-- art. 546^1 § 4: wyjasnienie_postanowien_umowy (czynnosc 113) -/
 def n_kc_546_1_4 : Norma :=

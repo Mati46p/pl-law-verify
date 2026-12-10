@@ -99,7 +99,8 @@ N("art. 546^1 § 2", "informacje, o których mowa w § 1, powinny znajdować si�
 N("art. 546^1 § 2", "sprzedawca jest obowiązany umieścić w miejscu sprzedaży informację", S, OB, "umieszczenie_informacji_w_miejscu_sprzedazy",
   f"{US} {KON} brak_rzecz_w_opakowaniu_jednostkowym_lub_zestawie")
 N("art. 546^1 § 3", "Sprzedawca jest obowiązany zapewnić w miejscu sprzedaży odpowiednie warunki techniczno-organizacyjne", S, OB,
-  "zapewnienie_warunkow_wyboru_i_sprawdzenia_rzeczy", f"{US} {KON}", p="srednia", u="Konsument wynika z kontekstu paragrafu 1.")
+  "zapewnienie_warunkow_wyboru_i_sprawdzenia_rzeczy", US,
+  u="Bez warunku konsumenta: tekst § 3 go nie zawiera (decyzja właściciela, #11).")
 N("art. 546^1 § 4", "Na żądanie kupującego sprzedawca jest obowiązany wyjaśnić znaczenie poszczególnych postanowień umowy", S, OB,
   "wyjasnienie_postanowien_umowy", f"{US} {KON} zadanie_kupujacego_wyjasnienia_umowy", p="srednia")
 N("art. 546^1 § 5", "Sprzedawca jest obowiązany wydać kupującemu wraz z rzeczą sprzedaną wszystkie elementy jej wyposażenia oraz sporządzone w języku polskim instrukcje",

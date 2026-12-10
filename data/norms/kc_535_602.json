@@ -536,13 +536,12 @@
   "modalnosc": "obowiazek",
   "czynnosc": "zapewnienie_warunkow_wyboru_i_sprawdzenia_rzeczy",
   "warunki": [
-   "umowa_sprzedazy",
-   "kupujacy_konsument"
+   "umowa_sprzedazy"
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "srednia",
-  "uwagi": "Konsument wynika z kontekstu paragrafu 1."
+  "pewnosc": "wysoka",
+  "uwagi": "Bez warunku konsumenta: tekst § 3 go nie zawiera (decyzja właściciela, #11)."
  },
  {
   "id": "kc-546_1-4",
