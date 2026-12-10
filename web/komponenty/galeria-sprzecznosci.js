@@ -1,102 +1,124 @@
-// <galeria-sprzecznosci> – galeria kandydatów na sprzeczności norm (Refs #29).
-// Użycie: el.dane = obiekt dowody.json. Zdarzenie: 'wybierz-norme' {detail:{id}}.
-const KLASY = {
-  sprzecznosc: { etykieta: 'sprzeczność', css: 'k-sprz' },
-  pozorna_lex_specialis: { etykieta: 'pozorna – lex specialis', css: 'k-poz' },
-  pozorna_wyjatek: { etykieta: 'pozorna – wyjątek', css: 'k-poz' },
-};
+// <galeria-sprzecznosci> – pary norm wskazane przez Z3 (Refs #29).
+// API: el.dane = dowody.json. Zdarzenie 'wybierz-norme' {detail:{id}}.
+// Wszystkie dane z JSON trafiają do DOM przez textContent.
+import { TOKENY, WSPOLNE, ikona, ladnie, MODALNOSC, KLASY } from "./tokeny.js";
 
-const STYL = `
-:host{
-  --gs-tlo:#f6f7f9;--gs-karta:#fff;--gs-tekst:#1c2430;--gs-przyt:#5b6675;
-  --gs-linia:#d9dee5;--gs-akcent:#1f5fbf;
-  --gs-sprz:#b3261e;--gs-sprz-tlo:#fde8e6;--gs-poz:#4a5361;--gs-poz-tlo:#e6e9ee;
-  --gs-tak:#1a7f37;--gs-nie:#b3261e;
-  display:block;color:var(--gs-tekst);background:var(--gs-tlo);
-  font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;padding:16px;box-sizing:border-box;
+const STYL = `${TOKENY}${WSPOLNE}
+:host{position:relative}
+.pasek{display:flex;flex-wrap:wrap;gap:var(--sp-24) var(--sp-40);align-items:flex-end;justify-content:space-between;margin-bottom:var(--sp-24)}
+.liczniki{display:flex;gap:var(--sp-40);flex-wrap:wrap}
+.licznik{display:grid;gap:var(--sp-2)}
+.licznik b{font:600 var(--t-3xl)/1 var(--font-ui);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.licznik span{display:inline-flex;align-items:center;gap:var(--sp-8);color:var(--tekst-2);font-size:var(--t-sm)}
+.licznik.sprz span .ik{color:var(--sprz)}.licznik.poz span .ik{color:var(--poz)}
+
+.siatka{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:var(--sp-24)}
+.karta{position:relative;min-width:0;display:flex;flex-direction:column;gap:var(--sp-16);padding:var(--sp-24);
+  background:var(--pow);border-radius:var(--r-duzy);box-shadow:var(--cien-1);
+  transition:transform var(--dur-krotki) var(--ease-wejscie)}
+.karta::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:var(--cien-2);opacity:0;pointer-events:none;
+  transition:opacity var(--dur-krotki) var(--ease-wejscie)}
+.karta:hover,.karta:focus-within{transform:translateY(-2px)}
+.karta:hover::after,.karta:focus-within::after{opacity:1}
+.karta>*{position:relative;z-index:1}
+.karta>.plak{align-self:flex-start}
+.kontekst{color:var(--tekst-2);font-size:var(--t-sm);overflow-wrap:anywhere}
+
+.para{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--sp-4);align-items:start}
+.sprzez{color:var(--tekst-2);justify-self:center;transform:rotate(90deg);display:flex}
+.norma{min-width:0;display:flex;flex-direction:column;gap:var(--sp-8);padding:var(--sp-12);border-radius:var(--r-sredni);background:var(--studnia)}
+.norma.wybrana{box-shadow:inset 3px 0 0 var(--akcent)}
+.przepis{font:600 var(--t-base)/1.3 var(--font-ui);overflow-wrap:anywhere}
+.modal{display:inline-flex;align-items:center;gap:var(--sp-4);align-self:flex-start;font-size:var(--t-sm);font-weight:600;color:var(--tekst)}
+.modal.zakaz{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.cytat{font:400 var(--t-sm)/1.55 var(--font-szeryf);color:var(--tekst);overflow-wrap:anywhere;
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden}
+.cytat.rozw{display:block;-webkit-line-clamp:unset;line-clamp:unset;overflow:visible}
+.akcje{display:flex;flex-wrap:wrap;gap:var(--sp-4) var(--sp-8);margin-top:auto}
+.link{display:inline-flex;align-items:center;gap:var(--sp-4);min-height:44px;padding:0 var(--sp-8);margin-left:calc(var(--sp-8) * -1);
+  border:0;border-radius:var(--r-maly);background:transparent;color:var(--akcent);font-size:var(--t-sm);font-weight:600;
+  transition:background-color var(--dur-mikro) var(--ease-wejscie)}
+.link:hover{background:var(--akcent-tlo)}
+.link.cichy{color:var(--tekst-2);font-weight:500}
+.link.cichy:hover{color:var(--tekst);background:transparent}
+.link .ik{transition:transform var(--dur-krotki) var(--ease-wejscie)}
+.link[aria-expanded="true"] .ik{transform:rotate(180deg)}
+
+.z3{display:grid;gap:var(--sp-8);padding-top:var(--sp-16);border-top:1px solid var(--linia)}
+.z3 h3{font:600 var(--t-sm)/1.3 var(--font-ui)}
+.z3 .podsumowanie{color:var(--tekst-2);font-size:var(--t-sm)}
+.chipy{display:flex;flex-wrap:wrap;gap:var(--sp-8)}
+.chipy .chip{display:inline-flex;align-items:center;gap:var(--sp-4);padding:var(--sp-2) var(--sp-8) var(--sp-2) var(--sp-4);border-radius:var(--r-pig);
+  font:400 var(--t-xs)/1.5 var(--font-mono);background:var(--ok-tlo);color:var(--ok);overflow-wrap:anywhere}
+.chipy .chip.nie{background:var(--studnia);color:var(--tekst-2)}
+.reszta{display:none}.reszta.otwarte{display:flex}
+.lean{font:400 var(--t-xs)/1.4 var(--font-mono);color:var(--tekst-2)}
+
+.pusto{display:grid;justify-items:center;gap:var(--sp-12);padding:var(--sp-64) var(--sp-24);text-align:center;color:var(--tekst-2);
+  background:var(--pow);border-radius:var(--r-duzy);box-shadow:var(--cien-1)}
+.pusto p{max-width:42ch;color:var(--tekst)}
+
+@media (prefers-reduced-motion:no-preference){
+  .karta{animation:wejscie var(--dur-dlugi) var(--ease-wejscie) backwards;animation-delay:calc(var(--i,0) * 40ms)}
+  @keyframes wejscie{from{opacity:0;transform:translateY(12px)}}
 }
-@media (prefers-color-scheme:dark){
-  :host{
-    --gs-tlo:#12161c;--gs-karta:#1b212a;--gs-tekst:#e6e9ee;--gs-przyt:#9aa5b4;
-    --gs-linia:#2d3541;--gs-akcent:#7fb0ff;
-    --gs-sprz:#ff8a80;--gs-sprz-tlo:#4a1f1c;--gs-poz:#c3cad5;--gs-poz-tlo:#2b323d;
-    --gs-tak:#5fd47f;--gs-nie:#ff8a80;
-  }
-}
-*{box-sizing:border-box}
-header{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;margin-bottom:16px}
-.liczniki{display:flex;flex-wrap:wrap;gap:8px}
-.licznik{padding:4px 10px;border-radius:999px;background:var(--gs-karta);border:1px solid var(--gs-linia);font-size:13px}
-.licznik b{font-variant-numeric:tabular-nums}
-.filtry{display:flex;gap:6px;flex-wrap:wrap}
-.filtry button{font:inherit;padding:6px 12px;border-radius:8px;border:1px solid var(--gs-linia);
-  background:var(--gs-karta);color:var(--gs-tekst);cursor:pointer}
-.filtry button[aria-pressed="true"]{background:var(--gs-akcent);border-color:var(--gs-akcent);color:#fff}
-.filtry button:focus-visible,.przepis:focus-visible{outline:2px solid var(--gs-akcent);outline-offset:2px}
-.siatka{display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:16px}
-.karta{background:var(--gs-karta);border:1px solid var(--gs-linia);border-radius:12px;padding:14px;
-  display:flex;flex-direction:column;gap:12px;min-width:0}
-.plakietka{align-self:flex-start;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:600}
-.k-sprz{background:var(--gs-sprz-tlo);color:var(--gs-sprz)}
-.k-poz{background:var(--gs-poz-tlo);color:var(--gs-poz)}
-.meta{color:var(--gs-przyt);font-size:12px}
-.normy{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.norma{border:1px solid var(--gs-linia);border-radius:8px;padding:10px;min-width:0}
-.przepis{all:unset;cursor:pointer;color:var(--gs-akcent);font-weight:600;text-decoration:underline;
-  display:inline-block;max-width:100%;overflow-wrap:anywhere}
-.modalnosc{display:block;color:var(--gs-przyt);font-size:12px;margin:2px 0 6px}
-blockquote{margin:0;padding-left:8px;border-left:3px solid var(--gs-linia);font-size:13px;overflow-wrap:anywhere}
-h3{margin:0 0 4px;font-size:13px}
-ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
-li{font-size:13px;overflow-wrap:anywhere}
-.tak{color:var(--gs-tak)}.nie{color:var(--gs-nie)}
-.lean{margin-top:6px;font-family:ui-monospace,Consolas,monospace;font-size:12px;color:var(--gs-przyt);overflow-wrap:anywhere}
-.pusto{padding:32px;text-align:center;color:var(--gs-przyt);background:var(--gs-karta);
-  border:1px dashed var(--gs-linia);border-radius:12px}
 @media (max-width:599px){
-  :host{padding:12px}
-  .siatka{grid-template-columns:1fr}
-  .normy{grid-template-columns:1fr}
+  .karta{padding:var(--sp-16)}
+  .licznik b{font-size:var(--t-2xl)}
+  .liczniki{gap:var(--sp-24)}
+  .segment{width:100%}.segment button{flex:1;padding:0 var(--sp-8)}
 }
 `;
+
+const OBIEKT = o => (o && typeof o === "object" ? o : {});
 
 class GaleriaSprzecznosci extends HTMLElement {
   constructor() {
     super();
     this._dane = null;
-    this._filtr = 'wszystkie';
-    this._root = this.attachShadow({ mode: 'open' });
-    this._root.addEventListener('click', (e) => this._klik(e));
+    this._filtr = "wszystkie";
+    this._wybrana = null;
+    this._rozw = new Set();
+    this._root = this.attachShadow({ mode: "open" });
+    this._root.addEventListener("click", e => this._klik(e));
   }
-
   get dane() { return this._dane; }
-  set dane(v) { this._dane = v && typeof v === 'object' ? v : null; this._render(); }
-
+  set dane(v) { this._dane = v && typeof v === "object" ? v : null; this._render(); }
   connectedCallback() { this._render(); }
 
   _klik(e) {
-    const t = e.target.closest ? e.target.closest('[data-filtr],[data-id]') : null;
+    const t = e.target.closest?.("[data-filtr],[data-id],[data-rozwin],[data-model]");
     if (!t) return;
-    if (t.dataset.filtr) {
-      this._filtr = t.dataset.filtr;
-      this._render();
-    } else if (t.dataset.id) {
-      this.dispatchEvent(new CustomEvent('wybierz-norme', {
-        detail: { id: t.dataset.id }, bubbles: true, composed: true,
-      }));
+    if (t.dataset.filtr) { this._filtr = t.dataset.filtr; this._render(); }
+    else if (t.dataset.id) {
+      this._wybrana = t.dataset.id;
+      this._root.querySelectorAll("[data-norma]").forEach(n => n.classList.toggle("wybrana", n.dataset.norma === this._wybrana));
+      this.dispatchEvent(new CustomEvent("wybierz-norme", { detail: { id: t.dataset.id }, bubbles: true, composed: true }));
+    } else if (t.dataset.rozwin) {
+      const k = t.dataset.rozwin, otw = !this._rozw.has(k);
+      otw ? this._rozw.add(k) : this._rozw.delete(k);
+      t.setAttribute("aria-expanded", String(otw));
+      t.querySelector(".lt").textContent = otw ? "Zwiń cytat" : "Rozwiń cytat";
+      t.closest(".norma").querySelector(".cytat").classList.toggle("rozw", otw);
+    } else if (t.dataset.model) {
+      const blok = t.closest(".z3").querySelector(".reszta");
+      const otw = !blok.classList.contains("otwarte");
+      blok.classList.toggle("otwarte", otw);
+      t.setAttribute("aria-expanded", String(otw));
+      t.querySelector(".lt").textContent = otw ? "Ukryj fałszywe fakty" : t.dataset.etykieta;
     }
   }
 
   _widoczne(kand) {
-    if (this._filtr === 'sprzecznosci') return kand.filter((k) => k.klasa === 'sprzecznosc');
-    if (this._filtr === 'pozorne') return kand.filter((k) => k.klasa !== 'sprzecznosc');
+    if (this._filtr === "sprzecznosci") return kand.filter(k => k.klasa === "sprzecznosc");
+    if (this._filtr === "pozorne") return kand.filter(k => k.klasa !== "sprzecznosc");
     return kand;
   }
 
   _render() {
     const r = this._root;
     r.replaceChildren();
-    const st = document.createElement('style');
+    const st = document.createElement("style");
     st.textContent = STYL;
     r.append(st);
 
@@ -109,80 +131,100 @@ class GaleriaSprzecznosci extends HTMLElement {
       for (const d of dzieci) if (d) n.append(d);
       return n;
     };
+    // Ikony to stałe SVG z tokeny.js (nie dane z JSON), więc innerHTML jest tu bezpieczny.
+    const ik = (nazwa, rozm) => { const s = el("span"); s.style.display = "contents"; s.innerHTML = ikona(nazwa, rozm); return s.firstChild; };
+    this._el = el; this._ik = ik;
 
-    const kand = Array.isArray(this._dane && this._dane.kandydaci) ? this._dane.kandydaci : [];
-    const normy = (this._dane && this._dane.normy) || {};
-    const lic = { sprzecznosc: 0, pozorna_lex_specialis: 0, pozorna_wyjatek: 0 };
-    for (const k of kand) if (k.klasa in lic) lic[k.klasa]++;
+    const kand = Array.isArray(OBIEKT(this._dane).kandydaci) ? this._dane.kandydaci : [];
+    const normy = OBIEKT(OBIEKT(this._dane).normy);
+    const nSprz = kand.filter(k => k.klasa === "sprzecznosc").length;
 
-    const liczniki = el('div', { cls: 'liczniki' });
-    const dodajLicznik = (txt, n) => {
-      const c = el('span', { cls: 'licznik', text: txt + ': ' });
-      c.append(el('b', { text: String(n) }));
-      liczniki.append(c);
-    };
-    dodajLicznik('Sprzeczności', lic.sprzecznosc);
-    dodajLicznik('Pozorne – lex specialis', lic.pozorna_lex_specialis);
-    dodajLicznik('Pozorne – wyjątek', lic.pozorna_wyjatek);
-
-    const filtry = el('div', { cls: 'filtry', attrs: { role: 'group', 'aria-label': 'Filtr klasy' } });
-    for (const [id, txt] of [['wszystkie', 'Wszystkie'], ['sprzecznosci', 'Sprzeczności'], ['pozorne', 'Pozorne']]) {
-      filtry.append(el('button', {
-        text: txt, data: { filtr: id },
-        attrs: { type: 'button', 'aria-pressed': String(this._filtr === id) },
-      }));
+    const liczniki = el("div", { cls: "liczniki", attrs: { role: "group", "aria-label": "Liczba par" } });
+    for (const [cls, ikn, txt, n] of [["", "wszystkie", "Wszystkie pary", kand.length],
+      ["sprz", "sprzecznosc", "Sprzeczności", nSprz], ["poz", "pozorna", "Pozorne", kand.length - nSprz]]) {
+      const w = el("div", { cls: "licznik " + cls }, el("b", { text: String(n) }));
+      const s = el("span"); s.append(ik(ikn, 16), document.createTextNode(txt));
+      w.append(s); liczniki.append(w);
     }
-    r.append(el('header', {}, liczniki, filtry));
+    const filtry = el("div", { cls: "segment", attrs: { role: "group", "aria-label": "Filtr klasy" } });
+    for (const [id, txt] of [["wszystkie", "Wszystkie"], ["sprzecznosci", "Sprzeczności"], ["pozorne", "Pozorne"]]) {
+      filtry.append(el("button", { text: txt, data: { filtr: id }, attrs: { type: "button", "aria-pressed": String(this._filtr === id) } }));
+    }
+    r.append(el("div", { cls: "pasek" }, liczniki, filtry));
 
     const lista = this._widoczne(kand);
     if (!lista.length) {
-      r.append(el('div', { cls: 'pusto', text: 'Brak kandydatów do pokazania' }));
+      const p = el("div", { cls: "pusto", attrs: { role: "status" } });
+      p.append(ik("szukaj", 32), el("p", { text: this._filtr === "sprzecznosci"
+        ? "Z3 nie wskazał żadnej prawdziwej sprzeczności. Przełącz filtr na „Pozorne”, żeby zobaczyć pary, które tylko wyglądają na kolizje."
+        : "Brak par do pokazania w tej kategorii." }));
+      r.append(p);
       return;
     }
-
-    const siatka = el('div', { cls: 'siatka' });
-    for (const k of lista) siatka.append(this._karta(k, normy, el));
+    const siatka = el("div", { cls: "siatka" });
+    lista.forEach((k, i) => siatka.append(this._karta(k, normy, i)));
     r.append(siatka);
   }
 
-  _norma(id, normy, el) {
-    const n = normy[id] || {};
-    const przepis = n.przepis || id || '?';
-    const box = el('div', { cls: 'norma' });
-    box.append(el('button', {
-      cls: 'przepis', text: przepis, data: { id: String(id) }, attrs: { type: 'button' },
-    }));
-    box.append(el('span', { cls: 'modalnosc', text: n.modalnosc || '' }));
-    box.append(el('blockquote', { text: n.cytat || '' }));
+  _norma(id, normy, klucz) {
+    const el = this._el, ik = this._ik;
+    const n = OBIEKT(normy[id]);
+    const mod = MODALNOSC[n.modalnosc];
+    const box = el("div", { cls: "norma" + (this._wybrana === id ? " wybrana" : ""), data: { norma: String(id) } });
+    box.append(el("h3", { cls: "przepis", text: n.przepis || id || "?" }));
+    const m = el("span", { cls: "modal " + (n.modalnosc || "") });
+    if (mod) m.append(ik(mod.ikona, 16));
+    m.append(document.createTextNode(mod ? mod.krotko : (n.modalnosc || "")));
+    box.append(m);
+    const txt = n.cytat || "";
+    const otw = this._rozw.has(klucz);
+    box.append(el("p", { cls: "cytat" + (otw ? " rozw" : ""), text: txt ? "„" + txt + "”" : "" }));
+    const akcje = el("div", { cls: "akcje" });
+    if (txt.length > 110) {
+      const b = el("button", { cls: "link cichy", attrs: { type: "button", "aria-expanded": String(otw) }, data: { rozwin: klucz } });
+      b.append(el("span", { cls: "lt", text: otw ? "Zwiń cytat" : "Rozwiń cytat" }), ik("szewron", 16));
+      akcje.append(b);
+    }
+    const z = el("button", { cls: "link", attrs: { type: "button", "aria-label": "Zobacz dowód: " + (n.przepis || id) }, data: { id: String(id) } });
+    z.append(el("span", { text: "Zobacz dowód" }), ik("strzalka", 16));
+    akcje.append(z);
+    box.append(akcje);
     return box;
   }
 
-  _karta(k, normy, el) {
-    const kl = KLASY[k.klasa] || { etykieta: String(k.klasa || '?'), css: 'k-poz' };
-    const karta = el('article', { cls: 'karta' });
-    karta.append(el('span', { cls: 'plakietka ' + kl.css, text: kl.etykieta }));
-    const meta = [k.czynnosc, k.podmiot].filter(Boolean).join(' · ');
-    if (meta) karta.append(el('div', { cls: 'meta', text: meta }));
+  _karta(k, normy, i) {
+    const el = this._el, ik = this._ik;
+    const kl = KLASY[k.klasa] || { etykieta: ladnie(k.klasa || "?"), css: "", ikona: "pozorna" };
+    const karta = el("article", { cls: "karta" });
+    karta.style.setProperty("--i", String(i));
+    const pl = el("span", { cls: "plak " + kl.css }); pl.append(ik(kl.ikona, 14), document.createTextNode(kl.etykieta));
+    karta.append(pl);
+    const kont = [k.czynnosc && ladnie(k.czynnosc), k.podmiot && "podmiot: " + ladnie(k.podmiot)].filter(Boolean).join(" · ");
+    if (kont) karta.append(el("p", { cls: "kontekst", text: kont }));
 
-    karta.append(el('div', { cls: 'normy' }, this._norma(k.a, normy, el), this._norma(k.b, normy, el)));
+    const sprz = el("span", { cls: "sprzez", attrs: { "aria-label": "kontra" } }); sprz.append(ik("wymiana", 24));
+    karta.append(el("div", { cls: "para" }, this._norma(k.a, normy, i + ":a"), sprz, this._norma(k.b, normy, i + ":b")));
 
-    const z3 = el('section');
-    z3.append(el('h3', { text: 'Kontrprzykład Z3' }));
-    const ul = el('ul');
-    const model = k.model && typeof k.model === 'object' ? k.model : {};
-    for (const [fakt, w] of Object.entries(model)) {
-      ul.append(el('li', {
-        cls: w ? 'tak' : 'nie',
-        text: (w ? '✓ ' : '✗ ') + fakt + ': ' + (w ? 'prawda' : 'fałsz'),
-      }));
+    const model = OBIEKT(k.model);
+    const wpisy = Object.entries(model);
+    const prawda = wpisy.filter(([, v]) => v), falsz = wpisy.filter(([, v]) => !v);
+    const z3 = el("section", { cls: "z3" });
+    z3.append(el("h3", { text: "Kontrprzykład Z3" }));
+    z3.append(el("p", { cls: "podsumowanie", text: wpisy.length ? `${wpisy.length} faktów: ${prawda.length} prawda, ${falsz.length} fałsz. Spełnione:` : "Brak modelu." }));
+    const chip = (f, v) => { const c = el("span", { cls: "chip" + (v ? "" : " nie") }); c.append(ik(v ? "ok" : "x", 14), document.createTextNode(f)); return c; };
+    const cp = el("div", { cls: "chipy" }); prawda.forEach(([f]) => cp.append(chip(f, true)));
+    if (prawda.length) z3.append(cp);
+    if (falsz.length) {
+      const et = `Pokaż fałszywe fakty (${falsz.length})`;
+      const b = el("button", { cls: "link cichy", attrs: { type: "button", "aria-expanded": "false" }, data: { model: "1", etykieta: et } });
+      b.append(el("span", { cls: "lt", text: et }), ik("szewron", 16));
+      const rs = el("div", { cls: "chipy reszta" }); falsz.forEach(([f]) => rs.append(chip(f, false)));
+      z3.append(b, rs);
     }
-    z3.append(ul);
-    if (k.lean_konflikt) z3.append(el('div', { cls: 'lean', text: 'Lean: ' + k.lean_konflikt }));
+    if (k.lean_konflikt) z3.append(el("p", { cls: "lean", text: "Lean: " + k.lean_konflikt }));
     karta.append(z3);
     return karta;
   }
 }
 
-if (!customElements.get('galeria-sprzecznosci')) {
-  customElements.define('galeria-sprzecznosci', GaleriaSprzecznosci);
-}
+if (!customElements.get("galeria-sprzecznosci")) customElements.define("galeria-sprzecznosci", GaleriaSprzecznosci);

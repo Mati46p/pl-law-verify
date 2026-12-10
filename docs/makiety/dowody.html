@@ -3,36 +3,112 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Widoki dowodów</title>
+<meta name="color-scheme" content="light dark">
+<title>Dowody</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
 <style>
-  :root { --tlo: #fafaf9; --tekst: #1c1917; }
-  @media (prefers-color-scheme: dark) { :root { --tlo: #1c1917; --tekst: #f5f5f4; } }
-  body { margin: 0; padding: 16px; background: var(--tlo); color: var(--tekst); font: 15px/1.5 system-ui, sans-serif; }
-  main { max-width: 1200px; margin: 0 auto; display: grid; gap: 32px; }
-  h1 { font-size: 1.3rem; margin: 0; }
+  /* Tokeny strony wstrzykuje moduł poniżej z tokeny.js (:host → :root). Do tego czasu: kolory systemowe. */
+  html { background: Canvas; }
+  body { margin: 0; background: var(--tlo, Canvas); color: var(--tekst, CanvasText); font: 400 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .kontener { max-width: 1200px; margin: 0 auto; padding: var(--sp-40, 40px) var(--sp-16, 16px) var(--sp-96, 96px); display: grid; gap: var(--sp-64, 64px); }
+  header.strona { display: grid; gap: var(--sp-12); max-width: 68ch; }
+  h1 { margin: 0; font: 600 clamp(2rem, 5vw, 3rem)/1.05 var(--font-szeryf); letter-spacing: -.02em; }
+  .lead { margin: 0; color: var(--tekst-2); font-size: var(--t-lg); text-wrap: pretty; }
+  .lead b { color: var(--tekst); font-weight: 600; font-variant-numeric: tabular-nums; }
+  section h2 { margin: 0 0 var(--sp-24); font: 600 var(--t-xl)/1.2 var(--font-ui); letter-spacing: -.01em; }
+  .naglowek-dowodu { display: flex; flex-wrap: wrap; gap: var(--sp-16); align-items: end; justify-content: space-between; margin-bottom: var(--sp-24); }
+  .naglowek-dowodu h2 { margin: 0; }
+  .wybor { display: grid; gap: var(--sp-4); font-size: var(--t-sm); color: var(--tekst-2); }
+  .wybor select { min-height: 44px; max-width: 100%; padding: 0 var(--sp-12); border: 0; border-radius: var(--r-sredni);
+    background: var(--studnia); color: var(--tekst); font: 500 var(--t-sm) var(--font-ui); }
+  #dowod-sekcja { scroll-margin-top: var(--sp-24); }
+  #dowod-sekcja h2:focus { outline: none; }
+  #dowod-sekcja h2:focus-visible { outline: 2px solid var(--akcent); outline-offset: 4px; }
+  :focus-visible { outline: 2px solid var(--akcent); outline-offset: 2px; }
+  .blad { padding: var(--sp-24); border-radius: var(--r-duzy); background: var(--sprz-tlo); color: var(--sprz); }
+  @media (min-width: 720px) { .kontener { padding-left: var(--sp-40, 40px); padding-right: var(--sp-40, 40px); } }
 </style>
+<script type="module">
+  import { TOKENY, WSPOLNE } from '../../web/komponenty/tokeny.js';
+  const s = document.createElement('style');
+  s.textContent = TOKENY.replaceAll(':host', ':root');
+  document.head.append(s);
+</script>
 <script type="module" src="../../web/komponenty/dowod-trojka.js"></script>
 <script type="module" src="../../web/komponenty/galeria-sprzecznosci.js"></script>
 </head>
 <body>
-<main>
-  <h1>Przepis → Lean → Z3</h1>
-  <dowod-trojka norma="kc-535-1"></dowod-trojka>
-  <h1>Galeria sprzeczności</h1>
-  <galeria-sprzecznosci></galeria-sprzecznosci>
-</main>
+<div class="kontener">
+  <header class="strona">
+    <h1>Dowody</h1>
+    <p class="lead" id="lead">Wczytuję dane pilota…</p>
+  </header>
+
+  <section aria-labelledby="h-pary">
+    <h2 id="h-pary">Pary wskazane przez Z3</h2>
+    <galeria-sprzecznosci></galeria-sprzecznosci>
+  </section>
+
+  <section id="dowod-sekcja" aria-labelledby="h-dowod">
+    <div class="naglowek-dowodu">
+      <h2 id="h-dowod" tabindex="-1">Dowód krok po kroku</h2>
+      <label class="wybor">Norma<select id="wybor-normy"></select></label>
+    </div>
+    <dowod-trojka></dowod-trojka>
+  </section>
+</div>
 <script type="module">
   // Podgląd lokalny: serwer statyczny z katalogu głównego worktree (fetch nie działa z file://).
-  const dane = await (await fetch('../../results/dowody.json')).json();
-  await customElements.whenDefined('dowod-trojka');
-  const trojka = document.querySelector('dowod-trojka');
-  trojka.dane = dane;
   const galeria = document.querySelector('galeria-sprzecznosci');
-  galeria.dane = dane;
-  galeria.addEventListener('wybierz-norme', e => {
-    trojka.setAttribute('norma', e.detail.id);
-    trojka.scrollIntoView({ behavior: 'smooth' });
-  });
+  const trojka = document.querySelector('dowod-trojka');
+  const wybor = document.getElementById('wybor-normy');
+  const lead = document.getElementById('lead');
+  try {
+    const odp = await fetch('../../results/dowody.json');
+    if (!odp.ok) throw new Error('HTTP ' + odp.status);
+    const dane = await odp.json();
+    await Promise.all([customElements.whenDefined('dowod-trojka'), customElements.whenDefined('galeria-sprzecznosci')]);
+
+    // Liczby biorę z danych, nie wpisuję na stałe.
+    const nNorm = Object.keys(dane.normy || {}).length;
+    const nPar = (dane.kandydaci || []).length;
+    const b = n => { const e = document.createElement('b'); e.textContent = String(n); return e; };
+    lead.replaceChildren(
+      'Pilot Kodeksu cywilnego, art. 535–602: ', b(nNorm), ' norm sprawdzonych solverem Z3, ',
+      b(nPar), ' par wskazanych jako możliwe kolizje. Wybierz parę, żeby zobaczyć, dlaczego maszyna tak uznała: przepis, formalizację w Lean i kontrprzykład z Z3.');
+
+    for (const [id, n] of Object.entries(dane.normy || {})) {
+      const o = document.createElement('option');
+      o.value = id; o.textContent = `${n.przepis || id} – ${id}`;
+      wybor.append(o);
+    }
+    const start = (dane.kandydaci && dane.kandydaci[0] && dane.kandydaci[0].a) || Object.keys(dane.normy || {})[0];
+    galeria.dane = dane;
+    trojka.dane = dane;
+    if (start) { trojka.setAttribute('norma', start); wybor.value = start; }
+
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const pokaz = (id, przewin) => {
+      if (trojka.getAttribute('norma') !== id) trojka.setAttribute('norma', id);
+      wybor.value = id;
+      if (!przewin) return;
+      const sekcja = document.getElementById('dowod-sekcja');
+      sekcja.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
+      document.getElementById('h-dowod').focus({ preventScroll: true });
+      trojka.podswietl();
+    };
+    galeria.addEventListener('wybierz-norme', e => pokaz(e.detail.id, true));
+    trojka.addEventListener('wybierz-norme', e => pokaz(e.detail.id, false));
+    wybor.addEventListener('change', () => pokaz(wybor.value, false));
+  } catch (err) {
+    lead.textContent = '';
+    const d = document.createElement('div');
+    d.className = 'blad'; d.setAttribute('role', 'alert');
+    d.textContent = 'Nie udało się wczytać results/dowody.json (' + err.message + '). Uruchom serwer statyczny z katalogu głównego repozytorium.';
+    lead.replaceWith(d);
+  }
 </script>
 </body>
 </html>
