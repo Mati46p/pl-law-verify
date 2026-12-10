@@ -24,6 +24,7 @@ Tylko stdlib.
 import argparse
 import hashlib
 import json
+import re
 import subprocess
 import sys
 from datetime import datetime, timezone
@@ -31,6 +32,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from baza.dane import ELI_KC, normalizuj_eli  # noqa: E402
+from gen_lean import czysc_cytat  # noqa: E402
 
 KORZEN = Path(__file__).resolve().parent.parent
 # Skroty dopasowywane po tytule (male litery, bez kropki koncowej): tytul konczy sie ' r. - <fraza>' i nie jest nowelizacja.
@@ -53,6 +55,29 @@ def wczytaj(sciezka, domyslne):
         return json.loads(Path(sciezka).read_text(encoding="utf-8"))
     except (FileNotFoundError, json.JSONDecodeError):
         return domyslne
+
+
+_SEGMENTY = {"arti": "art.", "para": "§", "pass": "ust.", "pint": "pkt", "lett": "lit.", "tire": "tiret"}
+_CZYTELNY_RE = re.compile(r"^art\. \S+")
+_SEG_RE = re.compile(r"^(arti|para|pass|pint|lett|tire)_([0-9A-Za-z][0-9A-Za-z_]*)$")
+
+
+def przepis_czytelny(przepis):
+    """Id jednostki ("arti_477_9-para_2_1") -> "art. 477^9 § 2^1"; czytelny zapis zwraca bez zmian,
+    nieznany format (np. "pass_3", "chpt_I-arti_5", "pint_(1") = None, nigdy surowe id."""
+    p = (przepis or "").strip()
+    if not p:
+        return None
+    if _CZYTELNY_RE.match(p):
+        return p
+    czesci = []
+    for i, seg in enumerate(p.split("-")):
+        m = _SEG_RE.match(seg)
+        if not m or (i == 0) != (m[1] == "arti"):
+            return None
+        etykieta = "ust." if m[1] == "pass" else _SEGMENTY[m[1]]  # pass w artykule = ustep (jak w parse_act)
+        czesci.append(f"{etykieta} {m[2].replace('_', '^')}")
+    return " ".join(czesci)
 
 
 def id_wniosku(u):
@@ -94,7 +119,8 @@ def id_sprzecznosci(c):
 
 
 def zbuduj_sprzecznosci(kandydaci):
-    wynik, widziane = [], set()
+    """(sprzecznosci, pozorne): klasa `pozorna_*` (wyjatek, lex specialis) to nie sprzecznosc."""
+    wynik, pozorne, widziane = [], [], set()
     for c in kandydaci if isinstance(kandydaci, list) else []:
         rek = {"id": id_sprzecznosci(c), "a": c.get("a", ""), "b": c.get("b", ""), "klasa": c.get("klasa", ""),
                "czynnosc": c.get("czynnosc", ""), "podmiot": c.get("podmiot", ""),
@@ -104,8 +130,8 @@ def zbuduj_sprzecznosci(kandydaci):
                "eli": c.get("eli") or ELI_KC}
         if rek["id"] not in widziane:
             widziane.add(rek["id"])
-            wynik.append(rek)
-    return wynik
+            (pozorne if rek["klasa"].startswith("pozorna_") else wynik).append(rek)
+    return wynik, pozorne
 
 
 def skroty_dla(tytul):
@@ -156,23 +182,25 @@ def wybierz_werdykt(lista, cytat):
 
 
 def zbuduj_wnioski(usterki, werdykty, commit_hash="", korzen=KORZEN):
+    """(wnioski, usterki_zrodla): kategoria `zrodlo` to usterka parsowania, nie wniosek o prawie."""
     idx = indeks_werdyktow(werdykty)
-    wynik, widziane = [], set()
+    wynik, zrodlo, widziane = [], [], set()
     for u in usterki:
         w = wybierz_werdykt(idx.get((u.get("eli", ""), u.get("przepis", ""))), u.get("cytat", ""))
         rek = {
             "id": id_wniosku(u), "eli": u.get("eli", ""), "przepis": u.get("przepis", ""),
             "kategoria": u.get("kategoria", ""), "rodzaj": u.get("rodzaj", ""),
             "werdykt": w.get("werdykt") if w else None, "typ": w.get("typ") if w else None,
-            "twierdzenie": u.get("twierdzenie", ""), "cytat": u.get("cytat", ""),
+            "twierdzenie": u.get("twierdzenie", ""), "cytat": czysc_cytat(u.get("cytat", "")),
+            "przepisCzytelny": przepis_czytelny(u.get("przepis", "")),
             "link": u.get("link", ""), "uwaga": w.get("uwaga") if w else None,
             "plik_lean": url_lean(u.get("eli", ""), commit_hash, korzen),
         }
         if rek["id"] in widziane:
             continue
         widziane.add(rek["id"])
-        wynik.append(rek)
-    return wynik
+        (wynik if rek["kategoria"] in ("prawo", "niepewne") else zrodlo).append(rek)
+    return wynik, zrodlo
 
 
 def zbuduj_graf(graf, liczniki):
@@ -198,9 +226,9 @@ def eksportuj(wejscie, wyjscie, korzen=KORZEN, dane_akty=None):
     wejscie, wyjscie = Path(wejscie), Path(wyjscie)
     wyjscie.mkdir(parents=True, exist_ok=True)
     hash_commit = commit(korzen)
-    wnioski = zbuduj_wnioski(wczytaj(wejscie / "faults.json", []), wczytaj(wejscie / "werdykty_usterek.json", []),
+    wnioski, usterki_zrodla = zbuduj_wnioski(wczytaj(wejscie / "faults.json", []), wczytaj(wejscie / "werdykty_usterek.json", []),
                              hash_commit, korzen)
-    sprzecznosci = zbuduj_sprzecznosci(wczytaj(wejscie / "norm_candidates.json", []))
+    sprzecznosci, pozorne = zbuduj_sprzecznosci(wczytaj(wejscie / "norm_candidates.json", []))
     graf = wczytaj(wejscie / "graph.json", {})
     po_akcie = {}
     for w in wnioski:
@@ -222,15 +250,16 @@ def eksportuj(wejscie, wyjscie, korzen=KORZEN, dane_akty=None):
         "zrodlo": {"repo": REPO, "commit": hash_commit},
         "statystyki": {"akty": len(elis), "wnioski": len(wnioski),
                        "wg_kategorii": wg("kategoria"), "wg_rodzaju": wg("rodzaj"),
-                       "sprzecznosci": len(sprzecznosci)},
+                       "sprzecznosci": len(sprzecznosci), "pozorne": len(pozorne),
+                       "usterkiZrodla": len(usterki_zrodla)},
         "akty": [{"eli": e, "tytul": tytuly.get(e), "wnioski": len(po_akcie[e])} for e in elis]})
-    zapisz(wyjscie / "wnioski.json", {"wersja": WERSJA, "wnioski": wnioski})
-    zapisz(wyjscie / "sprzecznosci.json", {"wersja": WERSJA, "sprzecznosci": sprzecznosci})
+    zapisz(wyjscie / "wnioski.json", {"wersja": WERSJA, "wnioski": wnioski, "usterkiZrodla": usterki_zrodla})
+    zapisz(wyjscie / "sprzecznosci.json", {"wersja": WERSJA, "sprzecznosci": sprzecznosci, "pozorne": pozorne})
     tytuly_graf = {n["id"]: n["etykieta"] for n in graf.get("nodes", [])
                    if n.get("typ") == "akt" and n.get("etykieta") and n["etykieta"] != n["id"]}
     if dane_akty is None:
         dane_akty = tytuly_z_data(wejscie.parent / "data" / "acts")
-    nazwane = set(elis) | {s["eli"] for s in sprzecznosci} | set(tytuly_graf)
+    nazwane = set(elis) | {s["eli"] for s in sprzecznosci + pozorne} | set(tytuly_graf)
     zapisz(wyjscie / "akty_nazwy.json", zbuduj_akty_nazwy(nazwane, tytuly_graf, dane_akty))
     zapisz(wyjscie / "graf.json", {"wersja": WERSJA, "wezly": wezly, "krawedzie": kraw})
     return len(elis), len(wnioski), len(wezly), len(kraw)

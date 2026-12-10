@@ -107,9 +107,11 @@ def test_sprzecznosci_i_nazwy(wejscie, tmp_path):
     export_prawo.eksportuj(wejscie, a)
     export_prawo.eksportuj(wejscie, b)
     assert (a / "sprzecznosci.json").read_text(encoding="utf-8") == (b / "sprzecznosci.json").read_text(encoding="utf-8")
-    s = json.loads((a / "sprzecznosci.json").read_text(encoding="utf-8"))["sprzecznosci"]
+    plik = json.loads((a / "sprzecznosci.json").read_text(encoding="utf-8"))
+    assert plik["sprzecznosci"] == []  # fixture ma tylko pare pozorna
+    s = plik["pozorne"]
     assert len(s) == 1 and s[0]["eli"] == "DU/1964/93" and s[0]["model_z3"] == {"p": True, "q": False}
-    assert json.loads((a / "indeks.json").read_text(encoding="utf-8"))["statystyki"]["sprzecznosci"] == 1
+    assert json.loads((a / "indeks.json").read_text(encoding="utf-8"))["statystyki"]["pozorne"] == 1
     nazwy = {n["eli"]: n for n in json.loads((a / "akty_nazwy.json").read_text(encoding="utf-8"))}
     assert nazwy["DU/1964/93"]["skroty"] == ["KC"] and nazwy["DU/2001/1382"]["skroty"] == ["KC"]
     assert nazwy["DU/1999/5"]["skroty"] == []
@@ -119,3 +121,52 @@ def test_skroty():
     assert export_prawo.skroty_dla("Ustawa z dnia 6 czerwca 1997 r. - Kodeks karny.") == ["KK"]
     assert export_prawo.skroty_dla("Ustawa z dnia 10 września 1999 r. - Kodeks karny skarbowy.") == []
     assert export_prawo.skroty_dla("Ustawa z dnia 1 maja 2000 r. o zmianie ustawy - Kodeks pracy") == []
+
+
+def test_przepis_czytelny():
+    f = export_prawo.przepis_czytelny
+    assert f("arti_3-lett_a") == "art. 3 lit. a"
+    assert f("arti_477_9-para_2_1") == "art. 477^9 § 2^1"
+    assert f("arti_2-para_1-pint_6") == "art. 2 § 1 pkt 6"
+    assert f("arti_131_1a-para_1") == "art. 131^1a § 1"
+    assert f("arti_5-pass_1") == "art. 5 ust. 1"
+    assert f("arti_30-para_1-pint_1-lett_b-tire_1") == "art. 30 § 1 pkt 1 lit. b tiret 1"
+    assert f("art. 9 ust. 2") == "art. 9 ust. 2"
+    assert f("pass_3") is None and f("chpt_I-arti_5") is None and f("pint_(1") is None and f("") is None
+
+
+def test_pozorne_poza_sprzecznosciami():
+    kand = [{"a": "1", "b": "2", "klasa": "pozorna_wyjatek"}, {"a": "3", "b": "4", "klasa": "pozorna_lex_specialis"},
+            {"a": "5", "b": "6", "klasa": "prawdziwa"}]
+    s, p = export_prawo.zbuduj_sprzecznosci(kand)
+    assert [x["a"] for x in s] == ["5"] and [x["a"] for x in p] == ["1", "3"]
+    assert all(x["klasa"].startswith("pozorna_") for x in p)
+
+
+def test_zrodlo_poza_wnioskami(tmp_path, wejscie):
+    faults = json.loads((wejscie / "faults.json").read_text(encoding="utf-8"))
+    faults.append({**faults[0], "przepis": "arti_3-lett_a", "kategoria": "zrodlo", "rodzaj": "akt_bez_jednostek",
+                   "cytat": "x"})
+    faults.append({**faults[0], "eli": "DU/2000/9", "przepis": "arti_1", "kategoria": "zrodlo", "cytat": "y"})
+    faults.append({**faults[0], "przepis": "arti_4-para_1", "kategoria": "niepewne", "cytat": "z"})
+    _zapis(wejscie / "faults.json", faults)
+    out = tmp_path / "out"
+    export_prawo.eksportuj(wejscie, out)
+    wn = json.loads((out / "wnioski.json").read_text(encoding="utf-8"))
+    assert {w["kategoria"] for w in wn["wnioski"]} == {"prawo", "niepewne"}
+    assert len(wn["usterkiZrodla"]) == 2 and wn["usterkiZrodla"][0]["przepisCzytelny"] == "art. 3 lit. a"
+    st = json.loads((out / "indeks.json").read_text(encoding="utf-8"))["statystyki"]
+    assert st["wnioski"] == 3 and st["usterkiZrodla"] == 2 and st["pozorne"] == 1 and st["akty"] == 2
+    assert st["sprzecznosci"] == 0
+    assert not (out / "akt_DU_2000_9.json").exists()
+
+
+def test_czysc_cytat():
+    from gen_lean import czysc_cytat, wycinek
+    t = ("słowo " * 30) + "[Strona 5 PDF jest skanem, tekst z OCR] koniec"
+    assert "Strona" not in czysc_cytat(t) and "OCR" not in czysc_cytat(t)
+    tekst = "aaaa bbbb cccc dddd " * 10 + "SRODEK " + "aaaa bbbb cccc dddd " * 10
+    w = wycinek(tekst, "SRODEK")
+    assert w.startswith("… ") and w.endswith(" …")
+    assert all(s in ("aaaa", "bbbb", "cccc", "dddd", "SRODEK", "…") for s in w.split())
+    assert czysc_cytat("krótki cytat") == "krótki cytat"

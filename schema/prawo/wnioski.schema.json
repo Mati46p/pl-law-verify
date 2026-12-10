@@ -5,7 +5,8 @@
   "additionalProperties": false,
   "required": [
     "wersja",
-    "wnioski"
+    "wnioski",
+    "usterkiZrodla"
   ],
   "properties": {
     "wersja": {
@@ -27,7 +28,8 @@
           "twierdzenie",
           "cytat",
           "link",
-          "uwaga"
+          "uwaga",
+          "przepisCzytelny"
         ],
         "properties": {
           "id": {
@@ -79,9 +81,97 @@
               "null"
             ],
             "description": "URL pliku PlLaw/Acts/DU_<rok>_<poz>.lean w repo (na zrodlo.commit) albo null, gdy pliku nie ma"
+          },
+          "przepisCzytelny": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "przepis w zapisie czytelnym (art. 3 lit. a) albo null, gdy format nieznany"
           }
         }
       }
+    },
+    "usterkiZrodla": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "eli",
+          "przepis",
+          "kategoria",
+          "rodzaj",
+          "werdykt",
+          "typ",
+          "twierdzenie",
+          "cytat",
+          "link",
+          "uwaga",
+          "przepisCzytelny"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{12}$"
+          },
+          "eli": {
+            "type": "string"
+          },
+          "przepis": {
+            "type": "string"
+          },
+          "kategoria": {
+            "type": "string"
+          },
+          "rodzaj": {
+            "type": "string"
+          },
+          "werdykt": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "typ": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "twierdzenie": {
+            "type": "string"
+          },
+          "cytat": {
+            "type": "string"
+          },
+          "link": {
+            "type": "string"
+          },
+          "uwaga": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "plik_lean": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "URL pliku PlLaw/Acts/DU_<rok>_<poz>.lean w repo (na zrodlo.commit) albo null, gdy pliku nie ma"
+          },
+          "przepisCzytelny": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "przepis w zapisie czytelnym (art. 3 lit. a) albo null, gdy format nieznany"
+          }
+        }
+      },
+      "description": "usterki zrodla (parsowanie), nie wnioski o prawie"
     }
   }
 }

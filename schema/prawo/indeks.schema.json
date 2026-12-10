@@ -67,6 +67,14 @@
         "sprzecznosci": {
           "type": "integer",
           "minimum": 0
+        },
+        "pozorne": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "usterkiZrodla": {
+          "type": "integer",
+          "minimum": 0
         }
       }
     },
