@@ -122,13 +122,21 @@ class Drzewa(collections.abc.Mapping):
     """eli -> drzewo; indeks z samej kolumny eli, drzewo czytane dopiero na zadanie (filtr pyarrow)."""
 
     def __init__(self, data_dir) -> None:
-        import pyarrow.parquet as pq
-        self._pq = pq
         self._plik: dict[str, str] = {}
-        for f in sorted(glob.glob(os.path.join(str(data_dir), "hf", "dziennik-ustaw*md.parquet"))):
-            for eli in pq.read_table(f, columns=["eli"]).column("eli").to_pylist():
-                self._plik.setdefault(eli, f)
         self._cache: dict[str, dict | None] = {}
+        try:
+            import pyarrow.parquet as pq
+        except ImportError:
+            print("tree_to_html: brak pyarrow, drzewa HF niedostepne")
+            self._pq = None
+            return
+        self._pq = pq
+        for f in sorted(glob.glob(os.path.join(str(data_dir), "hf", "dziennik-ustaw*md.parquet"))):
+            # indeks tylko wierszy Z drzewem (batche: nie trzymamy drzew w pamieci)
+            for b in pq.ParquetFile(f).iter_batches(columns=["eli", "tree"], batch_size=500):
+                for eli, tr in zip(b.column("eli").to_pylist(), b.column("tree").to_pylist()):
+                    if tr:
+                        self._plik.setdefault(eli, f)
 
     def __getitem__(self, eli: str):
         if eli not in self._plik:
@@ -144,7 +152,7 @@ class Drzewa(collections.abc.Mapping):
         return self._cache[eli]
 
     def __contains__(self, eli) -> bool:
-        return eli in self._plik  # tanio: bez czytania drzewa (wiersz bez drzewa da KeyError w [])
+        return eli in self._plik  # indeks zawiera tylko wiersze z drzewem
 
     def __iter__(self):
         return iter(self._plik)

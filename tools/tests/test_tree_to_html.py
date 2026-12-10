@@ -59,8 +59,25 @@ class TestTreeDoHtml(unittest.TestCase):
         self.assertNotIn("para_1", ids)
 
 
-if __name__ == "__main__":
-    unittest.main()
+class TestDrzewaBezDrzewa(unittest.TestCase):
+    def test_wiersz_bez_drzewa_nie_jest_w_indeksie(self):
+        import json
+        import pathlib
+        import pyarrow as pa
+        import pyarrow.parquet as pq
+        import build_all
+        with tempfile.TemporaryDirectory() as t:
+            d = pathlib.Path(t)
+            (d / "hf").mkdir()
+            tab = pa.table({"eli": ["DU/2000/1", "DU/2000/2"],
+                            "tree": [json.dumps({"body": []}), None]})
+            pq.write_table(tab, d / "hf" / "dziennik-ustaw-md.parquet")
+            dr = tree_to_html.wczytaj_drzewa(d)
+            self.assertIn("DU/2000/1", dr)
+            self.assertNotIn("DU/2000/2", dr)
+            self.assertIsNone(build_all.zrodlo_z_drzewa("2000_2", {}, dr, d))
+
+
 
 
 class TestWejscia(unittest.TestCase):
@@ -83,3 +100,7 @@ class TestWejscia(unittest.TestCase):
             finally:
                 build_all.DATA = stare
         self.assertEqual(wyn, ["2000_1"])
+
+
+if __name__ == "__main__":
+    unittest.main()
