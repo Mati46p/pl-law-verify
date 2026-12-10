@@ -1,0 +1,11 @@
+{
+  "title": "pl-law-verify",
+  "upload_type": "software",
+  "description": "Polskie prawo w mocy zapisane w Lean 4, żeby sprawdzarka dowodów wykazała, gdzie tekst przeczy sam sobie.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "creators": [{"name": "Mati0x"}],
+  "related_identifiers": [
+    {"identifier": "https://github.com/Mati46p/pl-law-verify", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}

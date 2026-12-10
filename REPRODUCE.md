@@ -38,6 +38,12 @@ Migawka to zamrożony stan pobranych tekstów (`data/html`) i list (`data/lists`
 
 `python tools/check_determinism.py` uruchamia `run.sh --samples` dwa razy (z różnym `PYTHONHASHSEED`) i porównuje `results/*.json` bez `meta.json` i `build_times.json` (czasy budowy z natury się różnią).
 
+## Źródła i licencje
+
+- API Sejmu ELI: teksty i metadane aktów (art. 4 ustawy o prawie autorskim: teksty aktów nie są utworem).
+- Hugging Face `PolskiAgentW/dziennik-ustaw-md`: drzewa struktury dla aktów tylko w PDF, licencja CC0 1.0.
+- Kod: MIT.
+
 ## Uwaga prawna
 
 Teksty aktów prawnych nie są utworem w rozumieniu art. 4 ustawy o prawie autorskim i prawach pokrewnych, więc mogą być swobodnie kopiowane i przechowywane w repozytorium. Kod repozytorium objęty jest licencją MIT (`LICENSE`).

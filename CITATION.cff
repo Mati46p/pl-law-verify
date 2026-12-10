@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Jeśli korzystasz z tego oprogramowania, zacytuj je w ten sposób."
+title: pl-law-verify
+version: 0.1.0
+type: software
+license: MIT
+authors:
+  - alias: Mati0x
+repository-code: "https://github.com/Mati46p/pl-law-verify"

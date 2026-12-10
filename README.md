@@ -7,6 +7,14 @@ Wzorzec: [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law).
 
 API Sejmu ELI (`https://api.sejm.gov.pl/eli`): lista aktów per rok, status (`obowiązujący`), tekst HTML i PDF.
 
+## Źródła i licencje
+
+| Element | Źródło | Licencja / podstawa |
+|---|---|---|
+| Teksty i metadane aktów | API Sejmu ELI (`https://api.sejm.gov.pl/eli`) | teksty aktów prawnych nie są utworem (art. 4 ustawy o prawie autorskim i prawach pokrewnych) |
+| Drzewa struktury aktów tylko w PDF | dataset Hugging Face [PolskiAgentW/dziennik-ustaw-md](https://huggingface.co/datasets/PolskiAgentW/dziennik-ustaw-md) (`data/hf/dziennik-ustaw*-md.parquet`) | CC0 1.0 (pole `license` w karcie datasetu, sprawdzone 2026-12-10) |
+| Kod repozytorium | to repozytorium | MIT (`LICENSE`) |
+
 ## Plan
 
 | Etap | Wynik | Kryterium gotowe |
