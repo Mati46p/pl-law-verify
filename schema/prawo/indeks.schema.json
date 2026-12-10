@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://z-dykty.pl/schema/prawo/indeks.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "wersja",
+    "wygenerowano",
+    "zrodlo",
+    "statystyki",
+    "akty"
+  ],
+  "properties": {
+    "wersja": {
+      "const": "1"
+    },
+    "wygenerowano": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "zrodlo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repo",
+        "commit"
+      ],
+      "properties": {
+        "repo": {
+          "type": "string"
+        },
+        "commit": {
+          "type": "string"
+        }
+      }
+    },
+    "statystyki": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "akty",
+        "wnioski",
+        "wg_kategorii",
+        "wg_rodzaju"
+      ],
+      "properties": {
+        "akty": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "wnioski": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "wg_kategorii": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer"
+          }
+        },
+        "wg_rodzaju": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer"
+          }
+        }
+      }
+    },
+    "akty": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "eli",
+          "tytul",
+          "wnioski"
+        ],
+        "properties": {
+          "eli": {
+            "type": "string"
+          },
+          "tytul": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "wnioski": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    }
+  }
+}

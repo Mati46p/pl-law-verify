@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://z-dykty.pl/schema/prawo/graf.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "wersja",
+    "wezly",
+    "krawedzie"
+  ],
+  "properties": {
+    "wersja": {
+      "const": "1"
+    },
+    "wezly": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "etykieta",
+          "wnioski"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "etykieta": {
+            "type": "string"
+          },
+          "wnioski": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "krawedzie": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "z",
+          "do",
+          "rodzaj"
+        ],
+        "properties": {
+          "z": {
+            "type": "string"
+          },
+          "do": {
+            "type": "string"
+          },
+          "rodzaj": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
