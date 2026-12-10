@@ -79,6 +79,12 @@ class TestBazaApi(unittest.TestCase):
         self.assertGreaterEqual(len(r.json()), 1)
         self.assertEqual(self.klient.get("/szukaj").status_code, 422)
 
+    def test_limit_ograniczony_do_1000(self):
+        self.assertEqual(self.klient.get("/usterki", params={"limit": 5000}).status_code, 422)
+        self.assertEqual(self.klient.get("/sprzecznosci", params={"limit": 5000}).status_code, 422)
+        self.assertEqual(self.klient.get("/szukaj", params={"q": "a", "limit": 5000}).status_code, 422)
+        self.assertEqual(self.klient.get("/usterki", params={"offset": -1}).status_code, 422)
+
     def test_tylko_get(self):
         r = self.klient.post("/akty/DU/1956/57")
         self.assertEqual(r.status_code, 405)

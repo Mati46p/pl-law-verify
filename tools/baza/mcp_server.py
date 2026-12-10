@@ -51,6 +51,8 @@ def usterki(eli: str | None = None, rodzaj: str | None = None,
     Każdy rekord zawiera pole `dowod` do przypisów (cytat, link, plik_lean).
     Stronicowanie: limit i offset.
     """
+    limit = max(0, min(limit, 1000))
+    offset = max(0, offset)
     return baza.usterki(eli=eli, rodzaj=rodzaj, kategoria=kategoria,
                         limit=limit, offset=offset)
 
@@ -63,6 +65,8 @@ def sprzecznosci(klasa: str | None = None, przepis: str | None = None,
     Każdy rekord zawiera pole `dowod` do przypisów (cytat, link, plik_lean).
     Stronicowanie: limit i offset.
     """
+    limit = max(0, min(limit, 1000))
+    offset = max(0, offset)
     return baza.sprzecznosci(klasa=klasa, przepis=przepis,
                              limit=limit, offset=offset)
 
@@ -82,6 +86,7 @@ def szukaj(tekst: str, limit: int = 20):
 
     Każdy rekord zawiera pole `dowod` do przypisów (cytat, link, plik_lean).
     """
+    limit = max(0, min(limit, 1000))
     return baza.szukaj(tekst, limit=limit)
 
 

@@ -43,8 +43,8 @@ def usterki(
     eli: str | None = None,
     rodzaj: str | None = None,
     kategoria: str | None = None,
-    limit: int = Query(50),
-    offset: int = Query(0),
+    limit: int = Query(50, ge=0, le=1000),
+    offset: int = Query(0, ge=0),
 ):
     return baza.usterki(eli=eli, rodzaj=rodzaj, kategoria=kategoria,
                         limit=limit, offset=offset)
@@ -54,13 +54,13 @@ def usterki(
 def sprzecznosci(
     klasa: str | None = None,
     przepis: str | None = None,
-    limit: int = Query(50),
-    offset: int = Query(0),
+    limit: int = Query(50, ge=0, le=1000),
+    offset: int = Query(0, ge=0),
 ):
     return baza.sprzecznosci(klasa=klasa, przepis=przepis,
                              limit=limit, offset=offset)
 
 
 @app.get("/szukaj")
-def szukaj(q: str = Query(...), limit: int = Query(20)):
+def szukaj(q: str = Query(...), limit: int = Query(20, ge=0, le=1000)):
     return baza.szukaj(q, limit=limit)

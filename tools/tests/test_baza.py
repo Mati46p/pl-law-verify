@@ -17,6 +17,15 @@ class TestBaza(unittest.TestCase):
         for w in ("DU/1956/57", "DU_1956_57", "1956_57"):
             self.assertEqual(normalizuj_eli(w), "DU/1956/57")
 
+    def test_normalizacja_odrzuca_smieci(self):
+        self.assertEqual(normalizuj_eli("DU/1956/57/"), "DU/1956/57")
+        self.assertEqual(normalizuj_eli("  /DU/1956/57  "), "DU/1956/57")
+        self.assertEqual(normalizuj_eli("x/../../README"), "")
+        self.assertEqual(normalizuj_eli(""), "")
+        self.assertIsNone(self.b.akt("x/../../README"))
+        self.assertIsNone(self.b.przepis("", "art. 3"))
+        self.assertEqual(self.b.odeslania("x/../../README"), [])
+
     def test_akt(self):
         a = self.b.akt("1956_57")
         self.assertEqual(a["tytul"], "Ustawa testowa")

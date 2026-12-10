@@ -12,14 +12,21 @@ from pathlib import Path
 ISAP = "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id="
 
 
+_ELI_RE = re.compile(r"DU/\d{4}/\d+")
+
+
 def normalizuj_eli(eli):
-    """'DU/1956/57', 'DU_1956_57' i '1956_57' -> 'DU/1956/57'."""
-    s = str(eli or "").strip().replace("_", "/")
+    """'DU/1956/57', 'DU_1956_57' i '1956_57' -> 'DU/1956/57'.
+
+    Wynik spoza wzorca DU/RRRR/N (np. ścieżka z '..') -> ''.
+    """
+    s = str(eli or "").strip().strip("/").replace("_", "/")
     if not s:
         return ""
     if not s.upper().startswith("DU/"):
         s = "DU/" + s
-    return "DU/" + s[3:]
+    wynik = "DU/" + s[3:]
+    return wynik if _ELI_RE.fullmatch(wynik) else ""
 
 
 def _stem(eli):
@@ -82,6 +89,8 @@ class Baza:
         return self._cache["_akty"]
 
     def _lean(self, eli):
+        if not normalizuj_eli(eli):
+            return None
         rel = f"PlLaw/Acts/DU_{_stem(eli)}.lean"
         return rel if (self.katalog / rel).is_file() else None
 
@@ -112,6 +121,8 @@ class Baza:
 
     def przepis(self, eli, nr):
         eli = normalizuj_eli(eli)
+        if not eli:
+            return None
         et = _nr(nr)
         wezel = None
         for n in self._graf().get("nodes", []):
@@ -171,6 +182,8 @@ class Baza:
 
     def odeslania(self, eli):
         eli = normalizuj_eli(eli)
+        if not eli:
+            return []
         wynik = []
         for e in self._graf().get("edges", []):
             if not str(e.get("typ", "")).startswith("odeslanie"):
