@@ -144,11 +144,7 @@ class Drzewa(collections.abc.Mapping):
         return self._cache[eli]
 
     def __contains__(self, eli) -> bool:
-        try:
-            self[eli]
-            return True
-        except KeyError:
-            return False
+        return eli in self._plik  # tanio: bez czytania drzewa (wiersz bez drzewa da KeyError w [])
 
     def __iter__(self):
         return iter(self._plik)
