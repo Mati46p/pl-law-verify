@@ -129,6 +129,6 @@ try {
     Write-Host $_ -ForegroundColor Red
     exit 1
 } finally {
-    if ($verify) { git checkout -- PlLaw results }
+    if ($verify) { git checkout -- PlLaw results; git clean -fdq -- results/z3 results/prawo }
 }
 Write-Host 'Gotowe: results/meta.json, results/report.html'

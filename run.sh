@@ -45,7 +45,7 @@ if [ "$VERIFY" = 1 ]; then
   if [ -n "$(git status --porcelain --untracked-files=no -- PlLaw results)" ]; then
     echo "verify: PlLaw/ lub results/ ma niezacommitowane zmiany, przerywam" >&2; exit 2
   fi
-  trap 'git checkout -- PlLaw results' EXIT
+  trap 'git checkout -- PlLaw results || true; git clean -fdq -- results/z3 results/prawo || true' EXIT
 fi
 
 mkdir -p results

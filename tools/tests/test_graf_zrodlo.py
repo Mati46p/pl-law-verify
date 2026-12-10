@@ -89,9 +89,12 @@ class TestCykleOsobno(unittest.TestCase):
         akty = {"DU/2000/1": {"tytul": "A", "references": {"Akty zmieniające": [{"id": "DU/2001/2"}]}},
                 "DU/2001/2": {"tytul": "B"}}
         j = lambda i: {"id": i, "rodzaj": "art", "tekst": ""}  # noqa: E731
-        teksty = {"DU/2001/2": {"jednostki": [j("arti_1")], "odeslania": [],
-                                "linki": [{"z": "arti_1", "do": "DU/2000/1"}]}}
+        # B zmienia A (B -> A), a A odsyla do B (A -> B): cykl istnieje tylko po zmieszaniu typow
+        teksty = {"DU/2000/1": {"jednostki": [j("arti_1")], "odeslania": [],
+                                "linki": [{"z": "arti_1", "do": "DU/2001/2"}]}}
         g = graph_all.graf(akty, teksty)
+        typy = {e["typ"] for e in g["edges"]}
+        self.assertTrue({"zmienia", "odeslanie_zewn"} <= typy, typy)
         self.assertEqual(g["cycles"], [])
 
 
