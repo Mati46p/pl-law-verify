@@ -10,6 +10,8 @@ import re
 from pathlib import Path
 
 ISAP = "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id="
+ELI_KC = "DU/1964/93"  # kandydaci na sprzecznosc (norm_candidates) pochodza z Kodeksu cywilnego
+LEAN_NORM_KC = "PlLaw/NormsKC.lean"  # dowody kandydatow z tools/gen_norms_lean.py
 
 
 _ELI_RE = re.compile(r"DU/\d{4}/\d+")
@@ -177,8 +179,10 @@ class Baza:
                     and szuk not in str(c.get("b", "")).lower():
                 continue
             r = dict(c)
-            r["dowod"] = {"cytat": " | ".join(c.get("cytaty") or []),
-                          "link": "", "plik_lean": None}
+            d = self._dowod(c.get("eli") or ELI_KC, " | ".join(c.get("cytaty") or []))
+            if not c.get("eli") and (self.katalog / LEAN_NORM_KC).is_file():
+                d["plik_lean"] = LEAN_NORM_KC
+            r["dowod"] = d
             wynik.append(r)
         return _strona(wynik, limit, offset)
 

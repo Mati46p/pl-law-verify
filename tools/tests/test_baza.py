@@ -56,6 +56,11 @@ class TestBaza(unittest.TestCase):
         self.assertEqual(self.b.sprzecznosci(klasa="inna"), [])
         self.assertIn("Strony", self.b.sprzecznosci()[0]["dowod"]["cytat"])
 
+    def test_sprzecznosci_dowod_z_kc(self):
+        d = Baza(pathlib.Path(__file__).resolve().parents[2]).sprzecznosci()[0]["dowod"]
+        self.assertTrue(d["link"].startswith("https://isap.sejm.gov.pl/"))
+        self.assertEqual(d["plik_lean"], "PlLaw/NormsKC.lean")
+
     def test_odeslania(self):
         o = self.b.odeslania("1956_57")
         self.assertEqual({x["kierunek"] for x in o}, {"wychodzace"})
