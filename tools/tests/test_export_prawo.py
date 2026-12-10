@@ -170,3 +170,15 @@ def test_czysc_cytat():
     assert w.startswith("… ") and w.endswith(" …")
     assert all(s in ("aaaa", "bbbb", "cccc", "dddd", "SRODEK", "…") for s in w.split())
     assert czysc_cytat("krótki cytat") == "krótki cytat"
+
+
+def test_eksport_nie_przycina_slow(wejscie, tmp_path):
+    cyt = "Pierwsze slowo " + "srodek tekstu " * 12 + "ostatnie[Strona 2 PDF jest skanem, OCR]"
+    faults = json.loads((wejscie / "faults.json").read_text(encoding="utf-8"))
+    faults[0]["cytat"] = cyt
+    _zapis(wejscie / "faults.json", faults)
+    out = tmp_path / "out"
+    export_prawo.eksportuj(wejscie, out)
+    w = json.loads((out / "wnioski.json").read_text(encoding="utf-8"))["wnioski"]
+    c = next(x["cytat"] for x in w if x["eli"] == "DU/2001/1382")
+    assert len(cyt) >= 100 and c == cyt.split("[Strona")[0] and c.startswith("Pierwsze slowo") and "…" not in c

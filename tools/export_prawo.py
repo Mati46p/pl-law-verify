@@ -191,7 +191,7 @@ def zbuduj_wnioski(usterki, werdykty, commit_hash="", korzen=KORZEN):
             "id": id_wniosku(u), "eli": u.get("eli", ""), "przepis": u.get("przepis", ""),
             "kategoria": u.get("kategoria", ""), "rodzaj": u.get("rodzaj", ""),
             "werdykt": w.get("werdykt") if w else None, "typ": w.get("typ") if w else None,
-            "twierdzenie": u.get("twierdzenie", ""), "cytat": czysc_cytat(u.get("cytat", "")),
+            "twierdzenie": u.get("twierdzenie", ""), "cytat": czysc_cytat(u.get("cytat", ""), ucieta_lewo=False, ucieta_prawo=False),
             "przepisCzytelny": przepis_czytelny(u.get("przepis", "")),
             "link": u.get("link", ""), "uwaga": w.get("uwaga") if w else None,
             "plik_lean": url_lean(u.get("eli", ""), commit_hash, korzen),
