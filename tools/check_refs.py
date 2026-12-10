@@ -21,7 +21,8 @@ def adres(jid: str) -> tuple:
 
 
 def norm(n: str | None) -> str | None:
-    return n.replace("_", "^").lower() if n else n
+    # "152^6^a" (id jednostki) i "152^6a" (tekst) to ten sam numer
+    return re.sub(r"\^(?=[a-z])", "", n.replace("_", "^").lower()) if n else n
 
 
 def main() -> None:

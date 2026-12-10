@@ -43,10 +43,9 @@ theorem faults_broken : ∀ r ∈ faults, act.broken r :=
   Act.broken_of_check act faults (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Odesłania do jednostek, które istnieją, ale są uchylone. -/
-def deadFaults : List Ref := [⟨1901, 81⟩, ⟨2007, 177⟩, ⟨2036, 1062⟩, ⟨1989, 1064⟩]
+def deadFaults : List Ref := [⟨1901, 81⟩, ⟨2007, 177⟩, ⟨1989, 1064⟩]
 -- uchylone: art. 175dc ust. 1 -> art. 15
 -- uchylone: art. 203 ust. 1 -> art. 21 § 2
--- uchylone: art. 212 pkt 1 -> art. 91 § 2a
 -- uchylone: art. 198 ust. 4 -> art. 91 § 4
 
 theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r :=
