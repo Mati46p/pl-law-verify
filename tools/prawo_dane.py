@@ -1,6 +1,6 @@
 """Dane do strony "prawo": graf aktow ze stanem weryfikacji i licznik.
 
-Uzycie: python tools/prawo_dane.py [--results results] [--lean PlLaw/Acts] [--benchmark data/benchmark_lean_us_law.json]
+Uzycie: python tools/prawo_dane.py [--results results] [--acts PlLaw/Acts] [--benchmark data/benchmark_lean_us_law.json]
 Wejscia: results/graph.json, faults.json, ext_faults.json, build_times.json, meta.json, diagnostics.json
 (poza graph.json kazde opcjonalne) oraz pliki PlLaw/Acts/DU_*.lean (jednostki, odeslania, twierdzenia).
 Wyjscie: <results>/prawo/graf.json i <results>/prawo/licznik.json (deterministyczne, posortowane).
@@ -12,7 +12,6 @@ import pathlib
 import re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-GLOWNE_REPO = pathlib.Path(r"C:\Users\mati0\pl-law-verify")
 KROTKA = "\u27e8"  # lewy nawias krotki Lean
 
 
@@ -32,16 +31,9 @@ def eli_z_wezla(wid):
 
 
 def katalog_lean(jawny=None):
-    """Pliki Lean sa w gicie tylko czesciowo: wygrywa katalog z wieksza liczba aktow."""
-    kandydaci = [pathlib.Path(jawny)] if jawny else [ROOT / "PlLaw" / "Acts", GLOWNE_REPO / "PlLaw" / "Acts"]
-    najlepszy, n = None, -1
-    for k in kandydaci:
-        if not k.is_dir():
-            continue
-        m = len(list(k.glob("DU_*.lean")))
-        if m > n:
-            najlepszy, n = k, m
-    return najlepszy
+    """Jawny --acts albo PlLaw/Acts wzgledem repo. Bez zgadywania po maszynie (wynik musi byc powtarzalny)."""
+    k = pathlib.Path(jawny) if jawny else ROOT / "PlLaw" / "Acts"
+    return k if k.is_dir() else None
 
 
 def czytaj_lean_tekst(tekst):
@@ -121,14 +113,14 @@ def zapisz(sciezka, obj):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--results", default="results")
-    ap.add_argument("--lean", default=None)
+    ap.add_argument("--acts", "--lean", dest="acts", default=None, help="katalog z DU_*.lean (domyslnie PlLaw/Acts w repo)")
     ap.add_argument("--benchmark", default=str(ROOT / "data" / "benchmark_lean_us_law.json"))
     a = ap.parse_args()
     kat = pathlib.Path(a.results)
     graf = wczytaj(kat, "graph.json", None)
     if graf is None:
         raise SystemExit(f"Brak {kat / 'graph.json'}")
-    lean = katalog_lean(a.lean)
+    lean = katalog_lean(a.acts)
     if lean is None:
         raise SystemExit("Brak katalogu PlLaw/Acts")
     wezly_lean = {p.stem: czytaj_lean_tekst(p.read_text(encoding="utf-8")) for p in sorted(lean.glob("DU_*.lean"))}

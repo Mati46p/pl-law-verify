@@ -56,6 +56,12 @@ class TestPrawoDane(unittest.TestCase):
         self.assertEqual((a["tytul"], a["jednostki"], a["odeslania"], a["twierdzenia"]), ("Akt A", 3, 2, 2))
         self.assertEqual(kr, [{"z": "DU_2000_1", "do": "DU_2000_2", "waga": 2}])
 
+    def test_katalog_lean_jawny_i_domyslny(self):
+        with tempfile.TemporaryDirectory() as t:
+            self.assertEqual(prawo_dane.katalog_lean(t), pathlib.Path(t))
+            self.assertIsNone(prawo_dane.katalog_lean(str(pathlib.Path(t) / "brak")))
+        self.assertEqual(prawo_dane.katalog_lean(), prawo_dane.ROOT / "PlLaw" / "Acts")
+
     def test_sumy_licznika(self):
         wezly, _ = prawo_dane.zbuduj(*self.sample())
         with tempfile.TemporaryDirectory() as t:
