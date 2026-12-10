@@ -3,6 +3,10 @@
 Uzycie: python tools/graph_all.py [--dane KATALOG] [--out results/graph.json]
 Krawedzie: odeslanie (art -> art w tym samym akcie), odeslanie_zewn (art/akt -> inny akt, z lexlinkow),
 zmienia (akt zmieniajacy/uchylajacy -> akt zmieniany, z metadanych references).
+Odeslania wewnetrzne pochodza z tych samych danych co `refs` w PlLaw/Acts/DU_*.lean (prawo_dane.czytaj_lean_akt);
+bez plikow Lean (tryb --samples, testy) z parsuj(). Krawedz odeslanie jest na poziomie artykulow i niesie `waga`
+= liczba odeslan jednostek (ust./pkt/lit.), ktore sie na nia zwijaja; odeslania w obrebie jednego artykulu nie
+tworza krawedzi (liczone w stats.odeslania.wewnatrz_artykulu). Cykle: osobno dla odeslan i dla zmian.
 """
 import argparse
 import collections
@@ -16,6 +20,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from check_refs import adres, norm  # noqa: E402
 from graph import najdluzszy_lancuch, silnie_spojne  # noqa: E402
 from parse_act import parsuj  # noqa: E402
+from prawo_dane import czytaj_lean_akt, katalog_lean  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 GLOWNE_REPO = pathlib.Path(r"C:\Users\mati0\pl-law-verify")
@@ -51,10 +56,33 @@ def kierunek_zmiany(klucz):
     return None
 
 
-def zbuduj(akty, teksty):
-    """akty: {eli: {"tytul", "references"}}; teksty: {eli: wynik parsuj()}. Zwraca slownik grafu."""
+TYPY_ODESLAN = ("odeslanie", "odeslanie_zewn")
+TYPY_ZMIAN = ("zmienia",)
+
+
+def art_z_adresu(adres_tekst):
+    """'art. 8 ust. 1' -> '8' (adresy z `addrs` w Lean sa juz znormalizowane przez norm())."""
+    c = adres_tekst.split()
+    return c[1] if len(c) > 1 and c[0] == "art." else None
+
+
+def wczytaj_lean(katalog):
+    """{eli: {"adresy", "refs"}} z plikow PlLaw/Acts/DU_*.lean."""
+    wynik = {}
+    for p in sorted(pathlib.Path(katalog).glob("DU_*.lean")):
+        a = czytaj_lean_akt(p.read_text(encoding="utf-8"))
+        wynik[a["eli"] or "DU/" + p.stem[3:].replace("_", "/")] = a
+    return wynik
+
+
+def zbuduj(akty, teksty, lean=None):
+    """akty: {eli: {"tytul", "references"}}; teksty: {eli: wynik parsuj()}; lean: {eli: wynik wczytaj_lean()}.
+    Zwraca (wezly, krawedzie, wagi, liczniki odeslan). Akt z `lean` ma odeslania wewnetrzne z Lean, nie z tekstu."""
+    lean = lean or {}
     wezly = {}  # id -> (typ, eli, etykieta)
     kraw = set()  # (src, dst, typ)
+    wagi = collections.Counter()  # (src, dst, "odeslanie") -> liczba odeslan jednostek
+    licz = collections.Counter()
 
     def akt(eli, tytul=None):
         wezly.setdefault(eli, ("akt", eli, tytul or eli))
@@ -74,25 +102,59 @@ def zbuduj(akty, teksty):
                     continue
                 akt(inny)
                 kraw.add((inny, eli, "zmienia") if kier == "in" else (eli, inny, "zmienia"))
+    for eli, a in lean.items():
+        akt(eli)
+        art = [art_z_adresu(x) for x in a["adresy"]]
+        for x in set(art) - {None}:
+            wezly[f"{eli}#art_{x}"] = ("przepis", eli, f"art. {x}")
+        for s_, d_ in a["refs"]:
+            licz["razem"] += 1
+            sa, da = art[s_], art[d_]
+            if da is None:
+                licz["poza_baza"] += 1
+            elif sa == da:
+                licz["wewnatrz_artykulu"] += 1
+            else:  # zrodlo poza artykulem (np. zalacznik): wezel aktu, jak zrodlo() w tekscie
+                k = (f"{eli}#art_{sa}" if sa else eli, f"{eli}#art_{da}", "odeslanie")
+                kraw.add(k)
+                wagi[k] += 1
     for eli, w in teksty.items():
         akt(eli)
+        wlasny = eli in lean
         arty = {art_z_id(j["id"]) for j in w["jednostki"]} - {None}
-        for a in arty:
-            wezly[f"{eli}#art_{a}"] = ("przepis", eli, f"art. {a}")
+        if not wlasny:
+            for a in arty:
+                wezly[f"{eli}#art_{a}"] = ("przepis", eli, f"art. {a}")
 
         def zrodlo(z):
-            a = art_z_id(z)
-            return f"{eli}#art_{a}" if a else eli
-        for o in w["odeslania"]:
+            a = art_z_id(z)  # lexlinki z tekstu moga wskazywac artykul, ktorego wersja z Lean nie ma: wtedy caly akt
+            return f"{eli}#art_{a}" if a and f"{eli}#art_{a}" in wezly else eli
+        for o in [] if wlasny else w["odeslania"]:
+            licz["razem"] += 1
             d = norm(o["art"])
             s = zrodlo(o["z"])
-            if d in arty and s != f"{eli}#art_{d}":
-                kraw.add((s, f"{eli}#art_{d}", "odeslanie"))
+            if d not in arty:
+                licz["poza_baza"] += 1
+            elif s == f"{eli}#art_{d}":
+                licz["wewnatrz_artykulu"] += 1
+            else:
+                k = (s, f"{eli}#art_{d}", "odeslanie")
+                kraw.add(k)
+                wagi[k] += 1
         for l in w["linki"]:
             if l["do"] != eli:
                 akt(l["do"])
                 kraw.add((zrodlo(l["z"]), l["do"], "odeslanie_zewn"))
-    return wezly, sorted(kraw)
+    return wezly, sorted(kraw), wagi, licz
+
+
+def cykle_typow(ids, kraw, typy):
+    """Skladowe silnie spojne (>1 wezla) liczone tylko na krawedziach danych typow."""
+    nast = {v: set() for v in ids}
+    for s, d, t in kraw:
+        if t in typy:
+            nast[s].add(d)
+    return sorted(sorted(sk) for sk in silnie_spojne(ids, nast) if len(sk) > 1)
 
 
 def analiza(wezly, kraw, top=20, przyklady=20):
@@ -103,27 +165,36 @@ def analiza(wezly, kraw, top=20, przyklady=20):
         nast[s].add(d)
         wej[d] += 1
         wyj[s] += 1
-    cykle = sorted(sorted(sk) for sk in silnie_spojne(ids, nast) if len(sk) > 1)
+    c_odes = cykle_typow(ids, kraw, TYPY_ODESLAN)
+    c_zmian = cykle_typow(ids, kraw, TYPY_ZMIAN)
+    cykle = sorted(c_odes + c_zmian)
     w_petli = {v for c in cykle for v in c}
     huby = [{"id": v, "in_degree": n} for v, n in sorted(wej.items(), key=lambda x: (-x[1], x[0]))[:top]]
     sieroty = [v for v in ids if wezly[v][0] == "przepis" and not wej[v] and not wyj[v]]
     lancuch = najdluzszy_lancuch(ids, {v: sorted(nast[v]) for v in ids}, w_petli)
-    return {"cycles": cykle, "hubs": huby,
+    return {"cycles": cykle, "cycles_odeslania": c_odes, "cycles_zmiany": c_zmian, "hubs": huby,
             "orphans": {"liczba": len(sieroty), "przyklady": sieroty[:przyklady]},
             "longest_chain": lancuch}
 
 
-def graf(akty, teksty):
-    wezly, kraw = zbuduj(akty, teksty)
+def graf(akty, teksty, lean=None):
+    wezly, kraw, wagi, licz = zbuduj(akty, teksty, lean)
     a = analiza(wezly, kraw)
     typy = collections.Counter(t for _, _, t in kraw)
+    waga_odes = sum(wagi.values())
     return {
         "nodes": [{"id": v, "typ": wezly[v][0], "eli": wezly[v][1], "etykieta": wezly[v][2]} for v in sorted(wezly)],
-        "edges": [{"src": s, "dst": d, "typ": t} for s, d, t in kraw],
+        "edges": [({"src": s, "dst": d, "typ": t, "waga": wagi[(s, d, t)]} if t == "odeslanie"
+                   else {"src": s, "dst": d, "typ": t}) for s, d, t in kraw],
         **a,
         "stats": {"akty": sum(1 for n in wezly.values() if n[0] == "akt"),
                   "przepisy": sum(1 for n in wezly.values() if n[0] == "przepis"),
-                  "krawedzie": dict(sorted(typy.items())), "cykle": len(a["cycles"]),
+                  "krawedzie": dict(sorted(typy.items())),
+                  "odeslania": {"zrodlo": "lean" if lean else "html", "razem": licz["razem"],
+                                "krawedzie_waga": waga_odes, "wewnatrz_artykulu": licz["wewnatrz_artykulu"],
+                                "poza_baza": licz["poza_baza"]},
+                  "cykle": len(a["cycles"]), "cykle_odeslania": len(a["cycles_odeslania"]),
+                  "cykle_zmiany": len(a["cycles_zmiany"]),
                   "najdluzszy_lancuch": len(a["longest_chain"])},
     }
 
@@ -150,6 +221,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dane")
     ap.add_argument("--samples", action="store_true", help="tylko samples/ (bez data/html), katalog danych = repo/data")
+    ap.add_argument("--acts", help="katalog z DU_*.lean (domyslnie PlLaw/Acts w repo); zrodlo odeslan wewnetrznych")
     ap.add_argument("--out", default=str(ROOT / "results" / "graph.json"))
     a = ap.parse_args()
     dane = os.environ.get("LEAN_PL_LAW_DATA")
@@ -162,7 +234,8 @@ def main():
     if not baza:
         sys.exit("brak katalogu data/")
     akty, teksty = wczytaj(baza, dane, a.samples)
-    g = graf(akty, teksty)
+    lean = None if a.samples else wczytaj_lean(katalog_lean(a.acts) or sys.exit("brak katalogu PlLaw/Acts"))
+    g = graf(akty, teksty, lean)
     out = pathlib.Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(g, ensure_ascii=False, indent=1), encoding="utf-8")

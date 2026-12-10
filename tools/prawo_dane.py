@@ -36,6 +36,31 @@ def katalog_lean(jawny=None):
     return k if k.is_dir() else None
 
 
+ODESLANIE_RE = re.compile(KROTKA + r"(\d+), (\d+)⟩")
+ELI_RE = re.compile(r'\s*eli := "(.*)"\s*$')
+
+
+def odeslania_z_linii(linia):
+    """Linia `  refs := [...]` -> lista par (numer zrodla, numer celu) wg numeracji `addrs`."""
+    return [(int(a), int(b)) for a, b in ODESLANIE_RE.findall(linia)]
+
+
+def czytaj_lean_akt(tekst):
+    """Z tresci pliku aktu: {"eli", "adresy" (addrs wg numerow), "refs" [(zrodlo, cel)]}.
+    Jedyne zrodlo odeslan wewnetrznych dla `czytaj_lean_tekst` (licznik) i dla tools/graph_all.py (graf)."""
+    eli, adresy, refs = None, [], []
+    for l in tekst.splitlines():
+        if l.startswith("  eli :="):
+            m = ELI_RE.match(l)
+            if m:
+                eli = json.loads('"' + m.group(1) + '"')
+        elif l.startswith("  addrs := #["):
+            adresy = json.loads(l[len("  addrs := #"):])
+        elif l.startswith("  refs :="):
+            refs = odeslania_z_linii(l)
+    return {"eli": eli, "adresy": adresy, "refs": refs}
+
+
 def czytaj_lean_tekst(tekst):
     """Z tresci pliku aktu: (tytul, liczba jednostek, liczba odeslan, liczba twierdzen)."""
     tytul, jednostki, odeslania, tw = None, 0, 0, 0
@@ -45,7 +70,7 @@ def czytaj_lean_tekst(tekst):
         elif l.startswith("  units :="):
             jednostki = l.count(KROTKA)
         elif l.startswith("  refs :="):
-            odeslania = l.count(KROTKA)
+            odeslania = len(odeslania_z_linii(l))
         elif l.startswith("  title :="):
             m = re.match(r'\s*title := "(.*)"\s*$', l)
             if m:
