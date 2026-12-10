@@ -6,7 +6,10 @@ oraz acts/RRRR/POZ.json (metadane: title, address).
 Gdy plik tekstu (TJ albo pierwotny) nie istnieje lub ma 0 bajtow (API Sejmu zwraca pusty HTML dla tekstow
 tylko w PDF), a w data/hf/*.parquet jest drzewo struktury dla wlasciwego ELI (TJ, gdy akt ma tj), HTML jest
 generowany z drzewa (tree_do_html); takie akty sa liczone jako "z drzewa HF".
-Akt bez jednostek: tylko usterka zrodla, bez pliku Lean.
+Akt bez jednostek: tylko usterka zrodla, bez pliku Lean; ELI takich aktow trafiaja do results/diagnostics.json
+(pola `bez_tekstu` z ELI i `akty_bez_tekstu` z nazwami RRRR_POZ, jedna spojna liczba).
+`--times LOG`: po `lake build` uaktualnia results/build_times.json (scalone z poprzednimi pomiarami, tylko dla
+istniejacych modulow) oraz pole `lean` w diagnostics.json (bledy modulow z ostatnimi ~2000 znakami wyjscia lean).
 Wynik deterministyczny: akty i usterki posortowane.
 """
 import argparse
@@ -113,21 +116,127 @@ def link(rok: str, poz: str, meta: dict) -> str:
     return ISAP + (meta.get("address") or f"WDU{rok}{int(poz):07d}")
 
 
-def czasy_z_logu(log: str) -> None:
-    """Wyjscie `lake build` -> results/build_times.json (sekundy na modul; tylko przebudowane)."""
+LIMIT_BLEDU = 2000
+ANSI_RE = re.compile(r"\x1b\[[0-9;]*[A-Za-z]")
+BUDUJE_RE = re.compile(r"^\W*\[\d+/\d+\]\s+Building\s+(\S+)")
+KONIEC_BLOKU_RE = re.compile(r"^(\W*\[\d+/\d+\]|Some required builds|Build failed|error: build failed)")
+
+
+def bledy_z_logu(tekst: str) -> list[dict]:
+    """Wyjscie `lake build` -> moduly, ktore sie nie zbudowaly: [{modul, rc, blad}].
+    `blad` to ostatnie ~2000 znakow wyjscia lean tego modulu (stderr/stdout), a gdy lake niczego nie wypisal
+    (np. proces ubity przez brak pamieci) jawny komunikat, nie puste pole."""
+    wynik, nazwa, buf = [], None, []
+
+    def zamknij():
+        if nazwa is None:
+            return
+        tresc = chr(10).join(buf).strip()
+        rc = re.search(r"exited with code (\d+)", tresc)
+        wynik.append({"modul": nazwa, "rc": int(rc[1]) if rc else None,
+                      "blad": tresc[-LIMIT_BLEDU:] if tresc else "(lake nie wypisal komunikatu; mozliwy brak pamieci lub przerwanie procesu)"})
+
+    for linia in ANSI_RE.sub("", tekst).splitlines():
+        m = BUDUJE_RE.match(linia) if linia.startswith("\u2716") else None
+        if m:
+            zamknij()
+            nazwa, buf = m[1], []
+        elif nazwa is not None and KONIEC_BLOKU_RE.match(linia):
+            zamknij()
+            nazwa, buf = None, []
+        elif nazwa is not None:
+            buf.append(linia)
+    zamknij()
+    return wynik
+
+
+def czasy_z_tekstu(tekst: str) -> dict[str, float]:
     t = {}
-    for m in re.finditer(r"Built (PlLaw\S*) \((\d+(?:\.\d+)?)(ms|s)\)", pathlib.Path(log).read_text(encoding="utf-8", errors="replace")):
-        t[m[1]] = round(float(m[2]) / (1000 if m[3] == "ms" else 1), 2)
-    if not t:
+    for m in re.finditer(r"Built (PlLaw\S*) \((?:(\d+)m\s*)?(\d+(?:\.\d+)?)(ms|s)\)", tekst):
+        sek = float(m[3]) / (1000 if m[4] == "ms" else 1) + 60 * int(m[2] or 0)
+        t[m[1]] = round(sek, 2)
+    return t
+
+
+def scal_czasy(stare: dict, nowe: dict, istniejace: set[str]) -> dict:
+    """Nowe pomiary nadpisuja stare; stare zostaja tylko dla modulow Acts, ktore nadal istnieja
+    (lake nie wypisuje modulow z cache, wiec bez scalania pelny przebieg z cache gubilby czasy)."""
+    wynik = {k: v for k, v in stare.items() if not k.startswith("PlLaw.Acts.DU_") or k in istniejace}
+    wynik.update(nowe)
+    return dict(sorted(wynik.items()))
+
+
+def aktualizuj_diagnostyke(sciezka: pathlib.Path, **pola) -> dict:
+    """Wczytuje diagnostics.json (jesli jest), nakłada pola, zapisuje. Zwraca wynik.
+    Klucz `lean` scala sie plytko; nieaktualne pole `faza` (wpis o pauzie diagnostyki) jest usuwane."""
+    d = {}
+    if sciezka.is_file():
+        try:
+            d = json.loads(sciezka.read_text(encoding="utf-8"))
+        except ValueError:
+            d = {}
+    for k, v in pola.items():
+        if k == "lean":
+            d["lean"] = {**(d.get("lean") or {}), **v}
+        else:
+            d[k] = v
+    if isinstance(d.get("lean"), dict):
+        d["lean"].pop("faza", None)
+    sciezka.parent.mkdir(parents=True, exist_ok=True)
+    sciezka.write_text(json.dumps(d, ensure_ascii=False, indent=1) + chr(10), encoding="utf-8", newline=chr(10))
+    return d
+
+
+def zapisz_bez_tekstu(sciezka: pathlib.Path, bez_tekstu: list[str], usterki: list[dict]) -> dict:
+    """Jedna spojna lista aktow bez tekstu: ELI (`bez_tekstu`) i RRRR_POZ (`akty_bez_tekstu`, uzywane przez raport),
+    a liczba usterek zrodla `brak_tekstu` ma z nia sie zgadzac. Diagnostyka (tools/diagnose.py) liczyla tylko
+    data/html (pierwotne), wiec akt z pustym pierwotnym HTML, ale z tekstem jednolitym (DU/2005/1538), byl w niej
+    dodatkowym 11. aktem bez tekstu."""
+    eli = sorted(set(bez_tekstu), key=lambda e: klucz(e.split("/", 1)[1].replace("/", "_")))
+    rodzaje: dict[str, int] = {}
+    for u in usterki:
+        if u.get("kategoria") == "zrodlo":
+            rodzaje[u["rodzaj"]] = rodzaje.get(u["rodzaj"], 0) + 1
+    return aktualizuj_diagnostyke(
+        sciezka, bez_tekstu=eli, akty_bez_tekstu=[e.split("/", 1)[1].replace("/", "_") for e in eli],
+        usterki_zrodla_wg_rodzaju=dict(sorted(rodzaje.items())))
+
+
+def czasy_z_logu(log: str, katalog_wyniki: pathlib.Path | None = None, katalog_akty: pathlib.Path | None = None) -> None:
+    """Wyjscie `lake build` -> results/build_times.json (sekundy na modul, scalone z poprzednimi)
+    oraz results/diagnostics.json (pole lean: bledy modulow z koncowka wyjscia lean, pokrycie czasow)."""
+    wyniki = katalog_wyniki or ROOT / "results"
+    akty = katalog_akty or ROOT / "PlLaw" / "Acts"
+    tekst = pathlib.Path(log).read_text(encoding="utf-8", errors="replace")
+    nowe = czasy_z_tekstu(tekst)
+    bledy = bledy_z_logu(tekst)
+    out = wyniki / "build_times.json"
+    stare = {}
+    if out.is_file():
+        try:
+            stare = json.loads(out.read_text(encoding="utf-8"))
+        except ValueError:
+            stare = {}
+    istniejace = {f"PlLaw.Acts.{p.stem}" for p in akty.glob("DU_*.lean")}
+    t = scal_czasy(stare, nowe, istniejace)
+    wyniki.mkdir(exist_ok=True)
+    if nowe:
+        out.write_text(json.dumps(t, indent=1) + chr(10), encoding="utf-8", newline=chr(10))
+        najdluzszy = max(t.items(), key=lambda x: x[1])
+        print(f"czasy: {len(nowe)} przebudowanych, {len(t)} modulow w pliku, najdluzszy {najdluzszy[0]} {najdluzszy[1]} s")
+        if najdluzszy[1] > 60:
+            print("UWAGA: modul powyzej 60 s", file=sys.stderr)
+    else:
         print("czasy: nic nie przebudowano, build_times.json bez zmian")
-        return
-    out = ROOT / "results" / "build_times.json"
-    out.parent.mkdir(exist_ok=True)
-    out.write_text(json.dumps(dict(sorted(t.items())), indent=1) + "\n", encoding="utf-8", newline="\n")
-    najdluzszy = max(t.items(), key=lambda x: x[1]) if t else ("-", 0)
-    print(f"czasy: {len(t)} modulow, najdluzszy {najdluzszy[0]} {najdluzszy[1]} s")
-    if najdluzszy[1] > 60:
-        print("UWAGA: modul powyzej 60 s", file=sys.stderr)
+    z_czasem = sum(1 for m in istniejace if m in t)
+    aktualizuj_diagnostyke(wyniki / "diagnostics.json", lean={
+        "bledy": bledy,
+        "build": {"akty_z_lean": len(istniejace), "akty_z_czasem": z_czasem,
+                  "bez_pomiaru": sorted(m.rsplit(".", 1)[1] for m in istniejace if m not in t),
+                  "przebudowane_w_przebiegu": len(nowe),
+                  "najdluzszy_s": max(t.values()) if t else None}})
+    for b in bledy:
+        print(f"BLAD {b['modul']} rc={b['rc']}: {b['blad'][-200:]}", file=sys.stderr)
 
 
 def main() -> None:
@@ -160,6 +269,7 @@ def main() -> None:
     usterki: list[dict] = []
     moduly: list[str] = []
     z_drzewa = 0
+    bez_tekstu: list[str] = []  # ELI aktow bez jednostek (brak tekstu), bez pliku Lean
     tmp_obj = tempfile.TemporaryDirectory(prefix="pl-law-drzewa-")
     tmp = pathlib.Path(tmp_obj.name)
     for stem in sorted(html, key=klucz):
@@ -198,6 +308,7 @@ def main() -> None:
                             "twierdzenie": "", "kategoria": "zrodlo", "rodzaj": u["rodzaj"], **akt})
         if not w["jednostki"]:
             print(f"{eli}: 0 jednostek, bez pliku Lean")
+            bez_tekstu.append(eli)
             continue
         kod, ok, zle, szczegoly, uchylone = generuj_pelny(sciezka, eli, tytul)
         if plik_tj:
@@ -228,7 +339,9 @@ def main() -> None:
     out.write_text(json.dumps(usterki, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     pr = sum(1 for u in usterki if u["kategoria"] == "prawo")
     nie = sum(1 for u in usterki if u["kategoria"] == "niepewne")
-    print(f"z drzewa HF: {z_drzewa}")
+    if not a.samples_only and a.limit is None:  # czesciowy przebieg nie nadpisuje diagnostyki pelnego zbioru
+        zapisz_bez_tekstu(ROOT / "results" / "diagnostics.json", bez_tekstu, usterki)
+    print(f"z drzewa HF: {z_drzewa}, bez tekstu (bez pliku Lean): {len(bez_tekstu)}")
     print(f"akty z Lean: {len(moduly)}, usterki prawa: {pr}, niepewne: {nie}, usterki zrodla: {len(usterki) - pr - nie}")
 
 

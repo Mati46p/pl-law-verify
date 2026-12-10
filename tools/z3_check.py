@@ -13,7 +13,8 @@ Klasy kandydata (pole `klasa`):
   - pozorna_wyjatek: konflikt znosi wyjatek zadeklarowany w tekscie (`wyjatki_od`).
 Wynik: results/norm_candidates.json, lista {a, b, klasa, model, cytaty, ...}. Zaleznosc: z3-solver.
 
-Uzycie: python tools/z3_check.py [--normy data/norms/kc_535_602.json] [--out results/norm_candidates.json]
+Uzycie: python tools/z3_check.py [--normy plik_albo_katalog] [--out results/norm_candidates.json] [--out-dir results/z3]
+Domyslnie katalog data/norms: wynik per plik (results/z3/<plik>) i lacznie (results/z3/lacznie.json).
 """
 import argparse
 import json
@@ -119,18 +120,57 @@ def kandydaci(normy: list[dict]) -> list[dict]:
     return wynik
 
 
+def pliki_norm(sciezka: str) -> list[str]:
+    """Plik albo katalog (wszystkie *.json z listami norm; slownik i szkice pomijane)."""
+    if os.path.isdir(sciezka):
+        return [os.path.join(sciezka, f) for f in sorted(os.listdir(sciezka))
+                if f.endswith(".json") and not f.startswith("szkic_") and "slownik" not in f]
+    return [sciezka]
+
+
+def zapisz(sciezka: str, dane) -> None:
+    os.makedirs(os.path.dirname(sciezka), exist_ok=True)
+    with open(sciezka, "w", encoding="utf-8") as f:
+        json.dump(dane, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--normy", default=os.path.join(KORZEN, "data", "norms", "kc_535_602.json"))
-    ap.add_argument("--out", default=os.path.join(KORZEN, "results", "norm_candidates.json"))
+    ap.add_argument("--normy", default=os.path.join(KORZEN, "data", "norms"),
+                    help="plik albo katalog z normami (domyslnie katalog data/norms)")
+    ap.add_argument("--out", default=os.path.join(KORZEN, "results", "norm_candidates.json"),
+                    help="wynik dla jednego pliku; przy katalogu: wynik pliku kc_535_602.json (kontrakt z Lean)")
+    ap.add_argument("--out-dir", default=os.path.join(KORZEN, "results", "z3"),
+                    help="przy katalogu: wyniki per plik i lacznie.json")
     a = ap.parse_args()
-    normy = json.load(open(a.normy, encoding="utf-8"))
-    w = kandydaci(normy)
-    os.makedirs(os.path.dirname(a.out), exist_ok=True)
-    with open(a.out, "w", encoding="utf-8") as f:
-        json.dump(w, f, ensure_ascii=False, indent=1)
-        f.write("\n")
-    print(f"normy: {len(normy)}, kandydaci: {len(w)}")
+    pliki = pliki_norm(a.normy)
+    if len(pliki) == 1 and not os.path.isdir(a.normy):
+        normy = json.load(open(pliki[0], encoding="utf-8"))
+        w = kandydaci(normy)
+        zapisz(a.out, w)
+        print(f"normy: {len(normy)}, kandydaci: {len(w)}")
+        for k in w:
+            print(" ", k["klasa"], k["a"], k["b"], k["czynnosc"])
+        return
+    wszystkie: list[dict] = []
+    for p in pliki:
+        normy = json.load(open(p, encoding="utf-8"))
+        w = kandydaci(normy)
+        nazwa = os.path.basename(p)
+        zapisz(os.path.join(a.out_dir, nazwa), w)
+        if nazwa == "kc_535_602.json":
+            zapisz(a.out, w)
+        wszystkie += normy
+        print(f"{nazwa}: normy: {len(normy)}, kandydaci: {len(w)}")
+        for k in w:
+            print(" ", k["klasa"], k["a"], k["b"], k["czynnosc"])
+    ids = [n["id"] for n in wszystkie]
+    if len(set(ids)) != len(ids):
+        raise SystemExit("zduplikowane id norm miedzy plikami")
+    w = kandydaci(wszystkie)
+    zapisz(os.path.join(a.out_dir, "lacznie.json"), w)
+    print(f"lacznie: normy: {len(wszystkie)}, kandydaci: {len(w)}")
     for k in w:
         print(" ", k["klasa"], k["a"], k["b"], k["czynnosc"])
 

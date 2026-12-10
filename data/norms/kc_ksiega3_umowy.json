@@ -1,0 +1,2700 @@
+[
+ {
+  "id": "kc-659-1",
+  "przepis": "art. 659 § 1",
+  "cytat": "wynajmujący zobowiązuje się oddać najemcy rzecz do używania",
+  "podmiot": "wynajmujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "oddanie_rzeczy_do_uzywania",
+  "warunki": [
+   "umowa_najmu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-659-1b",
+  "przepis": "art. 659 § 1",
+  "cytat": "najemca zobowiązuje się płacić wynajmującemu umówiony czynsz",
+  "podmiot": "najemca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "placenie_czynszu",
+  "warunki": [
+   "umowa_najmu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-660-0",
+  "przepis": "art. 660",
+  "cytat": "Umowa najmu nieruchomości lub pomieszczenia na czas dłuższy niż rok powinna być zawarta na piśmie.",
+  "podmiot": "strony",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zachowanie_formy_pisemnej_najmu",
+  "warunki": [
+   "umowa_najmu",
+   "najem_nieruchomosci_lub_pomieszczenia",
+   "najem_na_czas_dluzszy_niz_rok"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Skutek niezachowania formy (czas nieoznaczony) to osobna reguła wykładni w zd. 2."
+ },
+ {
+  "id": "kc-662-1",
+  "przepis": "art. 662 § 1",
+  "cytat": "Wynajmujący powinien wydać najemcy rzecz w stanie przydatnym do umówionego użytku",
+  "podmiot": "wynajmujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wydanie_rzeczy_w_stanie_przydatnym",
+  "warunki": [
+   "umowa_najmu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-662-1b",
+  "przepis": "art. 662 § 1",
+  "cytat": "utrzymywać ją w takim stanie przez czas trwania najmu",
+  "podmiot": "wynajmujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "utrzymywanie_rzeczy_w_stanie_przydatnym",
+  "warunki": [
+   "umowa_najmu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-662-2",
+  "przepis": "art. 662 § 2",
+  "cytat": "Drobne nakłady połączone ze zwykłym używaniem rzeczy obciążają najemcę.",
+  "podmiot": "najemca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ponoszenie_drobnych_nakladow",
+  "warunki": [
+   "umowa_najmu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-662-3",
+  "przepis": "art. 662 § 3",
+  "cytat": "wynajmujący nie ma obowiązku przywrócenia stanu poprzedniego",
+  "podmiot": "wynajmujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odmowa_przywrocenia_stanu_poprzedniego",
+  "warunki": [
+   "umowa_najmu",
+   "rzecz_zniszczona_z_przyczyn_niezawinionych_przez_wynajmujacego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-663-0",
+  "przepis": "art. 663",
+  "cytat": "najemca może wyznaczyć wynajmującemu odpowiedni termin do wykonania napraw",
+  "podmiot": "najemca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wyznaczenie_terminu_do_napraw",
+  "warunki": [
+   "umowa_najmu",
+   "naprawy_obciazaja_wynajmujacego",
+   "rzecz_nieprzydatna_bez_napraw"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-663-0b",
+  "przepis": "art. 663",
+  "cytat": "najemca może dokonać koniecznych napraw na koszt wynajmującego",
+  "podmiot": "najemca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "naprawa_na_koszt_wynajmujacego",
+  "warunki": [
+   "umowa_najmu",
+   "naprawy_obciazaja_wynajmujacego",
+   "rzecz_nieprzydatna_bez_napraw",
+   "bezskuteczny_uplyw_terminu_do_napraw"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-664-1",
+  "przepis": "art. 664 § 1",
+  "cytat": "najemca może żądać odpowiedniego obniżenia czynszu za czas trwania wad",
+  "podmiot": "najemca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "obnizenie_czynszu_z_powodu_wad",
+  "warunki": [
+   "umowa_najmu",
+   "wady_ograniczajace_przydatnosc_rzeczy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-664-2",
+  "przepis": "art. 664 § 2",
+  "cytat": "najemca może wypowiedzieć najem bez zachowania terminów wypowiedzenia",
+  "podmiot": "najemca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wypowiedzenie_najmu_bez_terminow",
+  "warunki": [
+   "umowa_najmu",
+   "wady_uniemozliwiajace_uzywanie_rzeczy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Trzy alternatywne przesłanki (wada od wydania; wada późniejsza nieusunięta; wada nieusuwalna) sprowadzone do jednego faktu."
+ },
+ {
+  "id": "kc-664-3",
+  "przepis": "art. 664 § 3",
+  "cytat": "Roszczenie o obniżenie czynszu z powodu wad rzeczy najętej",
+  "podmiot": "najemca",
+  "modalnosc": "zakaz",
+  "czynnosc": "obnizenie_czynszu_z_powodu_wad",
+  "warunki": [
+   "umowa_najmu",
+   "najemca_wiedzial_o_wadach_przy_zawarciu_umowy"
+  ],
+  "wyjatki_od": [
+   "kc-664-1"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Wyjątek od § 1 zapisany w tekście („nie przysługuje ..., jeżeli”)."
+ },
+ {
+  "id": "kc-664-3b",
+  "przepis": "art. 664 § 3",
+  "cytat": "uprawnienie do niezwłocznego wypowiedzenia najmu nie przysługuje najemcy",
+  "podmiot": "najemca",
+  "modalnosc": "zakaz",
+  "czynnosc": "wypowiedzenie_najmu_bez_terminow",
+  "warunki": [
+   "umowa_najmu",
+   "najemca_wiedzial_o_wadach_przy_zawarciu_umowy"
+  ],
+  "wyjatki_od": [
+   "kc-664-2"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Wyjątek od § 2; art. 682 uchyla go dla wad zagrażających zdrowiu w najmie lokalu."
+ },
+ {
+  "id": "kc-665-0",
+  "przepis": "art. 665",
+  "cytat": "najemca powinien niezwłocznie zawiadomić o tym wynajmującego",
+  "podmiot": "najemca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawiadomienie_o_roszczeniach_osoby_trzeciej",
+  "warunki": [
+   "umowa_najmu",
+   "osoba_trzecia_dochodzi_roszczen_dotyczacych_rzeczy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-666-1",
+  "przepis": "art. 666 § 1",
+  "cytat": "Najemca powinien przez czas trwania najmu używać rzeczy najętej w sposób w umowie określony",
+  "podmiot": "najemca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "uzywanie_rzeczy_zgodnie_z_umowa",
+  "warunki": [
+   "umowa_najmu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-666-2",
+  "przepis": "art. 666 § 2",
+  "cytat": "najemca powinien zawiadomić go o tym niezwłocznie",
+  "podmiot": "najemca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawiadomienie_o_potrzebie_napraw",
+  "warunki": [
+   "umowa_najmu",
+   "potrzeba_napraw_obciazajacych_wynajmujacego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-667-1",
+  "przepis": "art. 667 § 1",
+  "cytat": "Bez zgody wynajmującego najemca nie może czynić w rzeczy najętej zmian sprzecznych z umową lub z przeznaczeniem rzeczy.",
+  "podmiot": "najemca",
+  "modalnosc": "zakaz",
+  "czynnosc": "czynienie_zmian_w_rzeczy",
+  "warunki": [
+   "umowa_najmu",
+   "zmiany_sprzeczne_z_umowa_lub_przeznaczeniem",
+   "brak_zgody_wynajmujacego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-667-2",
+  "przepis": "art. 667 § 2",
+  "cytat": "wynajmujący może wypowiedzieć najem bez zachowania terminów wypowiedzenia",
+  "podmiot": "wynajmujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wypowiedzenie_najmu_bez_terminow",
+  "warunki": [
+   "umowa_najmu",
+   "uzywanie_sprzeczne_z_umowa_mimo_upomnienia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Dwie alternatywne przesłanki (używanie sprzeczne z umową mimo upomnienia; zaniedbanie rzeczy) sprowadzone do jednego faktu."
+ },
+ {
+  "id": "kc-668-1",
+  "przepis": "art. 668 § 1",
+  "cytat": "Najemca może rzecz najętą oddać w całości lub części osobie trzeciej do bezpłatnego używania albo w podnajem, jeżeli umowa mu tego nie zabrania.",
+  "podmiot": "najemca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "oddanie_rzeczy_osobie_trzeciej",
+  "warunki": [
+   "umowa_najmu",
+   "brak_zakazu_w_umowie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-668-1b",
+  "przepis": "art. 668 § 1",
+  "cytat": "zarówno najemca, jak i osoba trzecia są odpowiedzialni względem wynajmującego za to, że rzecz najęta będzie używana zgodnie z obowiązkami wynikającymi z umowy najmu",
+  "podmiot": "najemca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "odpowiedzialnosc_za_uzywanie_rzeczy_przez_osobe_trzecia",
+  "warunki": [
+   "umowa_najmu",
+   "rzecz_oddana_osobie_trzeciej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-669-1",
+  "przepis": "art. 669 § 1",
+  "cytat": "Najemca obowiązany jest uiszczać czynsz w terminie umówionym.",
+  "podmiot": "najemca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "placenie_czynszu",
+  "warunki": [
+   "umowa_najmu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-669-2",
+  "przepis": "art. 669 § 2",
+  "cytat": "czynsz powinien być płacony z góry",
+  "podmiot": "najemca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "placenie_czynszu",
+  "warunki": [
+   "umowa_najmu",
+   "brak_terminu_platnosci_w_umowie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Terminy szczegółowe (miesięcznie do dziesiątego dnia) zostają w tekście przepisu."
+ },
+ {
+  "id": "kc-670-1",
+  "przepis": "art. 670 § 1",
+  "cytat": "przysługuje wynajmującemu ustawowe prawo zastawu na rzeczach ruchomych najemcy wniesionych do przedmiotu najmu",
+  "podmiot": "wynajmujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "ustawowe_prawo_zastawu_wynajmujacego",
+  "warunki": [
+   "umowa_najmu",
+   "zaleglosc_z_czynszem_nie_dluzej_niz_rok",
+   "brak_rzeczy_niepodlegajacych_zajeciu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-671-2",
+  "przepis": "art. 671 § 2",
+  "cytat": "Wynajmujący może się sprzeciwić usunięciu rzeczy obciążonych zastawem i zatrzymać je na własne niebezpieczeństwo",
+  "podmiot": "wynajmujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "sprzeciw_usunieciu_rzeczy_obciazonych_zastawem",
+  "warunki": [
+   "umowa_najmu",
+   "rzeczy_obciazone_zastawem",
+   "zalegly_czynsz_niezaplacony_i_niezabezpieczony"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-672-0",
+  "przepis": "art. 672",
+  "cytat": "wynajmujący może najem wypowiedzieć bez zachowania terminów wypowiedzenia",
+  "podmiot": "wynajmujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wypowiedzenie_najmu_bez_terminow",
+  "warunki": [
+   "umowa_najmu",
+   "zwloka_z_czynszem_za_dwa_pelne_okresy_platnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-673-1",
+  "przepis": "art. 673 § 1",
+  "cytat": "zarówno wynajmujący, jak i najemca mogą wypowiedzieć najem z zachowaniem terminów umownych",
+  "podmiot": "strony",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wypowiedzenie_najmu_z_zachowaniem_terminow",
+  "warunki": [
+   "umowa_najmu",
+   "czas_najmu_nieoznaczony"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-673-2",
+  "przepis": "art. 673 § 2",
+  "cytat": "gdy czynsz jest płatny miesięcznie - na miesiąc naprzód na koniec miesiąca kalendarzowego",
+  "podmiot": "strony",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wypowiedzenie_najmu_na_miesiac_naprzod",
+  "warunki": [
+   "umowa_najmu",
+   "czas_najmu_nieoznaczony",
+   "czynsz_platny_miesiecznie",
+   "brak_terminow_umownych"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Jedna z czterech alternatyw terminów ustawowych; typowana ta, której dotyczy art. 688."
+ },
+ {
+  "id": "kc-673-3",
+  "przepis": "art. 673 § 3",
+  "cytat": "zarówno wynajmujący, jak i najemca mogą wypowiedzieć najem w wypadkach określonych w umowie",
+  "podmiot": "strony",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wypowiedzenie_najmu_w_wypadkach_z_umowy",
+  "warunki": [
+   "umowa_najmu",
+   "czas_najmu_oznaczony",
+   "wypadek_okreslony_w_umowie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-675-1",
+  "przepis": "art. 675 § 1",
+  "cytat": "Po zakończeniu najmu najemca obowiązany jest zwrócić rzecz w stanie niepogorszonym",
+  "podmiot": "najemca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zwrot_rzeczy_w_stanie_niepogorszonym",
+  "warunki": [
+   "umowa_najmu",
+   "zakonczenie_najmu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-675-2",
+  "przepis": "art. 675 § 2",
+  "cytat": "obowiązek powyższy ciąży także na tej osobie",
+  "podmiot": "inny:osoba_trzecia_uzywajaca_rzeczy_najetej",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zwrot_rzeczy_w_stanie_niepogorszonym",
+  "warunki": [
+   "umowa_najmu",
+   "zakonczenie_najmu",
+   "rzecz_oddana_osobie_trzeciej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-676-0",
+  "przepis": "art. 676",
+  "cytat": "wynajmujący, w braku odmiennej umowy, może według swego wyboru albo zatrzymać ulepszenia za zapłatą sumy odpowiadającej ich wartości w chwili zwrotu, albo żądać przywrócenia stanu poprzedniego",
+  "podmiot": "wynajmujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zatrzymanie_ulepszen_lub_zadanie_przywrocenia_stanu",
+  "warunki": [
+   "umowa_najmu",
+   "najemca_ulepszyl_rzecz",
+   "brak_odmiennej_umowy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-678-1",
+  "przepis": "art. 678 § 1",
+  "cytat": "nabywca wstępuje w stosunek najmu na miejsce zbywcy",
+  "podmiot": "inny:nabywca_rzeczy_najetej",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wstapienie_w_stosunek_najmu",
+  "warunki": [
+   "umowa_najmu",
+   "zbycie_rzeczy_najetej_w_czasie_najmu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-678-1b",
+  "przepis": "art. 678 § 1",
+  "cytat": "może jednak wypowiedzieć najem z zachowaniem ustawowych terminów wypowiedzenia",
+  "podmiot": "inny:nabywca_rzeczy_najetej",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wypowiedzenie_najmu_przez_nabywce",
+  "warunki": [
+   "umowa_najmu",
+   "zbycie_rzeczy_najetej_w_czasie_najmu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-678-2",
+  "przepis": "art. 678 § 2",
+  "cytat": "Powyższe uprawnienie do wypowiedzenia najmu nie przysługuje nabywcy",
+  "podmiot": "inny:nabywca_rzeczy_najetej",
+  "modalnosc": "zakaz",
+  "czynnosc": "wypowiedzenie_najmu_przez_nabywce",
+  "warunki": [
+   "umowa_najmu",
+   "zbycie_rzeczy_najetej_w_czasie_najmu",
+   "najem_na_czas_oznaczony_z_forma_pisemna_i_data_pewna",
+   "rzecz_wydana_najemcy"
+  ],
+  "wyjatki_od": [
+   "kc-678-1b"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Wyjątek od § 1 zapisany w tekście."
+ },
+ {
+  "id": "kc-679-1",
+  "przepis": "art. 679 § 1",
+  "cytat": "może on żądać od zbywcy naprawienia szkody",
+  "podmiot": "najemca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zadanie_naprawienia_szkody_od_zbywcy",
+  "warunki": [
+   "umowa_najmu",
+   "wypowiedzenie_najmu_przez_nabywce_zmusza_do_wczesniejszego_zwrotu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-679-2",
+  "przepis": "art. 679 § 2",
+  "cytat": "Najemca powinien niezwłocznie zawiadomić zbywcę o przedwczesnym wypowiedzeniu przez nabywcę",
+  "podmiot": "najemca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawiadomienie_zbywcy_o_wypowiedzeniu_przez_nabywce",
+  "warunki": [
+   "umowa_najmu",
+   "wypowiedzenie_najmu_przez_nabywce"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-681-0",
+  "przepis": "art. 681",
+  "cytat": "Do drobnych nakładów, które obciążają najemcę lokalu, należą w szczególności",
+  "podmiot": "najemca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ponoszenie_drobnych_nakladow",
+  "warunki": [
+   "umowa_najmu",
+   "najem_lokalu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Katalog drobnych nakładów dla lokalu; zdanie wprowadzające do wyliczenia."
+ },
+ {
+  "id": "kc-682-0",
+  "przepis": "art. 682",
+  "cytat": "najemca może wypowiedzieć najem bez zachowania terminów wypowiedzenia, chociażby w chwili zawarcia umowy wiedział o wadach",
+  "podmiot": "najemca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wypowiedzenie_najmu_bez_terminow",
+  "warunki": [
+   "umowa_najmu",
+   "najem_lokalu",
+   "wady_lokalu_zagrazajace_zdrowiu"
+  ],
+  "wyjatki_od": [
+   "kc-664-3b"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "„Chociażby wiedział o wadach” uchyla zakaz z art. 664 § 3 dla wad zagrażających zdrowiu."
+ },
+ {
+  "id": "kc-683-0",
+  "przepis": "art. 683",
+  "cytat": "Najemca lokalu powinien stosować się do porządku domowego",
+  "podmiot": "najemca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "stosowanie_sie_do_porzadku_domowego",
+  "warunki": [
+   "umowa_najmu",
+   "najem_lokalu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-684-0",
+  "przepis": "art. 684",
+  "cytat": "Najemca może założyć w najętym lokalu oświetlenie elektryczne, gaz, telefon, radio i inne podobne urządzenia",
+  "podmiot": "najemca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zalozenie_urzadzen_w_lokalu",
+  "warunki": [
+   "umowa_najmu",
+   "najem_lokalu",
+   "brak_sprzecznosci_z_przepisami_i_zagrozenia_bezpieczenstwa"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "„Chyba że” ujęte jako negatywne warunki."
+ },
+ {
+  "id": "kc-685-0",
+  "przepis": "art. 685",
+  "cytat": "wynajmujący może wypowiedzieć najem bez zachowania terminów wypowiedzenia",
+  "podmiot": "wynajmujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wypowiedzenie_najmu_bez_terminow",
+  "warunki": [
+   "umowa_najmu",
+   "najem_lokalu",
+   "razace_lub_uporczywe_naruszanie_porzadku_domowego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-685_1-0",
+  "przepis": "art. 685^1",
+  "cytat": "Wynajmujący lokal może podwyższyć czynsz, wypowiadając dotychczasową wysokość czynszu najpóźniej na miesiąc naprzód, na koniec miesiąca kalendarzowego.",
+  "podmiot": "wynajmujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "podwyzszenie_czynszu_za_lokal",
+  "warunki": [
+   "umowa_najmu",
+   "najem_lokalu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-687-0",
+  "przepis": "art. 687",
+  "cytat": "powinien on uprzedzić najemcę na piśmie, udzielając mu dodatkowego terminu miesięcznego do zapłaty zaległego czynszu",
+  "podmiot": "wynajmujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "uprzedzenie_najemcy_przed_wypowiedzeniem_bez_terminow",
+  "warunki": [
+   "umowa_najmu",
+   "najem_lokalu",
+   "zwloka_z_czynszem_za_dwa_pelne_okresy_platnosci",
+   "zamiar_wypowiedzenia_bez_terminow"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-688-0",
+  "przepis": "art. 688",
+  "cytat": "najem można wypowiedzieć najpóźniej na trzy miesiące naprzód na koniec miesiąca kalendarzowego",
+  "podmiot": "strony",
+  "modalnosc": "zakaz",
+  "czynnosc": "wypowiedzenie_najmu_na_miesiac_naprzod",
+  "warunki": [
+   "umowa_najmu",
+   "najem_lokalu",
+   "czas_najmu_nieoznaczony",
+   "czynsz_platny_miesiecznie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [
+   "kc-673-2"
+  ],
+  "pewnosc": "srednia",
+  "uwagi": "Lex specialis wobec 673 § 2: dla lokalu wypowiedzenie na miesiąc jest wyłączone, obowiązuje trzy miesiące."
+ },
+ {
+  "id": "kc-688_1-1",
+  "przepis": "art. 688^1 § 1",
+  "cytat": "odpowiadają solidarnie z najemcą stale zamieszkujące z nim osoby pełnoletnie",
+  "podmiot": "inny:osoba_pelnoletnia_zamieszkujaca_z_najemca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "solidarna_odpowiedzialnosc_za_czynsz",
+  "warunki": [
+   "umowa_najmu",
+   "najem_lokalu",
+   "staly_pobyt_z_najemca",
+   "brak_zstepnego_na_utrzymaniu_niezdolnego_do_samodzielnego_bytu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-688_2-0",
+  "przepis": "art. 688^2",
+  "cytat": "Bez zgody wynajmującego najemca nie może oddać lokalu lub jego części do bezpłatnego używania ani go podnająć.",
+  "podmiot": "najemca",
+  "modalnosc": "zakaz",
+  "czynnosc": "oddanie_rzeczy_osobie_trzeciej",
+  "warunki": [
+   "umowa_najmu",
+   "najem_lokalu",
+   "brak_zgody_wynajmujacego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [
+   "kc-668-1"
+  ],
+  "pewnosc": "wysoka",
+  "uwagi": "Lex specialis wobec 668 § 1: dla lokalu podnajem wymaga zgody niezależnie od braku zakazu w umowie."
+ },
+ {
+  "id": "kc-688_2-0b",
+  "przepis": "art. 688^2",
+  "cytat": "Zgoda wynajmującego nie jest wymagana co do osoby, względem której najemca jest obciążony obowiązkiem alimentacyjnym",
+  "podmiot": "najemca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "oddanie_rzeczy_osobie_trzeciej",
+  "warunki": [
+   "umowa_najmu",
+   "najem_lokalu",
+   "osoba_trzecia_jest_alimentowana_przez_najemce"
+  ],
+  "wyjatki_od": [
+   "kc-688_2-0"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Wyjątek od zakazu z zd. 1."
+ },
+ {
+  "id": "kc-691-1",
+  "przepis": "art. 691 § 1",
+  "cytat": "w stosunek najmu lokalu wstępują",
+  "podmiot": "inny:osoba_bliska_najemcy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wstapienie_w_stosunek_najmu_lokalu_mieszkalnego",
+  "warunki": [
+   "umowa_najmu",
+   "smierc_najemcy_lokalu_mieszkalnego",
+   "stale_zamieszkiwanie_z_najemca_do_smierci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-691-3",
+  "przepis": "art. 691 § 3",
+  "cytat": "stosunek najmu lokalu mieszkalnego wygasa",
+  "podmiot": "inny:stosunek_najmu",
+  "modalnosc": "definicja",
+  "czynnosc": "wygasniecie_najmu_lokalu_mieszkalnego",
+  "warunki": [
+   "umowa_najmu",
+   "smierc_najemcy_lokalu_mieszkalnego",
+   "brak_osob_wstepujacych"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-691-4",
+  "przepis": "art. 691 § 4",
+  "cytat": "mogą go wypowiedzieć z zachowaniem terminów ustawowych, chociażby umowa najmu była zawarta na czas oznaczony",
+  "podmiot": "inny:osoba_wstepujaca_w_najem",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wypowiedzenie_najmu_z_zachowaniem_terminow",
+  "warunki": [
+   "umowa_najmu",
+   "najem_lokalu",
+   "wstapienie_w_stosunek_najmu_po_smierci_najemcy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-692-0",
+  "przepis": "art. 692",
+  "cytat": "Przepisów o wypowiedzeniu najmu przez nabywcę rzeczy najętej nie stosuje się do najmu lokali mieszkalnych",
+  "podmiot": "inny:nabywca_rzeczy_najetej",
+  "modalnosc": "zakaz",
+  "czynnosc": "wypowiedzenie_najmu_przez_nabywce",
+  "warunki": [
+   "umowa_najmu",
+   "zbycie_rzeczy_najetej_w_czasie_najmu",
+   "najem_lokalu_mieszkalnego",
+   "najemca_objal_lokal"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [
+   "kc-678-1b"
+  ],
+  "pewnosc": "wysoka",
+  "uwagi": "Wyłączenie art. 678 § 1 dla lokali mieszkalnych, chyba że najemca nie objął lokalu (negacja w warunku `najemca_objal_lokal`)."
+ },
+ {
+  "id": "kc-693-1",
+  "przepis": "art. 693 § 1",
+  "cytat": "wydzierżawiający zobowiązuje się oddać dzierżawcy rzecz do używania i pobierania pożytków",
+  "podmiot": "wydzierżawiający",
+  "modalnosc": "obowiazek",
+  "czynnosc": "oddanie_rzeczy_w_dzierzawe",
+  "warunki": [
+   "umowa_dzierzawy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-693-1b",
+  "przepis": "art. 693 § 1",
+  "cytat": "dzierżawca zobowiązuje się płacić wydzierżawiającemu umówiony czynsz",
+  "podmiot": "dzierżawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "placenie_czynszu_dzierzawnego",
+  "warunki": [
+   "umowa_dzierzawy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-696-0",
+  "przepis": "art. 696",
+  "cytat": "Dzierżawca powinien wykonywać swoje prawo zgodnie z wymaganiami prawidłowej gospodarki",
+  "podmiot": "dzierżawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wykonywanie_dzierzawy_zgodnie_z_prawidlowa_gospodarka",
+  "warunki": [
+   "umowa_dzierzawy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-696-0b",
+  "przepis": "art. 696",
+  "cytat": "nie może zmieniać przeznaczenia przedmiotu dzierżawy bez zgody wydzierżawiającego",
+  "podmiot": "dzierżawca",
+  "modalnosc": "zakaz",
+  "czynnosc": "zmiana_przeznaczenia_przedmiotu_dzierzawy",
+  "warunki": [
+   "umowa_dzierzawy",
+   "brak_zgody_wydzierzawiajacego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-697-0",
+  "przepis": "art. 697",
+  "cytat": "Dzierżawca ma obowiązek dokonywania napraw niezbędnych do zachowania przedmiotu dzierżawy w stanie niepogorszonym",
+  "podmiot": "dzierżawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "naprawy_niezbedne_do_zachowania_przedmiotu",
+  "warunki": [
+   "umowa_dzierzawy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-698-1",
+  "przepis": "art. 698 § 1",
+  "cytat": "Bez zgody wydzierżawiającego dzierżawca nie może oddawać przedmiotu dzierżawy osobie trzeciej do bezpłatnego używania ani go poddzierżawiać.",
+  "podmiot": "dzierżawca",
+  "modalnosc": "zakaz",
+  "czynnosc": "oddanie_przedmiotu_dzierzawy_osobie_trzeciej",
+  "warunki": [
+   "umowa_dzierzawy",
+   "brak_zgody_wydzierzawiajacego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-698-2",
+  "przepis": "art. 698 § 2",
+  "cytat": "wydzierżawiający może dzierżawę wypowiedzieć bez zachowania terminów wypowiedzenia",
+  "podmiot": "wydzierżawiający",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wypowiedzenie_dzierzawy_bez_terminow",
+  "warunki": [
+   "umowa_dzierzawy",
+   "naruszenie_zakazu_oddania_przedmiotu_osobie_trzeciej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-699-0",
+  "przepis": "art. 699",
+  "cytat": "czynsz jest płatny z dołu w terminie zwyczajowo przyjętym",
+  "podmiot": "dzierżawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "placenie_czynszu_dzierzawnego",
+  "warunki": [
+   "umowa_dzierzawy",
+   "brak_terminu_platnosci_w_umowie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Odmiennie niż w najmie (z góry, art. 669 § 2) – z dołu."
+ },
+ {
+  "id": "kc-700-0",
+  "przepis": "art. 700",
+  "cytat": "dzierżawca może żądać obniżenia czynszu przypadającego za dany okres gospodarczy",
+  "podmiot": "dzierżawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "obnizenie_czynszu_dzierzawnego",
+  "warunki": [
+   "umowa_dzierzawy",
+   "znaczne_zmniejszenie_przychodu_z_przyczyn_niezaleznych_od_dzierzawcy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-703-0",
+  "przepis": "art. 703",
+  "cytat": "wydzierżawiający może dzierżawę wypowiedzieć bez zachowania terminu wypowiedzenia",
+  "podmiot": "wydzierżawiający",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wypowiedzenie_dzierzawy_bez_terminow",
+  "warunki": [
+   "umowa_dzierzawy",
+   "zwloka_z_czynszem_za_dwa_pelne_okresy_platnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Wariant dla czynszu rocznego (zwłoka ponad trzy miesiące) pominięty."
+ },
+ {
+  "id": "kc-703-0b",
+  "przepis": "art. 703",
+  "cytat": "wydzierżawiający powinien uprzedzić dzierżawcę udzielając mu dodatkowego trzymiesięcznego terminu do zapłaty zaległego czynszu",
+  "podmiot": "wydzierżawiający",
+  "modalnosc": "obowiazek",
+  "czynnosc": "uprzedzenie_dzierzawcy_przed_wypowiedzeniem",
+  "warunki": [
+   "umowa_dzierzawy",
+   "zwloka_z_czynszem_za_dwa_pelne_okresy_platnosci",
+   "zamiar_wypowiedzenia_bez_terminu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-705-0",
+  "przepis": "art. 705",
+  "cytat": "dzierżawca obowiązany jest, w braku odmiennej umowy, zwrócić przedmiot dzierżawy w takim stanie",
+  "podmiot": "dzierżawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zwrot_przedmiotu_dzierzawy",
+  "warunki": [
+   "umowa_dzierzawy",
+   "zakonczenie_dzierzawy",
+   "brak_odmiennej_umowy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-706-0",
+  "przepis": "art. 706",
+  "cytat": "dzierżawca gruntu rolnego pozostawia zgodnie ze swym obowiązkiem zasiewy, może on żądać zwrotu poczynionych na te zasiewy nakładów",
+  "podmiot": "dzierżawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zwrot_nakladow_na_zasiewy",
+  "warunki": [
+   "umowa_dzierzawy",
+   "dzierzawa_gruntu_rolnego",
+   "zasiewy_pozostawione_przy_zakonczeniu",
+   "brak_otrzymania_zasiewow_przy_rozpoczeciu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-707-0",
+  "przepis": "art. 707",
+  "cytat": "dzierżawca obowiązany jest zapłacić czynsz w takim stosunku",
+  "podmiot": "dzierżawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "placenie_czynszu_dzierzawnego_proporcjonalnego",
+  "warunki": [
+   "umowa_dzierzawy",
+   "zakonczenie_dzierzawy_przed_uplywem_roku_dzierzawnego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_1-0",
+  "przepis": "art. 709^1",
+  "cytat": "finansujący zobowiązuje się, w zakresie działalności swego przedsiębiorstwa, nabyć rzecz od oznaczonego zbywcy",
+  "podmiot": "finansujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "nabycie_rzeczy_od_zbywcy",
+  "warunki": [
+   "umowa_leasingu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_1-0b",
+  "przepis": "art. 709^1",
+  "cytat": "oddać tę rzecz korzystającemu do używania albo używania i pobierania pożytków",
+  "podmiot": "finansujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "oddanie_rzeczy_korzystajacemu",
+  "warunki": [
+   "umowa_leasingu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_1-0c",
+  "przepis": "art. 709^1",
+  "cytat": "korzystający zobowiązuje się zapłacić finansującemu w uzgodnionych ratach wynagrodzenie pieniężne",
+  "podmiot": "korzystający",
+  "modalnosc": "obowiazek",
+  "czynnosc": "placenie_rat_leasingowych",
+  "warunki": [
+   "umowa_leasingu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_2-0",
+  "przepis": "art. 709^2",
+  "cytat": "Umowa leasingu powinna być zawarta na piśmie pod rygorem nieważności.",
+  "podmiot": "strony",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zachowanie_formy_pisemnej_leasingu",
+  "warunki": [
+   "umowa_leasingu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_3-0",
+  "przepis": "art. 709^3",
+  "cytat": "umówione terminy płatności rat pozostają niezmienione",
+  "podmiot": "korzystający",
+  "modalnosc": "obowiazek",
+  "czynnosc": "placenie_rat_leasingowych",
+  "warunki": [
+   "umowa_leasingu",
+   "rzecz_niewydana_w_terminie_z_przyczyn_obciazajacych_korzystajacego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_4-1",
+  "przepis": "art. 709^4 § 1",
+  "cytat": "Finansujący powinien wydać korzystającemu rzecz w takim stanie, w jakim znajdowała się ona w chwili wydania finansującemu przez zbywcę",
+  "podmiot": "finansujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wydanie_rzeczy_korzystajacemu_w_stanie_z_chwili_wydania_finansujacemu",
+  "warunki": [
+   "umowa_leasingu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_4-2",
+  "przepis": "art. 709^4 § 2",
+  "cytat": "Finansujący nie odpowiada wobec korzystającego za przydatność rzeczy do umówionego użytku.",
+  "podmiot": "finansujący",
+  "modalnosc": "zakaz",
+  "czynnosc": "odpowiedzialnosc_za_przydatnosc_rzeczy",
+  "warunki": [
+   "umowa_leasingu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_4-3",
+  "przepis": "art. 709^4 § 3",
+  "cytat": "Finansujący obowiązany jest wydać korzystającemu razem z rzeczą odpis umowy ze zbywcą",
+  "podmiot": "finansujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wydanie_odpisu_umowy_ze_zbywca",
+  "warunki": [
+   "umowa_leasingu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_5-2",
+  "przepis": "art. 709^5 § 2",
+  "cytat": "Korzystający powinien niezwłocznie zawiadomić finansującego o utracie rzeczy.",
+  "podmiot": "korzystający",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawiadomienie_o_utracie_rzeczy",
+  "warunki": [
+   "umowa_leasingu",
+   "utrata_rzeczy_po_wydaniu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_5-3",
+  "przepis": "art. 709^5 § 3",
+  "cytat": "finansujący może żądać od korzystającego natychmiastowego zapłacenia wszystkich przewidzianych w umowie a niezapłaconych rat",
+  "podmiot": "finansujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zadanie_natychmiastowej_zaplaty_pozostalych_rat",
+  "warunki": [
+   "umowa_leasingu",
+   "wygasniecie_leasingu_wskutek_utraty_rzeczy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_7-1",
+  "przepis": "art. 709^7 § 1",
+  "cytat": "Korzystający obowiązany jest utrzymywać rzecz w należytym stanie",
+  "podmiot": "korzystający",
+  "modalnosc": "obowiazek",
+  "czynnosc": "utrzymywanie_rzeczy_w_nalezytym_stanie",
+  "warunki": [
+   "umowa_leasingu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_7-2",
+  "przepis": "art. 709^7 § 2",
+  "cytat": "korzystający powinien niezwłocznie zawiadomić finansującego o konieczności dokonania istotnej naprawy rzeczy",
+  "podmiot": "korzystający",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawiadomienie_o_koniecznosci_istotnej_naprawy",
+  "warunki": [
+   "umowa_leasingu",
+   "brak_zastrzezenia_napraw_przez_osobe_z_kwalifikacjami"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_7-3",
+  "przepis": "art. 709^7 § 3",
+  "cytat": "Korzystający obowiązany jest umożliwić finansującemu sprawdzenie rzeczy",
+  "podmiot": "korzystający",
+  "modalnosc": "obowiazek",
+  "czynnosc": "umozliwienie_sprawdzenia_rzeczy",
+  "warunki": [
+   "umowa_leasingu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_8-1",
+  "przepis": "art. 709^8 § 1",
+  "cytat": "Finansujący nie odpowiada wobec korzystającego za wady rzeczy",
+  "podmiot": "finansujący",
+  "modalnosc": "zakaz",
+  "czynnosc": "odpowiedzialnosc_za_wady_rzeczy",
+  "warunki": [
+   "umowa_leasingu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_8-1b",
+  "przepis": "art. 709^8 § 1",
+  "cytat": "chyba że wady te powstały na skutek okoliczności, za które finansujący ponosi odpowiedzialność",
+  "podmiot": "finansujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "odpowiedzialnosc_za_wady_rzeczy",
+  "warunki": [
+   "umowa_leasingu",
+   "wady_z_okolicznosci_obciazajacych_finansujacego"
+  ],
+  "wyjatki_od": [
+   "kc-709_8-1"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Wyjątek od zakazu odpowiedzialności z zd. 1."
+ },
+ {
+  "id": "kc-709_9-0",
+  "przepis": "art. 709^9",
+  "cytat": "Korzystający powinien używać rzeczy i pobierać jej pożytki w sposób określony w umowie leasingu",
+  "podmiot": "korzystający",
+  "modalnosc": "obowiazek",
+  "czynnosc": "uzywanie_rzeczy_zgodnie_z_umowa_leasingu",
+  "warunki": [
+   "umowa_leasingu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_10-0",
+  "przepis": "art. 709^10",
+  "cytat": "Bez zgody finansującego korzystający nie może czynić w rzeczy zmian, chyba że wynikają one z przeznaczenia rzeczy.",
+  "podmiot": "korzystający",
+  "modalnosc": "zakaz",
+  "czynnosc": "czynienie_zmian_w_rzeczy_leasingowej",
+  "warunki": [
+   "umowa_leasingu",
+   "brak_zgody_finansujacego",
+   "brak_zmian_wynikajacych_z_przeznaczenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_11-0",
+  "przepis": "art. 709^11",
+  "cytat": "finansujący może wypowiedzieć umowę leasingu ze skutkiem natychmiastowym",
+  "podmiot": "finansujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wypowiedzenie_leasingu_ze_skutkiem_natychmiastowym",
+  "warunki": [
+   "umowa_leasingu",
+   "naruszenie_obowiazkow_mimo_upomnienia_na_pismie",
+   "brak_uzgodnionego_terminu_wypowiedzenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_12-1",
+  "przepis": "art. 709^12 § 1",
+  "cytat": "Bez zgody finansującego korzystający nie może oddać rzeczy do używania osobie trzeciej.",
+  "podmiot": "korzystający",
+  "modalnosc": "zakaz",
+  "czynnosc": "oddanie_rzeczy_leasingowej_osobie_trzeciej",
+  "warunki": [
+   "umowa_leasingu",
+   "brak_zgody_finansujacego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_12-2",
+  "przepis": "art. 709^12 § 2",
+  "cytat": "finansujący może wypowiedzieć umowę leasingu ze skutkiem natychmiastowym",
+  "podmiot": "finansujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wypowiedzenie_leasingu_ze_skutkiem_natychmiastowym",
+  "warunki": [
+   "umowa_leasingu",
+   "naruszenie_zakazu_oddania_rzeczy_osobie_trzeciej",
+   "brak_uzgodnionego_terminu_wypowiedzenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_13-1",
+  "przepis": "art. 709^13 § 1",
+  "cytat": "Korzystający obowiązany jest płacić raty w terminach umówionych.",
+  "podmiot": "korzystający",
+  "modalnosc": "obowiazek",
+  "czynnosc": "placenie_rat_leasingowych",
+  "warunki": [
+   "umowa_leasingu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_13-2",
+  "przepis": "art. 709^13 § 2",
+  "cytat": "finansujący powinien wyznaczyć na piśmie korzystającemu odpowiedni termin dodatkowy do zapłacenia zaległości",
+  "podmiot": "finansujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wyznaczenie_terminu_dodatkowego_do_zaplaty_zaleglosci",
+  "warunki": [
+   "umowa_leasingu",
+   "zwloka_z_zaplata_co_najmniej_jednej_raty"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_13-2b",
+  "przepis": "art. 709^13 § 2",
+  "cytat": "może wypowiedzieć umowę leasingu ze skutkiem natychmiastowym",
+  "podmiot": "finansujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wypowiedzenie_leasingu_ze_skutkiem_natychmiastowym",
+  "warunki": [
+   "umowa_leasingu",
+   "zwloka_z_zaplata_co_najmniej_jednej_raty",
+   "bezskuteczny_uplyw_terminu_dodatkowego",
+   "brak_uzgodnionego_terminu_wypowiedzenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_14-1",
+  "przepis": "art. 709^14 § 1",
+  "cytat": "nabywca wstępuje w stosunek leasingu na miejsce finansującego",
+  "podmiot": "inny:nabywca_rzeczy_leasingowej",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wstapienie_w_stosunek_leasingu",
+  "warunki": [
+   "umowa_leasingu",
+   "zbycie_rzeczy_przez_finansujacego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_14-2",
+  "przepis": "art. 709^14 § 2",
+  "cytat": "Finansujący powinien niezwłocznie zawiadomić korzystającego o zbyciu rzeczy.",
+  "podmiot": "finansujący",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawiadomienie_o_zbyciu_rzeczy",
+  "warunki": [
+   "umowa_leasingu",
+   "zbycie_rzeczy_przez_finansujacego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_15-0",
+  "przepis": "art. 709^15",
+  "cytat": "finansujący może żądać od korzystającego natychmiastowego zapłacenia wszystkich przewidzianych w umowie a niezapłaconych rat",
+  "podmiot": "finansujący",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zadanie_natychmiastowej_zaplaty_pozostalych_rat",
+  "warunki": [
+   "umowa_leasingu",
+   "wypowiedzenie_leasingu_z_przyczyn_obciazajacych_korzystajacego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-709_16-0",
+  "przepis": "art. 709^16",
+  "cytat": "korzystający może żądać przeniesienia własności rzeczy w terminie miesiąca od upływu tego czasu",
+  "podmiot": "korzystający",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zadanie_przeniesienia_wlasnosci_rzeczy_po_leasingu",
+  "warunki": [
+   "umowa_leasingu",
+   "zobowiazanie_finansujacego_do_przeniesienia_wlasnosci_bez_dodatkowego_swiadczenia",
+   "uplyw_czasu_leasingu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-710-0",
+  "przepis": "art. 710",
+  "cytat": "użyczający zobowiązuje się zezwolić biorącemu, przez czas oznaczony lub nieoznaczony, na bezpłatne używanie oddanej mu w tym celu rzeczy",
+  "podmiot": "użyczający",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zezwolenie_na_bezplatne_uzywanie_rzeczy",
+  "warunki": [
+   "umowa_uzyczenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-711-0",
+  "przepis": "art. 711",
+  "cytat": "użyczający obowiązany jest do naprawienia szkody, którą wyrządził biorącemu przez to, że wiedząc o wadach nie zawiadomił go o nich",
+  "podmiot": "użyczający",
+  "modalnosc": "obowiazek",
+  "czynnosc": "naprawienie_szkody_z_tytulu_niezawiadomienia_o_wadach",
+  "warunki": [
+   "umowa_uzyczenia",
+   "rzecz_uzyczona_ma_wady",
+   "uzyczajacy_wiedzial_o_wadach"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-711-0b",
+  "przepis": "art. 711",
+  "cytat": "Przepisu powyższego nie stosuje się, gdy biorący mógł wadę z łatwością zauważyć.",
+  "podmiot": "użyczający",
+  "modalnosc": "zakaz",
+  "czynnosc": "naprawienie_szkody_z_tytulu_niezawiadomienia_o_wadach",
+  "warunki": [
+   "umowa_uzyczenia",
+   "bioracy_mogl_latwo_zauwazyc_wade"
+  ],
+  "wyjatki_od": [
+   "kc-711-0"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Wyjątek zapisany w tekście."
+ },
+ {
+  "id": "kc-712-2",
+  "przepis": "art. 712 § 2",
+  "cytat": "Bez zgody użyczającego biorący nie może oddać rzeczy użyczonej osobie trzeciej do używania.",
+  "podmiot": "biorący do używania",
+  "modalnosc": "zakaz",
+  "czynnosc": "oddanie_rzeczy_uzyczonej_osobie_trzeciej",
+  "warunki": [
+   "umowa_uzyczenia",
+   "brak_zgody_uzyczajacego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-713-0",
+  "przepis": "art. 713",
+  "cytat": "Biorący do używania ponosi zwykłe koszty utrzymania rzeczy użyczonej.",
+  "podmiot": "biorący do używania",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ponoszenie_zwyklych_kosztow_utrzymania",
+  "warunki": [
+   "umowa_uzyczenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-714-0",
+  "przepis": "art. 714",
+  "cytat": "Biorący do używania jest odpowiedzialny za przypadkową utratę lub uszkodzenie rzeczy",
+  "podmiot": "biorący do używania",
+  "modalnosc": "obowiazek",
+  "czynnosc": "odpowiedzialnosc_za_przypadkowa_utrate_rzeczy",
+  "warunki": [
+   "umowa_uzyczenia",
+   "uzywanie_sprzeczne_z_umowa_lub_przeznaczeniem"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Dwie alternatywne przesłanki sprowadzone do jednego faktu."
+ },
+ {
+  "id": "kc-716-0",
+  "przepis": "art. 716",
+  "cytat": "użyczający może żądać zwrotu rzeczy, chociażby umowa była zawarta na czas oznaczony",
+  "podmiot": "użyczający",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zadanie_zwrotu_rzeczy_uzyczonej",
+  "warunki": [
+   "umowa_uzyczenia",
+   "uzywanie_sprzeczne_z_umowa_lub_przeznaczeniem"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Trzy alternatywne przesłanki sprowadzone do jednej (najbardziej typowej)."
+ },
+ {
+  "id": "kc-718-1",
+  "przepis": "art. 718 § 1",
+  "cytat": "obowiązany jest zwrócić użyczającemu rzecz w stanie niepogorszonym",
+  "podmiot": "biorący do używania",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zwrot_rzeczy_uzyczonej_w_stanie_niepogorszonym",
+  "warunki": [
+   "umowa_uzyczenia",
+   "zakonczenie_uzyczenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-720-1",
+  "przepis": "art. 720 § 1",
+  "cytat": "dający pożyczkę zobowiązuje się przenieść na własność biorącego określoną ilość pieniędzy",
+  "podmiot": "dający pożyczkę",
+  "modalnosc": "obowiazek",
+  "czynnosc": "przeniesienie_wlasnosci_przedmiotu_pozyczki",
+  "warunki": [
+   "umowa_pozyczki"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-720-1b",
+  "przepis": "art. 720 § 1",
+  "cytat": "biorący zobowiązuje się zwrócić tę samą ilość pieniędzy",
+  "podmiot": "biorący pożyczkę",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zwrot_pozyczki",
+  "warunki": [
+   "umowa_pozyczki"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-720-2",
+  "przepis": "art. 720 § 2",
+  "cytat": "Umowa pożyczki, której wartość przekracza tysiąc złotych, wymaga zachowania formy dokumentowej.",
+  "podmiot": "strony",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zachowanie_formy_dokumentowej_pozyczki",
+  "warunki": [
+   "umowa_pozyczki",
+   "wartosc_pozyczki_powyzej_tysiaca_zlotych"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-720_2-1",
+  "przepis": "art. 720^2 § 1",
+  "cytat": "łączna wysokość pozaodsetkowych kosztów nie może przekraczać maksymalnej wysokości pozaodsetkowych kosztów określonej wzorem",
+  "podmiot": "dający pożyczkę",
+  "modalnosc": "zakaz",
+  "czynnosc": "pobranie_pozaodsetkowych_kosztow_ponad_limit",
+  "warunki": [
+   "umowa_pozyczki",
+   "pozyczka_pieniezna_osoba_fizyczna_niezwiazana_z_dzialalnoscia",
+   "brak_przepisu_szczegolnego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-720_2-2",
+  "przepis": "art. 720^2 § 2",
+  "cytat": "w całym okresie spłaty pożyczki nie mogą być wyższe od 25% całkowitej kwoty pożyczki",
+  "podmiot": "dający pożyczkę",
+  "modalnosc": "zakaz",
+  "czynnosc": "pobranie_pozaodsetkowych_kosztow_ponad_limit",
+  "warunki": [
+   "umowa_pozyczki",
+   "pozyczka_pieniezna_osoba_fizyczna_niezwiazana_z_dzialalnoscia",
+   "pozaodsetkowe_koszty_powyzej_25_proc_kwoty_pozyczki"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-720_4-0",
+  "przepis": "art. 720^4",
+  "cytat": "dający pożyczkę informuje biorącego pożyczkę w sposób jednoznaczny i zrozumiały o łącznej wysokości pozaodsetkowych kosztów",
+  "podmiot": "dający pożyczkę",
+  "modalnosc": "obowiazek",
+  "czynnosc": "informacja_o_kosztach_przed_zawarciem_umowy",
+  "warunki": [
+   "umowa_pozyczki",
+   "pozyczka_pieniezna_osoba_fizyczna_niezwiazana_z_dzialalnoscia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-720_5-1",
+  "przepis": "art. 720^5 § 1",
+  "cytat": "przed terminem określonym w umowie nie można żądać odsetek za okres pozostały do zakończenia okresu",
+  "podmiot": "dający pożyczkę",
+  "modalnosc": "zakaz",
+  "czynnosc": "zadanie_odsetek_za_okres_po_splacie",
+  "warunki": [
+   "umowa_pozyczki",
+   "pozyczka_pieniezna_osoba_fizyczna_niezwiazana_z_dzialalnoscia",
+   "splata_przed_terminem"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-721-0",
+  "przepis": "art. 721",
+  "cytat": "Dający pożyczkę może odstąpić od umowy i odmówić wydania przedmiotu pożyczki, jeżeli zwrot pożyczki jest wątpliwy z powodu złego stanu majątkowego drugiej strony.",
+  "podmiot": "dający pożyczkę",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odstapienie_od_umowy_pozyczki_z_powodu_stanu_majatkowego",
+  "warunki": [
+   "umowa_pozyczki",
+   "zwrot_pozyczki_watpliwy_z_powodu_stanu_majatkowego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-721-0b",
+  "przepis": "art. 721",
+  "cytat": "Uprawnienie to nie przysługuje dającemu pożyczkę, jeżeli w chwili zawarcia umowy o złym stanie majątkowym drugiej strony wiedział lub z łatwością mógł się dowiedzieć.",
+  "podmiot": "dający pożyczkę",
+  "modalnosc": "zakaz",
+  "czynnosc": "odstapienie_od_umowy_pozyczki_z_powodu_stanu_majatkowego",
+  "warunki": [
+   "umowa_pozyczki",
+   "dajacy_wiedzial_lub_mogl_sie_dowiedziec_o_stanie_majatkowym"
+  ],
+  "wyjatki_od": [
+   "kc-721-0"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Wyjątek zapisany w tekście („Uprawnienie to nie przysługuje”)."
+ },
+ {
+  "id": "kc-723-0",
+  "przepis": "art. 723",
+  "cytat": "dłużnik obowiązany jest zwrócić pożyczkę w ciągu sześciu tygodni po wypowiedzeniu przez dającego pożyczkę",
+  "podmiot": "biorący pożyczkę",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zwrot_pozyczki",
+  "warunki": [
+   "umowa_pozyczki",
+   "brak_terminu_zwrotu",
+   "wypowiedzenie_przez_dajacego_pozyczke"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-724-0",
+  "przepis": "art. 724",
+  "cytat": "dający pożyczkę obowiązany jest do naprawienia szkody, którą wyrządził biorącemu przez to, że wiedząc o wadach nie zawiadomił go o nich",
+  "podmiot": "dający pożyczkę",
+  "modalnosc": "obowiazek",
+  "czynnosc": "naprawienie_szkody_z_tytulu_niezawiadomienia_o_wadach_pozyczki",
+  "warunki": [
+   "umowa_pozyczki",
+   "rzeczy_maja_wady",
+   "dajacy_wiedzial_o_wadach"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-724-0b",
+  "przepis": "art. 724",
+  "cytat": "Przepisu powyższego nie stosuje się w wypadku, gdy biorący mógł z łatwością wadę zauważyć.",
+  "podmiot": "dający pożyczkę",
+  "modalnosc": "zakaz",
+  "czynnosc": "naprawienie_szkody_z_tytulu_niezawiadomienia_o_wadach_pozyczki",
+  "warunki": [
+   "umowa_pozyczki",
+   "bioracy_mogl_latwo_zauwazyc_wade"
+  ],
+  "wyjatki_od": [
+   "kc-724-0"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Wyjątek zapisany w tekście."
+ },
+ {
+  "id": "kc-734-1",
+  "przepis": "art. 734 § 1",
+  "cytat": "przyjmujący zlecenie zobowiązuje się do dokonania określonej czynności prawnej dla dającego zlecenie",
+  "podmiot": "przyjmujący zlecenie",
+  "modalnosc": "obowiazek",
+  "czynnosc": "dokonanie_czynnosci_prawnej_dla_dajacego_zlecenie",
+  "warunki": [
+   "umowa_zlecenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-735-1",
+  "przepis": "art. 735 § 1",
+  "cytat": "za wykonanie zlecenia należy się wynagrodzenie",
+  "podmiot": "dający zlecenie",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zaplata_wynagrodzenia_za_zlecenie",
+  "warunki": [
+   "umowa_zlecenia",
+   "brak_zobowiazania_do_wykonania_bez_wynagrodzenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-737-0",
+  "przepis": "art. 737",
+  "cytat": "Przyjmujący zlecenie może bez uprzedniej zgody dającego zlecenie odstąpić od wskazanego przez niego sposobu wykonania zlecenia",
+  "podmiot": "przyjmujący zlecenie",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odstapienie_od_wskazanego_sposobu_wykonania",
+  "warunki": [
+   "umowa_zlecenia",
+   "brak_mozliwosci_uzyskania_zgody",
+   "uzasadnione_przypuszczenie_ze_dajacy_zgodzilby_sie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-738-1",
+  "przepis": "art. 738 § 1",
+  "cytat": "Przyjmujący zlecenie może powierzyć wykonanie zlecenia osobie trzeciej tylko wtedy, gdy to wynika z umowy lub ze zwyczaju albo gdy jest do tego zmuszony przez okoliczności.",
+  "podmiot": "przyjmujący zlecenie",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "powierzenie_wykonania_zlecenia_osobie_trzeciej",
+  "warunki": [
+   "umowa_zlecenia",
+   "powierzenie_wynika_z_umowy_zwyczaju_lub_okolicznosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-738-1b",
+  "przepis": "art. 738 § 1",
+  "cytat": "obowiązany jest zawiadomić niezwłocznie dającego zlecenie o osobie i o miejscu zamieszkania swego zastępcy",
+  "podmiot": "przyjmujący zlecenie",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawiadomienie_o_zastepcy",
+  "warunki": [
+   "umowa_zlecenia",
+   "powierzenie_wykonania_zlecenia_osobie_trzeciej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-740-0",
+  "przepis": "art. 740",
+  "cytat": "Przyjmujący zlecenie powinien udzielać dającemu zlecenie potrzebnych wiadomości o przebiegu sprawy",
+  "podmiot": "przyjmujący zlecenie",
+  "modalnosc": "obowiazek",
+  "czynnosc": "informowanie_o_przebiegu_sprawy",
+  "warunki": [
+   "umowa_zlecenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-740-0b",
+  "przepis": "art. 740",
+  "cytat": "po wykonaniu zlecenia lub po wcześniejszym rozwiązaniu umowy złożyć mu sprawozdanie",
+  "podmiot": "przyjmujący zlecenie",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zlozenie_sprawozdania",
+  "warunki": [
+   "umowa_zlecenia",
+   "wykonanie_lub_wczesniejsze_rozwiazanie_zlecenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-741-0",
+  "przepis": "art. 741",
+  "cytat": "Przyjmującemu zlecenie nie wolno używać we własnym interesie rzeczy i pieniędzy dającego zlecenie.",
+  "podmiot": "przyjmujący zlecenie",
+  "modalnosc": "zakaz",
+  "czynnosc": "uzywanie_rzeczy_i_pieniedzy_dajacego_zlecenie",
+  "warunki": [
+   "umowa_zlecenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-742-0",
+  "przepis": "art. 742",
+  "cytat": "Dający zlecenie powinien zwrócić przyjmującemu zlecenie wydatki, które ten poczynił w celu należytego wykonania zlecenia",
+  "podmiot": "dający zlecenie",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zwrot_wydatkow_przyjmujacemu_zlecenie",
+  "warunki": [
+   "umowa_zlecenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-743-0",
+  "przepis": "art. 743",
+  "cytat": "dający zlecenie powinien na żądanie przyjmującego udzielić mu odpowiedniej zaliczki",
+  "podmiot": "dający zlecenie",
+  "modalnosc": "obowiazek",
+  "czynnosc": "udzielenie_zaliczki",
+  "warunki": [
+   "umowa_zlecenia",
+   "wykonanie_zlecenia_wymaga_wydatkow",
+   "zadanie_zaliczki_przez_przyjmujacego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-744-0",
+  "przepis": "art. 744",
+  "cytat": "wynagrodzenie należy się przyjmującemu dopiero po wykonaniu zlecenia, chyba że co innego wynika z umowy lub z przepisów szczególnych",
+  "podmiot": "dający zlecenie",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zaplata_wynagrodzenia_za_zlecenie",
+  "warunki": [
+   "umowa_zlecenia",
+   "zlecenie_odplatne",
+   "zlecenie_wykonane",
+   "brak_odmiennej_umowy_lub_przepisu_szczegolnego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Termin płatności (po wykonaniu) ujęty jako warunek wymagalności."
+ },
+ {
+  "id": "kc-746-1",
+  "przepis": "art. 746 § 1",
+  "cytat": "Dający zlecenie może je wypowiedzieć w każdym czasie.",
+  "podmiot": "dający zlecenie",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wypowiedzenie_zlecenia",
+  "warunki": [
+   "umowa_zlecenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-746-2",
+  "przepis": "art. 746 § 2",
+  "cytat": "Przyjmujący zlecenie może je wypowiedzieć w każdym czasie.",
+  "podmiot": "przyjmujący zlecenie",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wypowiedzenie_zlecenia",
+  "warunki": [
+   "umowa_zlecenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-746-3",
+  "przepis": "art. 746 § 3",
+  "cytat": "Nie można zrzec się z góry uprawnienia do wypowiedzenia zlecenia z ważnych powodów.",
+  "podmiot": "strony",
+  "modalnosc": "zakaz",
+  "czynnosc": "zrzeczenie_sie_z_gory_wypowiedzenia_z_waznych_powodow",
+  "warunki": [
+   "umowa_zlecenia",
+   "wypowiedzenie_z_waznych_powodow"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-627-0",
+  "przepis": "art. 627",
+  "cytat": "przyjmujący zamówienie zobowiązuje się do wykonania oznaczonego dzieła",
+  "podmiot": "przyjmujący zamówienie",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wykonanie_dziela",
+  "warunki": [
+   "umowa_o_dzielo"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-627-0b",
+  "przepis": "art. 627",
+  "cytat": "zamawiający do zapłaty wynagrodzenia",
+  "podmiot": "zamawiający",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zaplata_wynagrodzenia_za_dzielo",
+  "warunki": [
+   "umowa_o_dzielo"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-629-0",
+  "przepis": "art. 629",
+  "cytat": "każda ze stron może żądać odpowiedniej zmiany umówionego wynagrodzenia",
+  "podmiot": "strony",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zadanie_zmiany_wynagrodzenia_kosztorysowego",
+  "warunki": [
+   "umowa_o_dzielo",
+   "wynagrodzenie_kosztorysowe",
+   "zmiana_cen_lub_stawek_zarzadzeniem_organu_w_toku_wykonywania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-630-1",
+  "przepis": "art. 630 § 1",
+  "cytat": "przyjmujący zamówienie może żądać odpowiedniego podwyższenia umówionego wynagrodzenia",
+  "podmiot": "przyjmujący zamówienie",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zadanie_podwyzszenia_wynagrodzenia",
+  "warunki": [
+   "umowa_o_dzielo",
+   "wynagrodzenie_kosztorysowe",
+   "brak_wynagrodzenie_ryczaltowe",
+   "prace_nieprzewidziane_w_zestawieniu",
+   "zestawienie_sporzadzil_zamawiajacy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Brak wynagrodzenia ryczałtowego dopisany jako warunek: ryczałt (art. 632 § 1) i kosztorys to alternatywne sposoby określenia wynagrodzenia."
+ },
+ {
+  "id": "kc-630-1b",
+  "przepis": "art. 630 § 1",
+  "cytat": "może on żądać podwyższenia wynagrodzenia tylko wtedy, gdy mimo zachowania należytej staranności nie mógł przewidzieć konieczności prac dodatkowych",
+  "podmiot": "przyjmujący zamówienie",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zadanie_podwyzszenia_wynagrodzenia",
+  "warunki": [
+   "umowa_o_dzielo",
+   "wynagrodzenie_kosztorysowe",
+   "brak_wynagrodzenie_ryczaltowe",
+   "prace_nieprzewidziane_w_zestawieniu",
+   "zestawienie_sporzadzil_przyjmujacy",
+   "brak_mozliwosci_przewidzenia_prac_przy_nalezytej_starannosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-630-2",
+  "przepis": "art. 630 § 2",
+  "cytat": "Przyjmujący zamówienie nie może żądać podwyższenia wynagrodzenia, jeżeli wykonał prace dodatkowe bez uzyskania zgody zamawiającego.",
+  "podmiot": "przyjmujący zamówienie",
+  "modalnosc": "zakaz",
+  "czynnosc": "zadanie_podwyzszenia_wynagrodzenia",
+  "warunki": [
+   "umowa_o_dzielo",
+   "prace_dodatkowe_wykonane_bez_zgody_zamawiajacego"
+  ],
+  "wyjatki_od": [
+   "kc-630-1",
+   "kc-630-1b"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Wyjątek od § 1 (obu zdań)."
+ },
+ {
+  "id": "kc-631-0",
+  "przepis": "art. 631",
+  "cytat": "zamawiający może od umowy odstąpić, powinien jednak uczynić to niezwłocznie i zapłacić przyjmującemu zamówienie odpowiednią część umówionego wynagrodzenia",
+  "podmiot": "zamawiający",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odstapienie_od_umowy_o_dzielo_przy_znacznym_podwyzszeniu_wynagrodzenia",
+  "warunki": [
+   "umowa_o_dzielo",
+   "wynagrodzenie_kosztorysowe",
+   "znaczne_podwyzszenie_wynagrodzenia_kosztorysowego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-632-1",
+  "przepis": "art. 632 § 1",
+  "cytat": "przyjmujący zamówienie nie może żądać podwyższenia wynagrodzenia",
+  "podmiot": "przyjmujący zamówienie",
+  "modalnosc": "zakaz",
+  "czynnosc": "zadanie_podwyzszenia_wynagrodzenia",
+  "warunki": [
+   "umowa_o_dzielo",
+   "wynagrodzenie_ryczaltowe"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Pozostaje w napięciu z art. 630 tylko wtedy, gdy ryczałt i kosztorys współistnieją (wyłączone warunkiem `brak_wynagrodzenie_ryczaltowe`)."
+ },
+ {
+  "id": "kc-633-0",
+  "przepis": "art. 633",
+  "cytat": "przyjmujący zamówienie powinien ich użyć w sposób odpowiedni oraz złożyć rachunek i zwrócić niezużytą część",
+  "podmiot": "przyjmujący zamówienie",
+  "modalnosc": "obowiazek",
+  "czynnosc": "uzycie_materialow_zamawiajacego_i_rozliczenie",
+  "warunki": [
+   "umowa_o_dzielo",
+   "materialy_dostarcza_zamawiajacy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-634-0",
+  "przepis": "art. 634",
+  "cytat": "przyjmujący zamówienie powinien niezwłocznie zawiadomić o tym zamawiającego",
+  "podmiot": "przyjmujący zamówienie",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawiadomienie_o_przeszkodach_w_wykonaniu_dziela",
+  "warunki": [
+   "umowa_o_dzielo",
+   "material_nieodpowiedni_lub_inne_okolicznosci_przeszkadzajace"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-635-0",
+  "przepis": "art. 635",
+  "cytat": "zamawiający może bez wyznaczenia terminu dodatkowego od umowy odstąpić jeszcze przed upływem terminu do wykonania dzieła",
+  "podmiot": "zamawiający",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odstapienie_od_umowy_o_dzielo_przy_opoznieniu",
+  "warunki": [
+   "umowa_o_dzielo",
+   "opoznienie_przyjmujacego_czyniace_ukonczenie_w_terminie_nieprawdopodobnym"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-636-1",
+  "przepis": "art. 636 § 1",
+  "cytat": "zamawiający może wezwać go do zmiany sposobu wykonania i wyznaczyć mu w tym celu odpowiedni termin",
+  "podmiot": "zamawiający",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wezwanie_do_zmiany_sposobu_wykonania_dziela",
+  "warunki": [
+   "umowa_o_dzielo",
+   "dzielo_wykonywane_wadliwie_lub_sprzecznie_z_umowa"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-636-1b",
+  "przepis": "art. 636 § 1",
+  "cytat": "Po bezskutecznym upływie wyznaczonego terminu zamawiający może od umowy odstąpić",
+  "podmiot": "zamawiający",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odstapienie_od_umowy_o_dzielo_przy_wadliwym_wykonaniu",
+  "warunki": [
+   "umowa_o_dzielo",
+   "dzielo_wykonywane_wadliwie_lub_sprzecznie_z_umowa",
+   "bezskuteczny_uplyw_terminu_do_zmiany_sposobu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-636_1-0",
+  "przepis": "art. 636^1",
+  "cytat": "stosuje się przepisy art. 543^1, art. 546^1 i art. 548",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "stosowanie_przepisow_o_sprzedazy_konsumenckiej_do_dziela",
+  "warunki": [
+   "umowa_o_dzielo",
+   "konsument_zamowil_dzielo_bedace_rzecza_ruchoma"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-638-1",
+  "przepis": "art. 638 § 1",
+  "cytat": "Do odpowiedzialności za wady dzieła stosuje się odpowiednio przepisy o rękojmi przy sprzedaży.",
+  "podmiot": "przyjmujący zamówienie",
+  "modalnosc": "obowiazek",
+  "czynnosc": "odpowiedzialnosc_za_wady_dziela",
+  "warunki": [
+   "umowa_o_dzielo"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Odesłanie do rękojmi przy sprzedaży (art. 556 i n.) potraktowane jako obowiązek odpowiedzialności."
+ },
+ {
+  "id": "kc-638-1b",
+  "przepis": "art. 638 § 1",
+  "cytat": "Odpowiedzialność przyjmującego zamówienie jest wyłączona, jeżeli wada dzieła powstała z przyczyny tkwiącej w materiale dostarczonym przez zamawiającego.",
+  "podmiot": "przyjmujący zamówienie",
+  "modalnosc": "zakaz",
+  "czynnosc": "odpowiedzialnosc_za_wady_dziela",
+  "warunki": [
+   "umowa_o_dzielo",
+   "wada_z_materialu_dostarczonego_przez_zamawiajacego"
+  ],
+  "wyjatki_od": [
+   "kc-638-1b"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Wyjątek od odesłania do rękojmi zapisany w tekście (zd. 2)."
+ },
+ {
+  "id": "kc-639-0",
+  "przepis": "art. 639",
+  "cytat": "Zamawiający nie może odmówić zapłaty wynagrodzenia mimo niewykonania dzieła",
+  "podmiot": "zamawiający",
+  "modalnosc": "zakaz",
+  "czynnosc": "odmowa_zaplaty_wynagrodzenia_mimo_niewykonania_dziela",
+  "warunki": [
+   "umowa_o_dzielo",
+   "przyjmujacy_gotow_wykonac_dzielo",
+   "przeszkoda_z_przyczyn_dotyczacych_zamawiajacego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-640-0",
+  "przepis": "art. 640",
+  "cytat": "przyjmujący zamówienie może wyznaczyć zamawiającemu odpowiedni termin z zagrożeniem, iż po bezskutecznym upływie wyznaczonego terminu będzie uprawniony do odstąpienia od umowy",
+  "podmiot": "przyjmujący zamówienie",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wyznaczenie_terminu_do_wspoldzialania",
+  "warunki": [
+   "umowa_o_dzielo",
+   "brak_wspoldzialania_zamawiajacego_potrzebnego_do_wykonania_dziela"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-641-1",
+  "przepis": "art. 641 § 1",
+  "cytat": "Niebezpieczeństwo przypadkowej utraty lub uszkodzenia materiału na wykonanie dzieła obciąża tego, kto materiału dostarczył.",
+  "podmiot": "inny:dostawca_materialu",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ponoszenie_niebezpieczenstwa_utraty_materialu",
+  "warunki": [
+   "umowa_o_dzielo"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-641-2",
+  "przepis": "art. 641 § 2",
+  "cytat": "przyjmujący zamówienie może żądać za wykonaną pracę umówionego wynagrodzenia lub jego odpowiedniej części",
+  "podmiot": "przyjmujący zamówienie",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zadanie_wynagrodzenia_za_zniszczone_dzielo",
+  "warunki": [
+   "umowa_o_dzielo",
+   "dzielo_zniszczone_wskutek_wadliwosci_materialu_zamawiajacego_lub_jego_wskazowek",
+   "przyjmujacy_uprzedzil_zamawiajacego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-642-1",
+  "przepis": "art. 642 § 1",
+  "cytat": "W braku odmiennej umowy przyjmującemu zamówienie należy się wynagrodzenie w chwili oddania dzieła.",
+  "podmiot": "zamawiający",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zaplata_wynagrodzenia_za_dzielo",
+  "warunki": [
+   "umowa_o_dzielo",
+   "oddanie_dziela",
+   "brak_odmiennej_umowy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-642-2",
+  "przepis": "art. 642 § 2",
+  "cytat": "wynagrodzenie należy się z chwilą spełnienia każdego ze świadczeń częściowych",
+  "podmiot": "zamawiający",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zaplata_wynagrodzenia_za_dzielo",
+  "warunki": [
+   "umowa_o_dzielo",
+   "dzielo_oddawane_czesciami",
+   "wynagrodzenie_obliczone_za_kazda_czesc",
+   "spelnienie_swiadczenia_czesciowego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [
+   "kc-642-1"
+  ],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-643-0",
+  "przepis": "art. 643",
+  "cytat": "Zamawiający obowiązany jest odebrać dzieło",
+  "podmiot": "zamawiający",
+  "modalnosc": "obowiazek",
+  "czynnosc": "odebranie_dziela",
+  "warunki": [
+   "umowa_o_dzielo",
+   "przyjmujacy_wydaje_dzielo_zgodnie_ze_zobowiazaniem"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-644-0",
+  "przepis": "art. 644",
+  "cytat": "Dopóki dzieło nie zostało ukończone, zamawiający może w każdej chwili od umowy odstąpić płacąc umówione wynagrodzenie.",
+  "podmiot": "zamawiający",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odstapienie_od_umowy_o_dzielo_przed_ukonczeniem",
+  "warunki": [
+   "umowa_o_dzielo",
+   "dzielo_nieukonczone"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-645-1",
+  "przepis": "art. 645 § 1",
+  "cytat": "rozwiązuje się wskutek jego śmierci lub niezdolności do pracy",
+  "podmiot": "inny:umowa_o_dzielo",
+  "modalnosc": "definicja",
+  "czynnosc": "rozwiazanie_umowy_o_dzielo_wskutek_smierci_przyjmujacego",
+  "warunki": [
+   "umowa_o_dzielo",
+   "dzielo_zalezy_od_osobistych_przymiotow_przyjmujacego",
+   "smierc_lub_niezdolnosc_przyjmujacego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-647-0",
+  "przepis": "art. 647",
+  "cytat": "wykonawca zobowiązuje się do oddania przewidzianego w umowie obiektu, wykonanego zgodnie z projektem i z zasadami wiedzy technicznej",
+  "podmiot": "wykonawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "oddanie_obiektu",
+  "warunki": [
+   "umowa_o_roboty_budowlane"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-647-0b",
+  "przepis": "art. 647",
+  "cytat": "inwestor zobowiązuje się do dokonania wymaganych przez właściwe przepisy czynności związanych z przygotowaniem robót",
+  "podmiot": "inwestor",
+  "modalnosc": "obowiazek",
+  "czynnosc": "przygotowanie_robot_przez_inwestora",
+  "warunki": [
+   "umowa_o_roboty_budowlane"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-647-0c",
+  "przepis": "art. 647",
+  "cytat": "do odebrania obiektu i zapłaty umówionego wynagrodzenia",
+  "podmiot": "inwestor",
+  "modalnosc": "obowiazek",
+  "czynnosc": "odebranie_obiektu_i_zaplata_wynagrodzenia",
+  "warunki": [
+   "umowa_o_roboty_budowlane"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-647_1-1",
+  "przepis": "art. 647^1 § 1",
+  "cytat": "Inwestor odpowiada solidarnie z wykonawcą (generalnym wykonawcą) za zapłatę wynagrodzenia należnego podwykonawcy",
+  "podmiot": "inwestor",
+  "modalnosc": "obowiazek",
+  "czynnosc": "solidarna_odpowiedzialnosc_za_wynagrodzenie_podwykonawcy",
+  "warunki": [
+   "umowa_o_roboty_budowlane",
+   "roboty_podwykonawcy_zgloszone_inwestorowi_przed_rozpoczeciem",
+   "brak_sprzeciwu_inwestora_w_ciagu_trzydziestu_dni"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Zgłoszenie z § 1 albo umowa pisemna z § 2 sprowadzone do jednego warunku."
+ },
+ {
+  "id": "kc-647_1-3",
+  "przepis": "art. 647^1 § 3",
+  "cytat": "Inwestor ponosi odpowiedzialność za zapłatę podwykonawcy wynagrodzenia w wysokości ustalonej w umowie między podwykonawcą a wykonawcą",
+  "podmiot": "inwestor",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zaplata_wynagrodzenia_podwykonawcy_w_wysokosci_z_umowy",
+  "warunki": [
+   "umowa_o_roboty_budowlane",
+   "roboty_podwykonawcy_zgloszone_inwestorowi_przed_rozpoczeciem",
+   "brak_przekroczenia_wynagrodzenia_wykonawcy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-647_1-6",
+  "przepis": "art. 647^1 § 6",
+  "cytat": "Postanowienia umowne sprzeczne z treścią § 1-5 są nieważne.",
+  "podmiot": "strony",
+  "modalnosc": "zakaz",
+  "czynnosc": "postanowienia_sprzeczne_z_przepisami_o_odpowiedzialnosci_inwestora",
+  "warunki": [
+   "umowa_o_roboty_budowlane"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-648-1",
+  "przepis": "art. 648 § 1",
+  "cytat": "Umowa o roboty budowlane powinna być stwierdzona pismem.",
+  "podmiot": "strony",
+  "modalnosc": "obowiazek",
+  "czynnosc": "stwierdzenie_umowy_o_roboty_budowlane_pismem",
+  "warunki": [
+   "umowa_o_roboty_budowlane"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-651-0",
+  "przepis": "art. 651",
+  "cytat": "wykonawca powinien niezwłocznie zawiadomić o tym inwestora",
+  "podmiot": "wykonawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawiadomienie_o_przeszkodach_w_wykonaniu_robot",
+  "warunki": [
+   "umowa_o_roboty_budowlane",
+   "dokumentacja_lub_urzadzenia_inwestora_nieodpowiednie_lub_inne_przeszkody"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-654-0",
+  "przepis": "art. 654",
+  "cytat": "inwestor obowiązany jest na żądanie wykonawcy przyjmować wykonane roboty częściowo, w miarę ich ukończenia, za zapłatą odpowiedniej części wynagrodzenia",
+  "podmiot": "inwestor",
+  "modalnosc": "obowiazek",
+  "czynnosc": "przyjmowanie_robot_czesciowo",
+  "warunki": [
+   "umowa_o_roboty_budowlane",
+   "zadanie_wykonawcy",
+   "brak_odmiennego_postanowienia_umowy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-649_2-1",
+  "przepis": "art. 649^2 § 1",
+  "cytat": "Nie można przez czynność prawną wyłączyć ani ograniczyć prawa wykonawcy (generalnego wykonawcy) do żądania od inwestora gwarancji zapłaty.",
+  "podmiot": "strony",
+  "modalnosc": "zakaz",
+  "czynnosc": "wylaczenie_lub_ograniczenie_prawa_do_gwarancji_zaplaty",
+  "warunki": [
+   "umowa_o_roboty_budowlane"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-649_3-1",
+  "przepis": "art. 649^3 § 1",
+  "cytat": "może w każdym czasie żądać od inwestora gwarancji zapłaty do wysokości ewentualnego roszczenia z tytułu wynagrodzenia",
+  "podmiot": "wykonawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zadanie_gwarancji_zaplaty",
+  "warunki": [
+   "umowa_o_roboty_budowlane"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-649_4-1",
+  "przepis": "art. 649^4 § 1",
+  "cytat": "uprawniony jest do odstąpienia od umowy z winy inwestora ze skutkiem na dzień odstąpienia",
+  "podmiot": "wykonawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odstapienie_od_umowy_z_winy_inwestora",
+  "warunki": [
+   "umowa_o_roboty_budowlane",
+   "brak_gwarancji_zaplaty_w_terminie_nie_krotszym_niz_45_dni"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-649_4-3",
+  "przepis": "art. 649^4 § 3",
+  "cytat": "Inwestor nie może odmówić zapłaty wynagrodzenia mimo niewykonania robót budowlanych",
+  "podmiot": "inwestor",
+  "modalnosc": "zakaz",
+  "czynnosc": "odmowa_zaplaty_wynagrodzenia_mimo_niewykonania_robot",
+  "warunki": [
+   "umowa_o_roboty_budowlane",
+   "wykonawca_gotow_wykonac_roboty",
+   "przeszkoda_z_przyczyn_dotyczacych_inwestora"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kc-655-0",
+  "przepis": "art. 655",
+  "cytat": "wykonawca może żądać umówionego wynagrodzenia lub jego odpowiedniej części",
+  "podmiot": "wykonawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zadanie_wynagrodzenia_za_zniszczony_obiekt",
+  "warunki": [
+   "umowa_o_roboty_budowlane",
+   "obiekt_zniszczony_wskutek_wadliwosci_materialow_inwestora_lub_jego_wskazowek",
+   "wykonawca_uprzedzil_inwestora"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ }
+]

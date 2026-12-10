@@ -48,14 +48,14 @@ def przepis_jednostki(jid: str) -> str | None:
     return s
 
 
-def jednostki_zakresu(html: str) -> dict[str, str]:
-    """przepis -> tekst jednostki (z etykieta), dla art. 535-602 z indeksami gornymi."""
+def jednostki_zakresu(html: str, od: int = OD, do: int = DO) -> dict[str, str]:
+    """przepis -> tekst jednostki (z etykieta), dla art. od-do z indeksami gornymi."""
     wynik = {}
     for j in parse_act.parsuj(html)["jednostki"]:
         if j["rodzaj"] not in ("art", "ust", "pkt", "lit"):
             continue
         art = numer_art(j["id"])
-        if art is None or not OD <= int(art.split("^")[0]) <= DO:
+        if art is None or not od <= int(art.split("^")[0]) <= do:
             continue
         wynik[przepis_jednostki(j["id"])] = j["tekst"]
     return wynik
@@ -83,11 +83,19 @@ def id_normy(przepis: str, nr: int) -> str:
     return s + ("" if nr == 1 else chr(ord("a") + nr - 1))
 
 
-def zloz(jed: dict[str, str]) -> tuple[list[dict], dict]:
+def teksty_artykulow(html: str) -> dict[str, str]:
+    """"art. N" (z indeksem gornym) -> caly tekst artykulu (wszystkie jednostki, znormalizowane spacje)."""
+    wynik: dict[str, list[str]] = {}
+    for p, t in jednostki_zakresu(html, 0, 10**6).items():
+        wynik.setdefault(p.split(" §")[0].split(" pkt")[0].split(" lit.")[0], []).append(re.sub(r"\s+", " ", t))
+    return {k: " ".join(v) for k, v in wynik.items()}
+
+
+def zloz(jed: dict[str, str], typowanie=typowanie_kc) -> tuple[list[dict], dict]:
     licznik: dict[str, int] = {}
     ids: dict[str, str] = {}      # klucz "przepis#n" -> id
     wiersze = []
-    for w in typowanie_kc.NORMY:
+    for w in typowanie.NORMY:
         p = w["przepis"]
         if p not in jed:
             raise ValueError(f"brak jednostki: {p}")
@@ -122,8 +130,8 @@ def zloz(jed: dict[str, str]) -> tuple[list[dict], dict]:
     for n in normy:
         for x in n["warunki"]:
             war.add(x[5:] if x.startswith("brak_") else x)
-    opisy = {x: typowanie_kc.OPISY_CZYNNOSCI.get(x, x.replace("_", " ")) for x in sorted(czyn)}
-    opisy_w = {x: typowanie_kc.OPISY.get(x, x.replace("_", " ")) for x in sorted(war)}
+    opisy = {x: typowanie.OPISY_CZYNNOSCI.get(x, x.replace("_", " ")) for x in sorted(czyn)}
+    opisy_w = {x: typowanie.OPISY.get(x, x.replace("_", " ")) for x in sorted(war)}
     slownik = {"_konwencja": "warunek `brak_X` oznacza negacje faktu `X`; opis rowny identyfikatorowi (bez podkreslen) = opis domyslny",
                "czynnosci": opisy, "warunki": opisy_w}
     return normy, slownik
@@ -132,16 +140,29 @@ def zloz(jed: dict[str, str]) -> tuple[list[dict], dict]:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--html", default=os.path.join(KORZEN, "samples", "2024_1061.html"))
+    ap.add_argument("--modul", default="typowanie_kc", help="modul typowania w tools/ (domyslnie pilot art. 535-602)")
     a = ap.parse_args()
-    jed = jednostki_zakresu(a.html)
+    typowanie = typowanie_kc if a.modul == "typowanie_kc" else __import__(a.modul)
     katalog = os.path.join(KORZEN, "data", "norms")
     os.makedirs(katalog, exist_ok=True)
-    normy, slownik = zloz(jed)
-    for nazwa, dane in (("szkic_kc_535_602.json", szkic(jed)), ("kc_535_602.json", normy), ("slownik.json", slownik)):
-        with open(os.path.join(katalog, nazwa), "w", encoding="utf-8") as f:
-            json.dump(dane, f, ensure_ascii=False, indent=1)
-            f.write("\n")
-    print(f"jednostki w szkicu: {len(szkic(jed))}, normy: {len(normy)}")
+    if a.modul == "typowanie_kc":
+        jed = jednostki_zakresu(a.html)
+        normy, slownik = zloz(jed)
+        for nazwa, dane in (("szkic_kc_535_602.json", szkic(jed)), ("kc_535_602.json", normy), ("slownik.json", slownik)):
+            with open(os.path.join(katalog, nazwa), "w", encoding="utf-8") as f:
+                json.dump(dane, f, ensure_ascii=False, indent=1)
+                f.write("\n")
+        print(f"jednostki w szkicu: {len(szkic(jed))}, normy: {len(normy)}")
+        return
+    jed = jednostki_zakresu(a.html, 0, 10**6)
+    normy, slownik = zloz(jed, typowanie)
+    with open(os.path.join(katalog, typowanie.PLIK), "w", encoding="utf-8") as f:
+        json.dump(normy, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    with open(os.path.join(katalog, typowanie.PLIK.replace(".json", "_slownik.json")), "w", encoding="utf-8") as f:
+        json.dump(slownik, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    print(f"{typowanie.PLIK}: normy: {len(normy)}")
 
 
 if __name__ == "__main__":
