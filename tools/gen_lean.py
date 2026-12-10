@@ -34,14 +34,32 @@ def bezpieczny_komentarz(s: str) -> str:
     return s.replace("-/", "- /").replace("/-", "/ -")
 
 
+OCR_NOTKA_RE = re.compile(r"\[Strona[^\]]*?PDF jest skanem.*?(?:\]|$)", re.S)
+
+
+def czysc_cytat(tekst: str, ucieta_lewo: bool = True, ucieta_prawo: bool = True) -> str:
+    """Usuwa notki OCR, przycina do granicy slowa i dodaje wielokropek po stronie uciętej.
+
+    Okno +-80 znakow tnie slowa na obu krancach; cytat krotki (< 100 znakow) uznajemy za cały."""
+    t = re.sub(r"\s+", " ", OCR_NOTKA_RE.sub(" ", tekst)).strip()
+    if len(t) < 100:
+        return t
+    if ucieta_lewo and t[:1].isalnum() and " " in t:
+        t = "… " + t.split(" ", 1)[1]
+    if ucieta_prawo and t[-1:].isalnum() and " " in t:
+        t = t.rsplit(" ", 1)[0] + " …"
+    return t
+
+
 def wycinek(tekst: str, fragment: str) -> str:
-    """Cytat +-80 znakow wokol fragmentu w tekscie jednostki."""
+    """Cytat +-80 znakow wokol fragmentu w tekscie jednostki, przyciety do granic slow."""
     m = re.match(r"art\. (\S+) \(z: (.*)\)$", fragment, re.S)
     szukane = m[2] if m else fragment
     poz = tekst.find(szukane)
     if poz < 0:
         poz = 0
-    return tekst[max(0, poz - 80):poz + len(szukane) + 80]
+    p, k = max(0, poz - 80), poz + len(szukane) + 80
+    return czysc_cytat(tekst[p:k], ucieta_lewo=p > 0, ucieta_prawo=k < len(tekst))
 
 
 def generuj(html: str, eli: str, title: str) -> tuple[str, int, int]:

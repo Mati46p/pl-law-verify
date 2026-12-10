@@ -38,7 +38,8 @@
           "twierdzenie",
           "cytat",
           "link",
-          "uwaga"
+          "uwaga",
+          "przepisCzytelny"
         ],
         "properties": {
           "id": {
@@ -90,6 +91,12 @@
               "null"
             ],
             "description": "URL pliku PlLaw/Acts/DU_<rok>_<poz>.lean w repo (na zrodlo.commit) albo null, gdy pliku nie ma"
+          },
+          "przepisCzytelny": {
+            "type": [
+              "string",
+              "null"
+            ]
           }
         }
       }
