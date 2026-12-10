@@ -123,6 +123,7 @@ if [ "$VERIFY" = 1 ]; then
   fi
   echo "== verify: z3"
   if [ -f data/norms/kc_535_602.json ]; then
+    "$PY" tools/waliduj_normy.py
     "$PY" tools/z3_check.py
   else
     echo "z3: brak danych, pomijam"

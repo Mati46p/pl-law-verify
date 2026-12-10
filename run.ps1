@@ -116,6 +116,8 @@ try {
         }
         Write-Host '== verify: z3'
         if (Test-Path 'data/norms/kc_535_602.json') {
+            & $py tools/waliduj_normy.py
+            if ($LASTEXITCODE -ne 0) { throw "waliduj_normy.py zakonczony kodem $LASTEXITCODE" }
             & $py tools/z3_check.py
             if ($LASTEXITCODE -ne 0) { throw "z3_check.py zakonczony kodem $LASTEXITCODE" }
         } else {
