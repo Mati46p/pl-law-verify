@@ -1,0 +1,3 @@
+{"nodes": [{"id": "DU/1956/57#art_3", "typ": "przepis", "eli": "DU/1956/57", "etykieta": "art. 3"}],
+ "edges": [{"src": "DU/1956/57#art_3", "dst": "DU/1950/1", "typ": "odeslanie_zewn"},
+           {"src": "DU/1960/2", "dst": "DU/1956/57", "typ": "zmienia"}]}
