@@ -49,9 +49,12 @@ def main() -> None:
         idx_p.write_text(json.dumps(dict(sorted(idx.items(), key=lambda kv: aktualnosc.pozycja(kv[0]))),
                                     ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
 
-    ok = blad = 0
+    ok = blad = tylko_pdf = 0
     for akt, rok, poz, tj in zadania:
         cel = cel_dir / f"{rok}_{poz}.html"
+        if cel.exists() and cel.stat().st_size == 0:
+            tylko_pdf += 1  # stary pusty plik: tekst tylko w PDF, nie pobieramy ponownie
+            continue
         if cel.exists():
             if akt not in idx or idx[akt].get("tj") != tj or not idx[akt].get("data"):
                 idx[akt] = {"tj": tj, "data": data_z_html(cel.read_bytes())}
@@ -66,6 +69,9 @@ def main() -> None:
                 tresc = r.read()
             if b"Request Rejected" in tresc[:500]:
                 raise RuntimeError("WAF")
+            if len(tresc) == 0:  # API Sejmu: tekst tylko w PDF, pusty HTML to nie sukces (tekst z drzewa HF: tree_to_html)
+                tylko_pdf += 1
+                continue
             cel.write_bytes(tresc)
             idx[akt] = {"tj": tj, "data": data_z_html(tresc)}
             ok += 1
@@ -76,7 +82,7 @@ def main() -> None:
             print("blad", url, e, flush=True)
             time.sleep(60)
     zapisz()
-    print(f"tj: {ok}, bledy: {blad}, akty z TJ: {len(zadania)}")
+    print(f"tj: {ok}, tylko pdf: {tylko_pdf}, bledy: {blad}, akty z TJ: {len(zadania)}")
 
 
 if __name__ == "__main__":
