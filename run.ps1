@@ -1,9 +1,10 @@
 # Przebieg: [fetch] -> build_all -> gen_ext_lean -> graph_all -> gen_cycles_lean -> lake build
 #           -> graph (Kodeks cywilny) -> report -> results/meta.json.
-# Uzycie: ./run.ps1 [--samples|--offline|--fresh]   (domyslnie --offline)
+# Uzycie: ./run.ps1 [--samples|--offline|--fresh|verify]   (domyslnie --offline)
 #   --samples  tylko samples/ (bez pobierania; uzywane w CI)
 #   --offline  gdy brak data/html, pobiera migawke z LEAN_PL_LAW_SNAPSHOT_URL albo pliku SNAPSHOT_URL
 #   --fresh    pobiera akty i teksty z API Sejmu (tools/fetch_*.py)
+#   verify     --samples, potem pytest (tests, tools/tests) i z3_check.py; kod != 0 przy bledzie
 # Katalog danych: LEAN_PL_LAW_DATA (domyslnie ./data). Kod != 0 przy bledzie dowolnego kroku.
 $ErrorActionPreference = 'Stop'
 Set-Location $PSScriptRoot
@@ -16,11 +17,13 @@ foreach ($c in 'python3', 'python') {
 if (-not $py) { Write-Host 'Brak Pythona' -ForegroundColor Red; exit 1 }
 
 $tryb = 'offline'
+$verify = $false
 foreach ($a in $args) {
     switch ($a) {
         '--offline' { $tryb = 'offline' }
         '--fresh' { $tryb = 'fresh' }
         '--samples' { $tryb = 'samples' }
+        'verify' { $tryb = 'samples'; $verify = $true }
         default { Write-Host "Nieznana flaga: $a" -ForegroundColor Red; exit 2 }
     }
 }
@@ -95,6 +98,24 @@ try {
     if ($LASTEXITCODE -ne 0) { throw "prawo_dane.py zakonczony kodem $LASTEXITCODE" }
     & $py tools/prawo_html.py
     if ($LASTEXITCODE -ne 0) { throw "prawo_html.py zakonczony kodem $LASTEXITCODE" }
+    if ($verify) {
+        Write-Host '== verify: pytest'
+        $katalogi = @('tests', 'tools/tests') | Where-Object { Test-Path $_ }
+        if ($katalogi) {
+            & $py -m pytest -q @katalogi
+            if ($LASTEXITCODE -ne 0) { throw "pytest zakonczony kodem $LASTEXITCODE" }
+        } else {
+            Write-Host 'pytest: brak katalogow testow, pomijam'
+        }
+        Write-Host '== verify: z3'
+        if (Test-Path 'data/norms/kc_535_602.json') {
+            & $py tools/z3_check.py
+            if ($LASTEXITCODE -ne 0) { throw "z3_check.py zakonczony kodem $LASTEXITCODE" }
+        } else {
+            Write-Host 'z3: brak danych, pomijam'
+        }
+        Write-Host 'Verify zielone'
+    }
 } catch {
     Write-Host $_ -ForegroundColor Red
     exit 1

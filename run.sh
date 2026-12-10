@@ -1,10 +1,11 @@
 #!/usr/bin/env bash
 # Przebieg: [fetch] -> build_all -> gen_ext_lean -> graph_all -> gen_cycles_lean -> lake build
 #           -> graph (Kodeks cywilny) -> report -> results/meta.json.
-# Uzycie: ./run.sh [--samples|--offline|--fresh]   (domyslnie --offline)
+# Uzycie: ./run.sh [--samples|--offline|--fresh|verify]   (domyslnie --offline)
 #   --samples  tylko samples/ (bez pobierania; uzywane w CI)
 #   --offline  gdy brak data/html, pobiera migawke z LEAN_PL_LAW_SNAPSHOT_URL albo pliku SNAPSHOT_URL
 #   --fresh    pobiera akty i teksty z API Sejmu (tools/fetch_*.py)
+#   verify     --samples, potem pytest (tests, tools/tests) i z3_check.py; kod != 0 przy bledzie
 # Katalog danych: LEAN_PL_LAW_DATA (domyslnie ./data). Kod != 0 przy bledzie dowolnego kroku.
 set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")"
@@ -16,11 +17,13 @@ done
 [ -n "$PY" ] || { echo "Brak Pythona" >&2; exit 1; }
 
 TRYB=offline
+VERIFY=0
 for a in "$@"; do
   case "$a" in
     --offline) TRYB=offline ;;
     --fresh) TRYB=fresh ;;
     --samples) TRYB=samples ;;
+    verify) TRYB=samples; VERIFY=1 ;;
     *) echo "Nieznana flaga: $a" >&2; exit 2 ;;
   esac
 done
@@ -97,4 +100,24 @@ printf '{\n "data": "%s",\n "lean": "%s",\n "git_commit": "%s",\n "tryb": "%s",\
 "$PY" tools/report.py
 "$PY" tools/prawo_dane.py
 "$PY" tools/prawo_html.py
+
+if [ "$VERIFY" = 1 ]; then
+  echo "== verify: pytest"
+  KAT=()
+  for d in tests tools/tests; do
+    if [ -d "$d" ]; then KAT+=("$d"); fi
+  done
+  if [ "${#KAT[@]}" -gt 0 ]; then
+    "$PY" -m pytest -q "${KAT[@]}"
+  else
+    echo "pytest: brak katalogow testow, pomijam"
+  fi
+  echo "== verify: z3"
+  if [ -f data/norms/kc_535_602.json ]; then
+    "$PY" tools/z3_check.py
+  else
+    echo "z3: brak danych, pomijam"
+  fi
+  echo "Verify zielone"
+fi
 echo "Gotowe: results/meta.json, results/report.html"
