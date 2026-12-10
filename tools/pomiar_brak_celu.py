@@ -10,6 +10,7 @@ import argparse
 import collections
 import concurrent.futures as cf
 import json
+import os
 import pathlib
 import random
 import subprocess
@@ -96,7 +97,8 @@ def main() -> None:
     def jeden(kp):
         try:
             c = subprocess.run([sys.executable, __file__, "--jeden", str(kp[1])], capture_output=True,
-                               text=True, encoding="utf-8", timeout=a.limit_s)
+                               text=True, encoding="utf-8", timeout=a.limit_s,
+                               env={**os.environ, "PYTHONUTF8": "1"})  # stdout dziecka w UTF-8, nie cp1250
             return json.loads(c.stdout)
         except Exception as e:  # noqa: BLE001  (timeout, wywrotka parsera)
             bledy.append(f"{kp[0]}: {type(e).__name__}")
