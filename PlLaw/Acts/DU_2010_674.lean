@@ -1,0 +1,43 @@
+import PlLaw.Basic
+
+set_option maxRecDepth 1000000
+
+/-! DU/2010/674: Ustawa z dnia 6 maja 2010 r. o przywróceniu terminu do wypłaty świadczeń pracowniczych z Funduszu Gwarantowanych Świadczeń Pracowniczych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
+
+namespace PlLaw.Acts.DU_2010_674
+open PlLaw
+
+def act : Act where
+  eli := "DU/2010/674"
+  title := "Ustawa z dnia 6 maja 2010 r. o przywróceniu terminu do wypłaty świadczeń pracowniczych z Funduszu Gwarantowanych Świadczeń Pracowniczych"
+  addrs := #["art. 1", "art. 1 ust. 1", "art. 1 ust. 2", "art. 1 ust. 3", "art. 1 ust. 4", "art. 2", "art. 3", "art. 4", "art. 5", "art. 6", "art. 7", "art. 8"]
+  units := [⟨0, .art⟩, ⟨1, .ust⟩, ⟨2, .ust⟩, ⟨3, .ust⟩, ⟨4, .ust⟩, ⟨5, .art⟩, ⟨6, .art⟩, ⟨7, .art⟩, ⟨8, .art⟩, ⟨9, .art⟩, ⟨10, .art⟩, ⟨11, .art⟩]
+  refs := [⟨7, 0⟩, ⟨8, 0⟩, ⟨7, 5⟩, ⟨8, 5⟩, ⟨2, 9⟩]
+  repealed := []
+
+/-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
+theorem refs_valid : act.refsValid := Act.refsValid_of_check act (by decide +kernel)
+
+/-- Odesłania z `act.refs` nie wskazują jednostek uchylonych (te są w `deadFaults`). -/
+theorem refs_live_except_faults : act.refsLive :=
+  Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+/-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
+def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+
+/-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
+theorem own_nodup : strictInc own = true := by decide +kernel
+
+/-- Odesłania do jednostek, których w akcie nie ma. -/
+def faults : List Ref := []
+
+theorem faults_broken : ∀ r ∈ faults, act.broken r :=
+  Act.broken_of_check act faults (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+/-- Odesłania do jednostek, które istnieją, ale są uchylone. -/
+def deadFaults : List Ref := []
+
+theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r :=
+  Act.deadRef_of_check act deadFaults (by decide +kernel) (by decide +kernel)
+
+end PlLaw.Acts.DU_2010_674

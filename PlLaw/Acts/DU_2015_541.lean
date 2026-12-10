@@ -1,0 +1,43 @@
+import PlLaw.Basic
+
+set_option maxRecDepth 1000000
+
+/-! DU/2015/541: Ustawa z dnia 20 marca 2015 r. o zmianie ustawy - Kodeks karny oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
+
+namespace PlLaw.Acts.DU_2015_541
+open PlLaw
+
+def act : Act where
+  eli := "DU/2015/541"
+  title := "Ustawa z dnia 20 marca 2015 r. o zmianie ustawy - Kodeks karny oraz niektórych innych ustaw"
+  addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 1 pkt 3", "art. 1 pkt 3 lit. a", "art. 1 pkt 3 lit. b", "art. 1 pkt 4", "art. 1 pkt 5", "art. 2", "art. 3", "art. 3 pkt 1", "art. 3 pkt 2", "art. 3 pkt 3", "art. 4", "art. 4 pkt 1", "art. 4 pkt 2", "art. 4 pkt 2 lit. a", "art. 4 pkt 2 lit. b", "art. 4 pkt 3", "art. 4 pkt 4", "art. 4 pkt 4 lit. a", "art. 4 pkt 4 lit. b", "art. 4 pkt 4 lit. c", "art. 4 pkt 5", "art. 4 pkt 5 lit. a", "art. 4 pkt 5 lit. b", "art. 4 pkt 6", "art. 4 pkt 7", "art. 4 pkt 7 lit. a", "art. 4 pkt 7 lit. b", "art. 4 pkt 7 lit. c", "art. 4 pkt 8", "art. 4 pkt 9", "art. 5", "art. 5 pkt 1", "art. 5 pkt 2", "art. 5 pkt 2 lit. a", "art. 5 pkt 2 lit. b", "art. 5 pkt 3", "art. 5 pkt 4", "art. 5 pkt 5", "art. 5 pkt 6", "art. 5 pkt 7", "art. 5 pkt 7 lit. a", "art. 5 pkt 7 lit. b", "art. 5 pkt 7 lit. c", "art. 5 pkt 8", "art. 5 pkt 8 lit. a", "art. 5 pkt 8 lit. b", "art. 5 pkt 8 lit. c", "art. 5 pkt 8 lit. d", "art. 5 pkt 8 lit. e", "art. 5 pkt 9", "art. 5 pkt 10", "art. 5 pkt 10 lit. a", "art. 5 pkt 10 lit. b", "art. 6", "art. 7", "art. 7 ust. 1", "art. 7 ust. 1 pkt 1", "art. 7 ust. 1 pkt 2", "art. 7 ust. 1 pkt 3", "art. 7 ust. 1 pkt 4", "art. 7 ust. 1 pkt 5", "art. 7 ust. 1 pkt 6", "art. 7 ust. 2", "art. 8", "art. 9"]
+  units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .lit⟩, ⟨5, .lit⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .art⟩, ⟨9, .art⟩, ⟨10, .pkt⟩, ⟨11, .pkt⟩, ⟨12, .pkt⟩, ⟨13, .art⟩, ⟨14, .pkt⟩, ⟨15, .pkt⟩, ⟨16, .lit⟩, ⟨17, .lit⟩, ⟨18, .pkt⟩, ⟨19, .pkt⟩, ⟨20, .lit⟩, ⟨21, .lit⟩, ⟨22, .lit⟩, ⟨23, .pkt⟩, ⟨24, .lit⟩, ⟨25, .lit⟩, ⟨26, .pkt⟩, ⟨27, .pkt⟩, ⟨28, .lit⟩, ⟨29, .lit⟩, ⟨30, .lit⟩, ⟨31, .pkt⟩, ⟨32, .pkt⟩, ⟨33, .art⟩, ⟨34, .pkt⟩, ⟨35, .pkt⟩, ⟨36, .lit⟩, ⟨37, .lit⟩, ⟨38, .pkt⟩, ⟨39, .pkt⟩, ⟨40, .pkt⟩, ⟨41, .pkt⟩, ⟨42, .pkt⟩, ⟨43, .lit⟩, ⟨44, .lit⟩, ⟨45, .lit⟩, ⟨46, .pkt⟩, ⟨47, .lit⟩, ⟨48, .lit⟩, ⟨49, .lit⟩, ⟨50, .lit⟩, ⟨51, .lit⟩, ⟨52, .pkt⟩, ⟨53, .pkt⟩, ⟨54, .lit⟩, ⟨55, .lit⟩, ⟨56, .art⟩, ⟨57, .art⟩, ⟨58, .ust⟩, ⟨59, .pkt⟩, ⟨60, .pkt⟩, ⟨61, .pkt⟩, ⟨62, .pkt⟩, ⟨63, .pkt⟩, ⟨64, .pkt⟩, ⟨65, .ust⟩, ⟨66, .art⟩, ⟨67, .art⟩]
+  refs := [⟨56, 9⟩, ⟨59, 13⟩, ⟨60, 13⟩, ⟨63, 13⟩, ⟨64, 13⟩, ⟨65, 13⟩, ⟨66, 13⟩, ⟨60, 33⟩, ⟨61, 33⟩, ⟨62, 33⟩, ⟨67, 33⟩]
+  repealed := []
+
+/-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
+theorem refs_valid : act.refsValid := Act.refsValid_of_check act (by decide +kernel)
+
+/-- Odesłania z `act.refs` nie wskazują jednostek uchylonych (te są w `deadFaults`). -/
+theorem refs_live_except_faults : act.refsLive :=
+  Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+/-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
+def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67]
+
+/-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
+theorem own_nodup : strictInc own = true := by decide +kernel
+
+/-- Odesłania do jednostek, których w akcie nie ma. -/
+def faults : List Ref := []
+
+theorem faults_broken : ∀ r ∈ faults, act.broken r :=
+  Act.broken_of_check act faults (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+/-- Odesłania do jednostek, które istnieją, ale są uchylone. -/
+def deadFaults : List Ref := []
+
+theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r :=
+  Act.deadRef_of_check act deadFaults (by decide +kernel) (by decide +kernel)
+
+end PlLaw.Acts.DU_2015_541

@@ -1,0 +1,43 @@
+import PlLaw.Basic
+
+set_option maxRecDepth 1000000
+
+/-! DU/2011/1135: Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Kodeks karny, ustawy - Kodeks postępowania karnego oraz ustawy o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
+
+namespace PlLaw.Acts.DU_2011_1135
+open PlLaw
+
+def act : Act where
+  eli := "DU/2011/1135"
+  title := "Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Kodeks karny, ustawy - Kodeks postępowania karnego oraz ustawy o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary"
+  addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 2", "art. 2 pkt 1", "art. 2 pkt 2", "art. 2 pkt 3", "art. 2 pkt 4", "art. 2 pkt 5", "art. 3", "art. 3 pkt 1", "art. 3 pkt 2", "art. 3 pkt 3", "art. 3 pkt 3 lit. a", "art. 3 pkt 3 lit. b", "art. 4", "art. 4 pkt 1", "art. 4 pkt 2", "art. 5"]
+  units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .art⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .pkt⟩, ⟨9, .art⟩, ⟨10, .pkt⟩, ⟨11, .pkt⟩, ⟨12, .pkt⟩, ⟨13, .lit⟩, ⟨14, .lit⟩, ⟨15, .art⟩, ⟨16, .pkt⟩, ⟨17, .pkt⟩, ⟨18, .art⟩]
+  refs := []
+  repealed := []
+
+/-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
+theorem refs_valid : act.refsValid := Act.refsValid_of_check act (by decide +kernel)
+
+/-- Odesłania z `act.refs` nie wskazują jednostek uchylonych (te są w `deadFaults`). -/
+theorem refs_live_except_faults : act.refsLive :=
+  Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+/-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
+def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+
+/-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
+theorem own_nodup : strictInc own = true := by decide +kernel
+
+/-- Odesłania do jednostek, których w akcie nie ma. -/
+def faults : List Ref := []
+
+theorem faults_broken : ∀ r ∈ faults, act.broken r :=
+  Act.broken_of_check act faults (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+/-- Odesłania do jednostek, które istnieją, ale są uchylone. -/
+def deadFaults : List Ref := []
+
+theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r :=
+  Act.deadRef_of_check act deadFaults (by decide +kernel) (by decide +kernel)
+
+end PlLaw.Acts.DU_2011_1135

@@ -187,6 +187,11 @@ def main() -> None:
         if st["status"] == "tj_nieaktualny":
             akt["do_weryfikacji"] = True  # zmiany ogloszone po TJ: tekst moze byc nieaktualny
         kat = kategoria_prawa(st["status"])
+        if skad_drzewo:
+            # drzewa HF gubia jednostki (DU/2020/1086: 49 z 103 art.), wiec "nieistniejaca jednostka"
+            # moze byc brakiem w zbiorze, nie w prawie: 326 usterek w 713 aktach HF vs 128 w 2964 z HTML
+            kat = "niepewne"
+            akt["tekst"] = "drzewo_hf"
         w = parsuj(sciezka)
         for u in w["usterki_zrodla"]:
             usterki.append({"eli": eli, "przepis": u["id_html"], "cytat": u["cytat"], "link": lnk,
