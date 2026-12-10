@@ -25,7 +25,12 @@
     background: var(--studnia); color: var(--tekst); font: 500 var(--t-sm) var(--font-ui); }
   #dowod-sekcja { scroll-margin-top: var(--sp-24); }
   #dowod-sekcja h2:focus { outline: none; }
-  #dowod-sekcja h2:focus-visible { outline: 2px solid var(--akcent); outline-offset: 4px; }
+    :focus:not(:focus-visible) { outline: none; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  .wroc { display: inline-flex; align-items: center; gap: var(--sp-8); min-height: 44px; color: var(--akcent); font-weight: 600; font-size: var(--t-base); text-decoration: none; }
+  .wroc:hover { text-decoration: underline; }
+  .wroc svg { transform: rotate(-90deg); }
   :focus-visible { outline: 2px solid var(--akcent); outline-offset: 2px; }
   .blad { padding: var(--sp-24); border-radius: var(--r-duzy); background: var(--sprz-tlo); color: var(--sprz); }
   @media (min-width: 720px) { .kontener { padding-left: var(--sp-40, 40px); padding-right: var(--sp-40, 40px); } }
@@ -46,14 +51,15 @@
     <p class="lead" id="lead">Wczytuję dane pilota…</p>
   </header>
 
-  <section aria-labelledby="h-pary">
+  <section id="pary" aria-labelledby="h-pary" style="scroll-margin-top:24px">
     <h2 id="h-pary">Pary wskazane przez Z3</h2>
     <galeria-sprzecznosci></galeria-sprzecznosci>
   </section>
 
   <section id="dowod-sekcja" aria-labelledby="h-dowod">
     <div class="naglowek-dowodu">
-      <h2 id="h-dowod" tabindex="-1">Dowód krok po kroku</h2>
+      <div><h2 id="h-dowod" tabindex="-1">Dowód krok po kroku</h2>
+        <a class="wroc" href="#pary"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>Wróć do par</a></div>
       <label class="wybor">Norma<select id="wybor-normy"></select></label>
     </div>
     <dowod-trojka></dowod-trojka>
@@ -93,6 +99,7 @@
     const pokaz = (id, przewin) => {
       if (trojka.getAttribute('norma') !== id) trojka.setAttribute('norma', id);
       wybor.value = id;
+      galeria.wybrana = id;
       if (!przewin) return;
       const sekcja = document.getElementById('dowod-sekcja');
       sekcja.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });

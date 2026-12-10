@@ -6,9 +6,11 @@ import { TOKENY, WSPOLNE, esc, ladnie, ikona, MODALNOSC, KLASY } from "./tokeny.
 const STYL = `${TOKENY}${WSPOLNE}
 :host{position:relative}
 .korzen{position:relative;display:grid;gap:var(--sp-24)}
+:focus:not(:focus-visible){outline:none}
 .flash{position:absolute;inset:calc(var(--sp-8) * -1);border:2px solid var(--akcent);border-radius:var(--r-duzy);
   pointer-events:none;opacity:0;transition:opacity var(--dur-dlugi) var(--ease-wejscie)}
-.korzen.swiec .flash{opacity:1}
+.korzen.swiec :focus:not(:focus-visible){outline:none}
+.flash{opacity:1}
 
 .gora{display:grid;gap:var(--sp-12)}
 .tytul{font:600 var(--t-xl)/1.2 var(--font-ui);letter-spacing:-.01em}
@@ -18,23 +20,25 @@ const STYL = `${TOKENY}${WSPOLNE}
 .metadane dd{color:var(--tekst);font-weight:500}
 
 .zakladki{display:none}
-.przeplyw{display:grid;grid-template-columns:minmax(0,1fr) var(--sp-24) minmax(0,1.4fr) var(--sp-24) minmax(0,1.1fr);align-items:start}
+.przeplyw{display:grid;grid-template-columns:minmax(0,1fr) var(--sp-24) minmax(0,1.4fr);align-items:start;row-gap:var(--sp-24)}
+.lacznik.l2{grid-column:1/-1;margin:0;padding:0;justify-self:center;align-self:center;transform:rotate(90deg)}
+.kol.z3kol{grid-column:1/-1}
 .kol:nth-of-type(-n+2){position:sticky;top:var(--sp-24)}
-.kol{min-width:0;background:var(--pow);border-radius:var(--r-duzy);box-shadow:var(--cien-1);padding:var(--sp-24);
+.kol{min-width:0;padding:0;
   display:flex;flex-direction:column;gap:var(--sp-16)}
 .lacznik{display:flex;justify-content:center;align-self:flex-start;margin-top:var(--sp-24);padding-top:var(--sp-4);color:var(--linia-mocna)}
 .etap{display:flex;gap:var(--sp-12);align-items:flex-start;padding-bottom:var(--sp-16);border-bottom:1px solid var(--linia)}
 .nr{flex:none;width:32px;height:32px;display:grid;place-items:center;border-radius:var(--r-pig);
   background:var(--studnia);color:var(--tekst);font:600 var(--t-sm)/1 var(--font-mono)}
 .etap h4{font:600 var(--t-lg)/1.25 var(--font-ui)}
-.etap p{color:var(--tekst-2);font-size:var(--t-sm);margin-top:var(--sp-2)}
+.etap p{color:var(--tekst-2);font-size:var(--t-base);margin-top:var(--sp-2)}
 
 .cytat{position:relative}
 .cytat .oq{display:block;height:44px;margin-bottom:var(--sp-4);font:600 48px/1 var(--font-szeryf);color:var(--linia-mocna);pointer-events:none}
 .cytat blockquote{font:400 var(--t-xl)/1.45 var(--font-szeryf);text-wrap:pretty;overflow-wrap:anywhere}
 .cytat blockquote::after{content:"”"}
 .cytat figcaption{margin-top:var(--sp-12);color:var(--tekst-2);font-size:var(--t-sm)}
-.fakty{display:grid;gap:var(--sp-8);font-size:var(--t-sm);border-top:1px solid var(--linia);padding-top:var(--sp-16)}
+.fakty{display:grid;gap:var(--sp-8);font-size:var(--t-base);border-top:1px solid var(--linia);padding-top:var(--sp-16)}
 .fakty div{display:grid;grid-template-columns:auto 1fr;gap:var(--sp-12);align-items:baseline}
 .fakty dt{color:var(--tekst-2)}
 .chipy{display:flex;flex-wrap:wrap;gap:var(--sp-4) var(--sp-8)}
@@ -59,35 +63,38 @@ pre:focus-visible{outline-offset:-2px}
 .km{color:var(--syn-kom);font-style:italic}.li{color:var(--syn-num)}.op{color:var(--tekst-2)}
 
 .kand{display:grid;gap:var(--sp-12)}
-.kand+.kand{border-top:1px solid var(--linia);padding-top:var(--sp-16)}
-.werdykt{display:flex;gap:var(--sp-12);align-items:flex-start;padding:var(--sp-12) var(--sp-16);border-radius:var(--r-sredni);
-  background:var(--studnia);color:var(--tekst)}
-.werdykt.sprz{background:var(--sprz-tlo);color:var(--sprz)}
-.werdykt.poz{background:var(--poz-tlo);color:var(--poz)}
-.werdykt.ok{background:var(--ok-tlo);color:var(--ok)}
+.kand{min-width:0;align-content:start}
+.kandy{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:var(--sp-40) var(--sp-24)}
+.z3kol .etap{border-bottom:1px solid var(--linia)}
+.werdykt{display:flex;gap:var(--sp-12);align-items:flex-start;padding:var(--sp-4) 0 var(--sp-4) var(--sp-12);
+  border-left:3px solid var(--linia-mocna);color:var(--tekst-2)}
+.werdykt strong{color:var(--tekst)}
+.werdykt.sprz{border-left-color:var(--sprz)}.werdykt.sprz .ik{color:var(--sprz)}
+.werdykt.poz{border-left-color:var(--poz)}.werdykt.poz .ik{color:var(--poz)}
+.werdykt.ok{border-left-color:var(--ok)}.werdykt.ok .ik{color:var(--ok)}
 .werdykt strong{display:block;font-size:var(--t-base);line-height:1.3}
-.werdykt span{display:block;font-size:var(--t-sm);margin-top:var(--sp-2)}
+.werdykt span{display:block;font-size:var(--t-base);margin-top:var(--sp-2)}
 .werdykt .ik{margin-top:var(--sp-2)}
-.inna{display:flex;align-items:center;gap:var(--sp-8);flex-wrap:wrap;font-size:var(--t-sm);color:var(--tekst-2)}
+.inna{display:flex;align-items:center;gap:var(--sp-8);flex-wrap:wrap;font-size:var(--t-base);color:var(--tekst-2)}
 .inna button{display:inline-flex;align-items:center;gap:var(--sp-8);min-height:44px;padding:0 var(--sp-12);border:0;border-radius:var(--r-maly);
   background:var(--akcent-tlo);color:var(--akcent);font-weight:600;font-size:var(--t-sm);
   transition:transform var(--dur-mikro) var(--ease-wejscie)}
 .inna button:active{transform:scale(.97)}
-.mod{display:flex;align-items:center;gap:var(--sp-8);font-size:var(--t-sm);color:var(--tekst-2);flex-wrap:wrap}
+.mod{display:flex;align-items:center;gap:var(--sp-8);font-size:var(--t-base);color:var(--tekst-2);flex-wrap:wrap}
 .mod b{display:inline-flex;align-items:center;gap:var(--sp-4);color:var(--tekst);font-weight:600}
-table{width:100%;border-collapse:collapse;font-size:var(--t-sm)}
+table{width:100%;border-collapse:collapse;font-size:var(--t-base)}
 caption{text-align:left;color:var(--tekst-2);padding-bottom:var(--sp-8)}
 th{text-align:left;font-weight:500;color:var(--tekst-2);padding:var(--sp-8) 0;border-bottom:1px solid var(--linia-mocna);font-size:var(--t-xs)}
 td{padding:var(--sp-8) 0;border-bottom:1px solid var(--linia);vertical-align:middle}
 td:first-child{font:400 var(--t-xs)/1.45 var(--font-mono);overflow-wrap:anywhere;padding-right:var(--sp-12)}
 tr.fz{display:none}table.otwarte tr.fz{display:table-row}
-.wiecej{display:inline-flex;align-items:center;gap:var(--sp-4);min-height:44px;padding:0;border:0;background:transparent;color:var(--tekst-2);font-size:var(--t-sm);font-weight:500}
+.wiecej{display:inline-flex;align-items:center;gap:var(--sp-4);min-height:44px;padding:0;border:0;background:transparent;color:var(--tekst-2);font-size:var(--t-base);font-weight:500}
 .wiecej:hover{color:var(--tekst)}
 td:last-child,th:last-child{text-align:right;white-space:nowrap}
 .tak,.nie{display:inline-flex;align-items:center;gap:var(--sp-4);padding:var(--sp-2) var(--sp-8) var(--sp-2) var(--sp-4);
   border-radius:var(--r-pig);font-size:var(--t-xs);font-weight:600}
 .tak{background:var(--ok-tlo);color:var(--ok)}.nie{background:var(--studnia);color:var(--tekst-2)}
-.pusto{color:var(--tekst-2);font-size:var(--t-sm)}
+.pusto{color:var(--tekst-2);font-size:var(--t-base)}
 .brak{display:flex;gap:var(--sp-12);align-items:center;padding:var(--sp-24);border-radius:var(--r-duzy);
   background:var(--pow);box-shadow:var(--cien-1);color:var(--tekst-2)}
 
@@ -285,7 +292,7 @@ class DowodTrojka extends HTMLElement {
       : `<p class="pusto">Brak kodu Lean dla tej normy.</p>`;
 
     const kand = (this._dane.kandydaci || []).filter(k => k.a === id || k.b === id);
-    const z3 = kand.length ? kand.map(k => this._kand(k, id)).join("")
+    const z3 = kand.length ? `<div class="kandy">${kand.map(k => this._kand(k, id)).join("")}</div>`
       : `<div class="werdykt ok">${ikona("tarcza", 22)}<div><strong>Brak kolizji wskazanej przez Z3</strong>
           <span>Ta norma nie tworzy pary kandydatów z żadną inną normą pilota.</span></div></div>`;
 
@@ -293,12 +300,12 @@ class DowodTrojka extends HTMLElement {
     const t = this._tab;
     const nagl = (i) => `<div class="etap"><span class="nr">${i + 1}</span>
       <div><h4>${ETAPY[i][0]}</h4><p>${ETAPY[i][1]}</p></div></div>`;
-    const sekcje = kol.map((h, i) => `<section class="kol${i === t ? " aktywna" : ""}" id="p${i}" role="tabpanel" aria-labelledby="t${i}">${nagl(i)}${h}</section>`);
+    const sekcje = kol.map((h, i) => `<section class="kol${i === 2 ? " z3kol" : ""}${i === t ? " aktywna" : ""}" id="p${i}" role="tabpanel" aria-labelledby="t${i}">${nagl(i)}${h}</section>`);
     const lacz = `<div class="lacznik" aria-hidden="true">${ikona("strzalka", 24)}</div>`;
     return `<div class="korzen"><span class="flash"></span>${gora}
       <div class="zakladki segment" role="tablist" aria-label="Etapy dowodu">${ETAPY.map(([nz], i) =>
         `<button type="button" role="tab" id="t${i}" aria-controls="p${i}" data-tab="${i}" aria-selected="${i === t}" tabindex="${i === t ? 0 : -1}">${i + 1}. ${nz}</button>`).join("")}</div>
-      <div class="przeplyw">${sekcje[0]}${lacz}${sekcje[1]}${lacz}${sekcje[2]}</div></div>`;
+      <div class="przeplyw">${sekcje[0]}${lacz}${sekcje[1]}${lacz.replace('class="lacznik"', 'class="lacznik l2"')}${sekcje[2]}</div></div>`;
   }
 
   _kand(k, id) {

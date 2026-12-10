@@ -18,11 +18,12 @@ const STYL = `${TOKENY}${WSPOLNE}
   transition:transform var(--dur-krotki) var(--ease-wejscie)}
 .karta::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:var(--cien-2);opacity:0;pointer-events:none;
   transition:opacity var(--dur-krotki) var(--ease-wejscie)}
+.karta[aria-current="true"]{background:var(--akcent-tlo);box-shadow:0 0 0 2px var(--akcent)}
 .karta:hover,.karta:focus-within{transform:translateY(-2px)}
 .karta:hover::after,.karta:focus-within::after{opacity:1}
 .karta>*{position:relative;z-index:1}
 .karta>.plak{align-self:flex-start}
-.kontekst{color:var(--tekst-2);font-size:var(--t-sm);overflow-wrap:anywhere}
+.kontekst{color:var(--tekst-2);font-size:var(--t-base);overflow-wrap:anywhere}
 
 .para{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--sp-4);align-items:start}
 .sprzez{display:flex;align-items:center;gap:var(--sp-12);color:var(--tekst-2);margin:var(--sp-4) 0}
@@ -35,7 +36,7 @@ const STYL = `${TOKENY}${WSPOLNE}
 .przepis{font:600 var(--t-base)/1.3 var(--font-ui);overflow-wrap:anywhere}
 .modal{display:inline-flex;align-items:center;gap:var(--sp-4);align-self:flex-start;font-size:var(--t-sm);font-weight:600;color:var(--tekst)}
 .modal.zakaz{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
-.cytat{font:400 var(--t-sm)/1.55 var(--font-szeryf);color:var(--tekst);overflow-wrap:anywhere;
+.cytat{font:400 var(--t-base)/1.55 var(--font-szeryf);color:var(--tekst);overflow-wrap:anywhere;
   display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden}
 .cytat.rozw{display:block;-webkit-line-clamp:unset;line-clamp:unset;overflow:visible}
 .akcje{display:flex;flex-wrap:wrap;gap:var(--sp-4) var(--sp-8);margin-top:auto}
@@ -49,8 +50,8 @@ const STYL = `${TOKENY}${WSPOLNE}
 .link[aria-expanded="true"] .ik{transform:rotate(180deg)}
 
 .z3{display:grid;gap:var(--sp-8);padding-top:var(--sp-16);border-top:1px solid var(--linia)}
-.z3 h3{font:600 var(--t-sm)/1.3 var(--font-ui)}
-.z3 .podsumowanie{color:var(--tekst-2);font-size:var(--t-sm)}
+.z3 h3{font:600 var(--t-base)/1.3 var(--font-ui)}
+.z3 .podsumowanie{color:var(--tekst-2);font-size:var(--t-base)}
 .chipy{display:flex;flex-wrap:wrap;gap:var(--sp-8)}
 .chipy .chip{display:inline-flex;align-items:center;gap:var(--sp-4);padding:var(--sp-2) var(--sp-8) var(--sp-2) var(--sp-4);border-radius:var(--r-pig);
   font:400 var(--t-xs)/1.5 var(--font-mono);background:var(--ok-tlo);color:var(--ok);overflow-wrap:anywhere}
@@ -89,6 +90,14 @@ class GaleriaSprzecznosci extends HTMLElement {
   get dane() { return this._dane; }
   set dane(v) { this._dane = v && typeof v === "object" ? v : null; this._render(); }
   connectedCallback() { this._render(); }
+  get wybrana() { return this._wybrana; }
+  set wybrana(id) {
+    this._wybrana = id;
+    this._root.querySelectorAll("[data-norma]").forEach(n => n.classList.toggle("wybrana", n.dataset.norma === id));
+    this._root.querySelectorAll(".karta").forEach(c => {
+      if (c.dataset.a === id || c.dataset.b === id) c.setAttribute("aria-current", "true"); else c.removeAttribute("aria-current");
+    });
+  }
 
   _klik(e) {
     const t = e.target.closest?.("[data-filtr],[data-id],[data-rozwin],[data-model]");
@@ -96,8 +105,7 @@ class GaleriaSprzecznosci extends HTMLElement {
     if (t.getAttribute("aria-disabled") === "true") return;
     if (t.dataset.filtr) { this._filtr = t.dataset.filtr; this._render(); }
     else if (t.dataset.id) {
-      this._wybrana = t.dataset.id;
-      this._root.querySelectorAll("[data-norma]").forEach(n => n.classList.toggle("wybrana", n.dataset.norma === this._wybrana));
+      this.wybrana = t.dataset.id;
       this.dispatchEvent(new CustomEvent("wybierz-norme", { detail: { id: t.dataset.id }, bubbles: true, composed: true }));
     } else if (t.dataset.rozwin) {
       const k = t.dataset.rozwin, otw = !this._rozw.has(k);
@@ -205,6 +213,8 @@ class GaleriaSprzecznosci extends HTMLElement {
     const kl = KLASY[k.klasa] || { etykieta: ladnie(k.klasa || "?"), css: "", ikona: "pozorna" };
     const karta = el("article", { cls: "karta" });
     karta.style.setProperty("--i", String(i));
+    karta.dataset.a = String(k.a); karta.dataset.b = String(k.b);
+    if (this._wybrana === k.a || this._wybrana === k.b) karta.setAttribute("aria-current", "true");
     const pl = el("span", { cls: "plak " + kl.css }); pl.append(ik(kl.ikona, 14), document.createTextNode(kl.etykieta));
     karta.append(pl);
     const kont = [k.czynnosc && ladnie(k.czynnosc), k.podmiot && "podmiot: " + ladnie(k.podmiot)].filter(Boolean).join(" · ");
