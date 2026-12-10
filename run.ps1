@@ -91,6 +91,8 @@ try {
     # raport czyta meta.json, wiec powstaje po nim
     & $py tools/report.py
     if ($LASTEXITCODE -ne 0) { throw "report.py zakonczony kodem $LASTEXITCODE" }
+    & $py tools/prawo_dane.py
+    if ($LASTEXITCODE -ne 0) { throw "prawo_dane.py zakonczony kodem $LASTEXITCODE" }
 } catch {
     Write-Host $_ -ForegroundColor Red
     exit 1
