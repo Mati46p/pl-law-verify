@@ -3,6 +3,9 @@
 Uzycie: python tools/build_all.py [--samples-only]
 Katalog danych: zmienna LEAN_PL_LAW_DATA (domyslnie <repo>/data); tam data/html/RRRR_POZ.html
 oraz acts/RRRR/POZ.json (metadane: title, address).
+Gdy plik tekstu (TJ albo pierwotny) nie istnieje lub ma 0 bajtow (API Sejmu zwraca pusty HTML dla tekstow
+tylko w PDF), a w data/hf/*.parquet jest drzewo struktury dla wlasciwego ELI (TJ, gdy akt ma tj), HTML jest
+generowany z drzewa (tree_do_html); takie akty sa liczone jako "z drzewa HF".
 Akt bez jednostek: tylko usterka zrodla, bez pliku Lean.
 Wynik deterministyczny: akty i usterki posortowane.
 """
@@ -12,11 +15,13 @@ import os
 import pathlib
 import re
 import sys
+import tempfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import aktualnosc  # noqa: E402
 from gen_lean import generuj_pelny  # noqa: E402
 from parse_act import parsuj  # noqa: E402
+from tree_to_html import tree_do_html, wczytaj_drzewa  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = pathlib.Path(os.environ.get("LEAN_PL_LAW_DATA") or ROOT / "data")
@@ -39,6 +44,40 @@ def znajdz_tj() -> dict[str, pathlib.Path]:
     """RRRR_POZ aktu -> plik tekstu jednolitego (data/html_tj); TJ ma pierwszenstwo przed pierwotnym."""
     k = DATA / "html_tj"
     return {p.stem: p for p in k.glob("*.html") if NAZWA_RE.match(p.stem)} if k.is_dir() else {}
+
+
+def niepusty(p: pathlib.Path | None) -> bool:
+    return bool(p) and p.is_file() and p.stat().st_size > 0
+
+
+def dodatkowe_z_drzew(html: dict[str, pathlib.Path], tj_pliki: dict[str, pathlib.Path], drzewa) -> list[str]:
+    """Akty z data/acts bez pliku w data/html, ktore dzis sa pomijane, a maja drzewo HF:
+    TJ pusty albo niepobrany (tekst z drzewa TJ), albo akt bez tj i bez textHTML (drzewo aktu).
+    Niepusty TJ wchodzi bez pierwotnego HTML; akty z textHTML niepobranym nie wchodza."""
+    wynik = []
+    for p in (DATA / "acts").glob("*/*.json"):
+        stem = f"{p.parent.name}_{p.stem}"
+        if stem in html or not NAZWA_RE.match(stem):
+            continue
+        meta = metadane(p.parent.name, p.stem)
+        tj = aktualnosc.najnowszy_tj(meta)
+        if tj:
+            if niepusty(tj_pliki.get(stem)) or tj in drzewa:  # niepusty TJ ma pierwszenstwo, pierwotny zbedny
+                wynik.append(stem)
+        elif not meta.get("textHTML") and f"DU/{p.parent.name}/{p.stem}" in drzewa:
+            wynik.append(stem)
+    return sorted(wynik, key=klucz)
+
+
+def zrodlo_z_drzewa(stem: str, meta: dict, drzewa, tmp: pathlib.Path) -> tuple[pathlib.Path, bool] | None:
+    """Drzewo HF -> plik HTML w katalogu tymczasowym. (sciezka, czy_tj) albo None, gdy drzewa brak."""
+    tj = aktualnosc.najnowszy_tj(meta)
+    eli = tj or "DU/" + stem.replace("_", "/")
+    if eli not in drzewa:
+        return None
+    plik = tmp / f"{stem}.html"
+    plik.write_text(tree_do_html(drzewa[eli]), encoding="utf-8", newline="\n")
+    return plik, bool(tj)
 
 
 def status_aktu(meta: dict, plik_tj: pathlib.Path | None) -> dict:
@@ -101,6 +140,10 @@ def main() -> None:
         return czasy_z_logu(a.times)
     html = znajdz_html()
     tj_pliki = znajdz_tj()
+    drzewa = wczytaj_drzewa(DATA) if (DATA / "hf").is_dir() else {}
+    dodatkowe = set(dodatkowe_z_drzew(html, tj_pliki, drzewa)) if drzewa else set()
+    for stem in dodatkowe:
+        html[stem] = DATA / "hf"  # znacznik: tekst z drzewa (bez pliku HTML)
     if a.samples_only:
         html = {k: v for k, v in html.items() if v.parent.name == "samples"}
     if a.limit is not None:
@@ -116,6 +159,9 @@ def main() -> None:
 
     usterki: list[dict] = []
     moduly: list[str] = []
+    z_drzewa = 0
+    tmp_obj = tempfile.TemporaryDirectory(prefix="pl-law-drzewa-")
+    tmp = pathlib.Path(tmp_obj.name)
     for stem in sorted(html, key=klucz):
         rok, poz = (str(x) for x in klucz(stem))
         eli = f"DU/{rok}/{poz}"
@@ -123,8 +169,20 @@ def main() -> None:
         tytul = meta.get("title") or eli
         lnk = link(rok, poz, meta)
         plik_tj = tj_pliki.get(stem)
-        st = status_aktu(meta, plik_tj)
         sciezka = str(plik_tj or html[stem])
+        skad_drzewo = False
+        # brak/0 bajtow w pliku wlasciwego tekstu (TJ, gdy akt ma tj) -> drzewo HF, jesli jest
+        wlasciwy = plik_tj if aktualnosc.najnowszy_tj(meta) else (None if stem in dodatkowe else html.get(stem))
+        if drzewa and meta and not niepusty(wlasciwy):
+            zd = zrodlo_z_drzewa(stem, meta, drzewa, tmp)
+            if zd:
+                sciezka, skad_drzewo = str(zd[0]), True
+                plik_tj = zd[0] if zd[1] else None
+        if stem in dodatkowe and not skad_drzewo and not niepusty(plik_tj):
+            print(f"{eli}: brak drzewa HF, pomijam")
+            continue
+        z_drzewa += skad_drzewo
+        st = status_aktu(meta, plik_tj)
         akt = {"aktualnosc": st["status"]}
         if st["status"] == "tj_nieaktualny":
             akt["do_weryfikacji"] = True  # zmiany ogloszone po TJ: tekst moze byc nieaktualny
@@ -152,7 +210,7 @@ def main() -> None:
             usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
                             "twierdzenie": f"PlLaw.Acts.{nazwa}.dead_faults", "kategoria": kat,
                             "rodzaj": "odeslanie_do_uchylonego", **akt})
-        print(f"{eli}: odeslania poprawne {ok}, usterki prawa {zle}, usterki zrodla {len(w['usterki_zrodla'])}")
+        print(f"{eli}{' [drzewo HF]' if skad_drzewo else ''}: odeslania poprawne {ok}, usterki prawa {zle}, usterki zrodla {len(w['usterki_zrodla'])}")
 
     agregat = [f"import PlLaw.Acts.{m}" for m in moduly]
     agregat += ["", "/-! Wszystkie akty (wygenerowane przez tools/build_all.py, nie edytuj) -/"]
@@ -165,6 +223,7 @@ def main() -> None:
     out.write_text(json.dumps(usterki, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     pr = sum(1 for u in usterki if u["kategoria"] == "prawo")
     nie = sum(1 for u in usterki if u["kategoria"] == "niepewne")
+    print(f"z drzewa HF: {z_drzewa}")
     print(f"akty z Lean: {len(moduly)}, usterki prawa: {pr}, niepewne: {nie}, usterki zrodla: {len(usterki) - pr - nie}")
 
 
