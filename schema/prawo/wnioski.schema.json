@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://z-dykty.pl/schema/prawo/wnioski.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "wersja",
+    "wnioski"
+  ],
+  "properties": {
+    "wersja": {
+      "const": "1"
+    },
+    "wnioski": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "eli",
+          "przepis",
+          "kategoria",
+          "rodzaj",
+          "werdykt",
+          "typ",
+          "twierdzenie",
+          "cytat",
+          "link",
+          "uwaga"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{12}$"
+          },
+          "eli": {
+            "type": "string"
+          },
+          "przepis": {
+            "type": "string"
+          },
+          "kategoria": {
+            "type": "string"
+          },
+          "rodzaj": {
+            "type": "string"
+          },
+          "werdykt": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "typ": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "twierdzenie": {
+            "type": "string"
+          },
+          "cytat": {
+            "type": "string"
+          },
+          "link": {
+            "type": "string"
+          },
+          "uwaga": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
