@@ -1,0 +1,3967 @@
+{
+ "wersja": 1,
+ "normy": {
+  "kc-535-1": {
+   "id": "kc-535-1",
+   "przepis": "art. 535 § 1",
+   "cytat": "sprzedawca zobowiązuje się przenieść na kupującego własność rzeczy",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "przeniesienie_wlasnosci",
+   "warunki": [
+    "umowa_sprzedazy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_535_1",
+    "linia": 12,
+    "kod": "/-- art. 535 § 1: przeniesienie_wlasnosci (czynnosc 54) -/\ndef n_kc_535_1 : Norma :=\n  { id := 0, podmiot := 10, modalnosc := obowiazek, czynnosc := 54,\n    warunki := [119], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-535-1b": {
+   "id": "kc-535-1b",
+   "przepis": "art. 535 § 1",
+   "cytat": "wydać mu rzecz",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "wydanie_rzeczy",
+   "warunki": [
+    "umowa_sprzedazy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_535_1b",
+    "linia": 17,
+    "kod": "/-- art. 535 § 1: wydanie_rzeczy (czynnosc 110) -/\ndef n_kc_535_1b : Norma :=\n  { id := 1, podmiot := 10, modalnosc := obowiazek, czynnosc := 110,\n    warunki := [119], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-535-1c": {
+   "id": "kc-535-1c",
+   "przepis": "art. 535 § 1",
+   "cytat": "kupujący zobowiązuje się rzecz odebrać",
+   "modalnosc": "obowiazek",
+   "podmiot": "kupujący",
+   "czynnosc": "odebranie_rzeczy",
+   "warunki": [
+    "umowa_sprzedazy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_535_1c",
+    "linia": 22,
+    "kod": "/-- art. 535 § 1: odebranie_rzeczy (czynnosc 20) -/\ndef n_kc_535_1c : Norma :=\n  { id := 2, podmiot := 9, modalnosc := obowiazek, czynnosc := 20,\n    warunki := [119], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-535-1d": {
+   "id": "kc-535-1d",
+   "przepis": "art. 535 § 1",
+   "cytat": "zapłacić sprzedawcy cenę",
+   "modalnosc": "obowiazek",
+   "podmiot": "kupujący",
+   "czynnosc": "zaplata_ceny",
+   "warunki": [
+    "umowa_sprzedazy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_535_1d",
+    "linia": 27,
+    "kod": "/-- art. 535 § 1: zaplata_ceny (czynnosc 151) -/\ndef n_kc_535_1d : Norma :=\n  { id := 3, podmiot := 9, modalnosc := obowiazek, czynnosc := 151,\n    warunki := [119], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-536-1": {
+   "id": "kc-536-1",
+   "przepis": "art. 536 § 1",
+   "cytat": "Cenę można określić przez wskazanie podstaw do jej ustalenia.",
+   "modalnosc": "uprawnienie",
+   "podmiot": "strony",
+   "czynnosc": "okreslenie_ceny_przez_wskazanie_podstaw",
+   "warunki": [
+    "umowa_sprzedazy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_536_1",
+    "linia": 32,
+    "kod": "/-- art. 536 § 1: okreslenie_ceny_przez_wskazanie_podstaw (czynnosc 34) -/\ndef n_kc_536_1 : Norma :=\n  { id := 4, podmiot := 11, modalnosc := uprawnienie, czynnosc := 34,\n    warunki := [119], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-536-2": {
+   "id": "kc-536-2",
+   "przepis": "art. 536 § 2",
+   "cytat": "poczytuje się w razie wątpliwości, że chodziło o cenę w miejscu i czasie, w którym rzecz ma być kupującemu wydana",
+   "modalnosc": "definicja",
+   "podmiot": "sąd",
+   "czynnosc": "wykladnia_ceny_wedlug_stosunkow_danego_rodzaju",
+   "warunki": [
+    "umowa_sprzedazy",
+    "cena_przyjeta_w_stosunkach_danego_rodzaju",
+    "watpliwosci_co_do_woli_stron"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_536_2",
+    "linia": 37,
+    "kod": "/-- art. 536 § 2: wykladnia_ceny_wedlug_stosunkow_danego_rodzaju (czynnosc 114) -/\ndef n_kc_536_2 : Norma :=\n  { id := 5, podmiot := 12, modalnosc := definicja, czynnosc := 114,\n    warunki := [119, 10, 135], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-537-1": {
+   "id": "kc-537-1",
+   "przepis": "art. 537 § 1",
+   "cytat": "cena ta wiąże strony bez względu na to, jaką cenę w umowie ustaliły",
+   "modalnosc": "obowiazek",
+   "podmiot": "strony",
+   "czynnosc": "stosowanie_ceny_sztywnej",
+   "warunki": [
+    "umowa_sprzedazy",
+    "zarzadzenie_o_cenie_sztywnej"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_537_1",
+    "linia": 42,
+    "kod": "/-- art. 537 § 1: stosowanie_ceny_sztywnej (czynnosc 79) -/\ndef n_kc_537_1 : Norma :=\n  { id := 6, podmiot := 11, modalnosc := obowiazek, czynnosc := 79,\n    warunki := [119, 164], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-537-2": {
+   "id": "kc-537-2",
+   "przepis": "art. 537 § 2",
+   "cytat": "Sprzedawca, który otrzymał cenę wyższą od ceny sztywnej, obowiązany jest zwrócić kupującemu pobraną różnicę",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "zwrot_roznicy_ceny",
+   "warunki": [
+    "umowa_sprzedazy",
+    "zarzadzenie_o_cenie_sztywnej",
+    "cena_otrzymana_wyzsza_od_regulowanej"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_537_2",
+    "linia": 47,
+    "kod": "/-- art. 537 § 2: zwrot_roznicy_ceny (czynnosc 171) -/\ndef n_kc_537_2 : Norma :=\n  { id := 7, podmiot := 10, modalnosc := obowiazek, czynnosc := 171,\n    warunki := [119, 164, 7], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-537-3": {
+   "id": "kc-537-3",
+   "przepis": "art. 537 § 3",
+   "cytat": "obowiązany jest zapłacić cenę sztywną tylko wtedy, gdy przed zużyciem lub odprzedaniem rzeczy znał cenę sztywną lub mógł ją znać przy zachowaniu należytej staranności",
+   "modalnosc": "obowiazek",
+   "podmiot": "kupujący",
+   "czynnosc": "zaplata_ceny",
+   "warunki": [
+    "umowa_sprzedazy",
+    "zarzadzenie_o_cenie_sztywnej",
+    "umowna_cena_nizsza_od_sztywnej",
+    "rzecz_zuzyta_lub_odprzedana",
+    "znajomosc_ceny_sztywnej"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_537_3",
+    "linia": 52,
+    "kod": "/-- art. 537 § 3: zaplata_ceny (czynnosc 151) -/\ndef n_kc_537_3 : Norma :=\n  { id := 8, podmiot := 9, modalnosc := obowiazek, czynnosc := 151,\n    warunki := [119, 164, 121, 94, 176], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-537-3b": {
+   "id": "kc-537-3b",
+   "przepis": "art. 537 § 3",
+   "cytat": "Kupujący, który rzeczy nie zużył ani nie odprzedał, może od umowy odstąpić.",
+   "modalnosc": "uprawnienie",
+   "podmiot": "kupujący",
+   "czynnosc": "odstapienie_od_umowy_o_cenie_sztywnej",
+   "warunki": [
+    "umowa_sprzedazy",
+    "zarzadzenie_o_cenie_sztywnej",
+    "umowna_cena_nizsza_od_sztywnej",
+    "brak_rzecz_zuzyta_lub_odprzedana"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_537_3b",
+    "linia": 57,
+    "kod": "/-- art. 537 § 3: odstapienie_od_umowy_o_cenie_sztywnej (czynnosc 29) -/\ndef n_kc_537_3b : Norma :=\n  { id := 9, podmiot := 9, modalnosc := uprawnienie, czynnosc := 29,\n    warunki := [119, 164, 121], bez := [94], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-538-0": {
+   "id": "kc-538-0",
+   "przepis": "art. 538",
+   "cytat": "kupujący nie jest obowiązany do zapłaty ceny wyższej",
+   "modalnosc": "uprawnienie",
+   "podmiot": "kupujący",
+   "czynnosc": "odmowa_zaplaty_ceny_wyzszej_od_maksymalnej",
+   "warunki": [
+    "umowa_sprzedazy",
+    "zarzadzenie_o_cenie_maksymalnej",
+    "cena_zadana_wyzsza_od_maksymalnej"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_538_0",
+    "linia": 62,
+    "kod": "/-- art. 538: odmowa_zaplaty_ceny_wyzszej_od_maksymalnej (czynnosc 25) -/\ndef n_kc_538_0 : Norma :=\n  { id := 10, podmiot := 9, modalnosc := uprawnienie, czynnosc := 25,\n    warunki := [119, 162, 12], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-538-0b": {
+   "id": "kc-538-0b",
+   "przepis": "art. 538",
+   "cytat": "sprzedawca, który otrzymał cenę wyższą, obowiązany jest zwrócić kupującemu pobraną różnicę",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "zwrot_roznicy_ceny",
+   "warunki": [
+    "umowa_sprzedazy",
+    "zarzadzenie_o_cenie_maksymalnej",
+    "cena_otrzymana_wyzsza_od_regulowanej"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_538_0b",
+    "linia": 67,
+    "kod": "/-- art. 538: zwrot_roznicy_ceny (czynnosc 171) -/\ndef n_kc_538_0b : Norma :=\n  { id := 11, podmiot := 10, modalnosc := obowiazek, czynnosc := 171,\n    warunki := [119, 162, 7], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-539-0": {
+   "id": "kc-539-0",
+   "przepis": "art. 539",
+   "cytat": "sprzedawcy, który otrzymał cenę niższą, przysługuje roszczenie o dopłatę różnicy",
+   "modalnosc": "uprawnienie",
+   "podmiot": "sprzedawca",
+   "czynnosc": "roszczenie_o_doplate_roznicy_ceny",
+   "warunki": [
+    "umowa_sprzedazy",
+    "zarzadzenie_o_cenie_minimalnej",
+    "cena_otrzymana_nizsza_od_minimalnej"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_539_0",
+    "linia": 72,
+    "kod": "/-- art. 539: roszczenie_o_doplate_roznicy_ceny (czynnosc 57) -/\ndef n_kc_539_0 : Norma :=\n  { id := 12, podmiot := 10, modalnosc := uprawnienie, czynnosc := 57,\n    warunki := [119, 163, 6], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-540-1": {
+   "id": "kc-540-1",
+   "przepis": "art. 540 § 1",
+   "cytat": "stosuje się, zależnie od właściwości takiej ceny, bądź przepisy o cenie sztywnej, bądź przepisy o cenie maksymalnej",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "stosowanie_przepisow_o_cenie_wynikowej",
+   "warunki": [
+    "umowa_sprzedazy",
+    "cena_wynikowa"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_540_1",
+    "linia": 77,
+    "kod": "/-- art. 540 § 1: stosowanie_przepisow_o_cenie_wynikowej (czynnosc 80) -/\ndef n_kc_540_1 : Norma :=\n  { id := 13, podmiot := 2, modalnosc := definicja, czynnosc := 80,\n    warunki := [119, 11], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-540-2": {
+   "id": "kc-540-2",
+   "przepis": "art. 540 § 2",
+   "cytat": "cenę tę ustali sąd",
+   "modalnosc": "kompetencja",
+   "podmiot": "sąd",
+   "czynnosc": "ustalenie_ceny_wynikowej",
+   "warunki": [
+    "umowa_sprzedazy",
+    "cena_wynikowa",
+    "spor_o_obliczenie_ceny_wynikowej"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_540_2",
+    "linia": 82,
+    "kod": "/-- art. 540 § 2: ustalenie_ceny_wynikowej (czynnosc 92) -/\ndef n_kc_540_2 : Norma :=\n  { id := 14, podmiot := 12, modalnosc := kompetencja, czynnosc := 92,\n    warunki := [119, 11, 95], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-541-0": {
+   "id": "kc-541-0",
+   "przepis": "art. 541",
+   "cytat": "przedawnia się z upływem roku od dnia zapłaty",
+   "modalnosc": "definicja",
+   "podmiot": "inny:wierzyciel_roszczenia_o_roznice_ceny",
+   "czynnosc": "przedawnienie_roszczenia_o_roznice_ceny",
+   "warunki": [
+    "umowa_sprzedazy",
+    "roszczenie_o_roznice_ceny_regulowanej"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_541_0",
+    "linia": 87,
+    "kod": "/-- art. 541: przedawnienie_roszczenia_o_roznice_ceny (czynnosc 47) -/\ndef n_kc_541_0 : Norma :=\n  { id := 15, podmiot := 5, modalnosc := definicja, czynnosc := 47,\n    warunki := [119, 73], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-543-0": {
+   "id": "kc-543-0",
+   "przepis": "art. 543",
+   "cytat": "uważa się za ofertę sprzedaży",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "kwalifikacja_wystawienia_rzeczy_jako_oferty",
+   "warunki": [
+    "wystawienie_rzeczy_na_widok_publiczny_z_cena"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_543_0",
+    "linia": 92,
+    "kod": "/-- art. 543: kwalifikacja_wystawienia_rzeczy_jako_oferty (czynnosc 11) -/\ndef n_kc_543_0 : Norma :=\n  { id := 16, podmiot := 2, modalnosc := definicja, czynnosc := 11,\n    warunki := [152], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-543_1-1": {
+   "id": "kc-543_1-1",
+   "przepis": "art. 543^1 § 1",
+   "cytat": "sprzedawca obowiązany jest niezwłocznie wydać rzecz kupującemu, nie później niż trzydzieści dni od dnia zawarcia umowy, chyba że umowa stanowi inaczej",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "wydanie_rzeczy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "kupujacy_konsument",
+    "brak_odmiennej_umowy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_543_1_1",
+    "linia": 97,
+    "kod": "/-- art. 543^1 § 1: wydanie_rzeczy (czynnosc 110) -/\ndef n_kc_543_1_1 : Norma :=\n  { id := 17, podmiot := 10, modalnosc := obowiazek, czynnosc := 110,\n    warunki := [119, 30], bez := [48], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-543_1-2": {
+   "id": "kc-543_1-2",
+   "przepis": "art. 543^1 § 2",
+   "cytat": "kupujący może wyznaczyć dodatkowy termin do wydania rzeczy",
+   "modalnosc": "uprawnienie",
+   "podmiot": "kupujący",
+   "czynnosc": "wyznaczenie_dodatkowego_terminu_wydania",
+   "warunki": [
+    "umowa_sprzedazy",
+    "kupujacy_konsument",
+    "opoznienie_sprzedawcy_z_wydaniem"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_543_1_2",
+    "linia": 102,
+    "kod": "/-- art. 543^1 § 2: wyznaczenie_dodatkowego_terminu_wydania (czynnosc 129) -/\ndef n_kc_543_1_2 : Norma :=\n  { id := 18, podmiot := 9, modalnosc := uprawnienie, czynnosc := 129,\n    warunki := [119, 30, 51], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-543_1-2b": {
+   "id": "kc-543_1-2b",
+   "przepis": "art. 543^1 § 2",
+   "cytat": "po jego bezskutecznym upływie może od umowy odstąpić",
+   "modalnosc": "uprawnienie",
+   "podmiot": "kupujący",
+   "czynnosc": "odstapienie_od_umowy_przy_opoznieniu_wydania",
+   "warunki": [
+    "umowa_sprzedazy",
+    "kupujacy_konsument",
+    "opoznienie_sprzedawcy_z_wydaniem",
+    "bezskuteczny_uplyw_dodatkowego_terminu"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_543_1_2b",
+    "linia": 107,
+    "kod": "/-- art. 543^1 § 2: odstapienie_od_umowy_przy_opoznieniu_wydania (czynnosc 30) -/\ndef n_kc_543_1_2b : Norma :=\n  { id := 19, podmiot := 9, modalnosc := uprawnienie, czynnosc := 30,\n    warunki := [119, 30, 51, 0], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-544-1": {
+   "id": "kc-544-1",
+   "przepis": "art. 544 § 1",
+   "cytat": "poczytuje się w razie wątpliwości, że wydanie zostało dokonane z chwilą, gdy w celu dostarczenia rzeczy na miejsce przeznaczenia sprzedawca powierzył ją przewoźnikowi",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "moment_wydania_rzeczy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "przesylka_do_miejsca_innego_niz_miejsce_spelnienia",
+    "watpliwosci_co_do_woli_stron"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_544_1",
+    "linia": 112,
+    "kod": "/-- art. 544 § 1: moment_wydania_rzeczy (czynnosc 13) -/\ndef n_kc_544_1 : Norma :=\n  { id := 20, podmiot := 2, modalnosc := definicja, czynnosc := 13,\n    warunki := [119, 70, 135], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-544-2": {
+   "id": "kc-544-2",
+   "przepis": "art. 544 § 2",
+   "cytat": "kupujący obowiązany jest zapłacić cenę dopiero po nadejściu rzeczy na miejsce przeznaczenia i po umożliwieniu mu zbadania rzeczy",
+   "modalnosc": "obowiazek",
+   "podmiot": "kupujący",
+   "czynnosc": "zaplata_ceny",
+   "warunki": [
+    "umowa_sprzedazy",
+    "przesylka_do_miejsca_innego_niz_miejsce_spelnienia",
+    "rzecz_nadeszla_na_miejsce_przeznaczenia",
+    "umozliwienie_zbadania_rzeczy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_544_2",
+    "linia": 117,
+    "kod": "/-- art. 544 § 2: zaplata_ceny (czynnosc 151) -/\ndef n_kc_544_2 : Norma :=\n  { id := 21, podmiot := 9, modalnosc := obowiazek, czynnosc := 151,\n    warunki := [119, 70, 78, 122], bez := [], wyjatkiOd := [20],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-545-1": {
+   "id": "kc-545-1",
+   "przepis": "art. 545 § 1",
+   "cytat": "Sposób wydania i odebrania rzeczy sprzedanej powinien zapewnić jej całość i nienaruszalność",
+   "modalnosc": "obowiazek",
+   "podmiot": "strony",
+   "czynnosc": "zapewnienie_calosci_rzeczy_przy_wydaniu",
+   "warunki": [
+    "umowa_sprzedazy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_545_1",
+    "linia": 122,
+    "kod": "/-- art. 545 § 1: zapewnienie_calosci_rzeczy_przy_wydaniu (czynnosc 149) -/\ndef n_kc_545_1 : Norma :=\n  { id := 22, podmiot := 11, modalnosc := obowiazek, czynnosc := 149,\n    warunki := [119], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-545-2": {
+   "id": "kc-545-2",
+   "przepis": "art. 545 § 2",
+   "cytat": "kupujący obowiązany jest zbadać przesyłkę w czasie i w sposób przyjęty przy przesyłkach tego rodzaju",
+   "modalnosc": "obowiazek",
+   "podmiot": "kupujący",
+   "czynnosc": "zbadanie_przesylki",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_przeslana_za_posrednictwem_przewoznika"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_545_2",
+    "linia": 127,
+    "kod": "/-- art. 545 § 2: zbadanie_przesylki (czynnosc 163) -/\ndef n_kc_545_2 : Norma :=\n  { id := 23, podmiot := 9, modalnosc := obowiazek, czynnosc := 163,\n    warunki := [119, 83], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-545-2b": {
+   "id": "kc-545-2b",
+   "przepis": "art. 545 § 2",
+   "cytat": "obowiązany jest dokonać wszelkich czynności niezbędnych do ustalenia odpowiedzialności przewoźnika",
+   "modalnosc": "obowiazek",
+   "podmiot": "kupujący",
+   "czynnosc": "ustalenie_odpowiedzialnosci_przewoznika",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_przeslana_za_posrednictwem_przewoznika",
+    "ubytek_lub_uszkodzenie_w_czasie_przewozu"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_545_2b",
+    "linia": 132,
+    "kod": "/-- art. 545 § 2: ustalenie_odpowiedzialnosci_przewoznika (czynnosc 93) -/\ndef n_kc_545_2b : Norma :=\n  { id := 24, podmiot := 9, modalnosc := obowiazek, czynnosc := 93,\n    warunki := [119, 83, 114], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-546-1": {
+   "id": "kc-546-1",
+   "przepis": "art. 546 § 1",
+   "cytat": "Sprzedawca obowiązany jest przed zawarciem umowy udzielić kupującemu potrzebnych wyjaśnień o stosunkach prawnych i faktycznych dotyczących rzeczy",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "udzielenie_wyjasnien_o_rzeczy",
+   "warunki": [
+    "przed_zawarciem_umowy_sprzedazy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_546_1",
+    "linia": 137,
+    "kod": "/-- art. 546 § 1: udzielenie_wyjasnien_o_rzeczy (czynnosc 89) -/\ndef n_kc_546_1 : Norma :=\n  { id := 25, podmiot := 10, modalnosc := obowiazek, czynnosc := 89,\n    warunki := [65], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-546-2": {
+   "id": "kc-546-2",
+   "przepis": "art. 546 § 2",
+   "cytat": "Sprzedawca obowiązany jest wydać posiadane przez siebie dokumenty, które dotyczą rzeczy",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "wydanie_dokumentow_dotyczacych_rzeczy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedawca_posiada_dokumenty_dotyczace_rzeczy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_546_2",
+    "linia": 142,
+    "kod": "/-- art. 546 § 2: wydanie_dokumentow_dotyczacych_rzeczy (czynnosc 108) -/\ndef n_kc_546_2 : Norma :=\n  { id := 26, podmiot := 10, modalnosc := obowiazek, czynnosc := 108,\n    warunki := [119, 97], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-546-2b": {
+   "id": "kc-546-2b",
+   "przepis": "art. 546 § 2",
+   "cytat": "sprzedawca obowiązany jest wydać uwierzytelniony wyciąg z dokumentu",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "wydanie_wyciagu_z_dokumentu",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedawca_posiada_dokumenty_dotyczace_rzeczy",
+    "dokument_dotyczy_takze_innych_rzeczy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_546_2b",
+    "linia": 147,
+    "kod": "/-- art. 546 § 2: wydanie_wyciagu_z_dokumentu (czynnosc 111) -/\ndef n_kc_546_2b : Norma :=\n  { id := 27, podmiot := 10, modalnosc := obowiazek, czynnosc := 111,\n    warunki := [119, 97, 14], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-546-2c": {
+   "id": "kc-546-2c",
+   "przepis": "art. 546 § 2",
+   "cytat": "sprzedawca obowiązany jest załączyć instrukcję i udzielić wyjaśnień dotyczących sposobu korzystania z rzeczy",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "zalaczenie_instrukcji_i_wyjasnien",
+   "warunki": [
+    "umowa_sprzedazy",
+    "instrukcja_potrzebna_do_nalezytego_korzystania_z_rzeczy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_546_2c",
+    "linia": 152,
+    "kod": "/-- art. 546 § 2: zalaczenie_instrukcji_i_wyjasnien (czynnosc 148) -/\ndef n_kc_546_2c : Norma :=\n  { id := 28, podmiot := 10, modalnosc := obowiazek, czynnosc := 148,\n    warunki := [119, 22], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-546_1-1": {
+   "id": "kc-546_1-1",
+   "przepis": "art. 546^1 § 1",
+   "cytat": "sprzedawca jest obowiązany udzielić mu przed zawarciem umowy jasnych, zrozumiałych i niewprowadzających w błąd informacji w języku polskim",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "informowanie_konsumenta_przed_zawarciem_umowy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "kupujacy_konsument",
+    "przed_zawarciem_umowy_sprzedazy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_546_1_1",
+    "linia": 157,
+    "kod": "/-- art. 546^1 § 1: informowanie_konsumenta_przed_zawarciem_umowy (czynnosc 10) -/\ndef n_kc_546_1_1 : Norma :=\n  { id := 29, podmiot := 10, modalnosc := obowiazek, czynnosc := 10,\n    warunki := [119, 30, 65], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-546_1-2": {
+   "id": "kc-546_1-2",
+   "przepis": "art. 546^1 § 2",
+   "cytat": "informacje, o których mowa w § 1, powinny znajdować się na rzeczy sprzedanej lub być z nią trwale połączone",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "umieszczenie_informacji_na_rzeczy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "kupujacy_konsument",
+    "rzecz_w_opakowaniu_jednostkowym_lub_zestawie"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_546_1_2",
+    "linia": 162,
+    "kod": "/-- art. 546^1 § 2: umieszczenie_informacji_na_rzeczy (czynnosc 90) -/\ndef n_kc_546_1_2 : Norma :=\n  { id := 30, podmiot := 10, modalnosc := obowiazek, czynnosc := 90,\n    warunki := [119, 30, 85], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-546_1-2b": {
+   "id": "kc-546_1-2b",
+   "przepis": "art. 546^1 § 2",
+   "cytat": "sprzedawca jest obowiązany umieścić w miejscu sprzedaży informację",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "umieszczenie_informacji_w_miejscu_sprzedazy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "kupujacy_konsument",
+    "brak_rzecz_w_opakowaniu_jednostkowym_lub_zestawie"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_546_1_2b",
+    "linia": 167,
+    "kod": "/-- art. 546^1 § 2: umieszczenie_informacji_w_miejscu_sprzedazy (czynnosc 91) -/\ndef n_kc_546_1_2b : Norma :=\n  { id := 31, podmiot := 10, modalnosc := obowiazek, czynnosc := 91,\n    warunki := [119, 30], bez := [85], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-546_1-3": {
+   "id": "kc-546_1-3",
+   "przepis": "art. 546^1 § 3",
+   "cytat": "Sprzedawca jest obowiązany zapewnić w miejscu sprzedaży odpowiednie warunki techniczno-organizacyjne",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "zapewnienie_warunkow_wyboru_i_sprawdzenia_rzeczy",
+   "warunki": [
+    "umowa_sprzedazy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_546_1_3",
+    "linia": 172,
+    "kod": "/-- art. 546^1 § 3: zapewnienie_warunkow_wyboru_i_sprawdzenia_rzeczy (czynnosc 150) -/\ndef n_kc_546_1_3 : Norma :=\n  { id := 32, podmiot := 10, modalnosc := obowiazek, czynnosc := 150,\n    warunki := [119], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-546_1-4": {
+   "id": "kc-546_1-4",
+   "przepis": "art. 546^1 § 4",
+   "cytat": "Na żądanie kupującego sprzedawca jest obowiązany wyjaśnić znaczenie poszczególnych postanowień umowy",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "wyjasnienie_postanowien_umowy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "kupujacy_konsument",
+    "zadanie_kupujacego_wyjasnienia_umowy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_546_1_4",
+    "linia": 177,
+    "kod": "/-- art. 546^1 § 4: wyjasnienie_postanowien_umowy (czynnosc 113) -/\ndef n_kc_546_1_4 : Norma :=\n  { id := 33, podmiot := 10, modalnosc := obowiazek, czynnosc := 113,\n    warunki := [119, 30, 155], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-546_1-5": {
+   "id": "kc-546_1-5",
+   "przepis": "art. 546^1 § 5",
+   "cytat": "Sprzedawca jest obowiązany wydać kupującemu wraz z rzeczą sprzedaną wszystkie elementy jej wyposażenia oraz sporządzone w języku polskim instrukcje",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "wydanie_wyposazenia_i_instrukcji_obslugi",
+   "warunki": [
+    "umowa_sprzedazy",
+    "kupujacy_konsument"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_546_1_5",
+    "linia": 182,
+    "kod": "/-- art. 546^1 § 5: wydanie_wyposazenia_i_instrukcji_obslugi (czynnosc 112) -/\ndef n_kc_546_1_5 : Norma :=\n  { id := 34, podmiot := 10, modalnosc := obowiazek, czynnosc := 112,\n    warunki := [119, 30], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-547-1": {
+   "id": "kc-547-1",
+   "przepis": "art. 547 § 1",
+   "cytat": "sprzedawca ponosi koszty wydania",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "ponoszenie_kosztow_wydania",
+   "warunki": [
+    "umowa_sprzedazy",
+    "brak_odmiennej_umowy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_547_1",
+    "linia": 187,
+    "kod": "/-- art. 547 § 1: ponoszenie_kosztow_wydania (czynnosc 40) -/\ndef n_kc_547_1 : Norma :=\n  { id := 35, podmiot := 10, modalnosc := obowiazek, czynnosc := 40,\n    warunki := [119], bez := [48], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-547-1b": {
+   "id": "kc-547-1b",
+   "przepis": "art. 547 § 1",
+   "cytat": "a koszty odebrania ponosi kupujący",
+   "modalnosc": "obowiazek",
+   "podmiot": "kupujący",
+   "czynnosc": "ponoszenie_kosztow_odebrania",
+   "warunki": [
+    "umowa_sprzedazy",
+    "brak_odmiennej_umowy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_547_1b",
+    "linia": 192,
+    "kod": "/-- art. 547 § 1: ponoszenie_kosztow_odebrania (czynnosc 37) -/\ndef n_kc_547_1b : Norma :=\n  { id := 36, podmiot := 9, modalnosc := obowiazek, czynnosc := 37,\n    warunki := [119], bez := [48], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-547-2": {
+   "id": "kc-547-2",
+   "przepis": "art. 547 § 2",
+   "cytat": "koszty ubezpieczenia i przesłania ponosi kupujący",
+   "modalnosc": "obowiazek",
+   "podmiot": "kupujący",
+   "czynnosc": "ponoszenie_kosztow_przesylki",
+   "warunki": [
+    "umowa_sprzedazy",
+    "przesylka_do_miejsca_innego_niz_miejsce_spelnienia"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_547_2",
+    "linia": 197,
+    "kod": "/-- art. 547 § 2: ponoszenie_kosztow_przesylki (czynnosc 39) -/\ndef n_kc_547_2 : Norma :=\n  { id := 37, podmiot := 9, modalnosc := obowiazek, czynnosc := 39,\n    warunki := [119, 70], bez := [], wyjatkiOd := [35],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-547-3": {
+   "id": "kc-547-3",
+   "przepis": "art. 547 § 3",
+   "cytat": "Koszty niewymienione w paragrafach poprzedzających ponoszą obie strony po połowie",
+   "modalnosc": "obowiazek",
+   "podmiot": "strony",
+   "czynnosc": "ponoszenie_kosztow_pozostalych_po_polowie",
+   "warunki": [
+    "umowa_sprzedazy",
+    "brak_odmiennej_umowy",
+    "koszt_niewymieniony_w_art_547"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_547_3",
+    "linia": 202,
+    "kod": "/-- art. 547 § 3: ponoszenie_kosztow_pozostalych_po_polowie (czynnosc 38) -/\ndef n_kc_547_3 : Norma :=\n  { id := 38, podmiot := 11, modalnosc := obowiazek, czynnosc := 38,\n    warunki := [119, 27], bez := [48], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-548-1": {
+   "id": "kc-548-1",
+   "przepis": "art. 548 § 1",
+   "cytat": "przechodzą na kupującego korzyści i ciężary związane z rzeczą oraz niebezpieczeństwo przypadkowej utraty lub uszkodzenia rzeczy",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "przejscie_korzysci_ciezarow_i_ryzyka",
+   "warunki": [
+    "umowa_sprzedazy",
+    "wydanie_rzeczy_kupujacemu"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_548_1",
+    "linia": 207,
+    "kod": "/-- art. 548 § 1: przejscie_korzysci_ciezarow_i_ryzyka (czynnosc 51) -/\ndef n_kc_548_1 : Norma :=\n  { id := 39, podmiot := 2, modalnosc := definicja, czynnosc := 51,\n    warunki := [119, 140], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-548-2": {
+   "id": "kc-548-2",
+   "przepis": "art. 548 § 2",
+   "cytat": "poczytuje się w razie wątpliwości, że niebezpieczeństwo przypadkowej utraty lub uszkodzenia rzeczy przechodzi na kupującego z tą samą chwilą",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "przejscie_ryzyka_z_chwila_przejscia_korzysci",
+   "warunki": [
+    "umowa_sprzedazy",
+    "zastrzezenie_innej_chwili_przejscia_korzysci",
+    "watpliwosci_co_do_woli_stron"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_548_2",
+    "linia": 212,
+    "kod": "/-- art. 548 § 2: przejscie_ryzyka_z_chwila_przejscia_korzysci (czynnosc 53) -/\ndef n_kc_548_2 : Norma :=\n  { id := 40, podmiot := 2, modalnosc := definicja, czynnosc := 53,\n    warunki := [119, 165, 135], bez := [], wyjatkiOd := [39],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-548-3": {
+   "id": "kc-548-3",
+   "przepis": "art. 548 § 3",
+   "cytat": "niebezpieczeństwo przypadkowej utraty lub uszkodzenia rzeczy przechodzi na kupującego z chwilą jej wydania kupującemu",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "przejscie_ryzyka_przy_przesylce_do_konsumenta",
+   "warunki": [
+    "umowa_sprzedazy",
+    "kupujacy_konsument",
+    "przesylka_przez_sprzedawce"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_548_3",
+    "linia": 217,
+    "kod": "/-- art. 548 § 3: przejscie_ryzyka_przy_przesylce_do_konsumenta (czynnosc 52) -/\ndef n_kc_548_3 : Norma :=\n  { id := 41, podmiot := 2, modalnosc := definicja, czynnosc := 52,\n    warunki := [119, 30, 71], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-548-3b": {
+   "id": "kc-548-3b",
+   "przepis": "art. 548 § 3",
+   "cytat": "Za wydanie rzeczy uważa się jej powierzenie przez sprzedawcę przewoźnikowi, jeżeli sprzedawca nie miał wpływu na wybór przewoźnika przez kupującego",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "moment_wydania_rzeczy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "kupujacy_konsument",
+    "przesylka_przez_sprzedawce",
+    "brak_wplyw_sprzedawcy_na_wybor_przewoznika"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_548_3b",
+    "linia": 222,
+    "kod": "/-- art. 548 § 3: moment_wydania_rzeczy (czynnosc 13) -/\ndef n_kc_548_3b : Norma :=\n  { id := 42, podmiot := 2, modalnosc := definicja, czynnosc := 13,\n    warunki := [119, 30, 71], bez := [139], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-548-3c": {
+   "id": "kc-548-3c",
+   "przepis": "art. 548 § 3",
+   "cytat": "Postanowienia mniej korzystne dla kupującego są nieważne.",
+   "modalnosc": "zakaz",
+   "podmiot": "strony",
+   "czynnosc": "postanowienia_mniej_korzystne_dla_konsumenta_w_art_548",
+   "warunki": [
+    "umowa_sprzedazy",
+    "kupujacy_konsument",
+    "przesylka_przez_sprzedawce"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_548_3c",
+    "linia": 227,
+    "kod": "/-- art. 548 § 3: postanowienia_mniej_korzystne_dla_konsumenta_w_art_548 (czynnosc 43) -/\ndef n_kc_548_3c : Norma :=\n  { id := 43, podmiot := 11, modalnosc := zakaz, czynnosc := 43,\n    warunki := [119, 30, 71], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-549-p1": {
+   "id": "kc-549-p1",
+   "przepis": "art. 549 pkt 1",
+   "cytat": "wykonać uprawnienia, które przysługują wierzycielowi w razie zwłoki dłużnika ze spełnieniem świadczenia wzajemnego",
+   "modalnosc": "uprawnienie",
+   "podmiot": "sprzedawca",
+   "czynnosc": "wykonanie_uprawnien_wierzyciela_przy_zwloce",
+   "warunki": [
+    "umowa_sprzedazy",
+    "zastrzezenie_oznaczenia_przez_kupujacego",
+    "zwloka_kupujacego_z_oznaczeniem"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_549_p1",
+    "linia": 232,
+    "kod": "/-- art. 549 pkt 1: wykonanie_uprawnien_wierzyciela_przy_zwloce (czynnosc 120) -/\ndef n_kc_549_p1 : Norma :=\n  { id := 44, podmiot := 10, modalnosc := uprawnienie, czynnosc := 120,\n    warunki := [119, 167, 178], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-549-p2": {
+   "id": "kc-549-p2",
+   "przepis": "art. 549 pkt 2",
+   "cytat": "dokonać sam oznaczenia i podać je do wiadomości kupującego",
+   "modalnosc": "uprawnienie",
+   "podmiot": "sprzedawca",
+   "czynnosc": "samodzielne_oznaczenie_wlasciwosci_rzeczy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "zastrzezenie_oznaczenia_przez_kupujacego",
+    "zwloka_kupujacego_z_oznaczeniem"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_549_p2",
+    "linia": 237,
+    "kod": "/-- art. 549 pkt 2: samodzielne_oznaczenie_wlasciwosci_rzeczy (czynnosc 60) -/\ndef n_kc_549_p2 : Norma :=\n  { id := 45, podmiot := 10, modalnosc := uprawnienie, czynnosc := 60,\n    warunki := [119, 167, 178], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-549-p2b": {
+   "id": "kc-549-p2b",
+   "przepis": "art. 549 pkt 2",
+   "cytat": "po bezskutecznym upływie wyznaczonego terminu oznaczenie dokonane przez sprzedawcę staje się dla kupującego wiążące",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "wiazaca_moc_oznaczenia_sprzedawcy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "zwloka_kupujacego_z_oznaczeniem",
+    "bezskuteczny_uplyw_terminu_do_odmiennego_oznaczenia"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_549_p2b",
+    "linia": 242,
+    "kod": "/-- art. 549 pkt 2: wiazaca_moc_oznaczenia_sprzedawcy (czynnosc 107) -/\ndef n_kc_549_p2b : Norma :=\n  { id := 46, podmiot := 2, modalnosc := definicja, czynnosc := 107,\n    warunki := [119, 178, 1], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-550-0": {
+   "id": "kc-550-0",
+   "przepis": "art. 550",
+   "cytat": "sprzedawca nie może w zakresie, w którym wyłączność została zastrzeżona, ani bezpośrednio, ani pośrednio zawierać umów sprzedaży, które mogłyby naruszyć wyłączność przysługującą kupującemu",
+   "modalnosc": "zakaz",
+   "podmiot": "sprzedawca",
+   "czynnosc": "zawieranie_umow_naruszajacych_wylacznosc",
+   "warunki": [
+    "umowa_sprzedazy",
+    "zastrzezona_wylacznosc_na_rzecz_kupujacego"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_550_0",
+    "linia": 247,
+    "kod": "/-- art. 550: zawieranie_umow_naruszajacych_wylacznosc (czynnosc 160) -/\ndef n_kc_550_0 : Norma :=\n  { id := 47, podmiot := 10, modalnosc := zakaz, czynnosc := 160,\n    warunki := [119, 170], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-551-1": {
+   "id": "kc-551-1",
+   "przepis": "art. 551 § 1",
+   "cytat": "sprzedawca może oddać rzecz na przechowanie na koszt i niebezpieczeństwo kupującego",
+   "modalnosc": "uprawnienie",
+   "podmiot": "sprzedawca",
+   "czynnosc": "oddanie_rzeczy_na_przechowanie",
+   "warunki": [
+    "umowa_sprzedazy",
+    "zwloka_kupujacego_z_odebraniem"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_551_1",
+    "linia": 252,
+    "kod": "/-- art. 551 § 1: oddanie_rzeczy_na_przechowanie (czynnosc 19) -/\ndef n_kc_551_1 : Norma :=\n  { id := 48, podmiot := 10, modalnosc := uprawnienie, czynnosc := 19,\n    warunki := [119, 177], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-551-2": {
+   "id": "kc-551-2",
+   "przepis": "art. 551 § 2",
+   "cytat": "Sprzedawca może również sprzedać rzecz na rachunek kupującego",
+   "modalnosc": "uprawnienie",
+   "podmiot": "sprzedawca",
+   "czynnosc": "sprzedaz_rzeczy_na_rachunek_kupujacego",
+   "warunki": [
+    "umowa_sprzedazy",
+    "zwloka_kupujacego_z_odebraniem"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_551_2",
+    "linia": 257,
+    "kod": "/-- art. 551 § 2: sprzedaz_rzeczy_na_rachunek_kupujacego (czynnosc 69) -/\ndef n_kc_551_2 : Norma :=\n  { id := 49, podmiot := 10, modalnosc := uprawnienie, czynnosc := 69,\n    warunki := [119, 177], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-551-2b": {
+   "id": "kc-551-2b",
+   "przepis": "art. 551 § 2",
+   "cytat": "powinien jednak uprzednio wyznaczyć kupującemu dodatkowy termin do odebrania, chyba że wyznaczenie terminu nie jest możliwe albo że rzecz jest narażona na zepsucie, albo że z innych względów groziłaby szkoda",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "wyznaczenie_dodatkowego_terminu_do_odebrania",
+   "warunki": [
+    "umowa_sprzedazy",
+    "zwloka_kupujacego_z_odebraniem",
+    "zamiar_sprzedazy_rzeczy_na_rachunek_kupujacego",
+    "brak_niemozliwosc_wyznaczenia_terminu",
+    "brak_rzecz_narazona_na_zepsucie",
+    "brak_grozba_szkody_z_innych_wzgledow"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_551_2b",
+    "linia": 262,
+    "kod": "/-- art. 551 § 2: wyznaczenie_dodatkowego_terminu_do_odebrania (czynnosc 128) -/\ndef n_kc_551_2b : Norma :=\n  { id := 50, podmiot := 10, modalnosc := obowiazek, czynnosc := 128,\n    warunki := [119, 177, 160], bez := [41, 79, 20], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-551-2c": {
+   "id": "kc-551-2c",
+   "przepis": "art. 551 § 2",
+   "cytat": "O dokonaniu sprzedaży sprzedawca obowiązany jest niezwłocznie zawiadomić kupującego",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "zawiadomienie_kupujacego_o_sprzedazy_rzeczy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_rzeczy_na_rachunek_kupujacego_dokonana"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_551_2c",
+    "linia": 267,
+    "kod": "/-- art. 551 § 2: zawiadomienie_kupujacego_o_sprzedazy_rzeczy (czynnosc 155) -/\ndef n_kc_551_2c : Norma :=\n  { id := 51, podmiot := 10, modalnosc := obowiazek, czynnosc := 155,\n    warunki := [119, 106], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-552-0": {
+   "id": "kc-552-0",
+   "przepis": "art. 552",
+   "cytat": "sprzedawca może powstrzymać się z dostarczeniem dalszych części rzeczy sprzedanych wyznaczając kupującemu odpowiedni termin do zabezpieczenia zapłaty",
+   "modalnosc": "uprawnienie",
+   "podmiot": "sprzedawca",
+   "czynnosc": "powstrzymanie_sie_z_dostawa_dalszych_czesci",
+   "warunki": [
+    "umowa_sprzedazy",
+    "dostawa_czesciami",
+    "zwloka_lub_watpliwa_zaplata_za_czesc_rzeczy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_552_0",
+    "linia": 272,
+    "kod": "/-- art. 552: powstrzymanie_sie_z_dostawa_dalszych_czesci (czynnosc 45) -/\ndef n_kc_552_0 : Norma :=\n  { id := 52, podmiot := 10, modalnosc := uprawnienie, czynnosc := 45,\n    warunki := [119, 17, 179], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-552-0b": {
+   "id": "kc-552-0b",
+   "przepis": "art. 552",
+   "cytat": "po bezskutecznym upływie wyznaczonego terminu może od umowy odstąpić",
+   "modalnosc": "uprawnienie",
+   "podmiot": "sprzedawca",
+   "czynnosc": "odstapienie_od_umowy_z_powodu_braku_zabezpieczenia_zaplaty",
+   "warunki": [
+    "umowa_sprzedazy",
+    "dostawa_czesciami",
+    "zwloka_lub_watpliwa_zaplata_za_czesc_rzeczy",
+    "bezskuteczny_uplyw_terminu_do_zabezpieczenia_zaplaty"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_552_0b",
+    "linia": 277,
+    "kod": "/-- art. 552: odstapienie_od_umowy_z_powodu_braku_zabezpieczenia_zaplaty (czynnosc 31) -/\ndef n_kc_552_0b : Norma :=\n  { id := 53, podmiot := 10, modalnosc := uprawnienie, czynnosc := 31,\n    warunki := [119, 17, 179, 3], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-554-0": {
+   "id": "kc-554-0",
+   "przepis": "art. 554",
+   "cytat": "przedawniają się z upływem lat dwóch",
+   "modalnosc": "definicja",
+   "podmiot": "inny:wierzyciel_roszczenia_ze_sprzedazy",
+   "czynnosc": "przedawnienie_roszczen_ze_sprzedazy_w_dzialalnosci_gospodarczej",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_w_zakresie_dzialalnosci_przedsiebiorstwa_sprzedawcy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_554_0",
+    "linia": 282,
+    "kod": "/-- art. 554: przedawnienie_roszczen_ze_sprzedazy_w_dzialalnosci_gospodarczej (czynnosc 46) -/\ndef n_kc_554_0 : Norma :=\n  { id := 54, podmiot := 6, modalnosc := definicja, czynnosc := 46,\n    warunki := [119, 108], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-555-0": {
+   "id": "kc-555-0",
+   "przepis": "art. 555",
+   "cytat": "Przepisy o sprzedaży rzeczy stosuje się odpowiednio do sprzedaży energii, praw oraz wody",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "stosowanie_przepisow_o_sprzedazy_rzeczy_odpowiednio",
+   "warunki": [
+    "sprzedaz_energii_praw_lub_wody"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_555_0",
+    "linia": 287,
+    "kod": "/-- art. 555: stosowanie_przepisow_o_sprzedazy_rzeczy_odpowiednio (czynnosc 84) -/\ndef n_kc_555_0 : Norma :=\n  { id := 55, podmiot := 2, modalnosc := definicja, czynnosc := 84,\n    warunki := [102], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-556-0": {
+   "id": "kc-556-0",
+   "przepis": "art. 556",
+   "cytat": "Sprzedawca jest odpowiedzialny względem kupującego, jeżeli rzecz sprzedana ma wadę (rękojmia)",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "odpowiedzialnosc_z_tytulu_rekojmi",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_556_0",
+    "linia": 292,
+    "kod": "/-- art. 556: odpowiedzialnosc_z_tytulu_rekojmi (czynnosc 26) -/\ndef n_kc_556_0 : Norma :=\n  { id := 56, podmiot := 10, modalnosc := obowiazek, czynnosc := 26,\n    warunki := [119, 77], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-556_1-1": {
+   "id": "kc-556_1-1",
+   "przepis": "art. 556^1 § 1",
+   "cytat": "Wada polega na niezgodności rzeczy sprzedanej z umową.",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "wada_jako_niezgodnosc_z_umowa",
+   "warunki": [
+    "umowa_sprzedazy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_556_1_1",
+    "linia": 297,
+    "kod": "/-- art. 556^1 § 1: wada_jako_niezgodnosc_z_umowa (czynnosc 102) -/\ndef n_kc_556_1_1 : Norma :=\n  { id := 57, podmiot := 2, modalnosc := definicja, czynnosc := 102,\n    warunki := [119], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-556_1-1p1": {
+   "id": "kc-556_1-1p1",
+   "przepis": "art. 556^1 § 1 pkt 1",
+   "cytat": "nie ma właściwości, które rzecz tego rodzaju powinna mieć ze względu na cel w umowie oznaczony albo wynikający z okoliczności lub przeznaczenia",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "niezgodnosc_rzeczy_z_umowa",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_bez_wlasciwosci_wynikajacych_z_celu"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_556_1_1p1",
+    "linia": 302,
+    "kod": "/-- art. 556^1 § 1 pkt 1: niezgodnosc_rzeczy_z_umowa (czynnosc 17) -/\ndef n_kc_556_1_1p1 : Norma :=\n  { id := 58, podmiot := 2, modalnosc := definicja, czynnosc := 17,\n    warunki := [119, 74], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-556_1-1p2": {
+   "id": "kc-556_1-1p2",
+   "przepis": "art. 556^1 § 1 pkt 2",
+   "cytat": "nie ma właściwości, o których istnieniu sprzedawca zapewnił kupującego",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "niezgodnosc_rzeczy_z_umowa",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_bez_zapewnionych_wlasciwosci"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_556_1_1p2",
+    "linia": 307,
+    "kod": "/-- art. 556^1 § 1 pkt 2: niezgodnosc_rzeczy_z_umowa (czynnosc 17) -/\ndef n_kc_556_1_1p2 : Norma :=\n  { id := 59, podmiot := 2, modalnosc := definicja, czynnosc := 17,\n    warunki := [119, 75], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-556_1-1p3": {
+   "id": "kc-556_1-1p3",
+   "przepis": "art. 556^1 § 1 pkt 3",
+   "cytat": "nie nadaje się do celu, o którym kupujący poinformował sprzedawcę przy zawarciu umowy, a sprzedawca nie zgłosił zastrzeżenia",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "niezgodnosc_rzeczy_z_umowa",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_nie_nadaje_sie_do_celu_podanego_przez_kupujacego",
+    "brak_zastrzezenie_sprzedawcy_co_do_przeznaczenia"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_556_1_1p3",
+    "linia": 312,
+    "kod": "/-- art. 556^1 § 1 pkt 3: niezgodnosc_rzeczy_z_umowa (czynnosc 17) -/\ndef n_kc_556_1_1p3 : Norma :=\n  { id := 60, podmiot := 2, modalnosc := definicja, czynnosc := 17,\n    warunki := [119, 80], bez := [168], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-556_1-1p4": {
+   "id": "kc-556_1-1p4",
+   "przepis": "art. 556^1 § 1 pkt 4",
+   "cytat": "została kupującemu wydana w stanie niezupełnym",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "niezgodnosc_rzeczy_z_umowa",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_wydana_w_stanie_niezupelnym"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_556_1_1p4",
+    "linia": 317,
+    "kod": "/-- art. 556^1 § 1 pkt 4: niezgodnosc_rzeczy_z_umowa (czynnosc 17) -/\ndef n_kc_556_1_1p4 : Norma :=\n  { id := 61, podmiot := 2, modalnosc := definicja, czynnosc := 17,\n    warunki := [119, 92], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-556_1-2": {
+   "id": "kc-556_1-2",
+   "przepis": "art. 556^1 § 2",
+   "cytat": "na równi z zapewnieniem sprzedawcy traktuje się publiczne zapewnienia producenta lub jego przedstawiciela",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "rownowaznosc_publicznych_zapewnien_producenta_z_zapewnieniem_sprzedawcy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "kupujacy_konsument"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_556_1_2",
+    "linia": 322,
+    "kod": "/-- art. 556^1 § 2: rownowaznosc_publicznych_zapewnien_producenta_z_zapewnieniem_sprzedawcy (czynnosc 58) -/\ndef n_kc_556_1_2 : Norma :=\n  { id := 62, podmiot := 2, modalnosc := definicja, czynnosc := 58,\n    warunki := [119, 30], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-556_1-3": {
+   "id": "kc-556_1-3",
+   "przepis": "art. 556^1 § 3",
+   "cytat": "Rzecz sprzedana ma wadę także w razie nieprawidłowego jej zamontowania i uruchomienia",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "wada_z_powodu_nieprawidlowego_zamontowania",
+   "warunki": [
+    "umowa_sprzedazy",
+    "nieprawidlowe_zamontowanie_lub_uruchomienie_przez_odpowiedzialny_podmiot"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_556_1_3",
+    "linia": 327,
+    "kod": "/-- art. 556^1 § 3: wada_z_powodu_nieprawidlowego_zamontowania (czynnosc 104) -/\ndef n_kc_556_1_3 : Norma :=\n  { id := 63, podmiot := 2, modalnosc := definicja, czynnosc := 104,\n    warunki := [119, 42], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-556_2-0": {
+   "id": "kc-556_2-0",
+   "przepis": "art. 556^2",
+   "cytat": "domniemywa się, że wada lub jej przyczyna istniała w chwili przejścia niebezpieczeństwa na kupującego",
+   "modalnosc": "definicja",
+   "podmiot": "sąd",
+   "czynnosc": "domniemanie_istnienia_wady_w_chwili_przejscia_ryzyka",
+   "warunki": [
+    "umowa_sprzedazy",
+    "kupujacy_konsument",
+    "wada_stwierdzona_przed_uplywem_roku_od_wydania"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_556_2_0",
+    "linia": 332,
+    "kod": "/-- art. 556^2: domniemanie_istnienia_wady_w_chwili_przejscia_ryzyka (czynnosc 5) -/\ndef n_kc_556_2_0 : Norma :=\n  { id := 64, podmiot := 12, modalnosc := definicja, czynnosc := 5,\n    warunki := [119, 30, 132], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-556_3-0": {
+   "id": "kc-556_3-0",
+   "przepis": "art. 556^3",
+   "cytat": "Rzecz dotknięta jest wadą prawną, jeżeli stanowi własność osoby trzeciej, jest obciążona prawem osoby trzeciej albo ograniczenie w korzystaniu lub rozporządzaniu rzeczą wynika z decyzji lub orzeczenia właściwego organu",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "wada_prawna",
+   "warunki": [
+    "umowa_sprzedazy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_556_3_0",
+    "linia": 337,
+    "kod": "/-- art. 556^3: wada_prawna (czynnosc 103) -/\ndef n_kc_556_3_0 : Norma :=\n  { id := 65, podmiot := 2, modalnosc := definicja, czynnosc := 103,\n    warunki := [119], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-556_3-0b": {
+   "id": "kc-556_3-0b",
+   "przepis": "art. 556^3",
+   "cytat": "Pozostałe wady stanowią wady fizyczne.",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "wada_fizyczna",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "brak_wada_prawna"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_556_3_0b",
+    "linia": 342,
+    "kod": "/-- art. 556^3: wada_fizyczna (czynnosc 101) -/\ndef n_kc_556_3_0b : Norma :=\n  { id := 66, podmiot := 2, modalnosc := definicja, czynnosc := 101,\n    warunki := [119, 77], bez := [130], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-556_4-0": {
+   "id": "kc-556_4-0",
+   "przepis": "art. 556^4",
+   "cytat": "stosuje się do osoby fizycznej zawierającej umowę bezpośrednio związaną z jej działalnością gospodarczą, gdy z treści tej umowy wynika, że nie posiada ona dla tej osoby charakteru zawodowego",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "rozszerzenie_pojecia_konsumenta_na_osobe_fizyczna_przedsiebiorce",
+   "warunki": [
+    "umowa_sprzedazy",
+    "umowa_bez_charakteru_zawodowego_dla_osoby_fizycznej"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_556_4_0",
+    "linia": 347,
+    "kod": "/-- art. 556^4: rozszerzenie_pojecia_konsumenta_na_osobe_fizyczna_przedsiebiorce (czynnosc 59) -/\ndef n_kc_556_4_0 : Norma :=\n  { id := 67, podmiot := 2, modalnosc := definicja, czynnosc := 59,\n    warunki := [119, 118], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-556_5-0": {
+   "id": "kc-556_5-0",
+   "przepis": "art. 556^5",
+   "cytat": "Przepisów art. 563 oraz art. 567 § 2 dotyczących kupującego nie stosuje się do osoby fizycznej zawierającej umowę bezpośrednio związaną z jej działalnością gospodarczą",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "wylaczenie_art_563_i_567_par_2_wobec_osoby_fizycznej",
+   "warunki": [
+    "umowa_sprzedazy",
+    "umowa_bez_charakteru_zawodowego_dla_osoby_fizycznej"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_556_5_0",
+    "linia": 352,
+    "kod": "/-- art. 556^5: wylaczenie_art_563_i_567_par_2_wobec_osoby_fizycznej (czynnosc 122) -/\ndef n_kc_556_5_0 : Norma :=\n  { id := 68, podmiot := 2, modalnosc := definicja, czynnosc := 122,\n    warunki := [119, 118], bez := [], wyjatkiOd := [96, 104],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-557-1": {
+   "id": "kc-557-1",
+   "przepis": "art. 557 § 1",
+   "cytat": "Sprzedawca jest zwolniony od odpowiedzialności z tytułu rękojmi, jeżeli kupujący wiedział o wadzie w chwili zawarcia umowy",
+   "modalnosc": "definicja",
+   "podmiot": "sprzedawca",
+   "czynnosc": "zwolnienie_od_odpowiedzialnosci_z_rekojmi",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "wiedza_kupujacego_o_wadzie_w_chwili_zawarcia_umowy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_557_1",
+    "linia": 357,
+    "kod": "/-- art. 557 § 1: zwolnienie_od_odpowiedzialnosci_z_rekojmi (czynnosc 167) -/\ndef n_kc_557_1 : Norma :=\n  { id := 69, podmiot := 10, modalnosc := definicja, czynnosc := 167,\n    warunki := [119, 77, 138], bez := [], wyjatkiOd := [56],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-557-2": {
+   "id": "kc-557-2",
+   "przepis": "art. 557 § 2",
+   "cytat": "sprzedawca jest zwolniony od odpowiedzialności z tytułu rękojmi, jeżeli kupujący wiedział o wadzie w chwili wydania rzeczy",
+   "modalnosc": "definicja",
+   "podmiot": "sprzedawca",
+   "czynnosc": "zwolnienie_od_odpowiedzialnosci_z_rekojmi",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "rzecz_oznaczona_co_do_gatunku_lub_przyszla",
+    "wiedza_kupujacego_o_wadzie_w_chwili_wydania"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_557_2",
+    "linia": 362,
+    "kod": "/-- art. 557 § 2: zwolnienie_od_odpowiedzialnosci_z_rekojmi (czynnosc 167) -/\ndef n_kc_557_2 : Norma :=\n  { id := 70, podmiot := 10, modalnosc := definicja, czynnosc := 167,\n    warunki := [119, 77, 82, 137], bez := [], wyjatkiOd := [56],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-557-3": {
+   "id": "kc-557-3",
+   "przepis": "art. 557 § 3",
+   "cytat": "Sprzedawca nie jest odpowiedzialny względem kupującego będącego konsumentem za to, że rzecz sprzedana nie ma właściwości wynikających z publicznych zapewnień",
+   "modalnosc": "definicja",
+   "podmiot": "sprzedawca",
+   "czynnosc": "zwolnienie_od_odpowiedzialnosci_z_rekojmi",
+   "warunki": [
+    "umowa_sprzedazy",
+    "kupujacy_konsument",
+    "publiczne_zapewnienia_nieznane_lub_bez_wplywu_lub_sprostowane"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_557_3",
+    "linia": 367,
+    "kod": "/-- art. 557 § 3: zwolnienie_od_odpowiedzialnosci_z_rekojmi (czynnosc 167) -/\ndef n_kc_557_3 : Norma :=\n  { id := 71, podmiot := 10, modalnosc := definicja, czynnosc := 167,\n    warunki := [119, 30, 72], bez := [], wyjatkiOd := [56],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-558-1": {
+   "id": "kc-558-1",
+   "przepis": "art. 558 § 1",
+   "cytat": "Strony mogą odpowiedzialność z tytułu rękojmi rozszerzyć, ograniczyć lub wyłączyć.",
+   "modalnosc": "uprawnienie",
+   "podmiot": "strony",
+   "czynnosc": "modyfikacja_odpowiedzialnosci_z_rekojmi",
+   "warunki": [
+    "umowa_sprzedazy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_558_1",
+    "linia": 372,
+    "kod": "/-- art. 558 § 1: modyfikacja_odpowiedzialnosci_z_rekojmi (czynnosc 12) -/\ndef n_kc_558_1 : Norma :=\n  { id := 72, podmiot := 11, modalnosc := uprawnienie, czynnosc := 12,\n    warunki := [119], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [159] }"
+   }
+  },
+  "kc-558-1b": {
+   "id": "kc-558-1b",
+   "przepis": "art. 558 § 1",
+   "cytat": "Jeżeli kupującym jest konsument, ograniczenie lub wyłączenie odpowiedzialności z tytułu rękojmi jest dopuszczalne tylko w przypadkach określonych w przepisach szczególnych",
+   "modalnosc": "zakaz",
+   "podmiot": "strony",
+   "czynnosc": "modyfikacja_odpowiedzialnosci_z_rekojmi",
+   "warunki": [
+    "umowa_sprzedazy",
+    "kupujacy_konsument",
+    "brak_przepis_szczegolny_dopuszczajacy_modyfikacje"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_558_1b",
+    "linia": 377,
+    "kod": "/-- art. 558 § 1: modyfikacja_odpowiedzialnosci_z_rekojmi (czynnosc 12) -/\ndef n_kc_558_1b : Norma :=\n  { id := 73, podmiot := 11, modalnosc := zakaz, czynnosc := 12,\n    warunki := [119, 30], bez := [68], wyjatkiOd := [72],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-558-2": {
+   "id": "kc-558-2",
+   "przepis": "art. 558 § 2",
+   "cytat": "Wyłączenie lub ograniczenie odpowiedzialności z tytułu rękojmi jest bezskuteczne, jeżeli sprzedawca zataił podstępnie wadę przed kupującym",
+   "modalnosc": "definicja",
+   "podmiot": "strony",
+   "czynnosc": "bezskutecznosc_modyfikacji_rekojmi_przy_podstepie",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedawca_zatail_podstepnie_wade"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_558_2",
+    "linia": 382,
+    "kod": "/-- art. 558 § 2: bezskutecznosc_modyfikacji_rekojmi_przy_podstepie (czynnosc 0) -/\ndef n_kc_558_2 : Norma :=\n  { id := 74, podmiot := 11, modalnosc := definicja, czynnosc := 0,\n    warunki := [119, 99], bez := [], wyjatkiOd := [72],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-559-0": {
+   "id": "kc-559-0",
+   "przepis": "art. 559",
+   "cytat": "Sprzedawca jest odpowiedzialny z tytułu rękojmi za wady fizyczne, które istniały w chwili przejścia niebezpieczeństwa na kupującego",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "odpowiedzialnosc_z_tytulu_rekojmi",
+   "warunki": [
+    "umowa_sprzedazy",
+    "wada_fizyczna",
+    "wada_istniala_w_chwili_przejscia_ryzyka"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_559_0",
+    "linia": 387,
+    "kod": "/-- art. 559: odpowiedzialnosc_z_tytulu_rekojmi (czynnosc 26) -/\ndef n_kc_559_0 : Norma :=\n  { id := 75, podmiot := 10, modalnosc := obowiazek, czynnosc := 26,\n    warunki := [119, 126, 127], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-560-1": {
+   "id": "kc-560-1",
+   "przepis": "art. 560 § 1",
+   "cytat": "kupujący może złożyć oświadczenie o obniżeniu ceny albo odstąpieniu od umowy, chyba że sprzedawca niezwłocznie i bez nadmiernych niedogodności dla kupującego wymieni rzecz wadliwą na wolną od wad albo wadę usunie",
+   "modalnosc": "uprawnienie",
+   "podmiot": "kupujący",
+   "czynnosc": "obnizenie_ceny_z_powodu_wady",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "brak_niezwloczna_wymiana_lub_naprawa_przez_sprzedawce"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_560_1",
+    "linia": 392,
+    "kod": "/-- art. 560 § 1: obnizenie_ceny_z_powodu_wady (czynnosc 18) -/\ndef n_kc_560_1 : Norma :=\n  { id := 76, podmiot := 9, modalnosc := uprawnienie, czynnosc := 18,\n    warunki := [119, 77], bez := [44], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-560-1b": {
+   "id": "kc-560-1b",
+   "przepis": "art. 560 § 1",
+   "cytat": "kupujący może złożyć oświadczenie o obniżeniu ceny albo odstąpieniu od umowy, chyba że sprzedawca niezwłocznie i bez nadmiernych niedogodności dla kupującego wymieni rzecz wadliwą na wolną od wad albo wadę usunie",
+   "modalnosc": "uprawnienie",
+   "podmiot": "kupujący",
+   "czynnosc": "odstapienie_od_umowy_z_powodu_wady",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "brak_niezwloczna_wymiana_lub_naprawa_przez_sprzedawce"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_560_1b",
+    "linia": 397,
+    "kod": "/-- art. 560 § 1: odstapienie_od_umowy_z_powodu_wady (czynnosc 33) -/\ndef n_kc_560_1b : Norma :=\n  { id := 77, podmiot := 9, modalnosc := uprawnienie, czynnosc := 33,\n    warunki := [119, 77], bez := [44], wyjatkiOd := [],\n    szczegolnaWobec := [80] }"
+   }
+  },
+  "kc-560-1c": {
+   "id": "kc-560-1c",
+   "przepis": "art. 560 § 1",
+   "cytat": "Ograniczenie to nie ma zastosowania, jeżeli rzecz była już wymieniona lub naprawiana przez sprzedawcę albo sprzedawca nie uczynił zadość obowiązkowi wymiany rzeczy na wolną od wad lub usunięcia wady",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "wylaczenie_ograniczenia_prawa_obnizenia_i_odstapienia",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "rzecz_juz_wymieniona_lub_naprawiana_albo_obowiazek_niewykonany"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_560_1c",
+    "linia": 402,
+    "kod": "/-- art. 560 § 1: wylaczenie_ograniczenia_prawa_obnizenia_i_odstapienia (czynnosc 123) -/\ndef n_kc_560_1c : Norma :=\n  { id := 78, podmiot := 2, modalnosc := definicja, czynnosc := 123,\n    warunki := [119, 77, 76], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-560-3": {
+   "id": "kc-560-3",
+   "przepis": "art. 560 § 3",
+   "cytat": "Obniżona cena powinna pozostawać w takiej proporcji do ceny wynikającej z umowy, w jakiej wartość rzeczy z wadą pozostaje do wartości rzeczy bez wady",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "sposob_obliczenia_obnizonej_ceny",
+   "warunki": [
+    "umowa_sprzedazy",
+    "obnizenie_ceny_z_powodu_wady_zlozone"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_560_3",
+    "linia": 407,
+    "kod": "/-- art. 560 § 3: sposob_obliczenia_obnizonej_ceny (czynnosc 66) -/\ndef n_kc_560_3 : Norma :=\n  { id := 79, podmiot := 2, modalnosc := definicja, czynnosc := 66,\n    warunki := [119, 46], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-560-4": {
+   "id": "kc-560-4",
+   "przepis": "art. 560 § 4",
+   "cytat": "Kupujący nie może odstąpić od umowy, jeżeli wada jest nieistotna",
+   "modalnosc": "zakaz",
+   "podmiot": "kupujący",
+   "czynnosc": "odstapienie_od_umowy_z_powodu_wady",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "wada_nieistotna"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_560_4",
+    "linia": 412,
+    "kod": "/-- art. 560 § 4: odstapienie_od_umowy_z_powodu_wady (czynnosc 33) -/\ndef n_kc_560_4 : Norma :=\n  { id := 80, podmiot := 9, modalnosc := zakaz, czynnosc := 33,\n    warunki := [119, 77, 129], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [77, 112] }"
+   }
+  },
+  "kc-561-1": {
+   "id": "kc-561-1",
+   "przepis": "art. 561 § 1",
+   "cytat": "kupujący może żądać wymiany rzeczy na wolną od wad albo usunięcia wady",
+   "modalnosc": "uprawnienie",
+   "podmiot": "kupujący",
+   "czynnosc": "zadanie_wymiany_lub_naprawy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_561_1",
+    "linia": 417,
+    "kod": "/-- art. 561 § 1: zadanie_wymiany_lub_naprawy (czynnosc 143) -/\ndef n_kc_561_1 : Norma :=\n  { id := 81, podmiot := 9, modalnosc := uprawnienie, czynnosc := 143,\n    warunki := [119, 77], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-561-2": {
+   "id": "kc-561-2",
+   "przepis": "art. 561 § 2",
+   "cytat": "Sprzedawca jest obowiązany wymienić rzecz wadliwą na wolną od wad lub usunąć wadę w rozsądnym czasie bez nadmiernych niedogodności dla kupującego",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "wymiana_lub_naprawa_rzeczy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "zadanie_wymiany_lub_naprawy_przez_kupujacego"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_561_2",
+    "linia": 422,
+    "kod": "/-- art. 561 § 2: wymiana_lub_naprawa_rzeczy (czynnosc 127) -/\ndef n_kc_561_2 : Norma :=\n  { id := 82, podmiot := 10, modalnosc := obowiazek, czynnosc := 127,\n    warunki := [119, 77, 156], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-561-3": {
+   "id": "kc-561-3",
+   "przepis": "art. 561 § 3",
+   "cytat": "Sprzedawca może odmówić zadośćuczynienia żądaniu kupującego, jeżeli doprowadzenie do zgodności z umową rzeczy wadliwej w sposób wybrany przez kupującego jest niemożliwe albo w porównaniu z drugim możliwym sposobem doprowadzenia do zgodności z umową wymagałoby nadmiernych kosztów",
+   "modalnosc": "uprawnienie",
+   "podmiot": "sprzedawca",
+   "czynnosc": "odmowa_wymiany_lub_naprawy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "zadanie_wymiany_lub_naprawy_przez_kupujacego",
+    "sposob_wybrany_niemozliwy_lub_nadmiernie_kosztowny"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_561_3",
+    "linia": 427,
+    "kod": "/-- art. 561 § 3: odmowa_wymiany_lub_naprawy (czynnosc 24) -/\ndef n_kc_561_3 : Norma :=\n  { id := 83, podmiot := 10, modalnosc := uprawnienie, czynnosc := 24,\n    warunki := [119, 77, 156, 96], bez := [], wyjatkiOd := [82],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-561-3b": {
+   "id": "kc-561-3b",
+   "przepis": "art. 561 § 3",
+   "cytat": "Jeżeli kupującym jest przedsiębiorca, sprzedawca może odmówić wymiany rzeczy na wolną od wad lub usunięcia wady także wtedy, gdy koszty zadośćuczynienia temu obowiązkowi przewyższają cenę rzeczy sprzedanej",
+   "modalnosc": "uprawnienie",
+   "podmiot": "sprzedawca",
+   "czynnosc": "odmowa_wymiany_lub_naprawy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "kupujacy_przedsiebiorca",
+    "zadanie_wymiany_lub_naprawy_przez_kupujacego",
+    "koszty_przewyzszaja_cene_rzeczy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_561_3b",
+    "linia": 432,
+    "kod": "/-- art. 561 § 3: odmowa_wymiany_lub_naprawy (czynnosc 24) -/\ndef n_kc_561_3b : Norma :=\n  { id := 84, podmiot := 10, modalnosc := uprawnienie, czynnosc := 24,\n    warunki := [119, 77, 34, 156, 28], bez := [], wyjatkiOd := [82],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-561_1-1": {
+   "id": "kc-561_1-1",
+   "przepis": "art. 561^1 § 1",
+   "cytat": "kupujący może żądać od sprzedawcy demontażu i ponownego zamontowania po dokonaniu wymiany na wolną od wad lub usunięciu wady",
+   "modalnosc": "uprawnienie",
+   "podmiot": "kupujący",
+   "czynnosc": "zadanie_demontazu_i_ponownego_zamontowania",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "rzecz_wadliwa_zostala_zamontowana"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_561_1_1",
+    "linia": 437,
+    "kod": "/-- art. 561^1 § 1: zadanie_demontazu_i_ponownego_zamontowania (czynnosc 139) -/\ndef n_kc_561_1_1 : Norma :=\n  { id := 85, podmiot := 9, modalnosc := uprawnienie, czynnosc := 139,\n    warunki := [119, 77, 86], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-561_1-1b": {
+   "id": "kc-561_1-1b",
+   "przepis": "art. 561^1 § 1",
+   "cytat": "kupujący jest upoważniony do dokonania tych czynności na koszt i niebezpieczeństwo sprzedawcy",
+   "modalnosc": "uprawnienie",
+   "podmiot": "kupujący",
+   "czynnosc": "demontaz_i_zamontowanie_przez_kupujacego_na_koszt_sprzedawcy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "rzecz_wadliwa_zostala_zamontowana",
+    "niewykonanie_obowiazku_demontazu_przez_sprzedawce"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_561_1_1b",
+    "linia": 442,
+    "kod": "/-- art. 561^1 § 1: demontaz_i_zamontowanie_przez_kupujacego_na_koszt_sprzedawcy (czynnosc 4) -/\ndef n_kc_561_1_1b : Norma :=\n  { id := 86, podmiot := 9, modalnosc := uprawnienie, czynnosc := 4,\n    warunki := [119, 77, 86, 43], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-561_1-2": {
+   "id": "kc-561_1-2",
+   "przepis": "art. 561^1 § 2",
+   "cytat": "Sprzedawca może odmówić demontażu i ponownego zamontowania, jeżeli koszt tych czynności przewyższa cenę rzeczy sprzedanej",
+   "modalnosc": "uprawnienie",
+   "podmiot": "sprzedawca",
+   "czynnosc": "odmowa_demontazu_i_ponownego_zamontowania",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "koszt_demontazu_przewyzsza_cene_rzeczy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_561_1_2",
+    "linia": 447,
+    "kod": "/-- art. 561^1 § 2: odmowa_demontazu_i_ponownego_zamontowania (czynnosc 23) -/\ndef n_kc_561_1_2 : Norma :=\n  { id := 87, podmiot := 10, modalnosc := uprawnienie, czynnosc := 23,\n    warunki := [119, 77, 26], bez := [], wyjatkiOd := [91],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-561_2-1": {
+   "id": "kc-561_2-1",
+   "przepis": "art. 561^2 § 1",
+   "cytat": "Kupujący, który wykonuje uprawnienia z tytułu rękojmi, jest obowiązany na koszt sprzedawcy dostarczyć rzecz wadliwą do miejsca oznaczonego w umowie sprzedaży",
+   "modalnosc": "obowiazek",
+   "podmiot": "kupujący",
+   "czynnosc": "dostarczenie_rzeczy_wadliwej_do_miejsca_wskazanego",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "wykonywanie_uprawnien_z_rekojmi"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_561_2_1",
+    "linia": 452,
+    "kod": "/-- art. 561^2 § 1: dostarczenie_rzeczy_wadliwej_do_miejsca_wskazanego (czynnosc 8) -/\ndef n_kc_561_2_1 : Norma :=\n  { id := 88, podmiot := 9, modalnosc := obowiazek, czynnosc := 8,\n    warunki := [119, 77, 145], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-561_2-2": {
+   "id": "kc-561_2-2",
+   "przepis": "art. 561^2 § 2",
+   "cytat": "kupujący obowiązany jest udostępnić rzecz sprzedawcy w miejscu, w którym rzecz się znajduje",
+   "modalnosc": "obowiazek",
+   "podmiot": "kupujący",
+   "czynnosc": "udostepnienie_rzeczy_w_miejscu_jej_polozenia",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "wykonywanie_uprawnien_z_rekojmi",
+    "dostarczenie_nadmiernie_utrudnione"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_561_2_2",
+    "linia": 457,
+    "kod": "/-- art. 561^2 § 2: udostepnienie_rzeczy_w_miejscu_jej_polozenia (czynnosc 87) -/\ndef n_kc_561_2_2 : Norma :=\n  { id := 89, podmiot := 9, modalnosc := obowiazek, czynnosc := 87,\n    warunki := [119, 77, 145, 15], bez := [], wyjatkiOd := [88],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-561_2-3": {
+   "id": "kc-561_2-3",
+   "przepis": "art. 561^2 § 3",
+   "cytat": "Przepisy § 1 i 2 stosuje się do zwrotu rzeczy w razie odstąpienia od umowy i wymiany rzeczy na wolną od wad",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "stosowanie_art_561_2_par_1_i_2_do_zwrotu_rzeczy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "odstapienie_od_umowy_lub_wymiana_rzeczy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_561_2_3",
+    "linia": 462,
+    "kod": "/-- art. 561^2 § 3: stosowanie_art_561_2_par_1_i_2_do_zwrotu_rzeczy (czynnosc 72) -/\ndef n_kc_561_2_3 : Norma :=\n  { id := 90, podmiot := 2, modalnosc := definicja, czynnosc := 72,\n    warunki := [119, 50], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-561_3-0": {
+   "id": "kc-561_3-0",
+   "przepis": "art. 561^3",
+   "cytat": "koszty wymiany lub naprawy ponosi sprzedawca",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "ponoszenie_kosztow_wymiany_lub_naprawy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "wymiana_lub_naprawa_rzeczy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_561_3_0",
+    "linia": 467,
+    "kod": "/-- art. 561^3: ponoszenie_kosztow_wymiany_lub_naprawy (czynnosc 41) -/\ndef n_kc_561_3_0 : Norma :=\n  { id := 91, podmiot := 10, modalnosc := obowiazek, czynnosc := 41,\n    warunki := [119, 77, 148], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-561_3-0b": {
+   "id": "kc-561_3-0b",
+   "przepis": "art. 561^3",
+   "cytat": "W szczególności obejmuje to koszty demontażu i dostarczenia rzeczy, robocizny, materiałów oraz ponownego zamontowania i uruchomienia",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "zakres_kosztow_wymiany_lub_naprawy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "wymiana_lub_naprawa_rzeczy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_561_3_0b",
+    "linia": 472,
+    "kod": "/-- art. 561^3: zakres_kosztow_wymiany_lub_naprawy (czynnosc 145) -/\ndef n_kc_561_3_0b : Norma :=\n  { id := 92, podmiot := 2, modalnosc := definicja, czynnosc := 145,\n    warunki := [119, 77, 148], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-561_4-0": {
+   "id": "kc-561_4-0",
+   "przepis": "art. 561^4",
+   "cytat": "Sprzedawca obowiązany jest przyjąć od kupującego rzecz wadliwą w razie wymiany rzeczy na wolną od wad lub odstąpienia od umowy",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "przyjecie_rzeczy_wadliwej",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "wymiana_rzeczy_lub_odstapienie_od_umowy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_561_4_0",
+    "linia": 477,
+    "kod": "/-- art. 561^4: przyjecie_rzeczy_wadliwej (czynnosc 56) -/\ndef n_kc_561_4_0 : Norma :=\n  { id := 93, podmiot := 10, modalnosc := obowiazek, czynnosc := 56,\n    warunki := [119, 77, 150], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-561_5-0": {
+   "id": "kc-561_5-0",
+   "przepis": "art. 561^5",
+   "cytat": "uważa się, że żądanie to uznał za uzasadnione",
+   "modalnosc": "definicja",
+   "podmiot": "sprzedawca",
+   "czynnosc": "uznanie_zadania_konsumenta_za_uzasadnione",
+   "warunki": [
+    "umowa_sprzedazy",
+    "kupujacy_konsument",
+    "zadanie_wymiany_naprawy_lub_obnizenia_ceny_zglosone",
+    "brak_ustosunkowanie_sprzedawcy_w_14_dni"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_561_5_0",
+    "linia": 482,
+    "kod": "/-- art. 561^5: uznanie_zadania_konsumenta_za_uzasadnione (czynnosc 100) -/\ndef n_kc_561_5_0 : Norma :=\n  { id := 94, podmiot := 10, modalnosc := definicja, czynnosc := 100,\n    warunki := [119, 30, 157], bez := [124], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-562-1": {
+   "id": "kc-562-1",
+   "przepis": "art. 562 § 1",
+   "cytat": "kupujący może od umowy odstąpić także co do części rzeczy, które mają być dostarczone później",
+   "modalnosc": "uprawnienie",
+   "podmiot": "kupujący",
+   "czynnosc": "odstapienie_od_umowy_co_do_pozniejszych_czesci",
+   "warunki": [
+    "umowa_sprzedazy",
+    "dostawa_czesciami",
+    "brak_dostawa_rzeczy_wolnych_od_wad_mimo_zadania"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_562_1",
+    "linia": 487,
+    "kod": "/-- art. 562 § 1: odstapienie_od_umowy_co_do_pozniejszych_czesci (czynnosc 27) -/\ndef n_kc_562_1 : Norma :=\n  { id := 95, podmiot := 9, modalnosc := uprawnienie, czynnosc := 27,\n    warunki := [119, 17], bez := [18], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-563-1": {
+   "id": "kc-563-1",
+   "przepis": "art. 563 § 1",
+   "cytat": "kupujący traci uprawnienia z tytułu rękojmi, jeżeli nie zbadał rzeczy w czasie i w sposób przyjęty przy rzeczach tego rodzaju i nie zawiadomił niezwłocznie sprzedawcy o wadzie",
+   "modalnosc": "definicja",
+   "podmiot": "kupujący",
+   "czynnosc": "utrata_uprawnien_z_rekojmi",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_miedzy_przedsiebiorcami",
+    "rzecz_ma_wade",
+    "brak_zbadanie_rzeczy_w_przyjetym_czasie_i_sposobie",
+    "brak_niezwloczne_zawiadomienie_o_wadzie"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_563_1",
+    "linia": 492,
+    "kod": "/-- art. 563 § 1: utrata_uprawnien_z_rekojmi (czynnosc 96) -/\ndef n_kc_563_1 : Norma :=\n  { id := 96, podmiot := 9, modalnosc := definicja, czynnosc := 96,\n    warunki := [119, 103, 77], bez := [175, 45], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-563-2": {
+   "id": "kc-563-2",
+   "przepis": "art. 563 § 2",
+   "cytat": "Do zachowania powyższego terminu wystarczy wysłanie przed jego upływem zawiadomienia o wadzie",
+   "modalnosc": "definicja",
+   "podmiot": "kupujący",
+   "czynnosc": "zachowanie_terminu_zawiadomienia_o_wadzie",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_miedzy_przedsiebiorcami",
+    "wyslanie_zawiadomienia_przed_uplywem_terminu"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_563_2",
+    "linia": 497,
+    "kod": "/-- art. 563 § 2: zachowanie_terminu_zawiadomienia_o_wadzie (czynnosc 136) -/\ndef n_kc_563_2 : Norma :=\n  { id := 97, podmiot := 9, modalnosc := definicja, czynnosc := 136,\n    warunki := [119, 103, 151], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-564-0": {
+   "id": "kc-564-0",
+   "przepis": "art. 564",
+   "cytat": "utrata uprawnień z tytułu rękojmi za wady fizyczne rzeczy nie następuje mimo niezachowania terminów do zbadania rzeczy przez kupującego lub do zawiadomienia sprzedawcy o wadzie, jeżeli sprzedawca wiedział o wadzie albo zapewnił kupującego, że wady nie istnieją",
+   "modalnosc": "definicja",
+   "podmiot": "kupujący",
+   "czynnosc": "zachowanie_uprawnien_z_rekojmi_mimo_uchybienia_terminom",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_miedzy_przedsiebiorcami",
+    "wada_fizyczna",
+    "sprzedawca_wiedzial_o_wadzie_lub_zapewnil_brak_wad"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_564_0",
+    "linia": 502,
+    "kod": "/-- art. 564: zachowanie_uprawnien_z_rekojmi_mimo_uchybienia_terminom (czynnosc 137) -/\ndef n_kc_564_0 : Norma :=\n  { id := 98, podmiot := 9, modalnosc := definicja, czynnosc := 137,\n    warunki := [119, 103, 126, 98], bez := [], wyjatkiOd := [96],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-565-0": {
+   "id": "kc-565-0",
+   "przepis": "art. 565",
+   "cytat": "uprawnienie kupującego do odstąpienia od umowy ogranicza się do rzeczy wadliwych",
+   "modalnosc": "zakaz",
+   "podmiot": "kupujący",
+   "czynnosc": "odstapienie_od_umowy_co_do_rzeczy_wolnych_od_wad",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "tylko_niektore_rzeczy_wadliwe_i_odlaczalne_bez_szkody"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_565_0",
+    "linia": 507,
+    "kod": "/-- art. 565: odstapienie_od_umowy_co_do_rzeczy_wolnych_od_wad (czynnosc 28) -/\ndef n_kc_565_0 : Norma :=\n  { id := 99, podmiot := 9, modalnosc := zakaz, czynnosc := 28,\n    warunki := [119, 77, 113], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-566-1": {
+   "id": "kc-566-1",
+   "przepis": "art. 566 § 1",
+   "cytat": "może on żądać naprawienia szkody, którą poniósł przez to, że zawarł umowę, nie wiedząc o istnieniu wady",
+   "modalnosc": "uprawnienie",
+   "podmiot": "kupujący",
+   "czynnosc": "zadanie_naprawienia_szkody_z_powodu_zawarcia_umowy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "wada_fizyczna",
+    "oswiadczenie_o_odstapieniu_lub_obnizeniu_ceny_zlozone",
+    "kupujacy_nie_wiedzial_o_wadzie"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_566_1",
+    "linia": 512,
+    "kod": "/-- art. 566 § 1: zadanie_naprawienia_szkody_z_powodu_zawarcia_umowy (czynnosc 141) -/\ndef n_kc_566_1 : Norma :=\n  { id := 100, podmiot := 9, modalnosc := uprawnienie, czynnosc := 141,\n    warunki := [119, 126, 55, 32], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-566-1b": {
+   "id": "kc-566-1b",
+   "przepis": "art. 566 § 1",
+   "cytat": "Nie uchybia to przepisom o obowiązku naprawienia szkody na zasadach ogólnych.",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "zachowanie_odpowiedzialnosci_na_zasadach_ogolnych",
+   "warunki": [
+    "umowa_sprzedazy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_566_1b",
+    "linia": 517,
+    "kod": "/-- art. 566 § 1: zachowanie_odpowiedzialnosci_na_zasadach_ogolnych (czynnosc 135) -/\ndef n_kc_566_1b : Norma :=\n  { id := 101, podmiot := 2, modalnosc := definicja, czynnosc := 135,\n    warunki := [119], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-566-2": {
+   "id": "kc-566-2",
+   "przepis": "art. 566 § 2",
+   "cytat": "Przepis § 1 stosuje się odpowiednio w razie dostarczenia rzeczy wolnej od wad zamiast rzeczy wadliwej albo usunięcia wady przez sprzedawcę",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "stosowanie_art_566_par_1_przy_wymianie_lub_naprawie",
+   "warunki": [
+    "umowa_sprzedazy",
+    "wada_fizyczna",
+    "wymiana_lub_naprawa_rzeczy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_566_2",
+    "linia": 522,
+    "kod": "/-- art. 566 § 2: stosowanie_art_566_par_1_przy_wymianie_lub_naprawie (czynnosc 73) -/\ndef n_kc_566_2 : Norma :=\n  { id := 102, podmiot := 2, modalnosc := definicja, czynnosc := 73,\n    warunki := [119, 126, 148], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-567-1": {
+   "id": "kc-567-1",
+   "przepis": "art. 567 § 1",
+   "cytat": "kupujący może odesłać rzecz na koszt i niebezpieczeństwo sprzedawcy",
+   "modalnosc": "uprawnienie",
+   "podmiot": "kupujący",
+   "czynnosc": "odeslanie_rzeczy_sprzedawcy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "zwloka_sprzedawcy_z_odebraniem_rzeczy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_567_1",
+    "linia": 527,
+    "kod": "/-- art. 567 § 1: odeslanie_rzeczy_sprzedawcy (czynnosc 21) -/\ndef n_kc_567_1 : Norma :=\n  { id := 103, podmiot := 9, modalnosc := uprawnienie, czynnosc := 21,\n    warunki := [119, 180], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-567-2": {
+   "id": "kc-567-2",
+   "przepis": "art. 567 § 2",
+   "cytat": "kupujący jest uprawniony, a gdy interes sprzedawcy tego wymaga - obowiązany sprzedać rzecz z zachowaniem należytej staranności",
+   "modalnosc": "uprawnienie",
+   "podmiot": "kupujący",
+   "czynnosc": "sprzedaz_rzeczy_przez_kupujacego",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_miedzy_przedsiebiorcami",
+    "zwloka_sprzedawcy_z_odebraniem_rzeczy",
+    "niebezpieczenstwo_pogorszenia_rzeczy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_567_2",
+    "linia": 532,
+    "kod": "/-- art. 567 § 2: sprzedaz_rzeczy_przez_kupujacego (czynnosc 71) -/\ndef n_kc_567_2 : Norma :=\n  { id := 104, podmiot := 9, modalnosc := uprawnienie, czynnosc := 71,\n    warunki := [119, 103, 180, 39], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-567-2b": {
+   "id": "kc-567-2b",
+   "przepis": "art. 567 § 2",
+   "cytat": "kupujący jest uprawniony, a gdy interes sprzedawcy tego wymaga - obowiązany sprzedać rzecz z zachowaniem należytej staranności",
+   "modalnosc": "obowiazek",
+   "podmiot": "kupujący",
+   "czynnosc": "sprzedaz_rzeczy_przez_kupujacego",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_miedzy_przedsiebiorcami",
+    "zwloka_sprzedawcy_z_odebraniem_rzeczy",
+    "niebezpieczenstwo_pogorszenia_rzeczy",
+    "interes_sprzedawcy_wymaga_sprzedazy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_567_2b",
+    "linia": 537,
+    "kod": "/-- art. 567 § 2: sprzedaz_rzeczy_przez_kupujacego (czynnosc 71) -/\ndef n_kc_567_2b : Norma :=\n  { id := 105, podmiot := 9, modalnosc := obowiazek, czynnosc := 71,\n    warunki := [119, 103, 180, 39, 23], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-567-2c": {
+   "id": "kc-567-2c",
+   "przepis": "art. 567 § 2",
+   "cytat": "O zamiarze sprzedaży kupujący powinien w miarę możliwości zawiadomić sprzedawcę",
+   "modalnosc": "obowiazek",
+   "podmiot": "kupujący",
+   "czynnosc": "zawiadomienie_sprzedawcy_o_zamiarze_sprzedazy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_miedzy_przedsiebiorcami",
+    "zamiar_sprzedazy_rzeczy_przez_kupujacego",
+    "zawiadomienie_mozliwe"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_567_2c",
+    "linia": 542,
+    "kod": "/-- art. 567 § 2: zawiadomienie_sprzedawcy_o_zamiarze_sprzedazy (czynnosc 158) -/\ndef n_kc_567_2c : Norma :=\n  { id := 106, podmiot := 9, modalnosc := obowiazek, czynnosc := 158,\n    warunki := [119, 103, 161, 172], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-567-2d": {
+   "id": "kc-567-2d",
+   "przepis": "art. 567 § 2",
+   "cytat": "w każdym zaś razie powinien wysłać mu zawiadomienie niezwłocznie po dokonaniu sprzedaży",
+   "modalnosc": "obowiazek",
+   "podmiot": "kupujący",
+   "czynnosc": "zawiadomienie_sprzedawcy_o_dokonanej_sprzedazy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_miedzy_przedsiebiorcami",
+    "sprzedaz_rzeczy_przez_kupujacego_dokonana"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_567_2d",
+    "linia": 547,
+    "kod": "/-- art. 567 § 2: zawiadomienie_sprzedawcy_o_dokonanej_sprzedazy (czynnosc 156) -/\ndef n_kc_567_2d : Norma :=\n  { id := 107, podmiot := 9, modalnosc := obowiazek, czynnosc := 156,\n    warunki := [119, 103, 107], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-567-2e": {
+   "id": "kc-567-2e",
+   "przepis": "art. 567 § 2",
+   "cytat": "Kupujący może również odesłać rzecz sprzedawcy na jego koszt i niebezpieczeństwo",
+   "modalnosc": "uprawnienie",
+   "podmiot": "kupujący",
+   "czynnosc": "odeslanie_rzeczy_sprzedawcy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_miedzy_przedsiebiorcami",
+    "zwloka_sprzedawcy_z_odebraniem_rzeczy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_567_2e",
+    "linia": 552,
+    "kod": "/-- art. 567 § 2: odeslanie_rzeczy_sprzedawcy (czynnosc 21) -/\ndef n_kc_567_2e : Norma :=\n  { id := 108, podmiot := 9, modalnosc := uprawnienie, czynnosc := 21,\n    warunki := [119, 103, 180], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-568-1": {
+   "id": "kc-568-1",
+   "przepis": "art. 568 § 1",
+   "cytat": "Sprzedawca odpowiada z tytułu rękojmi, jeżeli wada fizyczna zostanie stwierdzona przed upływem dwóch lat, a gdy chodzi o wady nieruchomości - przed upływem pięciu lat od dnia wydania rzeczy kupującemu",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "odpowiedzialnosc_z_tytulu_rekojmi",
+   "warunki": [
+    "umowa_sprzedazy",
+    "wada_fizyczna",
+    "wada_stwierdzona_w_terminie_rekojmi"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_568_1",
+    "linia": 557,
+    "kod": "/-- art. 568 § 1: odpowiedzialnosc_z_tytulu_rekojmi (czynnosc 26) -/\ndef n_kc_568_1 : Norma :=\n  { id := 109, podmiot := 10, modalnosc := obowiazek, czynnosc := 26,\n    warunki := [119, 126, 133], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-568-2": {
+   "id": "kc-568-2",
+   "przepis": "art. 568 § 2",
+   "cytat": "Roszczenie o usunięcie wady lub wymianę rzeczy sprzedanej na wolną od wad przedawnia się z upływem roku, licząc od dnia stwierdzenia wady",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "przedawnienie_roszczenia_o_wymiane_lub_naprawe",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_568_2",
+    "linia": 562,
+    "kod": "/-- art. 568 § 2: przedawnienie_roszczenia_o_wymiane_lub_naprawe (czynnosc 48) -/\ndef n_kc_568_2 : Norma :=\n  { id := 110, podmiot := 2, modalnosc := definicja, czynnosc := 48,\n    warunki := [119, 77], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-568-2b": {
+   "id": "kc-568-2b",
+   "przepis": "art. 568 § 2",
+   "cytat": "Jeżeli kupującym jest konsument, bieg terminu przedawnienia nie może zakończyć się przed upływem terminów określonych w § 1 zdanie pierwsze",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "przedawnienie_roszczenia_o_wymiane_lub_naprawe",
+   "warunki": [
+    "umowa_sprzedazy",
+    "kupujacy_konsument",
+    "rzecz_ma_wade"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_568_2b",
+    "linia": 567,
+    "kod": "/-- art. 568 § 2: przedawnienie_roszczenia_o_wymiane_lub_naprawe (czynnosc 48) -/\ndef n_kc_568_2b : Norma :=\n  { id := 111, podmiot := 2, modalnosc := definicja, czynnosc := 48,\n    warunki := [119, 30, 77], bez := [], wyjatkiOd := [110],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-568-3": {
+   "id": "kc-568-3",
+   "przepis": "art. 568 § 3",
+   "cytat": "kupujący może złożyć oświadczenie o odstąpieniu od umowy albo obniżeniu ceny z powodu wady rzeczy sprzedanej",
+   "modalnosc": "uprawnienie",
+   "podmiot": "kupujący",
+   "czynnosc": "odstapienie_od_umowy_z_powodu_wady",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "w_terminach_z_art_568_par_2"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_568_3",
+    "linia": 572,
+    "kod": "/-- art. 568 § 3: odstapienie_od_umowy_z_powodu_wady (czynnosc 33) -/\ndef n_kc_568_3 : Norma :=\n  { id := 112, podmiot := 9, modalnosc := uprawnienie, czynnosc := 33,\n    warunki := [119, 77, 125], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [80] }"
+   }
+  },
+  "kc-568-3b": {
+   "id": "kc-568-3b",
+   "przepis": "art. 568 § 3",
+   "cytat": "kupujący może złożyć oświadczenie o odstąpieniu od umowy albo obniżeniu ceny z powodu wady rzeczy sprzedanej",
+   "modalnosc": "uprawnienie",
+   "podmiot": "kupujący",
+   "czynnosc": "obnizenie_ceny_z_powodu_wady",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "w_terminach_z_art_568_par_2"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_568_3b",
+    "linia": 577,
+    "kod": "/-- art. 568 § 3: obnizenie_ceny_z_powodu_wady (czynnosc 18) -/\ndef n_kc_568_3b : Norma :=\n  { id := 113, podmiot := 9, modalnosc := uprawnienie, czynnosc := 18,\n    warunki := [119, 77, 125], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-568-3c": {
+   "id": "kc-568-3c",
+   "przepis": "art. 568 § 3",
+   "cytat": "bieg terminu do złożenia oświadczenia o odstąpieniu od umowy albo obniżeniu ceny rozpoczyna się z chwilą bezskutecznego upływu terminu do wymiany rzeczy lub usunięcia wady",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "poczatek_biegu_terminu_na_odstapienie_lub_obnizenie_ceny",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "zadanie_wymiany_lub_naprawy_przez_kupujacego",
+    "bezskuteczny_uplyw_terminu_do_wymiany_lub_naprawy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_568_3c",
+    "linia": 582,
+    "kod": "/-- art. 568 § 3: poczatek_biegu_terminu_na_odstapienie_lub_obnizenie_ceny (czynnosc 35) -/\ndef n_kc_568_3c : Norma :=\n  { id := 114, podmiot := 2, modalnosc := definicja, czynnosc := 35,\n    warunki := [119, 77, 156, 2], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-568-4": {
+   "id": "kc-568-4",
+   "przepis": "art. 568 § 4",
+   "cytat": "termin do wykonania innych uprawnień, przysługujących kupującemu z tego tytułu, ulega zawieszeniu do czasu prawomocnego zakończenia postępowania",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "zawieszenie_terminu_do_wykonania_innych_uprawnien_z_rekojmi",
+   "warunki": [
+    "umowa_sprzedazy",
+    "dochodzenie_uprawnienia_z_rekojmi_przed_sadem_lub_sadem_polubownym"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_568_4",
+    "linia": 587,
+    "kod": "/-- art. 568 § 4: zawieszenie_terminu_do_wykonania_innych_uprawnien_z_rekojmi (czynnosc 161) -/\ndef n_kc_568_4 : Norma :=\n  { id := 115, podmiot := 2, modalnosc := definicja, czynnosc := 161,\n    warunki := [119, 13], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-568-5": {
+   "id": "kc-568-5",
+   "przepis": "art. 568 § 5",
+   "cytat": "Przepis § 4 stosuje się odpowiednio do postępowania mediacyjnego",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "stosowanie_art_568_par_4_do_mediacji",
+   "warunki": [
+    "umowa_sprzedazy",
+    "postepowanie_mediacyjne"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_568_5",
+    "linia": 592,
+    "kod": "/-- art. 568 § 5: stosowanie_art_568_par_4_do_mediacji (czynnosc 75) -/\ndef n_kc_568_5 : Norma :=\n  { id := 116, podmiot := 2, modalnosc := definicja, czynnosc := 75,\n    warunki := [119, 62], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-568-6": {
+   "id": "kc-568-6",
+   "przepis": "art. 568 § 6",
+   "cytat": "Upływ terminu do stwierdzenia wady nie wyłącza wykonania uprawnień z tytułu rękojmi, jeżeli sprzedawca wadę podstępnie zataił",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "zachowanie_uprawnien_z_rekojmi_po_uplywie_terminu",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedawca_zatail_podstepnie_wade"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_568_6",
+    "linia": 597,
+    "kod": "/-- art. 568 § 6: zachowanie_uprawnien_z_rekojmi_po_uplywie_terminu (czynnosc 138) -/\ndef n_kc_568_6 : Norma :=\n  { id := 117, podmiot := 2, modalnosc := definicja, czynnosc := 138,\n    warunki := [119, 99], bez := [], wyjatkiOd := [109],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-568_1-0": {
+   "id": "kc-568_1-0",
+   "przepis": "art. 568^1",
+   "cytat": "sprzedawca odpowiada z tytułu rękojmi za wady fizyczne tej rzeczy stwierdzone przed upływem tego terminu",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "odpowiedzialnosc_z_tytulu_rekojmi",
+   "warunki": [
+    "umowa_sprzedazy",
+    "wada_fizyczna",
+    "termin_przydatnosci_konczy_sie_po_dwoch_latach_od_wydania",
+    "wada_stwierdzona_przed_koncem_terminu_przydatnosci"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_568_1_0",
+    "linia": 602,
+    "kod": "/-- art. 568^1: odpowiedzialnosc_z_tytulu_rekojmi (czynnosc 26) -/\ndef n_kc_568_1_0 : Norma :=\n  { id := 118, podmiot := 10, modalnosc := obowiazek, czynnosc := 26,\n    warunki := [119, 126, 112, 131], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-568_1-0b": {
+   "id": "kc-568_1-0b",
+   "przepis": "art. 568^1",
+   "cytat": "Przepis art. 568 § 6 stosuje się",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "stosowanie_art_568_par_6",
+   "warunki": [
+    "umowa_sprzedazy",
+    "wada_fizyczna"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_568_1_0b",
+    "linia": 607,
+    "kod": "/-- art. 568^1: stosowanie_art_568_par_6 (czynnosc 76) -/\ndef n_kc_568_1_0b : Norma :=\n  { id := 119, podmiot := 2, modalnosc := definicja, czynnosc := 76,\n    warunki := [119, 126], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-573-0": {
+   "id": "kc-573-0",
+   "przepis": "art. 573",
+   "cytat": "obowiązany jest niezwłocznie zawiadomić o tym sprzedawcę i wezwać go do wzięcia udziału w sprawie",
+   "modalnosc": "obowiazek",
+   "podmiot": "kupujący",
+   "czynnosc": "zawiadomienie_sprzedawcy_o_roszczeniach_osoby_trzeciej",
+   "warunki": [
+    "umowa_sprzedazy",
+    "osoba_trzecia_dochodzi_roszczen_dotyczacych_rzeczy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_573_0",
+    "linia": 612,
+    "kod": "/-- art. 573: zawiadomienie_sprzedawcy_o_roszczeniach_osoby_trzeciej (czynnosc 157) -/\ndef n_kc_573_0 : Norma :=\n  { id := 120, podmiot := 9, modalnosc := obowiazek, czynnosc := 157,\n    warunki := [119, 53], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-573-0b": {
+   "id": "kc-573-0b",
+   "przepis": "art. 573",
+   "cytat": "sprzedawca zostaje zwolniony od odpowiedzialności z tytułu rękojmi za wadę prawną o tyle, o ile jego udział w postępowaniu był potrzebny do wykazania, że roszczenia osoby trzeciej były całkowicie lub częściowo bezzasadne",
+   "modalnosc": "definicja",
+   "podmiot": "sprzedawca",
+   "czynnosc": "zwolnienie_od_odpowiedzialnosci_z_rekojmi",
+   "warunki": [
+    "umowa_sprzedazy",
+    "wada_prawna",
+    "brak_zawiadomienie_sprzedawcy_o_roszczeniach_osoby_trzeciej",
+    "orzeczenie_korzystne_dla_osoby_trzeciej",
+    "udzial_sprzedawcy_byl_potrzebny"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_573_0b",
+    "linia": 617,
+    "kod": "/-- art. 573: zwolnienie_od_odpowiedzialnosci_z_rekojmi (czynnosc 167) -/\ndef n_kc_573_0b : Norma :=\n  { id := 121, podmiot := 10, modalnosc := definicja, czynnosc := 167,\n    warunki := [119, 130, 52, 116], bez := [173], wyjatkiOd := [56],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-574-1": {
+   "id": "kc-574-1",
+   "przepis": "art. 574 § 1",
+   "cytat": "może on żądać naprawienia szkody, którą poniósł przez to, że zawarł umowę, nie wiedząc o istnieniu wady",
+   "modalnosc": "uprawnienie",
+   "podmiot": "kupujący",
+   "czynnosc": "zadanie_naprawienia_szkody_z_powodu_zawarcia_umowy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "wada_prawna",
+    "oswiadczenie_o_odstapieniu_lub_obnizeniu_ceny_zlozone",
+    "kupujacy_nie_wiedzial_o_wadzie"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_574_1",
+    "linia": 622,
+    "kod": "/-- art. 574 § 1: zadanie_naprawienia_szkody_z_powodu_zawarcia_umowy (czynnosc 141) -/\ndef n_kc_574_1 : Norma :=\n  { id := 122, podmiot := 9, modalnosc := uprawnienie, czynnosc := 141,\n    warunki := [119, 130, 55, 32], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-574-1b": {
+   "id": "kc-574-1b",
+   "przepis": "art. 574 § 1",
+   "cytat": "Nie uchybia to przepisom o obowiązku naprawienia szkody na zasadach ogólnych.",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "zachowanie_odpowiedzialnosci_na_zasadach_ogolnych",
+   "warunki": [
+    "umowa_sprzedazy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_574_1b",
+    "linia": 627,
+    "kod": "/-- art. 574 § 1: zachowanie_odpowiedzialnosci_na_zasadach_ogolnych (czynnosc 135) -/\ndef n_kc_574_1b : Norma :=\n  { id := 123, podmiot := 2, modalnosc := definicja, czynnosc := 135,\n    warunki := [119], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-574-2": {
+   "id": "kc-574-2",
+   "przepis": "art. 574 § 2",
+   "cytat": "Przepis § 1 stosuje się odpowiednio w razie dostarczenia rzeczy wolnej od wad zamiast rzeczy wadliwej",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "stosowanie_art_574_par_1_przy_wymianie_rzeczy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "wada_prawna",
+    "wymiana_rzeczy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_574_2",
+    "linia": 632,
+    "kod": "/-- art. 574 § 2: stosowanie_art_574_par_1_przy_wymianie_rzeczy (czynnosc 77) -/\ndef n_kc_574_2 : Norma :=\n  { id := 124, podmiot := 2, modalnosc := definicja, czynnosc := 77,\n    warunki := [119, 130, 149], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-575-0": {
+   "id": "kc-575-0",
+   "przepis": "art. 575",
+   "cytat": "umowne wyłączenie odpowiedzialności z tytułu rękojmi nie zwalnia sprzedawcy od obowiązku zwrotu otrzymanej ceny, chyba że kupujący wiedział, iż prawa sprzedawcy były sporne, albo że nabył rzecz na własne niebezpieczeństwo",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "zwrot_ceny",
+   "warunki": [
+    "umowa_sprzedazy",
+    "wada_prawna",
+    "kupujacy_zmuszony_wydac_rzecz_osobie_trzeciej",
+    "brak_wiedza_kupujacego_o_spornosci_praw",
+    "brak_nabycie_na_wlasne_niebezpieczenstwo"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_575_0",
+    "linia": 637,
+    "kod": "/-- art. 575: zwrot_ceny (czynnosc 169) -/\ndef n_kc_575_0 : Norma :=\n  { id := 125, podmiot := 10, modalnosc := obowiazek, czynnosc := 169,\n    warunki := [119, 130, 36], bez := [136, 37], wyjatkiOd := [72],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-575_1-0": {
+   "id": "kc-575_1-0",
+   "przepis": "art. 575^1",
+   "cytat": "sprzedawca może zwolnić się od odpowiedzialności z tytułu rękojmi, zwracając kupującemu zapłaconą sumę lub wartość spełnionego świadczenia wraz z odsetkami i kosztami",
+   "modalnosc": "uprawnienie",
+   "podmiot": "sprzedawca",
+   "czynnosc": "zwolnienie_sie_od_odpowiedzialnosci_przez_zwrot_swiadczenia",
+   "warunki": [
+    "umowa_sprzedazy",
+    "wada_prawna",
+    "kupujacy_uniknal_utraty_rzeczy_przez_swiadczenie_na_rzecz_osoby_trzeciej"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_575_1_0",
+    "linia": 642,
+    "kod": "/-- art. 575^1: zwolnienie_sie_od_odpowiedzialnosci_przez_zwrot_swiadczenia (czynnosc 168) -/\ndef n_kc_575_1_0 : Norma :=\n  { id := 126, podmiot := 10, modalnosc := uprawnienie, czynnosc := 168,\n    warunki := [119, 130, 35], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-576-0": {
+   "id": "kc-576-0",
+   "przepis": "art. 576",
+   "cytat": "stosuje się przepisy art. 568 § 2-5, z tym że bieg terminu, o którym mowa w art. 568 § 2, rozpoczyna się od dnia, w którym kupujący dowiedział się o istnieniu wady",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "stosowanie_art_568_par_2_5_do_wady_prawnej",
+   "warunki": [
+    "umowa_sprzedazy",
+    "wada_prawna"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_576_0",
+    "linia": 647,
+    "kod": "/-- art. 576: stosowanie_art_568_par_2_5_do_wady_prawnej (czynnosc 74) -/\ndef n_kc_576_0 : Norma :=\n  { id := 127, podmiot := 2, modalnosc := definicja, czynnosc := 74,\n    warunki := [119, 130], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-577-1": {
+   "id": "kc-577-1",
+   "przepis": "art. 577 § 1",
+   "cytat": "Udzielenie gwarancji następuje przez złożenie oświadczenia gwarancyjnego",
+   "modalnosc": "definicja",
+   "podmiot": "inny:gwarant",
+   "czynnosc": "udzielenie_gwarancji",
+   "warunki": [
+    "umowa_sprzedazy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_577_1",
+    "linia": 652,
+    "kod": "/-- art. 577 § 1: udzielenie_gwarancji (czynnosc 88) -/\ndef n_kc_577_1 : Norma :=\n  { id := 128, podmiot := 1, modalnosc := definicja, czynnosc := 88,\n    warunki := [119], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-577-1b": {
+   "id": "kc-577-1b",
+   "przepis": "art. 577 § 1",
+   "cytat": "Oświadczenie gwarancyjne może zostać złożone w reklamie.",
+   "modalnosc": "uprawnienie",
+   "podmiot": "inny:gwarant",
+   "czynnosc": "zlozenie_oswiadczenia_gwarancyjnego_w_reklamie",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_577_1b",
+    "linia": 657,
+    "kod": "/-- art. 577 § 1: zlozenie_oswiadczenia_gwarancyjnego_w_reklamie (czynnosc 166) -/\ndef n_kc_577_1b : Norma :=\n  { id := 129, podmiot := 1, modalnosc := uprawnienie, czynnosc := 166,\n    warunki := [119, 117], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-577-2": {
+   "id": "kc-577-2",
+   "przepis": "art. 577 § 2",
+   "cytat": "Obowiązki gwaranta mogą w szczególności polegać na zwrocie zapłaconej ceny, wymianie rzeczy bądź jej naprawie oraz zapewnieniu innych usług",
+   "modalnosc": "definicja",
+   "podmiot": "inny:gwarant",
+   "czynnosc": "zakres_obowiazkow_gwaranta",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_577_2",
+    "linia": 662,
+    "kod": "/-- art. 577 § 2: zakres_obowiazkow_gwaranta (czynnosc 146) -/\ndef n_kc_577_2 : Norma :=\n  { id := 130, podmiot := 1, modalnosc := definicja, czynnosc := 146,\n    warunki := [119, 117], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-577-3": {
+   "id": "kc-577-3",
+   "przepis": "art. 577 § 3",
+   "cytat": "poczytuje się w razie wątpliwości, że gwarant jest obowiązany do usunięcia wady fizycznej rzeczy lub do dostarczenia rzeczy wolnej od wad",
+   "modalnosc": "obowiazek",
+   "podmiot": "inny:gwarant",
+   "czynnosc": "usuniecie_wady_lub_dostarczenie_rzeczy_wolnej_od_wad_przez_gwaranta",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja",
+    "gwarancja_co_do_jakosci_rzeczy",
+    "wada_ujawniona_w_terminie_gwarancji",
+    "watpliwosci_co_do_woli_stron"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_577_3",
+    "linia": 667,
+    "kod": "/-- art. 577 § 3: usuniecie_wady_lub_dostarczenie_rzeczy_wolnej_od_wad_przez_gwaranta (czynnosc 95) -/\ndef n_kc_577_3 : Norma :=\n  { id := 131, podmiot := 1, modalnosc := obowiazek, czynnosc := 95,\n    warunki := [119, 117, 21, 134, 135], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-577-4": {
+   "id": "kc-577-4",
+   "przepis": "art. 577 § 4",
+   "cytat": "termin gwarancji wynosi dwa lata licząc od dnia, kiedy rzecz została kupującemu wydana",
+   "modalnosc": "definicja",
+   "podmiot": "inny:gwarant",
+   "czynnosc": "termin_gwarancji",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja",
+    "brak_odmiennej_umowy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_577_4",
+    "linia": 672,
+    "kod": "/-- art. 577 § 4: termin_gwarancji (czynnosc 86) -/\ndef n_kc_577_4 : Norma :=\n  { id := 132, podmiot := 1, modalnosc := definicja, czynnosc := 86,\n    warunki := [119, 117], bez := [48], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-577_1-1": {
+   "id": "kc-577_1-1",
+   "przepis": "art. 577^1 § 1",
+   "cytat": "Gwarant formułuje oświadczenie gwarancyjne w sposób jasny i zrozumiały",
+   "modalnosc": "obowiazek",
+   "podmiot": "inny:gwarant",
+   "czynnosc": "formulowanie_oswiadczenia_gwarancyjnego_jasno",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_577_1_1",
+    "linia": 677,
+    "kod": "/-- art. 577^1 § 1: formulowanie_oswiadczenia_gwarancyjnego_jasno (czynnosc 9) -/\ndef n_kc_577_1_1 : Norma :=\n  { id := 133, podmiot := 1, modalnosc := obowiazek, czynnosc := 9,\n    warunki := [119, 117], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-577_1-1b": {
+   "id": "kc-577_1-1b",
+   "przepis": "art. 577^1 § 1",
+   "cytat": "oświadczenie gwarancyjne sporządza się w języku polskim",
+   "modalnosc": "obowiazek",
+   "podmiot": "inny:gwarant",
+   "czynnosc": "sporzadzenie_oswiadczenia_gwarancyjnego_po_polsku",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja",
+    "rzecz_wprowadzana_do_obrotu_w_rp"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_577_1_1b",
+    "linia": 682,
+    "kod": "/-- art. 577^1 § 1: sporzadzenie_oswiadczenia_gwarancyjnego_po_polsku (czynnosc 65) -/\ndef n_kc_577_1_1b : Norma :=\n  { id := 134, podmiot := 1, modalnosc := obowiazek, czynnosc := 65,\n    warunki := [119, 117, 87], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-577_1-1c": {
+   "id": "kc-577_1-1c",
+   "przepis": "art. 577^1 § 1",
+   "cytat": "Wymagania używania języka polskiego nie stosuje się do nazw własnych, znaków towarowych, nazw handlowych, oznaczeń pochodzenia towarów oraz zwyczajowo stosowanej terminologii naukowej i technicznej",
+   "modalnosc": "definicja",
+   "podmiot": "inny:gwarant",
+   "czynnosc": "wylaczenie_wymogu_jezyka_polskiego_dla_nazw_i_terminologii",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja",
+    "element_to_nazwa_wlasna_lub_terminologia"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_577_1_1c",
+    "linia": 687,
+    "kod": "/-- art. 577^1 § 1: wylaczenie_wymogu_jezyka_polskiego_dla_nazw_i_terminologii (czynnosc 125) -/\ndef n_kc_577_1_1c : Norma :=\n  { id := 135, podmiot := 1, modalnosc := definicja, czynnosc := 125,\n    warunki := [119, 117, 19], bez := [], wyjatkiOd := [134],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-577_1-2p1": {
+   "id": "kc-577_1-2p1",
+   "przepis": "art. 577^1 § 2 pkt 1",
+   "cytat": "wyraźne stwierdzenie, że w przypadku braku zgodności rzeczy sprzedanej z umową kupującemu z mocy prawa przysługują środki ochrony prawnej",
+   "modalnosc": "obowiazek",
+   "podmiot": "inny:gwarant",
+   "czynnosc": "zawarcie_w_oswiadczeniu_gwarancyjnym",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_577_1_2p1",
+    "linia": 692,
+    "kod": "/-- art. 577^1 § 2 pkt 1: zawarcie_w_oswiadczeniu_gwarancyjnym (czynnosc 154) -/\ndef n_kc_577_1_2p1 : Norma :=\n  { id := 136, podmiot := 1, modalnosc := obowiazek, czynnosc := 154,\n    warunki := [119, 117], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-577_1-2p2": {
+   "id": "kc-577_1-2p2",
+   "przepis": "art. 577^1 § 2 pkt 2",
+   "cytat": "nazwę i adres gwaranta",
+   "modalnosc": "obowiazek",
+   "podmiot": "inny:gwarant",
+   "czynnosc": "zawarcie_w_oswiadczeniu_gwarancyjnym",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_577_1_2p2",
+    "linia": 697,
+    "kod": "/-- art. 577^1 § 2 pkt 2: zawarcie_w_oswiadczeniu_gwarancyjnym (czynnosc 154) -/\ndef n_kc_577_1_2p2 : Norma :=\n  { id := 137, podmiot := 1, modalnosc := obowiazek, czynnosc := 154,\n    warunki := [119, 117], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-577_1-2p3": {
+   "id": "kc-577_1-2p3",
+   "przepis": "art. 577^1 § 2 pkt 3",
+   "cytat": "opis procedury, której uprawniony ma przestrzegać, aby móc skorzystać z gwarancji",
+   "modalnosc": "obowiazek",
+   "podmiot": "inny:gwarant",
+   "czynnosc": "zawarcie_w_oswiadczeniu_gwarancyjnym",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_577_1_2p3",
+    "linia": 702,
+    "kod": "/-- art. 577^1 § 2 pkt 3: zawarcie_w_oswiadczeniu_gwarancyjnym (czynnosc 154) -/\ndef n_kc_577_1_2p3 : Norma :=\n  { id := 138, podmiot := 1, modalnosc := obowiazek, czynnosc := 154,\n    warunki := [119, 117], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-577_1-2p4": {
+   "id": "kc-577_1-2p4",
+   "przepis": "art. 577^1 § 2 pkt 4",
+   "cytat": "wskazanie rzeczy, których dotyczy gwarancja",
+   "modalnosc": "obowiazek",
+   "podmiot": "inny:gwarant",
+   "czynnosc": "zawarcie_w_oswiadczeniu_gwarancyjnym",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_577_1_2p4",
+    "linia": 707,
+    "kod": "/-- art. 577^1 § 2 pkt 4: zawarcie_w_oswiadczeniu_gwarancyjnym (czynnosc 154) -/\ndef n_kc_577_1_2p4 : Norma :=\n  { id := 139, podmiot := 1, modalnosc := obowiazek, czynnosc := 154,\n    warunki := [119, 117], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-577_1-2p5": {
+   "id": "kc-577_1-2p5",
+   "przepis": "art. 577^1 § 2 pkt 5",
+   "cytat": "warunki gwarancji",
+   "modalnosc": "obowiazek",
+   "podmiot": "inny:gwarant",
+   "czynnosc": "zawarcie_w_oswiadczeniu_gwarancyjnym",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_577_1_2p5",
+    "linia": 712,
+    "kod": "/-- art. 577^1 § 2 pkt 5: zawarcie_w_oswiadczeniu_gwarancyjnym (czynnosc 154) -/\ndef n_kc_577_1_2p5 : Norma :=\n  { id := 140, podmiot := 1, modalnosc := obowiazek, czynnosc := 154,\n    warunki := [119, 117], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-577_1-3": {
+   "id": "kc-577_1-3",
+   "przepis": "art. 577^1 § 3",
+   "cytat": "nie wpływa na ważność oświadczenia gwarancyjnego i nie pozbawia wynikających z niego uprawnień",
+   "modalnosc": "definicja",
+   "podmiot": "inny:gwarant",
+   "czynnosc": "waznosc_oswiadczenia_gwarancyjnego_mimo_uchybien",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja",
+    "uchybienie_wymaganiom_art_577_1"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_577_1_3",
+    "linia": 717,
+    "kod": "/-- art. 577^1 § 3: waznosc_oswiadczenia_gwarancyjnego_mimo_uchybien (czynnosc 106) -/\ndef n_kc_577_1_3 : Norma :=\n  { id := 141, podmiot := 1, modalnosc := definicja, czynnosc := 106,\n    warunki := [119, 117, 115], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-577_2-0": {
+   "id": "kc-577_2-0",
+   "przepis": "art. 577^2",
+   "cytat": "Uprawniony z gwarancji może żądać od gwaranta wydania oświadczenia gwarancyjnego utrwalonego na papierze lub innym trwałym nośniku",
+   "modalnosc": "uprawnienie",
+   "podmiot": "inny:uprawniony_z_gwarancji",
+   "czynnosc": "zadanie_dokumentu_gwarancyjnego",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_577_2_0",
+    "linia": 722,
+    "kod": "/-- art. 577^2: zadanie_dokumentu_gwarancyjnego (czynnosc 140) -/\ndef n_kc_577_2_0 : Norma :=\n  { id := 142, podmiot := 4, modalnosc := uprawnienie, czynnosc := 140,\n    warunki := [119, 117], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-577_3-0": {
+   "id": "kc-577_3-0",
+   "przepis": "art. 577^3",
+   "cytat": "Sprzedawca wydaje kupującemu wraz z rzeczą sprzedaną dokument gwarancyjny",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "wydanie_dokumentu_gwarancyjnego",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_577_3_0",
+    "linia": 727,
+    "kod": "/-- art. 577^3: wydanie_dokumentu_gwarancyjnego (czynnosc 109) -/\ndef n_kc_577_3_0 : Norma :=\n  { id := 143, podmiot := 10, modalnosc := obowiazek, czynnosc := 109,\n    warunki := [119, 117], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-577_3-0b": {
+   "id": "kc-577_3-0b",
+   "przepis": "art. 577^3",
+   "cytat": "sprawdza zgodność znajdujących się na rzeczy oznaczeń z danymi zawartymi w dokumencie gwarancyjnym oraz stan plomb i innych umieszczonych na rzeczy zabezpieczeń",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "sprawdzenie_oznaczen_i_zabezpieczen_rzeczy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_577_3_0b",
+    "linia": 732,
+    "kod": "/-- art. 577^3: sprawdzenie_oznaczen_i_zabezpieczen_rzeczy (czynnosc 67) -/\ndef n_kc_577_3_0b : Norma :=\n  { id := 144, podmiot := 10, modalnosc := obowiazek, czynnosc := 67,\n    warunki := [119, 117], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-578-0": {
+   "id": "kc-578-0",
+   "przepis": "art. 578",
+   "cytat": "odpowiedzialność z tytułu gwarancji obejmuje tylko wady powstałe z przyczyn tkwiących w sprzedanej rzeczy",
+   "modalnosc": "definicja",
+   "podmiot": "inny:gwarant",
+   "czynnosc": "zakres_odpowiedzialnosci_gwaranta",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja",
+    "brak_odmiennej_umowy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_578_0",
+    "linia": 737,
+    "kod": "/-- art. 578: zakres_odpowiedzialnosci_gwaranta (czynnosc 147) -/\ndef n_kc_578_0 : Norma :=\n  { id := 145, podmiot := 1, modalnosc := definicja, czynnosc := 147,\n    warunki := [119, 117], bez := [48], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-579-1": {
+   "id": "kc-579-1",
+   "przepis": "art. 579 § 1",
+   "cytat": "Kupujący może wykonywać uprawnienia z tytułu niezgodności rzeczy sprzedanej z umową niezależnie od uprawnień wynikających z gwarancji",
+   "modalnosc": "uprawnienie",
+   "podmiot": "kupujący",
+   "czynnosc": "wykonywanie_uprawnien_z_rekojmi",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "udzielona_gwarancja"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_579_1",
+    "linia": 742,
+    "kod": "/-- art. 579 § 1: wykonywanie_uprawnien_z_rekojmi (czynnosc 121) -/\ndef n_kc_579_1 : Norma :=\n  { id := 146, podmiot := 9, modalnosc := uprawnienie, czynnosc := 121,\n    warunki := [119, 77, 117], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-579-2": {
+   "id": "kc-579-2",
+   "przepis": "art. 579 § 2",
+   "cytat": "Wykonanie uprawnień z gwarancji nie wpływa na odpowiedzialność sprzedawcy z tytułu niezgodności rzeczy sprzedanej z umową",
+   "modalnosc": "definicja",
+   "podmiot": "sprzedawca",
+   "czynnosc": "niezaleznosc_odpowiedzialnosci_z_rekojmi_od_gwarancji",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja",
+    "wykonanie_uprawnien_z_gwarancji"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_579_2",
+    "linia": 747,
+    "kod": "/-- art. 579 § 2: niezaleznosc_odpowiedzialnosci_z_rekojmi_od_gwarancji (czynnosc 16) -/\ndef n_kc_579_2 : Norma :=\n  { id := 147, podmiot := 10, modalnosc := definicja, czynnosc := 16,\n    warunki := [119, 117, 143], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-579-3": {
+   "id": "kc-579-3",
+   "przepis": "art. 579 § 3",
+   "cytat": "bieg terminu do wykonania uprawnień z tytułu niezgodności rzeczy sprzedanej z umową ulega zawieszeniu z dniem zawiadomienia sprzedawcy o wadzie",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "zawieszenie_terminu_rekojmi_w_czasie_wykonywania_gwarancji",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja",
+    "wykonywanie_uprawnien_z_gwarancji",
+    "zawiadomienie_sprzedawcy_o_wadzie"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_579_3",
+    "linia": 752,
+    "kod": "/-- art. 579 § 3: zawieszenie_terminu_rekojmi_w_czasie_wykonywania_gwarancji (czynnosc 162) -/\ndef n_kc_579_3 : Norma :=\n  { id := 148, podmiot := 2, modalnosc := definicja, czynnosc := 162,\n    warunki := [119, 117, 144, 174], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-579-3b": {
+   "id": "kc-579-3b",
+   "przepis": "art. 579 § 3",
+   "cytat": "Termin ten biegnie dalej od dnia odmowy przez gwaranta wykonania obowiązków wynikających z gwarancji albo bezskutecznego upływu czasu na ich wykonanie",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "wznowienie_biegu_terminu_rekojmi",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja",
+    "odmowa_lub_bezskuteczny_uplyw_czasu_na_wykonanie_gwarancji"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_579_3b",
+    "linia": 757,
+    "kod": "/-- art. 579 § 3: wznowienie_biegu_terminu_rekojmi (czynnosc 132) -/\ndef n_kc_579_3b : Norma :=\n  { id := 149, podmiot := 2, modalnosc := definicja, czynnosc := 132,\n    warunki := [119, 117, 49], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-580-1": {
+   "id": "kc-580-1",
+   "przepis": "art. 580 § 1",
+   "cytat": "powinien dostarczyć rzecz na koszt gwaranta do miejsca wskazanego w gwarancji lub do miejsca, w którym rzecz została wydana przy udzieleniu gwarancji, chyba że z okoliczności wynika, iż wada powinna być usunięta w miejscu, w którym rzecz znajdowała się w chwili ujawnienia wady",
+   "modalnosc": "obowiazek",
+   "podmiot": "inny:uprawniony_z_gwarancji",
+   "czynnosc": "dostarczenie_rzeczy_gwarantowi",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja",
+    "wykonywanie_uprawnien_z_gwarancji",
+    "brak_wada_ma_byc_usunieta_w_miejscu_polozenia_rzeczy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_580_1",
+    "linia": 762,
+    "kod": "/-- art. 580 § 1: dostarczenie_rzeczy_gwarantowi (czynnosc 6) -/\ndef n_kc_580_1 : Norma :=\n  { id := 150, podmiot := 4, modalnosc := obowiazek, czynnosc := 6,\n    warunki := [119, 117, 144], bez := [128], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-580-2": {
+   "id": "kc-580-2",
+   "przepis": "art. 580 § 2",
+   "cytat": "Gwarant jest obowiązany wykonać swoje obowiązki w terminie określonym w treści oświadczenia gwarancyjnego, a gdy go nie określono - niezwłocznie, ale nie później niż w terminie czternastu dni",
+   "modalnosc": "obowiazek",
+   "podmiot": "inny:gwarant",
+   "czynnosc": "wykonanie_obowiazkow_gwaranta_w_terminie",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja",
+    "dostarczenie_rzeczy_przez_uprawnionego_z_gwarancji"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_580_2",
+    "linia": 767,
+    "kod": "/-- art. 580 § 2: wykonanie_obowiazkow_gwaranta_w_terminie (czynnosc 115) -/\ndef n_kc_580_2 : Norma :=\n  { id := 151, podmiot := 1, modalnosc := obowiazek, czynnosc := 115,\n    warunki := [119, 117, 16], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-580-2b": {
+   "id": "kc-580-2b",
+   "przepis": "art. 580 § 2",
+   "cytat": "dostarczyć mu rzecz na swój koszt do miejsca wskazanego w § 1",
+   "modalnosc": "obowiazek",
+   "podmiot": "inny:gwarant",
+   "czynnosc": "dostarczenie_rzeczy_uprawnionemu_z_gwarancji",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja",
+    "dostarczenie_rzeczy_przez_uprawnionego_z_gwarancji"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_580_2b",
+    "linia": 772,
+    "kod": "/-- art. 580 § 2: dostarczenie_rzeczy_uprawnionemu_z_gwarancji (czynnosc 7) -/\ndef n_kc_580_2b : Norma :=\n  { id := 152, podmiot := 1, modalnosc := obowiazek, czynnosc := 7,\n    warunki := [119, 117, 16], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-580-3": {
+   "id": "kc-580-3",
+   "przepis": "art. 580 § 3",
+   "cytat": "Niebezpieczeństwo przypadkowej utraty lub uszkodzenia rzeczy w czasie od wydania jej gwarantowi do jej odebrania przez uprawnionego z gwarancji ponosi gwarant",
+   "modalnosc": "obowiazek",
+   "podmiot": "inny:gwarant",
+   "czynnosc": "ponoszenie_niebezpieczenstwa_utraty_rzeczy_przez_gwaranta",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja",
+    "rzecz_wydana_gwarantowi"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_580_3",
+    "linia": 777,
+    "kod": "/-- art. 580 § 3: ponoszenie_niebezpieczenstwa_utraty_rzeczy_przez_gwaranta (czynnosc 42) -/\ndef n_kc_580_3 : Norma :=\n  { id := 153, podmiot := 1, modalnosc := obowiazek, czynnosc := 42,\n    warunki := [119, 117, 88], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-581-1": {
+   "id": "kc-581-1",
+   "przepis": "art. 581 § 1",
+   "cytat": "termin gwarancji biegnie na nowo od chwili dostarczenia rzeczy wolnej od wad lub zwrócenia rzeczy naprawionej",
+   "modalnosc": "definicja",
+   "podmiot": "inny:gwarant",
+   "czynnosc": "bieg_terminu_gwarancji_na_nowo",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja",
+    "wymiana_lub_istotna_naprawa_rzeczy_przez_gwaranta"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_581_1",
+    "linia": 782,
+    "kod": "/-- art. 581 § 1: bieg_terminu_gwarancji_na_nowo (czynnosc 2) -/\ndef n_kc_581_1 : Norma :=\n  { id := 154, podmiot := 1, modalnosc := definicja, czynnosc := 2,\n    warunki := [119, 117, 147], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-581-1b": {
+   "id": "kc-581-1b",
+   "przepis": "art. 581 § 1",
+   "cytat": "przepis powyższy stosuje się odpowiednio do części wymienionej",
+   "modalnosc": "definicja",
+   "podmiot": "inny:gwarant",
+   "czynnosc": "bieg_terminu_gwarancji_na_nowo_dla_wymienionej_czesci",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja",
+    "wymiana_czesci_rzeczy_przez_gwaranta"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_581_1b",
+    "linia": 787,
+    "kod": "/-- art. 581 § 1: bieg_terminu_gwarancji_na_nowo_dla_wymienionej_czesci (czynnosc 3) -/\ndef n_kc_581_1b : Norma :=\n  { id := 155, podmiot := 1, modalnosc := definicja, czynnosc := 3,\n    warunki := [119, 117, 146], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-581-2": {
+   "id": "kc-581-2",
+   "przepis": "art. 581 § 2",
+   "cytat": "termin gwarancji ulega przedłużeniu o czas, w ciągu którego wskutek wady rzeczy objętej gwarancją uprawniony z gwarancji nie mógł z niej korzystać",
+   "modalnosc": "definicja",
+   "podmiot": "inny:gwarant",
+   "czynnosc": "przedluzenie_terminu_gwarancji",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja",
+    "brak_wymiana_lub_istotna_naprawa_rzeczy_przez_gwaranta"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_581_2",
+    "linia": 792,
+    "kod": "/-- art. 581 § 2: przedluzenie_terminu_gwarancji (czynnosc 49) -/\ndef n_kc_581_2 : Norma :=\n  { id := 156, podmiot := 1, modalnosc := definicja, czynnosc := 49,\n    warunki := [119, 117], bez := [147], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-583-1": {
+   "id": "kc-583-1",
+   "przepis": "art. 583 § 1",
+   "cytat": "Sprzedażą na raty jest dokonana w zakresie działalności przedsiębiorstwa sprzedaż rzeczy ruchomej osobie fizycznej za cenę płatną w określonych ratach",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "sprzedaz_na_raty",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_w_zakresie_dzialalnosci_przedsiebiorstwa_sprzedawcy",
+    "rzecz_ruchoma",
+    "kupujacy_osoba_fizyczna",
+    "cena_platna_w_ratach",
+    "rzecz_wydana_przed_zaplata_calej_ceny"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_583_1",
+    "linia": 797,
+    "kod": "/-- art. 583 § 1: sprzedaz_na_raty (czynnosc 68) -/\ndef n_kc_583_1 : Norma :=\n  { id := 157, podmiot := 2, modalnosc := definicja, czynnosc := 68,\n    warunki := [119, 108, 84, 33, 8, 91], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-583-2": {
+   "id": "kc-583-2",
+   "przepis": "art. 583 § 2",
+   "cytat": "Wystawienie przez kupującego weksli na pokrycie lub zabezpieczenie ceny kupna nie wyłącza stosowania przepisów rozdziału niniejszego",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "stosowanie_przepisow_o_sprzedazy_na_raty_mimo_weksli",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_na_raty",
+    "wystawienie_weksli_przez_kupujacego"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_583_2",
+    "linia": 802,
+    "kod": "/-- art. 583 § 2: stosowanie_przepisow_o_sprzedazy_na_raty_mimo_weksli (czynnosc 83) -/\ndef n_kc_583_2 : Norma :=\n  { id := 158, podmiot := 2, modalnosc := definicja, czynnosc := 83,\n    warunki := [119, 105, 153], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-584-1": {
+   "id": "kc-584-1",
+   "przepis": "art. 584 § 1",
+   "cytat": "Odpowiedzialność sprzedawcy z tytułu rękojmi za wady rzeczy sprzedanej na raty może być przez umowę wyłączona lub ograniczona tylko w wypadkach przewidzianych przez przepisy szczególne",
+   "modalnosc": "zakaz",
+   "podmiot": "strony",
+   "czynnosc": "modyfikacja_odpowiedzialnosci_z_rekojmi",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_na_raty",
+    "brak_przepis_szczegolny_dopuszczajacy_modyfikacje"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_584_1",
+    "linia": 807,
+    "kod": "/-- art. 584 § 1: modyfikacja_odpowiedzialnosci_z_rekojmi (czynnosc 12) -/\ndef n_kc_584_1 : Norma :=\n  { id := 159, podmiot := 11, modalnosc := zakaz, czynnosc := 12,\n    warunki := [119, 105], bez := [68], wyjatkiOd := [],\n    szczegolnaWobec := [72] }"
+   }
+  },
+  "kc-584-2": {
+   "id": "kc-584-2",
+   "przepis": "art. 584 § 2",
+   "cytat": "Umowa nie może utrudnić kupującemu wykonania uprawnień z tytułu rękojmi",
+   "modalnosc": "zakaz",
+   "podmiot": "strony",
+   "czynnosc": "utrudnienie_wykonania_uprawnien_z_rekojmi",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_na_raty"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_584_2",
+    "linia": 812,
+    "kod": "/-- art. 584 § 2: utrudnienie_wykonania_uprawnien_z_rekojmi (czynnosc 97) -/\ndef n_kc_584_2 : Norma :=\n  { id := 160, podmiot := 11, modalnosc := zakaz, czynnosc := 97,\n    warunki := [119, 105], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-585-0": {
+   "id": "kc-585-0",
+   "przepis": "art. 585",
+   "cytat": "Kupujący może płacić raty przed terminem płatności",
+   "modalnosc": "uprawnienie",
+   "podmiot": "kupujący",
+   "czynnosc": "przedterminowa_zaplata_raty",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_na_raty"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_585_0",
+    "linia": 817,
+    "kod": "/-- art. 585: przedterminowa_zaplata_raty (czynnosc 50) -/\ndef n_kc_585_0 : Norma :=\n  { id := 161, podmiot := 9, modalnosc := uprawnienie, czynnosc := 50,\n    warunki := [119, 105], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-585-0b": {
+   "id": "kc-585-0b",
+   "przepis": "art. 585",
+   "cytat": "kupujący może odliczyć kwotę, która odpowiada wysokości stopy procentowej obowiązującej dla danego rodzaju kredytów Narodowego Banku Polskiego",
+   "modalnosc": "uprawnienie",
+   "podmiot": "kupujący",
+   "czynnosc": "odliczenie_odsetek_przy_przedterminowej_zaplacie",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_na_raty",
+    "przedterminowa_zaplata_raty"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_585_0b",
+    "linia": 822,
+    "kod": "/-- art. 585: odliczenie_odsetek_przy_przedterminowej_zaplacie (czynnosc 22) -/\ndef n_kc_585_0b : Norma :=\n  { id := 162, podmiot := 9, modalnosc := uprawnienie, czynnosc := 22,\n    warunki := [119, 105, 66], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-586-1": {
+   "id": "kc-586-1",
+   "przepis": "art. 586 § 1",
+   "cytat": "Zastrzeżenie natychmiastowej wymagalności nieuiszczonej ceny na wypadek uchybienia terminom poszczególnych rat jest skuteczne tylko wtedy, gdy było uczynione na piśmie przy zawarciu umowy, a kupujący jest w zwłoce z zapłatą co najmniej dwóch rat, łączna zaś suma zaległych rat przewyższa jedną piątą część umówionej ceny",
+   "modalnosc": "definicja",
+   "podmiot": "strony",
+   "czynnosc": "skutecznosc_zastrzezenia_natychmiastowej_wymagalnosci",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_na_raty",
+    "zastrzezenie_na_pismie_przy_zawarciu_umowy",
+    "zwloka_z_co_najmniej_dwoma_ratami",
+    "zalegle_raty_ponad_jedna_piata_ceny"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_586_1",
+    "linia": 827,
+    "kod": "/-- art. 586 § 1: skutecznosc_zastrzezenia_natychmiastowej_wymagalnosci (czynnosc 63) -/\ndef n_kc_586_1 : Norma :=\n  { id := 163, podmiot := 11, modalnosc := definicja, czynnosc := 63,\n    warunki := [119, 105, 166, 181, 158], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-586-2": {
+   "id": "kc-586-2",
+   "przepis": "art. 586 § 2",
+   "cytat": "Sprzedawca może odstąpić od umowy z powodu niezapłacenia ceny tylko wtedy, gdy kupujący jest w zwłoce z zapłatą co najmniej dwóch rat, a łączna suma zaległych rat przewyższa jedną piątą część umówionej ceny",
+   "modalnosc": "uprawnienie",
+   "podmiot": "sprzedawca",
+   "czynnosc": "odstapienie_od_umowy_z_powodu_niezaplacenia_ceny",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_na_raty",
+    "zwloka_z_co_najmniej_dwoma_ratami",
+    "zalegle_raty_ponad_jedna_piata_ceny",
+    "bezskuteczny_uplyw_terminu_dodatkowego_do_zaplaty"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_586_2",
+    "linia": 832,
+    "kod": "/-- art. 586 § 2: odstapienie_od_umowy_z_powodu_niezaplacenia_ceny (czynnosc 32) -/\ndef n_kc_586_2 : Norma :=\n  { id := 164, podmiot := 10, modalnosc := uprawnienie, czynnosc := 32,\n    warunki := [119, 105, 181, 158, 4], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-586-2b": {
+   "id": "kc-586-2b",
+   "przepis": "art. 586 § 2",
+   "cytat": "sprzedawca powinien wyznaczyć kupującemu odpowiedni termin dodatkowy do zapłacenia zaległości",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "wyznaczenie_terminu_dodatkowego_do_zaplaty_zaleglosci",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_na_raty",
+    "zwloka_z_co_najmniej_dwoma_ratami",
+    "zalegle_raty_ponad_jedna_piata_ceny",
+    "zamiar_odstapienia_od_umowy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_586_2b",
+    "linia": 837,
+    "kod": "/-- art. 586 § 2: wyznaczenie_terminu_dodatkowego_do_zaplaty_zaleglosci (czynnosc 130) -/\ndef n_kc_586_2b : Norma :=\n  { id := 165, podmiot := 10, modalnosc := obowiazek, czynnosc := 130,\n    warunki := [119, 105, 181, 158, 159], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-586-3": {
+   "id": "kc-586-3",
+   "przepis": "art. 586 § 3",
+   "cytat": "Postanowienia umowne mniej korzystne dla kupującego są nieważne.",
+   "modalnosc": "zakaz",
+   "podmiot": "strony",
+   "czynnosc": "postanowienia_mniej_korzystne_dla_kupujacego_w_art_586",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_na_raty"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_586_3",
+    "linia": 842,
+    "kod": "/-- art. 586 § 3: postanowienia_mniej_korzystne_dla_kupujacego_w_art_586 (czynnosc 44) -/\ndef n_kc_586_3 : Norma :=\n  { id := 166, podmiot := 11, modalnosc := zakaz, czynnosc := 44,\n    warunki := [119, 105], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-586-3b": {
+   "id": "kc-586-3b",
+   "przepis": "art. 586 § 3",
+   "cytat": "Zamiast nich stosuje się przepisy niniejszego artykułu",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "stosowanie_art_586_zamiast_postanowien_umownych",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_na_raty",
+    "postanowienie_mniej_korzystne_dla_kupujacego"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_586_3b",
+    "linia": 847,
+    "kod": "/-- art. 586 § 3: stosowanie_art_586_zamiast_postanowien_umownych (czynnosc 78) -/\ndef n_kc_586_3b : Norma :=\n  { id := 167, podmiot := 2, modalnosc := definicja, czynnosc := 78,\n    warunki := [119, 105, 60], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-587-0": {
+   "id": "kc-587-0",
+   "przepis": "art. 587",
+   "cytat": "Przepisów rozdziału niniejszego nie stosuje się do sprzedaży na raty, jeżeli kupujący nabył rzecz w zakresie działalności swego przedsiębiorstwa",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "wylaczenie_przepisow_o_sprzedazy_na_raty",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_na_raty",
+    "kupujacy_nabyl_rzecz_w_zakresie_dzialalnosci_przedsiebiorstwa"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_587_0",
+    "linia": 852,
+    "kod": "/-- art. 587: wylaczenie_przepisow_o_sprzedazy_na_raty (czynnosc 124) -/\ndef n_kc_587_0 : Norma :=\n  { id := 168, podmiot := 2, modalnosc := definicja, czynnosc := 124,\n    warunki := [119, 105, 31], bez := [], wyjatkiOd := [159, 160, 161, 162, 163, 164, 165, 166],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-588-1": {
+   "id": "kc-588-1",
+   "przepis": "art. 588 § 1",
+   "cytat": "Przepisy rozdziału niniejszego stosuje się odpowiednio w wypadkach, gdy rzecz ruchoma zostaje sprzedana osobie fizycznej korzystającej z kredytu udzielonego w tym celu przez bank",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "stosowanie_przepisow_o_sprzedazy_na_raty_do_sprzedazy_kredytowanej",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ruchoma",
+    "kupujacy_osoba_fizyczna",
+    "kredyt_bankowy_splacany_ratami",
+    "rzecz_wydana_przed_calkowita_splata_kredytu"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_588_1",
+    "linia": 857,
+    "kod": "/-- art. 588 § 1: stosowanie_przepisow_o_sprzedazy_na_raty_do_sprzedazy_kredytowanej (czynnosc 82) -/\ndef n_kc_588_1 : Norma :=\n  { id := 169, podmiot := 2, modalnosc := definicja, czynnosc := 82,\n    warunki := [119, 84, 33, 29, 90], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-588-2": {
+   "id": "kc-588-2",
+   "przepis": "art. 588 § 2",
+   "cytat": "przysługuje mu ustawowe prawo zastawu na rzeczy sprzedanej, dopóki rzecz znajduje się u kupującego",
+   "modalnosc": "uprawnienie",
+   "podmiot": "inny:bank_kredytujacy",
+   "czynnosc": "ustawowe_prawo_zastawu_banku",
+   "warunki": [
+    "umowa_sprzedazy",
+    "kredyt_bankowy_splacany_ratami",
+    "rzecz_znajduje_sie_u_kupujacego"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_588_2",
+    "linia": 862,
+    "kod": "/-- art. 588 § 2: ustawowe_prawo_zastawu_banku (czynnosc 94) -/\ndef n_kc_588_2 : Norma :=\n  { id := 170, podmiot := 0, modalnosc := uprawnienie, czynnosc := 94,\n    warunki := [119, 29, 93], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-588-3": {
+   "id": "kc-588-3",
+   "przepis": "art. 588 § 3",
+   "cytat": "Odpowiedzialność z tytułu rękojmi za wady rzeczy ponosi wyłącznie sprzedawca",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "odpowiedzialnosc_z_tytulu_rekojmi",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "kredyt_bankowy_splacany_ratami"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_588_3",
+    "linia": 867,
+    "kod": "/-- art. 588 § 3: odpowiedzialnosc_z_tytulu_rekojmi (czynnosc 26) -/\ndef n_kc_588_3 : Norma :=\n  { id := 171, podmiot := 10, modalnosc := obowiazek, czynnosc := 26,\n    warunki := [119, 77, 29], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-589-0": {
+   "id": "kc-589-0",
+   "przepis": "art. 589",
+   "cytat": "poczytuje się w razie wątpliwości, że przeniesienie własności rzeczy nastąpiło pod warunkiem zawieszającym",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "przeniesienie_wlasnosci_pod_warunkiem_zawieszajacym",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ruchoma",
+    "zastrzezenie_wlasnosci_do_uiszczenia_ceny",
+    "watpliwosci_co_do_woli_stron"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_589_0",
+    "linia": 872,
+    "kod": "/-- art. 589: przeniesienie_wlasnosci_pod_warunkiem_zawieszajacym (czynnosc 55) -/\ndef n_kc_589_0 : Norma :=\n  { id := 172, podmiot := 2, modalnosc := definicja, czynnosc := 55,\n    warunki := [119, 84, 169, 135], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-590-1": {
+   "id": "kc-590-1",
+   "przepis": "art. 590 § 1",
+   "cytat": "zastrzeżenie własności powinno być stwierdzone pismem",
+   "modalnosc": "obowiazek",
+   "podmiot": "strony",
+   "czynnosc": "stwierdzenie_zastrzezenia_wlasnosci_pismem",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_wydana_kupujacemu",
+    "zastrzezenie_wlasnosci_do_uiszczenia_ceny"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_590_1",
+    "linia": 877,
+    "kod": "/-- art. 590 § 1: stwierdzenie_zastrzezenia_wlasnosci_pismem (czynnosc 85) -/\ndef n_kc_590_1 : Norma :=\n  { id := 173, podmiot := 11, modalnosc := obowiazek, czynnosc := 85,\n    warunki := [119, 89, 169], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-590-1b": {
+   "id": "kc-590-1b",
+   "przepis": "art. 590 § 1",
+   "cytat": "Jest ono skuteczne względem wierzycieli kupującego, jeżeli pismo ma datę pewną",
+   "modalnosc": "definicja",
+   "podmiot": "strony",
+   "czynnosc": "skutecznosc_zastrzezenia_wlasnosci_wobec_wierzycieli",
+   "warunki": [
+    "umowa_sprzedazy",
+    "zastrzezenie_wlasnosci_do_uiszczenia_ceny",
+    "pismo_ma_date_pewna"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_590_1b",
+    "linia": 882,
+    "kod": "/-- art. 590 § 1: skutecznosc_zastrzezenia_wlasnosci_wobec_wierzycieli (czynnosc 64) -/\ndef n_kc_590_1b : Norma :=\n  { id := 174, podmiot := 11, modalnosc := definicja, czynnosc := 64,\n    warunki := [119, 169, 59], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-591-0": {
+   "id": "kc-591-0",
+   "przepis": "art. 591",
+   "cytat": "sprzedawca odbierając rzecz może żądać odpowiedniego wynagrodzenia za zużycie lub uszkodzenie rzeczy",
+   "modalnosc": "uprawnienie",
+   "podmiot": "sprzedawca",
+   "czynnosc": "zadanie_wynagrodzenia_za_zuzycie_lub_uszkodzenie_rzeczy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "zastrzezenie_wlasnosci_do_uiszczenia_ceny",
+    "odbior_rzeczy_przez_sprzedawce"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_591_0",
+    "linia": 887,
+    "kod": "/-- art. 591: zadanie_wynagrodzenia_za_zuzycie_lub_uszkodzenie_rzeczy (czynnosc 144) -/\ndef n_kc_591_0 : Norma :=\n  { id := 175, podmiot := 10, modalnosc := uprawnienie, czynnosc := 144,\n    warunki := [119, 169, 47], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-592-1": {
+   "id": "kc-592-1",
+   "przepis": "art. 592 § 1",
+   "cytat": "poczytuje się w razie wątpliwości za zawartą pod warunkiem zawieszającym, że kupujący uzna przedmiot sprzedaży za dobry",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "warunek_zawieszajacy_uznania_przedmiotu_za_dobry",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_na_probe_lub_z_zastrzezeniem_zbadania",
+    "watpliwosci_co_do_woli_stron"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_592_1",
+    "linia": 892,
+    "kod": "/-- art. 592 § 1: warunek_zawieszajacy_uznania_przedmiotu_za_dobry (czynnosc 105) -/\ndef n_kc_592_1 : Norma :=\n  { id := 176, podmiot := 2, modalnosc := definicja, czynnosc := 105,\n    warunki := [119, 104, 135], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-592-1b": {
+   "id": "kc-592-1b",
+   "przepis": "art. 592 § 1",
+   "cytat": "sprzedawca może wyznaczyć kupującemu odpowiedni termin",
+   "modalnosc": "uprawnienie",
+   "podmiot": "sprzedawca",
+   "czynnosc": "wyznaczenie_terminu_proby_lub_zbadania",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_na_probe_lub_z_zastrzezeniem_zbadania",
+    "brak_termin_proby_oznaczony_w_umowie"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_592_1b",
+    "linia": 897,
+    "kod": "/-- art. 592 § 1: wyznaczenie_terminu_proby_lub_zbadania (czynnosc 131) -/\ndef n_kc_592_1b : Norma :=\n  { id := 177, podmiot := 10, modalnosc := uprawnienie, czynnosc := 131,\n    warunki := [119, 104], bez := [111], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-592-2": {
+   "id": "kc-592-2",
+   "przepis": "art. 592 § 2",
+   "cytat": "uważa się, że uznał przedmiot sprzedaży za dobry",
+   "modalnosc": "definicja",
+   "podmiot": "kupujący",
+   "czynnosc": "uznanie_przedmiotu_sprzedazy_za_dobry",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_na_probe_lub_z_zastrzezeniem_zbadania",
+    "rzecz_odebrana_przez_kupujacego",
+    "brak_oswiadczenie_kupujacego_w_terminie"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_592_2",
+    "linia": 902,
+    "kod": "/-- art. 592 § 2: uznanie_przedmiotu_sprzedazy_za_dobry (czynnosc 98) -/\ndef n_kc_592_2 : Norma :=\n  { id := 178, podmiot := 9, modalnosc := definicja, czynnosc := 98,\n    warunki := [119, 104, 81], bez := [54], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-593-1": {
+   "id": "kc-593-1",
+   "przepis": "art. 593 § 1",
+   "cytat": "Prawo odkupu może być zastrzeżone na czas nieprzenoszący lat pięciu",
+   "modalnosc": "uprawnienie",
+   "podmiot": "strony",
+   "czynnosc": "zastrzezenie_prawa_odkupu",
+   "warunki": [
+    "umowa_sprzedazy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_593_1",
+    "linia": 907,
+    "kod": "/-- art. 593 § 1: zastrzezenie_prawa_odkupu (czynnosc 152) -/\ndef n_kc_593_1 : Norma :=\n  { id := 179, podmiot := 11, modalnosc := uprawnienie, czynnosc := 152,\n    warunki := [119], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-593-1b": {
+   "id": "kc-593-1b",
+   "przepis": "art. 593 § 1",
+   "cytat": "termin dłuższy ulega skróceniu do lat pięciu",
+   "modalnosc": "definicja",
+   "podmiot": "strony",
+   "czynnosc": "skrocenie_terminu_odkupu_do_pieciu_lat",
+   "warunki": [
+    "umowa_sprzedazy",
+    "prawo_odkupu",
+    "termin_odkupu_dluzszy_niz_piec_lat"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_593_1b",
+    "linia": 912,
+    "kod": "/-- art. 593 § 1: skrocenie_terminu_odkupu_do_pieciu_lat (czynnosc 62) -/\ndef n_kc_593_1b : Norma :=\n  { id := 180, podmiot := 11, modalnosc := definicja, czynnosc := 62,\n    warunki := [119, 63, 110], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-593-2": {
+   "id": "kc-593-2",
+   "przepis": "art. 593 § 2",
+   "cytat": "Prawo odkupu wykonywa się przez oświadczenie sprzedawcy złożone kupującemu",
+   "modalnosc": "kompetencja",
+   "podmiot": "sprzedawca",
+   "czynnosc": "wykonanie_prawa_odkupu",
+   "warunki": [
+    "umowa_sprzedazy",
+    "prawo_odkupu"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_593_2",
+    "linia": 917,
+    "kod": "/-- art. 593 § 2: wykonanie_prawa_odkupu (czynnosc 116) -/\ndef n_kc_593_2 : Norma :=\n  { id := 181, podmiot := 10, modalnosc := kompetencja, czynnosc := 116,\n    warunki := [119, 63], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-593-2b": {
+   "id": "kc-593-2b",
+   "przepis": "art. 593 § 2",
+   "cytat": "oświadczenie o wykonaniu prawa odkupu powinno być złożone w tej samej formie",
+   "modalnosc": "obowiazek",
+   "podmiot": "sprzedawca",
+   "czynnosc": "zachowanie_formy_oswiadczenia_o_odkupie",
+   "warunki": [
+    "umowa_sprzedazy",
+    "prawo_odkupu",
+    "zawarcie_umowy_sprzedazy_wymagalo_szczegolnej_formy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_593_2b",
+    "linia": 922,
+    "kod": "/-- art. 593 § 2: zachowanie_formy_oswiadczenia_o_odkupie (czynnosc 133) -/\ndef n_kc_593_2b : Norma :=\n  { id := 182, podmiot := 10, modalnosc := obowiazek, czynnosc := 133,\n    warunki := [119, 63, 171], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-594-1": {
+   "id": "kc-594-1",
+   "przepis": "art. 594 § 1",
+   "cytat": "kupujący obowiązany jest przenieść z powrotem na sprzedawcę własność kupionej rzeczy za zwrotem ceny i kosztów sprzedaży oraz za zwrotem nakładów",
+   "modalnosc": "obowiazek",
+   "podmiot": "kupujący",
+   "czynnosc": "przeniesienie_wlasnosci",
+   "warunki": [
+    "umowa_sprzedazy",
+    "prawo_odkupu",
+    "wykonanie_prawa_odkupu"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_594_1",
+    "linia": 927,
+    "kod": "/-- art. 594 § 1: przeniesienie_wlasnosci (czynnosc 54) -/\ndef n_kc_594_1 : Norma :=\n  { id := 183, podmiot := 9, modalnosc := obowiazek, czynnosc := 54,\n    warunki := [119, 63, 141], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-594-1b": {
+   "id": "kc-594-1b",
+   "przepis": "art. 594 § 1",
+   "cytat": "zwrot nakładów, które nie stanowiły nakładów koniecznych, należy się kupującemu tylko w granicach istniejącego zwiększenia wartości rzeczy",
+   "modalnosc": "definicja",
+   "podmiot": "kupujący",
+   "czynnosc": "zwrot_nakladow_niekoniecznych_w_granicach_zwiekszenia_wartosci",
+   "warunki": [
+    "umowa_sprzedazy",
+    "prawo_odkupu",
+    "wykonanie_prawa_odkupu",
+    "naklady_nie_byly_konieczne"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_594_1b",
+    "linia": 932,
+    "kod": "/-- art. 594 § 1: zwrot_nakladow_niekoniecznych_w_granicach_zwiekszenia_wartosci (czynnosc 170) -/\ndef n_kc_594_1b : Norma :=\n  { id := 184, podmiot := 9, modalnosc := definicja, czynnosc := 170,\n    warunki := [119, 63, 141, 38], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-594-2": {
+   "id": "kc-594-2",
+   "przepis": "art. 594 § 2",
+   "cytat": "sprzedawca może żądać obniżenia ceny odkupu do wartości rzeczy w chwili wykonania prawa odkupu",
+   "modalnosc": "uprawnienie",
+   "podmiot": "sprzedawca",
+   "czynnosc": "zadanie_obnizenia_ceny_odkupu",
+   "warunki": [
+    "umowa_sprzedazy",
+    "prawo_odkupu",
+    "cena_odkupu_przenosi_cene_i_koszty_sprzedazy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_594_2",
+    "linia": 937,
+    "kod": "/-- art. 594 § 2: zadanie_obnizenia_ceny_odkupu (czynnosc 142) -/\ndef n_kc_594_2 : Norma :=\n  { id := 185, podmiot := 10, modalnosc := uprawnienie, czynnosc := 142,\n    warunki := [119, 63, 5], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-595-1": {
+   "id": "kc-595-1",
+   "przepis": "art. 595 § 1",
+   "cytat": "Prawo odkupu jest niezbywalne i niepodzielne.",
+   "modalnosc": "zakaz",
+   "podmiot": "sprzedawca",
+   "czynnosc": "zbycie_lub_podzial_prawa_odkupu",
+   "warunki": [
+    "umowa_sprzedazy",
+    "prawo_odkupu"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_595_1",
+    "linia": 942,
+    "kod": "/-- art. 595 § 1: zbycie_lub_podzial_prawa_odkupu (czynnosc 164) -/\ndef n_kc_595_1 : Norma :=\n  { id := 186, podmiot := 10, modalnosc := zakaz, czynnosc := 164,\n    warunki := [119, 63], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-595-2": {
+   "id": "kc-595-2",
+   "przepis": "art. 595 § 2",
+   "cytat": "pozostali mogą je wykonać w całości",
+   "modalnosc": "uprawnienie",
+   "podmiot": "inny:wspoluprawniony_do_odkupu",
+   "czynnosc": "wykonanie_prawa_odkupu_w_calosci",
+   "warunki": [
+    "umowa_sprzedazy",
+    "prawo_odkupu",
+    "kilku_uprawnionych_do_odkupu",
+    "niektorzy_uprawnieni_nie_wykonuja_prawa"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_595_2",
+    "linia": 947,
+    "kod": "/-- art. 595 § 2: wykonanie_prawa_odkupu_w_calosci (czynnosc 117) -/\ndef n_kc_595_2 : Norma :=\n  { id := 187, podmiot := 7, modalnosc := uprawnienie, czynnosc := 117,\n    warunki := [119, 63, 24, 40], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-596-0": {
+   "id": "kc-596-0",
+   "przepis": "art. 596",
+   "cytat": "stosuje się w braku przepisów szczególnych przepisy niniejszego rozdziału",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "stosowanie_przepisow_o_prawie_odkupu_do_pierwokupu",
+   "warunki": [
+    "prawo_pierwokupu",
+    "brak_przepis_szczegolny"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_596_0",
+    "linia": 952,
+    "kod": "/-- art. 596: stosowanie_przepisow_o_prawie_odkupu_do_pierwokupu (czynnosc 81) -/\ndef n_kc_596_0 : Norma :=\n  { id := 188, podmiot := 2, modalnosc := definicja, czynnosc := 81,\n    warunki := [64], bez := [67], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-597-1": {
+   "id": "kc-597-1",
+   "przepis": "art. 597 § 1",
+   "cytat": "Rzecz, której dotyczy prawo pierwokupu, może być sprzedana osobie trzeciej tylko pod warunkiem, że uprawniony do pierwokupu swego prawa nie wykona",
+   "modalnosc": "zakaz",
+   "podmiot": "inny:zobowiazany_z_pierwokupu",
+   "czynnosc": "sprzedaz_rzeczy_osobie_trzeciej_bezwarunkowo",
+   "warunki": [
+    "prawo_pierwokupu"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_597_1",
+    "linia": 957,
+    "kod": "/-- art. 597 § 1: sprzedaz_rzeczy_osobie_trzeciej_bezwarunkowo (czynnosc 70) -/\ndef n_kc_597_1 : Norma :=\n  { id := 189, podmiot := 8, modalnosc := zakaz, czynnosc := 70,\n    warunki := [64], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-597-2": {
+   "id": "kc-597-2",
+   "przepis": "art. 597 § 2",
+   "cytat": "Prawo pierwokupu wykonywa się przez oświadczenie złożone zobowiązanemu",
+   "modalnosc": "kompetencja",
+   "podmiot": "inny:uprawniony_do_pierwokupu",
+   "czynnosc": "wykonanie_prawa_pierwokupu",
+   "warunki": [
+    "prawo_pierwokupu"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_597_2",
+    "linia": 962,
+    "kod": "/-- art. 597 § 2: wykonanie_prawa_pierwokupu (czynnosc 118) -/\ndef n_kc_597_2 : Norma :=\n  { id := 190, podmiot := 3, modalnosc := kompetencja, czynnosc := 118,\n    warunki := [64], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-597-2b": {
+   "id": "kc-597-2b",
+   "przepis": "art. 597 § 2",
+   "cytat": "oświadczenie o wykonaniu prawa pierwokupu powinno być złożone w tej samej formie",
+   "modalnosc": "obowiazek",
+   "podmiot": "inny:uprawniony_do_pierwokupu",
+   "czynnosc": "zachowanie_formy_oswiadczenia_o_pierwokupie",
+   "warunki": [
+    "prawo_pierwokupu",
+    "zawarcie_umowy_sprzedazy_wymagalo_szczegolnej_formy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_597_2b",
+    "linia": 967,
+    "kod": "/-- art. 597 § 2: zachowanie_formy_oswiadczenia_o_pierwokupie (czynnosc 134) -/\ndef n_kc_597_2b : Norma :=\n  { id := 191, podmiot := 3, modalnosc := obowiazek, czynnosc := 134,\n    warunki := [64, 171], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-598-1": {
+   "id": "kc-598-1",
+   "przepis": "art. 598 § 1",
+   "cytat": "Zobowiązany z tytułu prawa pierwokupu powinien niezwłocznie zawiadomić uprawnionego o treści umowy sprzedaży zawartej z osobą trzecią",
+   "modalnosc": "obowiazek",
+   "podmiot": "inny:zobowiazany_z_pierwokupu",
+   "czynnosc": "zawiadomienie_uprawnionego_o_umowie_z_osoba_trzecia",
+   "warunki": [
+    "prawo_pierwokupu",
+    "umowa_sprzedazy_z_osoba_trzecia_zawarta"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_598_1",
+    "linia": 972,
+    "kod": "/-- art. 598 § 1: zawiadomienie_uprawnionego_o_umowie_z_osoba_trzecia (czynnosc 159) -/\ndef n_kc_598_1 : Norma :=\n  { id := 192, podmiot := 8, modalnosc := obowiazek, czynnosc := 159,\n    warunki := [64, 120], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-598-2": {
+   "id": "kc-598-2",
+   "przepis": "art. 598 § 2",
+   "cytat": "Prawo pierwokupu co do nieruchomości można wykonać w ciągu miesiąca, a co do innych rzeczy - w ciągu tygodnia od otrzymania zawiadomienia o sprzedaży, chyba że zostały zastrzeżone inne terminy",
+   "modalnosc": "uprawnienie",
+   "podmiot": "inny:uprawniony_do_pierwokupu",
+   "czynnosc": "wykonanie_prawa_pierwokupu",
+   "warunki": [
+    "prawo_pierwokupu",
+    "otrzymanie_zawiadomienia_o_sprzedazy",
+    "brak_odmiennej_umowy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_598_2",
+    "linia": 977,
+    "kod": "/-- art. 598 § 2: wykonanie_prawa_pierwokupu (czynnosc 118) -/\ndef n_kc_598_2 : Norma :=\n  { id := 193, podmiot := 3, modalnosc := uprawnienie, czynnosc := 118,\n    warunki := [64, 56], bez := [48], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-599-1": {
+   "id": "kc-599-1",
+   "przepis": "art. 599 § 1",
+   "cytat": "ponosi on odpowiedzialność za wynikłą stąd szkodę",
+   "modalnosc": "obowiazek",
+   "podmiot": "inny:zobowiazany_z_pierwokupu",
+   "czynnosc": "naprawienie_szkody_uprawnionego_z_pierwokupu",
+   "warunki": [
+    "prawo_pierwokupu",
+    "sprzedaz_bezwarunkowa_albo_brak_lub_falszywe_zawiadomienie_o_sprzedazy"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_599_1",
+    "linia": 982,
+    "kod": "/-- art. 599 § 1: naprawienie_szkody_uprawnionego_z_pierwokupu (czynnosc 14) -/\ndef n_kc_599_1 : Norma :=\n  { id := 194, podmiot := 8, modalnosc := obowiazek, czynnosc := 14,\n    warunki := [64, 101], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-599-2": {
+   "id": "kc-599-2",
+   "przepis": "art. 599 § 2",
+   "cytat": "sprzedaż dokonana bezwarunkowo jest nieważna",
+   "modalnosc": "definicja",
+   "podmiot": "inny:zobowiazany_z_pierwokupu",
+   "czynnosc": "niewaznosc_sprzedazy_bezwarunkowej",
+   "warunki": [
+    "prawo_pierwokupu",
+    "pierwokup_z_mocy_ustawy_dla_skarbu_panstwa_jst_wspolwlasciciela_lub_dzierzawcy",
+    "sprzedaz_bezwarunkowa"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_599_2",
+    "linia": 987,
+    "kod": "/-- art. 599 § 2: niewaznosc_sprzedazy_bezwarunkowej (czynnosc 15) -/\ndef n_kc_599_2 : Norma :=\n  { id := 195, podmiot := 8, modalnosc := definicja, czynnosc := 15,\n    warunki := [64, 57, 100], bez := [], wyjatkiOd := [194],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-600-1": {
+   "id": "kc-600-1",
+   "przepis": "art. 600 § 1",
+   "cytat": "dochodzi do skutku między zobowiązanym a uprawnionym umowa sprzedaży tej samej treści, co umowa zawarta przez zobowiązanego z osobą trzecią, chyba że przepis szczególny stanowi inaczej",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "zawarcie_umowy_sprzedazy_przez_wykonanie_pierwokupu",
+   "warunki": [
+    "prawo_pierwokupu",
+    "wykonanie_prawa_pierwokupu",
+    "brak_przepis_szczegolny"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_600_1",
+    "linia": 992,
+    "kod": "/-- art. 600 § 1: zawarcie_umowy_sprzedazy_przez_wykonanie_pierwokupu (czynnosc 153) -/\ndef n_kc_600_1 : Norma :=\n  { id := 196, podmiot := 2, modalnosc := definicja, czynnosc := 153,\n    warunki := [64, 142], bez := [67], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-600-1b": {
+   "id": "kc-600-1b",
+   "przepis": "art. 600 § 1",
+   "cytat": "postanowienia umowy z osobą trzecią, mające na celu udaremnienie prawa pierwokupu, są względem uprawnionego bezskuteczne",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "bezskutecznosc_postanowien_udaremniajacych_pierwokup",
+   "warunki": [
+    "prawo_pierwokupu",
+    "postanowienie_umowy_z_osoba_trzecia_udaremnia_pierwokup"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_600_1b",
+    "linia": 997,
+    "kod": "/-- art. 600 § 1: bezskutecznosc_postanowien_udaremniajacych_pierwokup (czynnosc 1) -/\ndef n_kc_600_1b : Norma :=\n  { id := 197, podmiot := 2, modalnosc := definicja, czynnosc := 1,\n    warunki := [64, 61], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-600-2": {
+   "id": "kc-600-2",
+   "przepis": "art. 600 § 2",
+   "cytat": "może on swe prawo wykonać uiszczając wartość tych świadczeń",
+   "modalnosc": "uprawnienie",
+   "podmiot": "inny:uprawniony_do_pierwokupu",
+   "czynnosc": "wykonanie_prawa_pierwokupu",
+   "warunki": [
+    "prawo_pierwokupu",
+    "swiadczenia_dodatkowe_w_umowie_z_osoba_trzecia_niemozliwe_do_spelnienia_przez_uprawnionego"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_600_2",
+    "linia": 1002,
+    "kod": "/-- art. 600 § 2: wykonanie_prawa_pierwokupu (czynnosc 118) -/\ndef n_kc_600_2 : Norma :=\n  { id := 198, podmiot := 3, modalnosc := uprawnienie, czynnosc := 118,\n    warunki := [64, 109], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-600-2b": {
+   "id": "kc-600-2b",
+   "przepis": "art. 600 § 2",
+   "cytat": "takie świadczenie dodatkowe uważa się za niezastrzeżone",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "uznanie_swiadczenia_dodatkowego_za_niezastrzezone",
+   "warunki": [
+    "prawo_pierwokupu",
+    "pierwokup_z_mocy_ustawy_dla_skarbu_panstwa_lub_jst",
+    "swiadczenia_dodatkowe_w_umowie_z_osoba_trzecia_niemozliwe_do_spelnienia_przez_uprawnionego"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_600_2b",
+    "linia": 1007,
+    "kod": "/-- art. 600 § 2: uznanie_swiadczenia_dodatkowego_za_niezastrzezone (czynnosc 99) -/\ndef n_kc_600_2b : Norma :=\n  { id := 199, podmiot := 2, modalnosc := definicja, czynnosc := 99,\n    warunki := [64, 58, 109], bez := [], wyjatkiOd := [198],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-601-0": {
+   "id": "kc-601-0",
+   "przepis": "art. 601",
+   "cytat": "uprawniony do pierwokupu może z tego terminu skorzystać tylko wtedy, gdy zabezpieczy zapłatę ceny",
+   "modalnosc": "uprawnienie",
+   "podmiot": "inny:uprawniony_do_pierwokupu",
+   "czynnosc": "skorzystanie_z_pozniejszego_terminu_zaplaty_ceny",
+   "warunki": [
+    "prawo_pierwokupu",
+    "cena_platna_w_terminie_pozniejszym",
+    "zabezpieczenie_zaplaty_ceny"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_601_0",
+    "linia": 1012,
+    "kod": "/-- art. 601: skorzystanie_z_pozniejszego_terminu_zaplaty_ceny (czynnosc 61) -/\ndef n_kc_601_0 : Norma :=\n  { id := 200, podmiot := 3, modalnosc := uprawnienie, czynnosc := 61,\n    warunki := [64, 9, 154], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-601-0b": {
+   "id": "kc-601-0b",
+   "przepis": "art. 601",
+   "cytat": "Przepisu tego nie stosuje się, gdy uprawnionym jest państwowa jednostka organizacyjna",
+   "modalnosc": "definicja",
+   "podmiot": "inny:ogol_adresatow",
+   "czynnosc": "wylaczenie_wymogu_zabezpieczenia_zaplaty_ceny",
+   "warunki": [
+    "prawo_pierwokupu",
+    "uprawniony_jest_panstwowa_jednostka_organizacyjna"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_601_0b",
+    "linia": 1017,
+    "kod": "/-- art. 601: wylaczenie_wymogu_zabezpieczenia_zaplaty_ceny (czynnosc 126) -/\ndef n_kc_601_0b : Norma :=\n  { id := 201, podmiot := 2, modalnosc := definicja, czynnosc := 126,\n    warunki := [64, 123], bez := [], wyjatkiOd := [200],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-602-1": {
+   "id": "kc-602-1",
+   "przepis": "art. 602 § 1",
+   "cytat": "Prawo pierwokupu jest niezbywalne.",
+   "modalnosc": "zakaz",
+   "podmiot": "inny:uprawniony_do_pierwokupu",
+   "czynnosc": "zbycie_prawa_pierwokupu",
+   "warunki": [
+    "prawo_pierwokupu"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_602_1",
+    "linia": 1022,
+    "kod": "/-- art. 602 § 1: zbycie_prawa_pierwokupu (czynnosc 165) -/\ndef n_kc_602_1 : Norma :=\n  { id := 202, podmiot := 3, modalnosc := zakaz, czynnosc := 165,\n    warunki := [64], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-602-1b": {
+   "id": "kc-602-1b",
+   "przepis": "art. 602 § 1",
+   "cytat": "Jest ono niepodzielne, chyba że przepisy szczególne zezwalają na częściowe wykonanie tego prawa",
+   "modalnosc": "zakaz",
+   "podmiot": "inny:uprawniony_do_pierwokupu",
+   "czynnosc": "podzial_prawa_pierwokupu",
+   "warunki": [
+    "prawo_pierwokupu",
+    "brak_przepis_szczegolny_zezwalajacy_na_czesciowe_wykonanie"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_602_1b",
+    "linia": 1027,
+    "kod": "/-- art. 602 § 1: podzial_prawa_pierwokupu (czynnosc 36) -/\ndef n_kc_602_1b : Norma :=\n  { id := 203, podmiot := 3, modalnosc := zakaz, czynnosc := 36,\n    warunki := [64], bez := [69], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  },
+  "kc-602-2": {
+   "id": "kc-602-2",
+   "przepis": "art. 602 § 2",
+   "cytat": "pozostali mogą wykonać je w całości",
+   "modalnosc": "uprawnienie",
+   "podmiot": "inny:uprawniony_do_pierwokupu",
+   "czynnosc": "wykonanie_prawa_pierwokupu_w_calosci",
+   "warunki": [
+    "prawo_pierwokupu",
+    "kilku_uprawnionych_do_pierwokupu",
+    "niektorzy_uprawnieni_nie_wykonuja_prawa"
+   ],
+   "lean": {
+    "plik": "PlLaw/NormsKC.lean",
+    "nazwa": "n_kc_602_2",
+    "linia": 1032,
+    "kod": "/-- art. 602 § 2: wykonanie_prawa_pierwokupu_w_calosci (czynnosc 119) -/\ndef n_kc_602_2 : Norma :=\n  { id := 204, podmiot := 3, modalnosc := uprawnienie, czynnosc := 119,\n    warunki := [64, 25, 40], bez := [], wyjatkiOd := [],\n    szczegolnaWobec := [] }"
+   }
+  }
+ },
+ "kandydaci": [
+  {
+   "a": "kc-558-1",
+   "b": "kc-558-1b",
+   "klasa": "pozorna_wyjatek",
+   "czynnosc": "modyfikacja_odpowiedzialnosci_z_rekojmi",
+   "podmiot": "strony",
+   "modalnosci": [
+    "uprawnienie",
+    "zakaz"
+   ],
+   "przepisy": [
+    "art. 558 § 1",
+    "art. 558 § 1"
+   ],
+   "model": {
+    "kupujacy_konsument": true,
+    "kupujacy_zmuszony_wydac_rzecz_osobie_trzeciej": false,
+    "nabycie_na_wlasne_niebezpieczenstwo": false,
+    "przepis_szczegolny_dopuszczajacy_modyfikacje": false,
+    "sprzedawca_zatail_podstepnie_wade": false,
+    "umowa_sprzedazy": true,
+    "wada_prawna": false,
+    "wiedza_kupujacego_o_spornosci_praw": false
+   },
+   "cytaty": [
+    "Strony mogą odpowiedzialność z tytułu rękojmi rozszerzyć, ograniczyć lub wyłączyć.",
+    "Jeżeli kupującym jest konsument, ograniczenie lub wyłączenie odpowiedzialności z tytułu rękojmi jest dopuszczalne tylko w przypadkach określonych w przepisach szczególnych"
+   ],
+   "lean_konflikt": "pozorny_1"
+  },
+  {
+   "a": "kc-558-1",
+   "b": "kc-584-1",
+   "klasa": "pozorna_lex_specialis",
+   "czynnosc": "modyfikacja_odpowiedzialnosci_z_rekojmi",
+   "podmiot": "strony",
+   "modalnosci": [
+    "uprawnienie",
+    "zakaz"
+   ],
+   "przepisy": [
+    "art. 558 § 1",
+    "art. 584 § 1"
+   ],
+   "model": {
+    "kupujacy_konsument": false,
+    "kupujacy_nabyl_rzecz_w_zakresie_dzialalnosci_przedsiebiorstwa": false,
+    "kupujacy_zmuszony_wydac_rzecz_osobie_trzeciej": false,
+    "nabycie_na_wlasne_niebezpieczenstwo": false,
+    "przepis_szczegolny_dopuszczajacy_modyfikacje": false,
+    "sprzedawca_zatail_podstepnie_wade": false,
+    "sprzedaz_na_raty": true,
+    "umowa_sprzedazy": true,
+    "wada_prawna": false,
+    "wiedza_kupujacego_o_spornosci_praw": false
+   },
+   "cytaty": [
+    "Strony mogą odpowiedzialność z tytułu rękojmi rozszerzyć, ograniczyć lub wyłączyć.",
+    "Odpowiedzialność sprzedawcy z tytułu rękojmi za wady rzeczy sprzedanej na raty może być przez umowę wyłączona lub ograniczona tylko w wypadkach przewidzianych przez przepisy szczególne"
+   ],
+   "lean_konflikt": "pozorny_2"
+  },
+  {
+   "a": "kc-560-1b",
+   "b": "kc-560-4",
+   "klasa": "pozorna_lex_specialis",
+   "czynnosc": "odstapienie_od_umowy_z_powodu_wady",
+   "podmiot": "kupujący",
+   "modalnosci": [
+    "uprawnienie",
+    "zakaz"
+   ],
+   "przepisy": [
+    "art. 560 § 1",
+    "art. 560 § 4"
+   ],
+   "model": {
+    "niezwloczna_wymiana_lub_naprawa_przez_sprzedawce": false,
+    "rzecz_ma_wade": true,
+    "umowa_sprzedazy": true,
+    "wada_nieistotna": true
+   },
+   "cytaty": [
+    "kupujący może złożyć oświadczenie o obniżeniu ceny albo odstąpieniu od umowy, chyba że sprzedawca niezwłocznie i bez nadmiernych niedogodności dla kupującego wymieni rzecz wadliwą na wolną od wad albo wadę usunie",
+    "Kupujący nie może odstąpić od umowy, jeżeli wada jest nieistotna"
+   ],
+   "lean_konflikt": "pozorny_3"
+  },
+  {
+   "a": "kc-560-4",
+   "b": "kc-568-3",
+   "klasa": "pozorna_lex_specialis",
+   "czynnosc": "odstapienie_od_umowy_z_powodu_wady",
+   "podmiot": "kupujący",
+   "modalnosci": [
+    "zakaz",
+    "uprawnienie"
+   ],
+   "przepisy": [
+    "art. 560 § 4",
+    "art. 568 § 3"
+   ],
+   "model": {
+    "rzecz_ma_wade": true,
+    "umowa_sprzedazy": true,
+    "w_terminach_z_art_568_par_2": true,
+    "wada_nieistotna": true
+   },
+   "cytaty": [
+    "Kupujący nie może odstąpić od umowy, jeżeli wada jest nieistotna",
+    "kupujący może złożyć oświadczenie o odstąpieniu od umowy albo obniżeniu ceny z powodu wady rzeczy sprzedanej"
+   ],
+   "lean_konflikt": "pozorny_4"
+  }
+ ]
+}
