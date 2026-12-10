@@ -74,12 +74,12 @@ OGON_AKTU_RE = re.compile(
 DOTYCZACYM_RE = re.compile(r"dotycząc\w+\s+(?:przepis\w+\s+)?$")
 # nazwa aktu stoi PRZED odeslaniem: "przepisy Kodeksu postepowania ... z wyjatkiem art. 647", "W Kodeksie cywilnym
 # skresla sie art. 136 i art. 137", "przepisy Kodeksu X: art. 9-11, 127 § 1" (do odeslania same numery i spojniki)
-_LISTA_NUMEROW = (r"(?:(?:[\s,]|\bi\b|\boraz\b|\blub\b|\bw\b|[-–]|\d+[a-z]*(?:\^\d+[a-z]*)?|\bart\.|\bust\.|\bpkt\b|§|\blit\.|[a-z]\))*)$")
+_LISTA_NUMEROW = (r"(?:(?:[\s,]|\bi\b|\boraz\b|\blub\b|\bw\b|[-–]|\d+[a-z]*(?:\^\d+[a-z]*)?|\bart\.|\bust\.|\bpkt\b|§|\blit\.|[a-z]\))*+)$")
 PRZED_W_RE = re.compile(rf"(?:{_NAZWY_WLASNE})\b(?:\s+[a-ząćęłńóśźż]+){{0,3}}\s+w\s+" + _LISTA_NUMEROW)
 PRZED_NAZWA_RE = re.compile(
     rf"(?:{_NAZWY_WLASNE}|ustaw\w+\s+z\s+dnia|Dz\.\s*U\.)\b[^;:]{{0,250}}?(?:z\s+wyjątkiem|z\s+wyłączeniem|wyjątkiem|wyłączeniem|skreśla\s+się|uchyla\s+się"
     rf"|dodaje\s+się|zmienia\s+się|stosuje\s+się\s+odpowiednio|:)\s*(?:przepis\w*\s+)?"
-    rf"(?:(?:[\s,]|\bi\b|\boraz\b|\blub\b|\bw\b|[-–]|\d+[a-z]*(?:\^\d+[a-z]*)?|\bart\.|\bust\.|\bpkt\b|§|\blit\.|[a-z]\))*)$")
+    rf"(?:(?:[\s,]|\bi\b|\boraz\b|\blub\b|\bw\b|[-–]|\d+[a-z]*(?:\^\d+[a-z]*)?|\bart\.|\bust\.|\bpkt\b|§|\blit\.|[a-z]\))*+)$")
 # akt wskazany posrednio: "ustawy, o ktorej mowa w art. 1", "ustawy wymienionej w art. 1", "ustawy uchylanej w art. 214"
 AKT_POSREDNI_RE = re.compile(
     r"(?:ustaw\w+|rozporządzeni\w+|dekret\w*|kodeks\w*),?\s+(?:o\s+któr\w+\s+mowa|wymienion\w+|uchylan\w+|zmienian\w+"
@@ -88,7 +88,7 @@ WSKAZANIE_AKTU_RE = re.compile(r"(?:mowa|wymienion\w+|uchylan\w+|zmienian\w+|zmi
 # "pkt 5 w zakresie art. 5 ust. 2, art. 8 ust. 2 i art. 13", "w zakresie dodawanych art. 71b": przepisy aktu zmienianego
 PRZED_ZAKRES_RE = re.compile(
     r"(?:w\s+(?:zakresie|części)(?:\s+\w+){0,2}?|dodawan\w+|dotycząc\w+)\s+(?:przepis\w+\s+)?"
-    r"(?:(?:[\s,]|\bi\b|\boraz\b|\blub\b|\bw\b|[-–]|\d+[a-z]*(?:\^\d+[a-z]*)?|\bart\.|\bust\.|\bpkt\b|§|\blit\.|[a-z]\))*)$")
+    r"(?:(?:[\s,]|\bi\b|\boraz\b|\blub\b|\bw\b|[-–]|\d+[a-z]*(?:\^\d+[a-z]*)?|\bart\.|\bust\.|\bpkt\b|§|\blit\.|[a-z]\))*+)$")
 # przepisy koncowe: odeslanie do nieistniejacej jednostki to zwykle przepis aktu zmienianego, nie wlasnego
 # w jednostce (lub nadrzednej) pada nazwa innego aktu: brakujacy cel to prawie zawsze ten akt
 INNY_AKT_RE = re.compile(rf"(?:{_NAZWY_WLASNE})\b|ustaw\w+\s+z\s+dnia|Dz\.\s*U\.|\bustaw[yąie]\s+o\s+\w+"
