@@ -14,6 +14,11 @@ DATA = ROOT / "data"
 PDF = DATA / "pdf"
 
 
+def ma_html(p: pathlib.Path) -> bool:
+    # pusty HTML z API = tekst tylko w PDF
+    return p.exists() and p.stat().st_size > 0
+
+
 def main() -> None:
     PDF.mkdir(parents=True, exist_ok=True)
     aktualnosc = json.loads((DATA / "aktualnosc.json").read_text(encoding="utf-8"))
@@ -21,11 +26,11 @@ def main() -> None:
     for akt, info in sorted(aktualnosc.items()):
         _, rok, poz = akt.split("/")
         if info.get("tj"):
-            if (DATA / "html_tj" / f"{rok}_{poz}.html").exists():
+            if ma_html(DATA / "html_tj" / f"{rok}_{poz}.html"):
                 continue
             eli = info["tj"]
         else:
-            if (DATA / "html" / f"{rok}_{poz}.html").exists():
+            if ma_html(DATA / "html" / f"{rok}_{poz}.html"):
                 continue
             eli = akt
         _, erok, epoz = eli.split("/")
