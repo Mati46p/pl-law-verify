@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Widoki dowodów</title>
+<style>
+  :root { --tlo: #fafaf9; --tekst: #1c1917; }
+  @media (prefers-color-scheme: dark) { :root { --tlo: #1c1917; --tekst: #f5f5f4; } }
+  body { margin: 0; padding: 16px; background: var(--tlo); color: var(--tekst); font: 15px/1.5 system-ui, sans-serif; }
+  main { max-width: 1200px; margin: 0 auto; display: grid; gap: 32px; }
+  h1 { font-size: 1.3rem; margin: 0; }
+</style>
+<script type="module" src="../../web/komponenty/dowod-trojka.js"></script>
+<script type="module" src="../../web/komponenty/galeria-sprzecznosci.js"></script>
+</head>
+<body>
+<main>
+  <h1>Przepis → Lean → Z3</h1>
+  <dowod-trojka norma="kc-535-1"></dowod-trojka>
+  <h1>Galeria sprzeczności</h1>
+  <galeria-sprzecznosci></galeria-sprzecznosci>
+</main>
+<script type="module">
+  // Podgląd lokalny: serwer statyczny z katalogu głównego worktree (fetch nie działa z file://).
+  const dane = await (await fetch('../../results/dowody.json')).json();
+  await customElements.whenDefined('dowod-trojka');
+  const trojka = document.querySelector('dowod-trojka');
+  trojka.dane = dane;
+  const galeria = document.querySelector('galeria-sprzecznosci');
+  galeria.dane = dane;
+  galeria.addEventListener('wybierz-norme', e => {
+    trojka.setAttribute('norma', e.detail.id);
+    trojka.scrollIntoView({ behavior: 'smooth' });
+  });
+</script>
+</body>
+</html>
