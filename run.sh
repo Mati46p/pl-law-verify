@@ -96,4 +96,5 @@ printf '{\n "data": "%s",\n "lean": "%s",\n "git_commit": "%s",\n "tryb": "%s",\
 # raport czyta meta.json, wiec powstaje po nim
 "$PY" tools/report.py
 "$PY" tools/prawo_dane.py
+"$PY" tools/prawo_html.py
 echo "Gotowe: results/meta.json, results/report.html"
