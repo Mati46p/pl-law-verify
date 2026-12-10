@@ -60,6 +60,21 @@ def id_wniosku(u):
     return hashlib.sha1(surowe.encode("utf-8")).hexdigest()[:12]
 
 
+_SLEDZONE = {}
+
+
+def _sledzone_lean(korzen):
+    """Nazwy plikow PlLaw/Acts/*.lean sledzonych przez git; None, gdy korzen nie jest repo."""
+    if korzen not in _SLEDZONE:
+        try:
+            wyj = subprocess.run(["git", "-C", korzen, "ls-files", "PlLaw/Acts"], capture_output=True,
+                                 text=True, check=True).stdout
+            _SLEDZONE[korzen] = {Path(p).name for p in wyj.splitlines()}
+        except (OSError, subprocess.CalledProcessError):
+            _SLEDZONE[korzen] = None
+    return _SLEDZONE[korzen]
+
+
 def url_lean(eli, commit_hash, korzen):
     n = normalizuj_eli(eli)
     if not n or commit_hash in ("", "nieznany"):
@@ -67,6 +82,9 @@ def url_lean(eli, commit_hash, korzen):
     nazwa = "DU_" + n[3:].replace("/", "_") + ".lean"
     if not (Path(korzen) / "PlLaw" / "Acts" / nazwa).is_file():
         return None
+    sledzone = _sledzone_lean(str(korzen))
+    if sledzone is not None and nazwa not in sledzone:
+        return None  # plik nieskomitowany: link na GitHubie dalby 404
     return f"https://github.com/{REPO}/blob/{commit_hash}/PlLaw/Acts/{nazwa}"
 
 
