@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://z-dykty.pl/schema/prawo/akty_nazwy.schema.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "eli",
+      "tytul",
+      "skroty"
+    ],
+    "properties": {
+      "eli": {
+        "type": "string"
+      },
+      "tytul": {
+        "type": "string"
+      },
+      "skroty": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
