@@ -414,7 +414,8 @@ N("art. 598 § 2", "Prawo pierwokupu co do nieruchomości można wykonać w cią
 N("art. 599 § 1", "ponosi on odpowiedzialność za wynikłą stąd szkodę", ZOB, OB, "naprawienie_szkody_uprawnionego_z_pierwokupu",
   f"{PIER} sprzedaz_bezwarunkowa_albo_brak_lub_falszywe_zawiadomienie_o_sprzedazy")
 N("art. 599 § 2", "sprzedaż dokonana bezwarunkowo jest nieważna", ZOB, DE, "niewaznosc_sprzedazy_bezwarunkowej",
-  f"{PIER} pierwokup_z_mocy_ustawy_dla_skarbu_panstwa_jst_wspolwlasciciela_lub_dzierzawcy sprzedaz_bezwarunkowa")
+  f"{PIER} pierwokup_z_mocy_ustawy_dla_skarbu_panstwa_jst_wspolwlasciciela_lub_dzierzawcy sprzedaz_bezwarunkowa",
+  wyj=["art. 599 § 1"])
 N("art. 600 § 1", "dochodzi do skutku między zobowiązanym a uprawnionym umowa sprzedaży tej samej treści, co umowa zawarta przez zobowiązanego z osobą trzecią, chyba że przepis szczególny stanowi inaczej",
   OG, DE, "zawarcie_umowy_sprzedazy_przez_wykonanie_pierwokupu", f"{PIER} wykonanie_prawa_pierwokupu brak_przepis_szczegolny")
 N("art. 600 § 1", "postanowienia umowy z osobą trzecią, mające na celu udaremnienie prawa pierwokupu, są względem uprawnionego bezskuteczne", OG, DE,

@@ -3337,7 +3337,9 @@
    "pierwokup_z_mocy_ustawy_dla_skarbu_panstwa_jst_wspolwlasciciela_lub_dzierzawcy",
    "sprzedaz_bezwarunkowa"
   ],
-  "wyjatki_od": [],
+  "wyjatki_od": [
+   "kc-599-1"
+  ],
   "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""

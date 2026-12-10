@@ -987,7 +987,7 @@ def n_kc_599_1 : Norma :=
 /-- art. 599 § 2: niewaznosc_sprzedazy_bezwarunkowej (czynnosc 15) -/
 def n_kc_599_2 : Norma :=
   { id := 195, podmiot := 8, modalnosc := definicja, czynnosc := 15,
-    warunki := [64, 57, 100], bez := [], wyjatkiOd := [],
+    warunki := [64, 57, 100], bez := [], wyjatkiOd := [194],
     szczegolnaWobec := [] }
 /-- art. 600 § 1: zawarcie_umowy_sprzedazy_przez_wykonanie_pierwokupu (czynnosc 153) -/
 def n_kc_600_1 : Norma :=
