@@ -53,7 +53,7 @@ def niepusty(p: pathlib.Path | None) -> bool:
 def dodatkowe_z_drzew(html: dict[str, pathlib.Path], tj_pliki: dict[str, pathlib.Path], drzewa) -> list[str]:
     """Akty z data/acts bez pliku w data/html, ktore dzis sa pomijane, a maja drzewo HF:
     TJ pusty albo niepobrany (tekst z drzewa TJ), albo akt bez tj i bez textHTML (drzewo aktu).
-    Akty z niepustym TJ albo z textHTML niepobranym nie wchodza (zakres bez zmian)."""
+    Niepusty TJ wchodzi bez pierwotnego HTML; akty z textHTML niepobranym nie wchodza."""
     wynik = []
     for p in (DATA / "acts").glob("*/*.json"):
         stem = f"{p.parent.name}_{p.stem}"
@@ -62,7 +62,7 @@ def dodatkowe_z_drzew(html: dict[str, pathlib.Path], tj_pliki: dict[str, pathlib
         meta = metadane(p.parent.name, p.stem)
         tj = aktualnosc.najnowszy_tj(meta)
         if tj:
-            if not niepusty(tj_pliki.get(stem)) and tj in drzewa:
+            if niepusty(tj_pliki.get(stem)) or tj in drzewa:  # niepusty TJ ma pierwszenstwo, pierwotny zbedny
                 wynik.append(stem)
         elif not meta.get("textHTML") and f"DU/{p.parent.name}/{p.stem}" in drzewa:
             wynik.append(stem)
@@ -172,13 +172,13 @@ def main() -> None:
         sciezka = str(plik_tj or html[stem])
         skad_drzewo = False
         # brak/0 bajtow w pliku wlasciwego tekstu (TJ, gdy akt ma tj) -> drzewo HF, jesli jest
-        wlasciwy = (plik_tj if aktualnosc.najnowszy_tj(meta) else html.get(stem)) if stem not in dodatkowe else None
-        if drzewa and meta and (stem in dodatkowe or not niepusty(wlasciwy)):
+        wlasciwy = plik_tj if aktualnosc.najnowszy_tj(meta) else (None if stem in dodatkowe else html.get(stem))
+        if drzewa and meta and not niepusty(wlasciwy):
             zd = zrodlo_z_drzewa(stem, meta, drzewa, tmp)
             if zd:
                 sciezka, skad_drzewo = str(zd[0]), True
                 plik_tj = zd[0] if zd[1] else None
-        if stem in dodatkowe and not skad_drzewo:
+        if stem in dodatkowe and not skad_drzewo and not niepusty(plik_tj):
             print(f"{eli}: brak drzewa HF, pomijam")
             continue
         z_drzewa += skad_drzewo

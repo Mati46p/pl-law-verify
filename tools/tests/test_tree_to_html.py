@@ -61,3 +61,25 @@ class TestTreeDoHtml(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestWejscia(unittest.TestCase):
+    def test_tj_bez_pierwotnego_wchodzi(self):
+        import json
+        import pathlib
+        import build_all
+        stare = build_all.DATA
+        with tempfile.TemporaryDirectory() as t:
+            d = pathlib.Path(t)
+            (d / "acts" / "2000").mkdir(parents=True)
+            ref = {"Inf. o tekćcie jednolitym": [{"id": "DU/2020/5"}]}
+            m = {"ELI": "DU/2000/1", "references": ref, "textHTML": True}
+            (d / "acts" / "2000" / "1.json").write_text(json.dumps(m), encoding="utf-8")
+            (d / "html_tj").mkdir()
+            (d / "html_tj" / "2000_1.html").write_text("<div>x</div>", encoding="utf-8")
+            build_all.DATA = d
+            try:
+                wyn = build_all.dodatkowe_z_drzew({}, build_all.znajdz_tj(), {})
+            finally:
+                build_all.DATA = stare
+        self.assertEqual(wyn, ["2000_1"])
