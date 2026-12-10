@@ -12,7 +12,7 @@ const STYL = `${TOKENY}${WSPOLNE}
 .licznik span{display:inline-flex;align-items:center;gap:var(--sp-8);color:var(--tekst-2);font-size:var(--t-sm)}
 .licznik.sprz span .ik{color:var(--sprz)}.licznik.poz span .ik{color:var(--poz)}
 
-.siatka{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:var(--sp-24)}
+.siatka{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(440px,100%),1fr));gap:var(--sp-24)}
 .karta{position:relative;min-width:0;display:flex;flex-direction:column;gap:var(--sp-16);padding:var(--sp-24);
   background:var(--pow);border-radius:var(--r-duzy);box-shadow:var(--cien-1);
   transition:transform var(--dur-krotki) var(--ease-wejscie)}
@@ -25,9 +25,13 @@ const STYL = `${TOKENY}${WSPOLNE}
 .kontekst{color:var(--tekst-2);font-size:var(--t-sm);overflow-wrap:anywhere}
 
 .para{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--sp-4);align-items:start}
-.sprzez{color:var(--tekst-2);justify-self:center;transform:rotate(90deg);display:flex}
-.norma{min-width:0;display:flex;flex-direction:column;gap:var(--sp-8);padding:var(--sp-12);border-radius:var(--r-sredni);background:var(--studnia)}
+.sprzez{display:flex;align-items:center;gap:var(--sp-12);color:var(--tekst-2);margin:var(--sp-4) 0}
+.sprzez::before,.sprzez::after{content:"";flex:1;height:1px;background:var(--linia)}
+.norma{min-width:0;display:flex;flex-direction:column;gap:var(--sp-8);padding:var(--sp-4) 0 var(--sp-4) var(--sp-12);box-shadow:inset 3px 0 0 transparent}
 .norma.wybrana{box-shadow:inset 3px 0 0 var(--akcent)}
+.licznik.zero b,.licznik.zero span,.licznik.zero span .ik{color:var(--tekst-2);opacity:.8}
+.segment button[aria-disabled="true"]{opacity:.55;cursor:not-allowed}
+.segment button[aria-disabled="true"]:hover{color:var(--tekst-2)}
 .przepis{font:600 var(--t-base)/1.3 var(--font-ui);overflow-wrap:anywhere}
 .modal{display:inline-flex;align-items:center;gap:var(--sp-4);align-self:flex-start;font-size:var(--t-sm);font-weight:600;color:var(--tekst)}
 .modal.zakaz{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
@@ -89,6 +93,7 @@ class GaleriaSprzecznosci extends HTMLElement {
   _klik(e) {
     const t = e.target.closest?.("[data-filtr],[data-id],[data-rozwin],[data-model]");
     if (!t) return;
+    if (t.getAttribute("aria-disabled") === "true") return;
     if (t.dataset.filtr) { this._filtr = t.dataset.filtr; this._render(); }
     else if (t.dataset.id) {
       this._wybrana = t.dataset.id;
@@ -142,13 +147,16 @@ class GaleriaSprzecznosci extends HTMLElement {
     const liczniki = el("div", { cls: "liczniki", attrs: { role: "group", "aria-label": "Liczba par" } });
     for (const [cls, ikn, txt, n] of [["", "wszystkie", "Wszystkie pary", kand.length],
       ["sprz", "sprzecznosc", "Sprzeczności", nSprz], ["poz", "pozorna", "Pozorne", kand.length - nSprz]]) {
-      const w = el("div", { cls: "licznik " + cls }, el("b", { text: String(n) }));
+      const w = el("div", { cls: "licznik " + cls + (n === 0 ? " zero" : "") }, el("b", { text: String(n) }));
       const s = el("span"); s.append(ik(ikn, 16), document.createTextNode(txt));
       w.append(s); liczniki.append(w);
     }
     const filtry = el("div", { cls: "segment", attrs: { role: "group", "aria-label": "Filtr klasy" } });
     for (const [id, txt] of [["wszystkie", "Wszystkie"], ["sprzecznosci", "Sprzeczności"], ["pozorne", "Pozorne"]]) {
-      filtry.append(el("button", { text: txt, data: { filtr: id }, attrs: { type: "button", "aria-pressed": String(this._filtr === id) } }));
+      const off = id === "sprzecznosci" && nSprz === 0;
+      const attrs = { type: "button", "aria-pressed": String(this._filtr === id) };
+      if (off) { attrs["aria-disabled"] = "true"; attrs.title = "Brak w danych"; }
+      filtry.append(el("button", { text: txt, data: { filtr: id }, attrs }));
     }
     r.append(el("div", { cls: "pasek" }, liczniki, filtry));
 

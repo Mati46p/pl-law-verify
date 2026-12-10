@@ -18,7 +18,8 @@ const STYL = `${TOKENY}${WSPOLNE}
 .metadane dd{color:var(--tekst);font-weight:500}
 
 .zakladki{display:none}
-.przeplyw{display:grid;grid-template-columns:minmax(0,1fr) var(--sp-24) minmax(0,1.25fr) var(--sp-24) minmax(0,1.15fr);align-items:stretch}
+.przeplyw{display:grid;grid-template-columns:minmax(0,1fr) var(--sp-24) minmax(0,1.4fr) var(--sp-24) minmax(0,1.1fr);align-items:start}
+.kol:nth-of-type(-n+2){position:sticky;top:var(--sp-24)}
 .kol{min-width:0;background:var(--pow);border-radius:var(--r-duzy);box-shadow:var(--cien-1);padding:var(--sp-24);
   display:flex;flex-direction:column;gap:var(--sp-16)}
 .lacznik{display:flex;justify-content:center;align-self:flex-start;margin-top:var(--sp-24);padding-top:var(--sp-4);color:var(--linia-mocna)}
@@ -28,8 +29,8 @@ const STYL = `${TOKENY}${WSPOLNE}
 .etap h4{font:600 var(--t-lg)/1.25 var(--font-ui)}
 .etap p{color:var(--tekst-2);font-size:var(--t-sm);margin-top:var(--sp-2)}
 
-.cytat{position:relative;padding-top:var(--sp-40)}
-.cytat .oq{position:absolute;top:0;left:-2px;font:600 72px/1 var(--font-szeryf);color:var(--linia-mocna);pointer-events:none}
+.cytat{position:relative}
+.cytat .oq{display:block;height:44px;margin-bottom:var(--sp-4);font:600 48px/1 var(--font-szeryf);color:var(--linia-mocna);pointer-events:none}
 .cytat blockquote{font:400 var(--t-xl)/1.45 var(--font-szeryf);text-wrap:pretty;overflow-wrap:anywhere}
 .cytat blockquote::after{content:"”"}
 .cytat figcaption{margin-top:var(--sp-12);color:var(--tekst-2);font-size:var(--t-sm)}
@@ -51,9 +52,9 @@ const STYL = `${TOKENY}${WSPOLNE}
 pre{margin:0;background:var(--studnia);border-radius:var(--r-sredni);padding:var(--sp-12) 0;overflow-x:auto;
   font:400 var(--t-xs)/1.7 var(--font-mono);tab-size:2}
 pre:focus-visible{outline-offset:-2px}
-.w{display:flex;min-width:max-content;padding-right:var(--sp-16)}
+.w{display:flex;min-width:0;padding-right:var(--sp-16)}
 .n{flex:none;width:4ch;margin:0 var(--sp-12);text-align:right;color:var(--tekst-2);opacity:.75;user-select:none;font-variant-numeric:tabular-nums}
-.t{white-space:pre}
+.t{white-space:pre-wrap;overflow-wrap:anywhere;min-width:0}
 .kw{color:var(--syn-kw);font-weight:600}.ty{color:var(--syn-typ)}.st{color:var(--syn-str)}
 .km{color:var(--syn-kom);font-style:italic}.li{color:var(--syn-num)}.op{color:var(--tekst-2)}
 
@@ -79,6 +80,9 @@ caption{text-align:left;color:var(--tekst-2);padding-bottom:var(--sp-8)}
 th{text-align:left;font-weight:500;color:var(--tekst-2);padding:var(--sp-8) 0;border-bottom:1px solid var(--linia-mocna);font-size:var(--t-xs)}
 td{padding:var(--sp-8) 0;border-bottom:1px solid var(--linia);vertical-align:middle}
 td:first-child{font:400 var(--t-xs)/1.45 var(--font-mono);overflow-wrap:anywhere;padding-right:var(--sp-12)}
+tr.fz{display:none}table.otwarte tr.fz{display:table-row}
+.wiecej{display:inline-flex;align-items:center;gap:var(--sp-4);min-height:44px;padding:0;border:0;background:transparent;color:var(--tekst-2);font-size:var(--t-sm);font-weight:500}
+.wiecej:hover{color:var(--tekst)}
 td:last-child,th:last-child{text-align:right;white-space:nowrap}
 .tak,.nie{display:inline-flex;align-items:center;gap:var(--sp-4);padding:var(--sp-2) var(--sp-8) var(--sp-2) var(--sp-4);
   border-radius:var(--r-pig);font-size:var(--t-xs);font-weight:600}
@@ -94,6 +98,7 @@ td:last-child,th:last-child{text-align:right;white-space:nowrap}
   @keyframes wejscie{from{opacity:0;transform:translateY(8px)}}
 }
 @media (max-width:719px){
+  .kol:nth-of-type(-n+2){position:static}
   .tytul{font-size:var(--t-lg)}
   .zakladki{display:flex;width:100%}
   .zakladki button{flex:1;padding:0 var(--sp-4)}
@@ -172,10 +177,16 @@ class DowodTrojka extends HTMLElement {
   }
 
   _klik(e) {
-    const z = e.target.closest?.("[data-tab],[data-kopiuj],[data-id]");
+    const z = e.target.closest?.("[data-tab],[data-kopiuj],[data-id],[data-fz]");
     if (!z) return;
     if (z.dataset.tab != null) this._ustawTab(+z.dataset.tab, false);
     else if (z.dataset.kopiuj != null) this._kopiuj(z);
+    else if (z.dataset.fz != null) {
+      const tab = z.closest(".kand").querySelector("table");
+      const otw = tab.classList.toggle("otwarte");
+      z.setAttribute("aria-expanded", String(otw));
+      z.querySelector(".lt").textContent = otw ? "Ukryj fałszywe fakty" : z.dataset.et;
+    }
     else if (z.dataset.id) {
       this.setAttribute("norma", z.dataset.id);
       this.dispatchEvent(new CustomEvent("wybierz-norme", { detail: { id: z.dataset.id }, bubbles: true, composed: true }));
@@ -297,7 +308,8 @@ class DowodTrojka extends HTMLElement {
     const [m1, m2] = k.a === id ? [mm[0], mm[1]] : [mm[1], mm[0]];
     const lbl = m => MODALNOSC[m] ? `<b>${ikona(MODALNOSC[m].ikona, 14)}${esc(MODALNOSC[m].krotko)}</b>` : "";
     const wiersze = Object.entries(k.model || {}).sort((a, b) => (b[1] ? 1 : 0) - (a[1] ? 1 : 0)).map(([f, v]) =>
-      `<tr><td>${esc(f)}</td><td><span class="${v ? "tak" : "nie"}">${ikona(v ? "ok" : "x", 14)}${v ? "prawda" : "fałsz"}</span></td></tr>`).join("");
+      `<tr${v ? "" : ' class="fz"'}><td>${esc(ladnie(f))}</td><td><span class="${v ? "tak" : "nie"}">${ikona(v ? "ok" : "x", 14)}${v ? "prawda" : "fałsz"}</span></td></tr>`).join("");
+    const nf = Object.values(k.model || {}).filter(v => !v).length;
     const nazwaInnej = (this._dane.normy?.[inna]?.przepis) || inna;
     return `<article class="kand">
       <div class="werdykt ${kl.css}">${ikona(kl.ikona, 22)}<div><strong>${esc(kl.etykieta)}</strong><span>${esc(kl.opis)}</span></div></div>
@@ -305,7 +317,7 @@ class DowodTrojka extends HTMLElement {
       <div class="inna"><span>Druga norma</span>
         <button type="button" data-id="${esc(inna)}">${esc(nazwaInnej)} <span class="mono">${esc(inna)}</span>${ikona("strzalka", 16)}</button></div>
       ${wiersze ? `<table><caption>Kontrprzykład: wartościowanie faktów znalezione przez Z3</caption>
-        <thead><tr><th scope="col">Fakt</th><th scope="col">Wartość</th></tr></thead><tbody>${wiersze}</tbody></table>` : ""}
+        <thead><tr><th scope="col">Fakt</th><th scope="col">Wartość</th></tr></thead><tbody>${wiersze}</tbody></table>${nf ? `<button type="button" class="wiecej" data-fz data-et="Pokaż fałszywe fakty (${nf})" aria-expanded="false"><span class="lt">Pokaż fałszywe fakty (${nf})</span>${ikona("szewron", 16)}</button>` : ""}` : ""}
       ${k.lean_konflikt ? `<p class="pusto">Lean: <span class="mono">${esc(k.lean_konflikt)}</span></p>` : ""}
     </article>`;
   }
