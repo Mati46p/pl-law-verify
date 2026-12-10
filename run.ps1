@@ -59,6 +59,13 @@ function PobierzMigawke {
     if ($LASTEXITCODE -ne 0) { throw "Pobranie migawki zakonczone kodem $LASTEXITCODE" }
 }
 
+# verify generuje PlLaw/ i results/ z probki, a to pliki sledzone: po przebiegu wracaja do wersji z HEAD,
+# wiec verify nie rusza drzewa z lokalnymi zmianami w tych katalogach
+if ($verify -and (git status --porcelain --untracked-files=no -- PlLaw results)) {
+    Write-Host 'verify: PlLaw/ lub results/ ma niezacommitowane zmiany, przerywam' -ForegroundColor Red
+    exit 2
+}
+
 try {
     if ($tryb -eq 'fresh') {
         Krok 'fetch_acts' $py @('tools/fetch_acts.py')
@@ -119,5 +126,7 @@ try {
 } catch {
     Write-Host $_ -ForegroundColor Red
     exit 1
+} finally {
+    if ($verify) { git checkout -- PlLaw results }
 }
 Write-Host 'Gotowe: results/meta.json, results/report.html'

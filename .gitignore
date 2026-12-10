@@ -12,3 +12,4 @@ data/hf/
 data/pdf/
 results/brak_celu*.json
 data/fetch_tj.log
+results/report.html

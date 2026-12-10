@@ -39,6 +39,15 @@ fi
 # graf odeslan: tylko Kodeks cywilny; plik html | ELI | tytul
 AKTY=("2024_1061|DU/2024/1061|Kodeks cywilny (t.j.)")
 
+# verify generuje PlLaw/ i results/ z probki, a to pliki sledzone: po przebiegu wracaja do wersji z HEAD,
+# wiec verify nie rusza drzewa z lokalnymi zmianami w tych katalogach
+if [ "$VERIFY" = 1 ]; then
+  if [ -n "$(git status --porcelain --untracked-files=no -- PlLaw results)" ]; then
+    echo "verify: PlLaw/ lub results/ ma niezacommitowane zmiany, przerywam" >&2; exit 2
+  fi
+  trap 'git checkout -- PlLaw results' EXIT
+fi
+
 mkdir -p results
 CZASY=""
 krok() {  # krok <nazwa> <komenda...>
