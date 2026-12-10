@@ -13,6 +13,7 @@ import html
 import json
 import os
 import pathlib
+import re
 
 # rodzaj w drzewie -> (rodzaj ELI, prefiks numeru w tekscie jednostki)
 RODZAJE = {"art": "arti", "par": "para", "ust": "para", "pkt": "pint", "lit": "lett", "tir": "tire", "tiret": "tire"}
@@ -20,6 +21,7 @@ SUP = {"¹": "1", "²": "2", "³": "3", "⁰": "0", "⁴": "4", "⁵": "5", "⁶
        "ᵃ": "a", "ᵇ": "b", "ᶜ": "c", "ᵈ": "d", "ᵉ": "e", "ᶠ": "f", "ᵍ": "g", "ʰ": "h", "ⁱ": "i", "ʲ": "j",
        "ᵏ": "k", "ˡ": "l", "ᵐ": "m", "ⁿ": "n", "ᵒ": "o", "ᵖ": "p", "ʳ": "r", "ˢ": "s", "ᵗ": "t", "ᵘ": "u",
        "ᵛ": "v", "ʷ": "w", "ˣ": "x", "ʸ": "y", "ᶻ": "z"}
+PRZYPIS_RE = re.compile(r"\[\^\w+\]")
 
 
 def _sup_na_ascii(s: str) -> str:
@@ -43,6 +45,9 @@ def id_numeru(num: str) -> str:
 
 def _html_tekstu(s: str) -> str:
     """Tekst z indeksami gornymi -> HTML z <sup> (parser zamienia <sup> na ^)."""
+    # przypisy Markdown "[^9]" (odsylacz do przypisu, np. "art. 47[^9]") nie sa tekstem przepisu;
+    # zostawione rozbijaja rozpoznanie odeslan do innych aktow
+    s = PRZYPIS_RE.sub("", s)
     wynik, bufor = [], []
 
     def zrzut() -> None:
