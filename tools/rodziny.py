@@ -1,0 +1,46 @@
+"""Jedna taksonomia wad: typ usterki -> rodzina (wzor: 5 rodzin wad z lean-us-law) (Refs #53).
+
+Rodziny: odeslanie, numeracja, brzmienie, logika, nieaktualne.
+Nieznany typ rzuca KeyError: nowy typ usterki musi dostac rodzine tutaj, zamiast przejsc po cichu.
+"""
+RODZINY = ("odeslanie", "numeracja", "brzmienie", "logika", "nieaktualne")
+
+# typ (pole `rodzaj` faults.json, klasa kandydata Z3, typ grafu) -> rodzina
+TYP_RODZINA = {
+    # faults.json (build_all.py, parse_act.py)
+    "odeslanie_do_nieistniejacej_jednostki": "odeslanie",
+    "odeslanie_do_uchylonego": "nieaktualne",
+    "id_zdublowany": "numeracja",
+    "art_bez_numeru": "numeracja",
+    # jednostka bez id w HTML to dziura w numeracji, nie blad tresci.
+    "jednostka_bez_id": "numeracja",
+    # Watpliwe: akt bez tekstu (skan PDF, brak jednostek) to brak/uszkodzenie tekstu zrodlowego,
+    # nie numeracja ani odeslanie, wiec `brzmienie` (blad tekstu).
+    "brak_tekstu": "brzmienie",
+    "akt_bez_jednostek": "brzmienie",  # dawna nazwa brak_tekstu (spotykana w fixturach)
+    # ext_faults.json: typ = "ext_" + status celu (gen_ext_lean.py)
+    "ext_nie_istnieje": "odeslanie",
+    "ext_brak_w_danych": "odeslanie",  # cel spoza zbioru danych: odeslanie, ktorego nie da sie rozwiazac
+    "ext_uchylony": "nieaktualne",
+    # kandydaci Z3 (z3_check.py, pole `klasa`): wszystkie to wnioski o normach
+    "sprzecznosc": "logika",
+    "pozorna_lex_specialis": "logika",
+    "pozorna_wyjatek": "logika",
+    # Watpliwe: cykle w grafie odeslan/zmian to wlasnosc logiczna grafu (petla w zaleznosciach),
+    # nie blad numeru ani tresci, wiec `logika`.
+    "cykl_odeslan": "logika",
+    "cykl_zmian": "logika",
+}
+
+
+def rodzina(typ):
+    """Rodzina wady dla typu usterki; nieznany typ = KeyError."""
+    try:
+        return TYP_RODZINA[typ]
+    except KeyError:
+        raise KeyError(f"nieznany typ usterki {typ!r}: dopisz go do tools/rodziny.py") from None
+
+
+def rodzina_ext(status):
+    """Rodzina usterki odeslania zewnetrznego wg statusu celu (ext_faults.json)."""
+    return rodzina("ext_" + status)

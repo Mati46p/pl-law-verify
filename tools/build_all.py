@@ -22,6 +22,7 @@ import tempfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import aktualnosc  # noqa: E402
+import rodziny  # noqa: E402
 from gen_lean import generuj_pelny  # noqa: E402
 from parse_act import parsuj  # noqa: E402
 from tree_to_html import tree_do_html, wczytaj_drzewa  # noqa: E402
@@ -349,6 +350,8 @@ def main() -> None:
 
     usterki.sort(key=lambda u: (klucz(u["eli"].split("/", 1)[1].replace("/", "_")), u["kategoria"],
                                 u["rodzaj"], u["przepis"], u["cytat"]))
+    for u in usterki:
+        u["rodzina"] = rodzina(u["rodzaj"])
     out = ROOT / "results" / "faults.json"
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(usterki, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")

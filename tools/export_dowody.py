@@ -13,6 +13,7 @@ import sys
 KORZEN = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(KORZEN, "tools"))
 from gen_norms_lean import ident  # noqa: E402
+import rodziny  # noqa: E402
 
 PLIK_LEAN = "PlLaw/NormsKC.lean"
 
@@ -64,7 +65,7 @@ def zbuduj() -> dict:
         nazwa = f"konfliktPelny_{k}" if c["klasa"] == "sprzecznosc" else f"pozorny_{k}"
         kandydaci.append({
             "a": c["a"], "b": c["b"], "klasa": c["klasa"], "czynnosc": c["czynnosc"], "podmiot": c["podmiot"],
-            "modalnosci": c["modalnosci"], "przepisy": c["przepisy"], "model": c["model"], "cytaty": c["cytaty"],
+            "rodzina": rodziny.rodzina(c["klasa"]), "modalnosci": c["modalnosci"], "przepisy": c["przepisy"], "model": c["model"], "cytaty": c["cytaty"],
             "lean_konflikt": nazwa if nazwa in tw else None,
         })
     return {"wersja": 1, "normy": normy, "kandydaci": kandydaci}
@@ -112,7 +113,7 @@ def main() -> None:
         f.write("\n")
     print(f"normy: {len(dane['normy'])}, kandydaci: {len(dane['kandydaci'])}, "
           f"z twierdzeniem: {sum(1 for k in dane['kandydaci'] if k['lean_konflikt'])}")
-    faults = wczytaj("results/faults.json")
+    faults = [{**f, "rodzina": rodziny.rodzina(f["rodzaj"])} for f in wczytaj("results/faults.json")]
     zapisz_faults(faults, katalog)
     print(f"faults: {len(faults)} wierszy -> results/faults.csv, results/faults.sqlite")
 
