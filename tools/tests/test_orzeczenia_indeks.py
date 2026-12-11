@@ -46,18 +46,39 @@ class TestOdeslania(unittest.TestCase):
 class TestDedup(unittest.TestCase):
     def test_klucz_sygnatura_data_sad(self):
         d = oi.Dedup()
-        self.assertEqual(d.dodaj("II K 1/17", "2017-01-01", "sad a", None, 1), (0, True))
-        self.assertEqual(d.dodaj("II K 1/17", "2017-01-01", "sad a", None, 2), (0, False))
-        self.assertEqual(d.dodaj("II K 1/17", "2017-01-01", "", None, 4), (0, False))  # sad nieznany = zgodny
-        self.assertEqual(d.dodaj("II K 1/17", "2017-01-01", "sad b", None, 1), (1, True))  # inny sad
-        self.assertEqual(d.dodaj("II K 1/17", "2017-01-02", "sad a", None, 1), (2, True))  # inna data
+        self.assertEqual(d.dodaj("II K 1/17", "2017-01-01", "sad a", "", 1), (0, True))
+        self.assertEqual(d.dodaj("II K 1/17", "2017-01-01", "sad a", "", 2), (0, False))
+        self.assertEqual(d.dodaj("II K 1/17", "2017-01-01", "", "", 4), (0, False))  # jeden znany sad = zgodny
+        self.assertEqual(d.dodaj("II K 1/17", "2017-01-01", "sad b", "", 1), (1, True))  # inny sad
+        self.assertEqual(d.dodaj("II K 1/17", "2017-01-02", "sad a", "", 1), (2, True))  # inna data
         self.assertEqual(d.maska[0], 7)
 
-    def test_bez_sygnatury_po_tresci(self):
+    def test_nieznany_sad_przy_dwoch_znanych_zostaje_osobno(self):
         d = oi.Dedup()
-        self.assertEqual(d.dodaj("", "2010-01-01", "wsa", "tresc A", 1), (0, True))
-        self.assertEqual(d.dodaj("", "2010-01-01", "wsa", "tresc A", 4), (0, False))
-        self.assertEqual(d.dodaj("", "2010-01-01", "wsa", "tresc B", 4), (1, True))
+        d.dodaj("I C 1/10", "2010-01-01", "sad a", "", 1)
+        d.dodaj("I C 1/10", "2010-01-01", "sad b", "", 1)
+        self.assertEqual(d.dodaj("I C 1/10", "2010-01-01", "", "", 4), (2, True))
+
+    def test_pusta_data_nigdy_nie_scala(self):
+        d = oi.Dedup()
+        self.assertEqual(d.dodaj("I C 1/10", "", "sad a", "", 1), (0, True))
+        self.assertEqual(d.dodaj("I C 1/10", "", "sad a", "", 1), (1, True))
+        self.assertEqual(d.dodaj("", "", "sad a", "abc", 1), (2, True))
+        self.assertEqual(d.dodaj("", "", "sad a", "abc", 1), (3, True))
+
+    def test_bez_sygnatury_po_tresci_takze_miedzy_zrodlami(self):
+        d = oi.Dedup()
+        h = oi.hash_tresci("<p>Tresc  A</p>")
+        self.assertEqual(h, oi.hash_tresci("tresc a"))  # ta sama normalizacja: HTML, wielkosc liter, spacje
+        self.assertEqual(d.dodaj("", "2010-01-01", "wsa", h, 1), (0, True))
+        self.assertEqual(d.dodaj("", "2010-01-01", "", h, 4), (0, False))  # inne zrodlo, sad nieznany
+        self.assertEqual(d.dodaj("", "2010-01-01", "wsa", oi.hash_tresci("tresc B"), 4), (1, True))
+
+    def test_bez_sygnatury_i_bez_tresci_jest_unikalny(self):
+        d = oi.Dedup()
+        self.assertEqual(oi.hash_tresci(None), "")
+        self.assertEqual(d.dodaj("", "2010-01-01", "sad", "", 1), (0, True))
+        self.assertEqual(d.dodaj("", "2010-01-01", "sad", "", 2), (1, True))
 
 
 def zapisz_saos(kat, rekordy):
@@ -119,11 +140,13 @@ class TestZbuduj(unittest.TestCase):
 class TestScalOdeslan(unittest.TestCase):
     def test_unia_i_zrodlo(self):
         r = {"odeslania": ["art. 1 KC"], "odeslania_zrodlo": "regex"}
-        oi.scal_odeslania(r, {"art. 1 KC", "Dz.U. 2000 poz. 1"}, True)
+        oi.scal_odeslania(r, {"art. 1 KC", "Dz.U. 2000 poz. 1"}, 1)
         self.assertEqual(r["odeslania"], ["Dz.U. 2000 poz. 1", "art. 1 KC"])
         self.assertEqual(r["odeslania_zrodlo"], "pole")
+        oi.scal_odeslania(r, None, 3)
+        self.assertEqual(r["odeslania_zrodlo"], "pole+regex")
         r = {"odeslania": [], "odeslania_zrodlo": "brak"}
-        oi.scal_odeslania(r, None, False)
+        oi.scal_odeslania(r, None, 0)
         self.assertEqual(r["odeslania_zrodlo"], "brak")
 
     def test_zbuduj_scala_odeslania_duplikatu(self):
@@ -138,12 +161,17 @@ class TestScalOdeslan(unittest.TestCase):
             out = kat / "o" / "indeks.parquet"
             try:
                 import pyarrow.parquet as pq
-            except ImportError:
-                self.skipTest("brak pyarrow")
+            except ImportError:  # fallback jsonl.gz bez pyarrow
+                pq = None
+                out = kat / "o" / "indeks.jsonl.gz"
             oi.zbuduj(kat, out, ["saos", "juddges"], 0, log=lambda s: None)
-            (w,) = pq.read_table(out).to_pylist()
+            if pq:
+                (w,) = pq.read_table(out).to_pylist()
+            else:
+                with gzip.open(out, "rt", encoding="utf-8") as f:
+                    (w,) = map(json.loads, f)
             self.assertEqual(w["odeslania"], ["Dz.U. 2007 poz. 1287", "art. 415 KC"])
-            self.assertEqual(w["odeslania_zrodlo"], "pole")
+            self.assertEqual(w["odeslania_zrodlo"], "pole+regex")  # SAOS: regex z tekstu, JuDDGES: pole
 
 
 if __name__ == "__main__":

@@ -2,11 +2,12 @@
 
 Wynik: <dane>/orzeczenia/indeks.parquet (bez pyarrow: indeks.jsonl.gz), jeden wiersz = jedno orzeczenie
 po deduplikacji. Kolumny: id (pierwsze zrodlo, "zrodlo:id"), zrodla[], sygnatura, sygnatura_norm, sad,
-data, odeslania[], odeslania_zrodlo ("pole" | "regex" | "brak").
+data, odeslania[], odeslania_zrodlo ("pole" | "regex" | "pole+regex" | "brak").
 
 Klucz deduplikacji: znormalizowana sygnatura + data + sad. Sad liczy sie tylko, gdy znany po obu stronach
-(overthelex/saos nie ma nazwy sadu). Rekordy bez sygnatury (NSA i czesc "court-raw" w overthelex) dostaja
-klucz z hasha poczatku tekstu, wiec scalaja sie tylko, gdy tresc jest ta sama.
+(overthelex/saos nie ma nazwy sadu): nieznany sad scala tylko przy dokladnie jednym znanym sadzie pod kluczem.
+Rekordy bez sygnatury (NSA i czesc "court-raw" w overthelex) maja klucz z daty i jednolitego hasha tresci; bez daty
+albo bez tresci rekord jest unikalny i nie scala sie.
 Zrodla w kolejnosci pierwszenstwa: SAOS (pola strukturalne) > JuDDGES > overthelex. Przetwarzanie strumieniowe:
 w pamieci tylko klucze, teksty nie sa trzymane.
 
@@ -53,6 +54,16 @@ def norm_sad(s):
 def norm_data(s):
     m = re.match(r"\d{4}-\d\d-\d\d", s or "")
     return m.group(0) if m else ""
+
+
+TAG = re.compile(r"<[^>]+>")
+
+
+def hash_tresci(tekst):
+    """Jednolity hash poczatku tresci: bez znacznikow HTML, male litery, spacje zwiniete, pierwsze 3000 znakow.
+    Pusta tresc -> "" (taki rekord nigdy sie nie scala po tresci)."""
+    t = re.sub(r"\s+", " ", TAG.sub(" ", zloz((tekst or "")[:20000])).lower()).strip()[:3000]
+    return hashlib.blake2b(t.encode("utf-8", "replace"), digest_size=8).hexdigest() if t else ""
 
 
 # ---------- odeslania do aktow ----------
@@ -158,7 +169,7 @@ def czytaj_saos(dane, limit):
                     od, z = odeslania_z_tekstu(d.get("textContent")), "regex"
                 yield {"id": f"saos:{d['id']}", "sygnatura": cc[0].get("caseNumber", ""), "sad": sad,
                        "data": d.get("judgmentDate") or "", "odeslania": od, "odeslania_zrodlo": z if od else "brak",
-                       "tekst": d.get("textContent")}
+                       "tresc_hash": hash_tresci(d.get("textContent"))}
                 n += 1
                 if limit and n >= limit:
                     return
@@ -185,7 +196,7 @@ def czytaj_juddges(dane, limit):
             continue
         od = sorted({x for x in odw.get(nd["id"], []) if x})[:MAX_ODESLAN]
         yield {"id": f"juddges:{nd['_id']}", "sygnatura": nd.get("signature") or "", "sad": nd.get("court_name") or "",
-               "data": nd.get("date") or "", "odeslania": od, "odeslania_zrodlo": "pole" if od else "brak", "tekst": None}
+               "data": nd.get("date") or "", "odeslania": od, "odeslania_zrodlo": "pole" if od else "brak", "tresc_hash": ""}
         n += 1
         if limit and n >= limit:
             return
@@ -206,7 +217,7 @@ def _plik_overthelex(args):
             od, z = (sorted(set(lb))[:MAX_ODESLAN], "pole") if lb else (odeslania_z_tekstu(tekst), "regex")
             out.append({"id": f"overthelex:{r['id']}", "sygnatura": r["case_number"] or sygnatura_z_tekstu(tekst),
                         "sad": r["court_name"] or "", "data": r["decision_date"] or "", "odeslania": od,
-                        "odeslania_zrodlo": z if od else "brak", "tekst": hashlib.blake2b(tekst[:3000].encode("utf-8", "replace"), digest_size=8).hexdigest()})
+                        "odeslania_zrodlo": z if od else "brak", "tresc_hash": hash_tresci(tekst)})
             if limit and len(out) >= limit:
                 return out
     return out
@@ -228,7 +239,13 @@ def czytaj_overthelex(dane, limit, procesy=4):
         import multiprocessing as mp
 
         pula = mp.Pool(procesy)
-        wyniki = pula.imap(_plik_overthelex, pliki)
+        okno = procesy * 2  # stala liczba zadan w locie: wyniki nie kolejkuja sie bez limitu
+
+        def wyniki_okien():
+            for i in range(0, len(pliki), okno):
+                yield from pula.imap(_plik_overthelex, pliki[i:i + okno])
+
+        wyniki = wyniki_okien()
     try:
         for lista in wyniki:
             for r in lista:
@@ -247,30 +264,50 @@ CZYTNIKI = {"saos": czytaj_saos, "juddges": czytaj_juddges, "overthelex": czytaj
 
 
 class Dedup:
-    """Klucz (sygnatura_norm, data) -> lista (sad_norm, nr_wiersza). Sad zgodny: rowny albo nieznany po jednej stronie."""
+    """Klucz -> lista (sad_norm, nr_wiersza).
+
+    Klucz: sygnatura|data albo, bez sygnatury, #data|hash tresci. Pusta data, pusty hash i brak sygnatury z trescia
+    = rekord unikalny, nigdy nie scala sie. Ten sam sad (znany) scala zawsze. Sad nieznany po jednej stronie scala
+    tylko, gdy pod kluczem jest dokladnie jeden znany sad (albo jeden wpis bez sadu); przy dwoch i wiecej zostaje osobno."""
 
     def __init__(self):
         self.klucze = {}
         self.maska = bytearray()  # bity zrodel per wiersz
 
-    def dodaj(self, sygn_norm, data, sad_norm, tekst, bit):
-        """Zwraca (nr wiersza, czy_nowy)."""
+    @staticmethod
+    def klucz(sygn_norm, data, tresc_hash):
+        if not data:
+            return None
         if sygn_norm:
-            k = sygn_norm + "|" + data
-        else:
-            h = hashlib.blake2b((sad_norm + data + (tekst or "")[:3000]).encode("utf-8", "replace"), digest_size=8)
-            k = "#" + h.hexdigest()
-        lista = self.klucze.get(k)
+            return sygn_norm + "|" + data
+        return "#" + data + "|" + tresc_hash if tresc_hash else None
+
+    def dodaj(self, sygn_norm, data, sad_norm, tresc_hash, bit):
+        """Zwraca (nr wiersza, czy_nowy)."""
+        k = self.klucz(sygn_norm, data, tresc_hash)
+        lista = self.klucze.get(k) if k else None
         if lista:
-            for i, (s, nr) in enumerate(lista):
-                if s == sad_norm or not s or not sad_norm:
-                    self.maska[nr] |= bit
-                    if not s and sad_norm:
-                        lista[i] = (sad_norm, nr)
-                    return nr, False
+            cel = None
+            if sad_norm:
+                cel = next((i for i, (s, _) in enumerate(lista) if s == sad_norm), None)
+                if cel is None and len(lista) == 1 and not lista[0][0]:
+                    cel = 0
+            else:
+                znane = {s for s, _ in lista if s}
+                if len(znane) == 1:
+                    cel = next(i for i, (s, _) in enumerate(lista) if s)
+                elif not znane and len(lista) == 1:
+                    cel = 0
+            if cel is not None:
+                nr = lista[cel][1]
+                self.maska[nr] |= bit
+                if sad_norm and not lista[cel][0]:
+                    lista[cel] = (sad_norm, nr)
+                return nr, False
         nr = len(self.maska)
         self.maska.append(bit)
-        self.klucze.setdefault(k, []).append((sad_norm, nr))
+        if k:
+            self.klucze.setdefault(k, []).append((sad_norm, nr))
         return nr, True
 
 
@@ -287,7 +324,7 @@ def zbuduj(dane, out, zrodla, limit, log=print):
     except ImportError:
         pa = pq = None
     dd = Dedup()
-    extra, pole = {}, bytearray()  # odeslania z duplikatow (nr wiersza -> zbior) i flaga "pole zbioru" per wiersz
+    extra, pole = {}, bytearray()  # odeslania z duplikatow (nr wiersza -> zbior) i flagi pochodzenia per wiersz
     wiersze, statystyki = [], {}
     tmp = out.with_suffix(".tmp")
     schema = None
@@ -317,17 +354,16 @@ def zbuduj(dane, out, zrodla, limit, log=print):
         for r in CZYTNIKI[nazwa](dane, limit):
             sn = norm_sygnatura(r["sygnatura"])
             data = norm_data(r["data"])
-            nr, nowy = dd.dodaj(sn, data, norm_sad(r["sad"]), r["tekst"], bit)
+            nr, nowy = dd.dodaj(sn, data, norm_sad(r["sad"]), r["tresc_hash"], bit)
             st["rekordow"] += 1
             st["z_sygnatura"] += bool(sn)
             st["z_odeslaniami"] += bool(r["odeslania"])
             if not nowy:
                 if r["odeslania"]:
                     extra.setdefault(nr, set()).update(sys.intern(x) for x in r["odeslania"])
-                if r["odeslania_zrodlo"] == "pole":
-                    pole[nr] = 1
+                pole[nr] |= flaga_zrodla(r)
             else:
-                pole.append(r["odeslania_zrodlo"] == "pole")
+                pole.append(flaga_zrodla(r))
                 st["nowych"] += 1
                 wiersze.append({"id": r["id"], "sygnatura": r["sygnatura"] or "", "sygnatura_norm": sn,
                                 "sad": r["sad"], "data": data or (r["data"] or ""), "odeslania": r["odeslania"],
@@ -345,11 +381,21 @@ def zbuduj(dane, out, zrodla, limit, log=print):
     return statystyki, len(dd.maska)
 
 
-def scal_odeslania(r, dodatkowe, z_pola):
-    """Unia odeslan wiersza i duplikatow; odeslania_zrodlo = "pole", gdy ktorekolwiek zrodlo mialo pole zbioru."""
+def flaga_zrodla(r):
+    """Bit 1 = odeslania z pola zbioru, bit 2 = z regexu (tylko gdy rekord ma jakiekolwiek odeslania)."""
+    if not r["odeslania"]:
+        return 0
+    return 1 if r["odeslania_zrodlo"] == "pole" else 2
+
+
+NAZWY_FLAG = {0: "brak", 1: "pole", 2: "regex", 3: "pole+regex"}
+
+
+def scal_odeslania(r, dodatkowe, flagi):
+    """Unia odeslan wiersza i duplikatow; odeslania_zrodlo wg pochodzenia: pole, regex, pole+regex albo brak."""
     if dodatkowe:
         r["odeslania"] = sorted(set(r["odeslania"]) | dodatkowe)[:MAX_ODESLAN]
-    r["odeslania_zrodlo"] = "pole" if z_pola else ("regex" if r["odeslania"] else "brak")
+    r["odeslania_zrodlo"] = NAZWY_FLAG[flagi] if r["odeslania"] else "brak"
 
 
 def zapisz_final(tmp, out, maska, pq, pa, extra=None, pole=None):
