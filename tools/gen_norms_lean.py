@@ -18,7 +18,8 @@ import normy_kodeksy  # noqa: E402
 
 
 def ident(s: str) -> str:
-    return "n_" + re.sub(r"[^0-9A-Za-z]", "_", s)
+    # „~N" (kolejna norma przepisu, Refs #57) -> "__N": inaczej kolidowalo z indeksem gornym (kpc-743-1_2 = art. 743 § 1^2)
+    return "n_" + re.sub(r"[^0-9A-Za-z]", "_", s.replace("~", "__"))
 
 
 def atom(w: str) -> tuple[str, bool]:

@@ -1,0 +1,567 @@
+[
+ {
+  "id": "pit-41-2b",
+  "przepis": "art. 41 § 2b",
+  "cytat": "powinno zawierać dane identyfikacyjne podatnika",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "tresc_oswiadczenia_dane_identyfikacyjne_podatnika_zakladu",
+  "warunki": [
+   "oswiadczenie_z_ust_2a"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41-4ab",
+  "przepis": "art. 41 § 4ab",
+  "cytat": "są obowiązane jako płatnicy pobierać zryczałtowany podatek dochodowy",
+  "podmiot": "platnik",
+  "modalnosc": "obowiazek",
+  "czynnosc": "pobranie_zryczaltowanego_podatku_od_podzielonych_zyskow",
+  "warunki": [
+   "wyplata_podzielonych_zyskow_z_okresu_ryczaltu_od_dochodow_spolek"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41-4c",
+  "przepis": "art. 41 § 4c",
+  "cytat": "jest obowiązana, jako płatnik, pobierać zryczałtowany podatek dochodowy",
+  "podmiot": "platnik",
+  "modalnosc": "obowiazek",
+  "czynnosc": "pobranie_zryczaltowanego_podatku_przez_spolke_nabywajaca_lub_przejmujaca",
+  "warunki": [
+   "spolka_nabywajaca_udzialy_w_drodze_wymiany_lub_przejmujaca_lub_nowo_zawiazana"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41-4ca",
+  "przepis": "art. 41 § 4ca",
+  "cytat": "jest obowiązana jako płatnik pobierać zryczałtowany podatek dochodowy",
+  "podmiot": "platnik",
+  "modalnosc": "obowiazek",
+  "czynnosc": "pobranie_zryczaltowanego_podatku_przez_spolke_niebedaca_osoba_prawna",
+  "warunki": [
+   "spolka_niebedaca_osoba_prawna"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41-4f",
+  "przepis": "art. 41 § 4f",
+  "cytat": "jest obowiązana wpłacić na rachunek właściwego urzędu skarbowego, jako płatnik, zaliczkę na podatek od dochodu z tego tytułu w wysokości 19 %",
+  "podmiot": "platnik",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wplata_zaliczki_19_proc_przez_spolke_nieruchomosciowa",
+  "warunki": [
+   "zbycie_udzialow_spolki_nieruchomosciowej",
+   "zbywca_zagraniczny",
+   "termin_20_dnia_nastepnego_miesiaca"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41-4i",
+  "przepis": "art. 41 § 4i",
+  "cytat": "Podatnik jest obowiązany przed terminem, o którym mowa w ust. 4f i ust. 4g zdaniu drugim, przekazać płatnikowi kwotę zaliczki na podatek",
+  "podmiot": "podatnik",
+  "modalnosc": "obowiazek",
+  "czynnosc": "przekazanie_platnikowi_kwoty_zaliczki_przed_terminem",
+  "warunki": [
+   "zaliczka_od_zbycia_udzialow_spolki_nieruchomosciowej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41-4i~2",
+  "przepis": "art. 41 § 4i",
+  "cytat": "płatnik jest obowiązany przesłać podatnikowi informację o wpłaconej zaliczce na podatek",
+  "podmiot": "platnik",
+  "modalnosc": "obowiazek",
+  "czynnosc": "przeslanie_podatnikowi_informacji_o_wplaconej_zaliczce",
+  "warunki": [
+   "wplata_zaliczki_na_rachunek_urzedu_skarbowego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41-7b",
+  "przepis": "art. 41 § 7b",
+  "cytat": "podatnik jest obowiązany wpłacić płatnikowi kwotę należnego zryczałtowanego podatku w terminie do 10. dnia miesiąca następującego po miesiącu, w którym podatnik otrzymał takie świadczenie lub mienie",
+  "podmiot": "podatnik",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wplata_platnikowi_zryczaltowanego_podatku_od_swiadczenia_niepieniezne",
+  "warunki": [
+   "swiadczenie_lub_mienie_inne_niz_pieniadze",
+   "termin_10_dnia_nastepnego_miesiaca"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41-7b~2",
+  "przepis": "art. 41 § 7b",
+  "cytat": "Wpłatę tę uznaje się za podatek pobrany przez płatnika",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "uznanie_wplaty_za_podatek_pobrany_przez_platnika",
+  "warunki": [
+   "wplata_podatnika_z_ust_7b"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41-9",
+  "przepis": "art. 41 § 9",
+  "cytat": "płatnik pobiera zryczałtowany podatek dochodowy na zasadach określonych w art. 29 bez względu na to, czy podatnik ma miejsce zamieszkania na terytorium Rzeczypospolitej Polskiej",
+  "podmiot": "platnik",
+  "modalnosc": "obowiazek",
+  "czynnosc": "pobranie_podatku_wg_art_29_niezaleznie_od_rezydencji_podatnika",
+  "warunki": [
+   "przypadek_z_ust_4",
+   "certyfikat_rezydencji_uzyskany_od_podatnika"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41-9c",
+  "przepis": "art. 41 § 9c",
+  "cytat": "odpowiedzialność za niepobranie podatku przez płatnika lub pobranie podatku w wysokości niższej od należnej ponosi podatnik",
+  "podmiot": "podatnik",
+  "modalnosc": "obowiazek",
+  "czynnosc": "odpowiedzialnosc_za_niepobranie_lub_zanizenie_podatku",
+  "warunki": [
+   "niedopelnienie_obowiazku_z_ust_9b"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41-13",
+  "przepis": "art. 41 § 13",
+  "cytat": "wypłacone należności przelicza się na złote według kursu średniego waluty obcej ogłaszanego przez Narodowy Bank Polski z ostatniego dnia roboczego poprzedzającego dzień wypłaty",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "przeliczenie_wyplat_w_walucie_obcej_wg_kursu_nbp",
+  "warunki": [
+   "wyplata_w_walucie_obcej",
+   "ustalanie_przekroczenia_kwoty_z_ust_12"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41-13~2",
+  "przepis": "art. 41 § 13",
+  "cytat": "Przepis stosuje się odpowiednio do postawionych do dyspozycji pieniędzy lub wartości pieniężnych",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "odpowiednie_stosowanie_przelicznika_do_pieniedzy_postawionych_do_dyspozycji",
+  "warunki": [
+   "pieniadze_postawione_do_dyspozycji_podatnika"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41-14",
+  "przepis": "art. 41 § 14",
+  "cytat": "domniemywa się, że przekroczyła ona kwotę, o której mowa w ust. 12",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "domniemanie_przekroczenia_kwoty_z_ust_12",
+  "warunki": [
+   "niemozliwosc_ustalenia_lacznej_kwoty_wyplat"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41-21",
+  "przepis": "art. 41 § 21",
+  "cytat": "płatnik, w terminie do ostatniego dnia miesiąca następującego po zakończeniu roku podatkowego, o którym mowa w tym przepisie, składa oświadczenie do organu podatkowego",
+  "podmiot": "platnik",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zlozenie_oswiadczenia_organowi_podatkowemu_po_zakonczeniu_roku",
+  "warunki": [
+   "oswiadczenie_z_ust_15_zlozone",
+   "dalsze_wyplaty_na_rzecz_tego_samego_podatnika",
+   "termin_koniec_miesiaca_po_roku_podatkowym"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41-24a",
+  "przepis": "art. 41 § 24a",
+  "cytat": "pod warunkiem złożenia przez emitenta do organu podatkowego, o którym mowa w art. 44f ust. 15, oświadczenia, że emitent dochował należytej staranności",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "warunek_niepobrania_podatku_oswiadczenie_emitenta",
+  "warunki": [
+   "niepobranie_podatku_od_odsetek_z_obligacji_ust_24_pkt_2"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41-27",
+  "przepis": "art. 41 § 27",
+  "cytat": "składa się w postaci elektronicznej odpowiadającej strukturze logicznej dostępnej w Biuletynie Informacji Publicznej",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "forma_elektroniczna_oswiadczen_z_ust_15_21_24a",
+  "warunki": [
+   "oswiadczenie_z_ust_15_21_lub_24a"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41-28",
+  "przepis": "art. 41 § 28",
+  "cytat": "Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, sposób przesyłania oświadczeń",
+  "podmiot": "minister_finansow",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wydanie_rozporzadzenia_o_sposobie_przesylania_oswiadczen",
+  "warunki": [],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Delegacja obligatoryjna (okresli); mogłaby być kompetencja."
+ },
+ {
+  "id": "pit-41a-0",
+  "przepis": "art. 41a",
+  "cytat": "na wniosek podatnika obliczają i pobierają w ciągu roku zaliczki na podatek dochodowy",
+  "podmiot": "platnik",
+  "modalnosc": "obowiazek",
+  "czynnosc": "obliczanie_zaliczek_wg_wyzszej_stawki_skali_na_wniosek_podatnika",
+  "warunki": [
+   "wniosek_podatnika"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41c-3",
+  "przepis": "art. 41c § 3",
+  "cytat": "Przedstawiciela podatkowego ustanawia się w drodze umowy zawartej w formie pisemnej",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "forma_ustanowienia_przedstawiciela_podatkowego_umowa_pisemna",
+  "warunki": [
+   "ustanowienie_przedstawiciela_podatkowego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41c-4",
+  "przepis": "art. 41c § 4",
+  "cytat": "Przedstawiciel podatkowy wykonuje w imieniu i na rzecz spółki nieruchomościowej, dla której został ustanowiony, obowiązki płatnika",
+  "podmiot": "inny:przedstawiciel_podatkowy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wykonywanie_obowiazkow_platnika_w_imieniu_spolki_nieruchomosciowej",
+  "warunki": [
+   "ustanowienie_przedstawiciela_podatkowego_dla_spolki_nieruchomosciowej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41c-9",
+  "przepis": "art. 41c § 9",
+  "cytat": "stosuje się odpowiednio przepisy działu IV Ordynacji podatkowej",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "odpowiednie_stosowanie_ordynacji_do_postepowania_w_sprawie_kary",
+  "warunki": [
+   "postepowanie_w_sprawie_nalozenia_kary_pienieznej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41c-9~2",
+  "przepis": "art. 41c § 9",
+  "cytat": "od decyzji w sprawie nałożenia kary pieniężnej przysługuje odwołanie do dyrektora izby administracji skarbowej",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odwolanie_od_decyzji_o_karze_do_dyrektora_izby",
+  "warunki": [
+   "decyzja_o_nalozeniu_kary_pienieznej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41d-1",
+  "przepis": "art. 41d § 1",
+  "cytat": "Organ podatkowy na wniosek złożony przez podatnika, płatnika lub podmiot dokonujący wypłaty należności za pośrednictwem podmiotów prowadzących rachunki papierów wartościowych albo rachunki zbiorcze wydaje opinię o stosowaniu przez płatnika stawki podatku",
+  "podmiot": "organ_podatkowy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wydanie_opinii_o_stosowaniu_preferencji",
+  "warunki": [
+   "wniosek_podatnika_platnika_lub_podmiotu_wyplacajacego",
+   "wykazanie_spelnienia_warunkow_umowy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41d-5",
+  "przepis": "art. 41d § 5",
+  "cytat": "Opinię o stosowaniu preferencji wydaje się bez zbędnej zwłoki, niepóźniej niż w terminie 6 miesięcy od dnia wpływu wniosku do organu podatkowego",
+  "podmiot": "organ_podatkowy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wydanie_opinii_w_terminie_6_miesiecy",
+  "warunki": [
+   "wniosek_o_opinie_o_stosowaniu_preferencji"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41d-8p2",
+  "przepis": "art. 41d § 8 pkt 2",
+  "cytat": "ostatniego dnia miesiąca następującego po miesiącu, w którym upłynął termin, o którym mowa w ust. 7",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wygasniecie_opinii_po_miesiacu_od_uplywu_terminu_informowania",
+  "warunki": [
+   "wnioskodawca_poinformowal_o_istotnej_zmianie_okolicznosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41d-8p3",
+  "przepis": "art. 41d § 8 pkt 3",
+  "cytat": "z dniem, w którym podatnik, którego dotyczy ta opinia, przestał spełniać warunki zastosowania umowy o unikaniu podwójnego opodatkowania",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wygasniecie_opinii_z_dniem_utraty_warunkow_umowy",
+  "warunki": [
+   "podatnik_przestal_spelniac_warunki_umowy",
+   "brak_poinformowania_organu_zgodnie_z_ust_7"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-41d-9",
+  "przepis": "art. 41d § 9",
+  "cytat": "stosuje się odpowiednio przepisy art. 44f ust. 3, 5–8 i 11",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "odpowiednie_stosowanie_przepisow_w_sprawie_opinii",
+  "warunki": [
+   "sprawa_nieuregulowana_w_ust_1_8_o_opinii"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-42-2",
+  "przepis": "art. 42 § 2",
+  "cytat": "są obowiązani przesłać podatnikom",
+  "podmiot": "platnik",
+  "modalnosc": "obowiazek",
+  "czynnosc": "przeslanie_podatnikom_i_urzedom_skarbowym_informacji",
+  "warunki": [
+   "platnik_z_ust_1"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-42-3",
+  "przepis": "art. 42 § 3",
+  "cytat": "informacje te płatnik składa niepóźniej niż w dniu zaprzestania prowadzenia działalności",
+  "podmiot": "platnik",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zlozenie_informacji_w_dniu_zaprzestania_dzialalnosci",
+  "warunki": [
+   "zaprzestanie_dzialalnosci_przed_uplywem_terminu_na_informacje"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-42-9",
+  "przepis": "art. 42 § 9",
+  "cytat": "płatnik jest obowiązany zawiadomić o wartości i rodzaju dokonanych wypłat (świadczeń)",
+  "podmiot": "platnik",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawiadomienie_o_wyplatach_bez_pobranego_podatku_do_podmiotu_powiazanego",
+  "warunki": [
+   "wyplaty_na_rzecz_podmiotu_powiazanego_ponad_kwote_z_art_41_ust_12",
+   "niepobranie_podatku_zgodnie_z_art_41_ust_2a"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-42-9a",
+  "przepis": "art. 42 § 9a",
+  "cytat": "Zawiadomienia, o którym mowa w ust. 9, nie składa się",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "brak_obowiazku_zawiadomienia_ponizej_progu_500000",
+  "warunki": [
+   "wyplaty_bez_podatku_nie_przekroczyly_500000_zl"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Wylaczenie obowiazku z ust. 9; moze byc typowane jako zakaz lub uprawnienie."
+ },
+ {
+  "id": "pit-42a-1",
+  "przepis": "art. 42a § 1",
+  "cytat": "są obowiązane sporządzić informację według ustalonego wzoru o wysokości przychodów i przesłać ją podatnikowi oraz urzędowi skarbowemu",
+  "podmiot": "platnik",
+  "modalnosc": "obowiazek",
+  "czynnosc": "sporzadzenie_i_przeslanie_informacji_o_wysokosci_przychodow",
+  "warunki": [
+   "wyplata_naleznosci_lub_swiadczen_z_art_20_ust_1",
+   "brak_obowiazku_poboru_zaliczek"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-42e-2",
+  "przepis": "art. 42e § 2",
+  "cytat": "Przy obliczaniu zaliczki, o której mowa w ust. 1, uwzględnia się",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "uwzglednienie_elementow_przy_obliczaniu_zaliczki_przez_organ_egzekucyjny",
+  "warunki": [
+   "zaliczka_z_ust_1"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-42e-2p2",
+  "przepis": "art. 42e § 2 pkt 2",
+  "cytat": "składki na ubezpieczenie społeczne, o których mowa w art. 26 ust. 1 pkt 2 lit. b, potrącone w danym miesiącu",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "uwzglednienie_skladek_na_ubezpieczenie_spoleczne_przy_zaliczce",
+  "warunki": [
+   "zaliczka_z_ust_1",
+   "skladki_potracone_w_danym_miesiacu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-42f-2",
+  "przepis": "art. 42f § 2",
+  "cytat": "na przedsiębiorstwie w spadku ciążą również obowiązki określone w art. 42a",
+  "podmiot": "inny:przedsiebiorstwo_w_spadku",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wykonanie_obowiazkow_z_art_42a_przez_przedsiebiorstwo_w_spadku",
+  "warunki": [
+   "okres_zarzadu_sukcesyjnego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "pit-42g-1p2",
+  "przepis": "art. 42g § 1 pkt 2",
+  "cytat": "podatnikowi – w terminie do końca lutego roku następującego po roku podatkowym",
+  "podmiot": "platnik",
+  "modalnosc": "obowiazek",
+  "czynnosc": "przeslanie_podatnikowi_rocznego_obliczenia_do_konca_lutego",
+  "warunki": [
+   "rok_podatkowy_zakonczony"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ }
+]

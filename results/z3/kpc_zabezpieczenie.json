@@ -1,0 +1,70 @@
+[
+ {
+  "a": "kpc-731-0",
+  "b": "kpc-731-0~2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "udzielenie_zabezpieczenia_zmierzajacego_do_zaspokojenia_roszczenia",
+  "podmiot": "inny:sad",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 731",
+   "art. 731"
+  ],
+  "model": {
+   "ustawa_dopuszcza_zaspokojenie_w_zabezpieczeniu": true
+  },
+  "cytaty": [
+   "Zabezpieczenie nie może zmierzać do zaspokojenia roszczenia",
+   "chyba że ustawa stanowi inaczej"
+  ]
+ },
+ {
+  "a": "kpc-733-1~2",
+  "b": "kpc-733-2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "wyznaczenie_terminu_przekraczajacego_dwa_tygodnie",
+  "podmiot": "inny:sad",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 733 § 1",
+   "art. 733 § 2"
+  ],
+  "model": {
+   "zabezpieczenie_przed_wszczeciem_postepowania": true,
+   "zabezpieczenie_w_formie_miesiecznego_swiadczenia_na_utrzymanie": true
+  },
+  "cytaty": [
+   "Termin ten nie może przekraczać dwóch tygodni",
+   "wynosi sześć miesięcy"
+  ]
+ },
+ {
+  "a": "kpc-741-1~2",
+  "b": "kpc-741-1~3",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "wniesienie_zazalenia_na_postanowienie_sadu_drugiej_instancji_o_udzieleniu_zabezpieczenia",
+  "podmiot": "inny:strona_lub_uczestnik_postepowania",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 741 § 1",
+   "art. 741 § 1"
+  ],
+  "model": {
+   "postanowienie_sadu_drugiej_instancji_o_udzieleniu_zabezpieczenia": true,
+   "postanowienie_wydane_w_wyniku_rozpoznania_zazalenia_na_postanowienie_sadu_pierwszej_instancji": true
+  },
+  "cytaty": [
+   "Zażalenie przysługuje także na postanowienie sądu drugiej instancji o udzieleniu zabezpieczenia",
+   "z wyjątkiem postanowienia wydanego w wyniku rozpoznania zażalenia na postanowienie sądu pierwszej instancji"
+  ]
+ }
+]

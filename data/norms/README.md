@@ -26,8 +26,11 @@ Wspólne dla obu pól: id odnoszą się do norm z tego samego pliku.
 
 | `ord_przedawnienie_ulgi.json` | Ordynacja podatkowa, wygaśnięcie zobowiązań, ulgi, przedawnienie, nadpłata (art. 66–72) | `samples/ord_tj_art66-72.html` (TJ DU/2026/622) | `tools/typowanie_ord.py` |
 | `prd_zasady_ruchu.json` | Prawo o ruchu drogowym, zasady ruchu (art. 19–30) | `samples/prd_tj_art19-30.html` (TJ DU/2024/1251) | `tools/typowanie_prd.py` |
+| `pit_obowiazki_platnikow.json` | PIT, obowiązki płatników (art. 41–42g) | `samples/pit_tj_art41-42.html` (TJ DU/2026/592) | `tools/typowanie_pit.py` |
+| `cit_koszty_art16.json` | Ustawa o CIT, koszty uzyskania przychodów (art. 16 ust. 1 i wybrane ust. 3–5, art. 16c) | `samples/cit_tj_art16.html` (TJ DU/2026/554) | `tools/typowanie_cit.py` |
+| `kpc_zabezpieczenie.json` | KPC, postępowanie zabezpieczające (art. 730–752^6) | `samples/kpc_tj_art730-752.html` (TJ DU/2026/468) | `tools/typowanie_kpc.py` |
 
-ORD i PRD (Refs #55) to piloty rozszerzenia na ustawy inne niż kodeksy objęte wcześniej; ten sam proces co KP.
+PIT, CIT i KPC (Refs #57) to kolejne piloty (pierwsze typowanie bez drugiej lektury; druga lektura w osobnej paczce). ORD i PRD (Refs #55) to piloty rozszerzenia na ustawy inne niż kodeksy objęte wcześniej; ten sam proces co KP.
 
 Rejestr: `tools/normy_kodeksy.py`. Migawki TJ odtwarza `tools/migawka_tj.py` (drzewo HF, wymaga `data/hf`); tekst jednolity
 tych kodeksów API Sejmu ma tylko w PDF. KK: TJ DU/2026/1342 nie uwzględnia późniejszej zmiany DU/2026/1466 (Prawo o ruchu drogowym i inne ustawy).
@@ -67,9 +70,9 @@ ranking aktow zmieniajacych i przepisow wprowadzajacych (np. DU/2024/1061 – 89
 
 | # | Ustawa | ELI aktu | TJ | Krawedzie przychodzace | Stan |
 |---|---|---|---|---|---|
-| 1 | Ustawa o podatku dochodowym od osob fizycznych | DU/1991/350 | DU/2026/592 | 458 | plan |
-| 2 | Kodeks postepowania cywilnego | DU/1964/296 | DU/2026/468 | 357 | plan |
-| 3 | Ustawa o podatku dochodowym od osob prawnych | DU/1992/86 | DU/2026/554 | 314 | plan |
+| 1 | Ustawa o podatku dochodowym od osob fizycznych | DU/1991/350 | DU/2026/592 | 458 | pilot (art. 41–42g) |
+| 2 | Kodeks postepowania cywilnego | DU/1964/296 | DU/2026/468 | 357 | pilot (art. 730–752^6) |
+| 3 | Ustawa o podatku dochodowym od osob prawnych | DU/1992/86 | DU/2026/554 | 314 | pilot (art. 16) |
 | 4 | Ustawa o swiadczeniach opieki zdrowotnej finansowanych ze srodkow publicznych | DU/2004/2135 | DU/2025/1461 | 244 | plan |
 | 5 | Ordynacja podatkowa | DU/1997/926 | DU/2026/622 | 237 | pilot (art. 66–72) |
 | 6 | Ustawa o systemie ubezpieczen spolecznych | DU/1998/887 | DU/2026/1474 | 237 | plan |
@@ -91,3 +94,8 @@ kontekstem; przy rozszerzeniu druga lekture warto zlecic osobnemu agentowi.
 **Wynik pilotow.** ORD: 100 norm, druga lektura 43 normy na 40 przepisach, zgodnosc 86,7 % (4 normy sporne, poza Z3 i Lean), 0 kandydatow Z3.
 PRD: 121 norm, druga lektura 43 normy, zgodnosc 95,2 % (2 sporne), 5 kandydatow Z3, wszystkie `pozorna_wyjatek` z dowodem `pozorny_N` w `PlLaw/NormsPRD.lean`.
 Pierwotny kandydat `sprzecznosc` w ORD (art. 70 § 8) byl bledem typowania (dwie rozne nazwy faktu dla jednej przeslanki); po poprawce znikl.
+
+**Wynik pilotów PIT, CIT, KPC (Refs #57).** PIT: 114 norm, 0 kandydatów Z3. CIT: 143 normy, 24 kandydatów, wszystkie `pozorna_wyjatek`
+(wyjątek zapisany w tym samym punkcie lub w ust. 5b). KPC: 134 normy, 6 kandydatów, wszystkie pozorne. Werdykty: `tools/werdykty_z3.py`.
+Id kolejnej normy tego samego przepisu: nowe kody dostają sufiks „~N” (`cit-16-1p8~2`), bo literowy (`…p8b`) kolidował z punktem 8b;
+kody starsze (KC, KP, KPA, KK, ORD, PRD) zachowują sufiks literowy (id są w Lean i wynikach), patrz `extract_norms.PREFIKSY_SUFIKS_LITEROWY`.

@@ -689,6 +689,911 @@
     }
    ],
    "plik": "prd_zasady_ruchu.json"
+  },
+  "pit": {
+   "przepisow_w_probce": 40,
+   "przepisow_z_normami": 33,
+   "normy_pierwszej_w_probce": 33,
+   "normy_drugiej_w_probce": 37,
+   "zgodne": 17,
+   "odsetek_zgodnych": 51.5,
+   "zgodnosc_rodzaju_pct": 81.8,
+   "zgodnosc_podmiotu_pct": 57.6,
+   "przepisy_w_pelni_zgodne": 22,
+   "sporne": [
+    "pit-41-2b",
+    "pit-41-4f",
+    "pit-41-9c",
+    "pit-41-13",
+    "pit-41-14",
+    "pit-41-24a",
+    "pit-41-24a~2",
+    "pit-41-27",
+    "pit-41-28",
+    "pit-41c-3",
+    "pit-41c-9",
+    "pit-41d-8p2",
+    "pit-41d-8p3",
+    "pit-42-9a",
+    "pit-42e-2p2",
+    "pit-42f-2"
+   ],
+   "niezgodnosci": [
+    {
+     "id": "pit-41-2b",
+     "przepis": "art. 41 § 2b",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "obowiazek",
+      "podmiot": "podatnik",
+      "czynnosc": "zawarcie_w_oswiadczeniu_danych_identyfikacyjnych_podatnika"
+     },
+     "druga": null
+    },
+    {
+     "id": "pit-41-4f",
+     "przepis": "art. 41 § 4f",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:spolka_nieruchomosciowa",
+      "czynnosc": "wplata_zaliczki_19_proc_od_zbycia_udzialow_w_spolce_nieruchomosciowej"
+     },
+     "druga": {
+      "modalnosc": "obowiazek",
+      "podmiot": "platnik",
+      "czynnosc": "wplata_zaliczki_19_proc_przez_spolke_nieruchomosciowa"
+     }
+    },
+    {
+     "id": "pit-41-9c",
+     "przepis": "art. 41 § 9c",
+     "status": "rozna_modalnosc",
+     "pierwsza": {
+      "modalnosc": "definicja",
+      "podmiot": "podatnik",
+      "czynnosc": "odpowiedzialnosc_podatnika_za_niepobranie_lub_zanizenie_podatku"
+     },
+     "druga": {
+      "modalnosc": "obowiazek",
+      "podmiot": "podatnik",
+      "czynnosc": "odpowiedzialnosc_za_niepobranie_lub_zanizenie_podatku"
+     }
+    },
+    {
+     "id": "pit-41-13",
+     "przepis": "art. 41 § 13",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "definicja",
+      "podmiot": "platnik",
+      "czynnosc": "przeliczenie_naleznosci_w_walucie_obcej_wg_kursu_nbp_z_dnia_poprzedzajacego_wyplate"
+     },
+     "druga": {
+      "modalnosc": "definicja",
+      "podmiot": "inny:ogol_adresatow",
+      "czynnosc": "przeliczenie_wyplat_w_walucie_obcej_wg_kursu_nbp"
+     }
+    },
+    {
+     "id": "pit-41-14",
+     "przepis": "art. 41 § 14",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "definicja",
+      "podmiot": "platnik",
+      "czynnosc": "domniemanie_przekroczenia_kwoty_2_mln_zl"
+     },
+     "druga": {
+      "modalnosc": "definicja",
+      "podmiot": "inny:ogol_adresatow",
+      "czynnosc": "domniemanie_przekroczenia_kwoty_z_ust_12"
+     }
+    },
+    {
+     "id": "pit-41-24a",
+     "przepis": "art. 41 § 24a",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:emitent_obligacji",
+      "czynnosc": "zlozenie_oswiadczenia_o_nalezytej_starannosci_w_poinformowaniu_podmiotow_powiazanych"
+     },
+     "druga": null
+    },
+    {
+     "id": "pit-41-24a~2",
+     "przepis": "art. 41 § 24a",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "definicja",
+      "podmiot": "inny:emitent_obligacji",
+      "czynnosc": "wylaczenie_obowiazku_oswiadczenia_dla_skarbu_panstwa_jako_emitenta"
+     },
+     "druga": {
+      "modalnosc": "definicja",
+      "podmiot": "inny:ogol_adresatow",
+      "czynnosc": "warunek_niepobrania_podatku_oswiadczenie_emitenta"
+     }
+    },
+    {
+     "id": "pit-41-27",
+     "przepis": "art. 41 § 27",
+     "status": "rozna_modalnosc",
+     "pierwsza": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:ogol_adresatow",
+      "czynnosc": "skladanie_oswiadczen_z_ust_15_21_24a_w_postaci_elektronicznej"
+     },
+     "druga": {
+      "modalnosc": "definicja",
+      "podmiot": "inny:ogol_adresatow",
+      "czynnosc": "forma_elektroniczna_oswiadczen_z_ust_15_21_24a"
+     }
+    },
+    {
+     "id": "pit-41-28",
+     "przepis": "art. 41 § 28",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:minister_finansow",
+      "czynnosc": "okreslenie_rozporzadzeniem_sposobu_przesylania_oswiadczen_elektronicznie"
+     },
+     "druga": {
+      "modalnosc": "obowiazek",
+      "podmiot": "minister_finansow",
+      "czynnosc": "wydanie_rozporzadzenia_o_sposobie_przesylania_oswiadczen"
+     }
+    },
+    {
+     "id": "pit-41c-3",
+     "przepis": "art. 41c § 3",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:spolka_nieruchomosciowa",
+      "czynnosc": "ustanowienie_przedstawiciela_umowa_w_formie_pisemnej"
+     },
+     "druga": null
+    },
+    {
+     "id": "pit-41c-9",
+     "przepis": "art. 41c § 9",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "uprawnienie",
+      "podmiot": "inny:spolka_nieruchomosciowa",
+      "czynnosc": "odwolanie_od_decyzji_o_nalozeniu_kary_do_dyrektora_izby"
+     },
+     "druga": {
+      "modalnosc": "uprawnienie",
+      "podmiot": "inny:ogol_adresatow",
+      "czynnosc": "odwolanie_od_decyzji_o_karze_do_dyrektora_izby"
+     }
+    },
+    {
+     "id": "pit-41d-8p2",
+     "przepis": "art. 41d § 8 pkt 2",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "definicja",
+      "podmiot": "organ_podatkowy",
+      "czynnosc": "wygasniecie_opinii_po_poinformowaniu_o_zmianie_okolicznosci"
+     },
+     "druga": {
+      "modalnosc": "definicja",
+      "podmiot": "inny:ogol_adresatow",
+      "czynnosc": "wygasniecie_opinii_po_miesiacu_od_uplywu_terminu_informowania"
+     }
+    },
+    {
+     "id": "pit-41d-8p3",
+     "przepis": "art. 41d § 8 pkt 3",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "definicja",
+      "podmiot": "organ_podatkowy",
+      "czynnosc": "wygasniecie_opinii_z_dniem_ustania_spelniania_warunkow_umowy"
+     },
+     "druga": {
+      "modalnosc": "definicja",
+      "podmiot": "inny:ogol_adresatow",
+      "czynnosc": "wygasniecie_opinii_z_dniem_utraty_warunkow_umowy"
+     }
+    },
+    {
+     "id": "pit-42-9a",
+     "przepis": "art. 42 § 9a",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "definicja",
+      "podmiot": "platnik",
+      "czynnosc": "wylaczenie_zawiadomienia_z_ust_9_przy_kwocie_do_500_tys_zl"
+     },
+     "druga": {
+      "modalnosc": "definicja",
+      "podmiot": "inny:ogol_adresatow",
+      "czynnosc": "brak_obowiazku_zawiadomienia_ponizej_progu_500000"
+     }
+    },
+    {
+     "id": "pit-42e-2p2",
+     "przepis": "art. 42e § 2 pkt 2",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "obowiazek",
+      "podmiot": "platnik",
+      "czynnosc": "uwzglednienie_skladek_na_ubezpieczenie_spoleczne_przy_obliczaniu_zaliczki_z_art_42e"
+     },
+     "druga": null
+    },
+    {
+     "id": "pit-42f-2",
+     "przepis": "art. 42f § 2",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:ogol_adresatow",
+      "czynnosc": "wykonywanie_obowiazkow_z_art_42a_przez_przedsiebiorstwo_w_spadku"
+     },
+     "druga": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:przedsiebiorstwo_w_spadku",
+      "czynnosc": "wykonanie_obowiazkow_z_art_42a_przez_przedsiebiorstwo_w_spadku"
+     }
+    }
+   ],
+   "pominiete_w_pierwszej": [
+    {
+     "przepis": "art. 41 § 2b",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "tresc_oswiadczenia_dane_identyfikacyjne_podatnika_zakladu",
+     "cytat": "powinno zawierać dane identyfikacyjne podatnika"
+    },
+    {
+     "przepis": "art. 41 § 13",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "odpowiednie_stosowanie_przelicznika_do_pieniedzy_postawionych_do_dyspozycji",
+     "cytat": "Przepis stosuje się odpowiednio do postawionych do dyspozycji pieniędzy lub wartości pieniężnych"
+    },
+    {
+     "przepis": "art. 41c § 3",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "forma_ustanowienia_przedstawiciela_podatkowego_umowa_pisemna",
+     "cytat": "Przedstawiciela podatkowego ustanawia się w drodze umowy zawartej w formie pisemnej"
+    },
+    {
+     "przepis": "art. 41c § 9",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "odpowiednie_stosowanie_ordynacji_do_postepowania_w_sprawie_kary",
+     "cytat": "stosuje się odpowiednio przepisy działu IV Ordynacji podatkowej"
+    },
+    {
+     "przepis": "art. 41d § 9",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "odpowiednie_stosowanie_przepisow_w_sprawie_opinii",
+     "cytat": "stosuje się odpowiednio przepisy art. 44f ust. 3, 5–8 i 11"
+    },
+    {
+     "przepis": "art. 42 § 2",
+     "modalnosc": "obowiazek",
+     "podmiot": "platnik",
+     "czynnosc": "przeslanie_podatnikom_i_urzedom_skarbowym_informacji",
+     "cytat": "są obowiązani przesłać podatnikom"
+    },
+    {
+     "przepis": "art. 42e § 2",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "uwzglednienie_elementow_przy_obliczaniu_zaliczki_przez_organ_egzekucyjny",
+     "cytat": "Przy obliczaniu zaliczki, o której mowa w ust. 1, uwzględnia się"
+    },
+    {
+     "przepis": "art. 42e § 2 pkt 2",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "uwzglednienie_skladek_na_ubezpieczenie_spoleczne_przy_zaliczce",
+     "cytat": "składki na ubezpieczenie społeczne, o których mowa w art. 26 ust. 1 pkt 2 lit. b, potrącone w danym miesiącu"
+    }
+   ],
+   "plik": "pit_obowiazki_platnikow.json"
+  },
+  "cit": {
+   "przepisow_w_probce": 40,
+   "przepisow_z_normami": 37,
+   "normy_pierwszej_w_probce": 17,
+   "normy_drugiej_w_probce": 42,
+   "zgodne": 15,
+   "odsetek_zgodnych": 88.2,
+   "zgodnosc_rodzaju_pct": 88.2,
+   "zgodnosc_podmiotu_pct": 88.2,
+   "przepisy_w_pelni_zgodne": 14,
+   "sporne": [
+    "cit-16-1p1la~2",
+    "cit-16-5b"
+   ],
+   "niezgodnosci": [
+    {
+     "id": "cit-16-1p1la~2",
+     "przepis": "art. 16 § 1 pkt 1 lit. a",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "uprawnienie",
+      "podmiot": "podatnik",
+      "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_nabycie_gruntow"
+     },
+     "druga": null
+    },
+    {
+     "id": "cit-16-5b",
+     "przepis": "art. 16 § 5b",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "uprawnienie",
+      "podmiot": "podatnik",
+      "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odpisow_amortyzacyjnych_samochodu_osobowego_powyzej_limitu"
+     },
+     "druga": null
+    }
+   ],
+   "pominiete_w_pierwszej": [
+    {
+     "przepis": "art. 16 § 1 pkt 8c lit. a",
+     "modalnosc": "uprawnienie",
+     "podmiot": "podatnik",
+     "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_udzialowca_na_udzialy_w_wysokosci_z_art_15_ust_1k",
+     "cytat": "ustalonej na podstawie art. 15 ust. 1k – jeżeli udziały (akcje) w spółce przejmowanej lub dzielonej zostały objęte w zamian za wkład niepieniężny"
+    },
+    {
+     "przepis": "art. 16 § 1 pkt 8e",
+     "modalnosc": "uprawnienie",
+     "podmiot": "podatnik",
+     "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_przy_wymianie_udzialow_przy_odplatnym_zbyciu_udzialow",
+     "cytat": "są jednak kosztem uzyskania przychodu z odpłatnego zbycia tych udziałów (akcji)"
+    },
+    {
+     "przepis": "art. 16 § 1 pkt 13f lit. b",
+     "modalnosc": "uprawnienie",
+     "podmiot": "podatnik",
+     "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_kosztow_finansowania_dluznego_od_banku_lub_skok_z_ue_eog",
+     "cytat": "przez bank lub spółdzielczą kasę oszczędnościowo-kredytową, mające siedzibę w państwie członkowskim Unii Europejskiej lub w innym państwie należącym do Europejskiego Obszaru Gospodarczego"
+    },
+    {
+     "przepis": "art. 16 § 1 pkt 57d",
+     "modalnosc": "zakaz",
+     "podmiot": "podatnik",
+     "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_oplaconych_skladek_zus_z_art_16_ust_1e",
+     "cytat": "opłaconych do Zakładu Ubezpieczeń Społecznych składek, o których mowa w art. 16 ust. 1e ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych"
+    },
+    {
+     "przepis": "art. 16 § 2a pkt 1 lit. c",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "uprawdopodobnienie_niescigalnosci_wierzytelnosci_z_pkt_26a",
+     "cytat": "wierzytelność została potwierdzona prawomocnym orzeczeniem sądu i skierowana na drogę postępowania egzekucyjnego"
+    },
+    {
+     "przepis": "art. 16 § 3d",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "stosowanie_pkt_43_lit_c_do_bankow_w_programie_restrukturyzacji",
+     "cytat": "Przepis art. 16 ust. 1 pkt 43 lit. c ma zastosowanie do banków uczestniczących w realizacji programu restrukturyzacji na podstawie odrębnych ustaw"
+    },
+    {
+     "przepis": "art. 16 § 3f lit. b",
+     "modalnosc": "uprawnienie",
+     "podmiot": "podatnik",
+     "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_rownowartosci_odpisow_na_straty_kredytowe_banku_hipotecznego_do_25_proc",
+     "cytat": "równowartość odpisów na straty kredytowe utworzonych na pokrycie tych należności lub wierzytelności banku hipotecznego"
+    },
+    {
+     "przepis": "art. 16 § 5a",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "zakres_wydatkow_z_pkt_51_i_49a_obejmuje_vat_nienaliczony",
+     "cytat": "obejmują także podatek od towarów i usług, który zgodnie z przepisami o podatku od towarów i usług nie stanowi podatku naliczonego"
+    },
+    {
+     "przepis": "art. 16 § 5a",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "zakres_wydatkow_z_pkt_51_i_49a_obejmuje_vat_nieodliczony",
+     "cytat": "oraz naliczony podatek od towarów i usług, w tej części, w której zgodnie z przepisami o podatku od towarów i usług podatnikowi nie przysługuje obniżenie kwoty lub zwrot różnicy podatku"
+    },
+    {
+     "przepis": "art. 16 § 5b",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "wylaczenie_limitu_pkt_4_dla_samochodu_oddanego_w_odplatne_uzywanie",
+     "cytat": "Przepisu ust. 1 pkt 4 nie stosuje się do odpisów z tytułu zużycia samochodu osobowego, jeżeli ten samochód został oddany przez podatnika do odpłatnego używania"
+    },
+    {
+     "przepis": "art. 16 § 5c",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "zakres_ograniczenia_pkt_49a_do_czesci_oplaty_stanowiacej_splate_wartosci",
+     "cytat": "ograniczenie, o którym mowa w ust. 1 pkt 49a, stosuje się do tej części opłaty, która stanowi spłatę wartości samochodu osobowego"
+    },
+    {
+     "przepis": "art. 16a § 2 pkt 4",
+     "modalnosc": "uprawnienie",
+     "podmiot": "podatnik",
+     "czynnosc": "amortyzacja_taboru_transportu_morskiego_w_budowie",
+     "cytat": "tabor transportu morskiego w budowie, sklasyfikowany w Polskiej Klasyfikacji Wyrobów i Usług (PKWiU)"
+    },
+    {
+     "przepis": "art. 16e § 1 pkt 1",
+     "modalnosc": "obowiazek",
+     "podmiot": "podatnik",
+     "czynnosc": "zaliczenie_skladnikow_do_srodkow_trwalych_i_przyjecie_do_ewidencji",
+     "cytat": "zaliczyć te składniki do środków trwałych albo wartości niematerialnych i prawnych, przyjmując je do ewidencji w cenie nabycia albo koszcie wytworzenia"
+    },
+    {
+     "przepis": "art. 16g § 3",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "definicja_ceny_nabycia",
+     "cytat": "Za cenę nabycia uważa się kwotę należną zbywcy, powiększoną o koszty związane z zakupem naliczone do dnia przekazania środka trwałego lub wartości niematerialnej i prawnej do używania"
+    },
+    {
+     "przepis": "art. 16g § 3",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "cena_nabycia_przy_imporcie_obejmuje_clo_i_akcyze",
+     "cytat": "W przypadku importu cena nabycia obejmuje cło i podatek akcyzowy od importu składników majątku"
+    },
+    {
+     "przepis": "art. 16j § 6 pkt 1",
+     "modalnosc": "uprawnienie",
+     "podmiot": "podatnik",
+     "czynnosc": "indywidualne_ustalenie_stawek_amortyzacyjnych_dla_odwiertow",
+     "cytat": "odwiertów rozpoznawczych lub wydobywczych"
+    },
+    {
+     "przepis": "art. 16j § 9 pkt 1",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "miesiac_ustalenia_spelnienia_warunkow_z_ust_7_uprawomocnienie_pozwolenia_na_budowe",
+     "cytat": "uprawomocniła się decyzja o pozwoleniu na budowę"
+    },
+    {
+     "przepis": "art. 16k § 3",
+     "modalnosc": "uprawnienie",
+     "podmiot": "podatnik",
+     "czynnosc": "stosowanie_podwyzszonych_stawek_do_konca_roku_po_wylaczeniu_gminy",
+     "cytat": "podatnik może stosować do końca tego roku podwyższone stawki amortyzacyjne"
+    },
+    {
+     "przepis": "art. 16k § 16",
+     "modalnosc": "obowiazek",
+     "podmiot": "podatnik",
+     "czynnosc": "pomniejszenie_jednorazowego_odpisu_o_wplate_na_poczet_nabycia",
+     "cytat": "Kwotę jednorazowego odpisu amortyzacyjnego, o której mowa w ust. 14, pomniejsza się o wysokość zaliczonej do kosztów uzyskania przychodów wpłaty na poczet nabycia środka trwałego"
+    },
+    {
+     "przepis": "art. 16k § 21 pkt 1 lit. a",
+     "modalnosc": "obowiazek",
+     "podmiot": "podatnik",
+     "czynnosc": "zwiekszenie_przychodow_o_wplate_na_poczet_nabycia_srodka_trwalego",
+     "cytat": "zlikwidował działalność gospodarczą"
+    },
+    {
+     "przepis": "art. 16k § 21 pkt 2 lit. b",
+     "modalnosc": "obowiazek",
+     "podmiot": "podatnik",
+     "czynnosc": "zwiekszenie_przychodow_o_wplate_na_poczet_nabycia_srodka_trwalego",
+     "cytat": "zbył odpłatnie środek trwały"
+    },
+    {
+     "przepis": "art. 16l § 1",
+     "modalnosc": "obowiazek",
+     "podmiot": "podatnik",
+     "czynnosc": "odpisy_amortyzacyjne_taboru_w_budowie_w_ratach_miesiecznych",
+     "cytat": "Odpisów amortyzacyjnych od taboru transportu morskiego w budowie, wymienionego w art. 16a ust. 2 pkt 4, dokonuje się w ratach co miesiąc przy zastosowaniu stawek amortyzacyjnych określonych dla taboru pływającego"
+    },
+    {
+     "przepis": "art. 16o § 1 pkt 2 lit. a",
+     "modalnosc": "zakaz",
+     "podmiot": "podatnik",
+     "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_kosztow_podlegajacych_podwojnemu_odliczeniu",
+     "cytat": "inwestora"
+    },
+    {
+     "przepis": "art. 16p § 1 pkt 1 lit. c",
+     "modalnosc": "zakaz",
+     "podmiot": "podatnik",
+     "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_kosztow_podlegajacych_odliczeniu_bez_opodatkowania",
+     "cytat": "świadczenie dokonane na rzecz podmiotu nietransparentnego posiadającego zagraniczny zakład skutkuje odliczeniem bez opodatkowania"
+    },
+    {
+     "przepis": "art. 16p § 1 pkt 1 lit. f",
+     "modalnosc": "zakaz",
+     "podmiot": "podatnik",
+     "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_kosztow_podlegajacych_odliczeniu_bez_opodatkowania",
+     "cytat": "hipotetyczne świadczenie między podmiotem nietransparentnym a jego zagranicznym zakładem lub między zagranicznymi zakładami skutkuje odliczeniem bez opodatkowania"
+    },
+    {
+     "przepis": "art. 16p § 2 pkt 3",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "niestosowanie_przepisow_art_12_ust_4_do_swiadczen_odliczonych_bez_opodatkowania",
+     "cytat": "Rzeczpospolita Polska jest państwem odbiorcy"
+    },
+    {
+     "przepis": "art. 16p § 3",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "definicja_swiadczenia_z_ust_1_pkt_1",
+     "cytat": "Przez świadczenie, o którym mowa w ust. 1 pkt 1 lit. a–f, rozumie się jakikolwiek tytuł dający podstawę do zaliczenia danej wartości do kosztów uzyskania przychodów, w tym odpis amortyzacyjny"
+    }
+   ],
+   "plik": "cit_koszty_art16.json"
+  },
+  "kpc": {
+   "przepisow_w_probce": 40,
+   "przepisow_z_normami": 40,
+   "normy_pierwszej_w_probce": 57,
+   "normy_drugiej_w_probce": 58,
+   "zgodne": 37,
+   "odsetek_zgodnych": 64.9,
+   "zgodnosc_rodzaju_pct": 77.2,
+   "zgodnosc_podmiotu_pct": 78.9,
+   "przepisy_w_pelni_zgodne": 19,
+   "sporne": [
+    "kpc-730-2",
+    "kpc-730-2~2",
+    "kpc-732-0",
+    "kpc-732-0~2",
+    "kpc-736-1",
+    "kpc-736-2",
+    "kpc-736-5",
+    "kpc-739-1",
+    "kpc-741-2",
+    "kpc-741-3",
+    "kpc-747-p2",
+    "kpc-747-p3",
+    "kpc-747-p5",
+    "kpc-750-0",
+    "kpc-751-2",
+    "kpc-751-3",
+    "kpc-751-4",
+    "kpc-752-1~2",
+    "kpc-752_3-2~2",
+    "kpc-752_4-2"
+   ],
+   "niezgodnosci": [
+    {
+     "id": "kpc-730-2",
+     "przepis": "art. 730 § 2",
+     "status": "rozna_modalnosc",
+     "pierwsza": {
+      "modalnosc": "uprawnienie",
+      "podmiot": "inny:sad",
+      "czynnosc": "udzielenie_zabezpieczenia_przed_wszczeciem_lub_w_toku_postepowania"
+     },
+     "druga": {
+      "modalnosc": "kompetencja",
+      "podmiot": "inny:sad",
+      "czynnosc": "udzielenie_zabezpieczenia_przed_wszczeciem_lub_w_toku"
+     }
+    },
+    {
+     "id": "kpc-730-2~2",
+     "przepis": "art. 730 § 2",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "uprawnienie",
+      "podmiot": "inny:sad",
+      "czynnosc": "udzielenie_zabezpieczenia_po_uzyskaniu_tytulu_wykonawczego"
+     },
+     "druga": null
+    },
+    {
+     "id": "kpc-732-0",
+     "przepis": "art. 732",
+     "status": "rozna_modalnosc",
+     "pierwsza": {
+      "modalnosc": "definicja",
+      "podmiot": "inny:sad",
+      "czynnosc": "udzielenie_zabezpieczenia_na_wniosek"
+     },
+     "druga": {
+      "modalnosc": "zakaz",
+      "podmiot": "inny:sad",
+      "czynnosc": "udzielenie_zabezpieczenia_bez_wniosku"
+     }
+    },
+    {
+     "id": "kpc-732-0~2",
+     "przepis": "art. 732",
+     "status": "rozna_modalnosc",
+     "pierwsza": {
+      "modalnosc": "uprawnienie",
+      "podmiot": "inny:sad",
+      "czynnosc": "udzielenie_zabezpieczenia_z_urzedu"
+     },
+     "druga": {
+      "modalnosc": "kompetencja",
+      "podmiot": "inny:sad",
+      "czynnosc": "udzielenie_zabezpieczenia_z_urzedu"
+     }
+    },
+    {
+     "id": "kpc-736-1",
+     "przepis": "art. 736 § 1",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:wnioskodawca",
+      "czynnosc": "spelnienie_wymagan_pisma_procesowego_przez_wniosek_o_zabezpieczenie"
+     },
+     "druga": null
+    },
+    {
+     "id": "kpc-736-2",
+     "przepis": "art. 736 § 2",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:wnioskodawca",
+      "czynnosc": "zwiezle_przedstawienie_przedmiotu_sprawy_we_wniosku"
+     },
+     "druga": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:strona_lub_uczestnik_postepowania",
+      "czynnosc": "przedstawienie_przedmiotu_sprawy_we_wniosku_o_zabezpieczenie"
+     }
+    },
+    {
+     "id": "kpc-736-5",
+     "przepis": "art. 736 § 5",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:wnioskodawca",
+      "czynnosc": "zawarcie_informacji_o_postepowaniu_o_uniewaznienie_prawa_wylacznego_we_wniosku"
+     },
+     "druga": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:strona_lub_uczestnik_postepowania",
+      "czynnosc": "zawarcie_informacji_o_postepowaniu_o_uniewaznienie_prawa_wylacznego"
+     }
+    },
+    {
+     "id": "kpc-739-1",
+     "przepis": "art. 739 § 1",
+     "status": "rozna_modalnosc",
+     "pierwsza": {
+      "modalnosc": "uprawnienie",
+      "podmiot": "inny:sad",
+      "czynnosc": "uzaleznienie_wykonania_zabezpieczenia_od_kaucji"
+     },
+     "druga": {
+      "modalnosc": "kompetencja",
+      "podmiot": "inny:sad",
+      "czynnosc": "uzaleznienie_wykonania_zabezpieczenia_od_kaucji"
+     }
+    },
+    {
+     "id": "kpc-741-2",
+     "przepis": "art. 741 § 2",
+     "status": "rozna_modalnosc",
+     "pierwsza": {
+      "modalnosc": "kompetencja",
+      "podmiot": "inny:sad",
+      "czynnosc": "rozpoznanie_zazalenia_na_postanowienie_sadu_pierwszej_instancji_o_zabezpieczeniu"
+     },
+     "druga": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:sad",
+      "czynnosc": "rozpoznanie_zazalenia_na_postanowienie_sadu_pierwszej_instancji"
+     }
+    },
+    {
+     "id": "kpc-741-3",
+     "przepis": "art. 741 § 3",
+     "status": "rozna_modalnosc",
+     "pierwsza": {
+      "modalnosc": "uprawnienie",
+      "podmiot": "inny:sad",
+      "czynnosc": "uchylenie_zaskarzonego_postanowienia_o_zabezpieczeniu"
+     },
+     "druga": {
+      "modalnosc": "zakaz",
+      "podmiot": "inny:sad",
+      "czynnosc": "uchylenie_zaskarzonego_postanowienia_bez_niewaznosci"
+     }
+    },
+    {
+     "id": "kpc-747-p2",
+     "przepis": "art. 747 pkt 2",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "uprawnienie",
+      "podmiot": "inny:sad",
+      "czynnosc": "zabezpieczenie_roszczenia_pienieznego_przez_hipoteke_przymusowa"
+     },
+     "druga": null
+    },
+    {
+     "id": "kpc-747-p3",
+     "przepis": "art. 747 pkt 3",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "uprawnienie",
+      "podmiot": "inny:sad",
+      "czynnosc": "zabezpieczenie_roszczenia_pienieznego_przez_zakaz_zbywania_nieruchomosci_bez_ksiegi"
+     },
+     "druga": null
+    },
+    {
+     "id": "kpc-747-p5",
+     "przepis": "art. 747 pkt 5",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "uprawnienie",
+      "podmiot": "inny:sad",
+      "czynnosc": "zabezpieczenie_roszczenia_pienieznego_przez_zakaz_zbywania_prawa_do_lokalu"
+     },
+     "druga": null
+    },
+    {
+     "id": "kpc-750-0",
+     "przepis": "art. 750",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "zakaz",
+      "podmiot": "inny:sad",
+      "czynnosc": "objecie_zabezpieczeniem_skladnikow_wylaczonych_z_egzekucji"
+     },
+     "druga": {
+      "modalnosc": "zakaz",
+      "podmiot": "inny:ogol_adresatow",
+      "czynnosc": "objecie_zabezpieczeniem_skladnikow_wylaczonych_z_egzekucji"
+     }
+    },
+    {
+     "id": "kpc-751-2",
+     "przepis": "art. 751 § 2",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:organ_wykonujacy_zabezpieczenie",
+      "czynnosc": "niezwloczna_sprzedaz_rzeczy_ulegajacych_szybkiemu_zepsuciu"
+     },
+     "druga": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:komornik",
+      "czynnosc": "niezwloczna_sprzedaz_rzeczy_z_par_1"
+     }
+    },
+    {
+     "id": "kpc-751-3",
+     "przepis": "art. 751 § 3",
+     "status": "rozna_modalnosc",
+     "pierwsza": {
+      "modalnosc": "uprawnienie",
+      "podmiot": "inny:sad",
+      "czynnosc": "polecenie_komornikowi_sprzedazy_zajetego_skladnika"
+     },
+     "druga": {
+      "modalnosc": "kompetencja",
+      "podmiot": "inny:sad",
+      "czynnosc": "polecenie_komornikowi_sprzedazy_zajetego_skladnika"
+     }
+    },
+    {
+     "id": "kpc-751-4",
+     "przepis": "art. 751 § 4",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:organ_wykonujacy_zabezpieczenie",
+      "czynnosc": "zlozenie_ceny_ze_sprzedazy_na_rachunek_depozytowy_MF"
+     },
+     "druga": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:komornik",
+      "czynnosc": "zlozenie_ceny_na_rachunek_depozytowy"
+     }
+    },
+    {
+     "id": "kpc-752-1~2",
+     "przepis": "art. 752 § 1",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:organ_wykonujacy_zabezpieczenie",
+      "czynnosc": "zlozenie_zajetych_pieniedzy_na_rachunek_depozytowy_MF"
+     },
+     "druga": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:ogol_adresatow",
+      "czynnosc": "zlozenie_zajetych_pieniedzy_na_rachunek_depozytowy"
+     }
+    },
+    {
+     "id": "kpc-752_3-2~2",
+     "przepis": "art. 752^3 § 2",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:sad_prowadzacy_ksiege_wieczysta",
+      "czynnosc": "wpis_ostrzezenia_o_zakazie_zbywania_z_urzedu"
+     },
+     "druga": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:ogol_adresatow",
+      "czynnosc": "dokonanie_wpisu_z_urzedu"
+     }
+    },
+    {
+     "id": "kpc-752_4-2",
+     "przepis": "art. 752^4 § 2",
+     "status": "rozna_modalnosc",
+     "pierwsza": {
+      "modalnosc": "uprawnienie",
+      "podmiot": "inny:sad",
+      "czynnosc": "zezwolenie_na_wykonywanie_zarzadu_w_inny_sposob"
+     },
+     "druga": {
+      "modalnosc": "kompetencja",
+      "podmiot": "inny:sad",
+      "czynnosc": "zezwolenie_na_wykonywanie_zarzadu_w_inny_sposob"
+     }
+    }
+   ],
+   "pominiete_w_pierwszej": [
+    {
+     "przepis": "art. 737",
+     "modalnosc": "definicja",
+     "podmiot": "inny:sad",
+     "czynnosc": "wyjatek_od_terminu_tygodnia_przy_przepisie_szczegolnym",
+     "cytat": "chyba że przepis szczególny stanowi inaczej"
+    },
+    {
+     "przepis": "art. 742 § 1",
+     "modalnosc": "definicja",
+     "podmiot": "inny:obowiazany",
+     "czynnosc": "upadek_zabezpieczenia_po_zlozeniu_sumy_na_rachunek_depozytowy",
+     "cytat": "Jeżeli obowiązany złoży na rachunek depozytowy Ministra Finansów sumę zabezpieczenia żądaną przez uprawnionego we wniosku o udzielenie zabezpieczenia, zabezpieczenie upada"
+    },
+    {
+     "przepis": "art. 747 pkt 2",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "zabezpieczenie_przez_hipoteke_przymusowa",
+     "cytat": "obciążenie nieruchomości obowiązanego hipoteką przymusową"
+    },
+    {
+     "przepis": "art. 747 pkt 3",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "zabezpieczenie_przez_zakaz_zbywania_nieruchomosci_bez_ksiegi",
+     "cytat": "ustanowienie zakazu zbywania lub obciążania nieruchomości, która nie ma urządzonej księgi wieczystej lub której księga wieczysta zaginęła lub uległa zniszczeniu"
+    },
+    {
+     "przepis": "art. 747 pkt 5",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "zabezpieczenie_przez_zakaz_zbywania_spoldzielczego_prawa_do_lokalu",
+     "cytat": "ustanowienie zakazu zbywania spółdzielczego własnościowego prawa do lokalu"
+    },
+    {
+     "przepis": "art. 752^2 § 3",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "wyjatek_gdy_zabezpieczenie_polega_na_zobowiazaniu_do_zaplaty",
+     "cytat": "chyba że zabezpieczenie polega na zobowiązaniu obowiązanego do zapłaty uprawnionemu określonej sumy pieniężnej"
+    }
+   ],
+   "plik": "kpc_zabezpieczenie.json"
   }
  }
 }

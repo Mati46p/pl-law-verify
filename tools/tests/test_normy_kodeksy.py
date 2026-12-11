@@ -81,7 +81,9 @@ class TestRejestr(unittest.TestCase):
             m = normy_kodeksy.modul(k["modul"])
             self.assertTrue(os.path.isfile(os.path.join(KORZEN, *m.HTML.split("/"))), m.HTML)
             self.assertTrue(os.path.isfile(os.path.join(KORZEN, "data", "norms", m.PLIK)), m.PLIK)
-            d = normy_kodeksy.modul(k["druga"])
+            d = normy_kodeksy.modul_druga(k)
+            if d is None:  # nowy kodeks przed drugim czytaniem
+                continue
             self.assertEqual(d.HTML, m.HTML)
             self.assertEqual(d.PREFIKS, m.PREFIKS)
 
@@ -98,6 +100,20 @@ class TestRejestr(unittest.TestCase):
         self.assertEqual(extract_norms.id_normy("art. 41a § 1a pkt 2", 1, "kpa"), "kpa-41a-1ap2")
         self.assertEqual(extract_norms.id_normy("art. 151^1 § 1 pkt 1 lit. a", 2, "kp"), "kp-151_1-1p1lab")
         self.assertEqual(extract_norms.id_normy("art. 535 § 1", 1), "kc-535-1")
+
+    def test_id_drugiej_normy_nie_koliduje_z_punktem_b(self):
+        # nowe kody: „~N"; pkt 8 (druga norma) != pkt 8b (pierwsza); pierwsza norma bez sufiksu
+        self.assertEqual(extract_norms.id_normy("art. 16 § 1 pkt 8", 1, "cit"), "cit-16-1p8")
+        self.assertEqual(extract_norms.id_normy("art. 16 § 1 pkt 8", 2, "cit"), "cit-16-1p8~2")
+        self.assertEqual(extract_norms.id_normy("art. 16 § 1 pkt 8b", 1, "cit"), "cit-16-1p8b")
+        self.assertNotEqual(extract_norms.id_normy("art. 16 § 1 pkt 8", 2, "cit"), extract_norms.id_normy("art. 16 § 1 pkt 8b", 1, "cit"))
+        for k in ("pit", "cit", "kpc"):
+            self.assertNotIn(k, extract_norms.PREFIKSY_SUFIKS_LITEROWY)
+
+    def test_id_istniejacych_norm_bez_zmian(self):
+        # ostatnie id sprzed poprawki: sufiks literowy kodeksow starszych zostaje (id sa w Lean i wynikach)
+        for kod in extract_norms.PREFIKSY_SUFIKS_LITEROWY:
+            self.assertEqual(extract_norms.id_normy("art. 8 § 1 pkt 3", 2, kod), f"{kod}-8-1p3b")
 
     def test_numer_art_litery_i_indeks(self):
         self.assertEqual(extract_norms.numer_art("arti_151_9a-para_1"), "151^9a")
