@@ -210,14 +210,16 @@ def _srodek_zakresu(a: str, b: str) -> list[str]:
     return []
 
 
-def _numery_listy(poczatek: str, reszta: str) -> list[str]:
-    """Numery z ogona wyliczenia/zakresu ("art. 5, 7-9 i 12": poczatek "5", reszta ", 7-9 i 12"), zakresy rozwiniete."""
+def _numery_listy(poczatek: str, reszta: str) -> list[tuple[str, bool]]:
+    """Numery z ogona wyliczenia/zakresu ("art. 5, 7-9 i 12": poczatek "5", reszta ", 7-9 i 12"), zakresy rozwiniete.
+    Para (numer, wewn): wewn = srodkowy czlon rozwinietego zakresu (nie jego koniec); odeslanie zbiorcze
+    do zakresu z uchylonym czy brakujacym srodkiem nie jest usterka prawa (#44)."""
     wynik, poprz = [], poczatek
     for m in LISTA_ELEM_RE.finditer(reszta):
         # tylko zakres bez spacji ("6-8"); "art. 18 – 306 000 000,00 zł" (kwota po mysliniku) nie jest zakresem artykulow
         if m["sep"] in "-–" and poprz and not (m.start() and reszta[m.start() - 1].isspace()):
-            wynik.extend(_srodek_zakresu(poprz, m["n"]))
-        wynik.append(m["n"])
+            wynik.extend((k, True) for k in _srodek_zakresu(poprz, m["n"]))
+        wynik.append((m["n"], False))
         poprz = m["n"]
     return wynik
 
@@ -464,13 +466,13 @@ def parsuj(sciezka: str) -> dict:
             if m["dalej"] or czy_obce:
                 if not j["id"].startswith("pass_"):
                     cel_listy = cel_po_dalej(tekst, m, j["id"], cel_nazwa or cel) if m["dalej"] else cel_nazwa or cel
-                    for n in _numery_listy(poczatek, m["reszta"]):
+                    for n, _ in _numery_listy(poczatek, m["reszta"]):
                         obce.append({"z": j["id"], "art": n, "ust": None, "pkt": None, "lit": None,
                                      "tekst": f"art. {n} (z: {m[0].strip()})", "cel": cel_listy})
                 continue
-            for n in _numery_listy(poczatek, m["reszta"]):
+            for n, wewn in _numery_listy(poczatek, m["reszta"]):
                 dodaj({"z": j["id"], "art": n, "ust": None, "pkt": None, "lit": None,
-                       "tekst": f"art. {n} (z: {m[0].strip()})"})
+                       "tekst": f"art. {n} (z: {m[0].strip()})", **({"zakres_wewn": True} if wewn else {})})
     # przepisy koncowe ("wchodzi w zycie", "zachowuja moc"): odeslanie do nieistniejacej jednostki to z reguly
     # przepis aktu zmienianego/uchylanego, nie wlasnego (#21); gdzie cel istnieje, zostaje wewnetrzne
     istn: set[tuple] = set()

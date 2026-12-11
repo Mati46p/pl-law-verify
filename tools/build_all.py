@@ -244,6 +244,8 @@ def main() -> None:
     ap.add_argument("--times", metavar="LOG", help="zamiast budowac: wyciagnij czasy z logu lake build")
     ap.add_argument("--limit", type=int, help="oprocz samples: tylko tyle pierwszych aktow z data/html (do prob)")
     ap.add_argument("--samples-only", action="store_true")
+    ap.add_argument("--tylko-sledzone", action="store_true",
+                    help="tylko akty, ktorych PlLaw/Acts/DU_*.lean sa sledzone w git (pomiar bez aktow pobranych pozniej)")
     a = ap.parse_args()
     if a.times:
         return czasy_z_logu(a.times)
@@ -258,6 +260,12 @@ def main() -> None:
     if a.limit is not None:
         dane = sorted((k for k, v in html.items() if v.parent.name != "samples"), key=klucz)[: a.limit]
         html = {k: v for k, v in html.items() if v.parent.name == "samples" or k in dane}
+    if a.tylko_sledzone:
+        import subprocess
+        sledzone = set(subprocess.run(["git", "ls-files", "PlLaw/Acts"], cwd=ROOT, capture_output=True, text=True,
+                                      check=True).stdout.split())
+        html = {k: v for k, v in html.items()
+                if v.parent.name == "samples" or "PlLaw/Acts/DU_{}_{}.lean".format(*klucz(k)) in sledzone}
     if not html:
         sys.exit("Brak plikow HTML (samples/ ani data/html/)")
 

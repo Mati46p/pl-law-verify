@@ -138,6 +138,8 @@ def generuj_pelny(html: str, eli: str, title: str,
         s = src(o["z"])
         if not s:
             continue
+        if o.get("zakres_wewn") and (cel not in istniejace or cel in martwe):
+            continue  # srodek zakresu "art. a-b": uchylony/brakujacy czlon to nie usterka, tylko konce zakresu (#44)
         para = (nr(s), nr(cel), o["tekst"])
         if cel in istniejace and cel in martwe and any(KONCOWE_RE.search(teksty.get(x, "")) for x in [o["z"]] + rodzice(o["z"])):
             continue  # przepis koncowy ("wchodzi w zycie") wskazujacy pozniej uchylony artykul: historia, nie usterka

@@ -298,7 +298,8 @@
    "pkt": null,
    "tekst": "art. 7 (z: art. 6-8)",
    "ust": null,
-   "z": "chpt_1-arti_2-para_2"
+   "z": "chpt_1-arti_2-para_2",
+   "zakres_wewn": true
   },
   {
    "art": "8",
