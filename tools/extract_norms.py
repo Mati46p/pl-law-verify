@@ -25,7 +25,8 @@ ETYKIETA = re.compile(r"^(?:Art\.\s*\S+?\.\s*|§\s*(?:\d+[a-z]*\.\s*)?|\d+\)\s*|
 
 
 def numer_art(jid: str) -> str | None:
-    m = re.search(r"arti_(\d+)(?:_(\d+))?(?=-|$)", jid)
+    # numer z literami ("41a", "43ba") i indeksem gornym ("151^9a"), jak w KPA i KP (Refs #41)
+    m = re.search(r"arti_(\d+[a-z]*)(?:_(\d+[a-z]*))?(?=-|$)", jid)
     if not m:
         return None
     return m.group(1) + (f"^{m.group(2)}" if m.group(2) else "")
@@ -36,12 +37,12 @@ def przepis_jednostki(jid: str) -> str | None:
     if art is None:
         return None
     s = f"art. {art}"
-    m = re.search(r"para_(\d*)", jid)
+    m = re.search(r"para_(\d*[a-z]*)(?:_(\d+[a-z]*))?(?=-|$)", jid)
     if m:
-        s += f" § {m.group(1) or 1}"
-    m = re.search(r"pint_(\d+)", jid)
+        s += f" § {(m.group(1) or '1') + ('^' + m.group(2) if m.group(2) else '')}"
+    m = re.search(r"pint_(\d+[a-z]*)(?:_(\d+[a-z]*))?(?=-|$)", jid)
     if m:
-        s += f" pkt {m.group(1)}"
+        s += f" pkt {m.group(1) + ('^' + m.group(2) if m.group(2) else '')}"
     m = re.search(r"lett_([a-z]+)", jid)
     if m:
         s += f" lit. {m.group(1)}"
@@ -55,7 +56,7 @@ def jednostki_zakresu(html: str, od: int = OD, do: int = DO) -> dict[str, str]:
         if j["rodzaj"] not in ("art", "ust", "pkt", "lit"):
             continue
         art = numer_art(j["id"])
-        if art is None or not od <= int(art.split("^")[0]) <= do:
+        if art is None or not od <= int(re.match(r"\d+", art).group()) <= do:
             continue
         wynik[przepis_jednostki(j["id"])] = j["tekst"]
     return wynik
@@ -74,10 +75,12 @@ def szkic(jed: dict[str, str]) -> list[dict]:
     return out
 
 
-def id_normy(przepis: str, nr: int) -> str:
-    m = re.match(r"art\. (\S+?)(?: § (\d+))?(?: pkt (\d+))?$", przepis)
-    art, par, pkt = m.group(1).replace("^", "_"), m.group(2), m.group(3)
-    s = f"kc-{art}-{par or ''}{'p' + pkt if pkt else ''}".rstrip("-")
+def id_normy(przepis: str, nr: int, prefiks: str = "kc") -> str:
+    m = re.match(r"art\. (\S+?)(?: § (\S+?))?(?: pkt (\S+?))?(?: lit\. ([a-z]+))?$", przepis)
+    art, par, pkt, lit = m.group(1).replace("^", "_"), m.group(2), m.group(3), m.group(4)
+    par = par.replace("^", "_") if par else par
+    pkt = pkt.replace("^", "_") if pkt else pkt
+    s = f"{prefiks}-{art}-{par or ''}{'p' + pkt if pkt else ''}{'l' + lit if lit else ''}".rstrip("-")
     if not par and not pkt:
         s += "-0"
     return s + ("" if nr == 1 else chr(ord("a") + nr - 1))
@@ -103,7 +106,7 @@ def zloz(jed: dict[str, str], typowanie=typowanie_kc) -> tuple[list[dict], dict]
         if re.sub(r"\s+", " ", w["cytat"]) not in norm:
             raise ValueError(f"cytat nie jest fragmentem {p}: {w['cytat'][:60]}")
         licznik[p] = licznik.get(p, 0) + 1
-        nid = id_normy(p, licznik[p])
+        nid = id_normy(p, licznik[p], getattr(typowanie, "PREFIKS", "kc"))
         ids[f"{p}#{licznik[p]}"] = nid
         wiersze.append((nid, w))
     normy = []
@@ -154,8 +157,12 @@ def main() -> None:
                 f.write("\n")
         print(f"jednostki w szkicu: {len(szkic(jed))}, normy: {len(normy)}")
         return
-    jed = jednostki_zakresu(a.html, 0, 10**6)
+    # modul moze wskazac wlasny tekst zrodlowy (migawka TJ innego kodeksu, tools/migawka_tj.py)
+    html = os.path.join(KORZEN, *getattr(typowanie, "HTML", "").split("/")) if getattr(typowanie, "HTML", "") else a.html
+    jed = jednostki_zakresu(html, 0, 10**6)
     normy, slownik = zloz(jed, typowanie)
+    katalog = os.path.join(KORZEN, *getattr(typowanie, "KATALOG", "data/norms").split("/"))
+    os.makedirs(katalog, exist_ok=True)
     with open(os.path.join(katalog, typowanie.PLIK), "w", encoding="utf-8") as f:
         json.dump(normy, f, ensure_ascii=False, indent=1)
         f.write("\n")

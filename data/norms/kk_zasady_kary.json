@@ -1,0 +1,1037 @@
+[
+ {
+  "id": "kk-1-1",
+  "przepis": "art. 1 § 1",
+  "cytat": "Odpowiedzialności karnej podlega ten tylko, kto popełnia czyn zabroniony pod groźbą kary przez ustawę obowiązującą w czasie jego popełnienia.",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "ponoszenie_odpowiedzialnosci_karnej",
+  "warunki": [
+   "czyn_zabroniony",
+   "zagrozenie_kara_w_ustawie_obowiazujacej_w_czasie_czynu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Reguła nullum crimen: odpowiedzialność tylko za czyn zabroniony ustawą obowiązującą w czasie czynu."
+ },
+ {
+  "id": "kk-1-2",
+  "przepis": "art. 1 § 2",
+  "cytat": "Nie stanowi przestępstwa czyn zabroniony, którego społeczna szkodliwość jest znikoma.",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "popelnienie_przestepstwa",
+  "warunki": [
+   "czyn_zabroniony",
+   "spoleczna_szkodliwosc_znikoma"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-1-3",
+  "przepis": "art. 1 § 3",
+  "cytat": "Nie popełnia przestępstwa sprawca czynu zabronionego, jeżeli nie można mu przypisać winy w czasie czynu.",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "popelnienie_przestepstwa",
+  "warunki": [
+   "czyn_zabroniony",
+   "brak_mozliwosci_przypisania_winy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-2-0",
+  "przepis": "art. 2",
+  "cytat": "Odpowiedzialności karnej za przestępstwo skutkowe popełnione przez zaniechanie podlega ten tylko, na kim ciążył prawny, szczególny obowiązek zapobiegnięcia skutkowi.",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "ponoszenie_odpowiedzialnosci_karnej",
+  "warunki": [
+   "przestepstwo_skutkowe_przez_zaniechanie",
+   "prawny_szczegolny_obowiazek_zapobiegniecia_skutkowi"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-3-0",
+  "przepis": "art. 3",
+  "cytat": "Kary oraz inne środki przewidziane w tym kodeksie stosuje się z uwzględnieniem zasad humanitaryzmu, w szczególności z poszanowaniem godności człowieka.",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "stosowanie_kar_z_poszanowaniem_godnosci",
+  "warunki": [
+   "stosowanie_kary_lub_srodka"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Norma programowa; adresat domyślny: sąd."
+ },
+ {
+  "id": "kk-4-1",
+  "przepis": "art. 4 § 1",
+  "cytat": "stosuje się ustawę nową",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "stosowanie_ustawy",
+  "warunki": [
+   "zmiana_ustawy_miedzy_czynem_a_orzekaniem"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Reguła ogólna intertemporalna; wyjątek w drugiej normie."
+ },
+ {
+  "id": "kk-4-1b",
+  "przepis": "art. 4 § 1",
+  "cytat": "należy stosować ustawę obowiązującą poprzednio, jeżeli jest względniejsza dla sprawcy",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "stosowanie_ustawy",
+  "warunki": [
+   "zmiana_ustawy_miedzy_czynem_a_orzekaniem",
+   "ustawa_poprzednia_wzgledniejsza_dla_sprawcy"
+  ],
+  "wyjatki_od": [
+   "kk-4-1"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Wyjątek względem ustawy nowej („jednakże”)."
+ },
+ {
+  "id": "kk-4-2",
+  "przepis": "art. 4 § 2",
+  "cytat": "wymierzoną karę obniża się do wysokości najsurowszej kary możliwej do orzeczenia na podstawie nowej ustawy",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "obnizenie_kary_do_maksimum_nowej_ustawy",
+  "warunki": [
+   "zmiana_ustawy_po_wyroku",
+   "kara_orzeczona_ponad_maksimum_nowej_ustawy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-4-3",
+  "przepis": "art. 4 § 3",
+  "cytat": "wymierzoną karę pozbawienia wolności podlegającą wykonaniu zamienia się na grzywnę albo karę ograniczenia wolności",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zamiana_kary_pozbawienia_wolnosci_na_lagodniejsza",
+  "warunki": [
+   "zmiana_ustawy_po_wyroku",
+   "czyn_nie_zagrozony_juz_kara_pozbawienia_wolnosci",
+   "kara_pozbawienia_wolnosci_podlegajaca_wykonaniu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-4-4",
+  "przepis": "art. 4 § 4",
+  "cytat": "skazanie ulega zatarciu z mocy prawa",
+  "podmiot": "inny:skazany",
+  "modalnosc": "definicja",
+  "czynnosc": "zatarcie_skazania_z_mocy_prawa",
+  "warunki": [
+   "zmiana_ustawy_po_wyroku",
+   "czyn_nie_jest_juz_zabroniony"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-5-0",
+  "przepis": "art. 5",
+  "cytat": "Ustawę karną polską stosuje się do sprawcy, który popełnił czyn zabroniony na terytorium Rzeczypospolitej Polskiej",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "stosowanie_polskiej_ustawy_karnej",
+  "warunki": [
+   "czyn_zabroniony",
+   "czyn_na_terytorium_rp_lub_polskim_statku",
+   "brak_umowy_miedzynarodowej_stanowiacej_inaczej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Warunek „chyba że umowa międzynarodowa” wyrażony jako brak_umowy_miedzynarodowej_stanowiacej_inaczej."
+ },
+ {
+  "id": "kk-8-0",
+  "przepis": "art. 8",
+  "cytat": "Zbrodnię można popełnić tylko umyślnie",
+  "podmiot": "sprawca",
+  "modalnosc": "zakaz",
+  "czynnosc": "popelnienie_zbrodni_nieumyslnie",
+  "warunki": [
+   "zbrodnia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-8-0b",
+  "przepis": "art. 8",
+  "cytat": "występek można popełnić także nieumyślnie, jeżeli ustawa tak stanowi",
+  "podmiot": "sprawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "popelnienie_wystepku_nieumyslnie",
+  "warunki": [
+   "wystepek",
+   "ustawa_przewiduje_nieumyslnosc"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Konstrukcja dopuszczalności; typowana jako uprawnienie-zakres odpowiedzialności."
+ },
+ {
+  "id": "kk-9-3",
+  "przepis": "art. 9 § 3",
+  "cytat": "Sprawca ponosi surowszą odpowiedzialność, którą ustawa uzależnia od określonego następstwa czynu zabronionego, jeżeli następstwo to przewidywał albo mógł przewidzieć.",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "ponoszenie_surowszej_odpowiedzialnosci_za_nastepstwo",
+  "warunki": [
+   "czyn_zabroniony",
+   "nastepstwo_czynu_przewidziane_lub_mozliwe_do_przewidzenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-10-1",
+  "przepis": "art. 10 § 1",
+  "cytat": "Na zasadach określonych w tym kodeksie odpowiada ten, kto popełnia czyn zabroniony po ukończeniu 17 lat.",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "ponoszenie_odpowiedzialnosci_karnej",
+  "warunki": [
+   "czyn_zabroniony",
+   "ukonczone_17_lat"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-10-2",
+  "przepis": "art. 10 § 2",
+  "cytat": "może odpowiadać na zasadach określonych w tym kodeksie",
+  "podmiot": "inny:nieletni",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "ponoszenie_odpowiedzialnosci_karnej",
+  "warunki": [
+   "czyn_zabroniony",
+   "ukonczone_15_lat",
+   "brak_ukonczonych_17_lat",
+   "czyn_z_katalogu_art_10_par_2",
+   "okolicznosci_przemawiaja_za_odpowiedzialnoscia_na_zasadach_kk"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [
+   "kk-10-1"
+  ],
+  "pewnosc": "srednia",
+  "uwagi": "Katalog czynów w tekście; „może odpowiadać” jako dopuszczalność, nie kompetencja sądu."
+ },
+ {
+  "id": "kk-10-2a",
+  "przepis": "art. 10 § 2a",
+  "cytat": "może odpowiadać na zasadach określonych w tym kodeksie",
+  "podmiot": "inny:nieletni",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "ponoszenie_odpowiedzialnosci_karnej",
+  "warunki": [
+   "czyn_zabroniony",
+   "ukonczone_14_lat",
+   "brak_ukonczonych_15_lat",
+   "czyn_z_art_148_par_2_lub_3",
+   "okolicznosci_przemawiaja_za_odpowiedzialnoscia_na_zasadach_kk",
+   "uzasadnione_przypuszczenie_nieskutecznosci_srodkow_wychowawczych"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [
+   "kk-10-1"
+  ],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-10-3",
+  "przepis": "art. 10 § 3",
+  "cytat": "orzeczona kara nie może przekroczyć dwóch trzecich górnej granicy ustawowego zagrożenia",
+  "podmiot": "sąd",
+  "modalnosc": "zakaz",
+  "czynnosc": "wymierzenie_kary_ponad_dwie_trzecie_zagrozenia",
+  "warunki": [
+   "nieletni_odpowiada_na_zasadach_kk",
+   "przestepstwo_nie_zagrozone_kara_dozywocia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-10-3b",
+  "przepis": "art. 10 § 3",
+  "cytat": "sąd może zastosować nadzwyczajne złagodzenie kary",
+  "podmiot": "sąd",
+  "modalnosc": "kompetencja",
+  "czynnosc": "nadzwyczajne_zlagodzenie_kary",
+  "warunki": [
+   "nieletni_odpowiada_na_zasadach_kk"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-10-4",
+  "przepis": "art. 10 § 4",
+  "cytat": "sąd zamiast kary stosuje środki wychowawcze, lecznicze albo poprawcze przewidziane dla nieletnich",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zastosowanie_srodkow_dla_nieletnich_zamiast_kary",
+  "warunki": [
+   "wystepek_popelniony_po_17_przed_18_rokiem_zycia",
+   "okolicznosci_przemawiaja_za_srodkami_dla_nieletnich"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-11-1",
+  "przepis": "art. 11 § 1",
+  "cytat": "Ten sam czyn może stanowić tylko jedno przestępstwo.",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "kwalifikacja_czynu_jako_jednego_przestepstwa",
+  "warunki": [
+   "czyn_zabroniony"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-11-2",
+  "przepis": "art. 11 § 2",
+  "cytat": "sąd skazuje za jedno przestępstwo na podstawie wszystkich zbiegających się przepisów",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "skazanie_za_jedno_przestepstwo",
+  "warunki": [
+   "czyn_zabroniony",
+   "czyn_wyczerpuje_znamiona_wielu_przepisow"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-11-3",
+  "przepis": "art. 11 § 3",
+  "cytat": "sąd wymierza karę na podstawie przepisu przewidującego karę najsurowszą",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wymierzenie_kary_z_przepisu_najsurowszego",
+  "warunki": [
+   "czyn_zabroniony",
+   "czyn_wyczerpuje_znamiona_wielu_przepisow"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-12-2",
+  "przepis": "art. 12 § 2",
+  "cytat": "Odpowiada jak za jeden czyn zabroniony wyczerpujący znamiona przestępstwa ten, kto w krótkich odstępach czasu",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "ponoszenie_odpowiedzialnosci_karnej",
+  "warunki": [
+   "dwa_lub_wiecej_umyslnych_wykroczen_przeciwko_mieniu",
+   "krotkie_odstepy_czasu",
+   "ta_sama_sposobnosc",
+   "laczna_wartosc_mienia_uzasadnia_przestepstwo"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-13-1",
+  "przepis": "art. 13 § 1",
+  "cytat": "Odpowiada za usiłowanie, kto w zamiarze popełnienia czynu zabronionego swoim zachowaniem bezpośrednio zmierza do jego dokonania",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "ponoszenie_odpowiedzialnosci_karnej",
+  "warunki": [
+   "zamiar_popelnienia_czynu_zabronionego",
+   "zachowanie_bezposrednio_zmierzajace_do_dokonania",
+   "brak_dokonania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-14-1",
+  "przepis": "art. 14 § 1",
+  "cytat": "Sąd wymierza karę za usiłowanie w granicach zagrożenia przewidzianego dla danego przestępstwa.",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wymierzenie_kary_za_usilowanie_w_granicach_zagrozenia",
+  "warunki": [
+   "usilowanie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-14-2",
+  "przepis": "art. 14 § 2",
+  "cytat": "sąd może zastosować nadzwyczajne złagodzenie kary, a nawet odstąpić od jej wymierzenia",
+  "podmiot": "sąd",
+  "modalnosc": "kompetencja",
+  "czynnosc": "nadzwyczajne_zlagodzenie_kary",
+  "warunki": [
+   "usilowanie_nieudolne_art_13_par_2"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-15-1",
+  "przepis": "art. 15 § 1",
+  "cytat": "Nie podlega karze za usiłowanie, kto dobrowolnie odstąpił od dokonania lub zapobiegł skutkowi",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "karalnosc_usilowania",
+  "warunki": [
+   "usilowanie",
+   "dobrowolne_odstapienie_od_dokonania_lub_zapobiegniecie_skutkowi"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Brak karalności jako reguła z skutkiem prawnym."
+ },
+ {
+  "id": "kk-15-2",
+  "przepis": "art. 15 § 2",
+  "cytat": "Sąd może zastosować nadzwyczajne złagodzenie kary w stosunku do sprawcy, który dobrowolnie starał się zapobiec skutkowi",
+  "podmiot": "sąd",
+  "modalnosc": "kompetencja",
+  "czynnosc": "nadzwyczajne_zlagodzenie_kary",
+  "warunki": [
+   "usilowanie",
+   "dobrowolna_proba_zapobiezenia_skutkowi"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-16-2",
+  "przepis": "art. 16 § 2",
+  "cytat": "Przygotowanie jest karalne tylko wtedy, gdy ustawa tak stanowi.",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "karalnosc_przygotowania",
+  "warunki": [
+   "przygotowanie",
+   "ustawa_przewiduje_karalnosc_przygotowania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-17-1",
+  "przepis": "art. 17 § 1",
+  "cytat": "Nie podlega karze za przygotowanie, kto dobrowolnie od niego odstąpił",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "karalnosc_przygotowania",
+  "warunki": [
+   "przygotowanie",
+   "dobrowolne_odstapienie_od_przygotowania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-17-2",
+  "przepis": "art. 17 § 2",
+  "cytat": "Nie podlega karze za przygotowanie osoba, do której stosuje się art. 15 § 1.",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "karalnosc_przygotowania",
+  "warunki": [
+   "przygotowanie",
+   "dobrowolne_odstapienie_od_dokonania_lub_zapobiegniecie_skutkowi"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-18-2",
+  "przepis": "art. 18 § 2",
+  "cytat": "Odpowiada za podżeganie, kto chcąc, aby inna osoba dokonała czynu zabronionego, nakłania ją do tego.",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "odpowiedzialnosc_za_podzeganie",
+  "warunki": [
+   "chec_aby_inna_osoba_dokonala_czynu_zabronionego",
+   "naklanianie_do_czynu_zabronionego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-18-3",
+  "przepis": "art. 18 § 3",
+  "cytat": "Odpowiada za pomocnictwo, kto w zamiarze, aby inna osoba dokonała czynu zabronionego, swoim zachowaniem ułatwia jego popełnienie",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "odpowiedzialnosc_za_pomocnictwo",
+  "warunki": [
+   "zamiar_aby_inna_osoba_dokonala_czynu_zabronionego",
+   "ulatwienie_popelnienia_czynu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-19-1",
+  "przepis": "art. 19 § 1",
+  "cytat": "Sąd wymierza karę za podżeganie lub pomocnictwo w granicach zagrożenia przewidzianego za sprawstwo.",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wymierzenie_kary_za_podzeganie_lub_pomocnictwo_w_granicach_sprawstwa",
+  "warunki": [
+   "podzeganie_lub_pomocnictwo"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-19-2",
+  "przepis": "art. 19 § 2",
+  "cytat": "Wymierzając karę za pomocnictwo sąd może zastosować nadzwyczajne złagodzenie kary.",
+  "podmiot": "sąd",
+  "modalnosc": "kompetencja",
+  "czynnosc": "nadzwyczajne_zlagodzenie_kary",
+  "warunki": [
+   "pomocnictwo"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-20-0",
+  "przepis": "art. 20",
+  "cytat": "Każdy ze współdziałających w popełnieniu czynu zabronionego odpowiada w granicach swojej umyślności lub nieumyślności",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "ponoszenie_odpowiedzialnosci_karnej",
+  "warunki": [
+   "wspoldzialanie_w_popelnieniu_czynu_zabronionego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Indywidualizacja odpowiedzialności współdziałających."
+ },
+ {
+  "id": "kk-21-1",
+  "przepis": "art. 21 § 1",
+  "cytat": "Okoliczności osobiste, wyłączające lub łagodzące albo zaostrzające odpowiedzialność karną, uwzględnia się tylko co do osoby, której dotyczą.",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "uwzglednienie_okolicznosci_osobistych_tylko_co_do_osoby_ktorej_dotycza",
+  "warunki": [
+   "okolicznosc_osobista_wplywajaca_na_odpowiedzialnosc"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-21-2",
+  "przepis": "art. 21 § 2",
+  "cytat": "współdziałający podlega odpowiedzialności karnej przewidzianej za ten czyn zabroniony, gdy o tej okoliczności wiedział",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "ponoszenie_odpowiedzialnosci_karnej",
+  "warunki": [
+   "wspoldzialanie_w_popelnieniu_czynu_zabronionego",
+   "okolicznosc_osobista_sprawcy_jest_znamieniem",
+   "wspoldzialajacy_wiedzial_o_okolicznosci"
+  ],
+  "wyjatki_od": [
+   "kk-21-1"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Odstępstwo od zasady indywidualizacji z § 1; tekst tego nie sygnalizuje wprost."
+ },
+ {
+  "id": "kk-21-3",
+  "przepis": "art. 21 § 3",
+  "cytat": "sąd może zastosować nadzwyczajne złagodzenie kary",
+  "podmiot": "sąd",
+  "modalnosc": "kompetencja",
+  "czynnosc": "nadzwyczajne_zlagodzenie_kary",
+  "warunki": [
+   "wspoldzialajacy_nie_dotyczy_okolicznosc_osobista_znamieniem"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-22-1",
+  "przepis": "art. 22 § 1",
+  "cytat": "podmiot określony w art. 18 § 2 i 3 odpowiada jak za usiłowanie",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "odpowiedzialnosc_podzegacza_lub_pomocnika_jak_za_usilowanie",
+  "warunki": [
+   "podzeganie_lub_pomocnictwo",
+   "czynu_zabronionego_tylko_usilowano_dokonac"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-22-2",
+  "przepis": "art. 22 § 2",
+  "cytat": "sąd może zastosować nadzwyczajne złagodzenie kary, a nawet odstąpić od jej wymierzenia",
+  "podmiot": "sąd",
+  "modalnosc": "kompetencja",
+  "czynnosc": "nadzwyczajne_zlagodzenie_kary",
+  "warunki": [
+   "podzeganie_lub_pomocnictwo",
+   "czynu_zabronionego_nie_usilowano_dokonac"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-23-1",
+  "przepis": "art. 23 § 1",
+  "cytat": "Nie podlega karze współdziałający, który dobrowolnie zapobiegł dokonaniu czynu zabronionego.",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "ponoszenie_odpowiedzialnosci_karnej",
+  "warunki": [
+   "wspoldzialanie_w_popelnieniu_czynu_zabronionego",
+   "dobrowolne_zapobiegniecie_dokonaniu_czynu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-23-2",
+  "przepis": "art. 23 § 2",
+  "cytat": "Sąd może zastosować nadzwyczajne złagodzenie kary w stosunku do współdziałającego, który dobrowolnie starał się zapobiec dokonaniu czynu zabronionego.",
+  "podmiot": "sąd",
+  "modalnosc": "kompetencja",
+  "czynnosc": "nadzwyczajne_zlagodzenie_kary",
+  "warunki": [
+   "wspoldzialanie_w_popelnieniu_czynu_zabronionego",
+   "dobrowolna_proba_zapobiezenia_dokonaniu_czynu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-24-0",
+  "przepis": "art. 24",
+  "cytat": "Odpowiada jak za podżeganie, kto w celu skierowania przeciwko innej osobie postępowania karnego nakłania ją do popełnienia czynu zabronionego",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "odpowiedzialnosc_za_podzeganie",
+  "warunki": [
+   "naklanianie_do_czynu_w_celu_skierowania_przeciwko_osobie_postepowania_karnego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-25-1",
+  "przepis": "art. 25 § 1",
+  "cytat": "Nie popełnia przestępstwa, kto w obronie koniecznej odpiera bezpośredni, bezprawny zamach na jakiekolwiek dobro chronione prawem.",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "popelnienie_przestepstwa",
+  "warunki": [
+   "obrona_konieczna",
+   "bezposredni_bezprawny_zamach_na_dobro_chronione"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-25-2",
+  "przepis": "art. 25 § 2",
+  "cytat": "sąd może zastosować nadzwyczajne złagodzenie kary, a nawet odstąpić od jej wymierzenia",
+  "podmiot": "sąd",
+  "modalnosc": "kompetencja",
+  "czynnosc": "nadzwyczajne_zlagodzenie_kary",
+  "warunki": [
+   "przekroczenie_granic_obrony_koniecznej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-25-2a",
+  "przepis": "art. 25 § 2a",
+  "cytat": "Nie podlega karze, kto przekracza granice obrony koniecznej, odpierając zamach polegający na wdarciu się do mieszkania",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "ponoszenie_odpowiedzialnosci_karnej",
+  "warunki": [
+   "przekroczenie_granic_obrony_koniecznej",
+   "zamach_polegajacy_na_wdarciu_sie_do_mieszkania",
+   "brak_razacego_przekroczenia_granic_obrony"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "„Chyba że rażące” ujęte jako brak_razacego_przekroczenia_granic_obrony."
+ },
+ {
+  "id": "kk-25-3",
+  "przepis": "art. 25 § 3",
+  "cytat": "Nie podlega karze, kto przekracza granice obrony koniecznej pod wpływem strachu lub wzburzenia usprawiedliwionych okolicznościami zamachu.",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "ponoszenie_odpowiedzialnosci_karnej",
+  "warunki": [
+   "przekroczenie_granic_obrony_koniecznej",
+   "strach_lub_wzburzenie_usprawiedliwione_okolicznosciami_zamachu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-26-1",
+  "przepis": "art. 26 § 1",
+  "cytat": "Nie popełnia przestępstwa, kto działa w celu uchylenia bezpośredniego niebezpieczeństwa grożącego jakiemukolwiek dobru chronionemu prawem",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "popelnienie_przestepstwa",
+  "warunki": [
+   "stan_wyzszej_koniecznosci",
+   "bezposrednie_niebezpieczenstwo_dla_dobra",
+   "niemozliwosc_uniknienia_niebezpieczenstwa_inaczej",
+   "dobro_poswiecone_nizszej_wartosci_od_ratowanego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-26-2",
+  "przepis": "art. 26 § 2",
+  "cytat": "Nie popełnia przestępstwa także ten, kto, ratując dobro chronione prawem w warunkach określonych w § 1, poświęca dobro, które nie przedstawia wartości oczywiście wyższej od dobra ratowanego.",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "popelnienie_przestepstwa",
+  "warunki": [
+   "stan_wyzszej_koniecznosci",
+   "bezposrednie_niebezpieczenstwo_dla_dobra",
+   "niemozliwosc_uniknienia_niebezpieczenstwa_inaczej",
+   "brak_dobra_poswieconego_oczywiscie_wyzszego_od_ratowanego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Wariant na nieco szerszych warunkach niż § 1; wyłączony przez art. 26 § 4."
+ },
+ {
+  "id": "kk-26-3",
+  "przepis": "art. 26 § 3",
+  "cytat": "sąd może zastosować nadzwyczajne złagodzenie kary, a nawet odstąpić od jej wymierzenia",
+  "podmiot": "sąd",
+  "modalnosc": "kompetencja",
+  "czynnosc": "nadzwyczajne_zlagodzenie_kary",
+  "warunki": [
+   "przekroczenie_granic_stanu_wyzszej_koniecznosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-26-4",
+  "przepis": "art. 26 § 4",
+  "cytat": "Przepisu § 2 nie stosuje się, jeżeli sprawca poświęca dobro, które ma szczególny obowiązek chronić nawet z narażeniem się na niebezpieczeństwo osobiste.",
+  "podmiot": "sprawca",
+  "modalnosc": "zakaz",
+  "czynnosc": "popelnienie_przestepstwa",
+  "warunki": [
+   "stan_wyzszej_koniecznosci",
+   "poswiecenie_dobra_ktore_sprawca_ma_szczegolny_obowiazek_chronic"
+  ],
+  "wyjatki_od": [
+   "kk-26-2"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Wyłączenie kontratypu z § 2; wiązane z normą art. 26 § 2."
+ },
+ {
+  "id": "kk-27-1",
+  "przepis": "art. 27 § 1",
+  "cytat": "Nie popełnia przestępstwa, kto działa w celu przeprowadzenia eksperymentu poznawczego, medycznego, technicznego lub ekonomicznego",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "popelnienie_przestepstwa",
+  "warunki": [
+   "eksperyment_dopuszczalny",
+   "spodziewana_korzysc_istotna",
+   "oczekiwanie_celowosc_i_sposob_zasadne_wg_stanu_wiedzy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-27-2",
+  "przepis": "art. 27 § 2",
+  "cytat": "Eksperyment jest niedopuszczalny bez zgody uczestnika",
+  "podmiot": "sprawca",
+  "modalnosc": "zakaz",
+  "czynnosc": "przeprowadzenie_eksperymentu",
+  "warunki": [
+   "brak_zgody_poinformowanego_uczestnika"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-28-1",
+  "przepis": "art. 28 § 1",
+  "cytat": "Nie popełnia przestępstwa, kto pozostaje w usprawiedliwionym błędzie co do okoliczności stanowiącej znamię czynu zabronionego.",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "popelnienie_przestepstwa",
+  "warunki": [
+   "usprawiedliwiony_blad_co_do_znamienia_czynu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-28-2",
+  "przepis": "art. 28 § 2",
+  "cytat": "Odpowiada na podstawie przepisu przewidującego łagodniejszą odpowiedzialność sprawca, który dopuszcza się czynu w usprawiedliwionym błędnym przekonaniu",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "ponoszenie_odpowiedzialnosci_karnej",
+  "warunki": [
+   "usprawiedliwione_bledne_przekonanie_o_znamieniu_lagodzacym"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-29-0",
+  "przepis": "art. 29",
+  "cytat": "Nie popełnia przestępstwa, kto dopuszcza się czynu zabronionego w usprawiedliwionym błędnym przekonaniu, że zachodzi okoliczność wyłączająca bezprawność albo winę",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "popelnienie_przestepstwa",
+  "warunki": [
+   "czyn_zabroniony",
+   "usprawiedliwione_bledne_przekonanie_o_okolicznosci_wylaczajacej_bezprawnosc_lub_wine"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-29-0b",
+  "przepis": "art. 29",
+  "cytat": "jeżeli błąd sprawcy jest nieusprawiedliwiony, sąd może zastosować nadzwyczajne złagodzenie kary",
+  "podmiot": "sąd",
+  "modalnosc": "kompetencja",
+  "czynnosc": "nadzwyczajne_zlagodzenie_kary",
+  "warunki": [
+   "nieusprawiedliwione_bledne_przekonanie_o_okolicznosci_wylaczajacej_bezprawnosc_lub_wine"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-30-0",
+  "przepis": "art. 30",
+  "cytat": "Nie popełnia przestępstwa, kto dopuszcza się czynu zabronionego w usprawiedliwionej nieświadomości jego bezprawności",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "popelnienie_przestepstwa",
+  "warunki": [
+   "czyn_zabroniony",
+   "usprawiedliwiona_nieswiadomosc_bezprawnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-30-0b",
+  "przepis": "art. 30",
+  "cytat": "jeżeli błąd sprawcy jest nieusprawiedliwiony, sąd może zastosować nadzwyczajne złagodzenie kary",
+  "podmiot": "sąd",
+  "modalnosc": "kompetencja",
+  "czynnosc": "nadzwyczajne_zlagodzenie_kary",
+  "warunki": [
+   "nieusprawiedliwiona_nieswiadomosc_bezprawnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-31-1",
+  "przepis": "art. 31 § 1",
+  "cytat": "Nie popełnia przestępstwa, kto, z powodu choroby psychicznej, upośledzenia umysłowego lub innego zakłócenia czynności psychicznych, nie mógł w czasie czynu rozpoznać jego znaczenia lub pokierować swoim postępowaniem.",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "popelnienie_przestepstwa",
+  "warunki": [
+   "czyn_zabroniony",
+   "niepoczytalnosc_w_czasie_czynu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-31-2",
+  "przepis": "art. 31 § 2",
+  "cytat": "sąd może zastosować nadzwyczajne złagodzenie kary",
+  "podmiot": "sąd",
+  "modalnosc": "kompetencja",
+  "czynnosc": "nadzwyczajne_zlagodzenie_kary",
+  "warunki": [
+   "poczytalnosc_w_znacznym_stopniu_ograniczona"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-31-3",
+  "przepis": "art. 31 § 3",
+  "cytat": "Przepisów § 1 i 2 nie stosuje się, gdy sprawca wprawił się w stan nietrzeźwości lub odurzenia powodujący wyłączenie lub ograniczenie poczytalności, które przewidywał albo mógł przewidzieć.",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "popelnienie_przestepstwa",
+  "warunki": [
+   "czyn_zabroniony",
+   "wprawienie_sie_w_stan_nietrzezwosci_lub_odurzenia_wylaczajacy_poczytalnosc",
+   "przewidywal_lub_mogl_przewidziec_stan"
+  ],
+  "wyjatki_od": [
+   "kk-31-1"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Wyłącza kontratyp niepoczytalności z § 1 i 2."
+ }
+]

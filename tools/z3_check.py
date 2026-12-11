@@ -32,6 +32,8 @@ def atom(w: str) -> tuple[str, bool]:
 
 
 def kandydaci(normy: list[dict]) -> list[dict]:
+    # normy sporne (rozjazd dwoch niezaleznych lektur, tools/waliduj_normy.py --zgodnosc) nie biora udzialu w Z3
+    normy = [n for n in normy if n.get("pewnosc") != "sporna"]
     zmienne: dict[str, z3.BoolRef] = {}
 
     def v(nazwa: str) -> z3.BoolRef:

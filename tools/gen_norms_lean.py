@@ -10,8 +10,11 @@ Numeracja: id normy = indeks w pliku; podmioty, czynnosci i fakty = indeks w lis
 import json
 import os
 import re
+import sys
 
 KORZEN = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(KORZEN, "tools"))
+import normy_kodeksy  # noqa: E402
 
 
 def ident(s: str) -> str:
@@ -28,9 +31,16 @@ MODULY = [
     ("kc_ksiega3_umowy.json", "results/z3/kc_ksiega3_umowy.json", "PlLaw/NormsKCUmowy.lean", "PlLaw.UmowyKC",
      "kc_ksiega3_umowy.json"),
 ]
+# piloty poza KC (Refs #41): KP, KPA, KK; opis zrodla w komentarzu bierzemy z rejestru
+for _k in normy_kodeksy.KODEKSY:
+    _m = normy_kodeksy.modul(_k["modul"])
+    MODULY.append((_m.PLIK, f"results/z3/{_m.PLIK}", _k["lean"], _k["przestrzen"], _m.PLIK))
+OPISY_MODULOW = {_k["przestrzen"]: _k["nazwa"] for _k in normy_kodeksy.KODEKSY}
 
 
 def generuj(normy: list[dict], kandydaci: list[dict], przestrzen: str = "PlLaw", zrodlo: str = "kc_535_602.json") -> str:
+    # normy sporne sa poza swiatem Z3 (z3_check.kandydaci), wiec i poza modulem Lean
+    normy = [n for n in normy if n.get("pewnosc") != "sporna"]
     podmioty = sorted({n["podmiot"] for n in normy})
     czynnosci = sorted({n["czynnosc"] for n in normy})
     fakty = sorted({atom(w)[0] for n in normy for w in n["warunki"]})
@@ -39,7 +49,7 @@ def generuj(normy: list[dict], kandydaci: list[dict], przestrzen: str = "PlLaw",
     fi = {x: i for i, x in enumerate(fakty)}
     nid = {n["id"]: i for i, n in enumerate(normy)}
     # lex specialis: pole `szczegolna_wobec` plus relacje wykryte regula warunkow (zapisane w kandydatach)
-    szcz = {n["id"]: set(n.get("szczegolna_wobec", [])) for n in normy}
+    szcz = {n["id"]: {x for x in n.get("szczegolna_wobec", []) if x in nid} for n in normy}
     for k in kandydaci:
         if k["klasa"] == "pozorna_lex_specialis":
             szcz[k["szczegolna"]].add(k["ogolna"])
@@ -50,12 +60,14 @@ def generuj(normy: list[dict], kandydaci: list[dict], przestrzen: str = "PlLaw",
     for n in normy:
         pos = [fi[atom(w)[0]] for w in n["warunki"] if atom(w)[1]]
         neg = [fi[atom(w)[0]] for w in n["warunki"] if not atom(w)[1]]
-        wyj = [nid[x] for x in n["wyjatki_od"]]
+        wyj = [nid[x] for x in n["wyjatki_od"] if x in nid]
         L.append(f"/-- {n['przepis']}: {n['czynnosc']} (czynnosc {ci[n['czynnosc']]}) -/")
         L.append(f"def {ident(n['id'])} : Norma :=\n  {{ id := {nid[n['id']]}, podmiot := {pi[n['podmiot']]}, modalnosc := {n['modalnosc']}, "
                  f"czynnosc := {ci[n['czynnosc']]},\n    warunki := {pos}, bez := {neg}, wyjatkiOd := {wyj},"
                  f"\n    szczegolnaWobec := {sorted(nid[x] for x in szcz[n['id']])} }}")
-    L += ["", "/-- Wszystkie normy KC art. 535–602 (kolejność jak w data/norms/kc_535_602.json). -/",
+    opis = (f"Wszystkie normy: {OPISY_MODULOW[przestrzen]} (kolejność jak w data/norms/{zrodlo})." if przestrzen in OPISY_MODULOW
+            else "Wszystkie normy KC art. 535–602 (kolejność jak w data/norms/kc_535_602.json).")
+    L += ["", f"/-- {opis} -/",
           "def normyKC : List Norma :=\n  [" + ",\n   ".join(ident(n["id"]) for n in normy) + "]", ""]
     for k, c in enumerate(kandydaci, 1):
         swiat = [fi[x] for x, val in c["model"].items() if val]
