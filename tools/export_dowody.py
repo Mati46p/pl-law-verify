@@ -79,8 +79,10 @@ def kolumny(rekordy: list[dict]) -> list[str]:
     return list(kol)
 
 
-def zapisz_faults(rekordy: list[dict], katalog: str) -> tuple[str, str]:
-    """results/faults.csv (UTF-8 z BOM dla Excela) i results/faults.sqlite (tabela faults), te same kolumny."""
+def zapisz_faults(rekordy: list[dict], katalog: str) -> tuple[str, str, str, str | None]:
+    """Te same kolumny w czterech formatach: results/faults.csv (UTF-8 z BOM dla Excela),
+    faults.sqlite (tabela faults), faults.jsonl (jeden obiekt na wiersz) i faults.parquet (pyarrow).
+    Brak pyarrow: parquet pomijany z komunikatem w logu, zwracany None (Refs #53)."""
     kol = kolumny(rekordy)
     cel_csv = os.path.join(katalog, "faults.csv")
     with open(cel_csv, "w", encoding="utf-8-sig", newline="") as f:
@@ -101,7 +103,21 @@ def zapisz_faults(rekordy: list[dict], katalog: str) -> tuple[str, str]:
         con.commit()
     finally:
         con.close()
-    return cel_csv, cel_db
+    cel_jsonl = os.path.join(katalog, "faults.jsonl")
+    with open(cel_jsonl, "w", encoding="utf-8", newline="\n") as f:
+        for r in rekordy:
+            f.write(json.dumps({k: r.get(k) for k in kol}, ensure_ascii=False) + "\n")
+    cel_parquet: str | None = os.path.join(katalog, "faults.parquet")
+    try:
+        import pyarrow as pa
+        import pyarrow.parquet as pq
+    except ImportError:
+        print("faults.parquet: pomijam, brak pyarrow (python -c \"import pyarrow\" nie dziala)")
+        cel_parquet = None
+    else:
+        tabela = pa.table({k: [r.get(k) for r in rekordy] for k in kol})
+        pq.write_table(tabela, cel_parquet)
+    return cel_csv, cel_db, cel_jsonl, cel_parquet
 
 
 def main() -> None:
@@ -114,8 +130,9 @@ def main() -> None:
     print(f"normy: {len(dane['normy'])}, kandydaci: {len(dane['kandydaci'])}, "
           f"z twierdzeniem: {sum(1 for k in dane['kandydaci'] if k['lean_konflikt'])}")
     faults = [{**f, "rodzina": rodziny.rodzina(f["rodzaj"])} for f in wczytaj("results/faults.json")]
-    zapisz_faults(faults, katalog)
-    print(f"faults: {len(faults)} wierszy -> results/faults.csv, results/faults.sqlite")
+    _, _, _, parquet = zapisz_faults(faults, katalog)
+    pliki = "faults.csv, faults.sqlite, faults.jsonl" + (", faults.parquet" if parquet else "")
+    print(f"faults: {len(faults)} wierszy -> results/{pliki}")
 
 
 if __name__ == "__main__":
