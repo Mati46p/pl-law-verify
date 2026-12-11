@@ -26,6 +26,8 @@ Dane źródłowe, z których korzysta projekt:
 
 Licencje zbiorów Hugging Face sprawdzone w kartach datasetów 2026-12-11. Wzorzec metody: [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law).
 
+Wspólny indeks orzeczeń z trzech zbiorów (deduplikacja po sygnaturze, dacie i sądzie, kolumna odesłań do aktów): `python tools/orzeczenia_indeks.py` → `data/orzeczenia/indeks.parquet`. Kompletność pobranych zbiorów HF: `python tools/sprawdz_hf_orzeczenia.py`.
+
 ## Plan
 
 | Etap | Wynik | Kryterium gotowe |
