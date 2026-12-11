@@ -79,6 +79,21 @@
               "string",
               "null"
             ]
+          },
+          "zrodlo": {
+            "enum": [
+              "dowod_lean",
+              "mechaniczne",
+              "odczyt"
+            ],
+            "description": "skad wniosek: dowod_lean = twierdzenie Lean sprawdzone jadrem; mechaniczne = skrypt (parser, Z3) bez twierdzenia; odczyt = heurystyka/model"
+          },
+          "twierdzenieLean": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "nazwa twierdzenia Lean (gdy zrodlo = dowod_lean), inaczej null"
           }
         }
       }
@@ -150,6 +165,21 @@
               "string",
               "null"
             ]
+          },
+          "zrodlo": {
+            "enum": [
+              "dowod_lean",
+              "mechaniczne",
+              "odczyt"
+            ],
+            "description": "skad wniosek: dowod_lean = twierdzenie Lean sprawdzone jadrem; mechaniczne = skrypt (parser, Z3) bez twierdzenia; odczyt = heurystyka/model"
+          },
+          "twierdzenieLean": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "nazwa twierdzenia Lean (gdy zrodlo = dowod_lean), inaczej null"
           }
         }
       }

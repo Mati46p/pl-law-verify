@@ -182,3 +182,25 @@ def test_eksport_nie_przycina_slow(wejscie, tmp_path):
     w = json.loads((out / "wnioski.json").read_text(encoding="utf-8"))["wnioski"]
     c = next(x["cytat"] for x in w if x["eli"] == "DU/2001/1382")
     assert len(cyt) >= 100 and c == cyt.split("[Strona")[0] and c.startswith("Pierwsze slowo") and "…" not in c
+
+
+def test_zrodlo_wnioskow(tmp_path, wejscie):
+    faults = json.loads((wejscie / "faults.json").read_text(encoding="utf-8"))
+    faults.append({**faults[0], "przepis": "arti_7", "kategoria": "zrodlo", "rodzaj": "id_zdublowany",
+                   "twierdzenie": "", "cytat": "dub"})
+    faults.append({**faults[0], "przepis": "art. 8", "rodzaj": "odeslanie_do_uchylonego",
+                   "twierdzenie": "PlLaw.Acts.DU_2001_1382.dead_faults", "cytat": "uch"})
+    _zapis(wejscie / "faults.json", faults)
+    wn, zr = export_prawo.zbuduj_wnioski(faults, [])
+    assert {(w["rodzaj"], w["zrodlo"], w["twierdzenieLean"]) for w in wn} == {
+        ("odeslanie_do_nieistniejacej_jednostki", "dowod_lean", "t"),
+        ("odeslanie_do_uchylonego", "dowod_lean", "PlLaw.Acts.DU_2001_1382.dead_faults")}
+    assert [(z["zrodlo"], z["twierdzenieLean"]) for z in zr] == [("mechaniczne", None)]
+    # sprzecznosci: twierdzenie Lean tylko gdy istnieje w NormsKC.lean (k = pozycja kandydata od 1)
+    kand = json.loads((wejscie / "norm_candidates.json").read_text(encoding="utf-8"))
+    _, poz = export_prawo.zbuduj_sprzecznosci(kand, {"pozorny_1"})
+    assert (poz[0]["zrodlo"], poz[0]["twierdzenieLean"]) == ("dowod_lean", "pozorny_1")
+    _, poz = export_prawo.zbuduj_sprzecznosci(kand, set())
+    assert (poz[0]["zrodlo"], poz[0]["twierdzenieLean"]) == ("mechaniczne", None)
+    out = tmp_path / "out"
+    export_prawo.eksportuj(wejscie, out)  # schematy (jsonschema, gdy dostepny) sprawdza test_eksport_i_schematy
