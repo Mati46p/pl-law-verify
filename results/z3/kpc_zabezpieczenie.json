@@ -1,0 +1,145 @@
+[
+ {
+  "a": "kpc-731-0",
+  "b": "kpc-731-0b",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "udzielenie_zabezpieczenia_zmierzajacego_do_zaspokojenia_roszczenia",
+  "podmiot": "inny:sad",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 731",
+   "art. 731"
+  ],
+  "model": {
+   "ustawa_dopuszcza_zaspokojenie_w_zabezpieczeniu": true
+  },
+  "cytaty": [
+   "Zabezpieczenie nie może zmierzać do zaspokojenia roszczenia",
+   "chyba że ustawa stanowi inaczej"
+  ]
+ },
+ {
+  "a": "kpc-733-1b",
+  "b": "kpc-733-2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "wyznaczenie_terminu_przekraczajacego_dwa_tygodnie",
+  "podmiot": "inny:sad",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 733 § 1",
+   "art. 733 § 2"
+  ],
+  "model": {
+   "zabezpieczenie_przed_wszczeciem_postepowania": true,
+   "zabezpieczenie_w_formie_miesiecznego_swiadczenia_na_utrzymanie": true
+  },
+  "cytaty": [
+   "Termin ten nie może przekraczać dwóch tygodni",
+   "wynosi sześć miesięcy"
+  ]
+ },
+ {
+  "a": "kpc-739-1",
+  "b": "kpc-739-2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "uzaleznienie_wykonania_zabezpieczenia_od_kaucji",
+  "podmiot": "inny:sad",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 739 § 1",
+   "art. 739 § 2"
+  ],
+  "model": {
+   "uprawniony_skarb_panstwa": true,
+   "wykonanie_postanowienia_o_zabezpieczeniu": true,
+   "zabezpieczenie_naleznosci_pracownika_w_czesci_do_jednomiesiecznego_wynagrodzenia": false,
+   "zabezpieczenie_roszczenia_alimentacyjnego_lub_o_rente": false
+  },
+  "cytaty": [
+   "Wykonanie postanowienia o udzieleniu zabezpieczenia sąd może uzależnić od złożenia przez uprawnionego kaucji",
+   "gdy uprawnionym jest Skarb Państwa"
+  ]
+ },
+ {
+  "a": "kpc-739-1",
+  "b": "kpc-739-2b",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "uzaleznienie_wykonania_zabezpieczenia_od_kaucji",
+  "podmiot": "inny:sad",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 739 § 1",
+   "art. 739 § 2"
+  ],
+  "model": {
+   "uprawniony_skarb_panstwa": false,
+   "wykonanie_postanowienia_o_zabezpieczeniu": true,
+   "zabezpieczenie_naleznosci_pracownika_w_czesci_do_jednomiesiecznego_wynagrodzenia": false,
+   "zabezpieczenie_roszczenia_alimentacyjnego_lub_o_rente": true
+  },
+  "cytaty": [
+   "Wykonanie postanowienia o udzieleniu zabezpieczenia sąd może uzależnić od złożenia przez uprawnionego kaucji",
+   "w wypadku zabezpieczenia roszczeń alimentacyjnych, o rentę"
+  ]
+ },
+ {
+  "a": "kpc-739-1",
+  "b": "kpc-739-2c",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "uzaleznienie_wykonania_zabezpieczenia_od_kaucji",
+  "podmiot": "inny:sad",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 739 § 1",
+   "art. 739 § 2"
+  ],
+  "model": {
+   "uprawniony_skarb_panstwa": false,
+   "wykonanie_postanowienia_o_zabezpieczeniu": true,
+   "zabezpieczenie_naleznosci_pracownika_w_czesci_do_jednomiesiecznego_wynagrodzenia": true,
+   "zabezpieczenie_roszczenia_alimentacyjnego_lub_o_rente": false
+  },
+  "cytaty": [
+   "Wykonanie postanowienia o udzieleniu zabezpieczenia sąd może uzależnić od złożenia przez uprawnionego kaucji",
+   "należności pracownika w sprawach z zakresu prawa pracy, w części nieprzekraczającej pełnego jednomiesięcznego wynagrodzenia pracownika"
+  ]
+ },
+ {
+  "a": "kpc-741-1b",
+  "b": "kpc-741-1c",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "wniesienie_zazalenia_na_postanowienie_sadu_drugiej_instancji_o_udzieleniu_zabezpieczenia",
+  "podmiot": "inny:strona_lub_uczestnik_postepowania",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 741 § 1",
+   "art. 741 § 1"
+  ],
+  "model": {
+   "postanowienie_sadu_drugiej_instancji_o_udzieleniu_zabezpieczenia": true,
+   "postanowienie_wydane_w_wyniku_rozpoznania_zazalenia_na_postanowienie_sadu_pierwszej_instancji": true
+  },
+  "cytaty": [
+   "Zażalenie przysługuje także na postanowienie sądu drugiej instancji o udzieleniu zabezpieczenia",
+   "z wyjątkiem postanowienia wydanego w wyniku rozpoznania zażalenia na postanowienie sądu pierwszej instancji"
+  ]
+ }
+]
