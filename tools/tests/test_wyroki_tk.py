@@ -86,7 +86,7 @@ def test_gen_bez_held_bez_zmian():
 def test_rodziny_i_zrodlo():
     for t in ("uznany_niezgodny", "odeslanie_do_niezgodnego"):
         assert rodziny.rodzina(t) == "nieaktualne"
-        assert export_prawo.ZRODLO_RODZAJU[t] == "dowod_lean"
+        assert export_prawo.ZRODLO_RODZAJU[t] == "mechaniczne"
 
 
 def test_gen_wyrok_w_zakresie_nie_trafia_do_held():
