@@ -18,3 +18,6 @@ data/hf_orzeczenia/
 data/saos/
 fetch_*.log
 fetch_*.err
+data/html_rozp/
+data/tk/
+data/pdf_u/
