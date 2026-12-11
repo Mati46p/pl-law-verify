@@ -293,6 +293,15 @@
    "z": "chpt_1-arti_2-para_2"
   },
   {
+   "art": "7",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 7 (z: art. 6-8)",
+   "ust": null,
+   "z": "chpt_1-arti_2-para_2",
+   "zakres_wewn": true
+  },
+  {
    "art": "8",
    "lit": null,
    "pkt": null,
@@ -392,6 +401,150 @@
    "z": "chpt_3-arti_15"
   },
   {
+   "art": "4",
+   "cel": "DU/1996/561",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 4 (z: art. 3-20 i 31a)",
+   "ust": null,
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "art": "5",
+   "cel": "DU/1996/561",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 5 (z: art. 3-20 i 31a)",
+   "ust": null,
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "art": "6",
+   "cel": "DU/1996/561",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 6 (z: art. 3-20 i 31a)",
+   "ust": null,
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "art": "7",
+   "cel": "DU/1996/561",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 7 (z: art. 3-20 i 31a)",
+   "ust": null,
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "art": "8",
+   "cel": "DU/1996/561",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 8 (z: art. 3-20 i 31a)",
+   "ust": null,
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "art": "9",
+   "cel": "DU/1996/561",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 9 (z: art. 3-20 i 31a)",
+   "ust": null,
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "art": "10",
+   "cel": "DU/1996/561",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 10 (z: art. 3-20 i 31a)",
+   "ust": null,
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "art": "11",
+   "cel": "DU/1996/561",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 11 (z: art. 3-20 i 31a)",
+   "ust": null,
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "art": "12",
+   "cel": "DU/1996/561",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 12 (z: art. 3-20 i 31a)",
+   "ust": null,
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "art": "13",
+   "cel": "DU/1996/561",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 13 (z: art. 3-20 i 31a)",
+   "ust": null,
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "art": "14",
+   "cel": "DU/1996/561",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 14 (z: art. 3-20 i 31a)",
+   "ust": null,
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "art": "15",
+   "cel": "DU/1996/561",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 15 (z: art. 3-20 i 31a)",
+   "ust": null,
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "art": "16",
+   "cel": "DU/1996/561",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 16 (z: art. 3-20 i 31a)",
+   "ust": null,
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "art": "17",
+   "cel": "DU/1996/561",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 17 (z: art. 3-20 i 31a)",
+   "ust": null,
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "art": "18",
+   "cel": "DU/1996/561",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 18 (z: art. 3-20 i 31a)",
+   "ust": null,
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "art": "19",
+   "cel": "DU/1996/561",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 19 (z: art. 3-20 i 31a)",
+   "ust": null,
+   "z": "chpt_3-arti_15"
+  },
+  {
    "art": "20",
    "cel": "DU/1996/561",
    "lit": null,
@@ -411,7 +564,7 @@
   },
   {
    "art": "55",
-   "cel": null,
+   "cel": "DU/1996/561",
    "lit": null,
    "pkt": "1",
    "tekst": "art. 55 ust. 1 pkt 1 ustawy",

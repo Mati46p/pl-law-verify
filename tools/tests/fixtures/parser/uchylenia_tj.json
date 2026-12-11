@@ -52,13 +52,13 @@
    "id": "arti_2-para_1",
    "rodzaj": "ust",
    "tekst": "1. (uchylony)",
-   "uchylona": false
+   "uchylona": true
   },
   {
    "id": "arti_2-para_2",
    "rodzaj": "ust",
    "tekst": "2. (uchylony)",
-   "uchylona": false
+   "uchylona": true
   },
   {
    "id": "arti_2-para_3",

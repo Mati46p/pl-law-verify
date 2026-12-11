@@ -65,3 +65,46 @@ class TestNietypoweAdresy(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestZakresWewnetrzny(unittest.TestCase):
+    """Odeslanie zbiorcze "art. 2-5": uchylony albo nieistniejacy czlon srodkowy nie jest usterka prawa (#44)."""
+
+    def _gen(self, html):
+        with tempfile.TemporaryDirectory() as d:
+            p = os.path.join(d, "a.html")
+            open(p, "w", encoding="utf-8").write(html)
+            return gen_lean.generuj_pelny(p, "DU/2000/1", "T")
+
+    def test_uchylony_srodek_zakresu_nie_jest_usterka(self):
+        html = (
+            '<div class="unit unit_arti pro-text" id="arti_1"><div>Art. 1. Stosuje się art. 2-5.</div></div>'
+            '<div class="unit unit_arti pro-text" id="arti_2"><div>Art. 2. Tekst.</div></div>'
+            '<div class="unit unit_arti pro-text" id="arti_3"><div>Art. 3. (uchylony)</div></div>'
+            '<div class="unit unit_arti pro-text" id="arti_4"><div>Art. 4. Tekst.</div></div>'
+            '<div class="unit unit_arti pro-text" id="arti_5"><div>Art. 5. Tekst.</div></div>'
+        )
+        kod, ok, zle, szcz, uch = self._gen(html)
+        self.assertEqual(uch, [])
+        self.assertEqual(zle, 0)
+        self.assertEqual(ok, 3)  # art. 2, 4, 5
+
+    def test_uchylony_koniec_zakresu_jest_usterka(self):
+        html = (
+            '<div class="unit unit_arti pro-text" id="arti_1"><div>Art. 1. Stosuje się art. 2-4.</div></div>'
+            '<div class="unit unit_arti pro-text" id="arti_2"><div>Art. 2. Tekst.</div></div>'
+            '<div class="unit unit_arti pro-text" id="arti_3"><div>Art. 3. Tekst.</div></div>'
+            '<div class="unit unit_arti pro-text" id="arti_4"><div>Art. 4. (uchylony)</div></div>'
+        )
+        kod, ok, zle, szcz, uch = self._gen(html)
+        self.assertEqual([u["odeslanie"] for u in uch], ["art. 4 (z: art. 2-4)"])
+
+    def test_nieistniejacy_srodek_zakresu_nie_jest_usterka(self):
+        html = (
+            '<div class="unit unit_arti pro-text" id="arti_1"><div>Art. 1. Stosuje się art. 2-4.</div></div>'
+            '<div class="unit unit_arti pro-text" id="arti_2"><div>Art. 2. Tekst.</div></div>'
+            '<div class="unit unit_arti pro-text" id="arti_4"><div>Art. 4. Tekst.</div></div>'
+        )
+        kod, ok, zle, szcz, uch = self._gen(html)
+        self.assertEqual(zle, 0)
+        self.assertEqual(ok, 2)
