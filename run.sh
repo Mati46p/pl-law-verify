@@ -88,6 +88,8 @@ krok gen_ext_lean "$PY" tools/gen_ext_lean.py "${SM[@]}"
 krok graph_all "$PY" tools/graph_all.py "${SM[@]}"
 krok gen_cycles_lean "$PY" tools/gen_cycles_lean.py
 
+# 4 watki lean: domyslnie ~16 procesow po ~1 GB RAM wywracalo rownolegly OCR (2026-12-11); nadpisz LEAN_NUM_THREADS
+export LEAN_NUM_THREADS="${LEAN_NUM_THREADS:-4}"
 krok lake_build bash -c 'lake build 2>&1 | tee results/lake.log; exit "${PIPESTATUS[0]}"'
 krok build_times "$PY" tools/build_all.py --times results/lake.log
 

@@ -78,6 +78,8 @@ try {
     Krok 'gen_ext_lean' $py (@('tools/gen_ext_lean.py') + $sm)
     Krok 'graph_all' $py (@('tools/graph_all.py') + $sm)
     Krok 'gen_cycles_lean' $py @('tools/gen_cycles_lean.py')
+    # 4 watki lean: domyslnie ~16 procesow po ~1 GB RAM wywracalo rownolegly OCR (2026-12-11); nadpisz LEAN_NUM_THREADS
+    if (-not $env:LEAN_NUM_THREADS) { $env:LEAN_NUM_THREADS = '4' }
     Krok 'lake_build' 'pwsh' @('-NoProfile', '-Command', 'lake build 2>&1 | Tee-Object results/lake.log; exit $LASTEXITCODE')
     Krok 'build_times' $py @('tools/build_all.py', '--times', 'results/lake.log')
     foreach ($w in $akty) {
