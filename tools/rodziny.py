@@ -28,6 +28,7 @@ TYP_RODZINA = {
     "odeslanie_do_niezgodnego": "nieaktualne",
     # wyrok TK "w zakresie": przepis niezgodny tylko w czesci; mechaniczne, bez dowodu Lean
     "niezgodny_w_zakresie": "nieaktualne",
+    "przeterminowany": "nieaktualne",  # data końcowa przepisu minęła, a przepis stoi w tekście
     # kandydaci Z3 (z3_check.py, pole `klasa`): wszystkie to wnioski o normach
     "sprzecznosc": "logika",
     "prawdziwa": "logika",  # prawdziwa sprzecznosc (decyzja koordynatora)
