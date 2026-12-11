@@ -2,7 +2,7 @@
 
 Wynik: <dane>/orzeczenia/indeks.parquet (bez pyarrow: indeks.jsonl.gz), jeden wiersz = jedno orzeczenie
 po deduplikacji. Kolumny: id (pierwsze zrodlo, "zrodlo:id"), zrodla[], sygnatura, sygnatura_norm, sad,
-data, odeslania[], odeslania_z ("pole" | "regex" | "brak").
+data, odeslania[], odeslania_zrodlo ("pole" | "regex" | "brak").
 
 Klucz deduplikacji: znormalizowana sygnatura + data + sad. Sad liczy sie tylko, gdy znany po obu stronach
 (overthelex/saos nie ma nazwy sadu). Rekordy bez sygnatury (NSA i czesc "court-raw" w overthelex) dostaja
@@ -120,7 +120,7 @@ def sygnatura_z_tekstu(tekst):
     return m.group(1) if m else ""
 
 
-# ---------- czytniki zrodel: dict(id, sygnatura, sad, data, odeslania, odeslania_z, tekst) ----------
+# ---------- czytniki zrodel: dict(id, sygnatura, sad, data, odeslania, odeslania_zrodlo, tekst) ----------
 
 
 def slownik_sadow(saos):
@@ -157,7 +157,7 @@ def czytaj_saos(dane, limit):
                 if not od:
                     od, z = odeslania_z_tekstu(d.get("textContent")), "regex"
                 yield {"id": f"saos:{d['id']}", "sygnatura": cc[0].get("caseNumber", ""), "sad": sad,
-                       "data": d.get("judgmentDate") or "", "odeslania": od, "odeslania_z": z if od else "brak",
+                       "data": d.get("judgmentDate") or "", "odeslania": od, "odeslania_zrodlo": z if od else "brak",
                        "tekst": d.get("textContent")}
                 n += 1
                 if limit and n >= limit:
@@ -185,7 +185,7 @@ def czytaj_juddges(dane, limit):
             continue
         od = sorted({x for x in odw.get(nd["id"], []) if x})[:MAX_ODESLAN]
         yield {"id": f"juddges:{nd['_id']}", "sygnatura": nd.get("signature") or "", "sad": nd.get("court_name") or "",
-               "data": nd.get("date") or "", "odeslania": od, "odeslania_z": "pole" if od else "brak", "tekst": None}
+               "data": nd.get("date") or "", "odeslania": od, "odeslania_zrodlo": "pole" if od else "brak", "tekst": None}
         n += 1
         if limit and n >= limit:
             return
@@ -206,7 +206,7 @@ def _plik_overthelex(args):
             od, z = (sorted(set(lb))[:MAX_ODESLAN], "pole") if lb else (odeslania_z_tekstu(tekst), "regex")
             out.append({"id": f"overthelex:{r['id']}", "sygnatura": r["case_number"] or sygnatura_z_tekstu(tekst),
                         "sad": r["court_name"] or "", "data": r["decision_date"] or "", "odeslania": od,
-                        "odeslania_z": z if od else "brak", "tekst": hashlib.blake2b(tekst[:3000].encode("utf-8", "replace"), digest_size=8).hexdigest()})
+                        "odeslania_zrodlo": z if od else "brak", "tekst": hashlib.blake2b(tekst[:3000].encode("utf-8", "replace"), digest_size=8).hexdigest()})
             if limit and len(out) >= limit:
                 return out
     return out
@@ -287,13 +287,14 @@ def zbuduj(dane, out, zrodla, limit, log=print):
     except ImportError:
         pa = pq = None
     dd = Dedup()
+    extra, pole = {}, bytearray()  # odeslania z duplikatow (nr wiersza -> zbior) i flaga "pole zbioru" per wiersz
     wiersze, statystyki = [], {}
     tmp = out.with_suffix(".tmp")
     schema = None
     if pq:
         schema = pa.schema([("id", pa.string()), ("sygnatura", pa.string()), ("sygnatura_norm", pa.string()),
                             ("sad", pa.string()), ("data", pa.string()),
-                            ("odeslania", pa.list_(pa.string())), ("odeslania_z", pa.string())])
+                            ("odeslania", pa.list_(pa.string())), ("odeslania_zrodlo", pa.string())])
         w = pq.ParquetWriter(tmp, schema, compression="zstd")
     else:
         w = gzip.open(tmp, "wt", encoding="utf-8")
@@ -320,11 +321,17 @@ def zbuduj(dane, out, zrodla, limit, log=print):
             st["rekordow"] += 1
             st["z_sygnatura"] += bool(sn)
             st["z_odeslaniami"] += bool(r["odeslania"])
-            if nowy:
+            if not nowy:
+                if r["odeslania"]:
+                    extra.setdefault(nr, set()).update(sys.intern(x) for x in r["odeslania"])
+                if r["odeslania_zrodlo"] == "pole":
+                    pole[nr] = 1
+            else:
+                pole.append(r["odeslania_zrodlo"] == "pole")
                 st["nowych"] += 1
                 wiersze.append({"id": r["id"], "sygnatura": r["sygnatura"] or "", "sygnatura_norm": sn,
                                 "sad": r["sad"], "data": data or (r["data"] or ""), "odeslania": r["odeslania"],
-                                "odeslania_z": r["odeslania_z"]})
+                                "odeslania_zrodlo": r["odeslania_zrodlo"]})
                 if len(wiersze) >= BATCH:
                     zrzut()
             if st["rekordow"] % 200000 == 0:
@@ -334,12 +341,20 @@ def zbuduj(dane, out, zrodla, limit, log=print):
     zrzut()
     w.close()
     dd.klucze = None
-    zapisz_final(tmp, out, dd.maska, pq, pa)
+    zapisz_final(tmp, out, dd.maska, pq, pa, extra, pole)
     return statystyki, len(dd.maska)
 
 
-def zapisz_final(tmp, out, maska, pq, pa):
-    """Dopisuje kolumne zrodla[] (maska bitowa wiersz po wierszu) i zastepuje plik tymczasowy."""
+def scal_odeslania(r, dodatkowe, z_pola):
+    """Unia odeslan wiersza i duplikatow; odeslania_zrodlo = "pole", gdy ktorekolwiek zrodlo mialo pole zbioru."""
+    if dodatkowe:
+        r["odeslania"] = sorted(set(r["odeslania"]) | dodatkowe)[:MAX_ODESLAN]
+    r["odeslania_zrodlo"] = "pole" if z_pola else ("regex" if r["odeslania"] else "brak")
+
+
+def zapisz_final(tmp, out, maska, pq, pa, extra=None, pole=None):
+    """Dopisuje zrodla[] (maska bitowa), scala odeslania z duplikatow i zastepuje plik tymczasowy."""
+    extra, pole = extra or {}, pole or bytearray(len(maska))
     nr = 0
     if pq:
         pf = pq.ParquetFile(tmp)
@@ -347,8 +362,12 @@ def zapisz_final(tmp, out, maska, pq, pa):
         with pq.ParquetWriter(out, schema, compression="zstd") as w:
             for b in pf.iter_batches(batch_size=BATCH):
                 z = [zrodla_z_maski(maska[nr + i]) for i in range(b.num_rows)]
+                wiersze = pa.Table.from_batches([b]).to_pylist()
+                for i, r in enumerate(wiersze):
+                    scal_odeslania(r, extra.get(nr + i), pole[nr + i])
                 nr += b.num_rows
-                t = pa.Table.from_batches([b]).add_column(1, "zrodla", pa.array(z, pa.list_(pa.string())))
+                t = pa.Table.from_pylist(wiersze, schema=pf.schema_arrow)
+                t = t.add_column(1, "zrodla", pa.array(z, pa.list_(pa.string())))
                 w.write_table(t)
         pf = None
     else:
@@ -356,6 +375,7 @@ def zapisz_final(tmp, out, maska, pq, pa):
             for linia in f:
                 r = json.loads(linia)
                 r["zrodla"] = zrodla_z_maski(maska[nr])
+                scal_odeslania(r, extra.get(nr), pole[nr])
                 nr += 1
                 g.write(json.dumps(r, ensure_ascii=False) + "\n")
     tmp.unlink()

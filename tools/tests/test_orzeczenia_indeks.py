@@ -109,11 +109,41 @@ class TestZbuduj(unittest.TestCase):
                     w = {r["id"]: r for r in map(json.loads, f)}
             self.assertEqual(w["saos:1"]["zrodla"], ["saos", "juddges"])
             self.assertEqual(w["saos:1"]["sygnatura_norm"], "II K 336/17")
-            self.assertEqual(w["saos:1"]["odeslania_z"], "pole")
+            self.assertEqual(w["saos:1"]["odeslania_zrodlo"], "pole")
             self.assertEqual(w["saos:2"]["zrodla"], ["saos"])
             self.assertEqual(w["saos:2"]["odeslania"], ["art. 415 KC"])
-            self.assertEqual(w["saos:2"]["odeslania_z"], "regex")
+            self.assertEqual(w["saos:2"]["odeslania_zrodlo"], "regex")
             self.assertEqual(w["juddges:b"]["odeslania"], ["Dz.U. 2007 poz. 1287"])
+
+
+class TestScalOdeslan(unittest.TestCase):
+    def test_unia_i_zrodlo(self):
+        r = {"odeslania": ["art. 1 KC"], "odeslania_zrodlo": "regex"}
+        oi.scal_odeslania(r, {"art. 1 KC", "Dz.U. 2000 poz. 1"}, True)
+        self.assertEqual(r["odeslania"], ["Dz.U. 2000 poz. 1", "art. 1 KC"])
+        self.assertEqual(r["odeslania_zrodlo"], "pole")
+        r = {"odeslania": [], "odeslania_zrodlo": "brak"}
+        oi.scal_odeslania(r, None, False)
+        self.assertEqual(r["odeslania_zrodlo"], "brak")
+
+    def test_zbuduj_scala_odeslania_duplikatu(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            kat = pathlib.Path(tmp)
+            zapisz_saos(kat, [{"id": 1, "courtType": "SUPREME", "courtCases": [{"caseNumber": "I CSK 5/10"}],
+                               "judgmentDate": "2010-05-05", "textContent": "art. 415 k.c.", "referencedRegulations": []}])
+            zapisz_juddges(kat, [
+                {"id": 0, "node_type": "judgment", "_id": "a", "signature": "I CSK 5/10",
+                 "date": "2010-05-05 01:00:00.0 CEST", "court_name": "Sąd Najwyższy"},
+                {"id": 1, "node_type": "legal_base", "isap_id": "WDU20071811287"}], [{"source": 0, "target": 1}])
+            out = kat / "o" / "indeks.parquet"
+            try:
+                import pyarrow.parquet as pq
+            except ImportError:
+                self.skipTest("brak pyarrow")
+            oi.zbuduj(kat, out, ["saos", "juddges"], 0, log=lambda s: None)
+            (w,) = pq.read_table(out).to_pylist()
+            self.assertEqual(w["odeslania"], ["Dz.U. 2007 poz. 1287", "art. 415 KC"])
+            self.assertEqual(w["odeslania_zrodlo"], "pole")
 
 
 if __name__ == "__main__":
