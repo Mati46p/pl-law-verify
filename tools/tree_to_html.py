@@ -5,6 +5,9 @@ z nich drzewo (art/par/ust/pkt/lit/tir). Generujemy ten sam kod jednostek co ELI
 <div class="unit unit_arti pro-text" id="arti_5-para_2">Art. 5. ... <div class="unit unit_para ...">.
 
 Uzycie: tree_do_html(tree) -> str; wczytaj_drzewa(data_dir) -> mapping eli -> tree (lazy).
+Znane ograniczenie (#44, nie do naprawy w parserze): drzewa HF same gubia czesc jednostek (wezel bez numeru, pominiete
+ustepy/punkty), wiec liczba jednostek z drzewa bywa mniejsza niz w tekscie z ELI. Konwerter przepisuje drzewo wiernie i
+niczego nie odtwarza; usterki z tego powodu to blad danych HF, nie parsera (rozpoznac po znaczniku "[drzewo HF]" w logu build_all).
 Wersja tekstu: TJ ma tresc w annexes[].body (body to obwieszczenie), ustawa pierwotna w body.
 """
 import collections.abc
