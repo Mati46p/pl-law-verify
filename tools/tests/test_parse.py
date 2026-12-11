@@ -28,7 +28,8 @@ class TestKC(unittest.TestCase):
         self.assertEqual(len(w["jednostki"]), 2916)
         # 102 -> 99: trzy odeslania w obwieszczeniu ("art. 16 i art. 26 ustawy z dnia 13 lipca 2023 r.") dotycza
         # obcych ustaw zmieniajacych, nie KC (#10)
-        self.assertEqual(len(w["odeslania"]), 99)
+        # 99 -> 117: zakresy "art. 444-448" itp. daja teraz odeslania takze do srodkowych artykulow (#44)
+        self.assertEqual(len(w["odeslania"]), 117)
         self.assertEqual(sorted(o["z"] for o in w["odeslania_obce"] if o["z"].startswith("pass_")),
                          ["pass_2-pint_1", "pass_2-pint_2", "pass_2-pint_3"])
         self.assertEqual(w["usterki_zrodla"], [])

@@ -1,14 +1,9 @@
 """Zlote probki parsera: 10 aktow roznego typu, porownanie CALEGO wyjscia parsuj() ze snapshotem JSON.
 
 Wejscia i snapshoty: tools/tests/fixtures/parser/<nazwa>.html|.json (odswiezanie: zapisz_gold_parser.py).
-Snapshot utrwala obecne zachowanie, takze znane bledy parsera (zgloszone w #41, nieposprawiane tutaj):
-  - uchylona=False dla ustepu "1. (uchylony)" (UCHYLONA_RE nie zna przedrostka "N.")  [uchylenia_tj: arti_2-para_1/2]
-  - zakres "art. 6-8" daje odeslania tylko do konca zakresu (art. 6 i 8, bez 7)         [rozdzialy]
-  - "art. 598^6-598^12 Kodeksu": cel tylko przy pierwszym artykule, ogon bez celu       [oddzialy]
-  - "art. 55 ... ustawy o komercjalizacji" (alias z "zwanej dalej") bez celu             [rozdzialy]
-  - "art. 9 pkt 14 ustawy z dnia ... o finansach publicznych" w tytule zalacznika dostaje cel aktu zmienianego [zalaczniki]
-  - ogon przypisu ("1296, 1585, ...") doklejony do tekstu jednostki lit. b              [ksiega_dzialy]
-Po poprawce parsera swiadomie odswiez snapshot i przejrzyj diff.
+Snapshot utrwala wyjscie parsera po poprawkach z #44 (uchylony ust. "N.", zakresy art. z srodkiem i celem, alias
+"ustawy o ...", tytul zalacznika bez celu aktu zmienianego, ogon przypisu poza jednostka, "Artykul N", "2^1i2^2").
+Po zmianie parsera swiadomie odswiez snapshot (zapisz_gold_parser.py) i przejrzyj diff.
 """
 import json
 import os
@@ -34,12 +29,26 @@ class TestGoldParser(unittest.TestCase):
                 with open(os.path.join(FIX, nazwa + ".json"), encoding="utf-8") as f:
                     self.assertEqual(wynik, json.load(f))
 
-    def test_znane_bledy_utrwalone(self):
-        """Pilnuje, ze snapshot rzeczywiscie zawiera opisane bledy (zmiana = ktos poprawil parser: odswiez snapshot)."""
-        with open(os.path.join(FIX, "uchylenia_tj.json"), encoding="utf-8") as f:
-            j = {x["id"]: x for x in json.load(f)["jednostki"]}
+    def test_poprawione_bledy_utrwalone(self):
+        """Pilnuje, ze snapshot zawiera poprawki z #44 (regresja = ktos cofnal poprawke)."""
+        def wczytaj(n):
+            with open(os.path.join(FIX, n + ".json"), encoding="utf-8") as f:
+                return json.load(f)
+        j = {x["id"]: x for x in wczytaj("uchylenia_tj")["jednostki"]}
         self.assertTrue(j["arti_1"]["uchylona"])
-        self.assertFalse(j["arti_2-para_1"]["uchylona"])  # BLAD: "1. (uchylony)"
+        self.assertTrue(j["arti_2-para_1"]["uchylona"])
+        self.assertTrue(j["arti_2-para_2"]["uchylona"])
+        self.assertFalse(j["arti_2-para_3"]["uchylona"])
+        r = wczytaj("rozdzialy")
+        self.assertIn("7", [o["art"] for o in r["odeslania"] if o["tekst"] == "art. 7 (z: art. 6-8)"])
+        self.assertEqual([o["cel"] for o in r["odeslania_obce"] if o["tekst"] == "art. 55 ust. 1 pkt 1 ustawy"], ["DU/1996/561"])
+        od = [o for o in wczytaj("oddzialy")["odeslania_obce"] if o["z"] == "arti_4-para_2"]
+        self.assertEqual({o["cel"] for o in od}, {"DU/1964/296"})
+        self.assertEqual(len(od), 7)
+        z = [o for o in wczytaj("zalaczniki")["odeslania_obce"] if o["z"] == "arti_1-pint_11"]
+        self.assertEqual([o["cel"] for o in z], [None])
+        k = {x["id"]: x["tekst"] for x in wczytaj("ksiega_dzialy")["jednostki"]}
+        self.assertNotIn("1296", k["arti_1-pint_3-lett_b"])
 
 
 if __name__ == "__main__":

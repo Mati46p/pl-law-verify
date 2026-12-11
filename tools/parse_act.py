@@ -27,14 +27,14 @@ USTEP_PASS_RE = re.compile(r"(arti_[^-]+)-pass_")
 ELI_RE = re.compile(r"/eli/acts/(DU|MP)/(\d{4})/(\d+)")
 # art. 12, art. 12a, art. 649^1 (indeks gorny zapisujemy jako ^), z opcjonalnym ust./§/pkt/lit.
 REF_RE = re.compile(
-    r"\bart\.\s*(?P<art>\d+[a-z]*(?:\^\d+(?:(?!ust\.|iart\.|iust\.|oraz|lub|pkt|lit\.)[a-z])*)?)"
-    r"(?:\s*(?:ust\.|§)\s*(?P<ust>\d+[a-z]*(?:\^\d+(?:(?!ust\.|iart\.|iust\.|oraz|lub|pkt|lit\.)[a-z])*)?))?"
-    r"(?:\s*pkt\s*(?P<pkt>\d+[a-z]*(?:\^\d+(?:(?!ust\.|iart\.|iust\.|oraz|lub|pkt|lit\.)[a-z])*)?))?"
+    r"\bart\.\s*(?P<art>\d+[a-z]*(?:\^\d+(?:(?!ust\.|iart\.|iust\.|oraz|lub|pkt|lit\.|i\d)[a-z])*)?)"
+    r"(?:\s*(?:ust\.|§)\s*(?P<ust>\d+[a-z]*(?:\^\d+(?:(?!ust\.|iart\.|iust\.|oraz|lub|pkt|lit\.|i\d)[a-z])*)?))?"
+    r"(?:\s*pkt\s*(?P<pkt>\d+[a-z]*(?:\^\d+(?:(?!ust\.|iart\.|iust\.|oraz|lub|pkt|lit\.|i\d)[a-z])*)?))?"
     r"(?:\s*lit\.\s*(?P<lit>[a-z]+))?"
     r"(?P<dalej>\s+(?:ustawy|ustawie|kodeksu|Kodeksu|rozporządzenia|ustawą)\b)?"
 )
 
-NUM = r"\d+[a-z]*(?:\^\d+(?:(?!ust\.|iart\.|iust\.|oraz|lub|pkt|lit\.)[a-z])*)?"
+NUM = r"\d+[a-z]*(?:\^\d+(?:(?!ust\.|iart\.|iust\.|oraz|lub|pkt|lit\.|i\d)[a-z])*)?"
 NUM_RE = re.compile(NUM)
 LISTA_RE = re.compile(
     rf"\bart\.\s*{NUM}(?P<reszta>(?:\s*(?:[-–]|,|\bi\b|\boraz\b|\blub\b)\s*{NUM}(?![\w^])(?![,.]\d)(?![\s.]*(?:ust|pkt|lit|§)))+)"
@@ -184,7 +184,41 @@ def _obce_w_tekscie(tekst: str, m: re.Match, tylko_ogon: bool = False) -> tuple[
 # Jednostka uchylona: caly jej tekst to numer + "(uchylony/uchylona/uchylone)", np. "Art. 5. (uchylony)",
 # "§ 2. (uchylony)", "3) (uchylony)". Zwykle zdanie z "uchylenie"/"uchyla się" nie pasuje (kotwica na caly tekst).
 UCHYLONA_RE = re.compile(
-    r"^(?:Art\.\s*\S+?\.|§\s*\S+?\.|\S+?\)|[-–])?\s*\(\s*uchylon[aey]\s*\)\s*[;.,]?$", re.I)
+    r"^(?:Art\.\s*\S+?\.|§\s*\S+?\.|\S+?\)|\S+?\.|[-–])?\s*\(\s*uchylon[aey]\s*\)\s*[;.,]?$", re.I)
+
+
+# Tekst jednostki PO zamknietym cytacie, bedacy samym wyliczeniem numerow ("1296, 1585 i 1924."): ogon przypisu/wykazu,
+# ktory zrodlowy HTML wiesza w ostatniej jednostce (np. lit. b przed cytatem), a nie jej tresc (#44).
+OGON_LISTA_RE = re.compile(r"^(?:\d+[a-z]*(?:\^\d+[a-z]*)?\s*(?:,|\bi\b|\boraz\b)\s*)+\d+[a-z]*(?:\^\d+[a-z]*)?\s*[.;,]?$")
+# odeslanie "ustawy z dnia ... r." (akt wskazany datowo, nie nazwa wlasna)
+DATOWANA_RE = re.compile(r"(?:ustaw\w+|rozporządzeni\w+)\s+z\s+dnia\b")
+# alias z definicji: "ustawy z dnia ... r. o X (Dz. U. ...), zwanej dalej „ustawą o X”"
+ALIAS_RE = re.compile(r"zwan\w+\s+dalej\s+[„\"]ustaw\w+\s+(?P<alias>[^”\"]{3,80})[”\"]")
+LISTA_ELEM_RE = re.compile(rf"(?P<sep>[-–]|,|\bi\b|\boraz\b|\blub\b)\s*(?P<n>{NUM})")
+
+
+def _srodek_zakresu(a: str, b: str) -> list[str]:
+    """Numery pomiedzy koncami zakresu "art. a-b": "6"-"8" -> ["7"], "598^6"-"598^9" -> ["598^7", "598^8"].
+    Konce z literami ("31a-38") i zakresy dluzsze niz 300 nie sa rozwijane."""
+    if a.isdigit() and b.isdigit():
+        x, y = int(a), int(b)
+        return [str(k) for k in range(x + 1, y)] if 1 < y - x <= 300 else []
+    ma, mb = re.fullmatch(r"(\d+)\^(\d+)", a), re.fullmatch(r"(\d+)\^(\d+)", b)
+    if ma and mb and ma[1] == mb[1]:
+        x, y = int(ma[2]), int(mb[2])
+        return [f"{ma[1]}^{k}" for k in range(x + 1, y)] if 1 < y - x <= 300 else []
+    return []
+
+
+def _numery_listy(poczatek: str, reszta: str) -> list[str]:
+    """Numery z ogona wyliczenia/zakresu ("art. 5, 7-9 i 12": poczatek "5", reszta ", 7-9 i 12"), zakresy rozwiniete."""
+    wynik, poprz = [], poczatek
+    for m in LISTA_ELEM_RE.finditer(reszta):
+        if m["sep"] in "-–" and poprz:
+            wynik.extend(_srodek_zakresu(poprz, m["n"]))
+        wynik.append(m["n"])
+        poprz = m["n"]
+    return wynik
 
 
 def _bez_none(jid: str) -> str:
@@ -271,6 +305,10 @@ class Parser(HTMLParser):
         j = self.stos.pop()
         if isinstance(j, dict) and j.get("_cytat"):
             self.cytat -= 1
+            if not self.cytat:
+                u = self.biezaca()
+                if u is not None:
+                    u["_po_cytacie"] = True  # dalszy tekst jednostki stoi POZA cytatem (ogon: patrz OGON_LISTA_RE)
 
     def handle_data(self, data):
         if not self.cytat and not self.przypis:
@@ -279,7 +317,7 @@ class Parser(HTMLParser):
     def _tekst(self, s: str) -> None:
         j = self.biezaca()
         if j is not None and not j.get("_cytat"):
-            j["tekst"] += s
+            j["_ogon" if j.get("_po_cytacie") else "tekst"] = j.get("_ogon" if j.get("_po_cytacie") else "tekst", "") + s
 
 
 def normalizuj(t: str) -> str:
@@ -288,7 +326,7 @@ def normalizuj(t: str) -> str:
     return re.sub(r"\s+", " ", t).strip()
 
 
-ART_NUM_RE = re.compile(r"Art\.\s*(\d|[IVXLC]+)", re.I)
+ART_NUM_RE = re.compile(r"(?:Art\.|Artykuł)\s*(\d|[IVXLC]+)", re.I)
 PAR_NUM_RE = re.compile(r"(\d+[a-z]*(?:\^\d+[a-z]*)?|§\s*\d)")
 
 
@@ -338,10 +376,40 @@ def parsuj(sciezka: str) -> dict:
     jednostki = []
     odeslania = []
     obce = []   # odeslania do przepisow INNEGO aktu (zmienianego/cytowanego): zewnetrzne, nie wewnetrzne
+    for j in p.jednostki:
+        ogon = normalizuj(j.get("_ogon", ""))
+        if ogon and not OGON_LISTA_RE.match(ogon):  # sam wykaz numerow po cytacie to ogon przypisu, nie tresc jednostki
+            j["tekst"] += j["_ogon"]
     teksty = {j["id"]: normalizuj(j["tekst"]) for j in p.jednostki}
     linkuje = {}
     for l in p.linki:
         linkuje.setdefault(l["z"], []).append(l["do"])
+    # aliasy z definicji ("ustawy z dnia ... (Dz. U. ...), zwanej dalej „ustawą o X”"): rdzenie slow aliasu -> ELI z pierwszego
+    # lexlinku jednostki definiujacej. Tylko gdy jednostka wymienia dokladnie jedna ustawe datowa (inaczej cel niejednoznaczny).
+    aliasy: dict[tuple, str] = {}
+    for j in p.jednostki:
+        t = teksty[j["id"]]
+        a = ALIAS_RE.search(t)
+        if a and linkuje.get(j["id"]) and len(DATOWANA_RE.findall(t[:a.start()])) == 1:
+            aliasy.setdefault(_rdzenie(a["alias"]), linkuje[j["id"]][0])
+
+    def cel_po_dalej(tekst: str, m: re.Match, jid: str, cel: str | None) -> str | None:
+        """Cel odeslania do innego aktu wskazanego po numerach ("art. 9 pkt 14 ustawy ...", "art. 598^6-598^12 Kodeksu ...").
+
+        Kolejnosc: nazwa wlasna ze slownika, alias z definicji, akt wskazany datowo ("ustawy z dnia ..."; tylko wlasny
+        lexlink jednostki, nigdy cel aktu zmienianego z jednostki nadrzednej), inaczej cel z kontekstu."""
+        reszta = tekst[m.start("dalej"):].lstrip()
+        n = re.match(rf"(?:{_NAZWY_WLASNE})\b(?:\s+[a-ząćęłńóśźż]+){{0,3}}", reszta)
+        if n and cel_z_nazwy(n[0]):
+            return cel_z_nazwy(n[0])
+        slowa = re.findall(r"[^\W\d_]+", reszta.split(" z dnia ")[0])
+        for klucz, eli in aliasy.items():
+            if len(slowa) > len(klucz) and tuple(w.lower()[:4] for w in slowa[1:1 + len(klucz)]) == klucz:
+                return eli
+        if DATOWANA_RE.match(reszta):
+            wlasne = list(dict.fromkeys(linkuje.get(jid, [])))
+            return wlasne[0] if len(wlasne) == 1 else None
+        return cel
 
     def kontekst_obcy(jid: str) -> tuple[bool, str | None]:
         """(czy jednostka dotyczy innego aktu, ELI z lexlinku jednostki albo najblizszego rodzica).
@@ -374,9 +442,8 @@ def parsuj(sciezka: str) -> dict:
                 # odeslanie do innego aktu ("art. 509 Kodeksu ..."): obce; cel z nazwy, inaczej z pro-lexlink.
                 # Fragmenty obwieszczenia (pass_) zostaja bez wpisu (wykaz zmieniajacych ustaw, test KC).
                 if not j["id"].startswith("pass_"):
-                    n = re.match(rf"(?:{_NAZWY_WLASNE})\b(?:\s+[a-ząćęłńóśźż]+){{0,3}}", tekst[m.start("dalej"):].lstrip())
                     obce.append({"z": j["id"], "art": m["art"], "ust": m["ust"], "pkt": m["pkt"], "lit": m["lit"],
-                                 "tekst": m[0].strip(), "cel": (cel_z_nazwy(n[0]) if n else None) or cel})
+                                 "tekst": m[0].strip(), "cel": cel_po_dalej(tekst, m, j["id"], cel)})
                 continue
             # fragmenty obwieszczenia (pass_): tylko wskazanie aktu po odeslaniu ("art. 16 i art. 26 ustawy z dnia ...")
             czy_obce, cel_nazwa = _obce_w_tekscie(tekst, m, tylko_ogon=j["id"].startswith("pass_"))
@@ -391,14 +458,16 @@ def parsuj(sciezka: str) -> dict:
             })
         # kolejne artykuly z wyliczen i zakresow: "art. 5 i 6", "art. 415-417", "art. 1, 3 oraz 7"
         for m in LISTA_RE.finditer(tekst):
+            poczatek = NUM_RE.search(m[0], 4)[0]  # pierwszy numer wyliczenia (po "art."): lewy koniec ewentualnego zakresu
             czy_obce, cel_nazwa = _obce_w_tekscie(tekst, m, tylko_ogon=j["id"].startswith("pass_"))
             if m["dalej"] or czy_obce:
                 if not j["id"].startswith("pass_"):
-                    for n in NUM_RE.findall(m["reszta"]):
+                    cel_listy = cel_po_dalej(tekst, m, j["id"], cel_nazwa or cel) if m["dalej"] else cel_nazwa or cel
+                    for n in _numery_listy(poczatek, m["reszta"]):
                         obce.append({"z": j["id"], "art": n, "ust": None, "pkt": None, "lit": None,
-                                     "tekst": f"art. {n} (z: {m[0].strip()})", "cel": cel_nazwa or cel})
+                                     "tekst": f"art. {n} (z: {m[0].strip()})", "cel": cel_listy})
                 continue
-            for n in NUM_RE.findall(m["reszta"]):
+            for n in _numery_listy(poczatek, m["reszta"]):
                 dodaj({"z": j["id"], "art": n, "ust": None, "pkt": None, "lit": None,
                        "tekst": f"art. {n} (z: {m[0].strip()})"})
     # przepisy koncowe ("wchodzi w zycie", "zachowuja moc"): odeslanie do nieistniejacej jednostki to z reguly
