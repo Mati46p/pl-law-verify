@@ -100,4 +100,9 @@ def deadFaults : List Ref := []
 theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r :=
   Act.deadRef_of_check act deadFaults (by decide +kernel) (by decide +kernel)
 
+/-- Akt nie jest poprawny; usterki wyliczone jawnie (odesłania nieistniejące, uchylone, dublowane adresy). -/
+theorem sound_or_faults : ¬ act.sound own faults deadFaults ∧ (∀ r ∈ faults, act.broken r) ∧ (∀ r ∈ deadFaults, act.deadRef r) ∧ own[0]! = own[6]! ∧ own[1]! = own[7]! ∧ own[3]! = own[8]! ∧ own[5]! = own[15]! ∧ own[32]! = own[35]! ∧ own[33]! = own[36]! ∧ own[34]! = own[37]! ∧ own[42]! = own[45]! ∧ own[43]! = own[46]! ∧ own[44]! = own[49]! ∧ own[53]! = own[54]! ∧ own[57]! = own[60]! ∧ own[58]! = own[61]! ∧ own[59]! = own[62]! ∧ own[65]! = own[66]! ∧ own[70]! = own[76]! ∧ own[71]! = own[77]! ∧ own[72]! = own[78]! ∧ own[73]! = own[79]! ∧ own[74]! = own[80]! ∧ own[75]! = own[81]! ∧ own[83]! = own[84]! ∧ own[89]! = own[100]! ∧ own[111]! = own[112]! ∧ own[113]! = own[114]! ∧ own[115]! = own[116]! ∧ own[121]! = own[122]! ∧ own[123]! = own[124]! ∧ own[126]! = own[127]! ∧ own[128]! = own[129]! :=
+  ⟨fun h => absurd ((Act.sound_iff_ok act own faults deadFaults).1 h) (by decide +kernel),
+   faults_broken, dead_faults, dup_0, dup_1, dup_2, dup_3, dup_4, dup_5, dup_6, dup_7, dup_8, dup_9, dup_10, dup_11, dup_12, dup_13, dup_14, dup_15, dup_16, dup_17, dup_18, dup_19, dup_20, dup_21, dup_22, dup_23, dup_24, dup_25, dup_26, dup_27, dup_28, dup_29⟩
+
 end PlLaw.Acts.DU_1991_266

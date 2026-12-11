@@ -40,4 +40,8 @@ def deadFaults : List Ref := []
 theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r :=
   Act.deadRef_of_check act deadFaults (by decide +kernel) (by decide +kernel)
 
+/-- Akt jest poprawny: listy w postaci kanonicznej, odesłania istnieją i są żywe, adresy się nie powtarzają. -/
+theorem sound_or_faults : act.sound own faults deadFaults :=
+  (Act.sound_iff_ok act own faults deadFaults).2 (by decide +kernel)
+
 end PlLaw.Acts.DU_2021_159

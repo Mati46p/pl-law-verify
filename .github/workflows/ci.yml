@@ -13,6 +13,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Zależności Pythona i pytest
+        run: |
+          pip install -r requirements-api.txt -r requirements-z3.txt pytest pyarrow
+      - name: Testy Pythona
+        run: python -m pytest tools/tests tests -q
+      - name: Audyt Lean (sorry, admit, axiom, ...)
+        run: python tools/audit_lean.py
       - name: Instalacja elan
         run: |
           curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none

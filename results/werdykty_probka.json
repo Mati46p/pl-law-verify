@@ -1,0 +1,828 @@
+{
+ "seed": 20261211,
+ "metoda": "warstwy po polu rodzaj, random.Random(seed) po sortowaniu (eli, przepis, cytat)",
+ "warstwy": {
+  "art_bez_numeru": {
+   "populacja": 57,
+   "probka": 15
+  },
+  "brak_tekstu": {
+   "populacja": 10,
+   "probka": 10
+  },
+  "id_zdublowany": {
+   "populacja": 1475,
+   "probka": 15
+  },
+  "odeslanie_do_nieistniejacej_jednostki": {
+   "populacja": 171,
+   "probka": 30
+  },
+  "odeslanie_do_uchylonego": {
+   "populacja": 136,
+   "probka": 30
+  }
+ },
+ "usterki": [
+  {
+   "eli": "DU/2021/230",
+   "przepis": "arti_3",
+   "rodzaj": "art_bez_numeru",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "Artykuł 3. Wzajemna pomoc prawna"
+  },
+  {
+   "eli": "DU/2016/2244",
+   "przepis": "arti_5",
+   "rodzaj": "art_bez_numeru",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "Artykuł 5 Zakład"
+  },
+  {
+   "eli": "DU/2021/230",
+   "przepis": "arti_14",
+   "rodzaj": "art_bez_numeru",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "Artykuł 14. Stosunek do innych instrumentów Pomoc i procedury przewidziane w nin"
+  },
+  {
+   "eli": "DU/2016/2244",
+   "przepis": "arti_23",
+   "rodzaj": "art_bez_numeru",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "Artykuł 23 Ograniczenie korzyści umownych"
+  },
+  {
+   "eli": "DU/2016/2244",
+   "przepis": "arti_1",
+   "rodzaj": "art_bez_numeru",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "Artykuł 1 Zakres podmiotowy Niniejsze Porozumienie dotyczy osób, które mają miej"
+  },
+  {
+   "eli": "DU/2016/2244",
+   "przepis": "arti_2",
+   "rodzaj": "art_bez_numeru",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "Artykuł 2 Podatki, których dotyczy Porozumienie"
+  },
+  {
+   "eli": "DU/2016/2244",
+   "przepis": "arti_10",
+   "rodzaj": "art_bez_numeru",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "Artykuł 10 Dywidendy"
+  },
+  {
+   "eli": "DU/2016/2244",
+   "przepis": "arti_18",
+   "rodzaj": "art_bez_numeru",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "Artykuł 18 Emerytury i Renty oraz świadczenia z tytułu ubezpieczeń społecznych"
+  },
+  {
+   "eli": "DU/2016/2244",
+   "przepis": "arti_11",
+   "rodzaj": "art_bez_numeru",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "Artykuł 11 Odsetki"
+  },
+  {
+   "eli": "DU/2016/2244",
+   "przepis": "arti_15",
+   "rodzaj": "art_bez_numeru",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "Artykuł 15 Dochody z pracy najemnej"
+  },
+  {
+   "eli": "DU/2021/230",
+   "przepis": "arti_4",
+   "rodzaj": "art_bez_numeru",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "Artykuł 4. Ekstradycja Organy Centralne będą udzielać sobie możliwie najszerszej"
+  },
+  {
+   "eli": "DU/2016/2244",
+   "przepis": "arti_26",
+   "rodzaj": "art_bez_numeru",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "Artykuł 26 Wymiana informacji"
+  },
+  {
+   "eli": "DU/2021/230",
+   "przepis": "arti_5",
+   "rodzaj": "art_bez_numeru",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "Artykuł 5. Przekazywanie osób skazanych Organy Centralne będą udzielać sobie moż"
+  },
+  {
+   "eli": "DU/2021/230",
+   "przepis": "arti_19",
+   "rodzaj": "art_bez_numeru",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "Artykuł 19. Wypowiedzenie"
+  },
+  {
+   "eli": "DU/2016/2244",
+   "przepis": "arti_20",
+   "rodzaj": "art_bez_numeru",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "Artykuł 20 Studenci Świadczenia otrzymywane na utrzymanie, kształcenie lub odbyw"
+  },
+  {
+   "eli": "DU/2009/145",
+   "przepis": "",
+   "rodzaj": "brak_tekstu",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "akt bez jednostek (np. tylko skan PDF)"
+  },
+  {
+   "eli": "DU/1956/188",
+   "przepis": "",
+   "rodzaj": "brak_tekstu",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "akt bez jednostek (np. tylko skan PDF)"
+  },
+  {
+   "eli": "DU/1950/139",
+   "przepis": "",
+   "rodzaj": "brak_tekstu",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "akt bez jednostek (np. tylko skan PDF)"
+  },
+  {
+   "eli": "DU/2007/49",
+   "przepis": "",
+   "rodzaj": "brak_tekstu",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "akt bez jednostek (np. tylko skan PDF)"
+  },
+  {
+   "eli": "DU/1947/78",
+   "przepis": "",
+   "rodzaj": "brak_tekstu",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "akt bez jednostek (np. tylko skan PDF)"
+  },
+  {
+   "eli": "DU/1950/325",
+   "przepis": "",
+   "rodzaj": "brak_tekstu",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "akt bez jednostek (np. tylko skan PDF)"
+  },
+  {
+   "eli": "DU/1956/57",
+   "przepis": "",
+   "rodzaj": "brak_tekstu",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "akt bez jednostek (np. tylko skan PDF)"
+  },
+  {
+   "eli": "DU/1956/245",
+   "przepis": "",
+   "rodzaj": "brak_tekstu",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "akt bez jednostek (np. tylko skan PDF)"
+  },
+  {
+   "eli": "DU/1969/151",
+   "przepis": "",
+   "rodzaj": "brak_tekstu",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "akt bez jednostek (np. tylko skan PDF)"
+  },
+  {
+   "eli": "DU/1952/309",
+   "przepis": "",
+   "rodzaj": "brak_tekstu",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "akt bez jednostek (np. tylko skan PDF)"
+  },
+  {
+   "eli": "DU/2015/1333",
+   "przepis": "none_A-none_II",
+   "rodzaj": "id_zdublowany",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "II. Zmiana stanu produktów (zwiększenie - wartość dodatnia, zmniejszenie - warto"
+  },
+  {
+   "eli": "DU/2004/625",
+   "przepis": "pint_4",
+   "rodzaj": "id_zdublowany",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "4) listerioza (Listeriosis) i jej czynnik chorobotwórczy;"
+  },
+  {
+   "eli": "DU/2023/877",
+   "przepis": "pint_2",
+   "rodzaj": "id_zdublowany",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "2) paczki i owijki wykonane z elastycznych materiałów zawierające żywność przezn"
+  },
+  {
+   "eli": "DU/2023/1963",
+   "przepis": "pass_60",
+   "rodzaj": "id_zdublowany",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "60. Budowa sieci kanalizacyjnej w aglomeracji Łask, woj. łódzkie;"
+  },
+  {
+   "eli": "DU/2021/1718",
+   "przepis": "chpt_7-arti_28-para_19",
+   "rodzaj": "id_zdublowany",
+   "kategoria": "zrodlo",
+   "twierdzenie": "PlLaw.Acts.DU_2021_1718.dup_10",
+   "cytat": "19. Organ celny ustala, w drodze decyzji, wysokość kosztów, o których mowa w ust"
+  },
+  {
+   "eli": "DU/1991/266",
+   "przepis": "arti_6-para_1a-pint_1",
+   "rodzaj": "id_zdublowany",
+   "kategoria": "zrodlo",
+   "twierdzenie": "PlLaw.Acts.DU_1991_266.dup_12",
+   "cytat": "1) za dni nieusprawiedliwionej nieobecności słuchacza na zajęciach, przy czym za"
+  },
+  {
+   "eli": "DU/2010/1427",
+   "przepis": "arti_8-pint_24a-lett_c",
+   "rodzaj": "id_zdublowany",
+   "kategoria": "zrodlo",
+   "twierdzenie": "PlLaw.Acts.DU_2010_1427.dup_1",
+   "cytat": "c) NUE – w przypadku cudzoziemca niewymienionego w lit. a, b, d oraz e,"
+  },
+  {
+   "eli": "DU/2016/1947",
+   "przepis": "arti_226a-para_2",
+   "rodzaj": "id_zdublowany",
+   "kategoria": "zrodlo",
+   "twierdzenie": "PlLaw.Acts.DU_2016_1947.dup_5",
+   "cytat": "2. Do stażu służby, o którym mowa w ust. 1, zalicza się okresy:"
+  },
+  {
+   "eli": "DU/2019/1501",
+   "przepis": "pass_1",
+   "rodzaj": "id_zdublowany",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "1. W przypadku wnioskowania o skorygowanie inwentaryzacji emisji, przekazanej zg"
+  },
+  {
+   "eli": "DU/2012/1512",
+   "przepis": "titl_IV-arti_81-para_10",
+   "rodzaj": "id_zdublowany",
+   "kategoria": "zrodlo",
+   "twierdzenie": "PlLaw.Acts.DU_2012_1512.dup_13",
+   "cytat": "10. Akredytowani próbobiorcy, akredytowani kwalifikatorzy oraz akredytowane labo"
+  },
+  {
+   "eli": "DU/1974/141",
+   "przepis": "arti_94_3-para_4",
+   "rodzaj": "id_zdublowany",
+   "kategoria": "zrodlo",
+   "twierdzenie": "PlLaw.Acts.DU_1974_141.dup_15",
+   "cytat": "§ 4. Przejawami mobbingu są – występujące samodzielnie lub łącznie – w szczególn"
+  },
+  {
+   "eli": "DU/2003/1568",
+   "przepis": "chpt_3-arti_35-para_3",
+   "rodzaj": "id_zdublowany",
+   "kategoria": "zrodlo",
+   "twierdzenie": "PlLaw.Acts.DU_2003_1568.dup_6",
+   "cytat": "3. Miejsce przechowywania zabytków archeologicznych odkrytych, znalezionych przy"
+  },
+  {
+   "eli": "DU/1997/724",
+   "przepis": "arti_11-para_4",
+   "rodzaj": "id_zdublowany",
+   "kategoria": "zrodlo",
+   "twierdzenie": "PlLaw.Acts.DU_1997_724.dup_4",
+   "cytat": "4. Organizacje społeczne, których statutowym celem działania jest ochrona zwierz"
+  },
+  {
+   "eli": "DU/2011/1039",
+   "przepis": "arti_68",
+   "rodzaj": "id_zdublowany",
+   "kategoria": "zrodlo",
+   "twierdzenie": "PlLaw.Acts.DU_2011_1039.dup_6",
+   "cytat": "Art. 68. Obsługę organizacyjną państwowej komisji egzaminacyjnej zapewnia CEM."
+  },
+  {
+   "eli": "DU/2008/1055",
+   "przepis": "pint_2",
+   "rodzaj": "id_zdublowany",
+   "kategoria": "zrodlo",
+   "twierdzenie": "",
+   "cytat": "2) procedurę szkolenia, nadawania kompetencji i rejestracji audytorów ISPS;"
+  },
+  {
+   "eli": "DU/1991/24",
+   "przepis": "art. 33 ust. 2a",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1991_24.faults_broken",
+   "cytat": "… emerytury rolniczej oraz do emerytury przyznanej na podstawie art. 24 ust. 1, art. 24a lub art. 184 przepisów emerytalnych."
+  },
+  {
+   "eli": "DU/2024/1222",
+   "przepis": "art. 104 pkt 29",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2024_1222.faults_broken",
+   "cytat": "29) art. 185:"
+  },
+  {
+   "eli": "DU/2008/1505",
+   "przepis": "art. 203",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2008_1505.faults_broken",
+   "cytat": "nej, do osób, o których mowa w art. 202, nie stosuje się warunków określonych w art. 53 pkt 4 i 5."
+  },
+  {
+   "eli": "DU/1997/348",
+   "przepis": "art. 52 ust. 2 pkt 3",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1997_348.faults_broken",
+   "cytat": "… organy normalizacji, w celu skorzystania z uprawnień, o których mowa w art. 9e ust. 3 i art. 9o ust. 3."
+  },
+  {
+   "eli": "DU/2006/1119",
+   "przepis": "art. 81 ust. 2",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2006_1119.faults_broken",
+   "cytat": "… art. 33 pkt 3, art. 41 pkt 2 i 3, art. 44 pkt 2, art. 56 pkt 1, art. 59 oraz art. 62 pkt 12 lit. a w zakresie dotyczącym Komisji Nadzoru Bankowego stosuje się od dnia 1 …"
+  },
+  {
+   "eli": "DU/2011/1385",
+   "przepis": "art. 5e ust. 10",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2011_1385.faults_broken",
+   "cytat": "… mowa odpowiednio w art. 121b ust. 3, art. 125b ust. 3, art. 105b ust. 3, art. 136b ust. 3, art. 96b ust. 3, art. 102b ust. 3, art. 60c ust. 3, art. 194 ust. 3, art. …"
+  },
+  {
+   "eli": "DU/2013/21",
+   "przepis": "art. 234 ust. 10",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2013_21.faults_broken",
+   "cytat": "10. Przepisy art. 208 pkt 2, art. 209 pkt 10 w zakresie uchylenia art. 37 pkt 1, art. 213 pkt 11, art. 214 pkt 35, art. …"
+  },
+  {
+   "eli": "DU/2011/1385",
+   "przepis": "art. 5e ust. 10",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2011_1385.faults_broken",
+   "cytat": "… nie wlicza się do okresów, o których mowa odpowiednio w art. 121b ust. 3, art. 125b ust. 3, art. 105b ust. 3, art. 136b ust. 3, art. 96b ust. 3, art. 102b ust. 3, art. …"
+  },
+  {
+   "eli": "DU/2022/835",
+   "przepis": "art. 1 pkt 1",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2022_835.faults_broken",
+   "cytat": "… 765/2006”, na zasadach określonych w tym rozporządzeniu, z wyłączeniem art. 1fb, art. 1fc i art. 7;"
+  },
+  {
+   "eli": "DU/2017/648",
+   "przepis": "art. 103 ust. 4",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2017_648.faults_broken",
+   "cytat": "… 86 ust. 1, w odniesieniu do sprawozdawczego roku obrotowego, o którym mowa w art. 82 pkt 8, rozpoczynającego się po dniu 31 grudnia 2015 r., nie później jednak niż …"
+  },
+  {
+   "eli": "DU/2017/648",
+   "przepis": "art. 104 ust. 2",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2017_648.faults_broken",
+   "cytat": "… informacji zgodnie z art. 84 za sprawozdawczy rok obrotowy, o którym mowa w art. 82 pkt 8, rozpoczynający się po dniu 31 grudnia 2016 r., nie później jednak niż przed …"
+  },
+  {
+   "eli": "DU/1932/236",
+   "przepis": "art. 9",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1932_236.faults_broken",
+   "cytat": "leżności. (4) Oprocentowanie pożyczki konwersyjnej ustalone będzie według cz, 1 art. 10,"
+  },
+  {
+   "eli": "DU/1996/561",
+   "przepis": "art. 63 ust. 5",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1996_561.faults_broken",
+   "cytat": "5. Bieg terminu, o którym mowa w art. 38 ust. 1 i art. 49 ust. 4, rozpoczyna się z dniem wejścia w życie ustawy. Pozostałe terminy określone w …"
+  },
+  {
+   "eli": "DU/2006/1200",
+   "przepis": "art. 37a ust. 3",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2006_1200.faults_broken",
+   "cytat": "3. Minimalny poziom, o którym mowa w ust. 2, oblicza się zgodnie z art. 30b ust. 2 pkt 2."
+  },
+  {
+   "eli": "DU/2008/1570",
+   "przepis": "art. 32 ust. 2 pkt 1",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2008_1570.faults_broken",
+   "cytat": "1) zgłoszeń, o których mowa w art. 27 ust. 1 i 8 oraz art. 29 ust. 1 pkt 1;"
+  },
+  {
+   "eli": "DU/2022/835",
+   "przepis": "art. 1 pkt 1",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2022_835.faults_broken",
+   "cytat": "65/2006”, na zasadach określonych w tym rozporządzeniu, z wyłączeniem art. 1fb, art. 1fc i art. 7;"
+  },
+  {
+   "eli": "DU/2017/648",
+   "przepis": "art. 104 ust. 4",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2017_648.faults_broken",
+   "cytat": "… art. 84 ust. 4 może przekazać informację o grupie podmiotów, o której mowa w art. 82 pkt 2, za sprawozdawczy rok obrotowy, o którym mowa w art. 82 pkt 8, rozpoczynający …"
+  },
+  {
+   "eli": "DU/2017/648",
+   "przepis": "art. 103 ust. 1",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2017_648.faults_broken",
+   "cytat": "… 83 ust. 1 stosuje się od sprawozdawczego roku obrotowego, o którym mowa w art. 82 pkt 8, rozpoczynającego się po dniu 31 grudnia 2015 r."
+  },
+  {
+   "eli": "DU/1964/296",
+   "przepis": "art. 598^5 ust. 3",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1964_296.faults_broken",
+   "cytat": "… doręcza się z urzędu uczestnikom postępowania oraz prokuratorowi. Przepisu art. 328 § 1^1 nie stosuje się."
+  },
+  {
+   "eli": "DU/1998/1118",
+   "przepis": "art. 193 ust. 1",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1998_1118.faults_broken",
+   "cytat": "1. Zasiłek chorobowy, do którego prawo określone w przepisach wymienionych w art. 147, 149, 154, art. 195 pkt 2 i 3 powstało przed dniem wejścia w życie ustawy, wypłaca się …"
+  },
+  {
+   "eli": "DU/1991/234",
+   "przepis": "art. 48 ust. 2",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1991_234.faults_broken",
+   "cytat": "2. Do czasu wydania rozporządzenia Rady Ministrów, o którym mowa w art. 39 ust. 5 niniejszej ustawy, pozostają w mocy przepisy wydane na podstawie art. 58 …"
+  },
+  {
+   "eli": "DU/2011/1385",
+   "przepis": "art. 5e ust. 10",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2011_1385.faults_broken",
+   "cytat": "… mowa w ust. 1–3, nie wlicza się do okresów, o których mowa odpowiednio w art. 121b ust. 3, art. 125b ust. 3, art. 105b ust. 3, art. 136b ust. 3, art. 96b ust. 3, art. …"
+  },
+  {
+   "eli": "DU/2013/1650",
+   "przepis": "art. 430 ust. 2 pkt 6c",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2013_1650.faults_broken",
+   "cytat": "6c) w rejestrze, o którym mowa w art. 428 ust. 1 pkt 2 lit. p:"
+  },
+  {
+   "eli": "DU/1997/348",
+   "przepis": "art. 52 ust. 2 pkt 3",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1997_348.faults_broken",
+   "cytat": "ormalizacji, w celu skorzystania z uprawnień, o których mowa w art. 9e ust. 3 i art. 9o ust. 3."
+  },
+  {
+   "eli": "DU/2005/1538",
+   "przepis": "art. 215 ust. 1",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "prawo",
+   "twierdzenie": "PlLaw.Acts.DU_2005_1538.faults_broken",
+   "cytat": "… stosuje się przepisy tej ustawy, z wyłączeniem art. 36, art. 37 ust. 2 i art. 166 ust. 1 pkt 2 i 3."
+  },
+  {
+   "eli": "DU/1997/348",
+   "przepis": "art. 7 ust. 8e^1 pkt 3",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1997_348.faults_broken",
+   "cytat": "… instalacji lub sieci innych niż obiekty energetyki jądrowej o których mowa w art. 8d^11 pkt 3, w tej ekspertyzie przyjmuje się, że w odniesieniu do mocy przyłączeniowej …"
+  },
+  {
+   "eli": "DU/2000/1252",
+   "przepis": "art. 35a ust. 7",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2000_1252.faults_broken",
+   "cytat": "w całości na tworzenie funduszy pomocowych, o których mowa w art. 22g ust. 1 i art. 22s ust. 1."
+  },
+  {
+   "eli": "DU/2001/508",
+   "przepis": "art. 241^1 ust. 1^1",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "prawo",
+   "twierdzenie": "PlLaw.Acts.DU_2001_508.faults_broken",
+   "cytat": "… i informacje Urzędu Patentowego, o których mowa w art. 146^1ust. 6 oraz art. 224 ust. 2^1i2^2, a także pisemne informacje Urzędu Patentowego o zgłoszonym wynalazku, …"
+  },
+  {
+   "eli": "DU/2011/814",
+   "przepis": "art. 119 ust. 3",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2011_814.faults_broken",
+   "cytat": ". We wniosku o udzielenie upoważnienia nie określa się danych, o których mowa w art. 69 ust. 3 pkt 4."
+  },
+  {
+   "eli": "DU/2022/1967",
+   "przepis": "art. 29 ust. 3 pkt 1c",
+   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2022_1967.faults_broken",
+   "cytat": "… wyrównawczego dla przedsiębiorstw energetycznych, o których mowa w art. 15a ust. 4 pkt 2 – do dnia 31 kwietnia 2024 r., przy czym do dnia 30 czerwca 2024 r. gmina …"
+  },
+  {
+   "eli": "DU/2017/1089",
+   "przepis": "art. 293 ust. 2",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2017_1089.dead_faults",
+   "cytat": "… Rewidentów, określając wysokość stawki procentowej opłat, o których mowa w art. 56 ust. 1 i 2, uwzględnia niedobory i nadwyżki opłat z tytułu nadzoru powstałe po 2017 r."
+  },
+  {
+   "eli": "DU/2001/1371",
+   "przepis": "art. 18 ust. 1 pkt 1 lit. c",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2001_1371.dead_faults",
+   "cytat": "… miasta, któremu powierzono to zadanie na mocy porozumienia, o którym mowa w art. 4 pkt 7a – na wykonywanie przewozów na liniach komunikacyjnych w komunikacji miejskiej …"
+  },
+  {
+   "eli": "DU/2006/1410",
+   "przepis": "art. 58 ust. 1",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2006_1410.dead_faults",
+   "cytat": "… życie ustawy ratownikami medycznymi w rozumieniu niniejszej ustawy. Przepisy art. 12 stosuje się odpowiednio."
+  },
+  {
+   "eli": "DU/2000/1037",
+   "przepis": "art. 630",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "prawo",
+   "twierdzenie": "PlLaw.Acts.DU_2000_1037.dead_faults",
+   "cytat": "o rejestrze handlowym, firmie lub prokurze, stosuje się w tym zakresie przepis art. 632 ."
+  },
+  {
+   "eli": "DU/1991/425",
+   "przepis": "art. 9fa ust. 1",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1991_425.dead_faults",
+   "cytat": "… kształcenia w zawodach określonej w przepisach wydanych na podstawie art. 22 ust. 2 pkt 2a, w brzmieniu obowiązującym przed dniem 1 września 2017 r., egzaminu …"
+  },
+  {
+   "eli": "DU/2005/1539",
+   "przepis": "art. 96c ust. 1",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2005_1539.dead_faults",
+   "cytat": "… nie wykonuje obowiązków, o których mowa w art. 16 ust. 1–3, art. 17, art. 19 ust. 1–3, art. 20 ust. 1, art. 21 ust. 1–4 lub 7–11, art. 22 ust. 2–5, art. 23 ust. …"
+  },
+  {
+   "eli": "DU/2006/1045",
+   "przepis": "art. 22a ust. 7",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2006_1045.dead_faults",
+   "cytat": "… właściwy do spraw rolnictwa przeprowadza konsultacje, o których mowa w art. 18 akapit drugi rozporządzenia 2019/4."
+  },
+  {
+   "eli": "DU/1994/363",
+   "przepis": "art. 4",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "prawo",
+   "twierdzenie": "PlLaw.Acts.DU_1994_363.dead_faults",
+   "cytat": "ch nieposiadających osobowości prawnej oraz osób uprawnionych, o których mowa w art. 16 ust. 1 ."
+  },
+  {
+   "eli": "DU/2013/21",
+   "przepis": "art. 236 ust. 3",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2013_21.dead_faults",
+   "cytat": "3. Do czasu wydania przepisów, o których mowa w art. 68 ust. 1, sprzedawca odpadów oraz pośrednik w obrocie odpadami, niebędący posiadaczami …"
+  },
+  {
+   "eli": "DU/1997/934",
+   "przepis": "art. 39 ust. 2",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1997_934.dead_faults",
+   "cytat": "… 150 pkt 1 lit. b, art. 158 ust. 1 pkt 5 lit. a, art. 204 ust. 1 pkt 2 oraz art. 206 i 209 dotyczące rady nadzorczej."
+  },
+  {
+   "eli": "DU/2003/592",
+   "przepis": "art. 9a ust. 9",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2003_592.dead_faults",
+   "cytat": "bycia udziałów lub ich części we współwłasności nieruchomości, o których mowa w art. 1b."
+  },
+  {
+   "eli": "DU/2011/1385",
+   "przepis": "art. 28 ust. 9",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2011_1385.dead_faults",
+   "cytat": "… z zasadami określonymi w ust. 1 i 3 nie stosuje się przepisów art. 8a ust. 1, art. 13 ust. 1, la, 4 i 8–11 oraz art. 17 ust. 3a ustawy z dnia 8 grudnia 2006 r. o …"
+  },
+  {
+   "eli": "DU/1998/887",
+   "przepis": "art. 112a ust. 2",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1998_887.dead_faults",
+   "cytat": "… który w 2023 r. osiągnął limit 36 miesięcy kalendarzowych, o których mowa w art. 18c ust. 11 pkt 6, i przed dniem 1 sierpnia 2023 r. ustalał podstawę wymiaru składek na …"
+  },
+  {
+   "eli": "DU/2001/1371",
+   "przepis": "art. 18 ust. 1 pkt 1 lit. d",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2001_1371.dead_faults",
+   "cytat": "… prezydenta miasta, będącego siedzibą związku międzygminnego, o którym mowa w art. 4 pkt 7a – na wykonywanie przewozów na liniach komunikacyjnych na obszarze gmin, które …"
+  },
+  {
+   "eli": "DU/2006/1200",
+   "przepis": "art. 37a ust. 4 pkt 4",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2006_1200.dead_faults",
+   "cytat": "… [zł/tCO2eq] w 2024 r., Ooz – wartość niewykonanego obowiązku, o którym mowa w art. 30b ust. 1 i 2, wyrażoną w tonach ekwiwalentu dwutlenku węgla w przeliczeniu na …"
+  },
+  {
+   "eli": "DU/1998/1118",
+   "przepis": "art. 180 ust. 7 pkt 2",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1998_1118.dead_faults",
+   "cytat": "… przyjmuje się jako podstawę wymiaru świadczenia, stosuje się odpowiednio art. 110 lub art. 111."
+  },
+  {
+   "eli": "DU/1999/930",
+   "przepis": "art. 20 ust. 2",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1999_930.dead_faults",
+   "cytat": "… art. 89, art. 89a § 3 zdanie pierwsze, art. 90, art. 93b–93g, art. 103 § 1, art. 106, art. 107, art. 108, art. 114 oraz art. 114a, a także wskazane w innych …"
+  },
+  {
+   "eli": "DU/1991/350",
+   "przepis": "art. 52o ust. 1",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1991_350.dead_faults",
+   "cytat": "… z ubezpieczenia społecznego wypłacanych przez płatników, o których mowa w art. 31, obowiązek określony w art. 38 ust. 1, podlega wykonaniu w terminie do dnia 1 …"
+  },
+  {
+   "eli": "DU/1991/350",
+   "przepis": "art. 54 ust. 6",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1991_350.dead_faults",
+   "cytat": "… jeżeli podatnik osiąga również inne dochody, z wyjątkiem określonych w art. 28, 30 i art. 41 ust. 3, dla ustalenia obowiązku podatkowego i wysokości podatku …"
+  },
+  {
+   "eli": "DU/1997/926",
+   "przepis": "art. 338 ust. 2",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1997_926.dead_faults",
+   "cytat": "§ 2. Przepis § 1 nie dotyczy postępowania w sprawach, o których mowa w art. 250."
+  },
+  {
+   "eli": "DU/1998/887",
+   "przepis": "art. 112a ust. 3",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1998_887.dead_faults",
+   "cytat": "3. Do ustalania okresu, o którym mowa w ust. 1 i 2, stosuje się odpowiednio art. 18c ust. 11 pkt 6 zdanie drugie."
+  },
+  {
+   "eli": "DU/1998/1118",
+   "przepis": "art. 25 ust. 1c",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1998_1118.dead_faults",
+   "cytat": "… gdy ubezpieczony pobrał emeryturę górniczą, określoną w art. 34 lub w art. 48 i 49, w brzmieniu obowiązującym w dniu 31 grudnia 2006 r."
+  },
+  {
+   "eli": "DU/2009/1540",
+   "przepis": "art. 132 ust. 1",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2009_1540.dead_faults",
+   "cytat": "… na automatach urządzanych w salonach gier na automatach stosuje się art. 24, art. 25 ust. 1–7, art. 26, z uwzględnieniem art. 120 ust. 2, oraz przepisy wydane na …"
+  },
+  {
+   "eli": "DU/2000/718",
+   "przepis": "art. 42b",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "prawo",
+   "twierdzenie": "PlLaw.Acts.DU_2000_718.dead_faults",
+   "cytat": "Art. 42b. Do dnia 1 maja 2008 r. przepisów art. 15 ust. 3a i ust. 5, art. 20a, art. 20b, art. 28a, art. 28b i art. 42a nie stosuje się."
+  },
+  {
+   "eli": "DU/2006/1200",
+   "przepis": "art. 37a ust. 5",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_2006_1200.dead_faults",
+   "cytat": "czerwca roku następującego po roku, którego dotyczy obowiązek, o którym mowa w art. 30b ust. 1 i 2."
+  },
+  {
+   "eli": "DU/1991/425",
+   "przepis": "art. 9fa ust. 2 pkt 2",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1991_425.dead_faults",
+   "cytat": "… kształcenia w zawodach określonej w przepisach wydanych na podstawie art. 22 ust. 2 pkt 2a, w brzmieniu obowiązującym przed dniem 1 września 2017 r., egzaminu …"
+  },
+  {
+   "eli": "DU/2007/136",
+   "przepis": "art. 9 ust. 1",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "prawo",
+   "twierdzenie": "PlLaw.Acts.DU_2007_136.dead_faults",
+   "cytat": "ci spółka może zawrzeć z wykonawcą umowę na eksploatację drogi, z zastrzeżeniem art. 9a ."
+  },
+  {
+   "eli": "DU/1991/464",
+   "przepis": "art. 19 ust. 1",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1991_464.dead_faults",
+   "cytat": "1. Z przekazania mienia, o którym mowa w art. 14 ust. 3, art. 16, art. 17, 17a, 17b i art. 18, podmiot przekazujący i Krajowy Ośrodek sporządzają …"
+  },
+  {
+   "eli": "DU/1982/210",
+   "przepis": "art. 257 ust. 1",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1982_210.dead_faults",
+   "cytat": "… stosuje się odpowiednio przepisy części I, z wyjątkiem art. 24 § 4 i 6–9, art. 32 i 33, a w odniesieniu do związków rewizyjnych także art. 67, 75–78 oraz przepisów …"
+  },
+  {
+   "eli": "DU/1991/464",
+   "przepis": "art. 13 ust. 2",
+   "rodzaj": "odeslanie_do_uchylonego",
+   "kategoria": "niepewne",
+   "twierdzenie": "PlLaw.Acts.DU_1991_464.dead_faults",
+   "cytat": "… nieprzekazane Krajowemu Ośrodkowi ostatecznymi decyzjami, o których mowa w art. 17 ust. 1, w terminie określonym w ust. 1, stają się z mocy prawa własnością gmin, na …"
+  }
+ ]
+}

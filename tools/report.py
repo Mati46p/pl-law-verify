@@ -1,7 +1,7 @@
 """Raport HTML z wynikow przebiegu: jeden samodzielny plik results/report.html.
 
 Uzycie: python tools/report.py [--results results] [--out results/report.html]
-Wejscia (kazde opcjonalne): faults.json, norm_candidates.json, diagnostics.json, ext_faults.json, graph.json, meta.json.
+Wejscia (kazde opcjonalne): faults.json, werdykty_usterek.json, norm_candidates.json, diagnostics.json, ext_faults.json, graph.json, meta.json.
 """
 import argparse
 import html
@@ -220,6 +220,66 @@ def sekcja_normy(nc):
     return "".join(out)
 
 
+def wilson(k, n, z=1.96):
+    """Przedzial ufnosci Wilsona dla odsetka k/n (dla n=0: None)."""
+    if not n:
+        return None
+    p = k / n
+    d = 1 + z * z / n
+    c = (p + z * z / (2 * n)) / d
+    r = z * ((p * (1 - p) / n + z * z / (4 * n * n)) ** 0.5) / d
+    return max(0.0, c - r), min(1.0, c + r)
+
+
+def precyzja_per_rodzaj(werdykty, faults):
+    """Per rodzaj usterki: populacja, proba, liczby werdyktow i precyzja.
+
+    Liczymy tylko werdykty biezace (pole `rodzaj`, stan != historyczny; historyczne dotycza usterek, ktore znikly
+    z faults.json po poprawkach parsera). `usterka` = potwierdzona w tekscie zrodlowym; `usterka pozorna` = odesłanie
+    poprawne w prawie, ale nie wobec analizowanego tekstu (przepis przejsciowy/historyczny, art. zmieniajacy
+    pominiety w TJ); `blad parsera` = fałszywy alarm. precyzja = usterka / proba (scisla),
+    precyzja_luzna = (usterka + pozorna) / proba."""
+    pop = {}
+    for x in lista_lub(faults):
+        if isinstance(x, dict):
+            pop[x.get("rodzaj")] = pop.get(x.get("rodzaj"), 0) + 1
+    wiersze = {}
+    for w in lista_lub(werdykty):
+        if not isinstance(w, dict) or not w.get("rodzaj") or w.get("stan") == "historyczny":
+            continue
+        r = wiersze.setdefault(w["rodzaj"], {"proba": 0, "usterka": 0, "pozorna": 0, "blad_parsera": 0})
+        r["proba"] += 1
+        wd = str(w.get("werdykt") or "")
+        r["usterka" if wd == "usterka" else "pozorna" if wd == "usterka pozorna" else "blad_parsera"] += 1
+    wynik = []
+    for rodzaj, r in sorted(wiersze.items()):
+        n = r["proba"]
+        wynik.append({"rodzaj": rodzaj, "populacja": pop.get(rodzaj), **r,
+                      "precyzja": r["usterka"] / n, "precyzja_luzna": (r["usterka"] + r["pozorna"]) / n,
+                      "przedzial": wilson(r["usterka"], n), "przedzial_luzny": wilson(r["usterka"] + r["pozorna"], n)})
+    return wynik
+
+
+def sekcja_precyzja(werdykty, faults):
+    if werdykty is None:
+        return brak("werdykty_usterek.json")
+    wiersze = precyzja_per_rodzaj(werdykty, faults)
+    if not wiersze:
+        return '<p class="brak">Brak werdyktów z odczytu.</p>'
+
+    def proc(x, p):
+        a, b = p if p else (0, 0)
+        return "%.0f%% (%.0f-%.0f%%)" % (100 * x, 100 * a, 100 * b)
+
+    tab = [[e(r["rodzaj"]), e(r["populacja"]), e(r["proba"]), e(r["usterka"]), e(r["pozorna"]), e(r["blad_parsera"]),
+            e(proc(r["precyzja"], r["przedzial"])), e(proc(r["precyzja_luzna"], r["przedzial_luzny"]))] for r in wiersze]
+    opis = ('<p>Losowanie warstwowe po rodzaju, werdykt z odczytu tekstu źródłowego przepisu. Precyzja ścisła = '
+            'usterka potwierdzona / próba; luźna dolicza usterki pozorne (odesłanie poprawne w prawie, ale nie wobec '
+            'analizowanego tekstu). W nawiasie przedział ufności Wilsona 95%.</p>')
+    return opis + tabela("t-precyzja", ["Rodzaj", "Populacja", "Próba", "Usterka", "Pozorna", "Błąd parsera",
+                                        "Precyzja ścisła", "Precyzja luźna"], tab, filtr=False)
+
+
 def sekcja_jakosc(d):
     if not isinstance(d, dict):
         return brak("diagnostics.json")
@@ -318,10 +378,12 @@ def zbuduj(katalog):
     meta = wczytaj(katalog, "meta.json")
     nc = wczytaj(katalog, "norm_candidates.json")
     diag = wczytaj(katalog, "diagnostics.json")
+    werdykty = wczytaj(katalog, "werdykty_usterek.json")
     sekcje = [
         ("liczby", "Liczby", sekcja_liczby(faults, ext, graph)),
         ("usterki-prawa", "Usterki prawa", sekcja_usterki(faults, "prawo", "t-prawo")),
         ("usterki-zrodla", "Usterki źródła", sekcja_usterki(faults, "zrodlo", "t-zrodlo")),
+        ("precyzja", "Precyzja usterek", sekcja_precyzja(werdykty, faults)),
         ("normy", "Normy (pilot Z3)", sekcja_normy(nc)),
         ("odeslania", "Odesłania między ustawami", sekcja_ext(ext)),
         ("graf", "Graf odesłań", sekcja_graf(graph)),

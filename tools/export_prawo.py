@@ -113,21 +113,54 @@ def url_lean(eli, commit_hash, korzen):
     return f"https://github.com/{REPO}/blob/{commit_hash}/PlLaw/Acts/{nazwa}"
 
 
+# Etykieta `zrodlo` kazdego wniosku (kontrakt: docs/kontrakt-prawo.md):
+#   dowod_lean  - jest twierdzenie Lean sprawdzone jadrem (faults_broken, dead_faults, dup_k, konfliktPelny_N, pozorny_N);
+#   mechaniczne - sprawdzone skryptem (parser, Z3) bez twierdzenia Lean;
+#   odczyt      - heurystyka albo model (nieuzywane przez biezace kategorie, zarezerwowane).
+ZRODLO_RODZAJU = {
+    "odeslanie_do_nieistniejacej_jednostki": "dowod_lean",
+    "odeslanie_do_uchylonego": "dowod_lean",
+    "id_zdublowany": "dowod_lean",  # tylko gdy generator wyemitowal dup_k (pole `twierdzenie` niepuste)
+}
+
+
+def zrodlo_wniosku(u):
+    """(zrodlo, nazwa twierdzenia Lean albo None). Nazwa z pola `twierdzenie` usterki (faults.json)."""
+    z = ZRODLO_RODZAJU.get(u.get("rodzaj", ""), "mechaniczne")
+    tw = u.get("twierdzenie") or None
+    return (z, tw) if z == "dowod_lean" and tw else ("mechaniczne", None)
+
+
+def twierdzenia_normskc(korzen=KORZEN, plik="NormsKC.lean"):
+    """Nazwy twierdzen z PlLaw/<plik> (pusty zbior, gdy brak pliku)."""
+    try:
+        tekst = (Path(korzen) / "PlLaw" / plik).read_text(encoding="utf-8")
+    except OSError:
+        return set()
+    return set(re.findall(r"^theorem (\w+) ", tekst, re.M))
+
+
 def id_sprzecznosci(c):
     surowe = "|".join(str(c.get(k, "")) for k in ("a", "b", "klasa", "czynnosc"))
     return hashlib.sha1(surowe.encode("utf-8")).hexdigest()[:12]
 
 
-def zbuduj_sprzecznosci(kandydaci):
-    """(sprzecznosci, pozorne): klasa `pozorna_*` (wyjatek, lex specialis) to nie sprzecznosc."""
+def zbuduj_sprzecznosci(kandydaci, twierdzenia=None, plik="NormsKC.lean", przestrzen=""):
+    """(sprzecznosci, pozorne): klasa `pozorna_*` (wyjatek, lex specialis) to nie sprzecznosc.
+    Numer twierdzenia k = pozycja kandydata od 1 (jak w gen_norms_lean); `twierdzenia` = nazwy z modulu `plik`;
+    `przestrzen` (np. "PlLaw.UmowyKC") poprzedza nazwe w polu twierdzenieLean."""
+    tw = twierdzenia_normskc(plik=plik) if twierdzenia is None else twierdzenia
     wynik, pozorne, widziane = [], [], set()
-    for c in kandydaci if isinstance(kandydaci, list) else []:
+    for k, c in enumerate(kandydaci if isinstance(kandydaci, list) else [], 1):
+        nazwa = f"konfliktPelny_{k}" if c.get("klasa") == "sprzecznosc" else f"pozorny_{k}"
+        lean = (f"{przestrzen}.{nazwa}" if przestrzen else nazwa) if nazwa in tw else None
         rek = {"id": id_sprzecznosci(c), "a": c.get("a", ""), "b": c.get("b", ""), "klasa": c.get("klasa", ""),
                "czynnosc": c.get("czynnosc", ""), "podmiot": c.get("podmiot", ""),
                "modalnosci": list(c.get("modalnosci") or []), "przepisy": list(c.get("przepisy") or []),
                "cytaty": list(c.get("cytaty") or []),
                "model_z3": {k: bool(v) for k, v in (c.get("model") or {}).items()},
-               "eli": c.get("eli") or ELI_KC}
+               "eli": c.get("eli") or ELI_KC,
+               "zrodlo": "dowod_lean" if lean else "mechaniczne", "twierdzenieLean": lean}
         if rek["id"] not in widziane:
             widziane.add(rek["id"])
             (pozorne if rek["klasa"].startswith("pozorna_") else wynik).append(rek)
@@ -196,6 +229,7 @@ def zbuduj_wnioski(usterki, werdykty, commit_hash="", korzen=KORZEN):
             "link": u.get("link", ""), "uwaga": w.get("uwaga") if w else None,
             "plik_lean": url_lean(u.get("eli", ""), commit_hash, korzen),
         }
+        rek["zrodlo"], rek["twierdzenieLean"] = zrodlo_wniosku(u)
         if rek["id"] in widziane:
             continue
         widziane.add(rek["id"])
@@ -229,6 +263,10 @@ def eksportuj(wejscie, wyjscie, korzen=KORZEN, dane_akty=None):
     wnioski, usterki_zrodla = zbuduj_wnioski(wczytaj(wejscie / "faults.json", []), wczytaj(wejscie / "werdykty_usterek.json", []),
                              hash_commit, korzen)
     sprzecznosci, pozorne = zbuduj_sprzecznosci(wczytaj(wejscie / "norm_candidates.json", []))
+    # modul umow (Ksiega trzecia KC): kandydaci z results/z3, twierdzenia w PlLaw/NormsKCUmowy.lean
+    sprz_u, poz_u = zbuduj_sprzecznosci(wczytaj(wejscie / "z3" / "kc_ksiega3_umowy.json", []),
+                                        plik="NormsKCUmowy.lean", przestrzen="PlLaw.UmowyKC")
+    sprzecznosci, pozorne = sprzecznosci + sprz_u, pozorne + poz_u
     graf = wczytaj(wejscie / "graph.json", {})
     po_akcie = {}
     for w in wnioski:

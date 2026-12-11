@@ -1,0 +1,57 @@
+{
+ "jednostki": [
+  {
+   "id": "arti_1",
+   "rodzaj": "art",
+   "tekst": "Art. 1. W ustawie z dnia 29 czerwca 2000 r. o zmianie ustawy - Kodeks karny wykonawczy (Dz. U. Nr 60, poz. 701 i Nr 122, poz. 1318) w art. 2 wyrazy „z wyjątkiem art. 1 pkt 1, który wchodzi w życie z dniem 1 stycznia 2002 r.” zastępuje się wyrazami „z wyjątkiem art. 1 pkt 1, który wchodzi w życie z dniem 1 sierpnia 2002 r.”",
+   "uchylona": false
+  },
+  {
+   "id": "arti_2",
+   "rodzaj": "art",
+   "tekst": "Art. 2. Ustawa wchodzi w życie z dniem 31 grudnia 2001 r.",
+   "uchylona": false
+  }
+ ],
+ "linki": [
+  {
+   "do": "DU/2000/701",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/2000/1318",
+   "z": "arti_1"
+  }
+ ],
+ "odeslania": [],
+ "odeslania_obce": [
+  {
+   "art": "2",
+   "cel": "DU/2000/701",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 2",
+   "ust": null,
+   "z": "arti_1"
+  },
+  {
+   "art": "1",
+   "cel": "DU/2000/701",
+   "lit": null,
+   "pkt": "1",
+   "tekst": "art. 1 pkt 1",
+   "ust": null,
+   "z": "arti_1"
+  },
+  {
+   "art": "1",
+   "cel": "DU/2000/701",
+   "lit": null,
+   "pkt": "1",
+   "tekst": "art. 1 pkt 1",
+   "ust": null,
+   "z": "arti_1"
+  }
+ ],
+ "usterki_zrodla": []
+}

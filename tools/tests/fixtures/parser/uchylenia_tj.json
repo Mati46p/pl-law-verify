@@ -1,0 +1,131 @@
+{
+ "jednostki": [
+  {
+   "id": "pass_1",
+   "rodzaj": "fragment",
+   "tekst": "1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2017 r. poz. 1523 oraz z 2018 r. poz. 2243) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 17 grudnia 1977 r. o polskiej strefie rybołówstwa morskiego (Dz. U. Nr 37, poz. 163), z uwzględnieniem zmian wprowadzonych: oraz zmian wynikających z przepisów ogłoszonych przed dniem 6 grudnia 2018 r.",
+   "uchylona": false
+  },
+  {
+   "id": "pass_1-pint_1",
+   "rodzaj": "pkt",
+   "tekst": "1) ustawą z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (Dz. U. Nr 32, poz. 131),",
+   "uchylona": false
+  },
+  {
+   "id": "pass_1-pint_2",
+   "rodzaj": "pkt",
+   "tekst": "2) ustawą z dnia 6 marca 2018 r. - Przepisy wprowadzające ustawę - Prawo przedsiębiorców oraz inne ustawy dotyczące działalności gospodarczej (Dz. U. poz. 650)",
+   "uchylona": false
+  },
+  {
+   "id": "pass_2",
+   "rodzaj": "fragment",
+   "tekst": "2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:",
+   "uchylona": false
+  },
+  {
+   "id": "pass_2-pint_1",
+   "rodzaj": "pkt",
+   "tekst": "1) art. 71 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (Dz. U. Nr 32, poz. 131), który stanowi:",
+   "uchylona": false
+  },
+  {
+   "id": "pass_2-pint_2",
+   "rodzaj": "pkt",
+   "tekst": "2) art. 236 ustawy z dnia 6 marca 2018 r. - Przepisy wprowadzające ustawę - Prawo przedsiębiorców oraz inne ustawy dotyczące działalności gospodarczej (Dz. U. poz. 650), który stanowi:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1",
+   "rodzaj": "art",
+   "tekst": "Art. 1. (uchylony)",
+   "uchylona": true
+  },
+  {
+   "id": "arti_2",
+   "rodzaj": "art",
+   "tekst": "Art. 2.",
+   "uchylona": false
+  },
+  {
+   "id": "arti_2-para_1",
+   "rodzaj": "ust",
+   "tekst": "1. (uchylony)",
+   "uchylona": false
+  },
+  {
+   "id": "arti_2-para_2",
+   "rodzaj": "ust",
+   "tekst": "2. (uchylony)",
+   "uchylona": false
+  },
+  {
+   "id": "arti_2-para_3",
+   "rodzaj": "ust",
+   "tekst": "3. Zewnętrzną granicę polskiej strefy rybołówstwa morskiego stanowi linia łącząca skrajne punkty na liniach będących bocznymi granicami polskiej strefy rybołówstwa morskiego. Szczegółowy przebieg zewnętrznej granicy polskiej strefy rybołówstwa morskiego określają umowy międzynarodowe.",
+   "uchylona": false
+  },
+  {
+   "id": "arti_2-para_4",
+   "rodzaj": "ust",
+   "tekst": "4. W razie braku umów międzynarodowych, o których mowa w ust. 2 i 3, Rada Ministrów może w drodze rozporządzenia określić granice polskiej strefy rybołówstwa morskiego.",
+   "uchylona": false
+  },
+  {
+   "id": "arti_3-9",
+   "rodzaj": "art",
+   "tekst": "Art. 3-9. (uchylone)",
+   "uchylona": true
+  },
+  {
+   "id": "arti_10",
+   "rodzaj": "art",
+   "tekst": "Art. 10. Traci moc ustawa z dnia 12 lutego 1970 r. o ustanowieniu polskiej strefy rybołówstwa morskiego (Dz. U. poz. 14).",
+   "uchylona": false
+  },
+  {
+   "id": "arti_11",
+   "rodzaj": "art",
+   "tekst": "Art. 11. Ustawa wchodzi w życie z dniem 1 stycznia 1978 r.",
+   "uchylona": false
+  }
+ ],
+ "linki": [
+  {
+   "do": "DU/2017/1523",
+   "z": "pass_1"
+  },
+  {
+   "do": "DU/2018/2243",
+   "z": "pass_1"
+  },
+  {
+   "do": "DU/1977/163",
+   "z": "pass_1"
+  },
+  {
+   "do": "DU/1991/131",
+   "z": "pass_1-pint_1"
+  },
+  {
+   "do": "DU/2018/650",
+   "z": "pass_1-pint_2"
+  },
+  {
+   "do": "DU/1991/131",
+   "z": "pass_2-pint_1"
+  },
+  {
+   "do": "DU/2018/650",
+   "z": "pass_2-pint_2"
+  },
+  {
+   "do": "DU/1970/14",
+   "z": "arti_10"
+  }
+ ],
+ "odeslania": [],
+ "odeslania_obce": [],
+ "usterki_zrodla": []
+}

@@ -1,0 +1,121 @@
+[
+ {
+  "a": "kc-558-1",
+  "b": "kc-558-1b",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "modyfikacja_odpowiedzialnosci_z_rekojmi",
+  "podmiot": "strony",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 558 § 1",
+   "art. 558 § 1"
+  ],
+  "model": {
+   "kupujacy_konsument": true,
+   "kupujacy_zmuszony_wydac_rzecz_osobie_trzeciej": false,
+   "nabycie_na_wlasne_niebezpieczenstwo": false,
+   "przepis_szczegolny_dopuszczajacy_modyfikacje": false,
+   "sprzedawca_zatail_podstepnie_wade": false,
+   "umowa_sprzedazy": true,
+   "wada_prawna": false,
+   "wiedza_kupujacego_o_spornosci_praw": false
+  },
+  "cytaty": [
+   "Strony mogą odpowiedzialność z tytułu rękojmi rozszerzyć, ograniczyć lub wyłączyć.",
+   "Jeżeli kupującym jest konsument, ograniczenie lub wyłączenie odpowiedzialności z tytułu rękojmi jest dopuszczalne tylko w przypadkach określonych w przepisach szczególnych"
+  ]
+ },
+ {
+  "a": "kc-558-1",
+  "b": "kc-584-1",
+  "klasa": "pozorna_lex_specialis",
+  "czynnosc": "modyfikacja_odpowiedzialnosci_z_rekojmi",
+  "podmiot": "strony",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 558 § 1",
+   "art. 584 § 1"
+  ],
+  "model": {
+   "kupujacy_konsument": false,
+   "kupujacy_nabyl_rzecz_w_zakresie_dzialalnosci_przedsiebiorstwa": false,
+   "kupujacy_zmuszony_wydac_rzecz_osobie_trzeciej": false,
+   "nabycie_na_wlasne_niebezpieczenstwo": false,
+   "przepis_szczegolny_dopuszczajacy_modyfikacje": false,
+   "sprzedawca_zatail_podstepnie_wade": false,
+   "sprzedaz_na_raty": true,
+   "umowa_sprzedazy": true,
+   "wada_prawna": false,
+   "wiedza_kupujacego_o_spornosci_praw": false
+  },
+  "cytaty": [
+   "Strony mogą odpowiedzialność z tytułu rękojmi rozszerzyć, ograniczyć lub wyłączyć.",
+   "Odpowiedzialność sprzedawcy z tytułu rękojmi za wady rzeczy sprzedanej na raty może być przez umowę wyłączona lub ograniczona tylko w wypadkach przewidzianych przez przepisy szczególne"
+  ],
+  "szczegolna": "kc-558-1",
+  "ogolna": "kc-584-1",
+  "zrodlo_relacji": "pole"
+ },
+ {
+  "a": "kc-560-1b",
+  "b": "kc-560-4",
+  "klasa": "pozorna_lex_specialis",
+  "czynnosc": "odstapienie_od_umowy_z_powodu_wady",
+  "podmiot": "kupujący",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 560 § 1",
+   "art. 560 § 4"
+  ],
+  "model": {
+   "niezwloczna_wymiana_lub_naprawa_przez_sprzedawce": false,
+   "rzecz_ma_wade": true,
+   "umowa_sprzedazy": true,
+   "wada_nieistotna": true
+  },
+  "cytaty": [
+   "kupujący może złożyć oświadczenie o obniżeniu ceny albo odstąpieniu od umowy, chyba że sprzedawca niezwłocznie i bez nadmiernych niedogodności dla kupującego wymieni rzecz wadliwą na wolną od wad albo wadę usunie",
+   "Kupujący nie może odstąpić od umowy, jeżeli wada jest nieistotna"
+  ],
+  "szczegolna": "kc-560-1b",
+  "ogolna": "kc-560-4",
+  "zrodlo_relacji": "pole"
+ },
+ {
+  "a": "kc-560-4",
+  "b": "kc-568-3",
+  "klasa": "pozorna_lex_specialis",
+  "czynnosc": "odstapienie_od_umowy_z_powodu_wady",
+  "podmiot": "kupujący",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 560 § 4",
+   "art. 568 § 3"
+  ],
+  "model": {
+   "rzecz_ma_wade": true,
+   "umowa_sprzedazy": true,
+   "w_terminach_z_art_568_par_2": true,
+   "wada_nieistotna": true
+  },
+  "cytaty": [
+   "Kupujący nie może odstąpić od umowy, jeżeli wada jest nieistotna",
+   "kupujący może złożyć oświadczenie o odstąpieniu od umowy albo obniżeniu ceny z powodu wady rzeczy sprzedanej"
+  ],
+  "szczegolna": "kc-568-3",
+  "ogolna": "kc-560-4",
+  "zrodlo_relacji": "pole"
+ }
+]

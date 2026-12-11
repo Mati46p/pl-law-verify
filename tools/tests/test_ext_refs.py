@@ -60,6 +60,19 @@ class TestDopasowanie(unittest.TestCase):
         self.assertEqual([x["sposob"] for x in r], ["lexlink"])
         self.assertIn("poz. 93", r[0]["cytat"])
 
+    def test_lexlink_bez_pozycji_cytat_do_granicy_slowa(self):
+        tekst = "Art. 2. " + " ".join(f"słowo{i}" for i in range(60)) + " koniec."
+        w = {"jednostki": [{"id": "arti_1", "rodzaj": "art", "tekst": tekst}],
+             "linki": [{"z": "arti_1", "do": "DU/1964/93"}], "odeslania": []}
+        r = ext_refs.z_wyniku(w, dane({"DU/1964/93": KC}))
+        self.assertEqual(len(r), 1)
+        self.assertEqual(r[0]["tekst_pelny"], tekst)
+        cyt = r[0]["cytat"]
+        self.assertLessEqual(len(cyt), 165)  # 160 znakow + wielokropek
+        self.assertTrue(cyt.endswith(" …"))
+        self.assertRegex(cyt[:-2], r"słowo\d+$")  # ucieta na granicy slowa, bez polowy wyrazu
+        self.assertTrue(tekst.startswith(cyt[:-2]))
+
 
 def jedn(tekst: str) -> dict:
     return {"jednostki": [{"id": "arti_1", "rodzaj": "art", "tekst": tekst}], "linki": [], "odeslania": []}

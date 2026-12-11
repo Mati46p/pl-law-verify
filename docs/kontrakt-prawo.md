@@ -19,6 +19,11 @@ z `results/werdykty_usterek.json`; brak werdyktu = `null`.
 Pole opcjonalne wniosku: `plik_lean` – URL `https://github.com/Mati46p/pl-law-verify/blob/<commit>/PlLaw/Acts/DU_<rok>_<poz>.lean`
 (`<commit>` = `zrodlo.commit` z indeksu) albo `null`, gdy pliku `.lean` aktu nie ma w repo.
 
+Pole opcjonalne wniosku i sprzeczności: `zrodlo` ∈ {`dowod_lean`, `mechaniczne`, `odczyt`} plus `twierdzenieLean`
+(nazwa twierdzenia albo `null`). `dowod_lean` = jest twierdzenie sprawdzone jądrem Lean (wnioski: `faults_broken`,
+`dead_faults`; sprzeczności: `konfliktPelny_N`, `pozorny_N` z `PlLaw/NormsKC.lean`); `mechaniczne` = sprawdzone skryptem
+bez twierdzenia (usterki źródła parsera, kandydat Z3 bez twierdzenia); `odczyt` = heurystyka albo model (zarezerwowane).
+
 Sprzeczność: `id` (sha1[:12] z a+b+klasa+czynnosc, stabilny), `a`, `b` (id norm), `klasa`, `czynnosc`, `podmiot`,
 `modalnosci[]`, `przepisy[]`, `cytaty[]`, `model_z3` (obiekt `{warunek: bool}` – model znaleziony przez Z3),
 `eli` (akt; dziś zawsze Kodeks cywilny `DU/1964/93`, bo kandydaci pochodzą z `data/norms/kc_535_602.json`; `null`

@@ -51,4 +51,9 @@ def deadFaults : List Ref := [⟨1901, 81⟩, ⟨2007, 177⟩, ⟨1989, 1064⟩]
 theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r :=
   Act.deadRef_of_check act deadFaults (by decide +kernel) (by decide +kernel)
 
+/-- Akt nie jest poprawny; usterki wyliczone jawnie (odesłania nieistniejące, uchylone, dublowane adresy). -/
+theorem sound_or_faults : ¬ act.sound own faults deadFaults ∧ (∀ r ∈ faults, act.broken r) ∧ (∀ r ∈ deadFaults, act.deadRef r) ∧ own[603]! = own[604]! ∧ own[605]! = own[606]! ∧ own[607]! = own[608]! ∧ own[1889]! = own[1890]! :=
+  ⟨fun h => absurd ((Act.sound_iff_ok act own faults deadFaults).1 h) (by decide +kernel),
+   faults_broken, dead_faults, dup_0, dup_1, dup_2, dup_3⟩
+
 end PlLaw.Acts.DU_2001_1070
