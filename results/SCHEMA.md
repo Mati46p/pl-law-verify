@@ -18,6 +18,8 @@
 | `do_weryfikacji` | logiczna | `true`, gdy wada wymaga ręcznego sprawdzenia. Pusta (null), gdy flaga nie dotyczy wiersza. |
 | `tekst` | tekst | Źródło tekstu: `drzewo_hf` (drzewo HTML). Pusta (null), gdy nie dotyczy. |
 
+Typ `niezgodny_w_zakresie` (rodzina `nieaktualne`): wyrok TK uznaje przepis za niezgodny tylko w zakresie; nie jest dowodem Lean, `zrodlo` = `mechaniczne` (dopasowanie sentencji do adresu).
+
 W eksporcie nie ma kolumny `zrodlo`. Wartość `zrodlo` występuje w `kategoria`.
 
 ## Formaty
@@ -30,3 +32,11 @@ W eksporcie nie ma kolumny `zrodlo`. Wartość `zrodlo` występuje w `kategoria`
 | `results/faults.parquet` | Parquet (pyarrow) | Typy natywne: tekst, logiczna, null. Powstaje tylko, gdy zainstalowany jest pyarrow; bez niego eksport pomija plik i pisze komunikat w logu. |
 
 Liczba wierszy jest taka sama we wszystkich formatach (= liczba wpisów w `faults.json`).
+
+## Rejestr drugiego czytania (data/weryfikacja)
+
+Pliki `data/weryfikacja/*.jsonl` (tools/weryfikacja.py): jeden wpis na wiersz `{id_usterki, werdykt, uzasadnienie, cytat, kto, data}`,
+`werdykt` ∈ `potwierdzona`, `odrzucona`, `watpliwa`; `id_usterki` = `id` wniosku (eksport prawo) albo sprzeczności. Wada o `zrodlo = odczyt`
+trafia na listę główną eksportu (`wnioski.json`: `wnioski`) tylko z wpisem `potwierdzona`; `watpliwa` ląduje w `watpliweOdczyty` z polem
+`uwaga_przesiewu`; `odrzucona` i brak wpisu odpadają. Wady `dowod_lean` i `mechaniczne` nie podlegają filtrowi. Statystyki w `indeks.json`:
+`odczytPrzedFiltrem`, `odczytPoFiltrze`, `odczytWatpliwe`. Kolumn `faults` rejestr nie zmienia.
