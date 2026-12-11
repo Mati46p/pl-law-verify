@@ -216,7 +216,55 @@
     "strony": 2832
    }
   },
-  "warianty_hf_niezalezne": {}
+  "warianty_hf_niezalezne": {},
+  "warstwa5": {
+   "bielik": {
+    "cer_przed_proc": 1.4705,
+    "cer_po_proc": 1.4707,
+    "wer_przed_proc": 4.0778,
+    "wer_po_proc": 4.0753,
+    "szkody_proc_slow": 0.0004,
+    "szkody_proc_poprawnych": 0.0004,
+    "szkody_slow": 6,
+    "naprawy_slow": 46,
+    "ogonki_dokl_przed_proc": 97.5042,
+    "ogonki_dokl_po_proc": 97.506,
+    "cyfry_dokl_przed_proc": 93.5432,
+    "cyfry_dokl_po_proc": 93.5432,
+    "zgodnosc_cyfr_odesl_proc": 100.0,
+    "sklejenia": 105,
+    "zmiany": {
+     "regula:dehyfenacja": 17054,
+     "hf": 277,
+     "sklejenia": 105,
+     "llm:bielik": 90,
+     "regula:naglowek": 24,
+     "regula:dehyfenacja-zachowaj": 22,
+     "diakrytyki": 4
+    },
+    "odrzucone": {
+     "edycja>2": 395,
+     "odesłanie": 59,
+     "cyfry": 186,
+     "nieznane w leksykonie": 74,
+     "edycja krótki": 23,
+     "data": 9,
+     "liczba tokenów": 10,
+     "nazwa własna": 55,
+     "edycja>30%": 42
+    },
+    "slowa_ref": 1567225,
+    "strony": 2832,
+    "pytania_llm": 608,
+    "czas_s": 1844.2,
+    "przed": "2+3+4",
+    "po": "2+3+4+5",
+    "model": "bielik",
+    "akty": 100,
+    "podproba_ziarno_7": false,
+    "llm_zmian": 90
+   }
+  }
  },
  "test": {
   "zbior": "test",
