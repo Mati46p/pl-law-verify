@@ -142,7 +142,10 @@ def porownaj(pierwsza: list[dict], druga: list[dict], probka: list[str]) -> dict
 def zgodnosc(oznacz: bool) -> dict:
     wynik = {"seed": normy_kodeksy.SEED, "przepisow_na_kodeks": normy_kodeksy.N_PROBKA, "kodeksy": {}}
     for k in normy_kodeksy.KODEKSY:
-        m1, m2 = normy_kodeksy.modul(k["modul"]), normy_kodeksy.modul(k["druga"])
+        m1, m2 = normy_kodeksy.modul(k["modul"]), normy_kodeksy.modul_druga(k)
+        if m2 is None:
+            print(f"{k['kod']}: BRAK modulu drugiego czytania tools/{k['druga']}.py – pomijam zgodnosc (pierwsze typowanie bez drugiej lektury)")
+            continue
         sp1 = os.path.join(KORZEN, "data", "norms", m1.PLIK)
         sp2 = os.path.join(KORZEN, *m2.KATALOG.split("/"), m2.PLIK)
         n1 = json.load(open(sp1, encoding="utf-8"))

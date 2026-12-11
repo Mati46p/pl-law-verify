@@ -15,7 +15,7 @@
   "uwagi": ""
  },
  {
-  "id": "cit-16-1p1lab",
+  "id": "cit-16-1p1la~2",
   "przepis": "art. 16 § 1 pkt 1 lit. a",
   "cytat": "z wyjątkiem opłat za wieczyste użytkowanie gruntów",
   "podmiot": "podatnik",
@@ -181,7 +181,25 @@
   "wyjatki_od": [],
   "szczegolna_wobec": [],
   "pewnosc": "wysoka",
-  "uwagi": "Zdanie po sredniku (kosztem jest wydatek przy odplatnym zbyciu) nie typowane osobno: id drugiej normy pkt 8 kolidowalby z id pkt 8b w extract_norms.id_normy."
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p8~2",
+  "przepis": "art. 16 § 1 pkt 8",
+  "cytat": "wydatki takie są jednak kosztem uzyskania przychodu z odpłatnego zbycia tych udziałów w spółdzielni, udziałów (akcji) oraz papierów wartościowych",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_nabycie_udzialow_i_papierow_wartosciowych",
+  "warunki": [
+   "odplatne_zbycie_udzialow_akcji_papierow_wartosciowych_lub_tytulow_uczestnictwa",
+   "wydatek_w_czesci_niezaliczonej_do_kosztow"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p8"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Zdanie po sredniku pkt 8 (z zastrzezeniem ust. 7e). Druga norma pkt 8 od poprawki id_normy (sufiks ~2), wczesniej pomijana."
  },
  {
   "id": "cit-16-1p8b",
@@ -325,7 +343,7 @@
   "uwagi": ""
  },
  {
-  "id": "cit-16-1p10lab",
+  "id": "cit-16-1p10la~2",
   "przepis": "art. 16 § 1 pkt 10 lit. a",
   "cytat": "z wyjątkiem skapitalizowanych odsetek od tych pożyczek (kredytów)",
   "podmiot": "podatnik",
@@ -479,7 +497,7 @@
   "uwagi": ""
  },
  {
-  "id": "cit-16-1p13cb",
+  "id": "cit-16-1p13c~2",
   "przepis": "art. 16 § 1 pkt 13c",
   "cytat": "kosztem uzyskania przychodów jest jednak wynagrodzenie małżonków i małoletnich dzieci wspólników tej spółki",
   "podmiot": "podatnik",
@@ -558,7 +576,7 @@
   "uwagi": ""
  },
  {
-  "id": "cit-16-1p14b",
+  "id": "cit-16-1p14~2",
   "przepis": "art. 16 § 1 pkt 14",
   "cytat": "z wyjątkiem wpłat na rzecz Polskiej Organizacji Turystycznej",
   "podmiot": "podatnik",
@@ -710,7 +728,7 @@
   "uwagi": ""
  },
  {
-  "id": "cit-16-1p19ab",
+  "id": "cit-16-1p19a~2",
   "przepis": "art. 16 § 1 pkt 19a",
   "cytat": "z tym że kosztem uzyskania przychodów jest poniesiona opłata produktowa, o której mowa w art. 12 ust. 2 tej ustawy",
   "podmiot": "podatnik",
@@ -742,7 +760,7 @@
   "uwagi": ""
  },
  {
-  "id": "cit-16-1p19bb",
+  "id": "cit-16-1p19b~2",
   "przepis": "art. 16 § 1 pkt 19b",
   "cytat": "z tym że kosztem uzyskania przychodów są poniesione opłaty, o których mowa w art. 14 ust. 1 oraz art. 28a ust. 1 tej ustawy",
   "podmiot": "podatnik",
@@ -774,7 +792,7 @@
   "uwagi": ""
  },
  {
-  "id": "cit-16-1p19cb",
+  "id": "cit-16-1p19c~2",
   "przepis": "art. 16 § 1 pkt 19c",
   "cytat": "z tym że kosztem uzyskania przychodów jest poniesiona opłata, o której mowa w art. 72 ust. 2 tej ustawy",
   "podmiot": "podatnik",
@@ -806,7 +824,7 @@
   "uwagi": ""
  },
  {
-  "id": "cit-16-1p19db",
+  "id": "cit-16-1p19d~2",
   "przepis": "art. 16 § 1 pkt 19d",
   "cytat": "z tym że kosztem uzyskania przychodów są poniesione wydatki, o których mowa w art. 37 ust. 4",
   "podmiot": "podatnik",
@@ -838,7 +856,7 @@
   "uwagi": ""
  },
  {
-  "id": "cit-16-1p19eb",
+  "id": "cit-16-1p19e~2",
   "przepis": "art. 16 § 1 pkt 19e",
   "cytat": "z tym że kosztem uzyskania przychodów jest poniesiona opłata produktowa, o której mowa w art. 34 ust. 2 tej ustawy",
   "podmiot": "podatnik",
@@ -1008,7 +1026,7 @@
   "uwagi": ""
  },
  {
-  "id": "cit-16-1p26ab",
+  "id": "cit-16-1p26a~2",
   "przepis": "art. 16 § 1 pkt 26a",
   "cytat": "kosztem uzyskania przychodów są odpisy aktualizujące wartość należności, określone w ustawie o rachunkowości, od tej części należności, która była uprzednio zaliczona na podstawie art. 12 ust. 3 do przychodów należnych",
   "podmiot": "podatnik",
@@ -1217,7 +1235,7 @@
   "uwagi": ""
  },
  {
-  "id": "cit-16-1p38ab",
+  "id": "cit-16-1p38a~2",
   "przepis": "art. 16 § 1 pkt 38a",
   "cytat": "z wyjątkiem wynagrodzeń wypłacanych z tytułu pełnionych funkcji",
   "podmiot": "podatnik",
@@ -1246,7 +1264,25 @@
   "wyjatki_od": [],
   "szczegolna_wobec": [],
   "pewnosc": "wysoka",
-  "uwagi": "Wyjatek (wierzytelnosc uprzednio zarachowana jako przychod) nie typowany osobno: id drugiej normy pkt 39 kolidowalby z id pkt 39b."
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p39~2",
+  "przepis": "art. 16 § 1 pkt 39",
+  "cytat": "do wysokości uprzednio zarachowanej jako przychód należny",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_strat_ze_zbycia_wierzytelnosci",
+  "warunki": [
+   "strata_z_odplatnego_zbycia_wierzytelnosci",
+   "wierzytelnosc_uprzednio_zarachowana_jako_przychod_nalezny"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p39"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Wyjatek od zakazu pkt 39: strata do wysokosci uprzednio zarachowanej jako przychod nalezny. Druga norma pkt 39 od poprawki id_normy (sufiks ~2), wczesniej pomijana."
  },
  {
   "id": "cit-16-1p39a",
@@ -1343,7 +1379,7 @@
   "uwagi": ""
  },
  {
-  "id": "cit-16-1p44b",
+  "id": "cit-16-1p44~2",
   "przepis": "art. 16 § 1 pkt 44",
   "cytat": "z wyjątkiem wierzytelności lub jej części, które uprzednio zostały zarachowane jako przychody należne – do wysokości zarachowanej jako przychód należny",
   "podmiot": "podatnik",
@@ -1375,7 +1411,7 @@
   "uwagi": ""
  },
  {
-  "id": "cit-16-1p45b",
+  "id": "cit-16-1p45~2",
   "przepis": "art. 16 § 1 pkt 45",
   "cytat": "kosztem uzyskania przychodów są jednak świadczenia urlopowe wypłacone zgodnie z przepisami o zakładowym funduszu świadczeń socjalnych",
   "podmiot": "podatnik",
@@ -1550,7 +1586,7 @@
   "uwagi": ""
  },
  {
-  "id": "cit-16-1p49ab",
+  "id": "cit-16-1p49a~2",
   "przepis": "art. 16 § 1 pkt 49a",
   "cytat": "z wyjątkiem opłat z tytułu składek na ubezpieczenie samochodu osobowego",
   "podmiot": "podatnik",

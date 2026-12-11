@@ -47,8 +47,10 @@ N(W + "6a", "strat w środkach trwałych oraz wartościach niematerialnych i pra
 
 # --- udzialy, papiery wartosciowe, instrumenty finansowe ---
 N(W + "8", "wydatków na objęcie lub nabycie udziałów albo wkładów w spółdzielni, udziałów (akcji) oraz papierów wartościowych", P, ZA, KOSZT + "wydatkow_na_nabycie_udzialow_i_papierow_wartosciowych",
-  "wydatek_na_objecie_lub_nabycie_udzialow_akcji_papierow_wartosciowych_lub_tytulow_uczestnictwa",
-  u="Zdanie po sredniku (kosztem jest wydatek przy odplatnym zbyciu) nie typowane osobno: id drugiej normy pkt 8 kolidowalby z id pkt 8b w extract_norms.id_normy.")
+  "wydatek_na_objecie_lub_nabycie_udzialow_akcji_papierow_wartosciowych_lub_tytulow_uczestnictwa")
+N(W + "8", "wydatki takie są jednak kosztem uzyskania przychodu z odpłatnego zbycia tych udziałów w spółdzielni, udziałów (akcji) oraz papierów wartościowych", P, UP,
+  KOSZT + "wydatkow_na_nabycie_udzialow_i_papierow_wartosciowych", "odplatne_zbycie_udzialow_akcji_papierow_wartosciowych_lub_tytulow_uczestnictwa wydatek_w_czesci_niezaliczonej_do_kosztow",
+  wyj=[W + "8"], p="srednia", u="Zdanie po sredniku pkt 8 (z zastrzezeniem ust. 7e). Druga norma pkt 8 od poprawki id_normy (sufiks ~2), wczesniej pomijana.")
 N(W + "8b", "wydatków związanych z nabyciem pochodnych instrumentów finansowych – do czasu realizacji praw wynikających z tych instrumentów", P, ZA,
   KOSZT + "wydatkow_na_nabycie_pochodnych_instrumentow_finansowych", "wydatek_na_nabycie_pochodnego_instrumentu_finansowego brak_realizacji_rezygnacji_lub_zbycia_praw", p="srednia")
 N(W + "8c", "wydatków poniesionych przez udziałowca (akcjonariusza) spółek łączonych lub dzielonych na nabycie lub objęcie udziałów (akcji) w tych spółkach", P, ZA,
@@ -152,7 +154,10 @@ N(W + "38", "wydatków związanych z dokonywaniem jednostronnych świadczeń na 
 N(W + "38a", "wydatków na rzecz osób wchodzących w skład rad nadzorczych, komisji rewizyjnych lub organów stanowiących osób prawnych oraz spółki", P, ZA, KOSZT + "wydatkow_na_rzecz_czlonkow_rad_nadzorczych_i_organow", "wydatek_na_rzecz_czlonka_rady_nadzorczej_komisji_rewizyjnej_lub_organu_stanowiacego")
 N(W + "38a", "z wyjątkiem wynagrodzeń wypłacanych z tytułu pełnionych funkcji", P, UP, KOSZT + "wydatkow_na_rzecz_czlonkow_rad_nadzorczych_i_organow", "wynagrodzenie_z_tytulu_pelnionej_funkcji", wyj=[W + "38a"])
 N(W + "39", "strat z tytułu odpłatnego zbycia wierzytelności, w tym w sposób określony w art. 12 ust. 1 pkt 7, z wyjątkiem wierzytelności lub jej części", P, ZA, KOSZT + "strat_ze_zbycia_wierzytelnosci", "strata_z_odplatnego_zbycia_wierzytelnosci",
-  u="Wyjatek (wierzytelnosc uprzednio zarachowana jako przychod) nie typowany osobno: id drugiej normy pkt 39 kolidowalby z id pkt 39b.")
+  )
+N(W + "39", "do wysokości uprzednio zarachowanej jako przychód należny", P, UP, KOSZT + "strat_ze_zbycia_wierzytelnosci",
+  "strata_z_odplatnego_zbycia_wierzytelnosci wierzytelnosc_uprzednio_zarachowana_jako_przychod_nalezny", wyj=[W + "39"], p="srednia",
+  u="Wyjatek od zakazu pkt 39: strata do wysokosci uprzednio zarachowanej jako przychod nalezny. Druga norma pkt 39 od poprawki id_normy (sufiks ~2), wczesniej pomijana.")
 N(W + "39a", "strat w części niepokrytej przychodami uzyskanymi z nabytych wierzytelności, w tym nabytego pakietu wierzytelności", P, ZA, KOSZT + "strat_z_nabytych_wierzytelnosci_ponad_przychody", "strata_w_czesci_niepokrytej_przychodami_z_nabytych_wierzytelnosci")
 N(W + "39b", "wydatków na nabycie wierzytelności, jeżeli wierzytelność ta uprzednio została zbyta przez podatnika", P, ZA, KOSZT + "wydatkow_na_ponowne_nabycie_wierzytelnosci", "wierzytelnosc_uprzednio_zbyta_przez_podatnika wydatek_przekracza_przychod_z_uprzedniego_zbycia")
 N(W + "40", "składek na ubezpieczenie społeczne oraz na Fundusz Pracy, Fundusz Solidarnościowy i na inne fundusze celowe utworzone na podstawie odrębnych ustaw – od nagród i premii", P, ZA,

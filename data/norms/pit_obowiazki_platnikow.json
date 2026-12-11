@@ -191,7 +191,7 @@
   "uwagi": "Adresat: podmioty dokonujace wyplat."
  },
  {
-  "id": "pit-41-4dab",
+  "id": "pit-41-4da~2",
   "przepis": "art. 41 § 4da",
   "cytat": "są obowiązane do jej aktualizacji przed dokonaniem wypłaty w przypadku wystąpienia zmiany okoliczności objętych tą informacją",
   "podmiot": "inny:ogol_adresatow",
@@ -285,7 +285,7 @@
   "uwagi": ""
  },
  {
-  "id": "pit-41-4ib",
+  "id": "pit-41-4i~2",
   "przepis": "art. 41 § 4i",
   "cytat": "płatnik jest obowiązany przesłać podatnikowi informację o wpłaconej zaliczce na podatek sporządzoną według ustalonego wzoru",
   "podmiot": "platnik",
@@ -361,7 +361,7 @@
   "uwagi": ""
  },
  {
-  "id": "pit-41-7bb",
+  "id": "pit-41-7b~2",
   "przepis": "art. 41 § 7b",
   "cytat": "Wpłatę tę uznaje się za podatek pobrany przez płatnika",
   "podmiot": "inny:ogol_adresatow",
@@ -658,7 +658,7 @@
   "uwagi": ""
  },
  {
-  "id": "pit-41-16b",
+  "id": "pit-41-16~2",
   "przepis": "art. 41 § 16",
   "cytat": "nie jest dopuszczalne złożenie tego oświadczenia przez pełnomocnika",
   "podmiot": "inny:pelnomocnik",
@@ -788,7 +788,7 @@
   "uwagi": "Warunek niepobrania typowany jako obowiazek emitenta."
  },
  {
-  "id": "pit-41-24ab",
+  "id": "pit-41-24a~2",
   "przepis": "art. 41 § 24a",
   "cytat": "Zdania pierwszego nie stosuje się do Skarbu Państwa będącego emitentem obligacji",
   "podmiot": "inny:emitent_obligacji",
@@ -1021,7 +1021,7 @@
   "uwagi": ""
  },
  {
-  "id": "pit-41c-7b",
+  "id": "pit-41c-7~2",
   "przepis": "art. 41c § 7",
   "cytat": "Karę pieniężną nakłada naczelnik urzędu skarbowego właściwy dla podatnika, w drodze decyzji, w wysokości do 1 000 000 zł",
   "podmiot": "organ_podatkowy",
@@ -1166,7 +1166,7 @@
   "uwagi": ""
  },
  {
-  "id": "pit-41d-4b",
+  "id": "pit-41d-4~2",
   "przepis": "art. 41d § 4",
   "cytat": "O prawie tym organ podatkowy informuje wnioskodawcę w pouczeniu do odmowy wydania opinii o stosowaniu preferencji",
   "podmiot": "organ_podatkowy",
@@ -1211,7 +1211,7 @@
   "uwagi": "Skutek: pozostawienie wniosku bez rozpatrzenia (w tym samym zdaniu)."
  },
  {
-  "id": "pit-41d-6b",
+  "id": "pit-41d-6~2",
   "przepis": "art. 41d § 6",
   "cytat": "pod rygorem pozostawienia wniosku bez rozpatrzenia",
   "podmiot": "organ_podatkowy",

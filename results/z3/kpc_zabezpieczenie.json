@@ -1,7 +1,7 @@
 [
  {
   "a": "kpc-731-0",
-  "b": "kpc-731-0b",
+  "b": "kpc-731-0~2",
   "klasa": "pozorna_wyjatek",
   "czynnosc": "udzielenie_zabezpieczenia_zmierzajacego_do_zaspokojenia_roszczenia",
   "podmiot": "inny:sad",
@@ -22,7 +22,7 @@
   ]
  },
  {
-  "a": "kpc-733-1b",
+  "a": "kpc-733-1~2",
   "b": "kpc-733-2",
   "klasa": "pozorna_wyjatek",
   "czynnosc": "wyznaczenie_terminu_przekraczajacego_dwa_tygodnie",
@@ -71,7 +71,7 @@
  },
  {
   "a": "kpc-739-1",
-  "b": "kpc-739-2b",
+  "b": "kpc-739-2~2",
   "klasa": "pozorna_wyjatek",
   "czynnosc": "uzaleznienie_wykonania_zabezpieczenia_od_kaucji",
   "podmiot": "inny:sad",
@@ -96,7 +96,7 @@
  },
  {
   "a": "kpc-739-1",
-  "b": "kpc-739-2c",
+  "b": "kpc-739-2~3",
   "klasa": "pozorna_wyjatek",
   "czynnosc": "uzaleznienie_wykonania_zabezpieczenia_od_kaucji",
   "podmiot": "inny:sad",
@@ -120,8 +120,8 @@
   ]
  },
  {
-  "a": "kpc-741-1b",
-  "b": "kpc-741-1c",
+  "a": "kpc-741-1~2",
+  "b": "kpc-741-1~3",
   "klasa": "pozorna_wyjatek",
   "czynnosc": "wniesienie_zazalenia_na_postanowienie_sadu_drugiej_instancji_o_udzieleniu_zabezpieczenia",
   "podmiot": "inny:strona_lub_uczestnik_postepowania",

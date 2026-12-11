@@ -1,5 +1,575 @@
 [
  {
+  "a": "cit-16-1p1la",
+  "b": "cit-16-1p1la~2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_nabycie_gruntow",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 1 lit. a",
+   "art. 16 § 1 pkt 1 lit. a"
+  ],
+  "model": {
+   "oplata_za_wieczyste_uzytkowanie_gruntow": true,
+   "wydatek_na_nabycie_gruntow_lub_prawa_wieczystego_uzytkowania": true
+  },
+  "cytaty": [
+   "nabycie gruntów lub prawa wieczystego użytkowania gruntów, z wyjątkiem opłat za wieczyste użytkowanie gruntów",
+   "z wyjątkiem opłat za wieczyste użytkowanie gruntów"
+  ]
+ },
+ {
+  "a": "cit-16-1p4",
+  "b": "cit-16-5b",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odpisow_amortyzacyjnych_samochodu_osobowego_powyzej_limitu",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 4",
+   "art. 16 § 5b"
+  ],
+  "model": {
+   "odpis_amortyzacyjny_samochodu_osobowego": true,
+   "samochod_oddany_do_odplatnego_uzywania_w_ramach_przedmiotu_dzialalnosci_podatnika": true,
+   "wartosc_samochodu_przewyzsza_limit": true
+  },
+  "cytaty": [
+   "odpisów z tytułu zużycia samochodu osobowego, dokonywanych według zasad określonych w art. 16a–16m, w części ustalonej od wartości samochodu przewyższającej kwotę",
+   "Przepisu ust. 1 pkt 4 nie stosuje się do odpisów z tytułu zużycia samochodu osobowego, jeżeli ten samochód został oddany przez podatnika do odpłatnego używania"
+  ]
+ },
+ {
+  "a": "cit-16-1p8",
+  "b": "cit-16-1p8~2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_nabycie_udzialow_i_papierow_wartosciowych",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 8",
+   "art. 16 § 1 pkt 8"
+  ],
+  "model": {
+   "odplatne_zbycie_udzialow_akcji_papierow_wartosciowych_lub_tytulow_uczestnictwa": true,
+   "wydatek_na_objecie_lub_nabycie_udzialow_akcji_papierow_wartosciowych_lub_tytulow_uczestnictwa": true,
+   "wydatek_w_czesci_niezaliczonej_do_kosztow": true
+  },
+  "cytaty": [
+   "wydatków na objęcie lub nabycie udziałów albo wkładów w spółdzielni, udziałów (akcji) oraz papierów wartościowych",
+   "wydatki takie są jednak kosztem uzyskania przychodu z odpłatnego zbycia tych udziałów w spółdzielni, udziałów (akcji) oraz papierów wartościowych"
+  ]
+ },
+ {
+  "a": "cit-16-1p9",
+  "b": "cit-16-1p9la",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odpisow_i_wplat_na_fundusze",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 9",
+   "art. 16 § 1 pkt 9 lit. a"
+  ],
+  "model": {
+   "odpis_lub_wplata_na_fundusz_tworzony_przez_podatnika": true,
+   "odpis_na_zfss_obciazajacy_koszty_pracodawcy": false,
+   "podstawowy_odpis_na_fundusz_z_obowiazku_lub_mozliwosci_wskazanej_w_ustawie": true,
+   "srodki_wplacone_na_rachunek_funduszu": false
+  },
+  "cytaty": [
+   "odpisów i wpłat na różnego rodzaju fundusze tworzone przez podatnika",
+   "podstawowe odpisy i wpłaty na te fundusze, jeżeli obowiązek lub możliwość ich tworzenia w ciężar kosztów określają odrębne ustawy"
+  ]
+ },
+ {
+  "a": "cit-16-1p9",
+  "b": "cit-16-1p9lb",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odpisow_i_wplat_na_fundusze",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 9",
+   "art. 16 § 1 pkt 9 lit. b"
+  ],
+  "model": {
+   "odpis_lub_wplata_na_fundusz_tworzony_przez_podatnika": true,
+   "odpis_na_zfss_obciazajacy_koszty_pracodawcy": true,
+   "podstawowy_odpis_na_fundusz_z_obowiazku_lub_mozliwosci_wskazanej_w_ustawie": false,
+   "srodki_wplacone_na_rachunek_funduszu": true
+  },
+  "cytaty": [
+   "odpisów i wpłat na różnego rodzaju fundusze tworzone przez podatnika",
+   "odpisy i zwiększenia, które w rozumieniu przepisów o zakładowym funduszu świadczeń socjalnych obciążają koszty działalności pracodawcy"
+  ]
+ },
+ {
+  "a": "cit-16-1p10la",
+  "b": "cit-16-1p10la~2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_splate_pozyczek_i_kredytow",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 10 lit. a",
+   "art. 16 § 1 pkt 10 lit. a"
+  ],
+  "model": {
+   "skapitalizowane_odsetki_od_pozyczki_lub_kredytu": true,
+   "wydatek_na_splate_pozyczki_lub_kredytu": true
+  },
+  "cytaty": [
+   "na spłatę pożyczek (kredytów), z wyjątkiem skapitalizowanych odsetek od tych pożyczek (kredytów)",
+   "z wyjątkiem skapitalizowanych odsetek od tych pożyczek (kredytów)"
+  ]
+ },
+ {
+  "a": "cit-16-1p13c",
+  "b": "cit-16-1p13c~2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wartosci_pracy_wlasnej_wspolnikow_spolki_nieosobowej",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 13c",
+   "art. 16 § 1 pkt 13c"
+  ],
+  "model": {
+   "podatnik_wspolnikiem_spolki_nieosobowej": true,
+   "wartosc_pracy_wlasnej_wspolnikow_osob_fizycznych_ich_malzonkow_i_dzieci": true,
+   "wynagrodzenie_malzonkow_i_malych_dzieci_wspolnikow_z_okreslonych_tytulow": true
+  },
+  "cytaty": [
+   "wartości pracy własnej innych wspólników tej spółki będących osobami fizycznymi, a także ich małżonków i małoletnich dzieci",
+   "kosztem uzyskania przychodów jest jednak wynagrodzenie małżonków i małoletnich dzieci wspólników tej spółki"
+  ]
+ },
+ {
+  "a": "cit-16-1p14",
+  "b": "cit-16-1p14~2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_darowizn_i_ofiar",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 14",
+   "art. 16 § 1 pkt 14"
+  ],
+  "model": {
+   "darowizna_lub_ofiara": true,
+   "wplata_na_rzecz_polskiej_organizacji_turystycznej": true
+  },
+  "cytaty": [
+   "darowizn i ofiar wszelkiego rodzaju, z wyjątkiem wpłat na rzecz Polskiej Organizacji Turystycznej",
+   "z wyjątkiem wpłat na rzecz Polskiej Organizacji Turystycznej"
+  ]
+ },
+ {
+  "a": "cit-16-1p19a",
+  "b": "cit-16-1p19a~2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_dodatkowej_oplaty_produktowej_z_ustawy_o_odpadach",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 19a",
+   "art. 16 § 1 pkt 19a"
+  ],
+  "model": {
+   "dodatkowa_oplata_produktowa_art_17_ust_2_ustawy_o_obowiazkach_przedsiebiorcow": true,
+   "oplata_produktowa_art_12_ust_2_ustawy_o_obowiazkach_przedsiebiorcow": true
+  },
+  "cytaty": [
+   "dodatkowej opłaty produktowej, o której mowa w art. 17 ust. 2 ustawy z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców",
+   "z tym że kosztem uzyskania przychodów jest poniesiona opłata produktowa, o której mowa w art. 12 ust. 2 tej ustawy"
+  ]
+ },
+ {
+  "a": "cit-16-1p19b",
+  "b": "cit-16-1p19b~2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_dodatkowej_oplaty_za_brak_sieci_zbierania_pojazdow",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 19b",
+   "art. 16 § 1 pkt 19b"
+  ],
+  "model": {
+   "dodatkowa_oplata_za_brak_sieci_zbierania_pojazdow": true,
+   "oplaty_z_art_14_ust_1_i_art_28a_ust_1_ustawy_o_recyklingu_pojazdow": true
+  },
+  "cytaty": [
+   "dodatkowej opłaty za brak sieci zbierania pojazdów, o której mowa w art. 17 ust. 2 ustawy z dnia 20 stycznia 2005 r.",
+   "z tym że kosztem uzyskania przychodów są poniesione opłaty, o których mowa w art. 14 ust. 1 oraz art. 28a ust. 1 tej ustawy"
+  ]
+ },
+ {
+  "a": "cit-16-1p19c",
+  "b": "cit-16-1p19c~2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_dodatkowej_oplaty_produktowej_z_ustawy_o_zuzytym_sprzecie",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 19c",
+   "art. 16 § 1 pkt 19c"
+  ],
+  "model": {
+   "dodatkowa_oplata_produktowa_art_77_ust_2_ustawy_o_zuzytym_sprzecie": true,
+   "oplata_art_72_ust_2_ustawy_o_zuzytym_sprzecie": true
+  },
+  "cytaty": [
+   "dodatkowej opłaty produktowej, o której mowa w art. 77 ust. 2 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym",
+   "z tym że kosztem uzyskania przychodów jest poniesiona opłata, o której mowa w art. 72 ust. 2 tej ustawy"
+  ]
+ },
+ {
+  "a": "cit-16-1p19d",
+  "b": "cit-16-1p19d~2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_dodatkowej_oplaty_produktowej_z_ustawy_o_bateriach",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 19d",
+   "art. 16 § 1 pkt 19d"
+  ],
+  "model": {
+   "dodatkowa_oplata_produktowa_art_42_ust_2_ustawy_o_bateriach": true,
+   "wydatki_art_37_ust_4_ustawy_o_bateriach_lub_oplaty_art_38_ust_2": true
+  },
+  "cytaty": [
+   "dodatkowej opłaty produktowej, o której mowa w art. 42 ust. 2 ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach",
+   "z tym że kosztem uzyskania przychodów są poniesione wydatki, o których mowa w art. 37 ust. 4"
+  ]
+ },
+ {
+  "a": "cit-16-1p19e",
+  "b": "cit-16-1p19e~2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_dodatkowej_oplaty_produktowej_z_ustawy_o_opakowaniach",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 19e",
+   "art. 16 § 1 pkt 19e"
+  ],
+  "model": {
+   "dodatkowa_oplata_produktowa_art_37_ust_2_ustawy_o_opakowaniach": true,
+   "oplata_produktowa_art_34_ust_2_ustawy_o_opakowaniach": true
+  },
+  "cytaty": [
+   "dodatkowej opłaty produktowej, o której mowa w art. 37 ust. 2 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami",
+   "z tym że kosztem uzyskania przychodów jest poniesiona opłata produktowa, o której mowa w art. 34 ust. 2 tej ustawy"
+  ]
+ },
+ {
+  "a": "cit-16-1p25",
+  "b": "cit-16-1p25la",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wierzytelnosci_odpisanych_jako_niescigalne",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 25",
+   "art. 16 § 1 pkt 25 lit. a"
+  ],
+  "model": {
+   "niescigalnosc_udokumentowana_wg_ust_2": true,
+   "wierzytelnosc_odpisana_jako_niescigalna": true,
+   "wierzytelnosc_uprzednio_zarachowana_do_przychodow_naleznych": true
+  },
+  "cytaty": [
+   "wierzytelności odpisanych jako nieściągalne, z wyjątkiem",
+   "wierzytelności, w części, w jakiej uprzednio zostały zarachowane do przychodów należnych i których nieściągalność została udokumentowana"
+  ]
+ },
+ {
+  "a": "cit-16-1p26a",
+  "b": "cit-16-1p26a~2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odpisow_aktualizujacych_wartosc_naleznosci",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 26a",
+   "art. 16 § 1 pkt 26a"
+  ],
+  "model": {
+   "niescigalnosc_uprawdopodobniona_wg_ust_2a_pkt_1": true,
+   "odpis_aktualizujacy_wartosc_naleznosci": true,
+   "odpis_od_czesci_naleznosci_uprzednio_zaliczonej_do_przychodow_naleznych": true
+  },
+  "cytaty": [
+   "odpisów aktualizujących, z tym że kosztem uzyskania przychodów są odpisy aktualizujące wartość należności",
+   "kosztem uzyskania przychodów są odpisy aktualizujące wartość należności, określone w ustawie o rachunkowości, od tej części należności, która była uprzednio zaliczona na podstawie art. 12 ust. 3 do przychodów należnych"
+  ]
+ },
+ {
+  "a": "cit-16-1p37",
+  "b": "cit-16-1p37la",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_skladek_na_rzecz_organizacji_dobrowolnych",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 37",
+   "art. 16 § 1 pkt 37 lit. a"
+  ],
+  "model": {
+   "lacznie_do_0_25_procent_wynagrodzen_z_poprzedniego_roku": false,
+   "skladka_na_rzecz_organizacji_o_nieobowiazkowej_przynaleznosci": true,
+   "skladka_na_rzecz_organizacji_przedsiebiorcow_i_pracodawcow": false,
+   "skladka_organizacji_spoldzielczych_na_zwiazki_rewizyjne_i_krs": true
+  },
+  "cytaty": [
+   "składek na rzecz organizacji, do których przynależność podatnika nie jest obowiązkowa, z wyjątkiem",
+   "składek organizacji spółdzielczych na rzecz związków rewizyjnych i Krajowej Rady Spółdzielczej"
+  ]
+ },
+ {
+  "a": "cit-16-1p37",
+  "b": "cit-16-1p37lc",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_skladek_na_rzecz_organizacji_dobrowolnych",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 37",
+   "art. 16 § 1 pkt 37 lit. c"
+  ],
+  "model": {
+   "lacznie_do_0_25_procent_wynagrodzen_z_poprzedniego_roku": true,
+   "skladka_na_rzecz_organizacji_o_nieobowiazkowej_przynaleznosci": true,
+   "skladka_na_rzecz_organizacji_przedsiebiorcow_i_pracodawcow": true,
+   "skladka_organizacji_spoldzielczych_na_zwiazki_rewizyjne_i_krs": false
+  },
+  "cytaty": [
+   "składek na rzecz organizacji, do których przynależność podatnika nie jest obowiązkowa, z wyjątkiem",
+   "składek na rzecz organizacji zrzeszających przedsiębiorców i pracodawców, działających na podstawie odrębnych ustaw – do wysokości łącznie nieprzekraczającej w roku podatkowym kwoty odpowiadającej 0,25 %"
+  ]
+ },
+ {
+  "a": "cit-16-1p38a",
+  "b": "cit-16-1p38a~2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_rzecz_czlonkow_rad_nadzorczych_i_organow",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 38a",
+   "art. 16 § 1 pkt 38a"
+  ],
+  "model": {
+   "wydatek_na_rzecz_czlonka_rady_nadzorczej_komisji_rewizyjnej_lub_organu_stanowiacego": true,
+   "wynagrodzenie_z_tytulu_pelnionej_funkcji": true
+  },
+  "cytaty": [
+   "wydatków na rzecz osób wchodzących w skład rad nadzorczych, komisji rewizyjnych lub organów stanowiących osób prawnych oraz spółki",
+   "z wyjątkiem wynagrodzeń wypłacanych z tytułu pełnionych funkcji"
+  ]
+ },
+ {
+  "a": "cit-16-1p39",
+  "b": "cit-16-1p39~2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_strat_ze_zbycia_wierzytelnosci",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 39",
+   "art. 16 § 1 pkt 39"
+  ],
+  "model": {
+   "strata_z_odplatnego_zbycia_wierzytelnosci": true,
+   "wierzytelnosc_uprzednio_zarachowana_jako_przychod_nalezny": true
+  },
+  "cytaty": [
+   "strat z tytułu odpłatnego zbycia wierzytelności, w tym w sposób określony w art. 12 ust. 1 pkt 7, z wyjątkiem wierzytelności lub jej części",
+   "do wysokości uprzednio zarachowanej jako przychód należny"
+  ]
+ },
+ {
+  "a": "cit-16-1p44",
+  "b": "cit-16-1p44~2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_umorzonych_wierzytelnosci",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 44",
+   "art. 16 § 1 pkt 44"
+  ],
+  "model": {
+   "umorzona_wierzytelnosc": true,
+   "wierzytelnosc_uprzednio_zarachowana_jako_przychod_nalezny": true
+  },
+  "cytaty": [
+   "umorzonych wierzytelności, z wyjątkiem wierzytelności lub jej części, które uprzednio zostały zarachowane jako przychody należne",
+   "z wyjątkiem wierzytelności lub jej części, które uprzednio zostały zarachowane jako przychody należne – do wysokości zarachowanej jako przychód należny"
+  ]
+ },
+ {
+  "a": "cit-16-1p45",
+  "b": "cit-16-1p45~2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_pracodawcy_na_dzialalnosc_socjalna",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 45",
+   "art. 16 § 1 pkt 45"
+  ],
+  "model": {
+   "swiadczenie_urlopowe_wyplacone_zgodnie_z_przepisami_o_zfss": true,
+   "wydatek_pracodawcy_na_dzialalnosc_socjalna_zfss": true
+  },
+  "cytaty": [
+   "wydatków pracodawcy na działalność socjalną, o której mowa w przepisach o zakładowym funduszu świadczeń socjalnych",
+   "kosztem uzyskania przychodów są jednak świadczenia urlopowe wypłacone zgodnie z przepisami o zakładowym funduszu świadczeń socjalnych"
+  ]
+ },
+ {
+  "a": "cit-16-1p46",
+  "b": "cit-16-1p46la",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_podatku_od_towarow_i_uslug",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 46",
+   "art. 16 § 1 pkt 46 lit. a"
+  ],
+  "model": {
+   "podatek_nalezny_z_importu_uslug_wnt_reprezentacji_reklamy_lub_nieodplatnych_przekazan": false,
+   "podatek_naliczony": true,
+   "podatek_od_towarow_i_uslug": true,
+   "podatnik_zwolniony_z_vat_lub_towary_uslugi_na_cele_zwolnione": true
+  },
+  "cytaty": [
+   "podatku od towarów i usług, z tym że jest kosztem uzyskania przychodów",
+   "podatek naliczony"
+  ]
+ },
+ {
+  "a": "cit-16-1p46",
+  "b": "cit-16-1p46lb",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_podatku_od_towarow_i_uslug",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 46",
+   "art. 16 § 1 pkt 46 lit. b"
+  ],
+  "model": {
+   "podatek_nalezny_z_importu_uslug_wnt_reprezentacji_reklamy_lub_nieodplatnych_przekazan": true,
+   "podatek_naliczony": false,
+   "podatek_od_towarow_i_uslug": true,
+   "podatnik_zwolniony_z_vat_lub_towary_uslugi_na_cele_zwolnione": false
+  },
+  "cytaty": [
+   "podatku od towarów i usług, z tym że jest kosztem uzyskania przychodów",
+   "podatek należny"
+  ]
+ },
+ {
+  "a": "cit-16-1p49a",
+  "b": "cit-16-1p49a~2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_oplat_za_uzywanie_samochodu_osobowego_ponad_limit",
+  "podmiot": "podatnik",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 16 § 1 pkt 49a",
+   "art. 16 § 1 pkt 49a"
+  ],
+  "model": {
+   "czesc_przekracza_proporcje_limitu_do_wartosci_samochodu": true,
+   "oplata_z_umowy_leasingu_najmu_lub_dzierzawy_samochodu_osobowego": true,
+   "skladka_na_ubezpieczenie_samochodu_osobowego": true
+  },
+  "cytaty": [
+   "dotyczących samochodu osobowego opłat wynikających z umowy leasingu, o której mowa w art. 17a pkt 1, umowy najmu, dzierżawy lub innej umowy o podobnym charakterze",
+   "z wyjątkiem opłat z tytułu składek na ubezpieczenie samochodu osobowego"
+  ]
+ },
+ {
   "a": "kc-558-1",
   "b": "kc-558-1b",
   "klasa": "pozorna_wyjatek",
@@ -889,6 +1459,149 @@
   "cytaty": [
    "organ, do którego podanie wniesiono, zwraca je wnoszącemu",
    "Organ nie może jednak zwrócić podania z tej przyczyny, że właściwym w sprawie jest sąd powszechny, jeżeli w tej sprawie sąd uznał się już za niewłaściwy."
+  ]
+ },
+ {
+  "a": "kpc-731-0",
+  "b": "kpc-731-0~2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "udzielenie_zabezpieczenia_zmierzajacego_do_zaspokojenia_roszczenia",
+  "podmiot": "inny:sad",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 731",
+   "art. 731"
+  ],
+  "model": {
+   "ustawa_dopuszcza_zaspokojenie_w_zabezpieczeniu": true
+  },
+  "cytaty": [
+   "Zabezpieczenie nie może zmierzać do zaspokojenia roszczenia",
+   "chyba że ustawa stanowi inaczej"
+  ]
+ },
+ {
+  "a": "kpc-733-1~2",
+  "b": "kpc-733-2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "wyznaczenie_terminu_przekraczajacego_dwa_tygodnie",
+  "podmiot": "inny:sad",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 733 § 1",
+   "art. 733 § 2"
+  ],
+  "model": {
+   "zabezpieczenie_przed_wszczeciem_postepowania": true,
+   "zabezpieczenie_w_formie_miesiecznego_swiadczenia_na_utrzymanie": true
+  },
+  "cytaty": [
+   "Termin ten nie może przekraczać dwóch tygodni",
+   "wynosi sześć miesięcy"
+  ]
+ },
+ {
+  "a": "kpc-739-1",
+  "b": "kpc-739-2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "uzaleznienie_wykonania_zabezpieczenia_od_kaucji",
+  "podmiot": "inny:sad",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 739 § 1",
+   "art. 739 § 2"
+  ],
+  "model": {
+   "uprawniony_skarb_panstwa": true,
+   "wykonanie_postanowienia_o_zabezpieczeniu": true,
+   "zabezpieczenie_naleznosci_pracownika_w_czesci_do_jednomiesiecznego_wynagrodzenia": false,
+   "zabezpieczenie_roszczenia_alimentacyjnego_lub_o_rente": false
+  },
+  "cytaty": [
+   "Wykonanie postanowienia o udzieleniu zabezpieczenia sąd może uzależnić od złożenia przez uprawnionego kaucji",
+   "gdy uprawnionym jest Skarb Państwa"
+  ]
+ },
+ {
+  "a": "kpc-739-1",
+  "b": "kpc-739-2~2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "uzaleznienie_wykonania_zabezpieczenia_od_kaucji",
+  "podmiot": "inny:sad",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 739 § 1",
+   "art. 739 § 2"
+  ],
+  "model": {
+   "uprawniony_skarb_panstwa": false,
+   "wykonanie_postanowienia_o_zabezpieczeniu": true,
+   "zabezpieczenie_naleznosci_pracownika_w_czesci_do_jednomiesiecznego_wynagrodzenia": false,
+   "zabezpieczenie_roszczenia_alimentacyjnego_lub_o_rente": true
+  },
+  "cytaty": [
+   "Wykonanie postanowienia o udzieleniu zabezpieczenia sąd może uzależnić od złożenia przez uprawnionego kaucji",
+   "w wypadku zabezpieczenia roszczeń alimentacyjnych, o rentę"
+  ]
+ },
+ {
+  "a": "kpc-739-1",
+  "b": "kpc-739-2~3",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "uzaleznienie_wykonania_zabezpieczenia_od_kaucji",
+  "podmiot": "inny:sad",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 739 § 1",
+   "art. 739 § 2"
+  ],
+  "model": {
+   "uprawniony_skarb_panstwa": false,
+   "wykonanie_postanowienia_o_zabezpieczeniu": true,
+   "zabezpieczenie_naleznosci_pracownika_w_czesci_do_jednomiesiecznego_wynagrodzenia": true,
+   "zabezpieczenie_roszczenia_alimentacyjnego_lub_o_rente": false
+  },
+  "cytaty": [
+   "Wykonanie postanowienia o udzieleniu zabezpieczenia sąd może uzależnić od złożenia przez uprawnionego kaucji",
+   "należności pracownika w sprawach z zakresu prawa pracy, w części nieprzekraczającej pełnego jednomiesięcznego wynagrodzenia pracownika"
+  ]
+ },
+ {
+  "a": "kpc-741-1~2",
+  "b": "kpc-741-1~3",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "wniesienie_zazalenia_na_postanowienie_sadu_drugiej_instancji_o_udzieleniu_zabezpieczenia",
+  "podmiot": "inny:strona_lub_uczestnik_postepowania",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 741 § 1",
+   "art. 741 § 1"
+  ],
+  "model": {
+   "postanowienie_sadu_drugiej_instancji_o_udzieleniu_zabezpieczenia": true,
+   "postanowienie_wydane_w_wyniku_rozpoznania_zazalenia_na_postanowienie_sadu_pierwszej_instancji": true
+  },
+  "cytaty": [
+   "Zażalenie przysługuje także na postanowienie sądu drugiej instancji o udzieleniu zabezpieczenia",
+   "z wyjątkiem postanowienia wydanego w wyniku rozpoznania zażalenia na postanowienie sądu pierwszej instancji"
   ]
  },
  {
