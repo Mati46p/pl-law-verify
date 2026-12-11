@@ -364,7 +364,8 @@ def main() -> None:
                             "twierdzenie": f"PlLaw.Acts.{nazwa}.held_faults", "kategoria": kat,
                             "rodzaj": s["rodzaj"], "zrodlo": "dowod_lean", "dopasowanie": s["dopasowanie"], **akt})
         for p in przet.get(eli, []):  # bez twierdzenia Lean: data końcowa wyłuskana wzorcem
-            usterki.append({"eli": eli, "przepis": p["adres"], "cytat": p["cytat"], "link": lnk,
+            usterki.append({"eli": eli, "przepis": re.sub(r"^(?:[a-z]{4}_[^-]+-)+(?=arti_)", "", p["adres"]),  # bez rozdzialu/dzialu: "arti_13-para_2"
+                             "cytat": p["cytat"], "link": lnk,
                             "twierdzenie": "", "kategoria": kat, "rodzaj": p["rodzaj"], "zrodlo": "mechaniczne",
                             "data_konca": p["data_konca"], **akt})
         print(f"{eli}{' [drzewo HF]' if skad_drzewo else ''}: odeslania poprawne {ok}, usterki prawa {zle}, usterki zrodla {len(w['usterki_zrodla'])}")
