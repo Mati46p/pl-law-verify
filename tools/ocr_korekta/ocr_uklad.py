@@ -56,10 +56,30 @@ def tekst_strony(bloki: list[dict]) -> str:
     return "\n".join(wiersze)
 
 
+def napraw_laczenie_linii():
+    """PaddleX skleja linie bloku bez spacji, gdy linia nie konczy sie litera lacinska (polskie ogonki,
+    przecinek, cyfra: "Pocztowej,II."). Dokladamy spacje na koncu linii, poza dzieleniem wyrazu (mysl-nik)."""
+    from paddlex.inference.pipelines.layout_parsing.layout_objects import TextLine
+    if getattr(TextLine, "_spacja_zalatana", False):
+        return
+    oryg = TextLine.format_line
+
+    def format_line(self, *a, **k):
+        w = oryg(self, *a, **k)
+        konczy_myslnikiem = bool(self.spans) and self.spans[-1].text.endswith("-")
+        if w and not konczy_myslnikiem and not w.endswith((" ", chr(10))):
+            w += " "
+        return w
+
+    TextLine.format_line = format_line
+    TextLine._spacja_zalatana = True
+
+
 def uruchom_ocr(akty: list[str]):
     import numpy as np
     import pypdfium2 as pdfium
     from paddleocr import PPStructureV3
+    napraw_laczenie_linii()
 
     pipe = PPStructureV3(
         lang="pl",

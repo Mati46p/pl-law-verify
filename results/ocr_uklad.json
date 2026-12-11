@@ -8,10 +8,100 @@
     "zgodnosc_proc": 37.97
    },
    "po_ukladzie": {
-    "slowa_nasze": 1312,
+    "slowa_nasze": 1342,
     "slowa_hf": 1506,
-    "zgodne": 1235,
-    "zgodnosc_proc": 82.01
+    "zgodne": 1293,
+    "zgodnosc_proc": 85.86
+   },
+   "po_2_3": {
+    "slowa_nasze": 1342,
+    "slowa_hf": 1506,
+    "zgodne": 1299,
+    "zgodnosc_proc": 86.25
+   },
+   "po_2_3_4": {
+    "slowa_nasze": 1342,
+    "slowa_hf": 1506,
+    "zgodne": 1305,
+    "zgodnosc_proc": 86.65
+   }
+  },
+  "1934_364": {
+   "przed": {
+    "slowa_nasze": 4170,
+    "slowa_hf": 3727,
+    "zgodne": 1191,
+    "zgodnosc_proc": 28.56
+   },
+   "po_ukladzie": {
+    "slowa_nasze": 3767,
+    "slowa_hf": 3727,
+    "zgodne": 3371,
+    "zgodnosc_proc": 89.49
+   },
+   "po_2_3": {
+    "slowa_nasze": 3776,
+    "slowa_hf": 3727,
+    "zgodne": 3389,
+    "zgodnosc_proc": 89.75
+   },
+   "po_2_3_4": {
+    "slowa_nasze": 3776,
+    "slowa_hf": 3727,
+    "zgodne": 3404,
+    "zgodnosc_proc": 90.15
+   }
+  },
+  "2026_1214": {
+   "przed": {
+    "slowa_nasze": 16765,
+    "slowa_hf": 16346,
+    "zgodne": 15313,
+    "zgodnosc_proc": 91.34
+   },
+   "po_ukladzie": {
+    "slowa_nasze": 16188,
+    "slowa_hf": 16346,
+    "zgodne": 15021,
+    "zgodnosc_proc": 91.89
+   },
+   "po_2_3": {
+    "slowa_nasze": 16188,
+    "slowa_hf": 16346,
+    "zgodne": 15021,
+    "zgodnosc_proc": 91.89
+   },
+   "po_2_3_4": {
+    "slowa_nasze": 16188,
+    "slowa_hf": 16346,
+    "zgodne": 15023,
+    "zgodnosc_proc": 91.91
+   }
+  },
+  "1997_483": {
+   "przed": {
+    "slowa_nasze": 14811,
+    "slowa_hf": 13882,
+    "zgodne": 12704,
+    "zgodnosc_proc": 85.77
+   },
+   "po_ukladzie": {
+    "slowa_nasze": 13753,
+    "slowa_hf": 13882,
+    "zgodne": 13495,
+    "zgodnosc_proc": 97.21
+   },
+   "po_2_3": {
+    "slowa_nasze": 13812,
+    "slowa_hf": 13882,
+    "zgodne": 13610,
+    "zgodnosc_proc": 98.04
+   },
+   "po_2_3_4": {
+    "slowa_nasze": 13807,
+    "slowa_hf": 13882,
+    "zgodne": 13621,
+    "zgodnosc_proc": 98.12
    }
   }
  }
