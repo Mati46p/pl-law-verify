@@ -22,7 +22,15 @@ def atom(w: str) -> tuple[str, bool]:
     return (w[5:], False) if w.startswith("brak_") else (w, True)
 
 
-def generuj(normy: list[dict], kandydaci: list[dict]) -> str:
+# Moduly: (plik norm, plik kandydatow, plik Lean, przestrzen nazw, opis zrodla w naglowku).
+MODULY = [
+    ("kc_535_602.json", "results/norm_candidates.json", "PlLaw/NormsKC.lean", "PlLaw", "kc_535_602.json"),
+    ("kc_ksiega3_umowy.json", "results/z3/kc_ksiega3_umowy.json", "PlLaw/NormsKCUmowy.lean", "PlLaw.UmowyKC",
+     "kc_ksiega3_umowy.json"),
+]
+
+
+def generuj(normy: list[dict], kandydaci: list[dict], przestrzen: str = "PlLaw", zrodlo: str = "kc_535_602.json") -> str:
     podmioty = sorted({n["podmiot"] for n in normy})
     czynnosci = sorted({n["czynnosc"] for n in normy})
     fakty = sorted({atom(w)[0] for n in normy for w in n["warunki"]})
@@ -36,9 +44,9 @@ def generuj(normy: list[dict], kandydaci: list[dict]) -> str:
         if k["klasa"] == "pozorna_lex_specialis":
             szcz[k["szczegolna"]].add(k["ogolna"])
     L = ["import PlLaw.Norms", "",
-         "/-! Wygenerowane przez tools/gen_norms_lean.py z data/norms/kc_535_602.json. Nie edytować ręcznie.", "",
+         f"/-! Wygenerowane przez tools/gen_norms_lean.py z data/norms/{zrodlo}. Nie edytować ręcznie.", "",
          "Podmioty: " + ", ".join(f"{i}={x}" for x, i in pi.items()), "-/"]
-    L += ["", "namespace PlLaw", "", "open Modalnosc", ""]
+    L += ["", f"namespace {przestrzen}", "", "open Modalnosc", ""]
     for n in normy:
         pos = [fi[atom(w)[0]] for w in n["warunki"] if atom(w)[1]]
         neg = [fi[atom(w)[0]] for w in n["warunki"] if not atom(w)[1]]
@@ -62,18 +70,18 @@ def generuj(normy: list[dict], kandydaci: list[dict]) -> str:
             L.append(f"theorem konfliktSurowy_{k} : konflikt {pa} {pb} swiat_{k} = true := by decide")
             L.append(f"theorem pozorny_{k} : konfliktPelny normyKC {pa} {pb} swiat_{k} = false := by decide")
         L.append("")
-    L.append("end PlLaw")
+    L.append(f"end {przestrzen}")
     return "\n".join(L) + "\n"
 
 
 def main() -> None:
-    d = os.path.join(KORZEN, "data", "norms")
-    normy = json.load(open(os.path.join(d, "kc_535_602.json"), encoding="utf-8"))
-    kand = json.load(open(os.path.join(KORZEN, "results", "norm_candidates.json"), encoding="utf-8"))
-    kod = generuj(normy, kand)
-    with open(os.path.join(KORZEN, "PlLaw", "NormsKC.lean"), "w", encoding="utf-8", newline="\n") as f:
-        f.write(kod)
-    print(f"normy: {len(normy)}, twierdzenia: {len(kand)}")
+    for plik_norm, plik_kand, plik_lean, przestrzen, zrodlo in MODULY:
+        normy = json.load(open(os.path.join(KORZEN, "data", "norms", plik_norm), encoding="utf-8"))
+        kand = json.load(open(os.path.join(KORZEN, *plik_kand.split("/")), encoding="utf-8"))
+        kod = generuj(normy, kand, przestrzen, zrodlo)
+        with open(os.path.join(KORZEN, *plik_lean.split("/")), "w", encoding="utf-8", newline="\n") as f:
+            f.write(kod)
+        print(f"{plik_lean}: normy: {len(normy)}, twierdzenia: {len(kand)}")
 
 
 if __name__ == "__main__":

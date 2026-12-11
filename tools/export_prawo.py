@@ -130,10 +130,10 @@ def zrodlo_wniosku(u):
     return (z, tw) if z == "dowod_lean" and tw else ("mechaniczne", None)
 
 
-def twierdzenia_normskc(korzen=KORZEN):
-    """Nazwy twierdzen z PlLaw/NormsKC.lean (pusty zbior, gdy brak pliku)."""
+def twierdzenia_normskc(korzen=KORZEN, plik="NormsKC.lean"):
+    """Nazwy twierdzen z PlLaw/<plik> (pusty zbior, gdy brak pliku)."""
     try:
-        tekst = (Path(korzen) / "PlLaw" / "NormsKC.lean").read_text(encoding="utf-8")
+        tekst = (Path(korzen) / "PlLaw" / plik).read_text(encoding="utf-8")
     except OSError:
         return set()
     return set(re.findall(r"^theorem (\w+) ", tekst, re.M))
@@ -144,14 +144,15 @@ def id_sprzecznosci(c):
     return hashlib.sha1(surowe.encode("utf-8")).hexdigest()[:12]
 
 
-def zbuduj_sprzecznosci(kandydaci, twierdzenia=None):
+def zbuduj_sprzecznosci(kandydaci, twierdzenia=None, plik="NormsKC.lean", przestrzen=""):
     """(sprzecznosci, pozorne): klasa `pozorna_*` (wyjatek, lex specialis) to nie sprzecznosc.
-    Numer twierdzenia k = pozycja kandydata od 1 (jak w gen_norms_lean); `twierdzenia` = nazwy z NormsKC.lean."""
-    tw = twierdzenia_normskc() if twierdzenia is None else twierdzenia
+    Numer twierdzenia k = pozycja kandydata od 1 (jak w gen_norms_lean); `twierdzenia` = nazwy z modulu `plik`;
+    `przestrzen` (np. "PlLaw.UmowyKC") poprzedza nazwe w polu twierdzenieLean."""
+    tw = twierdzenia_normskc(plik=plik) if twierdzenia is None else twierdzenia
     wynik, pozorne, widziane = [], [], set()
     for k, c in enumerate(kandydaci if isinstance(kandydaci, list) else [], 1):
         nazwa = f"konfliktPelny_{k}" if c.get("klasa") == "sprzecznosc" else f"pozorny_{k}"
-        lean = nazwa if nazwa in tw else None
+        lean = (f"{przestrzen}.{nazwa}" if przestrzen else nazwa) if nazwa in tw else None
         rek = {"id": id_sprzecznosci(c), "a": c.get("a", ""), "b": c.get("b", ""), "klasa": c.get("klasa", ""),
                "czynnosc": c.get("czynnosc", ""), "podmiot": c.get("podmiot", ""),
                "modalnosci": list(c.get("modalnosci") or []), "przepisy": list(c.get("przepisy") or []),
@@ -261,6 +262,10 @@ def eksportuj(wejscie, wyjscie, korzen=KORZEN, dane_akty=None):
     wnioski, usterki_zrodla = zbuduj_wnioski(wczytaj(wejscie / "faults.json", []), wczytaj(wejscie / "werdykty_usterek.json", []),
                              hash_commit, korzen)
     sprzecznosci, pozorne = zbuduj_sprzecznosci(wczytaj(wejscie / "norm_candidates.json", []))
+    # modul umow (Ksiega trzecia KC): kandydaci z results/z3, twierdzenia w PlLaw/NormsKCUmowy.lean
+    sprz_u, poz_u = zbuduj_sprzecznosci(wczytaj(wejscie / "z3" / "kc_ksiega3_umowy.json", []),
+                                        plik="NormsKCUmowy.lean", przestrzen="PlLaw.UmowyKC")
+    sprzecznosci, pozorne = sprzecznosci + sprz_u, pozorne + poz_u
     graf = wczytaj(wejscie / "graph.json", {})
     po_akcie = {}
     for w in wnioski:

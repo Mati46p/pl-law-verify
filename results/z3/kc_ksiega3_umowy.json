@@ -1,0 +1,390 @@
+[
+ {
+  "a": "kc-664-1",
+  "b": "kc-664-3",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "obnizenie_czynszu_z_powodu_wad",
+  "podmiot": "najemca",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 664 § 1",
+   "art. 664 § 3"
+  ],
+  "model": {
+   "najemca_wiedzial_o_wadach_przy_zawarciu_umowy": true,
+   "umowa_najmu": true,
+   "wady_ograniczajace_przydatnosc_rzeczy": true
+  },
+  "cytaty": [
+   "najemca może żądać odpowiedniego obniżenia czynszu za czas trwania wad",
+   "Roszczenie o obniżenie czynszu z powodu wad rzeczy najętej"
+  ]
+ },
+ {
+  "a": "kc-664-2",
+  "b": "kc-664-3b",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "wypowiedzenie_najmu_bez_terminow",
+  "podmiot": "najemca",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 664 § 2",
+   "art. 664 § 3"
+  ],
+  "model": {
+   "najem_lokalu": false,
+   "najemca_wiedzial_o_wadach_przy_zawarciu_umowy": true,
+   "umowa_najmu": true,
+   "wady_lokalu_zagrazajace_zdrowiu": false,
+   "wady_uniemozliwiajace_uzywanie_rzeczy": true
+  },
+  "cytaty": [
+   "najemca może wypowiedzieć najem bez zachowania terminów wypowiedzenia",
+   "uprawnienie do niezwłocznego wypowiedzenia najmu nie przysługuje najemcy"
+  ]
+ },
+ {
+  "a": "kc-664-3b",
+  "b": "kc-682-0",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "wypowiedzenie_najmu_bez_terminow",
+  "podmiot": "najemca",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 664 § 3",
+   "art. 682"
+  ],
+  "model": {
+   "najem_lokalu": true,
+   "najemca_wiedzial_o_wadach_przy_zawarciu_umowy": true,
+   "umowa_najmu": true,
+   "wady_lokalu_zagrazajace_zdrowiu": true
+  },
+  "cytaty": [
+   "uprawnienie do niezwłocznego wypowiedzenia najmu nie przysługuje najemcy",
+   "najemca może wypowiedzieć najem bez zachowania terminów wypowiedzenia, chociażby w chwili zawarcia umowy wiedział o wadach"
+  ]
+ },
+ {
+  "a": "kc-668-1",
+  "b": "kc-688_2-0",
+  "klasa": "pozorna_lex_specialis",
+  "czynnosc": "oddanie_rzeczy_osobie_trzeciej",
+  "podmiot": "najemca",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 668 § 1",
+   "art. 688^2"
+  ],
+  "model": {
+   "najem_lokalu": true,
+   "osoba_trzecia_jest_alimentowana_przez_najemce": false,
+   "umowa_najmu": true,
+   "zakazu_w_umowie": false,
+   "zgody_wynajmujacego": false
+  },
+  "cytaty": [
+   "Najemca może rzecz najętą oddać w całości lub części osobie trzeciej do bezpłatnego używania albo w podnajem, jeżeli umowa mu tego nie zabrania.",
+   "Bez zgody wynajmującego najemca nie może oddać lokalu lub jego części do bezpłatnego używania ani go podnająć."
+  ],
+  "szczegolna": "kc-668-1",
+  "ogolna": "kc-688_2-0",
+  "zrodlo_relacji": "pole"
+ },
+ {
+  "a": "kc-673-2",
+  "b": "kc-688-0",
+  "klasa": "pozorna_lex_specialis",
+  "czynnosc": "wypowiedzenie_najmu_na_miesiac_naprzod",
+  "podmiot": "strony",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 673 § 2",
+   "art. 688"
+  ],
+  "model": {
+   "czas_najmu_nieoznaczony": true,
+   "czynsz_platny_miesiecznie": true,
+   "najem_lokalu": true,
+   "terminow_umownych": false,
+   "umowa_najmu": true
+  },
+  "cytaty": [
+   "gdy czynsz jest płatny miesięcznie - na miesiąc naprzód na koniec miesiąca kalendarzowego",
+   "najem można wypowiedzieć najpóźniej na trzy miesiące naprzód na koniec miesiąca kalendarzowego"
+  ],
+  "szczegolna": "kc-673-2",
+  "ogolna": "kc-688-0",
+  "zrodlo_relacji": "pole"
+ },
+ {
+  "a": "kc-678-1b",
+  "b": "kc-678-2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "wypowiedzenie_najmu_przez_nabywce",
+  "podmiot": "inny:nabywca_rzeczy_najetej",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 678 § 1",
+   "art. 678 § 2"
+  ],
+  "model": {
+   "najem_na_czas_oznaczony_z_forma_pisemna_i_data_pewna": true,
+   "rzecz_wydana_najemcy": true,
+   "umowa_najmu": true,
+   "zbycie_rzeczy_najetej_w_czasie_najmu": true
+  },
+  "cytaty": [
+   "może jednak wypowiedzieć najem z zachowaniem ustawowych terminów wypowiedzenia",
+   "Powyższe uprawnienie do wypowiedzenia najmu nie przysługuje nabywcy"
+  ]
+ },
+ {
+  "a": "kc-678-1b",
+  "b": "kc-692-0",
+  "klasa": "pozorna_lex_specialis",
+  "czynnosc": "wypowiedzenie_najmu_przez_nabywce",
+  "podmiot": "inny:nabywca_rzeczy_najetej",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 678 § 1",
+   "art. 692"
+  ],
+  "model": {
+   "najem_lokalu_mieszkalnego": true,
+   "najem_na_czas_oznaczony_z_forma_pisemna_i_data_pewna": false,
+   "najemca_objal_lokal": true,
+   "rzecz_wydana_najemcy": false,
+   "umowa_najmu": true,
+   "zbycie_rzeczy_najetej_w_czasie_najmu": true
+  },
+  "cytaty": [
+   "może jednak wypowiedzieć najem z zachowaniem ustawowych terminów wypowiedzenia",
+   "Przepisów o wypowiedzeniu najmu przez nabywcę rzeczy najętej nie stosuje się do najmu lokali mieszkalnych"
+  ],
+  "szczegolna": "kc-678-1b",
+  "ogolna": "kc-692-0",
+  "zrodlo_relacji": "pole"
+ },
+ {
+  "a": "kc-688_2-0",
+  "b": "kc-688_2-0b",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "oddanie_rzeczy_osobie_trzeciej",
+  "podmiot": "najemca",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 688^2",
+   "art. 688^2"
+  ],
+  "model": {
+   "najem_lokalu": true,
+   "osoba_trzecia_jest_alimentowana_przez_najemce": true,
+   "umowa_najmu": true,
+   "zgody_wynajmujacego": false
+  },
+  "cytaty": [
+   "Bez zgody wynajmującego najemca nie może oddać lokalu lub jego części do bezpłatnego używania ani go podnająć.",
+   "Zgoda wynajmującego nie jest wymagana co do osoby, względem której najemca jest obciążony obowiązkiem alimentacyjnym"
+  ]
+ },
+ {
+  "a": "kc-709_8-1",
+  "b": "kc-709_8-1b",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "odpowiedzialnosc_za_wady_rzeczy",
+  "podmiot": "finansujący",
+  "modalnosci": [
+   "zakaz",
+   "obowiazek"
+  ],
+  "przepisy": [
+   "art. 709^8 § 1",
+   "art. 709^8 § 1"
+  ],
+  "model": {
+   "umowa_leasingu": true,
+   "wady_z_okolicznosci_obciazajacych_finansujacego": true
+  },
+  "cytaty": [
+   "Finansujący nie odpowiada wobec korzystającego za wady rzeczy",
+   "chyba że wady te powstały na skutek okoliczności, za które finansujący ponosi odpowiedzialność"
+  ]
+ },
+ {
+  "a": "kc-711-0",
+  "b": "kc-711-0b",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "naprawienie_szkody_z_tytulu_niezawiadomienia_o_wadach",
+  "podmiot": "użyczający",
+  "modalnosci": [
+   "obowiazek",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 711",
+   "art. 711"
+  ],
+  "model": {
+   "bioracy_mogl_latwo_zauwazyc_wade": true,
+   "rzecz_uzyczona_ma_wady": true,
+   "umowa_uzyczenia": true,
+   "uzyczajacy_wiedzial_o_wadach": true
+  },
+  "cytaty": [
+   "użyczający obowiązany jest do naprawienia szkody, którą wyrządził biorącemu przez to, że wiedząc o wadach nie zawiadomił go o nich",
+   "Przepisu powyższego nie stosuje się, gdy biorący mógł wadę z łatwością zauważyć."
+  ]
+ },
+ {
+  "a": "kc-721-0",
+  "b": "kc-721-0b",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "odstapienie_od_umowy_pozyczki_z_powodu_stanu_majatkowego",
+  "podmiot": "dający pożyczkę",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 721",
+   "art. 721"
+  ],
+  "model": {
+   "dajacy_wiedzial_lub_mogl_sie_dowiedziec_o_stanie_majatkowym": true,
+   "umowa_pozyczki": true,
+   "zwrot_pozyczki_watpliwy_z_powodu_stanu_majatkowego": true
+  },
+  "cytaty": [
+   "Dający pożyczkę może odstąpić od umowy i odmówić wydania przedmiotu pożyczki, jeżeli zwrot pożyczki jest wątpliwy z powodu złego stanu majątkowego drugiej strony.",
+   "Uprawnienie to nie przysługuje dającemu pożyczkę, jeżeli w chwili zawarcia umowy o złym stanie majątkowym drugiej strony wiedział lub z łatwością mógł się dowiedzieć."
+  ]
+ },
+ {
+  "a": "kc-724-0",
+  "b": "kc-724-0b",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "naprawienie_szkody_z_tytulu_niezawiadomienia_o_wadach_pozyczki",
+  "podmiot": "dający pożyczkę",
+  "modalnosci": [
+   "obowiazek",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 724",
+   "art. 724"
+  ],
+  "model": {
+   "bioracy_mogl_latwo_zauwazyc_wade": true,
+   "dajacy_wiedzial_o_wadach": true,
+   "rzeczy_maja_wady": true,
+   "umowa_pozyczki": true
+  },
+  "cytaty": [
+   "dający pożyczkę obowiązany jest do naprawienia szkody, którą wyrządził biorącemu przez to, że wiedząc o wadach nie zawiadomił go o nich",
+   "Przepisu powyższego nie stosuje się w wypadku, gdy biorący mógł z łatwością wadę zauważyć."
+  ]
+ },
+ {
+  "a": "kc-630-1",
+  "b": "kc-630-2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zadanie_podwyzszenia_wynagrodzenia",
+  "podmiot": "przyjmujący zamówienie",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 630 § 1",
+   "art. 630 § 2"
+  ],
+  "model": {
+   "prace_dodatkowe_wykonane_bez_zgody_zamawiajacego": true,
+   "prace_nieprzewidziane_w_zestawieniu": true,
+   "umowa_o_dzielo": true,
+   "wynagrodzenie_kosztorysowe": true,
+   "wynagrodzenie_ryczaltowe": false,
+   "zestawienie_sporzadzil_zamawiajacy": true
+  },
+  "cytaty": [
+   "przyjmujący zamówienie może żądać odpowiedniego podwyższenia umówionego wynagrodzenia",
+   "Przyjmujący zamówienie nie może żądać podwyższenia wynagrodzenia, jeżeli wykonał prace dodatkowe bez uzyskania zgody zamawiającego."
+  ]
+ },
+ {
+  "a": "kc-630-1b",
+  "b": "kc-630-2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zadanie_podwyzszenia_wynagrodzenia",
+  "podmiot": "przyjmujący zamówienie",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 630 § 1",
+   "art. 630 § 2"
+  ],
+  "model": {
+   "mozliwosci_przewidzenia_prac_przy_nalezytej_starannosci": false,
+   "prace_dodatkowe_wykonane_bez_zgody_zamawiajacego": true,
+   "prace_nieprzewidziane_w_zestawieniu": true,
+   "umowa_o_dzielo": true,
+   "wynagrodzenie_kosztorysowe": true,
+   "wynagrodzenie_ryczaltowe": false,
+   "zestawienie_sporzadzil_przyjmujacy": true
+  },
+  "cytaty": [
+   "może on żądać podwyższenia wynagrodzenia tylko wtedy, gdy mimo zachowania należytej staranności nie mógł przewidzieć konieczności prac dodatkowych",
+   "Przyjmujący zamówienie nie może żądać podwyższenia wynagrodzenia, jeżeli wykonał prace dodatkowe bez uzyskania zgody zamawiającego."
+  ]
+ },
+ {
+  "a": "kc-638-1",
+  "b": "kc-638-1b",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "odpowiedzialnosc_za_wady_dziela",
+  "podmiot": "przyjmujący zamówienie",
+  "modalnosci": [
+   "obowiazek",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 638 § 1",
+   "art. 638 § 1"
+  ],
+  "model": {
+   "umowa_o_dzielo": true,
+   "wada_z_materialu_dostarczonego_przez_zamawiajacego": true
+  },
+  "cytaty": [
+   "Do odpowiedzialności za wady dzieła stosuje się odpowiednio przepisy o rękojmi przy sprzedaży.",
+   "Odpowiedzialność przyjmującego zamówienie jest wyłączona, jeżeli wada dzieła powstała z przyczyny tkwiącej w materiale dostarczonym przez zamawiającego."
+  ]
+ }
+]

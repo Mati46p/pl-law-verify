@@ -202,5 +202,8 @@ def test_zrodlo_wnioskow(tmp_path, wejscie):
     assert (poz[0]["zrodlo"], poz[0]["twierdzenieLean"]) == ("dowod_lean", "pozorny_1")
     _, poz = export_prawo.zbuduj_sprzecznosci(kand, set())
     assert (poz[0]["zrodlo"], poz[0]["twierdzenieLean"]) == ("mechaniczne", None)
+    # modul umow: nazwa kwalifikowana przestrzenia nazw
+    _, poz = export_prawo.zbuduj_sprzecznosci(kand, {"pozorny_1"}, przestrzen="PlLaw.UmowyKC")
+    assert (poz[0]["zrodlo"], poz[0]["twierdzenieLean"]) == ("dowod_lean", "PlLaw.UmowyKC.pozorny_1")
     out = tmp_path / "out"
     export_prawo.eksportuj(wejscie, out)  # schematy (jsonschema, gdy dostepny) sprawdza test_eksport_i_schematy

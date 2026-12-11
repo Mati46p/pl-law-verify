@@ -30,6 +30,28 @@ API Sejmu ELI (`https://api.sejm.gov.pl/eli`): lista aktów per rok, status (`ob
 - Tekst jednolity bywa nieaktualny względem nowelizacji; stan „na dziś” może wymagać składania zmian.
 - API daje tekst w HTML/PDF, nie w strukturze; parser jest główną pracą.
 
+## Ograniczenia
+
+Co dowodzi Lean (jądro sprawdza twierdzenia, nie zaufanie do skryptu):
+
+- struktura danych po parserze: odesłania wskazują jednostki istniejące i nieuchylone, id jednostek są unikalne, graf odesłań nie ma cykli;
+- konflikty i pozorne konflikty dla norm KC typowanych w `data/norms/` (moduły `PlLaw.NormsKC`, `PlLaw.NormsKCUmowy`): `konfliktPelny_N` (sprzeczność) i `pozorny_N` (wyjątek albo lex specialis).
+
+Czego Lean nie dowodzi:
+
+- poprawności parsera HTML/PDF ani OCR: twierdzenia dotyczą danych, które parser wyprodukował, nie zgodności z oryginałem;
+- poprawności typowania norm (podmiot, modalność, warunki, wyjątki): typowanie jest ręczne albo modelowe, Lean sprawdza dopiero jego skutki;
+- Z3 poza jądrem zaufania: kandydatów na sprzeczność znajduje solver, Lean potwierdza ich świat (`decide`), ale sam wybór kandydatów nie jest dowodem;
+- tylko tekst pierwotny aktów, bez zmian i orzecznictwa (#19).
+
+Pole `zrodlo` wniosku i sprzeczności w eksporcie `/prawo`:
+
+| Wartość | Znaczenie |
+|---|---|
+| `dowod_lean` | jest twierdzenie Lean sprawdzone jądrem (nazwa w `twierdzenieLean`) |
+| `mechaniczne` | sprawdzone skryptem (parser, Z3), bez twierdzenia Lean |
+| `odczyt` | heurystyka albo model; zarezerwowane |
+
 ## Uruchomienie
 
 Wymagane: Python 3.11+ i [elan](https://github.com/leanprover/elan).
