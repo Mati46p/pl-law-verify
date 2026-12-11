@@ -1,0 +1,703 @@
+[
+ {
+  "id": "kpa-39-2",
+  "przepis": "art. 39 § 2",
+  "cytat": "organ administracji publicznej doręcza pisma za pokwitowaniem",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "doreczac_pisma_za_pokwitowaniem",
+  "warunki": [
+   "brak_mozliwosci_doreczenia_na_adres_do_doreczen_elektronicznych"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-39_1-p2",
+  "przepis": "art. 39^1 pkt 2",
+  "cytat": "adres do doręczeń elektronicznych powiązany z kwalifikowaną usługą rejestrowanego doręczenia elektronicznego, za pomocą której wniesiono podanie",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "doreczac_pisma_na_adres_powiazany_z_usluga_rde_podania",
+  "warunki": [
+   "doreczenie_na_adres_do_doreczen_elektronicznych",
+   "adres_strony_nie_wpisany_do_bazy_adresow"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-39_3-1",
+  "przepis": "art. 39^3 § 1",
+  "cytat": "doręczenie może polegać na doręczeniu wydruku pisma uzyskanego z tego systemu",
+  "podmiot": "organ",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "doreczyc_wydruk_pisma_elektronicznego",
+  "warunki": [
+   "pismo_wydane_elektronicznie_w_systemie_teleinformatycznym",
+   "pismo_opatrzone_podpisem_lub_pieczecia_elektroniczna"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-39_3-2",
+  "przepis": "art. 39^3 § 2",
+  "cytat": "Wydruk pisma, o którym mowa w § 1, zawiera",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zamiescic_w_wydruku_informacje_o_formie_elektronicznej_i_identyfikator",
+  "warunki": [
+   "doreczenie_wydruku_pisma_elektronicznego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-39_3-4",
+  "przepis": "art. 39^3 § 4",
+  "cytat": "Wydruk pisma, o którym mowa w § 1, stanowi dowód tego, co zostało stwierdzone w piśmie wydanym w postaci elektronicznej",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wydruk_pisma_stanowi_dowod_tresci_pisma_elektronicznego",
+  "warunki": [
+   "doreczenie_wydruku_pisma_elektronicznego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-40-3",
+  "przepis": "art. 40 § 3",
+  "cytat": "pisma doręcza się wszystkim stronom",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "doreczac_pisma_wszystkim_stronom",
+  "warunki": [
+   "sprawa_wszczeta_podaniem_dwoch_lub_wiecej_stron",
+   "brak_wskazania_w_podaniu_jednej_strony_do_odbioru_pism"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-45a-1",
+  "przepis": "art. 45a § 1",
+  "cytat": "pismo doręcza się osobie fizycznej upoważnionej do reprezentowania adresata",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "doreczyc_pismo_osobie_upowaznionej_do_reprezentowania_adresata",
+  "warunki": [
+   "brak_mozliwosci_doreczenia_jednostce_organizacyjnej_z_powodu_adresu_siedziby",
+   "brak_mozliwosci_ustalenia_adresu_siedziby"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-45a-2",
+  "przepis": "art. 45a § 2",
+  "cytat": "pismo doręcza się wszystkim osobom upoważnionym do reprezentowania adresata",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "doreczyc_pismo_wszystkim_osobom_upowaznionym",
+  "warunki": [
+   "reprezentacja_laczna_z_innymi_osobami_fizycznymi"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-45a-2b",
+  "przepis": "art. 45a § 2",
+  "cytat": "Doręczenie uważa się za dokonane z chwilą najwcześniejszego doręczenia pisma osobie fizycznej upoważnionej do reprezentowania adresata",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "doreczenie_dokonane_z_chwila_najwczesniejszego_doreczenia",
+  "warunki": [
+   "reprezentacja_laczna_z_innymi_osobami_fizycznymi"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-45a-3",
+  "przepis": "art. 45a § 3",
+  "cytat": "pismo pozostawia się w aktach sprawy ze skutkiem doręczenia",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "pozostawic_pismo_w_aktach_ze_skutkiem_doreczenia",
+  "warunki": [
+   "brak_mozliwosci_ustalenia_adresu_osoby_upowaznionej_do_reprezentowania_adresata"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-45a-4",
+  "przepis": "art. 45a § 4",
+  "cytat": "Uznanie doręczenia, o którym mowa w § 3, za dokonane następuje z dniem sporządzenia przez organ administracji publicznej adnotacji o niemożności ustalenia adresu osoby fizycznej upoważnionej do reprezentowania adresata",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "uznanie_doreczenia_za_dokonane_z_dniem_adnotacji",
+  "warunki": [
+   "pismo_pozostawione_w_aktach_ze_skutkiem_doreczenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-46-2",
+  "przepis": "art. 46 § 2",
+  "cytat": "doręczający sam stwierdza datę doręczenia oraz wskazuje osobę, która odebrała pismo, i przyczynę braku jej podpisu",
+  "podmiot": "inny:doreczajacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "stwierdzic_date_doreczenia_osobe_odbierajaca_i_przyczyne_braku_podpisu",
+  "warunki": [
+   "odbierajacy_uchyla_sie_od_potwierdzenia_doreczenia_lub_nie_moze_go_potwierdzic"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-48-2",
+  "przepis": "art. 48 § 2",
+  "cytat": "Pisma kierowane do osób korzystających ze szczególnych uprawnień wynikających z immunitetu dyplomatycznego lub konsularnego doręcza się w sposób przewidziany w przepisach szczególnych, w umowach i zwyczajach międzynarodowych",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "doreczac_w_sposob_przewidziany_w_przepisach_szczegolnych_i_umowach_miedzynarodowych",
+  "warunki": [
+   "adresat_korzysta_z_immunitetu_dyplomatycznego_lub_konsularnego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-49-2",
+  "przepis": "art. 49 § 2",
+  "cytat": "Dzień, w którym nastąpiło publiczne obwieszczenie, inne publiczne ogłoszenie lub udostępnienie pisma w Biuletynie Informacji Publicznej wskazuje się w treści tego obwieszczenia, ogłoszenia lub w Biuletynie Informacji Publicznej",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wskazac_dzien_obwieszczenia_ogloszenia_lub_udostepnienia_w_bip",
+  "warunki": [
+   "zawiadomienie_przez_obwieszczenie_ogloszenie_lub_bip"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-49-2b",
+  "przepis": "art. 49 § 2",
+  "cytat": "Zawiadomienie uważa się za dokonane po upływie czternastu dni od dnia, w którym nastąpiło publiczne obwieszczenie, inne publiczne ogłoszenie lub udostępnienie pisma w Biuletynie Informacji Publicznej",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "zawiadomienie_dokonane_po_14_dniach_od_obwieszczenia",
+  "warunki": [
+   "zawiadomienie_przez_obwieszczenie_ogloszenie_lub_bip"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-51-1",
+  "przepis": "art. 51 § 1",
+  "cytat": "Do osobistego stawienia się wezwany jest obowiązany tylko w obrębie gminy lub miasta, w którym zamieszkuje albo przebywa",
+  "podmiot": "inny:wezwany",
+  "modalnosc": "obowiazek",
+  "czynnosc": "stawic_sie_osobiscie",
+  "warunki": [
+   "wezwanie_do_osobistego_stawienia_sie",
+   "miejsce_w_obrebie_gminy_lub_miasta_zamieszkania_lub_pobytu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-54-1",
+  "przepis": "art. 54 § 1",
+  "cytat": "W wezwaniu należy wskazać",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wskazac_w_wezwaniu_wymagane_elementy",
+  "warunki": [
+   "wezwanie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-54-1p3",
+  "przepis": "art. 54 § 1 pkt 3",
+  "cytat": "w jakiej sprawie oraz w jakim charakterze i w jakim celu zostaje wezwany",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wskazac_w_wezwaniu_sprawe_charakter_i_cel",
+  "warunki": [
+   "wezwanie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-54-1p4",
+  "przepis": "art. 54 § 1 pkt 4",
+  "cytat": "czy wezwany powinien się stawić osobiście lub przez pełnomocnika, czy też może złożyć wyjaśnienie lub zeznanie na piśmie",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wskazac_w_wezwaniu_forme_stawiennictwa_lub_zlozenia_wyjasnien",
+  "warunki": [
+   "wezwanie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-54-1p6",
+  "przepis": "art. 54 § 1 pkt 6",
+  "cytat": "skutki prawne niezastosowania się do wezwania",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wskazac_w_wezwaniu_skutki_prawne_niezastosowania_sie",
+  "warunki": [
+   "wezwanie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-55-2",
+  "przepis": "art. 55 § 2",
+  "cytat": "Wezwanie dokonane w sposób określony w § 1 powoduje skutki prawne tylko wtedy, gdy nie ma wątpliwości, że dotarło do adresata we właściwej treści i w odpowiednim terminie",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wezwanie_telefoniczne_wywoluje_skutki_prawne_tylko_bez_watpliwosci_co_do_dotarcia",
+  "warunki": [
+   "wezwanie_telefoniczne_lub_innymi_srodkami_lacznosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-56-1",
+  "przepis": "art. 56 § 1",
+  "cytat": "Osobie, która stawiła się na wezwanie, przyznaje się koszty podróży i inne należności",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "przyznac_koszty_podrozy_i_inne_naleznosci",
+  "warunki": [
+   "osoba_stawila_sie_na_wezwanie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-56-1b",
+  "przepis": "art. 56 § 1",
+  "cytat": "Dotyczy to również kosztów osobistego stawiennictwa stron, gdy postępowanie zostało wszczęte z urzędu albo gdy strona bez swojej winy została błędnie wezwana do stawienia się",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "przyznac_koszty_osobistego_stawiennictwa_stron",
+  "warunki": [
+   "postepowanie_wszczete_z_urzedu_lub_strona_bez_winy_blednie_wezwana"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-56-2",
+  "przepis": "art. 56 § 2",
+  "cytat": "Żądanie przyznania należności należy zgłosić organowi administracji publicznej, przed którym toczy się postępowanie, przed wydaniem decyzji, pod rygorem utraty roszczenia",
+  "podmiot": "inny:osoba_wezwana",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zglosic_zadanie_przyznania_naleznosci_przed_wydaniem_decyzji",
+  "warunki": [
+   "przed_wydaniem_decyzji"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Rygor utraty roszczenia."
+ },
+ {
+  "id": "kpa-57-2",
+  "przepis": "art. 57 § 2",
+  "cytat": "Terminy określone w tygodniach kończą się z upływem tego dnia w ostatnim tygodniu, który nazwą odpowiada początkowemu dniowi terminu",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "koniec_terminu_okreslonego_w_tygodniach",
+  "warunki": [
+   "termin_okreslony_w_tygodniach"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-57-3",
+  "przepis": "art. 57 § 3",
+  "cytat": "Terminy określone w miesiącach kończą się z upływem tego dnia w ostatnim miesiącu, który odpowiada początkowemu dniowi terminu, a gdyby takiego dnia w ostatnim miesiącu nie było – w ostatnim dniu tego miesiąca",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "koniec_terminu_okreslonego_w_miesiacach",
+  "warunki": [
+   "termin_okreslony_w_miesiacach"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-57-5p1",
+  "przepis": "art. 57 § 5 pkt 1",
+  "cytat": "wysłane na adres do doręczeń elektronicznych organu administracji publicznej, a nadawca otrzymał dowód otrzymania",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "termin_zachowany_przez_wyslanie_na_adres_do_doreczen_elektronicznych_organu",
+  "warunki": [
+   "przed_uplywem_terminu",
+   "nadawca_otrzymal_dowod_otrzymania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-57-5p4",
+  "przepis": "art. 57 § 5 pkt 4",
+  "cytat": "złożone przez żołnierza w dowództwie jednostki wojskowej",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "termin_zachowany_przez_zlozenie_w_dowodztwie_jednostki_wojskowej",
+  "warunki": [
+   "przed_uplywem_terminu",
+   "pismo_zlozone_przez_zolnierza"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-57-5p5",
+  "przepis": "art. 57 § 5 pkt 5",
+  "cytat": "złożone przez członka załogi statku morskiego kapitanowi statku",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "termin_zachowany_przez_zlozenie_kapitanowi_statku",
+  "warunki": [
+   "przed_uplywem_terminu",
+   "pismo_zlozone_przez_czlonka_zalogi_statku_morskiego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-58-1",
+  "przepis": "art. 58 § 1",
+  "cytat": "należy przywrócić termin na prośbę zainteresowanego, jeżeli uprawdopodobni, że uchybienie nastąpiło bez jego winy",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "przywrocic_termin",
+  "warunki": [
+   "uchybienie_terminu",
+   "prosba_zainteresowanego",
+   "uprawdopodobnienie_braku_winy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-59-2",
+  "przepis": "art. 59 § 2",
+  "cytat": "O przywróceniu terminu do wniesienia odwołania lub zażalenia postanawia ostatecznie organ właściwy do rozpatrzenia odwołania lub zażalenia",
+  "podmiot": "organ",
+  "modalnosc": "kompetencja",
+  "czynnosc": "postanowic_ostatecznie_o_przywroceniu_terminu_do_wniesienia_odwolania_lub_zazalenia",
+  "warunki": [
+   "termin_do_wniesienia_odwolania_lub_zazalenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-60-0",
+  "przepis": "art. 60",
+  "cytat": "organ administracji publicznej na żądanie strony może wstrzymać wykonanie decyzji lub postanowienia",
+  "podmiot": "organ",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wstrzymac_wykonanie_decyzji_lub_postanowienia",
+  "warunki": [
+   "zadanie_strony",
+   "przed_rozpatrzeniem_prosby_o_przywrocenie_terminu_do_wniesienia_odwolania_lub_zazalenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-61-2",
+  "przepis": "art. 61 § 2",
+  "cytat": "Organ administracji publicznej może ze względu na szczególnie ważny interes strony wszcząć z urzędu postępowanie także w sprawie, w której przepis prawa wymaga wniosku strony",
+  "podmiot": "organ",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wszczac_z_urzedu_postepowanie_wymagajace_wniosku_strony",
+  "warunki": [
+   "szczegolnie_wazny_interes_strony"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-61-2b",
+  "przepis": "art. 61 § 2",
+  "cytat": "Organ obowiązany jest uzyskać na to zgodę strony w toku postępowania",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "uzyskac_zgode_strony_w_toku_postepowania",
+  "warunki": [
+   "postepowanie_wszczete_z_urzedu_mimo_wymogu_wniosku_strony"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-61-2c",
+  "przepis": "art. 61 § 2",
+  "cytat": "w razie nieuzyskania zgody – postępowanie umorzyć",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "umorzyc_postepowanie",
+  "warunki": [
+   "brak_zgody_strony",
+   "postepowanie_wszczete_z_urzedu_mimo_wymogu_wniosku_strony"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-61-4",
+  "przepis": "art. 61 § 4",
+  "cytat": "O wszczęciu postępowania z urzędu lub na żądanie jednej ze stron należy zawiadomić wszystkie osoby będące stronami w sprawie",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawiadomic_wszystkie_strony_o_wszczeciu_postepowania",
+  "warunki": [
+   "postepowanie_wszczete_z_urzedu_lub_na_zadanie_jednej_ze_stron"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-61-5",
+  "przepis": "art. 61 § 5",
+  "cytat": "Organ administracji publicznej przekazuje informacje, o których mowa w art. 13 ust. 1 i 2 rozporządzenia 2016/679, przy pierwszej czynności skierowanej do strony",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "przekazac_informacje_rodo_przy_pierwszej_czynnosci",
+  "warunki": [
+   "brak_posiadania_informacji_przez_strone_lub_zmiana_ich_zakresu_lub_tresci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-63-2",
+  "przepis": "art. 63 § 2",
+  "cytat": "Podanie powinno zawierać co najmniej wskazanie osoby, od której pochodzi, jej adres, również w przypadku złożenia podania w postaci elektronicznej, i żądanie",
+  "podmiot": "inny:wnoszacy_podanie",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawrzec_w_podaniu_osobe_adres_i_zadanie",
+  "warunki": [
+   "podanie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-66-1",
+  "przepis": "art. 66 § 1",
+  "cytat": "organ administracji publicznej, do którego podanie wniesiono, uczyni przedmiotem rozpoznania sprawy należące do jego właściwości",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "rozpoznac_sprawy_nalezace_do_wlasciwosci_organu",
+  "warunki": [
+   "podanie_dotyczy_kilku_spraw_dla_roznych_organow"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-66-1b",
+  "przepis": "art. 66 § 1",
+  "cytat": "Równocześnie zawiadomi wnoszącego podanie, że w sprawach innych powinien wnieść odrębne podanie do właściwego organu, i poinformuje go o treści § 2",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawiadomic_wnoszacego_o_odrebnym_podaniu_i_poinformowac_o_art_66_par_2",
+  "warunki": [
+   "podanie_dotyczy_kilku_spraw_dla_roznych_organow"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-66-2",
+  "przepis": "art. 66 § 2",
+  "cytat": "Odrębne podanie złożone zgodnie z zawiadomieniem, o którym mowa w § 1, w terminie czternastu dni od daty doręczenia zawiadomienia uważa się za złożone w dniu wniesienia pierwszego podania",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "odrebne_podanie_uwazane_za_zlozone_w_dniu_pierwszego_podania",
+  "warunki": [
+   "podanie_zlozone_zgodnie_z_zawiadomieniem",
+   "termin_14_dni_od_doreczenia_zawiadomienia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-66a-1",
+  "przepis": "art. 66a § 1",
+  "cytat": "W aktach sprawy zakłada się metrykę sprawy",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zalozyc_metryke_sprawy",
+  "warunki": [],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-66a-2",
+  "przepis": "art. 66a § 2",
+  "cytat": "W treści metryki sprawy wskazuje się wszystkie osoby, które uczestniczyły w podejmowaniu czynności w postępowaniu administracyjnym oraz określa się wszystkie podejmowane przez te osoby czynności",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wskazac_w_metryce_osoby_i_czynnosci",
+  "warunki": [
+   "metryka_sprawy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-66a-5",
+  "przepis": "art. 66a § 5",
+  "cytat": "Minister właściwy do spraw administracji publicznej określa, w drodze rozporządzenia, rodzaje spraw, w których obowiązek prowadzenia metryki sprawy jest wyłączony",
+  "podmiot": "inny:minister_wlasciwy_do_spraw_administracji_publicznej",
+  "modalnosc": "kompetencja",
+  "czynnosc": "okreslic_rozporzadzeniem_rodzaje_spraw_wylaczone_z_metryki",
+  "warunki": [
+   "nieproporcjonalnosc_nakladu_do_prostego_i_powtarzalnego_charakteru_spraw"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-44-4",
+  "przepis": "art. 44 § 4",
+  "cytat": "Doręczenie uważa się za dokonane z upływem ostatniego dnia okresu, o którym mowa w § 1",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "doreczenie_dokonane_z_uplywem_okresu_przechowywania_pisma",
+  "warunki": [
+   "niepodjecie_pisma_w_okresie_awizo"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpa-44-4b",
+  "przepis": "art. 44 § 4",
+  "cytat": "a pismo pozostawia się w aktach sprawy",
+  "podmiot": "organ",
+  "modalnosc": "obowiazek",
+  "czynnosc": "pozostawic_pismo_w_aktach_sprawy",
+  "warunki": [
+   "doreczenie_uznane_za_dokonane_po_awizo"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ }
+]

@@ -1,0 +1,2308 @@
+[
+ {
+  "id": "kp-128-1",
+  "przepis": "art. 128 § 1",
+  "cytat": "Czasem pracy jest czas, w którym pracownik pozostaje w dyspozycji pracodawcy w zakładzie pracy lub w innym miejscu wyznaczonym do wykonywania pracy",
+  "podmiot": "pracownik",
+  "modalnosc": "definicja",
+  "czynnosc": "czas_pracy_to_pozostawanie_w_dyspozycji_pracodawcy",
+  "warunki": [
+   "stosunek_pracy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-129-1",
+  "przepis": "art. 129 § 1",
+  "cytat": "Czas pracy nie może przekraczać 8 godzin na dobę i przeciętnie 40 godzin w przeciętnie pięciodniowym tygodniu pracy w przyjętym okresie rozliczeniowym nieprzekraczającym 4 miesięcy",
+  "podmiot": "pracodawca",
+  "modalnosc": "zakaz",
+  "czynnosc": "przekroczenie_norm_czasu_pracy",
+  "warunki": [
+   "stosunek_pracy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [
+   "kp-135-1",
+   "kp-136-1",
+   "kp-137-0",
+   "kp-138-1",
+   "kp-143-0",
+   "kp-144-0"
+  ],
+  "pewnosc": "wysoka",
+  "uwagi": "Zastrzeżenie art. 135-138, 143, 144 jako lex specialis."
+ },
+ {
+  "id": "kp-129-2",
+  "przepis": "art. 129 § 2",
+  "cytat": "okres rozliczeniowy może być przedłużony, niewięcej jednak niż do 12 miesięcy",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "przedluzenie_okresu_rozliczeniowego_do_12_miesiecy",
+  "warunki": [
+   "przyczyny_obiektywne_techniczne_lub_organizacyjne",
+   "zachowanie_zasad_ochrony_bhp"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-129-3",
+  "przepis": "art. 129 § 3",
+  "cytat": "Rozkład czasu pracy danego pracownika może być sporządzony – w postaci papierowej lub elektronicznej – na okres krótszy niż okres rozliczeniowy, obejmujący jednak co najmniej 1 miesiąc",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "sporzadzenie_rozkladu_na_okres_krotszy_niz_rozliczeniowy",
+  "warunki": [
+   "stosunek_pracy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-129-3b",
+  "przepis": "art. 129 § 3",
+  "cytat": "Pracodawca przekazuje pracownikowi rozkład czasu pracy co najmniej na 1 tydzień przed rozpoczęciem pracy w okresie, na który został sporządzony ten rozkład",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "przekazanie_rozkladu_czasu_pracy",
+  "warunki": [
+   "sporzadzony_rozklad_czasu_pracy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-129-4p1",
+  "przepis": "art. 129 § 4 pkt 1",
+  "cytat": "rozkład czasu pracy pracownika wynika z prawa pracy, obwieszczenia, o którym mowa w art. 150 § 1, albo z umowy o pracę",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "niesporzadzanie_rozkladu_czasu_pracy",
+  "warunki": [
+   "rozklad_wynika_z_prawa_obwieszczenia_lub_umowy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Zwolnienie z obowiązku; cytat we wstępie, warunek z punktu."
+ },
+ {
+  "id": "kp-129-4p2",
+  "przepis": "art. 129 § 4 pkt 2",
+  "cytat": "w porozumieniu z pracownikiem ustali czas niezbędny do wykonania powierzonych zadań",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "niesporzadzanie_rozkladu_czasu_pracy",
+  "warunki": [
+   "ustalenie_czasu_na_zadania_w_porozumieniu_z_pracownikiem"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-129-4p2b",
+  "przepis": "art. 129 § 4 pkt 2",
+  "cytat": "rozkład czasu pracy ustala pracownik",
+  "podmiot": "pracownik",
+  "modalnosc": "kompetencja",
+  "czynnosc": "ustalenie_rozkladu_czasu_pracy_przez_pracownika",
+  "warunki": [
+   "ustalenie_czasu_na_zadania_w_porozumieniu_z_pracownikiem"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
+ },
+ {
+  "id": "kp-129-4p3",
+  "przepis": "art. 129 § 4 pkt 3",
+  "cytat": "na wniosek pracownika złożony w postaci papierowej lub elektronicznej stosuje do niego rozkłady czasu pracy, o których mowa w art. 140^1",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "niesporzadzanie_rozkladu_czasu_pracy",
+  "warunki": [
+   "wniosek_pracownika_o_rozklad_z_art_140_1"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-129-4p4",
+  "przepis": "art. 129 § 4 pkt 4",
+  "cytat": "na wniosek pracownika złożony w postaci papierowej lub elektronicznej ustali mu indywidualny rozkład czasu pracy",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "niesporzadzanie_rozkladu_czasu_pracy",
+  "warunki": [
+   "wniosek_pracownika_o_indywidualny_rozklad"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-129-5",
+  "przepis": "art. 129 § 5",
+  "cytat": "przysługuje mu wynagrodzenie w wysokości nieniższej niż minimalne wynagrodzenie za pracę",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wynagrodzenie_minimalne_w_miesiacu_bez_obowiazku_pracy",
+  "warunki": [
+   "brak_obowiazku_pracy_w_miesiacu_z_rozkladu_czasu_pracy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-130-2",
+  "przepis": "art. 130 § 2",
+  "cytat": "Każde święto występujące w okresie rozliczeniowym i przypadające w innym dniu niż niedziela obniża wymiar czasu pracy o 8 godzin.",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "obnizenie_wymiaru_czasu_pracy_o_swieto",
+  "warunki": [
+   "swieto_w_okresie_rozliczeniowym",
+   "brak_swieto_w_niedziele"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (definicja/strony)]"
+ },
+ {
+  "id": "kp-130-3",
+  "przepis": "art. 130 § 3",
+  "cytat": "ulega w tym okresie obniżeniu o liczbę godzin usprawiedliwionej nieobecności w pracy",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "obnizenie_wymiaru_czasu_pracy_o_nieobecnosc",
+  "warunki": [
+   "usprawiedliwiona_nieobecnosc_w_pracy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-131-1",
+  "przepis": "art. 131 § 1",
+  "cytat": "Tygodniowy czas pracy łącznie z godzinami nadliczbowymi nie może przekraczać przeciętnie 48 godzin w przyjętym okresie rozliczeniowym",
+  "podmiot": "pracodawca",
+  "modalnosc": "zakaz",
+  "czynnosc": "przekroczenie_48_godzin_tygodniowo",
+  "warunki": [
+   "stosunek_pracy"
+  ],
+  "wyjatki_od": [
+   "kp-131-2"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-131-2",
+  "przepis": "art. 131 § 2",
+  "cytat": "Ograniczenie przewidziane w § 1 nie dotyczy pracowników zarządzających w imieniu pracodawcy zakładem pracy.",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "przekroczenie_48_godzin_tygodniowo",
+  "warunki": [
+   "pracownik_zarzadzajacy_zakladem"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Wyłączenie zastosowania zakazu, zapisane jako uprawnienie."
+ },
+ {
+  "id": "kp-132-1",
+  "przepis": "art. 132 § 1",
+  "cytat": "Pracownikowi przysługuje w każdej dobie prawo do co najmniej 11 godzin nieprzerwanego odpoczynku",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odpoczynek_dobowy_11_godzin",
+  "warunki": [
+   "stosunek_pracy"
+  ],
+  "wyjatki_od": [
+   "kp-132-3",
+   "kp-136-2",
+   "kp-137-0"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-132-2p1",
+  "przepis": "art. 132 § 2 pkt 1",
+  "cytat": "pracowników zarządzających w imieniu pracodawcy zakładem pracy",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "pominiecie_odpoczynku_dobowego",
+  "warunki": [
+   "pracownik_zarzadzajacy_zakladem"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "sporna",
+  "uwagi": "Wyłączenie; warunek z punktu 1. [druga lektura: brak_w_drugiej]"
+ },
+ {
+  "id": "kp-132-2p2",
+  "przepis": "art. 132 § 2 pkt 2",
+  "cytat": "przypadków konieczności prowadzenia akcji ratowniczej w celu ochrony życia lub zdrowia ludzkiego, ochrony mienia lub środowiska albo usunięcia awarii",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "pominiecie_odpoczynku_dobowego",
+  "warunki": [
+   "akcja_ratownicza_lub_usuniecie_awarii"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-132-3",
+  "przepis": "art. 132 § 3",
+  "cytat": "pracownikowi przysługuje, w okresie rozliczeniowym, równoważny okres odpoczynku",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "rownowazny_okres_odpoczynku",
+  "warunki": [
+   "pominiecie_odpoczynku_dobowego_w_przypadku_z_art_132_2"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-133-1",
+  "przepis": "art. 133 § 1",
+  "cytat": "Pracownikowi przysługuje w każdym tygodniu prawo do co najmniej 35 godzin nieprzerwanego odpoczynku, obejmującego co najmniej 11 godzin nieprzerwanego odpoczynku dobowego",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odpoczynek_tygodniowy_35_godzin",
+  "warunki": [
+   "stosunek_pracy"
+  ],
+  "wyjatki_od": [
+   "kp-133-2"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-133-2",
+  "przepis": "art. 133 § 2",
+  "cytat": "tygodniowy nieprzerwany odpoczynek może obejmować mniejszą liczbę godzin, nie może być jednak krótszy niż 24 godziny",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "skrocenie_odpoczynku_tygodniowego_do_24_godzin",
+  "warunki": [
+   "przypadek_z_art_132_2_lub_zmiana_zmiany_pracownika"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-133-3",
+  "przepis": "art. 133 § 3",
+  "cytat": "Odpoczynek, o którym mowa w § 1 i 2, powinien przypadać w niedzielę.",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "odpoczynek_tygodniowy_w_niedziele",
+  "warunki": [
+   "stosunek_pracy"
+  ],
+  "wyjatki_od": [
+   "kp-133-4"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "„Powinien” jako obowiązek; § 4 wprost dopuszcza inny dzień."
+ },
+ {
+  "id": "kp-133-3b",
+  "przepis": "art. 133 § 3",
+  "cytat": "Niedziela obejmuje 24 kolejne godziny, poczynając od godziny 6^00 w tym dniu, chyba że u danego pracodawcy została ustalona inna godzina.",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "definicja_niedzieli_dla_odpoczynku",
+  "warunki": [
+   "brak_ustalonej_innej_godziny_u_pracodawcy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-133-4",
+  "przepis": "art. 133 § 4",
+  "cytat": "odpoczynek, o którym mowa w § 1 i 2, może przypadać w innym dniu niż niedziela",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odpoczynek_tygodniowy_w_inny_dzien_niz_niedziela",
+  "warunki": [
+   "dozwolona_praca_w_niedziele"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-134-1p1",
+  "przepis": "art. 134 § 1 pkt 1",
+  "cytat": "pracownik ma prawo do przerwy w pracy trwającej co najmniej 15 minut",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "przerwa_w_pracy_15_minut",
+  "warunki": [
+   "dobowy_wymiar_czasu_pracy_co_najmniej_6_godzin"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-134-1p2",
+  "przepis": "art. 134 § 1 pkt 2",
+  "cytat": "pracownik ma prawo do dodatkowej przerwy w pracy trwającej co najmniej 15 minut",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "dodatkowa_przerwa_w_pracy_15_minut",
+  "warunki": [
+   "dobowy_wymiar_czasu_pracy_dluzszy_niz_9_godzin"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-134-1p3",
+  "przepis": "art. 134 § 1 pkt 3",
+  "cytat": "pracownik ma prawo do kolejnej przerwy w pracy trwającej co najmniej 15 minut",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "kolejna_przerwa_w_pracy_15_minut",
+  "warunki": [
+   "dobowy_wymiar_czasu_pracy_dluzszy_niz_16_godzin"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-134-2",
+  "przepis": "art. 134 § 2",
+  "cytat": "Przerwy, o których mowa w § 1, wlicza się do czasu pracy.",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wliczenie_przerw_do_czasu_pracy",
+  "warunki": [
+   "przerwa_z_art_134_1"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
+ },
+ {
+  "id": "kp-135-1",
+  "przepis": "art. 135 § 1",
+  "cytat": "może być stosowany system równoważnego czasu pracy, w którym jest dopuszczalne przedłużenie dobowego wymiaru czasu pracy, niewięcej jednak niż do 12 godzin, w okresie rozliczeniowym nieprzekraczającym 1 miesiąca",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "stosowanie_rownowaznego_czasu_pracy_12_godzin",
+  "warunki": [
+   "uzasadnienie_rodzajem_pracy_lub_organizacja"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-135-1b",
+  "przepis": "art. 135 § 1",
+  "cytat": "Przedłużony dobowy wymiar czasu pracy jest równoważony krótszym dobowym wymiarem czasu pracy w niektórych dniach lub dniami wolnymi od pracy.",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "rownowazenie_przedluzonego_dobowego_wymiaru_pracy",
+  "warunki": [
+   "przedluzony_dobowy_wymiar_czasu_pracy_12_godzin"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-135-2",
+  "przepis": "art. 135 § 2",
+  "cytat": "okres rozliczeniowy, o którym mowa w § 1, może być przedłużony, niewięcej jednak niż do 3 miesięcy",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "przedluzenie_okresu_rozliczeniowego_rownowaznego_do_3_miesiecy",
+  "warunki": [
+   "szczegolnie_uzasadniony_przypadek"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-135-3",
+  "przepis": "art. 135 § 3",
+  "cytat": "okres rozliczeniowy, o którym mowa w § 1, może być przedłużony, niewięcej jednak niż do 4 miesięcy",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "przedluzenie_okresu_rozliczeniowego_rownowaznego_do_4_miesiecy",
+  "warunki": [
+   "prace_zalezne_od_pory_roku_lub_warunkow_atmosferycznych"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-136-1",
+  "przepis": "art. 136 § 1",
+  "cytat": "może być stosowany system równoważnego czasu pracy, w którym jest dopuszczalne przedłużenie dobowego wymiaru czasu pracy, niewięcej jednak niż do 16 godzin, w okresie rozliczeniowym nieprzekraczającym 1 miesiąca",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "stosowanie_rownowaznego_czasu_pracy_16_godzin",
+  "warunki": [
+   "praca_przy_dozorze_urzadzen_lub_czesciowym_pogotowiu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-136-2",
+  "przepis": "art. 136 § 2",
+  "cytat": "pracownikowi przysługuje, bezpośrednio po każdym okresie wykonywania pracy w przedłużonym dobowym wymiarze czasu pracy, odpoczynek przez czas odpowiadający co najmniej liczbie przepracowanych godzin",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odpoczynek_po_przedluzonym_wymiarze_czasu_pracy",
+  "warunki": [
+   "przedluzony_dobowy_wymiar_czasu_pracy_16_godzin"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-137-0",
+  "przepis": "art. 137",
+  "cytat": "może być stosowany system równoważnego czasu pracy, w którym jest dopuszczalne przedłużenie dobowego wymiaru czasu pracy do 24 godzin, w okresie rozliczeniowym nieprzekraczającym 1 miesiąca",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "stosowanie_rownowaznego_czasu_pracy_24_godziny",
+  "warunki": [
+   "pracownik_przy_pilnowaniu_mienia_ochronie_osob_lub_w_strazy_czy_sluzbie_ratowniczej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-138-1",
+  "przepis": "art. 138 § 1",
+  "cytat": "może być stosowany system czasu pracy, w którym jest dopuszczalne przedłużenie czasu pracy do 43 godzin przeciętnie na tydzień w okresie rozliczeniowym nieprzekraczającym 4 tygodni",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "stosowanie_systemu_ruchu_ciaglego",
+  "warunki": [
+   "praca_w_ruchu_ciaglym"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-138-1b",
+  "przepis": "art. 138 § 1",
+  "cytat": "Za każdą godzinę pracy powyżej 8 godzin na dobę w dniu wykonywania pracy w przedłużonym wymiarze czasu pracy pracownikowi przysługuje dodatek do wynagrodzenia",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "dodatek_za_godziny_powyzej_8_w_ruchu_ciaglym",
+  "warunki": [
+   "praca_w_ruchu_ciaglym",
+   "dzien_pracy_w_przedluzonym_wymiarze"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-138-4",
+  "przepis": "art. 138 § 4",
+  "cytat": "nie może przekraczać 4 godzin na każdy tydzień okresu rozliczeniowego, w którym następuje przedłużenie czasu pracy",
+  "podmiot": "pracodawca",
+  "modalnosc": "zakaz",
+  "czynnosc": "przekroczenie_4_godzin_przedluzenia_tygodniowego_wymiaru",
+  "warunki": [
+   "praca_w_ruchu_ciaglym"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-139-1",
+  "przepis": "art. 139 § 1",
+  "cytat": "może być stosowany system przerywanego czasu pracy według z góry ustalonego rozkładu przewidującego niewięcej niż jedną przerwę w pracy w ciągu doby, trwającą niedłużej niż 5 godzin",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "stosowanie_przerywanego_czasu_pracy",
+  "warunki": [
+   "uzasadnienie_rodzajem_pracy_lub_organizacja"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-139-1b",
+  "przepis": "art. 139 § 1",
+  "cytat": "Przerwy nie wlicza się do czasu pracy",
+  "podmiot": "pracodawca",
+  "modalnosc": "definicja",
+  "czynnosc": "niewliczenie_przerwy_przerywanego_czasu_do_czasu_pracy",
+  "warunki": [
+   "przerywany_czas_pracy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-139-1c",
+  "przepis": "art. 139 § 1",
+  "cytat": "za czas tej przerwy pracownikowi przysługuje prawo do wynagrodzenia w wysokości połowy wynagrodzenia należnego za czas przestoju",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wynagrodzenie_za_przerwe_w_przerywanym_czasie_pracy",
+  "warunki": [
+   "przerywany_czas_pracy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-139-2",
+  "przepis": "art. 139 § 2",
+  "cytat": "Systemu przerywanego czasu pracy nie stosuje się do pracownika objętego systemem czasu pracy, o którym mowa w art. 135–138, 143 i 144.",
+  "podmiot": "pracodawca",
+  "modalnosc": "zakaz",
+  "czynnosc": "stosowanie_przerywanego_czasu_pracy",
+  "warunki": [
+   "pracownik_objety_systemem_czasu_pracy_z_art_135_138_143_144"
+  ],
+  "wyjatki_od": [
+   "kp-139-1"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Ten sam napis czynności co w 139 § 1: zakaz zawęża uprawnienie."
+ },
+ {
+  "id": "kp-139-3",
+  "przepis": "art. 139 § 3",
+  "cytat": "System przerywanego czasu pracy wprowadza się w układzie zbiorowym pracy, a jeżeli u danego pracodawcy nie działa zakładowa organizacja związkowa – w porozumieniu z przedstawicielami pracowników wyłonionymi w trybie przyjętym u tego pracodawcy",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wprowadzenie_przerywanego_czasu_pracy_w_ukladzie_lub_porozumieniu",
+  "warunki": [
+   "przerywany_czas_pracy"
+  ],
+  "wyjatki_od": [
+   "kp-139-4"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-139-4",
+  "przepis": "art. 139 § 4",
+  "cytat": "system przerywanego czasu pracy może być stosowany na podstawie umowy o pracę",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "stosowanie_przerywanego_czasu_pracy_na_podstawie_umowy",
+  "warunki": [
+   "pracodawca_osoba_fizyczna_rolnictwo_i_hodowla",
+   "brak_zakladowej_organizacji_zwiazkowej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-139-4b",
+  "przepis": "art. 139 § 4",
+  "cytat": "Pracownikowi przysługuje wynagrodzenie za czas przerwy, o której mowa w § 1, jeżeli wynika to z umowy o pracę.",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wynagrodzenie_za_przerwe_wg_umowy",
+  "warunki": [
+   "pracodawca_osoba_fizyczna_rolnictwo_i_hodowla",
+   "wynagrodzenie_za_przerwe_wynika_z_umowy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-140-0",
+  "przepis": "art. 140",
+  "cytat": "może być stosowany system zadaniowego czasu pracy",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "stosowanie_zadaniowego_czasu_pracy",
+  "warunki": [
+   "uzasadnienie_rodzajem_pracy_organizacja_lub_miejscem_pracy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-140-0b",
+  "przepis": "art. 140",
+  "cytat": "Pracodawca, po porozumieniu z pracownikiem, ustala czas niezbędny do wykonania powierzonych zadań, uwzględniając wymiar czasu pracy wynikający z norm określonych w art. 129",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ustalenie_czasu_niezbednego_do_wykonania_zadan",
+  "warunki": [
+   "zadaniowy_czas_pracy",
+   "porozumienie_z_pracownikiem"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-140_1-1",
+  "przepis": "art. 140^1 § 1",
+  "cytat": "Rozkład czasu pracy może przewidywać różne godziny rozpoczynania pracy w dniach, które zgodnie z tym rozkładem są dla pracowników dniami pracy.",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "rozklad_z_roznymi_godzinami_rozpoczecia_pracy",
+  "warunki": [
+   "stosunek_pracy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-140_1-2",
+  "przepis": "art. 140^1 § 2",
+  "cytat": "Rozkład czasu pracy może przewidywać przedział czasu, w którym pracownik decyduje o godzinie rozpoczęcia pracy",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "rozklad_z_przedzialem_rozpoczecia_pracy_wybieranym_przez_pracownika",
+  "warunki": [
+   "stosunek_pracy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-140_1-3",
+  "przepis": "art. 140^1 § 3",
+  "cytat": "nie może naruszać prawa pracownika do odpoczynku, o którym mowa w art. 132 i 133",
+  "podmiot": "pracodawca",
+  "modalnosc": "zakaz",
+  "czynnosc": "naruszenie_prawa_do_odpoczynku_w_rozkladzie_ruchomym",
+  "warunki": [
+   "rozklad_z_art_140_1"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-140_1-4",
+  "przepis": "art. 140^1 § 4",
+  "cytat": "ponowne wykonywanie pracy w tej samej dobie nie stanowi pracy w godzinach nadliczbowych",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "niekwalifikowanie_ponownej_pracy_jako_nadliczbowej",
+  "warunki": [
+   "rozklad_z_art_140_1",
+   "ponowne_wykonywanie_pracy_w_tej_samej_dobie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-141-1",
+  "przepis": "art. 141 § 1",
+  "cytat": "Pracodawca może wprowadzić jedną przerwę w pracy niewliczaną do czasu pracy, w wymiarze nieprzekraczającym 60 minut, przeznaczoną na spożycie posiłku lub załatwienie spraw osobistych.",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wprowadzenie_przerwy_niewliczanej_do_czasu_pracy",
+  "warunki": [
+   "stosunek_pracy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-141-2",
+  "przepis": "art. 141 § 2",
+  "cytat": "Przerwę w pracy, o której mowa w § 1, wprowadza się w układzie zbiorowym pracy lub regulaminie pracy albo w umowie o pracę",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wprowadzenie_przerwy_niewliczanej_w_akcie_wewnetrznym",
+  "warunki": [
+   "przerwa_z_art_141_1"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-142-0",
+  "przepis": "art. 142",
+  "cytat": "pracodawca może ustalić indywidualny rozkład jego czasu pracy w ramach systemu czasu pracy, którym pracownik jest objęty",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "ustalenie_indywidualnego_rozkladu_czasu_pracy",
+  "warunki": [
+   "wniosek_pracownika_o_indywidualny_rozklad"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-142_1-1p1",
+  "przepis": "art. 142^1 § 1 pkt 1",
+  "cytat": "pracownika – małżonka albo pracownika – rodzica dziecka w fazie prenatalnej, w przypadku ciąży powikłanej",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "uwzglednienie_wniosku_o_elastyczna_organizacje_czasu_pracy",
+  "warunki": [
+   "wniosek_o_system_art_139_rozklad_art_140_1_lub_142",
+   "pracownik_malzonek_lub_rodzic_dziecka_prenatalnego_ciaza_powiklana"
+  ],
+  "wyjatki_od": [
+   "kp-142_1-2"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Zakres wniosku w pkt 1-2 odczytany z pkt 3 i wstępu."
+ },
+ {
+  "id": "kp-142_1-1p2",
+  "przepis": "art. 142^1 § 1 pkt 2",
+  "cytat": "pracownika – rodzica dziecka posiadającego zaświadczenie, o którym mowa w art. 4 ust. 3 ustawy z dnia 4 listopada 2016 r. o wsparciu kobiet w ciąży i rodzin",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "uwzglednienie_wniosku_o_elastyczna_organizacje_czasu_pracy",
+  "warunki": [
+   "wniosek_o_system_art_139_rozklad_art_140_1_lub_142",
+   "pracownik_rodzic_dziecka_z_zaswiadczeniem_za_zyciem"
+  ],
+  "wyjatki_od": [
+   "kp-142_1-2"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-142_1-1p3",
+  "przepis": "art. 142^1 § 1 pkt 3",
+  "cytat": "pracownika – rodzica:",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "uwzglednienie_wniosku_o_elastyczna_organizacje_czasu_pracy",
+  "warunki": [
+   "wniosek_o_system_art_139_rozklad_art_140_1_lub_142",
+   "pracownik_rodzic_dziecka_niepelnosprawnego_lub_z_orzeczeniem_potrzeby"
+  ],
+  "wyjatki_od": [
+   "kp-142_1-2"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Warunek lit. a i b połączony w jeden fakt."
+ },
+ {
+  "id": "kp-142_1-2",
+  "przepis": "art. 142^1 § 2",
+  "cytat": "Pracodawca może odmówić uwzględnienia wniosku, o którym mowa w § 1, jeżeli jego uwzględnienie nie jest możliwe ze względu na organizację pracy lub rodzaj pracy wykonywanej przez pracownika.",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "odmowa_uwzglednienia_wniosku_o_elastyczna_organizacje_czasu_pracy",
+  "warunki": [
+   "uwzglednienie_wniosku_niemozliwe_ze_wzgledu_na_organizacje_lub_rodzaj_pracy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-142_1-2b",
+  "przepis": "art. 142^1 § 2",
+  "cytat": "O przyczynie odmowy uwzględnienia wniosku pracodawca informuje pracownika w postaci papierowej lub elektronicznej.",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "poinformowanie_o_przyczynie_odmowy",
+  "warunki": [
+   "odmowa_uwzglednienia_wniosku_o_elastyczna_organizacje_czasu_pracy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-142_1-3",
+  "przepis": "art. 142^1 § 3",
+  "cytat": "Przepisy § 1 i 2 stosuje się do pracowników, o których mowa w § 1 pkt 2 i 3, również po ukończeniu przez dziecko 18 roku życia.",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "uwzglednienie_wniosku_o_elastyczna_organizacje_czasu_pracy",
+  "warunki": [
+   "dziecko_po_ukonczeniu_18_roku_zycia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-143-0",
+  "przepis": "art. 143",
+  "cytat": "może być do niego stosowany system skróconego tygodnia pracy",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "stosowanie_skroconego_tygodnia_pracy",
+  "warunki": [
+   "wniosek_pracownika_o_skrocony_tydzien"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-143-0b",
+  "przepis": "art. 143",
+  "cytat": "jest dopuszczalne wykonywanie pracy przez pracownika przez mniej niż 5 dni w ciągu tygodnia, przy równoczesnym przedłużeniu dobowego wymiaru czasu pracy, niewięcej niż do 12 godzin, w okresie rozliczeniowym nieprzekraczającym 1 miesiąca",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "przedluzenie_dobowego_wymiaru_w_skroconym_tygodniu",
+  "warunki": [
+   "skrocony_tydzien_pracy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-144-0",
+  "przepis": "art. 144",
+  "cytat": "może być do niego stosowany system czasu pracy, w którym praca jest świadczona wyłącznie w piątki, soboty, niedziele i święta",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "stosowanie_systemu_pracy_weekendowej",
+  "warunki": [
+   "wniosek_pracownika_o_system_weekendowy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-144-0b",
+  "przepis": "art. 144",
+  "cytat": "jest dopuszczalne przedłużenie dobowego wymiaru czasu pracy, niewięcej jednak niż do 12 godzin, w okresie rozliczeniowym nieprzekraczającym 1 miesiąca",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "przedluzenie_dobowego_wymiaru_w_systemie_weekendowym",
+  "warunki": [
+   "system_pracy_weekendowej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-145-1",
+  "przepis": "art. 145 § 1",
+  "cytat": "Skrócenie czasu pracy poniżej norm określonych w art. 129 § 1 dla pracowników zatrudnionych w warunkach szczególnie uciążliwych lub szczególnie szkodliwych dla zdrowia może polegać na ustanowieniu przerw w pracy wliczanych do czasu pracy albo na obniżeniu tych norm",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "skrocenie_czasu_pracy_w_warunkach_szkodliwych",
+  "warunki": [
+   "praca_w_warunkach_szczegolnie_uciazliwych_lub_szkodliwych"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-145-1b",
+  "przepis": "art. 145 § 1",
+  "cytat": "w przypadku pracy monotonnej lub pracy w ustalonym z góry tempie polega na wprowadzeniu przerw w pracy wliczanych do czasu pracy",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wprowadzenie_przerw_wliczanych_do_czasu_pracy_przy_pracy_monotonnej",
+  "warunki": [
+   "praca_monotonna_lub_w_ustalonym_tempie",
+   "skrocenie_czasu_pracy_w_warunkach_szkodliwych"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-145-2",
+  "przepis": "art. 145 § 2",
+  "cytat": "Wykaz prac, o których mowa w § 1, ustala pracodawca po konsultacji z pracownikami lub ich przedstawicielami",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ustalenie_wykazu_prac_szkodliwych_po_konsultacji",
+  "warunki": [
+   "skrocenie_czasu_pracy_w_warunkach_szkodliwych"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-146-0",
+  "przepis": "art. 146",
+  "cytat": "Praca zmianowa jest dopuszczalna bez względu na stosowany system czasu pracy.",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "stosowanie_pracy_zmianowej",
+  "warunki": [
+   "stosunek_pracy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-147-0",
+  "przepis": "art. 147",
+  "cytat": "pracownikom zapewnia się łączną liczbę dni wolnych od pracy w przyjętym okresie rozliczeniowym odpowiadającą co najmniej liczbie niedziel, świąt oraz dni wolnych od pracy w przeciętnie pięciodniowym tygodniu pracy przypadających w tym okresie",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zapewnienie_liczby_dni_wolnych_odpowiadajacej_niedzielom_i_swietom",
+  "warunki": [
+   "rozklad_obejmuje_prace_w_niedziele_i_swieta"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-148-0",
+  "przepis": "art. 148",
+  "cytat": "czas pracy: – nie może przekraczać 8 godzin.",
+  "podmiot": "pracodawca",
+  "modalnosc": "zakaz",
+  "czynnosc": "przekroczenie_8_godzin_pracy_w_rownowaznym_czasie",
+  "warunki": [
+   "system_art_135_138_143_144",
+   "pracownik_z_art_148_pkt_1_2_lub_3"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Tekst art. 148 w źródle jest ściśnięty; adresaci z pkt 1-3 złączeni w jeden warunek."
+ },
+ {
+  "id": "kp-148-0b",
+  "przepis": "art. 148",
+  "cytat": "Pracownik zachowuje prawo do wynagrodzenia za czas nieprzepracowany w związku ze zmniejszeniem z tego powodu wymiaru jego czasu pracy.",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wynagrodzenie_za_czas_nieprzepracowany_po_zmniejszeniu_wymiaru",
+  "warunki": [
+   "zmniejszenie_wymiaru_czasu_pracy_na_podstawie_art_148"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-148_1-1",
+  "przepis": "art. 148^1 § 1",
+  "cytat": "Pracownikowi przysługuje w ciągu roku kalendarzowego zwolnienie od pracy, w wymiarze 2 dni albo 16 godzin, z powodu działania siły wyższej w pilnych sprawach rodzinnych spowodowanych chorobą lub wypadkiem",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zwolnienie_od_pracy_z_powodu_sily_wyzszej",
+  "warunki": [
+   "pilna_sprawa_rodzinna_choroba_lub_wypadek",
+   "niezbedna_natychmiastowa_obecnosc_pracownika"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-148_1-1b",
+  "przepis": "art. 148^1 § 1",
+  "cytat": "W okresie tego zwolnienia od pracy pracownik zachowuje prawo do wynagrodzenia w wysokości połowy wynagrodzenia.",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "polowa_wynagrodzenia_za_zwolnienie_z_powodu_sily_wyzszej",
+  "warunki": [
+   "zwolnienie_od_pracy_z_powodu_sily_wyzszej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-148_1-2",
+  "przepis": "art. 148^1 § 2",
+  "cytat": "O sposobie wykorzystania w danym roku kalendarzowym zwolnienia od pracy, o którym mowa w § 1, decyduje pracownik w pierwszym wniosku",
+  "podmiot": "pracownik",
+  "modalnosc": "kompetencja",
+  "czynnosc": "wybor_sposobu_wykorzystania_zwolnienia_dni_lub_godziny",
+  "warunki": [
+   "pierwszy_wniosek_o_zwolnienie_w_roku"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-148_1-3",
+  "przepis": "art. 148^1 § 3",
+  "cytat": "Pracodawca jest obowiązany udzielić zwolnienia od pracy, o którym mowa w § 1, na wniosek zgłoszony przez pracownika najpóźniej w dniu korzystania z tego zwolnienia.",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "udzielenie_zwolnienia_od_pracy_z_powodu_sily_wyzszej",
+  "warunki": [
+   "wniosek_pracownika_zgloszony_najpozniej_w_dniu_zwolnienia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-148_1-4",
+  "przepis": "art. 148^1 § 4",
+  "cytat": "Niepełną godzinę zwolnienia od pracy zaokrągla się w górę do pełnej godziny.",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zaokraglenie_godziny_zwolnienia_w_gore",
+  "warunki": [
+   "zwolnienie_w_wymiarze_godzinowym",
+   "niepelna_godzina_zwolnienia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-149-1",
+  "przepis": "art. 149 § 1",
+  "cytat": "Pracodawca prowadzi ewidencję czasu pracy pracownika do celów prawidłowego ustalenia jego wynagrodzenia i innych świadczeń związanych z pracą.",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "prowadzenie_ewidencji_czasu_pracy",
+  "warunki": [
+   "stosunek_pracy"
+  ],
+  "wyjatki_od": [
+   "kp-149-2"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-149-1b",
+  "przepis": "art. 149 § 1",
+  "cytat": "Pracodawca udostępnia tę ewidencję pracownikowi, na jego żądanie.",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "udostepnienie_ewidencji_czasu_pracy",
+  "warunki": [
+   "zadanie_pracownika_o_udostepnienie_ewidencji"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-149-2",
+  "przepis": "art. 149 § 2",
+  "cytat": "nie ewidencjonuje się godzin pracy",
+  "podmiot": "pracodawca",
+  "modalnosc": "zakaz",
+  "czynnosc": "ewidencjonowanie_godzin_pracy",
+  "warunki": [
+   "pracownik_w_zadaniowym_czasie_pracy_zarzadzajacy_lub_z_ryczaltem_za_nadgodziny_lub_noc"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Zakaz rozumiany jako brak obowiązku ewidencji; napis czynności zgodny z 149 § 1 tylko częściowo, stąd srednia."
+ },
+ {
+  "id": "kp-150-1",
+  "przepis": "art. 150 § 1",
+  "cytat": "Systemy i rozkłady czasu pracy oraz przyjęte okresy rozliczeniowe czasu pracy ustala się w układzie zbiorowym pracy lub w regulaminie pracy albo w obwieszczeniu",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ustalenie_systemow_rozkladow_i_okresow_rozliczeniowych_w_akcie",
+  "warunki": [
+   "stosunek_pracy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [
+   "kp-139-3",
+   "kp-139-4"
+  ],
+  "pewnosc": "srednia",
+  "uwagi": "Zastrzeżenie § 2-5 oraz art. 139 § 3 i 4."
+ },
+ {
+  "id": "kp-150-2",
+  "przepis": "art. 150 § 2",
+  "cytat": "może stosować okres rozliczeniowy czasu pracy, o którym mowa w art. 135 § 2 i 3 – po uprzednim zawiadomieniu właściwego okręgowego inspektora pracy",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "stosowanie_wydluzonego_okresu_rozliczeniowego_z_art_135",
+  "warunki": [
+   "brak_zakladowej_organizacji_zwiazkowej_lub_brak_zgody_organizacji",
+   "zawiadomienie_inspektora_pracy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-150-2b",
+  "przepis": "art. 150 § 2",
+  "cytat": "po uprzednim zawiadomieniu właściwego okręgowego inspektora pracy",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawiadomienie_inspektora_pracy_o_okresie_rozliczeniowym",
+  "warunki": [
+   "brak_zakladowej_organizacji_zwiazkowej_lub_brak_zgody_organizacji",
+   "stosowanie_wydluzonego_okresu_rozliczeniowego_z_art_135"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-150-3p1",
+  "przepis": "art. 150 § 3 pkt 1",
+  "cytat": "w układzie zbiorowym pracy lub w porozumieniu z zakładowymi organizacjami związkowymi",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ustalenie_przedluzenia_okresu_rozliczeniowego_i_rozkladow_art_140_1",
+  "warunki": [
+   "zakladowa_organizacja_zwiazkowa_dziala"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-150-3p2",
+  "przepis": "art. 150 § 3 pkt 2",
+  "cytat": "w porozumieniu zawieranym z przedstawicielami pracowników, wyłonionymi w trybie przyjętym u danego pracodawcy",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ustalenie_przedluzenia_okresu_rozliczeniowego_i_rozkladow_art_140_1",
+  "warunki": [
+   "brak_zakladowej_organizacji_zwiazkowej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-150-4",
+  "przepis": "art. 150 § 4",
+  "cytat": "Pracodawca przekazuje kopię porozumienia w sprawie przedłużenia okresu rozliczeniowego czasu pracy, o którym mowa w § 3, właściwemu okręgowemu inspektorowi pracy w terminie 5 dni roboczych od dnia zawarcia porozumienia.",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "przekazanie_kopii_porozumienia_inspektorowi_pracy",
+  "warunki": [
+   "zawarte_porozumienie_o_przedluzeniu_okresu_rozliczeniowego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-150-5",
+  "przepis": "art. 150 § 5",
+  "cytat": "Rozkłady czasu pracy, o których mowa w art. 140^1, mogą być także stosowane na wniosek pracownika złożony w postaci papierowej lub elektronicznej",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "stosowanie_rozkladow_art_140_1_na_wniosek_pracownika",
+  "warunki": [
+   "wniosek_pracownika_o_rozklad_z_art_140_1"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-150-6",
+  "przepis": "art. 150 § 6",
+  "cytat": "Zastosowanie do pracownika systemów czasu pracy, o których mowa w art. 143 i 144, następuje na podstawie umowy o pracę.",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "stosowanie_systemow_art_143_144_na_podstawie_umowy",
+  "warunki": [
+   "system_czasu_pracy_art_143_lub_144"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151-1",
+  "przepis": "art. 151 § 1",
+  "cytat": "Praca wykonywana ponad obowiązujące pracownika normy czasu pracy, a także praca wykonywana ponad przedłużony dobowy wymiar czasu pracy, wynikający z obowiązującego pracownika systemu i rozkładu czasu pracy, stanowi pracę w godzinach nadliczbowych.",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "kwalifikacja_pracy_jako_nadliczbowej",
+  "warunki": [
+   "praca_ponad_normy_lub_ponad_przedluzony_dobowy_wymiar"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151-1b",
+  "przepis": "art. 151 § 1",
+  "cytat": "Praca w godzinach nadliczbowych jest dopuszczalna w razie:",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "polecenie_pracy_w_godzinach_nadliczbowych",
+  "warunki": [
+   "akcja_ratownicza_lub_usuniecie_awarii"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Wstęp § 1; warunek z pkt 1. Pkt 2 w osobnej normie."
+ },
+ {
+  "id": "kp-151-1p2",
+  "przepis": "art. 151 § 1 pkt 2",
+  "cytat": "szczególnych potrzeb pracodawcy",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "polecenie_pracy_w_godzinach_nadliczbowych",
+  "warunki": [
+   "szczegolne_potrzeby_pracodawcy"
+  ],
+  "wyjatki_od": [
+   "kp-151-2"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151-2",
+  "przepis": "art. 151 § 2",
+  "cytat": "Przepisu § 1 pkt 2 nie stosuje się do pracowników zatrudnionych na stanowiskach pracy, na których występują przekroczenia najwyższych dopuszczalnych stężeń lub natężeń czynników szkodliwych dla zdrowia.",
+  "podmiot": "pracodawca",
+  "modalnosc": "zakaz",
+  "czynnosc": "polecenie_pracy_w_godzinach_nadliczbowych",
+  "warunki": [
+   "szczegolne_potrzeby_pracodawcy",
+   "stanowisko_z_przekroczeniem_dopuszczalnych_stezen_czynnikow_szkodliwych"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151-2_1",
+  "przepis": "art. 151 § 2^1",
+  "cytat": "Nie stanowi pracy w godzinach nadliczbowych czas odpracowania zwolnienia od pracy, udzielonego pracownikowi, na jego wniosek złożony w postaci papierowej lub elektronicznej, w celu załatwienia spraw osobistych.",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "niekwalifikowanie_odpracowania_zwolnienia_jako_nadliczbowej",
+  "warunki": [
+   "odpracowanie_zwolnienia_udzielonego_na_wniosek_pracownika"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (definicja/strony)]"
+ },
+ {
+  "id": "kp-151-2_1b",
+  "przepis": "art. 151 § 2^1",
+  "cytat": "Odpracowanie zwolnienia od pracy nie może naruszać prawa pracownika do odpoczynku, o którym mowa w art. 132 i 133.",
+  "podmiot": "pracodawca",
+  "modalnosc": "zakaz",
+  "czynnosc": "naruszenie_prawa_do_odpoczynku_przy_odpracowaniu",
+  "warunki": [
+   "odpracowanie_zwolnienia_udzielonego_na_wniosek_pracownika"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151-3",
+  "przepis": "art. 151 § 3",
+  "cytat": "Liczba godzin nadliczbowych przepracowanych w związku z okolicznościami określonymi w § 1 pkt 2 nie może przekroczyć dla poszczególnego pracownika 150 godzin w roku kalendarzowym.",
+  "podmiot": "pracodawca",
+  "modalnosc": "zakaz",
+  "czynnosc": "przekroczenie_150_godzin_nadliczbowych_w_roku",
+  "warunki": [
+   "szczegolne_potrzeby_pracodawcy"
+  ],
+  "wyjatki_od": [
+   "kp-151-4"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151-4",
+  "przepis": "art. 151 § 4",
+  "cytat": "jest dopuszczalne ustalenie innej liczby godzin nadliczbowych w roku kalendarzowym niż określona w § 3",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "ustalenie_innego_limitu_godzin_nadliczbowych",
+  "warunki": [
+   "ustalenie_w_ukladzie_regulaminie_lub_umowie_o_prace"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151-5",
+  "przepis": "art. 151 § 5",
+  "cytat": "Strony ustalają w umowie o pracę dopuszczalną liczbę godzin pracy ponad określony w umowie wymiar czasu pracy pracownika zatrudnionego w niepełnym wymiarze czasu pracy",
+  "podmiot": "strony",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ustalenie_w_umowie_limitu_godzin_ponad_wymiar_niepelnoetatowy",
+  "warunki": [
+   "pracownik_w_niepelnym_wymiarze_czasu_pracy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_1-1",
+  "przepis": "art. 151^1 § 1",
+  "cytat": "Za pracę w godzinach nadliczbowych, oprócz normalnego wynagrodzenia, przysługuje dodatek w wysokości:",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "dodatek_za_prace_w_godzinach_nadliczbowych",
+  "warunki": [
+   "praca_w_godzinach_nadliczbowych"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Stawki w pkt 1 i 2 jako osobne normy."
+ },
+ {
+  "id": "kp-151_1-1p1",
+  "przepis": "art. 151^1 § 1 pkt 1",
+  "cytat": "100 % wynagrodzenia – za pracę w godzinach nadliczbowych przypadających:",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "dodatek_100_procent_za_nadgodziny",
+  "warunki": [
+   "praca_w_godzinach_nadliczbowych",
+   "nadgodziny_w_nocy_niedziele_swieta_lub_dniu_wolnym_za_prace_w_niedziele_lub_swieto"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Lit. a-c połączone w jeden warunek."
+ },
+ {
+  "id": "kp-151_1-1p2",
+  "przepis": "art. 151^1 § 1 pkt 2",
+  "cytat": "50 % wynagrodzenia – za pracę w godzinach nadliczbowych przypadających w każdym innym dniu niż określony w pkt 1.",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "dodatek_50_procent_za_nadgodziny",
+  "warunki": [
+   "praca_w_godzinach_nadliczbowych",
+   "brak_nadgodziny_w_nocy_niedziele_swieta_lub_dniu_wolnym_za_prace_w_niedziele_lub_swieto"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_1-2",
+  "przepis": "art. 151^1 § 2",
+  "cytat": "Dodatek w wysokości określonej w § 1 pkt 1 przysługuje także za każdą godzinę pracy nadliczbowej z tytułu przekroczenia przeciętnej tygodniowej normy czasu pracy w przyjętym okresie rozliczeniowym",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "dodatek_100_procent_za_przekroczenie_sredniej_tygodniowej_normy",
+  "warunki": [
+   "przekroczenie_przecietnej_tygodniowej_normy_w_okresie_rozliczeniowym",
+   "brak_wczesniejszego_dodatku_za_te_godziny"
+  ],
+  "wyjatki_od": [
+   "kp-151_1-1p1"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Wyjątek („chyba że”): gdy przekroczenie wynikło z nadgodzin już objętych dodatkiem z § 1."
+ },
+ {
+  "id": "kp-151_1-3",
+  "przepis": "art. 151^1 § 3",
+  "cytat": "Wynagrodzenie stanowiące podstawę obliczania dodatku, o którym mowa w § 1, obejmuje wynagrodzenie pracownika wynikające z jego osobistego zaszeregowania określonego stawką godzinową lub miesięczną",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "obliczenie_dodatku_z_osobistego_zaszeregowania",
+  "warunki": [
+   "dodatek_za_prace_w_godzinach_nadliczbowych"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_1-3b",
+  "przepis": "art. 151^1 § 3",
+  "cytat": "a jeżeli taki składnik wynagrodzenia nie został wyodrębniony przy określaniu warunków wynagradzania – 60 % wynagrodzenia",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "obliczenie_dodatku_z_60_procent_wynagrodzenia",
+  "warunki": [
+   "dodatek_za_prace_w_godzinach_nadliczbowych",
+   "brak_wyodrebnionego_skladnika_zaszeregowania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_1-4",
+  "przepis": "art. 151^1 § 4",
+  "cytat": "wynagrodzenie wraz z dodatkiem, o którym mowa w § 1, może być zastąpione ryczałtem, którego wysokość powinna odpowiadać przewidywanemu wymiarowi pracy w godzinach nadliczbowych",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zastapienie_dodatku_za_nadgodziny_ryczaltem",
+  "warunki": [
+   "pracownik_wykonujacy_stale_prace_poza_zakladem"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_2-1",
+  "przepis": "art. 151^2 § 1",
+  "cytat": "pracodawca, na wniosek pracownika złożony w postaci papierowej lub elektronicznej, może udzielić mu w tym samym wymiarze czasu wolnego od pracy",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "czas_wolny_w_zamian_za_nadgodziny_na_wniosek",
+  "warunki": [
+   "wniosek_pracownika_o_czas_wolny_za_nadgodziny"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_2-2",
+  "przepis": "art. 151^2 § 2",
+  "cytat": "Udzielenie czasu wolnego w zamian za czas przepracowany w godzinach nadliczbowych może nastąpić także bez wniosku pracownika.",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "czas_wolny_w_zamian_za_nadgodziny_bez_wniosku",
+  "warunki": [
+   "praca_w_godzinach_nadliczbowych"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_2-2b",
+  "przepis": "art. 151^2 § 2",
+  "cytat": "pracodawca udziela czasu wolnego od pracy, najpóźniej do końca okresu rozliczeniowego, w wymiarze o połowę wyższym niż liczba przepracowanych godzin nadliczbowych",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "udzielenie_czasu_wolnego_o_polowe_wiekszego_za_nadgodziny",
+  "warunki": [
+   "czas_wolny_za_nadgodziny_bez_wniosku_pracownika"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_2-3",
+  "przepis": "art. 151^2 § 3",
+  "cytat": "pracownikowi nie przysługuje dodatek za pracę w godzinach nadliczbowych",
+  "podmiot": "pracownik",
+  "modalnosc": "zakaz",
+  "czynnosc": "dodatek_za_prace_w_godzinach_nadliczbowych",
+  "warunki": [
+   "udzielony_czas_wolny_w_zamian_za_nadgodziny"
+  ],
+  "wyjatki_od": [
+   "kp-151_1-1"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Zakres czynności zbieżny z 151^1 § 1: zakaz zawęża uprawnienie."
+ },
+ {
+  "id": "kp-151_3-0",
+  "przepis": "art. 151^3",
+  "cytat": "przysługuje w zamian inny dzień wolny od pracy udzielony pracownikowi do końca okresu rozliczeniowego, w terminie z nim uzgodnionym",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "inny_dzien_wolny_za_prace_w_dniu_wolnym_z_rozkladu",
+  "warunki": [
+   "praca_w_dniu_wolnym_z_rozkladu_pieciodniowego_z_przyczyn_art_151_1"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_4-1",
+  "przepis": "art. 151^4 § 1",
+  "cytat": "Pracownicy zarządzający w imieniu pracodawcy zakładem pracy i kierownicy wyodrębnionych komórek organizacyjnych wykonują, w razie konieczności, pracę poza normalnymi godzinami pracy bez prawa do wynagrodzenia oraz dodatku z tytułu pracy w godzinach nadliczbowych",
+  "podmiot": "inny:kierownik_komorki_lub_zarzadzajacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "praca_poza_normalnymi_godzinami_bez_dodatku",
+  "warunki": [
+   "konieczna_praca_poza_normalnymi_godzinami"
+  ],
+  "wyjatki_od": [
+   "kp-151_4-2"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_4-2",
+  "przepis": "art. 151^4 § 2",
+  "cytat": "przysługuje prawo do wynagrodzenia oraz dodatku z tytułu pracy w godzinach nadliczbowych w wysokości określonej w art. 151^1 § 1",
+  "podmiot": "inny:kierownik_komorki",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wynagrodzenie_i_dodatek_za_nadgodziny_w_niedziele_i_swieta",
+  "warunki": [
+   "nadgodziny_w_niedziele_lub_swieto",
+   "brak_innego_dnia_wolnego_w_zamian"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_5-1",
+  "przepis": "art. 151^5 § 1",
+  "cytat": "Pracodawca może zobowiązać pracownika do pozostawania poza normalnymi godzinami pracy w gotowości do wykonywania pracy wynikającej z umowy o pracę w zakładzie pracy lub w innym miejscu wyznaczonym przez pracodawcę",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zobowiazanie_pracownika_do_dyzuru",
+  "warunki": [
+   "stosunek_pracy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_5-2",
+  "przepis": "art. 151^5 § 2",
+  "cytat": "Czasu dyżuru nie wlicza się do czasu pracy, jeżeli podczas dyżuru pracownik nie wykonywał pracy.",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "niewliczenie_dyzuru_do_czasu_pracy",
+  "warunki": [
+   "dyzur",
+   "brak_wykonywania_pracy_podczas_dyzuru"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (definicja/strony)]"
+ },
+ {
+  "id": "kp-151_5-2b",
+  "przepis": "art. 151^5 § 2",
+  "cytat": "Czas pełnienia dyżuru nie może naruszać prawa pracownika do odpoczynku, o którym mowa w art. 132 i 133.",
+  "podmiot": "pracodawca",
+  "modalnosc": "zakaz",
+  "czynnosc": "naruszenie_prawa_do_odpoczynku_przez_dyzur",
+  "warunki": [
+   "dyzur"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_5-3",
+  "przepis": "art. 151^5 § 3",
+  "cytat": "pracownikowi przysługuje czas wolny od pracy w wymiarze odpowiadającym długości dyżuru",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "czas_wolny_za_dyzur",
+  "warunki": [
+   "dyzur",
+   "brak_dyzuru_w_domu"
+  ],
+  "wyjatki_od": [
+   "kp-151_5-4"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_5-3b",
+  "przepis": "art. 151^5 § 3",
+  "cytat": "w razie braku możliwości udzielenia czasu wolnego – wynagrodzenie wynikające z jego osobistego zaszeregowania, określonego stawką godzinową lub miesięczną",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wynagrodzenie_za_dyzur",
+  "warunki": [
+   "dyzur",
+   "brak_dyzuru_w_domu",
+   "brak_mozliwosci_udzielenia_czasu_wolnego_za_dyzur"
+  ],
+  "wyjatki_od": [
+   "kp-151_5-4"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_5-4",
+  "przepis": "art. 151^5 § 4",
+  "cytat": "Przepisu § 2 zdanie drugie oraz § 3 nie stosuje się do pracowników zarządzających w imieniu pracodawcy zakładem pracy.",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "pominiecie_ograniczen_dyzuru_wobec_zarzadzajacych",
+  "warunki": [
+   "pracownik_zarzadzajacy_zakladem"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
+ },
+ {
+  "id": "kp-151_6-1",
+  "przepis": "art. 151^6 § 1",
+  "cytat": "pracownikowi przysługuje, oprócz normalnego wynagrodzenia, prawo do dodatku, o którym mowa w art. 151^1 § 1",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "dodatek_za_nadgodziny_przy_ustaniu_stosunku_pracy",
+  "warunki": [
+   "ustanie_stosunku_pracy_przed_koncem_okresu_rozliczeniowego",
+   "praca_ponad_normy_do_dnia_ustania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_6-2",
+  "przepis": "art. 151^6 § 2",
+  "cytat": "Przepis § 1 stosuje się odpowiednio w razie nawiązania stosunku pracy w trakcie okresu rozliczeniowego.",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "dodatek_za_nadgodziny_przy_nawiazaniu_stosunku_pracy",
+  "warunki": [
+   "nawiazanie_stosunku_pracy_w_trakcie_okresu_rozliczeniowego",
+   "praca_ponad_normy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
+ },
+ {
+  "id": "kp-151_7-1",
+  "przepis": "art. 151^7 § 1",
+  "cytat": "Pora nocna obejmuje 8 godzin między godzinami 21^00 a 7^00.",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "definicja_pory_nocnej",
+  "warunki": [
+   "stosunek_pracy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_7-2",
+  "przepis": "art. 151^7 § 2",
+  "cytat": "jest pracującym w nocy",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "kwalifikacja_pracownika_jako_pracujacego_w_nocy",
+  "warunki": [
+   "rozklad_obejmuje_3_godziny_pracy_w_nocy_na_dobe_lub_czwarta_czesc_czasu_pracy_w_nocy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_7-3",
+  "przepis": "art. 151^7 § 3",
+  "cytat": "Czas pracy pracującego w nocy nie może przekraczać 8 godzin na dobę, jeżeli wykonuje prace szczególnie niebezpieczne albo związane z dużym wysiłkiem fizycznym lub umysłowym.",
+  "podmiot": "pracodawca",
+  "modalnosc": "zakaz",
+  "czynnosc": "przekroczenie_8_godzin_pracy_w_nocy",
+  "warunki": [
+   "pracownik_pracujacy_w_nocy",
+   "prace_szczegolnie_niebezpieczne_lub_duzy_wysilek"
+  ],
+  "wyjatki_od": [
+   "kp-151_7-5p1",
+   "kp-151_7-5p2"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_7-4",
+  "przepis": "art. 151^7 § 4",
+  "cytat": "Wykaz prac, o których mowa w § 3, określa pracodawca w porozumieniu z zakładową organizacją związkową",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "okreslenie_wykazu_prac_niebezpiecznych_w_nocy",
+  "warunki": [
+   "zakladowa_organizacja_zwiazkowa_dziala"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_7-5p1",
+  "przepis": "art. 151^7 § 5 pkt 1",
+  "cytat": "pracowników zarządzających w imieniu pracodawcy zakładem pracy",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "przekroczenie_8_godzin_pracy_w_nocy",
+  "warunki": [
+   "pracownik_zarzadzajacy_zakladem"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_7-5p2",
+  "przepis": "art. 151^7 § 5 pkt 2",
+  "cytat": "przypadków konieczności prowadzenia akcji ratowniczej w celu ochrony życia lub zdrowia ludzkiego, ochrony mienia lub środowiska albo usunięcia awarii",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "przekroczenie_8_godzin_pracy_w_nocy",
+  "warunki": [
+   "akcja_ratownicza_lub_usuniecie_awarii"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_7-6",
+  "przepis": "art. 151^7 § 6",
+  "cytat": "pracodawca informuje właściwego okręgowego inspektora pracy o zatrudnianiu pracowników pracujących w nocy",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "informowanie_inspektora_pracy_o_pracujacych_w_nocy",
+  "warunki": [
+   "wniosek_pracownika_pracujacego_w_nocy_o_poinformowanie_inspektora"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_8-1",
+  "przepis": "art. 151^8 § 1",
+  "cytat": "Pracownikowi wykonującemu pracę w porze nocnej przysługuje dodatek do wynagrodzenia za każdą godzinę pracy w porze nocnej w wysokości 20 % stawki godzinowej wynikającej z minimalnego wynagrodzenia za pracę",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "dodatek_za_prace_w_porze_nocnej",
+  "warunki": [
+   "praca_w_porze_nocnej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_8-2",
+  "przepis": "art. 151^8 § 2",
+  "cytat": "dodatek, o którym mowa w § 1, może być zastąpiony ryczałtem, którego wysokość odpowiada przewidywanemu wymiarowi pracy w porze nocnej",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zastapienie_dodatku_nocnego_ryczaltem",
+  "warunki": [
+   "praca_w_porze_nocnej",
+   "praca_stale_poza_zakladem"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_9-1",
+  "przepis": "art. 151^9 § 1",
+  "cytat": "Dniami wolnymi od pracy są niedziele i święta określone w przepisach o dniach wolnych od pracy.",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "definicja_dni_wolnych_od_pracy",
+  "warunki": [
+   "stosunek_pracy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_9-2",
+  "przepis": "art. 151^9 § 2",
+  "cytat": "uważa się pracę wykonywaną między godziną 6^00 w tym dniu a godziną 6^00 w następnym dniu",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "definicja_pracy_w_niedziele_i_swieto",
+  "warunki": [
+   "praca_w_niedziele_i_swieta_wg_art_151_10",
+   "brak_ustalonej_innej_godziny_u_pracodawcy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_10-0",
+  "przepis": "art. 151^10",
+  "cytat": "Praca w niedziele i święta jest dozwolona:",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "praca_w_niedziele_i_swieta",
+  "warunki": [
+   "akcja_ratownicza_lub_usuniecie_awarii"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Katalog pkt 1-11 rozbity na normy z warunkiem; wstęp niesie modalność, pkt 1 warunek."
+ },
+ {
+  "id": "kp-151_10-p2",
+  "przepis": "art. 151^10 pkt 2",
+  "cytat": "w ruchu ciągłym",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "praca_w_niedziele_i_swieta",
+  "warunki": [
+   "praca_w_ruchu_ciaglym"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_10-p3",
+  "przepis": "art. 151^10 pkt 3",
+  "cytat": "przy pracy zmianowej",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "praca_w_niedziele_i_swieta",
+  "warunki": [
+   "praca_zmianowa"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_10-p4",
+  "przepis": "art. 151^10 pkt 4",
+  "cytat": "przy niezbędnych remontach",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "praca_w_niedziele_i_swieta",
+  "warunki": [
+   "niezbedne_remonty"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_10-p5",
+  "przepis": "art. 151^10 pkt 5",
+  "cytat": "w transporcie i w komunikacji",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "praca_w_niedziele_i_swieta",
+  "warunki": [
+   "praca_w_transporcie_i_komunikacji"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_10-p6",
+  "przepis": "art. 151^10 pkt 6",
+  "cytat": "w zakładowych strażach pożarnych i w zakładowych służbach ratowniczych",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "praca_w_niedziele_i_swieta",
+  "warunki": [
+   "praca_w_zakladowej_strazy_lub_sluzbie_ratowniczej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_10-p7",
+  "przepis": "art. 151^10 pkt 7",
+  "cytat": "przy pilnowaniu mienia lub ochronie osób",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "praca_w_niedziele_i_swieta",
+  "warunki": [
+   "pilnowanie_mienia_lub_ochrona_osob"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_10-p8",
+  "przepis": "art. 151^10 pkt 8",
+  "cytat": "w rolnictwie i hodowli",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "praca_w_niedziele_i_swieta",
+  "warunki": [
+   "praca_w_rolnictwie_i_hodowli"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_10-p9",
+  "przepis": "art. 151^10 pkt 9",
+  "cytat": "przy wykonywaniu prac koniecznych ze względu na ich użyteczność społeczną i codzienne potrzeby ludności",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "praca_w_niedziele_i_swieta",
+  "warunki": [
+   "prace_konieczne_ze_wzgledu_na_uzytecznosc_spoleczna"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "sporna",
+  "uwagi": "Wyliczenie lit. b-h pominięte jako przykłady („w szczególności”). [druga lektura: brak_w_drugiej]"
+ },
+ {
+  "id": "kp-151_10-p10",
+  "przepis": "art. 151^10 pkt 10",
+  "cytat": "w stosunku do pracowników zatrudnionych w systemie czasu pracy, w którym praca jest świadczona wyłącznie w piątki, soboty, niedziele i święta",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "praca_w_niedziele_i_swieta",
+  "warunki": [
+   "system_pracy_weekendowej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_10-p11",
+  "przepis": "art. 151^10 pkt 11",
+  "cytat": "przy wykonywaniu prac:",
+  "podmiot": "pracodawca",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "praca_w_niedziele_i_swieta",
+  "warunki": [
+   "uslugi_elektroniczne_odbierane_za_granica_w_dniu_pracy_odbiorcy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Lit. a i b połączone w jeden fakt."
+ },
+ {
+  "id": "kp-151_11-1",
+  "przepis": "art. 151^11 § 1",
+  "cytat": "pracodawca jest obowiązany zapewnić inny dzień wolny od pracy",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "inny_dzien_wolny_za_prace_w_niedziele_lub_swieto",
+  "warunki": [
+   "praca_w_niedziele_i_swieta_w_przypadkach_art_151_10_pkt_1_9_i_11"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_11-1p1",
+  "przepis": "art. 151^11 § 1 pkt 1",
+  "cytat": "w zamian za pracę w niedzielę – w okresie 6 dni kalendarzowych poprzedzających lub następujących po takiej niedzieli",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "inny_dzien_wolny_w_6_dni_od_niedzieli",
+  "warunki": [
+   "praca_w_niedziele_w_przypadkach_art_151_10"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_11-1p2",
+  "przepis": "art. 151^11 § 1 pkt 2",
+  "cytat": "w zamian za pracę w święto – w ciągu okresu rozliczeniowego",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "inny_dzien_wolny_w_okresie_rozliczeniowym_za_swieto",
+  "warunki": [
+   "praca_w_swieto_w_przypadkach_art_151_10"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_11-2",
+  "przepis": "art. 151^11 § 2",
+  "cytat": "pracownikowi przysługuje dzień wolny od pracy do końca okresu rozliczeniowego",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "dzien_wolny_do_konca_okresu_za_prace_w_niedziele",
+  "warunki": [
+   "niemozliwosc_wykorzystania_dnia_wolnego_w_6_dni",
+   "praca_w_niedziele"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_11-2b",
+  "przepis": "art. 151^11 § 2",
+  "cytat": "a w razie braku możliwości udzielenia dnia wolnego od pracy w tym terminie – dodatek do wynagrodzenia w wysokości określonej w art. 151^1 § 1 pkt 1, za każdą godzinę pracy w niedzielę",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "dodatek_100_procent_za_prace_w_niedziele",
+  "warunki": [
+   "niemozliwosc_udzielenia_dnia_wolnego_do_konca_okresu",
+   "praca_w_niedziele"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_11-3",
+  "przepis": "art. 151^11 § 3",
+  "cytat": "pracownikowi przysługuje dodatek do wynagrodzenia w wysokości określonej w art. 151^1 § 1 pkt 1, za każdą godzinę pracy w święto",
+  "podmiot": "pracownik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "dodatek_100_procent_za_prace_w_swieto",
+  "warunki": [
+   "niemozliwosc_wykorzystania_dnia_wolnego_w_okresie_rozliczeniowym",
+   "praca_w_swieto"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_11-4",
+  "przepis": "art. 151^11 § 4",
+  "cytat": "Do pracy w święto przypadające w niedzielę stosuje się przepisy dotyczące pracy w niedzielę.",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "stosowanie_przepisow_o_niedzieli_do_swieta_w_niedziele",
+  "warunki": [
+   "swieto_przypadajace_w_niedziele"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kp-151_12-0",
+  "przepis": "art. 151^12",
+  "cytat": "Pracownik pracujący w niedziele powinien korzystać co najmniej raz na 4 tygodnie z niedzieli wolnej od pracy.",
+  "podmiot": "pracodawca",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zapewnienie_niedzieli_wolnej_raz_na_4_tygodnie",
+  "warunki": [
+   "pracownik_pracujacy_w_niedziele",
+   "brak_system_czasu_pracy_art_144"
+  ],
+  "wyjatki_od": [
+   "kp-144-0"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
+ }
+]

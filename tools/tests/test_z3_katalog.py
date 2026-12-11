@@ -40,8 +40,8 @@ class TestZ3Katalog(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
 
     def test_walidacja_cytatow_0_odrzucen(self):
-        teksty = extract_norms.teksty_artykulow(HTML)
         for p in z3_check.pliki_norm(NORMY):
+            teksty = extract_norms.teksty_artykulow(waliduj_normy.html_dla_pliku(os.path.basename(p), HTML))
             self.assertEqual(waliduj_normy.waliduj(wczytaj(p), teksty), [], p)
 
     def test_walidacja_odrzuca_zmyslony_cytat(self):

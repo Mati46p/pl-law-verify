@@ -1,0 +1,242 @@
+[
+ {
+  "plik": "kp_czas_pracy.json",
+  "numer": 1,
+  "a": "kp-131-1",
+  "b": "kp-131-2",
+  "klasa_z3": "pozorna_wyjatek",
+  "czynnosc": "przekroczenie_48_godzin_tygodniowo",
+  "przepisy": [
+   "art. 131 § 1",
+   "art. 131 § 2"
+  ],
+  "werdykt": "pozorna",
+  "uzasadnienie": "Art. 131 § 2 wprost wylacza § 1 dla pracownikow zarzadzajacych; wyjatek zapisany w tekscie.",
+  "zrodlo": "odczyt"
+ },
+ {
+  "plik": "kp_czas_pracy.json",
+  "numer": 2,
+  "a": "kp-139-1",
+  "b": "kp-139-2",
+  "klasa_z3": "pozorna_wyjatek",
+  "czynnosc": "stosowanie_przerywanego_czasu_pracy",
+  "przepisy": [
+   "art. 139 § 1",
+   "art. 139 § 2"
+  ],
+  "werdykt": "pozorna",
+  "uzasadnienie": "Art. 139 § 2: system przerywanego czasu pracy nie dotyczy pracownika objetego systemami z art. 135-138, 143, 144; to zawezenie uprawnienia z § 1, nie sprzecznosc. Drugi przepis jest wyjatkiem zapisanym w tekscie ('nie dotyczy', 'nie stosuje sie', 'nie orzeka sie, jezeli'); typowanie nie wiaze go polem wyjatki_od, wiec Z3 widzi konflikt.",
+  "zrodlo": "odczyt"
+ },
+ {
+  "plik": "kp_czas_pracy.json",
+  "numer": 3,
+  "a": "kp-151-1b",
+  "b": "kp-151-2",
+  "klasa_z3": "pozorna_wyjatek",
+  "czynnosc": "polecenie_pracy_w_godzinach_nadliczbowych",
+  "przepisy": [
+   "art. 151 § 1",
+   "art. 151 § 2"
+  ],
+  "werdykt": "pozorna",
+  "uzasadnienie": "Art. 151 § 2 wylacza § 1 pkt 2 (szczegolne potrzeby pracodawcy) na stanowiskach z przekroczeniami NDS.",
+  "zrodlo": "odczyt"
+ },
+ {
+  "plik": "kp_czas_pracy.json",
+  "numer": 4,
+  "a": "kp-151-1p2",
+  "b": "kp-151-2",
+  "klasa_z3": "pozorna_wyjatek",
+  "czynnosc": "polecenie_pracy_w_godzinach_nadliczbowych",
+  "przepisy": [
+   "art. 151 § 1 pkt 2",
+   "art. 151 § 2"
+  ],
+  "werdykt": "pozorna",
+  "uzasadnienie": "Jak wyzej: art. 151 § 2 odnosi sie wprost do § 1 pkt 2.",
+  "zrodlo": "odczyt"
+ },
+ {
+  "plik": "kp_czas_pracy.json",
+  "numer": 5,
+  "a": "kp-151_1-1",
+  "b": "kp-151_2-3",
+  "klasa_z3": "pozorna_wyjatek",
+  "czynnosc": "dodatek_za_prace_w_godzinach_nadliczbowych",
+  "przepisy": [
+   "art. 151^1 § 1",
+   "art. 151^2 § 3"
+  ],
+  "werdykt": "pozorna",
+  "uzasadnienie": "Art. 151^2 § 3: dodatek nie przysluguje, gdy udzielono czasu wolnego w zamian; to wylaczenie skutku art. 151^1 § 1. Drugi przepis jest wyjatkiem zapisanym w tekscie ('nie dotyczy', 'nie stosuje sie', 'nie orzeka sie, jezeli'); typowanie nie wiaze go polem wyjatki_od, wiec Z3 widzi konflikt.",
+  "zrodlo": "odczyt"
+ },
+ {
+  "plik": "kp_czas_pracy.json",
+  "numer": 6,
+  "a": "kp-151_7-3",
+  "b": "kp-151_7-5p1",
+  "klasa_z3": "pozorna_wyjatek",
+  "czynnosc": "przekroczenie_8_godzin_pracy_w_nocy",
+  "przepisy": [
+   "art. 151^7 § 3",
+   "art. 151^7 § 5 pkt 1"
+  ],
+  "werdykt": "pozorna",
+  "uzasadnienie": "Art. 151^7 § 5 pkt 1 wylacza § 3 dla pracownikow zarzadzajacych zakladem pracy.",
+  "zrodlo": "odczyt"
+ },
+ {
+  "plik": "kp_czas_pracy.json",
+  "numer": 7,
+  "a": "kp-151_7-3",
+  "b": "kp-151_7-5p2",
+  "klasa_z3": "pozorna_wyjatek",
+  "czynnosc": "przekroczenie_8_godzin_pracy_w_nocy",
+  "przepisy": [
+   "art. 151^7 § 3",
+   "art. 151^7 § 5 pkt 2"
+  ],
+  "werdykt": "pozorna",
+  "uzasadnienie": "Art. 151^7 § 5 pkt 2 wylacza § 3 w razie akcji ratowniczej lub usuwania awarii.",
+  "zrodlo": "odczyt"
+ },
+ {
+  "plik": "kpa_doreczenia_terminy.json",
+  "numer": 1,
+  "a": "kpa-66-3",
+  "b": "kpa-66-4",
+  "klasa_z3": "pozorna_wyjatek",
+  "czynnosc": "zwrot_podania_wnoszacemu",
+  "przepisy": [
+   "art. 66 § 3",
+   "art. 66 § 4"
+  ],
+  "werdykt": "pozorna",
+  "uzasadnienie": "Art. 66 § 4 ('jednak') ogranicza obowiazek zwrotu z § 3, gdy sad uznal sie juz za niewlasciwy.",
+  "zrodlo": "odczyt"
+ },
+ {
+  "plik": "kk_zasady_kary.json",
+  "numer": 1,
+  "a": "kk-37a-1",
+  "b": "kk-37a-2",
+  "klasa_z3": "pozorna_wyjatek",
+  "czynnosc": "orzeczenie_ograniczenia_wolnosci_lub_grzywny_zamiast_pozbawienia_wolnosci",
+  "przepisy": [
+   "art. 37a § 1",
+   "art. 37a § 2"
+  ],
+  "werdykt": "pozorna",
+  "uzasadnienie": "Art. 37a § 2 wylacza § 1 dla sprawcow z art. 64 § 1 i zorganizowanych grup; wyjatek zapisany w tekscie.",
+  "zrodlo": "odczyt"
+ },
+ {
+  "plik": "kk_zasady_kary.json",
+  "numer": 2,
+  "a": "kk-44-1",
+  "b": "kk-44-5",
+  "klasa_z3": "pozorna_wyjatek",
+  "czynnosc": "orzeczenie_przepadku_przedmiotow",
+  "przepisy": [
+   "art. 44 § 1",
+   "art. 44 § 5"
+  ],
+  "werdykt": "pozorna",
+  "uzasadnienie": "Art. 44 § 5: przepadku nie orzeka sie, gdy przedmioty podlegaja zwrotowi; wylaczenie obowiazku z § 1. Drugi przepis jest wyjatkiem zapisanym w tekscie ('nie dotyczy', 'nie stosuje sie', 'nie orzeka sie, jezeli'); typowanie nie wiaze go polem wyjatki_od, wiec Z3 widzi konflikt.",
+  "zrodlo": "odczyt"
+ },
+ {
+  "plik": "kk_zasady_kary.json",
+  "numer": 3,
+  "a": "kk-44a-1",
+  "b": "kk-44a-4",
+  "klasa_z3": "pozorna_wyjatek",
+  "czynnosc": "orzeczenie_przepadku_przedsiebiorstwa",
+  "przepisy": [
+   "art. 44a § 1",
+   "art. 44a § 4"
+  ],
+  "werdykt": "pozorna",
+  "uzasadnienie": "Art. 44a § 4: przepadku nie orzeka sie, gdy byloby niewspolmierne; ograniczenie uprawnienia z § 1. Drugi przepis jest wyjatkiem zapisanym w tekscie ('nie dotyczy', 'nie stosuje sie', 'nie orzeka sie, jezeli'); typowanie nie wiaze go polem wyjatki_od, wiec Z3 widzi konflikt.",
+  "zrodlo": "odczyt"
+ },
+ {
+  "plik": "kk_zasady_kary.json",
+  "numer": 4,
+  "a": "kk-44a-1",
+  "b": "kk-44a-5",
+  "klasa_z3": "pozorna_wyjatek",
+  "czynnosc": "orzeczenie_przepadku_przedsiebiorstwa",
+  "przepisy": [
+   "art. 44a § 1",
+   "art. 44a § 5"
+  ],
+  "werdykt": "pozorna",
+  "uzasadnienie": "Art. 44a § 5: przepadku nie orzeka sie, gdy szkoda lub korzysc nie sa znaczne; ograniczenie uprawnienia z § 1. Drugi przepis jest wyjatkiem zapisanym w tekscie ('nie dotyczy', 'nie stosuje sie', 'nie orzeka sie, jezeli'); typowanie nie wiaze go polem wyjatki_od, wiec Z3 widzi konflikt.",
+  "zrodlo": "odczyt"
+ },
+ {
+  "plik": "kk_zasady_kary.json",
+  "numer": 5,
+  "a": "kk-44b-1",
+  "b": "kk-44b-5p1",
+  "klasa_z3": "pozorna_wyjatek",
+  "czynnosc": "orzeczenie_przepadku_pojazdu_mechanicznego",
+  "przepisy": [
+   "art. 44b § 1",
+   "art. 44b § 5 pkt 1"
+  ],
+  "werdykt": "pozorna",
+  "uzasadnienie": "Art. 44b § 5 pkt 1: przepadku nie orzeka sie, gdy pojazd nie byl wylaczna wlasnoscia sprawcy; wylaczenie. Drugi przepis jest wyjatkiem zapisanym w tekscie ('nie dotyczy', 'nie stosuje sie', 'nie orzeka sie, jezeli'); typowanie nie wiaze go polem wyjatki_od, wiec Z3 widzi konflikt.",
+  "zrodlo": "odczyt"
+ },
+ {
+  "plik": "kk_zasady_kary.json",
+  "numer": 6,
+  "a": "kk-44b-1",
+  "b": "kk-44b-5p2",
+  "klasa_z3": "pozorna_wyjatek",
+  "czynnosc": "orzeczenie_przepadku_pojazdu_mechanicznego",
+  "przepisy": [
+   "art. 44b § 1",
+   "art. 44b § 5 pkt 2"
+  ],
+  "werdykt": "pozorna",
+  "uzasadnienie": "Art. 44b § 5 pkt 2: przepadku nie orzeka sie, gdy jest niemozliwy lub niecelowy; wylaczenie. Drugi przepis jest wyjatkiem zapisanym w tekscie ('nie dotyczy', 'nie stosuje sie', 'nie orzeka sie, jezeli'); typowanie nie wiaze go polem wyjatki_od, wiec Z3 widzi konflikt.",
+  "zrodlo": "odczyt"
+ },
+ {
+  "plik": "kk_zasady_kary.json",
+  "numer": 7,
+  "a": "kk-44b-1a",
+  "b": "kk-44b-5p1",
+  "klasa_z3": "pozorna_wyjatek",
+  "czynnosc": "orzeczenie_przepadku_pojazdu_mechanicznego",
+  "przepisy": [
+   "art. 44b § 1a",
+   "art. 44b § 5 pkt 1"
+  ],
+  "werdykt": "pozorna",
+  "uzasadnienie": "Art. 44b § 5 pkt 1 wylacza obowiazek z § 1a przy braku wylacznej wlasnosci sprawcy. Drugi przepis jest wyjatkiem zapisanym w tekscie ('nie dotyczy', 'nie stosuje sie', 'nie orzeka sie, jezeli'); typowanie nie wiaze go polem wyjatki_od, wiec Z3 widzi konflikt.",
+  "zrodlo": "odczyt"
+ },
+ {
+  "plik": "kk_zasady_kary.json",
+  "numer": 8,
+  "a": "kk-44b-1a",
+  "b": "kk-44b-5p2",
+  "klasa_z3": "pozorna_wyjatek",
+  "czynnosc": "orzeczenie_przepadku_pojazdu_mechanicznego",
+  "przepisy": [
+   "art. 44b § 1a",
+   "art. 44b § 5 pkt 2"
+  ],
+  "werdykt": "pozorna",
+  "uzasadnienie": "Art. 44b § 5 pkt 2 wylacza obowiazek z § 1a, gdy przepadek niemozliwy lub niecelowy. Drugi przepis jest wyjatkiem zapisanym w tekscie ('nie dotyczy', 'nie stosuje sie', 'nie orzeka sie, jezeli'); typowanie nie wiaze go polem wyjatki_od, wiec Z3 widzi konflikt.",
+  "zrodlo": "odczyt"
+ }
+]

@@ -1,0 +1,455 @@
+{
+ "seed": 20261211,
+ "przepisow_na_kodeks": 40,
+ "kodeksy": {
+  "kp": {
+   "przepisow_w_probce": 40,
+   "przepisow_z_normami": 38,
+   "normy_pierwszej_w_probce": 41,
+   "normy_drugiej_w_probce": 46,
+   "zgodne": 31,
+   "odsetek_zgodnych": 75.6,
+   "zgodnosc_rodzaju_pct": 82.9,
+   "zgodnosc_podmiotu_pct": 75.6,
+   "przepisy_w_pelni_zgodne": 23,
+   "sporne": [
+    "kp-129-4p2b",
+    "kp-130-2",
+    "kp-132-2p1",
+    "kp-134-2",
+    "kp-151-2_1",
+    "kp-151_5-2",
+    "kp-151_5-4",
+    "kp-151_6-2",
+    "kp-151_10-p9",
+    "kp-151_12-0"
+   ],
+   "niezgodnosci": [
+    {
+     "id": "kp-129-4p2b",
+     "przepis": "art. 129 § 4 pkt 2",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "kompetencja",
+      "podmiot": "pracownik",
+      "czynnosc": "ustalenie_rozkladu_czasu_pracy_przez_pracownika"
+     },
+     "druga": null
+    },
+    {
+     "id": "kp-130-2",
+     "przepis": "art. 130 § 2",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "definicja",
+      "podmiot": "inny:ogol_adresatow",
+      "czynnosc": "obnizenie_wymiaru_czasu_pracy_o_swieto"
+     },
+     "druga": {
+      "modalnosc": "definicja",
+      "podmiot": "strony",
+      "czynnosc": "obnizenie_wymiaru_czasu_pracy_o_swieto"
+     }
+    },
+    {
+     "id": "kp-132-2p1",
+     "przepis": "art. 132 § 2 pkt 1",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "uprawnienie",
+      "podmiot": "pracodawca",
+      "czynnosc": "pominiecie_odpoczynku_dobowego"
+     },
+     "druga": null
+    },
+    {
+     "id": "kp-134-2",
+     "przepis": "art. 134 § 2",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "obowiazek",
+      "podmiot": "pracodawca",
+      "czynnosc": "wliczenie_przerw_do_czasu_pracy"
+     },
+     "druga": null
+    },
+    {
+     "id": "kp-151-2_1",
+     "przepis": "art. 151 § 2^1",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "definicja",
+      "podmiot": "inny:ogol_adresatow",
+      "czynnosc": "niekwalifikowanie_odpracowania_zwolnienia_jako_nadliczbowej"
+     },
+     "druga": {
+      "modalnosc": "definicja",
+      "podmiot": "strony",
+      "czynnosc": "odpracowanie_zwolnienia_nie_jest_nadgodzinami"
+     }
+    },
+    {
+     "id": "kp-151_5-2",
+     "przepis": "art. 151^5 § 2",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "definicja",
+      "podmiot": "inny:ogol_adresatow",
+      "czynnosc": "niewliczenie_dyzuru_do_czasu_pracy"
+     },
+     "druga": {
+      "modalnosc": "definicja",
+      "podmiot": "strony",
+      "czynnosc": "niewliczanie_dyzuru_do_czasu_pracy"
+     }
+    },
+    {
+     "id": "kp-151_5-4",
+     "przepis": "art. 151^5 § 4",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "uprawnienie",
+      "podmiot": "pracodawca",
+      "czynnosc": "pominiecie_ograniczen_dyzuru_wobec_zarzadzajacych"
+     },
+     "druga": null
+    },
+    {
+     "id": "kp-151_6-2",
+     "przepis": "art. 151^6 § 2",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "uprawnienie",
+      "podmiot": "pracownik",
+      "czynnosc": "dodatek_za_nadgodziny_przy_nawiazaniu_stosunku_pracy"
+     },
+     "druga": null
+    },
+    {
+     "id": "kp-151_10-p9",
+     "przepis": "art. 151^10 pkt 9",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "uprawnienie",
+      "podmiot": "pracodawca",
+      "czynnosc": "praca_w_niedziele_i_swieta"
+     },
+     "druga": null
+    },
+    {
+     "id": "kp-151_12-0",
+     "przepis": "art. 151^12",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "obowiazek",
+      "podmiot": "pracodawca",
+      "czynnosc": "zapewnienie_niedzieli_wolnej_raz_na_4_tygodnie"
+     },
+     "druga": null
+    }
+   ],
+   "pominiete_w_pierwszej": [
+    {
+     "przepis": "art. 132 § 2 pkt 1",
+     "modalnosc": "definicja",
+     "podmiot": "pracownik",
+     "czynnosc": "wylaczenie_odpoczynku_dobowego",
+     "cytat": "pracowników zarządzających w imieniu pracodawcy zakładem pracy"
+    },
+    {
+     "przepis": "art. 134 § 2",
+     "modalnosc": "definicja",
+     "podmiot": "strony",
+     "czynnosc": "wliczenie_przerw_do_czasu_pracy",
+     "cytat": "wlicza się do czasu pracy"
+    },
+    {
+     "przepis": "art. 148^1 § 6",
+     "modalnosc": "definicja",
+     "podmiot": "strony",
+     "czynnosc": "stosowanie_odpowiednie_art_186_4",
+     "cytat": "stosuje się odpowiednio art. 186^4"
+    },
+    {
+     "przepis": "art. 150 § 7",
+     "modalnosc": "definicja",
+     "podmiot": "strony",
+     "czynnosc": "stosowanie_odpowiednie_art_104_3_do_obwieszczenia",
+     "cytat": "stosuje się odpowiednio art. 104^3"
+    },
+    {
+     "przepis": "art. 151^1 § 1 pkt 1 lit. c",
+     "modalnosc": "uprawnienie",
+     "podmiot": "pracownik",
+     "czynnosc": "dodatek_100_procent_za_nadgodziny",
+     "cytat": "w dniu wolnym od pracy udzielonym pracownikowi w zamian za pracę w niedzielę lub w święto"
+    },
+    {
+     "przepis": "art. 151^5 § 4",
+     "modalnosc": "definicja",
+     "podmiot": "pracownik",
+     "czynnosc": "wylaczenie_odpoczynku_i_czasu_wolnego_za_dyzur",
+     "cytat": "nie stosuje się do pracowników zarządzających w imieniu pracodawcy zakładem pracy"
+    },
+    {
+     "przepis": "art. 151^6 § 2",
+     "modalnosc": "definicja",
+     "podmiot": "strony",
+     "czynnosc": "stosowanie_odpowiednie_dodatku_przy_nawiazaniu_stosunku_pracy",
+     "cytat": "Przepis § 1 stosuje się odpowiednio w razie nawiązania stosunku pracy w trakcie okresu rozliczeniowego"
+    },
+    {
+     "przepis": "art. 151^10 pkt 9 lit. c",
+     "modalnosc": "uprawnienie",
+     "podmiot": "pracodawca",
+     "czynnosc": "praca_w_niedziele_i_swieta",
+     "cytat": "gastronomii"
+    },
+    {
+     "przepis": "art. 151^10 pkt 9 lit. e",
+     "modalnosc": "uprawnienie",
+     "podmiot": "pracodawca",
+     "czynnosc": "praca_w_niedziele_i_swieta",
+     "cytat": "jednostkach gospodarki komunalnej"
+    },
+    {
+     "przepis": "art. 151^10 pkt 9 lit. g",
+     "modalnosc": "uprawnienie",
+     "podmiot": "pracodawca",
+     "czynnosc": "praca_w_niedziele_i_swieta",
+     "cytat": "jednostkach organizacyjnych pomocy społecznej oraz jednostkach organizacyjnych wspierania rodziny i systemu pieczy zastępczej zapewniających całodobową opiekę"
+    },
+    {
+     "przepis": "art. 151^10 pkt 11 lit. a",
+     "modalnosc": "uprawnienie",
+     "podmiot": "pracodawca",
+     "czynnosc": "praca_w_niedziele_i_swieta",
+     "cytat": "polegających na świadczeniu usług z wykorzystaniem środków komunikacji elektronicznej"
+    },
+    {
+     "przepis": "art. 151^12",
+     "modalnosc": "uprawnienie",
+     "podmiot": "pracownik",
+     "czynnosc": "niedziela_wolna_raz_na_4_tygodnie",
+     "cytat": "Pracownik pracujący w niedziele powinien korzystać co najmniej raz na 4 tygodnie z niedzieli wolnej od pracy"
+    }
+   ],
+   "plik": "kp_czas_pracy.json"
+  },
+  "kpa": {
+   "przepisow_w_probce": 40,
+   "przepisow_z_normami": 39,
+   "normy_pierwszej_w_probce": 43,
+   "normy_drugiej_w_probce": 46,
+   "zgodne": 40,
+   "odsetek_zgodnych": 93.0,
+   "zgodnosc_rodzaju_pct": 95.3,
+   "zgodnosc_podmiotu_pct": 93.0,
+   "przepisy_w_pelni_zgodne": 33,
+   "sporne": [
+    "kpa-40-3b",
+    "kpa-63-2",
+    "kpa-63-2b"
+   ],
+   "niezgodnosci": [
+    {
+     "id": "kpa-40-3b",
+     "przepis": "art. 40 § 3",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "uprawnienie",
+      "podmiot": "strona",
+      "czynnosc": "wskazanie_jednej_strony_do_odbioru_pism"
+     },
+     "druga": null
+    },
+    {
+     "id": "kpa-63-2",
+     "przepis": "art. 63 § 2",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "obowiazek",
+      "podmiot": "strona",
+      "czynnosc": "wskazanie_w_podaniu_osoby_i_adresu"
+     },
+     "druga": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:wnoszacy_podanie",
+      "czynnosc": "zawrzec_w_podaniu_osobe_adres_i_zadanie"
+     }
+    },
+    {
+     "id": "kpa-63-2b",
+     "przepis": "art. 63 § 2",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "obowiazek",
+      "podmiot": "strona",
+      "czynnosc": "zawarcie_w_podaniu_zadania_i_spelnienie_wymagan_szczegolnych"
+     },
+     "druga": null
+    }
+   ],
+   "pominiete_w_pierwszej": [
+    {
+     "przepis": "art. 39^3 § 2",
+     "modalnosc": "obowiazek",
+     "podmiot": "organ",
+     "czynnosc": "zamiescic_w_wydruku_informacje_o_formie_elektronicznej_i_identyfikator",
+     "cytat": "Wydruk pisma, o którym mowa w § 1, zawiera"
+    },
+    {
+     "przepis": "art. 54 § 1",
+     "modalnosc": "obowiazek",
+     "podmiot": "organ",
+     "czynnosc": "wskazac_w_wezwaniu_wymagane_elementy",
+     "cytat": "W wezwaniu należy wskazać"
+    },
+    {
+     "przepis": "art. 56 § 1",
+     "modalnosc": "obowiazek",
+     "podmiot": "organ",
+     "czynnosc": "przyznac_koszty_osobistego_stawiennictwa_stron",
+     "cytat": "Dotyczy to również kosztów osobistego stawiennictwa stron, gdy postępowanie zostało wszczęte z urzędu albo gdy strona bez swojej winy została błędnie wezwana do stawienia się"
+    },
+    {
+     "przepis": "art. 66a § 2",
+     "modalnosc": "obowiazek",
+     "podmiot": "organ",
+     "czynnosc": "wskazac_w_metryce_osoby_i_czynnosci",
+     "cytat": "W treści metryki sprawy wskazuje się wszystkie osoby, które uczestniczyły w podejmowaniu czynności w postępowaniu administracyjnym oraz określa się wszystkie podejmowane przez te osoby czynności"
+    },
+    {
+     "przepis": "art. 66a § 5",
+     "modalnosc": "kompetencja",
+     "podmiot": "inny:minister_wlasciwy_do_spraw_administracji_publicznej",
+     "czynnosc": "okreslic_rozporzadzeniem_rodzaje_spraw_wylaczone_z_metryki",
+     "cytat": "Minister właściwy do spraw administracji publicznej określa, w drodze rozporządzenia, rodzaje spraw, w których obowiązek prowadzenia metryki sprawy jest wyłączony"
+    }
+   ],
+   "plik": "kpa_doreczenia_terminy.json"
+  },
+  "kk": {
+   "przepisow_w_probce": 40,
+   "przepisow_z_normami": 36,
+   "normy_pierwszej_w_probce": 34,
+   "normy_drugiej_w_probce": 33,
+   "zgodne": 28,
+   "odsetek_zgodnych": 82.4,
+   "zgodnosc_rodzaju_pct": 85.3,
+   "zgodnosc_podmiotu_pct": 82.4,
+   "przepisy_w_pelni_zgodne": 30,
+   "sporne": [
+    "kk-7-1",
+    "kk-22-1",
+    "kk-32-p1",
+    "kk-34-1ap1",
+    "kk-34-1ap4",
+    "kk-39-p9"
+   ],
+   "niezgodnosci": [
+    {
+     "id": "kk-7-1",
+     "przepis": "art. 7 § 1",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "definicja",
+      "podmiot": "inny:ogol_adresatow",
+      "czynnosc": "klasyfikacja_przestepstwa"
+     },
+     "druga": null
+    },
+    {
+     "id": "kk-22-1",
+     "przepis": "art. 22 § 1",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "definicja",
+      "podmiot": "sprawca",
+      "czynnosc": "odpowiedzialnosc_podzegacza_lub_pomocnika_jak_za_usilowanie"
+     },
+     "druga": {
+      "modalnosc": "definicja",
+      "podmiot": "inny:podzegacz_lub_pomocnik",
+      "czynnosc": "odpowiedzialnosc_jak_za_usilowanie"
+     }
+    },
+    {
+     "id": "kk-32-p1",
+     "przepis": "art. 32 pkt 1",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "definicja",
+      "podmiot": "inny:ogol_adresatow",
+      "czynnosc": "rodzaj_kary_grzywna"
+     },
+     "druga": null
+    },
+    {
+     "id": "kk-34-1ap1",
+     "przepis": "art. 34 § 1a pkt 1",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:skazany",
+      "czynnosc": "wykonywanie_nieodplatnej_kontrolowanej_pracy_na_cele_spoleczne"
+     },
+     "druga": null
+    },
+    {
+     "id": "kk-34-1ap4",
+     "przepis": "art. 34 § 1a pkt 4",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "obowiazek",
+      "podmiot": "inny:skazany",
+      "czynnosc": "potracenie_wynagrodzenia_na_cel_spoleczny"
+     },
+     "druga": null
+    },
+    {
+     "id": "kk-39-p9",
+     "przepis": "art. 39 pkt 9",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "definicja",
+      "podmiot": "inny:ogol_adresatow",
+      "czynnosc": "rodzaj_srodka_karnego_degradacja"
+     },
+     "druga": null
+    }
+   ],
+   "pominiete_w_pierwszej": [
+    {
+     "przepis": "art. 11 § 3",
+     "modalnosc": "uprawnienie",
+     "podmiot": "sąd",
+     "czynnosc": "orzeczenie_innych_srodkow_z_zbiegajacych_sie_przepisow",
+     "cytat": "co nie stoi na przeszkodzie orzeczeniu innych środków przewidzianych w ustawie na podstawie wszystkich zbiegających się przepisów"
+    },
+    {
+     "przepis": "art. 41a § 3a",
+     "modalnosc": "obowiazek",
+     "podmiot": "sąd",
+     "czynnosc": "orzeczenie_zakazu_zblizania_sie_do_pokrzywdzonego",
+     "cytat": "sąd orzeka na ten sam okres zakaz zbliżania się do pokrzywdzonego"
+    },
+    {
+     "przepis": "art. 41b § 5",
+     "modalnosc": "uprawnienie",
+     "podmiot": "sąd",
+     "czynnosc": "orzeczenie_obowiazku_stawiennictwa_po_uplywie_okresu_dozoru",
+     "cytat": "sąd może orzec, że po upływie okresu, na który orzeczono obowiązek określony w § 3, skazany będzie obowiązany do stawiennictwa w czasie trwania niektórych imprez masowych objętych zakazem w jednostce organizacyjnej Policji lub w miejscu określonym"
+    },
+    {
+     "przepis": "art. 41b § 7",
+     "modalnosc": "obowiazek",
+     "podmiot": "sąd",
+     "czynnosc": "orzeczenie_obowiazku_stawiennictwa_zamiast_dozoru",
+     "cytat": "w miejsce tego obowiązku orzeka się obowiązek stawiennictwa skazanego w czasie trwania niektórych imprez masowych objętych zakazem"
+    }
+   ],
+   "plik": "kk_zasady_kary.json"
+  }
+ }
+}

@@ -1,0 +1,166 @@
+[
+ {
+  "a": "kp-131-1",
+  "b": "kp-131-2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "przekroczenie_48_godzin_tygodniowo",
+  "podmiot": "pracodawca",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 131 § 1",
+   "art. 131 § 2"
+  ],
+  "model": {
+   "pracownik_zarzadzajacy_zakladem": true,
+   "stosunek_pracy": true
+  },
+  "cytaty": [
+   "Tygodniowy czas pracy łącznie z godzinami nadliczbowymi nie może przekraczać przeciętnie 48 godzin w przyjętym okresie rozliczeniowym",
+   "Ograniczenie przewidziane w § 1 nie dotyczy pracowników zarządzających w imieniu pracodawcy zakładem pracy."
+  ]
+ },
+ {
+  "a": "kp-139-1",
+  "b": "kp-139-2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "stosowanie_przerywanego_czasu_pracy",
+  "podmiot": "pracodawca",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 139 § 1",
+   "art. 139 § 2"
+  ],
+  "model": {
+   "pracownik_objety_systemem_czasu_pracy_z_art_135_138_143_144": true,
+   "uzasadnienie_rodzajem_pracy_lub_organizacja": true
+  },
+  "cytaty": [
+   "może być stosowany system przerywanego czasu pracy według z góry ustalonego rozkładu przewidującego niewięcej niż jedną przerwę w pracy w ciągu doby, trwającą niedłużej niż 5 godzin",
+   "Systemu przerywanego czasu pracy nie stosuje się do pracownika objętego systemem czasu pracy, o którym mowa w art. 135–138, 143 i 144."
+  ]
+ },
+ {
+  "a": "kp-151-1b",
+  "b": "kp-151-2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "polecenie_pracy_w_godzinach_nadliczbowych",
+  "podmiot": "pracodawca",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 151 § 1",
+   "art. 151 § 2"
+  ],
+  "model": {
+   "akcja_ratownicza_lub_usuniecie_awarii": true,
+   "stanowisko_z_przekroczeniem_dopuszczalnych_stezen_czynnikow_szkodliwych": true,
+   "szczegolne_potrzeby_pracodawcy": true
+  },
+  "cytaty": [
+   "Praca w godzinach nadliczbowych jest dopuszczalna w razie:",
+   "Przepisu § 1 pkt 2 nie stosuje się do pracowników zatrudnionych na stanowiskach pracy, na których występują przekroczenia najwyższych dopuszczalnych stężeń lub natężeń czynników szkodliwych dla zdrowia."
+  ]
+ },
+ {
+  "a": "kp-151-1p2",
+  "b": "kp-151-2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "polecenie_pracy_w_godzinach_nadliczbowych",
+  "podmiot": "pracodawca",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 151 § 1 pkt 2",
+   "art. 151 § 2"
+  ],
+  "model": {
+   "stanowisko_z_przekroczeniem_dopuszczalnych_stezen_czynnikow_szkodliwych": true,
+   "szczegolne_potrzeby_pracodawcy": true
+  },
+  "cytaty": [
+   "szczególnych potrzeb pracodawcy",
+   "Przepisu § 1 pkt 2 nie stosuje się do pracowników zatrudnionych na stanowiskach pracy, na których występują przekroczenia najwyższych dopuszczalnych stężeń lub natężeń czynników szkodliwych dla zdrowia."
+  ]
+ },
+ {
+  "a": "kp-151_1-1",
+  "b": "kp-151_2-3",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "dodatek_za_prace_w_godzinach_nadliczbowych",
+  "podmiot": "pracownik",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 151^1 § 1",
+   "art. 151^2 § 3"
+  ],
+  "model": {
+   "praca_w_godzinach_nadliczbowych": true,
+   "udzielony_czas_wolny_w_zamian_za_nadgodziny": true
+  },
+  "cytaty": [
+   "Za pracę w godzinach nadliczbowych, oprócz normalnego wynagrodzenia, przysługuje dodatek w wysokości:",
+   "pracownikowi nie przysługuje dodatek za pracę w godzinach nadliczbowych"
+  ]
+ },
+ {
+  "a": "kp-151_7-3",
+  "b": "kp-151_7-5p1",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "przekroczenie_8_godzin_pracy_w_nocy",
+  "podmiot": "pracodawca",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 151^7 § 3",
+   "art. 151^7 § 5 pkt 1"
+  ],
+  "model": {
+   "prace_szczegolnie_niebezpieczne_lub_duzy_wysilek": true,
+   "pracownik_pracujacy_w_nocy": true,
+   "pracownik_zarzadzajacy_zakladem": true
+  },
+  "cytaty": [
+   "Czas pracy pracującego w nocy nie może przekraczać 8 godzin na dobę, jeżeli wykonuje prace szczególnie niebezpieczne albo związane z dużym wysiłkiem fizycznym lub umysłowym.",
+   "pracowników zarządzających w imieniu pracodawcy zakładem pracy"
+  ]
+ },
+ {
+  "a": "kp-151_7-3",
+  "b": "kp-151_7-5p2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "przekroczenie_8_godzin_pracy_w_nocy",
+  "podmiot": "pracodawca",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 151^7 § 3",
+   "art. 151^7 § 5 pkt 2"
+  ],
+  "model": {
+   "akcja_ratownicza_lub_usuniecie_awarii": true,
+   "prace_szczegolnie_niebezpieczne_lub_duzy_wysilek": true,
+   "pracownik_pracujacy_w_nocy": true
+  },
+  "cytaty": [
+   "Czas pracy pracującego w nocy nie może przekraczać 8 godzin na dobę, jeżeli wykonuje prace szczególnie niebezpieczne albo związane z dużym wysiłkiem fizycznym lub umysłowym.",
+   "przypadków konieczności prowadzenia akcji ratowniczej w celu ochrony życia lub zdrowia ludzkiego, ochrony mienia lub środowiska albo usunięcia awarii"
+  ]
+ }
+]

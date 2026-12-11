@@ -33,6 +33,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from baza.dane import ELI_KC, normalizuj_eli  # noqa: E402
 from gen_lean import czysc_cytat  # noqa: E402
+import normy_kodeksy  # noqa: E402
 
 KORZEN = Path(__file__).resolve().parent.parent
 # Skroty dopasowywane po tytule (male litery, bez kropki koncowej): tytul konczy sie ' r. - <fraza>' i nie jest nowelizacja.
@@ -145,7 +146,7 @@ def id_sprzecznosci(c):
     return hashlib.sha1(surowe.encode("utf-8")).hexdigest()[:12]
 
 
-def zbuduj_sprzecznosci(kandydaci, twierdzenia=None, plik="NormsKC.lean", przestrzen=""):
+def zbuduj_sprzecznosci(kandydaci, twierdzenia=None, plik="NormsKC.lean", przestrzen="", eli=""):
     """(sprzecznosci, pozorne): klasa `pozorna_*` (wyjatek, lex specialis) to nie sprzecznosc.
     Numer twierdzenia k = pozycja kandydata od 1 (jak w gen_norms_lean); `twierdzenia` = nazwy z modulu `plik`;
     `przestrzen` (np. "PlLaw.UmowyKC") poprzedza nazwe w polu twierdzenieLean."""
@@ -159,7 +160,7 @@ def zbuduj_sprzecznosci(kandydaci, twierdzenia=None, plik="NormsKC.lean", przest
                "modalnosci": list(c.get("modalnosci") or []), "przepisy": list(c.get("przepisy") or []),
                "cytaty": list(c.get("cytaty") or []),
                "model_z3": {k: bool(v) for k, v in (c.get("model") or {}).items()},
-               "eli": c.get("eli") or ELI_KC,
+               "eli": c.get("eli") or eli or ELI_KC,
                "zrodlo": "dowod_lean" if lean else "mechaniczne", "twierdzenieLean": lean}
         if rek["id"] not in widziane:
             widziane.add(rek["id"])
@@ -267,6 +268,11 @@ def eksportuj(wejscie, wyjscie, korzen=KORZEN, dane_akty=None):
     sprz_u, poz_u = zbuduj_sprzecznosci(wczytaj(wejscie / "z3" / "kc_ksiega3_umowy.json", []),
                                         plik="NormsKCUmowy.lean", przestrzen="PlLaw.UmowyKC")
     sprzecznosci, pozorne = sprzecznosci + sprz_u, pozorne + poz_u
+    # piloty poza KC (Refs #41): KP, KPA, KK; kandydaci z results/z3, twierdzenia w PlLaw/Norms<KOD>.lean (zrodlo=dowod_lean)
+    for k in normy_kodeksy.KODEKSY:
+        sp_k, po_k = zbuduj_sprzecznosci(wczytaj(wejscie / "z3" / normy_kodeksy.modul(k["modul"]).PLIK, []),
+                                         plik=Path(k["lean"]).name, przestrzen=k["przestrzen"], eli=k["eli"])
+        sprzecznosci, pozorne = sprzecznosci + sp_k, pozorne + po_k
     graf = wczytaj(wejscie / "graph.json", {})
     po_akcie = {}
     for w in wnioski:

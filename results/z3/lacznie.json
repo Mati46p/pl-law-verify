@@ -505,5 +505,390 @@
    "Do odpowiedzialności za wady dzieła stosuje się odpowiednio przepisy o rękojmi przy sprzedaży.",
    "Odpowiedzialność przyjmującego zamówienie jest wyłączona, jeżeli wada dzieła powstała z przyczyny tkwiącej w materiale dostarczonym przez zamawiającego."
   ]
+ },
+ {
+  "a": "kk-37a-1",
+  "b": "kk-37a-2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "orzeczenie_ograniczenia_wolnosci_lub_grzywny_zamiast_pozbawienia_wolnosci",
+  "podmiot": "sąd",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 37a § 1",
+   "art. 37a § 2"
+  ],
+  "model": {
+   "przestepstwo_zagrozone_tylko_pozbawieniem_wolnosci_do_8_lat": true,
+   "sprawca_dzialajacy_w_zorganizowanej_grupie_lub_terrorystyczny_lub_art_178a_par_4": true,
+   "sprawca_okreslony_w_art_64_par_1": true,
+   "wymierzona_kara_pozbawienia_wolnosci_nie_surowsza_od_roku": true
+  },
+  "cytaty": [
+   "sąd może zamiast tej kary orzec karę ograniczenia wolności nie niższą od 4 miesięcy albo grzywnę nie niższą od 150 stawek dziennych",
+   "Przepisu § 1 nie stosuje się do sprawców określonych w art. 64 § 1"
+  ]
+ },
+ {
+  "a": "kk-44-1",
+  "b": "kk-44-5",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "orzeczenie_przepadku_przedmiotow",
+  "podmiot": "sąd",
+  "modalnosci": [
+   "obowiazek",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 44 § 1",
+   "art. 44 § 5"
+  ],
+  "model": {
+   "przedmioty_pochodzace_bezposrednio_z_przestepstwa": true,
+   "przedmioty_podlegaja_zwrotowi_pokrzywdzonemu_lub_uprawnionemu": true
+  },
+  "cytaty": [
+   "Sąd orzeka przepadek przedmiotów pochodzących bezpośrednio z przestępstwa.",
+   "Przepadku przedmiotów określonych w § 1 lub 2 nie orzeka się, jeżeli podlegają one zwrotowi pokrzywdzonemu lub innemu uprawnionemu podmiotowi."
+  ]
+ },
+ {
+  "a": "kk-44a-1",
+  "b": "kk-44a-4",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "orzeczenie_przepadku_przedsiebiorstwa",
+  "podmiot": "sąd",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 44a § 1",
+   "art. 44a § 4"
+  ],
+  "model": {
+   "przedsiebiorstwo_sprawcy_sluzylo_do_przestepstwa_lub_ukrycia_korzysci": true,
+   "przepadek_niewspolmierny_do_wagi_przestepstwa_stopnia_zawinienia_lub_motywacji_wlasciciela": true,
+   "skazanie_za_przestepstwo_z_korzyscia_majatkowa_znacznej_wartosci": true,
+   "szkoda_lub_ukryta_korzysc_nieznaczna_wobec_rozmiaru_dzialalnosci_przedsiebiorstwa": false
+  },
+  "cytaty": [
+   "sąd może orzec przepadek przedsiębiorstwa stanowiącego własność sprawcy albo jego równowartości, jeżeli przedsiębiorstwo służyło do popełnienia tego przestępstwa lub ukrycia osiągniętej z niego korzyści.",
+   "Przepadku, o którym mowa w § 1 i 2, nie orzeka się, jeżeli byłoby to niewspółmierne do wagi popełnionego przestępstwa"
+  ]
+ },
+ {
+  "a": "kk-44a-1",
+  "b": "kk-44a-5",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "orzeczenie_przepadku_przedsiebiorstwa",
+  "podmiot": "sąd",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 44a § 1",
+   "art. 44a § 5"
+  ],
+  "model": {
+   "przedsiebiorstwo_sprawcy_sluzylo_do_przestepstwa_lub_ukrycia_korzysci": true,
+   "przepadek_niewspolmierny_do_wagi_przestepstwa_stopnia_zawinienia_lub_motywacji_wlasciciela": false,
+   "skazanie_za_przestepstwo_z_korzyscia_majatkowa_znacznej_wartosci": true,
+   "szkoda_lub_ukryta_korzysc_nieznaczna_wobec_rozmiaru_dzialalnosci_przedsiebiorstwa": true
+  },
+  "cytaty": [
+   "sąd może orzec przepadek przedsiębiorstwa stanowiącego własność sprawcy albo jego równowartości, jeżeli przedsiębiorstwo służyło do popełnienia tego przestępstwa lub ukrycia osiągniętej z niego korzyści.",
+   "Przepadku, o którym mowa w § 1 i 2, nie orzeka się, jeżeli szkoda wyrządzona przestępstwem lub wartość ukrytej korzyści nie jest znaczna wobec rozmiaru działalności przedsiębiorstwa."
+  ]
+ },
+ {
+  "a": "kk-44b-1",
+  "b": "kk-44b-5p1",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "orzeczenie_przepadku_pojazdu_mechanicznego",
+  "podmiot": "sąd",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 44b § 1",
+   "art. 44b § 5 pkt 1"
+  ],
+  "model": {
+   "pojazd_nie_stanowil_wylacznej_wlasnosci_sprawcy": true,
+   "przepadek_niemozliwy_lub_niecelowy": false,
+   "skazanie_za_przestepstwo_z_art_178a_178c_178d_lub_244_niezastosowanie_sie_do_zakazu": true
+  },
+  "cytaty": [
+   "sąd może orzec przepadek pojazdu mechanicznego prowadzonego przez sprawcę w ruchu lądowym, wodnym lub powietrznym",
+   "w czasie popełnienia przestępstwa pojazd mechaniczny nie stanowił wyłącznej własności sprawcy"
+  ]
+ },
+ {
+  "a": "kk-44b-1",
+  "b": "kk-44b-5p2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "orzeczenie_przepadku_pojazdu_mechanicznego",
+  "podmiot": "sąd",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 44b § 1",
+   "art. 44b § 5 pkt 2"
+  ],
+  "model": {
+   "pojazd_nie_stanowil_wylacznej_wlasnosci_sprawcy": false,
+   "przepadek_niemozliwy_lub_niecelowy": true,
+   "skazanie_za_przestepstwo_z_art_178a_178c_178d_lub_244_niezastosowanie_sie_do_zakazu": true
+  },
+  "cytaty": [
+   "sąd może orzec przepadek pojazdu mechanicznego prowadzonego przez sprawcę w ruchu lądowym, wodnym lub powietrznym",
+   "orzeczenie przepadku pojazdu mechanicznego nie jest możliwe lub celowe, w szczególności z uwagi na jego zbycie albo utratę przez sprawcę, zniszczenie lub znaczne uszkodzenie"
+  ]
+ },
+ {
+  "a": "kk-44b-1a",
+  "b": "kk-44b-5p1",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "orzeczenie_przepadku_pojazdu_mechanicznego",
+  "podmiot": "sąd",
+  "modalnosci": [
+   "obowiazek",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 44b § 1a",
+   "art. 44b § 5 pkt 1"
+  ],
+  "model": {
+   "pojazd_nie_stanowil_wylacznej_wlasnosci_sprawcy": true,
+   "przepadek_niemozliwy_lub_niecelowy": false,
+   "skazanie_za_przestepstwo_z_art_178a_178c_178d_zawartosc_alkoholu_co_najmniej_1_5_promila": true,
+   "wyjatkowego_wypadku_uzasadnionego_szczegolnymi_okolicznosciami": false
+  },
+  "cytaty": [
+   "sąd orzeka przepadek pojazdu mechanicznego prowadzonego przez sprawcę w ruchu lądowym, wodnym lub powietrznym, chyba że zachodzi wyjątkowy wypadek, uzasadniony szczególnymi okolicznościami.",
+   "w czasie popełnienia przestępstwa pojazd mechaniczny nie stanowił wyłącznej własności sprawcy"
+  ]
+ },
+ {
+  "a": "kk-44b-1a",
+  "b": "kk-44b-5p2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "orzeczenie_przepadku_pojazdu_mechanicznego",
+  "podmiot": "sąd",
+  "modalnosci": [
+   "obowiazek",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 44b § 1a",
+   "art. 44b § 5 pkt 2"
+  ],
+  "model": {
+   "pojazd_nie_stanowil_wylacznej_wlasnosci_sprawcy": false,
+   "przepadek_niemozliwy_lub_niecelowy": true,
+   "skazanie_za_przestepstwo_z_art_178a_178c_178d_zawartosc_alkoholu_co_najmniej_1_5_promila": true,
+   "wyjatkowego_wypadku_uzasadnionego_szczegolnymi_okolicznosciami": false
+  },
+  "cytaty": [
+   "sąd orzeka przepadek pojazdu mechanicznego prowadzonego przez sprawcę w ruchu lądowym, wodnym lub powietrznym, chyba że zachodzi wyjątkowy wypadek, uzasadniony szczególnymi okolicznościami.",
+   "orzeczenie przepadku pojazdu mechanicznego nie jest możliwe lub celowe, w szczególności z uwagi na jego zbycie albo utratę przez sprawcę, zniszczenie lub znaczne uszkodzenie"
+  ]
+ },
+ {
+  "a": "kp-131-1",
+  "b": "kp-131-2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "przekroczenie_48_godzin_tygodniowo",
+  "podmiot": "pracodawca",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 131 § 1",
+   "art. 131 § 2"
+  ],
+  "model": {
+   "pracownik_zarzadzajacy_zakladem": true,
+   "stosunek_pracy": true
+  },
+  "cytaty": [
+   "Tygodniowy czas pracy łącznie z godzinami nadliczbowymi nie może przekraczać przeciętnie 48 godzin w przyjętym okresie rozliczeniowym",
+   "Ograniczenie przewidziane w § 1 nie dotyczy pracowników zarządzających w imieniu pracodawcy zakładem pracy."
+  ]
+ },
+ {
+  "a": "kp-139-1",
+  "b": "kp-139-2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "stosowanie_przerywanego_czasu_pracy",
+  "podmiot": "pracodawca",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 139 § 1",
+   "art. 139 § 2"
+  ],
+  "model": {
+   "pracownik_objety_systemem_czasu_pracy_z_art_135_138_143_144": true,
+   "uzasadnienie_rodzajem_pracy_lub_organizacja": true
+  },
+  "cytaty": [
+   "może być stosowany system przerywanego czasu pracy według z góry ustalonego rozkładu przewidującego niewięcej niż jedną przerwę w pracy w ciągu doby, trwającą niedłużej niż 5 godzin",
+   "Systemu przerywanego czasu pracy nie stosuje się do pracownika objętego systemem czasu pracy, o którym mowa w art. 135–138, 143 i 144."
+  ]
+ },
+ {
+  "a": "kp-151-1b",
+  "b": "kp-151-2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "polecenie_pracy_w_godzinach_nadliczbowych",
+  "podmiot": "pracodawca",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 151 § 1",
+   "art. 151 § 2"
+  ],
+  "model": {
+   "akcja_ratownicza_lub_usuniecie_awarii": true,
+   "stanowisko_z_przekroczeniem_dopuszczalnych_stezen_czynnikow_szkodliwych": true,
+   "szczegolne_potrzeby_pracodawcy": true
+  },
+  "cytaty": [
+   "Praca w godzinach nadliczbowych jest dopuszczalna w razie:",
+   "Przepisu § 1 pkt 2 nie stosuje się do pracowników zatrudnionych na stanowiskach pracy, na których występują przekroczenia najwyższych dopuszczalnych stężeń lub natężeń czynników szkodliwych dla zdrowia."
+  ]
+ },
+ {
+  "a": "kp-151-1p2",
+  "b": "kp-151-2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "polecenie_pracy_w_godzinach_nadliczbowych",
+  "podmiot": "pracodawca",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 151 § 1 pkt 2",
+   "art. 151 § 2"
+  ],
+  "model": {
+   "stanowisko_z_przekroczeniem_dopuszczalnych_stezen_czynnikow_szkodliwych": true,
+   "szczegolne_potrzeby_pracodawcy": true
+  },
+  "cytaty": [
+   "szczególnych potrzeb pracodawcy",
+   "Przepisu § 1 pkt 2 nie stosuje się do pracowników zatrudnionych na stanowiskach pracy, na których występują przekroczenia najwyższych dopuszczalnych stężeń lub natężeń czynników szkodliwych dla zdrowia."
+  ]
+ },
+ {
+  "a": "kp-151_1-1",
+  "b": "kp-151_2-3",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "dodatek_za_prace_w_godzinach_nadliczbowych",
+  "podmiot": "pracownik",
+  "modalnosci": [
+   "uprawnienie",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 151^1 § 1",
+   "art. 151^2 § 3"
+  ],
+  "model": {
+   "praca_w_godzinach_nadliczbowych": true,
+   "udzielony_czas_wolny_w_zamian_za_nadgodziny": true
+  },
+  "cytaty": [
+   "Za pracę w godzinach nadliczbowych, oprócz normalnego wynagrodzenia, przysługuje dodatek w wysokości:",
+   "pracownikowi nie przysługuje dodatek za pracę w godzinach nadliczbowych"
+  ]
+ },
+ {
+  "a": "kp-151_7-3",
+  "b": "kp-151_7-5p1",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "przekroczenie_8_godzin_pracy_w_nocy",
+  "podmiot": "pracodawca",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 151^7 § 3",
+   "art. 151^7 § 5 pkt 1"
+  ],
+  "model": {
+   "prace_szczegolnie_niebezpieczne_lub_duzy_wysilek": true,
+   "pracownik_pracujacy_w_nocy": true,
+   "pracownik_zarzadzajacy_zakladem": true
+  },
+  "cytaty": [
+   "Czas pracy pracującego w nocy nie może przekraczać 8 godzin na dobę, jeżeli wykonuje prace szczególnie niebezpieczne albo związane z dużym wysiłkiem fizycznym lub umysłowym.",
+   "pracowników zarządzających w imieniu pracodawcy zakładem pracy"
+  ]
+ },
+ {
+  "a": "kp-151_7-3",
+  "b": "kp-151_7-5p2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "przekroczenie_8_godzin_pracy_w_nocy",
+  "podmiot": "pracodawca",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 151^7 § 3",
+   "art. 151^7 § 5 pkt 2"
+  ],
+  "model": {
+   "akcja_ratownicza_lub_usuniecie_awarii": true,
+   "prace_szczegolnie_niebezpieczne_lub_duzy_wysilek": true,
+   "pracownik_pracujacy_w_nocy": true
+  },
+  "cytaty": [
+   "Czas pracy pracującego w nocy nie może przekraczać 8 godzin na dobę, jeżeli wykonuje prace szczególnie niebezpieczne albo związane z dużym wysiłkiem fizycznym lub umysłowym.",
+   "przypadków konieczności prowadzenia akcji ratowniczej w celu ochrony życia lub zdrowia ludzkiego, ochrony mienia lub środowiska albo usunięcia awarii"
+  ]
+ },
+ {
+  "a": "kpa-66-3",
+  "b": "kpa-66-4",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zwrot_podania_wnoszacemu",
+  "podmiot": "organ",
+  "modalnosci": [
+   "obowiazek",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 66 § 3",
+   "art. 66 § 4"
+  ],
+  "model": {
+   "mozliwosci_ustalenia_organu_wlasciwego_lub_wlasciwy_sad_powszechny": false,
+   "podanie_wniesione_do_organu_niewlasciwego": true,
+   "sad_uznal_sie_juz_za_niewlasciwy": true,
+   "wlasciwy_sad_powszechny": true
+  },
+  "cytaty": [
+   "organ, do którego podanie wniesiono, zwraca je wnoszącemu",
+   "Organ nie może jednak zwrócić podania z tej przyczyny, że właściwym w sprawie jest sąd powszechny, jeżeli w tej sprawie sąd uznał się już za niewłaściwy."
+  ]
  }
 ]
