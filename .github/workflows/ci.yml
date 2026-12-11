@@ -15,7 +15,7 @@ jobs:
           python-version: '3.11'
       - name: Zależności Pythona i pytest
         run: |
-          pip install -r requirements-api.txt -r requirements-z3.txt pytest
+          pip install -r requirements-api.txt -r requirements-z3.txt pytest pyarrow
       - name: Testy Pythona
         run: python -m pytest tools/tests tests -q
       - name: Audyt Lean (sorry, admit, axiom, ...)
