@@ -24,6 +24,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import aktualnosc  # noqa: E402
 import rodziny  # noqa: E402
 from gen_lean import generuj_pelny  # noqa: E402
+import wyroki_tk  # noqa: E402
 from parse_act import parsuj  # noqa: E402
 from tree_to_html import tree_do_html, wczytaj_drzewa  # noqa: E402
 
@@ -276,6 +277,7 @@ def main() -> None:
         stary.unlink()  # zbior aktow = zbior tekstow; stare pliki nie zostaja
 
     usterki: list[dict] = []
+    held_tk = wyroki_tk.wczytaj_held(DATA)  # wyroki TK (data/tk/held.json z tools/wyroki_tk.py); brak pliku = brak wyrokow
     moduly: list[str] = []
     z_drzewa = 0
     bez_tekstu: list[str] = []  # ELI aktow bez jednostek (brak tekstu), bez pliku Lean
@@ -322,7 +324,9 @@ def main() -> None:
             continue
         duble: list = []
         luki_art: list = []
-        kod, ok, zle, szczegoly, uchylone = generuj_pelny(sciezka, eli, tytul, duble, luki_art)
+        held_art: list = []
+        kod, ok, zle, szczegoly, uchylone = generuj_pelny(sciezka, eli, tytul, duble, luki_art,
+                                                          held_tk.get(eli), held_art)
         if plik_tj:
             nota = (f"-- Tekst zrodlowy: tekst jednolity {st['tj']} (obwieszczenie), aktualnosc: {st['status']}; "
                     "ELI aktu = akt pierwotny." + chr(10) + chr(10))
@@ -347,6 +351,10 @@ def main() -> None:
             usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
                             "twierdzenie": f"PlLaw.Acts.{nazwa}.gaps_real", "kategoria": kat,
                             "rodzaj": "luka_numeracji", "zrodlo": "dowod_lean", **akt})
+        for s in held_art:  # wyrok TK: dowodzi `held_faults` (fakt zewnetrzny, poza Act.sound); dopasowanie mechaniczne
+            usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
+                            "twierdzenie": f"PlLaw.Acts.{nazwa}.held_faults", "kategoria": kat,
+                            "rodzaj": s["rodzaj"], "zrodlo": "dowod_lean", "dopasowanie": s["dopasowanie"], **akt})
         print(f"{eli}{' [drzewo HF]' if skad_drzewo else ''}: odeslania poprawne {ok}, usterki prawa {zle}, usterki zrodla {len(w['usterki_zrodla'])}")
 
     agregat = [f"import PlLaw.Acts.{m}" for m in moduly]

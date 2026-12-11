@@ -123,6 +123,9 @@ ZRODLO_RODZAJU = {
     "odeslanie_do_nieistniejacej_jednostki": "dowod_lean",
     "odeslanie_do_uchylonego": "dowod_lean",
     "id_zdublowany": "dowod_lean",  # tylko gdy generator wyemitowal dup_k (pole `twierdzenie` niepuste)
+    "luka_numeracji": "dowod_lean",  # gaps_real w akcie
+    "uznany_niezgodny": "dowod_lean",  # held_faults w akcie (wyrok TK); dopasowanie sentencji = mechaniczne
+    "odeslanie_do_niezgodnego": "dowod_lean",  # held_faults w akcie
 }
 
 
@@ -233,6 +236,8 @@ def zbuduj_wnioski(usterki, werdykty, commit_hash="", korzen=KORZEN):
             "plik_lean": url_lean(u.get("eli", ""), commit_hash, korzen),
         }
         rek["zrodlo"], rek["twierdzenieLean"] = zrodlo_wniosku(u)
+        if u.get("dopasowanie"):
+            rek["dopasowanie"] = u["dopasowanie"]  # sentencja TK -> adres: zrodlo=mechaniczne
         if rek["id"] in widziane:
             continue
         widziane.add(rek["id"])

@@ -80,6 +80,20 @@ def luki(nums: list[int]) -> list[tuple[int, int]]:
     return [(a, b) for a, b in zip(nums, nums[1:]) if a + 1 < b]
 
 
+def adres_z_tekstu(t: str) -> tuple:
+    """'art. 8 ust. 1 pkt 2' -> (('art','8'),('ust','1'),('pkt','2')); numery znormalizowane jak adresy aktu."""
+    kl = {"art.": "art", "ust.": "ust", "pkt": "pkt", "lit.": "lit"}
+    return tuple((kl[k], norm(v)) for k, v in re.findall(r"(art\.|ust\.|pkt|lit\.)\s+(\S+)", t))
+
+
+def held_twierdzenie() -> list[str]:
+    """Twierdzenie `held_faults`: fakty z wyrokow TK (poza `Act.sound`: to wiedza zewnetrzna, nie wada tekstu)."""
+    return ["/-- Wyroki TK: każda jednostka z `heldUnits` istnieje, nie jest uchylona i jest w `act.held`;",
+            "każde odesłanie z `heldRefs` wskazuje taką jednostkę. Poza `Act.sound` (fakt zewnętrzny). -/",
+            "theorem held_faults : (∀ n ∈ heldUnits, act.heldFault n) ∧ (∀ r ∈ heldRefs, act.heldRef r) :=",
+            "  ⟨by decide +kernel, by decide +kernel⟩"]
+
+
 def sound_or_faults(wlasne, duble, sa_zle, sa_martwe, sa_luki=False):
     """Twierdzenie `sound_or_faults`: akt poprawny (`Act.sound`) albo jawne wyliczenie usterek."""
     sound = "act.sound own faults deadFaults"
@@ -108,10 +122,14 @@ def generuj(html: str, eli: str, title: str) -> tuple[str, int, int]:
 
 def generuj_pelny(html: str, eli: str, title: str,
                   duble_out: list | None = None,
-                  luki_out: list | None = None) -> tuple[str, int, int, list[dict], list[dict]]:
+                  luki_out: list | None = None,
+                  held: list | None = None,
+                  held_out: list | None = None) -> tuple[str, int, int, list[dict], list[dict]]:
     """Jak `generuj`, plus listy usterek prawa: do nieistniejacych i do uchylonych jednostek.
     `duble_out` (opcjonalna lista) dostaje pary (k, [id_html...]) dla kazdego twierdzenia `dup_k`.
-    `luki_out` (opcjonalna lista) dostaje {"przepis", "cytat"} dla kazdej luki w numeracji artykulow."""
+    `luki_out` (opcjonalna lista) dostaje {"przepis", "cytat"} dla kazdej luki w numeracji artykulow.
+    `held` = wpisy wyrokow TK dla aktu ({"adres", "wyrok", "sygnatura", "utrata_mocy", "cytat", ...});
+    `held_out` dostaje usterki {"rodzaj": "uznany_niezgodny"|"odeslanie_do_niezgodnego", "przepis", "cytat", "dopasowanie"}."""
     w = parsuj(html)
     teksty = {j["id"]: j["tekst"] for j in w["jednostki"]}
     numery: dict[tuple, int] = {}
@@ -154,7 +172,13 @@ def generuj_pelny(html: str, eli: str, title: str,
     # uchylona jest tez kazda jednostka podrzedna wzgledem uchylonej (prefiks adresu)
     martwe = {a for a in istniejace if any(a[:i] in uchylone for i in range(1, len(a) + 1))}
 
+    held_adr: dict[tuple, dict] = {}  # adres jednostki uznanej za niezgodna -> wpis wyroku
+    for hw in held or []:
+        ha = adres_z_tekstu(hw["adres"])
+        if ha in istniejace and ha not in martwe:
+            held_adr.setdefault(ha, hw)
     dobre, zle, szczegoly = [], [], []
+    dobre_szcz: dict[tuple, str] = {}
     martwe_ref, szczegoly_uch = [], []
     for o in w["odeslania"]:
         cel = oznacz([o[k] for k in ("art", "ust", "pkt", "lit")])
@@ -173,6 +197,8 @@ def generuj_pelny(html: str, eli: str, title: str,
                                   "cytat": wycinek(teksty.get(o["z"], ""), o["tekst"])})
         elif cel in istniejace:
             dobre.append(para)
+            if cel in held_adr:
+                dobre_szcz[para] = wycinek(teksty.get(o["z"], ""), o["tekst"])
         else:
             zle.append(para)
             szczegoly.append({"przepis": tekst_adresu(s), "odeslanie": o["tekst"],
@@ -195,6 +221,21 @@ def generuj_pelny(html: str, eli: str, title: str,
     # kolejnosc jednostek, odesłan i uchylonych jest nieistotna dla znaczenia aktu; zapisujemy je rosnaco
     # po numerze adresu (odeslania po `dst`), zeby jadro sprawdzalo przynaleznosc jednym przebiegiem
     # (`memCheck`/`noneIn` w Basic.lean) zamiast O(odeslania * jednostki)
+    held_nry = sorted(numery[a] for a in held_adr)
+    held_ref = [p for p in dobre if p[1] in set(held_nry)]
+    if held_out is not None:
+        def dop(hw):
+            return {"zrodlo": "mechaniczne", "wyrok": hw["wyrok"], "sygnatura": hw.get("sygnatura"),
+                    "data_ogloszenia": hw.get("data_ogloszenia"), "utrata_mocy": hw["utrata_mocy"],
+                    "w_zakresie": hw.get("w_zakresie", False)}
+        for a, hw in held_adr.items():
+            held_out.append({"rodzaj": "uznany_niezgodny", "przepis": tekst_adresu(a),
+                             "cytat": f"wyrok TK {hw.get('sygnatura') or hw['wyrok']}: {hw.get('cytat', '')}",
+                             "dopasowanie": dop(hw)})
+        for para in held_ref:
+            hw = held_adr[next(a for a in held_adr if numery[a] == para[1])]
+            held_out.append({"rodzaj": "odeslanie_do_niezgodnego", "przepis": adresy[para[0]],
+                             "cytat": dobre_szcz[para], "dopasowanie": dop(hw)})
     units = [f"⟨{numery[a]}, .{a[-1][0]}⟩" for a in sorted(istniejace, key=numery.__getitem__)]
     dobre.sort(key=lambda p: p[1])
     zle.sort(key=lambda p: p[1])
@@ -217,6 +258,7 @@ def generuj_pelny(html: str, eli: str, title: str,
         "  repealed := [" + ", ".join(str(n) for n in sorted(numery[a] for a in martwe)) + "]",
         "  artNums := [" + ", ".join(map(str, art_nums)) + "]",
         "  gaps := [" + ", ".join(f"({lo}, {hi})" for lo, hi in pary_luk) + "]",
+        *(["  held := [" + ", ".join(map(str, held_nry)) + "]"] if held_nry else []),
         "",
         "/-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/",
         "theorem refs_valid : act.refsValid := Act.refsValid_of_check act (by decide +kernel)",
@@ -260,6 +302,16 @@ def generuj_pelny(html: str, eli: str, title: str,
         *[f"-- luka: art. {lo} -> art. {hi}" for lo, hi in pary_luk],
         "",
         *sound_or_faults(wlasne, duble, bool(zle), bool(martwe_ref), bool(pary_luk)),
+        *(["",
+           "/-- Jednostki uznane przez TK za niezgodne z Konstytucją (nadal w tekście, nieuchylone). -/",
+           "def heldUnits : List Nat := [" + ", ".join(map(str, held_nry)) + "]",
+           "",
+           "/-- Odesłania do takich jednostek. -/",
+           "def heldRefs : List Ref := [" + ", ".join(f"⟨{s}, {d}⟩" for s, d, _ in held_ref) + "]",
+           *[f"-- wyrok TK: {bezpieczny_komentarz(adresy[numery[h]])} ({bezpieczny_komentarz(str(held_adr[h].get('sygnatura') or held_adr[h]['wyrok']))})"
+             for h in sorted(held_adr, key=numery.__getitem__)],
+           "",
+           *held_twierdzenie()] if held_nry else []),
         "",
         f"end PlLaw.Acts.{nazwa}",
         "",
@@ -273,7 +325,10 @@ def main() -> None:
     ap.add_argument("--eli", required=True)
     ap.add_argument("--title", default="")
     a = ap.parse_args()
-    kod, ok, zle = generuj(a.html, a.eli, a.title)
+    import os
+    import wyroki_tk
+    held = wyroki_tk.wczytaj_held(pathlib.Path(os.environ.get("LEAN_PL_LAW_DATA") or ROOT / "data")).get(a.eli)
+    kod, ok, zle, _, _ = generuj_pelny(a.html, a.eli, a.title, held=held)
     cel = ROOT / "PlLaw" / "Acts" / (a.eli.replace("/", "_") + ".lean")
     cel.parent.mkdir(parents=True, exist_ok=True)
     cel.write_text(kod, encoding="utf-8")

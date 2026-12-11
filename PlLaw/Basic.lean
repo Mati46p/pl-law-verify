@@ -46,6 +46,11 @@ structure Act where
   /-- Luki w numeracji: pary `(n, m)` kolejnych numerów z `artNums`, gdzie `n + 1 < m`
   (brakuje art. n+1 … m-1). Domyślnie pusta. Generator zapisuje dokładnie `gapList artNums`. -/
   gaps : List (Nat × Nat) := []
+  /-- Adresy jednostek uznanych wyrokiem Trybunału Konstytucyjnego za niezgodne z Konstytucją
+  (utrata mocy najpóźniej dziś; generator: `tools/wyroki_tk.py`). To fakt zewnętrzny wobec
+  tekstu aktu, więc NIE wchodzi do `Act.sound`. Przepis uznany za niezgodny nadal stoi w tekście
+  (wzór: `heldUnconstitutional` w lean-us-law). Domyślnie pusta. -/
+  held : List Nat := []
 
 /-- Adresy, które istnieją w akcie: każda jednostka i każdy jej nadrzędny adres. -/
 def Act.exists (a : Act) (n : Nat) : Bool :=
@@ -81,6 +86,14 @@ instance (a : Act) : Decidable a.refsLive :=
 /-- Usterka: odesłanie do jednostki, która istnieje, ale jest uchylona (albo ma uchylonego rodzica). -/
 abbrev Act.deadRef (a : Act) (r : Ref) : Prop :=
   r.valid a = true ∧ r.live a = false
+
+/-- Usterka: jednostka istnieje w akcie, nie jest uchylona, a wyrok TK uznał ją za niezgodną z Konstytucją. -/
+abbrev Act.heldFault (a : Act) (n : Nat) : Prop :=
+  a.exists n = true ∧ a.held.contains n = true ∧ a.repealed.contains n = false
+
+/-- Usterka: odesłanie do istniejącej jednostki, którą wyrok TK uznał za niezgodną z Konstytucją. -/
+abbrev Act.heldRef (a : Act) (r : Ref) : Prop :=
+  r.valid a = true ∧ a.held.contains r.dst = true ∧ a.repealed.contains r.dst = false
 
 /-- Lista ściśle rosnąca (liniowo, żeby jądro sprawdzało tysiące jednostek szybko). -/
 def strictInc : List Nat → Bool

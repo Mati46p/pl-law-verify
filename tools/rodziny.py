@@ -23,6 +23,9 @@ TYP_RODZINA = {
     "ext_nie_istnieje": "odeslanie",
     "ext_brak_w_danych": "odeslanie",  # cel spoza zbioru danych: odeslanie, ktorego nie da sie rozwiazac
     "ext_uchylony": "nieaktualne",
+    # wyroki TK (gen_lean.py, held_faults): przepis uznany za niezgodny z Konstytucja nadal stoi w tekscie
+    "uznany_niezgodny": "nieaktualne",
+    "odeslanie_do_niezgodnego": "nieaktualne",
     # kandydaci Z3 (z3_check.py, pole `klasa`): wszystkie to wnioski o normach
     "sprzecznosc": "logika",
     "prawdziwa": "logika",  # prawdziwa sprzecznosc (decyzja koordynatora)
