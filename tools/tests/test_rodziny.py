@@ -41,7 +41,7 @@ def test_faults_csv_i_sqlite_maja_kolumne():
     import sqlite3
     rek = [{"eli": "DU/1/1", "rodzaj": "id_zdublowany", "rodzina": rodziny.rodzina("id_zdublowany")}]
     d = tempfile.mkdtemp()
-    _, db = export_dowody.zapisz_faults(rek, d)
+    _, db, _, _ = export_dowody.zapisz_faults(rek, d)
     con = sqlite3.connect(db)
     try:
         assert con.execute("SELECT rodzina FROM faults").fetchone()[0] == "numeracja"

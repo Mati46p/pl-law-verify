@@ -87,3 +87,15 @@ def test_rodziny_i_zrodlo():
     for t in ("uznany_niezgodny", "odeslanie_do_niezgodnego"):
         assert rodziny.rodzina(t) == "nieaktualne"
         assert export_prawo.ZRODLO_RODZAJU[t] == "dowod_lean"
+
+
+def test_gen_wyrok_w_zakresie_nie_trafia_do_held():
+    h = [{"adres": "art. 2", "wyrok": "DU/2005/1", "sygnatura": "K 1/04", "utrata_mocy": "2005-03-31",
+          "data_ogloszenia": "2005-03-31", "cytat": "x", "w_zakresie": True}]
+    kod, out = _gen(h)
+    assert "held" not in kod and "held_faults" not in kod
+    assert [o["rodzaj"] for o in out] == ["niezgodny_w_zakresie"]
+    assert out[0]["przepis"] == "art. 2" and out[0]["dopasowanie"]["w_zakresie"] is True
+    assert rodziny.rodzina("niezgodny_w_zakresie") == "nieaktualne"
+    assert "niezgodny_w_zakresie" not in export_prawo.ZRODLO_RODZAJU  # zrodlo=mechaniczne
+    assert export_prawo.zrodlo_wniosku({"rodzaj": "niezgodny_w_zakresie", "twierdzenie": ""}) == ("mechaniczne", None)

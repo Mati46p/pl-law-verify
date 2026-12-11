@@ -173,10 +173,17 @@ def generuj_pelny(html: str, eli: str, title: str,
     martwe = {a for a in istniejace if any(a[:i] in uchylone for i in range(1, len(a) + 1))}
 
     held_adr: dict[tuple, dict] = {}  # adres jednostki uznanej za niezgodna -> wpis wyroku
+    zakresowe: dict[tuple, dict] = {}  # wyrok "w zakresie": przepis niezgodny tylko czesciowo, NIE trafia do heldUnits
     for hw in held or []:
         ha = adres_z_tekstu(hw["adres"])
         if ha in istniejace and ha not in martwe:
-            held_adr.setdefault(ha, hw)
+            if hw.get("w_zakresie"):
+                zakresowe.setdefault(ha, hw)
+            else:
+                held_adr.setdefault(ha, hw)
+    for ha in list(zakresowe):
+        if ha in held_adr:  # wyrok pelny wygrywa nad zakresowym
+            del zakresowe[ha]
     dobre, zle, szczegoly = [], [], []
     dobre_szcz: dict[tuple, str] = {}
     martwe_ref, szczegoly_uch = [], []
@@ -223,11 +230,11 @@ def generuj_pelny(html: str, eli: str, title: str,
     # (`memCheck`/`noneIn` w Basic.lean) zamiast O(odeslania * jednostki)
     held_nry = sorted(numery[a] for a in held_adr)
     held_ref = [p for p in dobre if p[1] in set(held_nry)]
+    def dop(hw):
+        return {"zrodlo": "mechaniczne", "wyrok": hw["wyrok"], "sygnatura": hw.get("sygnatura"),
+                "data_ogloszenia": hw.get("data_ogloszenia"), "utrata_mocy": hw["utrata_mocy"],
+                "w_zakresie": hw.get("w_zakresie", False)}
     if held_out is not None:
-        def dop(hw):
-            return {"zrodlo": "mechaniczne", "wyrok": hw["wyrok"], "sygnatura": hw.get("sygnatura"),
-                    "data_ogloszenia": hw.get("data_ogloszenia"), "utrata_mocy": hw["utrata_mocy"],
-                    "w_zakresie": hw.get("w_zakresie", False)}
         for a, hw in held_adr.items():
             held_out.append({"rodzaj": "uznany_niezgodny", "przepis": tekst_adresu(a),
                              "cytat": f"wyrok TK {hw.get('sygnatura') or hw['wyrok']}: {hw.get('cytat', '')}",
@@ -236,6 +243,11 @@ def generuj_pelny(html: str, eli: str, title: str,
             hw = held_adr[next(a for a in held_adr if numery[a] == para[1])]
             held_out.append({"rodzaj": "odeslanie_do_niezgodnego", "przepis": adresy[para[0]],
                              "cytat": dobre_szcz[para], "dopasowanie": dop(hw)})
+    if held_out is not None:
+        for a, hw in zakresowe.items():  # bez Lean: mechaniczne dopasowanie sentencji, rodzina nieaktualne
+            held_out.append({"rodzaj": "niezgodny_w_zakresie", "przepis": tekst_adresu(a),
+                             "cytat": f"wyrok TK {hw.get('sygnatura') or hw['wyrok']} (w zakresie): {hw.get('cytat', '')}",
+                             "dopasowanie": dop(hw)})
     units = [f"⟨{numery[a]}, .{a[-1][0]}⟩" for a in sorted(istniejace, key=numery.__getitem__)]
     dobre.sort(key=lambda p: p[1])
     zle.sort(key=lambda p: p[1])

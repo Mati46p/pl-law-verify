@@ -351,7 +351,11 @@ def main() -> None:
             usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
                             "twierdzenie": f"PlLaw.Acts.{nazwa}.gaps_real", "kategoria": kat,
                             "rodzaj": "luka_numeracji", "zrodlo": "dowod_lean", **akt})
-        for s in held_art:  # wyrok TK: dowodzi `held_faults` (fakt zewnetrzny, poza Act.sound); dopasowanie mechaniczne
+        for s in [x for x in held_art if x["rodzaj"] == "niezgodny_w_zakresie"]:  # bez twierdzenia Lean
+            usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
+                            "twierdzenie": "", "kategoria": kat, "rodzaj": s["rodzaj"], "zrodlo": "mechaniczne",
+                            "dopasowanie": s["dopasowanie"], **akt})
+        for s in [x for x in held_art if x["rodzaj"] != "niezgodny_w_zakresie"]:  # wyrok TK: dowodzi `held_faults` (fakt zewnetrzny, poza Act.sound); dopasowanie mechaniczne
             usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
                             "twierdzenie": f"PlLaw.Acts.{nazwa}.held_faults", "kategoria": kat,
                             "rodzaj": s["rodzaj"], "zrodlo": "dowod_lean", "dopasowanie": s["dopasowanie"], **akt})
