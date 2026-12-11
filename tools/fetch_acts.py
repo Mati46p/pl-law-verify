@@ -62,8 +62,10 @@ def main() -> None:
             indeks.append(szczegoly["ELI"])
         print(rok, len(indeks), flush=True)
 
-    (DATA / "index.json").write_text(json.dumps(sorted(indeks), indent=0), encoding="utf-8")
-    (DATA / "failed.json").write_text(json.dumps(nieudane, ensure_ascii=False, indent=0), encoding="utf-8")
+    # inny typ niz Ustawa idzie do osobnych plikow, zeby nie nadpisac indeksu ustaw
+    sufiks = "" if a.typ == "Ustawa" else "_" + a.typ.lower().replace("ą", "a").replace("ó", "o")
+    (DATA / f"index{sufiks}.json").write_text(json.dumps(sorted(indeks), indent=0), encoding="utf-8")
+    (DATA / f"failed{sufiks}.json").write_text(json.dumps(nieudane, ensure_ascii=False, indent=0), encoding="utf-8")
     print("ustaw w mocy:", len(indeks), "nieudane:", len(nieudane))
 
 
