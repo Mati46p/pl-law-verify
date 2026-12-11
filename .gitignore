@@ -13,3 +13,8 @@ data/pdf/
 results/brak_celu*.json
 data/fetch_tj.log
 results/report.html
+data/mp/
+data/hf_orzeczenia/
+data/saos/
+fetch_*.log
+fetch_*.err

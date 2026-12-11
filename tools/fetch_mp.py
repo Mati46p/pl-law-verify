@@ -1,0 +1,77 @@
+"""Pobiera metadane aktow w mocy z Monitora Polskiego (MP) z API Sejmu ELI do data/mp/.
+
+Uzycie: python tools/fetch_mp.py [--od 1918] [--do 2026]
+Roczniki bez aktow w API (puste listy) sa pomijane.
+Powtarzalne: plik istniejacy z tym samym changeDate nie jest pobierany ponownie.
+"""
+import argparse
+import json
+import pathlib
+import time
+import urllib.request
+
+API = "https://api.sejm.gov.pl/eli/acts"
+W_MOCY = {"obowiązujący", "akt posiada tekst jednolity"}
+DATA = pathlib.Path(__file__).resolve().parent.parent / "data" / "mp"
+
+
+def get_json(url: str):
+    # WAF Sejmu przy zbyt szybkim tempie zwraca HTML zamiast JSON; czekamy coraz dluzej.
+    for proba in range(5):
+        try:
+            time.sleep(3)
+            req = urllib.request.Request(url, headers={"User-Agent": "pl-law-verify/0.1"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return json.load(r)
+        except Exception as e:
+            if proba == 4:
+                raise RuntimeError(f"{url}: {e}") from e
+            time.sleep(300 * (proba + 1))
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--od", type=int, default=1918)
+    ap.add_argument("--do", type=int, default=2026)
+    a = ap.parse_args()
+
+    listy = DATA / "lists"
+    listy.mkdir(parents=True, exist_ok=True)
+    indeks = []
+    nieudane = []
+    for rok in range(a.od, a.do + 1):
+        try:
+            lista = get_json(f"{API}/MP/{rok}")
+        except RuntimeError as e:
+            nieudane.append(str(e)[:200])
+            continue
+        if not lista.get("items"):
+            print(rok, "pusty rocznik", flush=True)
+            continue
+        (listy / f"MP_{rok}.json").write_text(json.dumps(lista, ensure_ascii=False), encoding="utf-8")
+        for it in lista["items"]:
+            if it.get("status") not in W_MOCY:
+                continue
+            plik = DATA / "acts" / str(rok) / f"{it['pos']}.json"
+            if plik.exists():
+                stary = json.loads(plik.read_text(encoding="utf-8"))
+                if stary.get("changeDate") == it.get("changeDate"):
+                    indeks.append(stary["ELI"])
+                    continue
+            try:
+                szczegoly = get_json(f"{API}/MP/{rok}/{it['pos']}")
+            except RuntimeError as e:
+                nieudane.append(str(e)[:200])
+                continue
+            plik.parent.mkdir(parents=True, exist_ok=True)
+            plik.write_text(json.dumps(szczegoly, ensure_ascii=False, indent=1), encoding="utf-8")
+            indeks.append(szczegoly["ELI"])
+        print(rok, len(indeks), flush=True)
+
+    (DATA / "index.json").write_text(json.dumps(sorted(indeks), indent=0), encoding="utf-8")
+    (DATA / "failed.json").write_text(json.dumps(nieudane, ensure_ascii=False, indent=0), encoding="utf-8")
+    print("aktow MP w mocy:", len(indeks), "nieudane:", len(nieudane))
+
+
+if __name__ == "__main__":
+    main()
