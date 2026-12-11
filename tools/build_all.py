@@ -22,7 +22,9 @@ import tempfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import aktualnosc  # noqa: E402
+import rodziny  # noqa: E402
 from gen_lean import generuj_pelny  # noqa: E402
+import wyroki_tk  # noqa: E402
 from parse_act import parsuj  # noqa: E402
 from tree_to_html import tree_do_html, wczytaj_drzewa  # noqa: E402
 
@@ -275,6 +277,7 @@ def main() -> None:
         stary.unlink()  # zbior aktow = zbior tekstow; stare pliki nie zostaja
 
     usterki: list[dict] = []
+    held_tk = wyroki_tk.wczytaj_held(DATA)  # wyroki TK (data/tk/held.json z tools/wyroki_tk.py); brak pliku = brak wyrokow
     moduly: list[str] = []
     z_drzewa = 0
     bez_tekstu: list[str] = []  # ELI aktow bez jednostek (brak tekstu), bez pliku Lean
@@ -320,7 +323,10 @@ def main() -> None:
             bez_tekstu.append(eli)
             continue
         duble: list = []
-        kod, ok, zle, szczegoly, uchylone = generuj_pelny(sciezka, eli, tytul, duble)
+        luki_art: list = []
+        held_art: list = []
+        kod, ok, zle, szczegoly, uchylone = generuj_pelny(sciezka, eli, tytul, duble, luki_art,
+                                                          held_tk.get(eli), held_art)
         if plik_tj:
             nota = (f"-- Tekst zrodlowy: tekst jednolity {st['tj']} (obwieszczenie), aktualnosc: {st['status']}; "
                     "ELI aktu = akt pierwotny." + chr(10) + chr(10))
@@ -341,6 +347,18 @@ def main() -> None:
             usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
                             "twierdzenie": f"PlLaw.Acts.{nazwa}.dead_faults", "kategoria": kat,
                             "rodzaj": "odeslanie_do_uchylonego", **akt})
+        for s in luki_art:  # luka w numeracji artykulow: dowodzi jej `gaps_real` (Basic.lean: gapList)
+            usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
+                            "twierdzenie": f"PlLaw.Acts.{nazwa}.gaps_real", "kategoria": kat,
+                            "rodzaj": "luka_numeracji", "zrodlo": "dowod_lean", **akt})
+        for s in [x for x in held_art if x["rodzaj"] == "niezgodny_w_zakresie"]:  # bez twierdzenia Lean
+            usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
+                            "twierdzenie": "", "kategoria": kat, "rodzaj": s["rodzaj"], "zrodlo": "mechaniczne",
+                            "dopasowanie": s["dopasowanie"], **akt})
+        for s in [x for x in held_art if x["rodzaj"] != "niezgodny_w_zakresie"]:  # wyrok TK: dowodzi `held_faults` (fakt zewnetrzny, poza Act.sound); dopasowanie mechaniczne
+            usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
+                            "twierdzenie": f"PlLaw.Acts.{nazwa}.held_faults", "kategoria": kat,
+                            "rodzaj": s["rodzaj"], "zrodlo": "dowod_lean", "dopasowanie": s["dopasowanie"], **akt})
         print(f"{eli}{' [drzewo HF]' if skad_drzewo else ''}: odeslania poprawne {ok}, usterki prawa {zle}, usterki zrodla {len(w['usterki_zrodla'])}")
 
     agregat = [f"import PlLaw.Acts.{m}" for m in moduly]
@@ -349,6 +367,8 @@ def main() -> None:
 
     usterki.sort(key=lambda u: (klucz(u["eli"].split("/", 1)[1].replace("/", "_")), u["kategoria"],
                                 u["rodzaj"], u["przepis"], u["cytat"]))
+    for u in usterki:
+        u["rodzina"] = rodziny.rodzina(u["rodzaj"])
     out = ROOT / "results" / "faults.json"
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(usterki, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")

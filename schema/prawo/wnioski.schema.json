@@ -23,6 +23,7 @@
           "przepis",
           "kategoria",
           "rodzaj",
+          "rodzina",
           "werdykt",
           "typ",
           "twierdzenie",
@@ -44,6 +45,16 @@
           },
           "kategoria": {
             "type": "string"
+          },
+          "rodzina": {
+            "type": "string",
+            "enum": [
+              "odeslanie",
+              "numeracja",
+              "brzmienie",
+              "logika",
+              "nieaktualne"
+            ]
           },
           "rodzaj": {
             "type": "string"
@@ -103,6 +114,17 @@
               "null"
             ],
             "description": "nazwa twierdzenia Lean (gdy zrodlo = dowod_lean), inaczej null"
+          },
+          "dopasowanie": {
+            "type": "object",
+            "description": "wyrok TK -> adres (zrodlo=mechaniczne)"
+          },
+          "uwaga_przesiewu": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "uwaga przesiewu dla wniosku zrodlo=odczyt z werdyktem watpliwa w rejestrze drugiego czytania"
           }
         }
       }
@@ -118,6 +140,7 @@
           "przepis",
           "kategoria",
           "rodzaj",
+          "rodzina",
           "werdykt",
           "typ",
           "twierdzenie",
@@ -139,6 +162,16 @@
           },
           "kategoria": {
             "type": "string"
+          },
+          "rodzina": {
+            "type": "string",
+            "enum": [
+              "odeslanie",
+              "numeracja",
+              "brzmienie",
+              "logika",
+              "nieaktualne"
+            ]
           },
           "rodzaj": {
             "type": "string"
@@ -198,10 +231,139 @@
               "null"
             ],
             "description": "nazwa twierdzenia Lean (gdy zrodlo = dowod_lean), inaczej null"
+          },
+          "dopasowanie": {
+            "type": "object",
+            "description": "wyrok TK -> adres (zrodlo=mechaniczne)"
+          },
+          "uwaga_przesiewu": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "uwaga przesiewu dla wniosku zrodlo=odczyt z werdyktem watpliwa w rejestrze drugiego czytania"
           }
         }
       },
       "description": "usterki zrodla (parsowanie), nie wnioski o prawie"
+    },
+    "watpliweOdczyty": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "eli",
+          "przepis",
+          "kategoria",
+          "rodzaj",
+          "rodzina",
+          "werdykt",
+          "typ",
+          "twierdzenie",
+          "cytat",
+          "link",
+          "uwaga",
+          "przepisCzytelny"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{12}$"
+          },
+          "eli": {
+            "type": "string"
+          },
+          "przepis": {
+            "type": "string"
+          },
+          "kategoria": {
+            "type": "string"
+          },
+          "rodzina": {
+            "type": "string",
+            "enum": [
+              "odeslanie",
+              "numeracja",
+              "brzmienie",
+              "logika",
+              "nieaktualne"
+            ]
+          },
+          "rodzaj": {
+            "type": "string"
+          },
+          "werdykt": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "typ": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "twierdzenie": {
+            "type": "string"
+          },
+          "cytat": {
+            "type": "string"
+          },
+          "link": {
+            "type": "string"
+          },
+          "uwaga": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "plik_lean": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "URL pliku PlLaw/Acts/DU_<rok>_<poz>.lean w repo (na zrodlo.commit) albo null, gdy pliku nie ma"
+          },
+          "przepisCzytelny": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "przepis w zapisie czytelnym (art. 3 lit. a) albo null, gdy format nieznany"
+          },
+          "zrodlo": {
+            "enum": [
+              "dowod_lean",
+              "mechaniczne",
+              "odczyt"
+            ],
+            "description": "skad wniosek: dowod_lean = twierdzenie Lean sprawdzone jadrem; mechaniczne = skrypt (parser, Z3) bez twierdzenia; odczyt = heurystyka/model"
+          },
+          "twierdzenieLean": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "nazwa twierdzenia Lean (gdy zrodlo = dowod_lean), inaczej null"
+          },
+          "dopasowanie": {
+            "type": "object",
+            "description": "wyrok TK -> adres (zrodlo=mechaniczne)"
+          },
+          "uwaga_przesiewu": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "uwaga przesiewu dla wniosku zrodlo=odczyt z werdyktem watpliwa w rejestrze drugiego czytania"
+          }
+        }
+      },
+      "description": "wnioski zrodlo=odczyt z werdyktem watpliwa w drugim czytaniu (poza lista glowna), z polem uwaga_przesiewu"
     }
   }
 }

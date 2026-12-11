@@ -33,6 +33,7 @@
           "przepis",
           "kategoria",
           "rodzaj",
+          "rodzina",
           "werdykt",
           "typ",
           "twierdzenie",
@@ -54,6 +55,16 @@
           },
           "kategoria": {
             "type": "string"
+          },
+          "rodzina": {
+            "type": "string",
+            "enum": [
+              "odeslanie",
+              "numeracja",
+              "brzmienie",
+              "logika",
+              "nieaktualne"
+            ]
           },
           "rodzaj": {
             "type": "string"
@@ -112,6 +123,17 @@
               "null"
             ],
             "description": "nazwa twierdzenia Lean (gdy zrodlo = dowod_lean), inaczej null"
+          },
+          "dopasowanie": {
+            "type": "object",
+            "description": "wyrok TK -> adres (zrodlo=mechaniczne)"
+          },
+          "uwaga_przesiewu": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "uwaga przesiewu dla wniosku zrodlo=odczyt z werdyktem watpliwa w rejestrze drugiego czytania"
           }
         }
       }

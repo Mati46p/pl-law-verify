@@ -24,6 +24,10 @@ Pole opcjonalne wniosku i sprzeczności: `zrodlo` ∈ {`dowod_lean`, `mechaniczn
 `dead_faults`; sprzeczności: `konfliktPelny_N`, `pozorny_N` z `PlLaw/NormsKC.lean`); `mechaniczne` = sprawdzone skryptem
 bez twierdzenia (usterki źródła parsera, kandydat Z3 bez twierdzenia); `odczyt` = heurystyka albo model (zarezerwowane).
 
+Rejestr drugiego czytania (`data/weryfikacja/*.jsonl`, `tools/weryfikacja.py`): wniosek `zrodlo=odczyt` zostaje w `wnioski[]`
+tylko z wpisem `potwierdzona`; `watpliwa` trafia do `watpliweOdczyty[]` w `wnioski.json` z polem `uwaga_przesiewu`; reszta odpada.
+Wnioski `dowod_lean` i `mechaniczne` bez zmian. Typ `niezgodny_w_zakresie` (wyrok TK w zakresie) = `mechaniczne`, rodzina `nieaktualne`.
+
 Sprzeczność: `id` (sha1[:12] z a+b+klasa+czynnosc, stabilny), `a`, `b` (id norm), `klasa`, `czynnosc`, `podmiot`,
 `modalnosci[]`, `przepisy[]`, `cytaty[]`, `model_z3` (obiekt `{warunek: bool}` – model znaleziony przez Z3),
 `eli` (akt; dziś zawsze Kodeks cywilny `DU/1964/93`, bo kandydaci pochodzą z `data/norms/kc_535_602.json`; `null`

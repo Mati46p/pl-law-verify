@@ -34,6 +34,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from baza.dane import ELI_KC, normalizuj_eli  # noqa: E402
 from gen_lean import czysc_cytat  # noqa: E402
 import normy_kodeksy  # noqa: E402
+import rodziny  # noqa: E402
+import weryfikacja  # noqa: E402
 
 KORZEN = Path(__file__).resolve().parent.parent
 # Skroty dopasowywane po tytule (male litery, bez kropki koncowej): tytul konczy sie ' r. - <fraza>' i nie jest nowelizacja.
@@ -122,6 +124,9 @@ ZRODLO_RODZAJU = {
     "odeslanie_do_nieistniejacej_jednostki": "dowod_lean",
     "odeslanie_do_uchylonego": "dowod_lean",
     "id_zdublowany": "dowod_lean",  # tylko gdy generator wyemitowal dup_k (pole `twierdzenie` niepuste)
+    "luka_numeracji": "dowod_lean",  # gaps_real w akcie
+    "uznany_niezgodny": "mechaniczne",  # held_faults dowodzi tylko obecnosci adresu z listy; dopasowanie sentencji TK do adresu jest mechaniczne
+    "odeslanie_do_niezgodnego": "mechaniczne",  # jw.
 }
 
 
@@ -156,6 +161,7 @@ def zbuduj_sprzecznosci(kandydaci, twierdzenia=None, plik="NormsKC.lean", przest
         nazwa = f"konfliktPelny_{k}" if c.get("klasa") == "sprzecznosc" else f"pozorny_{k}"
         lean = (f"{przestrzen}.{nazwa}" if przestrzen else nazwa) if nazwa in tw else None
         rek = {"id": id_sprzecznosci(c), "a": c.get("a", ""), "b": c.get("b", ""), "klasa": c.get("klasa", ""),
+               "rodzina": rodziny.rodzina(c.get("klasa", "")),
                "czynnosc": c.get("czynnosc", ""), "podmiot": c.get("podmiot", ""),
                "modalnosci": list(c.get("modalnosci") or []), "przepisy": list(c.get("przepisy") or []),
                "cytaty": list(c.get("cytaty") or []),
@@ -215,15 +221,19 @@ def wybierz_werdykt(lista, cytat):
     return lista[0]
 
 
-def zbuduj_wnioski(usterki, werdykty, commit_hash="", korzen=KORZEN):
-    """(wnioski, usterki_zrodla): kategoria `zrodlo` to usterka parsowania, nie wniosek o prawie."""
+def zbuduj_wnioski(usterki, werdykty, commit_hash="", korzen=KORZEN, rejestr=None, watpliwe=None, liczniki=None):
+    """(wnioski, usterki_zrodla): kategoria `zrodlo` to usterka parsowania, nie wniosek o prawie.
+    `rejestr` (data/weryfikacja, tools/weryfikacja.py): wniosek `zrodlo=odczyt` bez wpisu `potwierdzona`
+    nie trafia do listy glownej; wpis `watpliwa` laduje w `watpliwe` (jesli podane) z polem `uwaga_przesiewu`.
+    `liczniki` (dict) dostaje odczyt_przed / odczyt_po."""
+    rejestr = rejestr or {}
     idx = indeks_werdyktow(werdykty)
     wynik, zrodlo, widziane = [], [], set()
     for u in usterki:
         w = wybierz_werdykt(idx.get((u.get("eli", ""), u.get("przepis", ""))), u.get("cytat", ""))
         rek = {
             "id": id_wniosku(u), "eli": u.get("eli", ""), "przepis": u.get("przepis", ""),
-            "kategoria": u.get("kategoria", ""), "rodzaj": u.get("rodzaj", ""),
+            "kategoria": u.get("kategoria", ""), "rodzaj": u.get("rodzaj", ""), "rodzina": rodziny.rodzina(u.get("rodzaj", "")),
             "werdykt": w.get("werdykt") if w else None, "typ": w.get("typ") if w else None,
             "twierdzenie": u.get("twierdzenie", ""), "cytat": czysc_cytat(u.get("cytat", ""), ucieta_lewo=False, ucieta_prawo=False),
             "przepisCzytelny": przepis_czytelny(u.get("przepis", "")),
@@ -231,9 +241,21 @@ def zbuduj_wnioski(usterki, werdykty, commit_hash="", korzen=KORZEN):
             "plik_lean": url_lean(u.get("eli", ""), commit_hash, korzen),
         }
         rek["zrodlo"], rek["twierdzenieLean"] = zrodlo_wniosku(u)
+        if u.get("dopasowanie"):
+            rek["dopasowanie"] = u["dopasowanie"]  # sentencja TK -> adres: zrodlo=mechaniczne
         if rek["id"] in widziane:
             continue
         widziane.add(rek["id"])
+        if rek["zrodlo"] == "odczyt":
+            wpis = rejestr.get(rek["id"])
+            if liczniki is not None:
+                liczniki["odczyt_przed"] = liczniki.get("odczyt_przed", 0) + 1
+            if not wpis or wpis["werdykt"] != "potwierdzona":
+                if watpliwe is not None and wpis and wpis["werdykt"] == "watpliwa":
+                    watpliwe.append({**rek, "uwaga_przesiewu": weryfikacja.uwaga_przesiewu(rek, rejestr)})
+                continue
+            if liczniki is not None:
+                liczniki["odczyt_po"] = liczniki.get("odczyt_po", 0) + 1
         (wynik if rek["kategoria"] in ("prawo", "niepewne") else zrodlo).append(rek)
     return wynik, zrodlo
 
@@ -257,12 +279,15 @@ def zapisz(sciezka, obj):
     Path(sciezka).write_text(json.dumps(obj, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
-def eksportuj(wejscie, wyjscie, korzen=KORZEN, dane_akty=None):
+def eksportuj(wejscie, wyjscie, korzen=KORZEN, dane_akty=None, rejestr=None):
     wejscie, wyjscie = Path(wejscie), Path(wyjscie)
     wyjscie.mkdir(parents=True, exist_ok=True)
     hash_commit = commit(korzen)
+    if rejestr is None:  # rejestr drugiego czytania: data/weryfikacja/*.jsonl w korzeniu repo
+        rejestr = weryfikacja.wczytaj_rejestr(Path(korzen) / "data" / "weryfikacja")
+    watpliwe, liczniki = [], {}
     wnioski, usterki_zrodla = zbuduj_wnioski(wczytaj(wejscie / "faults.json", []), wczytaj(wejscie / "werdykty_usterek.json", []),
-                             hash_commit, korzen)
+                             hash_commit, korzen, rejestr, watpliwe, liczniki)
     sprzecznosci, pozorne = zbuduj_sprzecznosci(wczytaj(wejscie / "norm_candidates.json", []))
     # modul umow (Ksiega trzecia KC): kandydaci z results/z3, twierdzenia w PlLaw/NormsKCUmowy.lean
     sprz_u, poz_u = zbuduj_sprzecznosci(wczytaj(wejscie / "z3" / "kc_ksiega3_umowy.json", []),
@@ -295,9 +320,12 @@ def eksportuj(wejscie, wyjscie, korzen=KORZEN, dane_akty=None):
         "statystyki": {"akty": len(elis), "wnioski": len(wnioski),
                        "wg_kategorii": wg("kategoria"), "wg_rodzaju": wg("rodzaj"),
                        "sprzecznosci": len(sprzecznosci), "pozorne": len(pozorne),
-                       "usterkiZrodla": len(usterki_zrodla)},
+                       "usterkiZrodla": len(usterki_zrodla),
+                       "odczytPrzedFiltrem": liczniki.get("odczyt_przed", 0), "odczytPoFiltrze": liczniki.get("odczyt_po", 0),
+                       "odczytWatpliwe": len(watpliwe)},
         "akty": [{"eli": e, "tytul": tytuly.get(e), "wnioski": len(po_akcie[e])} for e in elis]})
-    zapisz(wyjscie / "wnioski.json", {"wersja": WERSJA, "wnioski": wnioski, "usterkiZrodla": usterki_zrodla})
+    zapisz(wyjscie / "wnioski.json", {"wersja": WERSJA, "wnioski": wnioski, "usterkiZrodla": usterki_zrodla,
+                                  "watpliweOdczyty": watpliwe})
     zapisz(wyjscie / "sprzecznosci.json", {"wersja": WERSJA, "sprzecznosci": sprzecznosci, "pozorne": pozorne})
     tytuly_graf = {n["id"]: n["etykieta"] for n in graf.get("nodes", [])
                    if n.get("typ") == "akt" and n.get("etykieta") and n["etykieta"] != n["id"]}
