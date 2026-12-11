@@ -34,6 +34,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from baza.dane import ELI_KC, normalizuj_eli  # noqa: E402
 from gen_lean import czysc_cytat  # noqa: E402
 import normy_kodeksy  # noqa: E402
+import rodziny  # noqa: E402
 
 KORZEN = Path(__file__).resolve().parent.parent
 # Skroty dopasowywane po tytule (male litery, bez kropki koncowej): tytul konczy sie ' r. - <fraza>' i nie jest nowelizacja.
@@ -156,6 +157,7 @@ def zbuduj_sprzecznosci(kandydaci, twierdzenia=None, plik="NormsKC.lean", przest
         nazwa = f"konfliktPelny_{k}" if c.get("klasa") == "sprzecznosc" else f"pozorny_{k}"
         lean = (f"{przestrzen}.{nazwa}" if przestrzen else nazwa) if nazwa in tw else None
         rek = {"id": id_sprzecznosci(c), "a": c.get("a", ""), "b": c.get("b", ""), "klasa": c.get("klasa", ""),
+               "rodzina": rodziny.rodzina(c.get("klasa", "")),
                "czynnosc": c.get("czynnosc", ""), "podmiot": c.get("podmiot", ""),
                "modalnosci": list(c.get("modalnosci") or []), "przepisy": list(c.get("przepisy") or []),
                "cytaty": list(c.get("cytaty") or []),
@@ -223,7 +225,7 @@ def zbuduj_wnioski(usterki, werdykty, commit_hash="", korzen=KORZEN):
         w = wybierz_werdykt(idx.get((u.get("eli", ""), u.get("przepis", ""))), u.get("cytat", ""))
         rek = {
             "id": id_wniosku(u), "eli": u.get("eli", ""), "przepis": u.get("przepis", ""),
-            "kategoria": u.get("kategoria", ""), "rodzaj": u.get("rodzaj", ""),
+            "kategoria": u.get("kategoria", ""), "rodzaj": u.get("rodzaj", ""), "rodzina": rodziny.rodzina(u.get("rodzaj", "")),
             "werdykt": w.get("werdykt") if w else None, "typ": w.get("typ") if w else None,
             "twierdzenie": u.get("twierdzenie", ""), "cytat": czysc_cytat(u.get("cytat", ""), ucieta_lewo=False, ucieta_prawo=False),
             "przepisCzytelny": przepis_czytelny(u.get("przepis", "")),

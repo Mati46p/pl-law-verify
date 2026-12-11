@@ -22,6 +22,7 @@
           "a",
           "b",
           "klasa",
+          "rodzina",
           "czynnosc",
           "podmiot",
           "modalnosci",
@@ -40,6 +41,10 @@
           },
           "b": {
             "type": "string"
+          },
+          "rodzina": {
+            "type": "string",
+            "enum": ["odeslanie", "numeracja", "brzmienie", "logika", "nieaktualne"]
           },
           "klasa": {
             "type": "string"
@@ -108,6 +113,7 @@
           "a",
           "b",
           "klasa",
+          "rodzina",
           "czynnosc",
           "podmiot",
           "modalnosci",
@@ -126,6 +132,10 @@
           },
           "b": {
             "type": "string"
+          },
+          "rodzina": {
+            "type": "string",
+            "enum": ["odeslanie", "numeracja", "brzmienie", "logika", "nieaktualne"]
           },
           "klasa": {
             "type": "string"

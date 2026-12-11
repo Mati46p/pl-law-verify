@@ -24,6 +24,7 @@ TYP_RODZINA = {
     "ext_uchylony": "nieaktualne",
     # kandydaci Z3 (z3_check.py, pole `klasa`): wszystkie to wnioski o normach
     "sprzecznosc": "logika",
+    "prawdziwa": "logika",  # prawdziwa sprzecznosc (decyzja koordynatora)
     "pozorna_lex_specialis": "logika",
     "pozorna_wyjatek": "logika",
     # Watpliwe: cykle w grafie odeslan/zmian to wlasnosc logiczna grafu (petla w zaleznosciach),

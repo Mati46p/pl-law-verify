@@ -23,6 +23,7 @@
           "przepis",
           "kategoria",
           "rodzaj",
+          "rodzina",
           "werdykt",
           "typ",
           "twierdzenie",
@@ -44,6 +45,10 @@
           },
           "kategoria": {
             "type": "string"
+          },
+          "rodzina": {
+            "type": "string",
+            "enum": ["odeslanie", "numeracja", "brzmienie", "logika", "nieaktualne"]
           },
           "rodzaj": {
             "type": "string"
@@ -118,6 +123,7 @@
           "przepis",
           "kategoria",
           "rodzaj",
+          "rodzina",
           "werdykt",
           "typ",
           "twierdzenie",
@@ -139,6 +145,10 @@
           },
           "kategoria": {
             "type": "string"
+          },
+          "rodzina": {
+            "type": "string",
+            "enum": ["odeslanie", "numeracja", "brzmienie", "logika", "nieaktualne"]
           },
           "rodzaj": {
             "type": "string"
