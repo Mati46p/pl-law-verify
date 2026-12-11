@@ -10,10 +10,11 @@ INSTRUKCJA = "Popraw tylko błędy OCR, zwróć tekst."
 
 
 def popraw(prompt: str, gramatyka: str | None = None, max_tokens: int = 256,
-           pelna_odpowiedz: bool = False, timeout: float = 300.0):
+           pelna_odpowiedz: bool = False, timeout: float = 300.0, json_schema: dict | None = None):
     """Wysyla prompt do /v1/chat/completions (temperatura 0).
 
     gramatyka: opcjonalna gramatyka GBNF (rozszerzenie llama-server).
+    json_schema: schemat JSON; llama-server zamienia go na gramatyke (wymuszony format).
     pelna_odpowiedz=True zwraca caly JSON (z polem timings), inaczej sam tekst.
     """
     cialo = {
@@ -24,6 +25,8 @@ def popraw(prompt: str, gramatyka: str | None = None, max_tokens: int = 256,
     }
     if gramatyka:
         cialo["grammar"] = gramatyka
+    if json_schema:
+        cialo["json_schema"] = json_schema
     req = urllib.request.Request(
         ADRES.rstrip("/") + "/v1/chat/completions",
         data=json.dumps(cialo).encode("utf-8"),

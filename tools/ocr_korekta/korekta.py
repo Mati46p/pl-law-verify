@@ -15,7 +15,7 @@ import re
 from collections import Counter
 from dataclasses import dataclass
 
-from . import bramka, diakrytyki, leksykon, normalizuj, sciezki as sc, sklejenia, zestaw
+from . import bramka, diakrytyki, leksykon, normalizuj, sciezki as sc, sklejenia, warstwa_llm, zestaw
 
 
 def parsuj_warstwy(s) -> set[str]:
@@ -27,7 +27,7 @@ def parsuj_warstwy(s) -> set[str]:
             continue
         if w == "3":
             wynik |= {"3d", "3s"}
-        elif w in {"2", "3d", "3s", "4"}:
+        elif w in {"2", "3d", "3s", "4", "5"}:
             wynik.add(w)
         else:
             raise ValueError(f"nieznana warstwa: {w}")
@@ -134,8 +134,20 @@ def _warstwa_leksykon(strony: dict, leks, akt, zmiany, stat, ogonki: bool, sklej
                 tok.tekst = sc.SLOWO.sub(podmien, tok.tekst)
 
 
-def popraw_akt(akt: str, strony_surowe: dict, warstwy: set, leks, hf_md: str | None = None):
-    """strony_surowe: {nr: tekst}. Zwraca (strony: {nr: tekst}, zmiany: list, statystyki: dict)."""
+_KAND: dict = {}
+
+
+def _kandydaci(leks):
+    if id(leks) not in _KAND:
+        _KAND[id(leks)] = warstwa_llm.Kandydaci(leks)
+    return _KAND[id(leks)]
+
+
+def popraw_akt(akt: str, strony_surowe: dict, warstwy: set, leks, hf_md: str | None = None,
+               model: str = "llm", odpowiedz=None):
+    """strony_surowe: {nr: tekst}. Zwraca (strony: {nr: tekst}, zmiany: list, statystyki: dict).
+
+    Warstwa 5 (LLM) wymaga dzialajacego serwera (serwer.ps1); `odpowiedz` pozwala podstawic atrape."""
     zmiany: list = []
     stat = {"zmiany": Counter(), "odrzucone": Counter()}
     teksty = dict(strony_surowe)
@@ -153,6 +165,9 @@ def popraw_akt(akt: str, strony_surowe: dict, warstwy: set, leks, hf_md: str | N
         _warstwa_hf(strony, hf_md, leks, akt, zmiany, stat)
     if warstwy & {"3d", "3s"}:
         _warstwa_leksykon(strony, leks, akt, zmiany, stat, "3d" in warstwy, "3s" in warstwy)
+    if "5" in warstwy:
+        warstwa_llm.warstwa(strony, leks, akt, zmiany, stat, model, _kandydaci(leks),
+                            **({"odpowiedz": odpowiedz} if odpowiedz else {}))
     return {n: _render(l) for n, l in strony.items()}, zmiany, stat
 
 
@@ -176,6 +191,7 @@ def main():
     ap.add_argument("--zbior", choices=["dev", "test", "zloty", "wszystkie"])
     ap.add_argument("--akty", help="lista aktow po przecinku, np. 1997_483")
     ap.add_argument("--min-czest", type=int, default=2)
+    ap.add_argument("--model", default="llm", help="etykieta modelu serwera (do dziennika: llm:<model>)")
     a = ap.parse_args()
     warstwy = parsuj_warstwy(a.warstwy)
     if a.akty:
@@ -190,7 +206,7 @@ def main():
     hf = zestaw.wczytaj_hf(akty) if "4" in warstwy else {}
     suma = Counter()
     for akt in akty:
-        strony, zmiany, stat = popraw_akt(akt, surowe(akt), warstwy, leks, hf.get(akt, {}).get("md"))
+        strony, zmiany, stat = popraw_akt(akt, surowe(akt), warstwy, leks, hf.get(akt, {}).get("md"), a.model)
         zapisz(akt, strony, zmiany)
         suma.update(stat["zmiany"])
     print(f"{len(akty)} aktow -> {sc.POPRAWIONE}; zmiany wg zrodla: {dict(suma)}")

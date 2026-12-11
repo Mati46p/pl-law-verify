@@ -1,9 +1,11 @@
+import json
 import pathlib
+import re
 import sys
 import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
-from tools.ocr_korekta import bramka, diakrytyki, korekta, normalizuj, sklejenia  # noqa: E402
+from tools.ocr_korekta import bramka, diakrytyki, korekta, llm, normalizuj, sklejenia, warstwa_llm  # noqa: E402
 from tools.ocr_korekta.leksykon import Leksykon  # noqa: E402
 
 LEKS = Leksykon({
@@ -135,6 +137,109 @@ class PotokTest(unittest.TestCase):
         self.assertNotIn("Dziennik", wyj[1])
         cyfry = sorted(w for w in wyj[1].split() if any(c.isdigit() for c in w))
         self.assertEqual(cyfry, ["1997", "2", "5", "5"])
+
+
+class AtrapaSerwera:
+    """Maly serwer HTTP udajacy llama-server: odpowiada z gory zadana poprawka, zapamietuje zapytania."""
+
+    def __init__(self, odpowiedzi: dict):
+        import http.server
+        import threading
+        self.zapytania = []
+        atrapa = self
+
+        class H(http.server.BaseHTTPRequestHandler):
+            def do_POST(self):
+                cialo = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+                atrapa.zapytania.append(cialo)
+                prompt = cialo["messages"][0]["content"]
+                slowo = re.search(r"«([^»]+)»", prompt).group(1)
+                tekst = json.dumps({"poprawka": odpowiedzi.get(slowo, slowo)})
+                out = json.dumps({"choices": [{"message": {"content": tekst}}]}).encode()
+                self.send_response(200)
+                self.send_header("Content-Type", "application/json")
+                self.send_header("Content-Length", str(len(out)))
+                self.end_headers()
+                self.wfile.write(out)
+
+            def log_message(self, *a):
+                pass
+
+        self.srv = http.server.HTTPServer(("127.0.0.1", 0), H)
+        self.adres = f"http://127.0.0.1:{self.srv.server_address[1]}"
+        threading.Thread(target=self.srv.serve_forever, daemon=True).start()
+
+    def zamknij(self):
+        self.srv.shutdown()
+        self.srv.server_close()
+
+
+class Warstwa5Test(unittest.TestCase):
+    TEKST = {1: "Ustawa z dnia 5 maja 1997 r. okresla zasady. Pracownik ma obowiazki w art. 5 ust. 2. "
+                "Kowalski zlozyl wniosek."}
+
+    def _uruchom(self, odpowiedzi):
+        a = AtrapaSerwera(odpowiedzi)
+        stary = llm.ADRES
+        llm.ADRES = a.adres
+        try:
+            wyj, zm, stat = korekta.popraw_akt("t_5", self.TEKST, korekta.parsuj_warstwy("2,5"), LEKS, model="atrapa")
+        finally:
+            llm.ADRES = stary
+            a.zamknij()
+        return wyj[1], zm, stat, a
+
+    def test_parsuj_warstwe_5(self):
+        self.assertEqual(korekta.parsuj_warstwy("2,3,4,5"), {"2", "3d", "3s", "4", "5"})
+
+    def test_poprawka_przechodzi_i_dziennik_ma_model(self):
+        wyj, zm, stat, a = self._uruchom({"okresla": "określa", "obowiazki": "obowiązki"})
+        self.assertIn("określa zasady", wyj)
+        self.assertIn("obowiązki", wyj)
+        llm_zm = [z for z in zm if z["zrodlo"] == "llm:atrapa"]
+        self.assertEqual({(z["przed"], z["po"]) for z in llm_zm}, {("okresla", "określa"), ("obowiazki", "obowiązki")})
+        self.assertIn("«okresla»", llm_zm[0]["kontekst"])
+
+    def test_zapytania_maja_schemat_i_temp0(self):
+        _, _, _, a = self._uruchom({})
+        self.assertTrue(a.zapytania)
+        for z in a.zapytania:
+            self.assertEqual(z["temperature"], 0)
+            self.assertEqual(z["json_schema"]["required"], ["poprawka"])
+
+    def test_znane_slowa_i_cyfry_nie_ida_do_llm(self):
+        _, _, _, a = self._uruchom({})
+        pytane = {re.search(r"«([^»]+)»", z["messages"][0]["content"]).group(1) for z in a.zapytania}
+        self.assertNotIn("zasady", pytane)  # w leksykonie
+        self.assertNotIn("1997", pytane)
+        self.assertNotIn("art", pytane)
+        self.assertNotIn("2", pytane)
+
+    def test_bramka_odrzuca_zmiane_cyfry_i_nazwy_wlasnej(self):
+        wyj, zm, stat, _ = self._uruchom({"okresla": "okresla5", "Kowalski": "Nowak", "obowiazki": "obowiazek"})
+        self.assertIn("okresla zasady", wyj)  # bez zmiany: cyfra
+        self.assertIn("Kowalski", wyj)
+        self.assertFalse([z for z in zm if z["zrodlo"].startswith("llm:")])
+        self.assertTrue(sum(stat["odrzucone"].values()) >= 2)
+
+    def test_blad_serwera_nie_psuje_tekstu(self):
+        stary = llm.ADRES
+        llm.ADRES = "http://127.0.0.1:1"
+        try:
+            wyj, zm, _ = korekta.popraw_akt("t_5", self.TEKST, korekta.parsuj_warstwy("2,5"), LEKS)
+        finally:
+            llm.ADRES = stary
+        self.assertIn("obowiazki", wyj[1])
+        self.assertFalse([z for z in zm if z["zrodlo"].startswith("llm:")])
+
+    def test_okno_trzy_zdania(self):
+        t = ["Pierwsze", "zdanie.", "Drugie", "xyz", "tu.", "Trzecie", "zdanie.", "Czwarte", "zdanie."]
+        pocz = warstwa_llm._granice_zdan(t)
+        o = warstwa_llm.okno(t, 3, pocz)
+        self.assertIn("«xyz»", o)
+        self.assertIn("Pierwsze", o)
+        self.assertIn("Trzecie zdanie.", o)
+        self.assertNotIn("Czwarte", o)
 
 
 if __name__ == "__main__":
