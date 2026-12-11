@@ -125,8 +125,8 @@ ZRODLO_RODZAJU = {
     "odeslanie_do_uchylonego": "dowod_lean",
     "id_zdublowany": "dowod_lean",  # tylko gdy generator wyemitowal dup_k (pole `twierdzenie` niepuste)
     "luka_numeracji": "dowod_lean",  # gaps_real w akcie
-    "uznany_niezgodny": "dowod_lean",  # held_faults w akcie (wyrok TK); dopasowanie sentencji = mechaniczne
-    "odeslanie_do_niezgodnego": "dowod_lean",  # held_faults w akcie
+    "uznany_niezgodny": "mechaniczne",  # held_faults dowodzi tylko obecnosci adresu z listy; dopasowanie sentencji TK do adresu jest mechaniczne
+    "odeslanie_do_niezgodnego": "mechaniczne",  # jw.
 }
 
 

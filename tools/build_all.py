@@ -368,7 +368,7 @@ def main() -> None:
     usterki.sort(key=lambda u: (klucz(u["eli"].split("/", 1)[1].replace("/", "_")), u["kategoria"],
                                 u["rodzaj"], u["przepis"], u["cytat"]))
     for u in usterki:
-        u["rodzina"] = rodzina(u["rodzaj"])
+        u["rodzina"] = rodziny.rodzina(u["rodzaj"])
     out = ROOT / "results" / "faults.json"
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(usterki, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
