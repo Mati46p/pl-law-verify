@@ -321,7 +321,8 @@ def main() -> None:
             bez_tekstu.append(eli)
             continue
         duble: list = []
-        kod, ok, zle, szczegoly, uchylone = generuj_pelny(sciezka, eli, tytul, duble)
+        luki_art: list = []
+        kod, ok, zle, szczegoly, uchylone = generuj_pelny(sciezka, eli, tytul, duble, luki_art)
         if plik_tj:
             nota = (f"-- Tekst zrodlowy: tekst jednolity {st['tj']} (obwieszczenie), aktualnosc: {st['status']}; "
                     "ELI aktu = akt pierwotny." + chr(10) + chr(10))
@@ -342,6 +343,10 @@ def main() -> None:
             usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
                             "twierdzenie": f"PlLaw.Acts.{nazwa}.dead_faults", "kategoria": kat,
                             "rodzaj": "odeslanie_do_uchylonego", **akt})
+        for s in luki_art:  # luka w numeracji artykulow: dowodzi jej `gaps_real` (Basic.lean: gapList)
+            usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
+                            "twierdzenie": f"PlLaw.Acts.{nazwa}.gaps_real", "kategoria": kat,
+                            "rodzaj": "luka_numeracji", "zrodlo": "dowod_lean", **akt})
         print(f"{eli}{' [drzewo HF]' if skad_drzewo else ''}: odeslania poprawne {ok}, usterki prawa {zle}, usterki zrodla {len(w['usterki_zrodla'])}")
 
     agregat = [f"import PlLaw.Acts.{m}" for m in moduly]

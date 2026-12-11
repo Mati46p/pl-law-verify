@@ -12,6 +12,7 @@ TYP_RODZINA = {
     "odeslanie_do_uchylonego": "nieaktualne",
     "id_zdublowany": "numeracja",
     "art_bez_numeru": "numeracja",
+    "luka_numeracji": "numeracja",  # art. n i n+2 sa, n+1 brak (dowod: gaps_real w Lean)
     # jednostka bez id w HTML to dziura w numeracji, nie blad tresci.
     "jednostka_bez_id": "numeracja",
     # Watpliwe: akt bez tekstu (skan PDF, brak jednostek) to brak/uszkodzenie tekstu zrodlowego,

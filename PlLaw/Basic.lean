@@ -37,6 +37,15 @@ structure Act where
   `Unit`: nie zmienia postaci `units`, a sprawdzenie `∈` przechodzi tylko po tej liście,
   więc jądro nie płaci za jednostki żywe. Domyślnie pusta (akty bez uchyleń). -/
   repealed : List Nat := []
+  /-- Numery główne artykułów (rzeczywiste numery z tekstu, np. 5 dla „art. 5”), rosnąco, bez
+  duplikatów. Artykuły z sufiksem (5a, 152^6) nie wchodzą: nie są ani luką, ani wypełnieniem.
+  Generator wypełnia pole tylko dla aktu z jedną ciągłą numeracją (patrz `tools/gen_lean.py`);
+  akt z numeracją w częściach albo bez artykułów ma `artNums := []`, więc nie ma w nim luk.
+  Artykuł uchylony zostaje w liście (jednostka „(uchylony)”), więc to nie luka. -/
+  artNums : List Nat := []
+  /-- Luki w numeracji: pary `(n, m)` kolejnych numerów z `artNums`, gdzie `n + 1 < m`
+  (brakuje art. n+1 … m-1). Domyślnie pusta. Generator zapisuje dokładnie `gapList artNums`. -/
+  gaps : List (Nat × Nat) := []
 
 /-- Adresy, które istnieją w akcie: każda jednostka i każdy jej nadrzędny adres. -/
 def Act.exists (a : Act) (n : Nat) : Bool :=
@@ -118,6 +127,11 @@ def noneIn : List Nat → List Nat → Bool
       match dropLt q ys with
       | [] => true
       | u :: us => if u = q then false else noneIn qs (u :: us)
+
+/-- Luki w posortowanej liście numerów: pary kolejnych elementów różniących się o więcej niż 1. -/
+def gapList : List Nat → List (Nat × Nat)
+  | a :: b :: t => if a + 1 < b then (a, b) :: gapList (b :: t) else gapList (b :: t)
+  | _ => []
 
 theorem dropEq_sub (u : Nat) : ∀ qs x, x ∈ qs → x = u ∨ x ∈ dropEq u qs
   | [], x, h => by simp at h
@@ -280,6 +294,60 @@ theorem Act.deadRef_of_check (a : Act) (rs : List Ref)
     exact ⟨u, hu, by simp [hue]⟩
   · simp [Ref.live, hm2]
 
+/-- Luka w numeracji artykułów: `g.1` i `g.2` są w akcie, a żaden numer nie leży między nimi. -/
+abbrev Act.gapAt (a : Act) (g : Nat × Nat) : Prop :=
+  g.1 ∈ a.artNums ∧ g.2 ∈ a.artNums ∧ g.1 + 1 < g.2 ∧ ∀ x ∈ a.artNums, ¬ (g.1 < x ∧ x < g.2)
+
+theorem gapList_sound : ∀ l : List Nat, l.Pairwise (· ≤ ·) → ∀ g ∈ gapList l,
+    g.1 ∈ l ∧ g.2 ∈ l ∧ g.1 + 1 < g.2 ∧ ∀ x ∈ l, ¬ (g.1 < x ∧ x < g.2)
+  | [], _, g, hg => by simp [gapList] at hg
+  | [_], _, g, hg => by simp [gapList] at hg
+  | a :: b :: t, hp, g, hg => by
+      have hp1 := List.pairwise_cons.mp hp
+      have hp2 := List.pairwise_cons.mp hp1.2
+      have hab : a ≤ b := hp1.1 b (List.mem_cons_self ..)
+      have hat : ∀ x ∈ t, a ≤ x := fun x hx => hp1.1 x (List.mem_cons_of_mem _ hx)
+      unfold gapList at hg
+      by_cases h : a + 1 < b
+      · simp only [h, ite_true] at hg
+        rcases List.mem_cons.mp hg with e | e
+        · subst e
+          refine ⟨List.mem_cons_self .., List.mem_cons_of_mem _ (List.mem_cons_self ..), h, ?_⟩
+          intro x hx
+          rcases List.mem_cons.mp hx with e1 | e1
+          · omega
+          · rcases List.mem_cons.mp e1 with e2 | e2
+            · omega
+            · have := hp2.1 x e2
+              omega
+        · have ih := gapList_sound (b :: t) hp1.2 g e
+          refine ⟨List.mem_cons_of_mem _ ih.1, List.mem_cons_of_mem _ ih.2.1, ih.2.2.1, ?_⟩
+          intro x hx
+          rcases List.mem_cons.mp hx with e1 | e1
+          · have := hab; have h1 := ih.1
+            rcases List.mem_cons.mp h1 with e3 | e3
+            · omega
+            · have := hat g.1 e3
+              omega
+          · exact ih.2.2.2 x e1
+      · simp only [h, ite_false] at hg
+        have ih := gapList_sound (b :: t) hp1.2 g hg
+        refine ⟨List.mem_cons_of_mem _ ih.1, List.mem_cons_of_mem _ ih.2.1, ih.2.2.1, ?_⟩
+        intro x hx
+        rcases List.mem_cons.mp hx with e1 | e1
+        · have h1 := ih.1
+          rcases List.mem_cons.mp h1 with e3 | e3
+          · omega
+          · have := hat g.1 e3
+            omega
+        · exact ih.2.2.2 x e1
+
+/-- Luki zapisane w `gs` (równe `gapList a.artNums`) są prawdziwymi lukami w numeracji aktu. -/
+theorem Act.gaps_of_check (a : Act) (hs : sortedB a.artNums = true) (gs : List (Nat × Nat))
+    (h : gapList a.artNums = gs) : ∀ g ∈ gs, a.gapAt g := by
+  intro g hg
+  exact gapList_sound _ (sortedB_pairwise _ hs) g (h ▸ hg)
+
 /-! ## Zupełność sprawdzeń i definicja poprawnego aktu
 
 `memCheck`/`noneIn` są nie tylko poprawne (`memCheck_sound`, `noneIn_sound`), lecz i zupełne na
@@ -390,22 +458,24 @@ def Act.canon (a : Act) : Prop :=
 
 /-- Akt poprawny: listy w postaci kanonicznej, każde odesłanie wskazuje jednostkę istniejącą
 i nieuchyloną, żaden adres własny się nie powtarza (`own` ściśle rosnące), a listy usterek
-`fs` (odesłania do nieistniejących) i `ds` (odesłania do uchylonych) są puste. -/
+`fs` (odesłania do nieistniejących) i `ds` (odesłania do uchylonych) są puste. Numeracja
+artykułów nie ma luk: `gaps` puste i zgodne z `gapList artNums`. -/
 def Act.sound (a : Act) (own : List Nat) (fs ds : List Ref) : Prop :=
-  a.canon ∧ a.refsValid ∧ a.refsLive ∧ strictInc own = true ∧ fs = [] ∧ ds = []
+  a.canon ∧ a.refsValid ∧ a.refsLive ∧ strictInc own = true ∧ fs = [] ∧ ds = [] ∧
+    a.gaps = [] ∧ gapList a.artNums = []
 
 /-- Obliczalne sprawdzenie poprawności aktu (liniowe; tanie warunki najpierw). -/
 def Act.ok (a : Act) (own : List Nat) (fs ds : List Ref) : Bool :=
   strictInc own && fs.isEmpty && ds.isEmpty &&
     sortedB (a.units.map (·.addr)) && sortedB (a.refs.map (·.dst)) && sortedB a.repealed &&
     memCheck (a.units.map (·.addr)) (a.refs.map (·.dst)) &&
-    noneIn (a.refs.map (·.dst)) a.repealed
+    noneIn (a.refs.map (·.dst)) a.repealed && a.gaps.isEmpty && (gapList a.artNums).isEmpty
 
 /-- Poprawność aktu jest równoważna wynikowi obliczalnego sprawdzenia (dla każdego aktu). -/
 theorem Act.sound_iff_ok (a : Act) (own : List Nat) (fs ds : List Ref) :
     a.sound own fs ds ↔ a.ok own fs ds = true := by
   constructor
-  · rintro ⟨⟨c1, c2, c3⟩, hv, hl, hs, hf, hd⟩
+  · rintro ⟨⟨c1, c2, c3⟩, hv, hl, hs, hf, hd, hg, hgl⟩
     have m : memCheck (a.units.map (·.addr)) (a.refs.map (·.dst)) = true := by
       refine memCheck_complete _ _ (sortedB_pairwise _ c1) (sortedB_pairwise _ c2) ?_
       intro q hq
@@ -421,10 +491,10 @@ theorem Act.sound_iff_ok (a : Act) (own : List Nat) (fs ds : List Ref) :
       have := hl r hr
       simp only [Ref.live, Bool.not_eq_true'] at this
       simpa using this
-    simp [Act.ok, hs, hf, hd, c1, c2, c3, m, n]
+    simp [Act.ok, hs, hf, hd, c1, c2, c3, m, n, hg, hgl]
   · intro h
     simp only [Act.ok, Bool.and_eq_true, List.isEmpty_iff] at h
-    obtain ⟨⟨⟨⟨⟨⟨⟨hs, hf⟩, hd⟩, c1⟩, c2⟩, c3⟩, m⟩, n⟩ := h
-    exact ⟨⟨c1, c2, c3⟩, a.refsValid_of_check m, a.refsLive_of_check c3 c2 n, hs, hf, hd⟩
+    obtain ⟨⟨⟨⟨⟨⟨⟨⟨⟨hs, hf⟩, hd⟩, c1⟩, c2⟩, c3⟩, m⟩, n⟩, hg⟩, hgl⟩ := h
+    exact ⟨⟨c1, c2, c3⟩, a.refsValid_of_check m, a.refsLive_of_check c3 c2 n, hs, hf, hd, hg, hgl⟩
 
 end PlLaw

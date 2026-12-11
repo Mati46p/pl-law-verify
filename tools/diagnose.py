@@ -54,13 +54,16 @@ def analizuj(args):
         return r
     t = time.perf_counter()
     try:
-        kod, ok, zle, szcz, _ = generuj_pelny(sciezka, f"DU/{rok}/{poz}", stem)
+        luki_art: list = []
+        kod, ok, zle, szcz, _ = generuj_pelny(sciezka, f"DU/{rok}/{poz}", stem, None, luki_art)
     except Exception as e:  # noqa: BLE001
         r["gen_wyjatek"] = f"{type(e).__name__}: {e}"[:300]
         r["gen_slad"] = traceback.format_exc().strip().splitlines()[-3:]
         return r
     r["gen_s"] = round(time.perf_counter() - t, 3)
     r["odeslania_ok"], r["usterki_prawa"] = ok, zle
+    r["luki_numeracji"] = len(luki_art)
+    r["luki_numeracji_lista"] = luki_art[:20]
     r["usterki_prawa_lista"] = [{"przepis": s["przepis"], "odeslanie": s["odeslanie"], "cytat": s["cytat"][:400]}
                                 for s in szcz]
     p = pathlib.Path(tmp) / f"DU_{stem}.lean"
@@ -149,6 +152,8 @@ def main():
     for r in wyniki:
         zrodlo.update(r.get("usterki_zrodla", {}))
         prawo["odeslanie_do_nieistniejacej_jednostki"] += r.get("usterki_prawa", 0)
+        if r.get("luki_numeracji"):
+            prawo["luka_numeracji"] += r["luki_numeracji"]
     top20 = sorted((r for r in wyniki if r.get("usterki_prawa")), key=lambda r: -r["usterki_prawa"])[:20]
 
     rng = random.Random(SEED)
