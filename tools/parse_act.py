@@ -214,7 +214,8 @@ def _numery_listy(poczatek: str, reszta: str) -> list[str]:
     """Numery z ogona wyliczenia/zakresu ("art. 5, 7-9 i 12": poczatek "5", reszta ", 7-9 i 12"), zakresy rozwiniete."""
     wynik, poprz = [], poczatek
     for m in LISTA_ELEM_RE.finditer(reszta):
-        if m["sep"] in "-–" and poprz:
+        # tylko zakres bez spacji ("6-8"); "art. 18 – 306 000 000,00 zł" (kwota po mysliniku) nie jest zakresem artykulow
+        if m["sep"] in "-–" and poprz and not (m.start() and reszta[m.start() - 1].isspace()):
             wynik.extend(_srodek_zakresu(poprz, m["n"]))
         wynik.append(m["n"])
         poprz = m["n"]

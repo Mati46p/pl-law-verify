@@ -96,6 +96,11 @@ class TestBledy44(unittest.TestCase):
         bez = [u["id_html"] for u in w["usterki_zrodla"] if u["rodzaj"] == "art_bez_numeru"]
         self.assertEqual(bez, ["arti_3"])
 
+    def test_kwota_po_myslniku_nie_jest_zakresem_artykulow(self):
+        w = parsuj_html(jedn("arti", "arti_18", "Art. 18.", "Treść."),
+                        jedn("arti", "arti_19", "Art. 19.", "Refundacja, o której mowa w art. 18 – 306 000 000,00 zł."))
+        self.assertLess(len(w["odeslania"]) + len(w["odeslania_obce"]), 5)
+
     def test_ustep_z_indeksem_i_spojnikiem_bez_spacji(self):
         w = parsuj_html(jedn("arti", "arti_5", "Art. 5.", "Treść."), jedn("arti", "arti_6", "Art. 6.", "Zgodnie z art. 5 ust. 2^1i2^2 stosuje się."))
         o = w["odeslania"][0]
