@@ -28,8 +28,8 @@
    "cit-16-1p1la"
   ],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": "Wyjatek zapisany w tej samej jednostce co zakaz; typowany jako uprawnienie tej samej czynnosci."
+  "pewnosc": "sporna",
+  "uwagi": "Wyjatek zapisany w tej samej jednostce co zakaz; typowany jako uprawnienie tej samej czynnosci. [druga lektura: brak_w_drugiej]"
  },
  {
   "id": "cit-16-1p1lb",
@@ -2084,8 +2084,8 @@
    "cit-16-1p4"
   ],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": "Wylaczenie zakazu pkt 4 dla samochodow stanowiacych przedmiot dzialalnosci leasingowej lub wynajmu."
+  "pewnosc": "sporna",
+  "uwagi": "Wylaczenie zakazu pkt 4 dla samochodow stanowiacych przedmiot dzialalnosci leasingowej lub wynajmu. [druga lektura: brak_w_drugiej]"
  },
  {
   "id": "cit-16-5d",

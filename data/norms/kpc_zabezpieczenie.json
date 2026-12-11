@@ -24,8 +24,8 @@
   "warunki": [],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozna_modalnosc (kompetencja/inny:sad)]"
  },
  {
   "id": "kpc-730-2~2",
@@ -40,8 +40,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
  },
  {
   "id": "kpc-730-2~3",
@@ -228,8 +228,8 @@
   "warunki": [],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "srednia",
-  "uwagi": "Zasada trybu; typowana jako definicja, bo zdanie nie wskazuje wyraznego nakazu."
+  "pewnosc": "sporna",
+  "uwagi": "Zasada trybu; typowana jako definicja, bo zdanie nie wskazuje wyraznego nakazu. [druga lektura: rozna_modalnosc (zakaz/inny:sad)]"
  },
  {
   "id": "kpc-732-0~2",
@@ -243,8 +243,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozna_modalnosc (kompetencja/inny:sad)]"
  },
  {
   "id": "kpc-733-1",
@@ -492,8 +492,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
  },
  {
   "id": "kpc-736-1p1",
@@ -554,8 +554,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (obowiazek/inny:strona_lub_uczestnik_postepowania)]"
  },
  {
   "id": "kpc-736-3",
@@ -616,8 +616,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (obowiazek/inny:strona_lub_uczestnik_postepowania)]"
  },
  {
   "id": "kpc-737-0",
@@ -678,8 +678,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozna_modalnosc (kompetencja/inny:sad)]"
  },
  {
   "id": "kpc-739-1~2",
@@ -894,8 +894,8 @@
   "warunki": [],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozna_modalnosc (obowiazek/inny:sad)]"
  },
  {
   "id": "kpc-741-2~2",
@@ -922,8 +922,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "srednia",
-  "uwagi": "'Tylko gdy' = uprawnienie warunkowe; brak osobnego zakazu poza warunkiem."
+  "pewnosc": "sporna",
+  "uwagi": "'Tylko gdy' = uprawnienie warunkowe; brak osobnego zakazu poza warunkiem. [druga lektura: rozna_modalnosc (zakaz/inny:sad)]"
  },
  {
   "id": "kpc-742-1",
@@ -1444,8 +1444,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
  },
  {
   "id": "kpc-747-p3",
@@ -1459,8 +1459,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
  },
  {
   "id": "kpc-747-p4",
@@ -1489,8 +1489,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
  },
  {
   "id": "kpc-747-p6",
@@ -1534,8 +1534,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (zakaz/inny:ogol_adresatow)]"
  },
  {
   "id": "kpc-751-1",
@@ -1565,8 +1565,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (obowiazek/inny:komornik)]"
  },
  {
   "id": "kpc-751-3",
@@ -1581,8 +1581,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozna_modalnosc (kompetencja/inny:sad)]"
  },
  {
   "id": "kpc-751-4",
@@ -1596,8 +1596,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (obowiazek/inny:komornik)]"
  },
  {
   "id": "kpc-752-1",
@@ -1626,8 +1626,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (obowiazek/inny:ogol_adresatow)]"
  },
  {
   "id": "kpc-752-1~3",
@@ -1812,8 +1812,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (obowiazek/inny:ogol_adresatow)]"
  },
  {
   "id": "kpc-752_3-3",
@@ -1934,8 +1934,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozna_modalnosc (kompetencja/inny:sad)]"
  },
  {
   "id": "kpc-752_4-3",

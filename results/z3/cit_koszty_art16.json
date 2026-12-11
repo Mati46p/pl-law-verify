@@ -1,52 +1,5 @@
 [
  {
-  "a": "cit-16-1p1la",
-  "b": "cit-16-1p1la~2",
-  "klasa": "pozorna_wyjatek",
-  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_nabycie_gruntow",
-  "podmiot": "podatnik",
-  "modalnosci": [
-   "zakaz",
-   "uprawnienie"
-  ],
-  "przepisy": [
-   "art. 16 § 1 pkt 1 lit. a",
-   "art. 16 § 1 pkt 1 lit. a"
-  ],
-  "model": {
-   "oplata_za_wieczyste_uzytkowanie_gruntow": true,
-   "wydatek_na_nabycie_gruntow_lub_prawa_wieczystego_uzytkowania": true
-  },
-  "cytaty": [
-   "nabycie gruntów lub prawa wieczystego użytkowania gruntów, z wyjątkiem opłat za wieczyste użytkowanie gruntów",
-   "z wyjątkiem opłat za wieczyste użytkowanie gruntów"
-  ]
- },
- {
-  "a": "cit-16-1p4",
-  "b": "cit-16-5b",
-  "klasa": "pozorna_wyjatek",
-  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odpisow_amortyzacyjnych_samochodu_osobowego_powyzej_limitu",
-  "podmiot": "podatnik",
-  "modalnosci": [
-   "zakaz",
-   "uprawnienie"
-  ],
-  "przepisy": [
-   "art. 16 § 1 pkt 4",
-   "art. 16 § 5b"
-  ],
-  "model": {
-   "odpis_amortyzacyjny_samochodu_osobowego": true,
-   "samochod_oddany_do_odplatnego_uzywania_w_ramach_przedmiotu_dzialalnosci_podatnika": true,
-   "wartosc_samochodu_przewyzsza_limit": true
-  },
-  "cytaty": [
-   "odpisów z tytułu zużycia samochodu osobowego, dokonywanych według zasad określonych w art. 16a–16m, w części ustalonej od wartości samochodu przewyższającej kwotę",
-   "Przepisu ust. 1 pkt 4 nie stosuje się do odpisów z tytułu zużycia samochodu osobowego, jeżeli ten samochód został oddany przez podatnika do odpłatnego używania"
-  ]
- },
- {
   "a": "cit-16-1p8",
   "b": "cit-16-1p8~2",
   "klasa": "pozorna_wyjatek",

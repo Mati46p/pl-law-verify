@@ -317,36 +317,6 @@
  {
   "plik": "cit_koszty_art16.json",
   "numer": 1,
-  "a": "cit-16-1p1la",
-  "b": "cit-16-1p1la~2",
-  "klasa_z3": "pozorna_wyjatek",
-  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_nabycie_gruntow",
-  "przepisy": [
-   "art. 16 § 1 pkt 1 lit. a",
-   "art. 16 § 1 pkt 1 lit. a"
-  ],
-  "werdykt": "pozorna",
-  "uzasadnienie": "Art. 16 ust. 1 pkt 1 lit. a: nabycie gruntow nie jest kosztem, z wyjatkiem oplat za wieczyste uzytkowanie; wyjatek zapisany w tym samym zdaniu.Drugi przepis jest wyjatkiem zapisanym w tekscie ('nie dotyczy', 'nie stosuje sie', 'nie orzeka sie, jezeli'); typowanie nie wiaze go polem wyjatki_od, wiec Z3 widzi konflikt.",
-  "zrodlo": "odczyt"
- },
- {
-  "plik": "cit_koszty_art16.json",
-  "numer": 2,
-  "a": "cit-16-1p4",
-  "b": "cit-16-5b",
-  "klasa_z3": "pozorna_wyjatek",
-  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odpisow_amortyzacyjnych_samochodu_osobowego_powyzej_limitu",
-  "przepisy": [
-   "art. 16 § 1 pkt 4",
-   "art. 16 § 5b"
-  ],
-  "werdykt": "pozorna",
-  "uzasadnienie": "Art. 16 ust. 5b wprost wylacza stosowanie ust. 1 pkt 4 do odpisow od samochodu osobowego w opisanym przypadku; wylaczenie zapisane w tekscie.Drugi przepis jest wyjatkiem zapisanym w tekscie ('nie dotyczy', 'nie stosuje sie', 'nie orzeka sie, jezeli'); typowanie nie wiaze go polem wyjatki_od, wiec Z3 widzi konflikt.",
-  "zrodlo": "odczyt"
- },
- {
-  "plik": "cit_koszty_art16.json",
-  "numer": 3,
   "a": "cit-16-1p8",
   "b": "cit-16-1p8~2",
   "klasa_z3": "pozorna_wyjatek",
@@ -361,7 +331,7 @@
  },
  {
   "plik": "cit_koszty_art16.json",
-  "numer": 4,
+  "numer": 2,
   "a": "cit-16-1p9",
   "b": "cit-16-1p9la",
   "klasa_z3": "pozorna_wyjatek",
@@ -376,7 +346,7 @@
  },
  {
   "plik": "cit_koszty_art16.json",
-  "numer": 5,
+  "numer": 3,
   "a": "cit-16-1p9",
   "b": "cit-16-1p9lb",
   "klasa_z3": "pozorna_wyjatek",
@@ -391,7 +361,7 @@
  },
  {
   "plik": "cit_koszty_art16.json",
-  "numer": 6,
+  "numer": 4,
   "a": "cit-16-1p10la",
   "b": "cit-16-1p10la~2",
   "klasa_z3": "pozorna_wyjatek",
@@ -406,7 +376,7 @@
  },
  {
   "plik": "cit_koszty_art16.json",
-  "numer": 7,
+  "numer": 5,
   "a": "cit-16-1p13c",
   "b": "cit-16-1p13c~2",
   "klasa_z3": "pozorna_wyjatek",
@@ -421,7 +391,7 @@
  },
  {
   "plik": "cit_koszty_art16.json",
-  "numer": 8,
+  "numer": 6,
   "a": "cit-16-1p14",
   "b": "cit-16-1p14~2",
   "klasa_z3": "pozorna_wyjatek",
@@ -436,7 +406,7 @@
  },
  {
   "plik": "cit_koszty_art16.json",
-  "numer": 9,
+  "numer": 7,
   "a": "cit-16-1p19a",
   "b": "cit-16-1p19a~2",
   "klasa_z3": "pozorna_wyjatek",
@@ -451,7 +421,7 @@
  },
  {
   "plik": "cit_koszty_art16.json",
-  "numer": 10,
+  "numer": 8,
   "a": "cit-16-1p19b",
   "b": "cit-16-1p19b~2",
   "klasa_z3": "pozorna_wyjatek",
@@ -466,7 +436,7 @@
  },
  {
   "plik": "cit_koszty_art16.json",
-  "numer": 11,
+  "numer": 9,
   "a": "cit-16-1p19c",
   "b": "cit-16-1p19c~2",
   "klasa_z3": "pozorna_wyjatek",
@@ -481,7 +451,7 @@
  },
  {
   "plik": "cit_koszty_art16.json",
-  "numer": 12,
+  "numer": 10,
   "a": "cit-16-1p19d",
   "b": "cit-16-1p19d~2",
   "klasa_z3": "pozorna_wyjatek",
@@ -496,7 +466,7 @@
  },
  {
   "plik": "cit_koszty_art16.json",
-  "numer": 13,
+  "numer": 11,
   "a": "cit-16-1p19e",
   "b": "cit-16-1p19e~2",
   "klasa_z3": "pozorna_wyjatek",
@@ -511,7 +481,7 @@
  },
  {
   "plik": "cit_koszty_art16.json",
-  "numer": 14,
+  "numer": 12,
   "a": "cit-16-1p25",
   "b": "cit-16-1p25la",
   "klasa_z3": "pozorna_wyjatek",
@@ -526,7 +496,7 @@
  },
  {
   "plik": "cit_koszty_art16.json",
-  "numer": 15,
+  "numer": 13,
   "a": "cit-16-1p26a",
   "b": "cit-16-1p26a~2",
   "klasa_z3": "pozorna_wyjatek",
@@ -541,7 +511,7 @@
  },
  {
   "plik": "cit_koszty_art16.json",
-  "numer": 16,
+  "numer": 14,
   "a": "cit-16-1p37",
   "b": "cit-16-1p37la",
   "klasa_z3": "pozorna_wyjatek",
@@ -556,7 +526,7 @@
  },
  {
   "plik": "cit_koszty_art16.json",
-  "numer": 17,
+  "numer": 15,
   "a": "cit-16-1p37",
   "b": "cit-16-1p37lc",
   "klasa_z3": "pozorna_wyjatek",
@@ -571,7 +541,7 @@
  },
  {
   "plik": "cit_koszty_art16.json",
-  "numer": 18,
+  "numer": 16,
   "a": "cit-16-1p38a",
   "b": "cit-16-1p38a~2",
   "klasa_z3": "pozorna_wyjatek",
@@ -586,7 +556,7 @@
  },
  {
   "plik": "cit_koszty_art16.json",
-  "numer": 19,
+  "numer": 17,
   "a": "cit-16-1p39",
   "b": "cit-16-1p39~2",
   "klasa_z3": "pozorna_wyjatek",
@@ -601,7 +571,7 @@
  },
  {
   "plik": "cit_koszty_art16.json",
-  "numer": 20,
+  "numer": 18,
   "a": "cit-16-1p44",
   "b": "cit-16-1p44~2",
   "klasa_z3": "pozorna_wyjatek",
@@ -616,7 +586,7 @@
  },
  {
   "plik": "cit_koszty_art16.json",
-  "numer": 21,
+  "numer": 19,
   "a": "cit-16-1p45",
   "b": "cit-16-1p45~2",
   "klasa_z3": "pozorna_wyjatek",
@@ -631,7 +601,7 @@
  },
  {
   "plik": "cit_koszty_art16.json",
-  "numer": 22,
+  "numer": 20,
   "a": "cit-16-1p46",
   "b": "cit-16-1p46la",
   "klasa_z3": "pozorna_wyjatek",
@@ -646,7 +616,7 @@
  },
  {
   "plik": "cit_koszty_art16.json",
-  "numer": 23,
+  "numer": 21,
   "a": "cit-16-1p46",
   "b": "cit-16-1p46lb",
   "klasa_z3": "pozorna_wyjatek",
@@ -661,7 +631,7 @@
  },
  {
   "plik": "cit_koszty_art16.json",
-  "numer": 24,
+  "numer": 22,
   "a": "cit-16-1p49a",
   "b": "cit-16-1p49a~2",
   "klasa_z3": "pozorna_wyjatek",
@@ -707,51 +677,6 @@
  {
   "plik": "kpc_zabezpieczenie.json",
   "numer": 3,
-  "a": "kpc-739-1",
-  "b": "kpc-739-2",
-  "klasa_z3": "pozorna_wyjatek",
-  "czynnosc": "uzaleznienie_wykonania_zabezpieczenia_od_kaucji",
-  "przepisy": [
-   "art. 739 § 1",
-   "art. 739 § 2"
-  ],
-  "werdykt": "pozorna",
-  "uzasadnienie": "Art. 739 § 2 wylacza uprawnienie sadu do uzaleznienia wykonania od kaucji, gdy uprawnionym jest Skarb Panstwa; wyjatek zapisany w tekscie.Drugi przepis jest wyjatkiem zapisanym w tekscie ('nie dotyczy', 'nie stosuje sie', 'nie orzeka sie, jezeli'); typowanie nie wiaze go polem wyjatki_od, wiec Z3 widzi konflikt.",
-  "zrodlo": "odczyt"
- },
- {
-  "plik": "kpc_zabezpieczenie.json",
-  "numer": 4,
-  "a": "kpc-739-1",
-  "b": "kpc-739-2~2",
-  "klasa_z3": "pozorna_wyjatek",
-  "czynnosc": "uzaleznienie_wykonania_zabezpieczenia_od_kaucji",
-  "przepisy": [
-   "art. 739 § 1",
-   "art. 739 § 2"
-  ],
-  "werdykt": "pozorna",
-  "uzasadnienie": "Art. 739 § 2 wylacza uprawnienie sadu do uzaleznienia wykonania od kaucji przy zabezpieczeniu roszczen alimentacyjnych i rent; wyjatek zapisany w tekscie.Drugi przepis jest wyjatkiem zapisanym w tekscie ('nie dotyczy', 'nie stosuje sie', 'nie orzeka sie, jezeli'); typowanie nie wiaze go polem wyjatki_od, wiec Z3 widzi konflikt.",
-  "zrodlo": "odczyt"
- },
- {
-  "plik": "kpc_zabezpieczenie.json",
-  "numer": 5,
-  "a": "kpc-739-1",
-  "b": "kpc-739-2~3",
-  "klasa_z3": "pozorna_wyjatek",
-  "czynnosc": "uzaleznienie_wykonania_zabezpieczenia_od_kaucji",
-  "przepisy": [
-   "art. 739 § 1",
-   "art. 739 § 2"
-  ],
-  "werdykt": "pozorna",
-  "uzasadnienie": "Art. 739 § 2 wylacza uprawnienie sadu do uzaleznienia wykonania od kaucji przy naleznosciach pracownika w czesci do pelnego wynagrodzenia; wyjatek zapisany w tekscie.Drugi przepis jest wyjatkiem zapisanym w tekscie ('nie dotyczy', 'nie stosuje sie', 'nie orzeka sie, jezeli'); typowanie nie wiaze go polem wyjatki_od, wiec Z3 widzi konflikt.",
-  "zrodlo": "odczyt"
- },
- {
-  "plik": "kpc_zabezpieczenie.json",
-  "numer": 6,
   "a": "kpc-741-1~2",
   "b": "kpc-741-1~3",
   "klasa_z3": "pozorna_wyjatek",

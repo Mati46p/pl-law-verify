@@ -80,8 +80,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "srednia",
-  "uwagi": "Adresat zdania nieokreslony; oswiadczenie sklada podatnik."
+  "pewnosc": "sporna",
+  "uwagi": "Adresat zdania nieokreslony; oswiadczenie sklada podatnik. [druga lektura: brak_w_drugiej]"
  },
  {
   "id": "pit-41-4",
@@ -235,8 +235,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (obowiazek/platnik)]"
  },
  {
   "id": "pit-41-4g",
@@ -448,8 +448,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozna_modalnosc (obowiazek/podatnik)]"
  },
  {
   "id": "pit-41-9d",
@@ -605,8 +605,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (definicja/inny:ogol_adresatow)]"
  },
  {
   "id": "pit-41-14",
@@ -620,8 +620,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (definicja/inny:ogol_adresatow)]"
  },
  {
   "id": "pit-41-15",
@@ -784,8 +784,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "srednia",
-  "uwagi": "Warunek niepobrania typowany jako obowiazek emitenta."
+  "pewnosc": "sporna",
+  "uwagi": "Warunek niepobrania typowany jako obowiazek emitenta. [druga lektura: brak_w_drugiej]"
  },
  {
   "id": "pit-41-24a~2",
@@ -801,8 +801,8 @@
    "pit-41-24a"
   ],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (definicja/inny:ogol_adresatow)]"
  },
  {
   "id": "pit-41-24b",
@@ -846,8 +846,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozna_modalnosc (definicja/inny:ogol_adresatow)]"
  },
  {
   "id": "pit-41-28",
@@ -861,8 +861,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (obowiazek/minister_finansow)]"
  },
  {
   "id": "pit-41-29",
@@ -955,8 +955,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "srednia",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
  },
  {
   "id": "pit-41c-4",
@@ -1047,8 +1047,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (uprawnienie/inny:ogol_adresatow)]"
  },
  {
   "id": "pit-41d-1",
@@ -1268,8 +1268,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (definicja/inny:ogol_adresatow)]"
  },
  {
   "id": "pit-41d-8p3",
@@ -1284,8 +1284,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (definicja/inny:ogol_adresatow)]"
  },
  {
   "id": "pit-41d-10",
@@ -1510,8 +1510,8 @@
    "pit-42-9"
   ],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (definicja/inny:ogol_adresatow)]"
  },
  {
   "id": "pit-42-10",
@@ -1600,8 +1600,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
  },
  {
   "id": "pit-42e-4",
@@ -1676,8 +1676,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "srednia",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (obowiazek/inny:przedsiebiorstwo_w_spadku)]"
  },
  {
   "id": "pit-42f-3",
