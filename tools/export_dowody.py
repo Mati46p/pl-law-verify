@@ -3,9 +3,11 @@
 Uzycie: python tools/export_dowody.py
 Nazwy Lean norm bierze z tools/gen_norms_lean.ident; nazwy twierdzen numeruje jak gen_norms_lean (kandydat k = k-ty, od 1).
 """
+import csv
 import json
 import os
 import re
+import sqlite3
 import sys
 
 KORZEN = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -68,14 +70,51 @@ def zbuduj() -> dict:
     return {"wersja": 1, "normy": normy, "kandydaci": kandydaci}
 
 
+def kolumny(rekordy: list[dict]) -> list[str]:
+    """Klucze pierwszego poziomu wszystkich rekordow, w kolejnosci pierwszego wystapienia."""
+    kol: dict[str, None] = {}
+    for r in rekordy:
+        kol.update(dict.fromkeys(r))
+    return list(kol)
+
+
+def zapisz_faults(rekordy: list[dict], katalog: str) -> tuple[str, str]:
+    """results/faults.csv (UTF-8 z BOM dla Excela) i results/faults.sqlite (tabela faults), te same kolumny."""
+    kol = kolumny(rekordy)
+    cel_csv = os.path.join(katalog, "faults.csv")
+    with open(cel_csv, "w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=kol, restval="")
+        w.writeheader()
+        w.writerows(rekordy)
+    cel_db = os.path.join(katalog, "faults.sqlite")
+    if os.path.exists(cel_db):
+        os.remove(cel_db)
+    con = sqlite3.connect(cel_db)
+    try:
+        cols = ", ".join(f'"{k}"' for k in kol)
+        con.execute(f"CREATE TABLE faults ({cols})")
+        marks = ", ".join("?" for _ in kol)
+        con.executemany(
+            f"INSERT INTO faults ({cols}) VALUES ({marks})",
+            [tuple(r.get(k) for k in kol) for r in rekordy])
+        con.commit()
+    finally:
+        con.close()
+    return cel_csv, cel_db
+
+
 def main() -> None:
     dane = zbuduj()
-    cel = os.path.join(KORZEN, "results", "dowody.json")
+    katalog = os.path.join(KORZEN, "results")
+    cel = os.path.join(katalog, "dowody.json")
     with open(cel, "w", encoding="utf-8", newline="\n") as f:
         json.dump(dane, f, ensure_ascii=False, indent=1)
         f.write("\n")
     print(f"normy: {len(dane['normy'])}, kandydaci: {len(dane['kandydaci'])}, "
           f"z twierdzeniem: {sum(1 for k in dane['kandydaci'] if k['lean_konflikt'])}")
+    faults = wczytaj("results/faults.json")
+    zapisz_faults(faults, katalog)
+    print(f"faults: {len(faults)} wierszy -> results/faults.csv, results/faults.sqlite")
 
 
 if __name__ == "__main__":

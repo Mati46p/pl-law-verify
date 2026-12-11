@@ -39,6 +39,7 @@ from collections import Counter
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import parse_act  # noqa: E402
+from gen_lean import czysc_cytat  # noqa: E402
 
 MIESIACE = {
     "stycznia": 1, "lutego": 2, "marca": 3, "kwietnia": 4, "maja": 5, "czerwca": 6,
@@ -244,7 +245,9 @@ def z_wyniku(w: dict, meta: Metadane, zrodlo: str | None = None) -> list[dict]:
         for dst in dict.fromkeys(wlasne):
             p = tekst.find("poz. " + dst.rsplit("/", 1)[1])
             wynik.append({"src": jid, "src_nr": nr[jid], "dst": dst, "sposob": "lexlink",
-                          "cytat": cytat(tekst, p) if p >= 0 else tekst[:160],
+                          "cytat": cytat(tekst, p) if p >= 0 else czysc_cytat(
+                              tekst[:160], ucieta_lewo=False, ucieta_prawo=len(tekst) > 160),
+                          "tekst_pelny": tekst,
                           "status": meta.status(dst)})
         zajete = []
         dst_jednostki = set(wlasne)
