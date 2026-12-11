@@ -238,5 +238,80 @@
   "werdykt": "pozorna",
   "uzasadnienie": "Art. 44b § 5 pkt 2 wylacza obowiazek z § 1a, gdy przepadek niemozliwy lub niecelowy. Drugi przepis jest wyjatkiem zapisanym w tekscie ('nie dotyczy', 'nie stosuje sie', 'nie orzeka sie, jezeli'); typowanie nie wiaze go polem wyjatki_od, wiec Z3 widzi konflikt.",
   "zrodlo": "odczyt"
+ },
+ {
+  "plik": "prd_zasady_ruchu.json",
+  "numer": 1,
+  "a": "prd-24-7p1",
+  "b": "prd-24-8p1",
+  "klasa_z3": "pozorna_wyjatek",
+  "czynnosc": "wyprzedzanie_pojazdu_silnikowego_przy_wierzcholku_wzniesienia",
+  "przepisy": [
+   "art. 24 § 7 pkt 1",
+   "art. 24 § 8 pkt 1"
+  ],
+  "werdykt": "pozorna",
+  "uzasadnienie": "Art. 24 § 8 pkt 1 wprost dopuszcza wyprzedzanie w miejscach z § 7 pkt 1 i 2 na jezdni jednokierunkowej; zakaz § 7 pkt 1 (wierzcholek wzniesienia) nie dotyczy tej jezdni. Drugi przepis jest wyjatkiem zapisanym w tekscie ('nie dotyczy', 'nie stosuje sie', 'nie orzeka sie, jezeli'); typowanie nie wiaze go polem wyjatki_od, wiec Z3 widzi konflikt.",
+  "zrodlo": "odczyt"
+ },
+ {
+  "plik": "prd_zasady_ruchu.json",
+  "numer": 2,
+  "a": "prd-24-7p1",
+  "b": "prd-24-8p2",
+  "klasa_z3": "pozorna_wyjatek",
+  "czynnosc": "wyprzedzanie_pojazdu_silnikowego_przy_wierzcholku_wzniesienia",
+  "przepisy": [
+   "art. 24 § 7 pkt 1",
+   "art. 24 § 8 pkt 2"
+  ],
+  "werdykt": "pozorna",
+  "uzasadnienie": "Art. 24 § 8 pkt 2 dopuszcza wyprzedzanie przy wierzcholku wzniesienia na jezdni dwukierunkowej z wyznaczonymi pasami, o ile kierujacy nie wjezdza na strone przeciwna; wylaczenie zakazu z § 7 pkt 1. Drugi przepis jest wyjatkiem zapisanym w tekscie ('nie dotyczy', 'nie stosuje sie', 'nie orzeka sie, jezeli'); typowanie nie wiaze go polem wyjatki_od, wiec Z3 widzi konflikt.",
+  "zrodlo": "odczyt"
+ },
+ {
+  "plik": "prd_zasady_ruchu.json",
+  "numer": 3,
+  "a": "prd-24-7p2",
+  "b": "prd-24-8p1b",
+  "klasa_z3": "pozorna_wyjatek",
+  "czynnosc": "wyprzedzanie_pojazdu_silnikowego_na_zakrecie_oznaczonym",
+  "przepisy": [
+   "art. 24 § 7 pkt 2",
+   "art. 24 § 8 pkt 1"
+  ],
+  "werdykt": "pozorna",
+  "uzasadnienie": "Art. 24 § 8 pkt 1 dopuszcza wyprzedzanie na zakrecie oznaczonym znakami ostrzegawczymi (§ 7 pkt 2) na jezdni jednokierunkowej; wylaczenie zakazu. Drugi przepis jest wyjatkiem zapisanym w tekscie ('nie dotyczy', 'nie stosuje sie', 'nie orzeka sie, jezeli'); typowanie nie wiaze go polem wyjatki_od, wiec Z3 widzi konflikt.",
+  "zrodlo": "odczyt"
+ },
+ {
+  "plik": "prd_zasady_ruchu.json",
+  "numer": 4,
+  "a": "prd-24-7p3",
+  "b": "prd-24-9",
+  "klasa_z3": "pozorna_wyjatek",
+  "czynnosc": "wyprzedzanie_pojazdu_silnikowego_na_skrzyzowaniu",
+  "przepisy": [
+   "art. 24 § 7 pkt 3",
+   "art. 24 § 9"
+  ],
+  "werdykt": "pozorna",
+  "uzasadnienie": "Art. 24 § 9 dopuszcza wyprzedzanie na skrzyzowaniu (§ 7 pkt 3) pojazdu sygnalizujacego zamiar skrecenia, pod warunkiem niewjezdzania na przeciwna strone jezdni; wylaczenie zakazu. Drugi przepis jest wyjatkiem zapisanym w tekscie ('nie dotyczy', 'nie stosuje sie', 'nie orzeka sie, jezeli'); typowanie nie wiaze go polem wyjatki_od, wiec Z3 widzi konflikt.",
+  "zrodlo": "odczyt"
+ },
+ {
+  "plik": "prd_zasady_ruchu.json",
+  "numer": 5,
+  "a": "prd-24-13",
+  "b": "prd-24-14",
+  "klasa_z3": "pozorna_wyjatek",
+  "czynnosc": "wyprzedzanie_pojazdu_samochodowego_przez_pojazd_n2_lub_n3_na_autostradzie_i_ekspresowej",
+  "przepisy": [
+   "art. 24 § 13",
+   "art. 24 § 14"
+  ],
+  "werdykt": "pozorna",
+  "uzasadnienie": "Art. 24 § 14 wprost stanowi, ze zakazu z § 13 (N2 i N3 na autostradzie i drodze ekspresowej) nie stosuje sie do wyprzedzania pojazdow wykonujacych prace na drodze z zoltymi sygnalami blyskowymi; wyjatek zapisany w tekscie.",
+  "zrodlo": "odczyt"
  }
 ]

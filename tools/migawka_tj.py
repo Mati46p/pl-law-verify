@@ -20,6 +20,8 @@ MIGAWKI = [
     ("kp_tj_art128-151.html", "DU/2026/1245", "DU/1974/141", 128, 151),
     ("kpa_tj_art39-66.html", "DU/2025/1691", "DU/1960/168", 39, 66),
     ("kk_tj_art1-44.html", "DU/2026/1342", "DU/1997/553", 1, 44),
+    ("ord_tj_art66-72.html", "DU/2026/622", "DU/1997/926", 66, 72),
+    ("prd_tj_art19-30.html", "DU/2024/1251", "DU/1997/602", 19, 30),
 ]
 POCZATEK = re.compile(r'^<div class="unit unit_arti ', re.M)
 NUMER = re.compile(r'id="arti_(\d+)')

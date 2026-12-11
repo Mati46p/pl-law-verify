@@ -1,4 +1,4 @@
-"""Werdykty po odczycie kandydatow Z3 dla pilotow KP, KPA, KK -> results/werdykty_z3.json (Refs #41).
+"""Werdykty po odczycie kandydatow Z3 dla pilotow KP, KPA, KK, ORD, PRD -> results/werdykty_z3.json (Refs #41).
 
 Werdykty wydane przez czytanie tekstu obu przepisow (zrodlo = "odczyt"), nie przez narzedzie. Kandydat bez wpisu
 w WERDYKTY to blad (kod wyjscia 1): kazdy kandydat z results/z3/<plik>.json musi miec werdykt.
@@ -34,6 +34,11 @@ WERDYKTY = {
     ("kk-44b-1", "kk-44b-5p2"): (POZORNA, "Art. 44b § 5 pkt 2: przepadku nie orzeka sie, gdy jest niemozliwy lub niecelowy; wylaczenie. " + WYJ),
     ("kk-44b-1a", "kk-44b-5p1"): (POZORNA, "Art. 44b § 5 pkt 1 wylacza obowiazek z § 1a przy braku wylacznej wlasnosci sprawcy. " + WYJ),
     ("kk-44b-1a", "kk-44b-5p2"): (POZORNA, "Art. 44b § 5 pkt 2 wylacza obowiazek z § 1a, gdy przepadek niemozliwy lub niecelowy. " + WYJ),
+    ("prd-24-7p1", "prd-24-8p1"): (POZORNA, "Art. 24 § 8 pkt 1 wprost dopuszcza wyprzedzanie w miejscach z § 7 pkt 1 i 2 na jezdni jednokierunkowej; zakaz § 7 pkt 1 (wierzcholek wzniesienia) nie dotyczy tej jezdni. " + WYJ),
+    ("prd-24-7p1", "prd-24-8p2"): (POZORNA, "Art. 24 § 8 pkt 2 dopuszcza wyprzedzanie przy wierzcholku wzniesienia na jezdni dwukierunkowej z wyznaczonymi pasami, o ile kierujacy nie wjezdza na strone przeciwna; wylaczenie zakazu z § 7 pkt 1. " + WYJ),
+    ("prd-24-7p2", "prd-24-8p1b"): (POZORNA, "Art. 24 § 8 pkt 1 dopuszcza wyprzedzanie na zakrecie oznaczonym znakami ostrzegawczymi (§ 7 pkt 2) na jezdni jednokierunkowej; wylaczenie zakazu. " + WYJ),
+    ("prd-24-7p3", "prd-24-9"): (POZORNA, "Art. 24 § 9 dopuszcza wyprzedzanie na skrzyzowaniu (§ 7 pkt 3) pojazdu sygnalizujacego zamiar skrecenia, pod warunkiem niewjezdzania na przeciwna strone jezdni; wylaczenie zakazu. " + WYJ),
+    ("prd-24-13", "prd-24-14"): (POZORNA, "Art. 24 § 14 wprost stanowi, ze zakazu z § 13 (N2 i N3 na autostradzie i drodze ekspresowej) nie stosuje sie do wyprzedzania pojazdow wykonujacych prace na drodze z zoltymi sygnalami blyskowymi; wyjatek zapisany w tekscie."),
 }
 
 
