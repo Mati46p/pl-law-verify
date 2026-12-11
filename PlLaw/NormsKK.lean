@@ -767,7 +767,7 @@ def n_kk_44_4 : Norma :=
 /-- art. 44 § 5: orzeczenie_przepadku_przedmiotow (czynnosc 27) -/
 def n_kk_44_5 : Norma :=
   { id := 151, podmiot := 4, modalnosc := zakaz, czynnosc := 27,
-    warunki := [82], bez := [], wyjatkiOd := [],
+    warunki := [82], bez := [], wyjatkiOd := [147],
     szczegolnaWobec := [] }
 /-- art. 44 § 6: orzeczenie_przepadku_przedmiotow_zakazanych (czynnosc 29) -/
 def n_kk_44_6 : Norma :=
@@ -787,12 +787,12 @@ def n_kk_44a_1 : Norma :=
 /-- art. 44a § 4: orzeczenie_przepadku_przedsiebiorstwa (czynnosc 30) -/
 def n_kk_44a_4 : Norma :=
   { id := 155, podmiot := 4, modalnosc := zakaz, czynnosc := 30,
-    warunki := [89], bez := [], wyjatkiOd := [],
+    warunki := [89], bez := [], wyjatkiOd := [154],
     szczegolnaWobec := [] }
 /-- art. 44a § 5: orzeczenie_przepadku_przedsiebiorstwa (czynnosc 30) -/
 def n_kk_44a_5 : Norma :=
   { id := 156, podmiot := 4, modalnosc := zakaz, czynnosc := 30,
-    warunki := [138], bez := [], wyjatkiOd := [],
+    warunki := [138], bez := [], wyjatkiOd := [154],
     szczegolnaWobec := [] }
 /-- art. 44b § 1: orzeczenie_przepadku_pojazdu_mechanicznego (czynnosc 26) -/
 def n_kk_44b_1 : Norma :=
@@ -807,12 +807,12 @@ def n_kk_44b_1a : Norma :=
 /-- art. 44b § 5 pkt 1: orzeczenie_przepadku_pojazdu_mechanicznego (czynnosc 26) -/
 def n_kk_44b_5p1 : Norma :=
   { id := 159, podmiot := 4, modalnosc := zakaz, czynnosc := 26,
-    warunki := [69], bez := [], wyjatkiOd := [],
+    warunki := [69], bez := [], wyjatkiOd := [157, 158],
     szczegolnaWobec := [] }
 /-- art. 44b § 5 pkt 2: orzeczenie_przepadku_pojazdu_mechanicznego (czynnosc 26) -/
 def n_kk_44b_5p2 : Norma :=
   { id := 160, podmiot := 4, modalnosc := zakaz, czynnosc := 26,
-    warunki := [88], bez := [], wyjatkiOd := [],
+    warunki := [88], bez := [], wyjatkiOd := [157, 158],
     szczegolnaWobec := [] }
 /-- art. 44b § 6: orzeczenie_nawiazki_na_rzecz_skarbu_panstwa (czynnosc 18) -/
 def n_kk_44b_6 : Norma :=
@@ -990,39 +990,39 @@ def swiat_1 : List Nat := [103, 131, 134, 177]
 theorem konfliktSurowy_1 : konflikt n_kk_37a_1 n_kk_37a_2 swiat_1 = true := by decide
 theorem pozorny_1 : konfliktPelny normyKC n_kk_37a_1 n_kk_37a_2 swiat_1 = false := by decide
 
-/-- Świat dla kandydata 2 (sprzecznosc): kk-44-1 vs kk-44-5 (orzeczenie_przepadku_przedmiotow). Prawdziwe fakty: przedmioty_pochodzace_bezposrednio_z_przestepstwa, przedmioty_podlegaja_zwrotowi_pokrzywdzonemu_lub_uprawnionemu. -/
+/-- Świat dla kandydata 2 (pozorna_wyjatek): kk-44-1 vs kk-44-5 (orzeczenie_przepadku_przedmiotow). Prawdziwe fakty: przedmioty_pochodzace_bezposrednio_z_przestepstwa, przedmioty_podlegaja_zwrotowi_pokrzywdzonemu_lub_uprawnionemu. -/
 def swiat_2 : List Nat := [81, 82]
-theorem konflikt_2 : konflikt n_kk_44_1 n_kk_44_5 swiat_2 = true := by decide
-theorem konfliktPelny_2 : konfliktPelny normyKC n_kk_44_1 n_kk_44_5 swiat_2 = true := by decide
+theorem konfliktSurowy_2 : konflikt n_kk_44_1 n_kk_44_5 swiat_2 = true := by decide
+theorem pozorny_2 : konfliktPelny normyKC n_kk_44_1 n_kk_44_5 swiat_2 = false := by decide
 
-/-- Świat dla kandydata 3 (sprzecznosc): kk-44a-1 vs kk-44a-4 (orzeczenie_przepadku_przedsiebiorstwa). Prawdziwe fakty: przedsiebiorstwo_sprawcy_sluzylo_do_przestepstwa_lub_ukrycia_korzysci, przepadek_niewspolmierny_do_wagi_przestepstwa_stopnia_zawinienia_lub_motywacji_wlasciciela, skazanie_za_przestepstwo_z_korzyscia_majatkowa_znacznej_wartosci. -/
+/-- Świat dla kandydata 3 (pozorna_wyjatek): kk-44a-1 vs kk-44a-4 (orzeczenie_przepadku_przedsiebiorstwa). Prawdziwe fakty: przedsiebiorstwo_sprawcy_sluzylo_do_przestepstwa_lub_ukrycia_korzysci, przepadek_niewspolmierny_do_wagi_przestepstwa_stopnia_zawinienia_lub_motywacji_wlasciciela, skazanie_za_przestepstwo_z_korzyscia_majatkowa_znacznej_wartosci. -/
 def swiat_3 : List Nat := [85, 89, 126]
-theorem konflikt_3 : konflikt n_kk_44a_1 n_kk_44a_4 swiat_3 = true := by decide
-theorem konfliktPelny_3 : konfliktPelny normyKC n_kk_44a_1 n_kk_44a_4 swiat_3 = true := by decide
+theorem konfliktSurowy_3 : konflikt n_kk_44a_1 n_kk_44a_4 swiat_3 = true := by decide
+theorem pozorny_3 : konfliktPelny normyKC n_kk_44a_1 n_kk_44a_4 swiat_3 = false := by decide
 
-/-- Świat dla kandydata 4 (sprzecznosc): kk-44a-1 vs kk-44a-5 (orzeczenie_przepadku_przedsiebiorstwa). Prawdziwe fakty: przedsiebiorstwo_sprawcy_sluzylo_do_przestepstwa_lub_ukrycia_korzysci, skazanie_za_przestepstwo_z_korzyscia_majatkowa_znacznej_wartosci, szkoda_lub_ukryta_korzysc_nieznaczna_wobec_rozmiaru_dzialalnosci_przedsiebiorstwa. -/
+/-- Świat dla kandydata 4 (pozorna_wyjatek): kk-44a-1 vs kk-44a-5 (orzeczenie_przepadku_przedsiebiorstwa). Prawdziwe fakty: przedsiebiorstwo_sprawcy_sluzylo_do_przestepstwa_lub_ukrycia_korzysci, skazanie_za_przestepstwo_z_korzyscia_majatkowa_znacznej_wartosci, szkoda_lub_ukryta_korzysc_nieznaczna_wobec_rozmiaru_dzialalnosci_przedsiebiorstwa. -/
 def swiat_4 : List Nat := [85, 126, 138]
-theorem konflikt_4 : konflikt n_kk_44a_1 n_kk_44a_5 swiat_4 = true := by decide
-theorem konfliktPelny_4 : konfliktPelny normyKC n_kk_44a_1 n_kk_44a_5 swiat_4 = true := by decide
+theorem konfliktSurowy_4 : konflikt n_kk_44a_1 n_kk_44a_5 swiat_4 = true := by decide
+theorem pozorny_4 : konfliktPelny normyKC n_kk_44a_1 n_kk_44a_5 swiat_4 = false := by decide
 
-/-- Świat dla kandydata 5 (sprzecznosc): kk-44b-1 vs kk-44b-5p1 (orzeczenie_przepadku_pojazdu_mechanicznego). Prawdziwe fakty: pojazd_nie_stanowil_wylacznej_wlasnosci_sprawcy, skazanie_za_przestepstwo_z_art_178a_178c_178d_lub_244_niezastosowanie_sie_do_zakazu. -/
+/-- Świat dla kandydata 5 (pozorna_wyjatek): kk-44b-1 vs kk-44b-5p1 (orzeczenie_przepadku_pojazdu_mechanicznego). Prawdziwe fakty: pojazd_nie_stanowil_wylacznej_wlasnosci_sprawcy, skazanie_za_przestepstwo_z_art_178a_178c_178d_lub_244_niezastosowanie_sie_do_zakazu. -/
 def swiat_5 : List Nat := [69, 122]
-theorem konflikt_5 : konflikt n_kk_44b_1 n_kk_44b_5p1 swiat_5 = true := by decide
-theorem konfliktPelny_5 : konfliktPelny normyKC n_kk_44b_1 n_kk_44b_5p1 swiat_5 = true := by decide
+theorem konfliktSurowy_5 : konflikt n_kk_44b_1 n_kk_44b_5p1 swiat_5 = true := by decide
+theorem pozorny_5 : konfliktPelny normyKC n_kk_44b_1 n_kk_44b_5p1 swiat_5 = false := by decide
 
-/-- Świat dla kandydata 6 (sprzecznosc): kk-44b-1 vs kk-44b-5p2 (orzeczenie_przepadku_pojazdu_mechanicznego). Prawdziwe fakty: przepadek_niemozliwy_lub_niecelowy, skazanie_za_przestepstwo_z_art_178a_178c_178d_lub_244_niezastosowanie_sie_do_zakazu. -/
+/-- Świat dla kandydata 6 (pozorna_wyjatek): kk-44b-1 vs kk-44b-5p2 (orzeczenie_przepadku_pojazdu_mechanicznego). Prawdziwe fakty: przepadek_niemozliwy_lub_niecelowy, skazanie_za_przestepstwo_z_art_178a_178c_178d_lub_244_niezastosowanie_sie_do_zakazu. -/
 def swiat_6 : List Nat := [88, 122]
-theorem konflikt_6 : konflikt n_kk_44b_1 n_kk_44b_5p2 swiat_6 = true := by decide
-theorem konfliktPelny_6 : konfliktPelny normyKC n_kk_44b_1 n_kk_44b_5p2 swiat_6 = true := by decide
+theorem konfliktSurowy_6 : konflikt n_kk_44b_1 n_kk_44b_5p2 swiat_6 = true := by decide
+theorem pozorny_6 : konfliktPelny normyKC n_kk_44b_1 n_kk_44b_5p2 swiat_6 = false := by decide
 
-/-- Świat dla kandydata 7 (sprzecznosc): kk-44b-1a vs kk-44b-5p1 (orzeczenie_przepadku_pojazdu_mechanicznego). Prawdziwe fakty: pojazd_nie_stanowil_wylacznej_wlasnosci_sprawcy, skazanie_za_przestepstwo_z_art_178a_178c_178d_zawartosc_alkoholu_co_najmniej_1_5_promila. -/
+/-- Świat dla kandydata 7 (pozorna_wyjatek): kk-44b-1a vs kk-44b-5p1 (orzeczenie_przepadku_pojazdu_mechanicznego). Prawdziwe fakty: pojazd_nie_stanowil_wylacznej_wlasnosci_sprawcy, skazanie_za_przestepstwo_z_art_178a_178c_178d_zawartosc_alkoholu_co_najmniej_1_5_promila. -/
 def swiat_7 : List Nat := [69, 123]
-theorem konflikt_7 : konflikt n_kk_44b_1a n_kk_44b_5p1 swiat_7 = true := by decide
-theorem konfliktPelny_7 : konfliktPelny normyKC n_kk_44b_1a n_kk_44b_5p1 swiat_7 = true := by decide
+theorem konfliktSurowy_7 : konflikt n_kk_44b_1a n_kk_44b_5p1 swiat_7 = true := by decide
+theorem pozorny_7 : konfliktPelny normyKC n_kk_44b_1a n_kk_44b_5p1 swiat_7 = false := by decide
 
-/-- Świat dla kandydata 8 (sprzecznosc): kk-44b-1a vs kk-44b-5p2 (orzeczenie_przepadku_pojazdu_mechanicznego). Prawdziwe fakty: przepadek_niemozliwy_lub_niecelowy, skazanie_za_przestepstwo_z_art_178a_178c_178d_zawartosc_alkoholu_co_najmniej_1_5_promila. -/
+/-- Świat dla kandydata 8 (pozorna_wyjatek): kk-44b-1a vs kk-44b-5p2 (orzeczenie_przepadku_pojazdu_mechanicznego). Prawdziwe fakty: przepadek_niemozliwy_lub_niecelowy, skazanie_za_przestepstwo_z_art_178a_178c_178d_zawartosc_alkoholu_co_najmniej_1_5_promila. -/
 def swiat_8 : List Nat := [88, 123]
-theorem konflikt_8 : konflikt n_kk_44b_1a n_kk_44b_5p2 swiat_8 = true := by decide
-theorem konfliktPelny_8 : konfliktPelny normyKC n_kk_44b_1a n_kk_44b_5p2 swiat_8 = true := by decide
+theorem konfliktSurowy_8 : konflikt n_kk_44b_1a n_kk_44b_5p2 swiat_8 = true := by decide
+theorem pozorny_8 : konfliktPelny normyKC n_kk_44b_1a n_kk_44b_5p2 swiat_8 = false := by decide
 
 end PlLaw.KK

@@ -336,7 +336,7 @@ N("art. 44 § 3", "sąd zamiast przepadku może orzec nawiązkę na rzecz Skarbu
 N("art. 44 § 4", "sąd może orzec przepadek równowartości przedmiotów pochodzących bezpośrednio z przestępstwa lub przedmiotów, które służyły lub były przeznaczone do popełnienia przestępstwa", SA, UP,
   "orzeczenie_przepadku_rownowartosci", "przepadek_przedmiotow_niemozliwy")
 N("art. 44 § 5", "Przepadku przedmiotów określonych w § 1 lub 2 nie orzeka się, jeżeli podlegają one zwrotowi pokrzywdzonemu lub innemu uprawnionemu podmiotowi.", SA, ZA,
-  "orzeczenie_przepadku_przedmiotow", "przedmioty_podlegaja_zwrotowi_pokrzywdzonemu_lub_uprawnionemu")
+  "orzeczenie_przepadku_przedmiotow", "przedmioty_podlegaja_zwrotowi_pokrzywdzonemu_lub_uprawnionemu", wyj=["art. 44 § 1"])
 N("art. 44 § 6", "sąd może orzec, a w wypadkach przewidzianych w ustawie orzeka, ich przepadek", SA, UP, "orzeczenie_przepadku_przedmiotow_zakazanych",
   "skazanie_za_naruszenie_zakazu_wytwarzania_posiadania_obrotu_lub_przewozu_okreslonych_przedmiotow")
 N("art. 44 § 7", "ich przepadek można orzec tylko w wypadkach przewidzianych w ustawie", SA, ZA, "orzeczenie_przepadku_przedmiotow_niebedacych_wlasnoscia_sprawcy",
@@ -344,16 +344,16 @@ N("art. 44 § 7", "ich przepadek można orzec tylko w wypadkach przewidzianych w
 N("art. 44a § 1", "sąd może orzec przepadek przedsiębiorstwa stanowiącego własność sprawcy albo jego równowartości, jeżeli przedsiębiorstwo służyło do popełnienia tego przestępstwa lub ukrycia osiągniętej z niego korzyści.",
   SA, UP, "orzeczenie_przepadku_przedsiebiorstwa", "skazanie_za_przestepstwo_z_korzyscia_majatkowa_znacznej_wartosci przedsiebiorstwo_sprawcy_sluzylo_do_przestepstwa_lub_ukrycia_korzysci")
 N("art. 44a § 4", "Przepadku, o którym mowa w § 1 i 2, nie orzeka się, jeżeli byłoby to niewspółmierne do wagi popełnionego przestępstwa", SA, ZA,
-  "orzeczenie_przepadku_przedsiebiorstwa", "przepadek_niewspolmierny_do_wagi_przestepstwa_stopnia_zawinienia_lub_motywacji_wlasciciela", p="srednia")
+  "orzeczenie_przepadku_przedsiebiorstwa", "przepadek_niewspolmierny_do_wagi_przestepstwa_stopnia_zawinienia_lub_motywacji_wlasciciela", p="srednia", wyj=["art. 44a § 1"])
 N("art. 44a § 5", "Przepadku, o którym mowa w § 1 i 2, nie orzeka się, jeżeli szkoda wyrządzona przestępstwem lub wartość ukrytej korzyści nie jest znaczna wobec rozmiaru działalności przedsiębiorstwa.",
-  SA, ZA, "orzeczenie_przepadku_przedsiebiorstwa", "szkoda_lub_ukryta_korzysc_nieznaczna_wobec_rozmiaru_dzialalnosci_przedsiebiorstwa")
+  SA, ZA, "orzeczenie_przepadku_przedsiebiorstwa", "szkoda_lub_ukryta_korzysc_nieznaczna_wobec_rozmiaru_dzialalnosci_przedsiebiorstwa", wyj=["art. 44a § 1"])
 N("art. 44b § 1", "sąd może orzec przepadek pojazdu mechanicznego prowadzonego przez sprawcę w ruchu lądowym, wodnym lub powietrznym", SA, UP,
   "orzeczenie_przepadku_pojazdu_mechanicznego", "skazanie_za_przestepstwo_z_art_178a_178c_178d_lub_244_niezastosowanie_sie_do_zakazu", p="srednia")
 N("art. 44b § 1a", "sąd orzeka przepadek pojazdu mechanicznego prowadzonego przez sprawcę w ruchu lądowym, wodnym lub powietrznym, chyba że zachodzi wyjątkowy wypadek, uzasadniony szczególnymi okolicznościami.",
   SA, OB, "orzeczenie_przepadku_pojazdu_mechanicznego", "skazanie_za_przestepstwo_z_art_178a_178c_178d_zawartosc_alkoholu_co_najmniej_1_5_promila brak_wyjatkowego_wypadku_uzasadnionego_szczegolnymi_okolicznosciami", p="srednia")
 N("art. 44b § 5 pkt 1", "w czasie popełnienia przestępstwa pojazd mechaniczny nie stanowił wyłącznej własności sprawcy", SA, ZA, "orzeczenie_przepadku_pojazdu_mechanicznego",
-  "pojazd_nie_stanowil_wylacznej_wlasnosci_sprawcy")
+  "pojazd_nie_stanowil_wylacznej_wlasnosci_sprawcy", wyj=["art. 44b § 1", "art. 44b § 1a"])
 N("art. 44b § 5 pkt 2", "orzeczenie przepadku pojazdu mechanicznego nie jest możliwe lub celowe, w szczególności z uwagi na jego zbycie albo utratę przez sprawcę, zniszczenie lub znaczne uszkodzenie", SA, ZA,
-  "orzeczenie_przepadku_pojazdu_mechanicznego", "przepadek_niemozliwy_lub_niecelowy")
+  "orzeczenie_przepadku_pojazdu_mechanicznego", "przepadek_niemozliwy_lub_niecelowy", wyj=["art. 44b § 1", "art. 44b § 1a"])
 N("art. 44b § 6", "sąd orzeka, a w wypadku, o którym mowa w § 5 pkt 2 – może orzec nawiązkę na rzecz Skarbu Państwa w wysokości od 5000 do 500 000 złotych", SA, OB,
   "orzeczenie_nawiazki_na_rzecz_skarbu_panstwa", "przepadek_pojazdu_wylaczony_z_art_44b_par_5", p="srednia", u="Obowiązek w pkt 1, uprawnienie w pkt 2; ujęte łącznie.")

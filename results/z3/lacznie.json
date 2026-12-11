@@ -534,7 +534,7 @@
  {
   "a": "kk-44-1",
   "b": "kk-44-5",
-  "klasa": "sprzecznosc",
+  "klasa": "pozorna_wyjatek",
   "czynnosc": "orzeczenie_przepadku_przedmiotow",
   "podmiot": "sąd",
   "modalnosci": [
@@ -557,7 +557,7 @@
  {
   "a": "kk-44a-1",
   "b": "kk-44a-4",
-  "klasa": "sprzecznosc",
+  "klasa": "pozorna_wyjatek",
   "czynnosc": "orzeczenie_przepadku_przedsiebiorstwa",
   "podmiot": "sąd",
   "modalnosci": [
@@ -571,7 +571,8 @@
   "model": {
    "przedsiebiorstwo_sprawcy_sluzylo_do_przestepstwa_lub_ukrycia_korzysci": true,
    "przepadek_niewspolmierny_do_wagi_przestepstwa_stopnia_zawinienia_lub_motywacji_wlasciciela": true,
-   "skazanie_za_przestepstwo_z_korzyscia_majatkowa_znacznej_wartosci": true
+   "skazanie_za_przestepstwo_z_korzyscia_majatkowa_znacznej_wartosci": true,
+   "szkoda_lub_ukryta_korzysc_nieznaczna_wobec_rozmiaru_dzialalnosci_przedsiebiorstwa": false
   },
   "cytaty": [
    "sąd może orzec przepadek przedsiębiorstwa stanowiącego własność sprawcy albo jego równowartości, jeżeli przedsiębiorstwo służyło do popełnienia tego przestępstwa lub ukrycia osiągniętej z niego korzyści.",
@@ -581,7 +582,7 @@
  {
   "a": "kk-44a-1",
   "b": "kk-44a-5",
-  "klasa": "sprzecznosc",
+  "klasa": "pozorna_wyjatek",
   "czynnosc": "orzeczenie_przepadku_przedsiebiorstwa",
   "podmiot": "sąd",
   "modalnosci": [
@@ -594,6 +595,7 @@
   ],
   "model": {
    "przedsiebiorstwo_sprawcy_sluzylo_do_przestepstwa_lub_ukrycia_korzysci": true,
+   "przepadek_niewspolmierny_do_wagi_przestepstwa_stopnia_zawinienia_lub_motywacji_wlasciciela": false,
    "skazanie_za_przestepstwo_z_korzyscia_majatkowa_znacznej_wartosci": true,
    "szkoda_lub_ukryta_korzysc_nieznaczna_wobec_rozmiaru_dzialalnosci_przedsiebiorstwa": true
   },
@@ -605,7 +607,7 @@
  {
   "a": "kk-44b-1",
   "b": "kk-44b-5p1",
-  "klasa": "sprzecznosc",
+  "klasa": "pozorna_wyjatek",
   "czynnosc": "orzeczenie_przepadku_pojazdu_mechanicznego",
   "podmiot": "sąd",
   "modalnosci": [
@@ -618,6 +620,7 @@
   ],
   "model": {
    "pojazd_nie_stanowil_wylacznej_wlasnosci_sprawcy": true,
+   "przepadek_niemozliwy_lub_niecelowy": false,
    "skazanie_za_przestepstwo_z_art_178a_178c_178d_lub_244_niezastosowanie_sie_do_zakazu": true
   },
   "cytaty": [
@@ -628,7 +631,7 @@
  {
   "a": "kk-44b-1",
   "b": "kk-44b-5p2",
-  "klasa": "sprzecznosc",
+  "klasa": "pozorna_wyjatek",
   "czynnosc": "orzeczenie_przepadku_pojazdu_mechanicznego",
   "podmiot": "sąd",
   "modalnosci": [
@@ -640,6 +643,7 @@
    "art. 44b § 5 pkt 2"
   ],
   "model": {
+   "pojazd_nie_stanowil_wylacznej_wlasnosci_sprawcy": false,
    "przepadek_niemozliwy_lub_niecelowy": true,
    "skazanie_za_przestepstwo_z_art_178a_178c_178d_lub_244_niezastosowanie_sie_do_zakazu": true
   },
@@ -651,7 +655,7 @@
  {
   "a": "kk-44b-1a",
   "b": "kk-44b-5p1",
-  "klasa": "sprzecznosc",
+  "klasa": "pozorna_wyjatek",
   "czynnosc": "orzeczenie_przepadku_pojazdu_mechanicznego",
   "podmiot": "sąd",
   "modalnosci": [
@@ -664,6 +668,7 @@
   ],
   "model": {
    "pojazd_nie_stanowil_wylacznej_wlasnosci_sprawcy": true,
+   "przepadek_niemozliwy_lub_niecelowy": false,
    "skazanie_za_przestepstwo_z_art_178a_178c_178d_zawartosc_alkoholu_co_najmniej_1_5_promila": true,
    "wyjatkowego_wypadku_uzasadnionego_szczegolnymi_okolicznosciami": false
   },
@@ -675,7 +680,7 @@
  {
   "a": "kk-44b-1a",
   "b": "kk-44b-5p2",
-  "klasa": "sprzecznosc",
+  "klasa": "pozorna_wyjatek",
   "czynnosc": "orzeczenie_przepadku_pojazdu_mechanicznego",
   "podmiot": "sąd",
   "modalnosci": [
@@ -687,6 +692,7 @@
    "art. 44b § 5 pkt 2"
   ],
   "model": {
+   "pojazd_nie_stanowil_wylacznej_wlasnosci_sprawcy": false,
    "przepadek_niemozliwy_lub_niecelowy": true,
    "skazanie_za_przestepstwo_z_art_178a_178c_178d_zawartosc_alkoholu_co_najmniej_1_5_promila": true,
    "wyjatkowego_wypadku_uzasadnionego_szczegolnymi_okolicznosciami": false
@@ -722,7 +728,7 @@
  {
   "a": "kp-139-1",
   "b": "kp-139-2",
-  "klasa": "sprzecznosc",
+  "klasa": "pozorna_wyjatek",
   "czynnosc": "stosowanie_przerywanego_czasu_pracy",
   "podmiot": "pracodawca",
   "modalnosci": [
@@ -792,7 +798,7 @@
  {
   "a": "kp-151_1-1",
   "b": "kp-151_2-3",
-  "klasa": "sprzecznosc",
+  "klasa": "pozorna_wyjatek",
   "czynnosc": "dodatek_za_prace_w_godzinach_nadliczbowych",
   "podmiot": "pracownik",
   "modalnosci": [

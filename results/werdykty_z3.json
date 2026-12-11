@@ -19,7 +19,7 @@
   "numer": 2,
   "a": "kp-139-1",
   "b": "kp-139-2",
-  "klasa_z3": "sprzecznosc",
+  "klasa_z3": "pozorna_wyjatek",
   "czynnosc": "stosowanie_przerywanego_czasu_pracy",
   "przepisy": [
    "art. 139 § 1",
@@ -64,7 +64,7 @@
   "numer": 5,
   "a": "kp-151_1-1",
   "b": "kp-151_2-3",
-  "klasa_z3": "sprzecznosc",
+  "klasa_z3": "pozorna_wyjatek",
   "czynnosc": "dodatek_za_prace_w_godzinach_nadliczbowych",
   "przepisy": [
    "art. 151^1 § 1",
@@ -139,7 +139,7 @@
   "numer": 2,
   "a": "kk-44-1",
   "b": "kk-44-5",
-  "klasa_z3": "sprzecznosc",
+  "klasa_z3": "pozorna_wyjatek",
   "czynnosc": "orzeczenie_przepadku_przedmiotow",
   "przepisy": [
    "art. 44 § 1",
@@ -154,7 +154,7 @@
   "numer": 3,
   "a": "kk-44a-1",
   "b": "kk-44a-4",
-  "klasa_z3": "sprzecznosc",
+  "klasa_z3": "pozorna_wyjatek",
   "czynnosc": "orzeczenie_przepadku_przedsiebiorstwa",
   "przepisy": [
    "art. 44a § 1",
@@ -169,7 +169,7 @@
   "numer": 4,
   "a": "kk-44a-1",
   "b": "kk-44a-5",
-  "klasa_z3": "sprzecznosc",
+  "klasa_z3": "pozorna_wyjatek",
   "czynnosc": "orzeczenie_przepadku_przedsiebiorstwa",
   "przepisy": [
    "art. 44a § 1",
@@ -184,7 +184,7 @@
   "numer": 5,
   "a": "kk-44b-1",
   "b": "kk-44b-5p1",
-  "klasa_z3": "sprzecznosc",
+  "klasa_z3": "pozorna_wyjatek",
   "czynnosc": "orzeczenie_przepadku_pojazdu_mechanicznego",
   "przepisy": [
    "art. 44b § 1",
@@ -199,7 +199,7 @@
   "numer": 6,
   "a": "kk-44b-1",
   "b": "kk-44b-5p2",
-  "klasa_z3": "sprzecznosc",
+  "klasa_z3": "pozorna_wyjatek",
   "czynnosc": "orzeczenie_przepadku_pojazdu_mechanicznego",
   "przepisy": [
    "art. 44b § 1",
@@ -214,7 +214,7 @@
   "numer": 7,
   "a": "kk-44b-1a",
   "b": "kk-44b-5p1",
-  "klasa_z3": "sprzecznosc",
+  "klasa_z3": "pozorna_wyjatek",
   "czynnosc": "orzeczenie_przepadku_pojazdu_mechanicznego",
   "przepisy": [
    "art. 44b § 1a",
@@ -229,7 +229,7 @@
   "numer": 8,
   "a": "kk-44b-1a",
   "b": "kk-44b-5p2",
-  "klasa_z3": "sprzecznosc",
+  "klasa_z3": "pozorna_wyjatek",
   "czynnosc": "orzeczenie_przepadku_pojazdu_mechanicznego",
   "przepisy": [
    "art. 44b § 1a",

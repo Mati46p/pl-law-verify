@@ -2473,7 +2473,9 @@
   "warunki": [
    "przedmioty_podlegaja_zwrotowi_pokrzywdzonemu_lub_uprawnionemu"
   ],
-  "wyjatki_od": [],
+  "wyjatki_od": [
+   "kk-44-1"
+  ],
   "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
@@ -2535,7 +2537,9 @@
   "warunki": [
    "przepadek_niewspolmierny_do_wagi_przestepstwa_stopnia_zawinienia_lub_motywacji_wlasciciela"
   ],
-  "wyjatki_od": [],
+  "wyjatki_od": [
+   "kk-44a-1"
+  ],
   "szczegolna_wobec": [],
   "pewnosc": "srednia",
   "uwagi": ""
@@ -2550,7 +2554,9 @@
   "warunki": [
    "szkoda_lub_ukryta_korzysc_nieznaczna_wobec_rozmiaru_dzialalnosci_przedsiebiorstwa"
   ],
-  "wyjatki_od": [],
+  "wyjatki_od": [
+   "kk-44a-1"
+  ],
   "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
@@ -2596,7 +2602,10 @@
   "warunki": [
    "pojazd_nie_stanowil_wylacznej_wlasnosci_sprawcy"
   ],
-  "wyjatki_od": [],
+  "wyjatki_od": [
+   "kk-44b-1",
+   "kk-44b-1a"
+  ],
   "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""
@@ -2611,7 +2620,10 @@
   "warunki": [
    "przepadek_niemozliwy_lub_niecelowy"
   ],
-  "wyjatki_od": [],
+  "wyjatki_od": [
+   "kk-44b-1",
+   "kk-44b-1a"
+  ],
   "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": ""

@@ -197,7 +197,7 @@ def n_kp_139_1c : Norma :=
 /-- art. 139 § 2: stosowanie_przerywanego_czasu_pracy (czynnosc 74) -/
 def n_kp_139_2 : Norma :=
   { id := 37, podmiot := 3, modalnosc := zakaz, czynnosc := 74,
-    warunki := [55], bez := [], wyjatkiOd := [],
+    warunki := [55], bez := [], wyjatkiOd := [34],
     szczegolnaWobec := [] }
 /-- art. 139 § 3: wprowadzenie_przerywanego_czasu_pracy_w_ukladzie_lub_porozumieniu (czynnosc 100) -/
 def n_kp_139_3 : Norma :=
@@ -517,7 +517,7 @@ def n_kp_151_2_2b : Norma :=
 /-- art. 151^2 § 3: dodatek_za_prace_w_godzinach_nadliczbowych (czynnosc 15) -/
 def n_kp_151_2_3 : Norma :=
   { id := 101, podmiot := 4, modalnosc := zakaz, czynnosc := 15,
-    warunki := [88], bez := [], wyjatkiOd := [],
+    warunki := [88], bez := [], wyjatkiOd := [91],
     szczegolnaWobec := [] }
 /-- art. 151^3: inny_dzien_wolny_za_prace_w_dniu_wolnym_z_rozkladu (czynnosc 23) -/
 def n_kp_151_3_0 : Norma :=
@@ -846,10 +846,10 @@ def swiat_1 : List Nat := [64, 81]
 theorem konfliktSurowy_1 : konflikt n_kp_131_1 n_kp_131_2 swiat_1 = true := by decide
 theorem pozorny_1 : konfliktPelny normyKC n_kp_131_1 n_kp_131_2 swiat_1 = false := by decide
 
-/-- Świat dla kandydata 2 (sprzecznosc): kp-139-1 vs kp-139-2 (stosowanie_przerywanego_czasu_pracy). Prawdziwe fakty: pracownik_objety_systemem_czasu_pracy_z_art_135_138_143_144, uzasadnienie_rodzajem_pracy_lub_organizacja. -/
+/-- Świat dla kandydata 2 (pozorna_wyjatek): kp-139-1 vs kp-139-2 (stosowanie_przerywanego_czasu_pracy). Prawdziwe fakty: pracownik_objety_systemem_czasu_pracy_z_art_135_138_143_144, uzasadnienie_rodzajem_pracy_lub_organizacja. -/
 def swiat_2 : List Nat := [55, 96]
-theorem konflikt_2 : konflikt n_kp_139_1 n_kp_139_2 swiat_2 = true := by decide
-theorem konfliktPelny_2 : konfliktPelny normyKC n_kp_139_1 n_kp_139_2 swiat_2 = true := by decide
+theorem konfliktSurowy_2 : konflikt n_kp_139_1 n_kp_139_2 swiat_2 = true := by decide
+theorem pozorny_2 : konfliktPelny normyKC n_kp_139_1 n_kp_139_2 swiat_2 = false := by decide
 
 /-- Świat dla kandydata 3 (pozorna_wyjatek): kp-151-1b vs kp-151-2 (polecenie_pracy_w_godzinach_nadliczbowych). Prawdziwe fakty: akcja_ratownicza_lub_usuniecie_awarii, stanowisko_z_przekroczeniem_dopuszczalnych_stezen_czynnikow_szkodliwych, szczegolne_potrzeby_pracodawcy. -/
 def swiat_3 : List Nat := [0, 79, 86]
@@ -861,10 +861,10 @@ def swiat_4 : List Nat := [79, 86]
 theorem konfliktSurowy_4 : konflikt n_kp_151_1p2 n_kp_151_2 swiat_4 = true := by decide
 theorem pozorny_4 : konfliktPelny normyKC n_kp_151_1p2 n_kp_151_2 swiat_4 = false := by decide
 
-/-- Świat dla kandydata 5 (sprzecznosc): kp-151_1-1 vs kp-151_2-3 (dodatek_za_prace_w_godzinach_nadliczbowych). Prawdziwe fakty: praca_w_godzinach_nadliczbowych, udzielony_czas_wolny_w_zamian_za_nadgodziny. -/
+/-- Świat dla kandydata 5 (pozorna_wyjatek): kp-151_1-1 vs kp-151_2-3 (dodatek_za_prace_w_godzinach_nadliczbowych). Prawdziwe fakty: praca_w_godzinach_nadliczbowych, udzielony_czas_wolny_w_zamian_za_nadgodziny. -/
 def swiat_5 : List Nat := [37, 88]
-theorem konflikt_5 : konflikt n_kp_151_1_1 n_kp_151_2_3 swiat_5 = true := by decide
-theorem konfliktPelny_5 : konfliktPelny normyKC n_kp_151_1_1 n_kp_151_2_3 swiat_5 = true := by decide
+theorem konfliktSurowy_5 : konflikt n_kp_151_1_1 n_kp_151_2_3 swiat_5 = true := by decide
+theorem pozorny_5 : konfliktPelny normyKC n_kp_151_1_1 n_kp_151_2_3 swiat_5 = false := by decide
 
 /-- Świat dla kandydata 6 (pozorna_wyjatek): kp-151_7-3 vs kp-151_7-5p1 (przekroczenie_8_godzin_pracy_w_nocy). Prawdziwe fakty: prace_szczegolnie_niebezpieczne_lub_duzy_wysilek, pracownik_pracujacy_w_nocy, pracownik_zarzadzajacy_zakladem. -/
 def swiat_6 : List Nat := [51, 56, 64]

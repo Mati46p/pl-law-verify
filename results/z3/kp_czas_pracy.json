@@ -25,7 +25,7 @@
  {
   "a": "kp-139-1",
   "b": "kp-139-2",
-  "klasa": "sprzecznosc",
+  "klasa": "pozorna_wyjatek",
   "czynnosc": "stosowanie_przerywanego_czasu_pracy",
   "podmiot": "pracodawca",
   "modalnosci": [
@@ -95,7 +95,7 @@
  {
   "a": "kp-151_1-1",
   "b": "kp-151_2-3",
-  "klasa": "sprzecznosc",
+  "klasa": "pozorna_wyjatek",
   "czynnosc": "dodatek_za_prace_w_godzinach_nadliczbowych",
   "podmiot": "pracownik",
   "modalnosci": [

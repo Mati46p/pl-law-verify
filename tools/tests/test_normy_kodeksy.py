@@ -62,6 +62,19 @@ class TestSporneWylaczone(unittest.TestCase):
         self.assertNotIn("def n_b ", kod)
 
 
+class TestWerdyktyZ3(unittest.TestCase):
+    def test_pozorna_wedlug_odczytu_nie_jest_sprzecznoscia(self):
+        werdykty = json.load(open(os.path.join(KORZEN, "results", "werdykty_z3.json"), encoding="utf-8"))
+        self.assertTrue(werdykty)
+        for w in werdykty:
+            self.assertEqual(w["zrodlo"], "odczyt")
+            kand = json.load(open(os.path.join(KORZEN, "results", "z3", w["plik"]), encoding="utf-8"))
+            c = next(k for k in kand if (k["a"], k["b"]) == (w["a"], w["b"]))
+            if w["werdykt"] == "pozorna":
+                self.assertNotEqual(c["klasa"], "sprzecznosc", (w["a"], w["b"]))
+                self.assertEqual(c["klasa"], w["klasa_z3"])
+
+
 class TestRejestr(unittest.TestCase):
     def test_migawki_i_pliki_norm(self):
         for k in normy_kodeksy.KODEKSY:

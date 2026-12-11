@@ -114,7 +114,7 @@ N("art. 139 § 1", "za czas tej przerwy pracownikowi przysługuje prawo do wynag
   PR, UP, "wynagrodzenie_za_przerwe_w_przerywanym_czasie_pracy", "przerywany_czas_pracy")
 N("art. 139 § 2", "Systemu przerywanego czasu pracy nie stosuje się do pracownika objętego systemem czasu pracy, o którym mowa w art. 135–138, 143 i 144.",
   PD, ZA, "stosowanie_przerywanego_czasu_pracy", "pracownik_objety_systemem_czasu_pracy_z_art_135_138_143_144", p="srednia",
-  u="Ten sam napis czynności co w 139 § 1: zakaz zawęża uprawnienie.")
+  u="Ten sam napis czynności co w 139 § 1: zakaz zawęża uprawnienie.", wyj=["art. 139 § 1"])
 N("art. 139 § 3", "System przerywanego czasu pracy wprowadza się w układzie zbiorowym pracy, a jeżeli u danego pracodawcy nie działa zakładowa organizacja związkowa – w porozumieniu z przedstawicielami pracowników wyłonionymi w trybie przyjętym u tego pracodawcy",
   PD, OB, "wprowadzenie_przerywanego_czasu_pracy_w_ukladzie_lub_porozumieniu", "przerywany_czas_pracy", wyj=["art. 139 § 4"], p="srednia")
 N("art. 139 § 4", "system przerywanego czasu pracy może być stosowany na podstawie umowy o pracę", PD, UP, "stosowanie_przerywanego_czasu_pracy_na_podstawie_umowy",
@@ -249,7 +249,7 @@ N("art. 151^2 § 2", "Udzielenie czasu wolnego w zamian za czas przepracowany w 
 N("art. 151^2 § 2", "pracodawca udziela czasu wolnego od pracy, najpóźniej do końca okresu rozliczeniowego, w wymiarze o połowę wyższym niż liczba przepracowanych godzin nadliczbowych", PD, OB,
   "udzielenie_czasu_wolnego_o_polowe_wiekszego_za_nadgodziny", "czas_wolny_za_nadgodziny_bez_wniosku_pracownika")
 N("art. 151^2 § 3", "pracownikowi nie przysługuje dodatek za pracę w godzinach nadliczbowych", PR, ZA, "dodatek_za_prace_w_godzinach_nadliczbowych",
-  "udzielony_czas_wolny_w_zamian_za_nadgodziny", p="srednia", u="Zakres czynności zbieżny z 151^1 § 1: zakaz zawęża uprawnienie.")
+  "udzielony_czas_wolny_w_zamian_za_nadgodziny", p="srednia", u="Zakres czynności zbieżny z 151^1 § 1: zakaz zawęża uprawnienie.", wyj=["art. 151^1 § 1"])
 N("art. 151^3", "przysługuje w zamian inny dzień wolny od pracy udzielony pracownikowi do końca okresu rozliczeniowego, w terminie z nim uzgodnionym", PR, UP,
   "inny_dzien_wolny_za_prace_w_dniu_wolnym_z_rozkladu", "praca_w_dniu_wolnym_z_rozkladu_pieciodniowego_z_przyczyn_art_151_1")
 N("art. 151^4 § 1", "Pracownicy zarządzający w imieniu pracodawcy zakładem pracy i kierownicy wyodrębnionych komórek organizacyjnych wykonują, w razie konieczności, pracę poza normalnymi godzinami pracy bez prawa do wynagrodzenia oraz dodatku z tytułu pracy w godzinach nadliczbowych",
