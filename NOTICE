@@ -24,3 +24,6 @@ Projekt korzysta z danych zewnętrznych:
 5. overthelex/pl-court-decisions,
    https://huggingface.co/datasets/overthelex/pl-court-decisions – CC BY 4.0,
    autor: overthelex.
+
+6. MikolajKondej/polish-law, https://github.com/MikolajKondej/polish-law
+   – CC0 1.0 (teksty ujednolicone w jednostkach, drugi parser).

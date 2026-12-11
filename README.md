@@ -23,6 +23,7 @@ Dane źródłowe, z których korzysta projekt:
 | SAOS (`https://www.saos.org.pl`), System Analizy Orzeczeń Sądowych | orzeczenia sądów | `fetch_saos.py` | orzeczenia nie są utworem (art. 4 pkt 2 ustawy o prawie autorskim) |
 | Hugging Face [JuDDGES/pl-court-graph](https://huggingface.co/datasets/JuDDGES/pl-court-graph) | graf orzeczeń i przepisów | `fetch_hf_orzeczenia.py` | CC BY 4.0, uznanie autorstwa: JuDDGES |
 | Hugging Face [overthelex/pl-court-decisions](https://huggingface.co/datasets/overthelex/pl-court-decisions) | orzeczenia sądów | `fetch_hf_orzeczenia.py` | CC BY 4.0, uznanie autorstwa: overthelex |
+| GitHub [MikolajKondej/polish-law](https://github.com/MikolajKondej/polish-law) | teksty ujednolicone podzielone na jednostki (drugi parser) | `fetch_kondej.py` | CC0 1.0 |
 
 Licencje zbiorów Hugging Face sprawdzone w kartach datasetów 2026-12-11. Wzorzec metody: [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law).
 
