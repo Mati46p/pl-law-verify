@@ -1,7 +1,7 @@
 """Ponowny OCR skanow z analiza ukladu i kolejnoscia czytania (PaddleOCR 3.x, PPStructureV3).
 
-Krok OCR (venv z paddle, C:\models\venv-paddle; osobny od glownego Pythona):
-  C:\models\venv-paddle\Scripts\python -m tools.ocr_korekta.ocr_uklad ocr --akty 1934_364,1936_88
+Krok OCR (venv z paddle, venv-paddle w C:/models; osobny od glownego Pythona):
+  C:/models/venv-paddle/Scripts/python -m tools.ocr_korekta.ocr_uklad ocr --akty 1934_364,1936_88
 Pomiar zgodnosci slow z HF (zwykly Python, bez paddle):
   python -m tools.ocr_korekta.ocr_uklad mierz --akty 1934_364,1936_88,1997_483,2026_1214
 
@@ -64,7 +64,7 @@ def uruchom_ocr(akty: list[str]):
         use_doc_orientation_classify=True, use_doc_unwarping=False,
         use_textline_orientation=False, use_table_recognition=False,
         use_formula_recognition=False, use_chart_recognition=False, use_seal_recognition=False,
-        use_region_detection=True,
+        use_region_detection=True, enable_mkldnn=False,
     )
     for akt in akty:
         pdf = pdfium.PdfDocument(str(sc.PDF / f"{akt}.pdf"))
