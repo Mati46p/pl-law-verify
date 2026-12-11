@@ -303,6 +303,7 @@ def main() -> None:
             kat = "niepewne"
             akt["tekst"] = "drzewo_hf"
         w = parsuj(sciezka)
+        od_usterek = len(usterki)  # usterki zrodla tego aktu leza w usterki[od_usterek:]
         for u in w["usterki_zrodla"]:
             usterki.append({"eli": eli, "przepis": u["id_html"], "cytat": u["cytat"], "link": lnk,
                             "twierdzenie": "", "kategoria": "zrodlo", "rodzaj": u["rodzaj"], **akt})
@@ -310,12 +311,18 @@ def main() -> None:
             print(f"{eli}: 0 jednostek, bez pliku Lean")
             bez_tekstu.append(eli)
             continue
-        kod, ok, zle, szczegoly, uchylone = generuj_pelny(sciezka, eli, tytul)
+        duble: list = []
+        kod, ok, zle, szczegoly, uchylone = generuj_pelny(sciezka, eli, tytul, duble)
         if plik_tj:
             nota = (f"-- Tekst zrodlowy: tekst jednolity {st['tj']} (obwieszczenie), aktualnosc: {st['status']}; "
                     "ELI aktu = akt pierwotny." + chr(10) + chr(10))
             kod = kod.replace("-/" + chr(10) + chr(10) + "namespace ", "-/" + chr(10) + chr(10) + nota + "namespace ", 1)
         nazwa = f"DU_{rok}_{poz}"
+        # id_zdublowany (zrodlo) -> twierdzenie `dup_k` o dwoch jednostkach o tym samym adresie
+        dup_id = {i: k for k, ids in duble for i in ids}
+        for u in usterki[od_usterek:]:
+            if u["rodzaj"] == "id_zdublowany" and u["przepis"] in dup_id:
+                u["twierdzenie"] = f"PlLaw.Acts.{nazwa}.dup_{dup_id[u['przepis']]}"
         (acts_dir / f"{nazwa}.lean").write_text(kod, encoding="utf-8", newline="\n")
         moduly.append(nazwa)
         for s in szczegoly:

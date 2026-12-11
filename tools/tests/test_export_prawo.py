@@ -207,3 +207,14 @@ def test_zrodlo_wnioskow(tmp_path, wejscie):
     assert (poz[0]["zrodlo"], poz[0]["twierdzenieLean"]) == ("dowod_lean", "PlLaw.UmowyKC.pozorny_1")
     out = tmp_path / "out"
     export_prawo.eksportuj(wejscie, out)  # schematy (jsonschema, gdy dostepny) sprawdza test_eksport_i_schematy
+
+
+def test_id_zdublowany_z_twierdzeniem_dup_k(wejscie):
+    """id_zdublowany z `twierdzenie` (dup_k wyemitowane przez generator) = dowod_lean; bez niego: mechaniczne."""
+    bazowa = json.loads((wejscie / "faults.json").read_text(encoding="utf-8"))[0]
+    z_dowodem = {**bazowa, "przepis": "arti_7", "kategoria": "zrodlo", "rodzaj": "id_zdublowany",
+                 "twierdzenie": "PlLaw.Acts.DU_2001_1382.dup_0", "cytat": "dub"}
+    bez_dowodu = {**z_dowodem, "przepis": "arti_9", "twierdzenie": "", "cytat": "dub2"}
+    _, zr = export_prawo.zbuduj_wnioski([z_dowodem, bez_dowodu], [])
+    assert {z["przepis"]: (z["zrodlo"], z["twierdzenieLean"]) for z in zr} == {
+        "arti_7": ("dowod_lean", "PlLaw.Acts.DU_2001_1382.dup_0"), "arti_9": ("mechaniczne", None)}

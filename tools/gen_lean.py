@@ -62,13 +62,33 @@ def wycinek(tekst: str, fragment: str) -> str:
     return czysc_cytat(tekst[p:k], ucieta_lewo=p > 0, ucieta_prawo=k < len(tekst))
 
 
+def sound_or_faults(wlasne, duble, sa_zle, sa_martwe):
+    """Twierdzenie `sound_or_faults`: akt poprawny (`Act.sound`) albo jawne wyliczenie usterek."""
+    sound = "act.sound own faults deadFaults"
+    if not (duble or sa_zle or sa_martwe):
+        return ["/-- Akt jest poprawny: listy w postaci kanonicznej, odesłania istnieją i są żywe, adresy się nie powtarzają. -/",
+                f"theorem sound_or_faults : {sound} :=",
+                "  (Act.sound_iff_ok act own faults deadFaults).2 (by decide +kernel)"]
+    wyl = ["(∀ r ∈ faults, act.broken r)", "(∀ r ∈ deadFaults, act.deadRef r)"]
+    dowody = ["faults_broken", "dead_faults"]
+    for k, a in enumerate(duble):
+        wyl.append(f"own[{wlasne.index(a)}]! = own[{wlasne.index(a, wlasne.index(a) + 1)}]!")
+        dowody.append(f"dup_{k}")
+    return ["/-- Akt nie jest poprawny; usterki wyliczone jawnie (odesłania nieistniejące, uchylone, dublowane adresy). -/",
+            f"theorem sound_or_faults : ¬ {sound} ∧ " + " ∧ ".join(wyl) + " :=",
+            f"  ⟨fun h => absurd ((Act.sound_iff_ok act own faults deadFaults).1 h) (by decide +kernel),",
+            "   " + ", ".join(dowody) + "⟩"]
+
+
 def generuj(html: str, eli: str, title: str) -> tuple[str, int, int]:
     kod, dobre, zle, _, _ = generuj_pelny(html, eli, title)
     return kod, dobre, zle
 
 
-def generuj_pelny(html: str, eli: str, title: str) -> tuple[str, int, int, list[dict], list[dict]]:
-    """Jak `generuj`, plus listy usterek prawa: do nieistniejacych i do uchylonych jednostek."""
+def generuj_pelny(html: str, eli: str, title: str,
+                  duble_out: list | None = None) -> tuple[str, int, int, list[dict], list[dict]]:
+    """Jak `generuj`, plus listy usterek prawa: do nieistniejacych i do uchylonych jednostek.
+    `duble_out` (opcjonalna lista) dostaje pary (k, [id_html...]) dla kazdego twierdzenia `dup_k`."""
     w = parsuj(html)
     teksty = {j["id"]: j["tekst"] for j in w["jednostki"]}
     numery: dict[tuple, int] = {}
@@ -86,6 +106,7 @@ def generuj_pelny(html: str, eli: str, title: str) -> tuple[str, int, int, list[
 
     istniejace = set()
     wlasne = []  # adres kazdej jednostki art./ust./pkt/lit. z osobna, w kolejnosci tekstu
+    id_adresu: dict[tuple, list] = {}  # id_html jednostek o danym adresie (dla `dup_k`)
     lacznie: dict[tuple, int] = {}  # ile jednostek ma dany adres
     uchyl: dict[tuple, int] = {}    # ile z nich to "(uchylony)"; uchylony tylko, gdy wszystkie
     bez_numeru = []  # jednostki, ktorym zrodlowy HTML nie nadal numeru (np. "arti_263-para_")
@@ -96,6 +117,7 @@ def generuj_pelny(html: str, eli: str, title: str) -> tuple[str, int, int, list[
         a = src(j["id"])
         if j["rodzaj"] in ("art", "ust", "pkt", "lit") and a and a[0][0] == "art":
             wlasne.append(a)
+            id_adresu.setdefault(a, []).append(j["id"])
             nr(a)  # numeracja w kolejnosci tekstu: bez dubli lista `own` jest scisle rosnaca
         for i in range(1, len(a) + 1):
             istniejace.add(a[:i])
@@ -133,6 +155,8 @@ def generuj_pelny(html: str, eli: str, title: str) -> tuple[str, int, int, list[
 
     import collections
     duble = [a for a, n in collections.Counter(wlasne).items() if n > 1]
+    if duble_out is not None:
+        duble_out.extend((k, id_adresu[a]) for k, a in enumerate(duble))
     nazwa = eli.replace("/", "_")
     adresy = [None] * len(numery)
     for a, n in numery.items():
@@ -191,6 +215,8 @@ def generuj_pelny(html: str, eli: str, title: str) -> tuple[str, int, int, list[
         *[f"-- uchylone: {bezpieczny_komentarz(adresy[s])} -> {bezpieczny_komentarz(t)}" for s, d, t in martwe_ref],
         "",
         "theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r :=\n  Act.deadRef_of_check act deadFaults (by decide +kernel) (by decide +kernel)",
+        "",
+        *sound_or_faults(wlasne, duble, bool(zle), bool(martwe_ref)),
         "",
         f"end PlLaw.Acts.{nazwa}",
         "",

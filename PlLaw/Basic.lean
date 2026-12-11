@@ -280,4 +280,151 @@ theorem Act.deadRef_of_check (a : Act) (rs : List Ref)
     exact ⟨u, hu, by simp [hue]⟩
   · simp [Ref.live, hm2]
 
+/-! ## Zupełność sprawdzeń i definicja poprawnego aktu
+
+`memCheck`/`noneIn` są nie tylko poprawne (`memCheck_sound`, `noneIn_sound`), lecz i zupełne na
+listach posortowanych: jeśli zdanie o akcie zachodzi, sprawdzenie zwraca `true`. Dzięki temu
+`Act.sound ↔ Act.ok = true` jest równoważnością, a nie tylko implikacją. -/
+
+theorem dropEq_mem (u : Nat) : ∀ qs x, x ∈ dropEq u qs → x ∈ qs
+  | [], x, h => by simp [dropEq] at h
+  | q :: qs, x, h => by
+      unfold dropEq at h
+      by_cases hq : q = u
+      · simp only [hq, ite_true] at h
+        exact List.mem_cons_of_mem _ (dropEq_mem u qs x h)
+      · simp only [hq, ite_false] at h
+        exact h
+
+theorem dropEq_pairwise (u : Nat) : ∀ qs : List Nat, qs.Pairwise (· ≤ ·) →
+    (dropEq u qs).Pairwise (· ≤ ·)
+  | [], _ => by simp [dropEq]
+  | q :: qs, h => by
+      unfold dropEq
+      by_cases hq : q = u
+      · simp only [hq, ite_true]
+        exact dropEq_pairwise u qs (List.pairwise_cons.mp h).2
+      · simp only [hq, ite_false]
+        exact h
+
+theorem dropEq_gt (u : Nat) : ∀ qs : List Nat, qs.Pairwise (· ≤ ·) → (∀ x ∈ qs, u ≤ x) →
+    ∀ x ∈ dropEq u qs, u < x
+  | [], _, _, x, hx => by simp [dropEq] at hx
+  | q :: qs, hp, hge, x, hx => by
+      unfold dropEq at hx
+      by_cases hq : q = u
+      · simp only [hq, ite_true] at hx
+        exact dropEq_gt u qs (List.pairwise_cons.mp hp).2
+          (fun y hy => hge y (List.mem_cons_of_mem _ hy)) x hx
+      · simp only [hq, ite_false] at hx
+        have hqu : u ≤ q := hge q (List.mem_cons_self ..)
+        rcases List.mem_cons.mp hx with e | e
+        · omega
+        · have := (List.pairwise_cons.mp hp).1 x e
+          omega
+
+theorem memCheck_complete : ∀ (ys qs : List Nat), ys.Pairwise (· ≤ ·) → qs.Pairwise (· ≤ ·) →
+    (∀ q ∈ qs, q ∈ ys) → memCheck ys qs = true
+  | _, [], _, _, _ => by simp [memCheck]
+  | [], q0 :: _, _, _, h => by
+      have := h q0 (List.mem_cons_self ..)
+      simp at this
+  | u :: us, q0 :: qt, hy, hq, h => by
+      have hyp := List.pairwise_cons.mp hy
+      have hqp := List.pairwise_cons.mp hq
+      simp only [memCheck]
+      by_cases h1 : q0 = u
+      · subst h1
+        simp only [ite_true]
+        refine memCheck_complete us (dropEq q0 (q0 :: qt)) hyp.2 (dropEq_pairwise q0 _ hq) ?_
+        intro x hx
+        have hgt := dropEq_gt q0 (q0 :: qt) hq (by
+          intro y hy'
+          rcases List.mem_cons.mp hy' with e | e
+          · omega
+          · have := hqp.1 y e
+            omega) x hx
+        rcases List.mem_cons.mp (h x (dropEq_mem q0 _ x hx)) with e | e
+        · omega
+        · exact e
+      · simp only [h1, ite_false]
+        have hlt : u < q0 := by
+          rcases List.mem_cons.mp (h q0 (List.mem_cons_self ..)) with e | e
+          · exact absurd e h1
+          · have := hyp.1 q0 e
+            omega
+        simp only [hlt, ite_true]
+        refine memCheck_complete us (q0 :: qt) hyp.2 hq ?_
+        intro x hx
+        have hx0 : q0 ≤ x := by
+          rcases List.mem_cons.mp hx with e | e
+          · omega
+          · exact hqp.1 x e
+        rcases List.mem_cons.mp (h x hx) with e | e
+        · omega
+        · exact e
+
+theorem noneIn_complete : ∀ (qs ys : List Nat), ys.Pairwise (· ≤ ·) →
+    (∀ q ∈ qs, q ∉ ys) → noneIn qs ys = true
+  | [], _, _, _ => by simp [noneIn]
+  | q0 :: qt, ys, hy, h => by
+      have hsp := dropLt_spec q0 ys
+      simp only [noneIn]
+      cases hz : dropLt q0 ys with
+      | nil => rfl
+      | cons u us =>
+          by_cases hu : u = q0
+          · exfalso
+            have : u ∈ ys := hsp.2.1 u (by rw [hz]; exact List.mem_cons_self ..)
+            exact h q0 (List.mem_cons_self ..) (hu ▸ this)
+          · simp only [hu, ite_false]
+            refine noneIn_complete qt (u :: us) (hz ▸ hsp.2.2.1 hy) ?_
+            intro q hq hin
+            exact h q (List.mem_cons_of_mem _ hq) (hsp.2.1 q (by rw [hz]; exact hin))
+
+/-- Listy aktu w postaci, której wymagają szybkie sprawdzenia: adresy jednostek, adresy docelowe
+odesłań i adresy uchylone są posortowane rosnąco (generator tak je zapisuje). -/
+def Act.canon (a : Act) : Prop :=
+  sortedB (a.units.map (·.addr)) = true ∧ sortedB (a.refs.map (·.dst)) = true ∧
+    sortedB a.repealed = true
+
+/-- Akt poprawny: listy w postaci kanonicznej, każde odesłanie wskazuje jednostkę istniejącą
+i nieuchyloną, żaden adres własny się nie powtarza (`own` ściśle rosnące), a listy usterek
+`fs` (odesłania do nieistniejących) i `ds` (odesłania do uchylonych) są puste. -/
+def Act.sound (a : Act) (own : List Nat) (fs ds : List Ref) : Prop :=
+  a.canon ∧ a.refsValid ∧ a.refsLive ∧ strictInc own = true ∧ fs = [] ∧ ds = []
+
+/-- Obliczalne sprawdzenie poprawności aktu (liniowe; tanie warunki najpierw). -/
+def Act.ok (a : Act) (own : List Nat) (fs ds : List Ref) : Bool :=
+  strictInc own && fs.isEmpty && ds.isEmpty &&
+    sortedB (a.units.map (·.addr)) && sortedB (a.refs.map (·.dst)) && sortedB a.repealed &&
+    memCheck (a.units.map (·.addr)) (a.refs.map (·.dst)) &&
+    noneIn (a.refs.map (·.dst)) a.repealed
+
+/-- Poprawność aktu jest równoważna wynikowi obliczalnego sprawdzenia (dla każdego aktu). -/
+theorem Act.sound_iff_ok (a : Act) (own : List Nat) (fs ds : List Ref) :
+    a.sound own fs ds ↔ a.ok own fs ds = true := by
+  constructor
+  · rintro ⟨⟨c1, c2, c3⟩, hv, hl, hs, hf, hd⟩
+    have m : memCheck (a.units.map (·.addr)) (a.refs.map (·.dst)) = true := by
+      refine memCheck_complete _ _ (sortedB_pairwise _ c1) (sortedB_pairwise _ c2) ?_
+      intro q hq
+      obtain ⟨r, hr, rfl⟩ := List.mem_map.mp hq
+      have := hv r hr
+      simp only [Ref.valid, Act.exists, List.any_eq_true] at this
+      obtain ⟨u, hu, hue⟩ := this
+      exact List.mem_map.mpr ⟨u, hu, by simpa using hue⟩
+    have n : noneIn (a.refs.map (·.dst)) a.repealed = true := by
+      refine noneIn_complete _ _ (sortedB_pairwise _ c3) ?_
+      intro q hq
+      obtain ⟨r, hr, rfl⟩ := List.mem_map.mp hq
+      have := hl r hr
+      simp only [Ref.live, Bool.not_eq_true'] at this
+      simpa using this
+    simp [Act.ok, hs, hf, hd, c1, c2, c3, m, n]
+  · intro h
+    simp only [Act.ok, Bool.and_eq_true, List.isEmpty_iff] at h
+    obtain ⟨⟨⟨⟨⟨⟨⟨hs, hf⟩, hd⟩, c1⟩, c2⟩, c3⟩, m⟩, n⟩ := h
+    exact ⟨⟨c1, c2, c3⟩, a.refsValid_of_check m, a.refsLive_of_check c3 c2 n, hs, hf, hd⟩
+
 end PlLaw
