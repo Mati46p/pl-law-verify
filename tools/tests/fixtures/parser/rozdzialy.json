@@ -1,0 +1,450 @@
+{
+ "jednostki": [
+  {
+   "id": "chpt_1",
+   "rodzaj": "rozdzial",
+   "tekst": "Rozdział 1 Przepis ogólne",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_1-arti_1",
+   "rodzaj": "art",
+   "tekst": "Art. 1. Ustawa określa zasady i sposób wykorzystania wpływów z prywatyzacji części mienia Skarbu Państwa wydzielonego na cele związane z finansowaniem reformy systemu ubezpieczeń społecznych.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_1-arti_2",
+   "rodzaj": "art",
+   "tekst": "Art. 2.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_1-arti_2-para_1",
+   "rodzaj": "ust",
+   "tekst": "1. Wpływy z prywatyzacji niektórych przedsiębiorstw państwowych i jednoosobowych spółek Skarbu Państwa oraz zbycia akcji lub udziałów spółek należących do Skarbu Państwa przeznacza się na finansowanie reformy systemu ubezpieczeń społecznych.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_1-arti_2-para_2",
+   "rodzaj": "ust",
+   "tekst": "2. Rada Ministrów ustala, w drodze rozporządzenia, wykaz przedsiębiorstw państwowych i jednoosobowych spółek Skarbu Państwa, których wpływy przeznacza się na cel określony w art. 1, z zastrzeżeniem art. 6-8.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_1-arti_2-para_3",
+   "rodzaj": "ust",
+   "tekst": "3. W rozporządzeniu, o którym mowa w ust. 2, Rada Ministrów ustala również wykaz spółek z udziałem Skarbu Państwa, których akcje lub udziały należące do Skarbu Państwa będą zbyte w celu, o którym mowa w art. 1.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_1-arti_3",
+   "rodzaj": "art",
+   "tekst": "Art. 3.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_1-arti_3-para_1",
+   "rodzaj": "ust",
+   "tekst": "1. Z wykazu, o którym mowa w art. 2 ust. 2 i 3, przedsiębiorstwo państwowe lub spółka podlega wyłączeniu, z mocy prawa, w przypadku postawienia w stan likwidacji lub upadłości.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_1-arti_3-para_2",
+   "rodzaj": "ust",
+   "tekst": "2. Jeżeli przedsiębiorstwa państwowe lub spółki wymienione w wykazie, o którym mowa w art. 2 ust. 2 i 3, ulegną zmianom organizacyjno-prawnym, polegającym w szczególności na ich połączeniu lub podziale, podmioty powstałe w wyniku wprowadzonych zmian podlegają przepisom ustawy.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_1-arti_4",
+   "rodzaj": "art",
+   "tekst": "Art. 4. Ustawa budżetowa określa łączne wpływy, o których mowa w art. 2 ust. 1.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_1-arti_5",
+   "rodzaj": "art",
+   "tekst": "Art. 5. Wpływy, o których mowa w art. 4, stanowią przychody budżetu państwa przeznaczone na finansowanie reformy systemu ubezpieczeń społecznych.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_1-arti_6",
+   "rodzaj": "art",
+   "tekst": "Art. 6. Przepisy o zbywaniu akcji za obligacje prywatyzacyjne nie naruszają przepisów ustawy z dnia 6 marca 1997 r. o zrekompensowaniu okresowego niepodwyższania płac w sferze budżetowej oraz utraty niektórych wzrostów lub dodatków do emerytur i rent (Dz. U. Nr 30, poz. 164).",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_1-arti_7",
+   "rodzaj": "art",
+   "tekst": "Art. 7. Ustawa nie narusza uprawnień do nieodpłatnego nabywania akcji, określonych w odrębnych przepisach.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_1-arti_8",
+   "rodzaj": "art",
+   "tekst": "Art. 8. Ustawa nie narusza rezerw mienia Skarbu Państwa przeznaczonych na cele reprywatyzacji, określonych w odrębnych przepisach.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_2",
+   "rodzaj": "rozdzial",
+   "tekst": "Rozdział 2 Obligacje prywatyzacyjne",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_2-arti_9",
+   "rodzaj": "art",
+   "tekst": "Art. 9.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_2-arti_9-para_1",
+   "rodzaj": "ust",
+   "tekst": "1. Obligacje prywatyzacyjne, zwane dalej „obligacjami”, są skarbowym papierem wartościowym na okaziciela, służącym do zapłaty za zbywane przez Skarb Państwa akcje na warunkach określonych w ustawie i rozporządzeniu o emisji obligacji.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_2-arti_9-para_2",
+   "rodzaj": "ust",
+   "tekst": "2. Skarb Państwa nie może odmówić przyjęcia zapłaty obligacjami za akcje przeznaczone do zbywania za obligacje.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_2-arti_9-para_3",
+   "rodzaj": "ust",
+   "tekst": "3. Zapłata obligacjami za akcje zbywane przez Skarb Państwa może nastąpić nie wcześniej niż po upływie 3 miesięcy od daty emisji obligacji.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_2-arti_10",
+   "rodzaj": "art",
+   "tekst": "Art. 10.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_2-arti_10-para_1",
+   "rodzaj": "ust",
+   "tekst": "1. Emisja obligacji może mieć miejsce jedynie w przypadku, gdy w danym roku budżetowym przychody budżetu państwa z wpływów, o których mowa w art. 2 ust. 1, są niższe niż kwota wydatków budżetu państwa na cele związane z finansowaniem reformy systemu ubezpieczeń społecznych.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_2-arti_10-para_2",
+   "rodzaj": "ust",
+   "tekst": "2. W przypadku, o którym mowa w ust. 1, Minister Finansów jest upoważniony do dokonania, w drodze rozporządzenia, określenia kwoty emisji obligacji prywatyzacyjnych lub zwiększenia kwoty emisji innych skarbowych papierów wartościowych.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_2-arti_11",
+   "rodzaj": "art",
+   "tekst": "Art. 11.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_2-arti_11-para_1",
+   "rodzaj": "ust",
+   "tekst": "1. Minister Finansów w porozumieniu z Ministrem Skarbu Państwa określi, w drodze rozporządzenia, warunki emisji obligacji, o których mowa w art. 9, a w szczególności: wartość nominalną obligacji, łączną kwotę, na jaką są emitowane obligacje, wysokość i sposób ich oprocentowania, warunki i terminy wykupu, sposób ustalenia ceny emisyjnej oraz tryb sprzedaży obligacji. W rozporządzeniu emitent określa również spółki, których akcje będą zbywane za obligacje, sposób zapłaty obligacjami za akcje oraz termin, w którym Skarb Państwa udostępni akcje określone w rozporządzeniu.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_2-arti_11-para_2",
+   "rodzaj": "ust",
+   "tekst": "2. Rozporządzenie o emisji obligacji może przewidywać, że zapłata za obligacje może być dokonana przez zaliczenie na poczet ceny wierzytelności posiadacza obligacji poprzednich emisji, na warunkach określonych w tym rozporządzeniu.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_2-arti_12",
+   "rodzaj": "art",
+   "tekst": "Art. 12. Obligacje mogą być nabywane przez krajowe i zagraniczne osoby fizyczne i prawne oraz spółki nie posiadające osobowości prawnej.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_2-arti_13",
+   "rodzaj": "art",
+   "tekst": "Art. 13.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_2-arti_13-para_1",
+   "rodzaj": "ust",
+   "tekst": "1. Obligacje podlegają, z mocy prawa, umorzeniu z chwilą dokonania zapłaty za akcje zbywane przez Skarb Państwa lub z chwilą wykupu.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_2-arti_13-para_2",
+   "rodzaj": "ust",
+   "tekst": "2. O umorzeniu obligacji, którymi dokonano zapłaty za akcje, zbywający akcje w imieniu Skarbu Państwa zawiadamia Ministra Finansów.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_2-arti_14",
+   "rodzaj": "art",
+   "tekst": "Art. 14. Roszczenie o wykup obligacji ulega przedawnieniu po upływie 10 lat od dnia, w którym przypada termin ich wykupu.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_3",
+   "rodzaj": "rozdzial",
+   "tekst": "Rozdział 3 Komercjalizacja i prywatyzacja przedsiębiorstw państwowych",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_3-arti_15",
+   "rodzaj": "art",
+   "tekst": "Art. 15. Do komercjalizacji i prywatyzacji podmiotów wymienionych w wykazie, o którym mowa w art. 2, stosuje się odpowiednio przepisy art. 3-20 i 31a-38 ustawy z dnia 30 sierpnia 1996 r. o komercjalizacji i prywatyzacji przedsiębiorstw państwowych (Dz. U. Nr 118, poz. 561 i Nr 156, poz. 775 oraz z 1997 r. Nr 32, poz. 184 i Nr 98, poz. 603), zwanej dalej „ustawą o komercjalizacji”, o ile niniejsza ustawa nie stanowi inaczej.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_3-arti_16",
+   "rodzaj": "art",
+   "tekst": "Art. 16. Akcje spółek, o których mowa w art. 2, w tym akcje spółek powstałych w wyniku komercjalizacji przedsiębiorstw państwowych znajdujących się w wykazie, nie mogą służyć celowi określonemu w art. 55 ust. 1 pkt 1 ustawy o komercjalizacji.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_4",
+   "rodzaj": "rozdzial",
+   "tekst": "Rozdział 4 Zmiany w przepisach obowiązujących, przepisy przejściowe i końcowe",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_4-arti_17",
+   "rodzaj": "art",
+   "tekst": "Art. 17. W ustawie z dnia 8 sierpnia 1996 r. o urzędzie Ministra Skarbu Państwa (Dz. U. Nr 106, poz. 493 i Nr 156, poz. 775) w art. 10 ust. 4 otrzymuje brzmienie:",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_4-arti_18",
+   "rodzaj": "art",
+   "tekst": "Art. 18. W ustawie z dnia 30 sierpnia 1996 r. o komercjalizacji i prywatyzacji przedsiębiorstw państwowych (Dz. U. Nr 118, poz. 561 i Nr 156, poz. 775 oraz z 1997 r. Nr 32, poz. 184 i Nr 98, poz. 603) art. 56 otrzymuje brzmienie:",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_4-arti_19",
+   "rodzaj": "art",
+   "tekst": "Art. 19. W terminie 6 miesięcy od dnia wejścia w życie przepisów, o których mowa w art. 2 ust. 2 niniejszej ustawy, dyrektorzy przedsiębiorstw państwowych wymienionych w tych przepisach są obowiązani przekazać Ministrowi Skarbu Państwa dokumenty niezbędne do dokonania komercjalizacji.",
+   "uchylona": false
+  },
+  {
+   "id": "chpt_4-arti_20",
+   "rodzaj": "art",
+   "tekst": "Art. 20. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem art. 17, który wchodzi w życie z dniem ogłoszenia z mocą od dnia 1 stycznia 1998 r.",
+   "uchylona": false
+  }
+ ],
+ "linki": [
+  {
+   "do": "DU/1997/164",
+   "z": "chpt_1-arti_6"
+  },
+  {
+   "do": "DU/1996/561",
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "do": "DU/1996/775",
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "do": "DU/1997/184",
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "do": "DU/1997/603",
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "do": "DU/1996/493",
+   "z": "chpt_4-arti_17"
+  },
+  {
+   "do": "DU/1996/775",
+   "z": "chpt_4-arti_17"
+  },
+  {
+   "do": "DU/1996/561",
+   "z": "chpt_4-arti_18"
+  },
+  {
+   "do": "DU/1996/775",
+   "z": "chpt_4-arti_18"
+  },
+  {
+   "do": "DU/1997/184",
+   "z": "chpt_4-arti_18"
+  },
+  {
+   "do": "DU/1997/603",
+   "z": "chpt_4-arti_18"
+  }
+ ],
+ "odeslania": [
+  {
+   "art": "1",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 1",
+   "ust": null,
+   "z": "chpt_1-arti_2-para_2"
+  },
+  {
+   "art": "6",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 6",
+   "ust": null,
+   "z": "chpt_1-arti_2-para_2"
+  },
+  {
+   "art": "8",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 8 (z: art. 6-8)",
+   "ust": null,
+   "z": "chpt_1-arti_2-para_2"
+  },
+  {
+   "art": "1",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 1",
+   "ust": null,
+   "z": "chpt_1-arti_2-para_3"
+  },
+  {
+   "art": "2",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 2 ust. 2",
+   "ust": "2",
+   "z": "chpt_1-arti_3-para_1"
+  },
+  {
+   "art": "2",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 2 ust. 2",
+   "ust": "2",
+   "z": "chpt_1-arti_3-para_2"
+  },
+  {
+   "art": "2",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 2 ust. 1",
+   "ust": "1",
+   "z": "chpt_1-arti_4"
+  },
+  {
+   "art": "4",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 4",
+   "ust": null,
+   "z": "chpt_1-arti_5"
+  },
+  {
+   "art": "2",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 2 ust. 1",
+   "ust": "1",
+   "z": "chpt_2-arti_10-para_1"
+  },
+  {
+   "art": "9",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 9",
+   "ust": null,
+   "z": "chpt_2-arti_11-para_1"
+  },
+  {
+   "art": "2",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 2",
+   "ust": null,
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "art": "2",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 2",
+   "ust": null,
+   "z": "chpt_3-arti_16"
+  },
+  {
+   "art": "2",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 2 ust. 2",
+   "ust": "2",
+   "z": "chpt_4-arti_19"
+  }
+ ],
+ "odeslania_obce": [
+  {
+   "art": "3",
+   "cel": "DU/1996/561",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 3",
+   "ust": null,
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "art": "20",
+   "cel": "DU/1996/561",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 20 (z: art. 3-20 i 31a)",
+   "ust": null,
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "art": "31a",
+   "cel": "DU/1996/561",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 31a (z: art. 3-20 i 31a)",
+   "ust": null,
+   "z": "chpt_3-arti_15"
+  },
+  {
+   "art": "55",
+   "cel": null,
+   "lit": null,
+   "pkt": "1",
+   "tekst": "art. 55 ust. 1 pkt 1 ustawy",
+   "ust": "1",
+   "z": "chpt_3-arti_16"
+  },
+  {
+   "art": "10",
+   "cel": "DU/1996/493",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 10 ust. 4",
+   "ust": "4",
+   "z": "chpt_4-arti_17"
+  },
+  {
+   "art": "56",
+   "cel": "DU/1996/561",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 56",
+   "ust": null,
+   "z": "chpt_4-arti_18"
+  },
+  {
+   "art": "17",
+   "cel": null,
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 17",
+   "ust": null,
+   "z": "chpt_4-arti_20"
+  }
+ ],
+ "usterki_zrodla": []
+}

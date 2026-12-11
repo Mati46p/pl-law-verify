@@ -1,0 +1,49 @@
+{
+ "jednostki": [
+  {
+   "id": "pass_1",
+   "rodzaj": "fragment",
+   "tekst": "1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 5 kwietnia 2006 r. o finansowaniu Papieskiego Wydziału Teologicznego we Wrocławiu z budżetu państwa (Dz. U. poz. 649), z uwzględnieniem zmiany wprowadzonej ustawą z dnia 13 stycznia 2023 r. o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce oraz niektórych innych ustaw (Dz. U. poz. 212) oraz zmian wynikających z przepisów ogłoszonych przed dniem 14 czerwca 2024 r.",
+   "uchylona": false
+  },
+  {
+   "id": "pass_2",
+   "rodzaj": "fragment",
+   "tekst": "2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje art. 13 ustawy z dnia 13 stycznia 2023 r. o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce oraz niektórych innych ustaw (Dz. U. poz. 212), który stanowi:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1",
+   "rodzaj": "art",
+   "tekst": "Art. 1. Papieski Wydział Teologiczny we Wrocławiu otrzymuje dotacje i inne środki z budżetu państwa na zasadach określonych dla uczelni publicznych.",
+   "uchylona": false
+  },
+  {
+   "id": "arti_2",
+   "rodzaj": "art",
+   "tekst": "Art. 2. Ustawa wchodzi w życie z dniem 1 października 2006 r.",
+   "uchylona": false
+  }
+ ],
+ "linki": [
+  {
+   "do": "DU/2019/1461",
+   "z": "pass_1"
+  },
+  {
+   "do": "DU/2006/649",
+   "z": "pass_1"
+  },
+  {
+   "do": "DU/2023/212",
+   "z": "pass_1"
+  },
+  {
+   "do": "DU/2023/212",
+   "z": "pass_2"
+  }
+ ],
+ "odeslania": [],
+ "odeslania_obce": [],
+ "usterki_zrodla": []
+}

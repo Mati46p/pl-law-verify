@@ -1,0 +1,239 @@
+{
+ "jednostki": [
+  {
+   "id": "arti_1",
+   "rodzaj": "art",
+   "tekst": "Art. 1. W ustawie z dnia 17 listopada 1964 r. - Kodeks postępowania cywilnego (Dz. U. z 2014 r. poz. 101, z późn. zm.) wprowadza się następujące zmiany:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_1",
+   "rodzaj": "pkt",
+   "tekst": "1) w art. 505^15 § 1 otrzymuje brzmienie:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_2",
+   "rodzaj": "pkt",
+   "tekst": "2) w art. 505^18 § 1 otrzymuje brzmienie:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_3",
+   "rodzaj": "pkt",
+   "tekst": "3) w art. 505^19:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_3-lett_a",
+   "rodzaj": "lit",
+   "tekst": "a) § 1 otrzymuje brzmienie:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_3-lett_b",
+   "rodzaj": "lit",
+   "tekst": "b) § 4 otrzymuje brzmienie: 1296, 1585, 1626, 1741 i 1924.",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_4",
+   "rodzaj": "pkt",
+   "tekst": "4) w art. 505^20 § 1 otrzymuje brzmienie:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_5",
+   "rodzaj": "pkt",
+   "tekst": "5) w art. 505^21 § 1 otrzymuje brzmienie:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_6",
+   "rodzaj": "pkt",
+   "tekst": "6) art. 505^23 i art. 505^24 otrzymują brzmienie:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_7",
+   "rodzaj": "pkt",
+   "tekst": "7) w art. 505^27a § 1 otrzymuje brzmienie:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_8",
+   "rodzaj": "pkt",
+   "tekst": "8) w art. 795^1 § 1 otrzymuje brzmienie:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_9",
+   "rodzaj": "pkt",
+   "tekst": "9) w art. 795^4:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_9-lett_a",
+   "rodzaj": "lit",
+   "tekst": "a) § 1 otrzymuje brzmienie:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_9-lett_b",
+   "rodzaj": "lit",
+   "tekst": "b) § 3 otrzymuje brzmienie:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_10",
+   "rodzaj": "pkt",
+   "tekst": "10) w art. 795^5 § 1 otrzymuje brzmienie:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_11",
+   "rodzaj": "pkt",
+   "tekst": "11) w art. 795^6 § 1 otrzymuje brzmienie:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_12",
+   "rodzaj": "pkt",
+   "tekst": "12) w art. 795^8 § 1 otrzymuje brzmienie:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_13",
+   "rodzaj": "pkt",
+   "tekst": "13) w części trzeciej w tytule I po dziale IIc dodaje się działy IId−IIf w brzmieniu:",
+   "uchylona": false
+  }
+ ],
+ "linki": [
+  {
+   "do": "DU/2014/101",
+   "z": "arti_1"
+  }
+ ],
+ "odeslania": [],
+ "odeslania_obce": [
+  {
+   "art": "505^15",
+   "cel": "DU/2014/101",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 505^15 § 1",
+   "ust": "1",
+   "z": "arti_1-pint_1"
+  },
+  {
+   "art": "505^18",
+   "cel": "DU/2014/101",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 505^18 § 1",
+   "ust": "1",
+   "z": "arti_1-pint_2"
+  },
+  {
+   "art": "505^19",
+   "cel": "DU/2014/101",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 505^19",
+   "ust": null,
+   "z": "arti_1-pint_3"
+  },
+  {
+   "art": "505^20",
+   "cel": "DU/2014/101",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 505^20 § 1",
+   "ust": "1",
+   "z": "arti_1-pint_4"
+  },
+  {
+   "art": "505^21",
+   "cel": "DU/2014/101",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 505^21 § 1",
+   "ust": "1",
+   "z": "arti_1-pint_5"
+  },
+  {
+   "art": "505^23",
+   "cel": "DU/2014/101",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 505^23",
+   "ust": null,
+   "z": "arti_1-pint_6"
+  },
+  {
+   "art": "505^24",
+   "cel": "DU/2014/101",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 505^24",
+   "ust": null,
+   "z": "arti_1-pint_6"
+  },
+  {
+   "art": "505^27a",
+   "cel": "DU/2014/101",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 505^27a § 1",
+   "ust": "1",
+   "z": "arti_1-pint_7"
+  },
+  {
+   "art": "795^1",
+   "cel": "DU/2014/101",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 795^1 § 1",
+   "ust": "1",
+   "z": "arti_1-pint_8"
+  },
+  {
+   "art": "795^4",
+   "cel": "DU/2014/101",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 795^4",
+   "ust": null,
+   "z": "arti_1-pint_9"
+  },
+  {
+   "art": "795^5",
+   "cel": "DU/2014/101",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 795^5 § 1",
+   "ust": "1",
+   "z": "arti_1-pint_10"
+  },
+  {
+   "art": "795^6",
+   "cel": "DU/2014/101",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 795^6 § 1",
+   "ust": "1",
+   "z": "arti_1-pint_11"
+  },
+  {
+   "art": "795^8",
+   "cel": "DU/2014/101",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 795^8 § 1",
+   "ust": "1",
+   "z": "arti_1-pint_12"
+  }
+ ],
+ "usterki_zrodla": []
+}

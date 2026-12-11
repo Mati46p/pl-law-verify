@@ -1,0 +1,423 @@
+{
+ "jednostki": [
+  {
+   "id": "arti_1",
+   "rodzaj": "art",
+   "tekst": "Art. 1. W ustawie z dnia 17 listopada 1964 r. - Kodeks postępowania cywilnego (Dz. U. Nr 43, poz. 296, z 1965 r. Nr 15, poz. 113, z 1974 r. Nr 27, poz. 157 i Nr 39, poz. 231, z 1975 r. Nr 45, poz. 234, z 1982 r. Nr 11, poz. 82 i Nr 30, poz. 210, z 1983 r. Nr 5, poz. 33, z 1984 r. Nr 45, poz. 241 i 242, z 1985 r. Nr 20, poz. 86, z 1987 r. Nr 21, poz. 123, z 1988 r. Nr 41, poz. 324, z 1989 r. Nr 4, poz. 21 i Nr 33, poz. 175, z 1990 r. Nr 14, poz. 88, Nr 34, poz. 198, Nr 53, poz. 306, Nr 55, poz. 318 i Nr 79, poz. 464, z 1991 r. Nr 7, poz. 24, Nr 22, poz. 92 i Nr 115, poz. 496, z 1993 r. Nr 12, poz. 53, z 1994 r. Nr 105, poz. 509, z 1995 r. Nr 83, poz. 417, z 1996 r. Nr 24, poz. 110, Nr 43, poz. 189, Nr 73, poz. 350 i Nr 149, poz. 703, z 1997 r. Nr 43, poz. 270, Nr 54, poz. 348, Nr 75, poz. 471, Nr 102, poz. 643, Nr 117, poz. 752, Nr 121, poz. 769 i 770, Nr 133, poz. 882, Nr 139, poz. 934Nr 140, poz. 940 i Nr 141, poz. 944, z 1998 r. Nr 106, poz. 668 i Nr 117, poz. 757, z 1999 r. Nr 52, poz. 532, z 2000 r. Nr 22, poz. 269 i 271, Nr 48, poz. 552 i 554, Nr 55, poz. 665, Nr 73, poz. 852, Nr 94, poz. 1037, Nr 114, poz. 1191 i 1193 i Nr 122, poz. 1314, 1319i 1322 oraz z 2001 r. Nr 4, poz. 27, Nr 49, poz. 508 i Nr 63, poz. 635) wprowadza się następujące zmiany:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_1",
+   "rodzaj": "pkt",
+   "tekst": "1) w art. 579 skreśla się wyrazy „oraz odebranie dziecka”;",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_2",
+   "rodzaj": "pkt",
+   "tekst": "2) skreśla się art. 580;",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_3",
+   "rodzaj": "pkt",
+   "tekst": "3) w części pierwszej w księdze drugiej w tytule II w dziale II w rozdziale 2 po oddziale 4 dodaje się oddział 5 w brzmieniu:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_4",
+   "rodzaj": "pkt",
+   "tekst": "4) w części drugiej w księdze drugiej:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_4-lett_a",
+   "rodzaj": "lit",
+   "tekst": "a) skreśla się art. 790,",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_4-lett_b",
+   "rodzaj": "lit",
+   "tekst": "b) w tytule III skreśla się dział VI.",
+   "uchylona": false
+  },
+  {
+   "id": "arti_2",
+   "rodzaj": "art",
+   "tekst": "Art. 2. W ustawie z dnia 13 czerwca 1967 r. o kosztach sądowych w sprawach cywilnych (Dz. U. Nr 24, poz. 110, z 1982 r. Nr 31, poz. 215, z 1991 r. Nr 22, poz. 93, z 1994 r. Nr 79, poz. 362, z 1996 r. Nr 34, poz. 146 i Nr 43, poz. 189, z 1997 r. Nr 41, poz. 255 i Nr 106, poz. 678, z 2000 r. Nr 12, poz. 136, Nr 48, poz. 554 i Nr 120, poz. 1268 oraz z 2001 r. Nr 63, poz. 635) w art. 10 w pkt 4 wyraz „oraz” zastępuje się przecinkiem i po wyrazach „o przysposobienie dziecka,” dodaje się wyrazy „o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką,”.",
+   "uchylona": false
+  },
+  {
+   "id": "arti_3",
+   "rodzaj": "art",
+   "tekst": "Art. 3. W ustawie z dnia 29 sierpnia 1997 r. o komornikach sądowych i egzekucji (Dz. U. Nr 133, poz. 882, z 1999 r. Nr 110, poz. 1255 i z 2000 r. Nr 48, poz. 554) skreśla się art. 52.",
+   "uchylona": false
+  },
+  {
+   "id": "arti_4",
+   "rodzaj": "art",
+   "tekst": "Art. 4.",
+   "uchylona": false
+  },
+  {
+   "id": "arti_4-para_1",
+   "rodzaj": "ust",
+   "tekst": "1. Do postępowań wszczętych przed wejściem w życie ustawy stosuje się jej przepisy.",
+   "uchylona": false
+  },
+  {
+   "id": "arti_4-para_2",
+   "rodzaj": "ust",
+   "tekst": "2. Do wykonalnych orzeczeń o odebraniu osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką stosuje się przepisy art. 598^6-598^12 Kodeksu postępowania cywilnego.",
+   "uchylona": false
+  },
+  {
+   "id": "arti_5",
+   "rodzaj": "art",
+   "tekst": "Art. 5. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia.",
+   "uchylona": false
+  }
+ ],
+ "linki": [
+  {
+   "do": "DU/1964/296",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1965/113",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1974/157",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1974/231",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1975/234",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1982/82",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1982/210",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1983/33",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1984/241",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1985/86",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1987/123",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1988/324",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1989/21",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1989/175",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1990/88",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1990/198",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1990/306",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1990/318",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1990/464",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1991/24",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1991/92",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1991/496",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1993/53",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1994/509",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1995/417",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1996/110",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1996/189",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1996/350",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1996/703",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1997/270",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1997/348",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1997/471",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1997/643",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1997/752",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1997/769",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1997/882",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1997/934",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1997/940",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1997/944",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1998/668",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1998/757",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1999/532",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/2000/269",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/2000/552",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/2000/665",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/2000/852",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/2000/1037",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/2000/1191",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/2000/1314",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/2000/1319",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/2001/27",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/2001/508",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/2001/635",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/1967/110",
+   "z": "arti_2"
+  },
+  {
+   "do": "DU/1982/215",
+   "z": "arti_2"
+  },
+  {
+   "do": "DU/1991/93",
+   "z": "arti_2"
+  },
+  {
+   "do": "DU/1994/362",
+   "z": "arti_2"
+  },
+  {
+   "do": "DU/1996/146",
+   "z": "arti_2"
+  },
+  {
+   "do": "DU/1996/189",
+   "z": "arti_2"
+  },
+  {
+   "do": "DU/1997/255",
+   "z": "arti_2"
+  },
+  {
+   "do": "DU/1997/678",
+   "z": "arti_2"
+  },
+  {
+   "do": "DU/2000/136",
+   "z": "arti_2"
+  },
+  {
+   "do": "DU/2000/554",
+   "z": "arti_2"
+  },
+  {
+   "do": "DU/2000/1268",
+   "z": "arti_2"
+  },
+  {
+   "do": "DU/2001/635",
+   "z": "arti_2"
+  },
+  {
+   "do": "DU/1997/882",
+   "z": "arti_3"
+  },
+  {
+   "do": "DU/1999/1255",
+   "z": "arti_3"
+  },
+  {
+   "do": "DU/2000/554",
+   "z": "arti_3"
+  }
+ ],
+ "odeslania": [],
+ "odeslania_obce": [
+  {
+   "art": "579",
+   "cel": "DU/1964/296",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 579",
+   "ust": null,
+   "z": "arti_1-pint_1"
+  },
+  {
+   "art": "580",
+   "cel": "DU/1964/296",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 580",
+   "ust": null,
+   "z": "arti_1-pint_2"
+  },
+  {
+   "art": "790",
+   "cel": "DU/1964/296",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 790",
+   "ust": null,
+   "z": "arti_1-pint_4-lett_a"
+  },
+  {
+   "art": "10",
+   "cel": "DU/1967/110",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 10",
+   "ust": null,
+   "z": "arti_2"
+  },
+  {
+   "art": "52",
+   "cel": "DU/1997/882",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 52",
+   "ust": null,
+   "z": "arti_3"
+  },
+  {
+   "art": "598^6",
+   "cel": "DU/1964/296",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 598^6",
+   "ust": null,
+   "z": "arti_4-para_2"
+  },
+  {
+   "art": "598^12",
+   "cel": null,
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 598^12 (z: art. 598^6-598^12 Kodeksu)",
+   "ust": null,
+   "z": "arti_4-para_2"
+  }
+ ],
+ "usterki_zrodla": []
+}

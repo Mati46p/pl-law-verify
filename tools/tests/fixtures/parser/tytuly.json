@@ -1,0 +1,167 @@
+{
+ "jednostki": [
+  {
+   "id": "arti_1",
+   "rodzaj": "art",
+   "tekst": "Art. 1. W ustawie z dnia 17 listopada 1964 r. - Kodeks postępowania cywilnego (Dz. U. Nr 43, poz. 296, z późn. zm.) wprowadza się następujące zmiany:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_1",
+   "rodzaj": "pkt",
+   "tekst": "1) po art. 505^27 dodaje się art. 505^27a w brzmieniu:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_2",
+   "rodzaj": "pkt",
+   "tekst": "2) w art. 820^1 po § 2 dodaje się § 3 w brzmieniu:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_3",
+   "rodzaj": "pkt",
+   "tekst": "3) w art. 820^2 § 1 otrzymuje brzmienie:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_4",
+   "rodzaj": "pkt",
+   "tekst": "4) art. 840^3 otrzymuje brzmienie:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_5",
+   "rodzaj": "pkt",
+   "tekst": "5) w części czwartej w księdze drugiej po tytule IX dodaje się tytuł X w brzmieniu:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_6",
+   "rodzaj": "pkt",
+   "tekst": "6) w części czwartej w księdze trzeciej po tytule V dodaje się tytuł VI w brzmieniu:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_2",
+   "rodzaj": "art",
+   "tekst": "Art. 2. W ustawie z dnia 17 grudnia 2004 r. o prawie pomocy w postępowaniu w sprawach cywilnych prowadzonym w państwach członkowskich Unii Europejskiej oraz o prawie pomocy w celu ugodowego załatwienia sporu przed wszczęciem takiego postępowania (Dz. U. z 2005 r. Nr 10, poz. 67 oraz z 2006 r. Nr 120, poz. 824) po art. 1 dodaje się art. 1a w brzmieniu:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_3",
+   "rodzaj": "art",
+   "tekst": "Art. 3. W ustawie z dnia 7 września 2007 r. o pomocy osobom uprawnionym do alimentów (Dz. U. z 2009 r. Nr 1, poz. 7, z późn. zm.) po art. 8c dodaje się art. 8d w brzmieniu:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_4",
+   "rodzaj": "art",
+   "tekst": "Art. 4. Ustawa wchodzi w życie z dniem 18 czerwca 2011 r.",
+   "uchylona": false
+  }
+ ],
+ "linki": [
+  {
+   "do": "DU/1964/296",
+   "z": "arti_1"
+  },
+  {
+   "do": "DU/2005/67",
+   "z": "arti_2"
+  },
+  {
+   "do": "DU/2006/824",
+   "z": "arti_2"
+  },
+  {
+   "do": "DU/2009/7",
+   "z": "arti_3"
+  }
+ ],
+ "odeslania": [],
+ "odeslania_obce": [
+  {
+   "art": "505^27",
+   "cel": "DU/1964/296",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 505^27",
+   "ust": null,
+   "z": "arti_1-pint_1"
+  },
+  {
+   "art": "505^27a",
+   "cel": "DU/1964/296",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 505^27a",
+   "ust": null,
+   "z": "arti_1-pint_1"
+  },
+  {
+   "art": "820^1",
+   "cel": "DU/1964/296",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 820^1",
+   "ust": null,
+   "z": "arti_1-pint_2"
+  },
+  {
+   "art": "820^2",
+   "cel": "DU/1964/296",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 820^2 § 1",
+   "ust": "1",
+   "z": "arti_1-pint_3"
+  },
+  {
+   "art": "840^3",
+   "cel": "DU/1964/296",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 840^3",
+   "ust": null,
+   "z": "arti_1-pint_4"
+  },
+  {
+   "art": "1",
+   "cel": "DU/2005/67",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 1",
+   "ust": null,
+   "z": "arti_2"
+  },
+  {
+   "art": "1a",
+   "cel": "DU/2005/67",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 1a",
+   "ust": null,
+   "z": "arti_2"
+  },
+  {
+   "art": "8c",
+   "cel": "DU/2009/7",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 8c",
+   "ust": null,
+   "z": "arti_3"
+  },
+  {
+   "art": "8d",
+   "cel": "DU/2009/7",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 8d",
+   "ust": null,
+   "z": "arti_3"
+  }
+ ],
+ "usterki_zrodla": []
+}

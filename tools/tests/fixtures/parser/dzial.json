@@ -1,0 +1,74 @@
+{
+ "jednostki": [
+  {
+   "id": "arti_1",
+   "rodzaj": "art",
+   "tekst": "Art. 1. W ustawie z dnia 25 sierpnia 2006 r. o bezpieczeństwie żywności i żywienia (Dz. U. z 2010 r. Nr 136, poz. 914, z późn. zm.) wprowadza się następujące zmiany:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_1",
+   "rodzaj": "pkt",
+   "tekst": "1) w art. 1 dodaje się ust. 3 w brzmieniu:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_2",
+   "rodzaj": "pkt",
+   "tekst": "2) po dziale II dodaje się dział IIa w brzmieniu:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_3",
+   "rodzaj": "pkt",
+   "tekst": "3) w art. 103:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_3-lett_a",
+   "rodzaj": "lit",
+   "tekst": "a) w ust. 1 dodaje się pkt 8-10 w brzmieniu:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_1-pint_3-lett_b",
+   "rodzaj": "lit",
+   "tekst": "b) w ust. 2 pkt 2 otrzymuje brzmienie:",
+   "uchylona": false
+  },
+  {
+   "id": "arti_2",
+   "rodzaj": "art",
+   "tekst": "Art. 2. Ustawa wchodzi w życie z dniem 1 września 2015 r.",
+   "uchylona": false
+  }
+ ],
+ "linki": [
+  {
+   "do": "DU/2010/914",
+   "z": "arti_1"
+  }
+ ],
+ "odeslania": [],
+ "odeslania_obce": [
+  {
+   "art": "1",
+   "cel": "DU/2010/914",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 1",
+   "ust": null,
+   "z": "arti_1-pint_1"
+  },
+  {
+   "art": "103",
+   "cel": "DU/2010/914",
+   "lit": null,
+   "pkt": null,
+   "tekst": "art. 103",
+   "ust": null,
+   "z": "arti_1-pint_3"
+  }
+ ],
+ "usterki_zrodla": []
+}
