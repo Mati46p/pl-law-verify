@@ -1,0 +1,26 @@
+pl-law-verify
+Copyright (c) 2026 Mati0x
+https://github.com/Mati46p/pl-law-verify
+
+Kod: licencja MIT (LICENSE). Dane i wyniki opracowane w repozytorium:
+CC BY 4.0 (LICENSE-DATA). Przy każdym użyciu podaj autora: "Mati0x, pl-law-verify"
+z odnośnikiem do repozytorium.
+
+Projekt korzysta z danych zewnętrznych:
+
+1. API Sejmu ELI, https://api.sejm.gov.pl/eli (Dziennik Ustaw, Monitor Polski).
+   Akty normatywne nie są przedmiotem prawa autorskiego (art. 4 pkt 1 ustawy
+   z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych).
+
+2. SAOS – System Analizy Orzeczeń Sądowych, https://www.saos.org.pl.
+   Orzeczenia nie są przedmiotem prawa autorskiego (art. 4 pkt 2 tej ustawy).
+
+3. PolskiAgentW/dziennik-ustaw-md (oraz zbiory dziennik-ustaw-*-md),
+   https://huggingface.co/datasets/PolskiAgentW – CC0 1.0.
+
+4. JuDDGES/pl-court-graph, https://huggingface.co/datasets/JuDDGES/pl-court-graph
+   – CC BY 4.0, autorzy: JuDDGES, doi:10.57967/hf/4701.
+
+5. overthelex/pl-court-decisions,
+   https://huggingface.co/datasets/overthelex/pl-court-decisions – CC BY 4.0,
+   autor: overthelex.

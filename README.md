@@ -3,17 +3,28 @@
 Polskie prawo w mocy zapisane w Lean 4, żeby sprawdzarka dowodów wykazała, gdzie tekst przeczy sam sobie.
 Wzorzec: [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law).
 
-## Źródło
-
-API Sejmu ELI (`https://api.sejm.gov.pl/eli`): lista aktów per rok, status (`obowiązujący`), tekst HTML i PDF.
-
 ## Źródła i licencje
 
-| Element | Źródło | Licencja / podstawa |
+Repozytorium jest otwarte. Każde użycie, kopia albo praca pochodna musi wskazać autora: **Mati0x, pl-law-verify** (https://github.com/Mati46p/pl-law-verify). Gotowy zapis cytowania: [CITATION.cff](CITATION.cff).
+
+| Część | Licencja | Plik |
 |---|---|---|
-| Teksty i metadane aktów | API Sejmu ELI (`https://api.sejm.gov.pl/eli`) | teksty aktów prawnych nie są utworem (art. 4 ustawy o prawie autorskim i prawach pokrewnych) |
-| Drzewa struktury aktów tylko w PDF | dataset Hugging Face [PolskiAgentW/dziennik-ustaw-md](https://huggingface.co/datasets/PolskiAgentW/dziennik-ustaw-md) (`data/hf/dziennik-ustaw*-md.parquet`) | CC0 1.0 (pole `license` w karcie datasetu, sprawdzone 2026-12-10) |
-| Kod repozytorium | to repozytorium | MIT (`LICENSE`) |
+| Kod (`tools/`, `PlLaw/`, `web/`, skrypty) | MIT | [LICENSE](LICENSE) |
+| Dane i wyniki opracowane w repo (`results/`, `samples/`, `schema/`, `dist/`, opisy i oznaczenia) | CC BY 4.0 | [LICENSE-DATA](LICENSE-DATA) |
+| Dane źródłowe | licencja źródła (tabela niżej) | [NOTICE](NOTICE) |
+
+Dane źródłowe, z których korzysta projekt:
+
+| Źródło | Co bierzemy | Skrypt | Licencja / podstawa |
+|---|---|---|---|
+| API Sejmu ELI (`https://api.sejm.gov.pl/eli`), Dziennik Ustaw | listy aktów, status, tekst HTML i PDF | `fetch_lists.py`, `fetch_acts.py`, `fetch_texts.py`, `fetch_pdf.py`, `fetch_tj.py` | akty prawne nie są utworem (art. 4 pkt 1 ustawy o prawie autorskim) |
+| API Sejmu ELI, Monitor Polski | akty z Monitora Polskiego | `fetch_mp.py` | jw. |
+| Hugging Face [PolskiAgentW/dziennik-ustaw-md](https://huggingface.co/datasets/PolskiAgentW/dziennik-ustaw-md) i zbiory z lat 1918–2011 | drzewa struktury aktów tylko w PDF | `fetch_hf.py` | CC0 1.0 |
+| SAOS (`https://www.saos.org.pl`), System Analizy Orzeczeń Sądowych | orzeczenia sądów | `fetch_saos.py` | orzeczenia nie są utworem (art. 4 pkt 2 ustawy o prawie autorskim) |
+| Hugging Face [JuDDGES/pl-court-graph](https://huggingface.co/datasets/JuDDGES/pl-court-graph) | graf orzeczeń i przepisów | `fetch_hf_orzeczenia.py` | CC BY 4.0, uznanie autorstwa: JuDDGES |
+| Hugging Face [overthelex/pl-court-decisions](https://huggingface.co/datasets/overthelex/pl-court-decisions) | orzeczenia sądów | `fetch_hf_orzeczenia.py` | CC BY 4.0, uznanie autorstwa: overthelex |
+
+Licencje zbiorów Hugging Face sprawdzone w kartach datasetów 2026-12-11. Wzorzec metody: [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law).
 
 ## Plan
 
@@ -61,4 +72,4 @@ Wymagane: Python 3.11+ i [elan](https://github.com/leanprover/elan).
 ./run.ps1 --offline    # Windows (PowerShell 7+)
 ```
 
-Przebieg generuje Lean z tekstu aktu, buduje projekt (`lake build`), liczy graf odesłań i zapisuje `results/meta.json`. Flaga `--fresh` pobiera najpierw akty z API Sejmu. Szczegóły: [REPRODUCE.md](REPRODUCE.md). Licencja: MIT.
+Przebieg generuje Lean z tekstu aktu, buduje projekt (`lake build`), liczy graf odesłań i zapisuje `results/meta.json`. Flaga `--fresh` pobiera najpierw akty z API Sejmu. Szczegóły: [REPRODUCE.md](REPRODUCE.md). Licencje: sekcja „Źródła i licencje”.
