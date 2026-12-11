@@ -1,0 +1,18 @@
+{
+ "zgodnosc_z_hf": {
+  "1936_88": {
+   "przed": {
+    "slowa_nasze": 1546,
+    "slowa_hf": 1506,
+    "zgodne": 587,
+    "zgodnosc_proc": 37.97
+   },
+   "po_ukladzie": {
+    "slowa_nasze": 1312,
+    "slowa_hf": 1506,
+    "zgodne": 1235,
+    "zgodnosc_proc": 82.01
+   }
+  }
+ }
+}

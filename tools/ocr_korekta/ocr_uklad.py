@@ -20,6 +20,7 @@ AKTY = ["1934_364", "1936_88", "1997_483", "2026_1214"]
 WYJSCIE = sc.DANE / "ocr_uklad"
 WYNIK = sc.REPO / "results" / "ocr_uklad.json"
 DPI = 250
+SEP = chr(10)
 POMIN_ETYKIETY = {"header", "footer", "number", "header_image", "footer_image", "aside_text"}
 
 
@@ -61,6 +62,7 @@ def uruchom_ocr(akty: list[str]):
     from paddleocr import PPStructureV3
 
     pipe = PPStructureV3(
+        lang="pl",
         use_doc_orientation_classify=True, use_doc_unwarping=False,
         use_textline_orientation=False, use_table_recognition=False,
         use_formula_recognition=False, use_chart_recognition=False, use_seal_recognition=False,
@@ -105,7 +107,8 @@ def _tekst_katalogu(k) -> str:
 
 
 def mierz(akty: list[str]):
-    from . import zestaw
+    from . import korekta, leksykon, zestaw
+    leks = leksykon.wczytaj(2)
     hf = zestaw.wczytaj_hf(akty)
     wynik = json.loads(WYNIK.read_text(encoding="utf-8")) if WYNIK.exists() else {}
     for akt in akty:
@@ -115,8 +118,16 @@ def mierz(akty: list[str]):
             continue
         przed = zgodnosc(_tekst_katalogu(sc.PDF / akt), md)
         po = zgodnosc(_tekst_katalogu(WYJSCIE / akt), md)
-        wynik.setdefault("zgodnosc_z_hf", {})[akt] = {"przed": przed, "po_ukladzie": po}
-        print(f"{akt}: przed {przed['zgodnosc_proc']}%  po ukladzie {po['zgodnosc_proc']}%", flush=True)
+        # potok bez LLM na tekscie po ukladzie: 2+3 (bez HF) i 2+3+4 (z zestawieniem z HF)
+        strony = {int(p.stem.split("-")[1]): sc.czytaj(p) for p in sc.lista_stron(WYJSCIE / akt)}
+        w23 = korekta.popraw_akt(akt, strony, korekta.parsuj_warstwy("2,3"), leks)[0]
+        w234 = korekta.popraw_akt(akt, strony, korekta.parsuj_warstwy("2,3,4"), leks, md)[0]
+        z23 = zgodnosc(SEP.join(w23[n] for n in sorted(w23)), md)
+        z234 = zgodnosc(SEP.join(w234[n] for n in sorted(w234)), md)
+        wynik.setdefault("zgodnosc_z_hf", {})[akt] = {"przed": przed, "po_ukladzie": po,
+                                                      "po_2_3": z23, "po_2_3_4": z234}
+        print(f"{akt}: przed {przed['zgodnosc_proc']}%  po ukladzie {po['zgodnosc_proc']}%  "
+              f"po 2+3 {z23['zgodnosc_proc']}%  po 2+3+4 {z234['zgodnosc_proc']}%", flush=True)
     WYNIK.parent.mkdir(parents=True, exist_ok=True)
     WYNIK.write_text(json.dumps(wynik, ensure_ascii=False, indent=1), encoding="utf-8")
 
