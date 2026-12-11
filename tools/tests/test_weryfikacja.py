@@ -77,10 +77,10 @@ def test_werdykt_z_usterek_mapowanie():
         weryfikacja.werdykt_z_usterek({"werdykt": "cos"})
 
 
-def test_rejestr_w_repo_laduje_sie_i_ma_136_wpisow():
+def test_rejestr_w_repo_laduje_sie():
     r = weryfikacja.wczytaj_rejestr()
     linie = sum(len(p.read_text(encoding="utf-8").splitlines()) for p in weryfikacja.KATALOG.glob("*.jsonl"))
-    assert linie == 136 and len(r) == 134  # dwie usterki maja po dwa zgodne werdykty (rozne odeslania w jednym cytacie)
+    assert linie == 141 and len(r) == 139  # 120 usterek + 21 werdyktow Z3; dwie usterki maja po dwa zgodne werdykty (rozne odeslania w jednym cytacie)
     assert {w["werdykt"] for w in r.values()} <= set(weryfikacja.WERDYKTY)
 
 

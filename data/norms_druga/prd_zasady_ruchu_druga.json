@@ -1,0 +1,689 @@
+[
+ {
+  "id": "prd-19-3",
+  "przepis": "art. 19 § 3",
+  "cytat": "jest obowiązany utrzymywać taki odstęp od pojazdu silnikowego znajdującego się przed nim",
+  "podmiot": "kierujacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "odstep_od_pojazdu_przed_soba_umozliwiajacy_wjazd_wyprzedzajacych",
+  "warunki": [
+   "poza_obszarem_zabudowanym",
+   "jezdnia_dwukierunkowa_dwa_pasy",
+   "pojazd_z_ograniczeniem_indywidualnym_lub_dluzszy_niz_7_m",
+   "brak_przystepowania_do_wyprzedzania",
+   "brak_zakazu_wyprzedzania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-19-4p1",
+  "przepis": "art. 19 § 4 pkt 1",
+  "cytat": "50 m – jeżeli kieruje pojazdem o dopuszczalnej masie całkowitej nieprzekraczającej 3,5 t lub autobusem",
+  "podmiot": "kierujacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "odstep_50_m_w_tunelu",
+  "warunki": [
+   "poza_obszarem_zabudowanym",
+   "tunel_ponad_500_m",
+   "pojazd_do_3_5_t_lub_autobus"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-20-1",
+  "przepis": "art. 20 § 1",
+  "cytat": "Prędkość dopuszczalna pojazdu lub zespołu pojazdów na obszarze zabudowanym wynosi 50 km/h",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "limit_50_w_obszarze_zabudowanym",
+  "warunki": [
+   "obszar_zabudowany",
+   "brak_strefy_zamieszkania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-20-2",
+  "przepis": "art. 20 § 2",
+  "cytat": "Prędkość dopuszczalna pojazdu lub zespołu pojazdów w strefie zamieszkania wynosi 20 km/h",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "limit_20_w_strefie_zamieszkania",
+  "warunki": [
+   "strefa_zamieszkania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-20-3p1lb",
+  "przepis": "art. 20 § 3 pkt 1 lit. b",
+  "cytat": "na drodze ekspresowej dwujezdniowej – 120 km/h",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "limit_120_ekspresowa_dwujezdniowa",
+  "warunki": [
+   "poza_obszarem_zabudowanym",
+   "samochod_osobowy_motocykl_lub_ciezarowy_do_3_5_t",
+   "droga_ekspresowa_dwujezdniowa"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-20-3p1ld",
+  "przepis": "art. 20 § 3 pkt 1 lit. d",
+  "cytat": "na pozostałych drogach – 90 km/h",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "limit_90_pozostale_drogi",
+  "warunki": [
+   "poza_obszarem_zabudowanym",
+   "samochod_osobowy_motocykl_lub_ciezarowy_do_3_5_t",
+   "pozostala_droga"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-20-6p3",
+  "przepis": "art. 20 § 6 pkt 3",
+  "cytat": "motocykla (również z przyczepą), czterokołowca i motoroweru, którymi przewozi się dziecko w wieku do 7 lat – 40 km/h",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "limit_40_przy_przewozie_dziecka",
+  "warunki": [
+   "motocykl_czterokolowiec_lub_motorower",
+   "przewoz_dziecka_do_7_lat"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-20-6p4",
+  "przepis": "art. 20 § 6 pkt 4",
+  "cytat": "hulajnogi elektrycznej i urządzenia transportu osobistego – 20 km/h",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "limit_20_hulajnoga_elektryczna",
+  "warunki": [
+   "hulajnoga_elektryczna_lub_urzadzenie_transportu_osobistego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-21-1",
+  "przepis": "art. 21 § 1",
+  "cytat": "Organ zarządzający ruchem na drogach może zmniejszyć lub zwiększyć, za pomocą znaków drogowych, prędkość dopuszczalną pojazdów",
+  "podmiot": "inny:organ_zarzadzajacy_ruchem",
+  "modalnosc": "kompetencja",
+  "czynnosc": "zmiana_limitu_predkosci_w_obszarze_zabudowanym",
+  "warunki": [
+   "obszar_zabudowany",
+   "znaki_drogowe"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-21-2p1",
+  "przepis": "art. 21 § 2 pkt 1",
+  "cytat": "zmniejszona – jeżeli warunki bezpieczeństwa ruchu na drodze lub jej odcinku za tym przemawiają",
+  "podmiot": "inny:organ_zarzadzajacy_ruchem",
+  "modalnosc": "kompetencja",
+  "czynnosc": "zmniejszenie_limitu_w_obszarze_zabudowanym",
+  "warunki": [
+   "obszar_zabudowany",
+   "warunki_bezpieczenstwa_przemawiaja_za_zmniejszeniem"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-21-2p2",
+  "przepis": "art. 21 § 2 pkt 2",
+  "cytat": "zwiększona – jeżeli warunki ruchu na drodze lub jej odcinku zapewniają zachowanie bezpieczeństwa ruchu",
+  "podmiot": "inny:organ_zarzadzajacy_ruchem",
+  "modalnosc": "kompetencja",
+  "czynnosc": "zwiekszenie_limitu_w_obszarze_zabudowanym",
+  "warunki": [
+   "obszar_zabudowany",
+   "warunki_ruchu_zapewniaja_bezpieczenstwo"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-21-4",
+  "przepis": "art. 21 § 4",
+  "cytat": "Organ rejestrujący pojazd może ustalić dla indywidualnego pojazdu dopuszczalną prędkość niższą niż określona w art. 20",
+  "podmiot": "inny:organ_rejestrujacy_pojazd",
+  "modalnosc": "kompetencja",
+  "czynnosc": "ustalenie_nizszego_limitu_dla_pojazdu",
+  "warunki": [
+   "konstrukcja_lub_stan_techniczny_uzasadniaja"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-21-4b",
+  "przepis": "art. 21 § 4",
+  "cytat": "Ograniczenie prędkości należy uwidocznić na znaku umieszczonym z tyłu pojazdu",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "obowiazek",
+  "czynnosc": "oznaczenie_ograniczenia_znakiem_z_tylu_pojazdu",
+  "warunki": [
+   "indywidualne_ograniczenie_predkosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Adresat zdania nieokreslony."
+ },
+ {
+  "id": "prd-22-4",
+  "przepis": "art. 22 § 4",
+  "cytat": "jest obowiązany ustąpić pierwszeństwa pojazdowi jadącemu po pasie ruchu, na który zamierza wjechać",
+  "podmiot": "kierujacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ustapienie_pierwszenstwa_przy_zmianie_pasa",
+  "warunki": [
+   "zmiana_pasa_ruchu",
+   "brak_sytuacji_z_art_22_4a_i_4b"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-23-1p3lb",
+  "przepis": "art. 23 § 1 pkt 3 lit. b",
+  "cytat": "upewnić się, czy za pojazdem nie znajduje się przeszkoda",
+  "podmiot": "kierujacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "upewnienie_sie_o_braku_przeszkody_za_pojazdem",
+  "warunki": [
+   "cofanie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-23-1p3lbb",
+  "przepis": "art. 23 § 1 pkt 3 lit. b",
+  "cytat": "w razie trudności w osobistym upewnieniu się kierujący jest obowiązany zapewnić sobie pomoc innej osoby",
+  "podmiot": "kierujacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zapewnienie_pomocy_innej_osoby_przy_cofaniu",
+  "warunki": [
+   "cofanie",
+   "trudnosc_w_osobistym_upewnieniu_sie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-24-1p2",
+  "przepis": "art. 24 § 1 pkt 2",
+  "cytat": "kierujący, jadący za nim, nie rozpoczął wyprzedzania",
+  "podmiot": "kierujacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "upewnienie_sie_ze_nastepny_nie_wyprzedza",
+  "warunki": [
+   "zamiar_wyprzedzania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-24-1p3",
+  "przepis": "art. 24 § 1 pkt 3",
+  "cytat": "kierujący, jadący przed nim na tym samym pasie ruchu, nie zasygnalizował zamiaru wyprzedzania innego pojazdu, zmiany kierunku jazdy lub zmiany pasa ruchu",
+  "podmiot": "kierujacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "upewnienie_sie_ze_poprzedzajacy_nie_sygnalizowal_manewru",
+  "warunki": [
+   "zamiar_wyprzedzania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-24-4",
+  "przepis": "art. 24 § 4",
+  "cytat": "Pojazd szynowy może być wyprzedzany tylko z prawej strony",
+  "podmiot": "kierujacy",
+  "modalnosc": "zakaz",
+  "czynnosc": "wyprzedzanie_pojazdu_szynowego_z_lewej_strony",
+  "warunki": [
+   "wyprzedzanie_pojazdu_szynowego",
+   "brak_polozenia_torow_uniemozliwiajacego_oraz_brak_jezdni_jednokierunkowej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "'Tylko z prawej' odczytane jako zakaz wyprzedzania z lewej; 'chyba ze' jako warunki brak_."
+ },
+ {
+  "id": "prd-24-6",
+  "przepis": "art. 24 § 6",
+  "cytat": "Kierującemu pojazdem wyprzedzanym zabrania się w czasie wyprzedzania i bezpośrednio po nim zwiększania prędkości",
+  "podmiot": "kierujacy_wyprzedzany",
+  "modalnosc": "zakaz",
+  "czynnosc": "zwiekszanie_predkosci_przez_wyprzedzanego",
+  "warunki": [
+   "wyprzedzanie_lub_chwila_po_nim"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-24-6b",
+  "przepis": "art. 24 § 6",
+  "cytat": "Kierujący pojazdem wolnobieżnym, ciągnikiem rolniczym lub pojazdem bez silnika jest obowiązany zjechać jak najbardziej na prawo w celu ułatwienia wyprzedzania",
+  "podmiot": "kierujacy_wyprzedzany",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zjechanie_na_prawo_dla_ulatwienia_wyprzedzania",
+  "warunki": [
+   "pojazd_wolnobiezny_ciagnik_lub_bez_silnika"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-24-7",
+  "przepis": "art. 24 § 7",
+  "cytat": "Zabrania się wyprzedzania pojazdu silnikowego jadącego po jezdni",
+  "podmiot": "kierujacy",
+  "modalnosc": "zakaz",
+  "czynnosc": "wyprzedzanie_pojazdu_silnikowego_w_miejscach_z_ust_7",
+  "warunki": [
+   "wyprzedzanie_pojazdu_silnikowego_jadacego_po_jezdni",
+   "miejsce_z_art_24_7_pkt_1_do_3"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Wstep wyliczenia (miejsca w pkt 1-3)."
+ },
+ {
+  "id": "prd-24-7p2",
+  "przepis": "art. 24 § 7 pkt 2",
+  "cytat": "na zakręcie oznaczonym znakami ostrzegawczymi",
+  "podmiot": "kierujacy",
+  "modalnosc": "zakaz",
+  "czynnosc": "wyprzedzanie_na_zakrecie_oznaczonym",
+  "warunki": [
+   "wyprzedzanie_pojazdu_silnikowego_jadacego_po_jezdni",
+   "zakret_oznaczony_znakami_ostrzegawczymi"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-24-8",
+  "przepis": "art. 24 § 8",
+  "cytat": "Dopuszcza się wyprzedzanie w miejscach, o których mowa w ust. 7 pkt 1 i 2",
+  "podmiot": "kierujacy",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wyprzedzanie_w_miejscach_z_ust_7_pkt_1_i_2",
+  "warunki": [
+   "miejsce_z_art_24_7_pkt_1_lub_2",
+   "jezdnia_z_pkt_1_lub_2"
+  ],
+  "wyjatki_od": [
+   "prd-24-7"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Wstep wyliczenia (rodzaje jezdni w pkt 1-2)."
+ },
+ {
+  "id": "prd-24-8p2",
+  "przepis": "art. 24 § 8 pkt 2",
+  "cytat": "dwukierunkowej na odcinku z wyznaczonymi pasami ruchu, pod warunkiem że kierujący nie wjeżdża na część jezdni przeznaczoną do ruchu w kierunku przeciwnym",
+  "podmiot": "kierujacy",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wyprzedzanie_na_jezdni_dwukierunkowej_z_pasami_w_miejscach_z_ust_7",
+  "warunki": [
+   "jezdnia_dwukierunkowa_z_wyznaczonymi_pasami",
+   "brak_wjazdu_na_czesc_dla_przeciwnego_kierunku"
+  ],
+  "wyjatki_od": [
+   "prd-24-7"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-24-13",
+  "przepis": "art. 24 § 13",
+  "cytat": "zabrania się wyprzedzania pojazdu samochodowego na autostradzie i drodze ekspresowej o wyłącznie dwóch pasach ruchu przeznaczonych dla danego kierunku ruchu",
+  "podmiot": "kierujacy",
+  "modalnosc": "zakaz",
+  "czynnosc": "wyprzedzanie_samochodu_przez_n2_lub_n3_na_autostradzie_i_ekspresowej",
+  "warunki": [
+   "pojazd_n2_lub_n3",
+   "autostrada_lub_ekspresowa_dwa_pasy_na_kierunek",
+   "brak_znacznie_wolniejszego_pojazdu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-25-1",
+  "przepis": "art. 25 § 1",
+  "cytat": "jest obowiązany zachować szczególną ostrożność i ustąpić pierwszeństwa pojazdowi nadjeżdżającemu z prawej strony",
+  "podmiot": "kierujacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ostroznosc_i_ustapienie_pierwszenstwa_z_prawej_na_skrzyzowaniu",
+  "warunki": [
+   "zblizanie_sie_do_skrzyzowania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-25-1b",
+  "przepis": "art. 25 § 1",
+  "cytat": "a jeżeli skręca w lewo – także jadącemu z kierunku przeciwnego na wprost lub skręcającemu w prawo",
+  "podmiot": "kierujacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ustapienie_pierwszenstwa_z_przeciwka_przy_skrecie_w_lewo",
+  "warunki": [
+   "zblizanie_sie_do_skrzyzowania",
+   "skret_w_lewo"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-26-2",
+  "przepis": "art. 26 § 2",
+  "cytat": "jest obowiązany ustąpić pierwszeństwa pieszemu przechodzącemu na skrzyżowaniu przez jezdnię drogi, na którą wjeżdża",
+  "podmiot": "kierujacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ustapienie_pierwszenstwa_pieszemu_przy_skrecie_w_droge_poprzeczna",
+  "warunki": [
+   "skret_w_droge_poprzeczna",
+   "pieszy_na_jezdni_drogi_poprzecznej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-26-4",
+  "przepis": "art. 26 § 4",
+  "cytat": "jest obowiązany jechać powoli i ustąpić pierwszeństwa pieszemu",
+  "podmiot": "kierujacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "powolna_jazda_i_ustapienie_pierwszenstwa_na_drodze_dla_pieszych",
+  "warunki": [
+   "przejezdzanie_przez_droge_dla_pieszych_lub_pieszych_i_rowerow"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-26-6",
+  "przepis": "art. 26 § 6",
+  "cytat": "jest obowiązany zachować szczególną ostrożność przy przejeżdżaniu obok oznaczonego przystanku tramwajowego",
+  "podmiot": "kierujacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ostroznosc_przy_przystanku_tramwajowym",
+  "warunki": [
+   "przystanek_tramwajowy_oznaczony_poza_drogami_dla_pieszych"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-26-6b",
+  "przepis": "art. 26 § 6",
+  "cytat": "kierujący jest obowiązany zatrzymać pojazd w takim miejscu i na taki czas, aby zapewnić pieszemu swobodne dojście do tramwaju",
+  "podmiot": "kierujacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zatrzymanie_pojazdu_dla_dojscia_do_tramwaju",
+  "warunki": [
+   "przystanek_bez_wysepki",
+   "tramwaj_wjezdza_lub_stoi"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-27-1",
+  "przepis": "art. 27 § 1",
+  "cytat": "jest obowiązany zachować szczególną ostrożność i ustąpić pierwszeństwa kierującemu rowerem, hulajnogą elektryczną lub urządzeniem transportu osobistego",
+  "podmiot": "kierujacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ostroznosc_i_pierwszenstwo_na_przejezdzie_dla_rowerow",
+  "warunki": [
+   "zblizanie_sie_do_przejazdu_dla_rowerow",
+   "uczestnik_na_przejezdzie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-28-3p1",
+  "przepis": "art. 28 § 3 pkt 1",
+  "cytat": "objeżdżania opuszczonych zapór lub półzapór oraz wjeżdżania na przejazd, jeżeli opuszczanie ich zostało rozpoczęte lub podnoszenie nie zostało zakończone",
+  "podmiot": "kierujacy",
+  "modalnosc": "zakaz",
+  "czynnosc": "objezdzanie_zapor_i_wjazd_przy_zaporach_w_ruchu",
+  "warunki": [
+   "przejazd_kolejowy",
+   "zapory_opuszczone_lub_w_ruchu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-28-4",
+  "przepis": "art. 28 § 4",
+  "cytat": "kierujący jest obowiązany niezwłocznie usunąć go z przejazdu",
+  "podmiot": "kierujacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "usuniecie_pojazdu_z_przejazdu",
+  "warunki": [
+   "unieruchomienie_na_przejezdzie_kolejowym"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-28-4b",
+  "przepis": "art. 28 § 4",
+  "cytat": "a jeżeli nie jest to możliwe, ostrzec kierującego pojazdem szynowym o niebezpieczeństwie",
+  "podmiot": "kierujacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ostrzezenie_kierujacego_pojazdem_szynowym",
+  "warunki": [
+   "unieruchomienie_na_przejezdzie_kolejowym",
+   "niemozliwosc_usuniecia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-28-5",
+  "przepis": "art. 28 § 5",
+  "cytat": "jest obowiązany upewnić się, czy w czasie potrzebnym na przejechanie przez ten przejazd nie nadjedzie pojazd szynowy, lub uzgodnić czas tego przejazdu z dróżnikiem kolejowym",
+  "podmiot": "kierujacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "upewnienie_lub_uzgodnienie_przejazdu_pojazdu_dlugiego_i_wolnego",
+  "warunki": [
+   "pojazd_ponad_10_m_nie_rozwija_wiecej_niz_6_km_h",
+   "wjazd_na_przejazd_kolejowy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-29-2p2",
+  "przepis": "art. 29 § 2 pkt 2",
+  "cytat": "używania sygnału dźwiękowego na obszarze zabudowanym, chyba że jest to konieczne w związku z bezpośrednim niebezpieczeństwem",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "zakaz",
+  "czynnosc": "uzywanie_sygnalu_dzwiekowego_w_obszarze_zabudowanym",
+  "warunki": [
+   "obszar_zabudowany",
+   "brak_bezposredniego_niebezpieczenstwa"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-30-1",
+  "przepis": "art. 30 § 1",
+  "cytat": "jest obowiązany zachować szczególną ostrożność w czasie jazdy w warunkach zmniejszonej przejrzystości powietrza",
+  "podmiot": "kierujacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ostroznosc_przy_zmniejszonej_przejrzystosci_powietrza",
+  "warunki": [
+   "zmniejszona_przejrzystosc_powietrza"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-30-1p1la",
+  "przepis": "art. 30 § 1 pkt 1 lit. a",
+  "cytat": "włączyć światła mijania lub przeciwmgłowe przednie albo oba te światła jednocześnie",
+  "podmiot": "kierujacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wlaczenie_swiatel_mijania_lub_przeciwmglowych",
+  "warunki": [
+   "zmniejszona_przejrzystosc_powietrza",
+   "pojazd_silnikowy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-30-1p1lb",
+  "przepis": "art. 30 § 1 pkt 1 lit. b",
+  "cytat": "poza obszarem zabudowanym podczas mgły dawać krótkotrwałe sygnały dźwiękowe w czasie wyprzedzania lub omijania",
+  "podmiot": "kierujacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "sygnaly_dzwiekowe_przy_wyprzedzaniu_we_mgle",
+  "warunki": [
+   "zmniejszona_przejrzystosc_powietrza",
+   "pojazd_silnikowy",
+   "poza_obszarem_zabudowanym",
+   "mgla",
+   "wyprzedzanie_lub_omijanie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-30-3",
+  "przepis": "art. 30 § 3",
+  "cytat": "Kierujący pojazdem może używać tylnych świateł przeciwmgłowych, jeżeli zmniejszona przejrzystość powietrza ogranicza widoczność na odległość mniejszą niż 50 m",
+  "podmiot": "kierujacy",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "uzywanie_tylnych_swiatel_przeciwmglowych",
+  "warunki": [
+   "widocznosc_ponizej_50_m"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "prd-30-3b",
+  "przepis": "art. 30 § 3",
+  "cytat": "W razie poprawy widoczności kierujący pojazdem jest obowiązany niezwłocznie wyłączyć te światła",
+  "podmiot": "kierujacy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wylaczenie_tylnych_swiatel_przeciwmglowych",
+  "warunki": [
+   "poprawa_widocznosci",
+   "tylne_swiatla_przeciwmglowe_wlaczone"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ }
+]

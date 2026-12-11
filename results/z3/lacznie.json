@@ -890,5 +890,132 @@
    "organ, do którego podanie wniesiono, zwraca je wnoszącemu",
    "Organ nie może jednak zwrócić podania z tej przyczyny, że właściwym w sprawie jest sąd powszechny, jeżeli w tej sprawie sąd uznał się już za niewłaściwy."
   ]
+ },
+ {
+  "a": "prd-24-7p1",
+  "b": "prd-24-8p1",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "wyprzedzanie_pojazdu_silnikowego_przy_wierzcholku_wzniesienia",
+  "podmiot": "kierujacy",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 24 § 7 pkt 1",
+   "art. 24 § 8 pkt 1"
+  ],
+  "model": {
+   "dojezdzanie_do_wierzcholka_wzniesienia": true,
+   "jezdnia_dwukierunkowa_z_wyznaczonymi_pasami": false,
+   "jezdnia_jednokierunkowa": true,
+   "wjazdu_na_czesc_jezdni_dla_przeciwnego_kierunku": false,
+   "wyprzedzanie_pojazdu_silnikowego_jadacego_po_jezdni": true
+  },
+  "cytaty": [
+   "przy dojeżdżaniu do wierzchołka wzniesienia",
+   "jednokierunkowej"
+  ]
+ },
+ {
+  "a": "prd-24-7p1",
+  "b": "prd-24-8p2",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "wyprzedzanie_pojazdu_silnikowego_przy_wierzcholku_wzniesienia",
+  "podmiot": "kierujacy",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 24 § 7 pkt 1",
+   "art. 24 § 8 pkt 2"
+  ],
+  "model": {
+   "dojezdzanie_do_wierzcholka_wzniesienia": true,
+   "jezdnia_dwukierunkowa_z_wyznaczonymi_pasami": true,
+   "jezdnia_jednokierunkowa": false,
+   "wjazdu_na_czesc_jezdni_dla_przeciwnego_kierunku": false,
+   "wyprzedzanie_pojazdu_silnikowego_jadacego_po_jezdni": true
+  },
+  "cytaty": [
+   "przy dojeżdżaniu do wierzchołka wzniesienia",
+   "dwukierunkowej na odcinku z wyznaczonymi pasami ruchu, pod warunkiem że kierujący nie wjeżdża na część jezdni przeznaczoną do ruchu w kierunku przeciwnym"
+  ]
+ },
+ {
+  "a": "prd-24-7p2",
+  "b": "prd-24-8p1b",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "wyprzedzanie_pojazdu_silnikowego_na_zakrecie_oznaczonym",
+  "podmiot": "kierujacy",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 24 § 7 pkt 2",
+   "art. 24 § 8 pkt 1"
+  ],
+  "model": {
+   "jezdnia_jednokierunkowa": true,
+   "wyprzedzanie_pojazdu_silnikowego_jadacego_po_jezdni": true,
+   "zakret_oznaczony_znakami_ostrzegawczymi": true
+  },
+  "cytaty": [
+   "na zakręcie oznaczonym znakami ostrzegawczymi",
+   "jednokierunkowej"
+  ]
+ },
+ {
+  "a": "prd-24-7p3",
+  "b": "prd-24-9",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "wyprzedzanie_pojazdu_silnikowego_na_skrzyzowaniu",
+  "podmiot": "kierujacy",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 24 § 7 pkt 3",
+   "art. 24 § 9"
+  ],
+  "model": {
+   "skrzyzowania_okreznego_lub_z_ruchem_kierowanym": false,
+   "skrzyzowanie": true,
+   "wjazdu_na_czesc_jezdni_dla_przeciwnego_kierunku": false,
+   "wyprzedzanie_pojazdu_silnikowego_jadacego_po_jezdni": true,
+   "wyprzedzany_pojazd_sygnalizuje_zamiar_skrecenia": true
+  },
+  "cytaty": [
+   "na skrzyżowaniu, z wyjątkiem skrzyżowania o ruchu okrężnym lub na którym ruch jest kierowany",
+   "Dopuszcza się wyprzedzanie w miejscu, o którym mowa w ust. 7 pkt 3, pojazdu sygnalizującego zamiar skręcenia, pod warunkiem że kierujący nie wjeżdża na część jezdni przeznaczoną do ruchu w kierunku przeciwnym"
+  ]
+ },
+ {
+  "a": "prd-24-13",
+  "b": "prd-24-14",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "wyprzedzanie_pojazdu_samochodowego_przez_pojazd_n2_lub_n3_na_autostradzie_i_ekspresowej",
+  "podmiot": "kierujacy",
+  "modalnosci": [
+   "zakaz",
+   "uprawnienie"
+  ],
+  "przepisy": [
+   "art. 24 § 13",
+   "art. 24 § 14"
+  ],
+  "model": {
+   "autostrada_lub_ekspresowa_z_dwoma_pasami_na_kierunek": true,
+   "kierujacy_pojazdem_kategorii_n2_lub_n3": true,
+   "pojazdu_jadacego_znacznie_ponizej_predkosci_dopuszczalnej_n2_n3": false,
+   "wyprzedzany_pojazd_wykonuje_prace_porzadkowe_remontowe_lub_modernizacyjne_z_zoltymi_sygnalami": true
+  },
+  "cytaty": [
+   "zabrania się wyprzedzania pojazdu samochodowego na autostradzie i drodze ekspresowej o wyłącznie dwóch pasach ruchu przeznaczonych dla danego kierunku ruchu",
+   "Zakazu, o którym mowa w ust. 13, nie stosuje się do wyprzedzania pojazdów wykonujących na drodze prace porządkowe, remontowe lub modernizacyjne wysyłających żółte sygnały błyskowe"
+  ]
  }
 ]

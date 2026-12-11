@@ -22,6 +22,7 @@ import tempfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import aktualnosc  # noqa: E402
+import przeterminowanie  # noqa: E402
 import rodziny  # noqa: E402
 from gen_lean import generuj_pelny  # noqa: E402
 import wyroki_tk  # noqa: E402
@@ -278,6 +279,9 @@ def main() -> None:
 
     usterki: list[dict] = []
     held_tk = wyroki_tk.wczytaj_held(DATA)  # wyroki TK (data/tk/held.json z tools/wyroki_tk.py); brak pliku = brak wyrokow
+    przet: dict[str, list[dict]] = {}  # przepisy z minioną datą końcową (tools/przeterminowanie.py), wg ELI
+    for p in przeterminowanie.przeterminowane_korpusu(html, tj_pliki):
+        przet.setdefault(p["akt"], []).append(p)
     moduly: list[str] = []
     z_drzewa = 0
     bez_tekstu: list[str] = []  # ELI aktow bez jednostek (brak tekstu), bez pliku Lean
@@ -359,6 +363,11 @@ def main() -> None:
             usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
                             "twierdzenie": f"PlLaw.Acts.{nazwa}.held_faults", "kategoria": kat,
                             "rodzaj": s["rodzaj"], "zrodlo": "dowod_lean", "dopasowanie": s["dopasowanie"], **akt})
+        for p in przet.get(eli, []):  # bez twierdzenia Lean: data końcowa wyłuskana wzorcem
+            usterki.append({"eli": eli, "przepis": re.sub(r"^(?:[a-z]{4}_[^-]+-)+(?=arti_)", "", p["adres"]),  # bez rozdzialu/dzialu: "arti_13-para_2"
+                             "cytat": p["cytat"], "link": lnk,
+                            "twierdzenie": "", "kategoria": kat, "rodzaj": p["rodzaj"], "zrodlo": "mechaniczne",
+                            "data_konca": p["data_konca"], **akt})
         print(f"{eli}{' [drzewo HF]' if skad_drzewo else ''}: odeslania poprawne {ok}, usterki prawa {zle}, usterki zrodla {len(w['usterki_zrodla'])}")
 
     agregat = [f"import PlLaw.Acts.{m}" for m in moduly]

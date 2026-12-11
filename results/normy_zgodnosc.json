@@ -450,6 +450,245 @@
     }
    ],
    "plik": "kk_zasady_kary.json"
+  },
+  "ord": {
+   "przepisow_w_probce": 40,
+   "przepisow_z_normami": 39,
+   "normy_pierwszej_w_probce": 30,
+   "normy_drugiej_w_probce": 43,
+   "zgodne": 26,
+   "odsetek_zgodnych": 86.7,
+   "zgodnosc_rodzaju_pct": 93.3,
+   "zgodnosc_podmiotu_pct": 86.7,
+   "przepisy_w_pelni_zgodne": 23,
+   "sporne": [
+    "ord-66-2p1",
+    "ord-66-2p1b",
+    "ord-66-3b",
+    "ord-66-5b"
+   ],
+   "niezgodnosci": [
+    {
+     "id": "ord-66-2p1",
+     "przepis": "art. 66 § 2 pkt 1",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "kompetencja",
+      "podmiot": "inny:starosta",
+      "czynnosc": "zawarcie_umowy_przeniesienia_wlasnosci_na_rzecz_skarbu_panstwa"
+     },
+     "druga": null
+    },
+    {
+     "id": "ord-66-2p1b",
+     "przepis": "art. 66 § 2 pkt 1",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "definicja",
+      "podmiot": "inny:starosta",
+      "czynnosc": "wymog_zgody_prezesa_rady_ministrow_przy_przeniesieniu_akcji_lub_udzialow"
+     },
+     "druga": {
+      "modalnosc": "definicja",
+      "podmiot": "inny:ogol_adresatow",
+      "czynnosc": "przeniesienie_na_rzecz_skarbu_panstwa_na_podstawie_umowy_za_zgoda_naczelnika"
+     }
+    },
+    {
+     "id": "ord-66-3b",
+     "przepis": "art. 66 § 3b",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "obowiazek",
+      "podmiot": "organ_podatkowy",
+      "czynnosc": "wydanie_postanowienia_o_zgodzie_lub_odmowie_zgody_na_umowe"
+     },
+     "druga": null
+    },
+    {
+     "id": "ord-66-5b",
+     "przepis": "art. 66 § 5",
+     "status": "rozny_podmiot",
+     "pierwsza": {
+      "modalnosc": "definicja",
+      "podmiot": "organ_podatkowy",
+      "czynnosc": "stosowanie_odpowiednie_art_55_2_do_decyzji_o_wygasnieciu"
+     },
+     "druga": {
+      "modalnosc": "definicja",
+      "podmiot": "inny:ogol_adresatow",
+      "czynnosc": "odpowiednie_stosowanie_art_55_2"
+     }
+    }
+   ],
+   "pominiete_w_pierwszej": [
+    {
+     "przepis": "art. 66 § 2",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "przeniesienie_wlasnosci_na_wniosek_podatnika",
+     "cytat": "Przeniesienie następuje na wniosek podatnika"
+    },
+    {
+     "przepis": "art. 66 § 3b",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "forma_zgody_lub_odmowy_zgody_postanowienie",
+     "cytat": "Wyrażenie lub odmowa wyrażenia zgody, o której mowa w § 2 pkt 1, następuje w drodze postanowienia"
+    },
+    {
+     "przepis": "art. 67b § 1 pkt 3 lit. b",
+     "modalnosc": "kompetencja",
+     "podmiot": "organ_podatkowy",
+     "czynnosc": "ulga_jako_pomoc_na_zapobieganie_zaklocenia_w_gospodarce",
+     "cytat": "udzielaną w celu zapobieżenia lub likwidacji poważnych zakłóceń w gospodarce o charakterze ponadsektorowym"
+    },
+    {
+     "przepis": "art. 67b § 1 pkt 3 lit. c",
+     "modalnosc": "kompetencja",
+     "podmiot": "organ_podatkowy",
+     "czynnosc": "ulga_jako_pomoc_na_przedsiewziecie_w_interesie_europejskim",
+     "cytat": "udzielaną w celu wsparcia krajowych przedsiębiorców działających w ramach przedsięwzięcia gospodarczego podejmowanego w interesie europejskim"
+    },
+    {
+     "przepis": "art. 67b § 1 pkt 3 lit. e",
+     "modalnosc": "kompetencja",
+     "podmiot": "organ_podatkowy",
+     "czynnosc": "ulga_jako_rekompensata_za_uslugi_w_ogolnym_interesie",
+     "cytat": "będącą rekompensatą za realizację usług świadczonych w ogólnym interesie gospodarczym powierzonych na podstawie odrębnych przepisów"
+    },
+    {
+     "przepis": "art. 67b § 1 pkt 3 lit. i",
+     "modalnosc": "kompetencja",
+     "podmiot": "organ_podatkowy",
+     "czynnosc": "ulga_jako_pomoc_na_restrukturyzacje",
+     "cytat": "na restrukturyzację"
+    },
+    {
+     "przepis": "art. 67da § 3 pkt 3",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "stosowanie_wygasniecia_decyzji_do_naleznosci_spadkobiercow_i_osob_trzecich",
+     "cytat": "należności przypadających od spadkobierców podatnika lub płatnika oraz osób trzecich"
+    },
+    {
+     "przepis": "art. 70 § 1a pkt 1",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "poczatek_biegu_przedawnienia_ryczaltu_od_ukrytych_zyskow",
+     "cytat": "roku kalendarzowego, w którym upłynął termin płatności tego ryczałtu od dochodu z tytułu ukrytych zysków"
+    },
+    {
+     "przepis": "art. 70 § 1a pkt 3 lit. b",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "poczatek_biegu_przedawnienia_przy_jednorazowej_zaplacie_ryczaltu",
+     "cytat": "następującego po roku podatkowym, w którym podatnik zakończył opodatkowanie ryczałtem od dochodów spółek"
+    },
+    {
+     "przepis": "art. 70 § 2",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "nierozpoczecie_lub_zawieszenie_biegu_przedawnienia",
+     "cytat": "Bieg terminu przedawnienia nie rozpoczyna się, a rozpoczęty ulega zawieszeniu"
+    },
+    {
+     "przepis": "art. 70a § 1a",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "limit_zawieszenia_procedura_wzajemnego_porozumiewania_3_lata",
+     "cytat": "jednak trwa niedłużej niż przez okres 3 lat"
+    },
+    {
+     "przepis": "art. 70d pkt 2",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "brak_wplywu_przedawnienia_przy_umowie_miedzynarodowej",
+     "cytat": "umowie o unikaniu podwójnego opodatkowania lub innej ratyfikowanej umowie międzynarodowej, której stroną jest Rzeczpospolita Polska, jeżeli umowa ta przewiduje możliwość wprowadzenia w życie rozstrzygnięcia bez względu na upływ terminu przedawnienia"
+    },
+    {
+     "przepis": "art. 71 pkt 1",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "stosowanie_odpowiednie_art_70_do_naleznosci_platnikow_i_inkasentow",
+     "cytat": "należności płatników lub inkasentów"
+    },
+    {
+     "przepis": "art. 72 § 2 pkt 2 lit. b",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "rownie_z_nadplata_nienaleznie_zaplacone_odsetki_od_zaliczek",
+     "cytat": "odsetki za zwłokę od nieuregulowanych w terminie zaliczek na podatek"
+    },
+    {
+     "przepis": "art. 72 § 2 pkt 2 lit. c",
+     "modalnosc": "definicja",
+     "podmiot": "inny:ogol_adresatow",
+     "czynnosc": "rownie_z_nadplata_nienaleznie_zaplacona_oplata_prolongacyjna",
+     "cytat": "opłatę prolongacyjną"
+    }
+   ],
+   "plik": "ord_przedawnienie_ulgi.json"
+  },
+  "prd": {
+   "przepisow_w_probce": 40,
+   "przepisow_z_normami": 36,
+   "normy_pierwszej_w_probce": 42,
+   "normy_drugiej_w_probce": 43,
+   "zgodne": 40,
+   "odsetek_zgodnych": 95.2,
+   "zgodnosc_rodzaju_pct": 95.2,
+   "zgodnosc_podmiotu_pct": 97.6,
+   "przepisy_w_pelni_zgodne": 36,
+   "sporne": [
+    "prd-24-4",
+    "prd-24-8p2b"
+   ],
+   "niezgodnosci": [
+    {
+     "id": "prd-24-4",
+     "przepis": "art. 24 § 4",
+     "status": "rozna_modalnosc",
+     "pierwsza": {
+      "modalnosc": "definicja",
+      "podmiot": "kierujacy",
+      "czynnosc": "wyprzedzanie_pojazdu_szynowego_z_prawej_strony"
+     },
+     "druga": {
+      "modalnosc": "zakaz",
+      "podmiot": "kierujacy",
+      "czynnosc": "wyprzedzanie_pojazdu_szynowego_z_lewej_strony"
+     }
+    },
+    {
+     "id": "prd-24-8p2b",
+     "przepis": "art. 24 § 8 pkt 2",
+     "status": "brak_w_drugiej",
+     "pierwsza": {
+      "modalnosc": "uprawnienie",
+      "podmiot": "kierujacy",
+      "czynnosc": "wyprzedzanie_pojazdu_silnikowego_na_zakrecie_oznaczonym"
+     },
+     "druga": null
+    }
+   ],
+   "pominiete_w_pierwszej": [
+    {
+     "przepis": "art. 24 § 7",
+     "modalnosc": "zakaz",
+     "podmiot": "kierujacy",
+     "czynnosc": "wyprzedzanie_pojazdu_silnikowego_w_miejscach_z_ust_7",
+     "cytat": "Zabrania się wyprzedzania pojazdu silnikowego jadącego po jezdni"
+    },
+    {
+     "przepis": "art. 24 § 8",
+     "modalnosc": "uprawnienie",
+     "podmiot": "kierujacy",
+     "czynnosc": "wyprzedzanie_w_miejscach_z_ust_7_pkt_1_i_2",
+     "cytat": "Dopuszcza się wyprzedzanie w miejscach, o których mowa w ust. 7 pkt 1 i 2"
+    }
+   ],
+   "plik": "prd_zasady_ruchu.json"
   }
  }
 }
