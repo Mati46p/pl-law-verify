@@ -661,8 +661,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (definicja/inny:podzegacz_lub_pomocnik)]"
  },
  {
   "id": "kk-22-2",
@@ -1033,5 +1033,1602 @@
   "szczegolna_wobec": [],
   "pewnosc": "wysoka",
   "uwagi": "Wyłącza kontratyp niepoczytalności z § 1 i 2."
+ },
+ {
+  "id": "kk-6-1",
+  "przepis": "art. 6 § 1",
+  "cytat": "Czyn zabroniony uważa się za popełniony w czasie, w którym sprawca działał lub zaniechał działania, do którego był obowiązany",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "ustalenie_czasu_popelnienia_czynu",
+  "warunki": [
+   "czyn_zabroniony"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-6-2",
+  "przepis": "art. 6 § 2",
+  "cytat": "Czyn zabroniony uważa się za popełniony w miejscu, w którym sprawca działał lub zaniechał działania, do którego był obowiązany",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "ustalenie_miejsca_popelnienia_czynu",
+  "warunki": [
+   "czyn_zabroniony"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-6-2b",
+  "przepis": "art. 6 § 2",
+  "cytat": "albo gdzie skutek stanowiący znamię czynu zabronionego nastąpił lub według zamiaru sprawcy miał nastąpić",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "ustalenie_miejsca_popelnienia_czynu",
+  "warunki": [
+   "czyn_zabroniony",
+   "skutek_bedacy_znamieniem_nastapil_lub_wedlug_zamiaru_mial_nastapic"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-7-1",
+  "przepis": "art. 7 § 1",
+  "cytat": "Przestępstwo jest zbrodnią albo występkiem.",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "klasyfikacja_przestepstwa",
+  "warunki": [
+   "przestepstwo"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
+ },
+ {
+  "id": "kk-7-2",
+  "przepis": "art. 7 § 2",
+  "cytat": "Zbrodnią jest czyn zabroniony zagrożony karą pozbawienia wolności na czas nie krótszy od lat 3 albo karą surowszą",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "kwalifikacja_czynu_jako_zbrodni",
+  "warunki": [
+   "czyn_zabroniony",
+   "zagrozenie_kara_pozbawienia_wolnosci_nie_krotsza_niz_3_lata_lub_surowsza"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-7-3",
+  "przepis": "art. 7 § 3",
+  "cytat": "Występkiem jest czyn zabroniony zagrożony grzywną powyżej 30 stawek dziennych albo powyżej 5000 złotych, karą ograniczenia wolności przekraczającą miesiąc albo karą pozbawienia wolności przekraczającą miesiąc.",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "kwalifikacja_czynu_jako_wystepku",
+  "warunki": [
+   "czyn_zabroniony",
+   "zagrozenie_grzywna_ponad_30_stawek_lub_ograniczeniem_lub_pozbawieniem_wolnosci_ponad_miesiac"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-9-1",
+  "przepis": "art. 9 § 1",
+  "cytat": "Czyn zabroniony popełniony jest umyślnie, jeżeli sprawca ma zamiar jego popełnienia, to jest chce go popełnić albo przewidując możliwość jego popełnienia, na to się godzi.",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "umyslnosc_czynu",
+  "warunki": [
+   "czyn_zabroniony",
+   "zamiar_popelnienia_chce_lub_przewiduje_mozliwosc_i_godzi_sie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-9-2",
+  "przepis": "art. 9 § 2",
+  "cytat": "Czyn zabroniony popełniony jest nieumyślnie, jeżeli sprawca nie mając zamiaru jego popełnienia, popełnia go jednak na skutek niezachowania ostrożności wymaganej w danych okolicznościach",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "nieumyslnosc_czynu",
+  "warunki": [
+   "czyn_zabroniony",
+   "brak_zamiaru_popelnienia",
+   "niezachowanie_ostroznosci_wymaganej_w_danych_okolicznosciach",
+   "mozliwosc_popelnienia_przewidywana_lub_mozliwa_do_przewidzenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-12-1",
+  "przepis": "art. 12 § 1",
+  "cytat": "Dwa lub więcej zachowań, podjętych w krótkich odstępach czasu w wykonaniu z góry powziętego zamiaru, uważa się za jeden czyn zabroniony",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "kwalifikacja_wielu_zachowan_jako_jednego_czynu",
+  "warunki": [
+   "dwa_lub_wiecej_zachowan",
+   "krotkie_odstepy_czasu",
+   "z_gory_powziety_zamiar"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-12-1b",
+  "przepis": "art. 12 § 1",
+  "cytat": "jeżeli przedmiotem zamachu jest dobro osobiste, warunkiem uznania wielości zachowań za jeden czyn zabroniony jest tożsamość pokrzywdzonego",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "kwalifikacja_wielu_zachowan_jako_jednego_czynu",
+  "warunki": [
+   "przedmiot_zamachu_dobro_osobiste",
+   "tozsamosc_pokrzywdzonego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-13-2",
+  "przepis": "art. 13 § 2",
+  "cytat": "Usiłowanie zachodzi także wtedy, gdy sprawca nie uświadamia sobie, że dokonanie jest niemożliwe ze względu na brak przedmiotu nadającego się do popełnienia na nim czynu zabronionego lub ze względu na użycie środka nie nadającego się do popełnienia czynu zabronionego.",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "ponoszenie_odpowiedzialnosci_karnej",
+  "warunki": [
+   "zamiar_popelnienia_czynu_zabronionego",
+   "dokonanie_niemozliwe_brak_przedmiotu_lub_nieodpowiedni_srodek",
+   "sprawca_nie_uswiadamia_sobie_niemozliwosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-16-1",
+  "przepis": "art. 16 § 1",
+  "cytat": "Przygotowanie zachodzi tylko wtedy, gdy sprawca w celu popełnienia czynu zabronionego podejmuje czynności mające stworzyć warunki do przedsięwzięcia czynu zmierzającego bezpośrednio do jego dokonania",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "kwalifikacja_zachowania_jako_przygotowania",
+  "warunki": [
+   "cel_popelnienia_czynu_zabronionego",
+   "czynnosci_tworzace_warunki_do_czynu_zmierzajacego_bezposrednio_do_dokonania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-17-1b",
+  "przepis": "art. 17 § 1",
+  "cytat": "nie podlega karze ten, kto nadto podjął istotne starania zmierzające do zapobieżenia dokonaniu",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "karalnosc_przygotowania",
+  "warunki": [
+   "przygotowanie",
+   "porozumienie_z_inna_osoba",
+   "dobrowolne_odstapienie_od_przygotowania",
+   "istotne_starania_zmierzajace_do_zapobiezenia_dokonaniu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-18-1",
+  "przepis": "art. 18 § 1",
+  "cytat": "Odpowiada za sprawstwo nie tylko ten, kto wykonuje czyn zabroniony sam albo wspólnie i w porozumieniu z inną osobą, ale także ten, kto kieruje wykonaniem czynu zabronionego przez inną osobę",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "odpowiedzialnosc_za_sprawstwo",
+  "warunki": [
+   "wykonanie_czynu_samodzielnie_wspolnie_lub_kierowanie_wykonaniem_przez_inna_osobe"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-18-1b",
+  "przepis": "art. 18 § 1",
+  "cytat": "wykorzystując uzależnienie innej osoby od siebie, poleca jej wykonanie takiego czynu",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "odpowiedzialnosc_za_sprawstwo",
+  "warunki": [
+   "wykorzystanie_uzaleznienia_innej_osoby",
+   "polecenie_wykonania_czynu_zabronionego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-18-3b",
+  "przepis": "art. 18 § 3",
+  "cytat": "odpowiada za pomocnictwo także ten, kto wbrew prawnemu, szczególnemu obowiązkowi niedopuszczenia do popełnienia czynu zabronionego swoim zaniechaniem ułatwia innej osobie jego popełnienie",
+  "podmiot": "sprawca",
+  "modalnosc": "definicja",
+  "czynnosc": "odpowiedzialnosc_za_pomocnictwo",
+  "warunki": [
+   "prawny_szczegolny_obowiazek_niedopuszczenia_do_czynu",
+   "ulatwienie_popelnienia_czynu_przez_zaniechanie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-24-0b",
+  "przepis": "art. 24",
+  "cytat": "w tym wypadku nie stosuje się art. 22 i 23",
+  "podmiot": "sąd",
+  "modalnosc": "zakaz",
+  "czynnosc": "stosowanie_art_22_i_23",
+  "warunki": [
+   "naklanianie_do_czynu_w_celu_skierowania_przeciwko_osobie_postepowania_karnego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-26-5",
+  "przepis": "art. 26 § 5",
+  "cytat": "Przepisy § 1–3 stosuje się odpowiednio w wypadku, gdy z ciążących na sprawcy obowiązków tylko jeden może być spełniony.",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "stosowanie_odpowiednie_przepisow_o_stanie_wyzszej_koniecznosci",
+  "warunki": [
+   "kolizja_obowiazkow_tylko_jeden_mozliwy_do_spelnienia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-27-3",
+  "przepis": "art. 27 § 3",
+  "cytat": "Zasady i warunki dopuszczalności eksperymentu medycznego określa ustawa.",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "dopuszczalnosc_eksperymentu_medycznego",
+  "warunki": [
+   "eksperyment_medyczny"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-32-p1",
+  "przepis": "art. 32 pkt 1",
+  "cytat": "grzywna",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "rodzaj_kary_grzywna",
+  "warunki": [],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
+ },
+ {
+  "id": "kk-32-p2",
+  "przepis": "art. 32 pkt 2",
+  "cytat": "ograniczenie wolności",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "rodzaj_kary_ograniczenie_wolnosci",
+  "warunki": [],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-32-p3",
+  "przepis": "art. 32 pkt 3",
+  "cytat": "pozbawienie wolności",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "rodzaj_kary_pozbawienie_wolnosci",
+  "warunki": [],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-32-p5",
+  "przepis": "art. 32 pkt 5",
+  "cytat": "dożywotnie pozbawienie wolności",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "rodzaj_kary_dozywotnie_pozbawienie_wolnosci",
+  "warunki": [],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-33-1",
+  "przepis": "art. 33 § 1",
+  "cytat": "Grzywnę wymierza się w stawkach dziennych, określając liczbę stawek oraz wysokość jednej stawki",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wymierzenie_grzywny_w_stawkach_dziennych",
+  "warunki": [
+   "wymierzenie_grzywny"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-33-1b",
+  "przepis": "art. 33 § 1",
+  "cytat": "jeżeli ustawa nie stanowi inaczej, najniższa liczba stawek wynosi 10, zaś najwyższa 540",
+  "podmiot": "sąd",
+  "modalnosc": "zakaz",
+  "czynnosc": "wymierzenie_grzywny_poza_granicami_10_540_stawek",
+  "warunki": [
+   "wymierzenie_grzywny",
+   "brak_innego_przepisu_ustawy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-33-1ap1",
+  "przepis": "art. 33 § 1a pkt 1",
+  "cytat": "50 stawek – w przypadku czynu zagrożonego karą pozbawienia wolności nieprzekraczającą roku",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wymierzenie_grzywny_nie_nizszej_od_progu_stawek",
+  "warunki": [
+   "przestepstwo_zagrozone_grzywna_i_kara_pozbawienia_wolnosci",
+   "brak_innego_przepisu_ustawy",
+   "zagrozenie_pozbawieniem_wolnosci_do_roku"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-33-1ap2",
+  "przepis": "art. 33 § 1a pkt 2",
+  "cytat": "100 stawek – w przypadku czynu zagrożonego karą pozbawienia wolności nieprzekraczającą 2 lat",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wymierzenie_grzywny_nie_nizszej_od_progu_stawek",
+  "warunki": [
+   "przestepstwo_zagrozone_grzywna_i_kara_pozbawienia_wolnosci",
+   "brak_innego_przepisu_ustawy",
+   "zagrozenie_pozbawieniem_wolnosci_do_2_lat"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-33-1ap3",
+  "przepis": "art. 33 § 1a pkt 3",
+  "cytat": "150 stawek – w przypadku czynu zagrożonego karą pozbawienia wolności przekraczającą 2 lata",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wymierzenie_grzywny_nie_nizszej_od_progu_stawek",
+  "warunki": [
+   "przestepstwo_zagrozone_grzywna_i_kara_pozbawienia_wolnosci",
+   "brak_innego_przepisu_ustawy",
+   "zagrozenie_pozbawieniem_wolnosci_ponad_2_lata"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-33-2",
+  "przepis": "art. 33 § 2",
+  "cytat": "Sąd może wymierzyć grzywnę także obok kary pozbawienia wolności wymienionej w art. 32 pkt 3, jeżeli sprawca dopuścił się czynu w celu osiągnięcia korzyści majątkowej lub gdy korzyść majątkową osiągnął.",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "wymierzenie_grzywny_obok_kary_pozbawienia_wolnosci",
+  "warunki": [
+   "czyn_w_celu_korzysci_majatkowej_lub_osiagnieta_korzysc_majatkowa"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-33-2a",
+  "przepis": "art. 33 § 2a",
+  "cytat": "Przepis § 1a stosuje się również do grzywny wymierzanej obok kary pozbawienia wolności.",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wymierzenie_grzywny_nie_nizszej_od_progu_stawek",
+  "warunki": [
+   "grzywna_obok_kary_pozbawienia_wolnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-33-3",
+  "przepis": "art. 33 § 3",
+  "cytat": "Ustalając stawkę dzienną, sąd bierze pod uwagę dochody sprawcy, jego warunki osobiste, rodzinne, stosunki majątkowe i możliwości zarobkowe",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "ustalenie_stawki_dziennej_grzywny",
+  "warunki": [
+   "ustalanie_stawki_dziennej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-33-3b",
+  "przepis": "art. 33 § 3",
+  "cytat": "stawka dzienna nie może być niższa od 10 złotych, ani też przekraczać 2000 złotych",
+  "podmiot": "sąd",
+  "modalnosc": "zakaz",
+  "czynnosc": "ustalenie_stawki_dziennej_poza_granicami_10_2000_zl",
+  "warunki": [
+   "ustalanie_stawki_dziennej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-34-1",
+  "przepis": "art. 34 § 1",
+  "cytat": "Jeżeli ustawa nie stanowi inaczej, kara ograniczenia wolności trwa najkrócej miesiąc, najdłużej 2 lata",
+  "podmiot": "sąd",
+  "modalnosc": "zakaz",
+  "czynnosc": "wymierzenie_ograniczenia_wolnosci_poza_granicami_miesiac_2_lata",
+  "warunki": [
+   "wymierzenie_kary_ograniczenia_wolnosci",
+   "brak_innego_przepisu_ustawy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-34-1ap1",
+  "przepis": "art. 34 § 1a pkt 1",
+  "cytat": "obowiązku wykonywania nieodpłatnej, kontrolowanej pracy na cele społeczne",
+  "podmiot": "inny:skazany",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wykonywanie_nieodplatnej_kontrolowanej_pracy_na_cele_spoleczne",
+  "warunki": [
+   "kara_ograniczenia_wolnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
+ },
+ {
+  "id": "kk-34-1ap4",
+  "przepis": "art. 34 § 1a pkt 4",
+  "cytat": "potrąceniu od 10 % do 25 % wynagrodzenia za pracę w stosunku miesięcznym na cel społeczny wskazany przez sąd",
+  "podmiot": "inny:skazany",
+  "modalnosc": "obowiazek",
+  "czynnosc": "potracenie_wynagrodzenia_na_cel_spoleczny",
+  "warunki": [
+   "kara_ograniczenia_wolnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
+ },
+ {
+  "id": "kk-34-1aap1",
+  "przepis": "art. 34 § 1aa pkt 1",
+  "cytat": "2 miesięcy – w przypadku czynu zagrożonego karą pozbawienia wolności nieprzekraczającą roku",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wymierzenie_ograniczenia_wolnosci_nie_nizszego_od_progu",
+  "warunki": [
+   "przestepstwo_zagrozone_ograniczeniem_i_pozbawieniem_wolnosci",
+   "brak_innego_przepisu_ustawy",
+   "zagrozenie_pozbawieniem_wolnosci_do_roku"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-34-1aap2",
+  "przepis": "art. 34 § 1aa pkt 2",
+  "cytat": "3 miesięcy – w przypadku czynu zagrożonego karą pozbawienia wolności nieprzekraczającą 2 lat",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wymierzenie_ograniczenia_wolnosci_nie_nizszego_od_progu",
+  "warunki": [
+   "przestepstwo_zagrozone_ograniczeniem_i_pozbawieniem_wolnosci",
+   "brak_innego_przepisu_ustawy",
+   "zagrozenie_pozbawieniem_wolnosci_do_2_lat"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-34-1aap3",
+  "przepis": "art. 34 § 1aa pkt 3",
+  "cytat": "4 miesięcy – w przypadku czynu zagrożonego karą pozbawienia wolności przekraczającą 2 lata",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wymierzenie_ograniczenia_wolnosci_nie_nizszego_od_progu",
+  "warunki": [
+   "przestepstwo_zagrozone_ograniczeniem_i_pozbawieniem_wolnosci",
+   "brak_innego_przepisu_ustawy",
+   "zagrozenie_pozbawieniem_wolnosci_ponad_2_lata"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-34-1b",
+  "przepis": "art. 34 § 1b",
+  "cytat": "Obowiązki i potrącenie, o których mowa w § 1a, orzeka się łącznie lub osobno.",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_obowiazkow_i_potracenia_laczne_lub_osobno",
+  "warunki": [
+   "kara_ograniczenia_wolnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-34-2p1",
+  "przepis": "art. 34 § 2 pkt 1",
+  "cytat": "nie może bez zgody sądu zmieniać miejsca stałego pobytu",
+  "podmiot": "inny:skazany",
+  "modalnosc": "zakaz",
+  "czynnosc": "zmiana_miejsca_stalego_pobytu_bez_zgody_sadu",
+  "warunki": [
+   "odbywanie_kary_ograniczenia_wolnosci",
+   "brak_zgody_sadu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-34-2p3",
+  "przepis": "art. 34 § 2 pkt 3",
+  "cytat": "ma obowiązek udzielania wyjaśnień dotyczących przebiegu odbywania kary",
+  "podmiot": "inny:skazany",
+  "modalnosc": "obowiazek",
+  "czynnosc": "udzielanie_wyjasnien_o_przebiegu_odbywania_kary",
+  "warunki": [
+   "odbywanie_kary_ograniczenia_wolnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-34-3",
+  "przepis": "art. 34 § 3",
+  "cytat": "Wymierzając karę ograniczenia wolności, sąd może orzec świadczenie pieniężne wymienione w art. 39 pkt 7 lub obowiązki, o których mowa w art. 72 § 1 pkt 2–7a.",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_swiadczenia_pieniezneg_lub_obowiazkow_przy_ograniczeniu_wolnosci",
+  "warunki": [
+   "wymierzenie_kary_ograniczenia_wolnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-35-1",
+  "przepis": "art. 35 § 1",
+  "cytat": "Nieodpłatna, kontrolowana praca na cele społeczne jest wykonywana w wymiarze od 20 do 40 godzin w stosunku miesięcznym.",
+  "podmiot": "inny:skazany",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wykonywanie_nieodplatnej_kontrolowanej_pracy_na_cele_spoleczne",
+  "warunki": [
+   "kara_ograniczenia_wolnosci_w_formie_pracy_spolecznej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-35-2",
+  "przepis": "art. 35 § 2",
+  "cytat": "Potrącenie wynagrodzenia za pracę może być orzeczone wobec osoby zatrudnionej",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_potracenia_wynagrodzenia",
+  "warunki": [
+   "skazany_zatrudniony"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-35-2b",
+  "przepis": "art. 35 § 2",
+  "cytat": "w okresie, na jaki zostało orzeczone potrącenie, skazany nie może rozwiązać bez zgody sądu stosunku pracy",
+  "podmiot": "inny:skazany",
+  "modalnosc": "zakaz",
+  "czynnosc": "rozwiazanie_stosunku_pracy_bez_zgody_sadu",
+  "warunki": [
+   "okres_potracenia_wynagrodzenia",
+   "brak_zgody_sadu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-37-0",
+  "przepis": "art. 37",
+  "cytat": "Kara pozbawienia wolności wymieniona w art. 32 pkt 3 trwa najkrócej miesiąc, najdłużej 30 lat; wymierza się ją w miesiącach i latach.",
+  "podmiot": "sąd",
+  "modalnosc": "zakaz",
+  "czynnosc": "wymierzenie_kary_pozbawienia_wolnosci_poza_granicami_miesiac_30_lat",
+  "warunki": [
+   "wymierzenie_kary_pozbawienia_wolnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-37a-1",
+  "przepis": "art. 37a § 1",
+  "cytat": "sąd może zamiast tej kary orzec karę ograniczenia wolności nie niższą od 4 miesięcy albo grzywnę nie niższą od 150 stawek dziennych",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_ograniczenia_wolnosci_lub_grzywny_zamiast_pozbawienia_wolnosci",
+  "warunki": [
+   "przestepstwo_zagrozone_tylko_pozbawieniem_wolnosci_do_8_lat",
+   "wymierzona_kara_pozbawienia_wolnosci_nie_surowsza_od_roku"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-37a-2",
+  "przepis": "art. 37a § 2",
+  "cytat": "Przepisu § 1 nie stosuje się do sprawców określonych w art. 64 § 1",
+  "podmiot": "sąd",
+  "modalnosc": "zakaz",
+  "czynnosc": "orzeczenie_ograniczenia_wolnosci_lub_grzywny_zamiast_pozbawienia_wolnosci",
+  "warunki": [
+   "sprawca_okreslony_w_art_64_par_1",
+   "sprawca_dzialajacy_w_zorganizowanej_grupie_lub_terrorystyczny_lub_art_178a_par_4"
+  ],
+  "wyjatki_od": [
+   "kk-37a-1"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-37b-0",
+  "przepis": "art. 37b",
+  "cytat": "sąd może orzec jednocześnie karę pozbawienia wolności w wymiarze nieprzekraczającym 3 miesięcy, a jeżeli górna granica ustawowego zagrożenia wynosi przynajmniej 10 lat – 6 miesięcy, oraz karę ograniczenia wolności do lat 2",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_lacznie_pozbawienia_wolnosci_i_ograniczenia_wolnosci",
+  "warunki": [
+   "wystepek_zagrozony_kara_pozbawienia_wolnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-37b-0b",
+  "przepis": "art. 37b",
+  "cytat": "Przepisów art. 69–75 nie stosuje się.",
+  "podmiot": "sąd",
+  "modalnosc": "zakaz",
+  "czynnosc": "warunkowe_zawieszenie_wykonania_kary",
+  "warunki": [
+   "kary_orzeczone_lacznie_na_podstawie_art_37b"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-38-1",
+  "przepis": "art. 38 § 1",
+  "cytat": "obniżenie albo obostrzenie odnosi się do każdej z tych kar",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "stosowanie_obnizenia_lub_obostrzenia_do_kazdej_z_kar",
+  "warunki": [
+   "ustawa_przewiduje_obnizenie_lub_nadzwyczajne_obostrzenie_gornej_granicy",
+   "zagrozenie_obejmuje_wiecej_niz_jedna_kare"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-38-2",
+  "przepis": "art. 38 § 2",
+  "cytat": "Kara nadzwyczajnie obostrzona nie może przekroczyć 810 stawek dziennych grzywny, 2 lat ograniczenia wolności lub 30 lat pozbawienia wolności.",
+  "podmiot": "sąd",
+  "modalnosc": "zakaz",
+  "czynnosc": "wymierzenie_kary_nadzwyczajnie_obostrzonej_ponad_granice",
+  "warunki": [
+   "kara_nadzwyczajnie_obostrzona"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-38-3",
+  "przepis": "art. 38 § 3",
+  "cytat": "kara wymierzona za przestępstwo zagrożone karą dożywotniego pozbawienia wolności nie może przekroczyć 30 lat pozbawienia wolności",
+  "podmiot": "sąd",
+  "modalnosc": "zakaz",
+  "czynnosc": "wymierzenie_kary_ponad_30_lat_przy_obnizeniu_zagrozenia",
+  "warunki": [
+   "ustawa_przewiduje_obnizenie_gornej_granicy",
+   "przestepstwo_zagrozone_dozywociem"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-39-p1",
+  "przepis": "art. 39 pkt 1",
+  "cytat": "pozbawienie praw publicznych",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "rodzaj_srodka_karnego_pozbawienie_praw_publicznych",
+  "warunki": [],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-39-p3",
+  "przepis": "art. 39 pkt 3",
+  "cytat": "zakaz prowadzenia pojazdów",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "rodzaj_srodka_karnego_zakaz_prowadzenia_pojazdow",
+  "warunki": [],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-39-p8",
+  "przepis": "art. 39 pkt 8",
+  "cytat": "podanie wyroku do publicznej wiadomości",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "rodzaj_srodka_karnego_podanie_wyroku_do_publicznej_wiadomosci",
+  "warunki": [],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-39-p9",
+  "przepis": "art. 39 pkt 9",
+  "cytat": "degradacja",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "rodzaj_srodka_karnego_degradacja",
+  "warunki": [],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
+ },
+ {
+  "id": "kk-40-2p1",
+  "przepis": "art. 40 § 2 pkt 1",
+  "cytat": "na karę pozbawienia wolności na czas nie krótszy od lat 3 za przestępstwo popełnione w wyniku motywacji zasługującej na szczególne potępienie",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_pozbawienia_praw_publicznych",
+  "warunki": [
+   "skazanie_na_pozbawienie_wolnosci_nie_krotsze_niz_3_lata",
+   "motywacja_zasluzujaca_na_szczegolne_potepienie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-40-3",
+  "przepis": "art. 40 § 3",
+  "cytat": "Sąd orzeka pozbawienie praw publicznych w razie skazania za przestępstwa określone w art. 130 § 1–5 lub 7–9.",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "orzeczenie_pozbawienia_praw_publicznych",
+  "warunki": [
+   "skazanie_za_przestepstwa_z_art_130"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-41-1",
+  "przepis": "art. 41 § 1",
+  "cytat": "Sąd może orzec zakaz zajmowania określonego stanowiska albo wykonywania określonego zawodu, jeżeli sprawca nadużył przy popełnieniu przestępstwa stanowiska lub wykonywanego zawodu albo okazał, że dalsze zajmowanie stanowiska lub wykonywanie zawodu zagraża istotnym dobrom chronionym prawem.",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_zakazu_zajmowania_stanowiska_lub_wykonywania_zawodu",
+  "warunki": [
+   "skazanie",
+   "nadużycie_stanowiska_lub_zawodu_lub_zagrozenie_istotnych_dobr"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-41-1ap1",
+  "przepis": "art. 41 § 1a pkt 1",
+  "cytat": "na karę pozbawienia wolności za umyślne przestępstwo przeciwko życiu lub zdrowiu na szkodę małoletniego",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "orzeczenie_zakazu_dzialalnosci_zwiazanej_z_maloletnimi",
+  "warunki": [
+   "skazanie_na_pozbawienie_wolnosci_za_umyslne_przestepstwo_przeciwko_zyciu_lub_zdrowiu_na_szkode_maloletniego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-41-1ap2",
+  "przepis": "art. 41 § 1a pkt 2",
+  "cytat": "za przestępstwo przeciwko wolności seksualnej lub obyczajności na szkodę małoletniego",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "orzeczenie_zakazu_dzialalnosci_zwiazanej_z_maloletnimi",
+  "warunki": [
+   "skazanie_za_przestepstwo_przeciwko_wolnosci_seksualnej_lub_obyczajnosci_na_szkode_maloletniego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-41-1ab",
+  "przepis": "art. 41 § 1ab",
+  "cytat": "W razie skazania innej osoby za przestępstwa określone w art. 229 § 1 i 3–5, art. 230 § 1, art. 230a § 1, art. 250a § 1 i 2, art. 271 § 3, art. 296a § 1, 2 i 4, art. 305 § 1–4 oraz art. 306b sąd może orzec zakaz, o którym mowa w § 1aa.",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_zakazu_pracy_w_instytucjach_publicznych",
+  "warunki": [
+   "skazanie_osoby_niepelniacej_funkcji_publicznej_za_przestepstwa_korupcyjne_i_gospodarcze"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-41-1b",
+  "przepis": "art. 41 § 1b",
+  "cytat": "Sąd orzeka dożywotnio zakaz, o którym mowa w § 1a i 1aa, w razie ponownego skazania sprawcy w warunkach określonych w tych przepisach.",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "orzeczenie_zakazu_dozywotnio",
+  "warunki": [
+   "ponowne_skazanie_w_warunkach_art_41_par_1a_lub_1aa"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-41-2",
+  "przepis": "art. 41 § 2",
+  "cytat": "Sąd może orzec zakaz prowadzenia określonej działalności gospodarczej w razie skazania za przestępstwo popełnione w związku z prowadzeniem takiej działalności, jeżeli dalsze jej prowadzenie zagraża istotnym dobrom chronionym prawem.",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_zakazu_prowadzenia_dzialalnosci_gospodarczej",
+  "warunki": [
+   "skazanie_za_przestepstwo_w_zwiazku_z_dzialalnoscia_gospodarcza",
+   "zagrozenie_istotnych_dobr_przez_dalsze_prowadzenie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-41a-1",
+  "przepis": "art. 41a § 1",
+  "cytat": "Sąd może orzec zakaz przebywania w określonych środowiskach lub miejscach, kontaktowania się z określonymi osobami, zbliżania się do określonych osób lub opuszczania określonego miejsca pobytu bez zgody sądu",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_zakazu_przebywania_kontaktu_zblizania_sie",
+  "warunki": [
+   "skazanie_za_przestepstwo_przeciwko_wolnosci_lub_umyslne_z_uzyciem_przemocy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-41a-1a",
+  "przepis": "art. 41a § 1a",
+  "cytat": "Sąd na wniosek pokrzywdzonego orzeka zakaz przebywania w określonych środowiskach lub miejscach, kontaktowania się z określonymi osobami, zbliżania się do określonych osób lub opuszczania określonego miejsca pobytu bez zgody sądu",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "orzeczenie_zakazu_przebywania_kontaktu_zblizania_sie",
+  "warunki": [
+   "wniosek_pokrzywdzonego",
+   "skazanie_za_przestepstwo_przeciwko_wolnosci_seksualnej_lub_obyczajnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-41a-2",
+  "przepis": "art. 41a § 2",
+  "cytat": "Sąd orzeka zakaz przebywania w określonych środowiskach lub miejscach, kontaktowania się z określonymi osobami, zbliżania się do określonych osób lub opuszczania określonego miejsca pobytu bez zgody sądu",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "orzeczenie_zakazu_przebywania_kontaktu_zblizania_sie",
+  "warunki": [
+   "skazanie_na_pozbawienie_wolnosci_bez_warunkowego_zawieszenia_za_przestepstwo_przeciwko_wolnosci_seksualnej_lub_obyczajnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-41a-3",
+  "przepis": "art. 41a § 3",
+  "cytat": "Sąd może orzec zakaz przebywania w określonych środowiskach lub miejscach, kontaktowania się z określonymi osobami, zbliżania się do określonych osób lub opuszczania określonego miejsca pobytu bez zgody sądu dożywotnio",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_zakazu_przebywania_kontaktu_zblizania_sie_dozywotnio",
+  "warunki": [
+   "ponowne_skazanie_w_warunkach_art_41a_par_2"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-41a-4",
+  "przepis": "art. 41a § 4",
+  "cytat": "Orzekając zakaz zbliżania się do określonych osób, sąd wskazuje odległość od osób chronionych, którą skazany obowiązany jest zachować.",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wskazanie_odleglosci_od_osob_chronionych",
+  "warunki": [
+   "orzeczenie_zakazu_zblizania_sie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-41a-5",
+  "przepis": "art. 41a § 5",
+  "cytat": "Orzekając nakaz okresowego opuszczenia lokalu zajmowanego wspólnie z pokrzywdzonym, sąd określa termin jego wykonania.",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "okreslenie_terminu_wykonania_nakazu_opuszczenia_lokalu",
+  "warunki": [
+   "orzeczenie_nakazu_opuszczenia_lokalu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-41a-6",
+  "przepis": "art. 41a § 6",
+  "cytat": "Zakaz kontaktowania się z określoną osobą obejmuje wszelkie czynności związane z próbą nawiązania kontaktu z osobą chronioną",
+  "podmiot": "inny:skazany",
+  "modalnosc": "zakaz",
+  "czynnosc": "proba_nawiazania_kontaktu_z_osoba_chroniona",
+  "warunki": [
+   "zakaz_kontaktowania_sie_z_okreslona_osoba"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-41b-1",
+  "przepis": "art. 41b § 1",
+  "cytat": "Sąd może orzec zakaz wstępu na imprezę masową, jeżeli przestępstwo zostało popełnione w związku z taką imprezą lub w razie skazania za występek o charakterze chuligańskim, a udział sprawcy w imprezach masowych zagraża dobrom chronionym prawem.",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_zakazu_wstepu_na_impreze_masowa",
+  "warunki": [
+   "przestepstwo_w_zwiazku_z_impreza_masowa_lub_wystepek_chuliganski",
+   "udzial_sprawcy_zagraza_dobrom_chronionym"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-41b-4",
+  "przepis": "art. 41b § 4",
+  "cytat": "Sąd orzeka zakaz wstępu na imprezę masową i obowiązek określony w § 3, w razie ponownego skazania sprawcy za przestępstwo popełnione w związku z imprezą masową.",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "orzeczenie_zakazu_wstepu_na_impreze_masowa",
+  "warunki": [
+   "ponowne_skazanie_za_przestepstwo_w_zwiazku_z_impreza_masowa"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-41b-6",
+  "przepis": "art. 41b § 6",
+  "cytat": "Łączny czas stosowania wobec skazanego obowiązków, określonych w § 3 i 5, nie może przekroczyć okresu orzeczonego wobec skazanego zakazu wstępu na imprezę masową.",
+  "podmiot": "sąd",
+  "modalnosc": "zakaz",
+  "czynnosc": "przekroczenie_okresu_zakazu_wstepu_laczna_dlugoscia_obowiazkow",
+  "warunki": [
+   "obowiazki_z_art_41b_par_3_i_5"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-41c-2",
+  "przepis": "art. 41c § 2",
+  "cytat": "Sąd może orzec zakaz wstępu do ośrodków gier i uczestnictwa w grach hazardowych, w razie skazania za przestępstwo popełnione w związku z urządzaniem gier hazardowych lub udziałem w nich.",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_zakazu_wstepu_do_osrodkow_gier",
+  "warunki": [
+   "skazanie_za_przestepstwo_w_zwiazku_z_grami_hazardowymi"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-42-1",
+  "przepis": "art. 42 § 1",
+  "cytat": "Sąd może orzec zakaz prowadzenia pojazdów określonego rodzaju w razie skazania osoby uczestniczącej w ruchu za przestępstwo przeciwko bezpieczeństwu w komunikacji",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_zakazu_prowadzenia_pojazdow",
+  "warunki": [
+   "skazanie_osoby_uczestniczacej_w_ruchu_za_przestepstwo_przeciwko_bezpieczenstwu_w_komunikacji"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-42-1a",
+  "przepis": "art. 42 § 1a",
+  "cytat": "Sąd orzeka zakaz prowadzenia wszelkich pojazdów mechanicznych w razie skazania za przestępstwo określone w art. 177 § 2a, art. 178b, art. 178c § 1 pkt 2, art. 178d lub art. 180a.",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "orzeczenie_zakazu_prowadzenia_pojazdow",
+  "warunki": [
+   "skazanie_za_przestepstwo_z_art_177_par_2a_178b_178c_178d_lub_180a"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-42-2",
+  "przepis": "art. 42 § 2",
+  "cytat": "Sąd orzeka, na okres nie krótszy niż 3 lata, zakaz prowadzenia wszelkich pojazdów albo pojazdów określonego rodzaju",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "orzeczenie_zakazu_prowadzenia_pojazdow",
+  "warunki": [
+   "przestepstwo_z_art_42_par_1",
+   "sprawca_nietrzezwy_lub_pod_wplywem_srodka_odurzajacego_lub_zbiegl_lub_spozywal_alkohol_po_zdarzeniu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-42-3",
+  "przepis": "art. 42 § 3",
+  "cytat": "Sąd orzeka zakaz prowadzenia wszelkich pojazdów mechanicznych dożywotnio w razie popełnienia przestępstwa określonego w art. 178a § 4 lub art. 244",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "orzeczenie_zakazu_prowadzenia_pojazdow_dozywotnio",
+  "warunki": [
+   "przestepstwo_z_art_178a_par_4_lub_art_244_niezastosowanie_sie_do_zakazu",
+   "brak_wyjatkowego_wypadku_uzasadnionego_szczegolnymi_okolicznosciami"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-42-4",
+  "przepis": "art. 42 § 4",
+  "cytat": "Sąd orzeka zakaz prowadzenia wszelkich pojazdów mechanicznych dożywotnio w razie ponownego skazania osoby prowadzącej pojazd mechaniczny w warunkach określonych w § 3.",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "orzeczenie_zakazu_prowadzenia_pojazdow_dozywotnio",
+  "warunki": [
+   "ponowne_skazanie_w_warunkach_art_42_par_3"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-43-2",
+  "przepis": "art. 43 § 2",
+  "cytat": "Pozbawienie praw publicznych, zakazy i nakaz obowiązują od uprawomocnienia się orzeczenia.",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "poczatek_obowiazywania_srodkow_karnych",
+  "warunki": [
+   "uprawomocnienie_sie_orzeczenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-43-2a",
+  "przepis": "art. 43 § 2a",
+  "cytat": "Okres, na który orzeczono zakazy, nie biegnie w czasie odbywania kary pozbawienia wolności, chociażby orzeczonej za inne przestępstwo.",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "bieg_okresu_zakazow",
+  "warunki": [
+   "odbywanie_kary_pozbawienia_wolnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-43a-1",
+  "przepis": "art. 43a § 1",
+  "cytat": "Odstępując od wymierzenia kary, a także w wypadkach wskazanych w ustawie, sąd może orzec świadczenie pieniężne wymienione w art. 39 pkt 7 na rzecz Funduszu Pomocy Pokrzywdzonym oraz Pomocy Postpenitencjarnej",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_swiadczenia_pienieznego",
+  "warunki": [
+   "odstapienie_od_wymierzenia_kary_lub_wypadek_wskazany_w_ustawie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-43a-2",
+  "przepis": "art. 43a § 2",
+  "cytat": "sąd orzeka świadczenie pieniężne wymienione w art. 39 pkt 7 na rzecz Funduszu Pomocy Pokrzywdzonym oraz Pomocy Postpenitencjarnej w wysokości co najmniej 5000 złotych",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "orzeczenie_swiadczenia_pienieznego",
+  "warunki": [
+   "skazanie_za_przestepstwo_z_katalogu_art_43a_par_2"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-43a-3",
+  "przepis": "art. 43a § 3",
+  "cytat": "sąd orzeka świadczenie pieniężne wymienione w art. 39 pkt 7 na rzecz Funduszu Pomocy Pokrzywdzonym oraz Pomocy Postpenitencjarnej w wysokości co najmniej 10 000 złotych",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "orzeczenie_swiadczenia_pienieznego",
+  "warunki": [
+   "skazanie_za_przestepstwo_z_katalogu_art_43a_par_3"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-43b-0",
+  "przepis": "art. 43b",
+  "cytat": "Sąd może orzec podanie wyroku do publicznej wiadomości w określony sposób, jeżeli uzna to za celowe",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_podania_wyroku_do_publicznej_wiadomosci",
+  "warunki": [
+   "uznanie_za_celowe",
+   "brak_naruszenia_interesu_pokrzywdzonego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-43ba-2",
+  "przepis": "art. 43ba § 2",
+  "cytat": "Sąd może orzec degradację w razie skazania za przestępstwo umyślne, jeżeli rodzaj czynu, sposób i okoliczności jego popełnienia pozwalają przyjąć, że sprawca utracił właściwości wymagane do posiadania stopnia wojskowego.",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_degradacji",
+  "warunki": [
+   "skazanie_za_przestepstwo_umyslne",
+   "utrata_wlasciwosci_wymaganych_do_posiadania_stopnia_wojskowego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-43c-0",
+  "przepis": "art. 43c",
+  "cytat": "zawiadamia o tym właściwy sąd rodzinny",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawiadomienie_sadu_rodzinnego",
+  "warunki": [
+   "celowosc_pozbawienia_lub_ograniczenia_praw_rodzicielskich_lub_opiekunczych",
+   "przestepstwo_na_szkode_maloletniego_lub_we_wspoldzialaniu_z_nim"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-44-1",
+  "przepis": "art. 44 § 1",
+  "cytat": "Sąd orzeka przepadek przedmiotów pochodzących bezpośrednio z przestępstwa.",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "orzeczenie_przepadku_przedmiotow",
+  "warunki": [
+   "przedmioty_pochodzace_bezposrednio_z_przestepstwa"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-44-2",
+  "przepis": "art. 44 § 2",
+  "cytat": "Sąd może orzec, a w wypadkach wskazanych w ustawie orzeka, przepadek przedmiotów, które służyły lub były przeznaczone do popełnienia przestępstwa.",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_przepadku_narzedzi_przestepstwa",
+  "warunki": [
+   "przedmioty_sluzace_lub_przeznaczone_do_popelnienia_przestepstwa"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-44-3",
+  "przepis": "art. 44 § 3",
+  "cytat": "sąd zamiast przepadku może orzec nawiązkę na rzecz Skarbu Państwa",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_nawiazki_zamiast_przepadku",
+  "warunki": [
+   "przepadek_z_art_44_par_2_niewspolmierny_do_wagi_czynu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-44-4",
+  "przepis": "art. 44 § 4",
+  "cytat": "sąd może orzec przepadek równowartości przedmiotów pochodzących bezpośrednio z przestępstwa lub przedmiotów, które służyły lub były przeznaczone do popełnienia przestępstwa",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_przepadku_rownowartosci",
+  "warunki": [
+   "przepadek_przedmiotow_niemozliwy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-44-5",
+  "przepis": "art. 44 § 5",
+  "cytat": "Przepadku przedmiotów określonych w § 1 lub 2 nie orzeka się, jeżeli podlegają one zwrotowi pokrzywdzonemu lub innemu uprawnionemu podmiotowi.",
+  "podmiot": "sąd",
+  "modalnosc": "zakaz",
+  "czynnosc": "orzeczenie_przepadku_przedmiotow",
+  "warunki": [
+   "przedmioty_podlegaja_zwrotowi_pokrzywdzonemu_lub_uprawnionemu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-44-6",
+  "przepis": "art. 44 § 6",
+  "cytat": "sąd może orzec, a w wypadkach przewidzianych w ustawie orzeka, ich przepadek",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_przepadku_przedmiotow_zakazanych",
+  "warunki": [
+   "skazanie_za_naruszenie_zakazu_wytwarzania_posiadania_obrotu_lub_przewozu_okreslonych_przedmiotow"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-44-7",
+  "przepis": "art. 44 § 7",
+  "cytat": "ich przepadek można orzec tylko w wypadkach przewidzianych w ustawie",
+  "podmiot": "sąd",
+  "modalnosc": "zakaz",
+  "czynnosc": "orzeczenie_przepadku_przedmiotow_niebedacych_wlasnoscia_sprawcy",
+  "warunki": [
+   "przedmioty_z_art_44_par_2_lub_6_nie_sa_wlasnoscia_sprawcy",
+   "brak_przepisu_ustawy_przewidujacego_przepadek"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-44a-1",
+  "przepis": "art. 44a § 1",
+  "cytat": "sąd może orzec przepadek przedsiębiorstwa stanowiącego własność sprawcy albo jego równowartości, jeżeli przedsiębiorstwo służyło do popełnienia tego przestępstwa lub ukrycia osiągniętej z niego korzyści.",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_przepadku_przedsiebiorstwa",
+  "warunki": [
+   "skazanie_za_przestepstwo_z_korzyscia_majatkowa_znacznej_wartosci",
+   "przedsiebiorstwo_sprawcy_sluzylo_do_przestepstwa_lub_ukrycia_korzysci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-44a-4",
+  "przepis": "art. 44a § 4",
+  "cytat": "Przepadku, o którym mowa w § 1 i 2, nie orzeka się, jeżeli byłoby to niewspółmierne do wagi popełnionego przestępstwa",
+  "podmiot": "sąd",
+  "modalnosc": "zakaz",
+  "czynnosc": "orzeczenie_przepadku_przedsiebiorstwa",
+  "warunki": [
+   "przepadek_niewspolmierny_do_wagi_przestepstwa_stopnia_zawinienia_lub_motywacji_wlasciciela"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-44a-5",
+  "przepis": "art. 44a § 5",
+  "cytat": "Przepadku, o którym mowa w § 1 i 2, nie orzeka się, jeżeli szkoda wyrządzona przestępstwem lub wartość ukrytej korzyści nie jest znaczna wobec rozmiaru działalności przedsiębiorstwa.",
+  "podmiot": "sąd",
+  "modalnosc": "zakaz",
+  "czynnosc": "orzeczenie_przepadku_przedsiebiorstwa",
+  "warunki": [
+   "szkoda_lub_ukryta_korzysc_nieznaczna_wobec_rozmiaru_dzialalnosci_przedsiebiorstwa"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-44b-1",
+  "przepis": "art. 44b § 1",
+  "cytat": "sąd może orzec przepadek pojazdu mechanicznego prowadzonego przez sprawcę w ruchu lądowym, wodnym lub powietrznym",
+  "podmiot": "sąd",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "orzeczenie_przepadku_pojazdu_mechanicznego",
+  "warunki": [
+   "skazanie_za_przestepstwo_z_art_178a_178c_178d_lub_244_niezastosowanie_sie_do_zakazu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-44b-1a",
+  "przepis": "art. 44b § 1a",
+  "cytat": "sąd orzeka przepadek pojazdu mechanicznego prowadzonego przez sprawcę w ruchu lądowym, wodnym lub powietrznym, chyba że zachodzi wyjątkowy wypadek, uzasadniony szczególnymi okolicznościami.",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "orzeczenie_przepadku_pojazdu_mechanicznego",
+  "warunki": [
+   "skazanie_za_przestepstwo_z_art_178a_178c_178d_zawartosc_alkoholu_co_najmniej_1_5_promila",
+   "brak_wyjatkowego_wypadku_uzasadnionego_szczegolnymi_okolicznosciami"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-44b-5p1",
+  "przepis": "art. 44b § 5 pkt 1",
+  "cytat": "w czasie popełnienia przestępstwa pojazd mechaniczny nie stanowił wyłącznej własności sprawcy",
+  "podmiot": "sąd",
+  "modalnosc": "zakaz",
+  "czynnosc": "orzeczenie_przepadku_pojazdu_mechanicznego",
+  "warunki": [
+   "pojazd_nie_stanowil_wylacznej_wlasnosci_sprawcy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-44b-5p2",
+  "przepis": "art. 44b § 5 pkt 2",
+  "cytat": "orzeczenie przepadku pojazdu mechanicznego nie jest możliwe lub celowe, w szczególności z uwagi na jego zbycie albo utratę przez sprawcę, zniszczenie lub znaczne uszkodzenie",
+  "podmiot": "sąd",
+  "modalnosc": "zakaz",
+  "czynnosc": "orzeczenie_przepadku_pojazdu_mechanicznego",
+  "warunki": [
+   "przepadek_niemozliwy_lub_niecelowy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kk-44b-6",
+  "przepis": "art. 44b § 6",
+  "cytat": "sąd orzeka, a w wypadku, o którym mowa w § 5 pkt 2 – może orzec nawiązkę na rzecz Skarbu Państwa w wysokości od 5000 do 500 000 złotych",
+  "podmiot": "sąd",
+  "modalnosc": "obowiazek",
+  "czynnosc": "orzeczenie_nawiazki_na_rzecz_skarbu_panstwa",
+  "warunki": [
+   "przepadek_pojazdu_wylaczony_z_art_44b_par_5"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Obowiązek w pkt 1, uprawnienie w pkt 2; ujęte łącznie."
  }
 ]

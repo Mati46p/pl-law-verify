@@ -332,8 +332,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "srednia",
-  "uwagi": "Uprawnienie stron wyłączające regułę doręczania wszystkim."
+  "pewnosc": "sporna",
+  "uwagi": "Uprawnienie stron wyłączające regułę doręczania wszystkim. [druga lektura: brak_w_drugiej]"
  },
  {
   "id": "kpa-40-4",
@@ -1783,8 +1783,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (obowiazek/inny:wnoszacy_podanie)]"
  },
  {
   "id": "kpa-63-2b",
@@ -1798,8 +1798,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
  },
  {
   "id": "kpa-63-3",

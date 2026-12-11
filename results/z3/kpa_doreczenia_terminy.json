@@ -1,0 +1,27 @@
+[
+ {
+  "a": "kpa-66-3",
+  "b": "kpa-66-4",
+  "klasa": "pozorna_wyjatek",
+  "czynnosc": "zwrot_podania_wnoszacemu",
+  "podmiot": "organ",
+  "modalnosci": [
+   "obowiazek",
+   "zakaz"
+  ],
+  "przepisy": [
+   "art. 66 § 3",
+   "art. 66 § 4"
+  ],
+  "model": {
+   "mozliwosci_ustalenia_organu_wlasciwego_lub_wlasciwy_sad_powszechny": false,
+   "podanie_wniesione_do_organu_niewlasciwego": true,
+   "sad_uznal_sie_juz_za_niewlasciwy": true,
+   "wlasciwy_sad_powszechny": true
+  },
+  "cytaty": [
+   "organ, do którego podanie wniesiono, zwraca je wnoszącemu",
+   "Organ nie może jednak zwrócić podania z tej przyczyny, że właściwym w sprawie jest sąd powszechny, jeżeli w tej sprawie sąd uznał się już za niewłaściwy."
+  ]
+ }
+]

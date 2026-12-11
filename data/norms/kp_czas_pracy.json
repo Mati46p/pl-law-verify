@@ -124,8 +124,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "srednia",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
  },
  {
   "id": "kp-129-4p3",
@@ -185,8 +185,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (definicja/strony)]"
  },
  {
   "id": "kp-130-3",
@@ -266,8 +266,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "srednia",
-  "uwagi": "Wyłączenie; warunek z punktu 1."
+  "pewnosc": "sporna",
+  "uwagi": "Wyłączenie; warunek z punktu 1. [druga lektura: brak_w_drugiej]"
  },
  {
   "id": "kp-132-2p2",
@@ -435,8 +435,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
  },
  {
   "id": "kp-135-1",
@@ -1425,8 +1425,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (definicja/strony)]"
  },
  {
   "id": "kp-151-2_1b",
@@ -1737,8 +1737,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: rozny_podmiot (definicja/strony)]"
  },
  {
   "id": "kp-151_5-2b",
@@ -1804,8 +1804,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "srednia",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
  },
  {
   "id": "kp-151_6-1",
@@ -1836,8 +1836,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "srednia",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
  },
  {
   "id": "kp-151_7-1",
@@ -2142,8 +2142,8 @@
   ],
   "wyjatki_od": [],
   "szczegolna_wobec": [],
-  "pewnosc": "srednia",
-  "uwagi": "Wyliczenie lit. b-h pominięte jako przykłady („w szczególności”)."
+  "pewnosc": "sporna",
+  "uwagi": "Wyliczenie lit. b-h pominięte jako przykłady („w szczególności”). [druga lektura: brak_w_drugiej]"
  },
  {
   "id": "kp-151_10-p10",
@@ -2298,7 +2298,7 @@
    "kp-144-0"
   ],
   "szczegolna_wobec": [],
-  "pewnosc": "wysoka",
-  "uwagi": ""
+  "pewnosc": "sporna",
+  "uwagi": "[druga lektura: brak_w_drugiej]"
  }
 ]

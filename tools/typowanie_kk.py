@@ -156,3 +156,204 @@ N("art. 31 § 2", "sąd może zastosować nadzwyczajne złagodzenie kary", SA, K
 N("art. 31 § 3", "Przepisów § 1 i 2 nie stosuje się, gdy sprawca wprawił się w stan nietrzeźwości lub odurzenia powodujący wyłączenie lub ograniczenie poczytalności, które przewidywał albo mógł przewidzieć.",
   SP, DE, PRZ, f"{CZZ} wprawienie_sie_w_stan_nietrzezwosci_lub_odurzenia_wylaczajacy_poczytalnosc przewidywal_lub_mogl_przewidziec_stan",
   wyj=["art. 31 § 1"], u="Wyłącza kontratyp niepoczytalności z § 1 i 2.")
+
+# --- uzupelnienie pierwszej lektury: art. 6-30 (pominiete jednostki) ---
+SK = "inny:skazany"
+SWZ = "stosowanie_art_22_i_23"
+N("art. 6 § 1", "Czyn zabroniony uważa się za popełniony w czasie, w którym sprawca działał lub zaniechał działania, do którego był obowiązany", OG, DE,
+  "ustalenie_czasu_popelnienia_czynu", CZZ)
+N("art. 6 § 2", "Czyn zabroniony uważa się za popełniony w miejscu, w którym sprawca działał lub zaniechał działania, do którego był obowiązany", OG, DE,
+  "ustalenie_miejsca_popelnienia_czynu", CZZ)
+N("art. 6 § 2", "albo gdzie skutek stanowiący znamię czynu zabronionego nastąpił lub według zamiaru sprawcy miał nastąpić", OG, DE,
+  "ustalenie_miejsca_popelnienia_czynu", f"{CZZ} skutek_bedacy_znamieniem_nastapil_lub_wedlug_zamiaru_mial_nastapic")
+N("art. 7 § 1", "Przestępstwo jest zbrodnią albo występkiem.", OG, DE, "klasyfikacja_przestepstwa", "przestepstwo")
+N("art. 7 § 2", "Zbrodnią jest czyn zabroniony zagrożony karą pozbawienia wolności na czas nie krótszy od lat 3 albo karą surowszą", OG, DE,
+  "kwalifikacja_czynu_jako_zbrodni", f"{CZZ} zagrozenie_kara_pozbawienia_wolnosci_nie_krotsza_niz_3_lata_lub_surowsza")
+N("art. 7 § 3", "Występkiem jest czyn zabroniony zagrożony grzywną powyżej 30 stawek dziennych albo powyżej 5000 złotych, karą ograniczenia wolności przekraczającą miesiąc albo karą pozbawienia wolności przekraczającą miesiąc.",
+  OG, DE, "kwalifikacja_czynu_jako_wystepku", f"{CZZ} zagrozenie_grzywna_ponad_30_stawek_lub_ograniczeniem_lub_pozbawieniem_wolnosci_ponad_miesiac")
+N("art. 9 § 1", "Czyn zabroniony popełniony jest umyślnie, jeżeli sprawca ma zamiar jego popełnienia, to jest chce go popełnić albo przewidując możliwość jego popełnienia, na to się godzi.",
+  SP, DE, "umyslnosc_czynu", f"{CZZ} zamiar_popelnienia_chce_lub_przewiduje_mozliwosc_i_godzi_sie")
+N("art. 9 § 2", "Czyn zabroniony popełniony jest nieumyślnie, jeżeli sprawca nie mając zamiaru jego popełnienia, popełnia go jednak na skutek niezachowania ostrożności wymaganej w danych okolicznościach",
+  SP, DE, "nieumyslnosc_czynu", f"{CZZ} brak_zamiaru_popelnienia niezachowanie_ostroznosci_wymaganej_w_danych_okolicznosciach mozliwosc_popelnienia_przewidywana_lub_mozliwa_do_przewidzenia")
+N("art. 12 § 1", "Dwa lub więcej zachowań, podjętych w krótkich odstępach czasu w wykonaniu z góry powziętego zamiaru, uważa się za jeden czyn zabroniony", OG, DE,
+  "kwalifikacja_wielu_zachowan_jako_jednego_czynu", "dwa_lub_wiecej_zachowan krotkie_odstepy_czasu z_gory_powziety_zamiar")
+N("art. 12 § 1", "jeżeli przedmiotem zamachu jest dobro osobiste, warunkiem uznania wielości zachowań za jeden czyn zabroniony jest tożsamość pokrzywdzonego", OG, DE,
+  "kwalifikacja_wielu_zachowan_jako_jednego_czynu", "przedmiot_zamachu_dobro_osobiste tozsamosc_pokrzywdzonego", p="srednia")
+N("art. 13 § 2", "Usiłowanie zachodzi także wtedy, gdy sprawca nie uświadamia sobie, że dokonanie jest niemożliwe ze względu na brak przedmiotu nadającego się do popełnienia na nim czynu zabronionego lub ze względu na użycie środka nie nadającego się do popełnienia czynu zabronionego.",
+  SP, DE, ODP, "zamiar_popelnienia_czynu_zabronionego dokonanie_niemozliwe_brak_przedmiotu_lub_nieodpowiedni_srodek sprawca_nie_uswiadamia_sobie_niemozliwosci")
+N("art. 16 § 1", "Przygotowanie zachodzi tylko wtedy, gdy sprawca w celu popełnienia czynu zabronionego podejmuje czynności mające stworzyć warunki do przedsięwzięcia czynu zmierzającego bezpośrednio do jego dokonania", SP, DE,
+  "kwalifikacja_zachowania_jako_przygotowania", "cel_popelnienia_czynu_zabronionego czynnosci_tworzace_warunki_do_czynu_zmierzajacego_bezposrednio_do_dokonania")
+N("art. 17 § 1", "nie podlega karze ten, kto nadto podjął istotne starania zmierzające do zapobieżenia dokonaniu", SP, DE, "karalnosc_przygotowania",
+  "przygotowanie porozumienie_z_inna_osoba dobrowolne_odstapienie_od_przygotowania istotne_starania_zmierzajace_do_zapobiezenia_dokonaniu")
+N("art. 18 § 1", "Odpowiada za sprawstwo nie tylko ten, kto wykonuje czyn zabroniony sam albo wspólnie i w porozumieniu z inną osobą, ale także ten, kto kieruje wykonaniem czynu zabronionego przez inną osobę",
+  SP, DE, "odpowiedzialnosc_za_sprawstwo", "wykonanie_czynu_samodzielnie_wspolnie_lub_kierowanie_wykonaniem_przez_inna_osobe")
+N("art. 18 § 1", "wykorzystując uzależnienie innej osoby od siebie, poleca jej wykonanie takiego czynu", SP, DE, "odpowiedzialnosc_za_sprawstwo",
+  "wykorzystanie_uzaleznienia_innej_osoby polecenie_wykonania_czynu_zabronionego")
+N("art. 18 § 3", "odpowiada za pomocnictwo także ten, kto wbrew prawnemu, szczególnemu obowiązkowi niedopuszczenia do popełnienia czynu zabronionego swoim zaniechaniem ułatwia innej osobie jego popełnienie",
+  SP, DE, "odpowiedzialnosc_za_pomocnictwo", "prawny_szczegolny_obowiazek_niedopuszczenia_do_czynu ulatwienie_popelnienia_czynu_przez_zaniechanie")
+N("art. 24", "w tym wypadku nie stosuje się art. 22 i 23", SA, ZA, SWZ, "naklanianie_do_czynu_w_celu_skierowania_przeciwko_osobie_postepowania_karnego")
+N("art. 26 § 5", "Przepisy § 1–3 stosuje się odpowiednio w wypadku, gdy z ciążących na sprawcy obowiązków tylko jeden może być spełniony.", SA, OB,
+  "stosowanie_odpowiednie_przepisow_o_stanie_wyzszej_koniecznosci", "kolizja_obowiazkow_tylko_jeden_mozliwy_do_spelnienia", p="srednia")
+N("art. 27 § 3", "Zasady i warunki dopuszczalności eksperymentu medycznego określa ustawa.", OG, DE, "dopuszczalnosc_eksperymentu_medycznego", "eksperyment_medyczny", p="srednia")
+
+# --- art. 32-44b: kary, srodki karne, przepadek (pierwsza lektura, uzupelnienie) ---
+N("art. 32 pkt 1", "grzywna", OG, DE, "rodzaj_kary_grzywna", "")
+N("art. 32 pkt 2", "ograniczenie wolności", OG, DE, "rodzaj_kary_ograniczenie_wolnosci", "")
+N("art. 32 pkt 3", "pozbawienie wolności", OG, DE, "rodzaj_kary_pozbawienie_wolnosci", "")
+N("art. 32 pkt 5", "dożywotnie pozbawienie wolności", OG, DE, "rodzaj_kary_dozywotnie_pozbawienie_wolnosci", "")
+N("art. 33 § 1", "Grzywnę wymierza się w stawkach dziennych, określając liczbę stawek oraz wysokość jednej stawki", SA, OB, "wymierzenie_grzywny_w_stawkach_dziennych", "wymierzenie_grzywny")
+N("art. 33 § 1", "jeżeli ustawa nie stanowi inaczej, najniższa liczba stawek wynosi 10, zaś najwyższa 540", SA, ZA, "wymierzenie_grzywny_poza_granicami_10_540_stawek",
+  "wymierzenie_grzywny brak_innego_przepisu_ustawy")
+N("art. 33 § 1a pkt 1", "50 stawek – w przypadku czynu zagrożonego karą pozbawienia wolności nieprzekraczającą roku", SA, OB, "wymierzenie_grzywny_nie_nizszej_od_progu_stawek",
+  "przestepstwo_zagrozone_grzywna_i_kara_pozbawienia_wolnosci brak_innego_przepisu_ustawy zagrozenie_pozbawieniem_wolnosci_do_roku")
+N("art. 33 § 1a pkt 2", "100 stawek – w przypadku czynu zagrożonego karą pozbawienia wolności nieprzekraczającą 2 lat", SA, OB, "wymierzenie_grzywny_nie_nizszej_od_progu_stawek",
+  "przestepstwo_zagrozone_grzywna_i_kara_pozbawienia_wolnosci brak_innego_przepisu_ustawy zagrozenie_pozbawieniem_wolnosci_do_2_lat")
+N("art. 33 § 1a pkt 3", "150 stawek – w przypadku czynu zagrożonego karą pozbawienia wolności przekraczającą 2 lata", SA, OB, "wymierzenie_grzywny_nie_nizszej_od_progu_stawek",
+  "przestepstwo_zagrozone_grzywna_i_kara_pozbawienia_wolnosci brak_innego_przepisu_ustawy zagrozenie_pozbawieniem_wolnosci_ponad_2_lata")
+N("art. 33 § 2", "Sąd może wymierzyć grzywnę także obok kary pozbawienia wolności wymienionej w art. 32 pkt 3, jeżeli sprawca dopuścił się czynu w celu osiągnięcia korzyści majątkowej lub gdy korzyść majątkową osiągnął.",
+  SA, UP, "wymierzenie_grzywny_obok_kary_pozbawienia_wolnosci", "czyn_w_celu_korzysci_majatkowej_lub_osiagnieta_korzysc_majatkowa")
+N("art. 33 § 2a", "Przepis § 1a stosuje się również do grzywny wymierzanej obok kary pozbawienia wolności.", SA, OB, "wymierzenie_grzywny_nie_nizszej_od_progu_stawek",
+  "grzywna_obok_kary_pozbawienia_wolnosci")
+N("art. 33 § 3", "Ustalając stawkę dzienną, sąd bierze pod uwagę dochody sprawcy, jego warunki osobiste, rodzinne, stosunki majątkowe i możliwości zarobkowe", SA, OB,
+  "ustalenie_stawki_dziennej_grzywny", "ustalanie_stawki_dziennej")
+N("art. 33 § 3", "stawka dzienna nie może być niższa od 10 złotych, ani też przekraczać 2000 złotych", SA, ZA, "ustalenie_stawki_dziennej_poza_granicami_10_2000_zl",
+  "ustalanie_stawki_dziennej")
+N("art. 34 § 1", "Jeżeli ustawa nie stanowi inaczej, kara ograniczenia wolności trwa najkrócej miesiąc, najdłużej 2 lata", SA, ZA, "wymierzenie_ograniczenia_wolnosci_poza_granicami_miesiac_2_lata",
+  "wymierzenie_kary_ograniczenia_wolnosci brak_innego_przepisu_ustawy")
+N("art. 34 § 1a pkt 1", "obowiązku wykonywania nieodpłatnej, kontrolowanej pracy na cele społeczne", SK, OB, "wykonywanie_nieodplatnej_kontrolowanej_pracy_na_cele_spoleczne",
+  "kara_ograniczenia_wolnosci")
+N("art. 34 § 1a pkt 4", "potrąceniu od 10 % do 25 % wynagrodzenia za pracę w stosunku miesięcznym na cel społeczny wskazany przez sąd", SK, OB,
+  "potracenie_wynagrodzenia_na_cel_spoleczny", "kara_ograniczenia_wolnosci")
+N("art. 34 § 1aa pkt 1", "2 miesięcy – w przypadku czynu zagrożonego karą pozbawienia wolności nieprzekraczającą roku", SA, OB, "wymierzenie_ograniczenia_wolnosci_nie_nizszego_od_progu",
+  "przestepstwo_zagrozone_ograniczeniem_i_pozbawieniem_wolnosci brak_innego_przepisu_ustawy zagrozenie_pozbawieniem_wolnosci_do_roku")
+N("art. 34 § 1aa pkt 2", "3 miesięcy – w przypadku czynu zagrożonego karą pozbawienia wolności nieprzekraczającą 2 lat", SA, OB, "wymierzenie_ograniczenia_wolnosci_nie_nizszego_od_progu",
+  "przestepstwo_zagrozone_ograniczeniem_i_pozbawieniem_wolnosci brak_innego_przepisu_ustawy zagrozenie_pozbawieniem_wolnosci_do_2_lat")
+N("art. 34 § 1aa pkt 3", "4 miesięcy – w przypadku czynu zagrożonego karą pozbawienia wolności przekraczającą 2 lata", SA, OB, "wymierzenie_ograniczenia_wolnosci_nie_nizszego_od_progu",
+  "przestepstwo_zagrozone_ograniczeniem_i_pozbawieniem_wolnosci brak_innego_przepisu_ustawy zagrozenie_pozbawieniem_wolnosci_ponad_2_lata")
+N("art. 34 § 1b", "Obowiązki i potrącenie, o których mowa w § 1a, orzeka się łącznie lub osobno.", SA, UP, "orzeczenie_obowiazkow_i_potracenia_laczne_lub_osobno",
+  "kara_ograniczenia_wolnosci")
+N("art. 34 § 2 pkt 1", "nie może bez zgody sądu zmieniać miejsca stałego pobytu", SK, ZA, "zmiana_miejsca_stalego_pobytu_bez_zgody_sadu",
+  "odbywanie_kary_ograniczenia_wolnosci brak_zgody_sadu")
+N("art. 34 § 2 pkt 3", "ma obowiązek udzielania wyjaśnień dotyczących przebiegu odbywania kary", SK, OB, "udzielanie_wyjasnien_o_przebiegu_odbywania_kary",
+  "odbywanie_kary_ograniczenia_wolnosci")
+N("art. 34 § 3", "Wymierzając karę ograniczenia wolności, sąd może orzec świadczenie pieniężne wymienione w art. 39 pkt 7 lub obowiązki, o których mowa w art. 72 § 1 pkt 2–7a.",
+  SA, UP, "orzeczenie_swiadczenia_pieniezneg_lub_obowiazkow_przy_ograniczeniu_wolnosci", "wymierzenie_kary_ograniczenia_wolnosci")
+N("art. 35 § 1", "Nieodpłatna, kontrolowana praca na cele społeczne jest wykonywana w wymiarze od 20 do 40 godzin w stosunku miesięcznym.", SK, OB,
+  "wykonywanie_nieodplatnej_kontrolowanej_pracy_na_cele_spoleczne", "kara_ograniczenia_wolnosci_w_formie_pracy_spolecznej")
+N("art. 35 § 2", "Potrącenie wynagrodzenia za pracę może być orzeczone wobec osoby zatrudnionej", SA, UP, "orzeczenie_potracenia_wynagrodzenia", "skazany_zatrudniony")
+N("art. 35 § 2", "w okresie, na jaki zostało orzeczone potrącenie, skazany nie może rozwiązać bez zgody sądu stosunku pracy", SK, ZA,
+  "rozwiazanie_stosunku_pracy_bez_zgody_sadu", "okres_potracenia_wynagrodzenia brak_zgody_sadu")
+N("art. 37", "Kara pozbawienia wolności wymieniona w art. 32 pkt 3 trwa najkrócej miesiąc, najdłużej 30 lat; wymierza się ją w miesiącach i latach.", SA, ZA,
+  "wymierzenie_kary_pozbawienia_wolnosci_poza_granicami_miesiac_30_lat", "wymierzenie_kary_pozbawienia_wolnosci")
+N("art. 37a § 1", "sąd może zamiast tej kary orzec karę ograniczenia wolności nie niższą od 4 miesięcy albo grzywnę nie niższą od 150 stawek dziennych", SA, UP,
+  "orzeczenie_ograniczenia_wolnosci_lub_grzywny_zamiast_pozbawienia_wolnosci",
+  "przestepstwo_zagrozone_tylko_pozbawieniem_wolnosci_do_8_lat wymierzona_kara_pozbawienia_wolnosci_nie_surowsza_od_roku")
+N("art. 37a § 2", "Przepisu § 1 nie stosuje się do sprawców określonych w art. 64 § 1", SA, ZA, "orzeczenie_ograniczenia_wolnosci_lub_grzywny_zamiast_pozbawienia_wolnosci",
+  "sprawca_okreslony_w_art_64_par_1 sprawca_dzialajacy_w_zorganizowanej_grupie_lub_terrorystyczny_lub_art_178a_par_4", wyj=["art. 37a § 1"], p="srednia")
+N("art. 37b", "sąd może orzec jednocześnie karę pozbawienia wolności w wymiarze nieprzekraczającym 3 miesięcy, a jeżeli górna granica ustawowego zagrożenia wynosi przynajmniej 10 lat – 6 miesięcy, oraz karę ograniczenia wolności do lat 2",
+  SA, UP, "orzeczenie_lacznie_pozbawienia_wolnosci_i_ograniczenia_wolnosci", "wystepek_zagrozony_kara_pozbawienia_wolnosci")
+N("art. 37b", "Przepisów art. 69–75 nie stosuje się.", SA, ZA, "warunkowe_zawieszenie_wykonania_kary", "kary_orzeczone_lacznie_na_podstawie_art_37b")
+N("art. 38 § 1", "obniżenie albo obostrzenie odnosi się do każdej z tych kar", SA, OB, "stosowanie_obnizenia_lub_obostrzenia_do_kazdej_z_kar",
+  "ustawa_przewiduje_obnizenie_lub_nadzwyczajne_obostrzenie_gornej_granicy zagrozenie_obejmuje_wiecej_niz_jedna_kare")
+N("art. 38 § 2", "Kara nadzwyczajnie obostrzona nie może przekroczyć 810 stawek dziennych grzywny, 2 lat ograniczenia wolności lub 30 lat pozbawienia wolności.", SA, ZA,
+  "wymierzenie_kary_nadzwyczajnie_obostrzonej_ponad_granice", "kara_nadzwyczajnie_obostrzona")
+N("art. 38 § 3", "kara wymierzona za przestępstwo zagrożone karą dożywotniego pozbawienia wolności nie może przekroczyć 30 lat pozbawienia wolności", SA, ZA,
+  "wymierzenie_kary_ponad_30_lat_przy_obnizeniu_zagrozenia", "ustawa_przewiduje_obnizenie_gornej_granicy przestepstwo_zagrozone_dozywociem")
+N("art. 39 pkt 1", "pozbawienie praw publicznych", OG, DE, "rodzaj_srodka_karnego_pozbawienie_praw_publicznych", "")
+N("art. 39 pkt 3", "zakaz prowadzenia pojazdów", OG, DE, "rodzaj_srodka_karnego_zakaz_prowadzenia_pojazdow", "")
+N("art. 39 pkt 8", "podanie wyroku do publicznej wiadomości", OG, DE, "rodzaj_srodka_karnego_podanie_wyroku_do_publicznej_wiadomosci", "")
+N("art. 39 pkt 9", "degradacja", OG, DE, "rodzaj_srodka_karnego_degradacja", "")
+N("art. 40 § 2 pkt 1", "na karę pozbawienia wolności na czas nie krótszy od lat 3 za przestępstwo popełnione w wyniku motywacji zasługującej na szczególne potępienie", SA, UP,
+  "orzeczenie_pozbawienia_praw_publicznych", "skazanie_na_pozbawienie_wolnosci_nie_krotsze_niz_3_lata motywacja_zasluzujaca_na_szczegolne_potepienie")
+N("art. 40 § 3", "Sąd orzeka pozbawienie praw publicznych w razie skazania za przestępstwa określone w art. 130 § 1–5 lub 7–9.", SA, OB,
+  "orzeczenie_pozbawienia_praw_publicznych", "skazanie_za_przestepstwa_z_art_130")
+N("art. 41 § 1", "Sąd może orzec zakaz zajmowania określonego stanowiska albo wykonywania określonego zawodu, jeżeli sprawca nadużył przy popełnieniu przestępstwa stanowiska lub wykonywanego zawodu albo okazał, że dalsze zajmowanie stanowiska lub wykonywanie zawodu zagraża istotnym dobrom chronionym prawem.",
+  SA, UP, "orzeczenie_zakazu_zajmowania_stanowiska_lub_wykonywania_zawodu", "skazanie nadużycie_stanowiska_lub_zawodu_lub_zagrozenie_istotnych_dobr")
+N("art. 41 § 1a pkt 1", "na karę pozbawienia wolności za umyślne przestępstwo przeciwko życiu lub zdrowiu na szkodę małoletniego", SA, OB,
+  "orzeczenie_zakazu_dzialalnosci_zwiazanej_z_maloletnimi", "skazanie_na_pozbawienie_wolnosci_za_umyslne_przestepstwo_przeciwko_zyciu_lub_zdrowiu_na_szkode_maloletniego")
+N("art. 41 § 1a pkt 2", "za przestępstwo przeciwko wolności seksualnej lub obyczajności na szkodę małoletniego", SA, OB,
+  "orzeczenie_zakazu_dzialalnosci_zwiazanej_z_maloletnimi", "skazanie_za_przestepstwo_przeciwko_wolnosci_seksualnej_lub_obyczajnosci_na_szkode_maloletniego")
+N("art. 41 § 1ab", "W razie skazania innej osoby za przestępstwa określone w art. 229 § 1 i 3–5, art. 230 § 1, art. 230a § 1, art. 250a § 1 i 2, art. 271 § 3, art. 296a § 1, 2 i 4, art. 305 § 1–4 oraz art. 306b sąd może orzec zakaz, o którym mowa w § 1aa.",
+  SA, UP, "orzeczenie_zakazu_pracy_w_instytucjach_publicznych", "skazanie_osoby_niepelniacej_funkcji_publicznej_za_przestepstwa_korupcyjne_i_gospodarcze")
+N("art. 41 § 1b", "Sąd orzeka dożywotnio zakaz, o którym mowa w § 1a i 1aa, w razie ponownego skazania sprawcy w warunkach określonych w tych przepisach.", SA, OB,
+  "orzeczenie_zakazu_dozywotnio", "ponowne_skazanie_w_warunkach_art_41_par_1a_lub_1aa")
+N("art. 41 § 2", "Sąd może orzec zakaz prowadzenia określonej działalności gospodarczej w razie skazania za przestępstwo popełnione w związku z prowadzeniem takiej działalności, jeżeli dalsze jej prowadzenie zagraża istotnym dobrom chronionym prawem.",
+  SA, UP, "orzeczenie_zakazu_prowadzenia_dzialalnosci_gospodarczej", "skazanie_za_przestepstwo_w_zwiazku_z_dzialalnoscia_gospodarcza zagrozenie_istotnych_dobr_przez_dalsze_prowadzenie")
+N("art. 41a § 1", "Sąd może orzec zakaz przebywania w określonych środowiskach lub miejscach, kontaktowania się z określonymi osobami, zbliżania się do określonych osób lub opuszczania określonego miejsca pobytu bez zgody sądu",
+  SA, UP, "orzeczenie_zakazu_przebywania_kontaktu_zblizania_sie", "skazanie_za_przestepstwo_przeciwko_wolnosci_lub_umyslne_z_uzyciem_przemocy")
+N("art. 41a § 1a", "Sąd na wniosek pokrzywdzonego orzeka zakaz przebywania w określonych środowiskach lub miejscach, kontaktowania się z określonymi osobami, zbliżania się do określonych osób lub opuszczania określonego miejsca pobytu bez zgody sądu",
+  SA, OB, "orzeczenie_zakazu_przebywania_kontaktu_zblizania_sie", "wniosek_pokrzywdzonego skazanie_za_przestepstwo_przeciwko_wolnosci_seksualnej_lub_obyczajnosci")
+N("art. 41a § 2", "Sąd orzeka zakaz przebywania w określonych środowiskach lub miejscach, kontaktowania się z określonymi osobami, zbliżania się do określonych osób lub opuszczania określonego miejsca pobytu bez zgody sądu",
+  SA, OB, "orzeczenie_zakazu_przebywania_kontaktu_zblizania_sie",
+  "skazanie_na_pozbawienie_wolnosci_bez_warunkowego_zawieszenia_za_przestepstwo_przeciwko_wolnosci_seksualnej_lub_obyczajnosci")
+N("art. 41a § 3", "Sąd może orzec zakaz przebywania w określonych środowiskach lub miejscach, kontaktowania się z określonymi osobami, zbliżania się do określonych osób lub opuszczania określonego miejsca pobytu bez zgody sądu dożywotnio",
+  SA, UP, "orzeczenie_zakazu_przebywania_kontaktu_zblizania_sie_dozywotnio", "ponowne_skazanie_w_warunkach_art_41a_par_2")
+N("art. 41a § 4", "Orzekając zakaz zbliżania się do określonych osób, sąd wskazuje odległość od osób chronionych, którą skazany obowiązany jest zachować.", SA, OB,
+  "wskazanie_odleglosci_od_osob_chronionych", "orzeczenie_zakazu_zblizania_sie")
+N("art. 41a § 5", "Orzekając nakaz okresowego opuszczenia lokalu zajmowanego wspólnie z pokrzywdzonym, sąd określa termin jego wykonania.", SA, OB,
+  "okreslenie_terminu_wykonania_nakazu_opuszczenia_lokalu", "orzeczenie_nakazu_opuszczenia_lokalu")
+N("art. 41a § 6", "Zakaz kontaktowania się z określoną osobą obejmuje wszelkie czynności związane z próbą nawiązania kontaktu z osobą chronioną", SK, ZA,
+  "proba_nawiazania_kontaktu_z_osoba_chroniona", "zakaz_kontaktowania_sie_z_okreslona_osoba")
+N("art. 41b § 1", "Sąd może orzec zakaz wstępu na imprezę masową, jeżeli przestępstwo zostało popełnione w związku z taką imprezą lub w razie skazania za występek o charakterze chuligańskim, a udział sprawcy w imprezach masowych zagraża dobrom chronionym prawem.",
+  SA, UP, "orzeczenie_zakazu_wstepu_na_impreze_masowa", "przestepstwo_w_zwiazku_z_impreza_masowa_lub_wystepek_chuliganski udzial_sprawcy_zagraza_dobrom_chronionym")
+N("art. 41b § 4", "Sąd orzeka zakaz wstępu na imprezę masową i obowiązek określony w § 3, w razie ponownego skazania sprawcy za przestępstwo popełnione w związku z imprezą masową.", SA, OB,
+  "orzeczenie_zakazu_wstepu_na_impreze_masowa", "ponowne_skazanie_za_przestepstwo_w_zwiazku_z_impreza_masowa")
+N("art. 41b § 6", "Łączny czas stosowania wobec skazanego obowiązków, określonych w § 3 i 5, nie może przekroczyć okresu orzeczonego wobec skazanego zakazu wstępu na imprezę masową.",
+  SA, ZA, "przekroczenie_okresu_zakazu_wstepu_laczna_dlugoscia_obowiazkow", "obowiazki_z_art_41b_par_3_i_5")
+N("art. 41c § 2", "Sąd może orzec zakaz wstępu do ośrodków gier i uczestnictwa w grach hazardowych, w razie skazania za przestępstwo popełnione w związku z urządzaniem gier hazardowych lub udziałem w nich.",
+  SA, UP, "orzeczenie_zakazu_wstepu_do_osrodkow_gier", "skazanie_za_przestepstwo_w_zwiazku_z_grami_hazardowymi")
+N("art. 42 § 1", "Sąd może orzec zakaz prowadzenia pojazdów określonego rodzaju w razie skazania osoby uczestniczącej w ruchu za przestępstwo przeciwko bezpieczeństwu w komunikacji", SA, UP,
+  "orzeczenie_zakazu_prowadzenia_pojazdow", "skazanie_osoby_uczestniczacej_w_ruchu_za_przestepstwo_przeciwko_bezpieczenstwu_w_komunikacji")
+N("art. 42 § 1a", "Sąd orzeka zakaz prowadzenia wszelkich pojazdów mechanicznych w razie skazania za przestępstwo określone w art. 177 § 2a, art. 178b, art. 178c § 1 pkt 2, art. 178d lub art. 180a.",
+  SA, OB, "orzeczenie_zakazu_prowadzenia_pojazdow", "skazanie_za_przestepstwo_z_art_177_par_2a_178b_178c_178d_lub_180a")
+N("art. 42 § 2", "Sąd orzeka, na okres nie krótszy niż 3 lata, zakaz prowadzenia wszelkich pojazdów albo pojazdów określonego rodzaju", SA, OB,
+  "orzeczenie_zakazu_prowadzenia_pojazdow", "przestepstwo_z_art_42_par_1 sprawca_nietrzezwy_lub_pod_wplywem_srodka_odurzajacego_lub_zbiegl_lub_spozywal_alkohol_po_zdarzeniu", p="srednia")
+N("art. 42 § 3", "Sąd orzeka zakaz prowadzenia wszelkich pojazdów mechanicznych dożywotnio w razie popełnienia przestępstwa określonego w art. 178a § 4 lub art. 244", SA, OB,
+  "orzeczenie_zakazu_prowadzenia_pojazdow_dozywotnio", "przestepstwo_z_art_178a_par_4_lub_art_244_niezastosowanie_sie_do_zakazu brak_wyjatkowego_wypadku_uzasadnionego_szczegolnymi_okolicznosciami", p="srednia")
+N("art. 42 § 4", "Sąd orzeka zakaz prowadzenia wszelkich pojazdów mechanicznych dożywotnio w razie ponownego skazania osoby prowadzącej pojazd mechaniczny w warunkach określonych w § 3.", SA, OB,
+  "orzeczenie_zakazu_prowadzenia_pojazdow_dozywotnio", "ponowne_skazanie_w_warunkach_art_42_par_3")
+N("art. 43 § 2", "Pozbawienie praw publicznych, zakazy i nakaz obowiązują od uprawomocnienia się orzeczenia.", OG, DE, "poczatek_obowiazywania_srodkow_karnych",
+  "uprawomocnienie_sie_orzeczenia")
+N("art. 43 § 2a", "Okres, na który orzeczono zakazy, nie biegnie w czasie odbywania kary pozbawienia wolności, chociażby orzeczonej za inne przestępstwo.", OG, DE,
+  "bieg_okresu_zakazow", "odbywanie_kary_pozbawienia_wolnosci")
+N("art. 43a § 1", "Odstępując od wymierzenia kary, a także w wypadkach wskazanych w ustawie, sąd może orzec świadczenie pieniężne wymienione w art. 39 pkt 7 na rzecz Funduszu Pomocy Pokrzywdzonym oraz Pomocy Postpenitencjarnej",
+  SA, UP, "orzeczenie_swiadczenia_pienieznego", "odstapienie_od_wymierzenia_kary_lub_wypadek_wskazany_w_ustawie")
+N("art. 43a § 2", "sąd orzeka świadczenie pieniężne wymienione w art. 39 pkt 7 na rzecz Funduszu Pomocy Pokrzywdzonym oraz Pomocy Postpenitencjarnej w wysokości co najmniej 5000 złotych", SA, OB,
+  "orzeczenie_swiadczenia_pienieznego", "skazanie_za_przestepstwo_z_katalogu_art_43a_par_2", p="srednia")
+N("art. 43a § 3", "sąd orzeka świadczenie pieniężne wymienione w art. 39 pkt 7 na rzecz Funduszu Pomocy Pokrzywdzonym oraz Pomocy Postpenitencjarnej w wysokości co najmniej 10 000 złotych", SA, OB,
+  "orzeczenie_swiadczenia_pienieznego", "skazanie_za_przestepstwo_z_katalogu_art_43a_par_3", p="srednia")
+N("art. 43b", "Sąd może orzec podanie wyroku do publicznej wiadomości w określony sposób, jeżeli uzna to za celowe", SA, UP, "orzeczenie_podania_wyroku_do_publicznej_wiadomosci",
+  "uznanie_za_celowe brak_naruszenia_interesu_pokrzywdzonego")
+N("art. 43ba § 2", "Sąd może orzec degradację w razie skazania za przestępstwo umyślne, jeżeli rodzaj czynu, sposób i okoliczności jego popełnienia pozwalają przyjąć, że sprawca utracił właściwości wymagane do posiadania stopnia wojskowego.",
+  SA, UP, "orzeczenie_degradacji", "skazanie_za_przestepstwo_umyslne utrata_wlasciwosci_wymaganych_do_posiadania_stopnia_wojskowego")
+N("art. 43c", "zawiadamia o tym właściwy sąd rodzinny", SA, OB, "zawiadomienie_sadu_rodzinnego",
+  "celowosc_pozbawienia_lub_ograniczenia_praw_rodzicielskich_lub_opiekunczych przestepstwo_na_szkode_maloletniego_lub_we_wspoldzialaniu_z_nim")
+N("art. 44 § 1", "Sąd orzeka przepadek przedmiotów pochodzących bezpośrednio z przestępstwa.", SA, OB, "orzeczenie_przepadku_przedmiotow", "przedmioty_pochodzace_bezposrednio_z_przestepstwa")
+N("art. 44 § 2", "Sąd może orzec, a w wypadkach wskazanych w ustawie orzeka, przepadek przedmiotów, które służyły lub były przeznaczone do popełnienia przestępstwa.", SA, UP,
+  "orzeczenie_przepadku_narzedzi_przestepstwa", "przedmioty_sluzace_lub_przeznaczone_do_popelnienia_przestepstwa")
+N("art. 44 § 3", "sąd zamiast przepadku może orzec nawiązkę na rzecz Skarbu Państwa", SA, UP, "orzeczenie_nawiazki_zamiast_przepadku",
+  "przepadek_z_art_44_par_2_niewspolmierny_do_wagi_czynu")
+N("art. 44 § 4", "sąd może orzec przepadek równowartości przedmiotów pochodzących bezpośrednio z przestępstwa lub przedmiotów, które służyły lub były przeznaczone do popełnienia przestępstwa", SA, UP,
+  "orzeczenie_przepadku_rownowartosci", "przepadek_przedmiotow_niemozliwy")
+N("art. 44 § 5", "Przepadku przedmiotów określonych w § 1 lub 2 nie orzeka się, jeżeli podlegają one zwrotowi pokrzywdzonemu lub innemu uprawnionemu podmiotowi.", SA, ZA,
+  "orzeczenie_przepadku_przedmiotow", "przedmioty_podlegaja_zwrotowi_pokrzywdzonemu_lub_uprawnionemu")
+N("art. 44 § 6", "sąd może orzec, a w wypadkach przewidzianych w ustawie orzeka, ich przepadek", SA, UP, "orzeczenie_przepadku_przedmiotow_zakazanych",
+  "skazanie_za_naruszenie_zakazu_wytwarzania_posiadania_obrotu_lub_przewozu_okreslonych_przedmiotow")
+N("art. 44 § 7", "ich przepadek można orzec tylko w wypadkach przewidzianych w ustawie", SA, ZA, "orzeczenie_przepadku_przedmiotow_niebedacych_wlasnoscia_sprawcy",
+  "przedmioty_z_art_44_par_2_lub_6_nie_sa_wlasnoscia_sprawcy brak_przepisu_ustawy_przewidujacego_przepadek")
+N("art. 44a § 1", "sąd może orzec przepadek przedsiębiorstwa stanowiącego własność sprawcy albo jego równowartości, jeżeli przedsiębiorstwo służyło do popełnienia tego przestępstwa lub ukrycia osiągniętej z niego korzyści.",
+  SA, UP, "orzeczenie_przepadku_przedsiebiorstwa", "skazanie_za_przestepstwo_z_korzyscia_majatkowa_znacznej_wartosci przedsiebiorstwo_sprawcy_sluzylo_do_przestepstwa_lub_ukrycia_korzysci")
+N("art. 44a § 4", "Przepadku, o którym mowa w § 1 i 2, nie orzeka się, jeżeli byłoby to niewspółmierne do wagi popełnionego przestępstwa", SA, ZA,
+  "orzeczenie_przepadku_przedsiebiorstwa", "przepadek_niewspolmierny_do_wagi_przestepstwa_stopnia_zawinienia_lub_motywacji_wlasciciela", p="srednia")
+N("art. 44a § 5", "Przepadku, o którym mowa w § 1 i 2, nie orzeka się, jeżeli szkoda wyrządzona przestępstwem lub wartość ukrytej korzyści nie jest znaczna wobec rozmiaru działalności przedsiębiorstwa.",
+  SA, ZA, "orzeczenie_przepadku_przedsiebiorstwa", "szkoda_lub_ukryta_korzysc_nieznaczna_wobec_rozmiaru_dzialalnosci_przedsiebiorstwa")
+N("art. 44b § 1", "sąd może orzec przepadek pojazdu mechanicznego prowadzonego przez sprawcę w ruchu lądowym, wodnym lub powietrznym", SA, UP,
+  "orzeczenie_przepadku_pojazdu_mechanicznego", "skazanie_za_przestepstwo_z_art_178a_178c_178d_lub_244_niezastosowanie_sie_do_zakazu", p="srednia")
+N("art. 44b § 1a", "sąd orzeka przepadek pojazdu mechanicznego prowadzonego przez sprawcę w ruchu lądowym, wodnym lub powietrznym, chyba że zachodzi wyjątkowy wypadek, uzasadniony szczególnymi okolicznościami.",
+  SA, OB, "orzeczenie_przepadku_pojazdu_mechanicznego", "skazanie_za_przestepstwo_z_art_178a_178c_178d_zawartosc_alkoholu_co_najmniej_1_5_promila brak_wyjatkowego_wypadku_uzasadnionego_szczegolnymi_okolicznosciami", p="srednia")
+N("art. 44b § 5 pkt 1", "w czasie popełnienia przestępstwa pojazd mechaniczny nie stanowił wyłącznej własności sprawcy", SA, ZA, "orzeczenie_przepadku_pojazdu_mechanicznego",
+  "pojazd_nie_stanowil_wylacznej_wlasnosci_sprawcy")
+N("art. 44b § 5 pkt 2", "orzeczenie przepadku pojazdu mechanicznego nie jest możliwe lub celowe, w szczególności z uwagi na jego zbycie albo utratę przez sprawcę, zniszczenie lub znaczne uszkodzenie", SA, ZA,
+  "orzeczenie_przepadku_pojazdu_mechanicznego", "przepadek_niemozliwy_lub_niecelowy")
+N("art. 44b § 6", "sąd orzeka, a w wypadku, o którym mowa w § 5 pkt 2 – może orzec nawiązkę na rzecz Skarbu Państwa w wysokości od 5000 do 500 000 złotych", SA, OB,
+  "orzeczenie_nawiazki_na_rzecz_skarbu_panstwa", "przepadek_pojazdu_wylaczony_z_art_44b_par_5", p="srednia", u="Obowiązek w pkt 1, uprawnienie w pkt 2; ujęte łącznie.")
