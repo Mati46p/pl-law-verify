@@ -2,10 +2,10 @@
 
 ## Phase 1: Usunięcie Z3 i odchudzenie Lean
 
-- [ ] T001 Kandydaci na konflikt w czystym Pythonie (zastępuje `tools/z3_check.py`), test równości wyniku na `results/z3/lacznie.json`
-- [ ] T002 Usunąć `requirements-z3.txt`, importy z3, zaktualizować testy `tools/tests/test_z3_katalog.py`
-- [ ] T003 Generator `Norms*.lean` bez twierdzeń per przypadek; `zrodlo` w eksporcie `/prawo` na `mechaniczne`
-- [ ] T004 Pomiar czasu `lake build` przed/po, README sekcja Ograniczenia
+- [x] T001 Kandydaci na konflikt w czystym Pythonie (zastępuje `tools/z3_check.py`), test równości wyniku na `results/z3/lacznie.json`
+- [x] T002 Usunąć `requirements-z3.txt`, importy z3, zaktualizować testy `tools/tests/test_z3_katalog.py`
+- [x] T003 Generator `Norms*.lean` bez twierdzeń per przypadek; `zrodlo` w eksporcie `/prawo` na `mechaniczne`
+- [x] T004 Pomiar czasu `lake build` przed/po, README sekcja Ograniczenia
 
 ## Phase 2: Benchmark sprzeczności
 

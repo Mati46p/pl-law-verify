@@ -12,7 +12,7 @@ import extract_norms  # noqa: E402
 import gen_norms_lean  # noqa: E402
 import normy_kodeksy  # noqa: E402
 import waliduj_normy  # noqa: E402
-import z3_check  # noqa: E402
+import kandydaci as z3_check  # noqa: E402
 
 
 def norma(i, przepis, mod, pod, czyn, warunki=(), pewnosc="wysoka"):

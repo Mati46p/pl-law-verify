@@ -8,7 +8,8 @@ zachodzić (`brak_X` w słowniku), `wyjatkiOd` to numery norm, od których ta no
 
 `konflikt` jest definicją świadka: dla pary norm i konkretnego świata (listy prawdziwych faktów)
 sprawdza, że obie normy są spełnione naraz, a ich modalności przeczą sobie. To nie jest dowód,
-że prawo jest sprzeczne, tylko dowód, że kandydat z `tools/z3_check.py` ma świadka.
+że prawo jest sprzeczne, tylko definicja świadka. Kandydatów liczy silnik w Pythonie
+(`tools/kandydaci.py`); moduły `Norms*.lean` to typy danych bez twierdzeń per przypadek.
 -/
 
 namespace PlLaw
@@ -56,7 +57,7 @@ def stosuje (wszystkie : List Norma) (swiat : List Nat) (n : Norma) : Bool :=
   spelnione swiat n
     && wszystkie.all (fun e => (!e.wyjatkiOd.contains n.id && !e.szczegolnaWobec.contains n.id) || !spelnione swiat e)
 
-/-- Konflikt z uwzględnieniem wyjątków i lex specialis (tak liczy `tools/z3_check.py`). -/
+/-- Konflikt z uwzględnieniem wyjątków i lex specialis (tak liczy `tools/kandydaci.py`). -/
 def konfliktPelny (wszystkie : List Norma) (a b : Norma) (swiat : List Nat) : Bool :=
   a.podmiot == b.podmiot && a.czynnosc == b.czynnosc && przeciwne a.modalnosc b.modalnosc
     && stosuje wszystkie swiat a && stosuje wszystkie swiat b

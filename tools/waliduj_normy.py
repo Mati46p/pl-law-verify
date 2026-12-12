@@ -24,7 +24,7 @@ KAT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, KAT)
 import extract_norms  # noqa: E402
 import normy_kodeksy  # noqa: E402
-import z3_check  # noqa: E402
+import kandydaci as z3_check  # noqa: E402
 
 KORZEN = os.path.dirname(KAT)
 

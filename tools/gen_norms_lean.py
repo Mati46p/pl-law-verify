@@ -3,8 +3,8 @@
 Uzycie: python tools/gen_norms_lean.py
 Wejscie: data/norms/kc_535_602.json, data/norms/slownik.json, results/norm_candidates.json
 Wyjscie: PlLaw/NormsKC.lean - definicje norm, lista `normyKC` oraz dla kazdego kandydata N:
-  klasa `sprzecznosc`: def swiat_N, theorem konflikt_N i konfliktPelny_N (z wyjatkami i lex specialis) = true;
-  klasy pozorne: theorem konfliktSurowy_N (= true) i pozorny_N (konfliktPelny = false, `decide`). Bez `sorry`.
+  tylko typy danych (definicje norm i lista `normyKC`); bez twierdzen per przypadek (Refs #60): kandydaci i ich klasy
+  liczy silnik w Pythonie (tools/kandydaci.py), eksport /prawo oznacza je `zrodlo: mechaniczne`. Bez `sorry`.
 Numeracja: id normy = indeks w pliku; podmioty, czynnosci i fakty = indeks w liscie posortowanej.
 """
 import json
@@ -40,7 +40,7 @@ OPISY_MODULOW = {_k["przestrzen"]: _k["nazwa"] for _k in normy_kodeksy.KODEKSY}
 
 
 def generuj(normy: list[dict], kandydaci: list[dict], przestrzen: str = "PlLaw", zrodlo: str = "kc_535_602.json") -> str:
-    # normy sporne sa poza swiatem Z3 (z3_check.kandydaci), wiec i poza modulem Lean
+    # normy sporne sa poza silnikiem kandydatow (kandydaci.kandydaci), wiec i poza modulem Lean
     normy = [n for n in normy if n.get("pewnosc") != "sporna"]
     podmioty = sorted({n["podmiot"] for n in normy})
     czynnosci = sorted({n["czynnosc"] for n in normy})
@@ -70,19 +70,6 @@ def generuj(normy: list[dict], kandydaci: list[dict], przestrzen: str = "PlLaw",
             else "Wszystkie normy KC art. 535–602 (kolejność jak w data/norms/kc_535_602.json).")
     L += ["", f"/-- {opis} -/",
           "def normyKC : List Norma :=\n  [" + ",\n   ".join(ident(n["id"]) for n in normy) + "]", ""]
-    for k, c in enumerate(kandydaci, 1):
-        swiat = [fi[x] for x, val in c["model"].items() if val]
-        L.append(f"/-- Świat dla kandydata {k} ({c['klasa']}): {c['a']} vs {c['b']} ({c['czynnosc']}). Prawdziwe fakty: "
-                 + ", ".join(x for x, val in c["model"].items() if val) + ". -/")
-        L.append(f"def swiat_{k} : List Nat := {swiat}")
-        pa, pb = ident(c["a"]), ident(c["b"])
-        if c["klasa"] == "sprzecznosc":
-            L.append(f"theorem konflikt_{k} : konflikt {pa} {pb} swiat_{k} = true := by decide")
-            L.append(f"theorem konfliktPelny_{k} : konfliktPelny normyKC {pa} {pb} swiat_{k} = true := by decide")
-        else:   # pozorna: surowy konflikt jest, po uwzglednieniu wyjatku / lex specialis znika
-            L.append(f"theorem konfliktSurowy_{k} : konflikt {pa} {pb} swiat_{k} = true := by decide")
-            L.append(f"theorem pozorny_{k} : konfliktPelny normyKC {pa} {pb} swiat_{k} = false := by decide")
-        L.append("")
     L.append(f"end {przestrzen}")
     return "\n".join(L) + "\n"
 
@@ -94,7 +81,7 @@ def main() -> None:
         kod = generuj(normy, kand, przestrzen, zrodlo)
         with open(os.path.join(KORZEN, *plik_lean.split("/")), "w", encoding="utf-8", newline="\n") as f:
             f.write(kod)
-        print(f"{plik_lean}: normy: {len(normy)}, twierdzenia: {len(kand)}")
+        print(f"{plik_lean}: normy: {len(normy)}, kandydaci (poza Lean): {len(kand)}")
 
 
 if __name__ == "__main__":

@@ -49,13 +49,13 @@ Wspólny indeks orzeczeń z trzech zbiorów (deduplikacja po sygnaturze, dacie i
 Co dowodzi Lean (jądro sprawdza twierdzenia, nie zaufanie do skryptu):
 
 - struktura danych po parserze: odesłania wskazują jednostki istniejące i nieuchylone, id jednostek są unikalne, graf odesłań nie ma cykli;
-- konflikty i pozorne konflikty dla norm KC typowanych w `data/norms/` (moduły `PlLaw.NormsKC`, `PlLaw.NormsKCUmowy`): `konfliktPelny_N` (sprzeczność) i `pozorny_N` (wyjątek albo lex specialis).
+- definicję świadka konfliktu (`konflikt`, `konfliktPelny` w `PlLaw.Norms`); moduły `Norms*.lean` to typy danych norm bez twierdzeń per przypadek (Refs #60), więc konflikty norm nie są dowodzone w Lean.
 
 Czego Lean nie dowodzi:
 
 - poprawności parsera HTML/PDF ani OCR: twierdzenia dotyczą danych, które parser wyprodukował, nie zgodności z oryginałem;
 - poprawności typowania norm (podmiot, modalność, warunki, wyjątki): typowanie jest ręczne albo modelowe, Lean sprawdza dopiero jego skutki;
-- Z3 poza jądrem zaufania: kandydatów na sprzeczność znajduje solver, Lean potwierdza ich świat (`decide`), ale sam wybór kandydatów nie jest dowodem;
+- konflikty i pozorne konflikty norm (wyjątek, lex specialis): znajduje je silnik w czystym Pythonie (`tools/kandydaci.py`; warunki norm to koniunkcje atomów, konflikt to fakt wymagany i zaprzeczony naraz). Wynik jest mechaniczny, nie dowodem Lean, a trafność zależy od typowania norm; Z3 nie jest już używany;
 - tylko tekst pierwotny aktów, bez zmian i orzecznictwa (#19).
 
 Pole `zrodlo` wniosku i sprzeczności w eksporcie `/prawo`:
@@ -63,7 +63,7 @@ Pole `zrodlo` wniosku i sprzeczności w eksporcie `/prawo`:
 | Wartość | Znaczenie |
 |---|---|
 | `dowod_lean` | jest twierdzenie Lean sprawdzone jądrem (nazwa w `twierdzenieLean`) |
-| `mechaniczne` | sprawdzone skryptem (parser, Z3), bez twierdzenia Lean |
+| `mechaniczne` | sprawdzone skryptem (parser, silnik kandydatów), bez twierdzenia Lean; tak oznaczone są wszystkie konflikty norm |
 | `odczyt` | heurystyka albo model; zarezerwowane |
 
 ## Uruchomienie

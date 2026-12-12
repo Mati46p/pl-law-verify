@@ -697,19 +697,4 @@ def normyKC : List Norma :=
    n_kpc_752_6_1,
    n_kpc_752_6_2]
 
-/-- Świat dla kandydata 1 (pozorna_wyjatek): kpc-731-0 vs kpc-731-0~2 (udzielenie_zabezpieczenia_zmierzajacego_do_zaspokojenia_roszczenia). Prawdziwe fakty: ustawa_dopuszcza_zaspokojenie_w_zabezpieczeniu. -/
-def swiat_1 : List Nat := [67]
-theorem konfliktSurowy_1 : konflikt n_kpc_731_0 n_kpc_731_0__2 swiat_1 = true := by decide
-theorem pozorny_1 : konfliktPelny normyKC n_kpc_731_0 n_kpc_731_0__2 swiat_1 = false := by decide
-
-/-- Świat dla kandydata 2 (pozorna_wyjatek): kpc-733-1~2 vs kpc-733-2 (wyznaczenie_terminu_przekraczajacego_dwa_tygodnie). Prawdziwe fakty: zabezpieczenie_przed_wszczeciem_postepowania, zabezpieczenie_w_formie_miesiecznego_swiadczenia_na_utrzymanie. -/
-def swiat_2 : List Nat := [92, 98]
-theorem konfliktSurowy_2 : konflikt n_kpc_733_1__2 n_kpc_733_2 swiat_2 = true := by decide
-theorem pozorny_2 : konfliktPelny normyKC n_kpc_733_1__2 n_kpc_733_2 swiat_2 = false := by decide
-
-/-- Świat dla kandydata 3 (pozorna_wyjatek): kpc-741-1~2 vs kpc-741-1~3 (wniesienie_zazalenia_na_postanowienie_sadu_drugiej_instancji_o_udzieleniu_zabezpieczenia). Prawdziwe fakty: postanowienie_sadu_drugiej_instancji_o_udzieleniu_zabezpieczenia, postanowienie_wydane_w_wyniku_rozpoznania_zazalenia_na_postanowienie_sadu_pierwszej_instancji. -/
-def swiat_3 : List Nat := [31, 34]
-theorem konfliktSurowy_3 : konflikt n_kpc_741_1__2 n_kpc_741_1__3 swiat_3 = true := by decide
-theorem pozorny_3 : konfliktPelny normyKC n_kpc_741_1__2 n_kpc_741_1__3 swiat_3 = false := by decide
-
 end PlLaw.KPC

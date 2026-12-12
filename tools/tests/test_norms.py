@@ -10,7 +10,7 @@ sys.path.insert(0, TOOLS)
 import extract_norms  # noqa: E402
 import gen_norms_lean  # noqa: E402
 import probka_norm  # noqa: E402
-import z3_check  # noqa: E402
+import kandydaci as z3_check  # noqa: E402
 
 HTML = os.path.join(KORZEN, "samples", "2024_1061.html")
 MODALNOSCI = {"obowiazek", "zakaz", "uprawnienie", "definicja", "kompetencja"}
@@ -140,9 +140,9 @@ class TestLean(unittest.TestCase):
         self.assertNotIn("sorry", kod)
         with open(os.path.join(KORZEN, "PlLaw", "NormsKC.lean"), encoding="utf-8") as f:
             self.assertEqual(kod, f.read())
-        kand = wczytaj("results", "norm_candidates.json")
-        self.assertEqual(kod.count("theorem konflikt_"), sum(k["klasa"] == "sprzecznosc" for k in kand))
-        self.assertEqual(kod.count("theorem pozorny_"), sum(k["klasa"] != "sprzecznosc" for k in kand))
+        self.assertNotIn("theorem ", kod)   # bez twierdzen per przypadek (Refs #60)
+        self.assertNotIn("swiat_", kod)
+        self.assertIn("def normyKC", kod)
 
 
 if __name__ == "__main__":

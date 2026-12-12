@@ -117,8 +117,8 @@ def url_lean(eli, commit_hash, korzen):
 
 
 # Etykieta `zrodlo` kazdego wniosku (kontrakt: docs/kontrakt-prawo.md):
-#   dowod_lean  - jest twierdzenie Lean sprawdzone jadrem (faults_broken, dead_faults, dup_k, konfliktPelny_N, pozorny_N);
-#   mechaniczne - sprawdzone skryptem (parser, Z3) bez twierdzenia Lean;
+#   dowod_lean  - jest twierdzenie Lean sprawdzone jadrem (faults_broken, dead_faults, dup_k);
+#   mechaniczne - sprawdzone skryptem (parser, silnik kandydatow tools/kandydaci.py) bez twierdzenia Lean;
 #   odczyt      - heurystyka albo model (nieuzywane przez biezace kategorie, zarezerwowane).
 ZRODLO_RODZAJU = {
     "odeslanie_do_nieistniejacej_jednostki": "dowod_lean",

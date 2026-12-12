@@ -727,29 +727,4 @@ def normyKC : List Norma :=
    n_prd_30_3,
    n_prd_30_3b]
 
-/-- Świat dla kandydata 1 (pozorna_wyjatek): prd-24-7p1 vs prd-24-8p1 (wyprzedzanie_pojazdu_silnikowego_przy_wierzcholku_wzniesienia). Prawdziwe fakty: dojezdzanie_do_wierzcholka_wzniesienia, jezdnia_jednokierunkowa, wyprzedzanie_pojazdu_silnikowego_jadacego_po_jezdni. -/
-def swiat_1 : List Nat := [8, 19, 118]
-theorem konfliktSurowy_1 : konflikt n_prd_24_7p1 n_prd_24_8p1 swiat_1 = true := by decide
-theorem pozorny_1 : konfliktPelny normyKC n_prd_24_7p1 n_prd_24_8p1 swiat_1 = false := by decide
-
-/-- Świat dla kandydata 2 (pozorna_wyjatek): prd-24-7p1 vs prd-24-8p2 (wyprzedzanie_pojazdu_silnikowego_przy_wierzcholku_wzniesienia). Prawdziwe fakty: dojezdzanie_do_wierzcholka_wzniesienia, jezdnia_dwukierunkowa_z_wyznaczonymi_pasami, wyprzedzanie_pojazdu_silnikowego_jadacego_po_jezdni. -/
-def swiat_2 : List Nat := [8, 18, 118]
-theorem konfliktSurowy_2 : konflikt n_prd_24_7p1 n_prd_24_8p2 swiat_2 = true := by decide
-theorem pozorny_2 : konfliktPelny normyKC n_prd_24_7p1 n_prd_24_8p2 swiat_2 = false := by decide
-
-/-- Świat dla kandydata 3 (pozorna_wyjatek): prd-24-7p2 vs prd-24-8p1b (wyprzedzanie_pojazdu_silnikowego_na_zakrecie_oznaczonym). Prawdziwe fakty: jezdnia_jednokierunkowa, wyprzedzanie_pojazdu_silnikowego_jadacego_po_jezdni, zakret_oznaczony_znakami_ostrzegawczymi. -/
-def swiat_3 : List Nat := [19, 118, 130]
-theorem konfliktSurowy_3 : konflikt n_prd_24_7p2 n_prd_24_8p1b swiat_3 = true := by decide
-theorem pozorny_3 : konfliktPelny normyKC n_prd_24_7p2 n_prd_24_8p1b swiat_3 = false := by decide
-
-/-- Świat dla kandydata 4 (pozorna_wyjatek): prd-24-7p3 vs prd-24-9 (wyprzedzanie_pojazdu_silnikowego_na_skrzyzowaniu). Prawdziwe fakty: skrzyzowanie, wyprzedzanie_pojazdu_silnikowego_jadacego_po_jezdni, wyprzedzany_pojazd_sygnalizuje_zamiar_skrecenia. -/
-def swiat_4 : List Nat := [87, 118, 122]
-theorem konfliktSurowy_4 : konflikt n_prd_24_7p3 n_prd_24_9 swiat_4 = true := by decide
-theorem pozorny_4 : konfliktPelny normyKC n_prd_24_7p3 n_prd_24_9 swiat_4 = false := by decide
-
-/-- Świat dla kandydata 5 (pozorna_wyjatek): prd-24-13 vs prd-24-14 (wyprzedzanie_pojazdu_samochodowego_przez_pojazd_n2_lub_n3_na_autostradzie_i_ekspresowej). Prawdziwe fakty: autostrada_lub_ekspresowa_z_dwoma_pasami_na_kierunek, kierujacy_pojazdem_kategorii_n2_lub_n3, wyprzedzany_pojazd_wykonuje_prace_porzadkowe_remontowe_lub_modernizacyjne_z_zoltymi_sygnalami. -/
-def swiat_5 : List Nat := [4, 25, 124]
-theorem konfliktSurowy_5 : konflikt n_prd_24_13 n_prd_24_14 swiat_5 = true := by decide
-theorem pozorny_5 : konfliktPelny normyKC n_prd_24_13 n_prd_24_14 swiat_5 = false := by decide
-
 end PlLaw.PRD

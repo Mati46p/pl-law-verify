@@ -1243,24 +1243,4 @@ def normyKC : List Norma :=
    n_kc_602_1b,
    n_kc_602_2]
 
-/-- Świat dla kandydata 1 (pozorna_wyjatek): kc-558-1 vs kc-558-1b (modyfikacja_odpowiedzialnosci_z_rekojmi). Prawdziwe fakty: kupujacy_konsument, umowa_sprzedazy. -/
-def swiat_1 : List Nat := [30, 119]
-theorem konfliktSurowy_1 : konflikt n_kc_558_1 n_kc_558_1b swiat_1 = true := by decide
-theorem pozorny_1 : konfliktPelny normyKC n_kc_558_1 n_kc_558_1b swiat_1 = false := by decide
-
-/-- Świat dla kandydata 2 (pozorna_lex_specialis): kc-558-1 vs kc-584-1 (modyfikacja_odpowiedzialnosci_z_rekojmi). Prawdziwe fakty: sprzedaz_na_raty, umowa_sprzedazy. -/
-def swiat_2 : List Nat := [105, 119]
-theorem konfliktSurowy_2 : konflikt n_kc_558_1 n_kc_584_1 swiat_2 = true := by decide
-theorem pozorny_2 : konfliktPelny normyKC n_kc_558_1 n_kc_584_1 swiat_2 = false := by decide
-
-/-- Świat dla kandydata 3 (pozorna_lex_specialis): kc-560-1b vs kc-560-4 (odstapienie_od_umowy_z_powodu_wady). Prawdziwe fakty: rzecz_ma_wade, umowa_sprzedazy, wada_nieistotna. -/
-def swiat_3 : List Nat := [77, 119, 129]
-theorem konfliktSurowy_3 : konflikt n_kc_560_1b n_kc_560_4 swiat_3 = true := by decide
-theorem pozorny_3 : konfliktPelny normyKC n_kc_560_1b n_kc_560_4 swiat_3 = false := by decide
-
-/-- Świat dla kandydata 4 (pozorna_lex_specialis): kc-560-4 vs kc-568-3 (odstapienie_od_umowy_z_powodu_wady). Prawdziwe fakty: rzecz_ma_wade, umowa_sprzedazy, w_terminach_z_art_568_par_2, wada_nieistotna. -/
-def swiat_4 : List Nat := [77, 119, 125, 129]
-theorem konfliktSurowy_4 : konflikt n_kc_560_4 n_kc_568_3 swiat_4 = true := by decide
-theorem pozorny_4 : konfliktPelny normyKC n_kc_560_4 n_kc_568_3 swiat_4 = false := by decide
-
 end PlLaw
