@@ -76,16 +76,17 @@ def napraw_laczenie_linii():
     TextLine._spacja_zalatana = True
 
 
-def uruchom_ocr(akty: list[str], zrodlo=None, wyjscie=None):
+def uruchom_ocr(akty: list[str], zrodlo=None, wyjscie=None, tabele=False):
     import numpy as np
     import pypdfium2 as pdfium
     from paddleocr import PPStructureV3
     napraw_laczenie_linii()
 
+    # bez rozpoznawania tabel tekst regionow "table" zostaje pusty (takze zwykle akapity w takim regionie)
     pipe = PPStructureV3(
         lang="pl",
         use_doc_orientation_classify=True, use_doc_unwarping=False,
-        use_textline_orientation=False, use_table_recognition=False,
+        use_textline_orientation=False, use_table_recognition=tabele,
         use_formula_recognition=False, use_chart_recognition=False, use_seal_recognition=False,
         use_region_detection=True, enable_mkldnn=False,
     )
@@ -160,11 +161,12 @@ def main():
     ap.add_argument("--zrodlo", help="katalog z PDF (domyslnie data/pdf)")
     ap.add_argument("--wyjscie", help="katalog wyniku (domyslnie data/ocr_uklad)")
     ap.add_argument("--wszystkie", action="store_true", help="wszystkie PDF z --zrodlo")
+    ap.add_argument("--tabele", action="store_true", help="rozpoznawaj tabele (bez tego tekst regionow table ginie)")
     a = ap.parse_args()
     zr = Path(a.zrodlo) if a.zrodlo else None
     akty = sorted(p.stem for p in zr.glob("*.pdf")) if a.wszystkie and zr else a.akty.split(",")
     if a.tryb == "ocr":
-        uruchom_ocr(akty, zr, Path(a.wyjscie) if a.wyjscie else None)
+        uruchom_ocr(akty, zr, Path(a.wyjscie) if a.wyjscie else None, a.tabele)
     else:
         mierz(akty)
 
