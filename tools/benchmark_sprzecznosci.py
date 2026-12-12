@@ -4,13 +4,17 @@ Zrodlo: data/norms/kc_*.json i kp_czas_pracy.json (bez slownikow i szkicow). See
 Warianty:
   - latwy_odwrocenie: kopia normy z odwrocona modalnoscia (obowiazek/uprawnienie -> zakaz, zakaz -> obowiazek),
     ta sama czynnosc i podmiot;
-  - latwy_usuniety_wyjatek: z pliku znika norma-wyjatek (wyjatki_od niepuste), wiec pozorny konflikt
+  - latwy_usuniety_wyjatek: z pliku znika norma-wyjatek (albo norma z pary traci deklaracje `wyjatki_od`), wiec pozorny konflikt
     (klasa pozorna_wyjatek w bazie) staje sie sprzecznoscia;
   - trudny_czynnosc: kopia z odwrocona modalnoscia i ZMIENIONA nazwa czynnosci o tym samym sensie;
   - trudny_podmiot: jw., zmieniona nazwa podmiotu.
 Kazde wstrzykniecie liczone osobno (baza pliku + jedno wstrzykniecie). Wykryty = kandydat klasy `sprzecznosc`
 o parze z klucza. Precyzja = trafne / wszystkie nowe kandydaty `sprzecznosc` wywolane wstrzyknieciem.
-Uzycie: python tools/benchmark_sprzecznosci.py [--seed N]
+Parowanie: domyslnie identyczna czynnosc i podmiot; `--emb` dodaje parowanie przez embeddingi (T012), a `--progi`
+liczy krzywa recall/precyzja dla listy progow (progi czynnosci, przy stalym progu podmiotu `--prog-podmiotu`); `--prog` to prog czynnosci wyniku glownego.
+Klucz `latwy_usuniety_wyjatek`: usuwane sa normy-wyjatki SPOZA pary; gdy wyjatkiem jest norma z pary, zdejmowana jest tylko jej deklaracja `wyjatki_od` (usuniecie normy zmienialoby pare). Para
+wchodzi do klucza tylko gdy po usunieciu silnik widzi `sprzecznosc` (inaczej, np. lex specialis, klucz bylby falszywy).
+Uzycie: python tools/benchmark_sprzecznosci.py [--seed N] [--emb [--prog 0.96] [--progi 0.93,0.95,0.96,0.97,0.98]]
 Wyniki: data/benchmark/wstrzykniecia.json (klucz), results/benchmark_sprzecznosci.json.
 """
 import argparse
@@ -59,8 +63,16 @@ def synonim(nazwa: str, slownik: dict[str, str]) -> str:
     return "_".join(reversed(czesci)) + "_inaczej"
 
 
-def klucze_sprzecznosci(normy: list[dict]) -> set[frozenset]:
-    return {frozenset((k["a"], k["b"])) for k in kd.kandydaci(copy.deepcopy(normy)) if k["klasa"] == "sprzecznosc"}
+def klucze_sprzecznosci(normy: list[dict], pod=None) -> set[frozenset]:
+    return {frozenset((k["a"], k["b"])) for k in kd.kandydaci(copy.deepcopy(normy), pod) if k["klasa"] == "sprzecznosc"}
+
+
+def zastosuj_usuniecie(normy: list[dict], usun: list[str], zdjete: list[str]) -> list[dict]:
+    wynik = [copy.deepcopy(n) for n in normy if n["id"] not in set(usun)]
+    for n in wynik:
+        if n["id"] in set(zdjete):
+            n["wyjatki_od"] = []
+    return wynik
 
 
 def generuj(seed: int = 2026) -> list[dict]:
@@ -102,9 +114,15 @@ def generuj(seed: int = 2026) -> list[dict]:
             if k["klasa"] != "pozorna_wyjatek":
                 continue
             ids = {k["a"], k["b"]}
-            usun = [e["id"] for e in normy if set(e["wyjatki_od"]) & ids]
+            # wyjatki spoza pary znikaja; norma z pary, ktora jest wyjatkiem od drugiej, traci tylko deklaracje `wyjatki_od`
+            usun = [e["id"] for e in normy if set(e["wyjatki_od"]) & ids and e["id"] not in ids]
+            zdjete = [e["id"] for e in normy if set(e["wyjatki_od"]) & ids and e["id"] in ids]
+            po = zastosuj_usuniecie(normy, usun, zdjete)
+            if ids not in [{x["a"], x["b"]} for x in kd.kandydaci(po) if x["klasa"] == "sprzecznosc"]:
+                continue   # po usunieciu para to nie sprzecznosc (np. lex specialis): klucz bylby falszywy
             wst.append({"id": f"bm-{len(wst):03d}", "wariant": "latwy_usuniety_wyjatek", "trudnosc": "latwy",
-                        "plik": plik, "zrodlo": sorted(ids), "usuniete": usun, "oczekiwane": [sorted(ids)]})
+                        "plik": plik, "zrodlo": sorted(ids), "usuniete": usun, "zdjete_wyjatki_od": zdjete,
+                        "oczekiwane": [sorted(ids)]})
     return wst
 
 
@@ -116,17 +134,17 @@ def miary(wiersze: list[dict]) -> dict:
             "nowych_sprzecznosci": wsz, "trafnych": tp, "precyzja": round(tp / wsz, 3) if wsz else None}
 
 
-def ocen(wst: list[dict]) -> dict:
+def ocen(wst: list[dict], pod=None) -> dict:
     dane = wczytaj()
-    bazowe = {p: klucze_sprzecznosci(ns) for p, ns in dane.items()}
+    bazowe = {p: klucze_sprzecznosci(ns, pod) for p, ns in dane.items()}
     wyniki = []
     for w in wst:
         normy = copy.deepcopy(dane[w["plik"]])
         if "wstrzykniete" in w:
             normy.append(copy.deepcopy(w["wstrzykniete"]))
         else:
-            normy = [n for n in normy if n["id"] not in set(w["usuniete"])]
-        nowe = klucze_sprzecznosci(normy) - bazowe[w["plik"]]
+            normy = zastosuj_usuniecie(normy, w["usuniete"], w.get("zdjete_wyjatki_od", []))
+        nowe = klucze_sprzecznosci(normy, pod) - bazowe[w["plik"]]
         oczek = {frozenset(p) for p in w["oczekiwane"]}
         wyniki.append({"id": w["id"], "wariant": w["wariant"], "trudnosc": w["trudnosc"],
                        "wykryty": oczek <= nowe, "trafne": len(oczek & nowe), "nowe_sprzecznosci": len(nowe)})
@@ -143,14 +161,36 @@ def ocen(wst: list[dict]) -> dict:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--seed", type=int, default=2026)
+    ap.add_argument("--emb", action="store_true", help="parowanie przez embeddingi (T012)")
+    ap.add_argument("--prog", type=float, default=kd.PROG_CZYNNOSCI, help="prog czynnosci wyniku glownego (przy --emb)")
+    ap.add_argument("--prog-podmiotu", type=float, default=kd.PROG_PODMIOTU)
+    ap.add_argument("--progi", default="", help="lista progow do krzywej, np. 0.8,0.85,0.9,0.95")
+    ap.add_argument("--out", default=os.path.join(KORZEN, "results", "benchmark_sprzecznosci.json"))
     a = ap.parse_args()
     wst = generuj(a.seed)
     kd.zapisz(os.path.join(KORZEN, "data", "benchmark", "wstrzykniecia.json"), wst)
-    wynik = ocen(wst)
+    pod, emb = None, None
+    if a.emb:
+        emb = kd.Embedder()
+        pod = kd.Podobienstwo(emb, a.prog, a.prog_podmiotu)
+    wynik = ocen(wst, pod)
     wynik["seed"] = a.seed
-    kd.zapisz(os.path.join(KORZEN, "results", "benchmark_sprzecznosci.json"), wynik)
+    wynik["parowanie"] = {"tryb": "embeddingi" if a.emb else "identyczne", "model": kd.MODEL_EMB if a.emb else None,
+                          "prog_czynnosci": a.prog if a.emb else None, "prog_podmiotu": a.prog_podmiotu if a.emb else None}
+    if a.emb and a.progi:
+        krzywa = []
+        for p in [float(x) for x in a.progi.split(",")]:
+            w = ocen(wst, kd.Podobienstwo(emb, p, a.prog_podmiotu))
+            krzywa.append({"prog": p, "ogolem": w["ogolem"], "latwe": w["latwe"], "trudne": w["trudne"],
+                           "per_wariant": w["per_wariant"]})
+        wynik["krzywa_progow"] = krzywa
+    if emb:
+        emb.zapisz()
+    kd.zapisz(a.out, wynik)
     for k in ("ogolem", "latwe", "trudne", "per_wariant"):
         print(k, wynik[k])
+    for k in wynik.get("krzywa_progow", []):
+        print("prog", k["prog"], k["ogolem"], {v: (m["recall"], m["precyzja"]) for v, m in k["per_wariant"].items()})
     print("recall < 50%:", wynik["punkt_decyzyjny_recall_ponizej_50"])
 
 

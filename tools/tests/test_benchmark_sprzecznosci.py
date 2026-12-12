@@ -32,3 +32,12 @@ def test_latwe_odwrocenie_wykrywane():
 def test_trudne_nie_lepsze_od_latwych():
     wynik = bm.ocen(bm.generuj(2026))
     assert wynik["trudne"]["recall"] <= wynik["latwe"]["recall"]
+
+
+def test_klucz_usunietego_wyjatku_jest_prawdziwy():
+    """Po usunieciu wyjatku (spoza pary) albo zdjeciu `wyjatki_od` z normy pary silnik widzi sprzecznosc."""
+    wst = [w for w in bm.generuj(2026) if w["wariant"] == "latwy_usuniety_wyjatek"]
+    assert len(wst) >= 10
+    assert bm.ocen(wst)["ogolem"]["recall"] == 1.0
+    for w in wst:
+        assert not set(w["usuniete"]) & set(w["zrodlo"])   # nigdy nie usuwamy normy z pary

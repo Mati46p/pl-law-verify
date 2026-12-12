@@ -1739,33 +1739,13 @@
   "id": "bm-060",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
-  "plik": "kc_535_602.json",
-  "zrodlo": [
-   "kc-558-1",
-   "kc-558-1b"
-  ],
-  "usuniete": [
-   "kc-558-1b",
-   "kc-558-2",
-   "kc-575-0"
-  ],
-  "oczekiwane": [
-   [
-    "kc-558-1",
-    "kc-558-1b"
-   ]
-  ]
- },
- {
-  "id": "bm-061",
-  "wariant": "latwy_usuniety_wyjatek",
-  "trudnosc": "latwy",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": [
    "kc-664-1",
    "kc-664-3"
   ],
-  "usuniete": [
+  "usuniete": [],
+  "zdjete_wyjatki_od": [
    "kc-664-3"
   ],
   "oczekiwane": [
@@ -1776,7 +1756,7 @@
   ]
  },
  {
-  "id": "bm-062",
+  "id": "bm-061",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
   "plik": "kc_ksiega3_umowy.json",
@@ -1785,8 +1765,10 @@
    "kc-664-3b"
   ],
   "usuniete": [
-   "kc-664-3b",
    "kc-682-0"
+  ],
+  "zdjete_wyjatki_od": [
+   "kc-664-3b"
   ],
   "oczekiwane": [
    [
@@ -1796,7 +1778,7 @@
   ]
  },
  {
-  "id": "bm-063",
+  "id": "bm-062",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
   "plik": "kc_ksiega3_umowy.json",
@@ -1804,7 +1786,8 @@
    "kc-664-3b",
    "kc-682-0"
   ],
-  "usuniete": [
+  "usuniete": [],
+  "zdjete_wyjatki_od": [
    "kc-682-0"
   ],
   "oczekiwane": [
@@ -1815,26 +1798,7 @@
   ]
  },
  {
-  "id": "bm-064",
-  "wariant": "latwy_usuniety_wyjatek",
-  "trudnosc": "latwy",
-  "plik": "kc_ksiega3_umowy.json",
-  "zrodlo": [
-   "kc-678-1b",
-   "kc-678-2"
-  ],
-  "usuniete": [
-   "kc-678-2"
-  ],
-  "oczekiwane": [
-   [
-    "kc-678-1b",
-    "kc-678-2"
-   ]
-  ]
- },
- {
-  "id": "bm-065",
+  "id": "bm-063",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
   "plik": "kc_ksiega3_umowy.json",
@@ -1842,7 +1806,8 @@
    "kc-688_2-0",
    "kc-688_2-0b"
   ],
-  "usuniete": [
+  "usuniete": [],
+  "zdjete_wyjatki_od": [
    "kc-688_2-0b"
   ],
   "oczekiwane": [
@@ -1853,26 +1818,7 @@
   ]
  },
  {
-  "id": "bm-066",
-  "wariant": "latwy_usuniety_wyjatek",
-  "trudnosc": "latwy",
-  "plik": "kc_ksiega3_umowy.json",
-  "zrodlo": [
-   "kc-709_8-1",
-   "kc-709_8-1b"
-  ],
-  "usuniete": [
-   "kc-709_8-1b"
-  ],
-  "oczekiwane": [
-   [
-    "kc-709_8-1",
-    "kc-709_8-1b"
-   ]
-  ]
- },
- {
-  "id": "bm-067",
+  "id": "bm-064",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
   "plik": "kc_ksiega3_umowy.json",
@@ -1880,7 +1826,8 @@
    "kc-711-0",
    "kc-711-0b"
   ],
-  "usuniete": [
+  "usuniete": [],
+  "zdjete_wyjatki_od": [
    "kc-711-0b"
   ],
   "oczekiwane": [
@@ -1891,7 +1838,7 @@
   ]
  },
  {
-  "id": "bm-068",
+  "id": "bm-065",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
   "plik": "kc_ksiega3_umowy.json",
@@ -1899,7 +1846,8 @@
    "kc-721-0",
    "kc-721-0b"
   ],
-  "usuniete": [
+  "usuniete": [],
+  "zdjete_wyjatki_od": [
    "kc-721-0b"
   ],
   "oczekiwane": [
@@ -1910,7 +1858,7 @@
   ]
  },
  {
-  "id": "bm-069",
+  "id": "bm-066",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
   "plik": "kc_ksiega3_umowy.json",
@@ -1918,7 +1866,8 @@
    "kc-724-0",
    "kc-724-0b"
   ],
-  "usuniete": [
+  "usuniete": [],
+  "zdjete_wyjatki_od": [
    "kc-724-0b"
   ],
   "oczekiwane": [
@@ -1929,7 +1878,7 @@
   ]
  },
  {
-  "id": "bm-070",
+  "id": "bm-067",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
   "plik": "kc_ksiega3_umowy.json",
@@ -1937,7 +1886,8 @@
    "kc-630-1",
    "kc-630-2"
   ],
-  "usuniete": [
+  "usuniete": [],
+  "zdjete_wyjatki_od": [
    "kc-630-2"
   ],
   "oczekiwane": [
@@ -1948,7 +1898,7 @@
   ]
  },
  {
-  "id": "bm-071",
+  "id": "bm-068",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
   "plik": "kc_ksiega3_umowy.json",
@@ -1956,7 +1906,8 @@
    "kc-630-1b",
    "kc-630-2"
   ],
-  "usuniete": [
+  "usuniete": [],
+  "zdjete_wyjatki_od": [
    "kc-630-2"
   ],
   "oczekiwane": [
@@ -1967,26 +1918,7 @@
   ]
  },
  {
-  "id": "bm-072",
-  "wariant": "latwy_usuniety_wyjatek",
-  "trudnosc": "latwy",
-  "plik": "kc_ksiega3_umowy.json",
-  "zrodlo": [
-   "kc-638-1",
-   "kc-638-1b"
-  ],
-  "usuniete": [
-   "kc-638-1b"
-  ],
-  "oczekiwane": [
-   [
-    "kc-638-1",
-    "kc-638-1b"
-   ]
-  ]
- },
- {
-  "id": "bm-073",
+  "id": "bm-069",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
   "plik": "kp_czas_pracy.json",
@@ -1994,7 +1926,8 @@
    "kp-131-1",
    "kp-131-2"
   ],
-  "usuniete": [
+  "usuniete": [],
+  "zdjete_wyjatki_od": [
    "kp-131-1"
   ],
   "oczekiwane": [
@@ -2005,7 +1938,7 @@
   ]
  },
  {
-  "id": "bm-074",
+  "id": "bm-070",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
   "plik": "kp_czas_pracy.json",
@@ -2013,7 +1946,8 @@
    "kp-139-1",
    "kp-139-2"
   ],
-  "usuniete": [
+  "usuniete": [],
+  "zdjete_wyjatki_od": [
    "kp-139-2"
   ],
   "oczekiwane": [
@@ -2024,7 +1958,7 @@
   ]
  },
  {
-  "id": "bm-075",
+  "id": "bm-071",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
   "plik": "kp_czas_pracy.json",
@@ -2035,6 +1969,7 @@
   "usuniete": [
    "kp-151-1p2"
   ],
+  "zdjete_wyjatki_od": [],
   "oczekiwane": [
    [
     "kp-151-1b",
@@ -2043,26 +1978,7 @@
   ]
  },
  {
-  "id": "bm-076",
-  "wariant": "latwy_usuniety_wyjatek",
-  "trudnosc": "latwy",
-  "plik": "kp_czas_pracy.json",
-  "zrodlo": [
-   "kp-151-1p2",
-   "kp-151-2"
-  ],
-  "usuniete": [
-   "kp-151-1p2"
-  ],
-  "oczekiwane": [
-   [
-    "kp-151-1p2",
-    "kp-151-2"
-   ]
-  ]
- },
- {
-  "id": "bm-077",
+  "id": "bm-072",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
   "plik": "kp_czas_pracy.json",
@@ -2070,7 +1986,8 @@
    "kp-151_1-1",
    "kp-151_2-3"
   ],
-  "usuniete": [
+  "usuniete": [],
+  "zdjete_wyjatki_od": [
    "kp-151_2-3"
   ],
   "oczekiwane": [
@@ -2081,7 +1998,7 @@
   ]
  },
  {
-  "id": "bm-078",
+  "id": "bm-073",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
   "plik": "kp_czas_pracy.json",
@@ -2089,7 +2006,8 @@
    "kp-151_7-3",
    "kp-151_7-5p1"
   ],
-  "usuniete": [
+  "usuniete": [],
+  "zdjete_wyjatki_od": [
    "kp-151_7-3"
   ],
   "oczekiwane": [
@@ -2100,7 +2018,7 @@
   ]
  },
  {
-  "id": "bm-079",
+  "id": "bm-074",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
   "plik": "kp_czas_pracy.json",
@@ -2108,7 +2026,8 @@
    "kp-151_7-3",
    "kp-151_7-5p2"
   ],
-  "usuniete": [
+  "usuniete": [],
+  "zdjete_wyjatki_od": [
    "kp-151_7-3"
   ],
   "oczekiwane": [

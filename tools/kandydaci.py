@@ -13,15 +13,94 @@ Klasy kandydata (pole `klasa`):
   - pozorna_wyjatek: konflikt znosi wyjatek zadeklarowany w tekscie (`wyjatki_od`).
 Wynik: results/norm_candidates.json, lista {a, b, klasa, model, cytaty, ...}. Czysty Python, bez solvera.
 
+Parowanie (T012): domyslnie czynnosc i podmiot musza byc identyczne. Z `--emb` (lub obiektem `Podobienstwo`)
+para jest tez kandydatem, gdy podobienstwo kosinusowe embeddingow nazw czynnosci (podkreslenia -> spacje) >= prog_czynnosci
+i podmiotu >= prog_podmiotu (identyczny podmiot ma 1.0). Model: sentence-transformers, lokalny, cache w data/cache/.
 Uzycie: python tools/kandydaci.py [--normy plik_albo_katalog] [--out results/norm_candidates.json] [--out-dir results/z3]
+        [--emb [--prog-czynnosci 0.96 --prog-podmiotu 0.85]]
 Domyslnie katalog data/norms: wynik per plik (results/z3/<plik>) i lacznie (results/z3/lacznie.json).
 """
 import argparse
+import hashlib
 import json
 import os
 
 KORZEN = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PARY = ({"obowiazek", "zakaz"}, {"uprawnienie", "zakaz"})
+
+
+MODEL_EMB = "intfloat/multilingual-e5-small"
+PROG_CZYNNOSCI = 0.96   # dobrane na benchmarku (plan.md, T012), nie pod pojedyncze przypadki
+PROG_PODMIOTU = 0.85
+
+
+def _tekst(nazwa: str) -> str:
+    return nazwa.replace("_", " ")
+
+
+class Embedder:
+    """Embeddingi nazw (model sentence-transformers ladowany leniwie, cache na dysku: data/cache/emb_<model>.json).
+    Prefiks `query: ` wymagany przez rodzine e5."""
+
+    def __init__(self, model: str = MODEL_EMB, cache_dir: str | None = None):
+        self.model_nazwa, self._model = model, None
+        d = cache_dir or os.path.join(KORZEN, "data", "cache")
+        self.cache_plik = os.path.join(d, "emb_" + hashlib.md5(model.encode()).hexdigest()[:8] + ".json")
+        self.cache: dict[str, list[float]] = {}
+        if os.path.exists(self.cache_plik):
+            self.cache = json.load(open(self.cache_plik, encoding="utf-8"))
+        self._brudny = False
+
+    def __call__(self, teksty: list[str]):
+        import numpy as np
+        brak = sorted({t for t in teksty if t not in self.cache})
+        if brak:
+            if self._model is None:
+                from sentence_transformers import SentenceTransformer
+                self._model = SentenceTransformer(self.model_nazwa, device="cpu")
+            wek = self._model.encode(["query: " + t for t in brak], normalize_embeddings=True, batch_size=64)
+            for t, v in zip(brak, wek):
+                self.cache[t] = [round(float(x), 6) for x in v]
+            self._brudny = True
+        return np.array([self.cache[t] for t in teksty], dtype="float32")
+
+    def zapisz(self) -> None:
+        if self._brudny:
+            os.makedirs(os.path.dirname(self.cache_plik), exist_ok=True)
+            with open(self.cache_plik, "w", encoding="utf-8") as f:
+                json.dump(self.cache, f)
+            self._brudny = False
+
+
+class Podobienstwo:
+    """Podobienstwo kosinusowe nazw czynnosci i podmiotow. `embed`: list[str] -> macierz (n, d) znormalizowana
+    (w testach sztuczne wektory)."""
+
+    def __init__(self, embed, prog_czynnosci: float = PROG_CZYNNOSCI, prog_podmiotu: float = PROG_PODMIOTU):
+        self.embed, self.prog_czynnosci, self.prog_podmiotu = embed, prog_czynnosci, prog_podmiotu
+
+    def _macierz(self, nazwy: list[str]):
+        import numpy as np
+        unik = sorted(set(nazwy))
+        idx = {n: i for i, n in enumerate(unik)}
+        v = np.asarray(self.embed([_tekst(n) for n in unik]), dtype="float32")
+        s = v @ v.T
+        return s, idx
+
+    def pary(self, normy: list[dict]) -> dict[tuple[int, int], float]:
+        """{(i, j): podobienstwo czynnosci} dla i<j, gdzie czynnosc >= prog i podmiot >= prog (albo identyczne)."""
+        import numpy as np
+        sc, ic = self._macierz([n["czynnosc"] for n in normy])
+        sp, ip = self._macierz([n["podmiot"] for n in normy])
+        c = np.array([ic[n["czynnosc"]] for n in normy])
+        p = np.array([ip[n["podmiot"]] for n in normy])
+        sim_c, sim_p = sc[np.ix_(c, c)], sp[np.ix_(p, p)]
+        ok = (sim_c >= self.prog_czynnosci) & (sim_p >= self.prog_podmiotu)
+        # identyczne nazwy zawsze sparowane, niezaleznie od zaokraglen floatow
+        ok |= (c[:, None] == c[None, :]) & (p[:, None] == p[None, :])
+        # identycznosc jednej nazwy przy drugiej podobnej: sim identycznych = 1 (>= kazdy prog <= 1)
+        ii, jj = np.where(np.triu(ok, 1))
+        return {(int(i), int(j)): float(sim_c[i, j]) for i, j in zip(ii, jj)}
 
 
 def atom(w: str) -> tuple[str, bool]:
@@ -57,7 +136,7 @@ def _swiat(wymog: dict[str, bool], wyjatki: list[list[str]]) -> dict[str, bool] 
     return najlepszy
 
 
-def kandydaci(normy: list[dict]) -> list[dict]:
+def kandydaci(normy: list[dict], podobienstwo: "Podobienstwo | None" = None) -> list[dict]:
     # normy sporne (rozjazd dwoch niezaleznych lektur, tools/waliduj_normy.py --zgodnosc) nie biora udzialu
     normy = [n for n in normy if n.get("pewnosc") != "sporna"]
 
@@ -105,30 +184,35 @@ def kandydaci(normy: list[dict]) -> list[dict]:
         return {x: swiat.get(x, False) for x in sorted(uzyte)}   # niewymagane fakty: falsz (najmniejszy zbior prawdziwych)
 
     wynik = []
-    for i, a in enumerate(normy):
-        for b in normy[i + 1:]:
-            if a["czynnosc"] != b["czynnosc"] or a["podmiot"] != b["podmiot"]:
-                continue
-            if {a["modalnosc"], b["modalnosc"]} not in PARY:
-                continue
-            spec = szczegolna(a, b)
-            z_wyj = rozwiaz(a, b, True)
-            if z_wyj is not None:
-                # norma szczegolna wyklucza ogolna w swoim zakresie, wiec obie naraz sie nie stosuja
-                klasa, model = ("pozorna_lex_specialis", z_wyj) if spec else ("sprzecznosc", z_wyj)
-            else:
-                surowy = rozwiaz(a, b, False)
-                if surowy is None:
-                    continue   # normy nie stosuja sie nigdy razem
-                klasa, model = "pozorna_wyjatek", surowy   # konflikt znosi wyjatek zapisany w tekscie
-            rekord = {"a": a["id"], "b": b["id"], "klasa": klasa, "czynnosc": a["czynnosc"], "podmiot": a["podmiot"],
-                      "modalnosci": [a["modalnosc"], b["modalnosc"]], "przepisy": [a["przepis"], b["przepis"]],
-                      "model": model, "cytaty": [a["cytat"], b["cytat"]]}
-            if klasa == "pozorna_lex_specialis":
-                rekord["szczegolna"] = spec[0]["id"]
-                rekord["ogolna"] = spec[1]["id"]
-                rekord["zrodlo_relacji"] = spec[2]
-            wynik.append(rekord)
+    if podobienstwo is None:
+        pary = [(i, j, 1.0) for i in range(len(normy)) for j in range(i + 1, len(normy))
+                if normy[i]["czynnosc"] == normy[j]["czynnosc"] and normy[i]["podmiot"] == normy[j]["podmiot"]]
+    else:
+        pary = [(i, j, s) for (i, j), s in sorted(podobienstwo.pary(normy).items())]
+    for i, j, sim in pary:
+        a, b = normy[i], normy[j]
+        if {a["modalnosc"], b["modalnosc"]} not in PARY:
+            continue
+        spec = szczegolna(a, b)
+        z_wyj = rozwiaz(a, b, True)
+        if z_wyj is not None:
+            # norma szczegolna wyklucza ogolna w swoim zakresie, wiec obie naraz sie nie stosuja
+            klasa, model = ("pozorna_lex_specialis", z_wyj) if spec else ("sprzecznosc", z_wyj)
+        else:
+            surowy = rozwiaz(a, b, False)
+            if surowy is None:
+                continue   # normy nie stosuja sie nigdy razem
+            klasa, model = "pozorna_wyjatek", surowy   # konflikt znosi wyjatek zapisany w tekscie
+        rekord = {"a": a["id"], "b": b["id"], "klasa": klasa, "czynnosc": a["czynnosc"], "podmiot": a["podmiot"],
+                  **({"czynnosc_b": b["czynnosc"], "podmiot_b": b["podmiot"], "podobienstwo_czynnosci": round(sim, 4)}
+                     if (a["czynnosc"], a["podmiot"]) != (b["czynnosc"], b["podmiot"]) else {}),
+                  "modalnosci": [a["modalnosc"], b["modalnosc"]], "przepisy": [a["przepis"], b["przepis"]],
+                  "model": model, "cytaty": [a["cytat"], b["cytat"]]}
+        if klasa == "pozorna_lex_specialis":
+            rekord["szczegolna"] = spec[0]["id"]
+            rekord["ogolna"] = spec[1]["id"]
+            rekord["zrodlo_relacji"] = spec[2]
+        wynik.append(rekord)
     return wynik
 
 
@@ -153,9 +237,18 @@ def main() -> None:
                     help="plik albo katalog z normami (domyslnie katalog data/norms)")
     ap.add_argument("--out", default=os.path.join(KORZEN, "results", "norm_candidates.json"),
                     help="wynik dla jednego pliku; przy katalogu: wynik pliku kc_535_602.json (kontrakt z Lean)")
+    ap.add_argument("--emb", action="store_true", help="parowanie przez embeddingi (T012)")
+    ap.add_argument("--prog-czynnosci", type=float, default=PROG_CZYNNOSCI)
+    ap.add_argument("--prog-podmiotu", type=float, default=PROG_PODMIOTU)
     ap.add_argument("--out-dir", default=os.path.join(KORZEN, "results", "z3"),
                     help="przy katalogu: wyniki per plik i lacznie.json")
     a = ap.parse_args()
+    global kandydaci
+    if a.emb:
+        emb = Embedder()
+        pod = Podobienstwo(emb, a.prog_czynnosci, a.prog_podmiotu)
+        _bazowa = kandydaci
+        kandydaci = lambda n: _bazowa(n, pod)  # noqa: E731
     pliki = pliki_norm(a.normy)
     if len(pliki) == 1 and not os.path.isdir(a.normy):
         normy = json.load(open(pliki[0], encoding="utf-8"))
