@@ -55,3 +55,19 @@ def test_rozna_czynnosc_nie_paruje_i_identyczne_bez_pola_b():
 def test_modalnosci_nadal_filtruja():
     n = [norma("a", "wypowiedzenie", "pracodawca", "obowiazek"), norma("b", "rozwiazanie", "pracodawca", "uprawnienie")]
     assert kd.kandydaci(n, kd.Podobienstwo(emb, 0.9, 0.9)) == []
+
+
+def test_regula_nadzbioru_warunkow_tylko_dla_identycznych_nazw():
+    # ta sama nazwa: nadzbior warunkow = lex specialis (zrodlo "warunki")
+    a, b = norma("a", "wypowiedzenie", "pracodawca", "obowiazek"), norma("b", "wypowiedzenie", "pracodawca", "zakaz")
+    a["warunki"] = ["x"]
+    w = kd.kandydaci([a, b], kd.Podobienstwo(emb, 0.9, 0.9))
+    assert w[0]["klasa"] == "pozorna_lex_specialis" and w[0]["zrodlo_relacji"] == "warunki"
+    # podobna, nie identyczna nazwa: regula nie dziala, zostaje sprzecznosc
+    c = norma("c", "rozwiazanie", "pracodawca", "zakaz")
+    w = kd.kandydaci([a, c], kd.Podobienstwo(emb, 0.9, 0.9))
+    assert len(w) == 1 and w[0]["klasa"] == "sprzecznosc"
+    # pole szczegolna_wobec dziala takze dla podobnych nazw
+    a["szczegolna_wobec"] = ["c"]
+    w = kd.kandydaci([a, c], kd.Podobienstwo(emb, 0.9, 0.9))
+    assert w[0]["klasa"] == "pozorna_lex_specialis" and w[0]["zrodlo_relacji"] == "pole"

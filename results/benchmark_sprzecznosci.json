@@ -1,192 +1,72 @@
 {
- "liczba_wstrzykniec": 75,
+ "liczba_wstrzykniec": 39,
  "ogolem": {
-  "wstrzykniec": 75,
-  "wykrytych": 75,
-  "recall": 1.0,
-  "nowych_sprzecznosci": 128,
-  "trafnych": 75,
-  "precyzja": 0.586
+  "wstrzykniec": 39,
+  "wykrytych": 35,
+  "recall": 0.897,
+  "nowych_sprzecznosci": 49,
+  "trafnych": 35,
+  "precyzja": 0.714
  },
  "latwe": {
-  "wstrzykniec": 45,
-  "wykrytych": 45,
+  "wstrzykniec": 23,
+  "wykrytych": 23,
   "recall": 1.0,
-  "nowych_sprzecznosci": 67,
-  "trafnych": 45,
-  "precyzja": 0.672
+  "nowych_sprzecznosci": 32,
+  "trafnych": 23,
+  "precyzja": 0.719
  },
  "trudne": {
-  "wstrzykniec": 30,
-  "wykrytych": 30,
-  "recall": 1.0,
-  "nowych_sprzecznosci": 61,
-  "trafnych": 30,
-  "precyzja": 0.492
+  "wstrzykniec": 16,
+  "wykrytych": 12,
+  "recall": 0.75,
+  "nowych_sprzecznosci": 17,
+  "trafnych": 12,
+  "precyzja": 0.706
  },
  "per_wariant": {
   "latwy_odwrocenie": {
-   "wstrzykniec": 30,
-   "wykrytych": 30,
+   "wstrzykniec": 15,
+   "wykrytych": 15,
    "recall": 1.0,
-   "nowych_sprzecznosci": 46,
-   "trafnych": 30,
-   "precyzja": 0.652
+   "nowych_sprzecznosci": 22,
+   "trafnych": 15,
+   "precyzja": 0.682
   },
   "latwy_usuniety_wyjatek": {
-   "wstrzykniec": 15,
-   "wykrytych": 15,
+   "wstrzykniec": 8,
+   "wykrytych": 8,
    "recall": 1.0,
-   "nowych_sprzecznosci": 21,
-   "trafnych": 15,
-   "precyzja": 0.714
+   "nowych_sprzecznosci": 10,
+   "trafnych": 8,
+   "precyzja": 0.8
   },
   "trudny_czynnosc": {
-   "wstrzykniec": 15,
-   "wykrytych": 15,
+   "wstrzykniec": 8,
+   "wykrytych": 8,
    "recall": 1.0,
-   "nowych_sprzecznosci": 27,
-   "trafnych": 15,
-   "precyzja": 0.556
+   "nowych_sprzecznosci": 13,
+   "trafnych": 8,
+   "precyzja": 0.615
   },
   "trudny_podmiot": {
-   "wstrzykniec": 15,
-   "wykrytych": 15,
-   "recall": 1.0,
-   "nowych_sprzecznosci": 34,
-   "trafnych": 15,
-   "precyzja": 0.441
+   "wstrzykniec": 8,
+   "wykrytych": 4,
+   "recall": 0.5,
+   "nowych_sprzecznosci": 4,
+   "trafnych": 4,
+   "precyzja": 1.0
   }
  },
  "punkt_decyzyjny_recall_ponizej_50": false,
  "wiersze": [
-  {
-   "id": "bm-000",
-   "wariant": "latwy_odwrocenie",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 2
-  },
-  {
-   "id": "bm-001",
-   "wariant": "latwy_odwrocenie",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-002",
-   "wariant": "latwy_odwrocenie",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 2
-  },
-  {
-   "id": "bm-003",
-   "wariant": "latwy_odwrocenie",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-004",
-   "wariant": "latwy_odwrocenie",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 2
-  },
-  {
-   "id": "bm-005",
-   "wariant": "latwy_odwrocenie",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-006",
-   "wariant": "latwy_odwrocenie",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-007",
-   "wariant": "latwy_odwrocenie",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-008",
-   "wariant": "latwy_odwrocenie",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-009",
-   "wariant": "latwy_odwrocenie",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-010",
-   "wariant": "latwy_odwrocenie",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 2
-  },
-  {
-   "id": "bm-011",
-   "wariant": "latwy_odwrocenie",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 2
-  },
-  {
-   "id": "bm-012",
-   "wariant": "latwy_odwrocenie",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-013",
-   "wariant": "latwy_odwrocenie",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-014",
-   "wariant": "latwy_odwrocenie",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 3
-  },
   {
    "id": "bm-015",
    "wariant": "latwy_odwrocenie",
    "trudnosc": "latwy",
    "wykryty": true,
    "trafne": 1,
-   "nowe_sprzecznosci": 2
+   "nowe_sprzecznosci": 1
   },
   {
    "id": "bm-016",
@@ -210,7 +90,7 @@
    "trudnosc": "latwy",
    "wykryty": true,
    "trafne": 1,
-   "nowe_sprzecznosci": 3
+   "nowe_sprzecznosci": 1
   },
   {
    "id": "bm-019",
@@ -218,7 +98,7 @@
    "trudnosc": "latwy",
    "wykryty": true,
    "trafne": 1,
-   "nowe_sprzecznosci": 2
+   "nowe_sprzecznosci": 1
   },
   {
    "id": "bm-020",
@@ -226,7 +106,7 @@
    "trudnosc": "latwy",
    "wykryty": true,
    "trafne": 1,
-   "nowe_sprzecznosci": 1
+   "nowe_sprzecznosci": 2
   },
   {
    "id": "bm-021",
@@ -242,7 +122,7 @@
    "trudnosc": "latwy",
    "wykryty": true,
    "trafne": 1,
-   "nowe_sprzecznosci": 2
+   "nowe_sprzecznosci": 3
   },
   {
    "id": "bm-023",
@@ -266,7 +146,7 @@
    "trudnosc": "latwy",
    "wykryty": true,
    "trafne": 1,
-   "nowe_sprzecznosci": 1
+   "nowe_sprzecznosci": 4
   },
   {
    "id": "bm-026",
@@ -282,7 +162,7 @@
    "trudnosc": "latwy",
    "wykryty": true,
    "trafne": 1,
-   "nowe_sprzecznosci": 4
+   "nowe_sprzecznosci": 1
   },
   {
    "id": "bm-028",
@@ -301,76 +181,12 @@
    "nowe_sprzecznosci": 1
   },
   {
-   "id": "bm-030",
-   "wariant": "trudny_czynnosc",
-   "trudnosc": "trudny",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-031",
-   "wariant": "trudny_czynnosc",
-   "trudnosc": "trudny",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-032",
-   "wariant": "trudny_czynnosc",
-   "trudnosc": "trudny",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-033",
-   "wariant": "trudny_czynnosc",
-   "trudnosc": "trudny",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-034",
-   "wariant": "trudny_czynnosc",
-   "trudnosc": "trudny",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-035",
-   "wariant": "trudny_czynnosc",
-   "trudnosc": "trudny",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-036",
-   "wariant": "trudny_czynnosc",
-   "trudnosc": "trudny",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-037",
-   "wariant": "trudny_czynnosc",
-   "trudnosc": "trudny",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
    "id": "bm-038",
    "wariant": "trudny_czynnosc",
    "trudnosc": "trudny",
    "wykryty": true,
    "trafne": 1,
-   "nowe_sprzecznosci": 1
+   "nowe_sprzecznosci": 2
   },
   {
    "id": "bm-039",
@@ -378,7 +194,7 @@
    "trudnosc": "trudny",
    "wykryty": true,
    "trafne": 1,
-   "nowe_sprzecznosci": 1
+   "nowe_sprzecznosci": 5
   },
   {
    "id": "bm-040",
@@ -394,7 +210,7 @@
    "trudnosc": "trudny",
    "wykryty": true,
    "trafne": 1,
-   "nowe_sprzecznosci": 10
+   "nowe_sprzecznosci": 1
   },
   {
    "id": "bm-042",
@@ -410,7 +226,7 @@
    "trudnosc": "trudny",
    "wykryty": true,
    "trafne": 1,
-   "nowe_sprzecznosci": 4
+   "nowe_sprzecznosci": 1
   },
   {
    "id": "bm-044",
@@ -422,71 +238,7 @@
   },
   {
    "id": "bm-045",
-   "wariant": "trudny_podmiot",
-   "trudnosc": "trudny",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-046",
-   "wariant": "trudny_podmiot",
-   "trudnosc": "trudny",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-047",
-   "wariant": "trudny_podmiot",
-   "trudnosc": "trudny",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-048",
-   "wariant": "trudny_podmiot",
-   "trudnosc": "trudny",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 3
-  },
-  {
-   "id": "bm-049",
-   "wariant": "trudny_podmiot",
-   "trudnosc": "trudny",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 5
-  },
-  {
-   "id": "bm-050",
-   "wariant": "trudny_podmiot",
-   "trudnosc": "trudny",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 2
-  },
-  {
-   "id": "bm-051",
-   "wariant": "trudny_podmiot",
-   "trudnosc": "trudny",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-052",
-   "wariant": "trudny_podmiot",
-   "trudnosc": "trudny",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-053",
-   "wariant": "trudny_podmiot",
+   "wariant": "trudny_czynnosc",
    "trudnosc": "trudny",
    "wykryty": true,
    "trafne": 1,
@@ -496,17 +248,17 @@
    "id": "bm-054",
    "wariant": "trudny_podmiot",
    "trudnosc": "trudny",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
   },
   {
    "id": "bm-055",
    "wariant": "trudny_podmiot",
    "trudnosc": "trudny",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
   },
   {
    "id": "bm-056",
@@ -514,7 +266,7 @@
    "trudnosc": "trudny",
    "wykryty": true,
    "trafne": 1,
-   "nowe_sprzecznosci": 4
+   "nowe_sprzecznosci": 1
   },
   {
    "id": "bm-057",
@@ -522,7 +274,7 @@
    "trudnosc": "trudny",
    "wykryty": true,
    "trafne": 1,
-   "nowe_sprzecznosci": 10
+   "nowe_sprzecznosci": 1
   },
   {
    "id": "bm-058",
@@ -542,19 +294,19 @@
   },
   {
    "id": "bm-060",
-   "wariant": "latwy_usuniety_wyjatek",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
+   "wariant": "trudny_podmiot",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
   },
   {
    "id": "bm-061",
-   "wariant": "latwy_usuniety_wyjatek",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
+   "wariant": "trudny_podmiot",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
   },
   {
    "id": "bm-062",
@@ -578,54 +330,6 @@
    "trudnosc": "latwy",
    "wykryty": true,
    "trafne": 1,
-   "nowe_sprzecznosci": 2
-  },
-  {
-   "id": "bm-065",
-   "wariant": "latwy_usuniety_wyjatek",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-066",
-   "wariant": "latwy_usuniety_wyjatek",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 2
-  },
-  {
-   "id": "bm-067",
-   "wariant": "latwy_usuniety_wyjatek",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 2
-  },
-  {
-   "id": "bm-068",
-   "wariant": "latwy_usuniety_wyjatek",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 2
-  },
-  {
-   "id": "bm-069",
-   "wariant": "latwy_usuniety_wyjatek",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
-   "nowe_sprzecznosci": 1
-  },
-  {
-   "id": "bm-070",
-   "wariant": "latwy_usuniety_wyjatek",
-   "trudnosc": "latwy",
-   "wykryty": true,
-   "trafne": 1,
    "nowe_sprzecznosci": 1
   },
   {
@@ -645,7 +349,15 @@
    "nowe_sprzecznosci": 1
   },
   {
-   "id": "bm-073",
+   "id": "bm-074",
+   "wariant": "latwy_usuniety_wyjatek",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-075",
    "wariant": "latwy_usuniety_wyjatek",
    "trudnosc": "latwy",
    "wykryty": true,
@@ -653,7 +365,7 @@
    "nowe_sprzecznosci": 2
   },
   {
-   "id": "bm-074",
+   "id": "bm-076",
    "wariant": "latwy_usuniety_wyjatek",
    "trudnosc": "latwy",
    "wykryty": true,
@@ -662,49 +374,999 @@
   }
  ],
  "seed": 2026,
+ "zbior": "test (odlozony; progi dobrane wylacznie na treningu)",
+ "wstrzykniec_trening": 38,
+ "wstrzykniec_test": 39,
+ "trening_ogolem": {
+  "wstrzykniec": 38,
+  "wykrytych": 38,
+  "recall": 1.0,
+  "nowych_sprzecznosci": 61,
+  "trafnych": 38,
+  "precyzja": 0.623
+ },
  "parowanie": {
   "tryb": "embeddingi",
   "model": "intfloat/multilingual-e5-small",
   "prog_czynnosci": 0.96,
-  "prog_podmiotu": 0.85
+  "prog_podmiotu": 0.9
  },
- "krzywa_progow": [
+ "siatka_progow_trening": [
   {
-   "prog": 0.93,
+   "prog_czynnosci": 0.93,
+   "prog_podmiotu": 0.8,
+   "f1": 0.5714,
    "ogolem": {
-    "wstrzykniec": 75,
-    "wykrytych": 75,
-    "recall": 1.0,
-    "nowych_sprzecznosci": 170,
-    "trafnych": 75,
-    "precyzja": 0.441
-   },
-   "latwe": {
-    "wstrzykniec": 45,
-    "wykrytych": 45,
+    "wstrzykniec": 38,
+    "wykrytych": 38,
     "recall": 1.0,
     "nowych_sprzecznosci": 95,
-    "trafnych": 45,
-    "precyzja": 0.474
+    "trafnych": 38,
+    "precyzja": 0.4
+   },
+   "latwe": {
+    "wstrzykniec": 22,
+    "wykrytych": 22,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 46,
+    "trafnych": 22,
+    "precyzja": 0.478
    },
    "trudne": {
-    "wstrzykniec": 30,
-    "wykrytych": 30,
+    "wstrzykniec": 16,
+    "wykrytych": 16,
     "recall": 1.0,
-    "nowych_sprzecznosci": 75,
-    "trafnych": 30,
+    "nowych_sprzecznosci": 49,
+    "trafnych": 16,
+    "precyzja": 0.327
+   },
+   "per_wariant": {
+    "latwy_odwrocenie": {
+     "wstrzykniec": 15,
+     "wykrytych": 15,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 34,
+     "trafnych": 15,
+     "precyzja": 0.441
+    },
+    "latwy_usuniety_wyjatek": {
+     "wstrzykniec": 7,
+     "wykrytych": 7,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 12,
+     "trafnych": 7,
+     "precyzja": 0.583
+    },
+    "trudny_czynnosc": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 13,
+     "trafnych": 8,
+     "precyzja": 0.615
+    },
+    "trudny_podmiot": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 36,
+     "trafnych": 8,
+     "precyzja": 0.222
+    }
+   }
+  },
+  {
+   "prog_czynnosci": 0.93,
+   "prog_podmiotu": 0.85,
+   "f1": 0.6226,
+   "ogolem": {
+    "wstrzykniec": 38,
+    "wykrytych": 38,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 84,
+    "trafnych": 38,
+    "precyzja": 0.452
+   },
+   "latwe": {
+    "wstrzykniec": 22,
+    "wykrytych": 22,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 44,
+    "trafnych": 22,
+    "precyzja": 0.5
+   },
+   "trudne": {
+    "wstrzykniec": 16,
+    "wykrytych": 16,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 40,
+    "trafnych": 16,
     "precyzja": 0.4
    },
    "per_wariant": {
     "latwy_odwrocenie": {
-     "wstrzykniec": 30,
-     "wykrytych": 30,
+     "wstrzykniec": 15,
+     "wykrytych": 15,
      "recall": 1.0,
-     "nowych_sprzecznosci": 73,
-     "trafnych": 30,
-     "precyzja": 0.411
+     "nowych_sprzecznosci": 32,
+     "trafnych": 15,
+     "precyzja": 0.469
     },
     "latwy_usuniety_wyjatek": {
+     "wstrzykniec": 7,
+     "wykrytych": 7,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 12,
+     "trafnych": 7,
+     "precyzja": 0.583
+    },
+    "trudny_czynnosc": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 13,
+     "trafnych": 8,
+     "precyzja": 0.615
+    },
+    "trudny_podmiot": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 27,
+     "trafnych": 8,
+     "precyzja": 0.296
+    }
+   }
+  },
+  {
+   "prog_czynnosci": 0.93,
+   "prog_podmiotu": 0.88,
+   "f1": 0.655,
+   "ogolem": {
+    "wstrzykniec": 38,
+    "wykrytych": 38,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 78,
+    "trafnych": 38,
+    "precyzja": 0.487
+   },
+   "latwe": {
+    "wstrzykniec": 22,
+    "wykrytych": 22,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 39,
+    "trafnych": 22,
+    "precyzja": 0.564
+   },
+   "trudne": {
+    "wstrzykniec": 16,
+    "wykrytych": 16,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 39,
+    "trafnych": 16,
+    "precyzja": 0.41
+   },
+   "per_wariant": {
+    "latwy_odwrocenie": {
+     "wstrzykniec": 15,
+     "wykrytych": 15,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 29,
+     "trafnych": 15,
+     "precyzja": 0.517
+    },
+    "latwy_usuniety_wyjatek": {
+     "wstrzykniec": 7,
+     "wykrytych": 7,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 10,
+     "trafnych": 7,
+     "precyzja": 0.7
+    },
+    "trudny_czynnosc": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 13,
+     "trafnych": 8,
+     "precyzja": 0.615
+    },
+    "trudny_podmiot": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 26,
+     "trafnych": 8,
+     "precyzja": 0.308
+    }
+   }
+  },
+  {
+   "prog_czynnosci": 0.93,
+   "prog_podmiotu": 0.9,
+   "f1": 0.6851,
+   "ogolem": {
+    "wstrzykniec": 38,
+    "wykrytych": 38,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 73,
+    "trafnych": 38,
+    "precyzja": 0.521
+   },
+   "latwe": {
+    "wstrzykniec": 22,
+    "wykrytych": 22,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 37,
+    "trafnych": 22,
+    "precyzja": 0.595
+   },
+   "trudne": {
+    "wstrzykniec": 16,
+    "wykrytych": 16,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 36,
+    "trafnych": 16,
+    "precyzja": 0.444
+   },
+   "per_wariant": {
+    "latwy_odwrocenie": {
+     "wstrzykniec": 15,
+     "wykrytych": 15,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 28,
+     "trafnych": 15,
+     "precyzja": 0.536
+    },
+    "latwy_usuniety_wyjatek": {
+     "wstrzykniec": 7,
+     "wykrytych": 7,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 9,
+     "trafnych": 7,
+     "precyzja": 0.778
+    },
+    "trudny_czynnosc": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 13,
+     "trafnych": 8,
+     "precyzja": 0.615
+    },
+    "trudny_podmiot": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 23,
+     "trafnych": 8,
+     "precyzja": 0.348
+    }
+   }
+  },
+  {
+   "prog_czynnosci": 0.95,
+   "prog_podmiotu": 0.8,
+   "f1": 0.6667,
+   "ogolem": {
+    "wstrzykniec": 38,
+    "wykrytych": 38,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 76,
+    "trafnych": 38,
+    "precyzja": 0.5
+   },
+   "latwe": {
+    "wstrzykniec": 22,
+    "wykrytych": 22,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 41,
+    "trafnych": 22,
+    "precyzja": 0.537
+   },
+   "trudne": {
+    "wstrzykniec": 16,
+    "wykrytych": 16,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 35,
+    "trafnych": 16,
+    "precyzja": 0.457
+   },
+   "per_wariant": {
+    "latwy_odwrocenie": {
+     "wstrzykniec": 15,
+     "wykrytych": 15,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 30,
+     "trafnych": 15,
+     "precyzja": 0.5
+    },
+    "latwy_usuniety_wyjatek": {
+     "wstrzykniec": 7,
+     "wykrytych": 7,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 11,
+     "trafnych": 7,
+     "precyzja": 0.636
+    },
+    "trudny_czynnosc": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 9,
+     "trafnych": 8,
+     "precyzja": 0.889
+    },
+    "trudny_podmiot": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 26,
+     "trafnych": 8,
+     "precyzja": 0.308
+    }
+   }
+  },
+  {
+   "prog_czynnosci": 0.95,
+   "prog_podmiotu": 0.85,
+   "f1": 0.679,
+   "ogolem": {
+    "wstrzykniec": 38,
+    "wykrytych": 38,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 74,
+    "trafnych": 38,
+    "precyzja": 0.514
+   },
+   "latwe": {
+    "wstrzykniec": 22,
+    "wykrytych": 22,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 41,
+    "trafnych": 22,
+    "precyzja": 0.537
+   },
+   "trudne": {
+    "wstrzykniec": 16,
+    "wykrytych": 16,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 33,
+    "trafnych": 16,
+    "precyzja": 0.485
+   },
+   "per_wariant": {
+    "latwy_odwrocenie": {
+     "wstrzykniec": 15,
+     "wykrytych": 15,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 30,
+     "trafnych": 15,
+     "precyzja": 0.5
+    },
+    "latwy_usuniety_wyjatek": {
+     "wstrzykniec": 7,
+     "wykrytych": 7,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 11,
+     "trafnych": 7,
+     "precyzja": 0.636
+    },
+    "trudny_czynnosc": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 9,
+     "trafnych": 8,
+     "precyzja": 0.889
+    },
+    "trudny_podmiot": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 24,
+     "trafnych": 8,
+     "precyzja": 0.333
+    }
+   }
+  },
+  {
+   "prog_czynnosci": 0.95,
+   "prog_podmiotu": 0.88,
+   "f1": 0.7171,
+   "ogolem": {
+    "wstrzykniec": 38,
+    "wykrytych": 38,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 68,
+    "trafnych": 38,
+    "precyzja": 0.559
+   },
+   "latwe": {
+    "wstrzykniec": 22,
+    "wykrytych": 22,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 36,
+    "trafnych": 22,
+    "precyzja": 0.611
+   },
+   "trudne": {
+    "wstrzykniec": 16,
+    "wykrytych": 16,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 32,
+    "trafnych": 16,
+    "precyzja": 0.5
+   },
+   "per_wariant": {
+    "latwy_odwrocenie": {
+     "wstrzykniec": 15,
+     "wykrytych": 15,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 27,
+     "trafnych": 15,
+     "precyzja": 0.556
+    },
+    "latwy_usuniety_wyjatek": {
+     "wstrzykniec": 7,
+     "wykrytych": 7,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 9,
+     "trafnych": 7,
+     "precyzja": 0.778
+    },
+    "trudny_czynnosc": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 9,
+     "trafnych": 8,
+     "precyzja": 0.889
+    },
+    "trudny_podmiot": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 23,
+     "trafnych": 8,
+     "precyzja": 0.348
+    }
+   }
+  },
+  {
+   "prog_czynnosci": 0.95,
+   "prog_podmiotu": 0.9,
+   "f1": 0.7382,
+   "ogolem": {
+    "wstrzykniec": 38,
+    "wykrytych": 38,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 65,
+    "trafnych": 38,
+    "precyzja": 0.585
+   },
+   "latwe": {
+    "wstrzykniec": 22,
+    "wykrytych": 22,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 35,
+    "trafnych": 22,
+    "precyzja": 0.629
+   },
+   "trudne": {
+    "wstrzykniec": 16,
+    "wykrytych": 16,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 30,
+    "trafnych": 16,
+    "precyzja": 0.533
+   },
+   "per_wariant": {
+    "latwy_odwrocenie": {
+     "wstrzykniec": 15,
+     "wykrytych": 15,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 26,
+     "trafnych": 15,
+     "precyzja": 0.577
+    },
+    "latwy_usuniety_wyjatek": {
+     "wstrzykniec": 7,
+     "wykrytych": 7,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 9,
+     "trafnych": 7,
+     "precyzja": 0.778
+    },
+    "trudny_czynnosc": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 9,
+     "trafnych": 8,
+     "precyzja": 0.889
+    },
+    "trudny_podmiot": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 21,
+     "trafnych": 8,
+     "precyzja": 0.381
+    }
+   }
+  },
+  {
+   "prog_czynnosci": 0.96,
+   "prog_podmiotu": 0.8,
+   "f1": 0.7105,
+   "ogolem": {
+    "wstrzykniec": 38,
+    "wykrytych": 38,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 69,
+    "trafnych": 38,
+    "precyzja": 0.551
+   },
+   "latwe": {
+    "wstrzykniec": 22,
+    "wykrytych": 22,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 35,
+    "trafnych": 22,
+    "precyzja": 0.629
+   },
+   "trudne": {
+    "wstrzykniec": 16,
+    "wykrytych": 16,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 34,
+    "trafnych": 16,
+    "precyzja": 0.471
+   },
+   "per_wariant": {
+    "latwy_odwrocenie": {
+     "wstrzykniec": 15,
+     "wykrytych": 15,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 24,
+     "trafnych": 15,
+     "precyzja": 0.625
+    },
+    "latwy_usuniety_wyjatek": {
+     "wstrzykniec": 7,
+     "wykrytych": 7,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 11,
+     "trafnych": 7,
+     "precyzja": 0.636
+    },
+    "trudny_czynnosc": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 9,
+     "trafnych": 8,
+     "precyzja": 0.889
+    },
+    "trudny_podmiot": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 25,
+     "trafnych": 8,
+     "precyzja": 0.32
+    }
+   }
+  },
+  {
+   "prog_czynnosci": 0.96,
+   "prog_podmiotu": 0.85,
+   "f1": 0.7237,
+   "ogolem": {
+    "wstrzykniec": 38,
+    "wykrytych": 38,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 67,
+    "trafnych": 38,
+    "precyzja": 0.567
+   },
+   "latwe": {
+    "wstrzykniec": 22,
+    "wykrytych": 22,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 35,
+    "trafnych": 22,
+    "precyzja": 0.629
+   },
+   "trudne": {
+    "wstrzykniec": 16,
+    "wykrytych": 16,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 32,
+    "trafnych": 16,
+    "precyzja": 0.5
+   },
+   "per_wariant": {
+    "latwy_odwrocenie": {
+     "wstrzykniec": 15,
+     "wykrytych": 15,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 24,
+     "trafnych": 15,
+     "precyzja": 0.625
+    },
+    "latwy_usuniety_wyjatek": {
+     "wstrzykniec": 7,
+     "wykrytych": 7,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 11,
+     "trafnych": 7,
+     "precyzja": 0.636
+    },
+    "trudny_czynnosc": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 9,
+     "trafnych": 8,
+     "precyzja": 0.889
+    },
+    "trudny_podmiot": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 23,
+     "trafnych": 8,
+     "precyzja": 0.348
+    }
+   }
+  },
+  {
+   "prog_czynnosci": 0.96,
+   "prog_podmiotu": 0.88,
+   "f1": 0.7453,
+   "ogolem": {
+    "wstrzykniec": 38,
+    "wykrytych": 38,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 64,
+    "trafnych": 38,
+    "precyzja": 0.594
+   },
+   "latwe": {
+    "wstrzykniec": 22,
+    "wykrytych": 22,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 33,
+    "trafnych": 22,
+    "precyzja": 0.667
+   },
+   "trudne": {
+    "wstrzykniec": 16,
+    "wykrytych": 16,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 31,
+    "trafnych": 16,
+    "precyzja": 0.516
+   },
+   "per_wariant": {
+    "latwy_odwrocenie": {
+     "wstrzykniec": 15,
+     "wykrytych": 15,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 24,
+     "trafnych": 15,
+     "precyzja": 0.625
+    },
+    "latwy_usuniety_wyjatek": {
+     "wstrzykniec": 7,
+     "wykrytych": 7,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 9,
+     "trafnych": 7,
+     "precyzja": 0.778
+    },
+    "trudny_czynnosc": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 9,
+     "trafnych": 8,
+     "precyzja": 0.889
+    },
+    "trudny_podmiot": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 22,
+     "trafnych": 8,
+     "precyzja": 0.364
+    }
+   }
+  },
+  {
+   "prog_czynnosci": 0.96,
+   "prog_podmiotu": 0.9,
+   "f1": 0.7677,
+   "ogolem": {
+    "wstrzykniec": 38,
+    "wykrytych": 38,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 61,
+    "trafnych": 38,
+    "precyzja": 0.623
+   },
+   "latwe": {
+    "wstrzykniec": 22,
+    "wykrytych": 22,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 32,
+    "trafnych": 22,
+    "precyzja": 0.688
+   },
+   "trudne": {
+    "wstrzykniec": 16,
+    "wykrytych": 16,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 29,
+    "trafnych": 16,
+    "precyzja": 0.552
+   },
+   "per_wariant": {
+    "latwy_odwrocenie": {
+     "wstrzykniec": 15,
+     "wykrytych": 15,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 23,
+     "trafnych": 15,
+     "precyzja": 0.652
+    },
+    "latwy_usuniety_wyjatek": {
+     "wstrzykniec": 7,
+     "wykrytych": 7,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 9,
+     "trafnych": 7,
+     "precyzja": 0.778
+    },
+    "trudny_czynnosc": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 9,
+     "trafnych": 8,
+     "precyzja": 0.889
+    },
+    "trudny_podmiot": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 20,
+     "trafnych": 8,
+     "precyzja": 0.4
+    }
+   }
+  },
+  {
+   "prog_czynnosci": 0.97,
+   "prog_podmiotu": 0.8,
+   "f1": 0.6864,
+   "ogolem": {
+    "wstrzykniec": 38,
+    "wykrytych": 35,
+    "recall": 0.921,
+    "nowych_sprzecznosci": 64,
+    "trafnych": 35,
+    "precyzja": 0.547
+   },
+   "latwe": {
+    "wstrzykniec": 22,
+    "wykrytych": 22,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 34,
+    "trafnych": 22,
+    "precyzja": 0.647
+   },
+   "trudne": {
+    "wstrzykniec": 16,
+    "wykrytych": 13,
+    "recall": 0.812,
+    "nowych_sprzecznosci": 30,
+    "trafnych": 13,
+    "precyzja": 0.433
+   },
+   "per_wariant": {
+    "latwy_odwrocenie": {
+     "wstrzykniec": 15,
+     "wykrytych": 15,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 23,
+     "trafnych": 15,
+     "precyzja": 0.652
+    },
+    "latwy_usuniety_wyjatek": {
+     "wstrzykniec": 7,
+     "wykrytych": 7,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 11,
+     "trafnych": 7,
+     "precyzja": 0.636
+    },
+    "trudny_czynnosc": {
+     "wstrzykniec": 8,
+     "wykrytych": 5,
+     "recall": 0.625,
+     "nowych_sprzecznosci": 5,
+     "trafnych": 5,
+     "precyzja": 1.0
+    },
+    "trudny_podmiot": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 25,
+     "trafnych": 8,
+     "precyzja": 0.32
+    }
+   }
+  },
+  {
+   "prog_czynnosci": 0.97,
+   "prog_podmiotu": 0.85,
+   "f1": 0.7004,
+   "ogolem": {
+    "wstrzykniec": 38,
+    "wykrytych": 35,
+    "recall": 0.921,
+    "nowych_sprzecznosci": 62,
+    "trafnych": 35,
+    "precyzja": 0.565
+   },
+   "latwe": {
+    "wstrzykniec": 22,
+    "wykrytych": 22,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 34,
+    "trafnych": 22,
+    "precyzja": 0.647
+   },
+   "trudne": {
+    "wstrzykniec": 16,
+    "wykrytych": 13,
+    "recall": 0.812,
+    "nowych_sprzecznosci": 28,
+    "trafnych": 13,
+    "precyzja": 0.464
+   },
+   "per_wariant": {
+    "latwy_odwrocenie": {
+     "wstrzykniec": 15,
+     "wykrytych": 15,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 23,
+     "trafnych": 15,
+     "precyzja": 0.652
+    },
+    "latwy_usuniety_wyjatek": {
+     "wstrzykniec": 7,
+     "wykrytych": 7,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 11,
+     "trafnych": 7,
+     "precyzja": 0.636
+    },
+    "trudny_czynnosc": {
+     "wstrzykniec": 8,
+     "wykrytych": 5,
+     "recall": 0.625,
+     "nowych_sprzecznosci": 5,
+     "trafnych": 5,
+     "precyzja": 1.0
+    },
+    "trudny_podmiot": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 23,
+     "trafnych": 8,
+     "precyzja": 0.348
+    }
+   }
+  },
+  {
+   "prog_czynnosci": 0.97,
+   "prog_podmiotu": 0.88,
+   "f1": 0.7215,
+   "ogolem": {
+    "wstrzykniec": 38,
+    "wykrytych": 35,
+    "recall": 0.921,
+    "nowych_sprzecznosci": 59,
+    "trafnych": 35,
+    "precyzja": 0.593
+   },
+   "latwe": {
+    "wstrzykniec": 22,
+    "wykrytych": 22,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 32,
+    "trafnych": 22,
+    "precyzja": 0.688
+   },
+   "trudne": {
+    "wstrzykniec": 16,
+    "wykrytych": 13,
+    "recall": 0.812,
+    "nowych_sprzecznosci": 27,
+    "trafnych": 13,
+    "precyzja": 0.481
+   },
+   "per_wariant": {
+    "latwy_odwrocenie": {
+     "wstrzykniec": 15,
+     "wykrytych": 15,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 23,
+     "trafnych": 15,
+     "precyzja": 0.652
+    },
+    "latwy_usuniety_wyjatek": {
+     "wstrzykniec": 7,
+     "wykrytych": 7,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 9,
+     "trafnych": 7,
+     "precyzja": 0.778
+    },
+    "trudny_czynnosc": {
+     "wstrzykniec": 8,
+     "wykrytych": 5,
+     "recall": 0.625,
+     "nowych_sprzecznosci": 5,
+     "trafnych": 5,
+     "precyzja": 1.0
+    },
+    "trudny_podmiot": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 22,
+     "trafnych": 8,
+     "precyzja": 0.364
+    }
+   }
+  },
+  {
+   "prog_czynnosci": 0.97,
+   "prog_podmiotu": 0.9,
+   "f1": 0.7447,
+   "ogolem": {
+    "wstrzykniec": 38,
+    "wykrytych": 35,
+    "recall": 0.921,
+    "nowych_sprzecznosci": 56,
+    "trafnych": 35,
+    "precyzja": 0.625
+   },
+   "latwe": {
+    "wstrzykniec": 22,
+    "wykrytych": 22,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 31,
+    "trafnych": 22,
+    "precyzja": 0.71
+   },
+   "trudne": {
+    "wstrzykniec": 16,
+    "wykrytych": 13,
+    "recall": 0.812,
+    "nowych_sprzecznosci": 25,
+    "trafnych": 13,
+    "precyzja": 0.52
+   },
+   "per_wariant": {
+    "latwy_odwrocenie": {
      "wstrzykniec": 15,
      "wykrytych": 15,
      "recall": 1.0,
@@ -712,265 +1374,281 @@
      "trafnych": 15,
      "precyzja": 0.682
     },
-    "trudny_czynnosc": {
-     "wstrzykniec": 15,
-     "wykrytych": 15,
-     "recall": 1.0,
-     "nowych_sprzecznosci": 32,
-     "trafnych": 15,
-     "precyzja": 0.469
-    },
-    "trudny_podmiot": {
-     "wstrzykniec": 15,
-     "wykrytych": 15,
-     "recall": 1.0,
-     "nowych_sprzecznosci": 43,
-     "trafnych": 15,
-     "precyzja": 0.349
-    }
-   }
-  },
-  {
-   "prog": 0.95,
-   "ogolem": {
-    "wstrzykniec": 75,
-    "wykrytych": 75,
-    "recall": 1.0,
-    "nowych_sprzecznosci": 136,
-    "trafnych": 75,
-    "precyzja": 0.551
-   },
-   "latwe": {
-    "wstrzykniec": 45,
-    "wykrytych": 45,
-    "recall": 1.0,
-    "nowych_sprzecznosci": 73,
-    "trafnych": 45,
-    "precyzja": 0.616
-   },
-   "trudne": {
-    "wstrzykniec": 30,
-    "wykrytych": 30,
-    "recall": 1.0,
-    "nowych_sprzecznosci": 63,
-    "trafnych": 30,
-    "precyzja": 0.476
-   },
-   "per_wariant": {
-    "latwy_odwrocenie": {
-     "wstrzykniec": 30,
-     "wykrytych": 30,
-     "recall": 1.0,
-     "nowych_sprzecznosci": 52,
-     "trafnych": 30,
-     "precyzja": 0.577
-    },
     "latwy_usuniety_wyjatek": {
-     "wstrzykniec": 15,
-     "wykrytych": 15,
+     "wstrzykniec": 7,
+     "wykrytych": 7,
      "recall": 1.0,
-     "nowych_sprzecznosci": 21,
-     "trafnych": 15,
-     "precyzja": 0.714
+     "nowych_sprzecznosci": 9,
+     "trafnych": 7,
+     "precyzja": 0.778
     },
     "trudny_czynnosc": {
-     "wstrzykniec": 15,
-     "wykrytych": 15,
-     "recall": 1.0,
-     "nowych_sprzecznosci": 27,
-     "trafnych": 15,
-     "precyzja": 0.556
+     "wstrzykniec": 8,
+     "wykrytych": 5,
+     "recall": 0.625,
+     "nowych_sprzecznosci": 5,
+     "trafnych": 5,
+     "precyzja": 1.0
     },
     "trudny_podmiot": {
-     "wstrzykniec": 15,
-     "wykrytych": 15,
+     "wstrzykniec": 8,
+     "wykrytych": 8,
      "recall": 1.0,
-     "nowych_sprzecznosci": 36,
-     "trafnych": 15,
-     "precyzja": 0.417
+     "nowych_sprzecznosci": 20,
+     "trafnych": 8,
+     "precyzja": 0.4
     }
    }
   },
   {
-   "prog": 0.96,
+   "prog_czynnosci": 0.98,
+   "prog_podmiotu": 0.8,
+   "f1": 0.6805,
    "ogolem": {
-    "wstrzykniec": 75,
-    "wykrytych": 75,
-    "recall": 1.0,
-    "nowych_sprzecznosci": 128,
-    "trafnych": 75,
-    "precyzja": 0.586
+    "wstrzykniec": 38,
+    "wykrytych": 32,
+    "recall": 0.842,
+    "nowych_sprzecznosci": 56,
+    "trafnych": 32,
+    "precyzja": 0.571
    },
    "latwe": {
-    "wstrzykniec": 45,
-    "wykrytych": 45,
+    "wstrzykniec": 22,
+    "wykrytych": 22,
     "recall": 1.0,
-    "nowych_sprzecznosci": 67,
-    "trafnych": 45,
-    "precyzja": 0.672
+    "nowych_sprzecznosci": 32,
+    "trafnych": 22,
+    "precyzja": 0.688
    },
    "trudne": {
-    "wstrzykniec": 30,
-    "wykrytych": 30,
-    "recall": 1.0,
-    "nowych_sprzecznosci": 61,
-    "trafnych": 30,
-    "precyzja": 0.492
+    "wstrzykniec": 16,
+    "wykrytych": 10,
+    "recall": 0.625,
+    "nowych_sprzecznosci": 24,
+    "trafnych": 10,
+    "precyzja": 0.417
    },
    "per_wariant": {
     "latwy_odwrocenie": {
-     "wstrzykniec": 30,
-     "wykrytych": 30,
+     "wstrzykniec": 15,
+     "wykrytych": 15,
      "recall": 1.0,
-     "nowych_sprzecznosci": 46,
-     "trafnych": 30,
+     "nowych_sprzecznosci": 23,
+     "trafnych": 15,
      "precyzja": 0.652
     },
     "latwy_usuniety_wyjatek": {
-     "wstrzykniec": 15,
-     "wykrytych": 15,
+     "wstrzykniec": 7,
+     "wykrytych": 7,
      "recall": 1.0,
-     "nowych_sprzecznosci": 21,
-     "trafnych": 15,
-     "precyzja": 0.714
+     "nowych_sprzecznosci": 9,
+     "trafnych": 7,
+     "precyzja": 0.778
     },
     "trudny_czynnosc": {
-     "wstrzykniec": 15,
-     "wykrytych": 15,
-     "recall": 1.0,
-     "nowych_sprzecznosci": 27,
-     "trafnych": 15,
-     "precyzja": 0.556
+     "wstrzykniec": 8,
+     "wykrytych": 2,
+     "recall": 0.25,
+     "nowych_sprzecznosci": 2,
+     "trafnych": 2,
+     "precyzja": 1.0
     },
     "trudny_podmiot": {
-     "wstrzykniec": 15,
-     "wykrytych": 15,
+     "wstrzykniec": 8,
+     "wykrytych": 8,
      "recall": 1.0,
-     "nowych_sprzecznosci": 34,
-     "trafnych": 15,
-     "precyzja": 0.441
+     "nowych_sprzecznosci": 22,
+     "trafnych": 8,
+     "precyzja": 0.364
     }
    }
   },
   {
-   "prog": 0.97,
+   "prog_czynnosci": 0.98,
+   "prog_podmiotu": 0.85,
+   "f1": 0.6805,
    "ogolem": {
-    "wstrzykniec": 75,
-    "wykrytych": 70,
-    "recall": 0.933,
-    "nowych_sprzecznosci": 107,
-    "trafnych": 70,
-    "precyzja": 0.654
+    "wstrzykniec": 38,
+    "wykrytych": 32,
+    "recall": 0.842,
+    "nowych_sprzecznosci": 56,
+    "trafnych": 32,
+    "precyzja": 0.571
    },
    "latwe": {
-    "wstrzykniec": 45,
-    "wykrytych": 45,
+    "wstrzykniec": 22,
+    "wykrytych": 22,
     "recall": 1.0,
-    "nowych_sprzecznosci": 64,
-    "trafnych": 45,
-    "precyzja": 0.703
+    "nowych_sprzecznosci": 32,
+    "trafnych": 22,
+    "precyzja": 0.688
    },
    "trudne": {
-    "wstrzykniec": 30,
-    "wykrytych": 25,
-    "recall": 0.833,
-    "nowych_sprzecznosci": 43,
-    "trafnych": 25,
-    "precyzja": 0.581
+    "wstrzykniec": 16,
+    "wykrytych": 10,
+    "recall": 0.625,
+    "nowych_sprzecznosci": 24,
+    "trafnych": 10,
+    "precyzja": 0.417
    },
    "per_wariant": {
     "latwy_odwrocenie": {
-     "wstrzykniec": 30,
-     "wykrytych": 30,
-     "recall": 1.0,
-     "nowych_sprzecznosci": 43,
-     "trafnych": 30,
-     "precyzja": 0.698
-    },
-    "latwy_usuniety_wyjatek": {
      "wstrzykniec": 15,
      "wykrytych": 15,
      "recall": 1.0,
-     "nowych_sprzecznosci": 21,
+     "nowych_sprzecznosci": 23,
      "trafnych": 15,
-     "precyzja": 0.714
+     "precyzja": 0.652
+    },
+    "latwy_usuniety_wyjatek": {
+     "wstrzykniec": 7,
+     "wykrytych": 7,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 9,
+     "trafnych": 7,
+     "precyzja": 0.778
     },
     "trudny_czynnosc": {
-     "wstrzykniec": 15,
-     "wykrytych": 10,
-     "recall": 0.667,
-     "nowych_sprzecznosci": 10,
-     "trafnych": 10,
+     "wstrzykniec": 8,
+     "wykrytych": 2,
+     "recall": 0.25,
+     "nowych_sprzecznosci": 2,
+     "trafnych": 2,
      "precyzja": 1.0
     },
     "trudny_podmiot": {
-     "wstrzykniec": 15,
-     "wykrytych": 15,
+     "wstrzykniec": 8,
+     "wykrytych": 8,
      "recall": 1.0,
-     "nowych_sprzecznosci": 33,
-     "trafnych": 15,
-     "precyzja": 0.455
+     "nowych_sprzecznosci": 22,
+     "trafnych": 8,
+     "precyzja": 0.364
     }
    }
   },
   {
-   "prog": 0.98,
+   "prog_czynnosci": 0.98,
+   "prog_podmiotu": 0.88,
+   "f1": 0.6805,
    "ogolem": {
-    "wstrzykniec": 75,
-    "wykrytych": 66,
-    "recall": 0.88,
-    "nowych_sprzecznosci": 100,
-    "trafnych": 66,
-    "precyzja": 0.66
+    "wstrzykniec": 38,
+    "wykrytych": 32,
+    "recall": 0.842,
+    "nowych_sprzecznosci": 56,
+    "trafnych": 32,
+    "precyzja": 0.571
    },
    "latwe": {
-    "wstrzykniec": 45,
-    "wykrytych": 45,
+    "wstrzykniec": 22,
+    "wykrytych": 22,
     "recall": 1.0,
-    "nowych_sprzecznosci": 62,
-    "trafnych": 45,
-    "precyzja": 0.726
+    "nowych_sprzecznosci": 32,
+    "trafnych": 22,
+    "precyzja": 0.688
    },
    "trudne": {
-    "wstrzykniec": 30,
-    "wykrytych": 21,
-    "recall": 0.7,
-    "nowych_sprzecznosci": 38,
-    "trafnych": 21,
-    "precyzja": 0.553
+    "wstrzykniec": 16,
+    "wykrytych": 10,
+    "recall": 0.625,
+    "nowych_sprzecznosci": 24,
+    "trafnych": 10,
+    "precyzja": 0.417
    },
    "per_wariant": {
     "latwy_odwrocenie": {
-     "wstrzykniec": 30,
-     "wykrytych": 30,
-     "recall": 1.0,
-     "nowych_sprzecznosci": 43,
-     "trafnych": 30,
-     "precyzja": 0.698
-    },
-    "latwy_usuniety_wyjatek": {
      "wstrzykniec": 15,
      "wykrytych": 15,
      "recall": 1.0,
-     "nowych_sprzecznosci": 19,
+     "nowych_sprzecznosci": 23,
      "trafnych": 15,
-     "precyzja": 0.789
+     "precyzja": 0.652
+    },
+    "latwy_usuniety_wyjatek": {
+     "wstrzykniec": 7,
+     "wykrytych": 7,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 9,
+     "trafnych": 7,
+     "precyzja": 0.778
     },
     "trudny_czynnosc": {
-     "wstrzykniec": 15,
-     "wykrytych": 6,
-     "recall": 0.4,
-     "nowych_sprzecznosci": 6,
-     "trafnych": 6,
+     "wstrzykniec": 8,
+     "wykrytych": 2,
+     "recall": 0.25,
+     "nowych_sprzecznosci": 2,
+     "trafnych": 2,
      "precyzja": 1.0
     },
     "trudny_podmiot": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 22,
+     "trafnych": 8,
+     "precyzja": 0.364
+    }
+   }
+  },
+  {
+   "prog_czynnosci": 0.98,
+   "prog_podmiotu": 0.9,
+   "f1": 0.7034,
+   "ogolem": {
+    "wstrzykniec": 38,
+    "wykrytych": 32,
+    "recall": 0.842,
+    "nowych_sprzecznosci": 53,
+    "trafnych": 32,
+    "precyzja": 0.604
+   },
+   "latwe": {
+    "wstrzykniec": 22,
+    "wykrytych": 22,
+    "recall": 1.0,
+    "nowych_sprzecznosci": 31,
+    "trafnych": 22,
+    "precyzja": 0.71
+   },
+   "trudne": {
+    "wstrzykniec": 16,
+    "wykrytych": 10,
+    "recall": 0.625,
+    "nowych_sprzecznosci": 22,
+    "trafnych": 10,
+    "precyzja": 0.455
+   },
+   "per_wariant": {
+    "latwy_odwrocenie": {
      "wstrzykniec": 15,
      "wykrytych": 15,
      "recall": 1.0,
-     "nowych_sprzecznosci": 32,
+     "nowych_sprzecznosci": 22,
      "trafnych": 15,
-     "precyzja": 0.469
+     "precyzja": 0.682
+    },
+    "latwy_usuniety_wyjatek": {
+     "wstrzykniec": 7,
+     "wykrytych": 7,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 9,
+     "trafnych": 7,
+     "precyzja": 0.778
+    },
+    "trudny_czynnosc": {
+     "wstrzykniec": 8,
+     "wykrytych": 2,
+     "recall": 0.25,
+     "nowych_sprzecznosci": 2,
+     "trafnych": 2,
+     "precyzja": 1.0
+    },
+    "trudny_podmiot": {
+     "wstrzykniec": 8,
+     "wykrytych": 8,
+     "recall": 1.0,
+     "nowych_sprzecznosci": 20,
+     "trafnych": 8,
+     "precyzja": 0.4
     }
    }
   }

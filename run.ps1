@@ -116,7 +116,7 @@ try {
         } else {
             Write-Host 'pytest: brak katalogow testow, pomijam'
         }
-        Write-Host '== verify: z3'
+        Write-Host '== verify: kandydaci'
         if (Test-Path 'data/norms/kc_535_602.json') {
             & $py tools/waliduj_normy.py
             if ($LASTEXITCODE -ne 0) { throw "waliduj_normy.py zakonczony kodem $LASTEXITCODE" }

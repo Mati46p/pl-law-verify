@@ -3,6 +3,7 @@
   "id": "bm-000",
   "wariant": "latwy_odwrocenie",
   "trudnosc": "latwy",
+  "podzial": "trening",
   "plik": "kc_535_602.json",
   "zrodlo": "kc-568-3b",
   "wstrzykniete": {
@@ -33,97 +34,11 @@
   "id": "bm-001",
   "wariant": "latwy_odwrocenie",
   "trudnosc": "latwy",
-  "plik": "kc_535_602.json",
-  "zrodlo": "kc-535-1c",
-  "wstrzykniete": {
-   "id": "bm-001",
-   "przepis": "art. 535 § 1",
-   "cytat": "kupujący zobowiązuje się rzecz odebrać",
-   "podmiot": "kupujący",
-   "modalnosc": "zakaz",
-   "czynnosc": "odebranie_rzeczy",
-   "warunki": [
-    "umowa_sprzedazy"
-   ],
-   "wyjatki_od": [],
-   "szczegolna_wobec": [],
-   "pewnosc": "wysoka",
-   "uwagi": "wstrzykniete: latwy_odwrocenie"
-  },
-  "oczekiwane": [
-   [
-    "bm-001",
-    "kc-535-1c"
-   ]
-  ]
- },
- {
-  "id": "bm-002",
-  "wariant": "latwy_odwrocenie",
-  "trudnosc": "latwy",
-  "plik": "kc_ksiega3_umowy.json",
-  "zrodlo": "kc-698-2",
-  "wstrzykniete": {
-   "id": "bm-002",
-   "przepis": "art. 698 § 2",
-   "cytat": "wydzierżawiający może dzierżawę wypowiedzieć bez zachowania terminów wypowiedzenia",
-   "podmiot": "wydzierżawiający",
-   "modalnosc": "zakaz",
-   "czynnosc": "wypowiedzenie_dzierzawy_bez_terminow",
-   "warunki": [
-    "umowa_dzierzawy",
-    "naruszenie_zakazu_oddania_przedmiotu_osobie_trzeciej"
-   ],
-   "wyjatki_od": [],
-   "szczegolna_wobec": [],
-   "pewnosc": "wysoka",
-   "uwagi": "wstrzykniete: latwy_odwrocenie"
-  },
-  "oczekiwane": [
-   [
-    "bm-002",
-    "kc-698-2"
-   ]
-  ]
- },
- {
-  "id": "bm-003",
-  "wariant": "latwy_odwrocenie",
-  "trudnosc": "latwy",
-  "plik": "kc_535_602.json",
-  "zrodlo": "kc-538-0",
-  "wstrzykniete": {
-   "id": "bm-003",
-   "przepis": "art. 538",
-   "cytat": "kupujący nie jest obowiązany do zapłaty ceny wyższej",
-   "podmiot": "kupujący",
-   "modalnosc": "zakaz",
-   "czynnosc": "odmowa_zaplaty_ceny_wyzszej_od_maksymalnej",
-   "warunki": [
-    "umowa_sprzedazy",
-    "zarzadzenie_o_cenie_maksymalnej",
-    "cena_zadana_wyzsza_od_maksymalnej"
-   ],
-   "wyjatki_od": [],
-   "szczegolna_wobec": [],
-   "pewnosc": "wysoka",
-   "uwagi": "wstrzykniete: latwy_odwrocenie"
-  },
-  "oczekiwane": [
-   [
-    "bm-003",
-    "kc-538-0"
-   ]
-  ]
- },
- {
-  "id": "bm-004",
-  "wariant": "latwy_odwrocenie",
-  "trudnosc": "latwy",
+  "podzial": "trening",
   "plik": "kc_535_602.json",
   "zrodlo": "kc-600-2",
   "wstrzykniete": {
-   "id": "bm-004",
+   "id": "bm-001",
    "przepis": "art. 600 § 2",
    "cytat": "może on swe prawo wykonać uiszczając wartość tych świadczeń",
    "podmiot": "inny:uprawniony_do_pierwokupu",
@@ -140,19 +55,20 @@
   },
   "oczekiwane": [
    [
-    "bm-004",
+    "bm-001",
     "kc-600-2"
    ]
   ]
  },
  {
-  "id": "bm-005",
+  "id": "bm-002",
   "wariant": "latwy_odwrocenie",
   "trudnosc": "latwy",
+  "podzial": "trening",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": "kc-706-0",
   "wstrzykniete": {
-   "id": "bm-005",
+   "id": "bm-002",
    "przepis": "art. 706",
    "cytat": "dzierżawca gruntu rolnego pozostawia zgodnie ze swym obowiązkiem zasiewy, może on żądać zwrotu poczynionych na te zasiewy nakładów",
    "podmiot": "dzierżawca",
@@ -171,19 +87,20 @@
   },
   "oczekiwane": [
    [
-    "bm-005",
+    "bm-002",
     "kc-706-0"
    ]
   ]
  },
  {
-  "id": "bm-006",
+  "id": "bm-003",
   "wariant": "latwy_odwrocenie",
   "trudnosc": "latwy",
+  "podzial": "trening",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": "kc-631-0",
   "wstrzykniete": {
-   "id": "bm-006",
+   "id": "bm-003",
    "przepis": "art. 631",
    "cytat": "zamawiający może od umowy odstąpić, powinien jednak uczynić to niezwłocznie i zapłacić przyjmującemu zamówienie odpowiednią część umówionego wynagrodzenia",
    "podmiot": "zamawiający",
@@ -201,19 +118,20 @@
   },
   "oczekiwane": [
    [
-    "bm-006",
+    "bm-003",
     "kc-631-0"
    ]
   ]
  },
  {
-  "id": "bm-007",
+  "id": "bm-004",
   "wariant": "latwy_odwrocenie",
   "trudnosc": "latwy",
+  "podzial": "trening",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": "kc-696-0",
   "wstrzykniete": {
-   "id": "bm-007",
+   "id": "bm-004",
    "przepis": "art. 696",
    "cytat": "Dzierżawca powinien wykonywać swoje prawo zgodnie z wymaganiami prawidłowej gospodarki",
    "podmiot": "dzierżawca",
@@ -229,48 +147,20 @@
   },
   "oczekiwane": [
    [
-    "bm-007",
+    "bm-004",
     "kc-696-0"
    ]
   ]
  },
  {
-  "id": "bm-008",
+  "id": "bm-005",
   "wariant": "latwy_odwrocenie",
   "trudnosc": "latwy",
-  "plik": "kc_535_602.json",
-  "zrodlo": "kc-586-3",
-  "wstrzykniete": {
-   "id": "bm-008",
-   "przepis": "art. 586 § 3",
-   "cytat": "Postanowienia umowne mniej korzystne dla kupującego są nieważne.",
-   "podmiot": "strony",
-   "modalnosc": "obowiazek",
-   "czynnosc": "postanowienia_mniej_korzystne_dla_kupujacego_w_art_586",
-   "warunki": [
-    "umowa_sprzedazy",
-    "sprzedaz_na_raty"
-   ],
-   "wyjatki_od": [],
-   "szczegolna_wobec": [],
-   "pewnosc": "wysoka",
-   "uwagi": "wstrzykniete: latwy_odwrocenie"
-  },
-  "oczekiwane": [
-   [
-    "bm-008",
-    "kc-586-3"
-   ]
-  ]
- },
- {
-  "id": "bm-009",
-  "wariant": "latwy_odwrocenie",
-  "trudnosc": "latwy",
+  "podzial": "trening",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": "kc-667-1",
   "wstrzykniete": {
-   "id": "bm-009",
+   "id": "bm-005",
    "przepis": "art. 667 § 1",
    "cytat": "Bez zgody wynajmującego najemca nie może czynić w rzeczy najętej zmian sprzecznych z umową lub z przeznaczeniem rzeczy.",
    "podmiot": "najemca",
@@ -288,19 +178,20 @@
   },
   "oczekiwane": [
    [
-    "bm-009",
+    "bm-005",
     "kc-667-1"
    ]
   ]
  },
  {
-  "id": "bm-010",
+  "id": "bm-006",
   "wariant": "latwy_odwrocenie",
   "trudnosc": "latwy",
+  "podzial": "trening",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": "kc-630-1",
   "wstrzykniete": {
-   "id": "bm-010",
+   "id": "bm-006",
    "przepis": "art. 630 § 1",
    "cytat": "przyjmujący zamówienie może żądać odpowiedniego podwyższenia umówionego wynagrodzenia",
    "podmiot": "przyjmujący zamówienie",
@@ -320,19 +211,20 @@
   },
   "oczekiwane": [
    [
-    "bm-010",
+    "bm-006",
     "kc-630-1"
    ]
   ]
  },
  {
-  "id": "bm-011",
+  "id": "bm-007",
   "wariant": "latwy_odwrocenie",
   "trudnosc": "latwy",
+  "podzial": "trening",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": "kc-669-1",
   "wstrzykniete": {
-   "id": "bm-011",
+   "id": "bm-007",
    "przepis": "art. 669 § 1",
    "cytat": "Najemca obowiązany jest uiszczać czynsz w terminie umówionym.",
    "podmiot": "najemca",
@@ -348,47 +240,20 @@
   },
   "oczekiwane": [
    [
-    "bm-011",
+    "bm-007",
     "kc-669-1"
    ]
   ]
  },
  {
-  "id": "bm-012",
+  "id": "bm-008",
   "wariant": "latwy_odwrocenie",
   "trudnosc": "latwy",
-  "plik": "kc_ksiega3_umowy.json",
-  "zrodlo": "kc-649_2-1",
-  "wstrzykniete": {
-   "id": "bm-012",
-   "przepis": "art. 649^2 § 1",
-   "cytat": "Nie można przez czynność prawną wyłączyć ani ograniczyć prawa wykonawcy (generalnego wykonawcy) do żądania od inwestora gwarancji zapłaty.",
-   "podmiot": "strony",
-   "modalnosc": "obowiazek",
-   "czynnosc": "wylaczenie_lub_ograniczenie_prawa_do_gwarancji_zaplaty",
-   "warunki": [
-    "umowa_o_roboty_budowlane"
-   ],
-   "wyjatki_od": [],
-   "szczegolna_wobec": [],
-   "pewnosc": "wysoka",
-   "uwagi": "wstrzykniete: latwy_odwrocenie"
-  },
-  "oczekiwane": [
-   [
-    "bm-012",
-    "kc-649_2-1"
-   ]
-  ]
- },
- {
-  "id": "bm-013",
-  "wariant": "latwy_odwrocenie",
-  "trudnosc": "latwy",
+  "podzial": "trening",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": "kc-643-0",
   "wstrzykniete": {
-   "id": "bm-013",
+   "id": "bm-008",
    "przepis": "art. 643",
    "cytat": "Zamawiający obowiązany jest odebrać dzieło",
    "podmiot": "zamawiający",
@@ -405,19 +270,20 @@
   },
   "oczekiwane": [
    [
-    "bm-013",
+    "bm-008",
     "kc-643-0"
    ]
   ]
  },
  {
-  "id": "bm-014",
+  "id": "bm-009",
   "wariant": "latwy_odwrocenie",
   "trudnosc": "latwy",
+  "podzial": "trening",
   "plik": "kp_czas_pracy.json",
   "zrodlo": "kp-148_1-1",
   "wstrzykniete": {
-   "id": "bm-014",
+   "id": "bm-009",
    "przepis": "art. 148^1 § 1",
    "cytat": "Pracownikowi przysługuje w ciągu roku kalendarzowego zwolnienie od pracy, w wymiarze 2 dni albo 16 godzin, z powodu działania siły wyższej w pilnych sprawach rodzinnych spowodowanych chorobą lub wypadkiem",
    "podmiot": "pracownik",
@@ -434,19 +300,20 @@
   },
   "oczekiwane": [
    [
-    "bm-014",
+    "bm-009",
     "kp-148_1-1"
    ]
   ]
  },
  {
-  "id": "bm-015",
+  "id": "bm-010",
   "wariant": "latwy_odwrocenie",
   "trudnosc": "latwy",
+  "podzial": "trening",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": "kc-678-1",
   "wstrzykniete": {
-   "id": "bm-015",
+   "id": "bm-010",
    "przepis": "art. 678 § 1",
    "cytat": "nabywca wstępuje w stosunek najmu na miejsce zbywcy",
    "podmiot": "inny:nabywca_rzeczy_najetej",
@@ -463,108 +330,20 @@
   },
   "oczekiwane": [
    [
-    "bm-015",
+    "bm-010",
     "kc-678-1"
    ]
   ]
  },
  {
-  "id": "bm-016",
+  "id": "bm-011",
   "wariant": "latwy_odwrocenie",
   "trudnosc": "latwy",
-  "plik": "kc_535_602.json",
-  "zrodlo": "kc-568-3",
-  "wstrzykniete": {
-   "id": "bm-016",
-   "przepis": "art. 568 § 3",
-   "cytat": "kupujący może złożyć oświadczenie o odstąpieniu od umowy albo obniżeniu ceny z powodu wady rzeczy sprzedanej",
-   "podmiot": "kupujący",
-   "modalnosc": "zakaz",
-   "czynnosc": "odstapienie_od_umowy_z_powodu_wady",
-   "warunki": [
-    "umowa_sprzedazy",
-    "rzecz_ma_wade",
-    "w_terminach_z_art_568_par_2"
-   ],
-   "wyjatki_od": [],
-   "szczegolna_wobec": [],
-   "pewnosc": "wysoka",
-   "uwagi": "wstrzykniete: latwy_odwrocenie"
-  },
-  "oczekiwane": [
-   [
-    "bm-016",
-    "kc-568-3"
-   ]
-  ]
- },
- {
-  "id": "bm-017",
-  "wariant": "latwy_odwrocenie",
-  "trudnosc": "latwy",
-  "plik": "kc_535_602.json",
-  "zrodlo": "kc-547-1",
-  "wstrzykniete": {
-   "id": "bm-017",
-   "przepis": "art. 547 § 1",
-   "cytat": "sprzedawca ponosi koszty wydania",
-   "podmiot": "sprzedawca",
-   "modalnosc": "zakaz",
-   "czynnosc": "ponoszenie_kosztow_wydania",
-   "warunki": [
-    "umowa_sprzedazy",
-    "brak_odmiennej_umowy"
-   ],
-   "wyjatki_od": [],
-   "szczegolna_wobec": [],
-   "pewnosc": "wysoka",
-   "uwagi": "wstrzykniete: latwy_odwrocenie"
-  },
-  "oczekiwane": [
-   [
-    "bm-017",
-    "kc-547-1"
-   ]
-  ]
- },
- {
-  "id": "bm-018",
-  "wariant": "latwy_odwrocenie",
-  "trudnosc": "latwy",
-  "plik": "kc_ksiega3_umowy.json",
-  "zrodlo": "kc-636-1b",
-  "wstrzykniete": {
-   "id": "bm-018",
-   "przepis": "art. 636 § 1",
-   "cytat": "Po bezskutecznym upływie wyznaczonego terminu zamawiający może od umowy odstąpić",
-   "podmiot": "zamawiający",
-   "modalnosc": "zakaz",
-   "czynnosc": "odstapienie_od_umowy_o_dzielo_przy_wadliwym_wykonaniu",
-   "warunki": [
-    "umowa_o_dzielo",
-    "dzielo_wykonywane_wadliwie_lub_sprzecznie_z_umowa",
-    "bezskuteczny_uplyw_terminu_do_zmiany_sposobu"
-   ],
-   "wyjatki_od": [],
-   "szczegolna_wobec": [],
-   "pewnosc": "wysoka",
-   "uwagi": "wstrzykniete: latwy_odwrocenie"
-  },
-  "oczekiwane": [
-   [
-    "bm-018",
-    "kc-636-1b"
-   ]
-  ]
- },
- {
-  "id": "bm-019",
-  "wariant": "latwy_odwrocenie",
-  "trudnosc": "latwy",
+  "podzial": "trening",
   "plik": "kc_535_602.json",
   "zrodlo": "kc-584-1",
   "wstrzykniete": {
-   "id": "bm-019",
+   "id": "bm-011",
    "przepis": "art. 584 § 1",
    "cytat": "Odpowiedzialność sprzedawcy z tytułu rękojmi za wady rzeczy sprzedanej na raty może być przez umowę wyłączona lub ograniczona tylko w wypadkach przewidzianych przez przepisy szczególne",
    "podmiot": "strony",
@@ -582,19 +361,20 @@
   },
   "oczekiwane": [
    [
-    "bm-019",
+    "bm-011",
     "kc-584-1"
    ]
   ]
  },
  {
-  "id": "bm-020",
+  "id": "bm-012",
   "wariant": "latwy_odwrocenie",
   "trudnosc": "latwy",
+  "podzial": "trening",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": "kc-710-0",
   "wstrzykniete": {
-   "id": "bm-020",
+   "id": "bm-012",
    "przepis": "art. 710",
    "cytat": "użyczający zobowiązuje się zezwolić biorącemu, przez czas oznaczony lub nieoznaczony, na bezpłatne używanie oddanej mu w tym celu rzeczy",
    "podmiot": "użyczający",
@@ -610,19 +390,20 @@
   },
   "oczekiwane": [
    [
-    "bm-020",
+    "bm-012",
     "kc-710-0"
    ]
   ]
  },
  {
-  "id": "bm-021",
+  "id": "bm-013",
   "wariant": "latwy_odwrocenie",
   "trudnosc": "latwy",
+  "podzial": "trening",
   "plik": "kc_535_602.json",
   "zrodlo": "kc-593-2b",
   "wstrzykniete": {
-   "id": "bm-021",
+   "id": "bm-013",
    "przepis": "art. 593 § 2",
    "cytat": "oświadczenie o wykonaniu prawa odkupu powinno być złożone w tej samej formie",
    "podmiot": "sprzedawca",
@@ -640,19 +421,20 @@
   },
   "oczekiwane": [
    [
-    "bm-021",
+    "bm-013",
     "kc-593-2b"
    ]
   ]
  },
  {
-  "id": "bm-022",
+  "id": "bm-014",
   "wariant": "latwy_odwrocenie",
   "trudnosc": "latwy",
+  "podzial": "trening",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": "kc-709_1-0c",
   "wstrzykniete": {
-   "id": "bm-022",
+   "id": "bm-014",
    "przepis": "art. 709^1",
    "cytat": "korzystający zobowiązuje się zapłacić finansującemu w uzgodnionych ratach wynagrodzenie pieniężne",
    "podmiot": "korzystający",
@@ -668,29 +450,27 @@
   },
   "oczekiwane": [
    [
-    "bm-022",
+    "bm-014",
     "kc-709_1-0c"
    ]
   ]
  },
  {
-  "id": "bm-023",
+  "id": "bm-015",
   "wariant": "latwy_odwrocenie",
   "trudnosc": "latwy",
-  "plik": "kc_ksiega3_umowy.json",
-  "zrodlo": "kc-688_1-1",
+  "podzial": "test",
+  "plik": "kc_535_602.json",
+  "zrodlo": "kc-535-1c",
   "wstrzykniete": {
-   "id": "bm-023",
-   "przepis": "art. 688^1 § 1",
-   "cytat": "odpowiadają solidarnie z najemcą stale zamieszkujące z nim osoby pełnoletnie",
-   "podmiot": "inny:osoba_pelnoletnia_zamieszkujaca_z_najemca",
+   "id": "bm-015",
+   "przepis": "art. 535 § 1",
+   "cytat": "kupujący zobowiązuje się rzecz odebrać",
+   "podmiot": "kupujący",
    "modalnosc": "zakaz",
-   "czynnosc": "solidarna_odpowiedzialnosc_za_czynsz",
+   "czynnosc": "odebranie_rzeczy",
    "warunki": [
-    "umowa_najmu",
-    "najem_lokalu",
-    "staly_pobyt_z_najemca",
-    "brak_zstepnego_na_utrzymaniu_niezdolnego_do_samodzielnego_bytu"
+    "umowa_sprzedazy"
    ],
    "wyjatki_od": [],
    "szczegolna_wobec": [],
@@ -699,19 +479,232 @@
   },
   "oczekiwane": [
    [
-    "bm-023",
-    "kc-688_1-1"
+    "bm-015",
+    "kc-535-1c"
    ]
   ]
  },
  {
-  "id": "bm-024",
+  "id": "bm-016",
   "wariant": "latwy_odwrocenie",
   "trudnosc": "latwy",
+  "podzial": "test",
+  "plik": "kc_ksiega3_umowy.json",
+  "zrodlo": "kc-698-2",
+  "wstrzykniete": {
+   "id": "bm-016",
+   "przepis": "art. 698 § 2",
+   "cytat": "wydzierżawiający może dzierżawę wypowiedzieć bez zachowania terminów wypowiedzenia",
+   "podmiot": "wydzierżawiający",
+   "modalnosc": "zakaz",
+   "czynnosc": "wypowiedzenie_dzierzawy_bez_terminow",
+   "warunki": [
+    "umowa_dzierzawy",
+    "naruszenie_zakazu_oddania_przedmiotu_osobie_trzeciej"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: latwy_odwrocenie"
+  },
+  "oczekiwane": [
+   [
+    "bm-016",
+    "kc-698-2"
+   ]
+  ]
+ },
+ {
+  "id": "bm-017",
+  "wariant": "latwy_odwrocenie",
+  "trudnosc": "latwy",
+  "podzial": "test",
+  "plik": "kc_535_602.json",
+  "zrodlo": "kc-538-0",
+  "wstrzykniete": {
+   "id": "bm-017",
+   "przepis": "art. 538",
+   "cytat": "kupujący nie jest obowiązany do zapłaty ceny wyższej",
+   "podmiot": "kupujący",
+   "modalnosc": "zakaz",
+   "czynnosc": "odmowa_zaplaty_ceny_wyzszej_od_maksymalnej",
+   "warunki": [
+    "umowa_sprzedazy",
+    "zarzadzenie_o_cenie_maksymalnej",
+    "cena_zadana_wyzsza_od_maksymalnej"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: latwy_odwrocenie"
+  },
+  "oczekiwane": [
+   [
+    "bm-017",
+    "kc-538-0"
+   ]
+  ]
+ },
+ {
+  "id": "bm-018",
+  "wariant": "latwy_odwrocenie",
+  "trudnosc": "latwy",
+  "podzial": "test",
+  "plik": "kc_535_602.json",
+  "zrodlo": "kc-586-3",
+  "wstrzykniete": {
+   "id": "bm-018",
+   "przepis": "art. 586 § 3",
+   "cytat": "Postanowienia umowne mniej korzystne dla kupującego są nieważne.",
+   "podmiot": "strony",
+   "modalnosc": "obowiazek",
+   "czynnosc": "postanowienia_mniej_korzystne_dla_kupujacego_w_art_586",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_na_raty"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: latwy_odwrocenie"
+  },
+  "oczekiwane": [
+   [
+    "bm-018",
+    "kc-586-3"
+   ]
+  ]
+ },
+ {
+  "id": "bm-019",
+  "wariant": "latwy_odwrocenie",
+  "trudnosc": "latwy",
+  "podzial": "test",
+  "plik": "kc_ksiega3_umowy.json",
+  "zrodlo": "kc-649_2-1",
+  "wstrzykniete": {
+   "id": "bm-019",
+   "przepis": "art. 649^2 § 1",
+   "cytat": "Nie można przez czynność prawną wyłączyć ani ograniczyć prawa wykonawcy (generalnego wykonawcy) do żądania od inwestora gwarancji zapłaty.",
+   "podmiot": "strony",
+   "modalnosc": "obowiazek",
+   "czynnosc": "wylaczenie_lub_ograniczenie_prawa_do_gwarancji_zaplaty",
+   "warunki": [
+    "umowa_o_roboty_budowlane"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: latwy_odwrocenie"
+  },
+  "oczekiwane": [
+   [
+    "bm-019",
+    "kc-649_2-1"
+   ]
+  ]
+ },
+ {
+  "id": "bm-020",
+  "wariant": "latwy_odwrocenie",
+  "trudnosc": "latwy",
+  "podzial": "test",
+  "plik": "kc_535_602.json",
+  "zrodlo": "kc-568-3",
+  "wstrzykniete": {
+   "id": "bm-020",
+   "przepis": "art. 568 § 3",
+   "cytat": "kupujący może złożyć oświadczenie o odstąpieniu od umowy albo obniżeniu ceny z powodu wady rzeczy sprzedanej",
+   "podmiot": "kupujący",
+   "modalnosc": "zakaz",
+   "czynnosc": "odstapienie_od_umowy_z_powodu_wady",
+   "warunki": [
+    "umowa_sprzedazy",
+    "rzecz_ma_wade",
+    "w_terminach_z_art_568_par_2"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: latwy_odwrocenie"
+  },
+  "oczekiwane": [
+   [
+    "bm-020",
+    "kc-568-3"
+   ]
+  ]
+ },
+ {
+  "id": "bm-021",
+  "wariant": "latwy_odwrocenie",
+  "trudnosc": "latwy",
+  "podzial": "test",
+  "plik": "kc_535_602.json",
+  "zrodlo": "kc-547-1",
+  "wstrzykniete": {
+   "id": "bm-021",
+   "przepis": "art. 547 § 1",
+   "cytat": "sprzedawca ponosi koszty wydania",
+   "podmiot": "sprzedawca",
+   "modalnosc": "zakaz",
+   "czynnosc": "ponoszenie_kosztow_wydania",
+   "warunki": [
+    "umowa_sprzedazy",
+    "brak_odmiennej_umowy"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: latwy_odwrocenie"
+  },
+  "oczekiwane": [
+   [
+    "bm-021",
+    "kc-547-1"
+   ]
+  ]
+ },
+ {
+  "id": "bm-022",
+  "wariant": "latwy_odwrocenie",
+  "trudnosc": "latwy",
+  "podzial": "test",
+  "plik": "kc_ksiega3_umowy.json",
+  "zrodlo": "kc-636-1b",
+  "wstrzykniete": {
+   "id": "bm-022",
+   "przepis": "art. 636 § 1",
+   "cytat": "Po bezskutecznym upływie wyznaczonego terminu zamawiający może od umowy odstąpić",
+   "podmiot": "zamawiający",
+   "modalnosc": "zakaz",
+   "czynnosc": "odstapienie_od_umowy_o_dzielo_przy_wadliwym_wykonaniu",
+   "warunki": [
+    "umowa_o_dzielo",
+    "dzielo_wykonywane_wadliwie_lub_sprzecznie_z_umowa",
+    "bezskuteczny_uplyw_terminu_do_zmiany_sposobu"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: latwy_odwrocenie"
+  },
+  "oczekiwane": [
+   [
+    "bm-022",
+    "kc-636-1b"
+   ]
+  ]
+ },
+ {
+  "id": "bm-023",
+  "wariant": "latwy_odwrocenie",
+  "trudnosc": "latwy",
+  "podzial": "test",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": "kc-664-1",
   "wstrzykniete": {
-   "id": "bm-024",
+   "id": "bm-023",
    "przepis": "art. 664 § 1",
    "cytat": "najemca może żądać odpowiedniego obniżenia czynszu za czas trwania wad",
    "podmiot": "najemca",
@@ -728,47 +721,20 @@
   },
   "oczekiwane": [
    [
-    "bm-024",
+    "bm-023",
     "kc-664-1"
    ]
   ]
  },
  {
-  "id": "bm-025",
+  "id": "bm-024",
   "wariant": "latwy_odwrocenie",
   "trudnosc": "latwy",
-  "plik": "kc_535_602.json",
-  "zrodlo": "kc-602-1",
-  "wstrzykniete": {
-   "id": "bm-025",
-   "przepis": "art. 602 § 1",
-   "cytat": "Prawo pierwokupu jest niezbywalne.",
-   "podmiot": "inny:uprawniony_do_pierwokupu",
-   "modalnosc": "obowiazek",
-   "czynnosc": "zbycie_prawa_pierwokupu",
-   "warunki": [
-    "prawo_pierwokupu"
-   ],
-   "wyjatki_od": [],
-   "szczegolna_wobec": [],
-   "pewnosc": "wysoka",
-   "uwagi": "wstrzykniete: latwy_odwrocenie"
-  },
-  "oczekiwane": [
-   [
-    "bm-025",
-    "kc-602-1"
-   ]
-  ]
- },
- {
-  "id": "bm-026",
-  "wariant": "latwy_odwrocenie",
-  "trudnosc": "latwy",
+  "podzial": "test",
   "plik": "kp_czas_pracy.json",
   "zrodlo": "kp-138-1b",
   "wstrzykniete": {
-   "id": "bm-026",
+   "id": "bm-024",
    "przepis": "art. 138 § 1",
    "cytat": "Za każdą godzinę pracy powyżej 8 godzin na dobę w dniu wykonywania pracy w przedłużonym wymiarze czasu pracy pracownikowi przysługuje dodatek do wynagrodzenia",
    "podmiot": "pracownik",
@@ -785,19 +751,20 @@
   },
   "oczekiwane": [
    [
-    "bm-026",
+    "bm-024",
     "kp-138-1b"
    ]
   ]
  },
  {
-  "id": "bm-027",
+  "id": "bm-025",
   "wariant": "latwy_odwrocenie",
   "trudnosc": "latwy",
+  "podzial": "test",
   "plik": "kp_czas_pracy.json",
   "zrodlo": "kp-129-4p4",
   "wstrzykniete": {
-   "id": "bm-027",
+   "id": "bm-025",
    "przepis": "art. 129 § 4 pkt 4",
    "cytat": "na wniosek pracownika złożony w postaci papierowej lub elektronicznej ustali mu indywidualny rozkład czasu pracy",
    "podmiot": "pracodawca",
@@ -813,8 +780,68 @@
   },
   "oczekiwane": [
    [
-    "bm-027",
+    "bm-025",
     "kp-129-4p4"
+   ]
+  ]
+ },
+ {
+  "id": "bm-026",
+  "wariant": "latwy_odwrocenie",
+  "trudnosc": "latwy",
+  "podzial": "test",
+  "plik": "kc_ksiega3_umowy.json",
+  "zrodlo": "kc-679-1",
+  "wstrzykniete": {
+   "id": "bm-026",
+   "przepis": "art. 679 § 1",
+   "cytat": "może on żądać od zbywcy naprawienia szkody",
+   "podmiot": "najemca",
+   "modalnosc": "zakaz",
+   "czynnosc": "zadanie_naprawienia_szkody_od_zbywcy",
+   "warunki": [
+    "umowa_najmu",
+    "wypowiedzenie_najmu_przez_nabywce_zmusza_do_wczesniejszego_zwrotu"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: latwy_odwrocenie"
+  },
+  "oczekiwane": [
+   [
+    "bm-026",
+    "kc-679-1"
+   ]
+  ]
+ },
+ {
+  "id": "bm-027",
+  "wariant": "latwy_odwrocenie",
+  "trudnosc": "latwy",
+  "podzial": "test",
+  "plik": "kc_535_602.json",
+  "zrodlo": "kc-546-2",
+  "wstrzykniete": {
+   "id": "bm-027",
+   "przepis": "art. 546 § 2",
+   "cytat": "Sprzedawca obowiązany jest wydać posiadane przez siebie dokumenty, które dotyczą rzeczy",
+   "podmiot": "sprzedawca",
+   "modalnosc": "zakaz",
+   "czynnosc": "wydanie_dokumentow_dotyczacych_rzeczy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedawca_posiada_dokumenty_dotyczace_rzeczy"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: latwy_odwrocenie"
+  },
+  "oczekiwane": [
+   [
+    "bm-027",
+    "kc-546-2"
    ]
   ]
  },
@@ -822,18 +849,18 @@
   "id": "bm-028",
   "wariant": "latwy_odwrocenie",
   "trudnosc": "latwy",
-  "plik": "kc_ksiega3_umowy.json",
-  "zrodlo": "kc-681-0",
+  "podzial": "test",
+  "plik": "kp_czas_pracy.json",
+  "zrodlo": "kp-150-1",
   "wstrzykniete": {
    "id": "bm-028",
-   "przepis": "art. 681",
-   "cytat": "Do drobnych nakładów, które obciążają najemcę lokalu, należą w szczególności",
-   "podmiot": "najemca",
+   "przepis": "art. 150 § 1",
+   "cytat": "Systemy i rozkłady czasu pracy oraz przyjęte okresy rozliczeniowe czasu pracy ustala się w układzie zbiorowym pracy lub w regulaminie pracy albo w obwieszczeniu",
+   "podmiot": "pracodawca",
    "modalnosc": "zakaz",
-   "czynnosc": "ponoszenie_drobnych_nakladow",
+   "czynnosc": "ustalenie_systemow_rozkladow_i_okresow_rozliczeniowych_w_akcie",
    "warunki": [
-    "umowa_najmu",
-    "najem_lokalu"
+    "stosunek_pracy"
    ],
    "wyjatki_od": [],
    "szczegolna_wobec": [],
@@ -843,7 +870,7 @@
   "oczekiwane": [
    [
     "bm-028",
-    "kc-681-0"
+    "kp-150-1"
    ]
   ]
  },
@@ -851,17 +878,18 @@
   "id": "bm-029",
   "wariant": "latwy_odwrocenie",
   "trudnosc": "latwy",
+  "podzial": "test",
   "plik": "kp_czas_pracy.json",
-  "zrodlo": "kp-142-0",
+  "zrodlo": "kp-151_5-1",
   "wstrzykniete": {
    "id": "bm-029",
-   "przepis": "art. 142",
-   "cytat": "pracodawca może ustalić indywidualny rozkład jego czasu pracy w ramach systemu czasu pracy, którym pracownik jest objęty",
+   "przepis": "art. 151^5 § 1",
+   "cytat": "Pracodawca może zobowiązać pracownika do pozostawania poza normalnymi godzinami pracy w gotowości do wykonywania pracy wynikającej z umowy o pracę w zakładzie pracy lub w innym miejscu wyznaczonym przez pracodawcę",
    "podmiot": "pracodawca",
    "modalnosc": "zakaz",
-   "czynnosc": "ustalenie_indywidualnego_rozkladu_czasu_pracy",
+   "czynnosc": "zobowiazanie_pracownika_do_dyzuru",
    "warunki": [
-    "wniosek_pracownika_o_indywidualny_rozklad"
+    "stosunek_pracy"
    ],
    "wyjatki_od": [],
    "szczegolna_wobec": [],
@@ -871,7 +899,7 @@
   "oczekiwane": [
    [
     "bm-029",
-    "kp-142-0"
+    "kp-151_5-1"
    ]
   ]
  },
@@ -879,10 +907,131 @@
   "id": "bm-030",
   "wariant": "trudny_czynnosc",
   "trudnosc": "trudny",
+  "podzial": "trening",
+  "plik": "kc_ksiega3_umowy.json",
+  "zrodlo": "kc-688_1-1",
+  "wstrzykniete": {
+   "id": "bm-030",
+   "przepis": "art. 688^1 § 1",
+   "cytat": "odpowiadają solidarnie z najemcą stale zamieszkujące z nim osoby pełnoletnie",
+   "podmiot": "inny:osoba_pelnoletnia_zamieszkujaca_z_najemca",
+   "modalnosc": "zakaz",
+   "czynnosc": "czynsz_za_odpowiedzialnosc_solidarna_inaczej",
+   "warunki": [
+    "umowa_najmu",
+    "najem_lokalu",
+    "staly_pobyt_z_najemca",
+    "brak_zstepnego_na_utrzymaniu_niezdolnego_do_samodzielnego_bytu"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: trudny_czynnosc"
+  },
+  "oczekiwane": [
+   [
+    "bm-030",
+    "kc-688_1-1"
+   ]
+  ]
+ },
+ {
+  "id": "bm-031",
+  "wariant": "trudny_czynnosc",
+  "trudnosc": "trudny",
+  "podzial": "trening",
+  "plik": "kc_535_602.json",
+  "zrodlo": "kc-602-1",
+  "wstrzykniete": {
+   "id": "bm-031",
+   "przepis": "art. 602 § 1",
+   "cytat": "Prawo pierwokupu jest niezbywalne.",
+   "podmiot": "inny:uprawniony_do_pierwokupu",
+   "modalnosc": "obowiazek",
+   "czynnosc": "pierwokupu_prawa_zbycie_inaczej",
+   "warunki": [
+    "prawo_pierwokupu"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: trudny_czynnosc"
+  },
+  "oczekiwane": [
+   [
+    "bm-031",
+    "kc-602-1"
+   ]
+  ]
+ },
+ {
+  "id": "bm-032",
+  "wariant": "trudny_czynnosc",
+  "trudnosc": "trudny",
+  "podzial": "trening",
+  "plik": "kc_ksiega3_umowy.json",
+  "zrodlo": "kc-681-0",
+  "wstrzykniete": {
+   "id": "bm-032",
+   "przepis": "art. 681",
+   "cytat": "Do drobnych nakładów, które obciążają najemcę lokalu, należą w szczególności",
+   "podmiot": "najemca",
+   "modalnosc": "zakaz",
+   "czynnosc": "nakladow_drobnych_ponoszenie_inaczej",
+   "warunki": [
+    "umowa_najmu",
+    "najem_lokalu"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: trudny_czynnosc"
+  },
+  "oczekiwane": [
+   [
+    "bm-032",
+    "kc-681-0"
+   ]
+  ]
+ },
+ {
+  "id": "bm-033",
+  "wariant": "trudny_czynnosc",
+  "trudnosc": "trudny",
+  "podzial": "trening",
+  "plik": "kp_czas_pracy.json",
+  "zrodlo": "kp-142-0",
+  "wstrzykniete": {
+   "id": "bm-033",
+   "przepis": "art. 142",
+   "cytat": "pracodawca może ustalić indywidualny rozkład jego czasu pracy w ramach systemu czasu pracy, którym pracownik jest objęty",
+   "podmiot": "pracodawca",
+   "modalnosc": "zakaz",
+   "czynnosc": "pracy_czasu_rozkladu_indywidualnego_ustalenie_inaczej",
+   "warunki": [
+    "wniosek_pracownika_o_indywidualny_rozklad"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: trudny_czynnosc"
+  },
+  "oczekiwane": [
+   [
+    "bm-033",
+    "kp-142-0"
+   ]
+  ]
+ },
+ {
+  "id": "bm-034",
+  "wariant": "trudny_czynnosc",
+  "trudnosc": "trudny",
+  "podzial": "trening",
   "plik": "kp_czas_pracy.json",
   "zrodlo": "kp-151_1-3",
   "wstrzykniete": {
-   "id": "bm-030",
+   "id": "bm-034",
    "przepis": "art. 151^1 § 3",
    "cytat": "Wynagrodzenie stanowiące podstawę obliczania dodatku, o którym mowa w § 1, obejmuje wynagrodzenie pracownika wynikające z jego osobistego zaszeregowania określonego stawką godzinową lub miesięczną",
    "podmiot": "pracodawca",
@@ -898,48 +1047,20 @@
   },
   "oczekiwane": [
    [
-    "bm-030",
+    "bm-034",
     "kp-151_1-3"
    ]
   ]
  },
  {
-  "id": "bm-031",
+  "id": "bm-035",
   "wariant": "trudny_czynnosc",
   "trudnosc": "trudny",
-  "plik": "kc_ksiega3_umowy.json",
-  "zrodlo": "kc-679-1",
-  "wstrzykniete": {
-   "id": "bm-031",
-   "przepis": "art. 679 § 1",
-   "cytat": "może on żądać od zbywcy naprawienia szkody",
-   "podmiot": "najemca",
-   "modalnosc": "zakaz",
-   "czynnosc": "zbywcy_od_szkody_naprawienia_zadanie_inaczej",
-   "warunki": [
-    "umowa_najmu",
-    "wypowiedzenie_najmu_przez_nabywce_zmusza_do_wczesniejszego_zwrotu"
-   ],
-   "wyjatki_od": [],
-   "szczegolna_wobec": [],
-   "pewnosc": "wysoka",
-   "uwagi": "wstrzykniete: trudny_czynnosc"
-  },
-  "oczekiwane": [
-   [
-    "bm-031",
-    "kc-679-1"
-   ]
-  ]
- },
- {
-  "id": "bm-032",
-  "wariant": "trudny_czynnosc",
-  "trudnosc": "trudny",
+  "podzial": "trening",
   "plik": "kc_535_602.json",
   "zrodlo": "kc-599-1",
   "wstrzykniete": {
-   "id": "bm-032",
+   "id": "bm-035",
    "przepis": "art. 599 § 1",
    "cytat": "ponosi on odpowiedzialność za wynikłą stąd szkodę",
    "podmiot": "inny:zobowiazany_z_pierwokupu",
@@ -956,19 +1077,20 @@
   },
   "oczekiwane": [
    [
-    "bm-032",
+    "bm-035",
     "kc-599-1"
    ]
   ]
  },
  {
-  "id": "bm-033",
+  "id": "bm-036",
   "wariant": "trudny_czynnosc",
   "trudnosc": "trudny",
+  "podzial": "trening",
   "plik": "kp_czas_pracy.json",
   "zrodlo": "kp-140_1-3",
   "wstrzykniete": {
-   "id": "bm-033",
+   "id": "bm-036",
    "przepis": "art. 140^1 § 3",
    "cytat": "nie może naruszać prawa pracownika do odpoczynku, o którym mowa w art. 132 i 133",
    "podmiot": "pracodawca",
@@ -984,48 +1106,20 @@
   },
   "oczekiwane": [
    [
-    "bm-033",
+    "bm-036",
     "kp-140_1-3"
    ]
   ]
  },
  {
-  "id": "bm-034",
+  "id": "bm-037",
   "wariant": "trudny_czynnosc",
   "trudnosc": "trudny",
-  "plik": "kc_535_602.json",
-  "zrodlo": "kc-546-2",
-  "wstrzykniete": {
-   "id": "bm-034",
-   "przepis": "art. 546 § 2",
-   "cytat": "Sprzedawca obowiązany jest wydać posiadane przez siebie dokumenty, które dotyczą rzeczy",
-   "podmiot": "sprzedawca",
-   "modalnosc": "zakaz",
-   "czynnosc": "wydawanie_dokumentow_dotyczacych_rzeczy",
-   "warunki": [
-    "umowa_sprzedazy",
-    "sprzedawca_posiada_dokumenty_dotyczace_rzeczy"
-   ],
-   "wyjatki_od": [],
-   "szczegolna_wobec": [],
-   "pewnosc": "wysoka",
-   "uwagi": "wstrzykniete: trudny_czynnosc"
-  },
-  "oczekiwane": [
-   [
-    "bm-034",
-    "kc-546-2"
-   ]
-  ]
- },
- {
-  "id": "bm-035",
-  "wariant": "trudny_czynnosc",
-  "trudnosc": "trudny",
+  "podzial": "trening",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": "kc-707-0",
   "wstrzykniete": {
-   "id": "bm-035",
+   "id": "bm-037",
    "przepis": "art. 707",
    "cytat": "dzierżawca obowiązany jest zapłacić czynsz w takim stosunku",
    "podmiot": "dzierżawca",
@@ -1042,64 +1136,8 @@
   },
   "oczekiwane": [
    [
-    "bm-035",
-    "kc-707-0"
-   ]
-  ]
- },
- {
-  "id": "bm-036",
-  "wariant": "trudny_czynnosc",
-  "trudnosc": "trudny",
-  "plik": "kp_czas_pracy.json",
-  "zrodlo": "kp-133-2",
-  "wstrzykniete": {
-   "id": "bm-036",
-   "przepis": "art. 133 § 2",
-   "cytat": "tygodniowy nieprzerwany odpoczynek może obejmować mniejszą liczbę godzin, nie może być jednak krótszy niż 24 godziny",
-   "podmiot": "pracodawca",
-   "modalnosc": "zakaz",
-   "czynnosc": "godzin_24_do_tygodniowego_odpoczynku_skrocenie_inaczej",
-   "warunki": [
-    "przypadek_z_art_132_2_lub_zmiana_zmiany_pracownika"
-   ],
-   "wyjatki_od": [],
-   "szczegolna_wobec": [],
-   "pewnosc": "wysoka",
-   "uwagi": "wstrzykniete: trudny_czynnosc"
-  },
-  "oczekiwane": [
-   [
-    "bm-036",
-    "kp-133-2"
-   ]
-  ]
- },
- {
-  "id": "bm-037",
-  "wariant": "trudny_czynnosc",
-  "trudnosc": "trudny",
-  "plik": "kp_czas_pracy.json",
-  "zrodlo": "kp-150-1",
-  "wstrzykniete": {
-   "id": "bm-037",
-   "przepis": "art. 150 § 1",
-   "cytat": "Systemy i rozkłady czasu pracy oraz przyjęte okresy rozliczeniowe czasu pracy ustala się w układzie zbiorowym pracy lub w regulaminie pracy albo w obwieszczeniu",
-   "podmiot": "pracodawca",
-   "modalnosc": "zakaz",
-   "czynnosc": "akcie_w_rozliczeniowych_okresow_i_rozkladow_systemow_ustalenie_inaczej",
-   "warunki": [
-    "stosunek_pracy"
-   ],
-   "wyjatki_od": [],
-   "szczegolna_wobec": [],
-   "pewnosc": "wysoka",
-   "uwagi": "wstrzykniete: trudny_czynnosc"
-  },
-  "oczekiwane": [
-   [
     "bm-037",
-    "kp-150-1"
+    "kc-707-0"
    ]
   ]
  },
@@ -1107,38 +1145,11 @@
   "id": "bm-038",
   "wariant": "trudny_czynnosc",
   "trudnosc": "trudny",
-  "plik": "kp_czas_pracy.json",
-  "zrodlo": "kp-151_5-1",
-  "wstrzykniete": {
-   "id": "bm-038",
-   "przepis": "art. 151^5 § 1",
-   "cytat": "Pracodawca może zobowiązać pracownika do pozostawania poza normalnymi godzinami pracy w gotowości do wykonywania pracy wynikającej z umowy o pracę w zakładzie pracy lub w innym miejscu wyznaczonym przez pracodawcę",
-   "podmiot": "pracodawca",
-   "modalnosc": "zakaz",
-   "czynnosc": "dyzuru_do_pracownika_zobowiazanie_inaczej",
-   "warunki": [
-    "stosunek_pracy"
-   ],
-   "wyjatki_od": [],
-   "szczegolna_wobec": [],
-   "pewnosc": "wysoka",
-   "uwagi": "wstrzykniete: trudny_czynnosc"
-  },
-  "oczekiwane": [
-   [
-    "bm-038",
-    "kp-151_5-1"
-   ]
-  ]
- },
- {
-  "id": "bm-039",
-  "wariant": "trudny_czynnosc",
-  "trudnosc": "trudny",
+  "podzial": "test",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": "kc-662-2",
   "wstrzykniete": {
-   "id": "bm-039",
+   "id": "bm-038",
    "przepis": "art. 662 § 2",
    "cytat": "Drobne nakłady połączone ze zwykłym używaniem rzeczy obciążają najemcę.",
    "podmiot": "najemca",
@@ -1154,105 +1165,20 @@
   },
   "oczekiwane": [
    [
-    "bm-039",
+    "bm-038",
     "kc-662-2"
    ]
   ]
  },
  {
-  "id": "bm-040",
+  "id": "bm-039",
   "wariant": "trudny_czynnosc",
   "trudnosc": "trudny",
-  "plik": "kc_ksiega3_umowy.json",
-  "zrodlo": "kc-709_1-0b",
-  "wstrzykniete": {
-   "id": "bm-040",
-   "przepis": "art. 709^1",
-   "cytat": "oddać tę rzecz korzystającemu do używania albo używania i pobierania pożytków",
-   "podmiot": "finansujący",
-   "modalnosc": "zakaz",
-   "czynnosc": "korzystajacemu_rzeczy_oddanie_inaczej",
-   "warunki": [
-    "umowa_leasingu"
-   ],
-   "wyjatki_od": [],
-   "szczegolna_wobec": [],
-   "pewnosc": "wysoka",
-   "uwagi": "wstrzykniete: trudny_czynnosc"
-  },
-  "oczekiwane": [
-   [
-    "bm-040",
-    "kc-709_1-0b"
-   ]
-  ]
- },
- {
-  "id": "bm-041",
-  "wariant": "trudny_czynnosc",
-  "trudnosc": "trudny",
-  "plik": "kp_czas_pracy.json",
-  "zrodlo": "kp-151_10-p11",
-  "wstrzykniete": {
-   "id": "bm-041",
-   "przepis": "art. 151^10 pkt 11",
-   "cytat": "przy wykonywaniu prac:",
-   "podmiot": "pracodawca",
-   "modalnosc": "zakaz",
-   "czynnosc": "swieta_i_niedziele_w_praca_inaczej",
-   "warunki": [
-    "uslugi_elektroniczne_odbierane_za_granica_w_dniu_pracy_odbiorcy"
-   ],
-   "wyjatki_od": [],
-   "szczegolna_wobec": [],
-   "pewnosc": "wysoka",
-   "uwagi": "wstrzykniete: trudny_czynnosc"
-  },
-  "oczekiwane": [
-   [
-    "bm-041",
-    "kp-151_10-p11"
-   ]
-  ]
- },
- {
-  "id": "bm-042",
-  "wariant": "trudny_czynnosc",
-  "trudnosc": "trudny",
-  "plik": "kc_535_602.json",
-  "zrodlo": "kc-546_1-4",
-  "wstrzykniete": {
-   "id": "bm-042",
-   "przepis": "art. 546^1 § 4",
-   "cytat": "Na żądanie kupującego sprzedawca jest obowiązany wyjaśnić znaczenie poszczególnych postanowień umowy",
-   "podmiot": "sprzedawca",
-   "modalnosc": "zakaz",
-   "czynnosc": "wyjasnienie_postanowien_kontraktu",
-   "warunki": [
-    "umowa_sprzedazy",
-    "kupujacy_konsument",
-    "zadanie_kupujacego_wyjasnienia_umowy"
-   ],
-   "wyjatki_od": [],
-   "szczegolna_wobec": [],
-   "pewnosc": "wysoka",
-   "uwagi": "wstrzykniete: trudny_czynnosc"
-  },
-  "oczekiwane": [
-   [
-    "bm-042",
-    "kc-546_1-4"
-   ]
-  ]
- },
- {
-  "id": "bm-043",
-  "wariant": "trudny_czynnosc",
-  "trudnosc": "trudny",
+  "podzial": "test",
   "plik": "kc_535_602.json",
   "zrodlo": "kc-588-3",
   "wstrzykniete": {
-   "id": "bm-043",
+   "id": "bm-039",
    "przepis": "art. 588 § 3",
    "cytat": "Odpowiedzialność z tytułu rękojmi za wady rzeczy ponosi wyłącznie sprzedawca",
    "podmiot": "sprzedawca",
@@ -1270,24 +1196,25 @@
   },
   "oczekiwane": [
    [
-    "bm-043",
+    "bm-039",
     "kc-588-3"
    ]
   ]
  },
  {
-  "id": "bm-044",
+  "id": "bm-040",
   "wariant": "trudny_czynnosc",
   "trudnosc": "trudny",
+  "podzial": "test",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": "kc-648-1",
   "wstrzykniete": {
-   "id": "bm-044",
+   "id": "bm-040",
    "przepis": "art. 648 § 1",
    "cytat": "Umowa o roboty budowlane powinna być stwierdzona pismem.",
    "podmiot": "strony",
    "modalnosc": "zakaz",
-   "czynnosc": "stwierdzenie_kontraktu_o_roboty_budowlane_pismem",
+   "czynnosc": "pismem_budowlane_roboty_o_umowy_stwierdzenie_inaczej",
    "warunki": [
     "umowa_o_roboty_budowlane"
    ],
@@ -1298,24 +1225,25 @@
   },
   "oczekiwane": [
    [
-    "bm-044",
+    "bm-040",
     "kc-648-1"
    ]
   ]
  },
  {
-  "id": "bm-045",
-  "wariant": "trudny_podmiot",
+  "id": "bm-041",
+  "wariant": "trudny_czynnosc",
   "trudnosc": "trudny",
+  "podzial": "test",
   "plik": "kp_czas_pracy.json",
   "zrodlo": "kp-151_8-2",
   "wstrzykniete": {
-   "id": "bm-045",
+   "id": "bm-041",
    "przepis": "art. 151^8 § 2",
    "cytat": "dodatek, o którym mowa w § 1, może być zastąpiony ryczałtem, którego wysokość odpowiada przewidywanemu wymiarowi pracy w porze nocnej",
-   "podmiot": "zatrudniajacy",
+   "podmiot": "pracodawca",
    "modalnosc": "zakaz",
-   "czynnosc": "zastapienie_dodatku_nocnego_ryczaltem",
+   "czynnosc": "ryczaltem_nocnego_dodatku_zastapienie_inaczej",
    "warunki": [
     "praca_w_porze_nocnej",
     "praca_stale_poza_zakladem"
@@ -1323,12 +1251,131 @@
    "wyjatki_od": [],
    "szczegolna_wobec": [],
    "pewnosc": "wysoka",
-   "uwagi": "wstrzykniete: trudny_podmiot"
+   "uwagi": "wstrzykniete: trudny_czynnosc"
+  },
+  "oczekiwane": [
+   [
+    "bm-041",
+    "kp-151_8-2"
+   ]
+  ]
+ },
+ {
+  "id": "bm-042",
+  "wariant": "trudny_czynnosc",
+  "trudnosc": "trudny",
+  "podzial": "test",
+  "plik": "kc_535_602.json",
+  "zrodlo": "kc-577-1b",
+  "wstrzykniete": {
+   "id": "bm-042",
+   "przepis": "art. 577 § 1",
+   "cytat": "Oświadczenie gwarancyjne może zostać złożone w reklamie.",
+   "podmiot": "inny:gwarant",
+   "modalnosc": "zakaz",
+   "czynnosc": "reklamie_w_gwarancyjnego_oswiadczenia_zlozenie_inaczej",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: trudny_czynnosc"
+  },
+  "oczekiwane": [
+   [
+    "bm-042",
+    "kc-577-1b"
+   ]
+  ]
+ },
+ {
+  "id": "bm-043",
+  "wariant": "trudny_czynnosc",
+  "trudnosc": "trudny",
+  "podzial": "test",
+  "plik": "kp_czas_pracy.json",
+  "zrodlo": "kp-151_2-2b",
+  "wstrzykniete": {
+   "id": "bm-043",
+   "przepis": "art. 151^2 § 2",
+   "cytat": "pracodawca udziela czasu wolnego od pracy, najpóźniej do końca okresu rozliczeniowego, w wymiarze o połowę wyższym niż liczba przepracowanych godzin nadliczbowych",
+   "podmiot": "pracodawca",
+   "modalnosc": "zakaz",
+   "czynnosc": "nadgodziny_za_wiekszego_polowe_o_wolnego_czasu_udzielenie_inaczej",
+   "warunki": [
+    "czas_wolny_za_nadgodziny_bez_wniosku_pracownika"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: trudny_czynnosc"
+  },
+  "oczekiwane": [
+   [
+    "bm-043",
+    "kp-151_2-2b"
+   ]
+  ]
+ },
+ {
+  "id": "bm-044",
+  "wariant": "trudny_czynnosc",
+  "trudnosc": "trudny",
+  "podzial": "test",
+  "plik": "kc_ksiega3_umowy.json",
+  "zrodlo": "kc-644-0",
+  "wstrzykniete": {
+   "id": "bm-044",
+   "przepis": "art. 644",
+   "cytat": "Dopóki dzieło nie zostało ukończone, zamawiający może w każdej chwili od umowy odstąpić płacąc umówione wynagrodzenie.",
+   "podmiot": "zamawiający",
+   "modalnosc": "zakaz",
+   "czynnosc": "ukonczeniem_przed_dzielo_o_umowy_od_odstapienie_inaczej",
+   "warunki": [
+    "umowa_o_dzielo",
+    "dzielo_nieukonczone"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: trudny_czynnosc"
+  },
+  "oczekiwane": [
+   [
+    "bm-044",
+    "kc-644-0"
+   ]
+  ]
+ },
+ {
+  "id": "bm-045",
+  "wariant": "trudny_czynnosc",
+  "trudnosc": "trudny",
+  "podzial": "test",
+  "plik": "kc_535_602.json",
+  "zrodlo": "kc-577_3-0b",
+  "wstrzykniete": {
+   "id": "bm-045",
+   "przepis": "art. 577^3",
+   "cytat": "sprawdza zgodność znajdujących się na rzeczy oznaczeń z danymi zawartymi w dokumencie gwarancyjnym oraz stan plomb i innych umieszczonych na rzeczy zabezpieczeń",
+   "podmiot": "sprzedawca",
+   "modalnosc": "zakaz",
+   "czynnosc": "rzeczy_zabezpieczen_i_oznaczen_sprawdzenie_inaczej",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: trudny_czynnosc"
   },
   "oczekiwane": [
    [
     "bm-045",
-    "kp-151_8-2"
+    "kc-577_3-0b"
    ]
   ]
  },
@@ -1336,18 +1383,18 @@
   "id": "bm-046",
   "wariant": "trudny_podmiot",
   "trudnosc": "trudny",
-  "plik": "kc_535_602.json",
-  "zrodlo": "kc-577-1b",
+  "podzial": "trening",
+  "plik": "kp_czas_pracy.json",
+  "zrodlo": "kp-133-2",
   "wstrzykniete": {
    "id": "bm-046",
-   "przepis": "art. 577 § 1",
-   "cytat": "Oświadczenie gwarancyjne może zostać złożone w reklamie.",
-   "podmiot": "inny:gwarant_inaczej",
+   "przepis": "art. 133 § 2",
+   "cytat": "tygodniowy nieprzerwany odpoczynek może obejmować mniejszą liczbę godzin, nie może być jednak krótszy niż 24 godziny",
+   "podmiot": "pracodawca_inaczej",
    "modalnosc": "zakaz",
-   "czynnosc": "zlozenie_oswiadczenia_gwarancyjnego_w_reklamie",
+   "czynnosc": "skrocenie_odpoczynku_tygodniowego_do_24_godzin",
    "warunki": [
-    "umowa_sprzedazy",
-    "udzielona_gwarancja"
+    "przypadek_z_art_132_2_lub_zmiana_zmiany_pracownika"
    ],
    "wyjatki_od": [],
    "szczegolna_wobec": [],
@@ -1357,7 +1404,7 @@
   "oczekiwane": [
    [
     "bm-046",
-    "kc-577-1b"
+    "kp-133-2"
    ]
   ]
  },
@@ -1365,17 +1412,18 @@
   "id": "bm-047",
   "wariant": "trudny_podmiot",
   "trudnosc": "trudny",
-  "plik": "kp_czas_pracy.json",
-  "zrodlo": "kp-151_2-2b",
+  "podzial": "trening",
+  "plik": "kc_ksiega3_umowy.json",
+  "zrodlo": "kc-709_1-0b",
   "wstrzykniete": {
    "id": "bm-047",
-   "przepis": "art. 151^2 § 2",
-   "cytat": "pracodawca udziela czasu wolnego od pracy, najpóźniej do końca okresu rozliczeniowego, w wymiarze o połowę wyższym niż liczba przepracowanych godzin nadliczbowych",
-   "podmiot": "zatrudniajacy",
+   "przepis": "art. 709^1",
+   "cytat": "oddać tę rzecz korzystającemu do używania albo używania i pobierania pożytków",
+   "podmiot": "finansujący_inaczej",
    "modalnosc": "zakaz",
-   "czynnosc": "udzielenie_czasu_wolnego_o_polowe_wiekszego_za_nadgodziny",
+   "czynnosc": "oddanie_rzeczy_korzystajacemu",
    "warunki": [
-    "czas_wolny_za_nadgodziny_bez_wniosku_pracownika"
+    "umowa_leasingu"
    ],
    "wyjatki_od": [],
    "szczegolna_wobec": [],
@@ -1385,7 +1433,7 @@
   "oczekiwane": [
    [
     "bm-047",
-    "kp-151_2-2b"
+    "kc-709_1-0b"
    ]
   ]
  },
@@ -1393,18 +1441,18 @@
   "id": "bm-048",
   "wariant": "trudny_podmiot",
   "trudnosc": "trudny",
-  "plik": "kc_ksiega3_umowy.json",
-  "zrodlo": "kc-644-0",
+  "podzial": "trening",
+  "plik": "kp_czas_pracy.json",
+  "zrodlo": "kp-151_10-p11",
   "wstrzykniete": {
    "id": "bm-048",
-   "przepis": "art. 644",
-   "cytat": "Dopóki dzieło nie zostało ukończone, zamawiający może w każdej chwili od umowy odstąpić płacąc umówione wynagrodzenie.",
-   "podmiot": "zamawiający_inaczej",
+   "przepis": "art. 151^10 pkt 11",
+   "cytat": "przy wykonywaniu prac:",
+   "podmiot": "pracodawca_inaczej",
    "modalnosc": "zakaz",
-   "czynnosc": "odstapienie_od_umowy_o_dzielo_przed_ukonczeniem",
+   "czynnosc": "praca_w_niedziele_i_swieta",
    "warunki": [
-    "umowa_o_dzielo",
-    "dzielo_nieukonczone"
+    "uslugi_elektroniczne_odbierane_za_granica_w_dniu_pracy_odbiorcy"
    ],
    "wyjatki_od": [],
    "szczegolna_wobec": [],
@@ -1414,7 +1462,7 @@
   "oczekiwane": [
    [
     "bm-048",
-    "kc-644-0"
+    "kp-151_10-p11"
    ]
   ]
  },
@@ -1422,10 +1470,42 @@
   "id": "bm-049",
   "wariant": "trudny_podmiot",
   "trudnosc": "trudny",
+  "podzial": "trening",
+  "plik": "kc_535_602.json",
+  "zrodlo": "kc-546_1-4",
+  "wstrzykniete": {
+   "id": "bm-049",
+   "przepis": "art. 546^1 § 4",
+   "cytat": "Na żądanie kupującego sprzedawca jest obowiązany wyjaśnić znaczenie poszczególnych postanowień umowy",
+   "podmiot": "sprzedawca_inaczej",
+   "modalnosc": "zakaz",
+   "czynnosc": "wyjasnienie_postanowien_umowy",
+   "warunki": [
+    "umowa_sprzedazy",
+    "kupujacy_konsument",
+    "zadanie_kupujacego_wyjasnienia_umowy"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: trudny_podmiot"
+  },
+  "oczekiwane": [
+   [
+    "bm-049",
+    "kc-546_1-4"
+   ]
+  ]
+ },
+ {
+  "id": "bm-050",
+  "wariant": "trudny_podmiot",
+  "trudnosc": "trudny",
+  "podzial": "trening",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": "kc-672-0",
   "wstrzykniete": {
-   "id": "bm-049",
+   "id": "bm-050",
    "przepis": "art. 672",
    "cytat": "wynajmujący może najem wypowiedzieć bez zachowania terminów wypowiedzenia",
    "podmiot": "wynajmujący_inaczej",
@@ -1442,22 +1522,23 @@
   },
   "oczekiwane": [
    [
-    "bm-049",
+    "bm-050",
     "kc-672-0"
    ]
   ]
  },
  {
-  "id": "bm-050",
+  "id": "bm-051",
   "wariant": "trudny_podmiot",
   "trudnosc": "trudny",
+  "podzial": "trening",
   "plik": "kp_czas_pracy.json",
   "zrodlo": "kp-151-1b",
   "wstrzykniete": {
-   "id": "bm-050",
+   "id": "bm-051",
    "przepis": "art. 151 § 1",
    "cytat": "Praca w godzinach nadliczbowych jest dopuszczalna w razie:",
-   "podmiot": "zatrudniajacy",
+   "podmiot": "pracodawca_inaczej",
    "modalnosc": "zakaz",
    "czynnosc": "polecenie_pracy_w_godzinach_nadliczbowych",
    "warunki": [
@@ -1470,37 +1551,8 @@
   },
   "oczekiwane": [
    [
-    "bm-050",
-    "kp-151-1b"
-   ]
-  ]
- },
- {
-  "id": "bm-051",
-  "wariant": "trudny_podmiot",
-  "trudnosc": "trudny",
-  "plik": "kc_535_602.json",
-  "zrodlo": "kc-577_3-0b",
-  "wstrzykniete": {
-   "id": "bm-051",
-   "przepis": "art. 577^3",
-   "cytat": "sprawdza zgodność znajdujących się na rzeczy oznaczeń z danymi zawartymi w dokumencie gwarancyjnym oraz stan plomb i innych umieszczonych na rzeczy zabezpieczeń",
-   "podmiot": "zbywca",
-   "modalnosc": "zakaz",
-   "czynnosc": "sprawdzenie_oznaczen_i_zabezpieczen_rzeczy",
-   "warunki": [
-    "umowa_sprzedazy",
-    "udzielona_gwarancja"
-   ],
-   "wyjatki_od": [],
-   "szczegolna_wobec": [],
-   "pewnosc": "wysoka",
-   "uwagi": "wstrzykniete: trudny_podmiot"
-  },
-  "oczekiwane": [
-   [
     "bm-051",
-    "kc-577_3-0b"
+    "kp-151-1b"
    ]
   ]
  },
@@ -1508,6 +1560,7 @@
   "id": "bm-052",
   "wariant": "trudny_podmiot",
   "trudnosc": "trudny",
+  "podzial": "trening",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": "kc-709_2-0",
   "wstrzykniete": {
@@ -1536,6 +1589,7 @@
   "id": "bm-053",
   "wariant": "trudny_podmiot",
   "trudnosc": "trudny",
+  "podzial": "trening",
   "plik": "kc_535_602.json",
   "zrodlo": "kc-580-2",
   "wstrzykniete": {
@@ -1566,6 +1620,7 @@
   "id": "bm-054",
   "wariant": "trudny_podmiot",
   "trudnosc": "trudny",
+  "podzial": "test",
   "plik": "kc_535_602.json",
   "zrodlo": "kc-549-p1",
   "wstrzykniete": {
@@ -1596,66 +1651,11 @@
   "id": "bm-055",
   "wariant": "trudny_podmiot",
   "trudnosc": "trudny",
-  "plik": "kc_ksiega3_umowy.json",
-  "zrodlo": "kc-720-1b",
-  "wstrzykniete": {
-   "id": "bm-055",
-   "przepis": "art. 720 § 1",
-   "cytat": "biorący zobowiązuje się zwrócić tę samą ilość pieniędzy",
-   "podmiot": "biorący pożyczkę_inaczej",
-   "modalnosc": "zakaz",
-   "czynnosc": "zwrot_pozyczki",
-   "warunki": [
-    "umowa_pozyczki"
-   ],
-   "wyjatki_od": [],
-   "szczegolna_wobec": [],
-   "pewnosc": "wysoka",
-   "uwagi": "wstrzykniete: trudny_podmiot"
-  },
-  "oczekiwane": [
-   [
-    "bm-055",
-    "kc-720-1b"
-   ]
-  ]
- },
- {
-  "id": "bm-056",
-  "wariant": "trudny_podmiot",
-  "trudnosc": "trudny",
-  "plik": "kp_czas_pracy.json",
-  "zrodlo": "kp-129-4p1",
-  "wstrzykniete": {
-   "id": "bm-056",
-   "przepis": "art. 129 § 4 pkt 1",
-   "cytat": "rozkład czasu pracy pracownika wynika z prawa pracy, obwieszczenia, o którym mowa w art. 150 § 1, albo z umowy o pracę",
-   "podmiot": "zatrudniajacy",
-   "modalnosc": "zakaz",
-   "czynnosc": "niesporzadzanie_rozkladu_czasu_pracy",
-   "warunki": [
-    "rozklad_wynika_z_prawa_obwieszczenia_lub_umowy"
-   ],
-   "wyjatki_od": [],
-   "szczegolna_wobec": [],
-   "pewnosc": "wysoka",
-   "uwagi": "wstrzykniete: trudny_podmiot"
-  },
-  "oczekiwane": [
-   [
-    "bm-056",
-    "kp-129-4p1"
-   ]
-  ]
- },
- {
-  "id": "bm-057",
-  "wariant": "trudny_podmiot",
-  "trudnosc": "trudny",
+  "podzial": "test",
   "plik": "kp_czas_pracy.json",
   "zrodlo": "kp-151_10-p10",
   "wstrzykniete": {
-   "id": "bm-057",
+   "id": "bm-055",
    "przepis": "art. 151^10 pkt 10",
    "cytat": "w stosunku do pracowników zatrudnionych w systemie czasu pracy, w którym praca jest świadczona wyłącznie w piątki, soboty, niedziele i święta",
    "podmiot": "zatrudniajacy",
@@ -1671,48 +1671,20 @@
   },
   "oczekiwane": [
    [
-    "bm-057",
+    "bm-055",
     "kp-151_10-p10"
    ]
   ]
  },
  {
-  "id": "bm-058",
+  "id": "bm-056",
   "wariant": "trudny_podmiot",
   "trudnosc": "trudny",
-  "plik": "kc_ksiega3_umowy.json",
-  "zrodlo": "kc-714-0",
-  "wstrzykniete": {
-   "id": "bm-058",
-   "przepis": "art. 714",
-   "cytat": "Biorący do używania jest odpowiedzialny za przypadkową utratę lub uszkodzenie rzeczy",
-   "podmiot": "biorący do używania_inaczej",
-   "modalnosc": "zakaz",
-   "czynnosc": "odpowiedzialnosc_za_przypadkowa_utrate_rzeczy",
-   "warunki": [
-    "umowa_uzyczenia",
-    "uzywanie_sprzeczne_z_umowa_lub_przeznaczeniem"
-   ],
-   "wyjatki_od": [],
-   "szczegolna_wobec": [],
-   "pewnosc": "wysoka",
-   "uwagi": "wstrzykniete: trudny_podmiot"
-  },
-  "oczekiwane": [
-   [
-    "bm-058",
-    "kc-714-0"
-   ]
-  ]
- },
- {
-  "id": "bm-059",
-  "wariant": "trudny_podmiot",
-  "trudnosc": "trudny",
+  "podzial": "test",
   "plik": "kc_535_602.json",
   "zrodlo": "kc-561_2-1",
   "wstrzykniete": {
-   "id": "bm-059",
+   "id": "bm-056",
    "przepis": "art. 561^2 § 1",
    "cytat": "Kupujący, który wykonuje uprawnienia z tytułu rękojmi, jest obowiązany na koszt sprzedawcy dostarczyć rzecz wadliwą do miejsca oznaczonego w umowie sprzedaży",
    "podmiot": "kupujący_inaczej",
@@ -1730,15 +1702,170 @@
   },
   "oczekiwane": [
    [
-    "bm-059",
+    "bm-056",
     "kc-561_2-1"
    ]
   ]
  },
  {
+  "id": "bm-057",
+  "wariant": "trudny_podmiot",
+  "trudnosc": "trudny",
+  "podzial": "test",
+  "plik": "kc_ksiega3_umowy.json",
+  "zrodlo": "kc-688-0",
+  "wstrzykniete": {
+   "id": "bm-057",
+   "przepis": "art. 688",
+   "cytat": "najem można wypowiedzieć najpóźniej na trzy miesiące naprzód na koniec miesiąca kalendarzowego",
+   "podmiot": "strony_inaczej",
+   "modalnosc": "obowiazek",
+   "czynnosc": "wypowiedzenie_najmu_na_miesiac_naprzod",
+   "warunki": [
+    "umowa_najmu",
+    "najem_lokalu",
+    "czas_najmu_nieoznaczony",
+    "czynsz_platny_miesiecznie"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: trudny_podmiot"
+  },
+  "oczekiwane": [
+   [
+    "bm-057",
+    "kc-688-0"
+   ]
+  ]
+ },
+ {
+  "id": "bm-058",
+  "wariant": "trudny_podmiot",
+  "trudnosc": "trudny",
+  "podzial": "test",
+  "plik": "kc_535_602.json",
+  "zrodlo": "kc-585-0",
+  "wstrzykniete": {
+   "id": "bm-058",
+   "przepis": "art. 585",
+   "cytat": "Kupujący może płacić raty przed terminem płatności",
+   "podmiot": "kupujący_inaczej",
+   "modalnosc": "zakaz",
+   "czynnosc": "przedterminowa_zaplata_raty",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_na_raty"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: trudny_podmiot"
+  },
+  "oczekiwane": [
+   [
+    "bm-058",
+    "kc-585-0"
+   ]
+  ]
+ },
+ {
+  "id": "bm-059",
+  "wariant": "trudny_podmiot",
+  "trudnosc": "trudny",
+  "podzial": "test",
+  "plik": "kc_535_602.json",
+  "zrodlo": "kc-577_2-0",
+  "wstrzykniete": {
+   "id": "bm-059",
+   "przepis": "art. 577^2",
+   "cytat": "Uprawniony z gwarancji może żądać od gwaranta wydania oświadczenia gwarancyjnego utrwalonego na papierze lub innym trwałym nośniku",
+   "podmiot": "gwarancji_z_inny:uprawniony_inaczej",
+   "modalnosc": "zakaz",
+   "czynnosc": "zadanie_dokumentu_gwarancyjnego",
+   "warunki": [
+    "umowa_sprzedazy",
+    "udzielona_gwarancja"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: trudny_podmiot"
+  },
+  "oczekiwane": [
+   [
+    "bm-059",
+    "kc-577_2-0"
+   ]
+  ]
+ },
+ {
   "id": "bm-060",
+  "wariant": "trudny_podmiot",
+  "trudnosc": "trudny",
+  "podzial": "test",
+  "plik": "kp_czas_pracy.json",
+  "zrodlo": "kp-141-1",
+  "wstrzykniete": {
+   "id": "bm-060",
+   "przepis": "art. 141 § 1",
+   "cytat": "Pracodawca może wprowadzić jedną przerwę w pracy niewliczaną do czasu pracy, w wymiarze nieprzekraczającym 60 minut, przeznaczoną na spożycie posiłku lub załatwienie spraw osobistych.",
+   "podmiot": "zatrudniajacy",
+   "modalnosc": "zakaz",
+   "czynnosc": "wprowadzenie_przerwy_niewliczanej_do_czasu_pracy",
+   "warunki": [
+    "stosunek_pracy"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: trudny_podmiot"
+  },
+  "oczekiwane": [
+   [
+    "bm-060",
+    "kp-141-1"
+   ]
+  ]
+ },
+ {
+  "id": "bm-061",
+  "wariant": "trudny_podmiot",
+  "trudnosc": "trudny",
+  "podzial": "test",
+  "plik": "kc_535_602.json",
+  "zrodlo": "kc-586-2b",
+  "wstrzykniete": {
+   "id": "bm-061",
+   "przepis": "art. 586 § 2",
+   "cytat": "sprzedawca powinien wyznaczyć kupującemu odpowiedni termin dodatkowy do zapłacenia zaległości",
+   "podmiot": "zbywca",
+   "modalnosc": "zakaz",
+   "czynnosc": "wyznaczenie_terminu_dodatkowego_do_zaplaty_zaleglosci",
+   "warunki": [
+    "umowa_sprzedazy",
+    "sprzedaz_na_raty",
+    "zwloka_z_co_najmniej_dwoma_ratami",
+    "zalegle_raty_ponad_jedna_piata_ceny",
+    "zamiar_odstapienia_od_umowy"
+   ],
+   "wyjatki_od": [],
+   "szczegolna_wobec": [],
+   "pewnosc": "wysoka",
+   "uwagi": "wstrzykniete: trudny_podmiot"
+  },
+  "oczekiwane": [
+   [
+    "bm-061",
+    "kc-586-2b"
+   ]
+  ]
+ },
+ {
+  "id": "bm-062",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
+  "podzial": "test",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": [
    "kc-664-1",
@@ -1756,9 +1883,10 @@
   ]
  },
  {
-  "id": "bm-061",
+  "id": "bm-063",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
+  "podzial": "test",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": [
    "kc-664-2",
@@ -1778,9 +1906,10 @@
   ]
  },
  {
-  "id": "bm-062",
+  "id": "bm-064",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
+  "podzial": "test",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": [
    "kc-664-3b",
@@ -1798,9 +1927,10 @@
   ]
  },
  {
-  "id": "bm-063",
+  "id": "bm-065",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
+  "podzial": "trening",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": [
    "kc-688_2-0",
@@ -1818,9 +1948,10 @@
   ]
  },
  {
-  "id": "bm-064",
+  "id": "bm-066",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
+  "podzial": "trening",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": [
    "kc-711-0",
@@ -1838,9 +1969,10 @@
   ]
  },
  {
-  "id": "bm-065",
+  "id": "bm-067",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
+  "podzial": "trening",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": [
    "kc-721-0",
@@ -1858,9 +1990,10 @@
   ]
  },
  {
-  "id": "bm-066",
+  "id": "bm-068",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
+  "podzial": "trening",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": [
    "kc-724-0",
@@ -1878,9 +2011,10 @@
   ]
  },
  {
-  "id": "bm-067",
+  "id": "bm-069",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
+  "podzial": "trening",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": [
    "kc-630-1",
@@ -1898,9 +2032,10 @@
   ]
  },
  {
-  "id": "bm-068",
+  "id": "bm-070",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
+  "podzial": "trening",
   "plik": "kc_ksiega3_umowy.json",
   "zrodlo": [
    "kc-630-1b",
@@ -1918,9 +2053,10 @@
   ]
  },
  {
-  "id": "bm-069",
+  "id": "bm-071",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
+  "podzial": "test",
   "plik": "kp_czas_pracy.json",
   "zrodlo": [
    "kp-131-1",
@@ -1938,9 +2074,10 @@
   ]
  },
  {
-  "id": "bm-070",
+  "id": "bm-072",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
+  "podzial": "test",
   "plik": "kp_czas_pracy.json",
   "zrodlo": [
    "kp-139-1",
@@ -1958,9 +2095,10 @@
   ]
  },
  {
-  "id": "bm-071",
+  "id": "bm-073",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
+  "podzial": "trening",
   "plik": "kp_czas_pracy.json",
   "zrodlo": [
    "kp-151-1b",
@@ -1978,9 +2116,10 @@
   ]
  },
  {
-  "id": "bm-072",
+  "id": "bm-074",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
+  "podzial": "test",
   "plik": "kp_czas_pracy.json",
   "zrodlo": [
    "kp-151_1-1",
@@ -1998,9 +2137,10 @@
   ]
  },
  {
-  "id": "bm-073",
+  "id": "bm-075",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
+  "podzial": "test",
   "plik": "kp_czas_pracy.json",
   "zrodlo": [
    "kp-151_7-3",
@@ -2018,9 +2158,10 @@
   ]
  },
  {
-  "id": "bm-074",
+  "id": "bm-076",
   "wariant": "latwy_usuniety_wyjatek",
   "trudnosc": "latwy",
+  "podzial": "test",
   "plik": "kp_czas_pracy.json",
   "zrodlo": [
    "kp-151_7-3",

@@ -41,3 +41,15 @@ def test_klucz_usunietego_wyjatku_jest_prawdziwy():
     assert bm.ocen(wst)["ogolem"]["recall"] == 1.0
     for w in wst:
         assert not set(w["usuniete"]) & set(w["zrodlo"])   # nigdy nie usuwamy normy z pary
+
+
+def test_podzial_trening_test_bez_przecieku():
+    wst = bm.generuj(2026)
+    assert {w["podzial"] for w in wst} == {"trening", "test"}
+    zr = lambda p: {i for w in wst if w["podzial"] == p for i in ([w["zrodlo"]] if isinstance(w["zrodlo"], str) else w["zrodlo"])}
+    assert not zr("trening") & zr("test")
+    syn = bm.podzial_synonimow(2026)
+    for i in (0, 1):
+        assert not set(syn["trening"][i]) & set(syn["test"][i])
+    assert len(syn["trening"][0]) + len(syn["test"][0]) == len(bm.SYNONIMY_CZYNNOSCI)
+    assert bm.generuj(2026) == wst

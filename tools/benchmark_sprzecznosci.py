@@ -10,16 +10,19 @@ Warianty:
   - trudny_podmiot: jw., zmieniona nazwa podmiotu.
 Kazde wstrzykniecie liczone osobno (baza pliku + jedno wstrzykniecie). Wykryty = kandydat klasy `sprzecznosc`
 o parze z klucza. Precyzja = trafne / wszystkie nowe kandydaty `sprzecznosc` wywolane wstrzyknieciem.
-Parowanie: domyslnie identyczna czynnosc i podmiot; `--emb` dodaje parowanie przez embeddingi (T012), a `--progi`
-liczy krzywa recall/precyzja dla listy progow (progi czynnosci, przy stalym progu podmiotu `--prog-podmiotu`); `--prog` to prog czynnosci wyniku glownego.
+Parowanie: domyslnie identyczna czynnosc i podmiot; `--emb` dodaje parowanie przez embeddingi (T012).
 Klucz `latwy_usuniety_wyjatek`: usuwane sa normy-wyjatki SPOZA pary; gdy wyjatkiem jest norma z pary, zdejmowana jest tylko jej deklaracja `wyjatki_od` (usuniecie normy zmienialoby pare). Para
 wchodzi do klucza tylko gdy po usunieciu silnik widzi `sprzecznosc` (inaczej, np. lex specialis, klucz bylby falszywy).
-Uzycie: python tools/benchmark_sprzecznosci.py [--seed N] [--emb [--prog 0.96] [--progi 0.93,0.95,0.96,0.97,0.98]]
+Podzial (Refs #61, review): wstrzykniecia i pary synonimow (SYNONIMY_*) dzielone 50/50 stalym seedem na trening i test;
+zrodla norm i pary synonimow nie wystepuja w obu. Progi (siatka czynnosc x podmiot) wybierane wg F1 TYLKO na treningu,
+recall/precyzja raportowane na ttescie (zbior odlozony).
+Uzycie: python tools/benchmark_sprzecznosci.py [--seed N] [--emb [--prog X --prog-podmiotu Y] [--progi ... --progi-podmiotu ...]]
 Wyniki: data/benchmark/wstrzykniecia.json (klucz), results/benchmark_sprzecznosci.json.
 """
 import argparse
 import copy
 import glob
+import hashlib
 import json
 import os
 import random
@@ -41,6 +44,25 @@ SYNONIMY_PODMIOTOW = {
     "dluznik": "zobowiazany", "wierzyciel": "uprawniony_z_zobowiazania", "najemca": "korzystajacy",
     "wynajmujacy": "udostepniajacy",
 }
+
+
+def podzial_synonimow(seed: int) -> dict[str, tuple[dict, dict]]:
+    """Podzial par synonimow 50/50 (staly seed): {podzial: (slownik_czynnosci, slownik_podmiotow)}.
+    Para synonimow trafia do dokladnie jednego podzialu, wiec progi stroione na treningu nie widza synonimow testu."""
+    pary = sorted([("c", k) for k in SYNONIMY_CZYNNOSCI] + [("p", k) for k in SYNONIMY_PODMIOTOW])
+    random.Random(seed).shuffle(pary)
+    polowa = len(pary) // 2
+    wynik = {}
+    for nazwa, czesc in (("trening", pary[:polowa]), ("test", pary[polowa:])):
+        wynik[nazwa] = ({k: SYNONIMY_CZYNNOSCI[k] for t, k in czesc if t == "c"},
+                        {k: SYNONIMY_PODMIOTOW[k] for t, k in czesc if t == "p"})
+    return wynik
+
+
+def podzial_normy(klucz: str, seed: int) -> str:
+    """Stabilny podzial 50/50 po kluczu (id normy albo pary), niezalezny od kolejnosci."""
+    h = hashlib.sha256(f"{seed}:{klucz}".encode()).digest()[0]
+    return "trening" if h % 2 == 0 else "test"
 
 
 def wczytaj() -> dict[str, list[dict]]:
@@ -83,31 +105,35 @@ def generuj(seed: int = 2026) -> list[dict]:
                   if n["modalnosc"] in ODWROT and n.get("pewnosc") != "sporna" and not n["wyjatki_od"])
     rng.shuffle(pula)
     wst, uzyte = [], set()
+    syn = podzial_synonimow(seed)
 
-    def dodaj(plik, id_zr, wariant, trudnosc):
+    def dodaj(plik, id_zr, wariant, trudnosc, podzial):
         zr = next(n for n in dane[plik] if n["id"] == id_zr)
         n = copy.deepcopy(zr)
         n.update(id=f"bm-{len(wst):03d}", modalnosc=ODWROT[zr["modalnosc"]], wyjatki_od=[], szczegolna_wobec=[],
                  pewnosc="wysoka", uwagi=f"wstrzykniete: {wariant}")
         if wariant == "trudny_czynnosc":
-            n["czynnosc"] = synonim(zr["czynnosc"], SYNONIMY_CZYNNOSCI)
+            n["czynnosc"] = synonim(zr["czynnosc"], syn[podzial][0])
         elif wariant == "trudny_podmiot":
-            n["podmiot"] = synonim(zr["podmiot"], SYNONIMY_PODMIOTOW)
+            n["podmiot"] = synonim(zr["podmiot"], syn[podzial][1])
         uzyte.add(id_zr)
-        wst.append({"id": n["id"], "wariant": wariant, "trudnosc": trudnosc, "plik": plik, "zrodlo": id_zr,
+        wst.append({"id": n["id"], "wariant": wariant, "trudnosc": trudnosc, "podzial": podzial, "plik": plik, "zrodlo": id_zr,
                     "wstrzykniete": n, "oczekiwane": [sorted([n["id"], id_zr])]})
 
-    for wariant, trudnosc, ile in (("latwy_odwrocenie", "latwy", 30), ("trudny_czynnosc", "trudny", 15),
-                                   ("trudny_podmiot", "trudny", 15)):
-        zrobione = 0
-        for plik, id_zr in pula:
-            if zrobione >= ile:
-                break
-            if id_zr in uzyte:
-                continue
-            dodaj(plik, id_zr, wariant, trudnosc)
-            zrobione += 1
+    # po 50% kazdego wariantu na podzial; zrodlo normy przypisane do podzialu stabilnie (hash), bez wspolnych zrodel
+    for wariant, trudnosc, ile in (("latwy_odwrocenie", "latwy", 15), ("trudny_czynnosc", "trudny", 8),
+                                   ("trudny_podmiot", "trudny", 8)):
+        for podzial in ("trening", "test"):
+            zrobione = 0
+            for plik, id_zr in pula:
+                if zrobione >= ile:
+                    break
+                if id_zr in uzyte or podzial_normy(f"{plik}:{id_zr}", seed) != podzial:
+                    continue
+                dodaj(plik, id_zr, wariant, trudnosc, podzial)
+                zrobione += 1
 
+    przydzial: dict = {}
     # usuniety wyjatek: pary pozorna_wyjatek w bazie; usuwamy normy-wyjatki celu pary
     for plik, normy in sorted(dane.items()):
         for k in kd.kandydaci(copy.deepcopy(normy)):
@@ -120,8 +146,12 @@ def generuj(seed: int = 2026) -> list[dict]:
             po = zastosuj_usuniecie(normy, usun, zdjete)
             if ids not in [{x["a"], x["b"]} for x in kd.kandydaci(po) if x["klasa"] == "sprzecznosc"]:
                 continue   # po usunieciu para to nie sprzecznosc (np. lex specialis): klucz bylby falszywy
+            # pary dzielace norme trafiaja do tego samego podzialu (zadna norma nie jest w obu)
+            pod_wyj = next((przydzial[(plik, i)] for i in sorted(ids) if (plik, i) in przydzial),
+                           podzial_normy(f"{plik}:{'+'.join(sorted(ids))}", seed))
+            przydzial.update({(plik, i): pod_wyj for i in ids})
             wst.append({"id": f"bm-{len(wst):03d}", "wariant": "latwy_usuniety_wyjatek", "trudnosc": "latwy",
-                        "plik": plik, "zrodlo": sorted(ids), "usuniete": usun, "zdjete_wyjatki_od": zdjete,
+                        "podzial": pod_wyj, "plik": plik, "zrodlo": sorted(ids), "usuniete": usun, "zdjete_wyjatki_od": zdjete,
                         "oczekiwane": [sorted(ids)]})
     return wst
 
@@ -158,39 +188,64 @@ def ocen(wst: list[dict], pod=None) -> dict:
     return wynik
 
 
+def f1(m: dict) -> float:
+    r, p = m["recall"] or 0.0, m["precyzja"] or 0.0
+    return 2 * r * p / (r + p) if r + p else 0.0
+
+
+def wybierz_progi(trening: list[dict], emb, progi_c: list[float], progi_p: list[float]) -> tuple[tuple[float, float], list[dict]]:
+    """Siatka progow oceniana WYLACZNIE na treningu; wybor: max F1 (remis: wyzsze progi). Test tu nie wchodzi."""
+    siatka = []
+    for pc in progi_c:
+        for pp in progi_p:
+            w = ocen(trening, kd.Podobienstwo(emb, pc, pp))
+            siatka.append({"prog_czynnosci": pc, "prog_podmiotu": pp, "f1": round(f1(w["ogolem"]), 4),
+                           "ogolem": w["ogolem"], "latwe": w["latwe"], "trudne": w["trudne"], "per_wariant": w["per_wariant"]})
+    najlepszy = max(siatka, key=lambda r: (r["f1"], r["prog_czynnosci"], r["prog_podmiotu"]))
+    return (najlepszy["prog_czynnosci"], najlepszy["prog_podmiotu"]), siatka
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--seed", type=int, default=2026)
     ap.add_argument("--emb", action="store_true", help="parowanie przez embeddingi (T012)")
-    ap.add_argument("--prog", type=float, default=kd.PROG_CZYNNOSCI, help="prog czynnosci wyniku glownego (przy --emb)")
-    ap.add_argument("--prog-podmiotu", type=float, default=kd.PROG_PODMIOTU)
-    ap.add_argument("--progi", default="", help="lista progow do krzywej, np. 0.8,0.85,0.9,0.95")
+    ap.add_argument("--prog", type=float, default=None, help="reczny prog czynnosci (domyslnie: wybor na treningu)")
+    ap.add_argument("--prog-podmiotu", type=float, default=None)
+    ap.add_argument("--progi", default="0.93,0.95,0.96,0.97,0.98", help="siatka progow czynnosci (trening)")
+    ap.add_argument("--progi-podmiotu", default="0.80,0.85,0.88,0.90", help="siatka progow podmiotu (trening)")
     ap.add_argument("--out", default=os.path.join(KORZEN, "results", "benchmark_sprzecznosci.json"))
     a = ap.parse_args()
     wst = generuj(a.seed)
     kd.zapisz(os.path.join(KORZEN, "data", "benchmark", "wstrzykniecia.json"), wst)
-    pod, emb = None, None
+    trening = [w for w in wst if w["podzial"] == "trening"]
+    test = [w for w in wst if w["podzial"] == "test"]
+    pod, emb, siatka = None, None, None
+    prog_c, prog_p = a.prog, a.prog_podmiotu
     if a.emb:
         emb = kd.Embedder()
-        pod = kd.Podobienstwo(emb, a.prog, a.prog_podmiotu)
-    wynik = ocen(wst, pod)
+        if prog_c is None or prog_p is None:
+            (pc, pp), siatka = wybierz_progi(trening, emb, [float(x) for x in a.progi.split(",")],
+                                             [float(x) for x in a.progi_podmiotu.split(",")])
+            prog_c = pc if prog_c is None else prog_c
+            prog_p = pp if prog_p is None else prog_p
+        pod = kd.Podobienstwo(emb, prog_c, prog_p)
+    wynik = ocen(test, pod)   # wynik glowny: ZBIOR ODLOZONY (test)
     wynik["seed"] = a.seed
+    wynik["zbior"] = "test (odlozony; progi dobrane wylacznie na treningu)"
+    wynik["wstrzykniec_trening"], wynik["wstrzykniec_test"] = len(trening), len(test)
+    wynik["trening_ogolem"] = ocen(trening, pod)["ogolem"]
     wynik["parowanie"] = {"tryb": "embeddingi" if a.emb else "identyczne", "model": kd.MODEL_EMB if a.emb else None,
-                          "prog_czynnosci": a.prog if a.emb else None, "prog_podmiotu": a.prog_podmiotu if a.emb else None}
-    if a.emb and a.progi:
-        krzywa = []
-        for p in [float(x) for x in a.progi.split(",")]:
-            w = ocen(wst, kd.Podobienstwo(emb, p, a.prog_podmiotu))
-            krzywa.append({"prog": p, "ogolem": w["ogolem"], "latwe": w["latwe"], "trudne": w["trudne"],
-                           "per_wariant": w["per_wariant"]})
-        wynik["krzywa_progow"] = krzywa
+                          "prog_czynnosci": prog_c, "prog_podmiotu": prog_p}
+    if siatka:
+        wynik["siatka_progow_trening"] = siatka
     if emb:
         emb.zapisz()
     kd.zapisz(a.out, wynik)
     for k in ("ogolem", "latwe", "trudne", "per_wariant"):
-        print(k, wynik[k])
-    for k in wynik.get("krzywa_progow", []):
-        print("prog", k["prog"], k["ogolem"], {v: (m["recall"], m["precyzja"]) for v, m in k["per_wariant"].items()})
+        print("test", k, wynik[k])
+    print("trening", wynik["trening_ogolem"], "progi", prog_c, prog_p)
+    for k in siatka or []:
+        print("trening prog", k["prog_czynnosci"], k["prog_podmiotu"], "F1", k["f1"], k["ogolem"]["recall"], k["ogolem"]["precyzja"])
     print("recall < 50%:", wynik["punkt_decyzyjny_recall_ponizej_50"])
 
 

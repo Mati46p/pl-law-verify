@@ -17,7 +17,7 @@ Parowanie (T012): domyslnie czynnosc i podmiot musza byc identyczne. Z `--emb` (
 para jest tez kandydatem, gdy podobienstwo kosinusowe embeddingow nazw czynnosci (podkreslenia -> spacje) >= prog_czynnosci
 i podmiotu >= prog_podmiotu (identyczny podmiot ma 1.0). Model: sentence-transformers, lokalny, cache w data/cache/.
 Uzycie: python tools/kandydaci.py [--normy plik_albo_katalog] [--out results/norm_candidates.json] [--out-dir results/z3]
-        [--emb [--prog-czynnosci 0.96 --prog-podmiotu 0.85]]
+        [--emb [--prog-czynnosci 0.96 --prog-podmiotu 0.90]]
 Domyslnie katalog data/norms: wynik per plik (results/z3/<plik>) i lacznie (results/z3/lacznie.json).
 """
 import argparse
@@ -31,7 +31,7 @@ PARY = ({"obowiazek", "zakaz"}, {"uprawnienie", "zakaz"})
 
 MODEL_EMB = "intfloat/multilingual-e5-small"
 PROG_CZYNNOSCI = 0.96   # dobrane na benchmarku (plan.md, T012), nie pod pojedyncze przypadki
-PROG_PODMIOTU = 0.85
+PROG_PODMIOTU = 0.90
 
 
 def _tekst(nazwa: str) -> str:
@@ -153,6 +153,8 @@ def kandydaci(normy: list[dict], podobienstwo: "Podobienstwo | None" = None) -> 
             return (a, b, "pole") if sa else (b, a, "pole")
         if sa and sb:
             return None
+        if (a["czynnosc"], a["podmiot"]) != (b["czynnosc"], b["podmiot"]):
+            return None   # regula automatyczna tylko dla tej samej nazwy czynnosci i podmiotu (tryb --emb: pary podobne, nie identyczne)
         wa, wb = set(a["warunki"]), set(b["warunki"])
         if wa > wb:
             return a, b, "warunki"

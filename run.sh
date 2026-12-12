@@ -123,7 +123,7 @@ if [ "$VERIFY" = 1 ]; then
   else
     echo "pytest: brak katalogow testow, pomijam"
   fi
-  echo "== verify: z3"
+  echo "== verify: kandydaci"
   if [ -f data/norms/kc_535_602.json ]; then
     "$PY" tools/waliduj_normy.py
     "$PY" tools/z3_check.py
