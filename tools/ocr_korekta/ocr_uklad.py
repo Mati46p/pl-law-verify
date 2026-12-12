@@ -9,6 +9,7 @@ Wyjscie: data/ocr_uklad/<akt>/p-N.txt (bloki w kolejnosci czytania) i p-N.json (
 Pamiec: nie uruchamiac razem z lake build.
 """
 import argparse
+from pathlib import Path
 import json
 import re
 import sys
@@ -75,7 +76,7 @@ def napraw_laczenie_linii():
     TextLine._spacja_zalatana = True
 
 
-def uruchom_ocr(akty: list[str]):
+def uruchom_ocr(akty: list[str], zrodlo=None, wyjscie=None):
     import numpy as np
     import pypdfium2 as pdfium
     from paddleocr import PPStructureV3
@@ -89,8 +90,8 @@ def uruchom_ocr(akty: list[str]):
         use_region_detection=True, enable_mkldnn=False,
     )
     for akt in akty:
-        pdf = pdfium.PdfDocument(str(sc.PDF / f"{akt}.pdf"))
-        cel = WYJSCIE / akt
+        pdf = pdfium.PdfDocument(str((zrodlo or sc.PDF) / f"{akt}.pdf"))
+        cel = (wyjscie or WYJSCIE) / akt
         cel.mkdir(parents=True, exist_ok=True)
         print(f"=== {akt}: {len(pdf)} stron", flush=True)
         for i in range(len(pdf)):
@@ -156,9 +157,16 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
     ap.add_argument("tryb", choices=["ocr", "mierz"])
     ap.add_argument("--akty", default=",".join(AKTY))
+    ap.add_argument("--zrodlo", help="katalog z PDF (domyslnie data/pdf)")
+    ap.add_argument("--wyjscie", help="katalog wyniku (domyslnie data/ocr_uklad)")
+    ap.add_argument("--wszystkie", action="store_true", help="wszystkie PDF z --zrodlo")
     a = ap.parse_args()
-    akty = a.akty.split(",")
-    uruchom_ocr(akty) if a.tryb == "ocr" else mierz(akty)
+    zr = Path(a.zrodlo) if a.zrodlo else None
+    akty = sorted(p.stem for p in zr.glob("*.pdf")) if a.wszystkie and zr else a.akty.split(",")
+    if a.tryb == "ocr":
+        uruchom_ocr(akty, zr, Path(a.wyjscie) if a.wyjscie else None)
+    else:
+        mierz(akty)
 
 
 if __name__ == "__main__":
