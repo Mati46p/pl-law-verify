@@ -75,6 +75,21 @@
         "usterkiZrodla": {
           "type": "integer",
           "minimum": 0
+        },
+        "odczytPrzedFiltrem": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "wnioski zrodlo=odczyt przed filtrem rejestru drugiego czytania (data/weryfikacja)"
+        },
+        "odczytPoFiltrze": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "wnioski zrodlo=odczyt potwierdzone w drugim czytaniu (na liscie glownej)"
+        },
+        "odczytWatpliwe": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "wnioski zrodlo=odczyt z werdyktem watpliwa (wnioski.json: watpliweOdczyty)"
         }
       }
     },

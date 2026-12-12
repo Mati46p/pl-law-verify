@@ -1,0 +1,2228 @@
+[
+ {
+  "id": "cit-16-1p1la",
+  "przepis": "art. 16 § 1 pkt 1 lit. a",
+  "cytat": "nabycie gruntów lub prawa wieczystego użytkowania gruntów, z wyjątkiem opłat za wieczyste użytkowanie gruntów",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_nabycie_gruntow",
+  "warunki": [
+   "wydatek_na_nabycie_gruntow_lub_prawa_wieczystego_uzytkowania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p1la~2",
+  "przepis": "art. 16 § 1 pkt 1 lit. a",
+  "cytat": "z wyjątkiem opłat za wieczyste użytkowanie gruntów",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_nabycie_gruntow",
+  "warunki": [
+   "oplata_za_wieczyste_uzytkowanie_gruntow"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p1la"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "sporna",
+  "uwagi": "Wyjatek zapisany w tej samej jednostce co zakaz; typowany jako uprawnienie tej samej czynnosci. [druga lektura: brak_w_drugiej]"
+ },
+ {
+  "id": "cit-16-1p1lb",
+  "przepis": "art. 16 § 1 pkt 1 lit. b",
+  "cytat": "nabycie lub wytworzenie we własnym zakresie innych niż wymienione w lit. a środków trwałych oraz wartości niematerialnych i prawnych",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_nabycie_lub_wytworzenie_srodkow_trwalych",
+  "warunki": [
+   "wydatek_na_nabycie_lub_wytworzenie_srodka_trwalego_lub_wnip"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p1lc",
+  "przepis": "art. 16 § 1 pkt 1 lit. c",
+  "cytat": "ulepszenie środków trwałych, które zgodnie z art. 16g ust. 13 powiększają wartość środków trwałych",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_ulepszenie_srodkow_trwalych",
+  "warunki": [
+   "wydatek_na_ulepszenie_powiekszajace_wartosc_poczatkowa"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p4",
+  "przepis": "art. 16 § 1 pkt 4",
+  "cytat": "odpisów z tytułu zużycia samochodu osobowego, dokonywanych według zasad określonych w art. 16a–16m, w części ustalonej od wartości samochodu przewyższającej kwotę",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odpisow_amortyzacyjnych_samochodu_osobowego_powyzej_limitu",
+  "warunki": [
+   "odpis_amortyzacyjny_samochodu_osobowego",
+   "wartosc_samochodu_przewyzsza_limit"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p4la",
+  "przepis": "art. 16 § 1 pkt 4 lit. a",
+  "cytat": "225 000 zł – w przypadku samochodu osobowego będącego pojazdem elektrycznym",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "limit_wartosci_samochodu_225000",
+  "warunki": [
+   "samochod_elektryczny_lub_wodorowy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Wysokosc limitu z pkt 4 (definicja progu)."
+ },
+ {
+  "id": "cit-16-1p4lb",
+  "przepis": "art. 16 § 1 pkt 4 lit. b",
+  "cytat": "150 000 zł – jeśli emisja CO₂ silnika spalinowego samochodu osobowego",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "limit_wartosci_samochodu_150000",
+  "warunki": [
+   "emisja_co2_ponizej_50_g_na_km"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p4lc",
+  "przepis": "art. 16 § 1 pkt 4 lit. c",
+  "cytat": "100 000 zł – jeśli emisja CO₂ silnika spalinowego samochodu osobowego",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "limit_wartosci_samochodu_100000",
+  "warunki": [
+   "emisja_co2_co_najmniej_50_g_na_km"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p5",
+  "przepis": "art. 16 § 1 pkt 5",
+  "cytat": "strat w środkach trwałych oraz wartościach niematerialnych i prawnych w części pokrytej sumą odpisów amortyzacyjnych",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_strat_w_srodkach_trwalych_pokrytych_odpisami",
+  "warunki": [
+   "strata_w_czesci_pokrytej_odpisami_amortyzacyjnymi"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p6",
+  "przepis": "art. 16 § 1 pkt 6",
+  "cytat": "strat powstałych w wyniku likwidacji nie w pełni umorzonych środków trwałych, jeżeli środki te utraciły przydatność gospodarczą na skutek zmiany rodzaju działalności",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_strat_z_likwidacji_srodkow_trwalych_po_zmianie_dzialalnosci",
+  "warunki": [
+   "likwidacja_nie_w_pelni_umorzonych_srodkow_trwalych",
+   "utrata_przydatnosci_gospodarczej_przez_zmiane_dzialalnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p6a",
+  "przepis": "art. 16 § 1 pkt 6a",
+  "cytat": "strat w środkach trwałych oraz wartościach niematerialnych i prawnych, jeżeli środki te lub wartości zostały przeniesione poza terytorium Rzeczypospolitej Polskiej",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_strat_w_srodkach_trwalych_przeniesionych_za_granice",
+  "warunki": [
+   "przeniesienie_skladnikow_poza_terytorium_rp_w_sposob_z_art_24f"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p8",
+  "przepis": "art. 16 § 1 pkt 8",
+  "cytat": "wydatków na objęcie lub nabycie udziałów albo wkładów w spółdzielni, udziałów (akcji) oraz papierów wartościowych",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_nabycie_udzialow_i_papierow_wartosciowych",
+  "warunki": [
+   "wydatek_na_objecie_lub_nabycie_udzialow_akcji_papierow_wartosciowych_lub_tytulow_uczestnictwa"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p8~2",
+  "przepis": "art. 16 § 1 pkt 8",
+  "cytat": "wydatki takie są jednak kosztem uzyskania przychodu z odpłatnego zbycia tych udziałów w spółdzielni, udziałów (akcji) oraz papierów wartościowych",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_nabycie_udzialow_i_papierow_wartosciowych",
+  "warunki": [
+   "odplatne_zbycie_udzialow_akcji_papierow_wartosciowych_lub_tytulow_uczestnictwa",
+   "wydatek_w_czesci_niezaliczonej_do_kosztow"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p8"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Zdanie po sredniku pkt 8 (z zastrzezeniem ust. 7e). Druga norma pkt 8 od poprawki id_normy (sufiks ~2), wczesniej pomijana."
+ },
+ {
+  "id": "cit-16-1p8b",
+  "przepis": "art. 16 § 1 pkt 8b",
+  "cytat": "wydatków związanych z nabyciem pochodnych instrumentów finansowych – do czasu realizacji praw wynikających z tych instrumentów",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_nabycie_pochodnych_instrumentow_finansowych",
+  "warunki": [
+   "wydatek_na_nabycie_pochodnego_instrumentu_finansowego",
+   "brak_realizacji_rezygnacji_lub_zbycia_praw"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p8c",
+  "przepis": "art. 16 § 1 pkt 8c",
+  "cytat": "wydatków poniesionych przez udziałowca (akcjonariusza) spółek łączonych lub dzielonych na nabycie lub objęcie udziałów (akcji) w tych spółkach",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_udzialowca_na_udzialy_w_spolkach_laczonych_lub_dzielonych",
+  "warunki": [
+   "polaczenie_lub_podzial_spolek"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p8d",
+  "przepis": "art. 16 § 1 pkt 8d",
+  "cytat": "wydatków poniesionych przez wspólnika na nabycie lub objęcie udziałów (akcji) przekazywanych spółce nabywającej w drodze wymiany udziałów",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_wspolnika_na_udzialy_przekazane_w_wymianie",
+  "warunki": [
+   "wymiana_udzialow"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p8e",
+  "przepis": "art. 16 § 1 pkt 8e",
+  "cytat": "wydatków poniesionych przez spółkę nabywającą przy wymianie udziałów",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_spolki_nabywajacej_przy_wymianie_udzialow",
+  "warunki": [
+   "wymiana_udzialow"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p8f",
+  "przepis": "art. 16 § 1 pkt 8f",
+  "cytat": "wydatków na nabycie lub wytworzenie składnika majątku, otrzymanego przez wspólnika w związku z likwidacją spółki niebędącej osobą prawną",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_skladnik_majatku_otrzymany_przy_likwidacji_spolki_nieosobowej",
+  "warunki": [
+   "skladnik_majatku_otrzymany_w_zwiazku_z_likwidacja_spolki_niebedacej_osoba_prawna"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p9",
+  "przepis": "art. 16 § 1 pkt 9",
+  "cytat": "odpisów i wpłat na różnego rodzaju fundusze tworzone przez podatnika",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odpisow_i_wplat_na_fundusze",
+  "warunki": [
+   "odpis_lub_wplata_na_fundusz_tworzony_przez_podatnika"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p9la",
+  "przepis": "art. 16 § 1 pkt 9 lit. a",
+  "cytat": "podstawowe odpisy i wpłaty na te fundusze, jeżeli obowiązek lub możliwość ich tworzenia w ciężar kosztów określają odrębne ustawy",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odpisow_i_wplat_na_fundusze",
+  "warunki": [
+   "podstawowy_odpis_na_fundusz_z_obowiazku_lub_mozliwosci_wskazanej_w_ustawie"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p9"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p9lb",
+  "przepis": "art. 16 § 1 pkt 9 lit. b",
+  "cytat": "odpisy i zwiększenia, które w rozumieniu przepisów o zakładowym funduszu świadczeń socjalnych obciążają koszty działalności pracodawcy",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odpisow_i_wplat_na_fundusze",
+  "warunki": [
+   "odpis_na_zfss_obciazajacy_koszty_pracodawcy",
+   "srodki_wplacone_na_rachunek_funduszu"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p9"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p10la",
+  "przepis": "art. 16 § 1 pkt 10 lit. a",
+  "cytat": "na spłatę pożyczek (kredytów), z wyjątkiem skapitalizowanych odsetek od tych pożyczek (kredytów)",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_splate_pozyczek_i_kredytow",
+  "warunki": [
+   "wydatek_na_splate_pozyczki_lub_kredytu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p10la~2",
+  "przepis": "art. 16 § 1 pkt 10 lit. a",
+  "cytat": "z wyjątkiem skapitalizowanych odsetek od tych pożyczek (kredytów)",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_splate_pozyczek_i_kredytow",
+  "warunki": [
+   "skapitalizowane_odsetki_od_pozyczki_lub_kredytu"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p10la"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p10lb",
+  "przepis": "art. 16 § 1 pkt 10 lit. b",
+  "cytat": "na spłatę innych zobowiązań, w tym z tytułu udzielonych gwarancji i poręczeń",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_splate_innych_zobowiazan",
+  "warunki": [
+   "wydatek_na_splate_zobowiazania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p10lc",
+  "przepis": "art. 16 § 1 pkt 10 lit. c",
+  "cytat": "na umorzenie kapitałów pozostających w związku z utworzeniem (nabyciem), powiększeniem lub ulepszeniem źródła przychodów",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_umorzenie_kapitalow_zwiazanych_ze_zrodlem_przychodow",
+  "warunki": [
+   "wydatek_na_umorzenie_kapitalu_zwiazanego_ze_zrodlem"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p10le",
+  "przepis": "art. 16 § 1 pkt 10 lit. e",
+  "cytat": "z tytułu przekazania przez bank lub spółdzielczą kasę oszczędnościowo-kredytową funduszowi wierzytelności",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_z_tytulu_przekazania_srodkow_funduszowi_wierzytelnosci",
+  "warunki": [
+   "przekazanie_srodkow_ze_splat_kredytow_funduszowi_wierzytelnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p11",
+  "przepis": "art. 16 § 1 pkt 11",
+  "cytat": "naliczonych, lecz niezapłaconych albo umorzonych odsetek od zobowiązań",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_naliczonych_a_niezaplaconych_lub_umorzonych_odsetek",
+  "warunki": [
+   "odsetki_naliczone_niezaplacone_lub_umorzone"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p12",
+  "przepis": "art. 16 § 1 pkt 12",
+  "cytat": "odsetek, prowizji i różnic kursowych od pożyczek (kredytów) zwiększających koszty inwestycji w okresie realizacji tych inwestycji",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odsetek_prowizji_i_roznic_kursowych_w_okresie_inwestycji",
+  "warunki": [
+   "okres_realizacji_inwestycji",
+   "odsetki_prowizje_roznice_kursowe_zwiekszajace_koszty_inwestycji"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p13",
+  "przepis": "art. 16 § 1 pkt 13",
+  "cytat": "odsetek od własnego kapitału włożonego przez podatnika w źródło przychodów",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odsetek_od_wlasnego_kapitalu",
+  "warunki": [
+   "odsetki_od_wlasnego_kapitalu_wlozonego_w_zrodlo_przychodow"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p13a",
+  "przepis": "art. 16 § 1 pkt 13a",
+  "cytat": "odsetek od dopłat wnoszonych do spółki w trybie i na zasadach określonych w odrębnych przepisach",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odsetek_od_doplat_i_dywidend",
+  "warunki": [
+   "odsetki_od_doplat_do_spolki_lub_od_dywidend"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p13b",
+  "przepis": "art. 16 § 1 pkt 13b",
+  "cytat": "odsetek od udziału kapitałowego wspólników spółki niebędącej osobą prawną",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odsetek_od_udzialu_kapitalowego_wspolnikow",
+  "warunki": [
+   "odsetki_od_udzialu_kapitalowego_wspolnikow_spolki_nieosobowej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p13c",
+  "przepis": "art. 16 § 1 pkt 13c",
+  "cytat": "wartości pracy własnej innych wspólników tej spółki będących osobami fizycznymi, a także ich małżonków i małoletnich dzieci",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wartosci_pracy_wlasnej_wspolnikow_spolki_nieosobowej",
+  "warunki": [
+   "podatnik_wspolnikiem_spolki_nieosobowej",
+   "wartosc_pracy_wlasnej_wspolnikow_osob_fizycznych_ich_malzonkow_i_dzieci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p13c~2",
+  "przepis": "art. 16 § 1 pkt 13c",
+  "cytat": "kosztem uzyskania przychodów jest jednak wynagrodzenie małżonków i małoletnich dzieci wspólników tej spółki",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wartosci_pracy_wlasnej_wspolnikow_spolki_nieosobowej",
+  "warunki": [
+   "wynagrodzenie_malzonkow_i_malych_dzieci_wspolnikow_z_okreslonych_tytulow"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p13c"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p13d",
+  "przepis": "art. 16 § 1 pkt 13d",
+  "cytat": "odsetek od pożyczki partycypacyjnej",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odsetek_od_pozyczki_partycypacyjnej",
+  "warunki": [
+   "odsetki_od_pozyczki_partycypacyjnej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p13e",
+  "przepis": "art. 16 § 1 pkt 13e",
+  "cytat": "kosztów finansowania dłużnego w rozumieniu art. 15c ust. 12 uzyskanego w celu nabycia udziałów (akcji) spółki",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_kosztow_finansowania_dluznego_na_nabycie_udzialow_spolki",
+  "warunki": [
+   "koszty_finansowania_dluznego_na_nabycie_udzialow_spolki",
+   "czesc_pomniejszajaca_podstawe_z_przychodami_kontynuowanej_dzialalnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p13f",
+  "przepis": "art. 16 § 1 pkt 13f",
+  "cytat": "kosztów finansowania dłużnego w rozumieniu art. 15c ust. 12 uzyskanego przez spółkę albo spółkę niebędącą osobą prawną od podmiotu powiązanego",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_kosztow_finansowania_dluznego_od_podmiotu_powiazanego_na_transakcje_kapitalowe",
+  "warunki": [
+   "finansowanie_dluzne_od_podmiotu_powiazanego",
+   "czesc_przeznaczona_na_transakcje_kapitalowe"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p14",
+  "przepis": "art. 16 § 1 pkt 14",
+  "cytat": "darowizn i ofiar wszelkiego rodzaju, z wyjątkiem wpłat na rzecz Polskiej Organizacji Turystycznej",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_darowizn_i_ofiar",
+  "warunki": [
+   "darowizna_lub_ofiara"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p14~2",
+  "przepis": "art. 16 § 1 pkt 14",
+  "cytat": "z wyjątkiem wpłat na rzecz Polskiej Organizacji Turystycznej",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_darowizn_i_ofiar",
+  "warunki": [
+   "wplata_na_rzecz_polskiej_organizacji_turystycznej"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p14"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p15",
+  "przepis": "art. 16 § 1 pkt 15",
+  "cytat": "podatku dochodowego oraz wpłat z zysku określonych w odrębnych przepisach",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_podatku_dochodowego_i_wplat_z_zysku",
+  "warunki": [
+   "podatek_dochodowy_lub_wplata_z_zysku"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p15a",
+  "przepis": "art. 16 § 1 pkt 15a",
+  "cytat": "kwot wypłacanych tytułem podziału (rozliczenia) wyniku finansowego jednostki (zysku netto)",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_kwot_wyplacanych_z_podzialu_zysku_netto",
+  "warunki": [
+   "podzial_wyniku_finansowego_jednostki"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p15b",
+  "przepis": "art. 16 § 1 pkt 15b",
+  "cytat": "globalnego podatku wyrównawczego, krajowego podatku wyrównawczego, podatku wyrównawczego od niedostatecznie opodatkowanych zysków",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_podatkow_wyrownawczych",
+  "warunki": [
+   "podatek_wyrownawczy_lub_rownowazny"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p16",
+  "przepis": "art. 16 § 1 pkt 16",
+  "cytat": "jednorazowych odszkodowań z tytułu wypadków przy pracy i chorób zawodowych w wysokości określonej przez właściwego ministra",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_jednorazowych_odszkodowan_za_wypadki_przy_pracy",
+  "warunki": [
+   "jednorazowe_odszkodowanie_z_tytulu_wypadku_przy_pracy_lub_choroby_zawodowej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p17",
+  "przepis": "art. 16 § 1 pkt 17",
+  "cytat": "kosztów egzekucyjnych związanych z niewykonaniem zobowiązań",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_kosztow_egzekucyjnych",
+  "warunki": [
+   "koszt_egzekucyjny_zwiazany_z_niewykonaniem_zobowiazania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p18",
+  "przepis": "art. 16 § 1 pkt 18",
+  "cytat": "grzywien i kar pieniężnych orzeczonych w postępowaniu karnym, karnym skarbowym, administracyjnym i w sprawach o wykroczenia oraz odsetek od tych grzywien i kar",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_grzywien_i_kar_pienieznych_orzeczonych",
+  "warunki": [
+   "grzywna_lub_kara_pieniezna_orzeczona_w_postepowaniu_karnym_administracyjnym_lub_o_wykroczenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p19la",
+  "przepis": "art. 16 § 1 pkt 19 lit. a",
+  "cytat": "nieprzestrzegania przepisów w zakresie ochrony środowiska",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_kar_za_naruszenie_przepisow_o_ochronie_srodowiska",
+  "warunki": [
+   "kara_oplata_lub_odszkodowanie_za_nieprzestrzeganie_przepisow_o_ochronie_srodowiska"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p19lb",
+  "przepis": "art. 16 § 1 pkt 19 lit. b",
+  "cytat": "niewykonania nakazów właściwych organów nadzoru i kontroli dotyczących uchybień w dziedzinie bezpieczeństwa i higieny pracy",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_kar_za_niewykonanie_nakazow_bhp",
+  "warunki": [
+   "kara_oplata_lub_odszkodowanie_za_niewykonanie_nakazow_organow_w_dziedzinie_bhp"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p19a",
+  "przepis": "art. 16 § 1 pkt 19a",
+  "cytat": "dodatkowej opłaty produktowej, o której mowa w art. 17 ust. 2 ustawy z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_dodatkowej_oplaty_produktowej_z_ustawy_o_odpadach",
+  "warunki": [
+   "dodatkowa_oplata_produktowa_art_17_ust_2_ustawy_o_obowiazkach_przedsiebiorcow"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p19a~2",
+  "przepis": "art. 16 § 1 pkt 19a",
+  "cytat": "z tym że kosztem uzyskania przychodów jest poniesiona opłata produktowa, o której mowa w art. 12 ust. 2 tej ustawy",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_dodatkowej_oplaty_produktowej_z_ustawy_o_odpadach",
+  "warunki": [
+   "oplata_produktowa_art_12_ust_2_ustawy_o_obowiazkach_przedsiebiorcow"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p19a"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p19b",
+  "przepis": "art. 16 § 1 pkt 19b",
+  "cytat": "dodatkowej opłaty za brak sieci zbierania pojazdów, o której mowa w art. 17 ust. 2 ustawy z dnia 20 stycznia 2005 r.",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_dodatkowej_oplaty_za_brak_sieci_zbierania_pojazdow",
+  "warunki": [
+   "dodatkowa_oplata_za_brak_sieci_zbierania_pojazdow"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p19b~2",
+  "przepis": "art. 16 § 1 pkt 19b",
+  "cytat": "z tym że kosztem uzyskania przychodów są poniesione opłaty, o których mowa w art. 14 ust. 1 oraz art. 28a ust. 1 tej ustawy",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_dodatkowej_oplaty_za_brak_sieci_zbierania_pojazdow",
+  "warunki": [
+   "oplaty_z_art_14_ust_1_i_art_28a_ust_1_ustawy_o_recyklingu_pojazdow"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p19b"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Z wylaczeniem polowy oplaty z art. 28a ust. 4 (druga czesc wyjatku nie typowana osobno)."
+ },
+ {
+  "id": "cit-16-1p19c",
+  "przepis": "art. 16 § 1 pkt 19c",
+  "cytat": "dodatkowej opłaty produktowej, o której mowa w art. 77 ust. 2 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_dodatkowej_oplaty_produktowej_z_ustawy_o_zuzytym_sprzecie",
+  "warunki": [
+   "dodatkowa_oplata_produktowa_art_77_ust_2_ustawy_o_zuzytym_sprzecie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p19c~2",
+  "przepis": "art. 16 § 1 pkt 19c",
+  "cytat": "z tym że kosztem uzyskania przychodów jest poniesiona opłata, o której mowa w art. 72 ust. 2 tej ustawy",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_dodatkowej_oplaty_produktowej_z_ustawy_o_zuzytym_sprzecie",
+  "warunki": [
+   "oplata_art_72_ust_2_ustawy_o_zuzytym_sprzecie"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p19c"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p19d",
+  "przepis": "art. 16 § 1 pkt 19d",
+  "cytat": "dodatkowej opłaty produktowej, o której mowa w art. 42 ust. 2 ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_dodatkowej_oplaty_produktowej_z_ustawy_o_bateriach",
+  "warunki": [
+   "dodatkowa_oplata_produktowa_art_42_ust_2_ustawy_o_bateriach"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p19d~2",
+  "przepis": "art. 16 § 1 pkt 19d",
+  "cytat": "z tym że kosztem uzyskania przychodów są poniesione wydatki, o których mowa w art. 37 ust. 4",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_dodatkowej_oplaty_produktowej_z_ustawy_o_bateriach",
+  "warunki": [
+   "wydatki_art_37_ust_4_ustawy_o_bateriach_lub_oplaty_art_38_ust_2"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p19d"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p19e",
+  "przepis": "art. 16 § 1 pkt 19e",
+  "cytat": "dodatkowej opłaty produktowej, o której mowa w art. 37 ust. 2 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_dodatkowej_oplaty_produktowej_z_ustawy_o_opakowaniach",
+  "warunki": [
+   "dodatkowa_oplata_produktowa_art_37_ust_2_ustawy_o_opakowaniach"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p19e~2",
+  "przepis": "art. 16 § 1 pkt 19e",
+  "cytat": "z tym że kosztem uzyskania przychodów jest poniesiona opłata produktowa, o której mowa w art. 34 ust. 2 tej ustawy",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_dodatkowej_oplaty_produktowej_z_ustawy_o_opakowaniach",
+  "warunki": [
+   "oplata_produktowa_art_34_ust_2_ustawy_o_opakowaniach"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p19e"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p19f",
+  "przepis": "art. 16 § 1 pkt 19f",
+  "cytat": "dodatkowej opłaty, o której mowa w art. 12i ust. 1 i 1a ustawy z dnia 11 września 2015 r. o zdrowiu publicznym",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_dodatkowej_oplaty_z_ustawy_o_zdrowiu_publicznym",
+  "warunki": [
+   "dodatkowa_oplata_art_12i_ustawy_o_zdrowiu_publicznym"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p19g",
+  "przepis": "art. 16 § 1 pkt 19g",
+  "cytat": "dodatkowej opłaty, o której mowa w art. 9^2 ust. 21 ustawy z dnia 26 października 1982 r. o wychowaniu w trzeźwości",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_dodatkowej_oplaty_z_ustawy_o_wychowaniu_w_trzezwosci",
+  "warunki": [
+   "dodatkowa_oplata_art_92_ust_21_ustawy_o_wychowaniu_w_trzezwosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p20",
+  "przepis": "art. 16 § 1 pkt 20",
+  "cytat": "wierzytelności odpisanych jako przedawnione",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wierzytelnosci_odpisanych_jako_przedawnione",
+  "warunki": [
+   "wierzytelnosc_odpisana_jako_przedawniona"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p21",
+  "przepis": "art. 16 § 1 pkt 21",
+  "cytat": "odsetek za zwłokę z tytułu nieterminowych wpłat należności budżetowych i innych należności, do których stosuje się przepisy Ordynacji podatkowej",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odsetek_za_zwloke_od_naleznosci_budzetowych",
+  "warunki": [
+   "odsetki_za_zwloke_z_tytulu_nieterminowych_wplat_naleznosci_budzetowych"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p22",
+  "przepis": "art. 16 § 1 pkt 22",
+  "cytat": "kar umownych i odszkodowań z tytułu wad dostarczonych towarów, wykonanych robót i usług oraz zwłoki w dostarczeniu towaru wolnego od wad",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_kar_umownych_i_odszkodowan_za_wady_i_zwloke",
+  "warunki": [
+   "kara_umowna_lub_odszkodowanie_z_tytulu_wad_towarow_robot_uslug_lub_zwloki"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p23",
+  "przepis": "art. 16 § 1 pkt 23",
+  "cytat": "wydatków na wykup obligacji, pomniejszonych o kwotę dyskonta",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_wykup_obligacji",
+  "warunki": [
+   "wydatek_na_wykup_obligacji"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p25",
+  "przepis": "art. 16 § 1 pkt 25",
+  "cytat": "wierzytelności odpisanych jako nieściągalne, z wyjątkiem",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wierzytelnosci_odpisanych_jako_niescigalne",
+  "warunki": [
+   "wierzytelnosc_odpisana_jako_niescigalna"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p25la",
+  "przepis": "art. 16 § 1 pkt 25 lit. a",
+  "cytat": "wierzytelności, w części, w jakiej uprzednio zostały zarachowane do przychodów należnych i których nieściągalność została udokumentowana",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wierzytelnosci_odpisanych_jako_niescigalne",
+  "warunki": [
+   "wierzytelnosc_uprzednio_zarachowana_do_przychodow_naleznych",
+   "niescigalnosc_udokumentowana_wg_ust_2"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p25"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p26",
+  "przepis": "art. 16 § 1 pkt 26",
+  "cytat": "rezerw tworzonych na pokrycie wierzytelności, których nieściągalność została uprawdopodobniona",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_rezerw_na_wierzytelnosci_o_uprawdopodobnionej_niescigalnosci",
+  "warunki": [
+   "rezerwa_na_wierzytelnosc_o_uprawdopodobnionej_niescigalnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Wyjatki dla bankow w lit. a-c (z tiret i progami procentowymi) nie typowane osobno."
+ },
+ {
+  "id": "cit-16-1p26a",
+  "przepis": "art. 16 § 1 pkt 26a",
+  "cytat": "odpisów aktualizujących, z tym że kosztem uzyskania przychodów są odpisy aktualizujące wartość należności",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odpisow_aktualizujacych_wartosc_naleznosci",
+  "warunki": [
+   "odpis_aktualizujacy_wartosc_naleznosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p26a~2",
+  "przepis": "art. 16 § 1 pkt 26a",
+  "cytat": "kosztem uzyskania przychodów są odpisy aktualizujące wartość należności, określone w ustawie o rachunkowości, od tej części należności, która była uprzednio zaliczona na podstawie art. 12 ust. 3 do przychodów należnych",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odpisow_aktualizujacych_wartosc_naleznosci",
+  "warunki": [
+   "odpis_od_czesci_naleznosci_uprzednio_zaliczonej_do_przychodow_naleznych",
+   "niescigalnosc_uprawdopodobniona_wg_ust_2a_pkt_1"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p26a"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p27",
+  "przepis": "art. 16 § 1 pkt 27",
+  "cytat": "rezerw, odpisów na straty kredytowe oraz odpisów aktualizujących, innych niż wymienione w pkt 26–26c, jeżeli obowiązek ich tworzenia w ciężar kosztów nie wynika z innych ustaw",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_pozostalych_rezerw_i_odpisow",
+  "warunki": [
+   "rezerwa_lub_odpis_inny_niz_z_pkt_26_26c",
+   "brak_obowiazku_tworzenia_w_ciezar_kosztow_z_ustawy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p28",
+  "przepis": "art. 16 § 1 pkt 28",
+  "cytat": "kosztów reprezentacji, w szczególności poniesionych na usługi gastronomiczne, zakup żywności oraz napojów, w tym alkoholowych",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_kosztow_reprezentacji",
+  "warunki": [
+   "koszt_reprezentacji"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p29",
+  "przepis": "art. 16 § 1 pkt 29",
+  "cytat": "odpisów na fundusz rekultywacji w wysokości przekraczającej kwotę określoną przez podatnika na dany rok w planie rekultywacji",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odpisow_na_fundusz_rekultywacji_ponad_plan",
+  "warunki": [
+   "odpis_na_fundusz_rekultywacji",
+   "wysokosc_przekracza_kwote_z_planu_rekultywacji"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p30la",
+  "przepis": "art. 16 § 1 pkt 30 lit. a",
+  "cytat": "w celu odbycia podróży służbowej (jazdy zamiejscowe) – w wysokości przekraczającej kwotę ustaloną przy zastosowaniu stawek za jeden kilometr przebiegu pojazdu",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_za_uzywanie_samochodow_pracownikow_ponad_stawke_w_jazdach_zamiejscowych",
+  "warunki": [
+   "wydatek_na_rzecz_pracownika_za_uzywanie_samochodu",
+   "jazda_zamiejscowa",
+   "kwota_przekracza_stawke_za_kilometr"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p30lb",
+  "przepis": "art. 16 § 1 pkt 30 lit. b",
+  "cytat": "w jazdach lokalnych – w wysokości przekraczającej wysokość miesięcznego ryczałtu pieniężnego albo w wysokości przekraczającej stawki za jeden kilometr przebiegu pojazdu",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_za_uzywanie_samochodow_pracownikow_ponad_ryczalt_w_jazdach_lokalnych",
+  "warunki": [
+   "wydatek_na_rzecz_pracownika_za_uzywanie_samochodu",
+   "jazda_lokalna",
+   "kwota_przekracza_ryczalt_lub_stawke_za_kilometr"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p33",
+  "przepis": "art. 16 § 1 pkt 33",
+  "cytat": "kwot dodatkowych opłat rocznych za niezabudowanie bądź niezagospodarowanie gruntów w określonym terminie",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_dodatkowych_oplat_rocznych_za_niezabudowanie_gruntow",
+  "warunki": [
+   "dodatkowa_oplata_roczna_za_niezabudowanie_lub_niezagospodarowanie_gruntow"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p36",
+  "przepis": "art. 16 § 1 pkt 36",
+  "cytat": "wpłat, o których mowa w art. 21 ust. 1 i w art. 23 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wplat_na_pfron",
+  "warunki": [
+   "wplata_na_pfron_art_21_ust_1_i_art_23"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p37",
+  "przepis": "art. 16 § 1 pkt 37",
+  "cytat": "składek na rzecz organizacji, do których przynależność podatnika nie jest obowiązkowa, z wyjątkiem",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_skladek_na_rzecz_organizacji_dobrowolnych",
+  "warunki": [
+   "skladka_na_rzecz_organizacji_o_nieobowiazkowej_przynaleznosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p37la",
+  "przepis": "art. 16 § 1 pkt 37 lit. a",
+  "cytat": "składek organizacji spółdzielczych na rzecz związków rewizyjnych i Krajowej Rady Spółdzielczej",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_skladek_na_rzecz_organizacji_dobrowolnych",
+  "warunki": [
+   "skladka_organizacji_spoldzielczych_na_zwiazki_rewizyjne_i_krs"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p37"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p37lc",
+  "przepis": "art. 16 § 1 pkt 37 lit. c",
+  "cytat": "składek na rzecz organizacji zrzeszających przedsiębiorców i pracodawców, działających na podstawie odrębnych ustaw – do wysokości łącznie nieprzekraczającej w roku podatkowym kwoty odpowiadającej 0,25 %",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_skladek_na_rzecz_organizacji_dobrowolnych",
+  "warunki": [
+   "skladka_na_rzecz_organizacji_przedsiebiorcow_i_pracodawcow",
+   "lacznie_do_0_25_procent_wynagrodzen_z_poprzedniego_roku"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p37"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p38",
+  "przepis": "art. 16 § 1 pkt 38",
+  "cytat": "wydatków związanych z dokonywaniem jednostronnych świadczeń na rzecz wspólników lub członków spółdzielni niebędących pracownikami",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_jednostronne_swiadczenia_na_rzecz_wspolnikow_lub_czlonkow_spoldzielni",
+  "warunki": [
+   "jednostronne_swiadczenie_na_rzecz_wspolnika_lub_czlonka_spoldzielni_niebedacego_pracownikiem"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p38a",
+  "przepis": "art. 16 § 1 pkt 38a",
+  "cytat": "wydatków na rzecz osób wchodzących w skład rad nadzorczych, komisji rewizyjnych lub organów stanowiących osób prawnych oraz spółki",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_rzecz_czlonkow_rad_nadzorczych_i_organow",
+  "warunki": [
+   "wydatek_na_rzecz_czlonka_rady_nadzorczej_komisji_rewizyjnej_lub_organu_stanowiacego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p38a~2",
+  "przepis": "art. 16 § 1 pkt 38a",
+  "cytat": "z wyjątkiem wynagrodzeń wypłacanych z tytułu pełnionych funkcji",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_rzecz_czlonkow_rad_nadzorczych_i_organow",
+  "warunki": [
+   "wynagrodzenie_z_tytulu_pelnionej_funkcji"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p38a"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p39",
+  "przepis": "art. 16 § 1 pkt 39",
+  "cytat": "strat z tytułu odpłatnego zbycia wierzytelności, w tym w sposób określony w art. 12 ust. 1 pkt 7, z wyjątkiem wierzytelności lub jej części",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_strat_ze_zbycia_wierzytelnosci",
+  "warunki": [
+   "strata_z_odplatnego_zbycia_wierzytelnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p39~2",
+  "przepis": "art. 16 § 1 pkt 39",
+  "cytat": "do wysokości uprzednio zarachowanej jako przychód należny",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_strat_ze_zbycia_wierzytelnosci",
+  "warunki": [
+   "strata_z_odplatnego_zbycia_wierzytelnosci",
+   "wierzytelnosc_uprzednio_zarachowana_jako_przychod_nalezny"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p39"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Wyjatek od zakazu pkt 39: strata do wysokosci uprzednio zarachowanej jako przychod nalezny. Druga norma pkt 39 od poprawki id_normy (sufiks ~2), wczesniej pomijana."
+ },
+ {
+  "id": "cit-16-1p39a",
+  "przepis": "art. 16 § 1 pkt 39a",
+  "cytat": "strat w części niepokrytej przychodami uzyskanymi z nabytych wierzytelności, w tym nabytego pakietu wierzytelności",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_strat_z_nabytych_wierzytelnosci_ponad_przychody",
+  "warunki": [
+   "strata_w_czesci_niepokrytej_przychodami_z_nabytych_wierzytelnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p39b",
+  "przepis": "art. 16 § 1 pkt 39b",
+  "cytat": "wydatków na nabycie wierzytelności, jeżeli wierzytelność ta uprzednio została zbyta przez podatnika",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_ponowne_nabycie_wierzytelnosci",
+  "warunki": [
+   "wierzytelnosc_uprzednio_zbyta_przez_podatnika",
+   "wydatek_przekracza_przychod_z_uprzedniego_zbycia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p40",
+  "przepis": "art. 16 § 1 pkt 40",
+  "cytat": "składek na ubezpieczenie społeczne oraz na Fundusz Pracy, Fundusz Solidarnościowy i na inne fundusze celowe utworzone na podstawie odrębnych ustaw – od nagród i premii",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_skladek_od_nagrod_i_premii_z_dochodu_po_opodatkowaniu",
+  "warunki": [
+   "skladka_od_nagrody_lub_premii",
+   "nagroda_wyplacona_z_dochodu_po_opodatkowaniu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p40a",
+  "przepis": "art. 16 § 1 pkt 40a",
+  "cytat": "wpłat dokonywanych do pracowniczych planów kapitałowych, o których mowa w ustawie o pracowniczych planach kapitałowych – od nagród i premii",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wplat_do_ppk_od_nagrod_i_premii_z_dochodu_po_opodatkowaniu",
+  "warunki": [
+   "wplata_do_ppk_od_nagrody_lub_premii",
+   "nagroda_wyplacona_z_dochodu_po_opodatkowaniu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p43",
+  "przepis": "art. 16 § 1 pkt 43",
+  "cytat": "umorzonych kredytów (pożyczek) bankowych, w tym nabytych wierzytelności banku hipotecznego, jeżeli ich umorzenie nie jest związane z",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_umorzonych_kredytow_i_pozyczek_bankowych",
+  "warunki": [
+   "umorzony_kredyt_lub_pozyczka_bankowa",
+   "brak_zwiazku_z_ugoda_restrukturyzacja_lub_programem"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Zakaz z klauzula negatywna (lit. a-c) scalona w warunek brak_zwiazku."
+ },
+ {
+  "id": "cit-16-1p44",
+  "przepis": "art. 16 § 1 pkt 44",
+  "cytat": "umorzonych wierzytelności, z wyjątkiem wierzytelności lub jej części, które uprzednio zostały zarachowane jako przychody należne",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_umorzonych_wierzytelnosci",
+  "warunki": [
+   "umorzona_wierzytelnosc"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p44~2",
+  "przepis": "art. 16 § 1 pkt 44",
+  "cytat": "z wyjątkiem wierzytelności lub jej części, które uprzednio zostały zarachowane jako przychody należne – do wysokości zarachowanej jako przychód należny",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_umorzonych_wierzytelnosci",
+  "warunki": [
+   "wierzytelnosc_uprzednio_zarachowana_jako_przychod_nalezny"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p44"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p45",
+  "przepis": "art. 16 § 1 pkt 45",
+  "cytat": "wydatków pracodawcy na działalność socjalną, o której mowa w przepisach o zakładowym funduszu świadczeń socjalnych",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_pracodawcy_na_dzialalnosc_socjalna",
+  "warunki": [
+   "wydatek_pracodawcy_na_dzialalnosc_socjalna_zfss"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p45~2",
+  "przepis": "art. 16 § 1 pkt 45",
+  "cytat": "kosztem uzyskania przychodów są jednak świadczenia urlopowe wypłacone zgodnie z przepisami o zakładowym funduszu świadczeń socjalnych",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_pracodawcy_na_dzialalnosc_socjalna",
+  "warunki": [
+   "swiadczenie_urlopowe_wyplacone_zgodnie_z_przepisami_o_zfss"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p45"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p46",
+  "przepis": "art. 16 § 1 pkt 46",
+  "cytat": "podatku od towarów i usług, z tym że jest kosztem uzyskania przychodów",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_podatku_od_towarow_i_uslug",
+  "warunki": [
+   "podatek_od_towarow_i_uslug"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p46la",
+  "przepis": "art. 16 § 1 pkt 46 lit. a",
+  "cytat": "podatek naliczony",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_podatku_od_towarow_i_uslug",
+  "warunki": [
+   "podatek_naliczony",
+   "podatnik_zwolniony_z_vat_lub_towary_uslugi_na_cele_zwolnione"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p46"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Lit. a ma dwa tiret (zwolnienie z VAT; czesc bez prawa do odliczenia); scalone w jeden warunek, drugi tiret poza typowaniem."
+ },
+ {
+  "id": "cit-16-1p46lb",
+  "przepis": "art. 16 § 1 pkt 46 lit. b",
+  "cytat": "podatek należny",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_podatku_od_towarow_i_uslug",
+  "warunki": [
+   "podatek_nalezny_z_importu_uslug_wnt_reprezentacji_reklamy_lub_nieodplatnych_przekazan"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p46"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p47",
+  "przepis": "art. 16 § 1 pkt 47",
+  "cytat": "strat powstałych w wyniku nieobjętych zwolnieniem od podatku akcyzowego ubytków wyrobów akcyzowych oraz podatku akcyzowego od tych ubytków",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_strat_z_ubytkow_wyrobow_akcyzowych",
+  "warunki": [
+   "ubytek_wyrobow_akcyzowych_nieobjety_zwolnieniem"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p48",
+  "przepis": "art. 16 § 1 pkt 48",
+  "cytat": "odpisów z tytułu zużycia środków trwałych oraz wartości niematerialnych i prawnych dokonywanych, według zasad określonych w art. 16a–16m, od tej części ich wartości",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odpisow_amortyzacyjnych_od_czesci_wartosci_odliczonej_od_podstawy",
+  "warunki": [
+   "odpis_amortyzacyjny",
+   "czesc_wartosci_odliczona_od_podstawy_lub_zwrocona_podatnikowi"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p48a",
+  "przepis": "art. 16 § 1 pkt 48a",
+  "cytat": "wydatków na nabycie lub wytworzenie środków trwałych lub odpisów z tytułu zużycia środków trwałych dokonywanych na podstawie art. 16a–16m",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_i_odpisow_sfinansowanych_z_funduszu_art_15_ust_1hb",
+  "warunki": [
+   "wydatek_lub_odpis_czesci_sfinansowanej_ze_srodkow_funduszu_art_15_ust_1hb"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p48b",
+  "przepis": "art. 16 § 1 pkt 48b",
+  "cytat": "odpisów na fundusz, o którym mowa w art. 15 ust. 1hb, w części wydatkowanej na opłaty, prowizje i inne koszty związane z prowadzeniem rachunku",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odpisow_na_fundusz_art_15_ust_1hb_wydatkowanych_na_koszty_rachunku",
+  "warunki": [
+   "odpis_na_fundusz_wydatkowany_na_oplaty_prowizje_i_koszty_rachunku"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p48c",
+  "przepis": "art. 16 § 1 pkt 48c",
+  "cytat": "wydatków, odpisów, rezerw i innych kosztów poniesionych w okresie opodatkowania ryczałtem od dochodów spółek i uwzględnionych w wyniku finansowym netto",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_kosztow_z_okresu_ryczaltu_od_dochodow_spolek",
+  "warunki": [
+   "koszt_poniesiony_w_okresie_ryczaltu_od_dochodow_spolek_i_ujety_w_wyniku_finansowym_netto"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p49",
+  "przepis": "art. 16 § 1 pkt 49",
+  "cytat": "składek na ubezpieczenie samochodu osobowego w wysokości przekraczającej ich część ustaloną w takiej proporcji",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_skladek_na_ubezpieczenie_samochodu_osobowego_ponad_limit",
+  "warunki": [
+   "skladka_na_ubezpieczenie_samochodu_osobowego",
+   "czesc_przekracza_proporcje_limitu_150000_do_wartosci_samochodu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p49a",
+  "przepis": "art. 16 § 1 pkt 49a",
+  "cytat": "dotyczących samochodu osobowego opłat wynikających z umowy leasingu, o której mowa w art. 17a pkt 1, umowy najmu, dzierżawy lub innej umowy o podobnym charakterze",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_oplat_za_uzywanie_samochodu_osobowego_ponad_limit",
+  "warunki": [
+   "oplata_z_umowy_leasingu_najmu_lub_dzierzawy_samochodu_osobowego",
+   "czesc_przekracza_proporcje_limitu_do_wartosci_samochodu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p49a~2",
+  "przepis": "art. 16 § 1 pkt 49a",
+  "cytat": "z wyjątkiem opłat z tytułu składek na ubezpieczenie samochodu osobowego",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_oplat_za_uzywanie_samochodu_osobowego_ponad_limit",
+  "warunki": [
+   "skladka_na_ubezpieczenie_samochodu_osobowego"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p49a"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p50",
+  "przepis": "art. 16 § 1 pkt 50",
+  "cytat": "strat powstałych w wyniku utraty lub likwidacji samochodów oraz kosztów ich remontów powypadkowych, jeżeli samochody nie były objęte ubezpieczeniem dobrowolnym",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_strat_z_utraty_lub_likwidacji_samochodow_nieubezpieczonych",
+  "warunki": [
+   "utrata_likwidacja_lub_remont_powypadkowy_samochodu",
+   "brak_ubezpieczenia_dobrowolnego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p51",
+  "przepis": "art. 16 § 1 pkt 51",
+  "cytat": "25 % poniesionych wydatków, z zastrzeżeniem pkt 30, z tytułu kosztów używania samochodu osobowego na potrzeby działalności gospodarczej",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_25_procent_wydatkow_na_uzywanie_samochodu_osobowego",
+  "warunki": [
+   "samochod_osobowy_uzywany_rowniez_do_celow_niezwiazanych_z_dzialalnoscia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": "Zakaz ilosciowy: 25 % wydatkow poza kosztami."
+ },
+ {
+  "id": "cit-16-1p52",
+  "przepis": "art. 16 § 1 pkt 52",
+  "cytat": "wydatków poniesionych na zakup zużywających się stopniowo rzeczowych składników majątku podatnika, niezaliczanych do środków trwałych",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_skladniki_majatku_niewykorzystywane_dla_dzialalnosci",
+  "warunki": [
+   "skladnik_majatku_nie_wykorzystywany_dla_celow_dzialalnosci_lecz_sluzacy_celom_osobistym_lub_poza_siedziba"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p53",
+  "przepis": "art. 16 § 1 pkt 53",
+  "cytat": "dopłat, o których mowa w art. 12 ust. 4 pkt 11, oraz ich zwrotu",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_doplat_i_ich_zwrotu",
+  "warunki": [
+   "doplata_z_art_12_ust_4_pkt_11_lub_jej_zwrot"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p54",
+  "przepis": "art. 16 § 1 pkt 54",
+  "cytat": "opłat sankcyjnych, które zgodnie z odrębnymi przepisami podlegają wpłacie do budżetu państwa lub budżetów jednostek samorządu terytorialnego",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_oplat_sankcyjnych",
+  "warunki": [
+   "oplata_sankcyjna_wplacana_do_budzetu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p54a",
+  "przepis": "art. 16 § 1 pkt 54a",
+  "cytat": "dodatkowej opłaty wymierzanej przez Zakład Ubezpieczeń Społecznych na podstawie przepisów o systemie ubezpieczeń społecznych",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_dodatkowej_oplaty_zus",
+  "warunki": [
+   "dodatkowa_oplata_zus"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p55",
+  "przepis": "art. 16 § 1 pkt 55",
+  "cytat": "kosztów utrzymania zakładowych obiektów socjalnych, w części pokrytej ze środków zakładowego funduszu świadczeń socjalnych",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_kosztow_utrzymania_obiektow_socjalnych_pokrytych_z_zfss",
+  "warunki": [
+   "koszt_utrzymania_obiektu_socjalnego_pokryty_ze_srodkow_zfss"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p56",
+  "przepis": "art. 16 § 1 pkt 56",
+  "cytat": "strat (kosztów) powstałych w wyniku utraty dokonanych przedpłat (zaliczek, zadatków) w związku z niewykonaniem umowy",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_strat_z_utraty_przedplat_przy_niewykonaniu_umowy",
+  "warunki": [
+   "utrata_przedplaty_zaliczki_lub_zadatku_przy_niewykonaniu_umowy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p57",
+  "przepis": "art. 16 § 1 pkt 57",
+  "cytat": "niewypłaconych, niedokonanych lub niepostawionych do dyspozycji wypłat, świadczeń oraz innych należności z tytułów określonych w art. 12 ust. 1 i 6",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_niewyplaconych_swiadczen_i_naleznosci_ze_stosunku_pracy",
+  "warunki": [
+   "swiadczenie_niewyplacone_niedokonane_lub_niepostawione_do_dyspozycji"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p57a",
+  "przepis": "art. 16 § 1 pkt 57a",
+  "cytat": "nieopłaconych do Zakładu Ubezpieczeń Społecznych składek, z zastrzeżeniem pkt 40 oraz art. 15 ust. 4h",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_nieoplaconych_skladek_zus_czesci_platnika",
+  "warunki": [
+   "skladka_zus_nieoplacona_w_czesci_finansowanej_przez_platnika_skladek"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p57aa",
+  "przepis": "art. 16 § 1 pkt 57aa",
+  "cytat": "niedokonanych wpłat do pracowniczych planów kapitałowych, o których mowa w ustawie o pracowniczych planach kapitałowych, w części finansowanej przez podmiot zatrudniający",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_niedokonanych_wplat_do_ppk",
+  "warunki": [
+   "wplata_do_ppk_niedokonana_w_czesci_finansowanej_przez_podmiot_zatrudniajacy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p57b",
+  "przepis": "art. 16 § 1 pkt 57b",
+  "cytat": "należnych, wypłaconych, dokonanych lub postawionych do dyspozycji wypłat, świadczeń oraz innych należności z tytułów określonych w art. 12 ust. 1",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_swiadczen_dla_cudzoziemca_bez_wymaganego_zezwolenia",
+  "warunki": [
+   "swiadczenie_na_rzecz_cudzoziemca_bez_waznego_zezwolenia_na_prace_lub_pobyt"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p57c",
+  "przepis": "art. 16 § 1 pkt 57c",
+  "cytat": "wypłaconych, dokonanych lub postawionych do dyspozycji wypłat, świadczeń oraz innych należności z tytułu nielegalnego zatrudnienia",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_swiadczen_z_tytulu_nielegalnego_zatrudnienia",
+  "warunki": [
+   "swiadczenie_z_tytulu_nielegalnego_zatrudnienia_nieujawnione_organom"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p58",
+  "przepis": "art. 16 § 1 pkt 58",
+  "cytat": "wydatków i kosztów bezpośrednio sfinansowanych z dochodów (przychodów), o których mowa w art. 17 ust. 1 pkt 14a, 23, 24, 42, 47, 48, 52, 53, 54a, 56, 56b–56m i 59",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_sfinansowanych_z_dochodow_zwolnionych",
+  "warunki": [
+   "wydatek_bezposrednio_sfinansowany_z_dochodu_zwolnionego_z_art_17_ust_1"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p59",
+  "przepis": "art. 16 § 1 pkt 59",
+  "cytat": "składek opłaconych przez pracodawcę z tytułu zawartych lub odnowionych umów ubezpieczenia na rzecz pracowników",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_skladek_pracodawcy_na_ubezpieczenia_pracownikow",
+  "warunki": [
+   "skladka_pracodawcy_na_ubezpieczenie_pracownikow"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Zakaz z wyjatkiem dla okreslonych ryzyk i warunkow umowy (lit. a-c scalone w tresc)."
+ },
+ {
+  "id": "cit-16-1p63",
+  "przepis": "art. 16 § 1 pkt 63",
+  "cytat": "odpisów amortyzacyjnych od wartości początkowej środków trwałych oraz wartości niematerialnych i prawnych",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odpisow_amortyzacyjnych_skladnikow_nabytych_nieodplatnie_lub_oddanych_do_uzytkowania",
+  "warunki": [
+   "odpis_amortyzacyjny_skladnika_wskazanego_w_lit_a_c"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p64",
+  "przepis": "art. 16 § 1 pkt 64",
+  "cytat": "odpisów amortyzacyjnych od wartości początkowej wartości niematerialnych i prawnych wniesionych do spółki albo spółki niebędącej osobą prawną, w postaci wkładu niepieniężnego",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odpisow_amortyzacyjnych_od_know_how_wniesionego_aportem",
+  "warunki": [
+   "odpis_amortyzacyjny_know_how_wniesionego_jako_wklad_niepieniezny"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p64a",
+  "przepis": "art. 16 § 1 pkt 64a",
+  "cytat": "odpisów amortyzacyjnych od wartości początkowej wartości niematerialnych i prawnych, o których mowa w art. 16b ust. 1 pkt 4–7",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odpisow_od_praw_uprzednio_zbytych_ponad_przychod_ze_zbycia",
+  "warunki": [
+   "prawo_uprzednio_nabyte_lub_wytworzone_a_zbyte",
+   "czesc_przekracza_przychod_z_uprzedniego_zbycia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p66",
+  "przepis": "art. 16 § 1 pkt 66",
+  "cytat": "poniesionych wydatków oraz wartości przekazanych rzeczy, praw lub wykonanych usług, wynikających z czynności, które nie mogą być przedmiotem prawnie skutecznej umowy",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_z_czynnosci_niemogacych_byc_przedmiotem_umowy",
+  "warunki": [
+   "wydatek_z_czynnosci_niemogacej_byc_przedmiotem_prawnie_skutecznej_umowy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p67",
+  "przepis": "art. 16 § 1 pkt 67",
+  "cytat": "podatku od wydobycia niektórych kopalin",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_podatku_od_wydobycia_kopalin",
+  "warunki": [
+   "podatek_od_wydobycia_niektorych_kopalin"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p69",
+  "przepis": "art. 16 § 1 pkt 69",
+  "cytat": "rezerw techniczno-ubezpieczeniowych dla celów wypłacalności, o których mowa w rozdziale 9",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_rezerw_techniczno_ubezpieczeniowych_dla_wyplacalnosci",
+  "warunki": [
+   "rezerwa_techniczno_ubezpieczeniowa_dla_celow_wyplacalnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p70",
+  "przepis": "art. 16 § 1 pkt 70",
+  "cytat": "podatku, o którym mowa w ustawie z dnia 15 stycznia 2016 r. o podatku od niektórych instytucji finansowych",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_podatku_od_instytucji_finansowych",
+  "warunki": [
+   "podatek_od_niektorych_instytucji_finansowych"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p71",
+  "przepis": "art. 16 § 1 pkt 71",
+  "cytat": "składki na fundusz gwarancyjny banków i składki na fundusz gwarancyjny kas",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_skladek_na_fundusze_gwarancyjne_i_przymusowej_restrukturyzacji",
+  "warunki": [
+   "skladka_na_fundusz_gwarancyjny_lub_przymusowej_restrukturyzacji"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p71a",
+  "przepis": "art. 16 § 1 pkt 71a",
+  "cytat": "środków wniesionych przez spółdzielcze kasy oszczędnościowo-kredytowe na fundusz stabilizacyjny",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_srodkow_na_fundusz_stabilizacyjny_skok",
+  "warunki": [
+   "srodki_wniesione_przez_skok_na_fundusz_stabilizacyjny"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p72",
+  "przepis": "art. 16 § 1 pkt 72",
+  "cytat": "kwot wypłaconych przez fundusz inwestycyjny z tytułu odkupienia jednostek uczestnictwa albo wykupienia certyfikatów inwestycyjnych",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_kwot_wyplaconych_przez_fundusz_inwestycyjny",
+  "warunki": [
+   "kwota_wyplacona_przez_fundusz_inwestycyjny_z_tytulu_odkupienia_lub_wyplaty_dochodow"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p73",
+  "przepis": "art. 16 § 1 pkt 73",
+  "cytat": "wszelkiego rodzaju opłat i należności za korzystanie lub prawo do korzystania z praw lub wartości, o których mowa w art. 16b ust. 1 pkt 4–7",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_oplat_za_korzystanie_z_praw_uprzednio_zbytych_ponad_przychod",
+  "warunki": [
+   "prawo_uprzednio_nabyte_lub_wytworzone_a_zbyte",
+   "czesc_przekracza_przychod_ze_zbycia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p74",
+  "przepis": "art. 16 § 1 pkt 74",
+  "cytat": "podatku, o którym mowa w art. 24b",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_podatku_z_art_24b",
+  "warunki": [
+   "podatek_z_art_24b"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p75",
+  "przepis": "art. 16 § 1 pkt 75",
+  "cytat": "poniesionych wydatków związanych z zamianą waluty wirtualnej na inną walutę wirtualną",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wydatkow_na_zamiane_waluty_wirtualnej",
+  "warunki": [
+   "zamiana_waluty_wirtualnej_na_inna_walute_wirtualna"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p76",
+  "przepis": "art. 16 § 1 pkt 76",
+  "cytat": "wpłat na Fundusz Wsparcia Kredytobiorców, o których mowa w art. 16a ust. 1 ustawy z dnia 9 października 2015 r.",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_wplat_na_fundusz_wsparcia_kredytobiorcow",
+  "warunki": [
+   "wplata_na_fundusz_wsparcia_kredytobiorcow"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-1p77",
+  "przepis": "art. 16 § 1 pkt 77",
+  "cytat": "kwot, o których mowa w art. 8a ust. 7 ustawy z dnia 9 października 2015 r. o wsparciu kredytobiorców",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_kwot_z_art_8a_ust_7_ustawy_o_wsparciu_kredytobiorcow",
+  "warunki": [
+   "kwota_z_art_8a_ust_7_ustawy_o_wsparciu_kredytobiorcow"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-3c",
+  "przepis": "art. 16 § 3c",
+  "cytat": "Przepisów ust. 1 pkt 26, 26b i 26c nie stosuje się w przypadku rezerw, odpisów aktualizujących wartość należności ani odpisów na straty kredytowe utworzonych na pokrycie należności z tytułu udzielonych przez bank kredytów",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wylaczenie_zakazu_pkt_26_26b_26c_dla_kredytow_udzielonych_z_naruszeniem_prawa",
+  "warunki": [
+   "kredyt_udzielony_z_naruszeniem_prawa"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-5b",
+  "przepis": "art. 16 § 5b",
+  "cytat": "Przepisu ust. 1 pkt 4 nie stosuje się do odpisów z tytułu zużycia samochodu osobowego, jeżeli ten samochód został oddany przez podatnika do odpłatnego używania",
+  "podmiot": "podatnik",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zaliczenie_do_kosztow_uzyskania_przychodow_odpisow_amortyzacyjnych_samochodu_osobowego_powyzej_limitu",
+  "warunki": [
+   "samochod_oddany_do_odplatnego_uzywania_w_ramach_przedmiotu_dzialalnosci_podatnika"
+  ],
+  "wyjatki_od": [
+   "cit-16-1p4"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "sporna",
+  "uwagi": "Wylaczenie zakazu pkt 4 dla samochodow stanowiacych przedmiot dzialalnosci leasingowej lub wynajmu. [druga lektura: brak_w_drugiej]"
+ },
+ {
+  "id": "cit-16-5d",
+  "przepis": "art. 16 § 5d",
+  "cytat": "W przypadku gdy umowa najmu, dzierżawy lub inna umowa o podobnym charakterze została zawarta na okres krótszy niż 6 miesięcy, przez wartość samochodu, o której mowa w ust. 1 pkt 49a, rozumie się wartość przyjętą dla celów ubezpieczenia",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wartosc_samochodu_dla_umowy_krotszej_niz_6_miesiecy",
+  "warunki": [
+   "umowa_najmu_lub_dzierzawy_krotsza_niz_6_miesiecy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-5f",
+  "przepis": "art. 16 § 5f",
+  "cytat": "W przypadku nieprowadzenia przez podatnika ewidencji, o której mowa w art. 86a ust. 4 ustawy o podatku od towarów i usług, uznaje się, że samochód osobowy jest wykorzystywany również do celów niezwiązanych z działalnością gospodarczą",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "uznanie_samochodu_za_uzywany_rowniez_prywatnie",
+  "warunki": [
+   "brak_ewidencji_przebiegu_z_art_86a_ust_4_ustawy_o_vat"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-5g",
+  "przepis": "art. 16 § 5g",
+  "cytat": "Przepisu ust. 5f nie stosuje się, jeżeli podatnik na podstawie przepisów ustawy o podatku od towarów i usług nie jest obowiązany do prowadzenia takiej ewidencji",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wylaczenie_domniemania_uzywania_prywatnego_samochodu",
+  "warunki": [
+   "podatnik_niebedacy_obowiazany_do_prowadzenia_ewidencji_vat"
+  ],
+  "wyjatki_od": [
+   "cit-16-5f"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16-5",
+  "przepis": "art. 16 § 5",
+  "cytat": "powinien być, z wyłączeniem ryczałtu pieniężnego, udokumentowany w ewidencji przebiegu pojazdu, potwierdzonej przez podatnika na koniec każdego miesiąca",
+  "podmiot": "podatnik",
+  "modalnosc": "obowiazek",
+  "czynnosc": "udokumentowanie_przebiegu_pojazdu_w_ewidencji",
+  "warunki": [
+   "przebieg_pojazdu_z_pkt_30",
+   "brak_ryczaltu_pienieznego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16c-p1",
+  "przepis": "art. 16c pkt 1",
+  "cytat": "grunty i prawa wieczystego użytkowania gruntów",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "amortyzacja_gruntow_i_prawa_wieczystego_uzytkowania",
+  "warunki": [
+   "grunt_lub_prawo_wieczystego_uzytkowania_gruntu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16c-p2a",
+  "przepis": "art. 16c pkt 2a",
+  "cytat": "budynki mieszkalne, lokale mieszkalne stanowiące odrębną nieruchomość, spółdzielcze własnościowe prawo do lokalu mieszkalnego",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "amortyzacja_budynkow_i_lokali_mieszkalnych",
+  "warunki": [
+   "budynek_lub_lokal_mieszkalny_lub_spoldzielcze_prawo_do_lokalu_mieszkalnego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16c-p3",
+  "przepis": "art. 16c pkt 3",
+  "cytat": "dzieła sztuki i eksponaty muzealne",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "amortyzacja_dziel_sztuki_i_eksponatow_muzealnych",
+  "warunki": [
+   "dzielo_sztuki_lub_eksponat_muzealny"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16c-p4",
+  "przepis": "art. 16c pkt 4",
+  "cytat": "wartość firmy, jeżeli wartość ta powstała w inny sposób niż określony w art. 16b ust. 2 pkt 2 i 2a",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "amortyzacja_wartosci_firmy_powstalej_inaczej_niz_z_nabycia",
+  "warunki": [
+   "wartosc_firmy_powstala_inaczej_niz_w_art_16b_ust_2_pkt_2_i_2a"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "cit-16c-p5",
+  "przepis": "art. 16c pkt 5",
+  "cytat": "składniki majątku, które nie są używane na skutek zawieszenia wykonywania działalności gospodarczej",
+  "podmiot": "podatnik",
+  "modalnosc": "zakaz",
+  "czynnosc": "amortyzacja_skladnikow_nieuzywanych_przy_zawieszeniu_dzialalnosci",
+  "warunki": [
+   "skladnik_nieuzywany_na_skutek_zawieszenia_lub_zaprzestania_dzialalnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ }
+]

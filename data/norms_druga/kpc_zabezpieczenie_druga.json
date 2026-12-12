@@ -1,0 +1,880 @@
+[
+ {
+  "id": "kpc-730-2",
+  "przepis": "art. 730 § 2",
+  "cytat": "Sąd może udzielić zabezpieczenia przed wszczęciem postępowania lub w jego toku",
+  "podmiot": "inny:sad",
+  "modalnosc": "kompetencja",
+  "czynnosc": "udzielenie_zabezpieczenia_przed_wszczeciem_lub_w_toku",
+  "warunki": [],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-730-2~2",
+  "przepis": "art. 730 § 2",
+  "cytat": "dopuszczalne jest udzielenie zabezpieczenia tylko wtedy, jeżeli ma ono na celu zabezpieczenie roszczenia o świadczenie, którego termin spełnienia jeszcze nie nastąpił",
+  "podmiot": "inny:sad",
+  "modalnosc": "zakaz",
+  "czynnosc": "udzielenie_zabezpieczenia_po_uzyskaniu_tytulu_wykonawczego",
+  "warunki": [
+   "uprawniony_uzyskal_tytul_wykonawczy",
+   "termin_spelnienia_swiadczenia_nastapil"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-730_1-1",
+  "przepis": "art. 730^1 § 1",
+  "cytat": "Udzielenia zabezpieczenia może żądać każda strona lub uczestnik postępowania, jeżeli uprawdopodobni roszczenie oraz interes prawny w udzieleniu zabezpieczenia",
+  "podmiot": "inny:strona_lub_uczestnik_postepowania",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zadanie_udzielenia_zabezpieczenia",
+  "warunki": [
+   "uprawdopodobnienie_roszczenia",
+   "uprawdopodobnienie_interesu_prawnego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-730_1-2",
+  "przepis": "art. 730^1 § 2",
+  "cytat": "Interes prawny w udzieleniu zabezpieczenia istnieje wtedy, gdy brak zabezpieczenia uniemożliwi lub poważnie utrudni wykonanie zapadłego w sprawie orzeczenia",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "interes_prawny_w_udzieleniu_zabezpieczenia",
+  "warunki": [
+   "brak_zabezpieczenia_uniemozliwi_lub_utrudni_wykonanie_orzeczenia_lub_osiagniecie_celu_postepowania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-732-0",
+  "przepis": "art. 732",
+  "cytat": "Zabezpieczenie udzielane jest na wniosek",
+  "podmiot": "inny:sad",
+  "modalnosc": "zakaz",
+  "czynnosc": "udzielenie_zabezpieczenia_bez_wniosku",
+  "warunki": [
+   "brak_wniosku",
+   "postepowanie_nie_moze_byc_wszczete_z_urzedu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-732-0~2",
+  "przepis": "art. 732",
+  "cytat": "a w wypadkach, w których postępowanie może być wszczęte z urzędu – także z urzędu",
+  "podmiot": "inny:sad",
+  "modalnosc": "kompetencja",
+  "czynnosc": "udzielenie_zabezpieczenia_z_urzedu",
+  "warunki": [
+   "postepowanie_moze_byc_wszczete_z_urzedu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-733-1",
+  "przepis": "art. 733 § 1",
+  "cytat": "sąd wyznacza termin, w którym pismo wszczynające postępowanie powinno być wniesione pod rygorem upadku zabezpieczenia",
+  "podmiot": "inny:sad",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wyznaczenie_terminu_na_wniesienie_pisma_wszczynajacego_postepowanie",
+  "warunki": [
+   "udzielenie_zabezpieczenia_przed_wszczeciem_postepowania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-733-1~2",
+  "przepis": "art. 733 § 1",
+  "cytat": "Termin ten nie może przekraczać dwóch tygodni",
+  "podmiot": "inny:sad",
+  "modalnosc": "zakaz",
+  "czynnosc": "wyznaczenie_terminu_dluzszego_niz_dwa_tygodnie",
+  "warunki": [
+   "udzielenie_zabezpieczenia_przed_wszczeciem_postepowania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-735_1-1",
+  "przepis": "art. 735^1 § 1",
+  "cytat": "postanowienie w przedmiocie udzielenia zabezpieczenia może wydać także referendarz sądowy",
+  "podmiot": "inny:referendarz_sadowy",
+  "modalnosc": "kompetencja",
+  "czynnosc": "wydanie_postanowienia_o_zabezpieczeniu_roszczen_pienieznych",
+  "warunki": [
+   "zabezpieczenie_roszczenia_pienieznego_z_transakcji_handlowej",
+   "powod_zada_zabezpieczenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-735_1-1~2",
+  "przepis": "art. 735^1 § 1",
+  "cytat": "Referendarz sądowy nie może podejmować czynności zastrzeżonych dla sądu, o których mowa w art. 751",
+  "podmiot": "inny:referendarz_sadowy",
+  "modalnosc": "zakaz",
+  "czynnosc": "podejmowanie_czynnosci_zastrzezonych_dla_sadu_z_art_751",
+  "warunki": [
+   "czynnosc_zastrzezona_dla_sadu_art_751"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-736-2",
+  "przepis": "art. 736 § 2",
+  "cytat": "należy nadto zwięźle przedstawić przedmiot sprawy",
+  "podmiot": "inny:strona_lub_uczestnik_postepowania",
+  "modalnosc": "obowiazek",
+  "czynnosc": "przedstawienie_przedmiotu_sprawy_we_wniosku_o_zabezpieczenie",
+  "warunki": [
+   "wniosek_o_zabezpieczenie_zlozony_przed_wszczeciem_postepowania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-736-5",
+  "przepis": "art. 736 § 5",
+  "cytat": "wniosek powinien zawierać ponadto informację, czy toczy lub toczyło się postępowanie w przedmiocie unieważnienia prawa wyłącznego albo oświadczenie strony lub uczestnika postępowania o braku wiedzy o takim postępowaniu",
+  "podmiot": "inny:strona_lub_uczestnik_postepowania",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zawarcie_informacji_o_postepowaniu_o_uniewaznienie_prawa_wylacznego",
+  "warunki": [
+   "sprawa_z_art_479_89"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-737-0",
+  "przepis": "art. 737",
+  "cytat": "Wniosek o udzielenie zabezpieczenia podlega rozpoznaniu bezzwłocznie, niepóźniej jednak niż w terminie tygodnia od dnia jego wpływu do sądu",
+  "podmiot": "inny:sad",
+  "modalnosc": "obowiazek",
+  "czynnosc": "rozpoznanie_wniosku_o_zabezpieczenie_w_terminie_tygodnia",
+  "warunki": [
+   "wplyw_wniosku_o_zabezpieczenie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-737-0~2",
+  "przepis": "art. 737",
+  "cytat": "chyba że przepis szczególny stanowi inaczej",
+  "podmiot": "inny:sad",
+  "modalnosc": "definicja",
+  "czynnosc": "wyjatek_od_terminu_tygodnia_przy_przepisie_szczegolnym",
+  "warunki": [
+   "przepis_szczegolny_stanowi_inaczej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-737-0~3",
+  "przepis": "art. 737",
+  "cytat": "należy ją wyznaczyć tak, aby rozprawa mogła odbyć się w terminie miesięcznym od dnia wpływu wniosku",
+  "podmiot": "inny:sad",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wyznaczenie_rozprawy_w_terminie_miesiaca_od_wplywu_wniosku",
+  "warunki": [
+   "ustawa_przewiduje_rozpoznanie_wniosku_na_rozprawie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-739-1",
+  "przepis": "art. 739 § 1",
+  "cytat": "Wykonanie postanowienia o udzieleniu zabezpieczenia sąd może uzależnić od złożenia przez uprawnionego kaucji",
+  "podmiot": "inny:sad",
+  "modalnosc": "kompetencja",
+  "czynnosc": "uzaleznienie_wykonania_zabezpieczenia_od_kaucji",
+  "warunki": [
+   "postanowienie_o_udzieleniu_zabezpieczenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-739-1~2",
+  "przepis": "art. 739 § 1",
+  "cytat": "Z kaucji tej będzie przysługiwało obowiązanemu lub, stosownie do okoliczności, innym osobom dotkniętym wykonaniem postanowienia o zabezpieczeniu pierwszeństwo zaspokojenia przed innymi należnościami zaraz po kosztach egzekucyjnych",
+  "podmiot": "inny:obowiazany",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "pierwszenstwo_zaspokojenia_z_kaucji",
+  "warunki": [
+   "zlozenie_kaucji_przez_uprawnionego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-741-2",
+  "przepis": "art. 741 § 2",
+  "cytat": "Zażalenie na postanowienie sądu pierwszej instancji rozpoznaje sąd drugiej instancji",
+  "podmiot": "inny:sad",
+  "modalnosc": "obowiazek",
+  "czynnosc": "rozpoznanie_zazalenia_na_postanowienie_sadu_pierwszej_instancji",
+  "warunki": [
+   "zazalenie_na_postanowienie_sadu_pierwszej_instancji"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-741-2~2",
+  "przepis": "art. 741 § 2",
+  "cytat": "Na postanowienie sądu drugiej instancji przysługuje zażalenie do innego składu tego sądu",
+  "podmiot": "inny:strona_lub_uczestnik_postepowania",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zazalenie_do_innego_skladu_na_postanowienie_sadu_drugiej_instancji",
+  "warunki": [
+   "postanowienie_sadu_drugiej_instancji"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-741-3",
+  "przepis": "art. 741 § 3",
+  "cytat": "Sąd może uchylić zaskarżone postanowienie tylko gdy zachodzi nieważność postępowania",
+  "podmiot": "inny:sad",
+  "modalnosc": "zakaz",
+  "czynnosc": "uchylenie_zaskarzonego_postanowienia_bez_niewaznosci",
+  "warunki": [
+   "brak_niewaznosci_postepowania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-742-1",
+  "przepis": "art. 742 § 1",
+  "cytat": "Obowiązany może w każdym czasie żądać uchylenia lub zmiany prawomocnego postanowienia, którym udzielono zabezpieczenia",
+  "podmiot": "inny:obowiazany",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zadanie_uchylenia_lub_zmiany_postanowienia_o_zabezpieczeniu",
+  "warunki": [
+   "odpadniecie_lub_zmiana_przyczyny_zabezpieczenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-742-1~2",
+  "przepis": "art. 742 § 1",
+  "cytat": "Jeżeli obowiązany złoży na rachunek depozytowy Ministra Finansów sumę zabezpieczenia żądaną przez uprawnionego we wniosku o udzielenie zabezpieczenia, zabezpieczenie upada",
+  "podmiot": "inny:obowiazany",
+  "modalnosc": "definicja",
+  "czynnosc": "upadek_zabezpieczenia_po_zlozeniu_sumy_na_rachunek_depozytowy",
+  "warunki": [
+   "zlozenie_sumy_zabezpieczenia_zadanej_przez_uprawnionego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-742-1~3",
+  "przepis": "art. 742 § 1",
+  "cytat": "Przepis art. 754^1 § 3 stosuje się odpowiednio",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "odpowiednie_stosowanie_art_754_1_3",
+  "warunki": [
+   "upadek_zabezpieczenia_przez_zlozenie_sumy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-742-2",
+  "przepis": "art. 742 § 2",
+  "cytat": "Przed wydaniem postanowienia w przedmiocie uchylenia lub ograniczenia zabezpieczenia sąd wysłucha uprawnionego",
+  "podmiot": "inny:sad",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wysluchanie_uprawnionego_przed_uchyleniem_lub_ograniczeniem_zabezpieczenia",
+  "warunki": [
+   "postanowienie_o_uchyleniu_lub_ograniczeniu_zabezpieczenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-742-3",
+  "przepis": "art. 742 § 3",
+  "cytat": "Wniesienie zażalenia na postanowienie uchylające lub zmieniające postanowienie o udzieleniu zabezpieczenia wstrzymuje wykonanie postanowienia",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wstrzymanie_wykonania_przez_zazalenie",
+  "warunki": [
+   "zazalenie_na_postanowienie_uchylajace_lub_zmieniajace_zabezpieczenie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-743-1",
+  "przepis": "art. 743 § 1",
+  "cytat": "do wykonania tego postanowienia stosuje się odpowiednio przepisy o postępowaniu egzekucyjnym",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "odpowiednie_stosowanie_przepisow_o_egzekucji",
+  "warunki": [
+   "postanowienie_o_zabezpieczeniu_podlega_wykonaniu_w_drodze_egzekucji"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-743-1~2",
+  "przepis": "art. 743 § 1",
+  "cytat": "sąd nadaje postanowieniu o udzieleniu zabezpieczenia klauzulę wykonalności z urzędu",
+  "podmiot": "inny:sad",
+  "modalnosc": "obowiazek",
+  "czynnosc": "nadanie_klauzuli_wykonalnosci_z_urzedu",
+  "warunki": [
+   "postanowienie_o_zabezpieczeniu_podlega_wykonaniu_w_drodze_egzekucji"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-743-1~3",
+  "przepis": "art. 743 § 1",
+  "cytat": "przepisy art. 773 i art. 774 nie mają zastosowania, z wyjątkiem wypadków przewidzianych w art. 751",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wylaczenie_art_773_i_774_przy_zbiegu_zabezpieczen",
+  "warunki": [
+   "zbieg_zabezpieczenia_sadu_i_organu_administracyjnego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-743-3",
+  "przepis": "art. 743 § 3",
+  "cytat": "sąd nadaje mu klauzulę wykonalności albo przewodniczący zaopatruje je we wzmiankę o wykonalności, po złożeniu kaucji",
+  "podmiot": "inny:sad",
+  "modalnosc": "obowiazek",
+  "czynnosc": "nadanie_klauzuli_wykonalnosci_po_zlozeniu_kaucji",
+  "warunki": [
+   "wykonanie_uzaleznione_od_kaucji",
+   "zlozenie_kaucji"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-744-2",
+  "przepis": "art. 744 § 2",
+  "cytat": "Zabezpieczenie upada również, gdy zostało udzielone przed wszczęciem postępowania, jeżeli uprawniony nie wystąpił we wszczętym postępowaniu w sprawie o całość roszczenia lub też wystąpił o roszczenia inne niż to, które zostało zabezpieczone",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "upadek_zabezpieczenia_udzielonego_przed_wszczeciem_postepowania",
+  "warunki": [
+   "uprawniony_nie_wystapil_o_calosc_roszczenia_lub_wystapil_o_inne_roszczenie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-745-2",
+  "przepis": "art. 745 § 2",
+  "cytat": "obowiązany może w terminie dwóch tygodni od upływu tego terminu złożyć wniosek o przyznanie mu kosztów",
+  "podmiot": "inny:obowiazany",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zlozenie_wniosku_o_przyznanie_kosztow_w_dwa_tygodnie",
+  "warunki": [
+   "zabezpieczenie_przed_wszczeciem_postepowania",
+   "uprawniony_nie_zachowal_terminu_do_wszczecia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-745-2~2",
+  "przepis": "art. 745 § 2",
+  "cytat": "W tym terminie wniosek taki może zgłosić uprawniony, jeżeli nie wytoczył sprawy dlatego, że obowiązany zaspokoił jego roszczenie",
+  "podmiot": "inny:uprawniony",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zlozenie_wniosku_o_przyznanie_kosztow_przez_uprawnionego",
+  "warunki": [
+   "nie_wytoczono_sprawy_bo_obowiazany_zaspokoil_roszczenie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-746-1_1",
+  "przepis": "art. 746 § 1^1",
+  "cytat": "termin, o którym mowa w § 1, rozpoczyna bieg w dniu prawomocnego zakończenia postępowania wywołanego jej wniesieniem",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "poczatek_biegu_terminu_przy_skardze_kasacyjnej",
+  "warunki": [
+   "wniesienie_skargi_kasacyjnej"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-746-2",
+  "przepis": "art. 746 § 2",
+  "cytat": "Uprawnieni, którzy łącznie uzyskali zabezpieczenie, ponoszą solidarną odpowiedzialność za wyrządzoną szkodę",
+  "podmiot": "inny:uprawniony",
+  "modalnosc": "obowiazek",
+  "czynnosc": "solidarna_odpowiedzialnosc_za_szkode",
+  "warunki": [
+   "kilku_uprawnionych_lacznie_uzyskalo_zabezpieczenie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-747-p2",
+  "przepis": "art. 747 pkt 2",
+  "cytat": "obciążenie nieruchomości obowiązanego hipoteką przymusową",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "zabezpieczenie_przez_hipoteke_przymusowa",
+  "warunki": [
+   "zabezpieczenie_roszczen_pienieznych"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-747-p3",
+  "przepis": "art. 747 pkt 3",
+  "cytat": "ustanowienie zakazu zbywania lub obciążania nieruchomości, która nie ma urządzonej księgi wieczystej lub której księga wieczysta zaginęła lub uległa zniszczeniu",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "zabezpieczenie_przez_zakaz_zbywania_nieruchomosci_bez_ksiegi",
+  "warunki": [
+   "nieruchomosc_bez_ksiegi_wieczystej_lub_ksiega_zaginela"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-747-p5",
+  "przepis": "art. 747 pkt 5",
+  "cytat": "ustanowienie zakazu zbywania spółdzielczego własnościowego prawa do lokalu",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "zabezpieczenie_przez_zakaz_zbywania_spoldzielczego_prawa_do_lokalu",
+  "warunki": [
+   "zabezpieczenie_roszczen_pienieznych"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-750-0",
+  "przepis": "art. 750",
+  "cytat": "Zabezpieczenie nie może obejmować rzeczy, wierzytelności i praw, z których egzekucja jest wyłączona",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "zakaz",
+  "czynnosc": "objecie_zabezpieczeniem_skladnikow_wylaczonych_z_egzekucji",
+  "warunki": [
+   "egzekucja_ze_skladnika_wylaczona"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-751-2",
+  "przepis": "art. 751 § 2",
+  "cytat": "Sprzedaż rzeczy wymienionych w § 1 powinna nastąpić niezwłocznie, według przepisów o sprzedaży w trybie egzekucji z ruchomości",
+  "podmiot": "inny:komornik",
+  "modalnosc": "obowiazek",
+  "czynnosc": "niezwloczna_sprzedaz_rzeczy_z_par_1",
+  "warunki": [
+   "zajecie_rzeczy_z_art_751_1"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-751-3",
+  "przepis": "art. 751 § 3",
+  "cytat": "Na wniosek obowiązanego sąd rejonowy może po wysłuchaniu uprawnionego polecić komornikowi sprzedaż każdej zajętej ruchomości, wierzytelności lub prawa",
+  "podmiot": "inny:sad",
+  "modalnosc": "kompetencja",
+  "czynnosc": "polecenie_komornikowi_sprzedazy_zajetego_skladnika",
+  "warunki": [
+   "wniosek_obowiazanego",
+   "wysluchanie_uprawnionego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-751-4",
+  "przepis": "art. 751 § 4",
+  "cytat": "Cenę uzyskaną ze sprzedaży składa się na rachunek depozytowy Ministra Finansów na zabezpieczenie roszczeń uprawnionego",
+  "podmiot": "inny:komornik",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zlozenie_ceny_na_rachunek_depozytowy",
+  "warunki": [
+   "sprzedaz_zajetego_skladnika"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-752-1",
+  "przepis": "art. 752 § 1",
+  "cytat": "Zajęte ruchomości nie mogą być oddane pod dozór uprawnionemu",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "zakaz",
+  "czynnosc": "oddanie_zajetych_ruchomosci_pod_dozor_uprawnionego",
+  "warunki": [
+   "zajecie_ruchomosci_w_ramach_zabezpieczenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-752-1~2",
+  "przepis": "art. 752 § 1",
+  "cytat": "Zajęte pieniądze składa się na rachunek depozytowy Ministra Finansów",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zlozenie_zajetych_pieniedzy_na_rachunek_depozytowy",
+  "warunki": [
+   "zajecie_pieniedzy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-752-1~3",
+  "przepis": "art. 752 § 1",
+  "cytat": "zajęte papiery wartościowe sąd składa w banku",
+  "podmiot": "inny:sad",
+  "modalnosc": "obowiazek",
+  "czynnosc": "zlozenie_zajetych_papierow_wartosciowych_w_banku",
+  "warunki": [
+   "zajecie_papierow_wartosciowych"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-752_1-1",
+  "przepis": "art. 752^1 § 1",
+  "cytat": "obowiązany w terminie trzech miesięcy od dnia zajęcia może zlecić ich sprzedaż",
+  "podmiot": "inny:obowiazany",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zlecenie_sprzedazy_instrumentow_finansowych_w_trzy_miesiace",
+  "warunki": [
+   "zabezpieczenie_przez_zajecie_praw_z_instrumentow_finansowych"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-752_1-1~2",
+  "przepis": "art. 752^1 § 1",
+  "cytat": "Sumę uzyskaną ze sprzedaży umieszcza się na rachunku depozytowym Ministra Finansów",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "obowiazek",
+  "czynnosc": "umieszczenie_sumy_ze_sprzedazy_na_rachunku_depozytowym",
+  "warunki": [
+   "sprzedaz_instrumentow_finansowych_zleconna_przez_obowiazanego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-752_1-1~3",
+  "przepis": "art. 752^1 § 1",
+  "cytat": "Obowiązany może także zlecić, by znajdujące się na rachunku sumy pieniężne zostały wpłacone na rachunek depozytowy Ministra Finansów",
+  "podmiot": "inny:obowiazany",
+  "modalnosc": "uprawnienie",
+  "czynnosc": "zlecenie_wplaty_sum_pienieznych_na_rachunek_depozytowy",
+  "warunki": [
+   "zabezpieczenie_przez_zajecie_praw_z_instrumentow_finansowych"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-752_1-2",
+  "przepis": "art. 752^1 § 2",
+  "cytat": "Przepisu § 1 nie stosuje się do rachunku zbiorczego",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wylaczenie_par_1_dla_rachunku_zbiorczego",
+  "warunki": [
+   "rachunek_zbiorczy"
+  ],
+  "wyjatki_od": [
+   "kpc-752_1-1"
+  ],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-752_2-1",
+  "przepis": "art. 752^2 § 1",
+  "cytat": "sąd na wniosek obowiązanego złożony w terminie tygodniowym od dnia doręczenia mu postanowienia o zabezpieczeniu określa, jakie kwoty można pobierać na bieżące wypłaty wynagrodzeń za pracę",
+  "podmiot": "inny:sad",
+  "modalnosc": "obowiazek",
+  "czynnosc": "okreslenie_kwot_na_biezace_wyplaty_i_koszty_dzialalnosci",
+  "warunki": [
+   "zajecie_rachunku_bankowego_przedsiebiorcy_lub_rolnika",
+   "wniosek_obowiazanego_w_terminie_tygodnia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-752_2-3",
+  "przepis": "art. 752^2 § 3",
+  "cytat": "Sumę uzyskaną z zajętego rachunku bankowego umieszcza się na rachunku depozytowym Ministra Finansów",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "obowiazek",
+  "czynnosc": "umieszczenie_sumy_z_rachunku_bankowego_na_rachunku_depozytowym",
+  "warunki": [
+   "zajecie_rachunku_bankowego_na_zabezpieczenie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-752_2-3~2",
+  "przepis": "art. 752^2 § 3",
+  "cytat": "chyba że zabezpieczenie polega na zobowiązaniu obowiązanego do zapłaty uprawnionemu określonej sumy pieniężnej",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wyjatek_gdy_zabezpieczenie_polega_na_zobowiazaniu_do_zaplaty",
+  "warunki": [
+   "zabezpieczenie_przez_zobowiazanie_do_zaplaty_sumy"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-752_2-4",
+  "przepis": "art. 752^2 § 4",
+  "cytat": "Przepis § 3 stosuje się odpowiednio, gdy w ramach zabezpieczenia zajęto inne wierzytelności i prawa majątkowe",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "odpowiednie_stosowanie_par_3_do_innych_wierzytelnosci",
+  "warunki": [
+   "zajecie_innych_wierzytelnosci_i_praw_majatkowych"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-752_3-1",
+  "przepis": "art. 752^3 § 1",
+  "cytat": "stanowi podstawę wpisu w księdze wieczystej ostrzeżenia o zakazie zbywania tego prawa",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "podstawa_wpisu_ostrzezenia_o_zakazie_zbywania",
+  "warunki": [
+   "postanowienie_ustanawiajace_zakaz_zbywania_spoldzielczego_prawa_do_lokalu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-752_3-2",
+  "przepis": "art. 752^3 § 2",
+  "cytat": "Sąd, który wydał postanowienie, o którym mowa w § 1, przekazuje to postanowienie sądowi dokonującemu wpisu ostrzeżenia w księdze wieczystej",
+  "podmiot": "inny:sad",
+  "modalnosc": "obowiazek",
+  "czynnosc": "przekazanie_postanowienia_sadowi_wieczystoksiegowemu",
+  "warunki": [
+   "wydanie_postanowienia_z_par_1"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-752_3-2~2",
+  "przepis": "art. 752^3 § 2",
+  "cytat": "Wpisu dokonuje się z urzędu",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "obowiazek",
+  "czynnosc": "dokonanie_wpisu_z_urzedu",
+  "warunki": [
+   "przekazanie_postanowienia_sadowi_wieczystoksiegowemu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-752_4-1",
+  "przepis": "art. 752^4 § 1",
+  "cytat": "wykonuje się według przepisów o zarządzie w toku egzekucji z nieruchomości",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wykonanie_zarzadu_przymusowego_wg_przepisow_o_egzekucji_z_nieruchomosci",
+  "warunki": [
+   "zarzad_przymusowy_nad_przedsiebiorstwem_lub_gospodarstwem"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-752_4-2",
+  "przepis": "art. 752^4 § 2",
+  "cytat": "W toku sprawowania zarządu sąd może, za zgodą uprawnionego i obowiązanego, zezwolić na wykonywanie zarządu w inny sposób",
+  "podmiot": "inny:sad",
+  "modalnosc": "kompetencja",
+  "czynnosc": "zezwolenie_na_wykonywanie_zarzadu_w_inny_sposob",
+  "warunki": [
+   "zgoda_uprawnionego_i_obowiazanego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "kpc-752_6-2",
+  "przepis": "art. 752^6 § 2",
+  "cytat": "przepis art. 1064^14 stosuje się odpowiednio",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "odpowiednie_stosowanie_art_1064_14",
+  "warunki": [
+   "egzekucja_przez_sprzedaz_przedsiebiorstwa_objetego_zarzadem_zabezpieczajacym"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ }
+]

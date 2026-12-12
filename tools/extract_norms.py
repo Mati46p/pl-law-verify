@@ -75,6 +75,11 @@ def szkic(jed: dict[str, str]) -> list[dict]:
     return out
 
 
+# Kodeksy sprzed poprawki (Refs #57): kolejne normy tego samego przepisu dostaja sufiks literowy (…p8b), co moze kolidowac
+# z punktem 8b. Ich id sa juz wszedzie (Lean, wyniki), wiec zostaja; nowe kody uzywaja jednoznacznego „~N".
+PREFIKSY_SUFIKS_LITEROWY = frozenset({"kc", "kp", "kpa", "kk", "ord", "prd"})
+
+
 def id_normy(przepis: str, nr: int, prefiks: str = "kc") -> str:
     m = re.match(r"art\. (\S+?)(?: § (\S+?))?(?: pkt (\S+?))?(?: lit\. ([a-z]+))?$", przepis)
     art, par, pkt, lit = m.group(1).replace("^", "_"), m.group(2), m.group(3), m.group(4)
@@ -83,7 +88,9 @@ def id_normy(przepis: str, nr: int, prefiks: str = "kc") -> str:
     s = f"{prefiks}-{art}-{par or ''}{'p' + pkt if pkt else ''}{'l' + lit if lit else ''}".rstrip("-")
     if not par and not pkt:
         s += "-0"
-    return s + ("" if nr == 1 else chr(ord("a") + nr - 1))
+    if nr == 1:
+        return s
+    return s + (chr(ord("a") + nr - 1) if prefiks in PREFIKSY_SUFIKS_LITEROWY else f"~{nr}")
 
 
 def teksty_artykulow(html: str) -> dict[str, str]:

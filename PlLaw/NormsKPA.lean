@@ -799,9 +799,4 @@ def normyKC : List Norma :=
    n_kpa_66a_1,
    n_kpa_66a_3]
 
-/-- Świat dla kandydata 1 (pozorna_wyjatek): kpa-66-3 vs kpa-66-4 (zwrot_podania_wnoszacemu). Prawdziwe fakty: podanie_wniesione_do_organu_niewlasciwego, sad_uznal_sie_juz_za_niewlasciwy, wlasciwy_sad_powszechny. -/
-def swiat_1 : List Nat := [63, 89, 118]
-theorem konfliktSurowy_1 : konflikt n_kpa_66_3 n_kpa_66_4 swiat_1 = true := by decide
-theorem pozorny_1 : konfliktPelny normyKC n_kpa_66_3 n_kpa_66_4 swiat_1 = false := by decide
-
 end PlLaw.KPA

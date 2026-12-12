@@ -1,0 +1,670 @@
+[
+ {
+  "id": "ord-66-2",
+  "przepis": "art. 66 § 2",
+  "cytat": "Przeniesienie następuje na wniosek podatnika",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "przeniesienie_wlasnosci_na_wniosek_podatnika",
+  "warunki": [
+   "wniosek_podatnika"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-66-2p1",
+  "przepis": "art. 66 § 2 pkt 1",
+  "cytat": "na podstawie umowy zawartej na piśmie, za zgodą właściwego naczelnika urzędu skarbowego",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "przeniesienie_na_rzecz_skarbu_panstwa_na_podstawie_umowy_za_zgoda_naczelnika",
+  "warunki": [
+   "przeniesienie_na_rzecz_skarbu_panstwa",
+   "umowa_na_pismie",
+   "zgoda_naczelnika_urzedu_skarbowego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": "Opis formy czynnosci (umowa, zgoda), nie obowiazek ani uprawnienie strony."
+ },
+ {
+  "id": "ord-66-3b",
+  "przepis": "art. 66 § 3b",
+  "cytat": "Wyrażenie lub odmowa wyrażenia zgody, o której mowa w § 2 pkt 1, następuje w drodze postanowienia",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "forma_zgody_lub_odmowy_zgody_postanowienie",
+  "warunki": [
+   "zgoda_lub_odmowa_zgody_naczelnika"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-66-4",
+  "przepis": "art. 66 § 4",
+  "cytat": "za termin wygaśnięcia zobowiązania podatkowego uważa się dzień przeniesienia własności rzeczy lub praw majątkowych",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "termin_wygasniecia_dzien_przeniesienia_wlasnosci",
+  "warunki": [
+   "wygasniecie_zobowiazania_przez_przeniesienie_wlasnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-66-5",
+  "przepis": "art. 66 § 5",
+  "cytat": "organ podatkowy pierwszej instancji wydaje decyzję stwierdzającą wygaśnięcie zobowiązania podatkowego",
+  "podmiot": "organ_podatkowy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wydanie_decyzji_o_wygasnieciu_zobowiazania",
+  "warunki": [
+   "zawarcie_umowy_o_przeniesienie_wlasnosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-66-5b",
+  "przepis": "art. 66 § 5",
+  "cytat": "Przepis art. 55 § 2 stosuje się odpowiednio",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "odpowiednie_stosowanie_art_55_2",
+  "warunki": [
+   "decyzja_o_wygasnieciu_zobowiazania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-67a-1p3",
+  "przepis": "art. 67a § 1 pkt 3",
+  "cytat": "umorzyć w całości lub w części zaległości podatkowe, odsetki za zwłokę lub opłatę prolongacyjną",
+  "podmiot": "organ_podatkowy",
+  "modalnosc": "kompetencja",
+  "czynnosc": "umorzenie_zaleglosci_odsetek_lub_oplaty_prolongacyjnej",
+  "warunki": [
+   "wniosek_podatnika",
+   "wazny_interes_podatnika_lub_interes_publiczny"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-67a-2",
+  "przepis": "art. 67a § 2",
+  "cytat": "Umorzenie zaległości podatkowej powoduje również umorzenie odsetek za zwłokę w całości lub w takiej części, w jakiej została umorzona zaległość podatkowa",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "umorzenie_odsetek_proporcjonalnie_do_zaleglosci",
+  "warunki": [
+   "umorzenie_zaleglosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-67b-1",
+  "przepis": "art. 67b § 1",
+  "cytat": "Organ podatkowy na wniosek podatnika prowadzącego działalność gospodarczą może udzielać ulg w spłacie zobowiązań podatkowych",
+  "podmiot": "organ_podatkowy",
+  "modalnosc": "kompetencja",
+  "czynnosc": "udzielanie_ulg_podatnikowi_prowadzacemu_dzialalnosc",
+  "warunki": [
+   "wniosek_podatnika",
+   "dzialalnosc_gospodarcza"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-67b-1p3",
+  "przepis": "art. 67b § 1 pkt 3",
+  "cytat": "które stanowią pomoc publiczną",
+  "podmiot": "organ_podatkowy",
+  "modalnosc": "kompetencja",
+  "czynnosc": "udzielanie_ulg_stanowiacych_pomoc_publiczna",
+  "warunki": [
+   "wniosek_podatnika",
+   "dzialalnosc_gospodarcza",
+   "ulga_jest_pomoca_publiczna"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-67b-1p3lb",
+  "przepis": "art. 67b § 1 pkt 3 lit. b",
+  "cytat": "udzielaną w celu zapobieżenia lub likwidacji poważnych zakłóceń w gospodarce o charakterze ponadsektorowym",
+  "podmiot": "organ_podatkowy",
+  "modalnosc": "kompetencja",
+  "czynnosc": "ulga_jako_pomoc_na_zapobieganie_zaklocenia_w_gospodarce",
+  "warunki": [
+   "wniosek_podatnika",
+   "dzialalnosc_gospodarcza",
+   "ulga_jest_pomoca_publiczna",
+   "cel_zaklocenia_w_gospodarce"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-67b-1p3lc",
+  "przepis": "art. 67b § 1 pkt 3 lit. c",
+  "cytat": "udzielaną w celu wsparcia krajowych przedsiębiorców działających w ramach przedsięwzięcia gospodarczego podejmowanego w interesie europejskim",
+  "podmiot": "organ_podatkowy",
+  "modalnosc": "kompetencja",
+  "czynnosc": "ulga_jako_pomoc_na_przedsiewziecie_w_interesie_europejskim",
+  "warunki": [
+   "wniosek_podatnika",
+   "dzialalnosc_gospodarcza",
+   "ulga_jest_pomoca_publiczna",
+   "cel_interes_europejski"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-67b-1p3le",
+  "przepis": "art. 67b § 1 pkt 3 lit. e",
+  "cytat": "będącą rekompensatą za realizację usług świadczonych w ogólnym interesie gospodarczym powierzonych na podstawie odrębnych przepisów",
+  "podmiot": "organ_podatkowy",
+  "modalnosc": "kompetencja",
+  "czynnosc": "ulga_jako_rekompensata_za_uslugi_w_ogolnym_interesie",
+  "warunki": [
+   "wniosek_podatnika",
+   "dzialalnosc_gospodarcza",
+   "ulga_jest_pomoca_publiczna",
+   "cel_rekompensata_uslug"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-67b-1p3li",
+  "przepis": "art. 67b § 1 pkt 3 lit. i",
+  "cytat": "na restrukturyzację",
+  "podmiot": "organ_podatkowy",
+  "modalnosc": "kompetencja",
+  "czynnosc": "ulga_jako_pomoc_na_restrukturyzacje",
+  "warunki": [
+   "wniosek_podatnika",
+   "dzialalnosc_gospodarcza",
+   "ulga_jest_pomoca_publiczna",
+   "cel_restrukturyzacja"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-67d-1p1",
+  "przepis": "art. 67d § 1 pkt 1",
+  "cytat": "zachodzi uzasadnione przypuszczenie, że w postępowaniu egzekucyjnym nie uzyska się kwoty przewyższającej wydatki egzekucyjne",
+  "podmiot": "organ_podatkowy",
+  "modalnosc": "kompetencja",
+  "czynnosc": "umorzenie_zaleglosci_z_urzedu",
+  "warunki": [
+   "egzekucja_nie_przewyzszy_wydatkow"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-67d-2",
+  "przepis": "art. 67d § 2",
+  "cytat": "decyzję umarzającą zaległość podatkową pozostawia się w aktach sprawy",
+  "podmiot": "organ_podatkowy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "pozostawienie_decyzji_umarzajacej_w_aktach",
+  "warunki": [
+   "umorzenie_w_przypadku_z_art_67d_1_pkt_3_lub_4"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-67da-3p3",
+  "przepis": "art. 67da § 3 pkt 3",
+  "cytat": "należności przypadających od spadkobierców podatnika lub płatnika oraz osób trzecich",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "stosowanie_wygasniecia_decyzji_do_naleznosci_spadkobiercow_i_osob_trzecich",
+  "warunki": [
+   "odroczenie_lub_rozlozenie_naleznosci_spadkobiercow_lub_osob_trzecich"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-68-3ap2",
+  "przepis": "art. 68 § 3a pkt 2",
+  "cytat": "terminu określonego w § 1 i 2, do którego ustawa dopuszcza powstanie zobowiązania podatkowego",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "niepowstanie_dodatkowego_zobowiazania_po_terminie_z_art_68_1_i_2",
+  "warunki": [
+   "doreczenie_decyzji_po_terminie_z_art_68_1_i_2",
+   "ustalenie_zobowiazania_lub_umorzenie_postepowania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-68-5",
+  "przepis": "art. 68 § 5",
+  "cytat": "Bieg terminu przedawnienia zawiesza się, jeżeli wydanie decyzji jest uzależnione od rozstrzygnięcia zagadnienia wstępnego przez inny organ lub sąd",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "zawieszenie_biegu_przy_zagadnieniu_wstepnym",
+  "warunki": [
+   "decyzja_uzalezniona_od_zagadnienia_wstepnego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-68-5b",
+  "przepis": "art. 68 § 5",
+  "cytat": "niedłużej jednak niż przez 2 lata",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "limit_zawieszenia_2_lata",
+  "warunki": [
+   "zawieszenie_biegu_przy_zagadnieniu_wstepnym"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-69-4",
+  "przepis": "art. 69 § 4",
+  "cytat": "decyzja, o której mowa w § 1, wydawana jest na podstawie stanu prawnego obowiązującego w dniu nabycia prawa do ulgi",
+  "podmiot": "organ_podatkowy",
+  "modalnosc": "obowiazek",
+  "czynnosc": "wydanie_decyzji_wg_stanu_prawnego_z_dnia_nabycia_ulgi",
+  "warunki": [
+   "zobowiazanie_ustalane_na_rok_kalendarzowy_lub_inny_okres"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-70-1ap1",
+  "przepis": "art. 70 § 1a pkt 1",
+  "cytat": "roku kalendarzowego, w którym upłynął termin płatności tego ryczałtu od dochodu z tytułu ukrytych zysków",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "poczatek_biegu_przedawnienia_ryczaltu_od_ukrytych_zyskow",
+  "warunki": [
+   "ryczalt_od_dochodow_spolek_ukryte_zyski_lub_podobne"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-70-1ap3lb",
+  "przepis": "art. 70 § 1a pkt 3 lit. b",
+  "cytat": "następującego po roku podatkowym, w którym podatnik zakończył opodatkowanie ryczałtem od dochodów spółek",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "poczatek_biegu_przedawnienia_przy_jednorazowej_zaplacie_ryczaltu",
+  "warunki": [
+   "zakonczenie_opodatkowania_ryczaltem",
+   "ryczalt_zaplacony_jednorazowo"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-70-2",
+  "przepis": "art. 70 § 2",
+  "cytat": "Bieg terminu przedawnienia nie rozpoczyna się, a rozpoczęty ulega zawieszeniu",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "nierozpoczecie_lub_zawieszenie_biegu_przedawnienia",
+  "warunki": [
+   "zdarzenie_z_art_70_2_pkt_1_lub_2"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-70-2p1",
+  "przepis": "art. 70 § 2 pkt 1",
+  "cytat": "od dnia wydania decyzji, o których mowa w art. 67a § 1 pkt 1 lub 2, do dnia terminu płatności odroczonego podatku",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "zawieszenie_od_decyzji_o_odroczeniu_do_terminu_platnosci",
+  "warunki": [
+   "decyzja_o_odroczeniu_lub_rozlozeniu_na_raty"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-70-3",
+  "przepis": "art. 70 § 3",
+  "cytat": "Bieg terminu przedawnienia przerywa ogłoszenie upadłości",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "przerwanie_biegu_ogloszeniem_upadlosci",
+  "warunki": [
+   "ogloszenie_upadlosci"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-70-3b",
+  "przepis": "art. 70 § 3",
+  "cytat": "Po przerwaniu biegu terminu przedawnienia biegnie on na nowo od dnia następującego po dniu uprawomocnienia się postanowienia o zakończeniu lub umorzeniu postępowania upadłościowego",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "bieg_na_nowo_po_zakonczeniu_postepowania_upadlosciowego",
+  "warunki": [
+   "przerwanie_biegu_ogloszeniem_upadlosci",
+   "prawomocne_zakonczenie_postepowania_upadlosciowego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-70-3a",
+  "przepis": "art. 70 § 3a",
+  "cytat": "bieg terminu przedawnienia rozpoczyna się od dnia następującego po dniu uprawomocnienia się postanowienia o zakończeniu lub umorzeniu postępowania upadłościowego",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "rozpoczecie_biegu_po_zakonczeniu_postepowania_upadlosciowego",
+  "warunki": [
+   "upadlosc_ogloszona_przed_rozpoczeciem_biegu",
+   "prawomocne_zakonczenie_postepowania_upadlosciowego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-70-6p3",
+  "przepis": "art. 70 § 6 pkt 3",
+  "cytat": "wniesienia żądania ustalenia przez sąd powszechny istnienia lub nieistnienia stosunku prawnego lub prawa",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "zawieszenie_biegu_zadaniem_ustalenia_przed_sadem_powszechnym",
+  "warunki": [
+   "wniesienie_zadania_ustalenia_przed_sadem_powszechnym"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-70-6p5",
+  "przepis": "art. 70 § 6 pkt 5",
+  "cytat": "doręczenia zawiadomienia o przystąpieniu do zabezpieczenia w przypadkach określonych w art. 32a § 3 i art. 35 § 2",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "zawieszenie_biegu_doreczeniem_zawiadomienia_o_zabezpieczeniu",
+  "warunki": [
+   "doreczenie_zawiadomienia_o_przystapieniu_do_zabezpieczenia"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-70-7p1",
+  "przepis": "art. 70 § 7 pkt 1",
+  "cytat": "prawomocnego zakończenia postępowania w sprawie o przestępstwo skarbowe lub wykroczenie skarbowe",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wznowienie_biegu_po_zakonczeniu_postepowania_karnoskarbowego",
+  "warunki": [
+   "prawomocne_zakonczenie_postepowania_karnoskarbowego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-70-7p2",
+  "przepis": "art. 70 § 7 pkt 2",
+  "cytat": "doręczenia organowi podatkowemu odpisu orzeczenia sądu administracyjnego, ze stwierdzeniem jego prawomocności",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wznowienie_biegu_po_orzeczeniu_sadu_administracyjnego",
+  "warunki": [
+   "doreczenie_odpisu_prawomocnego_orzeczenia_sadu_administracyjnego"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-70-7p4",
+  "przepis": "art. 70 § 7 pkt 4",
+  "cytat": "wygaśnięcia decyzji o zabezpieczeniu",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "wznowienie_biegu_po_wygasnieciu_decyzji_o_zabezpieczeniu",
+  "warunki": [
+   "wygasniecie_decyzji_o_zabezpieczeniu"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-70a-1a",
+  "przepis": "art. 70a § 1a",
+  "cytat": "ulega zawieszeniu w przypadku wszczęcia procedury wzajemnego porozumiewania na podstawie ratyfikowanej umowy o unikaniu podwójnego opodatkowania",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "zawieszenie_biegu_na_czas_procedury_wzajemnego_porozumiewania",
+  "warunki": [
+   "wszczecie_procedury_wzajemnego_porozumiewania",
+   "umowa_nie_przewiduje_wprowadzenia_porozumienia_bez_wzgledu_na_przedawnienie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-70a-1ab",
+  "przepis": "art. 70a § 1a",
+  "cytat": "jednak trwa niedłużej niż przez okres 3 lat",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "limit_zawieszenia_procedura_wzajemnego_porozumiewania_3_lata",
+  "warunki": [
+   "zawieszenie_biegu_na_czas_procedury_wzajemnego_porozumiewania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-70a-3",
+  "przepis": "art. 70a § 3",
+  "cytat": "okres łącznego zawieszenia terminu przedawnienia nie może przekroczyć 3 lat",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "limit_lacznego_zawieszenia_3_lata",
+  "warunki": [
+   "wielokrotne_zawieszenie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-70d-p2",
+  "przepis": "art. 70d pkt 2",
+  "cytat": "umowie o unikaniu podwójnego opodatkowania lub innej ratyfikowanej umowie międzynarodowej, której stroną jest Rzeczpospolita Polska, jeżeli umowa ta przewiduje możliwość wprowadzenia w życie rozstrzygnięcia bez względu na upływ terminu przedawnienia",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "brak_wplywu_przedawnienia_przy_umowie_miedzynarodowej",
+  "warunki": [
+   "umowa_przewiduje_wprowadzenie_rozstrzygniecia_bez_wzgledu_na_przedawnienie"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "srednia",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-70e-1",
+  "przepis": "art. 70e § 1",
+  "cytat": "ulega zawieszeniu w przypadku wszczęcia postępowania w sprawie wydania decyzji określającej warunki cofnięcia skutków unikania opodatkowania",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "zawieszenie_biegu_na_czas_postepowania_o_cofniecie_skutkow_unikania",
+  "warunki": [
+   "wszczecie_postepowania_o_cofniecie_skutkow_unikania_opodatkowania"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-71-p1",
+  "przepis": "art. 71 pkt 1",
+  "cytat": "należności płatników lub inkasentów",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "stosowanie_odpowiednie_art_70_do_naleznosci_platnikow_i_inkasentow",
+  "warunki": [
+   "naleznosc_platnika_lub_inkasenta"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-72-1p1",
+  "przepis": "art. 72 § 1 pkt 1",
+  "cytat": "nadpłaconego lub nienależnie zapłaconego podatku",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "nadplata_nadplacony_lub_nienaleznie_zaplacony_podatek",
+  "warunki": [
+   "nadplacony_lub_nienaleznie_zaplacony_podatek"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-72-1p2",
+  "przepis": "art. 72 § 1 pkt 2",
+  "cytat": "podatku pobraną przez płatnika nienależnie lub w wysokości większej od należnej",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "nadplata_podatek_pobrany_nienaleznie_przez_platnika",
+  "warunki": [
+   "podatek_pobrany_przez_platnika_nienaleznie_lub_zawyzony"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-72-2p2lb",
+  "przepis": "art. 72 § 2 pkt 2 lit. b",
+  "cytat": "odsetki za zwłokę od nieuregulowanych w terminie zaliczek na podatek",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "rownie_z_nadplata_nienaleznie_zaplacone_odsetki_od_zaliczek",
+  "warunki": [
+   "nienaleznie_zaplacone_odsetki_od_zaliczek"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ },
+ {
+  "id": "ord-72-2p2lc",
+  "przepis": "art. 72 § 2 pkt 2 lit. c",
+  "cytat": "opłatę prolongacyjną",
+  "podmiot": "inny:ogol_adresatow",
+  "modalnosc": "definicja",
+  "czynnosc": "rownie_z_nadplata_nienaleznie_zaplacona_oplata_prolongacyjna",
+  "warunki": [
+   "nienaleznie_zaplacona_oplata_prolongacyjna"
+  ],
+  "wyjatki_od": [],
+  "szczegolna_wobec": [],
+  "pewnosc": "wysoka",
+  "uwagi": ""
+ }
+]

@@ -985,44 +985,4 @@ def normyKC : List Norma :=
    n_kk_44b_5p2,
    n_kk_44b_6]
 
-/-- Świat dla kandydata 1 (pozorna_wyjatek): kk-37a-1 vs kk-37a-2 (orzeczenie_ograniczenia_wolnosci_lub_grzywny_zamiast_pozbawienia_wolnosci). Prawdziwe fakty: przestepstwo_zagrozone_tylko_pozbawieniem_wolnosci_do_8_lat, sprawca_dzialajacy_w_zorganizowanej_grupie_lub_terrorystyczny_lub_art_178a_par_4, sprawca_okreslony_w_art_64_par_1, wymierzona_kara_pozbawienia_wolnosci_nie_surowsza_od_roku. -/
-def swiat_1 : List Nat := [103, 131, 134, 177]
-theorem konfliktSurowy_1 : konflikt n_kk_37a_1 n_kk_37a_2 swiat_1 = true := by decide
-theorem pozorny_1 : konfliktPelny normyKC n_kk_37a_1 n_kk_37a_2 swiat_1 = false := by decide
-
-/-- Świat dla kandydata 2 (pozorna_wyjatek): kk-44-1 vs kk-44-5 (orzeczenie_przepadku_przedmiotow). Prawdziwe fakty: przedmioty_pochodzace_bezposrednio_z_przestepstwa, przedmioty_podlegaja_zwrotowi_pokrzywdzonemu_lub_uprawnionemu. -/
-def swiat_2 : List Nat := [81, 82]
-theorem konfliktSurowy_2 : konflikt n_kk_44_1 n_kk_44_5 swiat_2 = true := by decide
-theorem pozorny_2 : konfliktPelny normyKC n_kk_44_1 n_kk_44_5 swiat_2 = false := by decide
-
-/-- Świat dla kandydata 3 (pozorna_wyjatek): kk-44a-1 vs kk-44a-4 (orzeczenie_przepadku_przedsiebiorstwa). Prawdziwe fakty: przedsiebiorstwo_sprawcy_sluzylo_do_przestepstwa_lub_ukrycia_korzysci, przepadek_niewspolmierny_do_wagi_przestepstwa_stopnia_zawinienia_lub_motywacji_wlasciciela, skazanie_za_przestepstwo_z_korzyscia_majatkowa_znacznej_wartosci. -/
-def swiat_3 : List Nat := [85, 89, 126]
-theorem konfliktSurowy_3 : konflikt n_kk_44a_1 n_kk_44a_4 swiat_3 = true := by decide
-theorem pozorny_3 : konfliktPelny normyKC n_kk_44a_1 n_kk_44a_4 swiat_3 = false := by decide
-
-/-- Świat dla kandydata 4 (pozorna_wyjatek): kk-44a-1 vs kk-44a-5 (orzeczenie_przepadku_przedsiebiorstwa). Prawdziwe fakty: przedsiebiorstwo_sprawcy_sluzylo_do_przestepstwa_lub_ukrycia_korzysci, skazanie_za_przestepstwo_z_korzyscia_majatkowa_znacznej_wartosci, szkoda_lub_ukryta_korzysc_nieznaczna_wobec_rozmiaru_dzialalnosci_przedsiebiorstwa. -/
-def swiat_4 : List Nat := [85, 126, 138]
-theorem konfliktSurowy_4 : konflikt n_kk_44a_1 n_kk_44a_5 swiat_4 = true := by decide
-theorem pozorny_4 : konfliktPelny normyKC n_kk_44a_1 n_kk_44a_5 swiat_4 = false := by decide
-
-/-- Świat dla kandydata 5 (pozorna_wyjatek): kk-44b-1 vs kk-44b-5p1 (orzeczenie_przepadku_pojazdu_mechanicznego). Prawdziwe fakty: pojazd_nie_stanowil_wylacznej_wlasnosci_sprawcy, skazanie_za_przestepstwo_z_art_178a_178c_178d_lub_244_niezastosowanie_sie_do_zakazu. -/
-def swiat_5 : List Nat := [69, 122]
-theorem konfliktSurowy_5 : konflikt n_kk_44b_1 n_kk_44b_5p1 swiat_5 = true := by decide
-theorem pozorny_5 : konfliktPelny normyKC n_kk_44b_1 n_kk_44b_5p1 swiat_5 = false := by decide
-
-/-- Świat dla kandydata 6 (pozorna_wyjatek): kk-44b-1 vs kk-44b-5p2 (orzeczenie_przepadku_pojazdu_mechanicznego). Prawdziwe fakty: przepadek_niemozliwy_lub_niecelowy, skazanie_za_przestepstwo_z_art_178a_178c_178d_lub_244_niezastosowanie_sie_do_zakazu. -/
-def swiat_6 : List Nat := [88, 122]
-theorem konfliktSurowy_6 : konflikt n_kk_44b_1 n_kk_44b_5p2 swiat_6 = true := by decide
-theorem pozorny_6 : konfliktPelny normyKC n_kk_44b_1 n_kk_44b_5p2 swiat_6 = false := by decide
-
-/-- Świat dla kandydata 7 (pozorna_wyjatek): kk-44b-1a vs kk-44b-5p1 (orzeczenie_przepadku_pojazdu_mechanicznego). Prawdziwe fakty: pojazd_nie_stanowil_wylacznej_wlasnosci_sprawcy, skazanie_za_przestepstwo_z_art_178a_178c_178d_zawartosc_alkoholu_co_najmniej_1_5_promila. -/
-def swiat_7 : List Nat := [69, 123]
-theorem konfliktSurowy_7 : konflikt n_kk_44b_1a n_kk_44b_5p1 swiat_7 = true := by decide
-theorem pozorny_7 : konfliktPelny normyKC n_kk_44b_1a n_kk_44b_5p1 swiat_7 = false := by decide
-
-/-- Świat dla kandydata 8 (pozorna_wyjatek): kk-44b-1a vs kk-44b-5p2 (orzeczenie_przepadku_pojazdu_mechanicznego). Prawdziwe fakty: przepadek_niemozliwy_lub_niecelowy, skazanie_za_przestepstwo_z_art_178a_178c_178d_zawartosc_alkoholu_co_najmniej_1_5_promila. -/
-def swiat_8 : List Nat := [88, 123]
-theorem konfliktSurowy_8 : konflikt n_kk_44b_1a n_kk_44b_5p2 swiat_8 = true := by decide
-theorem pozorny_8 : konfliktPelny normyKC n_kk_44b_1a n_kk_44b_5p2 swiat_8 = false := by decide
-
 end PlLaw.KK

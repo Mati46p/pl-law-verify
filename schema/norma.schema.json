@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "norma.schema.json",
+  "title": "Norma typowana",
+  "description": "Pojedyncza norma prawna wyciagnieta z przepisu (Refs #62). Plik normy to tablica takich obiektow.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "przepis", "cytat", "podmiot", "modalnosc", "czynnosc", "warunki", "wyjatki_od", "szczegolna_wobec", "pewnosc", "uwagi"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9_~\\-]+$", "minLength": 3 },
+    "przepis": { "type": "string", "minLength": 3 },
+    "cytat": { "type": "string", "minLength": 1 },
+    "podmiot": { "type": "string", "minLength": 1 },
+    "modalnosc": { "enum": ["obowiazek", "zakaz", "uprawnienie", "kompetencja", "definicja"] },
+    "czynnosc": { "type": "string", "pattern": "^[A-Za-z0-9_]+$", "minLength": 1 },
+    "warunki": { "type": "array", "items": { "type": "string", "minLength": 1 }, "uniqueItems": true },
+    "wyjatki_od": { "type": "array", "items": { "type": "string", "minLength": 1 }, "uniqueItems": true },
+    "szczegolna_wobec": { "type": "array", "items": { "type": "string", "minLength": 1 }, "uniqueItems": true },
+    "pewnosc": { "enum": ["wysoka", "srednia", "sporna"] },
+    "uwagi": { "type": "string" }
+  }
+}

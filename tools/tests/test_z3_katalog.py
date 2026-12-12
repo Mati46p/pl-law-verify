@@ -9,7 +9,7 @@ KORZEN = os.path.dirname(TOOLS)
 sys.path.insert(0, TOOLS)
 import extract_norms  # noqa: E402
 import waliduj_normy  # noqa: E402
-import z3_check  # noqa: E402
+import kandydaci as z3_check  # noqa: E402
 
 NORMY = os.path.join(KORZEN, "data", "norms")
 HTML = os.path.join(KORZEN, "samples", "2024_1061.html")
@@ -24,6 +24,17 @@ class TestZ3Katalog(unittest.TestCase):
     def test_regresja_kc_535_602(self):
         baza = wczytaj(KATALOG, "fixtures", "z3_kc_535_602_baza.json")
         self.assertEqual(z3_check.kandydaci(wczytaj(NORMY, "kc_535_602.json")), baza)
+
+    def test_wynik_identyczny_z_z3_lacznie(self):
+        """Silnik w czystym Pythonie daje to samo co dawny przebieg Z3 (results/z3/lacznie.json), wraz z modelami."""
+        wszystkie = [n for p in z3_check.pliki_norm(NORMY) for n in wczytaj(p)]
+        nowy = z3_check.kandydaci(wszystkie)
+        stary = wczytaj(KORZEN, "results", "z3", "lacznie.json")
+        self.assertEqual(nowy, stary)
+        klasy = [k["klasa"] for k in nowy]
+        self.assertEqual(klasy.count("pozorna_wyjatek"), 59)
+        self.assertEqual(klasy.count("pozorna_lex_specialis"), 6)
+        self.assertNotIn("sprzecznosc", klasy)
 
     def test_katalog_pomija_slowniki_i_szkice(self):
         nazwy = [os.path.basename(p) for p in z3_check.pliki_norm(NORMY)]

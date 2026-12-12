@@ -16,6 +16,7 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import ext_refs  # noqa: E402
+import rodziny  # noqa: E402
 
 KORZEN = pathlib.Path(__file__).resolve().parent.parent
 LEAN_STATUS = {ext_refs.OBOWIAZUJACY: ".obowiazujacy", ext_refs.UCHYLONY: ".uchylony",
@@ -89,7 +90,8 @@ def main() -> None:
             r = next(o for o in odesl if o["src_nr"] == z["src_nr"] and o["dst"] == z["dst"])
             usterki.append({"eli": eli, "przepis": r["src"], "cel": r["dst"], "status": r["status"],
                             "cytat": r["cytat"],
-                            "twierdzenie": f"PlLaw.ExtActs.{z['nazwa']}.ext_faults_broken"})
+                            "twierdzenie": f"PlLaw.ExtActs.{z['nazwa']}.ext_faults_broken",
+                            "rodzina": rodziny.rodzina_ext(r["status"])})
     out = KORZEN / "results" / "ext_faults.json"
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(usterki, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")

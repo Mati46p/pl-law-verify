@@ -21,7 +21,7 @@ class TestFaultsExport(unittest.TestCase):
         self.katalog = pathlib.Path(tempfile.mkdtemp())
 
     def test_csv_wiersze_i_bom(self):
-        csv_path, _ = export_dowody.zapisz_faults(REKORDY, str(self.katalog))
+        csv_path, _, _, _ = export_dowody.zapisz_faults(REKORDY, str(self.katalog))
         raw = pathlib.Path(csv_path).read_bytes()
         self.assertTrue(raw.startswith(b"\xef\xbb\xbf"))  # BOM dla Excela
         with open(csv_path, encoding="utf-8-sig", newline="") as f:
@@ -33,7 +33,7 @@ class TestFaultsExport(unittest.TestCase):
         self.assertEqual(list(wiersze[0]), export_dowody.kolumny(REKORDY))
 
     def test_sqlite_te_same_kolumny_i_wiersze(self):
-        _, db_path = export_dowody.zapisz_faults(REKORDY, str(self.katalog))
+        _, db_path, _, _ = export_dowody.zapisz_faults(REKORDY, str(self.katalog))
         con = sqlite3.connect(db_path)
         try:
             n = con.execute("SELECT COUNT(*) FROM faults").fetchone()[0]
@@ -47,7 +47,7 @@ class TestFaultsExport(unittest.TestCase):
 
     def test_ponowny_zapis_nadpisuje(self):
         export_dowody.zapisz_faults(REKORDY, str(self.katalog))
-        _, db_path = export_dowody.zapisz_faults(REKORDY[:1], str(self.katalog))
+        _, db_path, _, _ = export_dowody.zapisz_faults(REKORDY[:1], str(self.katalog))
         con = sqlite3.connect(db_path)
         try:
             n = con.execute("SELECT COUNT(*) FROM faults").fetchone()[0]
@@ -60,7 +60,7 @@ class TestFaultsExport(unittest.TestCase):
         plik = self.katalog / "faults.json"
         plik.write_text(json.dumps(REKORDY, ensure_ascii=False), encoding="utf-8")
         rekordy = json.loads(plik.read_text(encoding="utf-8"))
-        csv_path, db_path = export_dowody.zapisz_faults(rekordy, str(self.katalog))
+        csv_path, db_path, _, _ = export_dowody.zapisz_faults(rekordy, str(self.katalog))
         with open(csv_path, encoding="utf-8-sig", newline="") as f:
             self.assertEqual(sum(1 for _ in csv.DictReader(f)), len(rekordy))
         con = sqlite3.connect(db_path)
