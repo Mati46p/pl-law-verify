@@ -9,13 +9,13 @@
 
 ## Phase 2: Benchmark sprzeczności
 
-- [ ] T010 Generator ≥ 50 wstrzykniętych sprzeczności (KC, KP) z kluczem odpowiedzi
-- [ ] T011 Raport recall silnika `results/benchmark_sprzecznosci.json`
+- [x] T010 Generator ≥ 50 wstrzykniętych sprzeczności (KC, KP) z kluczem odpowiedzi
+- [x] T011 Raport recall silnika `results/benchmark_sprzecznosci.json`
 
 ## Phase 3: Odczyt
 
-- [ ] T020 Bramka Roundtrip dla wszystkich norm → `results/roundtrip.json`
-- [ ] T021 Schemat JSON normy i ekstrakcja z wymuszonym formatem (≥ 100 przepisów, 0 błędów składni)
+- [x] T020 Bramka Roundtrip dla wszystkich norm → `results/roundtrip.json`
+- [ ] T021 Schemat JSON normy i ekstrakcja z wymuszonym formatem (≥ 100 przepisów, 0 błędów składni) (schemat gotowy: schema/norma.schema.json, 1432 norm przechodzi; brak ekstrakcji modelem z wymuszonym formatem, wymaga GPU)
 - [ ] T022 Bielik 11B v3 jako drugi czytelnik, zgodność → `pewnosc: sporna`
 
 ## Phase 4: OCR

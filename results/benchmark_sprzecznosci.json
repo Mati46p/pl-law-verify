@@ -1,0 +1,705 @@
+{
+ "liczba_wstrzykniec": 80,
+ "ogolem": {
+  "wstrzykniec": 80,
+  "wykrytych": 31,
+  "recall": 0.388,
+  "nowych_sprzecznosci": 43,
+  "trafnych": 31,
+  "precyzja": 0.721
+ },
+ "latwe": {
+  "wstrzykniec": 50,
+  "wykrytych": 31,
+  "recall": 0.62,
+  "nowych_sprzecznosci": 43,
+  "trafnych": 31,
+  "precyzja": 0.721
+ },
+ "trudne": {
+  "wstrzykniec": 30,
+  "wykrytych": 0,
+  "recall": 0.0,
+  "nowych_sprzecznosci": 0,
+  "trafnych": 0,
+  "precyzja": null
+ },
+ "per_wariant": {
+  "latwy_odwrocenie": {
+   "wstrzykniec": 30,
+   "wykrytych": 30,
+   "recall": 1.0,
+   "nowych_sprzecznosci": 41,
+   "trafnych": 30,
+   "precyzja": 0.732
+  },
+  "latwy_usuniety_wyjatek": {
+   "wstrzykniec": 20,
+   "wykrytych": 1,
+   "recall": 0.05,
+   "nowych_sprzecznosci": 2,
+   "trafnych": 1,
+   "precyzja": 0.5
+  },
+  "trudny_czynnosc": {
+   "wstrzykniec": 15,
+   "wykrytych": 0,
+   "recall": 0.0,
+   "nowych_sprzecznosci": 0,
+   "trafnych": 0,
+   "precyzja": null
+  },
+  "trudny_podmiot": {
+   "wstrzykniec": 15,
+   "wykrytych": 0,
+   "recall": 0.0,
+   "nowych_sprzecznosci": 0,
+   "trafnych": 0,
+   "precyzja": null
+  }
+ },
+ "punkt_decyzyjny_recall_ponizej_50": true,
+ "wiersze": [
+  {
+   "id": "bm-000",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 2
+  },
+  {
+   "id": "bm-001",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-002",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 2
+  },
+  {
+   "id": "bm-003",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-004",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 2
+  },
+  {
+   "id": "bm-005",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-006",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-007",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-008",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-009",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-010",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 2
+  },
+  {
+   "id": "bm-011",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 2
+  },
+  {
+   "id": "bm-012",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-013",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-014",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-015",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-016",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 2
+  },
+  {
+   "id": "bm-017",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-018",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-019",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 2
+  },
+  {
+   "id": "bm-020",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-021",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-022",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 2
+  },
+  {
+   "id": "bm-023",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-024",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-025",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-026",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-027",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 4
+  },
+  {
+   "id": "bm-028",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-029",
+   "wariant": "latwy_odwrocenie",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-030",
+   "wariant": "trudny_czynnosc",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-031",
+   "wariant": "trudny_czynnosc",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-032",
+   "wariant": "trudny_czynnosc",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-033",
+   "wariant": "trudny_czynnosc",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-034",
+   "wariant": "trudny_czynnosc",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-035",
+   "wariant": "trudny_czynnosc",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-036",
+   "wariant": "trudny_czynnosc",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-037",
+   "wariant": "trudny_czynnosc",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-038",
+   "wariant": "trudny_czynnosc",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-039",
+   "wariant": "trudny_czynnosc",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-040",
+   "wariant": "trudny_czynnosc",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-041",
+   "wariant": "trudny_czynnosc",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-042",
+   "wariant": "trudny_czynnosc",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-043",
+   "wariant": "trudny_czynnosc",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-044",
+   "wariant": "trudny_czynnosc",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-045",
+   "wariant": "trudny_podmiot",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-046",
+   "wariant": "trudny_podmiot",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-047",
+   "wariant": "trudny_podmiot",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-048",
+   "wariant": "trudny_podmiot",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-049",
+   "wariant": "trudny_podmiot",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-050",
+   "wariant": "trudny_podmiot",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-051",
+   "wariant": "trudny_podmiot",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-052",
+   "wariant": "trudny_podmiot",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-053",
+   "wariant": "trudny_podmiot",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-054",
+   "wariant": "trudny_podmiot",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-055",
+   "wariant": "trudny_podmiot",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-056",
+   "wariant": "trudny_podmiot",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-057",
+   "wariant": "trudny_podmiot",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-058",
+   "wariant": "trudny_podmiot",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-059",
+   "wariant": "trudny_podmiot",
+   "trudnosc": "trudny",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-060",
+   "wariant": "latwy_usuniety_wyjatek",
+   "trudnosc": "latwy",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-061",
+   "wariant": "latwy_usuniety_wyjatek",
+   "trudnosc": "latwy",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-062",
+   "wariant": "latwy_usuniety_wyjatek",
+   "trudnosc": "latwy",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-063",
+   "wariant": "latwy_usuniety_wyjatek",
+   "trudnosc": "latwy",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-064",
+   "wariant": "latwy_usuniety_wyjatek",
+   "trudnosc": "latwy",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-065",
+   "wariant": "latwy_usuniety_wyjatek",
+   "trudnosc": "latwy",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-066",
+   "wariant": "latwy_usuniety_wyjatek",
+   "trudnosc": "latwy",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-067",
+   "wariant": "latwy_usuniety_wyjatek",
+   "trudnosc": "latwy",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-068",
+   "wariant": "latwy_usuniety_wyjatek",
+   "trudnosc": "latwy",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-069",
+   "wariant": "latwy_usuniety_wyjatek",
+   "trudnosc": "latwy",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-070",
+   "wariant": "latwy_usuniety_wyjatek",
+   "trudnosc": "latwy",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-071",
+   "wariant": "latwy_usuniety_wyjatek",
+   "trudnosc": "latwy",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-072",
+   "wariant": "latwy_usuniety_wyjatek",
+   "trudnosc": "latwy",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-073",
+   "wariant": "latwy_usuniety_wyjatek",
+   "trudnosc": "latwy",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-074",
+   "wariant": "latwy_usuniety_wyjatek",
+   "trudnosc": "latwy",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-075",
+   "wariant": "latwy_usuniety_wyjatek",
+   "trudnosc": "latwy",
+   "wykryty": true,
+   "trafne": 1,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-076",
+   "wariant": "latwy_usuniety_wyjatek",
+   "trudnosc": "latwy",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 1
+  },
+  {
+   "id": "bm-077",
+   "wariant": "latwy_usuniety_wyjatek",
+   "trudnosc": "latwy",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-078",
+   "wariant": "latwy_usuniety_wyjatek",
+   "trudnosc": "latwy",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  },
+  {
+   "id": "bm-079",
+   "wariant": "latwy_usuniety_wyjatek",
+   "trudnosc": "latwy",
+   "wykryty": false,
+   "trafne": 0,
+   "nowe_sprzecznosci": 0
+  }
+ ],
+ "seed": 2026
+}
