@@ -12,6 +12,8 @@
 - [x] T010 Generator ≥ 50 wstrzykniętych sprzeczności (KC, KP) z kluczem odpowiedzi
 - [x] T011 Raport recall silnika `results/benchmark_sprzecznosci.json`
 
+- [ ] T012 Parowanie kandydatów przez embeddingi czynności i podmiotu (decyzja właściciela 2026-12-12: recall 39%, synonimy 0/30); recall ponownie na benchmarku
+
 ## Phase 3: Odczyt
 
 - [x] T020 Bramka Roundtrip dla wszystkich norm → `results/roundtrip.json`
