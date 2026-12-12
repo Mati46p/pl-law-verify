@@ -79,10 +79,11 @@ class TestCykleOsobno(unittest.TestCase):
         g2 = graph_all.graf(akty, teksty)
         self.assertEqual(g2["cycles_zmiany"], [["DU/2000/1", "DU/2001/2"]])
         src = gen_cycles_lean.lean(g2)
-        self.assertEqual(src.count("theorem cycle_"), 2)
-        # cykl zmian nie wciaga krawedzi odeslan i odwrotnie
-        self.assertIn("def edges_1 : List (Nat × Nat) := [(0, 1), (1, 0)]", src)
-        self.assertIn("def edges_2 : List (Nat × Nat) := [(0, 1), (1, 0)]", src)
+        # refleksja: jedno twierdzenie na rodzaj petli (nie na petle); cykl zmian nie wciaga krawedzi odeslan i odwrotnie
+        self.assertIn("theorem cykle_zmiany : PlLaw.allHaveCycle zmiany = true", src)
+        self.assertIn("theorem cykle_odeslania : PlLaw.allHaveCycle odeslania = true", src)  # g2 ma tez cykl odeslan
+        self.assertEqual(src.count("by decide +kernel"), 2)
+        self.assertIn("noncomputable def zmiany_1 : List (Nat × Nat) := [(0, 1), (1, 0)]", src)
 
     def test_cykl_tylko_przez_mieszane_typy_nie_jest_cyklem(self):
         """A -odeslanie_zewn-> B -zmienia-> A: zadna klasa osobno nie ma cyklu."""
