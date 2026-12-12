@@ -57,6 +57,17 @@ def test_cycles_lean_ma_tyle_skladowych_co_graf():
     assert "sorry" not in zrodlo and "native_decide" not in zrodlo
 
 
+def test_ext_acts_ma_jedno_twierdzenie_sprawdzarki_na_akt():
+    """Sprawdzarka `extCheck` (PlLaw/Ext.lean) jest jedna; kazdy akt ma `ext_valid` i jego wnioski."""
+    kat = os.path.join(KORZEN, "PlLaw", "ExtActs")
+    for nazwa in sorted(os.listdir(kat)):
+        with open(os.path.join(kat, nazwa), encoding="utf-8") as f:
+            zrodlo = f.read()
+        assert zrodlo.count("theorem ext_valid ") == 1, nazwa
+        assert "extCheck status okRefs faults = true" in zrodlo, nazwa
+        assert "sorry" not in zrodlo and "native_decide" not in zrodlo, nazwa
+
+
 if __name__ == "__main__":
     if "--zapisz" in sys.argv:
         with open(ZDJECIE, "w", encoding="utf-8", newline="\n") as f:

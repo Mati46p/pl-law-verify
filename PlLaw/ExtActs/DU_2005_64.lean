@@ -20,10 +20,13 @@ def okRefs : List ExtRef := [⟨0, "DU/1994/2"⟩, ⟨3, "DU/2003/2273"⟩, ⟨3
 /-- Odesłania do aktów uchylonych albo nieistniejących. -/
 def faults : List ExtRef := []
 
+/-- Jedno sprawdzenie jądra (`extCheck`, PlLaw/Ext.lean): odesłania z `okRefs` są w porządku, każde z `faults` jest usterką. -/
+theorem ext_valid : extCheck status okRefs faults = true := by decide +kernel
+
 /-- Wszystkie odesłania poza usterkami wskazują akt obowiązujący albo o nieznanym stanie. -/
-theorem ext_ok_except_faults : extRefsOk status okRefs := by decide +kernel
+theorem ext_ok_except_faults : extRefsOk status okRefs := (extCheck_sound _ _ _ ext_valid).1
 
 /-- Każda usterka rzeczywiście wskazuje akt uchylony albo nieistniejący. -/
-theorem ext_faults_broken : ∀ r ∈ faults, extBroken status r := by decide +kernel
+theorem ext_faults_broken : ∀ r ∈ faults, extBroken status r := (extCheck_sound _ _ _ ext_valid).2
 
 end PlLaw.ExtActs.DU_2005_64

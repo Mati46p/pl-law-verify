@@ -38,4 +38,27 @@ instance (st : String → Status) (rs : List ExtRef) : Decidable (extRefsOk st r
 abbrev extBroken (st : String → Status) (r : ExtRef) : Prop :=
   r.ok st = false
 
+/-! ## Refleksja: jedna sprawdzarka dla wszystkich aktów
+
+`extCheck` sprawdza obie listy aktu (odesłania bez usterki i usterki) jednym przebiegiem. Ogólne
+lematy `extCheck_sound` i `extCheck_complete` (raz, dla każdego aktu) przenoszą wynik `= true` na
+zdania `extRefsOk` i `extBroken`. Wygenerowany plik aktu ma więc jedno twierdzenie (`ext_valid`,
+jedno `decide +kernel`), a pozostałe z niego wynikają. -/
+
+/-- Odesłania z `okRefs` są w porządku, a każde z `faults` jest usterką. -/
+def extCheck (st : String → Status) (okRefs faults : List ExtRef) : Bool :=
+  okRefs.all (fun r => r.ok st) && faults.all (fun r => !r.ok st)
+
+theorem extCheck_sound (st : String → Status) (okRefs faults : List ExtRef)
+    (h : extCheck st okRefs faults = true) :
+    extRefsOk st okRefs ∧ ∀ r ∈ faults, extBroken st r := by
+  simp only [extCheck, Bool.and_eq_true, List.all_eq_true, Bool.not_eq_true'] at h
+  exact ⟨h.1, h.2⟩
+
+theorem extCheck_complete (st : String → Status) (okRefs faults : List ExtRef)
+    (h : extRefsOk st okRefs ∧ ∀ r ∈ faults, extBroken st r) :
+    extCheck st okRefs faults = true := by
+  simp only [extCheck, Bool.and_eq_true, List.all_eq_true, Bool.not_eq_true']
+  exact ⟨h.1, h.2⟩
+
 end PlLaw
