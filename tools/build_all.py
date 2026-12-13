@@ -86,12 +86,14 @@ def zrodlo_z_drzewa(stem: str, meta: dict, drzewa, tmp: pathlib.Path) -> tuple[p
     return plik, bool(tj)
 
 
-def status_aktu(meta: dict, plik_tj: pathlib.Path | None) -> dict:
-    """Aktualnosc tekstu: TJ liczy sie tylko gdy plik faktycznie pobrany (inaczej jak brak TJ)."""
+def status_aktu(meta: dict, plik_tj: pathlib.Path | None, na_dzien: str | None = None,
+                ogloszenia: dict | None = None, uchylenia: dict | None = None) -> dict:
+    """Aktualnosc tekstu: TJ liczy sie tylko gdy plik faktycznie pobrany (inaczej jak brak TJ).
+    `na_dzien` (#19): stan na dzien, zob. aktualnosc.py; bez niego wynik jak dotad."""
     if not meta.get("references") and not meta.get("ELI"):
         return {"status": "brak_metadanych", "tj": None, "zmiany_po_tj": []}  # np. samples/ bez data/acts
-    tj = aktualnosc.najnowszy_tj(meta) if plik_tj else None
-    return aktualnosc.ocena(meta, tj)
+    tj = aktualnosc.najnowszy_tj(meta, na_dzien, ogloszenia) if plik_tj else None
+    return aktualnosc.ocena(meta, tj, na_dzien, ogloszenia, uchylenia)
 
 
 def kategoria_prawa(status: str) -> str:
@@ -249,6 +251,7 @@ def main() -> None:
     ap.add_argument("--samples-only", action="store_true")
     ap.add_argument("--tylko-sledzone", action="store_true",
                     help="tylko akty, ktorych PlLaw/Acts/DU_*.lean sa sledzone w git (pomiar bez aktow pobranych pozniej)")
+    aktualnosc.dodaj_flage(ap)
     a = ap.parse_args()
     if a.times:
         return czasy_z_logu(a.times)
@@ -278,6 +281,9 @@ def main() -> None:
         stary.unlink()  # zbior aktow = zbior tekstow; stare pliki nie zostaja
 
     usterki: list[dict] = []
+    ogloszenia = aktualnosc.daty_ogloszen(DATA) if a.na_dzien else None
+    uchylenia = aktualnosc.indeks_uchylen(
+        json.loads(p.read_text(encoding="utf-8")) for p in (DATA / "acts").glob("*/*.json")) if a.na_dzien else None
     held_tk = wyroki_tk.wczytaj_held(DATA)  # wyroki TK (data/tk/held.json z tools/wyroki_tk.py); brak pliku = brak wyrokow
     przet: dict[str, list[dict]] = {}  # przepisy z minioną datą końcową (tools/przeterminowanie.py), wg ELI
     for p in przeterminowanie.przeterminowane_korpusu(html, tj_pliki):
@@ -307,8 +313,11 @@ def main() -> None:
             print(f"{eli}: brak drzewa HF, pomijam")
             continue
         z_drzewa += skad_drzewo
-        st = status_aktu(meta, plik_tj)
+        st = status_aktu(meta, plik_tj, a.na_dzien, ogloszenia, uchylenia)
         akt = {"aktualnosc": st["status"]}
+        if a.na_dzien:
+            akt["na_dzien"] = a.na_dzien
+            akt["obowiazuje_na_dzien"] = st["obowiazuje_na_dzien"]
         if st["status"] == "tj_nieaktualny":
             akt["do_weryfikacji"] = True  # zmiany ogloszone po TJ: tekst moze byc nieaktualny
         kat = kategoria_prawa(st["status"])
@@ -378,7 +387,7 @@ def main() -> None:
                                 u["rodzaj"], u["przepis"], u["cytat"]))
     for u in usterki:
         u["rodzina"] = rodziny.rodzina(u["rodzaj"])
-    out = ROOT / "results" / "faults.json"
+    out = ROOT / "results" / (f"faults_{a.na_dzien}.json" if a.na_dzien else "faults.json")  # z data nie nadpisuje kanonicznego
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(usterki, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     pr = sum(1 for u in usterki if u["kategoria"] == "prawo")

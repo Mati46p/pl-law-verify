@@ -1,11 +1,11 @@
 """Mierzy, ile aktow z tekstem jednolitym (t.j.) ma nowele ogloszone po najnowszym t.j.
 
-Uzycie: python tools/nowele_po_tj.py [--offline] [--akty DU/1964/93,...] [--kodeksy] [--limit N]
+Uzycie: python tools/nowele_po_tj.py [--offline] [--akty DU/1964/93,...] [--kodeksy] [--limit N] [--na-dzien RRRR-MM-DD]
 Wejscie: data/lists (akty ze statusem "akt posiada tekst jednolity"), ELI API
 (api.sejm.gov.pl/eli/acts/DU/{rok}/{poz}, pole references).
 Cache: data/eli_cache/RRRR_POZ.json (surowa odpowiedz). --offline czyta tylko cache, a gdy brak wpisu,
 metadane z data/acts (ta sama odpowiedz API, pobrana wczesniej przez fetch_acts.py).
-Wyjscie: results/nowele_po_tj.json.
+Wyjscie: results/nowele_po_tj.json (z --na-dzien: podsumowanie.na_dzien; bez flagi bez filtra dat).
 Porzadek "po": (rok, pozycja) Dz.U., jak w aktualnosc.py. Daty w references to daty WEJSCIA w zycie
 (data_wejscia); data_ogloszenia pochodzi z data/lists (announcementDate). Data t.j. = announcementDate
 obwieszczenia t.j. Throttling jak fetch_acts.py: 1 zapytanie na 3 s, WAF = dluzsza przerwa.
@@ -58,14 +58,14 @@ def pobierz(akt: str, offline: bool):
     return None
 
 
-def wpis(meta: dict, listy: dict, akt: str):
-    refs = meta.get("references") or {}
-    tj = aktualnosc.najnowszy_tj(meta)
+def wpis(meta: dict, listy: dict, akt: str, na_dzien: str | None = None):
+    """Z `na_dzien`: t.j. obwieszczony <= dzien, nowele z wejsciem w zycie <= dzien (logika w aktualnosc.py)."""
+    ogl = {e: v["data"] for e, v in listy.items() if v.get("data")} if na_dzien else None
+    tj = aktualnosc.najnowszy_tj(meta, na_dzien, ogl)
     if not tj:
         return None
-    wejscia = {w["id"]: w.get("date") for k, v in refs.items() if k.startswith(aktualnosc.PREFIKS_ZMIENIAJACE)
-               for w in v if w.get("id")}
-    po = sorted((z for z in wejscia if aktualnosc.pozycja(z) > aktualnosc.pozycja(tj)), key=aktualnosc.pozycja)
+    wejscia = aktualnosc.wejscia_zmian(meta)
+    po = aktualnosc.nowele_po(meta, tj, na_dzien)
     return {"akt": akt, "tytul": (listy.get(akt) or {}).get("title") or meta.get("title"), "tj": tj,
             "data_tj": (listy.get(tj) or {}).get("data"),
             "nowele_po": [{"id": z, "data_ogloszenia": (listy.get(z) or {}).get("data"), "data_wejscia": wejscia[z]}
@@ -78,6 +78,7 @@ def main() -> None:
     ap.add_argument("--akty", default="")
     ap.add_argument("--kodeksy", action="store_true", help="tylko kodeksy (KC, KPC, KK, KP, KPK, KRO; KP = DU/1974/141)")
     ap.add_argument("--limit", type=int, default=0)
+    aktualnosc.dodaj_flage(ap)
     ap.add_argument("--out", default=str(ROOT / "results" / "nowele_po_tj.json"))
     a = ap.parse_args()
     listy = wczytaj_listy()
@@ -92,13 +93,14 @@ def main() -> None:
     wyniki, braki = [], []
     for akt in akty:
         meta = pobierz(akt, a.offline)
-        w = wpis(meta, listy, akt) if meta else None
+        w = wpis(meta, listy, akt, a.na_dzien) if meta else None
         (wyniki if w else braki).append(w or akt)
     z_nowelami = [w for w in wyniki if w["nowele_po"]]
     wynik = {"podsumowanie": {"akty_z_tj": len(wyniki), "z_nowela_po_tj": len(z_nowelami),
                               "odsetek": round(len(z_nowelami) / len(wyniki), 4) if wyniki else None,
                               "nowele_razem": sum(len(w["nowele_po"]) for w in wyniki),
-                              "bez_tj_lub_metadanych": len(braki), "tryb": "offline" if a.offline else "api"},
+                              "bez_tj_lub_metadanych": len(braki), "tryb": "offline" if a.offline else "api",
+                              **({"na_dzien": a.na_dzien} if a.na_dzien else {})},
              "akty": wyniki, "pominiete": braki}
     out = pathlib.Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)

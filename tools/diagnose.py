@@ -113,6 +113,8 @@ def main():
     ap.add_argument("--jeden", nargs=2, metavar=("HTML", "TMP"), help="tryb wewnetrzny: jeden akt -> JSON na stdout")
     ap.add_argument("--limit", type=int, default=120, help="limit czasu na akt (s)")
     ap.add_argument("--workers", type=int, default=4)
+    import aktualnosc
+    aktualnosc.dodaj_flage(ap)
     ap.add_argument("--procesy", type=int, default=8, help="rownolegle procesy fazy Python (parser + generator)")
     a = ap.parse_args()
     if a.jeden:
@@ -196,7 +198,23 @@ def main():
 
     for r in wyniki:
         r.pop("lean_plik", None)
+    na_dzien = {}
+    if a.na_dzien:  # #19: stan aktualnosci tekstow na dzien (bez flagi wyjscie bez zmian)
+        ogl = aktualnosc.daty_ogloszen(data)
+        uch = aktualnosc.indeks_uchylen(json.loads(p.read_text(encoding="utf-8")) for p in (data / "acts").glob("*/*.json"))
+        ocen = {}
+        for r in wyniki:
+            rok, poz = r["stem"].split("_")
+            pm = data / "acts" / rok / f"{poz}.json"
+            if pm.is_file():
+                ocen[r["stem"]] = aktualnosc.ocena(json.loads(pm.read_text(encoding="utf-8")), "auto", a.na_dzien, ogl, uch)
+                r["aktualnosc_na_dzien"] = ocen[r["stem"]]["status"]
+                r["obowiazuje_na_dzien"] = ocen[r["stem"]]["obowiazuje_na_dzien"]
+        na_dzien = {"na_dzien": a.na_dzien,
+                    "aktualnosc_na_dzien": dict(collections.Counter(o["status"] for o in ocen.values())),
+                    "nie_obowiazuje_na_dzien": sorted(k for k, o in ocen.items() if o["obowiazuje_na_dzien"] is False)}
     wyjscie = {
+        **na_dzien,
         "data_uruchomienia": time.strftime("%Y-%m-%d"), "seed": SEED, "tekstow": len(wyniki),
         "parse_s": {"suma": round(sum(r["parse_s"] for r in wyniki), 1),
                     "p50": pct([r["parse_s"] for r in wyniki], 50), "p95": pct([r["parse_s"] for r in wyniki], 95),
@@ -215,9 +233,10 @@ def main():
         "akty": wyniki,
     }
     (ROOT / "results").mkdir(exist_ok=True)
-    (ROOT / "results" / "diagnostics.json").write_text(json.dumps(wyjscie, ensure_ascii=False, indent=1) + "\n",
+    nazwa_out = f"diagnostics_{a.na_dzien}.json" if a.na_dzien else "diagnostics.json"  # z data nie nadpisuje kanonicznego
+    (ROOT / "results" / nazwa_out).write_text(json.dumps(wyjscie, ensure_ascii=False, indent=1) + "\n",
                                                        encoding="utf-8", newline="\n")
-    print("zapisano results/diagnostics.json")
+    print("zapisano results/" + nazwa_out)
 
 
 if __name__ == "__main__":

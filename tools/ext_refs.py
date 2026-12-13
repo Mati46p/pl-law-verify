@@ -41,6 +41,7 @@ import sys
 from collections import Counter
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import aktualnosc  # noqa: E402
 import parse_act  # noqa: E402
 from gen_lean import czysc_cytat  # noqa: E402
 from check_refs import AMBIGUOUS, systemowy  # noqa: E402  (prog wady parsera: jedno miejsce, #66)
@@ -116,8 +117,12 @@ def _katalog_danych(jawny: str | None) -> pathlib.Path:
 class Metadane:
     """Metadane aktow: ELI -> rekord; pelne listy rocznikow, jesli sa; indeks po dacie."""
 
-    def __init__(self, katalog: str | None = None) -> None:
+    def __init__(self, katalog: str | None = None, na_dzien: str | None = None) -> None:
+        """`na_dzien` (ISO): cel uchylony PO tym dniu liczy sie jako obowiazujacy (#19). Data uchylenia z metadanych
+        celu (repealDate/expirationDate) albo z `Akty uchylone` aktow uchylajacych (aktualnosc.indeks_uchylen);
+        cel uchylony bez znanej daty zostaje uchylony. Bez `na_dzien` zachowanie dotychczasowe."""
         self.kat = _katalog_danych(katalog)
+        self.na_dzien = na_dzien
         self.akty: dict[str, dict] = {}
         self.pelne: dict[int, dict[int, dict]] = {}
         for f in (self.kat / "acts").glob("*/*.json"):
@@ -133,6 +138,7 @@ class Metadane:
             except (OSError, ValueError, IndexError):
                 continue
             self.pelne[rok] = {int(i["pos"]): i for i in items if "pos" in i}
+        self.uchylenia = aktualnosc.indeks_uchylen(self.akty.values()) if na_dzien else {}
         self.tj_do_orig: dict[str, str] = {}
         for eli, d in self.akty.items():
             ref = d.get("references")
@@ -202,6 +208,15 @@ class Metadane:
         return None
 
     def status(self, eli: str) -> str:
+        st = self._status_dzis(eli)
+        if self.na_dzien and st == UCHYLONY:
+            meta = self.rekord(eli) or {}
+            uch = aktualnosc.data_uchylenia({"ELI": eli, **meta, **(self.akty.get(eli) or {})}, self.uchylenia)
+            if uch and uch > self.na_dzien:
+                return OBOWIAZUJACY  # uchylony pozniej niz na_dzien: na ten dzien odesłanie nie jest usterką
+        return st
+
+    def _status_dzis(self, eli: str) -> str:
         m = ELI_RE.match(eli)
         if not m or m[1] != "DU":
             return BRAK
@@ -299,8 +314,9 @@ def main() -> None:
     ap.add_argument("html")
     ap.add_argument("--dane")
     ap.add_argument("--out")
+    aktualnosc.dodaj_flage(ap)
     a = ap.parse_args()
-    wynik = odeslania_zewnetrzne(a.html, Metadane(a.dane))
+    wynik = odeslania_zewnetrzne(a.html, Metadane(a.dane, a.na_dzien))
     if a.out:
         pathlib.Path(a.out).write_text(json.dumps(wynik, ensure_ascii=False, indent=1), encoding="utf-8")
     print("odeslania zewn.:", len(wynik), dict(Counter(r["status"] for r in wynik)))
