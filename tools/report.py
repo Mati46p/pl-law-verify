@@ -360,6 +360,18 @@ def sekcja_graf(g):
     return "".join(out)
 
 
+def sekcja_nowele(n):
+    """Ile aktow z t.j. ma nowele ogloszone po najnowszym t.j. (tools/nowele_po_tj.py)."""
+    if not n:
+        return brak("nowele_po_tj.json")
+    p = n.get("podsumowanie", {})
+    zl = [a for a in n.get("akty", []) if a.get("nowele_po")]
+    zl.sort(key=lambda a: -len(a["nowele_po"]))
+    wiersze = [[e(a["akt"]), e(a.get("tj")), e(a.get("data_tj") or ""), str(len(a["nowele_po"]))] for a in zl[:50]]
+    return (karta(f'{p.get("z_nowela_po_tj")} z {p.get("akty_z_tj")}', "aktow z t.j. ma nowele po najnowszym t.j. (tryb: %s)" % p.get("tryb"))
+            + tabela("t-nowele", ["Akt", "Najnowszy t.j.", "Data t.j.", "Nowel po t.j."], wiersze))
+
+
 def sekcja_meta(m):
     if not isinstance(m, dict):
         return brak("meta.json")
@@ -378,6 +390,7 @@ def zbuduj(katalog):
     meta = wczytaj(katalog, "meta.json")
     nc = wczytaj(katalog, "norm_candidates.json")
     diag = wczytaj(katalog, "diagnostics.json")
+    nowele = wczytaj(katalog, "nowele_po_tj.json")
     werdykty = wczytaj(katalog, "werdykty_usterek.json")
     sekcje = [
         ("liczby", "Liczby", sekcja_liczby(faults, ext, graph)),
@@ -388,6 +401,7 @@ def zbuduj(katalog):
         ("odeslania", "Odesłania między ustawami", sekcja_ext(ext)),
         ("graf", "Graf odesłań", sekcja_graf(graph)),
         ("jakosc", "Jakość danych", sekcja_jakosc(diag)),
+        ("nowele", "Nowele po tekście jednolitym", sekcja_nowele(nowele)),
         ("meta", "Metadane przebiegu", sekcja_meta(meta)),
     ]
     cialo = "".join('<section id="%s"><h2>%s</h2>%s</section>' % (i, e(t), h) for i, t, h in sekcje)
