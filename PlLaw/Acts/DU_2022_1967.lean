@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/1967: Ustawa z dnia 15 września 2022 r. o szczególnych rozwiązaniach w zakresie niektórych źródeł ciepła w związku z sytuacją na rynku paliw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-09-01), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-09-01), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2022_1967
 open PlLaw

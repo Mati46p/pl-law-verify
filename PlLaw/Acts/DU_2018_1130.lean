@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/1130: Ustawa z dnia 12 kwietnia 2018 r. o zasadach pozyskiwania informacji o niekaralności osób ubiegających się o zatrudnienie i osób zatrudnionych w podmiotach sektora finansowego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-04-23), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-04-23), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2018_1130
 open PlLaw

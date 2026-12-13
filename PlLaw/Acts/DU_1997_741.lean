@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/741: Ustawa z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-03-12), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-03-12), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1997_741
 open PlLaw

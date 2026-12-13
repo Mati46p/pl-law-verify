@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1990/257: Ustawa z dnia 21 czerwca 1990 r. o uchyleniu ustawy o zasadach udziału młodzieży w życiu państwowym, społecznym, gospodarczym i kulturalnym kraju. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1990-06-21), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1990-06-21), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1990_257
 open PlLaw

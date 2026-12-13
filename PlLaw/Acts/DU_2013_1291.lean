@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/1291: Ustawa z dnia 11 października 2013 r. o szczególnych rozwiązaniach związanych z ochroną miejsc pracy (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-11-20), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-11-20), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2013_1291
 open PlLaw

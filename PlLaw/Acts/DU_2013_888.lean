@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/888: Ustawa z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-04-30), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-04-30), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2013_888
 open PlLaw

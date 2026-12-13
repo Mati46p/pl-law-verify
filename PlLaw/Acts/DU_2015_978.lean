@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/978: Ustawa z dnia 15 maja 2015 r. - Prawo restrukturyzacyjne (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-03-27), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-03-27), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2015_978
 open PlLaw

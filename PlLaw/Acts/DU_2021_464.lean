@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/464: Ustawa z dnia 21 stycznia 2021 r. o służbie zagranicznej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-05-27), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-05-27), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2021_464
 open PlLaw

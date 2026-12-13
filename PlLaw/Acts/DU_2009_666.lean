@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/666: Ustawa z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-06-11), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-06-11), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2009_666
 open PlLaw

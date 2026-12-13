@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1272: Ustawa z dnia 24 lipca 2015 r. o kontroli niektórych inwestycji (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-01-09), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-01-09), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2015_1272
 open PlLaw

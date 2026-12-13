@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/1591: Ustawa z dnia 22 października 2026 r. zmieniająca ustawę o zmianie ustawy o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (ocr_uklad, wersja 2026-10-22), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2026_1591
 open PlLaw
 

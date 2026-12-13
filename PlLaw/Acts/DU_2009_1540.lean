@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/1540: Ustawa z dnia 19 listopada 2009 r. o grach hazardowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-04-10), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-04-10), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2009_1540
 open PlLaw

@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/649: Ustawa z dnia 5 kwietnia 2006 r. o finansowaniu Papieskiego Wydziału Teologicznego we Wrocławiu z budżetu państwa (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2024/899 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-06-14), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2006_649
 open PlLaw
@@ -12,11 +12,11 @@ open PlLaw
 def act : Act where
   eli := "DU/2006/649"
   title := "Ustawa z dnia 5 kwietnia 2006 r. o finansowaniu Papieskiego Wydziału Teologicznego we Wrocławiu z budżetu państwa"
-  addrs := #["art. 1", "art. 2"]
-  units := [⟨0, .art⟩, ⟨1, .art⟩]
+  addrs := #["art. 2"]
+  units := [⟨0, .art⟩]
   refs := []
   repealed := []
-  artNums := [1, 2]
+  artNums := [2]
   gaps := []
 
 /-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
@@ -27,7 +27,7 @@ theorem refs_live_except_faults : act.refsLive :=
   Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
-def own : List Nat := [0, 1]
+def own : List Nat := [0]
 
 /-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
 theorem own_nodup : strictInc own = true := by decide +kernel

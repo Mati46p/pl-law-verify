@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/964: Ustawa z dnia 19 czerwca 2009 r. o pomocy państwa w spłacie niektórych kredytów mieszkaniowych udzielonych osobom, które utraciły pracę (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-11-07), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-11-07), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2009_964
 open PlLaw

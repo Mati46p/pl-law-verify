@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/583: Ustawa z dnia 12 marca 2022 r. o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-09-17), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-09-17), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2022_583
 open PlLaw

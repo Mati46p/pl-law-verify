@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/1162: Ustawa z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-03-24), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-03-24), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2018_1162
 open PlLaw

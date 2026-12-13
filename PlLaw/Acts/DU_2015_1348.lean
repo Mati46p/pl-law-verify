@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1348: Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-06-12), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-06-12), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2015_1348
 open PlLaw

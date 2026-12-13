@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/303: Ustawa z dnia 31 stycznia 2019 r. o rodzicielskim świadczeniu uzupełniającym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-11-07), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-11-07), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2019_303
 open PlLaw

@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1990/461: Ustawa z dnia 12 października 1990 r. o ochronie granicy państwowej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-07-03), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-07-03), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1990_461
 open PlLaw

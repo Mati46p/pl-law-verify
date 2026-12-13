@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/827: Ustawa z dnia 30 maja 2014 r. o prawach konsumenta (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-09-04), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-09-04), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2014_827
 open PlLaw

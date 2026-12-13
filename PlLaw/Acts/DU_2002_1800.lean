@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/1800: Ustawa z dnia 30 października 2002 r. o pomocy publicznej dla przedsiębiorców o szczególnym znaczeniu dla rynku pracy. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-01-21), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-01-21), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2002_1800
 open PlLaw

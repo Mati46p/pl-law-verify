@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/657: Ustawa z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-09-17), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-09-17), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2011_657
 open PlLaw

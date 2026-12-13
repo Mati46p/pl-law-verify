@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/585: Ustawa z dnia 14 kwietnia 2016 r. o wstrzymaniu sprzedaży nieruchomości Zasobu Własności Rolnej Skarbu Państwa oraz o zmianie niektórych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-04-23), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-04-23), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2016_585
 open PlLaw

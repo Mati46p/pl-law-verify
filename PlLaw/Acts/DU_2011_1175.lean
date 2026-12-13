@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/1175: Ustawa z dnia 19 sierpnia 2011 r. o usługach płatniczych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-04-17), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-04-17), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2011_1175
 open PlLaw

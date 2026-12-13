@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/1371: Ustawa z dnia 16 września 2011 r. o wymianie informacji z organami ścigania państw członkowskich Unii Europejskiej, państw trzecich, agencjami Unii Europejskiej oraz organizacjami międzynarodowymi (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-02-17), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-02-17), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2011_1371
 open PlLaw

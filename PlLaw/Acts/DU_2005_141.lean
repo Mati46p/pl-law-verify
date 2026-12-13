@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/141: Ustawa z dnia 6 stycznia 2005 r. o mniejszościach narodowych i etnicznych oraz o języku regionalnym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-01-21), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-01-21), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2005_141
 open PlLaw

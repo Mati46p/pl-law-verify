@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/819: Ustawa z dnia 23 marca 2017 r. o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-05-21), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-05-21), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2017_819
 open PlLaw

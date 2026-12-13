@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1984/268: Ustawa z dnia 15 listopada 1984 r. o podatku rolnym. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-09-26), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-09-26), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1984_268
 open PlLaw

@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1916: Ustawa z dnia 11 września 2015 r. o zdrowiu publicznym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-02-05), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-02-05), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2015_1916
 open PlLaw

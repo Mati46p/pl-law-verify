@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/934: Ustawa z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu funduszy emerytalnych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-07-31), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-07-31), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1997_934
 open PlLaw

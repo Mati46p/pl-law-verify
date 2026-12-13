@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1996/561: Ustawa z dnia 30 sierpnia 1996 r. o komercjalizacji i niektórych uprawnieniach pracowników (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-06-12), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-06-12), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1996_561
 open PlLaw

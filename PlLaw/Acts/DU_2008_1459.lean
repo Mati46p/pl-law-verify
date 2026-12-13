@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/1459: Ustawa z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-07-03), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-07-03), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2008_1459
 open PlLaw

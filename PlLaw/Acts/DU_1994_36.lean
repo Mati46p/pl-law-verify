@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1994/36: Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emerytalnym żołnierzy zawodowych oraz ich rodzin. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-03-06), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-03-06), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1994_36
 open PlLaw

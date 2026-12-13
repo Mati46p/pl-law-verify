@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/535: Ustawa z dnia 28 lutego 2003 r. Prawo upadłościowe (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-06-12), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-06-12), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2003_535
 open PlLaw

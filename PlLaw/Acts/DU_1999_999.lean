@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1999/999: Ustawa z dnia 7 października 1999 r. o języku polskim. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-01-21), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-01-21), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1999_999
 open PlLaw

@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/1673: Ustawa z dnia 30 października 2002 r. o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-11-07), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-11-07), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2002_1673
 open PlLaw

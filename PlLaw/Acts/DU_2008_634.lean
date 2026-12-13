@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/634: Ustawa z dnia 9 maja 2008 r. o Agencji Restrukturyzacji i Modernizacji Rolnictwa (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-07-08), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-07-08), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2008_634
 open PlLaw

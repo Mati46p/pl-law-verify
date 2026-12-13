@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/1427: Ustawa z dnia 24 września 2010 r. o ewidencji ludności (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-03-12), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-03-12), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2010_1427
 open PlLaw

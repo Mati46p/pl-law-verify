@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/1291: Ustawa z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-03-30), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-03-30), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2004_1291
 open PlLaw

@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/1488: Ustawa z dnia 7 lipca 2022 r. o finansowaniu społecznościowym dla przedsięwzięć gospodarczych i pomocy kredytobiorcom (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-12-19), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2022_1488
 open PlLaw

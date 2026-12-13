@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/235: Ustawa z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-06-11), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-06-11), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2011_235
 open PlLaw

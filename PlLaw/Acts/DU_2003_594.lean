@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/594: Ustawa z dnia 14 marca 2003 r. o Banku Gospodarstwa Krajowego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-02-13), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-02-13), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2003_594
 open PlLaw

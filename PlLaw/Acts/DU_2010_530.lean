@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/530: Ustawa z dnia 9 kwietnia 2010 r. o udostępnianiu informacji gospodarczych i wymianie danych gospodarczych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-01-15), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-01-15), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2010_530
 open PlLaw

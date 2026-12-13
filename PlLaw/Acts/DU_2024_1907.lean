@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2024/1907: Ustawa z dnia 5 grudnia 2024 r. o ochronie ludności i obronie cywilnej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2024_1907
 open PlLaw

@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1991/31: Ustawa z dnia 12 stycznia 1991 r. o podatkach i opłatach lokalnych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-05-21), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-05-21), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1991_31
 open PlLaw

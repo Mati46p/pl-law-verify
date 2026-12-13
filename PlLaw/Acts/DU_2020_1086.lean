@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2020/1086: Ustawa z dnia 19 czerwca 2020 r. o dopłatach do oprocentowania kredytów bankowych udzielanych przedsiębiorcom dotkniętym skutkami COVID-19 oraz o uproszczonym postępowaniu o zatwierdzenie układu w związku z wystąpieniem COVID-19 (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-11-27), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-11-27), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2020_1086
 open PlLaw

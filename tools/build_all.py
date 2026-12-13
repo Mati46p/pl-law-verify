@@ -55,15 +55,15 @@ def znajdz_tj() -> dict[str, pathlib.Path]:
 
 def znajdz_tekst_aktualny() -> dict[str, dict]:
     """RRRR_POZ -> {plik, czy_aktualny, zrodlo, data_wersji} dla aktow, ktorych tekst aktualny (data/tekst_aktualny/*.txt,
-    results/tekst_aktualny.json z tools/tekst_aktualny.py) pochodzi z lawcodex albo lexifina (markdown z numeracja
-    jednostek). Teksty z html_tj zostaja przy html_tj: txt jest z nich tylko odartym z tagow tekstem bez struktury."""
+    results/tekst_aktualny.json z tools/tekst_aktualny.py) pochodzi z lawcodex, lexifina (markdown z numeracja
+    jednostek) albo z OCR ukladu (ocr_uklad; konwersja z ocr=True). Teksty z html_tj zostaja przy html_tj: txt jest z nich tylko odartym z tagow tekstem bez struktury."""
     wykaz = ROOT / "results" / "tekst_aktualny.json"
     katalog = next((k for k in (DATA / "tekst_aktualny", ROOT / "data" / "tekst_aktualny") if k.is_dir()), None)
     if not wykaz.is_file() or katalog is None:
         return {}
     wynik = {}
     for w in json.loads(wykaz.read_text(encoding="utf-8"))["akty"]:
-        if w["zrodlo"] not in ("lawcodex", "lexifina"):
+        if w["zrodlo"] not in ("lawcodex", "lexifina", "ocr_uklad"):
             continue
         stem = w["akt"].split("/", 1)[1].replace("/", "_")
         plik = katalog / f"{stem}.txt"
@@ -283,7 +283,7 @@ def main() -> None:
     tmp = pathlib.Path(tmp_obj.name)
     for stem, ta in tekst_akt.items():  # tekst aktualny -> HTML jednostek; wchodzi tez do aktow bez pliku w data/html
         plik = tmp / f"{stem}.html"
-        plik.write_text(tekst_do_html(ta["plik"].read_text(encoding="utf-8")), encoding="utf-8", newline=chr(10))
+        plik.write_text(tekst_do_html(ta["plik"].read_text(encoding="utf-8"), ocr=ta["zrodlo"] == "ocr_uklad"), encoding="utf-8", newline=chr(10))
         html[stem] = plik
     tj_pliki = znajdz_tj()
     drzewa = wczytaj_drzewa(DATA) if (DATA / "hf").is_dir() else {}

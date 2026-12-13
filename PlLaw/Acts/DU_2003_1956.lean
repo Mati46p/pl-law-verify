@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/1956: Ustawa z dnia 12 listopada 2003 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2003_1956
 open PlLaw

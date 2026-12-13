@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/557: Ustawa z dnia 6 czerwca 1997 r. - Kodeks karny wykonawczy. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-09-04), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-09-04), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1997_557
 open PlLaw

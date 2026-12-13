@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/959: Ustawa z dnia 9 września 2000 r. o podatku od czynności cywilnoprawnych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-02-17), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-02-17), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2000_959
 open PlLaw

@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/1585: Ustawa z dnia 23 października 2014 r. o odwróconym kredycie hipotecznym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-04-23), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-04-23), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2014_1585
 open PlLaw

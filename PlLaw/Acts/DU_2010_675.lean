@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/675: Ustawa z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-04-17), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-04-17), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2010_675
 open PlLaw

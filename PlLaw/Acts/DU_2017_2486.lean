@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/2486: Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-11-20), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-11-20), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2017_2486
 open PlLaw

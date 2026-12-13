@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1974/117: Ustawa z dnia 29 maja 1974 r. o zaopatrzeniu inwalidów wojennych i wojskowych oraz ich rodzin. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-02-05), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-02-05), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1974_117
 open PlLaw

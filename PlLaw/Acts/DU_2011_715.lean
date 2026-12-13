@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/715: Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-09-26), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-09-26), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2011_715
 open PlLaw

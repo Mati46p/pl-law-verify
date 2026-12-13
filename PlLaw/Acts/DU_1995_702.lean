@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1995/702: Ustawa z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-02-05), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-02-05), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1995_702
 open PlLaw

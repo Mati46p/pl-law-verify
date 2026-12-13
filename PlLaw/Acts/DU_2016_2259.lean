@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/2259: Ustawa z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-03-12), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-03-12), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2016_2259
 open PlLaw

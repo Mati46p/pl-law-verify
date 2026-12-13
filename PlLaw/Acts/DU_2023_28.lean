@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2023/28: Ustawa z dnia 4 listopada 2022 r. o kooperatywach mieszkaniowych oraz zasadach zbywania nieruchomości należących do gminnego zasobu nieruchomości w celu wsparcia realizacji inwestycji mieszkaniowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-12-23), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-12-23), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2023_28
 open PlLaw

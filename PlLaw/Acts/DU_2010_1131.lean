@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/1131: Ustawa z dnia 6 sierpnia 2010 r. o dowodach osobistych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-11-27), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-11-27), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2010_1131
 open PlLaw

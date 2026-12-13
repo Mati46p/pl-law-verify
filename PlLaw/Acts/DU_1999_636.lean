@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1999/636: Ustawa z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-06-19), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-06-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1999_636
 open PlLaw

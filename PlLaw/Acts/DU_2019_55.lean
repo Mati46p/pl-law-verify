@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/55: Ustawa z dnia 6 grudnia 2018 r. o Krajowym Rejestrze Zadłużonych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-11-07), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-11-07), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2019_55
 open PlLaw

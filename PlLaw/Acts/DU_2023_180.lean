@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2023/180: Ustawa z dnia 1 grudnia 2022 r. o Systemie Informacji Finansowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2023_180
 open PlLaw

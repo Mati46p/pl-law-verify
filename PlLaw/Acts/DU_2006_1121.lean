@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/1121: Ustawa z dnia 13 lipca 2006 r. o ochronie roszczeń pracowniczych w razie niewypłacalności pracodawcy (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-02-13), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-02-13), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2006_1121
 open PlLaw

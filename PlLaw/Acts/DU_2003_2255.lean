@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/2255: Ustawa z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-09-01), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-09-01), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2003_2255
 open PlLaw
