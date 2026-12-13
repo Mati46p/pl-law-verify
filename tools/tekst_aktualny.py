@@ -3,7 +3,7 @@
 Uzycie: python tools/tekst_aktualny.py [--limit N] [--na-dzien RRRR-MM-DD] [--bez-tekstow]
 Wejscie: data/lists (ustawy w mocy), data/acts (metadane ELI, offline) i zrodla tekstu:
   data/lawcodex (md z naglowkiem), data/lexifina_pl (ustawa/RRRR/POZ: README.md + art-*.md),
-  data/html_tj (rok_poz.html z fetch_tj.py). data/ocr_uklad nie ma tu odczytu (brak ukladu plikow w narzedziach).
+  data/html_tj (rok_poz.html z fetch_tj.py). data/ocr_uklad (OCR skanu aktu, p-N.txt; wersja = data ogloszenia, zrodlo najslabsze).
 Data wersji tekstu:
   lawcodex: t.j. -> data obwieszczenia t.j.; tekst ogloszony -> data ogloszenia aktu; tekst ujednolicony
     (Kancelaria Sejmu) -> data pobrania (`retrieved`, gorne ograniczenie: stan na pobranie);
@@ -22,6 +22,7 @@ Dane zrodlowe sa niezaufane: czytamy tylko tekst (regex, bez wykonywania).
 """
 import argparse
 import json
+import os
 import re
 from collections import Counter
 from pathlib import Path
@@ -58,6 +59,26 @@ def tekst_html(plik: Path) -> str:
     return re.sub(r"[ \t]+", " ", re.sub(r"<[^>]+>", "", h)).strip()
 
 
+def tekst_ocr(kat: Path, rok: str, poz: str) -> str | None:
+    """Tekst z OCR ukladu (data/ocr_uklad/RRRR_POZ/p-N.txt): strony po kolei, naglowki i stopki odfiltrowane juz w ocr_uklad."""
+    d = kat / f"{rok}_{poz}"
+    if not d.is_dir():
+        return None
+    strony = sorted(d.glob("p-*.txt"), key=lambda p: int(p.stem.split("-")[1]))
+    if not strony:
+        return None
+    wiersze = chr(10).join(p.read_text(encoding="utf-8", errors="replace").strip() for p in strony).split(chr(10))
+    # Strona Dz.U. mieści kilka aktów: ogon poprzedniego aktu (przed tytulem) i poczatek nastepnego (po podpisie) tna sie
+    start = next((i for i, w in enumerate(wiersze) if re.match(r"USTAWA(\s|$)", w.strip())), None)
+    if start is not None:
+        wiersze = wiersze[start - 1:] if start and re.fullmatch(r"\d{1,4}", wiersze[start - 1].strip()) else wiersze[start:]
+        koniec = next((i for i, w in enumerate(wiersze) if re.match(r"(Prezydent Rzeczypospolitej Polskiej|Marsza.ek Sejmu)\s*:", w.strip())), None)
+        if koniec is not None:
+            wiersze = wiersze[:koniec + 1]
+    t = chr(10).join(wiersze).strip()
+    return t or None
+
+
 def kandydaci(eli: str, tj: str | None, ogl: dict, zr: dict, na_dzien: str | None) -> list[dict]:
     """Wersje tekstu aktu: {zrodlo, data_wersji, baza, wczytaj}; wczytaj() zwraca tekst."""
     out = []
@@ -84,6 +105,11 @@ def kandydaci(eli: str, tj: str | None, ogl: dict, zr: dict, na_dzien: str | Non
             tekst, stan = wynik
             d = stan or lx.get("w_zyciu_od") or ogl.get(lx.get("tj") or eli)
             out.append({"zrodlo": "lexifina", "data_wersji": d, "baza": lx.get("tj"), "wczytaj": lambda t=tekst: t})
+    _, rok, poz = eli.split("/")
+    if pierwotna and zr.get("ocr_kat") and (zr["ocr_kat"] / f"{rok}_{poz}").is_dir():
+        # OCR skanu aktu ogloszonego: wersja = data ogloszenia (najslabsze zrodlo, wygrywa tylko gdy innych brak)
+        out.append({"zrodlo": "ocr_uklad", "data_wersji": pierwotna, "baza": eli,
+                    "wczytaj": lambda: tekst_ocr(zr["ocr_kat"], rok, poz) or ""})
     return [k for k in out if k["data_wersji"] and not (na_dzien and k["data_wersji"] > na_dzien)]
 
 
@@ -122,6 +148,7 @@ def main() -> None:
     ap.add_argument("--html-tj", default=str(d / "html_tj"))
     ap.add_argument("--lawcodex", default=str(d / "lawcodex"))
     ap.add_argument("--lexifina", default=str(d / "lexifina_pl"))
+    ap.add_argument("--ocr", default=os.environ.get("OCR_DANE", r"C:\Users\mati0\pl-law-verify\data") + "/ocr_uklad")
     ap.add_argument("--teksty", default=str(d / "tekst_aktualny"))
     ap.add_argument("--out", default=str(ROOT / "results" / "tekst_aktualny.json"))
     a = ap.parse_args()
@@ -131,7 +158,8 @@ def main() -> None:
     zr = {"html_tj": pt.wczytaj_html_tj(Path(a.html_tj)), "html_tj_kat": Path(a.html_tj),
           "lawcodex_meta": lc_meta, "lawcodex_kat": Path(a.lawcodex),
           "lexifina_meta": pt.wczytaj_lexifina(Path(a.lexifina)), "lexifina_kat": Path(a.lexifina),
-          "priorytet": ("html_tj", "lawcodex", "lexifina")}
+          "ocr_kat": Path(a.ocr),
+          "priorytet": ("html_tj", "lawcodex", "lexifina", "ocr_uklad")}
     elis = sorted(ustawy, key=aktualnosc.pozycja)
     if a.limit:
         elis = elis[:a.limit]

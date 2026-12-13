@@ -27,7 +27,13 @@ def _id_num(n: str) -> str:
     return n.replace("^", "_")
 
 
-def konwertuj(tekst: str) -> str:
+def popraw_cudzyslowy_ocr(w: str) -> str:
+    """OCR zwraca ASCII " zamiast „ ”: otwierajacy to " na poczatku wiersza albo po spacji/nawiasie przed znakiem nie-spacja, reszta zamykajace."""
+    return re.sub(r'(^|[\s(\[])"(?=\S)|"', lambda m: (m[1] + "„") if m[0] != '"' else "”", w)
+
+
+def konwertuj(tekst: str, ocr: bool = False) -> str:
+    """ocr=True: tekst z OCR (data/ocr_uklad): ASCII cudzyslowy -> „ ” oraz reset cytatu na artykule o kolejnym numerze."""
     out: list[str] = []
     widziane: set[str] = set()
     art = ust = pkt = lit = None
@@ -56,10 +62,16 @@ def konwertuj(tekst: str) -> str:
         otwarta = [jid, rodzaj, [html.escape((prefiks + tresc).strip())]]
         return True
 
+    ost_art = 0  # ocr: numer ostatniego artykulu glownego (brak domkniecia cytatu po bledzie OCR cudzyslowu)
     for surowy in tekst.split(chr(10)):
         w = surowy.strip()
         if not w:
             continue
+        if ocr:
+            w = popraw_cudzyslowy_ocr(w)
+            ma = ART_RE.match(w)
+            if gleb > 0 and ma and ma[1] == str(ost_art + 1) and w[0] not in "„\"“":
+                gleb = 0
         if w.startswith(">"):
             dopisz(f'<div class="pro-cite-text">{html.escape(w.lstrip("> ").strip())}</div>')
             continue
@@ -72,6 +84,7 @@ def konwertuj(tekst: str) -> str:
         if m:
             nowy = _id_num(m[1])
             if jednostka(f"arti_{nowy}", "arti", f"Art. {m[1]}. ", m[2]):
+                ost_art = int(m[1]) if m[1].isdigit() else ost_art
                 art, ust, pkt, lit, tir = nowy, None, None, None, 0
             else:
                 dopisz(html.escape(w))

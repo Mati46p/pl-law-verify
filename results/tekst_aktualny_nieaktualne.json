@@ -128,7 +128,8 @@
   "przyczyna": "nakladka_czesciowa",
   "nakladka_potrzebna": true,
   "zrodla_dostepne": {
-   "lawcodex": "1956-09-11"
+   "lawcodex": "1956-09-11",
+   "ocr_uklad": "1956-09-11"
   },
   "baza": "DU/1956/188",
   "nakladka": {
@@ -2198,12 +2199,16 @@
  },
  {
   "akt": "DU/1997/650",
-  "zrodlo": null,
-  "data_wersji": null,
+  "zrodlo": "ocr_uklad",
+  "data_wersji": "1997-06-26",
   "ostatnia_nowela": "2010-06-01",
   "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
+  "przyczyna": "nowela_po_wersji",
+  "nakladka_potrzebna": true,
+  "zrodla_dostepne": {
+   "ocr_uklad": "1997-06-26"
+  },
+  "baza": "DU/1997/650"
  },
  {
   "akt": "DU/1997/678",
@@ -5114,7 +5119,8 @@
   "nakladka_potrzebna": true,
   "zrodla_dostepne": {
    "lawcodex": "2024-03-21",
-   "lexifina": "2023-10-05"
+   "lexifina": "2023-10-05",
+   "ocr_uklad": "2005-07-29"
   },
   "baza": "DU/2024/722",
   "nakladka": {
@@ -5500,12 +5506,16 @@
  },
  {
   "akt": "DU/2007/49",
-  "zrodlo": null,
-  "data_wersji": null,
+  "zrodlo": "ocr_uklad",
+  "data_wersji": "2006-12-14",
   "ostatnia_nowela": "2008-07-10",
   "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
+  "przyczyna": "nowela_po_wersji",
+  "nakladka_potrzebna": true,
+  "zrodla_dostepne": {
+   "ocr_uklad": "2006-12-14"
+  },
+  "baza": "DU/2007/49"
  },
  {
   "akt": "DU/2007/162",
@@ -5792,7 +5802,8 @@
   "przyczyna": "nakladka_czesciowa",
   "nakladka_potrzebna": true,
   "zrodla_dostepne": {
-   "lawcodex": "2009-01-23"
+   "lawcodex": "2009-01-23",
+   "ocr_uklad": "2009-01-23"
   },
   "baza": "DU/2009/145",
   "nakladka": {
@@ -7767,7 +7778,8 @@
   "przyczyna": "nakladka_czesciowa",
   "nakladka_potrzebna": true,
   "zrodla_dostepne": {
-   "lawcodex": "2025-02-21"
+   "lawcodex": "2025-02-21",
+   "ocr_uklad": "2025-02-21"
   },
   "baza": "DU/2025/303",
   "nakladka": {
@@ -7841,383 +7853,5 @@
    "operacje_ok": 0,
    "operacje_blad": 1
   }
- },
- {
-  "akt": "DU/2026/1340",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1343",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1347",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1348",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1349",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1353",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1354",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1358",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1371",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1398",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1439",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1440",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1446",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1466",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1476",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1477",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1509",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1514",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1517",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1518",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1522",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1527",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1540",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1541",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1542",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1556",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1584",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1585",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1586",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1590",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1591",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1592",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1600",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1604",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1605",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1607",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1608",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1609",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1618",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1621",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1632",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
- },
- {
-  "akt": "DU/2026/1646",
-  "zrodlo": null,
-  "data_wersji": null,
-  "ostatnia_nowela": null,
-  "czy_aktualny": false,
-  "przyczyna": "bez_tekstu",
-  "zrodla_dostepne": []
  }
 ]

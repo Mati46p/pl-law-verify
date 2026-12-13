@@ -1,16 +1,16 @@
 {
  "podsumowanie": {
   "ustawy_w_mocy": 3686,
-  "aktualne": 3186,
-  "nieaktualne": 500,
+  "aktualne": 3228,
+  "nieaktualne": 458,
   "nieaktualne_wg_przyczyny": {
    "nakladka_czesciowa": 456,
-   "bez_tekstu": 44
+   "nowela_po_wersji": 2
   },
   "zrodlo_wybrane": {
    "lawcodex": 3453,
    "lexifina": 189,
-   "brak": 44
+   "ocr_uklad": 44
   },
   "nakladka": {
    "akty_z_nakladka_potrzebna": 564,
@@ -234,7 +234,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "1947-02-22"
+    "lawcodex": "1947-02-22",
+    "ocr_uklad": "1947-02-22"
    },
    "baza": "DU/1947/78"
   },
@@ -339,7 +340,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "1950-04-04"
+    "lawcodex": "1950-04-04",
+    "ocr_uklad": "1950-04-04"
    },
    "baza": "DU/1950/139"
   },
@@ -363,7 +365,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "1950-07-18"
+    "lawcodex": "1950-07-18",
+    "ocr_uklad": "1950-07-18"
    },
    "baza": "DU/1950/325"
   },
@@ -434,7 +437,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "1952-11-22"
+    "lawcodex": "1952-11-22",
+    "ocr_uklad": "1952-11-22"
    },
    "baza": "DU/1952/309"
   },
@@ -446,7 +450,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "1956-04-27"
+    "lawcodex": "1956-04-27",
+    "ocr_uklad": "1956-04-27"
    },
    "baza": "DU/1956/57"
   },
@@ -459,7 +464,8 @@
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
-    "lawcodex": "1956-09-11"
+    "lawcodex": "1956-09-11",
+    "ocr_uklad": "1956-09-11"
    },
    "baza": "DU/1956/188",
    "nakladka": {
@@ -486,7 +492,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "1956-11-15"
+    "lawcodex": "1956-11-15",
+    "ocr_uklad": "1956-11-15"
    },
    "baza": "DU/1956/245"
   },
@@ -778,7 +785,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "1969-07-21"
+    "lawcodex": "1969-07-21",
+    "ocr_uklad": "1969-07-21"
    },
    "baza": "DU/1969/151"
   },
@@ -5401,7 +5409,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-10-11"
+    "lawcodex": "2026-10-11",
+    "ocr_uklad": "1997-04-02"
    }
   },
   {
@@ -5661,12 +5670,16 @@
   },
   {
    "akt": "DU/1997/650",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "1997-06-26",
    "ostatnia_nowela": "2010-06-01",
    "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "przyczyna": "nowela_po_wersji",
+   "nakladka_potrzebna": true,
+   "zrodla_dostepne": {
+    "ocr_uklad": "1997-06-26"
+   },
+   "baza": "DU/1997/650"
   },
   {
    "akt": "DU/1997/661",
@@ -14692,7 +14705,8 @@
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2024-03-21",
-    "lexifina": "2023-10-05"
+    "lexifina": "2023-10-05",
+    "ocr_uklad": "2005-07-29"
    },
    "baza": "DU/2024/722",
    "nakladka": {
@@ -16192,12 +16206,16 @@
   },
   {
    "akt": "DU/2007/49",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2006-12-14",
    "ostatnia_nowela": "2008-07-10",
    "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "przyczyna": "nowela_po_wersji",
+   "nakladka_potrzebna": true,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2006-12-14"
+   },
+   "baza": "DU/2007/49"
   },
   {
    "akt": "DU/2007/95",
@@ -19124,7 +19142,8 @@
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
-    "lawcodex": "2009-01-23"
+    "lawcodex": "2009-01-23",
+    "ocr_uklad": "2009-01-23"
    },
    "baza": "DU/2009/145",
    "nakladka": {
@@ -43376,7 +43395,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-01-09"
+    "lawcodex": "2025-01-09",
+    "ocr_uklad": "2025-01-09"
    },
    "baza": "DU/2025/165"
   },
@@ -43388,7 +43408,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-01-09"
+    "lawcodex": "2025-01-09",
+    "ocr_uklad": "2025-01-09"
    },
    "baza": "DU/2025/172"
   },
@@ -43424,7 +43445,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-01-24"
+    "lawcodex": "2025-01-24",
+    "ocr_uklad": "2025-01-24"
    },
    "baza": "DU/2025/222"
   },
@@ -43448,7 +43470,8 @@
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
-    "lawcodex": "2025-02-21"
+    "lawcodex": "2025-02-21",
+    "ocr_uklad": "2025-02-21"
    },
    "baza": "DU/2025/303",
    "nakladka": {
@@ -43476,7 +43499,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-02-21"
+    "lawcodex": "2025-02-21",
+    "ocr_uklad": "2025-02-21"
    },
    "baza": "DU/2025/321"
   },
@@ -43500,7 +43524,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-03-07"
+    "lawcodex": "2025-03-07",
+    "ocr_uklad": "2025-03-07"
    },
    "baza": "DU/2025/368"
   },
@@ -43536,7 +43561,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-03-20"
+    "lawcodex": "2025-03-20",
+    "ocr_uklad": "2025-03-20"
    },
    "baza": "DU/2025/413"
   },
@@ -43608,7 +43634,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-04-04"
+    "lawcodex": "2025-04-04",
+    "ocr_uklad": "2025-04-04"
    },
    "baza": "DU/2025/537"
   },
@@ -43706,7 +43733,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-05-09"
+    "lawcodex": "2025-05-09",
+    "ocr_uklad": "2025-05-09"
    },
    "baza": "DU/2025/718"
   },
@@ -43759,7 +43787,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-05-09"
+    "lawcodex": "2025-05-09",
+    "ocr_uklad": "2025-05-09"
    },
    "baza": "DU/2025/794"
   },
@@ -43771,7 +43800,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-05-09"
+    "lawcodex": "2025-05-09",
+    "ocr_uklad": "2025-05-09"
    },
    "baza": "DU/2025/820"
   },
@@ -43783,7 +43813,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-06-04"
+    "lawcodex": "2025-06-04",
+    "ocr_uklad": "2025-06-04"
    },
    "baza": "DU/2025/891"
   },
@@ -43855,7 +43886,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-07-09"
+    "lawcodex": "2025-07-09",
+    "ocr_uklad": "2025-07-09"
    },
    "baza": "DU/2025/973"
   },
@@ -43915,7 +43947,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-07-09"
+    "lawcodex": "2025-07-09",
+    "ocr_uklad": "2025-07-09"
    },
    "baza": "DU/2025/1020"
   },
@@ -43927,7 +43960,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-07-09"
+    "lawcodex": "2025-07-09",
+    "ocr_uklad": "2025-07-09"
    },
    "baza": "DU/2025/1021"
   },
@@ -43951,7 +43985,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-06-25"
+    "lawcodex": "2025-06-25",
+    "ocr_uklad": "2025-06-25"
    },
    "baza": "DU/2025/1069"
   },
@@ -44051,7 +44086,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-07-09"
+    "lawcodex": "2025-07-09",
+    "ocr_uklad": "2025-07-09"
    },
    "baza": "DU/2025/1162"
   },
@@ -44063,7 +44099,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-07-09"
+    "lawcodex": "2025-07-09",
+    "ocr_uklad": "2025-07-09"
    },
    "baza": "DU/2025/1165"
   },
@@ -44099,7 +44136,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-08-05"
+    "lawcodex": "2025-08-05",
+    "ocr_uklad": "2025-08-05"
    },
    "baza": "DU/2025/1170"
   },
@@ -44123,7 +44161,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-07-25"
+    "lawcodex": "2025-07-25",
+    "ocr_uklad": "2025-07-25"
    },
    "baza": "DU/2025/1173"
   },
@@ -44183,7 +44222,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-07-25"
+    "lawcodex": "2025-07-25",
+    "ocr_uklad": "2025-07-25"
    },
    "baza": "DU/2025/1191"
   },
@@ -44195,7 +44235,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-07-25"
+    "lawcodex": "2025-07-25",
+    "ocr_uklad": "2025-07-25"
    },
    "baza": "DU/2025/1192"
   },
@@ -44231,7 +44272,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-08-05"
+    "lawcodex": "2025-08-05",
+    "ocr_uklad": "2025-08-05"
    },
    "baza": "DU/2025/1216"
   },
@@ -44243,7 +44285,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-08-05"
+    "lawcodex": "2025-08-05",
+    "ocr_uklad": "2025-08-05"
    },
    "baza": "DU/2025/1218"
   },
@@ -44349,7 +44392,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-09-26"
+    "lawcodex": "2025-09-26",
+    "ocr_uklad": "2025-09-26"
    },
    "baza": "DU/2025/1533"
   },
@@ -44433,7 +44477,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-10-09"
+    "lawcodex": "2025-10-09",
+    "ocr_uklad": "2025-10-09"
    },
    "baza": "DU/2025/1609"
   },
@@ -44576,7 +44621,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-11-21"
+    "lawcodex": "2025-11-21",
+    "ocr_uklad": "2025-11-21"
    },
    "baza": "DU/2025/1746"
   },
@@ -44624,7 +44670,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-11-21"
+    "lawcodex": "2025-11-21",
+    "ocr_uklad": "2025-11-21"
    },
    "baza": "DU/2025/1795"
   },
@@ -44696,7 +44743,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-11-07"
+    "lawcodex": "2025-11-07",
+    "ocr_uklad": "2025-11-07"
    },
    "baza": "DU/2025/1814"
   },
@@ -44708,7 +44756,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-11-07"
+    "lawcodex": "2025-11-07",
+    "ocr_uklad": "2025-11-07"
    },
    "baza": "DU/2025/1817"
   },
@@ -44833,7 +44882,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-12-04"
+    "lawcodex": "2025-12-04",
+    "ocr_uklad": "2025-12-04"
    },
    "baza": "DU/2025/1846"
   },
@@ -44857,7 +44907,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-11-21"
+    "lawcodex": "2025-11-21",
+    "ocr_uklad": "2025-11-21"
    },
    "baza": "DU/2025/1863"
   },
@@ -44869,7 +44920,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-12-04"
+    "lawcodex": "2025-12-04",
+    "ocr_uklad": "2025-12-04"
    },
    "baza": "DU/2025/1864"
   },
@@ -44929,7 +44981,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-12-18"
+    "lawcodex": "2025-12-18",
+    "ocr_uklad": "2025-12-18"
    },
    "baza": "DU/2026/26"
   },
@@ -44965,7 +45018,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-12-18"
+    "lawcodex": "2025-12-18",
+    "ocr_uklad": "2025-12-18"
    },
    "baza": "DU/2026/36"
   },
@@ -44977,7 +45031,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2025-12-04"
+    "lawcodex": "2025-12-04",
+    "ocr_uklad": "2025-12-04"
    },
    "baza": "DU/2026/39"
   },
@@ -45001,7 +45056,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-01-09"
+    "lawcodex": "2026-01-09",
+    "ocr_uklad": "2026-01-09"
    },
    "baza": "DU/2026/62"
   },
@@ -45050,7 +45106,8 @@
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
-    "lawcodex": "2026-01-23"
+    "lawcodex": "2026-01-23",
+    "ocr_uklad": "2026-01-23"
    },
    "baza": "DU/2026/176",
    "nakladka": {
@@ -45066,7 +45123,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-01-09"
+    "lawcodex": "2026-01-09",
+    "ocr_uklad": "2026-01-09"
    },
    "baza": "DU/2026/177"
   },
@@ -45078,7 +45136,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-01-23"
+    "lawcodex": "2026-01-23",
+    "ocr_uklad": "2026-01-23"
    },
    "baza": "DU/2026/179"
   },
@@ -45138,7 +45197,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-01-23"
+    "lawcodex": "2026-01-23",
+    "ocr_uklad": "2026-01-23"
    },
    "baza": "DU/2026/252"
   },
@@ -45150,7 +45210,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-01-23"
+    "lawcodex": "2026-01-23",
+    "ocr_uklad": "2026-01-23"
    },
    "baza": "DU/2026/316"
   },
@@ -45198,7 +45259,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-01-23"
+    "lawcodex": "2026-01-23",
+    "ocr_uklad": "2026-01-23"
    },
    "baza": "DU/2026/328"
   },
@@ -45222,7 +45284,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-01-23"
+    "lawcodex": "2026-01-23",
+    "ocr_uklad": "2026-01-23"
    },
    "baza": "DU/2026/340"
   },
@@ -45258,7 +45321,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-02-27"
+    "lawcodex": "2026-02-27",
+    "ocr_uklad": "2026-02-27"
    },
    "baza": "DU/2026/370"
   },
@@ -45294,7 +45358,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-02-13"
+    "lawcodex": "2026-02-13",
+    "ocr_uklad": "2026-02-13"
    },
    "baza": "DU/2026/421"
   },
@@ -45390,7 +45455,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-03-13"
+    "lawcodex": "2026-03-13",
+    "ocr_uklad": "2026-03-13"
    },
    "baza": "DU/2026/471"
   },
@@ -45414,7 +45480,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-03-13"
+    "lawcodex": "2026-03-13",
+    "ocr_uklad": "2026-03-13"
    },
    "baza": "DU/2026/483"
   },
@@ -45557,7 +45624,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-04-17"
+    "lawcodex": "2026-04-17",
+    "ocr_uklad": "2026-04-17"
    },
    "baza": "DU/2026/636"
   },
@@ -45569,7 +45637,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-03-27"
+    "lawcodex": "2026-03-27",
+    "ocr_uklad": "2026-03-27"
    },
    "baza": "DU/2026/637"
   },
@@ -45581,7 +45650,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-03-27"
+    "lawcodex": "2026-03-27",
+    "ocr_uklad": "2026-03-27"
    },
    "baza": "DU/2026/638"
   },
@@ -45593,7 +45663,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-03-27"
+    "lawcodex": "2026-03-27",
+    "ocr_uklad": "2026-03-27"
    },
    "baza": "DU/2026/640"
   },
@@ -45605,7 +45676,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-04-17"
+    "lawcodex": "2026-04-17",
+    "ocr_uklad": "2026-04-17"
    },
    "baza": "DU/2026/644"
   },
@@ -45945,7 +46017,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-05-29"
+    "lawcodex": "2026-05-29",
+    "ocr_uklad": "2026-05-29"
    },
    "baza": "DU/2026/971"
   },
@@ -45981,7 +46054,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-05-29"
+    "lawcodex": "2026-05-29",
+    "ocr_uklad": "2026-05-29"
    },
    "baza": "DU/2026/982"
   },
@@ -46017,7 +46091,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-05-29"
+    "lawcodex": "2026-05-29",
+    "ocr_uklad": "2026-05-29"
    },
    "baza": "DU/2026/989"
   },
@@ -46137,7 +46212,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-07-17"
+    "lawcodex": "2026-07-17",
+    "ocr_uklad": "2026-07-17"
    },
    "baza": "DU/2026/1074"
   },
@@ -46149,7 +46225,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-07-17"
+    "lawcodex": "2026-07-17",
+    "ocr_uklad": "2026-07-17"
    },
    "baza": "DU/2026/1077"
   },
@@ -46209,7 +46286,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-07-17"
+    "lawcodex": "2026-07-17",
+    "ocr_uklad": "2026-07-17"
    },
    "baza": "DU/2026/1100"
   },
@@ -46245,7 +46323,8 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
-    "lawcodex": "2026-07-17"
+    "lawcodex": "2026-07-17",
+    "ocr_uklad": "2026-07-17"
    },
    "baza": "DU/2026/1154"
   },
@@ -46383,381 +46462,507 @@
   },
   {
    "akt": "DU/2026/1340",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-09-04",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-09-04"
+   },
+   "baza": "DU/2026/1340"
   },
   {
    "akt": "DU/2026/1343",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-09-18",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-09-18"
+   },
+   "baza": "DU/2026/1343"
   },
   {
    "akt": "DU/2026/1347",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-09-04",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-09-04"
+   },
+   "baza": "DU/2026/1347"
   },
   {
    "akt": "DU/2026/1348",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-09-18",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-09-18"
+   },
+   "baza": "DU/2026/1348"
   },
   {
    "akt": "DU/2026/1349",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-09-04",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-09-04"
+   },
+   "baza": "DU/2026/1349"
   },
   {
    "akt": "DU/2026/1353",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-09-04",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-09-04"
+   },
+   "baza": "DU/2026/1353"
   },
   {
    "akt": "DU/2026/1354",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-09-18",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-09-18"
+   },
+   "baza": "DU/2026/1354"
   },
   {
    "akt": "DU/2026/1358",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-09-04",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-09-04"
+   },
+   "baza": "DU/2026/1358"
   },
   {
    "akt": "DU/2026/1371",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-09-18",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-09-18"
+   },
+   "baza": "DU/2026/1371"
   },
   {
    "akt": "DU/2026/1398",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-09-18",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-09-18"
+   },
+   "baza": "DU/2026/1398"
   },
   {
    "akt": "DU/2026/1439",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-09-18",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-09-18"
+   },
+   "baza": "DU/2026/1439"
   },
   {
    "akt": "DU/2026/1440",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-09-04",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-09-04"
+   },
+   "baza": "DU/2026/1440"
   },
   {
    "akt": "DU/2026/1446",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-08",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-08"
+   },
+   "baza": "DU/2026/1446"
   },
   {
    "akt": "DU/2026/1466",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-08",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-08"
+   },
+   "baza": "DU/2026/1466"
   },
   {
    "akt": "DU/2026/1476",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-09-18",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-09-18"
+   },
+   "baza": "DU/2026/1476"
   },
   {
    "akt": "DU/2026/1477",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-09-18",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-09-18"
+   },
+   "baza": "DU/2026/1477"
   },
   {
    "akt": "DU/2026/1509",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-22",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-22"
+   },
+   "baza": "DU/2026/1509"
   },
   {
    "akt": "DU/2026/1514",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-22",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-22"
+   },
+   "baza": "DU/2026/1514"
   },
   {
    "akt": "DU/2026/1517",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-22",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-22"
+   },
+   "baza": "DU/2026/1517"
   },
   {
    "akt": "DU/2026/1518",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-22",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-22"
+   },
+   "baza": "DU/2026/1518"
   },
   {
    "akt": "DU/2026/1522",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-22",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-22"
+   },
+   "baza": "DU/2026/1522"
   },
   {
    "akt": "DU/2026/1527",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-22",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-22"
+   },
+   "baza": "DU/2026/1527"
   },
   {
    "akt": "DU/2026/1540",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-22",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-22"
+   },
+   "baza": "DU/2026/1540"
   },
   {
    "akt": "DU/2026/1541",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-22",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-22"
+   },
+   "baza": "DU/2026/1541"
   },
   {
    "akt": "DU/2026/1542",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-22",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-22"
+   },
+   "baza": "DU/2026/1542"
   },
   {
    "akt": "DU/2026/1556",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-22",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-22"
+   },
+   "baza": "DU/2026/1556"
   },
   {
    "akt": "DU/2026/1584",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-11-05",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-11-05"
+   },
+   "baza": "DU/2026/1584"
   },
   {
    "akt": "DU/2026/1585",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-11-05",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-11-05"
+   },
+   "baza": "DU/2026/1585"
   },
   {
    "akt": "DU/2026/1586",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-11-05",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-11-05"
+   },
+   "baza": "DU/2026/1586"
   },
   {
    "akt": "DU/2026/1590",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-22",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-22"
+   },
+   "baza": "DU/2026/1590"
   },
   {
    "akt": "DU/2026/1591",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-22",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-22"
+   },
+   "baza": "DU/2026/1591"
   },
   {
    "akt": "DU/2026/1592",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-22",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-22"
+   },
+   "baza": "DU/2026/1592"
   },
   {
    "akt": "DU/2026/1600",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-08",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-08"
+   },
+   "baza": "DU/2026/1600"
   },
   {
    "akt": "DU/2026/1604",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-22",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-22"
+   },
+   "baza": "DU/2026/1604"
   },
   {
    "akt": "DU/2026/1605",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-22",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-22"
+   },
+   "baza": "DU/2026/1605"
   },
   {
    "akt": "DU/2026/1607",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-22",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-22"
+   },
+   "baza": "DU/2026/1607"
   },
   {
    "akt": "DU/2026/1608",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-08",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-08"
+   },
+   "baza": "DU/2026/1608"
   },
   {
    "akt": "DU/2026/1609",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-08",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-08"
+   },
+   "baza": "DU/2026/1609"
   },
   {
    "akt": "DU/2026/1618",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-22",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-22"
+   },
+   "baza": "DU/2026/1618"
   },
   {
    "akt": "DU/2026/1621",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-08",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-08"
+   },
+   "baza": "DU/2026/1621"
   },
   {
    "akt": "DU/2026/1632",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-08",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-08"
+   },
+   "baza": "DU/2026/1632"
   },
   {
    "akt": "DU/2026/1646",
-   "zrodlo": null,
-   "data_wersji": null,
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-11-06",
    "ostatnia_nowela": null,
-   "czy_aktualny": false,
-   "przyczyna": "bez_tekstu",
-   "zrodla_dostepne": []
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-11-06"
+   },
+   "baza": "DU/2026/1646"
   }
  ]
 }
