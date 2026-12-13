@@ -3855,6 +3855,7 @@
    "klasa": "pozorna_wyjatek",
    "czynnosc": "modyfikacja_odpowiedzialnosci_z_rekojmi",
    "podmiot": "strony",
+   "rodzina": "logika",
    "modalnosci": [
     "uprawnienie",
     "zakaz"
@@ -3877,7 +3878,7 @@
     "Strony mogą odpowiedzialność z tytułu rękojmi rozszerzyć, ograniczyć lub wyłączyć.",
     "Jeżeli kupującym jest konsument, ograniczenie lub wyłączenie odpowiedzialności z tytułu rękojmi jest dopuszczalne tylko w przypadkach określonych w przepisach szczególnych"
    ],
-   "lean_konflikt": "pozorny_1"
+   "lean_konflikt": null
   },
   {
    "a": "kc-558-1",
@@ -3885,6 +3886,7 @@
    "klasa": "pozorna_lex_specialis",
    "czynnosc": "modyfikacja_odpowiedzialnosci_z_rekojmi",
    "podmiot": "strony",
+   "rodzina": "logika",
    "modalnosci": [
     "uprawnienie",
     "zakaz"
@@ -3909,7 +3911,7 @@
     "Strony mogą odpowiedzialność z tytułu rękojmi rozszerzyć, ograniczyć lub wyłączyć.",
     "Odpowiedzialność sprzedawcy z tytułu rękojmi za wady rzeczy sprzedanej na raty może być przez umowę wyłączona lub ograniczona tylko w wypadkach przewidzianych przez przepisy szczególne"
    ],
-   "lean_konflikt": "pozorny_2"
+   "lean_konflikt": null
   },
   {
    "a": "kc-560-1b",
@@ -3917,6 +3919,7 @@
    "klasa": "pozorna_lex_specialis",
    "czynnosc": "odstapienie_od_umowy_z_powodu_wady",
    "podmiot": "kupujący",
+   "rodzina": "logika",
    "modalnosci": [
     "uprawnienie",
     "zakaz"
@@ -3935,7 +3938,7 @@
     "kupujący może złożyć oświadczenie o obniżeniu ceny albo odstąpieniu od umowy, chyba że sprzedawca niezwłocznie i bez nadmiernych niedogodności dla kupującego wymieni rzecz wadliwą na wolną od wad albo wadę usunie",
     "Kupujący nie może odstąpić od umowy, jeżeli wada jest nieistotna"
    ],
-   "lean_konflikt": "pozorny_3"
+   "lean_konflikt": null
   },
   {
    "a": "kc-560-4",
@@ -3943,6 +3946,7 @@
    "klasa": "pozorna_lex_specialis",
    "czynnosc": "odstapienie_od_umowy_z_powodu_wady",
    "podmiot": "kupujący",
+   "rodzina": "logika",
    "modalnosci": [
     "zakaz",
     "uprawnienie"
@@ -3961,7 +3965,7 @@
     "Kupujący nie może odstąpić od umowy, jeżeli wada jest nieistotna",
     "kupujący może złożyć oświadczenie o odstąpieniu od umowy albo obniżeniu ceny z powodu wady rzeczy sprzedanej"
    ],
-   "lean_konflikt": "pozorny_4"
+   "lean_konflikt": null
   }
  ]
 }

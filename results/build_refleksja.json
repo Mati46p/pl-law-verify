@@ -1,0 +1,17 @@
+{
+ "opis": "Pelny lake build od zera (7450 zadan), CPU: 8 logicznych rdzeni (maska 0xFF), szczyt RAM = suma lean+lake. przed = b0597cd, po = feat/lean-refleksja (Refs #65).",
+ "przed": {
+  "czas_s": 2818.3,
+  "szczyt_ram_mb": 5201
+ },
+ "po": {
+  "czas_s": 2883.1,
+  "szczyt_ram_mb": 4333
+ },
+ "modul_cycles_1160_skladowych_s": {
+  "przed": 16.6,
+  "po": 15.9,
+  "uwaga": "pomiar lake env lean na grafie z katalogu glownego (1160 petli); w tym repo graph.json ma 1 petle"
+ },
+ "uwaga_build_times": "results/build_times.json: czasy modulow z logu 'po' (build_all.py --times); pojedyncze wartosci > 60 s (np. ExtActs.DU_1996_409 470 s) to czas czekania na wolny slot lake, nie koszt modulu: ten sam modul w 'przed' 7,7 s, osobno lake env lean ok. 2 s."
+}

@@ -510,4 +510,35 @@ theorem Act.sound_iff_ok (a : Act) (own : List Nat) (fs ds : List Ref) :
     obtain ⟨⟨⟨⟨⟨⟨⟨⟨⟨hs, hf⟩, hd⟩, c1⟩, c2⟩, c3⟩, m⟩, n⟩, hg⟩, hgl⟩ := h
     exact ⟨⟨c1, c2, c3⟩, a.refsValid_of_check m, a.refsLive_of_check c3 c2 n, hs, hf, hd, hg, hgl⟩
 
+/-! ## Unikalność oznaczeń (numeracja)
+
+Adres jednostki to pełna ścieżka oznaczeń (`art. 5 ust. 2 pkt 3`), więc dwie jednostki o tym samym
+oznaczeniu (art./ust./pkt/lit.) pod tym samym rodzicem mają ten sam adres. Lista `own` (adresy własne
+jednostek aktu, kolejność tekstu) jest ściśle rosnąca wtedy i tylko wtedy, gdy żaden adres się nie
+powtarza; poniższe lematy wyciągają z tego ogólny wniosek `own.Nodup` dla każdego aktu poprawnego
+(`Act.sound`), bez sprawdzania aktu po akcie. Usterka `id_zdublowany` to dokładnie negacja
+(`dup_k`: dwie jednostki o tym samym adresie). -/
+
+theorem strictInc_pairwise : ∀ l : List Nat, strictInc l = true → l.Pairwise (· < ·)
+  | [], _ => List.Pairwise.nil
+  | [_], _ => List.pairwise_singleton _ _
+  | a :: b :: t, h => by
+      simp only [strictInc, Bool.and_eq_true, decide_eq_true_eq] at h
+      have ih := strictInc_pairwise (b :: t) h.2
+      refine List.Pairwise.cons ?_ ih
+      intro x hx
+      rcases List.mem_cons.mp hx with rfl | hx
+      · exact h.1
+      · exact Nat.lt_trans h.1 ((List.pairwise_cons.mp ih).1 x hx)
+
+/-- Ściśle rosnąca lista nie ma powtórzeń. -/
+theorem strictInc_nodup (l : List Nat) (h : strictInc l = true) : l.Nodup :=
+  (strictInc_pairwise l h).imp Nat.ne_of_lt
+
+/-- Akt poprawny ma niepowtarzające się adresy własne, czyli niepowtarzające się oznaczenia
+art./ust./pkt/lit. pod każdym rodzicem. -/
+theorem Act.own_nodup_of_sound (a : Act) (own : List Nat) (fs ds : List Ref)
+    (h : a.sound own fs ds) : own.Nodup :=
+  strictInc_nodup own h.2.2.2.1
+
 end PlLaw

@@ -1,8 +1,9 @@
-"""Generuje PlLaw/Cycles.lean z results/graph.json: dla kazdej petli dowod `isCycle ... = true`.
+"""Generuje PlLaw/Cycles.lean z results/graph.json: dane skladowych petli plus jedno twierdzenie na rodzaj petli.
 
 Uzycie: python tools/gen_cycles_lean.py [--graf results/graph.json] [--out PlLaw/Cycles.lean]
-Krawedzie w twierdzeniu to tylko krawedzie skladowej silnie spojnej petli (danego rodzaju: odeslania albo zmiany), wezly numerowane od 0
-w kolejnosci id. Konkretna petla (zamknieta sciezka) to najkrotszy cykl przez pierwszy wezel skladowej.
+Refleksja (Refs #65): konkretnej petli generator juz nie wylicza. Kazda skladowa to lista krawedzi (tylko danego rodzaju: odeslania albo zmiany,
+wezly numerowane od 0 w kolejnosci id), a wyszukiwarke petli `PlLaw.findCycle` i jej ogolny dowod (`findCycle_sound`, PlLaw/Graph.lean)
+sprawdza jadro jednym `decide +kernel` na rodzaj (`allHaveCycle`). Brak petli w skladowej = twierdzenie nie przejdzie.
 """
 import argparse
 import collections
@@ -10,28 +11,6 @@ import json
 import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-
-
-def cykl_w_skladowej(skladowa, krawedzie):
-    """Najkrotszy cykl przez pierwszy wezel skladowej (BFS), jako lista id z domknieciem."""
-    start = skladowa[0]
-    nast = collections.defaultdict(list)
-    for s, d in krawedzie:
-        nast[s].append(d)
-    rodzic = {start: None}
-    kolejka = collections.deque([start])
-    while kolejka:
-        v = kolejka.popleft()
-        for w in sorted(nast[v]):
-            if w == start:
-                sciezka = [v]
-                while rodzic[sciezka[-1]] is not None:
-                    sciezka.append(rodzic[sciezka[-1]])
-                return list(reversed(sciezka)) + [start]
-            if w not in rodzic:
-                rodzic[w] = v
-                kolejka.append(w)
-    raise ValueError(f"brak cyklu w skladowej {skladowa[:3]}")
 
 
 TYPY = {"cycles_odeslania": ("odeslanie", "odeslanie_zewn"), "cycles_zmiany": ("zmienia",)}
@@ -44,26 +23,81 @@ def skladowe(graf):
     return [(sorted(sk), None) for sk in sorted(graf.get("cycles", []))]
 
 
+NAZWY = {("odeslanie", "odeslanie_zewn"): "odeslania", ("zmienia",): "zmiany", None: "petle"}
+
+
+def wezel_startowy(sk, pary):
+    """Wezel skladowej z najkrotszym cyklem (BFS po krawedziach `pary`), remisy: pierwszy w kolejnosci id.
+    Wyszukiwarka `findCycle` szuka petli przez wezel 0; krotka petla przez wezel 0 = tani przebieg w jadrze.
+    Wybor nie wplywa na poprawnosc: `findCycle_sound` obowiazuje dla kazdego wezla startowego."""
+    nast = collections.defaultdict(list)
+    for s, d in pary:
+        nast[s].append(d)
+    najlepszy = None
+    for v in sk:
+        glebokosc, kolejka, widziane = 0, [v], {v}
+        dl = None
+        while kolejka and dl is None:
+            glebokosc += 1
+            nastepna = []
+            for x in kolejka:
+                for y in nast[x]:
+                    if y == v:
+                        dl = glebokosc
+                        break
+                    if y not in widziane:
+                        widziane.add(y)
+                        nastepna.append(y)
+                if dl is not None:
+                    break
+            kolejka = nastepna
+        if dl is not None and (najlepszy is None or dl < najlepszy[0]):
+            najlepszy = (dl, v)
+            if dl <= 2:
+                break
+    if najlepszy is None:
+        raise ValueError(f"brak cyklu w skladowej {sk[:3]}")
+    return najlepszy[1]
+
+
 def lean(graf):
     wyjscie = ["import PlLaw.Graph", "", "/-! Wygenerowane przez tools/gen_cycles_lean.py z results/graph.json. Nie edytuj. -/",
-               "", "namespace PlLaw.Cycles", ""]
+               "", "set_option maxRecDepth 1000000", "", "namespace PlLaw.Cycles", ""]
     nast = {None: collections.defaultdict(set)}  # typ -> src -> {dst}; None = wszystkie typy
     for e in graf["edges"]:
         nast[None][e["src"]].add(e["dst"])
         nast.setdefault(e["typ"], collections.defaultdict(set))[e["src"]].add(e["dst"])
-    for n, (sk, typy) in enumerate(skladowe(graf), 1):
-        idx = {v: i for i, v in enumerate(sk)}
+    grupy = collections.defaultdict(list)  # nazwa -> [(opis wezlow, krawedzie)]
+    for sk, typy in skladowe(graf):
         zbior = set(sk)
         # tylko krawedzie danych typow wewnatrz skladowej: cykl odeslan nie korzysta z krawedzi zmian i odwrotnie
         pary = sorted({(v, d) for t in (typy or [None]) for v in sk for d in nast.get(t, {}).get(v, ()) if d in zbior})
-        kraw = [(idx[s], idx[d]) for s, d in pary]
-        c = cykl_w_skladowej(sk, pary)
-        wyjscie.append(f"-- {', '.join(f'{i}={v}' for v, i in idx.items())}")
-        wyjscie.append(f"def edges_{n} : List (Nat × Nat) := [{', '.join(f'({a}, {b})' for a, b in kraw)}]")
-        wyjscie.append(f"theorem cycle_{n} : PlLaw.isCycle edges_{n} [{', '.join(str(idx[v]) for v in c)}] = true := by decide +kernel")
+        start = wezel_startowy(sk, pary)
+        sk = [start] + [v for v in sk if v != start]
+        idx = {v: i for i, v in enumerate(sk)}
+        nazwa = NAZWY[tuple(sorted(typy)) if typy else None]
+        kraw = sorted((idx[s], idx[d]) for s, d in pary)
+        grupy[nazwa].append((", ".join(f"{i}={v}" for v, i in idx.items()), kraw))
+    for nazwa in ("odeslania", "zmiany", "petle"):
+        sk = grupy.get(nazwa)
+        if not sk:
+            continue
+        # jedna krotka definicja na skladowa (elaboracja jednego wielkiego literalu jest nieliniowa); `noncomputable`: dane tylko dla jadra
+        for n, (opis, kraw) in enumerate(sk, 1):
+            wyjscie.append(f"-- {opis}")
+            wyjscie.append(f"noncomputable def {nazwa}_{n} : List (Nat × Nat) := [{', '.join(f'({a}, {b})' for a, b in kraw)}]")
+        wyjscie.append("")
+        wyjscie.append(f"/-- Skladowe petli ({nazwa}): lista krawedzi na skladowa, wezly od 0 (wezel 0 lezy na najkrotszej petli skladowej). -/")
+        wyjscie.append(f"noncomputable def {nazwa} : List (List (Nat × Nat)) := [{', '.join(f'{nazwa}_{n}' for n in range(1, len(sk) + 1))}]")
+        wyjscie.append("")
+        wyjscie.append(f"/-- Kazda skladowa ({nazwa}) ma petle przez wezel 0: jedno sprawdzenie jadra dla calego grafu. -/")
+        wyjscie.append(f"theorem cykle_{nazwa} : PlLaw.allHaveCycle {nazwa} = true := by decide +kernel")
+        wyjscie.append("")
+        wyjscie.append(f"theorem cykle_{nazwa}_sa_petlami : ∀ e ∈ {nazwa}, ∃ c, PlLaw.isCycle e c = true :=")
+        wyjscie.append(f"  PlLaw.allHaveCycle_sound _ cykle_{nazwa}")
         wyjscie.append("")
     wyjscie.append("end PlLaw.Cycles")
-    return "\n".join(wyjscie) + "\n"
+    return chr(10).join(wyjscie) + chr(10)
 
 
 def main():

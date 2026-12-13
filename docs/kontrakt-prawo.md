@@ -21,7 +21,8 @@ Pole opcjonalne wniosku: `plik_lean` – URL `https://github.com/Mati46p/pl-law-
 
 Pole opcjonalne wniosku i sprzeczności: `zrodlo` ∈ {`dowod_lean`, `mechaniczne`, `odczyt`} plus `twierdzenieLean`
 (nazwa twierdzenia albo `null`). `dowod_lean` = jest twierdzenie sprawdzone jądrem Lean (wnioski: `faults_broken`,
-`dead_faults`; sprzeczności: `konfliktPelny_N`, `pozorny_N` z `PlLaw/NormsKC.lean`); `mechaniczne` = sprawdzone skryptem
+`dead_faults`; sprzeczności: `konfliktPelny_N`, `pozorny_N` z `PlLaw/NormsKC.lean`). `dowod_lean` tylko wtedy, gdy twierdzenie o tej nazwie
+faktycznie jest w pliku Lean (eksport sprawdza `theorem <nazwa>` w `PlLaw/Acts/*` i `PlLaw/ExtActs/*`; brak = `mechaniczne`, `twierdzenieLean = null`; test krzyżowy: `tests/test_kontrakt_dowodow.py`); `mechaniczne` = sprawdzone skryptem
 bez twierdzenia (usterki źródła parsera, kandydat Z3 bez twierdzenia); `odczyt` = heurystyka albo model (zarezerwowane).
 
 Rejestr drugiego czytania (`data/weryfikacja/*.jsonl`, `tools/weryfikacja.py`): wniosek `zrodlo=odczyt` zostaje w `wnioski[]`

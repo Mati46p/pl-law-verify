@@ -218,3 +218,18 @@ def test_id_zdublowany_z_twierdzeniem_dup_k(wejscie):
     _, zr = export_prawo.zbuduj_wnioski([z_dowodem, bez_dowodu], [])
     assert {z["przepis"]: (z["zrodlo"], z["twierdzenieLean"]) for z in zr} == {
         "arti_7": ("dowod_lean", "PlLaw.Acts.DU_2001_1382.dup_0"), "arti_9": ("mechaniczne", None)}
+
+
+def test_dowod_lean_wymaga_twierdzenia_w_pliku(tmp_path):
+    """Refleksja Lean (Refs #65): nazwa twierdzenia w faults.json bez `theorem` w pliku Lean = zrodlo mechaniczne."""
+    (tmp_path / "PlLaw" / "Acts").mkdir(parents=True)
+    (tmp_path / "PlLaw" / "Acts" / "DU_2001_1382.lean").write_text(
+        "namespace PlLaw.Acts.DU_2001_1382" + chr(10) + "theorem faults_broken : True := trivial" + chr(10), encoding="utf-8")
+    istnieje = export_prawo.twierdzenie_w_lean(tmp_path)
+    u = {"rodzaj": "odeslanie_do_nieistniejacej_jednostki", "twierdzenie": "PlLaw.Acts.DU_2001_1382.faults_broken"}
+    assert export_prawo.zrodlo_wniosku(u, istnieje) == ("dowod_lean", u["twierdzenie"])
+    brak = {**u, "twierdzenie": "PlLaw.Acts.DU_2001_1382.dead_faults"}
+    assert export_prawo.zrodlo_wniosku(brak, istnieje) == ("mechaniczne", None)
+    nie_ma_pliku = {**u, "twierdzenie": "PlLaw.Acts.DU_1999_5.faults_broken"}
+    assert export_prawo.zrodlo_wniosku(nie_ma_pliku, istnieje) == ("mechaniczne", None)
+    assert export_prawo.zrodlo_wniosku(brak) == ("dowod_lean", brak["twierdzenie"])  # bez sprawdzarki: jak dotad

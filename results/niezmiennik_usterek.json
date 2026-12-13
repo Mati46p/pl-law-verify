@@ -1,0 +1,25 @@
+{
+ "graf": {
+  "cycles": 1,
+  "cycles_odeslania": 0,
+  "cycles_zmiany": 0
+ },
+ "graf_stats_cykle": 1,
+ "faults": 1849,
+ "faults_wg_rodzaju": {
+  "art_bez_numeru": 57,
+  "brak_tekstu": 10,
+  "id_zdublowany": 1475,
+  "odeslanie_do_nieistniejacej_jednostki": 171,
+  "odeslanie_do_uchylonego": 136
+ },
+ "ext_faults": 0,
+ "ext_faults_wg_statusu": {},
+ "diagnostics_zrodla": {
+  "brak_tekstu": 11,
+  "id_zdublowany": 610
+ },
+ "diagnostics_prawa": {
+  "odeslanie_do_nieistniejacej_jednostki": 3
+ }
+}

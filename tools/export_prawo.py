@@ -130,11 +130,40 @@ ZRODLO_RODZAJU = {
 }
 
 
-def zrodlo_wniosku(u):
-    """(zrodlo, nazwa twierdzenia Lean albo None). Nazwa z pola `twierdzenie` usterki (faults.json)."""
+def zrodlo_wniosku(u, istnieje=None):
+    """(zrodlo, nazwa twierdzenia Lean albo None). Nazwa z pola `twierdzenie` usterki (faults.json).
+    `istnieje` (callable nazwa -> bool, patrz `twierdzenie_w_lean`): `dowod_lean` tylko dla twierdzenia, ktore faktycznie
+    jest w pliku Lean; inaczej `mechaniczne` (kontrakt eksportu, Refs #65)."""
     z = ZRODLO_RODZAJU.get(u.get("rodzaj", ""), "mechaniczne")
     tw = u.get("twierdzenie") or None
-    return (z, tw) if z == "dowod_lean" and tw else ("mechaniczne", None)
+    if z == "dowod_lean" and tw and (istnieje is None or istnieje(tw)):
+        return z, tw
+    return "mechaniczne", None
+
+
+def twierdzenia_pliku(korzen, sciezka_wzgledna):
+    """Nazwy twierdzen z jednego pliku .lean (pusty zbior, gdy brak pliku)."""
+    try:
+        tekst = (Path(korzen) / sciezka_wzgledna).read_text(encoding="utf-8")
+    except OSError:
+        return frozenset()
+    return frozenset(re.findall(r"^theorem (\w+)", tekst, re.M))
+
+
+def twierdzenie_w_lean(korzen=KORZEN):
+    """Sprawdzarka `istnieje` dla `zrodlo_wniosku`: pelna nazwa `PlLaw.<Akty|ExtActs>.DU_R_P.<twierdzenie>` -> czy
+    `theorem <twierdzenie>` jest w PlLaw/<Akty|ExtActs>/DU_R_P.lean. Wyniki per plik w pamieci."""
+    pamiec = {}
+
+    def istnieje(nazwa):
+        czesci = nazwa.split(".")
+        if len(czesci) < 3 or czesci[0] != "PlLaw":
+            return False
+        sciezka = "/".join(czesci[:-1]) + ".lean"
+        if sciezka not in pamiec:
+            pamiec[sciezka] = twierdzenia_pliku(korzen, sciezka)
+        return czesci[-1] in pamiec[sciezka]
+    return istnieje
 
 
 def twierdzenia_normskc(korzen=KORZEN, plik="NormsKC.lean"):
@@ -221,11 +250,11 @@ def wybierz_werdykt(lista, cytat):
     return lista[0]
 
 
-def zbuduj_wnioski(usterki, werdykty, commit_hash="", korzen=KORZEN, rejestr=None, watpliwe=None, liczniki=None):
+def zbuduj_wnioski(usterki, werdykty, commit_hash="", korzen=KORZEN, rejestr=None, watpliwe=None, liczniki=None, istnieje=None):
     """(wnioski, usterki_zrodla): kategoria `zrodlo` to usterka parsowania, nie wniosek o prawie.
     `rejestr` (data/weryfikacja, tools/weryfikacja.py): wniosek `zrodlo=odczyt` bez wpisu `potwierdzona`
     nie trafia do listy glownej; wpis `watpliwa` laduje w `watpliwe` (jesli podane) z polem `uwaga_przesiewu`.
-    `liczniki` (dict) dostaje odczyt_przed / odczyt_po."""
+    `liczniki` (dict) dostaje odczyt_przed / odczyt_po. `istnieje`: patrz `zrodlo_wniosku`."""
     rejestr = rejestr or {}
     idx = indeks_werdyktow(werdykty)
     wynik, zrodlo, widziane = [], [], set()
@@ -240,7 +269,7 @@ def zbuduj_wnioski(usterki, werdykty, commit_hash="", korzen=KORZEN, rejestr=Non
             "link": u.get("link", ""), "uwaga": w.get("uwaga") if w else None,
             "plik_lean": url_lean(u.get("eli", ""), commit_hash, korzen),
         }
-        rek["zrodlo"], rek["twierdzenieLean"] = zrodlo_wniosku(u)
+        rek["zrodlo"], rek["twierdzenieLean"] = zrodlo_wniosku(u, istnieje) if istnieje else zrodlo_wniosku(u)
         if u.get("dopasowanie"):
             rek["dopasowanie"] = u["dopasowanie"]  # sentencja TK -> adres: zrodlo=mechaniczne
         if rek["id"] in widziane:
@@ -287,7 +316,8 @@ def eksportuj(wejscie, wyjscie, korzen=KORZEN, dane_akty=None, rejestr=None):
         rejestr = weryfikacja.wczytaj_rejestr(Path(korzen) / "data" / "weryfikacja")
     watpliwe, liczniki = [], {}
     wnioski, usterki_zrodla = zbuduj_wnioski(wczytaj(wejscie / "faults.json", []), wczytaj(wejscie / "werdykty_usterek.json", []),
-                             hash_commit, korzen, rejestr, watpliwe, liczniki)
+                             hash_commit, korzen, rejestr, watpliwe, liczniki,
+                             istnieje=twierdzenie_w_lean(korzen))
     sprzecznosci, pozorne = zbuduj_sprzecznosci(wczytaj(wejscie / "norm_candidates.json", []))
     # modul umow (Ksiega trzecia KC): kandydaci z results/z3, twierdzenia w PlLaw/NormsKCUmowy.lean
     sprz_u, poz_u = zbuduj_sprzecznosci(wczytaj(wejscie / "z3" / "kc_ksiega3_umowy.json", []),

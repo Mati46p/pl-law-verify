@@ -32,8 +32,9 @@ class TestGrafAll(unittest.TestCase):
 
     def test_lean_generator(self):
         src = gen_cycles_lean.lean(self.g)
-        self.assertIn("theorem cycle_1 : PlLaw.isCycle edges_1 [0, 1, 0] = true := by decide +kernel", src)
-        self.assertIn("def edges_1 : List (Nat × Nat) := [(0, 1), (1, 0)]", src)
+        self.assertIn("theorem cykle_odeslania : PlLaw.allHaveCycle odeslania = true := by decide +kernel", src)
+        self.assertIn("noncomputable def odeslania_1 : List (Nat × Nat) := [(0, 1), (1, 0)]", src)
+        self.assertNotIn("theorem cycle_", src)
         self.assertNotIn("sorry", src)
 
 
