@@ -4,7 +4,7 @@ r"""Tekst aktualny (data/tekst_aktualny/RRRR_POZ.txt, markdown z lawcodex/lexifi
 Po co: build_all.py bierze jako pierwsze zrodlo tekst aktualny, a parser zna tylko HTML z jednostkami ELI
 (<div class="unit unit_arti pro-text" id="arti_5-para_2">). Konwerter rozpoznaje po poczatku wiersza:
   Art. N.            -> arti_N           (naglowek "## Art. 5.", "**Art. 5.**" albo sam wiersz)
-  N. / N\.          -> ustep    -para_N (pod artykulem)
+  N. / N\. / § N.   -> ustep    -para_N (pod artykulem)
   N) / N\)          -> punkt    -pint_N (pod ustepem albo artykulem)
   a) / a\)          -> litera   -lett_a (pod punktem)
   - / \-            -> tiret    -tire_K (K kolejne, pod literą, punktem, ustepem albo artykulem)
@@ -16,8 +16,8 @@ Tekst poza artykulami (tytul, spis tresci, naglowki) nie tworzy jednostek.
 import html
 import re
 
-ART_RE = re.compile(r"^(?:#+\s*|\*\*)?Art\.[\s ]*(\d+[a-z]{0,3}(?:\^\d+[a-z]{0,2})?)\s*\.(?:\*\*)?\s*(.*)$")
-USTEP_RE = re.compile(r"^(\d+[a-z]{0,3})\s*\\?\.\s+(\S.*)$")
+ART_RE = re.compile(r"^(?:#+\s*|\*\*)?Art\.[\s ]*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.(?:\*\*)?\s*(.*)$")
+USTEP_RE = re.compile(r"^(§\s*)?(\d+[a-z]{0,3})\s*\\?\.\s+(\S.*)$")  # "§ 2." (kodeksy) = ustep, jak w parse_act
 PKT_RE = re.compile(r"^(\d+[a-z]{0,3})\s*\\?\)\s*(.*)$")
 LIT_RE = re.compile(r"^([a-z])\s*\\?\)\s*(.*)$")
 TIRET_RE = re.compile(r"^\\?[-–]\s+(.*)$")
@@ -93,8 +93,8 @@ def konwertuj(tekst: str, ocr: bool = False) -> str:
             continue
         nowa = None
         if (m := USTEP_RE.match(w)):
-            nowa = (f"arti_{art}-para_{_id_num(m[1])}", "para", f"{m[1]}. ", m[2])
-            nast = (_id_num(m[1]), None, None, 0)
+            nowa = (f"arti_{art}-para_{_id_num(m[2])}", "para", f"{'§ ' if m[1] else ''}{m[2]}. ", m[3])
+            nast = (_id_num(m[2]), None, None, 0)
         elif (m := PKT_RE.match(w)):
             baza = f"arti_{art}" + (f"-para_{ust}" if ust else "")
             nowa = (f"{baza}-pint_{_id_num(m[1])}", "pint", f"{m[1]}) ", m[2])
