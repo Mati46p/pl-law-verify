@@ -1,6 +1,6 @@
 """Generuje PlLaw/ExtActs/DU_RRRR_POZ.lean (odeslania zewnetrzne + status celow) i results/ext_faults.json.
 
-Uzycie: python tools/gen_ext_lean.py [--dane KATALOG_DATA]
+Uzycie: python tools/gen_ext_lean.py [--dane KATALOG_DATA] [--na-dzien RRRR-MM-DD (tylko JSON, bez plikow Lean)]
 Akty: samples/2024_1061.html (Kodeks cywilny) i data/html/*.html (katalog danych z --dane / ext_refs).
 
 Dla kazdego aktu: `status` (tabela celow; cel nieznany = nieznany), `okRefs` (odeslania bez usterki),
@@ -69,11 +69,12 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dane")
     ap.add_argument("--samples", action="store_true", help="tylko samples/ (bez data/html), metadane z repo/data")
+    ext_refs.aktualnosc.dodaj_flage(ap)
     a = ap.parse_args()
     dane = a.dane or os.environ.get("LEAN_PL_LAW_DATA")
     if a.samples:
         dane = str(KORZEN / "data")
-    meta = ext_refs.Metadane(dane)
+    meta = ext_refs.Metadane(dane, a.na_dzien)
     html = [] if a.samples else sorted((meta.kat / "html").glob("*.html"))
     pliki = [KORZEN / "samples" / "2024_1061.html"] + html
     (KORZEN / "PlLaw" / "ExtActs").mkdir(parents=True, exist_ok=True)
@@ -85,16 +86,19 @@ def main() -> None:
         odesl = ext_refs.z_wyniku(w, meta, eli)
         razem += len(odesl)
         tekst, zle = generuj(eli, odesl)
-        (KORZEN / "PlLaw" / "ExtActs" / f"DU_{rok}_{poz}.lean").write_text(tekst, encoding="utf-8", newline="\n")
+        if not a.na_dzien:  # stan na dzien to podglad w JSON; sledzonych plikow Lean nie nadpisujemy
+            (KORZEN / "PlLaw" / "ExtActs" / f"DU_{rok}_{poz}.lean").write_text(tekst, encoding="utf-8", newline="\n")
         for z in zle:
             r = next(o for o in odesl if o["src_nr"] == z["src_nr"] and o["dst"] == z["dst"])
             usterki.append({"eli": eli, "przepis": r["src"], "cel": r["dst"], "status": r["status"],
                             "cytat": r["cytat"],
                             "twierdzenie": f"PlLaw.ExtActs.{z['nazwa']}.ext_faults_broken",
                             "rodzina": rodziny.rodzina_ext(r["status"])})
-    out = KORZEN / "results" / "ext_faults.json"
+    # z --na-dzien wynik idzie do osobnego pliku (z uzyta data), kanoniczny ext_faults.json zostaje; pliki Lean
+    # (PlLaw/ExtActs) nie sa wtedy zapisywane
+    out = KORZEN / "results" / (f"ext_faults_{a.na_dzien}.json" if a.na_dzien else "ext_faults.json")
     out.parent.mkdir(exist_ok=True)
-    out.write_text(json.dumps(usterki, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
+    out.write_text(json.dumps(usterki if not a.na_dzien else {"na_dzien": a.na_dzien, "usterki": usterki}, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
     print("akty:", len(pliki), "odeslania zewn.:", razem, "usterki:", len(usterki))
 
 
