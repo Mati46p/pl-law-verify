@@ -145,12 +145,26 @@ def main() -> None:
         if tekst and not a.bez_tekstow and not a.limit:
             tdir.mkdir(parents=True, exist_ok=True)
             _, rok, poz = eli.split("/")
+            if (tdir / f"{rok}_{poz}.baza.txt").is_file():
+                wpisy.append(w)  # nakladka (tools/nakladka/uruchom.py) zachowala oryginal w .baza.txt: nie nadpisujemy wyniku
+                continue
             (tdir / f"{rok}_{poz}.txt").write_text(tekst, encoding="utf-8", newline="\n")
         wpisy.append(w)
+    nak = ROOT / "results" / "nakladka.json"
+    nakladka_pod = None
+    if nak.is_file() and not a.na_dzien:  # wynik nakladki nowel (#70) dotyczy stanu na dzis
+        nj = {x["akt"]: x for x in json.loads(nak.read_text(encoding="utf-8"))["akty"]}
+        for w in wpisy:
+            n = nj.get(w["akt"])
+            if n and not w["czy_aktualny"] and w.get("nakladka_potrzebna"):
+                w["czy_aktualny"], w["przyczyna"] = n["czy_aktualny"], n["przyczyna"]
+                w["nakladka"] = {"operacje_ok": n["operacje_ok"], "operacje_blad": n["operacje_blad"]}
+        nakladka_pod = json.loads(nak.read_text(encoding="utf-8"))["podsumowanie"]
     nieakt = [w for w in wpisy if not w["czy_aktualny"]]
     pod = {"ustawy_w_mocy": len(wpisy), "aktualne": sum(1 for w in wpisy if w["czy_aktualny"]),
            "nieaktualne": len(nieakt), "nieaktualne_wg_przyczyny": dict(Counter(w["przyczyna"] for w in nieakt)),
            "zrodlo_wybrane": dict(Counter(w["zrodlo"] or "brak" for w in wpisy)),
+           **({"nakladka": nakladka_pod} if nakladka_pod else {}),
            "bez_metadanych_aktu": len(bez_metadanych), "teksty_zapisane_w": str(tdir.relative_to(ROOT)) if tdir.is_relative_to(ROOT) else str(tdir),
            **({"na_dzien": a.na_dzien} if a.na_dzien else {})}
     out = Path(a.out)

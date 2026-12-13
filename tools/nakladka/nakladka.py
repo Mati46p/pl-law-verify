@@ -7,14 +7,39 @@ import polecenia
 from jednostki import Tekst, klasyfikuj
 
 
+def art_czesciowe(wezly: list[dict]) -> set:
+    """Numery artykulow noweli wymienionych w wyjatkach od ogolnej daty wejscia w zycie (wejscie czesciowe)."""
+    teksty = []
+
+    def idz(n):
+        teksty.append(n["tekst"])
+        for d in n["dzieci"]:
+            idz(d)
+    for n in wezly:
+        idz(n)
+    wynik = set()
+    for t in teksty:
+        if re.search(r"wchodz\w*\s+w\s+życie", t) and re.search(r"art\.\s*\d", t):
+            tail = re.sub(r"^Art\.\s*\d+\w*\.", "", t.strip())
+            for m in re.finditer(r"art\.\s*(\d+)\s*(?:[-" + chr(0x2013) + r"]\s*(\d+))?", tail):
+                a, b = int(m[1]), int(m[2] or m[1])
+                wynik |= {str(i) for i in range(a, min(b, a + 80) + 1)}
+    return wynik
+
+
 def nakladaj(T: Tekst, nowela_html_sciezka, cel: dict, nowela_id: str):
     """Nanosi jedna nowele na T. -> {operacje_ok, bledy:[{powod, op/tekst}], brak_polecen}."""
     wezly = eli.wczytaj_artykuly(nowela_html_sciezka)
     ops, nier = polecenia.wyciagnij(wezly, cel)
     bledy = [{"nowela": nowela_id, "jednostka": n["jednostka"], "powod": n["powod"], "tekst": n["tekst"]} for n in nier]
+    cz = art_czesciowe(wezly)
     ok = 0
     stara = int(nowela_id.split("/")[1]) < 1990  # przed 1990 t.j. usuwa uchylone jednostki zamiast "(uchylony)"
     for op in ops:
+        m = re.search(r"arti_(\d+)", op["zrodlo"])
+        if m and m[1] in cz:
+            bledy.append({"nowela": nowela_id, "jednostka": op["zrodlo"], "powod": "wejscie_czesciowe", "typ": op["typ"]})
+            continue
         if stara and op["typ"] == "uchyl":
             op = {**op, "typ": "usun"}
         pow_ = aplikator.zastosuj(T, op)
