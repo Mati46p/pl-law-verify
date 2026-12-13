@@ -14,18 +14,34 @@ W_MOCY = {"obowiązujący", "akt posiada tekst jednolity"}
 DATA = pathlib.Path(__file__).resolve().parent.parent / "data" / "acts"
 
 
-def get_json(url: str):
-    # WAF Sejmu przy zbyt szybkim tempie zwraca HTML zamiast JSON; czekamy coraz dluzej.
+HOST_GLOWNY = "https://api.sejm.gov.pl/eli/acts"
+HOST_ZAPASOWY = "https://eli.gov.pl/api/acts"  # ten sam JSON (sprawdzone dla /DU/RRRR); PDF tu daje 500
+
+
+def _pobierz(url: str):
+    req = urllib.request.Request(url, headers={"User-Agent": "pl-law-verify/0.1"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.load(r)  # HTML zapory F5 zamiast JSON rzuca wyjatek
+
+
+def get_json(url: str, pauza: float = 3, przerwa: float = 300):
+    # WAF Sejmu przy zbyt szybkim tempie zwraca HTML zamiast JSON (albo 403/5xx/timeout):
+    # w takim razie ta sama proba idzie od razu na host zapasowy ELI; dopiero gdy oba
+    # zawioda, czekamy coraz dluzej.
+    adresy = [url]
+    if url.startswith(HOST_GLOWNY):
+        adresy.append(HOST_ZAPASOWY + url[len(HOST_GLOWNY):])
     for proba in range(5):
-        try:
-            time.sleep(3)
-            req = urllib.request.Request(url, headers={"User-Agent": "pl-law-verify/0.1"})
-            with urllib.request.urlopen(req, timeout=60) as r:
-                return json.load(r)
-        except Exception as e:
-            if proba == 4:
-                raise RuntimeError(f"{url}: {e}") from e
-            time.sleep(300 * (proba + 1))
+        time.sleep(pauza)
+        blad = None
+        for adres in adresy:
+            try:
+                return _pobierz(adres)
+            except Exception as e:
+                blad = e
+        if proba == 4:
+            raise RuntimeError(f"{url}: {blad}") from blad
+        time.sleep(przerwa * (proba + 1))
 
 
 def main() -> None:
