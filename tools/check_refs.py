@@ -11,6 +11,15 @@ import sys
 sys.path.insert(0, __file__.rsplit("\\", 1)[0].rsplit("/", 1)[0])
 from parse_act import parsuj  # noqa: E402
 
+AMBIGUOUS = "ambiguous"
+PROG_SYSTEMOWY, MIN_ODESLAN = 0.9, 5  # ulamek nieistniejacych celow w akcie, od ktorego to wada parsera
+
+
+def systemowy(zle: int, razem: int) -> bool:
+    """Czy tak duzy ulamek odeslan z jednego aktu do nieistniejacych celow wskazuje wade parsera, nie prawa."""
+    return razem >= MIN_ODESLAN and zle >= PROG_SYSTEMOWY * razem
+
+
 KLUCZ = {"art": "arti", "ust": "para", "pkt": "pint", "lit": "lett"}
 
 
@@ -40,10 +49,24 @@ def main() -> None:
         cel = tuple(x for x in cel if x is not None)
         if cel not in istniejace:
             usterki.append(o)
-    print(f"odeslan wewn.: {len(w['odeslania'])}, do nieistniejacych: {len(usterki)}")
+    # AMBIGUOUS = wada parsera, nie prawa (#66): akt bez jednostek, >= 90% odeslan w nieistniejace albo cel
+    # trafia w adres zdublowanego id (parser mogl zgubic wlasciwa jednostke). Nie liczy sie jako blad prawa.
+    duble = {tuple(norm(x) for x in adres(u["id_html"]) if x is not None)
+             for u in w.get("usterki_zrodla", []) if u["rodzaj"] == "id_zdublowany"}
+    duble.discard(())
+    caly = not w["jednostki"] or systemowy(len(usterki), len(w["odeslania"]))
+    niejedn = []
+    for o in list(usterki):
+        cel = tuple(x for x in (norm(o[k]) for k in ("art", "ust", "pkt", "lit")) if x is not None)
+        if caly or any(d[:len(cel)] == cel for d in duble):
+            o["status"] = AMBIGUOUS
+            niejedn.append(o)
+            usterki.remove(o)
+    print(f"odeslan wewn.: {len(w['odeslania'])}, do nieistniejacych: {len(usterki)}, ambiguous: {len(niejedn)}")
     for u in usterki[:15]:
         print(" ", u["z"].split("-")[-1] if False else u["z"][-40:], "->", u["tekst"])
     print(collections.Counter(u["tekst"].split()[0] for u in usterki))
+    usterki += niejedn
     json.dump(usterki, open(sys.argv[1] + ".usterki.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 

@@ -27,7 +27,10 @@ Status celu:
   brak_w_danych – nie wiadomo: brak pozycji w metadanych, a rocznik nie ma pelnej listy
                   (w data/acts sa tylko akty w mocy, wiec brak pliku nie dowodzi, ze aktu nie ma),
                   tez nierozpoznany status i adresy spoza DU,
-  nie_istnieje  – rocznik ma pelna liste (data/lists/DU_RRRR.json), a pozycji w niej nie ma.
+  nie_istnieje  – rocznik ma pelna liste (data/lists/DU_RRRR.json), a pozycji w niej nie ma,
+  ambiguous     – "nie istnieje" podejrzane o wade parsera, nie prawa: >= 90% odeslan z aktu zrodlowego
+                  (min. 5 z ustalonym celem) wskazuje nieistniejace cele (przypadek 1997_553, 1997_557).
+                  Nie jest usterka prawa i nie daje twierdzen Lean o bledzie (#66).
 """
 import argparse
 import json
@@ -40,6 +43,7 @@ from collections import Counter
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import parse_act  # noqa: E402
 from gen_lean import czysc_cytat  # noqa: E402
+from check_refs import AMBIGUOUS, systemowy  # noqa: E402  (prog wady parsera: jedno miejsce, #66)
 
 MIESIACE = {
     "stycznia": 1, "lutego": 2, "marca": 3, "kwietnia": 4, "maja": 5, "czerwca": 6,
@@ -65,6 +69,14 @@ POZ_RE = re.compile(r"poz\.\s*(\d+)")
 ELI_RE = re.compile(r"^(DU|MP)/(\d{4})/(\d+)$")
 
 OBOWIAZUJACY, UCHYLONY, BRAK, NIE_ISTNIEJE = "obowiazujacy", "uchylony", "brak_w_danych", "nie_istnieje"
+def oznacz_niejednoznaczne(wynik: list[dict]) -> list[dict]:
+    """Odeslania `nie_istnieje` z aktu o ulamku >= PROG_SYSTEMOWY takich odeslan dostaja status `ambiguous`."""
+    z_celem = [r for r in wynik if r["dst"]]
+    zle = [r for r in z_celem if r["status"] == NIE_ISTNIEJE]
+    if systemowy(len(zle), len(z_celem)):
+        for r in zle:
+            r["status"] = AMBIGUOUS
+    return wynik
 
 
 def iso(d: str, m: str, y: str) -> str:
@@ -279,7 +291,7 @@ def z_wyniku(w: dict, meta: Metadane, zrodlo: str | None = None) -> list[dict]:
             dst_jednostki.add(dst)
             wynik.append({"src": jid, "src_nr": nr[jid], "dst": dst, "sposob": "tekst", "metoda": "kodeks",
                           "cytat": cytat(tekst, m.start()), "status": meta.status(dst)})
-    return wynik
+    return oznacz_niejednoznaczne(wynik)
 
 
 def main() -> None:

@@ -24,7 +24,7 @@ Usterki prawa: 1464 (jedyny rodzaj: odesłanie do nieistniejącej jednostki). 20
 2005_551 (31/95), 2002_1661 (29/56), 2001_1438 (27/38), 2010_1395 (26/43), 1964_94 (24/24),
 2004_1291 (23/56), 2001_1382 (20/38), 2004_963 (20/49), 1971_114 (19/19), 2005_1361 (19/34),
 2008_730 (19/55), 1993_127 (17/52), 1986_126 (16/29), 1998_756 (16/17), 2000_443 (16/30), 2001_961 (16/28).
-Akty z usterkami = odesłań w proporcji 100% (1997_553, 1997_557, 1964_94, 1971_114) to sygnał systemowy, nie prawa.
+Akty z usterkami = odesłań w proporcji 100% (1997_553, 1997_557, 1964_94, 1971_114) to sygnał systemowy, nie prawa. Takie odesłania (>= 90% aktu w nieistniejące, min. 5; zdublowane id; akt bez jednostek) dostają status AMBIGUOUS: wada parsera, nie błąd prawa, bez twierdzeń Lean (#66).
 
 ## Werdykt na 20 losowych usterek prawa (seed 16)
 **Prawdziwych: 0/20. Błędów parsera: 20/20.** Typy (do naprawy, od najczęstszego):
