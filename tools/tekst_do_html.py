@@ -83,12 +83,17 @@ def konwertuj(tekst: str, ocr: bool = False) -> str:
         m = ART_RE.match(w)
         if m:
             nowy = _id_num(m[1])
-            if jednostka(f"arti_{nowy}", "arti", f"Art. {m[1]}. ", m[2]):
+            # kodeksy: "Art. 64. § 1. Tresc" - paragraf w tym samym wierszu co artykul jest osobna jednostka (ustepem)
+            par = m[2] if m[2].startswith("§") and USTEP_RE.match(m[2]) else None
+            if jednostka(f"arti_{nowy}", "arti", f"Art. {m[1]}. ", "" if par else m[2]):
                 ost_art = int(m[1]) if m[1].isdigit() else ost_art
                 art, ust, pkt, lit, tir = nowy, None, None, None, 0
             else:
                 dopisz(html.escape(w))
-            continue
+                continue
+            if par is None:
+                continue
+            w = par
         if art is None:
             continue
         nowa = None

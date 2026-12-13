@@ -946762,6 +946762,18 @@
   },
   {
    "src": "DU/1964/296#art_1013",
+   "dst": "DU/1964/296#art_948",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_1013",
+   "dst": "DU/1964/296#art_953",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_1013",
    "dst": "DU/1964/296#art_954",
    "typ": "odeslanie",
    "waga": 2
@@ -946779,13 +946791,31 @@
    "waga": 1
   },
   {
+   "src": "DU/1964/296#art_1027",
+   "dst": "DU/1964/296#art_132",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1964/296#art_1028",
    "dst": "DU/1964/296#art_1029",
    "typ": "odeslanie",
    "waga": 1
   },
   {
+   "src": "DU/1964/296#art_1029",
+   "dst": "DU/1964/296#art_1025",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1964/296#art_1030",
+   "dst": "DU/1964/296#art_1029",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_1033",
    "dst": "DU/1964/296#art_1029",
    "typ": "odeslanie",
    "waga": 1
@@ -946869,6 +946899,12 @@
    "waga": 1
   },
   {
+   "src": "DU/1964/296#art_1083",
+   "dst": "DU/1964/296#art_831",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1964/296#art_1099",
    "dst": "DU/1964/296#art_1104",
    "typ": "odeslanie",
@@ -946884,11 +946920,17 @@
    "src": "DU/1964/296#art_1105",
    "dst": "DU/1964/296#art_1104",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 3
   },
   {
    "src": "DU/1964/296#art_1106",
    "dst": "DU/1964/296#art_569",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_1106",
+   "dst": "DU/1964/296#art_9",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -946902,7 +946944,7 @@
    "src": "DU/1964/296#art_1110",
    "dst": "DU/1964/296#art_1105",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1964/296#art_1110",
@@ -946929,16 +946971,40 @@
    "waga": 1
   },
   {
-   "src": "DU/1964/296#art_1115",
+   "src": "DU/1964/296#art_1113",
    "dst": "DU/1964/296#art_1111",
    "typ": "odeslanie",
    "waga": 1
   },
   {
+   "src": "DU/1964/296#art_1113",
+   "dst": "DU/1964/296#art_1112",
+   "typ": "odeslanie",
+   "waga": 2
+  },
+  {
+   "src": "DU/1964/296#art_1114",
+   "dst": "DU/1964/296#art_1111",
+   "typ": "odeslanie",
+   "waga": 2
+  },
+  {
+   "src": "DU/1964/296#art_1114",
+   "dst": "DU/1964/296#art_1112",
+   "typ": "odeslanie",
+   "waga": 2
+  },
+  {
+   "src": "DU/1964/296#art_1115",
+   "dst": "DU/1964/296#art_1111",
+   "typ": "odeslanie",
+   "waga": 3
+  },
+  {
    "src": "DU/1964/296#art_1115",
    "dst": "DU/1964/296#art_1112",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1964/296#art_1115",
@@ -946995,6 +947061,12 @@
    "waga": 1
   },
   {
+   "src": "DU/1964/296#art_1144",
+   "dst": "DU/1964/296#art_843",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1964/296#art_1145",
    "dst": "DU/1964/296#art_1146",
    "typ": "odeslanie",
@@ -947015,6 +947087,18 @@
   {
    "src": "DU/1964/296#art_1149",
    "dst": "DU/1964/296#art_400",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_1150",
+   "dst": "DU/1964/296#art_1146",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_1151",
+   "dst": "DU/1964/296#art_1146",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -947075,6 +947159,12 @@
   {
    "src": "DU/1964/296#art_1151",
    "dst": "DU/1964/296#art_795",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_1151",
+   "dst": "DU/1964/296#art_840",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -947199,6 +947289,18 @@
    "waga": 1
   },
   {
+   "src": "DU/1964/296#art_1198",
+   "dst": "DU/1964/296#art_1190",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_1198",
+   "dst": "DU/1964/296#art_1196",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1964/296#art_1199",
    "dst": "DU/1964/296#art_1200",
    "typ": "odeslanie",
@@ -947223,6 +947325,12 @@
    "waga": 1
   },
   {
+   "src": "DU/1964/296#art_1199",
+   "dst": "DU/1964/296#art_1204",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1964/296#art_1203",
    "dst": "DU/1964/296#art_1195",
    "typ": "odeslanie",
@@ -947237,6 +947345,12 @@
   {
    "src": "DU/1964/296#art_1207",
    "dst": "DU/1964/296#art_368",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_1208",
+   "dst": "DU/1964/296#art_1206",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -947296,6 +947410,12 @@
   },
   {
    "src": "DU/1964/296#art_125",
+   "dst": "DU/1964/296#art_136",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_125",
    "dst": "DU/1964/296#art_168",
    "typ": "odeslanie",
    "waga": 1
@@ -947309,6 +947429,12 @@
   {
    "src": "DU/1964/296#art_125",
    "dst": "DU/1964/296#art_394",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_125",
+   "dst": "DU/1964/296#art_777",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -947355,6 +947481,12 @@
    "waga": 1
   },
   {
+   "src": "DU/1964/296#art_131",
+   "dst": "DU/1964/296#art_134",
+   "typ": "odeslanie",
+   "waga": 2
+  },
+  {
    "src": "DU/1964/296#art_132",
    "dst": "DU/1964/296#art_165",
    "typ": "odeslanie",
@@ -947367,6 +947499,12 @@
    "waga": 1
   },
   {
+   "src": "DU/1964/296#art_135",
+   "dst": "DU/1964/296#art_139",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1964/296#art_136",
    "dst": "DU/1964/296#art_133",
    "typ": "odeslanie",
@@ -947375,6 +947513,18 @@
   {
    "src": "DU/1964/296#art_139",
    "dst": "DU/1964/296#art_130",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_139",
+   "dst": "DU/1964/296#art_177",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_142",
+   "dst": "DU/1964/296#art_131",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -947418,7 +947568,7 @@
    "src": "DU/1964/296#art_157",
    "dst": "DU/1964/296#art_158",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1964/296#art_175",
@@ -947439,8 +947589,26 @@
    "waga": 1
   },
   {
+   "src": "DU/1964/296#art_182",
+   "dst": "DU/1964/296#art_174",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_182",
+   "dst": "DU/1964/296#art_177",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1964/296#art_185",
    "dst": "DU/1964/296#art_130",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_185",
+   "dst": "DU/1964/296#art_223",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -947488,7 +947656,19 @@
   },
   {
    "src": "DU/1964/296#art_205",
+   "dst": "DU/1964/296#art_223",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_205",
    "dst": "DU/1964/296#art_9",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_210",
+   "dst": "DU/1964/296#art_162",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -947518,7 +947698,25 @@
   },
   {
    "src": "DU/1964/296#art_223",
+   "dst": "DU/1964/296#art_158",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_223",
    "dst": "DU/1964/296#art_203",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_238",
+   "dst": "DU/1964/296#art_157",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_250",
+   "dst": "DU/1964/296#art_244",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -947542,7 +947740,19 @@
   },
   {
    "src": "DU/1964/296#art_271",
+   "dst": "DU/1964/296#art_274",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_271",
    "dst": "DU/1964/296#art_276",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_273",
+   "dst": "DU/1964/296#art_157",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -947584,6 +947794,12 @@
   },
   {
    "src": "DU/1964/296#art_331",
+   "dst": "DU/1964/296#art_157",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_331",
    "dst": "DU/1964/296#art_327",
    "typ": "odeslanie",
    "waga": 2
@@ -947603,6 +947819,12 @@
   {
    "src": "DU/1964/296#art_344",
    "dst": "DU/1964/296#art_205",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_346",
+   "dst": "DU/1964/296#art_139",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -947754,7 +947976,7 @@
    "src": "DU/1964/296#art_394",
    "dst": "DU/1964/296#art_397",
    "typ": "odeslanie",
-   "waga": 2
+   "waga": 3
   },
   {
    "src": "DU/1964/296#art_394",
@@ -947908,6 +948130,12 @@
   },
   {
    "src": "DU/1964/296#art_458",
+   "dst": "DU/1964/296#art_177",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_458",
    "dst": "DU/1964/296#art_194",
    "typ": "odeslanie",
    "waga": 1
@@ -948046,6 +948274,12 @@
   },
   {
    "src": "DU/1964/296#art_458",
+   "dst": "DU/1964/296#art_492",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_458",
    "dst": "DU/1964/296#art_77",
    "typ": "odeslanie",
    "waga": 1
@@ -948100,6 +948334,12 @@
   },
   {
    "src": "DU/1964/296#art_477",
+   "dst": "DU/1964/296#art_194",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_477",
    "dst": "DU/1964/296#art_97",
    "typ": "odeslanie",
    "waga": 1
@@ -948126,7 +948366,7 @@
    "src": "DU/1964/296#art_479",
    "dst": "DU/1964/296#art_261",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1964/296#art_479",
@@ -948150,7 +948390,7 @@
    "src": "DU/1964/296#art_479",
    "dst": "DU/1964/296#art_742",
    "typ": "odeslanie",
-   "waga": 2
+   "waga": 3
   },
   {
    "src": "DU/1964/296#art_479",
@@ -948174,7 +948414,7 @@
    "src": "DU/1964/296#art_479",
    "dst": "DU/1964/296#art_746",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1964/296#art_479",
@@ -948318,7 +948558,7 @@
    "src": "DU/1964/296#art_505",
    "dst": "DU/1964/296#art_139",
    "typ": "odeslanie",
-   "waga": 3
+   "waga": 4
   },
   {
    "src": "DU/1964/296#art_505",
@@ -948453,6 +948693,12 @@
    "waga": 1
   },
   {
+   "src": "DU/1964/296#art_505",
+   "dst": "DU/1964/296#art_89",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1964/296#art_508",
    "dst": "DU/1964/296#art_48",
    "typ": "odeslanie",
@@ -948491,6 +948737,12 @@
   {
    "src": "DU/1964/296#art_518",
    "dst": "DU/1964/296#art_569",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_526",
+   "dst": "DU/1964/296#art_508",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -948569,6 +948821,18 @@
   {
    "src": "DU/1964/296#art_564",
    "dst": "DU/1964/296#art_4",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_567",
+   "dst": "DU/1964/296#art_508",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_567",
+   "dst": "DU/1964/296#art_512",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -948658,6 +948922,12 @@
   },
   {
    "src": "DU/1964/296#art_598",
+   "dst": "DU/1964/296#art_328",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_598",
    "dst": "DU/1964/296#art_388",
    "typ": "odeslanie",
    "waga": 2
@@ -948717,6 +948987,12 @@
    "waga": 1
   },
   {
+   "src": "DU/1964/296#art_603",
+   "dst": "DU/1964/296#art_69",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1964/296#art_62",
    "dst": "DU/1964/296#art_58",
    "typ": "odeslanie",
@@ -948731,6 +949007,12 @@
   {
    "src": "DU/1964/296#art_626",
    "dst": "DU/1964/296#art_130",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_626",
+   "dst": "DU/1964/296#art_131",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -948852,7 +949134,7 @@
    "src": "DU/1964/296#art_638",
    "dst": "DU/1964/296#art_637",
    "typ": "odeslanie",
-   "waga": 2
+   "waga": 4
   },
   {
    "src": "DU/1964/296#art_638",
@@ -948963,6 +949245,12 @@
    "waga": 1
   },
   {
+   "src": "DU/1964/296#art_65",
+   "dst": "DU/1964/296#art_64",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1964/296#art_657",
    "dst": "DU/1964/296#art_655",
    "typ": "odeslanie",
@@ -949026,7 +949314,7 @@
    "src": "DU/1964/296#art_665",
    "dst": "DU/1964/296#art_578",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1964/296#art_665",
@@ -949037,6 +949325,12 @@
   {
    "src": "DU/1964/296#art_665",
    "dst": "DU/1964/296#art_582",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_67",
+   "dst": "DU/1964/296#art_64",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -949071,6 +949365,12 @@
    "waga": 1
   },
   {
+   "src": "DU/1964/296#art_69",
+   "dst": "DU/1964/296#art_64",
+   "typ": "odeslanie",
+   "waga": 2
+  },
+  {
    "src": "DU/1964/296#art_693",
    "dst": "DU/1964/296#art_125",
    "typ": "odeslanie",
@@ -949080,13 +949380,19 @@
    "src": "DU/1964/296#art_693",
    "dst": "DU/1964/296#art_130",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1964/296#art_693",
    "dst": "DU/1964/296#art_131",
    "typ": "odeslanie",
    "waga": 3
+  },
+  {
+   "src": "DU/1964/296#art_693",
+   "dst": "DU/1964/296#art_508",
+   "typ": "odeslanie",
+   "waga": 1
   },
   {
    "src": "DU/1964/296#art_693",
@@ -949216,6 +949522,12 @@
   },
   {
    "src": "DU/1964/296#art_754",
+   "dst": "DU/1964/296#art_733",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_754",
    "dst": "DU/1964/296#art_747",
    "typ": "odeslanie",
    "waga": 1
@@ -949281,8 +949593,26 @@
    "waga": 1
   },
   {
+   "src": "DU/1964/296#art_760",
+   "dst": "DU/1964/296#art_761",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1964/296#art_762",
    "dst": "DU/1964/296#art_761",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_767",
+   "dst": "DU/1964/296#art_1037",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_767",
+   "dst": "DU/1964/296#art_132",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -949302,7 +949632,7 @@
    "src": "DU/1964/296#art_767",
    "dst": "DU/1964/296#art_759",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1964/296#art_77",
@@ -949313,6 +949643,18 @@
   {
    "src": "DU/1964/296#art_770",
    "dst": "DU/1964/296#art_1029",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_770",
+   "dst": "DU/1964/296#art_98",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_774",
+   "dst": "DU/1964/296#art_805",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -949339,6 +949681,12 @@
    "dst": "DU/1964/296#art_788",
    "typ": "odeslanie",
    "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_781",
+   "dst": "DU/1964/296#art_777",
+   "typ": "odeslanie",
+   "waga": 2
   },
   {
    "src": "DU/1964/296#art_781",
@@ -949372,9 +949720,21 @@
   },
   {
    "src": "DU/1964/296#art_783",
+   "dst": "DU/1964/296#art_777",
+   "typ": "odeslanie",
+   "waga": 3
+  },
+  {
+   "src": "DU/1964/296#art_783",
    "dst": "DU/1964/296#art_778",
    "typ": "odeslanie",
    "waga": 6
+  },
+  {
+   "src": "DU/1964/296#art_783",
+   "dst": "DU/1964/296#art_781",
+   "typ": "odeslanie",
+   "waga": 1
   },
   {
    "src": "DU/1964/296#art_783",
@@ -949455,8 +949815,20 @@
    "waga": 1
   },
   {
+   "src": "DU/1964/296#art_800",
+   "dst": "DU/1964/296#art_199",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1964/296#art_801",
    "dst": "DU/1964/296#art_761",
+   "typ": "odeslanie",
+   "waga": 2
+  },
+  {
+   "src": "DU/1964/296#art_801",
+   "dst": "DU/1964/296#art_827",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -949476,7 +949848,7 @@
    "src": "DU/1964/296#art_805",
    "dst": "DU/1964/296#art_797",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1964/296#art_809",
@@ -949493,6 +949865,12 @@
   {
    "src": "DU/1964/296#art_811",
    "dst": "DU/1964/296#art_765",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_813",
+   "dst": "DU/1964/296#art_280",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -949515,6 +949893,12 @@
    "waga": 1
   },
   {
+   "src": "DU/1964/296#art_820",
+   "dst": "DU/1964/296#art_824",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1964/296#art_824",
    "dst": "DU/1964/296#art_567",
    "typ": "odeslanie",
@@ -949528,6 +949912,12 @@
   },
   {
    "src": "DU/1964/296#art_829",
+   "dst": "DU/1964/296#art_761",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_829",
    "dst": "DU/1964/296#art_762",
    "typ": "odeslanie",
    "waga": 1
@@ -949536,7 +949926,7 @@
    "src": "DU/1964/296#art_833",
    "dst": "DU/1964/296#art_87",
    "typ": "odeslanie",
-   "waga": 2
+   "waga": 6
   },
   {
    "src": "DU/1964/296#art_840",
@@ -949547,6 +949937,12 @@
   {
    "src": "DU/1964/296#art_840",
    "dst": "DU/1964/296#art_843",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_845",
+   "dst": "DU/1964/296#art_841",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -949594,9 +949990,21 @@
   },
   {
    "src": "DU/1964/296#art_879",
+   "dst": "DU/1964/296#art_855",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_879",
    "dst": "DU/1964/296#art_864",
    "typ": "odeslanie",
    "waga": 4
+  },
+  {
+   "src": "DU/1964/296#art_879",
+   "dst": "DU/1964/296#art_865",
+   "typ": "odeslanie",
+   "waga": 1
   },
   {
    "src": "DU/1964/296#art_879",
@@ -949608,7 +950016,7 @@
    "src": "DU/1964/296#art_879",
    "dst": "DU/1964/296#art_867",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1964/296#art_881",
@@ -949651,6 +950059,12 @@
    "dst": "DU/1964/296#art_773",
    "typ": "odeslanie",
    "waga": 2
+  },
+  {
+   "src": "DU/1964/296#art_890",
+   "dst": "DU/1964/296#art_31",
+   "typ": "odeslanie",
+   "waga": 1
   },
   {
    "src": "DU/1964/296#art_890",
@@ -949703,6 +950117,12 @@
   {
    "src": "DU/1964/296#art_897",
    "dst": "DU/1964/296#art_896",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_899",
+   "dst": "DU/1964/296#art_882",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -949821,6 +950241,12 @@
    "waga": 1
   },
   {
+   "src": "DU/1964/296#art_916",
+   "dst": "DU/1964/296#art_64",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1964/296#art_920",
    "dst": "DU/1964/296#art_913",
    "typ": "odeslanie",
@@ -949863,8 +950289,26 @@
    "waga": 1
   },
   {
+   "src": "DU/1964/296#art_929",
+   "dst": "DU/1964/296#art_831",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1964/296#art_941",
    "dst": "DU/1964/296#art_940",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_941",
+   "dst": "DU/1964/296#art_985",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_948",
+   "dst": "DU/1964/296#art_946",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -949901,6 +950345,12 @@
   {
    "src": "DU/1964/296#art_986",
    "dst": "DU/1964/296#art_809",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/296#art_986",
+   "dst": "DU/1964/296#art_953",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -950900,6 +951350,18 @@
    "waga": 1
   },
   {
+   "src": "DU/1964/93#art_109",
+   "dst": "DU/1964/93#art_42",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/93#art_109",
+   "dst": "DU/1964/93#art_99",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1964/93#art_210",
    "dst": "DU/1964/93#art_166",
    "typ": "odeslanie",
@@ -950924,6 +951386,18 @@
    "waga": 1
   },
   {
+   "src": "DU/1964/93#art_223",
+   "dst": "DU/1964/93#art_222",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/93#art_305",
+   "dst": "DU/1964/93#art_49",
+   "typ": "odeslanie",
+   "waga": 5
+  },
+  {
    "src": "DU/1964/93#art_421",
    "dst": "DU/1964/93#art_417",
    "typ": "odeslanie",
@@ -950939,7 +951413,7 @@
    "src": "DU/1964/93#art_448",
    "dst": "DU/1964/93#art_445",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1964/93#art_448",
@@ -950997,6 +951471,12 @@
   },
   {
    "src": "DU/1964/93#art_556",
+   "dst": "DU/1964/93#art_558",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1964/93#art_556",
    "dst": "DU/1964/93#art_563",
    "typ": "odeslanie",
    "waga": 1
@@ -951048,6 +951528,12 @@
    "dst": "DU/1964/93#art_720",
    "typ": "odeslanie",
    "waga": 2
+  },
+  {
+   "src": "DU/1964/93#art_764",
+   "dst": "DU/1964/93#art_758",
+   "typ": "odeslanie",
+   "waga": 1
   },
   {
    "src": "DU/1964/93#art_764",
@@ -962391,6 +962877,18 @@
    "waga": 1
   },
   {
+   "src": "DU/1982/210#art_112",
+   "dst": "DU/1982/210#art_98",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1982/210#art_116",
+   "dst": "DU/1982/210#art_113",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1982/210#art_117",
    "dst": "DU/1982/210#art_100",
    "typ": "odeslanie",
@@ -962429,6 +962927,12 @@
   {
    "src": "DU/1982/210#art_117",
    "dst": "DU/1982/210#art_99",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1982/210#art_123",
+   "dst": "DU/1982/210#art_90",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -962829,6 +963333,18 @@
    "waga": 1
   },
   {
+   "src": "DU/1982/210#art_193",
+   "dst": "DU/1982/210#art_24",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1982/210#art_196",
+   "dst": "DU/1982/210#art_188",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1982/210#art_196",
    "dst": "DU/1982/210#art_193",
    "typ": "odeslanie",
@@ -962956,7 +963472,19 @@
   },
   {
    "src": "DU/1982/210#art_201",
+   "dst": "DU/1982/210#art_182",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1982/210#art_201",
    "dst": "DU/1982/210#art_183",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1982/210#art_201",
+   "dst": "DU/1982/210#art_186",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -963173,6 +963701,18 @@
    "waga": 1
   },
   {
+   "src": "DU/1982/210#art_49",
+   "dst": "DU/1982/210#art_38",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1982/210#art_49",
+   "dst": "DU/1982/210#art_41",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1982/210#art_59",
    "dst": "DU/1982/210#art_35",
    "typ": "odeslanie",
@@ -963205,6 +963745,12 @@
   {
    "src": "DU/1982/210#art_93c",
    "dst": "DU/1982/210#art_93a",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1982/210#art_99",
+   "dst": "DU/1982/210#art_102",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1136606,6 +1137152,30 @@
    "waga": 1
   },
   {
+   "src": "DU/1999/930#art_116a",
+   "dst": "DU/1999/930#art_44",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_116a",
+   "dst": "DU/1999/930#art_51",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_121",
+   "dst": "DU/1999/930#art_133",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_125",
+   "dst": "DU/1999/930#art_124",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1999/930#art_125",
    "dst": "DU/1999/930#art_24",
    "typ": "odeslanie",
@@ -1136685,21 +1137255,27 @@
   },
   {
    "src": "DU/1999/930#art_133",
-   "dst": "DU/1999/930#art_54",
+   "dst": "DU/1999/930#art_111",
    "typ": "odeslanie",
    "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_133",
+   "dst": "DU/1999/930#art_54",
+   "typ": "odeslanie",
+   "waga": 2
   },
   {
    "src": "DU/1999/930#art_133",
    "dst": "DU/1999/930#art_55",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1999/930#art_133",
    "dst": "DU/1999/930#art_56",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1999/930#art_133",
@@ -1136710,6 +1137286,12 @@
   {
    "src": "DU/1999/930#art_133",
    "dst": "DU/1999/930#art_56b",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_133",
+   "dst": "DU/1999/930#art_57",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1136729,7 +1137311,7 @@
    "src": "DU/1999/930#art_133",
    "dst": "DU/1999/930#art_62",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1999/930#art_133",
@@ -1136771,7 +1137353,7 @@
    "src": "DU/1999/930#art_133",
    "dst": "DU/1999/930#art_69",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1999/930#art_133",
@@ -1136831,19 +1137413,19 @@
    "src": "DU/1999/930#art_133",
    "dst": "DU/1999/930#art_76",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1999/930#art_133",
    "dst": "DU/1999/930#art_77",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1999/930#art_133",
    "dst": "DU/1999/930#art_78",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1999/930#art_133",
@@ -1136872,6 +1137454,12 @@
   {
    "src": "DU/1999/930#art_133",
    "dst": "DU/1999/930#art_83",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_133",
+   "dst": "DU/1999/930#art_84",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1136938,6 +1137526,12 @@
   {
    "src": "DU/1999/930#art_133",
    "dst": "DU/1999/930#art_95",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_133",
+   "dst": "DU/1999/930#art_96",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1137074,14 +1137668,32 @@
    "waga": 1
   },
   {
+   "src": "DU/1999/930#art_134",
+   "dst": "DU/1999/930#art_96",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1999/930#art_134a",
    "dst": "DU/1999/930#art_134",
    "typ": "odeslanie",
    "waga": 1
   },
   {
+   "src": "DU/1999/930#art_135",
+   "dst": "DU/1999/930#art_7",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1999/930#art_137",
    "dst": "DU/1999/930#art_48",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_137",
+   "dst": "DU/1999/930#art_7",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1137104,6 +1137716,24 @@
    "waga": 1
   },
   {
+   "src": "DU/1999/930#art_141",
+   "dst": "DU/1999/930#art_134",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_142",
+   "dst": "DU/1999/930#art_143",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_143",
+   "dst": "DU/1999/930#art_142",
+   "typ": "odeslanie",
+   "waga": 2
+  },
+  {
    "src": "DU/1999/930#art_143",
    "dst": "DU/1999/930#art_16",
    "typ": "odeslanie",
@@ -1137122,8 +1137752,26 @@
    "waga": 1
   },
   {
+   "src": "DU/1999/930#art_143a",
+   "dst": "DU/1999/930#art_142",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_144",
+   "dst": "DU/1999/930#art_142",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1999/930#art_145",
    "dst": "DU/1999/930#art_142",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_145",
+   "dst": "DU/1999/930#art_143",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1137131,7 +1137779,7 @@
    "src": "DU/1999/930#art_146",
    "dst": "DU/1999/930#art_142",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1999/930#art_146",
@@ -1137165,7 +1137813,19 @@
   },
   {
    "src": "DU/1999/930#art_151a",
+   "dst": "DU/1999/930#art_37",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_151a",
    "dst": "DU/1999/930#art_38",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_151b",
+   "dst": "DU/1999/930#art_118",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1137191,7 +1137851,7 @@
    "src": "DU/1999/930#art_155",
    "dst": "DU/1999/930#art_24",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1999/930#art_156",
@@ -1137203,7 +1137863,7 @@
    "src": "DU/1999/930#art_156",
    "dst": "DU/1999/930#art_37",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1999/930#art_156",
@@ -1137249,6 +1137909,12 @@
   },
   {
    "src": "DU/1999/930#art_17",
+   "dst": "DU/1999/930#art_37",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_17",
    "dst": "DU/1999/930#art_38",
    "typ": "odeslanie",
    "waga": 1
@@ -1137278,6 +1137944,12 @@
    "waga": 1
   },
   {
+   "src": "DU/1999/930#art_18",
+   "dst": "DU/1999/930#art_37",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1999/930#art_180",
    "dst": "DU/1999/930#art_119",
    "typ": "odeslanie",
@@ -1137293,7 +1137965,7 @@
    "src": "DU/1999/930#art_181",
    "dst": "DU/1999/930#art_8",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1999/930#art_182",
@@ -1137353,6 +1138025,12 @@
    "typ": "odeslanie_zewn"
   },
   {
+   "src": "DU/1999/930#art_187",
+   "dst": "DU/1999/930#art_138",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1999/930#art_19",
    "dst": "DU/1999/930#art_22",
    "typ": "odeslanie",
@@ -1137368,7 +1138046,7 @@
    "src": "DU/1999/930#art_19",
    "dst": "DU/1999/930#art_37",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1999/930#art_19",
@@ -1137397,6 +1138075,12 @@
   {
    "src": "DU/1999/930#art_191",
    "dst": "DU/1999/930#art_80i",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_20",
+   "dst": "DU/1999/930#art_103",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1137468,9 +1138152,21 @@
   },
   {
    "src": "DU/1999/930#art_20",
+   "dst": "DU/1999/930#art_27",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_20",
    "dst": "DU/1999/930#art_29",
    "typ": "odeslanie",
    "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_20",
+   "dst": "DU/1999/930#art_40",
+   "typ": "odeslanie",
+   "waga": 2
   },
   {
    "src": "DU/1999/930#art_20",
@@ -1137504,6 +1138200,12 @@
   },
   {
    "src": "DU/1999/930#art_20",
+   "dst": "DU/1999/930#art_60",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_20",
    "dst": "DU/1999/930#art_62",
    "typ": "odeslanie",
    "waga": 1
@@ -1137516,6 +1138218,12 @@
   },
   {
    "src": "DU/1999/930#art_20",
+   "dst": "DU/1999/930#art_66",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_20",
    "dst": "DU/1999/930#art_67",
    "typ": "odeslanie",
    "waga": 1
@@ -1137523,6 +1138231,12 @@
   {
    "src": "DU/1999/930#art_20",
    "dst": "DU/1999/930#art_68",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_20",
+   "dst": "DU/1999/930#art_69",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1137559,6 +1138273,18 @@
   {
    "src": "DU/1999/930#art_20",
    "dst": "DU/1999/930#art_77",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_20",
+   "dst": "DU/1999/930#art_78",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_20",
+   "dst": "DU/1999/930#art_80",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1137652,13 +1138378,19 @@
    "src": "DU/1999/930#art_26",
    "dst": "DU/1999/930#art_37",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1999/930#art_26",
    "dst": "DU/1999/930#art_38",
    "typ": "odeslanie",
    "waga": 2
+  },
+  {
+   "src": "DU/1999/930#art_28",
+   "dst": "DU/1999/930#art_22",
+   "typ": "odeslanie",
+   "waga": 1
   },
   {
    "src": "DU/1999/930#art_3",
@@ -1137675,6 +1138407,30 @@
   {
    "src": "DU/1999/930#art_3",
    "dst": "DU/1999/930#art_106h",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_106d",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_107",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_107a",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_108",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1137698,7 +1138454,151 @@
   },
   {
    "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_54",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_55",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_56",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_63",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_63a",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_64",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_65",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_66",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_67",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_67a",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_68",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_69",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_69a",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_69b",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_69c",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_70",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
    "dst": "DU/1999/930#art_72",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_73",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_73a",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_86",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_87",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_88",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_89",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_90",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_30",
+   "dst": "DU/1999/930#art_91",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1137728,6 +1138628,66 @@
   },
   {
    "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_100",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_101",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_102",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_103",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_104",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_106c",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_106d",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_106j",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_107",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_107a",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
    "dst": "DU/1999/930#art_110",
    "typ": "odeslanie",
    "waga": 1
@@ -1137740,13 +1138700,205 @@
   },
   {
    "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_38",
+   "typ": "odeslanie",
+   "waga": 2
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_54",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_55",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_56",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_63",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_63a",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_64",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_65",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_66",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_67",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_68",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_69",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_69a",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_69b",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_69c",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_70",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
    "dst": "DU/1999/930#art_72",
    "typ": "odeslanie",
    "waga": 1
   },
   {
    "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_73",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_73a",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_76",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_77",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_78",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_80f",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_82",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_85",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_86",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_87",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_88",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_89",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_90",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_91",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_92",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
    "dst": "DU/1999/930#art_93",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_34",
+   "dst": "DU/1999/930#art_97",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1137765,6 +1138917,18 @@
   {
    "src": "DU/1999/930#art_36",
    "dst": "DU/1999/930#art_26",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_36",
+   "dst": "DU/1999/930#art_37",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_37",
+   "dst": "DU/1999/930#art_38",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1137788,7 +1138952,115 @@
   },
   {
    "src": "DU/1999/930#art_38",
+   "dst": "DU/1999/930#art_54",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_38",
+   "dst": "DU/1999/930#art_55",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_38",
+   "dst": "DU/1999/930#art_56",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_38",
    "dst": "DU/1999/930#art_62",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_38",
+   "dst": "DU/1999/930#art_63",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_38",
+   "dst": "DU/1999/930#art_63a",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_38",
+   "dst": "DU/1999/930#art_65",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_38",
+   "dst": "DU/1999/930#art_67",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_38",
+   "dst": "DU/1999/930#art_69a",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_38",
+   "dst": "DU/1999/930#art_70",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_38",
+   "dst": "DU/1999/930#art_73a",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_38",
+   "dst": "DU/1999/930#art_76",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_38",
+   "dst": "DU/1999/930#art_77",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_38",
+   "dst": "DU/1999/930#art_78",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_38",
+   "dst": "DU/1999/930#art_86",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_38",
+   "dst": "DU/1999/930#art_87",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_38",
+   "dst": "DU/1999/930#art_90",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_38",
+   "dst": "DU/1999/930#art_91",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_38",
+   "dst": "DU/1999/930#art_92",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1137799,16 +1139071,40 @@
    "waga": 1
   },
   {
+   "src": "DU/1999/930#art_40",
+   "dst": "DU/1999/930#art_37",
+   "typ": "odeslanie",
+   "waga": 2
+  },
+  {
+   "src": "DU/1999/930#art_40",
+   "dst": "DU/1999/930#art_38",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/1999/930#art_41",
    "dst": "DU/1999/930#art_37",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1999/930#art_41",
    "dst": "DU/1999/930#art_38",
    "typ": "odeslanie",
    "waga": 2
+  },
+  {
+   "src": "DU/1999/930#art_41a",
+   "dst": "DU/1999/930#art_37",
+   "typ": "odeslanie",
+   "waga": 2
+  },
+  {
+   "src": "DU/1999/930#art_42",
+   "dst": "DU/1999/930#art_37",
+   "typ": "odeslanie",
+   "waga": 1
   },
   {
    "src": "DU/1999/930#art_43",
@@ -1137838,11 +1139134,17 @@
    "src": "DU/1999/930#art_47",
    "dst": "DU/1999/930#art_31",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/1999/930#art_47",
    "dst": "DU/1999/930#art_32",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/1999/930#art_47",
+   "dst": "DU/1999/930#art_43",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1137869,6 +1139171,12 @@
    "dst": "DU/1999/930#art_29",
    "typ": "odeslanie",
    "waga": 2
+  },
+  {
+   "src": "DU/1999/930#art_49",
+   "dst": "DU/1999/930#art_30",
+   "typ": "odeslanie",
+   "waga": 1
   },
   {
    "src": "DU/1999/930#art_49",
@@ -1138122,6 +1139430,12 @@
   {
    "src": "DU/1999/930#art_65",
    "dst": "DU/1999/930#art_64",
+   "typ": "odeslanie",
+   "waga": 4
+  },
+  {
+   "src": "DU/1999/930#art_65",
+   "dst": "DU/1999/930#art_69",
    "typ": "odeslanie",
    "waga": 4
   },
@@ -1728823,6 +1730137,12 @@
    "waga": 1
   },
   {
+   "src": "DU/2018/1693#art_10132",
+   "dst": "DU/2018/1693#art_948",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/2018/1693#art_10133",
    "dst": "DU/2018/1693#art_10136",
    "typ": "odeslanie",
@@ -1728866,6 +1730186,12 @@
   },
   {
    "src": "DU/2018/1693#art_1033",
+   "dst": "DU/2018/1693#art_1029",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_1033",
    "dst": "DU/2018/1693#art_1031",
    "typ": "odeslanie",
    "waga": 1
@@ -1728892,7 +1730218,7 @@
    "src": "DU/2018/1693#art_10501",
    "dst": "DU/2018/1693#art_1050",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/2018/1693#art_10511",
@@ -1728903,6 +1730229,18 @@
   {
    "src": "DU/2018/1693#art_10511",
    "dst": "DU/2018/1693#art_1051",
+   "typ": "odeslanie",
+   "waga": 2
+  },
+  {
+   "src": "DU/2018/1693#art_1055",
+   "dst": "DU/2018/1693#art_10501",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_1055",
+   "dst": "DU/2018/1693#art_10511",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1728949,8 +1730287,20 @@
    "waga": 1
   },
   {
+   "src": "DU/2018/1693#art_1083",
+   "dst": "DU/2018/1693#art_831",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/2018/1693#art_1086",
    "dst": "DU/2018/1693#art_1083",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_1086",
+   "dst": "DU/2018/1693#art_824",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1729020,8 +1730370,26 @@
    "waga": 1
   },
   {
+   "src": "DU/2018/1693#art_11051",
+   "dst": "DU/2018/1693#art_1104",
+   "typ": "odeslanie",
+   "waga": 2
+  },
+  {
+   "src": "DU/2018/1693#art_11051",
+   "dst": "DU/2018/1693#art_1105",
+   "typ": "odeslanie",
+   "waga": 2
+  },
+  {
    "src": "DU/2018/1693#art_11065",
    "dst": "DU/2018/1693#art_1106",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_11066",
+   "dst": "DU/2018/1693#art_9",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1729052,6 +1730420,48 @@
   {
    "src": "DU/2018/1693#art_11101",
    "dst": "DU/2018/1693#art_11051",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_11103",
+   "dst": "DU/2018/1693#art_1105",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_11131",
+   "dst": "DU/2018/1693#art_1111",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_11131",
+   "dst": "DU/2018/1693#art_1112",
+   "typ": "odeslanie",
+   "waga": 2
+  },
+  {
+   "src": "DU/2018/1693#art_1114",
+   "dst": "DU/2018/1693#art_1111",
+   "typ": "odeslanie",
+   "waga": 2
+  },
+  {
+   "src": "DU/2018/1693#art_1114",
+   "dst": "DU/2018/1693#art_1112",
+   "typ": "odeslanie",
+   "waga": 2
+  },
+  {
+   "src": "DU/2018/1693#art_1115",
+   "dst": "DU/2018/1693#art_1111",
+   "typ": "odeslanie",
+   "waga": 2
+  },
+  {
+   "src": "DU/2018/1693#art_1115",
+   "dst": "DU/2018/1693#art_1112",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1729164,8 +1730574,20 @@
    "waga": 1
   },
   {
+   "src": "DU/2018/1693#art_11425",
+   "dst": "DU/2018/1693#art_11423",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/2018/1693#art_114413",
    "dst": "DU/2018/1693#art_841",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_114413",
+   "dst": "DU/2018/1693#art_843",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1729196,6 +1730618,12 @@
   {
    "src": "DU/2018/1693#art_1149",
    "dst": "DU/2018/1693#art_400",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_1150",
+   "dst": "DU/2018/1693#art_1146",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1729244,6 +1730672,18 @@
   {
    "src": "DU/2018/1693#art_11512",
    "dst": "DU/2018/1693#art_757",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_11513",
+   "dst": "DU/2018/1693#art_1146",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_11513",
+   "dst": "DU/2018/1693#art_840",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1729393,6 +1730833,12 @@
   },
   {
    "src": "DU/2018/1693#art_1171",
+   "dst": "DU/2018/1693#art_117",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_1171",
    "dst": "DU/2018/1693#art_120",
    "typ": "odeslanie",
    "waga": 1
@@ -1729440,6 +1730886,18 @@
    "waga": 1
   },
   {
+   "src": "DU/2018/1693#art_1198",
+   "dst": "DU/2018/1693#art_1190",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_1198",
+   "dst": "DU/2018/1693#art_1196",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/2018/1693#art_1199",
    "dst": "DU/2018/1693#art_1200",
    "typ": "odeslanie",
@@ -1729460,6 +1730918,12 @@
   {
    "src": "DU/2018/1693#art_1199",
    "dst": "DU/2018/1693#art_1203",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_1199",
+   "dst": "DU/2018/1693#art_1204",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1729503,6 +1730967,12 @@
   {
    "src": "DU/2018/1693#art_1207",
    "dst": "DU/2018/1693#art_368",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_1208",
+   "dst": "DU/2018/1693#art_1206",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1729579,6 +1731049,12 @@
   },
   {
    "src": "DU/2018/1693#art_1303",
+   "dst": "DU/2018/1693#art_130",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_1303",
    "dst": "DU/2018/1693#art_1302",
    "typ": "odeslanie",
    "waga": 1
@@ -1729602,6 +1731078,12 @@
    "waga": 1
   },
   {
+   "src": "DU/2018/1693#art_1311",
+   "dst": "DU/2018/1693#art_134",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/2018/1693#art_14",
    "dst": "DU/2018/1458",
    "typ": "odeslanie_zewn"
@@ -1729610,6 +1731092,12 @@
    "src": "DU/2018/1693#art_14",
    "dst": "DU/2018/1669",
    "typ": "odeslanie_zewn"
+  },
+  {
+   "src": "DU/2018/1693#art_142",
+   "dst": "DU/2018/1693#art_131",
+   "typ": "odeslanie",
+   "waga": 1
   },
   {
    "src": "DU/2018/1693#art_146",
@@ -1729644,7 +1731132,7 @@
    "src": "DU/2018/1693#art_157",
    "dst": "DU/2018/1693#art_158",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/2018/1693#art_16",
@@ -1729707,6 +1731195,18 @@
   {
    "src": "DU/2018/1693#art_181",
    "dst": "DU/2018/1693#art_176",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_182",
+   "dst": "DU/2018/1693#art_177",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_1831",
+   "dst": "DU/2018/1693#art_1836",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1729867,6 +1731367,12 @@
    "typ": "odeslanie_zewn"
   },
   {
+   "src": "DU/2018/1693#art_250",
+   "dst": "DU/2018/1693#art_244",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/2018/1693#art_255",
    "dst": "DU/2018/1693#art_252",
    "typ": "odeslanie",
@@ -1729940,6 +1731446,12 @@
   {
    "src": "DU/2018/1693#art_343",
    "dst": "DU/2018/1693#art_344",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_346",
+   "dst": "DU/2018/1693#art_139",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1730047,6 +1731559,12 @@
   },
   {
    "src": "DU/2018/1693#art_3941",
+   "dst": "DU/2018/1693#art_397",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_3941",
    "dst": "DU/2018/1693#art_3981",
    "typ": "odeslanie",
    "waga": 1
@@ -1730060,6 +1731578,12 @@
   {
    "src": "DU/2018/1693#art_3941",
    "dst": "DU/2018/1693#art_39814",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_3941",
+   "dst": "DU/2018/1693#art_39815",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1730089,7 +1731613,25 @@
   },
   {
    "src": "DU/2018/1693#art_3942",
+   "dst": "DU/2018/1693#art_395",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_3942",
    "dst": "DU/2018/1693#art_396",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_3942",
+   "dst": "DU/2018/1693#art_397",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_395",
+   "dst": "DU/2018/1693#art_394",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1730124,10 +1731666,16 @@
    "waga": 1
   },
   {
+   "src": "DU/2018/1693#art_39822",
+   "dst": "DU/2018/1693#art_394",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/2018/1693#art_3986",
    "dst": "DU/2018/1693#art_3984",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 3
   },
   {
    "src": "DU/2018/1693#art_399",
@@ -1730193,8 +1731741,20 @@
    "waga": 1
   },
   {
+   "src": "DU/2018/1693#art_4246",
+   "dst": "DU/2018/1693#art_871",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/2018/1693#art_4248",
    "dst": "DU/2018/1693#art_4241",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_4248",
+   "dst": "DU/2018/1693#art_4245",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1730337,6 +1731897,18 @@
    "waga": 1
   },
   {
+   "src": "DU/2018/1693#art_477",
+   "dst": "DU/2018/1693#art_194",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_47711",
+   "dst": "DU/2018/1693#art_174",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/2018/1693#art_4772",
    "dst": "DU/2018/1693#art_334",
    "typ": "odeslanie",
@@ -1730346,7 +1731918,7 @@
    "src": "DU/2018/1693#art_4772",
    "dst": "DU/2018/1693#art_335",
    "typ": "odeslanie",
-   "waga": 1
+   "waga": 2
   },
   {
    "src": "DU/2018/1693#art_4776",
@@ -1730422,6 +1731994,12 @@
   },
   {
    "src": "DU/2018/1693#art_47955",
+   "dst": "DU/2018/1693#art_47932",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_47955",
    "dst": "DU/2018/1693#art_47947",
    "typ": "odeslanie",
    "waga": 1
@@ -1730459,6 +1732037,12 @@
   {
    "src": "DU/2018/1693#art_47955",
    "dst": "DU/2018/1693#art_47953",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_47966",
+   "dst": "DU/2018/1693#art_47932",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1730507,6 +1732091,12 @@
   {
    "src": "DU/2018/1693#art_47966a",
    "dst": "DU/2018/1693#art_47933",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_47977",
+   "dst": "DU/2018/1693#art_47932",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1730583,6 +1732173,12 @@
    "waga": 1
   },
   {
+   "src": "DU/2018/1693#art_491",
+   "dst": "DU/2018/1693#art_493",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/2018/1693#art_492",
    "dst": "DU/2018/1693#art_742",
    "typ": "odeslanie",
@@ -1730650,6 +1732246,12 @@
    "typ": "odeslanie_zewn"
   },
   {
+   "src": "DU/2018/1693#art_502",
+   "dst": "DU/2018/1693#art_503",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/2018/1693#art_5021",
    "dst": "DU/2018/1693#art_499",
    "typ": "odeslanie",
@@ -1730711,6 +1732313,12 @@
   },
   {
    "src": "DU/2018/1693#art_50525",
+   "dst": "DU/2018/1693#art_274",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_50525",
    "dst": "DU/2018/1693#art_276",
    "typ": "odeslanie",
    "waga": 1
@@ -1730724,6 +1732332,12 @@
   {
    "src": "DU/2018/1693#art_50527",
    "dst": "DU/2018/1693#art_50511",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_50527",
+   "dst": "DU/2018/1693#art_50512",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1730772,6 +1732386,24 @@
   {
    "src": "DU/2018/1693#art_50532",
    "dst": "DU/2018/1693#art_128",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_50534",
+   "dst": "DU/2018/1693#art_5021",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_50537",
+   "dst": "DU/2018/1693#art_50533",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_50537",
+   "dst": "DU/2018/1693#art_50534",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1730992,6 +1732624,12 @@
    "waga": 1
   },
   {
+   "src": "DU/2018/1693#art_526",
+   "dst": "DU/2018/1693#art_508",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/2018/1693#art_531",
    "dst": "DU/2018/1693#art_51",
    "typ": "odeslanie",
@@ -1731076,6 +1732714,12 @@
    "waga": 1
   },
   {
+   "src": "DU/2018/1693#art_5672",
+   "dst": "DU/2018/1693#art_512",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/2018/1693#art_5702",
    "dst": "DU/2018/1693#art_436",
    "typ": "odeslanie",
@@ -1731090,6 +1732734,12 @@
   {
    "src": "DU/2018/1693#art_5781",
    "dst": "DU/2018/1693#art_364",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_5793",
+   "dst": "DU/2018/1693#art_5792",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1731150,6 +1732800,12 @@
   {
    "src": "DU/2018/1693#art_59812a",
    "dst": "DU/2018/1693#art_59812",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_59812a",
+   "dst": "DU/2018/1693#art_5985",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1731257,6 +1732913,12 @@
   },
   {
    "src": "DU/2018/1693#art_5982",
+   "dst": "DU/2018/1693#art_5182",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_5982",
    "dst": "DU/2018/1693#art_569",
    "typ": "odeslanie",
    "waga": 2
@@ -1731329,14 +1732991,32 @@
    "waga": 1
   },
   {
+   "src": "DU/2018/1693#art_603",
+   "dst": "DU/2018/1693#art_69",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/2018/1693#art_62",
    "dst": "DU/2018/1693#art_58",
    "typ": "odeslanie",
    "waga": 1
   },
   {
+   "src": "DU/2018/1693#art_62610",
+   "dst": "DU/2018/1693#art_131",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/2018/1693#art_62611",
    "dst": "DU/2018/1693#art_6267",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_6262",
+   "dst": "DU/2018/1693#art_62613",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1731500,7 +1733180,7 @@
    "src": "DU/2018/1693#art_6381",
    "dst": "DU/2018/1693#art_637",
    "typ": "odeslanie",
-   "waga": 2
+   "waga": 4
   },
   {
    "src": "DU/2018/1693#art_63812",
@@ -1731594,6 +1733274,12 @@
   },
   {
    "src": "DU/2018/1693#art_6388",
+   "dst": "DU/2018/1693#art_6384",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_6388",
    "dst": "DU/2018/1693#art_947",
    "typ": "odeslanie",
    "waga": 1
@@ -1731654,6 +1733340,12 @@
   },
   {
    "src": "DU/2018/1693#art_6655",
+   "dst": "DU/2018/1693#art_5701",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_6655",
    "dst": "DU/2018/1693#art_572",
    "typ": "odeslanie",
    "waga": 1
@@ -1731685,6 +1733377,12 @@
   {
    "src": "DU/2018/1693#art_6655",
    "dst": "DU/2018/1693#art_577",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_6655",
+   "dst": "DU/2018/1693#art_578",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1731767,6 +1733465,12 @@
    "waga": 1
   },
   {
+   "src": "DU/2018/1693#art_6942",
+   "dst": "DU/2018/1693#art_508",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/2018/1693#art_6943",
    "dst": "DU/2018/1693#art_125",
    "typ": "odeslanie",
@@ -1731776,7 +1733480,7 @@
    "src": "DU/2018/1693#art_6943",
    "dst": "DU/2018/1693#art_1311",
    "typ": "odeslanie",
-   "waga": 2
+   "waga": 3
   },
   {
    "src": "DU/2018/1693#art_6943",
@@ -1731799,6 +1733503,12 @@
   {
    "src": "DU/2018/1693#art_6944",
    "dst": "DU/2018/1693#art_129",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_6944",
+   "dst": "DU/2018/1693#art_130",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1732009,6 +1733719,12 @@
    "waga": 1
   },
   {
+   "src": "DU/2018/1693#art_7621",
+   "dst": "DU/2018/1693#art_762",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/2018/1693#art_7632",
    "dst": "DU/2018/1693#art_763",
    "typ": "odeslanie",
@@ -1732041,6 +1733757,12 @@
   {
    "src": "DU/2018/1693#art_779",
    "dst": "DU/2018/1693#art_788",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_781",
+   "dst": "DU/2018/1693#art_777",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1732091,6 +1733813,12 @@
    "dst": "DU/2018/1693#art_789",
    "typ": "odeslanie",
    "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_783",
+   "dst": "DU/2018/1693#art_777",
+   "typ": "odeslanie",
+   "waga": 3
   },
   {
    "src": "DU/2018/1693#art_783",
@@ -1732278,6 +1734006,18 @@
   },
   {
    "src": "DU/2018/1693#art_800",
+   "dst": "DU/2018/1693#art_827",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_800",
+   "dst": "DU/2018/1693#art_913",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_800",
    "dst": "DU/2018/1693#art_916",
    "typ": "odeslanie",
    "waga": 1
@@ -1732302,13 +1734042,25 @@
   },
   {
    "src": "DU/2018/1693#art_805",
-   "dst": "DU/2018/1693#art_797",
+   "dst": "DU/2018/1693#art_783",
    "typ": "odeslanie",
    "waga": 1
   },
   {
+   "src": "DU/2018/1693#art_805",
+   "dst": "DU/2018/1693#art_797",
+   "typ": "odeslanie",
+   "waga": 2
+  },
+  {
    "src": "DU/2018/1693#art_809",
    "dst": "DU/2018/1693#art_933",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_811",
+   "dst": "DU/2018/1693#art_765",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1732379,6 +1734131,12 @@
    "waga": 1
   },
   {
+   "src": "DU/2018/1693#art_8401",
+   "dst": "DU/2018/1693#art_840",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
    "src": "DU/2018/1693#art_8402",
    "dst": "DU/2018/1693#art_840",
    "typ": "odeslanie",
@@ -1732387,6 +1734145,12 @@
   {
    "src": "DU/2018/1693#art_8402",
    "dst": "DU/2018/1693#art_843",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_845",
+   "dst": "DU/2018/1693#art_841",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1732446,7 +1734210,19 @@
   },
   {
    "src": "DU/2018/1693#art_87910",
+   "dst": "DU/2018/1693#art_865",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_87910",
    "dst": "DU/2018/1693#art_8661",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_87910",
+   "dst": "DU/2018/1693#art_8662",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1732459,6 +1734235,12 @@
   {
    "src": "DU/2018/1693#art_8794",
    "dst": "DU/2018/1693#art_8795",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_8794",
+   "dst": "DU/2018/1693#art_8796",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1732579,6 +1734361,12 @@
   {
    "src": "DU/2018/1693#art_897",
    "dst": "DU/2018/1693#art_896",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_899",
+   "dst": "DU/2018/1693#art_882",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -1732746,6 +1734534,12 @@
   {
    "src": "DU/2018/1693#art_9201",
    "dst": "DU/2018/1693#art_920",
+   "typ": "odeslanie",
+   "waga": 1
+  },
+  {
+   "src": "DU/2018/1693#art_929",
+   "dst": "DU/2018/1693#art_8051",
    "typ": "odeslanie",
    "waga": 1
   },
@@ -2015876,6 +2017670,14 @@
    "DU/1964/296#art_556"
   ],
   [
+   "DU/1964/296#art_603",
+   "DU/1964/296#art_69"
+  ],
+  [
+   "DU/1964/296#art_941",
+   "DU/1964/296#art_985"
+  ],
+  [
    "DU/1966/151#art_156",
    "DU/1966/151#art_156a"
   ],
@@ -2017400,11 +2019202,16 @@
    "DU/1999/930#art_53"
   ],
   [
+   "DU/1999/930#art_142",
+   "DU/1999/930#art_143"
+  ],
+  [
    "DU/1999/930#art_20",
    "DU/1999/930#art_21"
   ],
   [
    "DU/1999/930#art_26",
+   "DU/1999/930#art_37",
    "DU/1999/930#art_38"
   ],
   [
@@ -2021591,6 +2023398,10 @@
    "DU/2018/1693#art_556"
   ],
   [
+   "DU/2018/1693#art_603",
+   "DU/2018/1693#art_69"
+  ],
+  [
    "DU/2018/1693#art_781",
    "DU/2018/1693#art_783"
   ],
@@ -2023050,6 +2024861,14 @@
   [
    "DU/1964/296#art_548",
    "DU/1964/296#art_556"
+  ],
+  [
+   "DU/1964/296#art_603",
+   "DU/1964/296#art_69"
+  ],
+  [
+   "DU/1964/296#art_941",
+   "DU/1964/296#art_985"
   ],
   [
    "DU/1966/151#art_156",
@@ -2024571,11 +2026390,16 @@
    "DU/1999/930#art_53"
   ],
   [
+   "DU/1999/930#art_142",
+   "DU/1999/930#art_143"
+  ],
+  [
    "DU/1999/930#art_20",
    "DU/1999/930#art_21"
   ],
   [
    "DU/1999/930#art_26",
+   "DU/1999/930#art_37",
    "DU/1999/930#art_38"
   ],
   [
@@ -2028760,6 +2030584,10 @@
   [
    "DU/2018/1693#art_548",
    "DU/2018/1693#art_556"
+  ],
+  [
+   "DU/2018/1693#art_603",
+   "DU/2018/1693#art_69"
   ],
   [
    "DU/2018/1693#art_781",
@@ -2030275,7 +2032103,7 @@
   }
  ],
  "orphans": {
-  "liczba": 41614,
+  "liczba": 41495,
   "przyklady": [
    "DU/1920/178#art_10",
    "DU/1920/178#art_3a",
@@ -2030419,19 +2032247,19 @@
   "akty": 42976,
   "przepisy": 113659,
   "krawedzie": {
-   "odeslanie": 85150,
+   "odeslanie": 85449,
    "odeslanie_zewn": 60472,
    "zmienia": 52553
   },
   "odeslania": {
    "zrodlo": "lean",
-   "razem": 123968,
-   "krawedzie_waga": 123025,
-   "wewnatrz_artykulu": 943,
+   "razem": 124363,
+   "krawedzie_waga": 123403,
+   "wewnatrz_artykulu": 960,
    "poza_baza": 0
   },
-  "cykle": 1133,
-  "cykle_odeslania": 1130,
+  "cykle": 1137,
+  "cykle_odeslania": 1134,
   "cykle_zmiany": 3,
   "najdluzszy_lancuch": 114
  }
