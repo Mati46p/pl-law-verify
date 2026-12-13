@@ -13,7 +13,10 @@ def nakladaj(T: Tekst, nowela_html_sciezka, cel: dict, nowela_id: str):
     ops, nier = polecenia.wyciagnij(wezly, cel)
     bledy = [{"nowela": nowela_id, "jednostka": n["jednostka"], "powod": n["powod"], "tekst": n["tekst"]} for n in nier]
     ok = 0
+    stara = int(nowela_id.split("/")[1]) < 1990  # przed 1990 t.j. usuwa uchylone jednostki zamiast "(uchylony)"
     for op in ops:
+        if stara and op["typ"] == "uchyl":
+            op = {**op, "typ": "usun"}
         pow_ = aplikator.zastosuj(T, op)
         if pow_:
             bledy.append({"nowela": nowela_id, "jednostka": op["zrodlo"], "powod": pow_, "typ": op["typ"],
