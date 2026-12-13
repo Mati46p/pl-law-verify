@@ -27,3 +27,11 @@ Projekt korzysta z danych zewnętrznych:
 
 6. MikolajKondej/polish-law, https://github.com/MikolajKondej/polish-law
    – CC0 1.0 (teksty ujednolicone w jednostkach, drugi parser).
+
+7. LawCodex/pl, https://github.com/LawCodex/pl – repozytorium nie zawiera pliku LICENSE;
+   README powołuje się na art. 4 ustawy o prawie autorskim (akty normatywne nie są
+   przedmiotem prawa autorskiego). Teksty ze skanów to OCR autora zbioru, bez gwarancji.
+
+8. lexifina/poland-law, https://github.com/lexifina/poland-law – tekst aktów: art. 4
+   ustawy o prawie autorskim; pozostała zawartość repozytorium (historia, tabele,
+   dokumentacja, narzędzia): CC0 1.0 (plik LICENSE tego repozytorium).

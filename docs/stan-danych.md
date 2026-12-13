@@ -19,3 +19,32 @@ Usterki z aktów z drzewa HF mają kategorię `niepewne` i pole `tekst: drzewo_h
 1. 9 aktów bez wyniku analizy: ustalić przyczynę.
 2. Migawka bez TJ, HF i PDF: rozszerzyć `snapshot.py`, jeśli tryb offline ma dawać pełny przebieg.
 3. OCR na `data/pdf` zamiast drzew HF dla aktów z lukami.
+
+## Pokrycie aktualnym tekstem ustaw
+
+Generuje `python tools/pokrycie_tekstu.py` (Refs #69). Szczegoly per ustawa: `results/pokrycie_tekstu.json`.
+
+<!-- pokrycie_tekstu:start -->
+| Zrodlo tekstu | Ustaw | Udzial |
+|---|---:|---:|
+| html_tj (jako zrodlo, moze sie nakladac) | 398 | 10.8% |
+| lawcodex (jako zrodlo, moze sie nakladac) | 3642 | 98.8% |
+| lexifina (jako zrodlo, moze sie nakladac) | 543 | 14.7% |
+| kondej (jako zrodlo, moze sie nakladac) | 816 | 22.1% |
+| zrodlo glowne: brak | 44 | 1.2% |
+| zrodlo glowne: html_tj | 398 | 10.8% |
+| zrodlo glowne: lawcodex | 3244 | 88.0% |
+
+| Miara | Ustaw | Udzial |
+|---|---:|---:|
+| ustawy w mocy (obowiazujace + z t.j. w statusie) | 3686 | 100% |
+| z jakimkolwiek tekstem | 3642 | 98.8% |
+| z tekstem jednolitym (t.j.) w ELI | 818 | 22.2% |
+| bez zadnego t.j. | 2868 | 77.8% |
+| z nowela po najnowszym t.j. | 316 | 8.6% |
+| nowele po t.j. razem | 673 | |
+| LawCodex oparty na najnowszym t.j. | 2837 | 77.0% |
+| lexifina oparta na najnowszym t.j. | 532 | 14.4% |
+
+Mapowanie LawCodex na ELI: 4863 z 4863 plikow, bez mapowania 0 (0.00%); 1221 aktow LawCodex poza naszymi ustawami w mocy, 44 naszych ustaw nieobecnych w LawCodex.
+<!-- pokrycie_tekstu:end -->
