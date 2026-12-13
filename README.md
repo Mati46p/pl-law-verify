@@ -24,8 +24,12 @@ Dane źródłowe, z których korzysta projekt:
 | Hugging Face [JuDDGES/pl-court-graph](https://huggingface.co/datasets/JuDDGES/pl-court-graph) | graf orzeczeń i przepisów | `fetch_hf_orzeczenia.py` | CC BY 4.0, uznanie autorstwa: JuDDGES |
 | Hugging Face [overthelex/pl-court-decisions](https://huggingface.co/datasets/overthelex/pl-court-decisions) | orzeczenia sądów | `fetch_hf_orzeczenia.py` | CC BY 4.0, uznanie autorstwa: overthelex |
 | GitHub [MikolajKondej/polish-law](https://github.com/MikolajKondej/polish-law) | teksty ujednolicone podzielone na jednostki (drugi parser) | `fetch_kondej.py` | CC0 1.0 |
+| GitHub [LawCodex/pl](https://github.com/LawCodex/pl) | ustawy, kodeksy, dekrety w mocy jako Markdown, najnowszy t.j. (stan na 2026-10-11) | `fetch_lawcodex.py` | brak pliku LICENSE; README: akty normatywne nie są przedmiotem prawa autorskiego (art. 4 ustawy o prawie autorskim); teksty skanów to OCR autora zbioru |
+| GitHub [lexifina/poland-law](https://github.com/lexifina/poland-law) | aktualny tekst obowiązujących ustaw (część, bez PDF i załączników) | `fetch_lawcodex.py` | tekst aktów: art. 4 ustawy o prawie autorskim; reszta repozytorium (historia, tabele, narzędzia): CC0 1.0 |
 
 Licencje zbiorów Hugging Face sprawdzone w kartach datasetów 2026-12-11. Wzorzec metody: [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law).
+
+Pokrycie aktualnym tekstem ustaw i nowele po t.j.: `python tools/pokrycie_tekstu.py` → `results/pokrycie_tekstu.json`, tabela w [docs/stan-danych.md](docs/stan-danych.md).
 
 Wspólny indeks orzeczeń z trzech zbiorów (deduplikacja po sygnaturze, dacie i sądzie, kolumna odesłań do aktów): `python tools/orzeczenia_indeks.py` → `data/orzeczenia/indeks.parquet`. Kompletność pobranych zbiorów HF: `python tools/sprawdz_hf_orzeczenia.py`.
 
