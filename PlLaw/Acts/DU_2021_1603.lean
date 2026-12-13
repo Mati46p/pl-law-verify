@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/1603: Ustawa z dnia 8 lipca 2021 r. o zmianie ustawy o grupach producentów rolnych i ich związkach oraz o zmianie innych ustaw oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-07-08), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2021_1603
 open PlLaw
 
@@ -14,6 +16,8 @@ def act : Act where
   units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .lit⟩, ⟨4, .lit⟩, ⟨5, .pkt⟩, ⟨6, .lit⟩, ⟨7, .lit⟩, ⟨8, .pkt⟩, ⟨9, .pkt⟩, ⟨10, .pkt⟩, ⟨11, .lit⟩, ⟨12, .lit⟩, ⟨13, .pkt⟩, ⟨14, .lit⟩, ⟨15, .lit⟩, ⟨16, .lit⟩, ⟨17, .lit⟩, ⟨18, .lit⟩, ⟨19, .lit⟩, ⟨20, .lit⟩, ⟨21, .pkt⟩, ⟨22, .lit⟩, ⟨23, .lit⟩, ⟨24, .lit⟩, ⟨25, .pkt⟩, ⟨26, .lit⟩, ⟨27, .lit⟩, ⟨28, .pkt⟩, ⟨29, .lit⟩, ⟨30, .lit⟩, ⟨31, .pkt⟩, ⟨32, .lit⟩, ⟨33, .lit⟩, ⟨34, .art⟩, ⟨35, .pkt⟩, ⟨36, .pkt⟩, ⟨37, .pkt⟩, ⟨38, .pkt⟩, ⟨39, .lit⟩, ⟨40, .lit⟩, ⟨41, .lit⟩, ⟨42, .pkt⟩, ⟨43, .lit⟩, ⟨44, .lit⟩, ⟨45, .lit⟩, ⟨46, .pkt⟩, ⟨47, .art⟩, ⟨48, .pkt⟩, ⟨49, .pkt⟩, ⟨50, .pkt⟩, ⟨51, .lit⟩, ⟨52, .lit⟩, ⟨53, .lit⟩, ⟨54, .lit⟩, ⟨55, .lit⟩, ⟨56, .lit⟩, ⟨57, .pkt⟩, ⟨58, .pkt⟩, ⟨59, .lit⟩, ⟨60, .lit⟩, ⟨61, .lit⟩, ⟨62, .lit⟩, ⟨63, .pkt⟩, ⟨64, .art⟩, ⟨65, .art⟩, ⟨66, .art⟩, ⟨67, .ust⟩, ⟨68, .ust⟩, ⟨69, .ust⟩, ⟨70, .ust⟩, ⟨71, .ust⟩, ⟨72, .art⟩, ⟨73, .pkt⟩, ⟨74, .pkt⟩, ⟨75, .pkt⟩, ⟨76, .art⟩, ⟨77, .art⟩]
   refs := [⟨67, 0⟩, ⟨67, 0⟩, ⟨68, 0⟩, ⟨68, 0⟩, ⟨71, 0⟩, ⟨73, 0⟩, ⟨73, 0⟩, ⟨76, 0⟩, ⟨69, 34⟩, ⟨69, 34⟩, ⟨74, 34⟩, ⟨70, 47⟩, ⟨70, 47⟩, ⟨75, 47⟩, ⟨71, 65⟩]
   repealed := []
+  artNums := [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  gaps := []
 
 /-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
 theorem refs_valid : act.refsValid := Act.refsValid_of_check act (by decide +kernel)
@@ -39,6 +43,16 @@ def deadFaults : List Ref := []
 
 theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r :=
   Act.deadRef_of_check act deadFaults (by decide +kernel) (by decide +kernel)
+
+/-- Numery główne artykułów, rosnąco (art. 5a i 152^6 nie wchodzą). -/
+theorem art_nums_sorted : sortedB act.artNums = true := by decide +kernel
+
+/-- `act.gaps` to dokładnie luki liczone z `act.artNums` (kolejne numery różne o więcej niż 1). -/
+theorem gaps_def : gapList act.artNums = act.gaps := by decide +kernel
+
+/-- Każda luka z `act.gaps` jest prawdziwą luką: oba końce są w akcie, a numeru między nimi nie ma. -/
+theorem gaps_real : ∀ g ∈ act.gaps, act.gapAt g :=
+  Act.gaps_of_check act art_nums_sorted act.gaps gaps_def
 
 /-- Akt jest poprawny: listy w postaci kanonicznej, odesłania istnieją i są żywe, adresy się nie powtarzają. -/
 theorem sound_or_faults : act.sound own faults deadFaults :=

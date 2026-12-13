@@ -101,7 +101,8 @@ def wczytaj_lawcodex(kat: Path) -> tuple[dict[str, dict], list[str]]:
                 continue
             mapa[eli] = {"text_version": h.get("text_version"), "tj": eli_z_cytatu_tj(h.get("consolidated_text")),
                          "last_amended": h.get("last_amended"), "text_format": h.get("text_format"),
-                         "podkatalog": podkat}
+                         "podkatalog": podkat, "retrieved": h.get("retrieved"),
+                         "plik": str(p.relative_to(kat)).replace("\\", "/")}
     return mapa, niezmapowane
 
 
@@ -304,6 +305,7 @@ def main() -> None:
     ap.add_argument("--lawcodex", default=str(d / "lawcodex"))
     ap.add_argument("--lexifina", default=str(d / "lexifina_pl"))
     ap.add_argument("--out", default=str(ROOT / "results" / "pokrycie_tekstu.json"))
+    ap.add_argument("--tekst-aktualny", default=str(ROOT / "results" / "tekst_aktualny.json"))
     ap.add_argument("--docs", default=str(ROOT / "docs" / "stan-danych.md"))
     a = ap.parse_args()
     ustawy = ustawy_w_mocy(d / "lists")
@@ -319,6 +321,9 @@ def main() -> None:
         refs, skad = pobierz_refs(eli, d / "cache" / "eli_refs", a.offline, d / "acts", a.pauza)
         wpisy.append(wpis_aktu(eli, ustawy[eli]["tytul"], ustawy[eli]["status"], refs, skad, zrodla, daty))
     p = podsumuj(wpisy, zrodla, set(ustawy), lc_nie)
+    ta = Path(a.tekst_aktualny)
+    if ta.is_file() and not a.limit:  # licznik aktualnych z tools/tekst_aktualny.py (Refs #70)
+        p["tekst_aktualny"] = json.loads(ta.read_text(encoding="utf-8")).get("podsumowanie")
     out = Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({"podsumowanie": p, "akty": wpisy}, ensure_ascii=False, indent=1) + "\n",

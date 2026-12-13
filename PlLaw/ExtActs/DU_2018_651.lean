@@ -1,0 +1,46 @@
+import PlLaw.Ext
+
+/-! DU/2018/651: odesłania zewnętrzne i status celów (wygenerowane przez tools/gen_ext_lean.py, nie edytuj) -/
+
+namespace PlLaw.ExtActs.DU_2018_651
+open PlLaw
+
+/-- Status celu odesłania; cel spoza tabeli to `nieznany` (brak w danych). -/
+def status : String → Status
+  | "DU/1991/444" => .obowiazujacy
+  | "DU/1995/713" => .obowiazujacy
+  | "DU/1996/3" => .obowiazujacy
+  | "DU/1999/549" => .obowiazujacy
+  | "DU/2006/1592" => .obowiazujacy
+  | "DU/2016/1082" => .uchylony
+  | "DU/2016/1315" => .uchylony
+  | "DU/2016/1984" => .obowiazujacy
+  | "DU/2017/1089" => .obowiazujacy
+  | "DU/2017/1295" => .uchylony
+  | "DU/2017/1839" => .uchylony
+  | "DU/2017/2186" => .uchylony
+  | "DU/2017/2371" => .obowiazujacy
+  | "DU/2017/788" => .uchylony
+  | "DU/2018/106" => .obowiazujacy
+  | "DU/2018/138" => .obowiazujacy
+  | "DU/2018/50" => .obowiazujacy
+  | "DU/2018/538" => .obowiazujacy
+  | "DU/2018/650" => .obowiazujacy
+  | _ => .nieznany
+
+/-- Odesłania zewnętrzne bez usterki (`src` = numer jednostki w kolejności tekstu). -/
+def okRefs : List ExtRef := [⟨0, "DU/2018/50"⟩, ⟨0, "DU/2018/650"⟩, ⟨0, "DU/1995/713"⟩, ⟨45, "DU/2018/650"⟩, ⟨45, "DU/1991/444"⟩, ⟨46, "DU/2017/1089"⟩, ⟨46, "DU/1996/3"⟩, ⟨47, "DU/2018/106"⟩, ⟨47, "DU/2018/138"⟩, ⟨47, "DU/1999/549"⟩, ⟨48, "DU/2018/538"⟩, ⟨48, "DU/2018/650"⟩, ⟨48, "DU/2006/1592"⟩, ⟨85, "DU/2016/1984"⟩, ⟨85, "DU/2017/2371"⟩]
+
+/-- Odesłania do aktów uchylonych albo nieistniejących. -/
+def faults : List ExtRef := [⟨0, "DU/2017/1295"⟩, ⟨45, "DU/2017/788"⟩, ⟨46, "DU/2016/1315"⟩, ⟨47, "DU/2017/1839"⟩, ⟨48, "DU/2017/2186"⟩, ⟨85, "DU/2016/1082"⟩]
+
+/-- Jedno sprawdzenie jądra (`extCheck`, PlLaw/Ext.lean): odesłania z `okRefs` są w porządku, każde z `faults` jest usterką. -/
+theorem ext_valid : extCheck status okRefs faults = true := by decide +kernel
+
+/-- Wszystkie odesłania poza usterkami wskazują akt obowiązujący albo o nieznanym stanie. -/
+theorem ext_ok_except_faults : extRefsOk status okRefs := (extCheck_sound _ _ _ ext_valid).1
+
+/-- Każda usterka rzeczywiście wskazuje akt uchylony albo nieistniejący. -/
+theorem ext_faults_broken : ∀ r ∈ faults, extBroken status r := (extCheck_sound _ _ _ ext_valid).2
+
+end PlLaw.ExtActs.DU_2018_651

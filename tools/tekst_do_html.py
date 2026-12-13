@@ -1,0 +1,125 @@
+# -*- coding: utf-8 -*-
+r"""Tekst aktualny (data/tekst_aktualny/RRRR_POZ.txt, markdown z lawcodex/lexifina) -> HTML czytany przez parse_act.Parser (Refs #70).
+
+Po co: build_all.py bierze jako pierwsze zrodlo tekst aktualny, a parser zna tylko HTML z jednostkami ELI
+(<div class="unit unit_arti pro-text" id="arti_5-para_2">). Konwerter rozpoznaje po poczatku wiersza:
+  Art. N.            -> arti_N           (naglowek "## Art. 5.", "**Art. 5.**" albo sam wiersz)
+  N. / N\. / § N.   -> ustep    -para_N (pod artykulem)
+  N) / N\)          -> punkt    -pint_N (pod ustepem albo artykulem)
+  a) / a\)          -> litera   -lett_a (pod punktem)
+  - / \-            -> tiret    -tire_K (K kolejne, pod literą, punktem, ustepem albo artykulem)
+Cytaty (wiersze w cudzyslowie „...” rozpoczetym wczesniej, wiersze `> ...`) ida do <div class="pro-cite-text">,
+czyli nie sa jednostkami (jak cytowany tekst w ustawach zmieniajacych w ELI). Wiersz z identyfikatorem, ktory juz
+wystapil (np. przypisy "1) ..." na koncu aktu), jest ciaglym tekstem poprzedniej jednostki, nie nowa jednostka.
+Tekst poza artykulami (tytul, spis tresci, naglowki) nie tworzy jednostek.
+"""
+import html
+import re
+
+ART_RE = re.compile(r"^(?:#+\s*|\*\*)?Art\.[\s ]*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.(?:\*\*)?\s*(.*)$")
+USTEP_RE = re.compile(r"^(§\s*)?(\d+[a-z]{0,3})\s*\\?\.\s+(\S.*)$")  # "§ 2." (kodeksy) = ustep, jak w parse_act
+PKT_RE = re.compile(r"^(\d+[a-z]{0,3})\s*\\?\)\s*(.*)$")
+LIT_RE = re.compile(r"^([a-z])\s*\\?\)\s*(.*)$")
+TIRET_RE = re.compile(r"^\\?[-–]\s+(.*)$")
+
+
+def _id_num(n: str) -> str:
+    return n.replace("^", "_")
+
+
+def popraw_cudzyslowy_ocr(w: str) -> str:
+    """OCR zwraca ASCII " zamiast „ ”: otwierajacy to " na poczatku wiersza albo po spacji/nawiasie przed znakiem nie-spacja, reszta zamykajace."""
+    return re.sub(r'(^|[\s(\[])"(?=\S)|"', lambda m: (m[1] + "„") if m[0] != '"' else "”", w)
+
+
+def konwertuj(tekst: str, ocr: bool = False) -> str:
+    """ocr=True: tekst z OCR (data/ocr_uklad): ASCII cudzyslowy -> „ ” oraz reset cytatu na artykule o kolejnym numerze."""
+    out: list[str] = []
+    widziane: set[str] = set()
+    art = ust = pkt = lit = None
+    tir = 0
+    gleb = 0  # glebokosc cudzyslowu „ ” (cytat)
+    otwarta: list | None = None  # [id, rodzaj, [fragmenty html]] - jednostka zbiera tekst do nastepnej jednostki
+
+    def zamknij() -> None:
+        nonlocal otwarta
+        if otwarta:
+            out.append(f'<div class="unit unit_{otwarta[1]} pro-text" id="{otwarta[0]}">' + " ".join(otwarta[2]) + "</div>")
+        otwarta = None
+
+    def dopisz(fragment: str) -> None:
+        if otwarta is not None:
+            otwarta[2].append(fragment)
+        else:
+            out.append(f"<p>{fragment}</p>")
+
+    def jednostka(jid: str, rodzaj: str, prefiks: str, tresc: str) -> bool:
+        nonlocal otwarta
+        if jid in widziane:
+            return False
+        zamknij()
+        widziane.add(jid)
+        otwarta = [jid, rodzaj, [html.escape((prefiks + tresc).strip())]]
+        return True
+
+    ost_art = 0  # ocr: numer ostatniego artykulu glownego (brak domkniecia cytatu po bledzie OCR cudzyslowu)
+    for surowy in tekst.split(chr(10)):
+        w = surowy.strip()
+        if not w:
+            continue
+        if ocr:
+            w = popraw_cudzyslowy_ocr(w)
+            ma = ART_RE.match(w)
+            if gleb > 0 and ma and ma[1] == str(ost_art + 1) and w[0] not in "„\"“":
+                gleb = 0
+        if w.startswith(">"):
+            dopisz(f'<div class="pro-cite-text">{html.escape(w.lstrip("> ").strip())}</div>')
+            continue
+        w_cyt = gleb > 0 or w[0] in "„\"“"
+        gleb = max(0, gleb + w.count("„") - w.count("”"))
+        if w_cyt:
+            dopisz(f'<div class="pro-cite-text">{html.escape(w)}</div>')
+            continue
+        m = ART_RE.match(w)
+        if m:
+            nowy = _id_num(m[1])
+            # kodeksy: "Art. 64. § 1. Tresc" - paragraf w tym samym wierszu co artykul jest osobna jednostka (ustepem)
+            par = m[2] if m[2].startswith("§") and USTEP_RE.match(m[2]) else None
+            if jednostka(f"arti_{nowy}", "arti", f"Art. {m[1]}. ", "" if par else m[2]):
+                ost_art = int(m[1]) if m[1].isdigit() else ost_art
+                art, ust, pkt, lit, tir = nowy, None, None, None, 0
+            else:
+                dopisz(html.escape(w))
+                continue
+            if par is None:
+                continue
+            w = par
+        if art is None:
+            continue
+        nowa = None
+        if (m := USTEP_RE.match(w)):
+            nowa = (f"arti_{art}-para_{_id_num(m[2])}", "para", f"{'§ ' if m[1] else ''}{m[2]}. ", m[3])
+            nast = (_id_num(m[2]), None, None, 0)
+        elif (m := PKT_RE.match(w)):
+            baza = f"arti_{art}" + (f"-para_{ust}" if ust else "")
+            nowa = (f"{baza}-pint_{_id_num(m[1])}", "pint", f"{m[1]}) ", m[2])
+            nast = (ust, _id_num(m[1]), None, 0)
+        elif (m := LIT_RE.match(w)) and pkt:
+            baza = f"arti_{art}" + (f"-para_{ust}" if ust else "") + f"-pint_{pkt}"
+            nowa = (f"{baza}-lett_{m[1]}", "lett", f"{m[1]}) ", m[2])
+            nast = (ust, pkt, m[1], 0)
+        elif (m := TIRET_RE.match(w)):
+            baza = f"arti_{art}" + (f"-para_{ust}" if ust else "") + (f"-pint_{pkt}" if pkt else "")                 + (f"-lett_{lit}" if lit else "")
+            nowa = (f"{baza}-tire_{tir + 1}", "tire", "– ", m[1])
+            nast = (ust, pkt, lit, tir + 1)
+        if nowa and jednostka(*nowa):
+            ust, pkt, lit, tir = nast
+            continue
+        dopisz(html.escape(w))  # ciag dalszy tekstu poprzedniej jednostki albo tekst poza jednostkami
+    zamknij()
+    return "<html><body>" + chr(10) + chr(10).join(out) + chr(10) + "</body></html>" + chr(10)
+
+
+if __name__ == "__main__":
+    import sys
+    print(konwertuj(open(sys.argv[1], encoding="utf-8").read()))
