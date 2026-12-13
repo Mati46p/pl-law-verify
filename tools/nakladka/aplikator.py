@@ -1,0 +1,163 @@
+"""Aplikator operacji (polecenia.py) na tekscie bazowym (jednostki.Tekst) (Refs #70).
+
+zastosuj(tekst, op) -> None (ok) albo kod przyczyny (cel_nie_znaleziony, wyrazy_nie_znalezione, ...).
+Nigdy nie zgadujemy: gdy celu albo wyrazow nie ma, tekst zostaje bez zmian dla tej operacji.
+"""
+import re
+
+from jednostki import Tekst, klasyfikuj
+
+DOMYSLNE = {"art": "Art. {e}. ", "ust": "{e}. ", "pkt": "{e}) ", "lit": "{e}) ", "tir": "- "}
+CUDZ = "".join(chr(c) for c in (0x22, 0x201e, 0x201d, 0x201c, 0xab, 0xbb))
+MYSL = "-" + chr(0x2013) + chr(0x2014)
+CUDZYSLOW = "[" + CUDZ + "]"
+MYSLNIK = "[" + MYSL + "]"
+ZNAK_CUDZ = re.compile("[" + CUDZ + "]")
+ZNAK_MYSL = re.compile("[" + MYSL + "]")
+
+
+def wzor_wyrazow(term: str) -> re.Pattern:
+    t = term.replace("\xa0", " ").strip()
+    out = []
+    for c in re.split(r"\s+", t):
+        e = "".join(CUDZYSLOW if ZNAK_CUDZ.match(ch) else MYSLNIK if ZNAK_MYSL.match(ch) else re.escape(ch) for ch in c)
+        out.append(e)
+    p = r"[\s\xa0]+".join(out)
+    pocz = r"(?<![\wąćęłńóśźż])" if re.match(r"\w", t) else ""
+    kon = r"(?![\wąćęłńóśźż])" if re.search(r"\w$", t) else ""
+    return re.compile(pocz + p + kon)
+
+
+def etykieta_wiersza(T: Tekst, rodzaj: str, et: str | None):
+    """-> (prefiks wiersza z etykieta, czy naglowek art. w osobnym wierszu)."""
+    st = T.styl.get(rodzaj)
+    if st:
+        _, wz = st
+        k = klasyfikuj(wz)
+        reszta = k[2] if k else ""
+        lab = wz[: len(wz) - len(reszta)] if reszta else wz
+        naglowek = rodzaj == "art" and not reszta.strip()
+        if rodzaj == "tir":
+            return lab.rstrip() + " ", False
+        if k and k[1] is not None and et is not None:
+            lab = re.sub(r"(?<![\w])" + re.escape(k[1]) + r"(?![\w])", et, lab, count=1)
+        if naglowek:
+            return lab.rstrip(), True
+        return (lab if lab.endswith(" ") else lab + " "), False
+    return DOMYSLNE[rodzaj].format(e=et or ""), False
+
+
+def wiersze(T: Tekst, elems: list[tuple]) -> list[str]:
+    out: list[str] = []
+    for i, (rod, et, tekst) in enumerate(elems):
+        lab, naglowek = etykieta_wiersza(T, rod, et)
+        if naglowek:
+            out.append(lab)
+            if tekst:
+                if T.puste_miedzy:
+                    out.append("")
+                out += tekst.split("\n")
+        else:
+            out.append((lab + tekst).rstrip())
+        if T.puste_miedzy and i < len(elems) - 1:
+            out.append("")
+    return out
+
+
+def przypisz_etykiety(elems: list[tuple], op_kind: str, labs: list[str]) -> list[tuple]:
+    out, n = [], 0
+    for rod, et, t in elems:
+        if rod == op_kind and rod is not None:
+            out.append((rod, et or (labs[n] if n < len(labs) else None), t))
+            n += 1
+        else:
+            out.append((rod, et, t))
+    return out
+
+
+def zastosuj(T: Tekst, op: dict):
+    typ = op["typ"]
+    cel = tuple(op["cel"])
+    u = T.znajdz(cel) if cel else None
+    if u is None:
+        return "cel_nie_znaleziony"
+    if typ == "zastap_jednostke":
+        elems = list(op["tresc"])
+        rod, et = cel[-1]
+        if elems[0][0] is None:
+            elems[0] = (rod, et if rod != "tir" else None, elems[0][2])
+        elif elems[0][0] != rod:
+            return "cytat_niezgodny_z_celem"
+        if any(e[0] is None for e in elems):
+            return "cytat_z_tekstem_bez_etykiety"
+        if rod == "tir":
+            elems[0] = (rod, None, elems[0][2])
+        T.podmien_wiersze(u.start, u.koniec, wiersze(T, elems))
+        return None
+    if typ == "uchyl":
+        rod, et = cel[-1]
+        T.podmien_wiersze(u.start, u.koniec, wiersze(T, [(rod, et if rod != "tir" else None, "(uchylony)")]))
+        return None
+    if typ == "dodaj_po":
+        elems = list(op["tresc"])
+        if elems[0][0] is None and op["etykiety"]:
+            elems[0] = (op["nowe"], op["etykiety"][0] if op["nowe"] != "tir" else None, elems[0][2])
+        if any(e[0] is None for e in elems):
+            return "cytat_z_tekstem_bez_etykiety"
+        elems = przypisz_etykiety(elems, op["nowe"], op["etykiety"])
+        if elems[0][0] != op["nowe"]:
+            return "cytat_niezgodny_z_celem"
+        nowe = wiersze(T, elems)
+        if T.puste_miedzy:
+            nowe = [""] + nowe
+        T.linie[u.koniec:u.koniec] = nowe
+        T.przebuduj()
+        return None
+    if typ == "usun":
+        od = u.start - 1 if T.puste_miedzy and u.start > 0 and not T.linie[u.start - 1].strip() else u.start
+        T.podmien_wiersze(od, u.koniec, [])
+        return None
+    if typ == "interpunkcja":
+        i = u.wlasny_koniec - 1
+        w = T.linie[i].rstrip()
+        if op.get("z"):
+            if not w.endswith(op["z"]):
+                return "interpunkcja_nie_zgadza_sie"
+            w = w[:-1] + op["do"]
+        else:
+            w = w + op["do"]
+        T.podmien_wiersze(i, i + 1, [w])
+        return None
+    if typ == "oznacz_tresc":
+        rod = cel[-1][0]
+        if rod != "art" or op["nowe"] != "ust" or T.dzieci(u):
+            return "oznaczenie_nieobslugiwane"
+        k = klasyfikuj(T.linie[u.start])
+        reszta = k[2] if k else ""
+        if reszta.strip():
+            glowa = T.linie[u.start][: len(T.linie[u.start]) - len(reszta)].rstrip()
+            lab, _ = etykieta_wiersza(T, "ust", op["etykieta"])
+            nowe = [glowa] + ([""] if T.puste_miedzy else []) + [lab + reszta] + T.linie[u.start + 1:u.wlasny_koniec]
+        else:
+            ciala = [j for j in range(u.start + 1, u.wlasny_koniec) if T.linie[j].strip()]
+            if not ciala:
+                return "oznaczenie_nieobslugiwane"
+            lab, _ = etykieta_wiersza(T, "ust", op["etykieta"])
+            nowe = list(T.linie[u.start:u.wlasny_koniec])
+            nowe[ciala[0] - u.start] = lab + nowe[ciala[0] - u.start].lstrip()
+        T.podmien_wiersze(u.start, u.wlasny_koniec, nowe)
+        return None
+    if typ in ("zamien_wyrazy", "skresl_wyrazy"):
+        wz = wzor_wyrazow(op["szukaj"])
+        reg = "\n".join(T.linie[u.start:u.koniec])
+        if not wz.search(reg):
+            return "wyrazy_nie_znalezione"
+        if typ == "zamien_wyrazy":
+            nowy = wz.sub(lambda m: op["zamien"], reg)
+        else:
+            nowy = wz.sub("", reg)
+            nowy = re.sub(r"[ \t]{2,}", " ", nowy)
+            nowy = re.sub(r"[ \t]+([,.;:])", r"\1", nowy)
+        T.podmien_wiersze(u.start, u.koniec, nowy.split("\n"))
+        return None
+    return "typ_nieznany"
