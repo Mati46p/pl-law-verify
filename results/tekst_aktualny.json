@@ -1,11 +1,10 @@
 {
  "podsumowanie": {
   "ustawy_w_mocy": 3686,
-  "aktualne": 3228,
-  "nieaktualne": 458,
+  "aktualne": 3257,
+  "nieaktualne": 429,
   "nieaktualne_wg_przyczyny": {
-   "nakladka_czesciowa": 456,
-   "nowela_po_wersji": 2
+   "nakladka_czesciowa": 429
   },
   "zrodlo_wybrane": {
    "lawcodex": 3453,
@@ -13,23 +12,27 @@
    "ocr_uklad": 44
   },
   "nakladka": {
-   "akty_z_nakladka_potrzebna": 564,
+   "akty_z_nakladka_potrzebna": 566,
    "odpadly_krok0_nowela_przyszla": 94,
-   "w_pelni_nalozone": 14,
-   "do_przegladu_nakladka_czesciowa": 456,
+   "w_pelni_nalozone": 43,
+   "do_przegladu_nakladka_czesciowa": 429,
    "przyczyny_bledow": {
-    "brak_polecen_dla_aktu": 502,
-    "brak_tekstu_noweli": 465,
-    "cel_nie_znaleziony": 43,
-    "polecenie_nierozpoznane": 41,
-    "cel_nieczytelny": 20,
-    "konstrukcja_nieobslugiwana": 13,
-    "wyrazy_nie_znalezione": 3,
-    "nowy_cel_nieczytelny": 2,
-    "naglowek_bez_polecen": 2,
+    "brak_polecen_dla_aktu": 534,
+    "cel_nie_znaleziony": 494,
+    "konstrukcja_nieobslugiwana": 360,
+    "polecenie_nierozpoznane": 357,
+    "cel_nieczytelny": 169,
+    "nowy_cel_nieczytelny": 100,
+    "cytat_z_tekstem_bez_etykiety": 63,
+    "wiele_celow_niezgodne_z_cytatem": 26,
+    "wyrazy_nie_znalezione": 23,
+    "brak_zakresu_zmiany_wyrazow": 6,
+    "oznaczenie_nieobslugiwane": 6,
+    "naglowek_bez_polecen": 4,
+    "interpunkcja_nie_zgadza_sie": 3,
     "brak_daty_tytulu_aktu": 2,
-    "brak_cytatu": 1,
-    "wiele_celow_niezgodne_z_cytatem": 1
+    "brak_tekstu_noweli": 1,
+    "brak_cytatu": 1
    }
   },
   "bez_metadanych_aktu": 0,
@@ -50,7 +53,7 @@
    },
    "baza": "DU/2017/2278",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 3,
     "operacje_blad": 1
    }
   },
@@ -733,7 +736,7 @@
    "baza": "DU/2026/468",
    "nakladka": {
     "operacje_ok": 0,
-    "operacje_blad": 5
+    "operacje_blad": 19
    }
   },
   {
@@ -977,8 +980,8 @@
    },
    "baza": "DU/1996/390",
    "nakladka": {
-    "operacje_ok": 5,
-    "operacje_blad": 13
+    "operacje_ok": 6,
+    "operacje_blad": 12
    }
   },
   {
@@ -1099,8 +1102,8 @@
    },
    "baza": "DU/2024/1564",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 4
+    "operacje_ok": 28,
+    "operacje_blad": 77
    }
   },
   {
@@ -1134,8 +1137,8 @@
    },
    "baza": "DU/2024/499",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 4
+    "operacje_ok": 21,
+    "operacje_blad": 16
    }
   },
   {
@@ -1430,7 +1433,7 @@
    },
    "baza": "DU/2024/1262",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 3,
     "operacje_blad": 1
    }
   },
@@ -1460,8 +1463,8 @@
    },
    "baza": "DU/2024/416",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 4,
+    "operacje_blad": 3
    }
   },
   {
@@ -1477,8 +1480,8 @@
    },
    "baza": "DU/2025/889",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_ok": 12,
+    "operacje_blad": 1
    }
   },
   {
@@ -1520,8 +1523,8 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2022-03-23",
    "ostatnia_nowela": "2026-03-18",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2022-03-23",
@@ -1529,8 +1532,8 @@
    },
    "baza": "DU/2022/883",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 3,
+    "operacje_blad": 0
    }
   },
   {
@@ -2256,8 +2259,8 @@
    },
    "baza": "DU/2025/636",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 10
+    "operacje_ok": 8,
+    "operacje_blad": 37
    }
   },
   {
@@ -2514,8 +2517,8 @@
    },
    "baza": "DU/2026/367",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 5
+    "operacje_ok": 16,
+    "operacje_blad": 8
    }
   },
   {
@@ -2613,8 +2616,8 @@
    },
    "baza": "DU/1996/661",
    "nakladka": {
-    "operacje_ok": 6,
-    "operacje_blad": 12
+    "operacje_ok": 7,
+    "operacje_blad": 11
    }
   },
   {
@@ -2791,7 +2794,7 @@
    "baza": "DU/2026/549",
    "nakladka": {
     "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_blad": 2
    }
   },
   {
@@ -2844,7 +2847,7 @@
    "baza": "DU/2023/1952",
    "nakladka": {
     "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_blad": 2
    }
   },
   {
@@ -2910,7 +2913,7 @@
    },
    "baza": "DU/2024/425",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 5,
     "operacje_blad": 2
    }
   },
@@ -2927,8 +2930,8 @@
    },
    "baza": "DU/2026/592",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 7
+    "operacje_ok": 2,
+    "operacje_blad": 10
    }
   },
   {
@@ -2944,7 +2947,7 @@
    },
    "baza": "DU/2025/188",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 1,
     "operacje_blad": 1
    }
   },
@@ -3001,7 +3004,7 @@
    },
    "baza": "DU/2025/881",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 4,
     "operacje_blad": 3
    }
   },
@@ -3076,8 +3079,8 @@
    },
    "baza": "DU/2025/826",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_ok": 3,
+    "operacje_blad": 1
    }
   },
   {
@@ -3119,16 +3122,16 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2026-03-27",
    "ostatnia_nowela": "2026-07-31",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2026-03-27"
    },
    "baza": "DU/2026/457",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 1,
+    "operacje_blad": 0
    }
   },
   {
@@ -3254,8 +3257,8 @@
    },
    "baza": "DU/2026/554",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 5
+    "operacje_ok": 13,
+    "operacje_blad": 10
    }
   },
   {
@@ -3291,8 +3294,8 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2024-03-11",
    "ostatnia_nowela": "2028-01-01",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2024-03-11",
@@ -3300,8 +3303,8 @@
    },
    "baza": "DU/2024/380",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 2,
+    "operacje_blad": 0
    }
   },
   {
@@ -3384,7 +3387,7 @@
    },
    "baza": "DU/2022/1722",
    "nakladka": {
-    "operacje_ok": 7,
+    "operacje_ok": 11,
     "operacje_blad": 5
    }
   },
@@ -3684,7 +3687,7 @@
    "baza": "DU/2025/24",
    "nakladka": {
     "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_blad": 4
    }
   },
   {
@@ -3713,7 +3716,7 @@
    },
    "baza": "DU/2024/288",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 1,
     "operacje_blad": 1
    }
   },
@@ -3890,8 +3893,8 @@
    },
    "baza": "DU/2026/524",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 4
+    "operacje_ok": 5,
+    "operacje_blad": 5
    }
   },
   {
@@ -3992,8 +3995,8 @@
    },
    "baza": "DU/2026/522",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_ok": 1,
+    "operacje_blad": 3
    }
   },
   {
@@ -4014,8 +4017,8 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2023-07-07",
    "ostatnia_nowela": "2026-01-01",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2023-07-07",
@@ -4023,8 +4026,8 @@
    },
    "baza": "DU/2023/1604",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 1,
+    "operacje_blad": 0
    }
   },
   {
@@ -4040,8 +4043,8 @@
    },
    "baza": "DU/2026/218",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 3,
+    "operacje_blad": 2
    }
   },
   {
@@ -4117,7 +4120,7 @@
    },
    "baza": "DU/2024/82",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 6,
     "operacje_blad": 2
    }
   },
@@ -4496,8 +4499,8 @@
    },
    "baza": "DU/2025/539",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 7,
+    "operacje_blad": 3
    }
   },
   {
@@ -4879,8 +4882,8 @@
    },
    "baza": "DU/2025/529",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 1,
+    "operacje_blad": 7
    }
   },
   {
@@ -4896,8 +4899,8 @@
    },
    "baza": "DU/2025/780",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 8,
+    "operacje_blad": 2
    }
   },
   {
@@ -4981,7 +4984,7 @@
    },
    "baza": "DU/2025/733",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 2,
     "operacje_blad": 1
    }
   },
@@ -5212,8 +5215,8 @@
    },
    "baza": "DU/2026/37",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_ok": 18,
+    "operacje_blad": 5
    }
   },
   {
@@ -5363,8 +5366,8 @@
    },
    "baza": "DU/2026/43",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 5
+    "operacje_ok": 146,
+    "operacje_blad": 67
    }
   },
   {
@@ -5508,8 +5511,8 @@
    },
    "baza": "DU/2025/383",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 5
+    "operacje_ok": 8,
+    "operacje_blad": 23
    }
   },
   {
@@ -5536,8 +5539,8 @@
    },
    "baza": "DU/2026/490",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 4
+    "operacje_ok": 3,
+    "operacje_blad": 8
    }
   },
   {
@@ -5628,8 +5631,8 @@
    },
    "baza": "DU/2024/1251",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 9
+    "operacje_ok": 22,
+    "operacje_blad": 82
    }
   },
   {
@@ -5674,12 +5677,16 @@
    "data_wersji": "1997-06-26",
    "ostatnia_nowela": "2010-06-01",
    "czy_aktualny": false,
-   "przyczyna": "nowela_po_wersji",
+   "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "ocr_uklad": "1997-06-26"
    },
-   "baza": "DU/1997/650"
+   "baza": "DU/1997/650",
+   "nakladka": {
+    "operacje_ok": 2,
+    "operacje_blad": 1
+   }
   },
   {
    "akt": "DU/1997/661",
@@ -5746,8 +5753,8 @@
    },
    "baza": "DU/2025/499",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 3
+    "operacje_ok": 8,
+    "operacje_blad": 1
    }
   },
   {
@@ -5895,8 +5902,8 @@
    },
    "baza": "DU/2025/532",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 14,
+    "operacje_blad": 5
    }
   },
   {
@@ -5904,16 +5911,16 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2026-03-12",
    "ostatnia_nowela": "2027-01-01",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2026-03-12"
    },
    "baza": "DU/2026/399",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 1,
+    "operacje_blad": 0
    }
   },
   {
@@ -5999,7 +6006,7 @@
    "baza": "DU/2026/884",
    "nakladka": {
     "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_blad": 3
    }
   },
   {
@@ -6072,8 +6079,8 @@
    },
    "baza": "DU/2026/622",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 3
+    "operacje_ok": 25,
+    "operacje_blad": 122
    }
   },
   {
@@ -6107,7 +6114,7 @@
    },
    "baza": "DU/2022/2025",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 1,
     "operacje_blad": 1
    }
   },
@@ -6124,8 +6131,8 @@
    },
    "baza": "DU/2026/38",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 4
+    "operacje_ok": 131,
+    "operacje_blad": 32
    }
   },
   {
@@ -6313,8 +6320,8 @@
    },
    "baza": "DU/2025/1684",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_ok": 3,
+    "operacje_blad": 1
    }
   },
   {
@@ -6532,8 +6539,8 @@
    },
    "baza": "DU/2026/199",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 5
+    "operacje_ok": 5,
+    "operacje_blad": 9
    }
   },
   {
@@ -6649,8 +6656,8 @@
    },
    "baza": "DU/2023/755",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 4,
+    "operacje_blad": 3
    }
   },
   {
@@ -7007,8 +7014,8 @@
    },
    "baza": "DU/2025/633",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 4
+    "operacje_ok": 3,
+    "operacje_blad": 17
    }
   },
   {
@@ -7443,8 +7450,8 @@
    },
    "baza": "DU/2024/276",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 4
+    "operacje_ok": 55,
+    "operacje_blad": 11
    }
   },
   {
@@ -7660,16 +7667,16 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2026-02-17",
    "ostatnia_nowela": "2026-11-03",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2026-02-17"
    },
    "baza": "DU/2026/191",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 1,
+    "operacje_blad": 0
    }
   },
   {
@@ -7758,7 +7765,7 @@
    "baza": "DU/2024/18",
    "nakladka": {
     "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_blad": 4
    }
   },
   {
@@ -7956,8 +7963,8 @@
    },
    "baza": "DU/2023/1582",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 44,
+    "operacje_blad": 11
    }
   },
   {
@@ -8074,8 +8081,8 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2024-08-01",
    "ostatnia_nowela": "2026-04-03",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2024-08-01",
@@ -8083,8 +8090,8 @@
    },
    "baza": "DU/2024/1194",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 2,
+    "operacje_blad": 0
    }
   },
   {
@@ -8146,8 +8153,8 @@
    },
    "baza": "DU/2026/1",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 2,
+    "operacje_blad": 6
    }
   },
   {
@@ -8192,16 +8199,16 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2025-11-24",
    "ostatnia_nowela": "2026-10-02",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2025-11-24"
    },
    "baza": "DU/2025/1783",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 9,
+    "operacje_blad": 0
    }
   },
   {
@@ -8230,8 +8237,8 @@
    },
    "baza": "DU/2023/1980",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 7,
+    "operacje_blad": 21
    }
   },
   {
@@ -8408,8 +8415,8 @@
    },
    "baza": "DU/2015/1160",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 2,
+    "operacje_blad": 3
    }
   },
   {
@@ -8473,7 +8480,7 @@
    "baza": "DU/2023/1170",
    "nakladka": {
     "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_blad": 2
    }
   },
   {
@@ -8481,16 +8488,16 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2026-05-29",
    "ostatnia_nowela": "2026-10-01",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2026-05-29"
    },
    "baza": "DU/2026/778",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 1,
+    "operacje_blad": 0
    }
   },
   {
@@ -8543,8 +8550,8 @@
    },
    "baza": "DU/2025/647",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 10
+    "operacje_ok": 6,
+    "operacje_blad": 14
    }
   },
   {
@@ -8698,8 +8705,8 @@
    },
    "baza": "DU/2024/757",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 38,
+    "operacje_blad": 7
    }
   },
   {
@@ -8758,7 +8765,7 @@
    },
    "baza": "DU/2019/1026",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 1,
     "operacje_blad": 1
    }
   },
@@ -9011,8 +9018,8 @@
    },
    "baza": "DU/2024/334",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 7
+    "operacje_ok": 3,
+    "operacje_blad": 9
    }
   },
   {
@@ -9020,16 +9027,16 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2026-02-13",
    "ostatnia_nowela": "2026-07-01",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2026-02-13"
    },
    "baza": "DU/2026/200",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 9,
+    "operacje_blad": 0
    }
   },
   {
@@ -9279,8 +9286,8 @@
    },
    "baza": "DU/2024/585",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 5,
+    "operacje_blad": 3
    }
   },
   {
@@ -9296,8 +9303,8 @@
    },
    "baza": "DU/2026/159",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_ok": 2,
+    "operacje_blad": 3
    }
   },
   {
@@ -9325,8 +9332,8 @@
    },
    "baza": "DU/2025/1490",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 4
+    "operacje_ok": 2,
+    "operacje_blad": 11
    }
   },
   {
@@ -9342,8 +9349,8 @@
    },
    "baza": "DU/2026/612",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 4
+    "operacje_ok": 13,
+    "operacje_blad": 5
    }
   },
   {
@@ -9472,8 +9479,8 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2023-05-25",
    "ostatnia_nowela": "2026-08-27",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2023-05-25",
@@ -9481,8 +9488,8 @@
    },
    "baza": "DU/2023/1309",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 1,
+    "operacje_blad": 0
    }
   },
   {
@@ -10149,16 +10156,16 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2020-03-26",
    "ostatnia_nowela": "2026-10-17",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2020-03-26"
    },
    "baza": "DU/2020/823",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 1,
+    "operacje_blad": 0
    }
   },
   {
@@ -10320,8 +10327,8 @@
    },
    "baza": "DU/2024/1513",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 9,
+    "operacje_blad": 7
    }
   },
   {
@@ -10375,7 +10382,7 @@
    "baza": "DU/2026/143",
    "nakladka": {
     "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_blad": 2
    }
   },
   {
@@ -10446,7 +10453,7 @@
    "baza": "DU/2023/215",
    "nakladka": {
     "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_blad": 2
    }
   },
   {
@@ -10525,8 +10532,8 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2024-12-06",
    "ostatnia_nowela": "2026-04-30",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2024-12-06",
@@ -10534,8 +10541,8 @@
    },
    "baza": "DU/2024/1822",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 2,
+    "operacje_blad": 0
    }
   },
   {
@@ -11218,8 +11225,8 @@
    },
    "baza": "DU/2026/538",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 3
+    "operacje_ok": 30,
+    "operacje_blad": 12
    }
   },
   {
@@ -11287,7 +11294,7 @@
    },
    "baza": "DU/2025/1234",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 8,
     "operacje_blad": 3
    }
   },
@@ -11328,8 +11335,8 @@
    },
    "baza": "DU/2025/1338",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 22,
+    "operacje_blad": 6
    }
   },
   {
@@ -11504,7 +11511,7 @@
    },
    "baza": "DU/2021/213",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 5,
     "operacje_blad": 1
    }
   },
@@ -11620,8 +11627,8 @@
    },
    "baza": "DU/2024/1292",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 3
+    "operacje_ok": 39,
+    "operacje_blad": 9
    }
   },
   {
@@ -12059,8 +12066,8 @@
    },
    "baza": "DU/2023/1318",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 9,
+    "operacje_blad": 13
    }
   },
   {
@@ -12314,8 +12321,8 @@
    },
    "baza": "DU/2024/12",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 53,
+    "operacje_blad": 8
    }
   },
   {
@@ -12368,8 +12375,8 @@
    },
    "baza": "DU/2026/1263",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_ok": 20,
+    "operacje_blad": 8
    }
   },
   {
@@ -12421,8 +12428,8 @@
    },
    "baza": "DU/2026/639",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_ok": 9,
+    "operacje_blad": 4
    }
   },
   {
@@ -12621,8 +12628,8 @@
    },
    "baza": "DU/2026/13",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 4
+    "operacje_ok": 11,
+    "operacje_blad": 3
    }
   },
   {
@@ -12943,8 +12950,8 @@
    },
    "baza": "DU/2026/60",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 4
+    "operacje_ok": 20,
+    "operacje_blad": 6
    }
   },
   {
@@ -13209,8 +13216,8 @@
    },
    "baza": "DU/2025/1461",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 8
+    "operacje_ok": 12,
+    "operacje_blad": 20
    }
   },
   {
@@ -14209,8 +14216,8 @@
    },
    "baza": "DU/2025/251",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 11,
+    "operacje_blad": 7
    }
   },
   {
@@ -14365,7 +14372,7 @@
    },
    "baza": "DU/2025/1228",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 4,
     "operacje_blad": 2
    }
   },
@@ -14619,8 +14626,8 @@
    },
    "baza": "DU/2023/1939",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 22,
+    "operacje_blad": 6
    }
   },
   {
@@ -14661,8 +14668,8 @@
    },
    "baza": "DU/2024/1673",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 2,
+    "operacje_blad": 3
    }
   },
   {
@@ -14691,8 +14698,8 @@
    },
    "baza": "DU/2024/1161",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 5
+    "operacje_ok": 11,
+    "operacje_blad": 8
    }
   },
   {
@@ -14710,8 +14717,8 @@
    },
    "baza": "DU/2024/722",
    "nakladka": {
-    "operacje_ok": 2,
-    "operacje_blad": 16
+    "operacje_ok": 12,
+    "operacje_blad": 19
    }
   },
   {
@@ -14727,8 +14734,8 @@
    },
    "baza": "DU/2025/592",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_ok": 3,
+    "operacje_blad": 6
    }
   },
   {
@@ -14816,8 +14823,8 @@
    },
    "baza": "DU/2024/1133",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 4,
+    "operacje_blad": 2
    }
   },
   {
@@ -15047,7 +15054,7 @@
     "lawcodex": "2026-10-11"
    },
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 2,
     "operacje_blad": 1
    }
   },
@@ -15138,7 +15145,7 @@
    },
    "baza": "DU/2026/48",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 1,
     "operacje_blad": 1
    }
   },
@@ -15155,8 +15162,8 @@
    },
    "baza": "DU/2025/712",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_ok": 3,
+    "operacje_blad": 1
    }
   },
   {
@@ -15189,8 +15196,8 @@
    },
    "baza": "DU/2025/694",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_ok": 10,
+    "operacje_blad": 7
    }
   },
   {
@@ -15509,8 +15516,8 @@
    },
    "baza": "DU/2026/935",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_ok": 19,
+    "operacje_blad": 3
    }
   },
   {
@@ -15572,8 +15579,8 @@
    },
    "baza": "DU/2025/901",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 13,
+    "operacje_blad": 13
    }
   },
   {
@@ -15614,8 +15621,8 @@
    },
    "baza": "DU/2021/985",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 28,
+    "operacje_blad": 6
    }
   },
   {
@@ -15623,8 +15630,8 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2021-02-23",
    "ostatnia_nowela": "2022-08-10",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2021-02-23",
@@ -15632,8 +15639,8 @@
    },
    "baza": "DU/2021/403",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 1,
+    "operacje_blad": 0
    }
   },
   {
@@ -15952,7 +15959,7 @@
    },
    "baza": "DU/2025/1154",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 4,
     "operacje_blad": 5
    }
   },
@@ -15981,8 +15988,8 @@
    },
    "baza": "DU/2025/198",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 10,
+    "operacje_blad": 8
    }
   },
   {
@@ -16165,7 +16172,7 @@
    "baza": "DU/2026/511",
    "nakladka": {
     "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_blad": 2
    }
   },
   {
@@ -16210,12 +16217,16 @@
    "data_wersji": "2006-12-14",
    "ostatnia_nowela": "2008-07-10",
    "czy_aktualny": false,
-   "przyczyna": "nowela_po_wersji",
+   "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "ocr_uklad": "2006-12-14"
    },
-   "baza": "DU/2007/49"
+   "baza": "DU/2007/49",
+   "nakladka": {
+    "operacje_ok": 0,
+    "operacje_blad": 1
+   }
   },
   {
    "akt": "DU/2007/95",
@@ -16371,7 +16382,7 @@
    },
    "baza": "DU/2025/1714",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 2,
     "operacje_blad": 1
    }
   },
@@ -16658,8 +16669,8 @@
    },
    "baza": "DU/2024/1712",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 6
+    "operacje_ok": 52,
+    "operacje_blad": 18
    }
   },
   {
@@ -16675,8 +16686,8 @@
    },
    "baza": "DU/2026/574",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 29,
+    "operacje_blad": 10
    }
   },
   {
@@ -17250,8 +17261,8 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2020-10-08",
    "ostatnia_nowela": "2026-02-27",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2020-10-08",
@@ -17259,8 +17270,8 @@
    },
    "baza": "DU/2020/2008",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 1,
+    "operacje_blad": 0
    }
   },
   {
@@ -18193,8 +18204,8 @@
    },
    "baza": "DU/2024/597",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 1,
+    "operacje_blad": 5
    }
   },
   {
@@ -18356,7 +18367,7 @@
    },
    "baza": "DU/2026/670",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 1,
     "operacje_blad": 2
    }
   },
@@ -18860,7 +18871,7 @@
    },
    "baza": "DU/2025/1675",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 2,
     "operacje_blad": 2
    }
   },
@@ -18995,8 +19006,8 @@
    },
    "baza": "DU/2026/412",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 3
+    "operacje_ok": 11,
+    "operacje_blad": 10
    }
   },
   {
@@ -19094,7 +19105,7 @@
    },
    "baza": "DU/2023/1637",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 1,
     "operacje_blad": 1
    }
   },
@@ -19176,8 +19187,8 @@
    },
    "baza": "DU/2022/217",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 3
+    "operacje_ok": 2,
+    "operacje_blad": 4
    }
   },
   {
@@ -19328,8 +19339,8 @@
    },
    "baza": "DU/2024/581",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 3,
+    "operacje_blad": 2
    }
   },
   {
@@ -20044,8 +20055,8 @@
    },
    "baza": "DU/2025/1483",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 6
+    "operacje_ok": 107,
+    "operacje_blad": 17
    }
   },
   {
@@ -20337,8 +20348,8 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2021-06-25",
    "ostatnia_nowela": "2023-05-26",
-   "czy_aktualny": true,
-   "przyczyna": null,
+   "czy_aktualny": false,
+   "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2021-06-25",
@@ -20346,8 +20357,8 @@
    },
    "baza": "DU/2021/1342",
    "nakladka": {
-    "operacje_ok": 2,
-    "operacje_blad": 0
+    "operacje_ok": 0,
+    "operacje_blad": 2
    }
   },
   {
@@ -20831,8 +20842,8 @@
    },
    "baza": "DU/2025/470",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 15,
+    "operacje_blad": 6
    }
   },
   {
@@ -21156,16 +21167,16 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2026-04-17",
    "ostatnia_nowela": "2026-07-04",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2026-04-17"
    },
    "baza": "DU/2026/562",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 1,
+    "operacje_blad": 0
    }
   },
   {
@@ -21298,7 +21309,7 @@
    },
    "baza": "DU/2026/95",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 16,
     "operacje_blad": 1
    }
   },
@@ -21343,16 +21354,16 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2026-01-21",
    "ostatnia_nowela": "2026-05-01",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2026-01-21"
    },
    "baza": "DU/2026/104",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 2,
+    "operacje_blad": 0
    }
   },
   {
@@ -22186,8 +22197,8 @@
    },
    "baza": "DU/2025/1226",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 5
+    "operacje_ok": 69,
+    "operacje_blad": 35
    }
   },
   {
@@ -22485,7 +22496,7 @@
    },
    "baza": "DU/2023/1223",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 1,
     "operacje_blad": 1
    }
   },
@@ -22672,16 +22683,16 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2026-02-05",
    "ostatnia_nowela": "2027-01-04",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2026-02-05"
    },
    "baza": "DU/2026/156",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 1,
+    "operacje_blad": 0
    }
   },
   {
@@ -22774,7 +22785,7 @@
    },
    "baza": "DU/2026/253",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 1,
     "operacje_blad": 1
    }
   },
@@ -22964,8 +22975,8 @@
    },
    "baza": "DU/2025/1156",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 25,
+    "operacje_blad": 6
    }
   },
   {
@@ -23813,16 +23824,16 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2026-02-17",
    "ostatnia_nowela": "2026-06-12",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2026-02-17"
    },
    "baza": "DU/2026/230",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 2,
+    "operacje_blad": 0
    }
   },
   {
@@ -23886,7 +23897,7 @@
    },
    "baza": "DU/2025/1402",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 1,
     "operacje_blad": 2
    }
   },
@@ -24388,16 +24399,16 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2026-04-17",
    "ostatnia_nowela": "2026-10-01",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2026-04-17"
    },
    "baza": "DU/2026/595",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 1,
+    "operacje_blad": 0
    }
   },
   {
@@ -24538,8 +24549,8 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2019-07-05",
    "ostatnia_nowela": "2026-09-10",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2019-07-05",
@@ -24547,8 +24558,8 @@
    },
    "baza": "DU/2019/1374",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 4,
+    "operacje_blad": 0
    }
   },
   {
@@ -24801,8 +24812,8 @@
    },
    "baza": "DU/2021/129",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 9,
+    "operacje_blad": 3
    }
   },
   {
@@ -25132,8 +25143,8 @@
    },
    "baza": "DU/2026/244",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_ok": 11,
+    "operacje_blad": 3
    }
   },
   {
@@ -25864,8 +25875,8 @@
    },
    "baza": "DU/2025/1079",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_ok": 90,
+    "operacje_blad": 28
    }
   },
   {
@@ -26867,8 +26878,8 @@
    },
    "baza": "DU/2020/1957",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 22,
+    "operacje_blad": 6
    }
   },
   {
@@ -27381,8 +27392,8 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2023-01-27",
    "ostatnia_nowela": "2026-03-18",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2023-01-27",
@@ -27390,8 +27401,8 @@
    },
    "baza": "DU/2023/465",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 1,
+    "operacje_blad": 0
    }
   },
   {
@@ -27497,8 +27508,8 @@
    },
    "baza": "DU/2023/501",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 23,
+    "operacje_blad": 5
    }
   },
   {
@@ -27537,8 +27548,8 @@
    },
    "baza": "DU/2026/68",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 4
+    "operacje_ok": 87,
+    "operacje_blad": 68
    }
   },
   {
@@ -28170,16 +28181,16 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2026-01-09",
    "ostatnia_nowela": "2026-07-04",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2026-01-09"
    },
    "baza": "DU/2026/47",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 1,
+    "operacje_blad": 0
    }
   },
   {
@@ -28528,8 +28539,8 @@
    },
    "baza": "DU/2025/819",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 4,
+    "operacje_blad": 8
    }
   },
   {
@@ -28569,8 +28580,8 @@
    },
    "baza": "DU/2026/102",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 46,
+    "operacje_blad": 9
    }
   },
   {
@@ -28847,7 +28858,7 @@
    "baza": "DU/2024/278",
    "nakladka": {
     "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_blad": 3
    }
   },
   {
@@ -28915,16 +28926,16 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2025-10-20",
    "ostatnia_nowela": "2030-01-10",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2025-10-20"
    },
    "baza": "DU/2025/1526",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 1,
+    "operacje_blad": 0
    }
   },
   {
@@ -29013,16 +29024,16 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2026-02-05",
    "ostatnia_nowela": "2026-08-27",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2026-02-05"
    },
    "baza": "DU/2026/149",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 1,
+    "operacje_blad": 0
    }
   },
   {
@@ -29370,7 +29381,7 @@
    "baza": "DU/2026/810",
    "nakladka": {
     "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_blad": 2
    }
   },
   {
@@ -29562,16 +29573,16 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2025-04-23",
    "ostatnia_nowela": "2027-01-01",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2025-04-23"
    },
    "baza": "DU/2025/559",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 3,
+    "operacje_blad": 0
    }
   },
   {
@@ -29825,7 +29836,7 @@
    },
    "baza": "DU/2026/110",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 2,
     "operacje_blad": 1
    }
   },
@@ -29878,7 +29889,7 @@
    },
    "baza": "DU/2025/194",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 11,
     "operacje_blad": 2
    }
   },
@@ -29981,8 +29992,8 @@
    },
    "baza": "DU/2026/620",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 1,
+    "operacje_blad": 4
    }
   },
   {
@@ -30319,8 +30330,8 @@
    },
    "baza": "DU/2024/1725",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 4,
+    "operacje_blad": 5
    }
   },
   {
@@ -30507,8 +30518,8 @@
    },
    "baza": "DU/2025/1131",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 7
+    "operacje_ok": 9,
+    "operacje_blad": 8
    }
   },
   {
@@ -30923,8 +30934,8 @@
    },
    "baza": "DU/2024/1192",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_ok": 5,
+    "operacje_blad": 6
    }
   },
   {
@@ -31004,8 +31015,8 @@
    },
    "baza": "DU/2026/820",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 3
+    "operacje_ok": 9,
+    "operacje_blad": 4
    }
   },
   {
@@ -31205,8 +31216,8 @@
    },
    "baza": "DU/2025/1379",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_ok": 66,
+    "operacje_blad": 16
    }
   },
   {
@@ -31289,8 +31300,8 @@
    },
    "baza": "DU/2025/186",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 41,
+    "operacje_blad": 11
    }
   },
   {
@@ -31648,7 +31659,7 @@
    },
    "baza": "DU/2025/1891",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 2,
     "operacje_blad": 1
    }
   },
@@ -32033,8 +32044,8 @@
    },
    "baza": "DU/2025/960",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 6
+    "operacje_ok": 38,
+    "operacje_blad": 10
    }
   },
   {
@@ -32354,7 +32365,7 @@
    },
    "baza": "DU/2025/515",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 1,
     "operacje_blad": 1
    }
   },
@@ -32744,8 +32755,8 @@
    },
    "baza": "DU/2025/34",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 8
+    "operacje_ok": 12,
+    "operacje_blad": 11
    }
   },
   {
@@ -32910,7 +32921,7 @@
    },
    "baza": "DU/2025/1480",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 1,
     "operacje_blad": 3
    }
   },
@@ -32927,8 +32938,8 @@
    },
    "baza": "DU/2026/30",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_ok": 121,
+    "operacje_blad": 25
    }
   },
   {
@@ -33067,7 +33078,7 @@
    },
    "baza": "DU/2025/607",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 3,
     "operacje_blad": 1
    }
   },
@@ -33254,8 +33265,8 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2019-08-30",
    "ostatnia_nowela": "2026-10-28",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2019-08-30",
@@ -33263,8 +33274,8 @@
    },
    "baza": "DU/2019/1781",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 3
+    "operacje_ok": 3,
+    "operacje_blad": 0
    }
   },
   {
@@ -33357,8 +33368,8 @@
    },
    "baza": "DU/2024/1747",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_ok": 35,
+    "operacje_blad": 4
    }
   },
   {
@@ -33787,8 +33798,8 @@
    },
    "baza": "DU/2026/20",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 3
+    "operacje_ok": 243,
+    "operacje_blad": 57
    }
   },
   {
@@ -34210,8 +34221,8 @@
    },
    "baza": "DU/2025/94",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 2,
+    "operacje_blad": 3
    }
   },
   {
@@ -34252,8 +34263,8 @@
    },
    "baza": "DU/2024/1848",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_ok": 5,
+    "operacje_blad": 3
    }
   },
   {
@@ -34679,8 +34690,8 @@
    },
    "baza": "DU/2025/602",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 3
+    "operacje_ok": 23,
+    "operacje_blad": 17
    }
   },
   {
@@ -35130,7 +35141,7 @@
    },
    "baza": "DU/2024/1554",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 2,
     "operacje_blad": 1
    }
   },
@@ -35398,7 +35409,7 @@
    },
    "baza": "DU/2026/756",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 5,
     "operacje_blad": 1
    }
   },
@@ -35461,8 +35472,8 @@
    },
    "baza": "DU/2023/1743",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_ok": 4,
+    "operacje_blad": 3
    }
   },
   {
@@ -35739,16 +35750,16 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2025-12-19",
    "ostatnia_nowela": "2026-05-13",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2025-12-19"
    },
    "baza": "DU/2026/9",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 1,
+    "operacje_blad": 0
    }
   },
   {
@@ -36011,8 +36022,8 @@
    },
    "baza": "DU/2021/1143",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 3
+    "operacje_ok": 1,
+    "operacje_blad": 2
    }
   },
   {
@@ -36061,8 +36072,8 @@
    },
    "baza": "DU/2026/165",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 12,
+    "operacje_blad": 7
    }
   },
   {
@@ -36121,7 +36132,7 @@
    },
    "baza": "DU/2021/503",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 7,
     "operacje_blad": 1
    }
   },
@@ -36210,7 +36221,7 @@
    },
    "baza": "DU/2026/793",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 2,
     "operacje_blad": 1
    }
   },
@@ -36568,8 +36579,8 @@
    },
    "baza": "DU/2025/764",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 4
+    "operacje_ok": 7,
+    "operacje_blad": 5
    }
   },
   {
@@ -36622,8 +36633,8 @@
    },
    "baza": "DU/2023/301",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 10,
+    "operacje_blad": 17
    }
   },
   {
@@ -37546,8 +37557,8 @@
    },
    "baza": "DU/2026/733",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 56,
+    "operacje_blad": 4
    }
   },
   {
@@ -37924,7 +37935,7 @@
    },
    "nakladka": {
     "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_blad": 4
    }
   },
   {
@@ -38150,7 +38161,7 @@
    "baza": "DU/2024/578",
    "nakladka": {
     "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_blad": 2
    }
   },
   {
@@ -38904,7 +38915,7 @@
    },
    "nakladka": {
     "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_blad": 2
    }
   },
   {
@@ -39026,7 +39037,7 @@
    },
    "baza": "DU/2025/244",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 3,
     "operacje_blad": 4
    }
   },
@@ -39336,8 +39347,8 @@
    },
    "baza": "DU/2025/825",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 5
+    "operacje_ok": 89,
+    "operacje_blad": 11
    }
   },
   {
@@ -39566,8 +39577,8 @@
    },
    "baza": "DU/2025/1733",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 2
+    "operacje_ok": 1,
+    "operacje_blad": 1
    }
   },
   {
@@ -39596,8 +39607,8 @@
    },
    "baza": "DU/2024/345",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 10,
+    "operacje_blad": 10
    }
   },
   {
@@ -40189,7 +40200,7 @@
    "baza": "DU/2025/806",
    "nakladka": {
     "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_blad": 2
    }
   },
   {
@@ -40316,7 +40327,7 @@
    },
    "baza": "DU/2024/1288",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 5,
     "operacje_blad": 9
    }
   },
@@ -40392,8 +40403,8 @@
    },
    "baza": "DU/2024/1622",
    "nakladka": {
-    "operacje_ok": 14,
-    "operacje_blad": 20
+    "operacje_ok": 21,
+    "operacje_blad": 26
    }
   },
   {
@@ -41096,7 +41107,7 @@
    },
    "nakladka": {
     "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_blad": 2
    }
   },
   {
@@ -41195,8 +41206,8 @@
    },
    "baza": "DU/2024/1208",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 39,
+    "operacje_blad": 6
    }
   },
   {
@@ -41466,8 +41477,8 @@
    },
    "baza": "DU/2025/308",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 2,
+    "operacje_blad": 5
    }
   },
   {
@@ -41765,7 +41776,7 @@
    "baza": "DU/2026/52",
    "nakladka": {
     "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_blad": 2
    }
   },
   {
@@ -42654,7 +42665,7 @@
     "lawcodex": "2026-10-11"
    },
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 2,
     "operacje_blad": 1
    }
   },
@@ -43475,7 +43486,7 @@
    },
    "baza": "DU/2025/303",
    "nakladka": {
-    "operacje_ok": 0,
+    "operacje_ok": 4,
     "operacje_blad": 1
    }
   },
@@ -43668,15 +43679,15 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2026-10-11",
    "ostatnia_nowela": "2028-01-01",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2026-10-11"
    },
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 3,
+    "operacje_blad": 0
    }
   },
   {
@@ -43752,7 +43763,7 @@
    "baza": "DU/2025/759",
    "nakladka": {
     "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_blad": 2
    }
   },
   {
@@ -44838,16 +44849,16 @@
    "zrodlo": "lawcodex",
    "data_wersji": "2025-11-07",
    "ostatnia_nowela": "2026-10-17",
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
+   "czy_aktualny": true,
+   "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
     "lawcodex": "2025-11-07"
    },
    "baza": "DU/2025/1840",
    "nakladka": {
-    "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_ok": 1,
+    "operacje_blad": 0
    }
   },
   {
@@ -45959,7 +45970,7 @@
    "baza": "DU/2026/900",
    "nakladka": {
     "operacje_ok": 0,
-    "operacje_blad": 1
+    "operacje_blad": 3
    }
   },
   {

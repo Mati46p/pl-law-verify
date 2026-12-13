@@ -27,9 +27,9 @@ def art_czesciowe(wezly: list[dict]) -> set:
     return wynik
 
 
-def nakladaj(T: Tekst, nowela_html_sciezka, cel: dict, nowela_id: str):
+def nakladaj(T: Tekst, nowela_html_sciezka, cel: dict, nowela_id: str, wezly=None):
     """Nanosi jedna nowele na T. -> {operacje_ok, bledy:[{powod, op/tekst}], brak_polecen}."""
-    wezly = eli.wczytaj_artykuly(nowela_html_sciezka)
+    wezly = wezly if wezly is not None else eli.wczytaj_artykuly(nowela_html_sciezka)
     ops, nier = polecenia.wyciagnij(wezly, cel)
     bledy = [{"nowela": nowela_id, "jednostka": n["jednostka"], "powod": n["powod"], "tekst": n["tekst"]} for n in nier]
     cz = art_czesciowe(wezly)

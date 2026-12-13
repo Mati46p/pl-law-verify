@@ -30,6 +30,7 @@ from pathlib import Path
 import aktualnosc
 import nowele_po_tj
 import pokrycie_tekstu as pt
+from tekst_do_html import popraw_cudzyslowy_ocr
 
 ROOT = Path(__file__).resolve().parent.parent
 STAN_NA_RE = re.compile(r"stan na (\d{4}-\d{2}-\d{2})")
@@ -75,7 +76,7 @@ def tekst_ocr(kat: Path, rok: str, poz: str) -> str | None:
         koniec = next((i for i, w in enumerate(wiersze) if re.match(r"(Prezydent Rzeczypospolitej Polskiej|Marsza.ek Sejmu)\s*:", w.strip())), None)
         if koniec is not None:
             wiersze = wiersze[:koniec + 1]
-    t = chr(10).join(wiersze).strip()
+    t = chr(10).join(popraw_cudzyslowy_ocr(w) for w in wiersze).strip()
     return t or None
 
 

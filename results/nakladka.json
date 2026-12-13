@@ -1,22 +1,26 @@
 {
  "podsumowanie": {
-  "akty_z_nakladka_potrzebna": 564,
+  "akty_z_nakladka_potrzebna": 566,
   "odpadly_krok0_nowela_przyszla": 94,
-  "w_pelni_nalozone": 14,
-  "do_przegladu_nakladka_czesciowa": 456,
+  "w_pelni_nalozone": 43,
+  "do_przegladu_nakladka_czesciowa": 429,
   "przyczyny_bledow": {
-   "brak_polecen_dla_aktu": 502,
-   "brak_tekstu_noweli": 465,
-   "cel_nie_znaleziony": 43,
-   "polecenie_nierozpoznane": 41,
-   "cel_nieczytelny": 20,
-   "konstrukcja_nieobslugiwana": 13,
-   "wyrazy_nie_znalezione": 3,
-   "nowy_cel_nieczytelny": 2,
-   "naglowek_bez_polecen": 2,
+   "brak_polecen_dla_aktu": 534,
+   "cel_nie_znaleziony": 494,
+   "konstrukcja_nieobslugiwana": 360,
+   "polecenie_nierozpoznane": 357,
+   "cel_nieczytelny": 169,
+   "nowy_cel_nieczytelny": 100,
+   "cytat_z_tekstem_bez_etykiety": 63,
+   "wiele_celow_niezgodne_z_cytatem": 26,
+   "wyrazy_nie_znalezione": 23,
+   "brak_zakresu_zmiany_wyrazow": 6,
+   "oznaczenie_nieobslugiwane": 6,
+   "naglowek_bez_polecen": 4,
+   "interpunkcja_nie_zgadza_sie": 3,
    "brak_daty_tytulu_aktu": 2,
-   "brak_cytatu": 1,
-   "wiele_celow_niezgodne_z_cytatem": 1
+   "brak_tekstu_noweli": 1,
+   "brak_cytatu": 1
   }
  },
  "akty": [
@@ -28,12 +32,15 @@
    "nowele_przyszle": [
     "DU/2026/1542"
    ],
-   "operacje_ok": 0,
+   "operacje_ok": 3,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/1099"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "cel_nie_znaleziony": 1
    }
   },
   {
@@ -47,13 +54,18 @@
    "nowele_przyszle": [],
    "operacje_ok": 11,
    "operacje_blad": 25,
+   "nowele_z_ocr": [
+    "DU/1934/842",
+    "DU/1938/613"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
     "polecenie_nierozpoznane": 20,
     "nowy_cel_nieczytelny": 2,
     "cel_nieczytelny": 1,
-    "brak_tekstu_noweli": 2
+    "brak_polecen_dla_aktu": 1,
+    "naglowek_bez_polecen": 1
    }
   },
   {
@@ -67,10 +79,15 @@
    "nowele_przyszle": [],
    "operacje_ok": 0,
    "operacje_blad": 4,
+   "nowele_z_ocr": [
+    "DU/1935/519",
+    "DU/1946/173",
+    "DU/1947/122"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 3,
+    "brak_polecen_dla_aktu": 3,
     "polecenie_nierozpoznane": 1
    }
   },
@@ -86,11 +103,15 @@
    "nowele_przyszle": [],
    "operacje_ok": 0,
    "operacje_blad": 5,
+   "nowele_z_ocr": [
+    "DU/1946/389",
+    "DU/1946/394",
+    "DU/1956/270"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 3,
-    "brak_polecen_dla_aktu": 2
+    "brak_polecen_dla_aktu": 5
    }
   },
   {
@@ -220,11 +241,22 @@
     "DU/2026/1608"
    ],
    "operacje_ok": 0,
-   "operacje_blad": 5,
+   "operacje_blad": 19,
+   "nowele_z_ocr": [
+    "DU/2026/473",
+    "DU/2026/830",
+    "DU/2026/1003",
+    "DU/2026/1046",
+    "DU/2026/1296"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 5
+    "polecenie_nierozpoznane": 3,
+    "cel_nieczytelny": 5,
+    "nowy_cel_nieczytelny": 6,
+    "cel_nie_znaleziony": 3,
+    "konstrukcja_nieobslugiwana": 2
    }
   },
   {
@@ -324,13 +356,13 @@
     "DU/2014/40"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 5,
-   "operacje_blad": 13,
+   "operacje_ok": 6,
+   "operacje_blad": 12,
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
     "konstrukcja_nieobslugiwana": 1,
-    "cel_nie_znaleziony": 5,
+    "cel_nie_znaleziony": 4,
     "brak_polecen_dla_aktu": 2,
     "polecenie_nierozpoznane": 4,
     "cel_nieczytelny": 1
@@ -386,12 +418,24 @@
     "DU/2026/1290"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 4,
+   "operacje_ok": 28,
+   "operacje_blad": 77,
+   "nowele_z_ocr": [
+    "DU/2025/1172",
+    "DU/2026/370",
+    "DU/2026/846",
+    "DU/2026/1290"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 4
+    "cel_nie_znaleziony": 51,
+    "cel_nieczytelny": 5,
+    "konstrukcja_nieobslugiwana": 13,
+    "nowy_cel_nieczytelny": 5,
+    "polecenie_nierozpoznane": 1,
+    "wyrazy_nie_znalezione": 1,
+    "cytat_z_tekstem_bez_etykiety": 1
    }
   },
   {
@@ -418,12 +462,23 @@
     "DU/2026/846"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 4,
+   "operacje_ok": 21,
+   "operacje_blad": 16,
+   "nowele_z_ocr": [
+    "DU/2025/1172",
+    "DU/2026/370",
+    "DU/2026/731",
+    "DU/2026/846"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 4
+    "cel_nie_znaleziony": 3,
+    "cel_nieczytelny": 7,
+    "polecenie_nierozpoznane": 3,
+    "nowy_cel_nieczytelny": 1,
+    "konstrukcja_nieobslugiwana": 1,
+    "cytat_z_tekstem_bez_etykiety": 1
    }
   },
   {
@@ -436,10 +491,13 @@
    ],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/160"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -514,10 +572,13 @@
    "nowele_przyszle": [],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/775"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -528,10 +589,13 @@
    "nowele_przyszle": [],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/316"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -551,12 +615,15 @@
     "DU/2026/912"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
+   "operacje_ok": 3,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/912"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -565,12 +632,16 @@
     "DU/2026/605"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 4,
+   "operacje_blad": 3,
+   "nowele_z_ocr": [
+    "DU/2026/605"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1,
+    "konstrukcja_nieobslugiwana": 2
    }
   },
   {
@@ -580,12 +651,16 @@
     "DU/2026/982"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_ok": 12,
+   "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/815",
+    "DU/2026/982"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -594,13 +669,13 @@
     "DU/2025/1795"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 3,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2025/1795"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/1985/100",
@@ -764,10 +839,13 @@
    ],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/316"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -963,10 +1041,13 @@
    ],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/912"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -1015,12 +1096,29 @@
     "DU/2026/187",
     "DU/2026/1123"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 10,
+   "operacje_ok": 8,
+   "operacje_blad": 37,
+   "nowele_z_ocr": [
+    "DU/2025/1366",
+    "DU/2025/718",
+    "DU/2026/421",
+    "DU/2026/646",
+    "DU/2026/760",
+    "DU/2026/821",
+    "DU/2026/815",
+    "DU/2026/1004",
+    "DU/2026/864",
+    "DU/2026/1281"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 10
+    "konstrukcja_nieobslugiwana": 6,
+    "nowy_cel_nieczytelny": 2,
+    "cel_nieczytelny": 11,
+    "cytat_z_tekstem_bez_etykiety": 2,
+    "polecenie_nierozpoznane": 6,
+    "cel_nie_znaleziony": 10
    }
   },
   {
@@ -1154,12 +1252,22 @@
     "DU/2026/1123",
     "DU/2026/1646"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 5,
+   "operacje_ok": 16,
+   "operacje_blad": 8,
+   "nowele_z_ocr": [
+    "DU/2026/646",
+    "DU/2026/821",
+    "DU/2026/815",
+    "DU/2026/864",
+    "DU/2026/1281"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 5
+    "konstrukcja_nieobslugiwana": 1,
+    "polecenie_nierozpoznane": 5,
+    "nowy_cel_nieczytelny": 1,
+    "cytat_z_tekstem_bez_etykiety": 1
    }
   },
   {
@@ -1201,15 +1309,14 @@
     "DU/2009/1316"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 6,
-   "operacje_blad": 12,
+   "operacje_ok": 7,
+   "operacje_blad": 11,
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
     "cel_nie_znaleziony": 6,
     "konstrukcja_nieobslugiwana": 1,
     "cel_nieczytelny": 3,
-    "wyrazy_nie_znalezione": 1,
     "brak_polecen_dla_aktu": 1
    }
   },
@@ -1244,10 +1351,13 @@
    "nowele_przyszle": [],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/1099"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "brak_polecen_dla_aktu": 1
    }
   },
   {
@@ -1257,11 +1367,15 @@
    ],
    "nowele_przyszle": [],
    "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/1340"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1,
+    "nowy_cel_nieczytelny": 1
    }
   },
   {
@@ -1271,11 +1385,15 @@
    ],
    "nowele_przyszle": [],
    "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/635"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1,
+    "cel_nie_znaleziony": 1
    }
   },
   {
@@ -1287,12 +1405,17 @@
    "nowele_przyszle": [
     "DU/2026/1632"
    ],
-   "operacje_ok": 0,
+   "operacje_ok": 5,
    "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2025/1863",
+    "DU/2026/1157"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "konstrukcja_nieobslugiwana": 1,
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -1316,12 +1439,24 @@
     "DU/2026/1586",
     "DU/2026/1609"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 7,
+   "operacje_ok": 2,
+   "operacje_blad": 10,
+   "nowele_z_ocr": [
+    "DU/2026/779",
+    "DU/2026/1079",
+    "DU/2026/846",
+    "DU/2026/1287",
+    "DU/2026/1371",
+    "DU/2026/1347",
+    "DU/2026/1556"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 7
+    "brak_polecen_dla_aktu": 1,
+    "polecenie_nierozpoznane": 4,
+    "cel_nie_znaleziony": 4,
+    "cel_nieczytelny": 1
    }
   },
   {
@@ -1330,12 +1465,15 @@
     "DU/2026/815"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
+   "operacje_ok": 1,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/815"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -1364,12 +1502,18 @@
     "DU/2026/319"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
+   "operacje_ok": 4,
    "operacje_blad": 3,
+   "nowele_z_ocr": [
+    "DU/2025/1019",
+    "DU/2026/203",
+    "DU/2026/319"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 3
+    "brak_polecen_dla_aktu": 1,
+    "polecenie_nierozpoznane": 2
    }
   },
   {
@@ -1410,12 +1554,16 @@
     "DU/2026/1542",
     "DU/2026/1605"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_ok": 3,
+   "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/318",
+    "DU/2026/815"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -1455,13 +1603,13 @@
     "DU/2026/912"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 1,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/912"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/1991/494",
@@ -1525,12 +1673,21 @@
     "DU/2026/1585",
     "DU/2026/1586"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 5,
+   "operacje_ok": 13,
+   "operacje_blad": 10,
+   "nowele_z_ocr": [
+    "DU/2026/779",
+    "DU/2026/912",
+    "DU/2026/846",
+    "DU/2026/1287",
+    "DU/2026/1371"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 5
+    "cel_nie_znaleziony": 7,
+    "polecenie_nierozpoznane": 2,
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -1555,13 +1712,13 @@
    "nowele_przyszle": [
     "DU/2026/1123"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 2,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/1556"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/1993/29",
@@ -1587,15 +1744,20 @@
     "DU/2026/1296"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 7,
+   "operacje_ok": 11,
    "operacje_blad": 5,
+   "nowele_z_ocr": [
+    "DU/2026/1003",
+    "DU/2026/1296"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
     "brak_polecen_dla_aktu": 1,
     "konstrukcja_nieobslugiwana": 1,
     "cel_nie_znaleziony": 1,
-    "brak_tekstu_noweli": 2
+    "nowy_cel_nieczytelny": 1,
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -1694,11 +1856,16 @@
    ],
    "nowele_przyszle": [],
    "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_blad": 4,
+   "nowele_z_ocr": [
+    "DU/2026/1296",
+    "DU/2026/1477"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "nowy_cel_nieczytelny": 2,
+    "cel_nieczytelny": 2
    }
   },
   {
@@ -1709,12 +1876,15 @@
    "nowele_przyszle": [
     "DU/2026/1123"
    ],
-   "operacje_ok": 0,
+   "operacje_ok": 1,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/25"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -1742,12 +1912,20 @@
     "DU/2026/1347"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 4,
+   "operacje_ok": 5,
+   "operacje_blad": 5,
+   "nowele_z_ocr": [
+    "DU/2026/605",
+    "DU/2026/646",
+    "DU/2026/1161",
+    "DU/2026/1347"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 4
+    "polecenie_nierozpoznane": 2,
+    "konstrukcja_nieobslugiwana": 2,
+    "cel_nie_znaleziony": 1
    }
   },
   {
@@ -1781,12 +1959,17 @@
    "nowele_przyszle": [
     "DU/2026/1206"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_ok": 1,
+   "operacje_blad": 3,
+   "nowele_z_ocr": [
+    "DU/2026/640",
+    "DU/2026/644"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "konstrukcja_nieobslugiwana": 2,
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -1795,13 +1978,13 @@
     "DU/2025/1173"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 1,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2025/1173"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/1994/627",
@@ -1811,12 +1994,16 @@
    "nowele_przyszle": [
     "DU/2026/1604"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 3,
+   "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/635"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1,
+    "cytat_z_tekstem_bez_etykiety": 1
    }
   },
   {
@@ -1853,12 +2040,17 @@
    "nowele_przyszle": [
     "DU/2026/875"
    ],
-   "operacje_ok": 0,
+   "operacje_ok": 6,
    "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/781",
+    "DU/2026/1155"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "brak_polecen_dla_aktu": 1,
+    "cel_nie_znaleziony": 1
    }
   },
   {
@@ -2022,12 +2214,16 @@
     "DU/2025/1795"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 7,
+   "operacje_blad": 3,
+   "nowele_z_ocr": [
+    "DU/2025/1795"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 2,
+    "wyrazy_nie_znalezione": 1
    }
   },
   {
@@ -2097,12 +2293,17 @@
    "nowele_przyszle": [
     "DU/2026/1646"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 1,
+   "operacje_blad": 7,
+   "nowele_z_ocr": [
+    "DU/2026/1281"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1,
+    "cel_nieczytelny": 1,
+    "konstrukcja_nieobslugiwana": 5
    }
   },
   {
@@ -2111,12 +2312,16 @@
     "DU/2026/160"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 8,
+   "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/160"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "nowy_cel_nieczytelny": 1,
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -2152,12 +2357,15 @@
     "DU/2026/912"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
+   "operacje_ok": 2,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/912"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -2245,12 +2453,19 @@
     "DU/2026/791"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_ok": 18,
+   "operacje_blad": 5,
+   "nowele_z_ocr": [
+    "DU/2026/203",
+    "DU/2026/791"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "polecenie_nierozpoznane": 1,
+    "konstrukcja_nieobslugiwana": 2,
+    "nowy_cel_nieczytelny": 1,
+    "cytat_z_tekstem_bez_etykiety": 1
    }
   },
   {
@@ -2316,12 +2531,24 @@
     "DU/2026/1347"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 5,
+   "operacje_ok": 146,
+   "operacje_blad": 67,
+   "nowele_z_ocr": [
+    "DU/2026/516",
+    "DU/2026/607",
+    "DU/2026/900",
+    "DU/2026/1348",
+    "DU/2026/1347"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 5
+    "polecenie_nierozpoznane": 14,
+    "nowy_cel_nieczytelny": 13,
+    "konstrukcja_nieobslugiwana": 16,
+    "cel_nieczytelny": 6,
+    "cytat_z_tekstem_bez_etykiety": 7,
+    "cel_nie_znaleziony": 11
    }
   },
   {
@@ -2335,10 +2562,15 @@
    ],
    "operacje_ok": 0,
    "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/680",
+    "DU/2026/635"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "polecenie_nierozpoznane": 1,
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -2362,12 +2594,24 @@
     "DU/2026/1466"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 5,
+   "operacje_ok": 8,
+   "operacje_blad": 23,
+   "nowele_z_ocr": [
+    "DU/2025/1818",
+    "DU/2025/1872",
+    "DU/2026/902",
+    "DU/2026/988",
+    "DU/2026/1466"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 5
+    "cel_nie_znaleziony": 16,
+    "wiele_celow_niezgodne_z_cytatem": 2,
+    "polecenie_nierozpoznane": 2,
+    "nowy_cel_nieczytelny": 1,
+    "konstrukcja_nieobslugiwana": 1,
+    "cel_nieczytelny": 1
    }
   },
   {
@@ -2381,12 +2625,19 @@
    "nowele_przyszle": [
     "DU/2026/1600"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 4,
+   "operacje_ok": 3,
+   "operacje_blad": 8,
+   "nowele_z_ocr": [
+    "DU/2026/638",
+    "DU/2026/760",
+    "DU/2026/882",
+    "DU/2026/901"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 4
+    "cel_nie_znaleziony": 7,
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -2445,12 +2696,43 @@
     "DU/2026/1073",
     "DU/2026/1646"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 9,
+   "operacje_ok": 22,
+   "operacje_blad": 82,
+   "nowele_z_ocr": [
+    "DU/2025/820",
+    "DU/2025/1006",
+    "DU/2025/1872",
+    "DU/2025/1676",
+    "DU/2026/180",
+    "DU/2026/982",
+    "DU/2025/1734",
+    "DU/2025/1843",
+    "DU/2026/1466"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 9
+    "konstrukcja_nieobslugiwana": 9,
+    "polecenie_nierozpoznane": 8,
+    "nowy_cel_nieczytelny": 2,
+    "cel_nie_znaleziony": 59,
+    "cel_nieczytelny": 3,
+    "wiele_celow_niezgodne_z_cytatem": 1
+   }
+  },
+  {
+   "akt": "DU/1997/650",
+   "nowele": [
+    "DU/2005/1365",
+    "DU/2009/1710"
+   ],
+   "nowele_przyszle": [],
+   "operacje_ok": 2,
+   "operacje_blad": 1,
+   "czy_aktualny": false,
+   "przyczyna": "nakladka_czesciowa",
+   "przyczyny_bledow": {
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -2476,12 +2758,17 @@
     "DU/2026/1003"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 3,
+   "operacje_ok": 8,
+   "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/160",
+    "DU/2026/177",
+    "DU/2026/1003"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 3
+    "wyrazy_nie_znalezione": 1
    }
   },
   {
@@ -2518,12 +2805,18 @@
     "DU/2026/815"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 14,
+   "operacje_blad": 5,
+   "nowele_z_ocr": [
+    "DU/2026/815"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "nowy_cel_nieczytelny": 1,
+    "cel_nieczytelny": 1,
+    "konstrukcja_nieobslugiwana": 1,
+    "cel_nie_znaleziony": 2
    }
   },
   {
@@ -2535,13 +2828,13 @@
     "DU/2026/875",
     "DU/2026/1542"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 1,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/912"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/1997/752",
@@ -2580,11 +2873,16 @@
     "DU/2026/1102"
    ],
    "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_blad": 3,
+   "nowele_z_ocr": [
+    "DU/2026/1556"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "cel_nieczytelny": 1,
+    "nowy_cel_nieczytelny": 1,
+    "cytat_z_tekstem_bez_etykiety": 1
    }
   },
   {
@@ -2618,12 +2916,22 @@
     "DU/2026/1206",
     "DU/2026/1542"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 3,
+   "operacje_ok": 25,
+   "operacje_blad": 122,
+   "nowele_z_ocr": [
+    "DU/2026/1154",
+    "DU/2026/825",
+    "DU/2026/846"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 3
+    "cel_nie_znaleziony": 89,
+    "wiele_celow_niezgodne_z_cytatem": 11,
+    "konstrukcja_nieobslugiwana": 16,
+    "polecenie_nierozpoznane": 3,
+    "cel_nieczytelny": 2,
+    "cytat_z_tekstem_bez_etykiety": 1
    }
   },
   {
@@ -2645,12 +2953,15 @@
    "nowele_przyszle": [
     "DU/2026/1098"
    ],
-   "operacje_ok": 0,
+   "operacje_ok": 1,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/340"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -2666,12 +2977,23 @@
     "DU/2026/644",
     "DU/2026/1604"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 4,
+   "operacje_ok": 131,
+   "operacje_blad": 32,
+   "nowele_z_ocr": [
+    "DU/2026/331",
+    "DU/2026/340",
+    "DU/2026/1206",
+    "DU/2026/846"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 4
+    "polecenie_nierozpoznane": 4,
+    "konstrukcja_nieobslugiwana": 18,
+    "cel_nieczytelny": 4,
+    "nowy_cel_nieczytelny": 1,
+    "cytat_z_tekstem_bez_etykiety": 4,
+    "wyrazy_nie_znalezione": 1
    }
   },
   {
@@ -2722,12 +3044,16 @@
     "DU/2026/912"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_ok": 3,
+   "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/252",
+    "DU/2026/912"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -2792,12 +3118,23 @@
     "DU/2026/507",
     "DU/2026/1605"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 5,
+   "operacje_ok": 5,
+   "operacje_blad": 9,
+   "nowele_z_ocr": [
+    "DU/2026/252",
+    "DU/2026/426",
+    "DU/2026/734",
+    "DU/2026/473",
+    "DU/2026/1556"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 5
+    "konstrukcja_nieobslugiwana": 1,
+    "cel_nieczytelny": 1,
+    "polecenie_nierozpoznane": 4,
+    "nowy_cel_nieczytelny": 2,
+    "cytat_z_tekstem_bez_etykiety": 1
    }
   },
   {
@@ -2812,10 +3149,13 @@
    ],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/779"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "cel_nie_znaleziony": 1
    }
   },
   {
@@ -2853,12 +3193,16 @@
     "DU/2026/50"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 4,
+   "operacje_blad": 3,
+   "nowele_z_ocr": [
+    "DU/2026/50"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "nowy_cel_nieczytelny": 2,
+    "cel_nie_znaleziony": 1
    }
   },
   {
@@ -2886,10 +3230,13 @@
    ],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2025/1795"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "brak_zakresu_zmiany_wyrazow": 1
    }
   },
   {
@@ -2943,12 +3290,22 @@
    "nowele_przyszle": [
     "DU/2026/1509"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 4,
+   "operacje_ok": 3,
+   "operacje_blad": 17,
+   "nowele_z_ocr": [
+    "DU/2026/347",
+    "DU/2026/421",
+    "DU/2026/901",
+    "DU/2026/846"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 4
+    "nowy_cel_nieczytelny": 1,
+    "cel_nie_znaleziony": 10,
+    "polecenie_nierozpoznane": 2,
+    "wiele_celow_niezgodne_z_cytatem": 1,
+    "konstrukcja_nieobslugiwana": 3
    }
   },
   {
@@ -3056,12 +3413,22 @@
     "DU/2025/1235"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 4,
+   "operacje_ok": 55,
+   "operacje_blad": 11,
+   "nowele_z_ocr": [
+    "DU/2026/252",
+    "DU/2026/421",
+    "DU/2026/760",
+    "DU/2025/1235"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 4
+    "cel_nie_znaleziony": 1,
+    "konstrukcja_nieobslugiwana": 6,
+    "polecenie_nierozpoznane": 2,
+    "wiele_celow_niezgodne_z_cytatem": 1,
+    "cytat_z_tekstem_bez_etykiety": 1
    }
   },
   {
@@ -3086,10 +3453,13 @@
    "nowele_przyszle": [],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/912"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "brak_polecen_dla_aktu": 1
    }
   },
   {
@@ -3112,13 +3482,13 @@
     "DU/2026/1354"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 1,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/1354"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2000/1037",
@@ -3132,12 +3502,17 @@
     "DU/2026/644"
    ],
    "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_blad": 4,
+   "nowele_z_ocr": [
+    "DU/2026/1440"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
     "brak_polecen_dla_aktu": 1,
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1,
+    "cel_nieczytelny": 1,
+    "cel_nie_znaleziony": 1
    }
   },
   {
@@ -3215,12 +3590,16 @@
     "DU/2026/471"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 44,
+   "operacje_blad": 11,
+   "nowele_z_ocr": [
+    "DU/2026/471"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 8,
+    "polecenie_nierozpoznane": 3
    }
   },
   {
@@ -3265,13 +3644,13 @@
     "DU/2026/252"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 2,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/252"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2000/1323",
@@ -3308,12 +3687,17 @@
     "DU/2026/1097"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 2,
+   "operacje_blad": 6,
+   "nowele_z_ocr": [
+    "DU/2026/1097"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 3,
+    "polecenie_nierozpoznane": 1,
+    "cel_nie_znaleziony": 2
    }
   },
   {
@@ -3322,13 +3706,13 @@
     "DU/2026/1161"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 9,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/1161"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2001/44",
@@ -3336,12 +3720,19 @@
     "DU/2026/1154"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 7,
+   "operacje_blad": 21,
+   "nowele_z_ocr": [
+    "DU/2026/1154"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 8,
+    "konstrukcja_nieobslugiwana": 3,
+    "wiele_celow_niezgodne_z_cytatem": 1,
+    "cel_nieczytelny": 7,
+    "cel_nie_znaleziony": 2
    }
   },
   {
@@ -3394,12 +3785,16 @@
     "DU/2026/1154"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 2,
+   "operacje_blad": 3,
+   "nowele_z_ocr": [
+    "DU/2026/1154"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1,
+    "cel_nie_znaleziony": 2
    }
   },
   {
@@ -3409,11 +3804,15 @@
    ],
    "nowele_przyszle": [],
    "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/1296"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "nowy_cel_nieczytelny": 1,
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -3422,13 +3821,13 @@
     "DU/2026/846"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 1,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/846"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2001/627",
@@ -3449,12 +3848,29 @@
     "DU/2026/1604",
     "DU/2026/1632"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 10,
+   "operacje_ok": 6,
+   "operacje_blad": 14,
+   "nowele_z_ocr": [
+    "DU/2025/1080",
+    "DU/2025/1812",
+    "DU/2025/1863",
+    "DU/2026/426",
+    "DU/2026/605",
+    "DU/2026/607",
+    "DU/2026/635",
+    "DU/2026/982",
+    "DU/2026/912",
+    "DU/2026/1157"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 10
+    "brak_polecen_dla_aktu": 1,
+    "cel_nie_znaleziony": 1,
+    "polecenie_nierozpoznane": 7,
+    "konstrukcja_nieobslugiwana": 3,
+    "wyrazy_nie_znalezione": 1,
+    "cel_nieczytelny": 1
    }
   },
   {
@@ -3499,12 +3915,18 @@
     "DU/2026/605"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 38,
+   "operacje_blad": 7,
+   "nowele_z_ocr": [
+    "DU/2026/605"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "cel_nieczytelny": 2,
+    "konstrukcja_nieobslugiwana": 2,
+    "polecenie_nierozpoznane": 1,
+    "nowy_cel_nieczytelny": 2
    }
   },
   {
@@ -3528,12 +3950,15 @@
     "DU/2026/187"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
+   "operacje_ok": 1,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/187"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -3609,13 +4034,24 @@
     "DU/2026/1123",
     "DU/2026/1621"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 7,
+   "operacje_ok": 3,
+   "operacje_blad": 9,
+   "nowele_z_ocr": [
+    "DU/2025/526",
+    "DU/2025/820",
+    "DU/2025/1609",
+    "DU/2025/1172",
+    "DU/2025/1178",
+    "DU/2026/370"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "cel_nie_znaleziony": 1,
-    "brak_tekstu_noweli": 6
+    "cel_nie_znaleziony": 4,
+    "brak_polecen_dla_aktu": 1,
+    "konstrukcja_nieobslugiwana": 1,
+    "polecenie_nierozpoznane": 2,
+    "nowy_cel_nieczytelny": 1
    }
   },
   {
@@ -3624,13 +4060,13 @@
     "DU/2026/794"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 9,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/794"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2001/1084",
@@ -3696,10 +4132,13 @@
    "nowele_przyszle": [],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2025/1844"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "cel_nie_znaleziony": 1
    }
   },
   {
@@ -3724,12 +4163,16 @@
    "nowele_przyszle": [
     "DU/2026/1206"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 5,
+   "operacje_blad": 3,
+   "nowele_z_ocr": [
+    "DU/2026/340"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 2,
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -3739,12 +4182,17 @@
     "DU/2026/1281"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_ok": 2,
+   "operacje_blad": 3,
+   "nowele_z_ocr": [
+    "DU/2026/815",
+    "DU/2026/1281"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "cel_nie_znaleziony": 2,
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -3758,12 +4206,21 @@
    "nowele_przyszle": [
     "DU/2026/875"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 4,
+   "operacje_ok": 2,
+   "operacje_blad": 11,
+   "nowele_z_ocr": [
+    "DU/2025/1843",
+    "DU/2025/1676",
+    "DU/2025/1795",
+    "DU/2026/982"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 4
+    "cel_nie_znaleziony": 6,
+    "nowy_cel_nieczytelny": 1,
+    "polecenie_nierozpoznane": 2,
+    "cel_nieczytelny": 2
    }
   },
   {
@@ -3775,12 +4232,22 @@
     "DU/2026/1518"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 4,
+   "operacje_ok": 13,
+   "operacje_blad": 5,
+   "nowele_z_ocr": [
+    "DU/2026/791",
+    "DU/2026/1004",
+    "DU/2026/1079",
+    "DU/2026/1518"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 4
+    "nowy_cel_nieczytelny": 1,
+    "polecenie_nierozpoznane": 1,
+    "konstrukcja_nieobslugiwana": 1,
+    "cytat_z_tekstem_bez_etykiety": 1,
+    "cel_nieczytelny": 1
    }
   },
   {
@@ -3806,13 +4273,13 @@
     "DU/2026/1004"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 1,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/1004"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2001/1623",
@@ -4004,10 +4471,15 @@
    ],
    "operacje_ok": 0,
    "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/1003",
+    "DU/2026/1281"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "konstrukcja_nieobslugiwana": 1,
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -4045,13 +4517,13 @@
     "DU/2026/1290"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 1,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/1290"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2002/1102",
@@ -4100,12 +4572,19 @@
     "DU/2026/1296"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 9,
+   "operacje_blad": 7,
+   "nowele_z_ocr": [
+    "DU/2026/1296"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 3,
+    "nowy_cel_nieczytelny": 1,
+    "cel_nieczytelny": 1,
+    "oznaczenie_nieobslugiwane": 1,
+    "cel_nie_znaleziony": 1
    }
   },
   {
@@ -4115,11 +4594,14 @@
    ],
    "nowele_przyszle": [],
    "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/846"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "cel_nie_znaleziony": 2
    }
   },
   {
@@ -4143,11 +4625,14 @@
    ],
    "nowele_przyszle": [],
    "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2025/1826"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 2
    }
   },
   {
@@ -4156,13 +4641,13 @@
     "DU/2026/516"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 2,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/516"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2002/1673",
@@ -4265,10 +4750,13 @@
    "nowele_przyszle": [],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/635"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -4361,12 +4849,21 @@
     "DU/2026/864"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 3,
+   "operacje_ok": 30,
+   "operacje_blad": 12,
+   "nowele_z_ocr": [
+    "DU/2026/781",
+    "DU/2026/912",
+    "DU/2026/864"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 3
+    "konstrukcja_nieobslugiwana": 6,
+    "cel_nieczytelny": 3,
+    "nowy_cel_nieczytelny": 1,
+    "cytat_z_tekstem_bez_etykiety": 1,
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -4394,12 +4891,19 @@
    "nowele_przyszle": [
     "DU/2026/1604"
    ],
-   "operacje_ok": 0,
+   "operacje_ok": 8,
    "operacje_blad": 3,
+   "nowele_z_ocr": [
+    "DU/2026/41",
+    "DU/2026/815",
+    "DU/2026/912"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 3
+    "nowy_cel_nieczytelny": 1,
+    "cytat_z_tekstem_bez_etykiety": 1,
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -4408,12 +4912,18 @@
     "DU/2026/1040"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 22,
+   "operacje_blad": 6,
+   "nowele_z_ocr": [
+    "DU/2026/1040"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 3,
+    "brak_zakresu_zmiany_wyrazow": 1,
+    "cel_nieczytelny": 1,
+    "cel_nie_znaleziony": 1
    }
   },
   {
@@ -4465,12 +4975,15 @@
     "DU/2025/1709"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
+   "operacje_ok": 5,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2025/1709"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -4527,12 +5040,20 @@
     "DU/2024/1907",
     "DU/2026/875"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 3,
+   "operacje_ok": 39,
+   "operacje_blad": 9,
+   "nowele_z_ocr": [
+    "DU/2025/1168",
+    "DU/2026/483",
+    "DU/2025/1673"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 3
+    "konstrukcja_nieobslugiwana": 3,
+    "cytat_z_tekstem_bez_etykiety": 1,
+    "polecenie_nierozpoznane": 1,
+    "cel_nie_znaleziony": 4
    }
   },
   {
@@ -4638,12 +5159,18 @@
     "DU/2026/1154"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 9,
+   "operacje_blad": 13,
+   "nowele_z_ocr": [
+    "DU/2026/1154"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 2,
+    "polecenie_nierozpoznane": 8,
+    "cel_nieczytelny": 2,
+    "cel_nie_znaleziony": 1
    }
   },
   {
@@ -4706,12 +5233,16 @@
     "DU/2025/1795"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 53,
+   "operacje_blad": 8,
+   "nowele_z_ocr": [
+    "DU/2025/1795"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 6,
+    "cel_nieczytelny": 2
    }
   },
   {
@@ -4724,12 +5255,19 @@
     "DU/2026/1270",
     "DU/2026/1509"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_ok": 20,
+   "operacje_blad": 8,
+   "nowele_z_ocr": [
+    "DU/2026/1446",
+    "DU/2026/1556"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "cel_nieczytelny": 1,
+    "polecenie_nierozpoznane": 1,
+    "konstrukcja_nieobslugiwana": 5,
+    "brak_polecen_dla_aktu": 1
    }
   },
   {
@@ -4739,12 +5277,18 @@
     "DU/2026/986"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_ok": 9,
+   "operacje_blad": 4,
+   "nowele_z_ocr": [
+    "DU/2026/974",
+    "DU/2026/986"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "wiele_celow_niezgodne_z_cytatem": 1,
+    "polecenie_nierozpoznane": 1,
+    "cytat_z_tekstem_bez_etykiety": 2
    }
   },
   {
@@ -4769,10 +5313,13 @@
    "nowele_przyszle": [],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2025/1795"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "brak_polecen_dla_aktu": 1
    }
   },
   {
@@ -4798,12 +5345,19 @@
     "DU/2026/1556"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 4,
+   "operacje_ok": 11,
+   "operacje_blad": 3,
+   "nowele_z_ocr": [
+    "DU/2026/426",
+    "DU/2026/737",
+    "DU/2026/912",
+    "DU/2026/1556"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 4
+    "konstrukcja_nieobslugiwana": 2,
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -4884,12 +5438,20 @@
     "DU/2026/1074",
     "DU/2026/1098"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 4,
+   "operacje_ok": 20,
+   "operacje_blad": 6,
+   "nowele_z_ocr": [
+    "DU/2026/484",
+    "DU/2026/644",
+    "DU/2026/1206",
+    "DU/2026/846"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 4
+    "polecenie_nierozpoznane": 4,
+    "konstrukcja_nieobslugiwana": 1,
+    "cel_nie_znaleziony": 1
    }
   },
   {
@@ -4940,12 +5502,26 @@
     "DU/2026/1542",
     "DU/2026/1618"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 8,
+   "operacje_ok": 12,
+   "operacje_blad": 20,
+   "nowele_z_ocr": [
+    "DU/2025/1537",
+    "DU/2025/1739",
+    "DU/2026/203",
+    "DU/2026/791",
+    "DU/2026/972",
+    "DU/2026/986",
+    "DU/2026/1007",
+    "DU/2026/1556"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 8
+    "cytat_z_tekstem_bez_etykiety": 1,
+    "cel_nie_znaleziony": 8,
+    "polecenie_nierozpoznane": 9,
+    "nowy_cel_nieczytelny": 1,
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -5159,12 +5735,16 @@
     "DU/2026/965"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 11,
+   "operacje_blad": 7,
+   "nowele_z_ocr": [
+    "DU/2026/965"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "nowy_cel_nieczytelny": 1,
+    "cel_nie_znaleziony": 6
    }
   },
   {
@@ -5204,12 +5784,17 @@
    "nowele_przyszle": [
     "DU/2026/346"
    ],
-   "operacje_ok": 0,
+   "operacje_ok": 4,
    "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/473",
+    "DU/2026/1003"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "polecenie_nierozpoznane": 1,
+    "cytat_z_tekstem_bez_etykiety": 1
    }
   },
   {
@@ -5246,12 +5831,18 @@
     "DU/2026/1004"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 22,
+   "operacje_blad": 6,
+   "nowele_z_ocr": [
+    "DU/2026/1004"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 2,
+    "polecenie_nierozpoznane": 1,
+    "cel_nieczytelny": 1,
+    "cytat_z_tekstem_bez_etykiety": 2
    }
   },
   {
@@ -5260,12 +5851,16 @@
     "DU/2026/160"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 2,
+   "operacje_blad": 3,
+   "nowele_z_ocr": [
+    "DU/2026/160"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 2,
+    "cel_nie_znaleziony": 1
    }
   },
   {
@@ -5280,13 +5875,21 @@
    "nowele_przyszle": [
     "DU/2026/644"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 5,
+   "operacje_ok": 11,
+   "operacje_blad": 8,
+   "nowele_z_ocr": [
+    "DU/2025/146",
+    "DU/2025/1069",
+    "DU/2026/340",
+    "DU/2026/1206"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_polecen_dla_aktu": 1,
-    "brak_tekstu_noweli": 4
+    "brak_polecen_dla_aktu": 2,
+    "konstrukcja_nieobslugiwana": 3,
+    "cel_nie_znaleziony": 2,
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -5311,14 +5914,30 @@
     "DU/2026/1074",
     "DU/2026/1098"
    ],
-   "operacje_ok": 2,
-   "operacje_blad": 16,
+   "operacje_ok": 12,
+   "operacje_blad": 19,
+   "nowele_z_ocr": [
+    "DU/2025/146",
+    "DU/2025/820",
+    "DU/2025/923",
+    "DU/2025/1069",
+    "DU/2025/1014",
+    "DU/2025/1216",
+    "DU/2025/1556",
+    "DU/2026/340",
+    "DU/2026/484",
+    "DU/2026/644",
+    "DU/2026/1206",
+    "DU/2026/846"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "konstrukcja_nieobslugiwana": 2,
-    "cel_nie_znaleziony": 2,
-    "brak_tekstu_noweli": 12
+    "konstrukcja_nieobslugiwana": 5,
+    "cel_nie_znaleziony": 3,
+    "polecenie_nierozpoznane": 8,
+    "brak_polecen_dla_aktu": 1,
+    "cel_nieczytelny": 2
    }
   },
   {
@@ -5332,12 +5951,18 @@
     "DU/2026/1074",
     "DU/2026/1206"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_ok": 3,
+   "operacje_blad": 6,
+   "nowele_z_ocr": [
+    "DU/2026/644",
+    "DU/2026/1034"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "konstrukcja_nieobslugiwana": 3,
+    "polecenie_nierozpoznane": 2,
+    "cytat_z_tekstem_bez_etykiety": 1
    }
   },
   {
@@ -5348,12 +5973,16 @@
    "nowele_przyszle": [
     "DU/2026/1604"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 4,
+   "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/635"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1,
+    "cytat_z_tekstem_bez_etykiety": 1
    }
   },
   {
@@ -5390,12 +6019,15 @@
     "DU/2026/1340"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
+   "operacje_ok": 2,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/1340"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -5404,12 +6036,15 @@
     "DU/2026/986"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
+   "operacje_ok": 1,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/986"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -5421,12 +6056,16 @@
    "nowele_przyszle": [
     "DU/2026/1123"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_ok": 3,
+   "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2025/718",
+    "DU/2026/1281"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -5437,10 +6076,13 @@
    "nowele_przyszle": [],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/1281"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "brak_polecen_dla_aktu": 1
    }
   },
   {
@@ -5452,12 +6094,18 @@
    "nowele_przyszle": [
     "DU/2026/1123"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_ok": 10,
+   "operacje_blad": 7,
+   "nowele_z_ocr": [
+    "DU/2025/1366",
+    "DU/2025/718"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "konstrukcja_nieobslugiwana": 1,
+    "nowy_cel_nieczytelny": 3,
+    "cel_nieczytelny": 3
    }
   },
   {
@@ -5483,12 +6131,17 @@
    "nowele_przyszle": [
     "DU/2026/1098"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_ok": 19,
+   "operacje_blad": 3,
+   "nowele_z_ocr": [
+    "DU/2026/1206",
+    "DU/2026/1003"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "polecenie_nierozpoznane": 2,
+    "cel_nieczytelny": 1
    }
   },
   {
@@ -5523,12 +6176,19 @@
     "DU/2026/607"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 13,
+   "operacje_blad": 13,
+   "nowele_z_ocr": [
+    "DU/2026/607"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "cel_nieczytelny": 1,
+    "polecenie_nierozpoznane": 3,
+    "nowy_cel_nieczytelny": 2,
+    "konstrukcja_nieobslugiwana": 1,
+    "cel_nie_znaleziony": 6
    }
   },
   {
@@ -5537,12 +6197,18 @@
     "DU/2026/1079"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 28,
+   "operacje_blad": 6,
+   "nowele_z_ocr": [
+    "DU/2026/1079"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 2,
+    "brak_zakresu_zmiany_wyrazow": 1,
+    "cel_nieczytelny": 1,
+    "cytat_z_tekstem_bez_etykiety": 2
    }
   },
   {
@@ -5551,13 +6217,10 @@
     "DU/2022/1561"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "cel_nie_znaleziony": 1
-   }
+   "operacje_ok": 1,
+   "operacje_blad": 0,
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2006/1541",
@@ -5586,12 +6249,22 @@
     "DU/2026/875",
     "DU/2026/1206"
    ],
-   "operacje_ok": 0,
+   "operacje_ok": 4,
    "operacje_blad": 5,
+   "nowele_z_ocr": [
+    "DU/2025/1847",
+    "DU/2025/1795",
+    "DU/2026/912",
+    "DU/2026/846",
+    "DU/2026/1556"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 5
+    "nowy_cel_nieczytelny": 1,
+    "brak_polecen_dla_aktu": 1,
+    "polecenie_nierozpoznane": 2,
+    "cytat_z_tekstem_bez_etykiety": 1
    }
   },
   {
@@ -5602,12 +6275,18 @@
    "nowele_przyszle": [
     "DU/2026/1542"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 10,
+   "operacje_blad": 8,
+   "nowele_z_ocr": [
+    "DU/2025/1846"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 3,
+    "cel_nieczytelny": 1,
+    "cel_nie_znaleziony": 3,
+    "oznaczenie_nieobslugiwane": 1
    }
   },
   {
@@ -5670,6 +6349,24 @@
    ],
    "nowele_przyszle": [],
    "operacje_ok": 0,
+   "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/986"
+   ],
+   "czy_aktualny": false,
+   "przyczyna": "nakladka_czesciowa",
+   "przyczyny_bledow": {
+    "polecenie_nierozpoznane": 1,
+    "wyrazy_nie_znalezione": 1
+   }
+  },
+  {
+   "akt": "DU/2007/49",
+   "nowele": [
+    "DU/2008/797"
+   ],
+   "nowele_przyszle": [],
+   "operacje_ok": 0,
    "operacje_blad": 1,
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
@@ -5708,12 +6405,15 @@
     "DU/2026/1296"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
+   "operacje_ok": 2,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/1296"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "nowy_cel_nieczytelny": 1
    }
   },
   {
@@ -5724,10 +6424,13 @@
    "nowele_przyszle": [],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/900"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -5741,12 +6444,26 @@
     "DU/2026/473"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 6,
+   "operacje_ok": 52,
+   "operacje_blad": 18,
+   "nowele_z_ocr": [
+    "DU/2025/321",
+    "DU/2025/368",
+    "DU/2025/620",
+    "DU/2025/769",
+    "DU/2026/160",
+    "DU/2026/473"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 6
+    "cel_nie_znaleziony": 6,
+    "polecenie_nierozpoznane": 4,
+    "konstrukcja_nieobslugiwana": 3,
+    "cytat_z_tekstem_bez_etykiety": 2,
+    "nowy_cel_nieczytelny": 1,
+    "wiele_celow_niezgodne_z_cytatem": 1,
+    "oznaczenie_nieobslugiwane": 1
    }
   },
   {
@@ -5757,12 +6474,17 @@
    "nowele_przyszle": [
     "DU/2026/1206"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 29,
+   "operacje_blad": 10,
+   "nowele_z_ocr": [
+    "DU/2026/815"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 8,
+    "polecenie_nierozpoznane": 1,
+    "cytat_z_tekstem_bez_etykiety": 1
    }
   },
   {
@@ -5812,10 +6534,13 @@
    "nowele_przyszle": [],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2025/1795"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "brak_polecen_dla_aktu": 1
    }
   },
   {
@@ -5835,13 +6560,13 @@
     "DU/2026/160"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 1,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/160"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2007/1238",
@@ -5899,12 +6624,16 @@
     "DU/2026/815"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 1,
+   "operacje_blad": 5,
+   "nowele_z_ocr": [
+    "DU/2026/815"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1,
+    "cel_nie_znaleziony": 4
    }
   },
   {
@@ -5916,12 +6645,17 @@
    "nowele_przyszle": [
     "DU/2026/875"
    ],
-   "operacje_ok": 0,
+   "operacje_ok": 1,
    "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/1097",
+    "DU/2026/1157"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "polecenie_nierozpoznane": 1,
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -5946,12 +6680,17 @@
     "DU/2026/1591",
     "DU/2026/1618"
    ],
-   "operacje_ok": 0,
+   "operacje_ok": 2,
    "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/92",
+    "DU/2026/791"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "brak_polecen_dla_aktu": 1,
+    "nowy_cel_nieczytelny": 1
    }
   },
   {
@@ -5965,12 +6704,20 @@
     "DU/2026/1206",
     "DU/2026/1540"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 3,
+   "operacje_ok": 11,
+   "operacje_blad": 10,
+   "nowele_z_ocr": [
+    "DU/2026/414",
+    "DU/2026/846",
+    "DU/2026/1398"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 3
+    "wiele_celow_niezgodne_z_cytatem": 1,
+    "polecenie_nierozpoznane": 5,
+    "konstrukcja_nieobslugiwana": 1,
+    "cel_nie_znaleziony": 3
    }
   },
   {
@@ -5979,12 +6726,15 @@
     "DU/2026/426"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
+   "operacje_ok": 1,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/426"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -6009,13 +6759,18 @@
     "DU/2026/444"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 3,
+   "operacje_ok": 2,
+   "operacje_blad": 4,
+   "nowele_z_ocr": [
+    "DU/2026/370",
+    "DU/2026/444"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_polecen_dla_aktu": 1,
-    "brak_tekstu_noweli": 2
+    "brak_polecen_dla_aktu": 2,
+    "cel_nieczytelny": 1,
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -6026,12 +6781,16 @@
    "nowele_przyszle": [
     "DU/2026/26"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 3,
+   "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/791"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "nowy_cel_nieczytelny": 1,
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -6089,10 +6848,13 @@
    "nowele_przyszle": [],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/1157"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -6122,12 +6884,24 @@
    "nowele_przyszle": [
     "DU/2026/1590"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 6,
+   "operacje_ok": 107,
+   "operacje_blad": 17,
+   "nowele_z_ocr": [
+    "DU/2025/1844",
+    "DU/2025/1846",
+    "DU/2026/426",
+    "DU/2026/635",
+    "DU/2026/912",
+    "DU/2026/1556"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 6
+    "cel_nieczytelny": 4,
+    "cytat_z_tekstem_bez_etykiety": 2,
+    "konstrukcja_nieobslugiwana": 6,
+    "polecenie_nierozpoznane": 4,
+    "cel_nie_znaleziony": 1
    }
   },
   {
@@ -6164,10 +6938,13 @@
     "DU/2023/1234"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 2,
-   "operacje_blad": 0,
-   "czy_aktualny": true,
-   "przyczyna": null
+   "operacje_ok": 0,
+   "operacje_blad": 2,
+   "czy_aktualny": false,
+   "przyczyna": "nakladka_czesciowa",
+   "przyczyny_bledow": {
+    "cel_nie_znaleziony": 2
+   }
   },
   {
    "akt": "DU/2010/226",
@@ -6187,12 +6964,16 @@
     "DU/2026/815"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 15,
+   "operacje_blad": 6,
+   "nowele_z_ocr": [
+    "DU/2026/815"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1,
+    "cel_nie_znaleziony": 5
    }
   },
   {
@@ -6212,13 +6993,13 @@
     "DU/2026/815"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 1,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/815"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2010/857",
@@ -6226,12 +7007,15 @@
     "DU/2026/615"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
+   "operacje_ok": 16,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/615"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "brak_zakresu_zmiany_wyrazow": 1
    }
   },
   {
@@ -6240,13 +7024,13 @@
     "DU/2026/436"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 2,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/436"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2010/1131",
@@ -6307,12 +7091,27 @@
    "nowele_przyszle": [
     "DU/2026/187"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 5,
+   "operacje_ok": 69,
+   "operacje_blad": 35,
+   "nowele_z_ocr": [
+    "DU/2025/1676",
+    "DU/2026/180",
+    "DU/2025/1872",
+    "DU/2026/982",
+    "DU/2026/1466"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 5
+    "polecenie_nierozpoznane": 8,
+    "konstrukcja_nieobslugiwana": 9,
+    "cel_nieczytelny": 3,
+    "nowy_cel_nieczytelny": 2,
+    "wiele_celow_niezgodne_z_cytatem": 1,
+    "cel_nie_znaleziony": 6,
+    "interpunkcja_nie_zgadza_sie": 1,
+    "brak_polecen_dla_aktu": 1,
+    "wyrazy_nie_znalezione": 4
    }
   },
   {
@@ -6332,12 +7131,15 @@
     "DU/2026/1003"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
+   "operacje_ok": 1,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/1003"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "cel_nieczytelny": 1
    }
   },
   {
@@ -6348,13 +7150,13 @@
    "nowele_przyszle": [
     "DU/2026/1607"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 1,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/972"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2011/657",
@@ -6373,12 +7175,15 @@
     "DU/2026/791"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
+   "operacje_ok": 1,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/791"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "nowy_cel_nieczytelny": 1
    }
   },
   {
@@ -6398,12 +7203,16 @@
     "DU/2026/1097"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 25,
+   "operacje_blad": 6,
+   "nowele_z_ocr": [
+    "DU/2026/1097"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 5,
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -6439,13 +7248,13 @@
     "DU/2026/760"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 2,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/760"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2011/1385",
@@ -6458,12 +7267,17 @@
     "DU/2026/1123",
     "DU/2026/1605"
    ],
-   "operacje_ok": 0,
+   "operacje_ok": 1,
    "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2025/1847",
+    "DU/2026/1155"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "nowy_cel_nieczytelny": 1,
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -6514,13 +7328,13 @@
     "DU/2026/846"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 1,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/846"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2012/1068",
@@ -6528,13 +7342,13 @@
     "DU/2026/1079"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 4,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/1079"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2012/1512",
@@ -6542,12 +7356,17 @@
     "DU/2025/1709"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 9,
+   "operacje_blad": 3,
+   "nowele_z_ocr": [
+    "DU/2025/1709"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1,
+    "cel_nieczytelny": 1,
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -6570,14 +7389,19 @@
    ],
    "operacje_ok": 10,
    "operacje_blad": 14,
+   "nowele_z_ocr": [
+    "DU/2025/1812",
+    "DU/2026/174",
+    "DU/2026/815"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "cel_nieczytelny": 3,
+    "cel_nieczytelny": 5,
     "brak_cytatu": 1,
     "cel_nie_znaleziony": 5,
     "polecenie_nierozpoznane": 2,
-    "brak_tekstu_noweli": 3
+    "nowy_cel_nieczytelny": 1
    }
   },
   {
@@ -6587,12 +7411,17 @@
     "DU/2026/815"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_ok": 11,
+   "operacje_blad": 3,
+   "nowele_z_ocr": [
+    "DU/2026/737",
+    "DU/2026/815"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "polecenie_nierozpoznane": 2,
+    "nowy_cel_nieczytelny": 1
    }
   },
   {
@@ -6640,12 +7469,23 @@
    "nowele_przyszle": [
     "DU/2026/1646"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_ok": 90,
+   "operacje_blad": 28,
+   "nowele_z_ocr": [
+    "DU/2025/1794",
+    "DU/2026/203"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "polecenie_nierozpoznane": 11,
+    "nowy_cel_nieczytelny": 2,
+    "wiele_celow_niezgodne_z_cytatem": 1,
+    "brak_zakresu_zmiany_wyrazow": 2,
+    "konstrukcja_nieobslugiwana": 6,
+    "cel_nieczytelny": 1,
+    "cel_nie_znaleziony": 4,
+    "wyrazy_nie_znalezione": 1
    }
   },
   {
@@ -6690,12 +7530,17 @@
     "DU/2026/465"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 22,
+   "operacje_blad": 6,
+   "nowele_z_ocr": [
+    "DU/2026/465"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 3,
+    "polecenie_nierozpoznane": 1,
+    "cytat_z_tekstem_bez_etykiety": 2
    }
   },
   {
@@ -6715,13 +7560,13 @@
     "DU/2025/1795"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 1,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2025/1795"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2015/349",
@@ -6731,10 +7576,13 @@
    "nowele_przyszle": [],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/680"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "brak_polecen_dla_aktu": 1
    }
   },
   {
@@ -6743,12 +7591,17 @@
     "DU/2026/184"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 23,
+   "operacje_blad": 5,
+   "nowele_z_ocr": [
+    "DU/2026/184"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1,
+    "konstrukcja_nieobslugiwana": 2,
+    "cel_nie_znaleziony": 2
    }
   },
   {
@@ -6760,12 +7613,24 @@
     "DU/2026/1347"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 4,
+   "operacje_ok": 87,
+   "operacje_blad": 68,
+   "nowele_z_ocr": [
+    "DU/2026/516",
+    "DU/2026/900",
+    "DU/2026/912",
+    "DU/2026/1347"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 4
+    "polecenie_nierozpoznane": 13,
+    "cel_nieczytelny": 14,
+    "konstrukcja_nieobslugiwana": 12,
+    "nowy_cel_nieczytelny": 3,
+    "wiele_celow_niezgodne_z_cytatem": 1,
+    "cel_nie_znaleziony": 23,
+    "cytat_z_tekstem_bez_etykiety": 2
    }
   },
   {
@@ -6776,10 +7641,13 @@
    "nowele_przyszle": [],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2025/1863"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "brak_polecen_dla_aktu": 1
    }
   },
   {
@@ -6800,13 +7668,13 @@
     "DU/2026/815"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 1,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/815"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2015/1322",
@@ -6850,12 +7718,17 @@
    "nowele_przyszle": [
     "DU/2026/644"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 4,
+   "operacje_blad": 8,
+   "nowele_z_ocr": [
+    "DU/2026/1206"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1,
+    "polecenie_nierozpoznane": 6,
+    "cel_nie_znaleziony": 1
    }
   },
   {
@@ -6864,12 +7737,17 @@
     "DU/2026/1079"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 46,
+   "operacje_blad": 9,
+   "nowele_z_ocr": [
+    "DU/2026/1079"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1,
+    "nowy_cel_nieczytelny": 1,
+    "cel_nie_znaleziony": 7
    }
   },
   {
@@ -6880,10 +7758,13 @@
    "nowele_przyszle": [],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/1477"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -6905,11 +7786,15 @@
    ],
    "nowele_przyszle": [],
    "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_blad": 3,
+   "nowele_z_ocr": [
+    "DU/2026/912"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 2,
+    "nowy_cel_nieczytelny": 1
    }
   },
   {
@@ -6921,13 +7806,13 @@
     "DU/2026/176",
     "DU/2026/644"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 1,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/846"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2015/1916",
@@ -6935,13 +7820,13 @@
     "DU/2026/1004"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 1,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/1004"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2015/1925",
@@ -6953,10 +7838,13 @@
    ],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/635"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -6980,11 +7868,15 @@
     "DU/2026/1123"
    ],
    "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/1281"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1,
+    "cel_nie_znaleziony": 1
    }
   },
   {
@@ -7006,13 +7898,13 @@
    "nowele_przyszle": [
     "DU/2026/1542"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 3,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/317"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2016/862",
@@ -7022,12 +7914,15 @@
    "nowele_przyszle": [
     "DU/2026/187"
    ],
-   "operacje_ok": 0,
+   "operacje_ok": 2,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/421"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -7037,12 +7932,17 @@
     "DU/2026/1517"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
+   "operacje_ok": 11,
    "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/815",
+    "DU/2026/1517"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "polecenie_nierozpoznane": 1,
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -7053,12 +7953,17 @@
    "nowele_przyszle": [
     "DU/2026/644"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 1,
+   "operacje_blad": 4,
+   "nowele_z_ocr": [
+    "DU/2026/1206"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1,
+    "polecenie_nierozpoznane": 2,
+    "cel_nie_znaleziony": 1
    }
   },
   {
@@ -7067,12 +7972,16 @@
     "DU/2026/252"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 4,
+   "operacje_blad": 5,
+   "nowele_z_ocr": [
+    "DU/2026/252"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1,
+    "cel_nie_znaleziony": 4
    }
   },
   {
@@ -7102,12 +8011,23 @@
     "DU/2026/1509",
     "DU/2026/1542"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 7,
+   "operacje_ok": 9,
+   "operacje_blad": 8,
+   "nowele_z_ocr": [
+    "DU/2025/1423",
+    "DU/2025/1820",
+    "DU/2025/1863",
+    "DU/2026/415",
+    "DU/2026/483",
+    "DU/2026/846",
+    "DU/2026/1281"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 7
+    "polecenie_nierozpoznane": 5,
+    "cel_nie_znaleziony": 2,
+    "cel_nieczytelny": 1
    }
   },
   {
@@ -7139,12 +8059,17 @@
     "DU/2026/370"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_ok": 5,
+   "operacje_blad": 6,
+   "nowele_z_ocr": [
+    "DU/2025/1172",
+    "DU/2026/370"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "konstrukcja_nieobslugiwana": 5,
+    "cel_nieczytelny": 1
    }
   },
   {
@@ -7173,12 +8098,19 @@
     "DU/2026/1527",
     "DU/2026/1605"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 3,
+   "operacje_ok": 9,
+   "operacje_blad": 4,
+   "nowele_z_ocr": [
+    "DU/2026/982",
+    "DU/2026/904",
+    "DU/2026/1036"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 3
+    "polecenie_nierozpoznane": 2,
+    "cel_nieczytelny": 1,
+    "cytat_z_tekstem_bez_etykiety": 1
    }
   },
   {
@@ -7206,12 +8138,21 @@
    "nowele_przyszle": [
     "DU/2026/1206"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_ok": 66,
+   "operacje_blad": 16,
+   "nowele_z_ocr": [
+    "DU/2026/347",
+    "DU/2026/846"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "nowy_cel_nieczytelny": 1,
+    "polecenie_nierozpoznane": 2,
+    "konstrukcja_nieobslugiwana": 7,
+    "cel_nieczytelny": 4,
+    "cytat_z_tekstem_bez_etykiety": 1,
+    "interpunkcja_nie_zgadza_sie": 1
    }
   },
   {
@@ -7234,12 +8175,19 @@
     "DU/2026/912"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 41,
+   "operacje_blad": 11,
+   "nowele_z_ocr": [
+    "DU/2026/912"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 3,
+    "konstrukcja_nieobslugiwana": 2,
+    "nowy_cel_nieczytelny": 1,
+    "cel_nie_znaleziony": 4,
+    "oznaczenie_nieobslugiwane": 1
    }
   },
   {
@@ -7262,12 +8210,15 @@
     "DU/2026/644",
     "DU/2026/1206"
    ],
-   "operacje_ok": 0,
+   "operacje_ok": 2,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/640"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "wyrazy_nie_znalezione": 1
    }
   },
   {
@@ -7306,12 +8257,24 @@
     "DU/2026/1156",
     "DU/2026/1632"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 6,
+   "operacje_ok": 38,
+   "operacje_blad": 10,
+   "nowele_z_ocr": [
+    "DU/2025/1535",
+    "DU/2026/445",
+    "DU/2026/605",
+    "DU/2026/815",
+    "DU/2026/1033",
+    "DU/2026/1358"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 6
+    "brak_polecen_dla_aktu": 1,
+    "polecenie_nierozpoznane": 4,
+    "cytat_z_tekstem_bez_etykiety": 1,
+    "konstrukcja_nieobslugiwana": 3,
+    "nowy_cel_nieczytelny": 1
    }
   },
   {
@@ -7334,12 +8297,15 @@
     "DU/2026/791"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
+   "operacje_ok": 1,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/791"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "nowy_cel_nieczytelny": 1
    }
   },
   {
@@ -7350,10 +8316,13 @@
    "nowele_przyszle": [],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/1006"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "nowy_cel_nieczytelny": 1
    }
   },
   {
@@ -7408,12 +8377,27 @@
    "nowele_przyszle": [
     "DU/2026/1123"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 8,
+   "operacje_ok": 12,
+   "operacje_blad": 11,
+   "nowele_z_ocr": [
+    "DU/2025/179",
+    "DU/2025/1366",
+    "DU/2025/1823",
+    "DU/2025/718",
+    "DU/2026/646",
+    "DU/2026/821",
+    "DU/2026/815",
+    "DU/2026/1281"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 8
+    "nowy_cel_nieczytelny": 2,
+    "konstrukcja_nieobslugiwana": 2,
+    "cel_nieczytelny": 1,
+    "cytat_z_tekstem_bez_etykiety": 1,
+    "cel_nie_znaleziony": 1,
+    "polecenie_nierozpoznane": 4
    }
   },
   {
@@ -7440,12 +8424,18 @@
    "nowele_przyszle": [
     "DU/2026/1542"
    ],
-   "operacje_ok": 0,
+   "operacje_ok": 1,
    "operacje_blad": 3,
+   "nowele_z_ocr": [
+    "DU/2025/1826",
+    "DU/2025/1795",
+    "DU/2026/507"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 3
+    "polecenie_nierozpoznane": 1,
+    "konstrukcja_nieobslugiwana": 2
    }
   },
   {
@@ -7455,12 +8445,22 @@
     "DU/2026/507"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_ok": 121,
+   "operacje_blad": 25,
+   "nowele_z_ocr": [
+    "DU/2026/734",
+    "DU/2026/507"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "cel_nieczytelny": 2,
+    "konstrukcja_nieobslugiwana": 12,
+    "nowy_cel_nieczytelny": 1,
+    "polecenie_nierozpoznane": 1,
+    "cytat_z_tekstem_bez_etykiety": 2,
+    "cel_nie_znaleziony": 3,
+    "wyrazy_nie_znalezione": 4
    }
   },
   {
@@ -7474,10 +8474,13 @@
    ],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2025/1669"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "brak_polecen_dla_aktu": 1
    }
   },
   {
@@ -7488,12 +8491,15 @@
    "nowele_przyszle": [
     "DU/2026/1123"
    ],
-   "operacje_ok": 0,
+   "operacje_ok": 3,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2025/718"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "nowy_cel_nieczytelny": 1
    }
   },
   {
@@ -7504,13 +8510,15 @@
     "DU/2026/1003"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 3,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 3
-   }
+   "operacje_ok": 3,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/252",
+    "DU/2026/548",
+    "DU/2026/1003"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2018/1039",
@@ -7532,12 +8540,17 @@
    "nowele_przyszle": [
     "DU/2026/1542"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_ok": 35,
+   "operacje_blad": 4,
+   "nowele_z_ocr": [
+    "DU/2025/1531",
+    "DU/2026/1514"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "konstrukcja_nieobslugiwana": 1,
+    "polecenie_nierozpoznane": 3
    }
   },
   {
@@ -7600,12 +8613,24 @@
    "nowele_przyszle": [
     "DU/2026/1206"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 3,
+   "operacje_ok": 243,
+   "operacje_blad": 57,
+   "nowele_z_ocr": [
+    "DU/2026/252",
+    "DU/2026/815",
+    "DU/2026/1003"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 3
+    "konstrukcja_nieobslugiwana": 20,
+    "polecenie_nierozpoznane": 8,
+    "cel_nieczytelny": 13,
+    "nowy_cel_nieczytelny": 4,
+    "cytat_z_tekstem_bez_etykiety": 5,
+    "wyrazy_nie_znalezione": 4,
+    "interpunkcja_nie_zgadza_sie": 1,
+    "cel_nie_znaleziony": 2
    }
   },
   {
@@ -7625,12 +8650,17 @@
     "DU/2026/635"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 2,
+   "operacje_blad": 3,
+   "nowele_z_ocr": [
+    "DU/2026/635"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1,
+    "polecenie_nierozpoznane": 1,
+    "cytat_z_tekstem_bez_etykiety": 1
    }
   },
   {
@@ -7640,12 +8670,18 @@
     "DU/2026/1556"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_ok": 5,
+   "operacje_blad": 3,
+   "nowele_z_ocr": [
+    "DU/2026/986",
+    "DU/2026/1556"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "polecenie_nierozpoznane": 1,
+    "naglowek_bez_polecen": 1,
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -7656,10 +8692,13 @@
    "nowele_przyszle": [],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/989"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "brak_polecen_dla_aktu": 1
    }
   },
   {
@@ -7670,10 +8709,13 @@
    "nowele_przyszle": [],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/1348"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -7684,12 +8726,20 @@
     "DU/2026/1347"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 3,
+   "operacje_ok": 23,
+   "operacje_blad": 17,
+   "nowele_z_ocr": [
+    "DU/2026/516",
+    "DU/2026/900",
+    "DU/2026/1347"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 3
+    "cel_nieczytelny": 1,
+    "polecenie_nierozpoznane": 11,
+    "konstrukcja_nieobslugiwana": 1,
+    "cel_nie_znaleziony": 4
    }
   },
   {
@@ -7733,12 +8783,15 @@
    "nowele_przyszle": [
     "DU/2026/1604"
    ],
-   "operacje_ok": 0,
+   "operacje_ok": 2,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/635"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "nowy_cel_nieczytelny": 1
    }
   },
   {
@@ -7747,12 +8800,15 @@
     "DU/2026/912"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
+   "operacje_ok": 5,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/912"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "oznaczenie_nieobslugiwane": 1
    }
   },
   {
@@ -7762,12 +8818,18 @@
     "DU/2026/646"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_ok": 4,
+   "operacje_blad": 3,
+   "nowele_z_ocr": [
+    "DU/2026/471",
+    "DU/2026/646"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "konstrukcja_nieobslugiwana": 1,
+    "polecenie_nierozpoznane": 1,
+    "cytat_z_tekstem_bez_etykiety": 1
    }
   },
   {
@@ -7776,13 +8838,13 @@
     "DU/2026/633"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 1,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/633"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2019/1775",
@@ -7790,13 +8852,13 @@
     "DU/2024/1222"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 3,
+   "operacje_ok": 1,
+   "operacje_blad": 2,
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
     "konstrukcja_nieobslugiwana": 1,
-    "cel_nie_znaleziony": 2
+    "cel_nie_znaleziony": 1
    }
   },
   {
@@ -7805,12 +8867,17 @@
     "DU/2026/912"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 12,
+   "operacje_blad": 7,
+   "nowele_z_ocr": [
+    "DU/2026/912"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 4,
+    "cel_nieczytelny": 2,
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -7830,12 +8897,15 @@
     "DU/2026/635"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
+   "operacje_ok": 7,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/635"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -7846,12 +8916,15 @@
    "nowele_przyszle": [
     "DU/2026/1542"
    ],
-   "operacje_ok": 0,
+   "operacje_ok": 2,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/1347"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -7866,12 +8939,21 @@
     "DU/2026/1123",
     "DU/2026/1604"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 4,
+   "operacje_ok": 7,
+   "operacje_blad": 5,
+   "nowele_z_ocr": [
+    "DU/2025/1806",
+    "DU/2026/39",
+    "DU/2026/635",
+    "DU/2026/989"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 4
+    "nowy_cel_nieczytelny": 1,
+    "polecenie_nierozpoznane": 1,
+    "konstrukcja_nieobslugiwana": 2,
+    "cel_nieczytelny": 1
    }
   },
   {
@@ -7880,12 +8962,19 @@
     "DU/2025/1709"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 10,
+   "operacje_blad": 17,
+   "nowele_z_ocr": [
+    "DU/2025/1709"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 3,
+    "polecenie_nierozpoznane": 1,
+    "nowy_cel_nieczytelny": 1,
+    "cel_nieczytelny": 1,
+    "cel_nie_znaleziony": 11
    }
   },
   {
@@ -7896,10 +8985,13 @@
    "nowele_przyszle": [],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2025/1709"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -7934,10 +9026,13 @@
    ],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/507"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "brak_polecen_dla_aktu": 1
    }
   },
   {
@@ -7946,12 +9041,18 @@
     "DU/2026/815"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 56,
+   "operacje_blad": 4,
+   "nowele_z_ocr": [
+    "DU/2026/815"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1,
+    "polecenie_nierozpoznane": 1,
+    "cytat_z_tekstem_bez_etykiety": 1,
+    "cel_nie_znaleziony": 1
    }
   },
   {
@@ -7973,11 +9074,17 @@
    ],
    "nowele_przyszle": [],
    "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_blad": 4,
+   "nowele_z_ocr": [
+    "DU/2026/1348",
+    "DU/2026/1347"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "polecenie_nierozpoznane": 2,
+    "nowy_cel_nieczytelny": 1,
+    "cel_nieczytelny": 1
    }
   },
   {
@@ -7988,10 +9095,13 @@
    "nowele_przyszle": [],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/1077"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "brak_polecen_dla_aktu": 1
    }
   },
   {
@@ -8001,11 +9111,15 @@
    ],
    "nowele_przyszle": [],
    "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/781"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1,
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -8016,10 +9130,13 @@
    "nowele_przyszle": [],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2025/1795"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "cel_nie_znaleziony": 1
    }
   },
   {
@@ -8029,11 +9146,15 @@
    ],
    "nowele_przyszle": [],
    "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/1347"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1,
+    "wyrazy_nie_znalezione": 1
    }
   },
   {
@@ -8045,12 +9166,20 @@
     "DU/2026/1159"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
+   "operacje_ok": 3,
    "operacje_blad": 4,
+   "nowele_z_ocr": [
+    "DU/2025/900",
+    "DU/2026/426",
+    "DU/2026/180",
+    "DU/2026/1159"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 4
+    "konstrukcja_nieobslugiwana": 2,
+    "wiele_celow_niezgodne_z_cytatem": 1,
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -8077,12 +9206,26 @@
     "DU/2026/26",
     "DU/2026/1123"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 5,
+   "operacje_ok": 89,
+   "operacje_blad": 11,
+   "nowele_z_ocr": [
+    "DU/2025/1014",
+    "DU/2025/1080",
+    "DU/2026/426",
+    "DU/2026/635",
+    "DU/2026/815"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 5
+    "cel_nieczytelny": 1,
+    "nowy_cel_nieczytelny": 1,
+    "polecenie_nierozpoznane": 1,
+    "oznaczenie_nieobslugiwane": 1,
+    "cytat_z_tekstem_bez_etykiety": 2,
+    "cel_nie_znaleziony": 1,
+    "konstrukcja_nieobslugiwana": 3,
+    "brak_polecen_dla_aktu": 1
    }
   },
   {
@@ -8094,12 +9237,16 @@
    "nowele_przyszle": [
     "DU/2026/1605"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 2,
+   "operacje_ok": 1,
+   "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2025/1844",
+    "DU/2026/912"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 2
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -8108,12 +9255,17 @@
     "DU/2026/160"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 10,
+   "operacje_blad": 10,
+   "nowele_z_ocr": [
+    "DU/2026/160"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "cel_nieczytelny": 1,
+    "polecenie_nierozpoznane": 2,
+    "cel_nie_znaleziony": 7
    }
   },
   {
@@ -8134,11 +9286,15 @@
    ],
    "nowele_przyszle": [],
    "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/986"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1,
+    "konstrukcja_nieobslugiwana": 1
    }
   },
   {
@@ -8161,14 +9317,18 @@
     "DU/2026/815"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
+   "operacje_ok": 5,
    "operacje_blad": 9,
+   "nowele_z_ocr": [
+    "DU/2025/565",
+    "DU/2025/1812",
+    "DU/2026/815"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "cel_nie_znaleziony": 5,
-    "wyrazy_nie_znalezione": 1,
-    "brak_tekstu_noweli": 3
+    "cel_nie_znaleziony": 7,
+    "cel_nieczytelny": 2
    }
   },
   {
@@ -8181,15 +9341,21 @@
     "DU/2026/1348"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 14,
-   "operacje_blad": 20,
+   "operacje_ok": 21,
+   "operacje_blad": 26,
+   "nowele_z_ocr": [
+    "DU/2025/290",
+    "DU/2025/1302",
+    "DU/2026/32",
+    "DU/2026/1348"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "cel_nieczytelny": 5,
-    "konstrukcja_nieobslugiwana": 3,
-    "cel_nie_znaleziony": 8,
-    "brak_tekstu_noweli": 4
+    "cel_nieczytelny": 6,
+    "konstrukcja_nieobslugiwana": 4,
+    "cel_nie_znaleziony": 15,
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -8221,11 +9387,15 @@
    ],
    "nowele_przyszle": [],
    "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/1347"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1,
+    "cel_nieczytelny": 1
    }
   },
   {
@@ -8234,12 +9404,17 @@
     "DU/2026/1007"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 39,
+   "operacje_blad": 6,
+   "nowele_z_ocr": [
+    "DU/2026/1007"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1,
+    "konstrukcja_nieobslugiwana": 3,
+    "cel_nieczytelny": 2
    }
   },
   {
@@ -8265,12 +9440,18 @@
    "nowele_przyszle": [
     "DU/2026/1605"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_ok": 2,
+   "operacje_blad": 5,
+   "nowele_z_ocr": [
+    "DU/2026/632"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 1,
+    "wiele_celow_niezgodne_z_cytatem": 1,
+    "polecenie_nierozpoznane": 1,
+    "cel_nie_znaleziony": 2
    }
   },
   {
@@ -8292,11 +9473,14 @@
    ],
    "nowele_przyszle": [],
    "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/781"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "konstrukcja_nieobslugiwana": 2
    }
   },
   {
@@ -8309,10 +9493,13 @@
    ],
    "operacje_ok": 0,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/252"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "cytat_z_tekstem_bez_etykiety": 1
    }
   },
   {
@@ -8368,12 +9555,15 @@
     "DU/2026/1296"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
+   "operacje_ok": 2,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/1296"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "nowy_cel_nieczytelny": 1
    }
   },
   {
@@ -8393,12 +9583,15 @@
     "DU/2026/1347"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
+   "operacje_ok": 4,
    "operacje_blad": 1,
+   "nowele_z_ocr": [
+    "DU/2026/1347"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 1
    }
   },
   {
@@ -8410,13 +9603,13 @@
     "DU/2026/1123",
     "DU/2026/1605"
    ],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 3,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/507"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2025/759",
@@ -8425,11 +9618,14 @@
    ],
    "nowele_przyszle": [],
    "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_blad": 2,
+   "nowele_z_ocr": [
+    "DU/2026/1347"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 2
    }
   },
   {
@@ -8449,13 +9645,13 @@
     "DU/2026/1349"
    ],
    "nowele_przyszle": [],
-   "operacje_ok": 0,
-   "operacje_blad": 1,
-   "czy_aktualny": false,
-   "przyczyna": "nakladka_czesciowa",
-   "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
-   }
+   "operacje_ok": 1,
+   "operacje_blad": 0,
+   "nowele_z_ocr": [
+    "DU/2026/1349"
+   ],
+   "czy_aktualny": true,
+   "przyczyna": null
   },
   {
    "akt": "DU/2026/176",
@@ -8475,11 +9671,15 @@
    ],
    "nowele_przyszle": [],
    "operacje_ok": 0,
-   "operacje_blad": 1,
+   "operacje_blad": 3,
+   "nowele_z_ocr": [
+    "DU/2026/1348"
+   ],
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "przyczyny_bledow": {
-    "brak_tekstu_noweli": 1
+    "polecenie_nierozpoznane": 2,
+    "wyrazy_nie_znalezione": 1
    }
   }
  ]

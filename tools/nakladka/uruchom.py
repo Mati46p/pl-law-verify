@@ -16,6 +16,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import eli  # noqa: E402
 import nakladka as N  # noqa: E402
 import nowele_po_tj  # noqa: E402
+import ocr_nowela  # noqa: E402
 import polecenia as P  # noqa: E402
 import wybor  # noqa: E402
 from jednostki import Tekst, normalizuj_html_tj  # noqa: E402
@@ -71,11 +72,15 @@ def main() -> None:
         else:
             for n in x["do_nalozenia"]:
                 pth = sciezka(n["id"])
-                if not pth:
-                    bledy.append({"nowela": n["id"], "powod": "brak_tekstu_noweli"})
-                    continue
+                wez = None
+                if not pth:  # ELI nie ma HTML noweli: tekst z OCR PDF (bledy OCR konczy przeglad)
+                    wez = ocr_nowela.wczytaj_artykuly(n["id"])
+                    if wez is None:
+                        bledy.append({"nowela": n["id"], "powod": "brak_tekstu_noweli"})
+                        continue
+                    w.setdefault("nowele_z_ocr", []).append(n["id"])
                 try:
-                    r = N.nakladaj(T, pth, cel, n["id"])
+                    r = N.nakladaj(T, pth, cel, n["id"], wez)
                 except Exception as e:  # nieoczekiwany ksztalt tekstu: nie zgadujemy
                     bledy.append({"nowela": n["id"], "powod": "wyjatek_parsera", "tekst": repr(e)[:200]})
                     continue
