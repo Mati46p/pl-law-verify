@@ -51,6 +51,23 @@
    "poza_naszymi_ustawami_w_mocy": 1221,
    "naszych_ustaw_nieobecnych_w_lawcodex": 44,
    "bez_mapowania_przyklady": []
+  },
+  "tekst_aktualny": {
+   "ustawy_w_mocy": 3686,
+   "aktualne": 3078,
+   "nieaktualne": 608,
+   "nieaktualne_wg_przyczyny": {
+    "nowela_po_wersji": 564,
+    "bez_tekstu": 44
+   },
+   "zrodlo_wybrane": {
+    "html_tj": 396,
+    "lexifina": 189,
+    "lawcodex": 3057,
+    "brak": 44
+   },
+   "bez_metadanych_aktu": 0,
+   "teksty_zapisane_w": "data\\tekst_aktualny"
   }
  },
  "akty": [

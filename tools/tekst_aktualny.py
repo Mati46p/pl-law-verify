@@ -1,0 +1,165 @@
+"""Najnowsza wersja tekstu dla kazdej ustawy w mocy i ocena, czy jest aktualna (Refs #70).
+
+Uzycie: python tools/tekst_aktualny.py [--limit N] [--na-dzien RRRR-MM-DD] [--bez-tekstow]
+Wejscie: data/lists (ustawy w mocy), data/acts (metadane ELI, offline) i zrodla tekstu:
+  data/lawcodex (md z naglowkiem), data/lexifina_pl (ustawa/RRRR/POZ: README.md + art-*.md),
+  data/html_tj (rok_poz.html z fetch_tj.py). data/ocr_uklad nie ma tu odczytu (brak ukladu plikow w narzedziach).
+Data wersji tekstu:
+  lawcodex: t.j. -> data obwieszczenia t.j.; tekst ogloszony -> data ogloszenia aktu; tekst ujednolicony
+    (Kancelaria Sejmu) -> data pobrania (`retrieved`, gorne ograniczenie: stan na pobranie);
+  lexifina: "stan na RRRR-MM-DD" z README (data wejscia w zycie ostatniej ujetej zmiany), inaczej w_zyciu_od z
+    ustawy.csv, inaczej data obwieszczenia t.j./aktu;
+  html_tj: data obwieszczenia najnowszego t.j. (fetch_tj.py pobiera najnowszy).
+Wybor: najpozniejsza data wersji; remis rozstrzyga kolejnosc html_tj, lawcodex, lexifina.
+czy_aktualny = data_wersji >= data wejscia w zycie ostatniej noweli po t.j. (brak noweli = aktualny); data
+  wejscia z references, a gdy jej brak, data ogloszenia noweli. Z --na-dzien noweli liczy sie tylko z wejsciem
+  <= dzien (jak aktualnosc.nowele_po), a wersje pozniejsze niz dzien sa pomijane.
+Przyczyna nieaktualnosci: "nowela_po_wersji" (zrodlo starsze niz nowela) albo "bez_tekstu".
+Wyjscie: results/tekst_aktualny_nieaktualne.json (same nieaktualne), data/tekst_aktualny/<RRRR_POZ>.txt (tekst bez naglowka; gitignore), results/tekst_aktualny.json
+  {podsumowanie, akty:[{akt, zrodlo, data_wersji, ostatnia_nowela, czy_aktualny, przyczyna}]}.
+Dane zrodlowe sa niezaufane: czytamy tylko tekst (regex, bez wykonywania).
+"""
+import argparse
+import json
+import re
+from collections import Counter
+from pathlib import Path
+
+import aktualnosc
+import nowele_po_tj
+import pokrycie_tekstu as pt
+
+ROOT = Path(__file__).resolve().parent.parent
+STAN_NA_RE = re.compile(r"stan na (\d{4}-\d{2}-\d{2})")
+
+
+def tekst_lawcodex(kat: Path, plik: str) -> str:
+    t = (kat / plik).read_text(encoding="utf-8")
+    koniec = t.find("\n---", 3) if t.startswith("---") else -1
+    return t[koniec + 4:].lstrip("\n") if koniec > 0 else t
+
+
+def tekst_lexifina(kat: Path, eli: str) -> tuple[str, str | None] | None:
+    _, rok, poz = eli.split("/")
+    d = kat / "ustawa" / rok / str(int(poz))
+    czesci = ([d / "README.md"] if (d / "README.md").is_file() else []) + sorted(d.glob("art-*.md"))
+    if not czesci or not any(c.name.startswith("art-") for c in czesci):
+        return None
+    tekst = "\n\n".join(c.read_text(encoding="utf-8") for c in czesci)
+    m = STAN_NA_RE.search(tekst[:2000])
+    return tekst, (m.group(1) if m else None)
+
+
+def tekst_html(plik: Path) -> str:
+    h = plik.read_text(encoding="utf-8", errors="replace")
+    h = re.sub(r"(?is)<(script|style).*?</\1>", " ", h)
+    h = re.sub(r"(?i)<br\s*/?>|</(p|div|tr|li|h\d)>", "\n", h)
+    return re.sub(r"[ \t]+", " ", re.sub(r"<[^>]+>", "", h)).strip()
+
+
+def kandydaci(eli: str, tj: str | None, ogl: dict, zr: dict, na_dzien: str | None) -> list[dict]:
+    """Wersje tekstu aktu: {zrodlo, data_wersji, baza, wczytaj}; wczytaj() zwraca tekst."""
+    out = []
+    pierwotna = ogl.get(eli)
+    if eli in zr["html_tj"] and tj:
+        _, rok, poz = eli.split("/")
+        out.append({"zrodlo": "html_tj", "data_wersji": ogl.get(tj), "baza": tj,
+                    "wczytaj": lambda: tekst_html(zr["html_tj_kat"] / f"{rok}_{poz}.html")})
+    lc = zr["lawcodex_meta"].get(eli)
+    if lc:
+        wers = lc.get("text_version") or ""
+        if lc.get("tj"):
+            d, baza = ogl.get(lc["tj"]), lc["tj"]
+        elif wers.startswith("tekst og"):
+            d, baza = pierwotna, eli
+        else:  # tekst ujednolicony (Kancelaria Sejmu): stan na pobranie
+            d, baza = lc.get("retrieved"), None
+        out.append({"zrodlo": "lawcodex", "data_wersji": d, "baza": baza, "wersja": wers,
+                    "wczytaj": lambda lc=lc: tekst_lawcodex(zr["lawcodex_kat"], lc["plik"])})
+    lx = zr["lexifina_meta"].get(eli)
+    if lx:
+        wynik = tekst_lexifina(zr["lexifina_kat"], eli)
+        if wynik:
+            tekst, stan = wynik
+            d = stan or lx.get("w_zyciu_od") or ogl.get(lx.get("tj") or eli)
+            out.append({"zrodlo": "lexifina", "data_wersji": d, "baza": lx.get("tj"), "wczytaj": lambda t=tekst: t})
+    return [k for k in out if k["data_wersji"] and not (na_dzien and k["data_wersji"] > na_dzien)]
+
+
+def data_ostatniej_nowelki(meta: dict, po: list[str], ogl: dict) -> str | None:
+    wej = aktualnosc.wejscia_zmian(meta)
+    daty = [wej.get(z) or ogl.get(z) for z in po]
+    daty = [d for d in daty if d]
+    return max(daty) if daty else None
+
+
+def wpis(eli: str, meta: dict, ogl: dict, zr: dict, na_dzien: str | None) -> tuple[dict, str | None]:
+    tj = aktualnosc.najnowszy_tj(meta, na_dzien, ogl if na_dzien else None)
+    po = aktualnosc.nowele_po(meta, tj, na_dzien)
+    ost = data_ostatniej_nowelki(meta, po, ogl)
+    kand = kandydaci(eli, tj, ogl, zr, na_dzien)
+    if not kand:
+        return {"akt": eli, "zrodlo": None, "data_wersji": None, "ostatnia_nowela": ost, "czy_aktualny": False,
+                "przyczyna": "bez_tekstu", "zrodla_dostepne": []}, None
+    najlepszy = max(kand, key=lambda k: (k["data_wersji"], -list(zr["priorytet"]).index(k["zrodlo"])))
+    ok = not ost or najlepszy["data_wersji"] >= ost
+    w = {"akt": eli, "zrodlo": najlepszy["zrodlo"], "data_wersji": najlepszy["data_wersji"], "ostatnia_nowela": ost,
+         "czy_aktualny": ok, "przyczyna": None if ok else "nowela_po_wersji",
+         "zrodla_dostepne": {k["zrodlo"]: k["data_wersji"] for k in kand}}
+    if najlepszy.get("baza"):
+        w["baza"] = najlepszy["baza"]
+    return w, najlepszy["wczytaj"]()
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__)
+    d = ROOT / "data"
+    ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--bez-tekstow", action="store_true", help="tylko JSON, bez zapisu data/tekst_aktualny/*.txt")
+    aktualnosc.dodaj_flage(ap)
+    ap.add_argument("--html-tj", default=str(d / "html_tj"))
+    ap.add_argument("--lawcodex", default=str(d / "lawcodex"))
+    ap.add_argument("--lexifina", default=str(d / "lexifina_pl"))
+    ap.add_argument("--teksty", default=str(d / "tekst_aktualny"))
+    ap.add_argument("--out", default=str(ROOT / "results" / "tekst_aktualny.json"))
+    a = ap.parse_args()
+    ustawy = pt.ustawy_w_mocy(d / "lists")
+    ogl = pt.daty_ogloszen(d / "lists")
+    lc_meta, _ = pt.wczytaj_lawcodex(Path(a.lawcodex))
+    zr = {"html_tj": pt.wczytaj_html_tj(Path(a.html_tj)), "html_tj_kat": Path(a.html_tj),
+          "lawcodex_meta": lc_meta, "lawcodex_kat": Path(a.lawcodex),
+          "lexifina_meta": pt.wczytaj_lexifina(Path(a.lexifina)), "lexifina_kat": Path(a.lexifina),
+          "priorytet": ("html_tj", "lawcodex", "lexifina")}
+    elis = sorted(ustawy, key=aktualnosc.pozycja)
+    if a.limit:
+        elis = elis[:a.limit]
+    tdir = Path(a.teksty)
+    wpisy, bez_metadanych = [], []
+    for eli in elis:
+        meta = nowele_po_tj.pobierz(eli, True)
+        if meta is None:
+            meta, bez_metadanych = {}, bez_metadanych + [eli]  # brak metadanych: brak t.j. i noweli (akt pierwotny)
+        w, tekst = wpis(eli, meta, ogl, zr, a.na_dzien)
+        if tekst and not a.bez_tekstow and not a.limit:
+            tdir.mkdir(parents=True, exist_ok=True)
+            _, rok, poz = eli.split("/")
+            (tdir / f"{rok}_{poz}.txt").write_text(tekst, encoding="utf-8", newline="\n")
+        wpisy.append(w)
+    nieakt = [w for w in wpisy if not w["czy_aktualny"]]
+    pod = {"ustawy_w_mocy": len(wpisy), "aktualne": sum(1 for w in wpisy if w["czy_aktualny"]),
+           "nieaktualne": len(nieakt), "nieaktualne_wg_przyczyny": dict(Counter(w["przyczyna"] for w in nieakt)),
+           "zrodlo_wybrane": dict(Counter(w["zrodlo"] or "brak" for w in wpisy)),
+           "bez_metadanych_aktu": len(bez_metadanych), "teksty_zapisane_w": str(tdir.relative_to(ROOT)) if tdir.is_relative_to(ROOT) else str(tdir),
+           **({"na_dzien": a.na_dzien} if a.na_dzien else {})}
+    out = Path(a.out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps({"podsumowanie": pod, "akty": wpisy}, ensure_ascii=False, indent=1) + "\n",
+                   encoding="utf-8", newline="\n")
+    lista = out.with_name(out.stem + "_nieaktualne.json")  # sam wykaz nieaktualnych (do pracy nad brakami)
+    lista.write_text(json.dumps(nieakt, ensure_ascii=False, indent=1) + "\n",
+                     encoding="utf-8", newline="\n")
+    print(json.dumps(pod, ensure_ascii=False, indent=1))
+
+
+if __name__ == "__main__":
+    main()
