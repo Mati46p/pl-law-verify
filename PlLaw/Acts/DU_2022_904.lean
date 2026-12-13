@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/904: Ustawa z dnia 7 kwietnia 2022 r. o zmianie ustawy o pracowniczych programach emerytalnych oraz ustawy o indywidualnych kontach emerytalnych oraz indywidualnych kontach zabezpieczenia emerytalnego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-04-07), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2022_904
 open PlLaw
 
@@ -14,6 +16,8 @@ def act : Act where
   units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .lit⟩, ⟨4, .lit⟩, ⟨5, .lit⟩, ⟨6, .lit⟩, ⟨7, .pkt⟩, ⟨8, .lit⟩, ⟨9, .lit⟩, ⟨10, .pkt⟩, ⟨11, .lit⟩, ⟨12, .lit⟩, ⟨13, .pkt⟩, ⟨14, .pkt⟩, ⟨15, .lit⟩, ⟨16, .lit⟩, ⟨17, .pkt⟩, ⟨18, .pkt⟩, ⟨19, .pkt⟩, ⟨20, .pkt⟩, ⟨21, .pkt⟩, ⟨22, .lit⟩, ⟨23, .lit⟩, ⟨24, .pkt⟩, ⟨25, .pkt⟩, ⟨26, .pkt⟩, ⟨27, .pkt⟩, ⟨28, .lit⟩, ⟨29, .lit⟩, ⟨30, .lit⟩, ⟨31, .pkt⟩, ⟨32, .pkt⟩, ⟨33, .lit⟩, ⟨34, .lit⟩, ⟨35, .lit⟩, ⟨36, .pkt⟩, ⟨37, .pkt⟩, ⟨38, .lit⟩, ⟨39, .lit⟩, ⟨40, .lit⟩, ⟨41, .lit⟩, ⟨42, .lit⟩, ⟨43, .lit⟩, ⟨44, .lit⟩, ⟨45, .pkt⟩, ⟨46, .lit⟩, ⟨47, .lit⟩, ⟨48, .pkt⟩, ⟨49, .pkt⟩, ⟨50, .pkt⟩, ⟨51, .pkt⟩, ⟨52, .art⟩, ⟨53, .pkt⟩, ⟨54, .pkt⟩, ⟨55, .lit⟩, ⟨56, .lit⟩, ⟨57, .art⟩, ⟨58, .art⟩, ⟨59, .art⟩, ⟨60, .ust⟩, ⟨61, .ust⟩, ⟨62, .art⟩, ⟨63, .pkt⟩, ⟨64, .pkt⟩]
   refs := [⟨58, 0⟩, ⟨58, 0⟩, ⟨60, 0⟩, ⟨61, 0⟩, ⟨63, 1⟩, ⟨64, 52⟩]
   repealed := []
+  artNums := [1, 2, 3, 4, 5, 6]
+  gaps := []
 
 /-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
 theorem refs_valid : act.refsValid := Act.refsValid_of_check act (by decide +kernel)
@@ -39,6 +43,16 @@ def deadFaults : List Ref := []
 
 theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r :=
   Act.deadRef_of_check act deadFaults (by decide +kernel) (by decide +kernel)
+
+/-- Numery główne artykułów, rosnąco (art. 5a i 152^6 nie wchodzą). -/
+theorem art_nums_sorted : sortedB act.artNums = true := by decide +kernel
+
+/-- `act.gaps` to dokładnie luki liczone z `act.artNums` (kolejne numery różne o więcej niż 1). -/
+theorem gaps_def : gapList act.artNums = act.gaps := by decide +kernel
+
+/-- Każda luka z `act.gaps` jest prawdziwą luką: oba końce są w akcie, a numeru między nimi nie ma. -/
+theorem gaps_real : ∀ g ∈ act.gaps, act.gapAt g :=
+  Act.gaps_of_check act art_nums_sorted act.gaps gaps_def
 
 /-- Akt jest poprawny: listy w postaci kanonicznej, odesłania istnieją i są żywe, adresy się nie powtarzają. -/
 theorem sound_or_faults : act.sound own faults deadFaults :=

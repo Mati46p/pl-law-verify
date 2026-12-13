@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/1509: Ustawa z dnia 20 lipca 2017 r. o zmianie ustawy o gospodarce nieruchomościami oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-07-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2017_1509
 open PlLaw
 
@@ -14,6 +16,8 @@ def act : Act where
   units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .lit⟩, ⟨5, .lit⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .pkt⟩, ⟨9, .pkt⟩, ⟨10, .pkt⟩, ⟨11, .pkt⟩, ⟨12, .lit⟩, ⟨13, .lit⟩, ⟨14, .lit⟩, ⟨15, .pkt⟩, ⟨16, .lit⟩, ⟨17, .lit⟩, ⟨18, .pkt⟩, ⟨19, .pkt⟩, ⟨20, .pkt⟩, ⟨21, .pkt⟩, ⟨22, .lit⟩, ⟨23, .lit⟩, ⟨24, .pkt⟩, ⟨25, .lit⟩, ⟨26, .lit⟩, ⟨27, .pkt⟩, ⟨28, .lit⟩, ⟨29, .lit⟩, ⟨30, .lit⟩, ⟨31, .pkt⟩, ⟨32, .pkt⟩, ⟨33, .lit⟩, ⟨34, .lit⟩, ⟨35, .pkt⟩, ⟨36, .lit⟩, ⟨37, .lit⟩, ⟨38, .pkt⟩, ⟨39, .lit⟩, ⟨40, .lit⟩, ⟨41, .pkt⟩, ⟨42, .pkt⟩, ⟨43, .pkt⟩, ⟨44, .pkt⟩, ⟨45, .pkt⟩, ⟨46, .lit⟩, ⟨47, .lit⟩, ⟨48, .pkt⟩, ⟨49, .lit⟩, ⟨50, .lit⟩, ⟨51, .pkt⟩, ⟨52, .lit⟩, ⟨53, .lit⟩, ⟨54, .pkt⟩, ⟨55, .pkt⟩, ⟨56, .pkt⟩, ⟨57, .pkt⟩, ⟨58, .lit⟩, ⟨59, .lit⟩, ⟨60, .lit⟩, ⟨61, .pkt⟩, ⟨62, .pkt⟩, ⟨63, .lit⟩, ⟨64, .lit⟩, ⟨65, .lit⟩, ⟨66, .pkt⟩, ⟨67, .pkt⟩, ⟨68, .pkt⟩, ⟨69, .pkt⟩, ⟨70, .pkt⟩, ⟨71, .pkt⟩, ⟨72, .pkt⟩, ⟨73, .pkt⟩, ⟨74, .pkt⟩, ⟨75, .lit⟩, ⟨76, .lit⟩, ⟨77, .lit⟩, ⟨78, .lit⟩, ⟨79, .pkt⟩, ⟨80, .pkt⟩, ⟨81, .lit⟩, ⟨82, .lit⟩, ⟨83, .lit⟩, ⟨84, .lit⟩, ⟨85, .pkt⟩, ⟨86, .lit⟩, ⟨87, .lit⟩, ⟨88, .pkt⟩, ⟨89, .pkt⟩, ⟨90, .pkt⟩, ⟨91, .pkt⟩, ⟨92, .pkt⟩, ⟨93, .pkt⟩, ⟨94, .art⟩, ⟨95, .pkt⟩, ⟨96, .pkt⟩, ⟨97, .art⟩, ⟨98, .art⟩, ⟨99, .ust⟩, ⟨100, .ust⟩, ⟨101, .ust⟩, ⟨102, .ust⟩, ⟨103, .ust⟩, ⟨104, .ust⟩, ⟨105, .ust⟩, ⟨106, .ust⟩, ⟨107, .art⟩, ⟨108, .art⟩, ⟨109, .ust⟩, ⟨110, .ust⟩, ⟨111, .art⟩, ⟨112, .art⟩, ⟨113, .art⟩, ⟨114, .art⟩, ⟨115, .pkt⟩, ⟨116, .pkt⟩, ⟨117, .pkt⟩, ⟨118, .pkt⟩]
   refs := [⟨99, 0⟩, ⟨100, 0⟩, ⟨101, 0⟩, ⟨103, 0⟩, ⟨104, 0⟩, ⟨105, 0⟩, ⟨105, 0⟩, ⟨106, 0⟩, ⟨107, 0⟩, ⟨109, 0⟩, ⟨110, 0⟩, ⟨111, 0⟩, ⟨116, 2⟩, ⟨115, 19⟩, ⟨117, 63⟩, ⟨118, 87⟩, ⟨113, 94⟩, ⟨116, 96⟩, ⟨116, 99⟩, ⟨116, 113⟩]
   repealed := []
+  artNums := [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  gaps := []
 
 /-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
 theorem refs_valid : act.refsValid := Act.refsValid_of_check act (by decide +kernel)
@@ -39,6 +43,16 @@ def deadFaults : List Ref := []
 
 theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r :=
   Act.deadRef_of_check act deadFaults (by decide +kernel) (by decide +kernel)
+
+/-- Numery główne artykułów, rosnąco (art. 5a i 152^6 nie wchodzą). -/
+theorem art_nums_sorted : sortedB act.artNums = true := by decide +kernel
+
+/-- `act.gaps` to dokładnie luki liczone z `act.artNums` (kolejne numery różne o więcej niż 1). -/
+theorem gaps_def : gapList act.artNums = act.gaps := by decide +kernel
+
+/-- Każda luka z `act.gaps` jest prawdziwą luką: oba końce są w akcie, a numeru między nimi nie ma. -/
+theorem gaps_real : ∀ g ∈ act.gaps, act.gapAt g :=
+  Act.gaps_of_check act art_nums_sorted act.gaps gaps_def
 
 /-- Akt jest poprawny: listy w postaci kanonicznej, odesłania istnieją i są żywe, adresy się nie powtarzają. -/
 theorem sound_or_faults : act.sound own faults deadFaults :=

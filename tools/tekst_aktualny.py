@@ -14,7 +14,8 @@ Wybor: najpozniejsza data wersji; remis rozstrzyga kolejnosc html_tj, lawcodex, 
 czy_aktualny = data_wersji >= data wejscia w zycie ostatniej noweli po t.j. (brak noweli = aktualny); data
   wejscia z references, a gdy jej brak, data ogloszenia noweli. Z --na-dzien noweli liczy sie tylko z wejsciem
   <= dzien (jak aktualnosc.nowele_po), a wersje pozniejsze niz dzien sa pomijane.
-Przyczyna nieaktualnosci: "nowela_po_wersji" (zrodlo starsze niz nowela) albo "bez_tekstu".
+Weryfikacja (#70): na probie 10 aktow lawcodex z nowela po t.j. zmiany z ostatniej noweli sa w tekscie (porownanie z ELI text.html/pdf), data pobrania jako data wersji zostaje.
+Przyczyna nieaktualnosci: "nowela_po_wersji" (z polem nakladka_potrzebna=true) (zrodlo starsze niz nowela) albo "bez_tekstu".
 Wyjscie: results/tekst_aktualny_nieaktualne.json (same nieaktualne), data/tekst_aktualny/<RRRR_POZ>.txt (tekst bez naglowka; gitignore), results/tekst_aktualny.json
   {podsumowanie, akty:[{akt, zrodlo, data_wersji, ostatnia_nowela, czy_aktualny, przyczyna}]}.
 Dane zrodlowe sa niezaufane: czytamy tylko tekst (regex, bez wykonywania).
@@ -105,6 +106,7 @@ def wpis(eli: str, meta: dict, ogl: dict, zr: dict, na_dzien: str | None) -> tup
     ok = not ost or najlepszy["data_wersji"] >= ost
     w = {"akt": eli, "zrodlo": najlepszy["zrodlo"], "data_wersji": najlepszy["data_wersji"], "ostatnia_nowela": ost,
          "czy_aktualny": ok, "przyczyna": None if ok else "nowela_po_wersji",
+         **({} if ok else {"nakladka_potrzebna": True}),  # ELI nie wystawia osobnego tekstu ujednoliconego
          "zrodla_dostepne": {k["zrodlo"]: k["data_wersji"] for k in kand}}
     if najlepszy.get("baza"):
         w["baza"] = najlepszy["baza"]

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/922: Ustawa z dnia 20 kwietnia 2021 r. o zmianie ustaw regulujących przygotowanie i realizację kluczowych inwestycji w zakresie strategicznej infrastruktury energetycznej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-04-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2021_922
 open PlLaw
 
@@ -14,6 +16,8 @@ def act : Act where
   units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .lit⟩, ⟨5, .lit⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .pkt⟩, ⟨9, .art⟩, ⟨10, .pkt⟩, ⟨11, .lit⟩, ⟨12, .lit⟩, ⟨13, .pkt⟩, ⟨14, .art⟩, ⟨15, .pkt⟩, ⟨16, .pkt⟩, ⟨17, .lit⟩, ⟨18, .lit⟩, ⟨19, .lit⟩, ⟨20, .lit⟩, ⟨21, .lit⟩, ⟨22, .lit⟩, ⟨23, .pkt⟩, ⟨24, .pkt⟩, ⟨25, .lit⟩, ⟨26, .lit⟩, ⟨27, .pkt⟩, ⟨28, .pkt⟩, ⟨29, .lit⟩, ⟨30, .lit⟩, ⟨31, .lit⟩, ⟨32, .lit⟩, ⟨33, .lit⟩, ⟨34, .lit⟩, ⟨35, .lit⟩, ⟨36, .pkt⟩, ⟨37, .lit⟩, ⟨38, .lit⟩, ⟨39, .lit⟩, ⟨40, .pkt⟩, ⟨41, .lit⟩, ⟨42, .lit⟩, ⟨43, .lit⟩, ⟨44, .lit⟩, ⟨45, .pkt⟩, ⟨46, .pkt⟩, ⟨47, .lit⟩, ⟨48, .lit⟩, ⟨49, .pkt⟩, ⟨50, .pkt⟩, ⟨51, .lit⟩, ⟨52, .lit⟩, ⟨53, .lit⟩, ⟨54, .lit⟩, ⟨55, .pkt⟩, ⟨56, .pkt⟩, ⟨57, .lit⟩, ⟨58, .lit⟩, ⟨59, .lit⟩, ⟨60, .lit⟩, ⟨61, .pkt⟩, ⟨62, .lit⟩, ⟨63, .lit⟩, ⟨64, .lit⟩, ⟨65, .lit⟩, ⟨66, .pkt⟩, ⟨67, .lit⟩, ⟨68, .lit⟩, ⟨69, .lit⟩, ⟨70, .lit⟩, ⟨71, .pkt⟩, ⟨72, .pkt⟩, ⟨73, .pkt⟩, ⟨74, .pkt⟩, ⟨75, .pkt⟩, ⟨76, .lit⟩, ⟨77, .lit⟩, ⟨78, .lit⟩, ⟨79, .lit⟩, ⟨80, .lit⟩, ⟨81, .lit⟩, ⟨82, .pkt⟩, ⟨83, .lit⟩, ⟨84, .lit⟩, ⟨85, .pkt⟩, ⟨86, .lit⟩, ⟨87, .lit⟩, ⟨88, .pkt⟩, ⟨89, .lit⟩, ⟨90, .lit⟩, ⟨91, .pkt⟩, ⟨92, .lit⟩, ⟨93, .lit⟩, ⟨94, .lit⟩, ⟨95, .lit⟩, ⟨96, .lit⟩, ⟨97, .lit⟩, ⟨98, .pkt⟩, ⟨99, .pkt⟩, ⟨100, .lit⟩, ⟨101, .lit⟩, ⟨102, .lit⟩, ⟨103, .pkt⟩, ⟨104, .pkt⟩, ⟨105, .lit⟩, ⟨106, .lit⟩, ⟨107, .lit⟩, ⟨108, .lit⟩, ⟨109, .lit⟩, ⟨110, .pkt⟩, ⟨111, .lit⟩, ⟨112, .lit⟩, ⟨113, .lit⟩, ⟨114, .lit⟩, ⟨115, .pkt⟩, ⟨116, .art⟩, ⟨117, .pkt⟩, ⟨118, .lit⟩, ⟨119, .lit⟩, ⟨120, .pkt⟩, ⟨121, .pkt⟩, ⟨122, .pkt⟩, ⟨123, .lit⟩, ⟨124, .lit⟩, ⟨125, .lit⟩, ⟨126, .lit⟩, ⟨127, .lit⟩, ⟨128, .lit⟩, ⟨129, .lit⟩, ⟨130, .pkt⟩, ⟨131, .pkt⟩, ⟨132, .pkt⟩, ⟨133, .lit⟩, ⟨134, .lit⟩, ⟨135, .lit⟩, ⟨136, .lit⟩, ⟨137, .lit⟩, ⟨138, .lit⟩, ⟨139, .lit⟩, ⟨140, .pkt⟩, ⟨141, .lit⟩, ⟨142, .lit⟩, ⟨143, .lit⟩, ⟨144, .lit⟩, ⟨145, .lit⟩, ⟨146, .lit⟩, ⟨147, .pkt⟩, ⟨148, .pkt⟩, ⟨149, .pkt⟩, ⟨150, .lit⟩, ⟨151, .lit⟩, ⟨152, .lit⟩, ⟨153, .lit⟩, ⟨154, .pkt⟩, ⟨155, .lit⟩, ⟨156, .lit⟩, ⟨157, .pkt⟩, ⟨158, .pkt⟩, ⟨159, .pkt⟩, ⟨160, .lit⟩, ⟨161, .lit⟩, ⟨162, .lit⟩, ⟨163, .lit⟩, ⟨164, .pkt⟩, ⟨165, .pkt⟩, ⟨166, .lit⟩, ⟨167, .lit⟩, ⟨168, .lit⟩, ⟨169, .pkt⟩, ⟨170, .pkt⟩, ⟨171, .pkt⟩, ⟨172, .pkt⟩, ⟨173, .lit⟩, ⟨174, .lit⟩, ⟨175, .pkt⟩, ⟨176, .lit⟩, ⟨177, .lit⟩, ⟨178, .lit⟩, ⟨179, .lit⟩, ⟨180, .pkt⟩, ⟨181, .pkt⟩, ⟨182, .lit⟩, ⟨183, .lit⟩, ⟨184, .lit⟩, ⟨185, .lit⟩, ⟨186, .pkt⟩, ⟨187, .pkt⟩, ⟨188, .pkt⟩, ⟨189, .lit⟩, ⟨190, .lit⟩, ⟨191, .lit⟩, ⟨192, .lit⟩, ⟨193, .lit⟩, ⟨194, .pkt⟩, ⟨195, .pkt⟩, ⟨196, .lit⟩, ⟨197, .lit⟩, ⟨198, .lit⟩, ⟨199, .lit⟩, ⟨200, .lit⟩, ⟨201, .lit⟩, ⟨202, .pkt⟩, ⟨203, .pkt⟩, ⟨204, .pkt⟩, ⟨205, .pkt⟩, ⟨206, .pkt⟩, ⟨207, .lit⟩, ⟨208, .lit⟩, ⟨209, .pkt⟩, ⟨210, .pkt⟩, ⟨211, .lit⟩, ⟨212, .lit⟩, ⟨213, .lit⟩, ⟨214, .lit⟩, ⟨215, .art⟩, ⟨216, .art⟩, ⟨217, .art⟩, ⟨218, .pkt⟩, ⟨219, .pkt⟩, ⟨220, .lit⟩, ⟨221, .lit⟩, ⟨222, .lit⟩, ⟨223, .lit⟩, ⟨224, .lit⟩, ⟨225, .pkt⟩, ⟨226, .pkt⟩, ⟨227, .lit⟩, ⟨228, .lit⟩, ⟨229, .lit⟩, ⟨230, .lit⟩, ⟨231, .lit⟩, ⟨232, .lit⟩, ⟨233, .pkt⟩, ⟨234, .lit⟩, ⟨235, .lit⟩, ⟨236, .lit⟩, ⟨237, .pkt⟩, ⟨238, .lit⟩, ⟨239, .lit⟩, ⟨240, .pkt⟩, ⟨241, .pkt⟩, ⟨242, .lit⟩, ⟨243, .lit⟩, ⟨244, .pkt⟩, ⟨245, .pkt⟩, ⟨246, .lit⟩, ⟨247, .lit⟩, ⟨248, .lit⟩, ⟨249, .lit⟩, ⟨250, .lit⟩, ⟨251, .lit⟩, ⟨252, .pkt⟩, ⟨253, .lit⟩, ⟨254, .lit⟩, ⟨255, .lit⟩, ⟨256, .pkt⟩, ⟨257, .lit⟩, ⟨258, .lit⟩, ⟨259, .lit⟩, ⟨260, .pkt⟩, ⟨261, .lit⟩, ⟨262, .lit⟩, ⟨263, .lit⟩, ⟨264, .lit⟩, ⟨265, .pkt⟩, ⟨266, .pkt⟩, ⟨267, .pkt⟩, ⟨268, .pkt⟩, ⟨269, .pkt⟩, ⟨270, .lit⟩, ⟨271, .lit⟩, ⟨272, .lit⟩, ⟨273, .lit⟩, ⟨274, .lit⟩, ⟨275, .pkt⟩, ⟨276, .pkt⟩, ⟨277, .lit⟩, ⟨278, .lit⟩, ⟨279, .pkt⟩, ⟨280, .lit⟩, ⟨281, .lit⟩, ⟨282, .lit⟩, ⟨283, .lit⟩, ⟨284, .lit⟩, ⟨285, .lit⟩, ⟨286, .pkt⟩, ⟨287, .pkt⟩, ⟨288, .lit⟩, ⟨289, .lit⟩, ⟨290, .pkt⟩, ⟨291, .pkt⟩, ⟨292, .pkt⟩, ⟨293, .art⟩, ⟨294, .ust⟩, ⟨295, .ust⟩, ⟨296, .art⟩, ⟨297, .ust⟩, ⟨298, .pkt⟩, ⟨299, .pkt⟩, ⟨300, .ust⟩, ⟨301, .ust⟩, ⟨302, .ust⟩, ⟨303, .art⟩, ⟨304, .art⟩, ⟨305, .ust⟩, ⟨306, .ust⟩, ⟨307, .art⟩, ⟨308, .art⟩, ⟨309, .art⟩, ⟨310, .ust⟩, ⟨311, .ust⟩, ⟨312, .pkt⟩, ⟨313, .pkt⟩, ⟨314, .pkt⟩, ⟨315, .pkt⟩, ⟨316, .ust⟩, ⟨317, .ust⟩, ⟨318, .ust⟩, ⟨319, .ust⟩, ⟨320, .ust⟩, ⟨321, .ust⟩, ⟨322, .art⟩, ⟨323, .art⟩, ⟨324, .art⟩, ⟨325, .art⟩, ⟨326, .art⟩, ⟨327, .ust⟩, ⟨328, .pkt⟩, ⟨329, .pkt⟩, ⟨330, .pkt⟩, ⟨331, .ust⟩, ⟨332, .pkt⟩, ⟨333, .pkt⟩, ⟨334, .pkt⟩, ⟨335, .art⟩, ⟨336, .ust⟩, ⟨337, .ust⟩, ⟨338, .art⟩, ⟨339, .art⟩, ⟨340, .ust⟩, ⟨341, .ust⟩, ⟨342, .ust⟩, ⟨343, .art⟩]
   refs := [⟨294, 1⟩, ⟨295, 1⟩, ⟨298, 14⟩, ⟨300, 14⟩, ⟨301, 14⟩, ⟨302, 14⟩, ⟨328, 14⟩, ⟨332, 14⟩, ⟨338, 14⟩, ⟨340, 14⟩, ⟨341, 14⟩, ⟨306, 116⟩, ⟨307, 116⟩, ⟨308, 116⟩, ⟨308, 116⟩, ⟨310, 116⟩, ⟨329, 116⟩, ⟨333, 116⟩, ⟨336, 116⟩, ⟨336, 116⟩, ⟨336, 116⟩, ⟨337, 116⟩, ⟨337, 116⟩, ⟨337, 116⟩, ⟨299, 217⟩, ⟨330, 217⟩, ⟨334, 217⟩, ⟨340, 217⟩, ⟨341, 217⟩, ⟨342, 217⟩, ⟨342, 217⟩]
   repealed := []
+  artNums := [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+  gaps := []
 
 /-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
 theorem refs_valid : act.refsValid := Act.refsValid_of_check act (by decide +kernel)
@@ -39,6 +43,16 @@ def deadFaults : List Ref := []
 
 theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r :=
   Act.deadRef_of_check act deadFaults (by decide +kernel) (by decide +kernel)
+
+/-- Numery główne artykułów, rosnąco (art. 5a i 152^6 nie wchodzą). -/
+theorem art_nums_sorted : sortedB act.artNums = true := by decide +kernel
+
+/-- `act.gaps` to dokładnie luki liczone z `act.artNums` (kolejne numery różne o więcej niż 1). -/
+theorem gaps_def : gapList act.artNums = act.gaps := by decide +kernel
+
+/-- Każda luka z `act.gaps` jest prawdziwą luką: oba końce są w akcie, a numeru między nimi nie ma. -/
+theorem gaps_real : ∀ g ∈ act.gaps, act.gapAt g :=
+  Act.gaps_of_check act art_nums_sorted act.gaps gaps_def
 
 /-- Akt jest poprawny: listy w postaci kanonicznej, odesłania istnieją i są żywe, adresy się nie powtarzają. -/
 theorem sound_or_faults : act.sound own faults deadFaults :=

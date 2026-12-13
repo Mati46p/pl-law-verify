@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/9: Ustawa z dnia 14 grudnia 2018 r. o zmianie ustawy o służbie zagranicznej oraz ustawy o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944-1990 oraz treści tych dokumentów (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-12-14), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2019_9
 open PlLaw
 
@@ -12,8 +14,10 @@ def act : Act where
   title := "Ustawa z dnia 14 grudnia 2018 r. o zmianie ustawy o służbie zagranicznej oraz ustawy o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944-1990 oraz treści tych dokumentów"
   addrs := #["art. 1", "art. 2", "art. 2 pkt 1", "art. 2 pkt 2", "art. 3", "art. 4", "art. 4 ust. 1", "art. 4 ust. 1 pkt 1", "art. 4 ust. 1 pkt 2", "art. 4 ust. 1 pkt 3", "art. 4 ust. 1 pkt 4", "art. 4 ust. 2", "art. 4 ust. 3", "art. 4 ust. 4", "art. 5", "art. 5 ust. 1", "art. 5 ust. 2", "art. 5 ust. 3", "art. 6"]
   units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .art⟩, ⟨5, .art⟩, ⟨6, .ust⟩, ⟨7, .pkt⟩, ⟨8, .pkt⟩, ⟨9, .pkt⟩, ⟨10, .pkt⟩, ⟨11, .ust⟩, ⟨12, .ust⟩, ⟨13, .ust⟩, ⟨14, .art⟩, ⟨15, .ust⟩, ⟨16, .ust⟩, ⟨17, .ust⟩, ⟨18, .art⟩]
-  refs := [⟨7, 0⟩, ⟨15, 0⟩, ⟨4, 1⟩, ⟨6, 1⟩, ⟨11, 1⟩, ⟨12, 1⟩, ⟨12, 1⟩, ⟨15, 1⟩, ⟨16, 1⟩, ⟨17, 1⟩, ⟨17, 1⟩, ⟨17, 4⟩, ⟨17, 4⟩, ⟨17, 5⟩, ⟨17, 5⟩, ⟨4, 6⟩, ⟨15, 6⟩]
+  refs := [⟨7, 0⟩, ⟨15, 0⟩, ⟨4, 1⟩, ⟨10, 1⟩, ⟨11, 1⟩, ⟨12, 1⟩, ⟨12, 1⟩, ⟨15, 1⟩, ⟨16, 1⟩, ⟨17, 1⟩, ⟨17, 1⟩, ⟨17, 4⟩, ⟨17, 4⟩, ⟨17, 5⟩, ⟨17, 5⟩, ⟨4, 6⟩, ⟨15, 6⟩]
   repealed := []
+  artNums := [1, 2, 3, 4, 5, 6]
+  gaps := []
 
 /-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
 theorem refs_valid : act.refsValid := Act.refsValid_of_check act (by decide +kernel)
@@ -39,6 +43,16 @@ def deadFaults : List Ref := []
 
 theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r :=
   Act.deadRef_of_check act deadFaults (by decide +kernel) (by decide +kernel)
+
+/-- Numery główne artykułów, rosnąco (art. 5a i 152^6 nie wchodzą). -/
+theorem art_nums_sorted : sortedB act.artNums = true := by decide +kernel
+
+/-- `act.gaps` to dokładnie luki liczone z `act.artNums` (kolejne numery różne o więcej niż 1). -/
+theorem gaps_def : gapList act.artNums = act.gaps := by decide +kernel
+
+/-- Każda luka z `act.gaps` jest prawdziwą luką: oba końce są w akcie, a numeru między nimi nie ma. -/
+theorem gaps_real : ∀ g ∈ act.gaps, act.gapAt g :=
+  Act.gaps_of_check act art_nums_sorted act.gaps gaps_def
 
 /-- Akt jest poprawny: listy w postaci kanonicznej, odesłania istnieją i są żywe, adresy się nie powtarzają. -/
 theorem sound_or_faults : act.sound own faults deadFaults :=

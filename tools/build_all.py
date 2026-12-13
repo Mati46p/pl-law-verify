@@ -28,6 +28,7 @@ from gen_lean import generuj_pelny  # noqa: E402
 import wyroki_tk  # noqa: E402
 from parse_act import parsuj  # noqa: E402
 from tree_to_html import tree_do_html, wczytaj_drzewa  # noqa: E402
+from tekst_do_html import konwertuj as tekst_do_html  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = pathlib.Path(os.environ.get("LEAN_PL_LAW_DATA") or ROOT / "data")
@@ -50,6 +51,25 @@ def znajdz_tj() -> dict[str, pathlib.Path]:
     """RRRR_POZ aktu -> plik tekstu jednolitego (data/html_tj); TJ ma pierwszenstwo przed pierwotnym."""
     k = DATA / "html_tj"
     return {p.stem: p for p in k.glob("*.html") if NAZWA_RE.match(p.stem)} if k.is_dir() else {}
+
+
+def znajdz_tekst_aktualny() -> dict[str, dict]:
+    """RRRR_POZ -> {plik, czy_aktualny, zrodlo, data_wersji} dla aktow, ktorych tekst aktualny (data/tekst_aktualny/*.txt,
+    results/tekst_aktualny.json z tools/tekst_aktualny.py) pochodzi z lawcodex albo lexifina (markdown z numeracja
+    jednostek). Teksty z html_tj zostaja przy html_tj: txt jest z nich tylko odartym z tagow tekstem bez struktury."""
+    wykaz = ROOT / "results" / "tekst_aktualny.json"
+    katalog = next((k for k in (DATA / "tekst_aktualny", ROOT / "data" / "tekst_aktualny") if k.is_dir()), None)
+    if not wykaz.is_file() or katalog is None:
+        return {}
+    wynik = {}
+    for w in json.loads(wykaz.read_text(encoding="utf-8"))["akty"]:
+        if w["zrodlo"] not in ("lawcodex", "lexifina"):
+            continue
+        stem = w["akt"].split("/", 1)[1].replace("/", "_")
+        plik = katalog / f"{stem}.txt"
+        if plik.is_file() and plik.stat().st_size > 0:
+            wynik[stem] = {"plik": plik, "czy_aktualny": w["czy_aktualny"], "zrodlo": w["zrodlo"], "data_wersji": w["data_wersji"]}
+    return wynik
 
 
 def niepusty(p: pathlib.Path | None) -> bool:
@@ -251,11 +271,20 @@ def main() -> None:
     ap.add_argument("--samples-only", action="store_true")
     ap.add_argument("--tylko-sledzone", action="store_true",
                     help="tylko akty, ktorych PlLaw/Acts/DU_*.lean sa sledzone w git (pomiar bez aktow pobranych pozniej)")
+    ap.add_argument("--tekst-pierwotny", action="store_true",
+                    help="wylacz tekst aktualny (data/tekst_aktualny) jako pierwsze zrodlo: html_tj/html/drzewa HF jak dawniej")
     aktualnosc.dodaj_flage(ap)
     a = ap.parse_args()
     if a.times:
         return czasy_z_logu(a.times)
     html = znajdz_html()
+    tekst_akt = {} if a.tekst_pierwotny or a.samples_only or a.limit is not None else znajdz_tekst_aktualny()
+    tmp_obj = tempfile.TemporaryDirectory(prefix="pl-law-drzewa-")
+    tmp = pathlib.Path(tmp_obj.name)
+    for stem, ta in tekst_akt.items():  # tekst aktualny -> HTML jednostek; wchodzi tez do aktow bez pliku w data/html
+        plik = tmp / f"{stem}.html"
+        plik.write_text(tekst_do_html(ta["plik"].read_text(encoding="utf-8")), encoding="utf-8", newline=chr(10))
+        html[stem] = plik
     tj_pliki = znajdz_tj()
     drzewa = wczytaj_drzewa(DATA) if (DATA / "hf").is_dir() else {}
     dodatkowe = set(dodatkowe_z_drzew(html, tj_pliki, drzewa)) if drzewa else set()
@@ -286,13 +315,11 @@ def main() -> None:
         json.loads(p.read_text(encoding="utf-8")) for p in (DATA / "acts").glob("*/*.json")) if a.na_dzien else None
     held_tk = wyroki_tk.wczytaj_held(DATA)  # wyroki TK (data/tk/held.json z tools/wyroki_tk.py); brak pliku = brak wyrokow
     przet: dict[str, list[dict]] = {}  # przepisy z minioną datą końcową (tools/przeterminowanie.py), wg ELI
-    for p in przeterminowanie.przeterminowane_korpusu(html, tj_pliki):
+    for p in przeterminowanie.przeterminowane_korpusu(html, {k: v for k, v in tj_pliki.items() if k not in tekst_akt}):
         przet.setdefault(p["akt"], []).append(p)
     moduly: list[str] = []
     z_drzewa = 0
     bez_tekstu: list[str] = []  # ELI aktow bez jednostek (brak tekstu), bez pliku Lean
-    tmp_obj = tempfile.TemporaryDirectory(prefix="pl-law-drzewa-")
-    tmp = pathlib.Path(tmp_obj.name)
     for stem in sorted(html, key=klucz):
         rok, poz = (str(x) for x in klucz(stem))
         eli = f"DU/{rok}/{poz}"
@@ -302,19 +329,27 @@ def main() -> None:
         plik_tj = tj_pliki.get(stem)
         sciezka = str(plik_tj or html[stem])
         skad_drzewo = False
+        ta = tekst_akt.get(stem)
+        if ta:
+            sciezka = str(html[stem])
+            plik_tj = None
         # brak/0 bajtow w pliku wlasciwego tekstu (TJ, gdy akt ma tj) -> drzewo HF, jesli jest
         wlasciwy = plik_tj if aktualnosc.najnowszy_tj(meta) else (None if stem in dodatkowe else html.get(stem))
-        if drzewa and meta and not niepusty(wlasciwy):
+        if drzewa and meta and not ta and not niepusty(wlasciwy):
             zd = zrodlo_z_drzewa(stem, meta, drzewa, tmp)
             if zd:
                 sciezka, skad_drzewo = str(zd[0]), True
                 plik_tj = zd[0] if zd[1] else None
-        if stem in dodatkowe and not skad_drzewo and not niepusty(plik_tj):
+        if stem in dodatkowe and not ta and not skad_drzewo and not niepusty(plik_tj):
             print(f"{eli}: brak drzewa HF, pomijam")
             continue
         z_drzewa += skad_drzewo
         st = status_aktu(meta, plik_tj, a.na_dzien, ogloszenia, uchylenia)
+        if ta and st["status"] != "brak_metadanych":  # ocena aktualnosci wprost z tools/tekst_aktualny.py (wersja tekstu vs nowele)
+            st["status"] = "aktualny_tj" if ta["czy_aktualny"] else "tj_nieaktualny"
         akt = {"aktualnosc": st["status"]}
+        if ta:
+            akt["tekst"] = "tekst_aktualny"
         if a.na_dzien:
             akt["na_dzien"] = a.na_dzien
             akt["obowiazuje_na_dzien"] = st["obowiazuje_na_dzien"]
@@ -340,7 +375,11 @@ def main() -> None:
         held_art: list = []
         kod, ok, zle, szczegoly, uchylone = generuj_pelny(sciezka, eli, tytul, duble, luki_art,
                                                           held_tk.get(eli), held_art)
-        if plik_tj:
+        if ta:
+            nota = (f"-- Tekst zrodlowy: tekst aktualny ({ta['zrodlo']}, wersja {ta['data_wersji']}), aktualnosc: {st['status']}."
+                    + chr(10) + chr(10))
+            kod = kod.replace("-/" + chr(10) + chr(10) + "namespace ", "-/" + chr(10) + chr(10) + nota + "namespace ", 1)
+        elif plik_tj:
             nota = (f"-- Tekst zrodlowy: tekst jednolity {st['tj']} (obwieszczenie), aktualnosc: {st['status']}; "
                     "ELI aktu = akt pierwotny." + chr(10) + chr(10))
             kod = kod.replace("-/" + chr(10) + chr(10) + "namespace ", "-/" + chr(10) + chr(10) + nota + "namespace ", 1)
