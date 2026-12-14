@@ -224,6 +224,9 @@ def _numery_listy(poczatek: str, reszta: str) -> list[tuple[str, bool]]:
     return wynik
 
 
+ZAL_RE = re.compile(r"zal_([^-]+)-")
+
+
 def _bez_none(jid: str) -> str:
     """Segment "none_" to cześć bez numeru ("none_-chpt_I-arti_1" w KK): wyrzucamy go z id,
     inaczej gen_lean uznaje cały akt za jednostki bez numeru (#21)."""
@@ -248,10 +251,17 @@ class Parser(HTMLParser):
         self.w_sup = False
         self.przypis = 0                    # glebokosc wewnatrz <a class="gloss-link">
         self.bez_id: list[str] = []         # jednostki bez atrybutu id (pomijane), z poczatkiem tekstu
+        self.prefiks = ""                   # "zal_N-" wewnatrz zalacznika (ISAP powtarza lokalne id w kazdej czesci, #74)
+        self.nr_czesci = 0                  # ile div.part widziano; pierwsza to tresc aktu (bez prefiksu)
+        self.czesci = 0                     # glebokosc wewnatrz div.part
+        self.uzyte_zal: set[str] = set()
+        self.w_h2 = False
+        self.h2_tekst = ""
+        self.obwieszczenie = False          # pierwsza czesc to obwieszczenie o t.j.: "Załącznik" bez numeru = tekst aktu
 
     def biezaca(self) -> dict | None:
         for j in reversed(self.stos):
-            if j is not None:
+            if j is not None and not j.get("_czesc"):
                 return j
         return None
 
@@ -265,6 +275,8 @@ class Parser(HTMLParser):
             if tag == "a":
                 self.przypis += 1
             return
+        if tag == "h2" and "part" in klasa.split() and self.czesci:
+            self.w_h2, self.h2_tekst = True, ""
         if tag == "sup":
             self.w_sup = True
             self._tekst("^")
@@ -276,6 +288,12 @@ class Parser(HTMLParser):
         if tag != "div":
             return
         jednostka = None
+        if "part" in klasa.split() and not self.cytat:
+            self.nr_czesci += 1
+            self.czesci += 1
+            self.prefiks = "" if self.nr_czesci == 1 else self._prefiks_zal(str(self.nr_czesci - 1))
+            self.stos.append({"_czesc": True})
+            return
         if "pro-cite-text" in klasa or "cite-box" in klasa:
             self.cytat += 1
             self.stos.append({"_cytat": True})
@@ -292,20 +310,44 @@ class Parser(HTMLParser):
                 # ustep numerowany "(1)" zapisany jako pint_(1 (1933_311): jak ustep
                 rodzaj = "ust"
                 jid = NAWIAS_USTEP_RE.sub(r"-para_\g<1>", jid)
+            jid = self.prefiks + jid
             jednostka = {"id": jid, "rodzaj": rodzaj, "tekst": ""}
             self.jednostki.append(jednostka)
         self.stos.append(jednostka)
+
+    def _prefiks_zal(self, domyslny: str) -> str:
+        n = domyslny
+        if n in self.uzyte_zal:  # dwa zalaczniki o tym samym numerze: numer czesci rozstrzyga
+            n = f"c{self.nr_czesci}"
+        self.uzyte_zal.add(n)
+        return f"zal_{n}-"
 
     def handle_endtag(self, tag):
         if self.przypis:
             if tag == "a":
                 self.przypis -= 1
             return
+        if tag == "h2" and self.w_h2:
+            self.w_h2 = False
+            m = re.search(r"Załącznik\s+nr\s+(\d+[a-z]*)", self.h2_tekst, re.I)
+            if self.nr_czesci == 1 and re.search(r"obwieszczeni", self.h2_tekst, re.I):
+                self.obwieszczenie = True
+            if self.prefiks:
+                self.uzyte_zal.discard(self.prefiks[4:-1])
+                if m:
+                    self.prefiks = self._prefiks_zal(m[1].lower())
+                elif self.obwieszczenie and re.match(r"\s*Załącznik\b(?!\s+nr)",self.h2_tekst, re.I):
+                    self.prefiks = ""  # obwieszczenie: nienumerowany "Załącznik" to sam tekst jednolity aktu
+                else:
+                    self._prefiks_zal(self.prefiks[4:-1])
         if tag == "sup":
             self.w_sup = False
         if tag != "div" or not self.stos:
             return
         j = self.stos.pop()
+        if isinstance(j, dict) and j.get("_czesc"):
+            self.czesci -= 1
+            self.prefiks = ""
         if isinstance(j, dict) and j.get("_cytat"):
             self.cytat -= 1
             if not self.cytat:
@@ -314,6 +356,8 @@ class Parser(HTMLParser):
                     u["_po_cytacie"] = True  # dalszy tekst jednostki stoi POZA cytatem (ogon: patrz OGON_LISTA_RE)
 
     def handle_data(self, data):
+        if self.w_h2:
+            self.h2_tekst += data
         if not self.cytat and not self.przypis:
             self._tekst(data)
 
@@ -364,7 +408,9 @@ def _norm(n: str | None) -> str | None:
 def _adres(jid: str) -> tuple:
     """id jednostki -> adres ((art, 5), (ust, 2), ...); ust i § oba jako ust (jak check_refs.adres + gen_lean)."""
     cz = dict(re.findall(r"(arti|para|pint|lett)_([^-]+)", jid))
-    return tuple((k, _norm(cz[K])) for k, K in (("art", "arti"), ("ust", "para"), ("pkt", "pint"), ("lit", "lett")) if K in cz)
+    adr = tuple((k, _norm(cz[K])) for k, K in (("art", "arti"), ("ust", "para"), ("pkt", "pint"), ("lit", "lett")) if K in cz)
+    z = ZAL_RE.match(jid)
+    return (("zal", z[1]),) + adr if z else adr  # jednostka zalacznika nie dostaje adresu aktu glownego (#74)
 
 
 def _adres_celu(o: dict) -> tuple:

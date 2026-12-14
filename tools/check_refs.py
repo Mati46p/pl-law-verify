@@ -26,6 +26,9 @@ KLUCZ = {"art": "arti", "ust": "para", "pkt": "pint", "lit": "lett"}
 def adres(jid: str) -> tuple:
     """id HTML -> krotka (art, ust, pkt, lit) z numerami; ust i § oba jako 'para'."""
     czesci = dict(re.findall(r"(arti|para|pint|lett)_([^-]+)", jid))
+    z = re.match(r"zal_([^-]+)-", jid)
+    if z:  # jednostka zalacznika nie dostaje adresu aktu glownego (#74)
+        return ("zal_" + z[1],) + tuple(czesci.get(KLUCZ[k]) for k in ("art", "ust", "pkt", "lit"))
     return tuple(czesci.get(KLUCZ[k]) for k in ("art", "ust", "pkt", "lit"))
 
 
