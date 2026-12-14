@@ -108,3 +108,23 @@ class TestZakresWewnetrzny(unittest.TestCase):
         kod, ok, zle, szcz, uch = self._gen(html)
         self.assertEqual(zle, 0)
         self.assertEqual(ok, 2)
+
+
+class TestZalaczniki(unittest.TestCase):
+    def test_pkt_zalacznika_nie_zlewa_sie_z_trescia(self):
+        html = (
+            '<div class="unit unit_arti pro-text" id="arti_1"><div>Art. 1. Zob. art. 2 pkt 1.</div>'
+            '<div class="unit unit_pint pro-text" id="arti_1-pint_1"><div>1) tekst.</div></div></div>'
+            '<div class="unit unit_arti pro-text" id="arti_2"><div>Art. 2. Tekst.</div></div>'
+            '<div class="unit unit_pint pro-text" id="zal_1-pint_1"><div>1) pkt zalacznika.</div></div>'
+            '<div class="unit unit_pint pro-text" id="zal_2a-none_1-pint_1"><div>1) inny.</div></div>'
+            '<div class="unit unit_arti pro-text" id="zal_1-arti_1"><div>Art. 1. w zalaczniku.</div></div>'
+        )
+        with tempfile.TemporaryDirectory() as d:
+            p = os.path.join(d, "a.html")
+            open(p, "w", encoding="utf-8").write(html)
+            kod, ok, zle, szcz, _ = gen_lean.generuj_pelny(p, "DU/2000/1", "Akt")
+        self.assertNotIn("zal_", kod)
+        self.assertEqual(kod.count('"art. 1"'), 1)  # art. 1 zalacznika nie dubluje art. 1 tresci
+        self.assertEqual(zle, 1)  # art. 2 pkt 1 nie istnieje, pkt 1 zalacznika go nie udaje
+        self.assertNotIn("dup_0", kod)

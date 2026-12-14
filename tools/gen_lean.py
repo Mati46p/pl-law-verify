@@ -152,6 +152,8 @@ def generuj_pelny(html: str, eli: str, title: str,
     uchyl: dict[tuple, int] = {}    # ile z nich to "(uchylony)"; uchylony tylko, gdy wszystkie
     bez_numeru = []  # jednostki, ktorym zrodlowy HTML nie nadal numeru (np. "arti_263-para_")
     for j in w["jednostki"]:
+        if re.search(r"(?:^|-)zal_", j["id"]):
+            continue  # jednostki zalacznika ("zal_1-pint_1"): ich numeracja jest osobna, nie wchodzi do adresow tresci aktu
         if re.search(r"_(-|$)", j["id"]):
             bez_numeru.append(j["id"])
             continue

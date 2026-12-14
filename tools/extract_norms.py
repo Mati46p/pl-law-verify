@@ -26,6 +26,8 @@ ETYKIETA = re.compile(r"^(?:Art\.\s*\S+?\.\s*|§\s*(?:\d+[a-z]*\.\s*)?|\d+\)\s*|
 
 def numer_art(jid: str) -> str | None:
     # numer z literami ("41a", "43ba") i indeksem gornym ("151^9a"), jak w KPA i KP (Refs #41)
+    if re.search(r"(?:^|-)zal_", jid):
+        return None  # zalacznik ma wlasna numeracje, nie myli sie z artykulem tresci
     m = re.search(r"arti_(\d+[a-z]*)(?:_(\d+[a-z]*))?(?=-|$)", jid)
     if not m:
         return None

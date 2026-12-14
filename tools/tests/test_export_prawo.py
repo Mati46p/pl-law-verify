@@ -233,3 +233,10 @@ def test_dowod_lean_wymaga_twierdzenia_w_pliku(tmp_path):
     nie_ma_pliku = {**u, "twierdzenie": "PlLaw.Acts.DU_1999_5.faults_broken"}
     assert export_prawo.zrodlo_wniosku(nie_ma_pliku, istnieje) == ("mechaniczne", None)
     assert export_prawo.zrodlo_wniosku(brak) == ("dowod_lean", brak["twierdzenie"])  # bez sprawdzarki: jak dotad
+
+
+def test_przepis_czytelny_zalacznik():
+    import export_prawo as e
+    assert e.przepis_czytelny("zal_1-pint_1") == "zał. 1 pkt 1"
+    assert e.przepis_czytelny("zal_2a-none_1-pint_3") == "zał. 2a pkt 3"
+    assert e.przepis_czytelny("pint_1") is None

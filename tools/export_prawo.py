@@ -62,6 +62,7 @@ def wczytaj(sciezka, domyslne):
 
 _SEGMENTY = {"arti": "art.", "para": "§", "pass": "ust.", "pint": "pkt", "lett": "lit.", "tire": "tiret"}
 _CZYTELNY_RE = re.compile(r"^art\. \S+")
+_ZAL_RE = re.compile(r"^zal_([0-9][0-9A-Za-z]*)$")
 _SEG_RE = re.compile(r"^(arti|para|pass|pint|lett|tire)_([0-9A-Za-z][0-9A-Za-z_]*)$")
 
 
@@ -74,9 +75,14 @@ def przepis_czytelny(przepis):
     if _CZYTELNY_RE.match(p):
         return p
     czesci = []
-    for i, seg in enumerate(p.split("-")):
+    segs = p.split("-")
+    zal = _ZAL_RE.match(segs[0])
+    if zal:  # zalacznik: "zal_2a-none_1-pint_3" -> "zał. 2a pkt 3" (none_ = brak naglowka, pomijany)
+        czesci.append(f"zał. {zal[1]}")
+        segs = [x for x in segs[1:] if not x.startswith("none_")]
+    for i, seg in enumerate(segs):
         m = _SEG_RE.match(seg)
-        if not m or (i == 0) != (m[1] == "arti"):
+        if not m or (i == 0 and not zal) != (m[1] == "arti"):
             return None
         etykieta = "ust." if m[1] == "pass" else _SEGMENTY[m[1]]  # pass w artykule = ustep (jak w parse_act)
         czesci.append(f"{etykieta} {m[2].replace('_', '^')}")
