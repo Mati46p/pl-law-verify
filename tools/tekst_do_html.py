@@ -17,10 +17,28 @@ import html
 import re
 
 ART_RE = re.compile(r"^(?:#+\s*|\*\*)?Art\.[\s ]*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.(?:\*\*)?\s*(.*)$")
-USTEP_RE = re.compile(r"^(§\s*)?(\d+[a-z]{0,3})\s*\\?\.\s+(\S.*)$")  # "§ 2." (kodeksy) = ustep, jak w parse_act
-PKT_RE = re.compile(r"^(\d+[a-z]{0,3})\s*\\?\)\s*(.*)$")
+USTEP_RE = re.compile(r"^(§\s*)?(\d+[a-z]{0,3}(?:\^\d+[a-z]{0,2})?)\s*\\?\.\s+(\S.*)$")  # "§ 2." (kodeksy) = ustep, jak w parse_act
+PKT_RE = re.compile(r"^(\d+[a-z]{0,3}(?:\^\d+[a-z]{0,2})?)\s*\\?\)\s*(.*)$")
 LIT_RE = re.compile(r"^([a-z])\s*\\?\)\s*(.*)$")
 TIRET_RE = re.compile(r"^\\?[-–]\s+(.*)$")
+
+
+SUP_RE = re.compile(r"(?:<|&lt;)sup(?:>|&gt;)\s*(\w+)\s*(?:<|&lt;)/sup(?:>|&gt;)")
+PRZYPIS_DEF_RE = re.compile(r"^\\?\[\\?\^\d+\\?\]\\?:")  # definicja przypisu "[^5]: Dodany przez art. 1 ..." - nie jest przepisem
+PRZYPIS_ZNAK_RE = re.compile(r"\s*\\?\[\\?\^\d+\\?\]")  # znacznik przypisu "[^5]" albo "\[\^5\]"
+# znacznik przypisu sklejony z numeracja jednostki: "1.26) tresc" (ustep), "30)7) tresc" (punkt), "b)3) tresc" (litera)
+_NUM = r"\d+[a-z]{0,3}(?:\^\d+[a-z]{0,2})?"
+NUM_PRZYPIS_RE = re.compile(rf"^({_NUM}\\?\.|{_NUM}\\?\)|[a-z]\\?\))\d{{1,3}}\\?\)(?=\s)")
+# prefiks "29\) 1. tresc": numer przypisu przed ustepem
+PREFIKS_PRZYPISU_RE = re.compile(rf"^\d{{1,3}}\\?\)\s+(?={_NUM}\\?\.\s+\S)")
+
+
+def normalizuj_wiersz(w: str) -> str:
+    """Indeks gorny <sup>N</sup> -> ^N (konwencja parse_act), bez znacznikow przypisow [^N] i bez ich sklejen z numeracja."""
+    w = SUP_RE.sub(lambda m: "^" + m[1], w)
+    w = PRZYPIS_ZNAK_RE.sub("", w)
+    w = PREFIKS_PRZYPISU_RE.sub("", w)
+    return NUM_PRZYPIS_RE.sub(lambda m: m[1], w)
 
 
 def _id_num(n: str) -> str:
@@ -65,6 +83,9 @@ def konwertuj(tekst: str, ocr: bool = False) -> str:
     ost_art = 0  # ocr: numer ostatniego artykulu glownego (brak domkniecia cytatu po bledzie OCR cudzyslowu)
     for surowy in tekst.split(chr(10)):
         w = surowy.strip()
+        if not w or PRZYPIS_DEF_RE.match(w):
+            continue
+        w = normalizuj_wiersz(w).strip()
         if not w:
             continue
         if ocr:
@@ -84,7 +105,7 @@ def konwertuj(tekst: str, ocr: bool = False) -> str:
         if m:
             nowy = _id_num(m[1])
             # kodeksy: "Art. 64. § 1. Tresc" - paragraf w tym samym wierszu co artykul jest osobna jednostka (ustepem)
-            par = m[2] if m[2].startswith("§") and USTEP_RE.match(m[2]) else None
+            par = m[2] if (m[2].startswith("§") or re.match(r"\d", m[2])) and USTEP_RE.match(m[2]) else None
             if jednostka(f"arti_{nowy}", "arti", f"Art. {m[1]}. ", "" if par else m[2]):
                 ost_art = int(m[1]) if m[1].isdigit() else ost_art
                 art, ust, pkt, lit, tir = nowy, None, None, None, 0
