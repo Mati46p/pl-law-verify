@@ -47,3 +47,7 @@ Migawka to zamrożony stan pobranych tekstów (`data/html`) i list (`data/lists`
 ## Uwaga prawna
 
 Teksty aktów prawnych nie są utworem w rozumieniu art. 4 ustawy o prawie autorskim i prawach pokrewnych, więc mogą być swobodnie kopiowane i przechowywane w repozytorium. Kod repozytorium objęty jest licencją MIT (`LICENSE`).
+
+## Bramka scalania a pełny `lake build`
+
+Bramka scalania to testy Pythona (`python -m pytest tests tools/tests -q`, ok. 2 minuty). Pełny `lake build` (29 372 zadania, godziny, ok. 15 GB RAM) nie jest bramką: Lean sprawdza spójność plików wygenerowanych przez Pythona i niczego nie znajduje ponad `build_all`/`diagnose`. Uruchamiaj go po każdym przeliczeniu danych (`build_all`, `gen_ext_lean`, `gen_cycles_lean`), jeden proces naraz, przed publikacją wyników. Zimny cache buduje się wielokrotnie dłużej niż ciepły; przy nowym worktree skopiuj `.lake` z poprzedniego zielonego buildu.
