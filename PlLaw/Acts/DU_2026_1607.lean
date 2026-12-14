@@ -12,9 +12,9 @@ open PlLaw
 def act : Act where
   eli := "DU/2026/1607"
   title := "Ustawa z dnia 22 października 2026 r. o zmianie ustawy o działalności leczniczej oraz ustawy o systemie informacji w ochronie zdrowia"
-  addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 1 pkt 2 lit. a", "art. 1 pkt 2 lit. b", "art. 1 pkt 2 lit. c", "art. 2", "art. 3", "art. 4", "art. 4 ust. 2", "art. 5"]
-  units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .lit⟩, ⟨4, .lit⟩, ⟨5, .lit⟩, ⟨6, .art⟩, ⟨7, .art⟩, ⟨8, .art⟩, ⟨9, .ust⟩, ⟨10, .art⟩]
-  refs := [⟨7, 0⟩, ⟨8, 0⟩, ⟨8, 6⟩, ⟨9, 6⟩]
+  addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 1 pkt 2 lit. a", "art. 1 pkt 2 lit. b", "art. 1 pkt 2 lit. c", "art. 2", "art. 3", "art. 4", "art. 4 ust. 1", "art. 4 ust. 2", "art. 5"]
+  units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .lit⟩, ⟨4, .lit⟩, ⟨5, .lit⟩, ⟨6, .art⟩, ⟨7, .art⟩, ⟨8, .art⟩, ⟨9, .ust⟩, ⟨10, .ust⟩, ⟨11, .art⟩]
+  refs := [⟨7, 0⟩, ⟨9, 0⟩, ⟨9, 6⟩, ⟨10, 6⟩]
   repealed := []
   artNums := [1, 2, 3, 4, 5]
   gaps := []
@@ -27,7 +27,7 @@ theorem refs_live_except_faults : act.refsLive :=
   Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
-def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
 
 /-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
 theorem own_nodup : strictInc own = true := by decide +kernel

@@ -12,11 +12,11 @@ open PlLaw
 def act : Act where
   eli := "DU/2006/648"
   title := "Ustawa z dnia 5 kwietnia 2006 r. o finansowaniu Akademii Katolickiej w Warszawie z budżetu państwa"
-  addrs := #["art. 2"]
-  units := [⟨0, .art⟩]
+  addrs := #["art. 1", "art. 2"]
+  units := [⟨0, .art⟩, ⟨1, .art⟩]
   refs := []
   repealed := []
-  artNums := [2]
+  artNums := [1, 2]
   gaps := []
 
 /-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
@@ -27,7 +27,7 @@ theorem refs_live_except_faults : act.refsLive :=
   Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
-def own : List Nat := [0]
+def own : List Nat := [0, 1]
 
 /-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
 theorem own_nodup : strictInc own = true := by decide +kernel

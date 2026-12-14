@@ -15,7 +15,7 @@ def act : Act where
   addrs := #["art. 1", "art. 2", "art. 2 ust. 1", "art. 2 ust. 2", "art. 2 ust. 3", "art. 2 ust. 4", "art. 10", "art. 11"]
   units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .ust⟩, ⟨3, .ust⟩, ⟨4, .ust⟩, ⟨5, .ust⟩, ⟨6, .art⟩, ⟨7, .art⟩]
   refs := []
-  repealed := []
+  repealed := [0, 2, 3]
   artNums := [1, 2, 10, 11]
   gaps := [(2, 10)]
 
