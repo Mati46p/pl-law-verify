@@ -34,3 +34,13 @@ data/pdf_rozp/
 data/pdf_tekst/
 data/nowele_html/
 data/eli_cache_brak/
+# surowe dane i logi zostaja lokalnie (decyzja wlasciciela 2026-12-16, #76)
+data/acts/
+data/orzeczenia/
+results/prawo/
+results/*.log
+results/*.kod
+results/zgodnosc_osadzony_hf.json
+results/ocr_kolejka_slabe.json
+*.log
+*.err
