@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/569: Ustawa z dnia 27 czerwca 1997 r. o zmianie ustawy o zasiłkach rodzinnych i pielęgnacyjnych oraz o zmianie innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1997-06-27), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1997_569
 open PlLaw
 

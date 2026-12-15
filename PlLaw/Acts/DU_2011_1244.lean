@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/1244: Ustawa z dnia 19 sierpnia 2011 r. o zmianie ustawy o działalności pożytku publicznego i o wolontariacie oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-08-19), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2011_1244
 open PlLaw
 

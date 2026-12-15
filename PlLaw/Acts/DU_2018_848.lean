@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/848: Ustawa z dnia 12 kwietnia 2018 r. o zmianie ustawy - Prawo o ustroju sądów powszechnych, ustawy o Krajowej Radzie Sądownictwa oraz ustawy o Sądzie Najwyższym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-04-12), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2018_848
 open PlLaw
 

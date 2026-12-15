@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/766: Ustawa z dnia 13 maja 2011 r. o zmianie ustawy - Prawo atomowe oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-05-13), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2011_766
 open PlLaw
 

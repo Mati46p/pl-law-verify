@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/1042: Ustawa z dnia 23 czerwca 2006 r. o zmianie ustawy o utrzymaniu czystości i porządku w gminach (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-06-23), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2006_1042
 open PlLaw
 

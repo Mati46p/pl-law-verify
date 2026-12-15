@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/615: Ustawa z dnia 13 marca 2026 r. o zmianie ustawy o sporcie (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-03-13), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2026_615
 open PlLaw
 

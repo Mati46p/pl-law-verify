@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/986: Ustawa z dnia 28 czerwca 2012 r. o zmianie ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-06-28), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2012_986
 open PlLaw
 

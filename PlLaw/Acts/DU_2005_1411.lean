@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/1411: Ustawa z dnia 1 lipca 2005 r. o pobieraniu, przechowywaniu i przeszczepianiu komórek, tkanek i narządów (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-05-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2023/1185 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2005_1411
 open PlLaw

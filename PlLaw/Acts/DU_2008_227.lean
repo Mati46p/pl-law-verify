@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/227: Ustawa z dnia 23 stycznia 2008 r. o nadaniu nowej nazwy Akademii Świętokrzyskiej im. Jana Kochanowskiego w Kielcach (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2008-03-22), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2008_227
 open PlLaw
 

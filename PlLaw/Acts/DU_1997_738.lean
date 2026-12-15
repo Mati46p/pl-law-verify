@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/738: Ustawa z dnia 25 czerwca 1997 r. o świadku koronnym. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-07-22), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2016/1197 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_1997_738
 open PlLaw

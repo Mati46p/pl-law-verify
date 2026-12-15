@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/644: Ustawa z dnia 24 kwietnia 2014 r. o zmianie ustawy o transporcie kolejowym, ustawy o komercjalizacji, restrukturyzacji i prywatyzacji przedsiębiorstwa państwowego "Polskie Koleje Państwowe" oraz ustawy o Funduszu Kolejowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-04-24), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2014_644
 open PlLaw
 

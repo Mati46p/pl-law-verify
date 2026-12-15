@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/1493: Ustawa z dnia 29 lipca 2005 r. o przeciwdziałaniu przemocy domowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-11-07), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst jednolity DU/2024/1673 (obwieszczenie), aktualnosc: tj_nieaktualny; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2005_1493
 open PlLaw

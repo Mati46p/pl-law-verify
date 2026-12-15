@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1798: Ustawa z dnia 21 grudnia 2001 r. o zmianie ustawy o zawodzie psychologa i samorządzie zawodowym psychologów oraz ustawy o zmianie ustawy - Prawo o ruchu drogowym. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-12-21), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2001_1798
 open PlLaw
 

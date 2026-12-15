@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/149: Ustawa z dnia 10 stycznia 2018 r. o zmianie ustawy - Prawo restrukturyzacyjne, ustawy - Kodeks postępowania administracyjnego oraz ustawy o zmianie niektórych ustaw w celu ułatwienia dochodzenia wierzytelności (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-01-10), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2018_149
 open PlLaw
 

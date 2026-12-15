@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/734: Ustawa z dnia 20 sierpnia 1997 r. o zmianie ustaw o regionalnych izbach obrachunkowych, o samorządzie terytorialnym oraz o finansowaniu gmin. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1997-08-20), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1997_734
 open PlLaw
 

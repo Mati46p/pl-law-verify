@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/1036: Ustawa z dnia 16 lipca 2009 r. o zmianie ustawy o wykonywaniu działalności gospodarczej w zakresie wytwarzania i obrotu materiałami wybuchowymi, bronią, amunicją oraz wyrobami i technologią o przeznaczeniu wojskowym lub policyjnym oraz ustawy o materiałach wybuchowych przeznaczonych do użytku cywilnego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-07-16), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2009_1036
 open PlLaw
 

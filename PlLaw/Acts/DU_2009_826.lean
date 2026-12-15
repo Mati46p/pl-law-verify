@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/826: Ustawa z dnia 18 czerwca 2009 r. zmieniająca ustawę o zmianie niektórych ustaw w związku ze zmianami w organizacji i podziale zadań administracji publicznej w województwie (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-06-18), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2009_826
 open PlLaw
 

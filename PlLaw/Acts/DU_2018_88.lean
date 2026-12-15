@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/88: Ustawa z dnia 14 grudnia 2017 r. o zmianie ustawy o Inspekcji Ochrony Środowiska oraz ustawy - Prawo ochrony środowiska (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-12-14), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2018_88
 open PlLaw
 

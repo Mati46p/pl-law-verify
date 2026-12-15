@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1302: Ustawa z dnia 24 lipca 2015 r. o zmianie ustawy o pomocy osobom uprawnionym do alimentów, ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych oraz ustawy o świadczeniach rodzinnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-07-24), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_1302
 open PlLaw
 

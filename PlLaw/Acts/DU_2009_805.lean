@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/805: Ustawa z dnia 22 maja 2009 r. o zmianie ustawy o informowaniu pracowników i przeprowadzaniu z nimi konsultacji (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-05-22), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2009_805
 open PlLaw
 

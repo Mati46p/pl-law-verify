@@ -2,21 +2,19 @@ import PlLaw.Basic
 
 set_option maxRecDepth 1000000
 
-/-! DU/1956/188: Ustawa z dnia 11 września 1956 r. o przejściu więziennictwa do zakresu działania Ministra Sprawiedliwości. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
+/-! DU/1964/60: Ustawa z dnia 25 lutego 1964 r. - Przepisy wprowadzające kodeks rodzinny i opiekuńczy. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1956-09-11), aktualnosc: tj_nieaktualny.
-
-namespace PlLaw.Acts.DU_1956_188
+namespace PlLaw.Acts.DU_1964_60
 open PlLaw
 
 def act : Act where
-  eli := "DU/1956/188"
-  title := "Ustawa z dnia 11 września 1956 r. o przejściu więziennictwa do zakresu działania Ministra Sprawiedliwości."
-  addrs := #["art. 3", "art. 4", "art. 5", "art. 6"]
-  units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .art⟩, ⟨3, .art⟩]
+  eli := "DU/1964/60"
+  title := "Ustawa z dnia 25 lutego 1964 r. - Przepisy wprowadzające kodeks rodzinny i opiekuńczy."
+  addrs := #["art. i", "art. ii", "art. ii ust. 1", "art. ii ust. 2", "art. ii ust. 2 pkt 1", "art. ii ust. 2 pkt 2", "art. ii ust. 3", "art. iii", "art. iv", "art. iv pkt 1", "art. iv pkt 2", "art. iv pkt 3", "art. iv pkt 4", "art. iv pkt 5", "art. iv pkt 6", "art. iv pkt 7", "art. iv pkt 8", "art. iv pkt 9", "art. iv pkt 10", "art. v", "art. vi", "art. vi ust. 1", "art. vi ust. 2", "art. vii", "art. viii", "art. ix", "art. ix ust. 1", "art. ix ust. 2", "art. x", "art. xi", "art. xii", "art. xiii", "art. xiii ust. 1", "art. xiii ust. 2", "art. xiii ust. 3", "art. xiv"]
+  units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .ust⟩, ⟨3, .ust⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .ust⟩, ⟨7, .art⟩, ⟨8, .art⟩, ⟨9, .pkt⟩, ⟨10, .pkt⟩, ⟨11, .pkt⟩, ⟨12, .pkt⟩, ⟨13, .pkt⟩, ⟨14, .pkt⟩, ⟨15, .pkt⟩, ⟨16, .pkt⟩, ⟨17, .pkt⟩, ⟨18, .pkt⟩, ⟨19, .art⟩, ⟨20, .art⟩, ⟨21, .ust⟩, ⟨22, .ust⟩, ⟨23, .art⟩, ⟨24, .art⟩, ⟨25, .art⟩, ⟨26, .ust⟩, ⟨27, .ust⟩, ⟨28, .art⟩, ⟨29, .art⟩, ⟨30, .art⟩, ⟨31, .art⟩, ⟨32, .ust⟩, ⟨33, .ust⟩, ⟨34, .ust⟩, ⟨35, .art⟩]
   refs := []
   repealed := []
-  artNums := [3, 4, 5, 6]
+  artNums := []
   gaps := []
 
 /-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
@@ -27,7 +25,7 @@ theorem refs_live_except_faults : act.refsLive :=
   Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
-def own : List Nat := [0, 1, 2, 3]
+def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]
 
 /-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
 theorem own_nodup : strictInc own = true := by decide +kernel
@@ -58,4 +56,4 @@ theorem gaps_real : ∀ g ∈ act.gaps, act.gapAt g :=
 theorem sound_or_faults : act.sound own faults deadFaults :=
   (Act.sound_iff_ok act own faults deadFaults).2 (by decide +kernel)
 
-end PlLaw.Acts.DU_1956_188
+end PlLaw.Acts.DU_1964_60

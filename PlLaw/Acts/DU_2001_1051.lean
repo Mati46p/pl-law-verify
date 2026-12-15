@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1051: Ustawa z dnia 6 lipca 2001 r. o zachowaniu narodowego charakteru strategicznych zasobów naturalnych kraju. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-06-14), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2018/1235 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2001_1051
 open PlLaw
@@ -12,8 +12,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2001/1051"
   title := "Ustawa z dnia 6 lipca 2001 r. o zachowaniu narodowego charakteru strategicznych zasobów naturalnych kraju."
-  addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 1 pkt 3", "art. 1 pkt 4", "art. 1 pkt 5", "art. 2", "art. 3", "art. 4", "art. 4 pkt 1", "art. 4 pkt 2", "art. 5", "art. 5 ust. 1", "art. 5 ust. 2", "art. 6", "art. 6 ust. 1", "art. 6 ust. 2", "art. 7", "art. 8"]
-  units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .art⟩, ⟨7, .art⟩, ⟨8, .art⟩, ⟨9, .pkt⟩, ⟨10, .pkt⟩, ⟨11, .art⟩, ⟨12, .ust⟩, ⟨13, .ust⟩, ⟨14, .art⟩, ⟨15, .ust⟩, ⟨16, .ust⟩, ⟨17, .art⟩, ⟨18, .art⟩]
+  addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 1 pkt 3", "art. 1 pkt 4", "art. 1 pkt 5", "art. 2", "art. 3", "art. 4", "art. 4 pkt 1", "art. 4 pkt 2", "art. 5", "art. 5 ust. 1", "art. 5 ust. 2", "art. 6", "art. 6 ust. 1", "art. 6 ust. 2", "art. 7", "art. 8", "pkt 1", "pkt 2"]
+  units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .art⟩, ⟨7, .art⟩, ⟨8, .art⟩, ⟨9, .pkt⟩, ⟨10, .pkt⟩, ⟨11, .art⟩, ⟨12, .ust⟩, ⟨13, .ust⟩, ⟨14, .art⟩, ⟨15, .ust⟩, ⟨16, .ust⟩, ⟨17, .art⟩, ⟨18, .art⟩, ⟨19, .pkt⟩, ⟨20, .pkt⟩]
   refs := [⟨6, 0⟩, ⟨8, 0⟩, ⟨17, 0⟩, ⟨8, 7⟩]
   repealed := [13]
   artNums := [1, 2, 3, 4, 5, 6, 7, 8]

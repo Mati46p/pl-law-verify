@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1994/163: Ustawa z dnia 4 marca 1994 r. o zakładowym funduszu świadczeń socjalnych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-02-26), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst jednolity DU/2024/288 (obwieszczenie), aktualnosc: tj_nieaktualny; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_1994_163
 open PlLaw

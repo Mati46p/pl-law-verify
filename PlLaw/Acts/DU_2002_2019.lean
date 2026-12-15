@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/2019: Ustawa z dnia 5 grudnia 2002 r. o zmianie niektórych ustaw w związku z dostosowaniem do prawa Unii Europejskiej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2002_2019
 open PlLaw
 

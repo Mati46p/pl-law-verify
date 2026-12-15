@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/2176: Ustawa z dnia 15 grudnia 2016 r. o ustanowieniu "Programu modernizacji Służby Więziennej w latach 2017-2020" (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-05-04), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2020/829 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2016_2176
 open PlLaw

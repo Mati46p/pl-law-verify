@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/1165: Ustawa z dnia 30 sierpnia 2013 r. o zmianie ustawy o postępowaniu w sprawach nieletnich oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-08-30), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2013_1165
 open PlLaw
 

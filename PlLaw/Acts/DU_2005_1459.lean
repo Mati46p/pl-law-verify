@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/1459: Ustawa z dnia 29 lipca 2005 r. o przekształceniu prawa użytkowania wieczystego w prawo własności nieruchomości (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-06-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2024/900 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2005_1459
 open PlLaw

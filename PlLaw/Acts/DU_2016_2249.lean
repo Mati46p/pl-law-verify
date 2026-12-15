@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/2249: Ustawa z dnia 16 grudnia 2016 r. o zmianie ustawy o ochronie przyrody oraz ustawy o lasach (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-12-16), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2016_2249
 open PlLaw
 

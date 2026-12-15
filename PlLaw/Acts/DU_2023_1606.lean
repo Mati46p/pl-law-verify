@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2023/1606: Ustawa z dnia 28 lipca 2023 r. o zmianie ustawy - Kodeks rodzinny i opiekuńczy oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-07-28), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2023_1606
 open PlLaw
 

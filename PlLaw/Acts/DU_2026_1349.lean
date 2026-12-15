@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/1349: Ustawa z dnia 4 września 2026 r. o zmianie ustawy o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na rok 2026 (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (ocr_uklad, wersja 2026-09-04), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2026_1349
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/1248: Ustawa z dnia 1 lipca 2005 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-07-01), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2005_1248
 open PlLaw
 

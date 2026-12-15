@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/245: Ustawa z dnia 20 stycznia 2011 r. o zmianie ustawy - Kodeks karny, ustawy - Kodeks postępowania karnego oraz ustawy - Kodeks karny skarbowy (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-01-20), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2011_245
 open PlLaw
 

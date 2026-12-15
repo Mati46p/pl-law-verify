@@ -4,16 +4,14 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/2418: Ustawa z dnia 29 września 2022 r. o przedłużeniu kadencji organów jednostek samorządu terytorialnego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2022-12-09), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2022_2418
 open PlLaw
 
 def act : Act where
   eli := "DU/2022/2418"
   title := "Ustawa z dnia 29 września 2022 r. o przedłużeniu kadencji organów jednostek samorządu terytorialnego"
-  addrs := #["art. 1", "art. 2", "art. 3"]
-  units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .art⟩]
+  addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 1 pkt 3", "art. 2", "art. 2 pkt 1", "art. 2 pkt 2", "art. 3"]
+  units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .art⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .art⟩]
   refs := []
   repealed := []
   artNums := [1, 2, 3]
@@ -27,7 +25,7 @@ theorem refs_live_except_faults : act.refsLive :=
   Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
-def own : List Nat := [0, 1, 2]
+def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7]
 
 /-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
 theorem own_nodup : strictInc own = true := by decide +kernel

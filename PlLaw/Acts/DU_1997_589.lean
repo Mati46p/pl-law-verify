@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/589: Ustawa z dnia 21 maja 1997 r. o zmianie ustawy o Najwyższej Izbie Kontroli oraz ustawy o związkach zawodowych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1997-05-21), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1997_589
 open PlLaw
 

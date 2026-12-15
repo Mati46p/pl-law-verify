@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/1051: Ustawa z dnia 21 kwietnia 2017 r. o zwalczaniu dopingu w sporcie (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-04-28), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2022/1258 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2017_1051
 open PlLaw

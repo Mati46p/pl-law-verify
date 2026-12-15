@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/10: Ustawa z dnia 24 listopada 2017 r. o zmianie ustawy o ochronie zabytków i opiece nad zabytkami oraz ustawy o ochronie przyrody (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-11-24), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2018_10
 open PlLaw
 

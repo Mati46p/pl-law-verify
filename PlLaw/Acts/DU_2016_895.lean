@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2016/895"
   title := "Rozporządzenie Ministra Edukacji Narodowej z dnia 17 czerwca 2016 r. zmieniające rozporządzenie w sprawie podstawy programowej wychowania przedszkolnego oraz kształcenia ogólnego w poszczególnych typach szkół"
-  addrs := #["pkt 1", "pkt 10", "pkt 11", "pkt 12", "pkt 13", "pkt 2", "pkt 3", "pkt 4", "pkt 4 lit. a", "pkt 4 lit. b", "pkt 4 lit. c", "pkt 5", "pkt 6", "pkt 7", "pkt 8", "pkt 9", "ust. 1", "ust. 1 pkt 1", "ust. 1 pkt 2", "ust. 2", "ust. 2 pkt 1", "ust. 2 pkt 2", "ust. 3", "ust. 4"]
-  units := [⟨0, .pkt⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .lit⟩, ⟨9, .lit⟩, ⟨10, .lit⟩, ⟨11, .pkt⟩, ⟨12, .pkt⟩, ⟨13, .pkt⟩, ⟨14, .pkt⟩, ⟨15, .pkt⟩, ⟨16, .ust⟩, ⟨17, .pkt⟩, ⟨18, .pkt⟩, ⟨19, .ust⟩, ⟨20, .pkt⟩, ⟨21, .pkt⟩, ⟨22, .ust⟩, ⟨23, .ust⟩]
+  addrs := #["ust. 1", "ust. 1 pkt 1", "ust. 1 pkt 2", "ust. 2", "ust. 2 pkt 1", "ust. 2 pkt 2", "ust. 3", "ust. 4"]
+  units := [⟨0, .ust⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .ust⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .ust⟩, ⟨7, .ust⟩]
   refs := []
   repealed := []
   artNums := []

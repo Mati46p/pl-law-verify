@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1351: Ustawa z dnia 24 sierpnia 2001 r. o ostateczności rozrachunku w systemach płatności i systemach rozrachunku papierów wartościowych oraz zasadach nadzoru nad tymi systemami. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-04-12), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst jednolity DU/2024/585 (obwieszczenie), aktualnosc: tj_nieaktualny; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2001_1351
 open PlLaw

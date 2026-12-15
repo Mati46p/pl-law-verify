@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1995/79: Ustawa z dnia 3 lutego 1995 r. o zmianie ustawy o denominacji złotego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1995-02-03), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1995_79
 open PlLaw
 

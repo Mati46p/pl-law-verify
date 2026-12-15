@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/678: Ustawa z dnia 21 sierpnia 1997 r. o zmianie ustawy o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej oraz o zmianie niektórych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1997-08-21), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1997_678
 open PlLaw
 

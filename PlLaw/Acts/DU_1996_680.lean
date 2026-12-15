@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1996/680: Ustawa z dnia 11 października 1996 r. o zmianie ustawy o postępowaniu egzekucyjnym w administracji oraz ustawy - Prawo budowlane. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1996-10-11), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1996_680
 open PlLaw
 

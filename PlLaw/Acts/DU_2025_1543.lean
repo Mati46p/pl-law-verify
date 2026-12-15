@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/1543: Ustawa z dnia 26 września 2025 r. zmieniająca ustawę o zmianie ustawy o planowaniu i zagospodarowaniu przestrzennym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-09-26), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2025_1543
 open PlLaw
 

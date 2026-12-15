@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/2271: Ustawa z dnia 14 listopada 2003 r. o zmianie ustawy o pomocy publicznej dla przedsiębiorców o szczególnym znaczeniu dla rynku pracy oraz o zmianie niektórych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-11-14), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2003_2271
 open PlLaw
 

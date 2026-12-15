@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/768: Ustawa z dnia 9 czerwca 2011 r. o zmianie ustawy o dowodach osobistych i ustawy o ewidencji ludności (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-06-09), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2011_768
 open PlLaw
 

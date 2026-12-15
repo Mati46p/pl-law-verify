@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1960: Ustawa z dnia 19 listopada 2015 r. o zmianie ustawy o działach administracji rządowej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-11-19), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_1960
 open PlLaw
 

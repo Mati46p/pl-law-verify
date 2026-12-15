@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2016/658"
   title := "Rozporządzenie Ministra Finansów z dnia 4 maja 2016 r. w sprawie wykazu tytułów uprawniających do ubiegania się o wpis na listę maklerów papierów wartościowych lub doradców inwestycyjnych"
-  addrs := #["pkt 1", "pkt 2", "ust. 1", "ust. 2"]
-  units := [⟨0, .pkt⟩, ⟨1, .pkt⟩, ⟨2, .ust⟩, ⟨3, .ust⟩]
+  addrs := #["ust. 1", "ust. 2"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩]
   refs := []
   repealed := []
   artNums := []

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1951/1: Ustawa z dnia 8 stycznia 1951 r. o przejęciu aptek na własność Państwa. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1951-01-08), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1951_1
 open PlLaw
 

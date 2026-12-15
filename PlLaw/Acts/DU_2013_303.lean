@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2013/303"
   title := "Rozporządzenie Ministra Środowiska z dnia 18 lutego 2013 r. w sprawie nadania statutu Biebrzańskiemu Parkowi Narodowemu z siedzibą w Osowcu-Twierdzy"
-  addrs := #["ust. 1", "ust. 2", "ust. 2 pkt 1", "ust. 2 pkt 10", "ust. 2 pkt 11", "ust. 2 pkt 12", "ust. 2 pkt 13", "ust. 2 pkt 13 lit. a", "ust. 2 pkt 13 lit. b", "ust. 2 pkt 14", "ust. 2 pkt 14 lit. a", "ust. 2 pkt 14 lit. b", "ust. 2 pkt 14 lit. c", "ust. 2 pkt 14 lit. d", "ust. 2 pkt 14 lit. e", "ust. 2 pkt 14 lit. f", "ust. 2 pkt 15", "ust. 2 pkt 15 lit. a", "ust. 2 pkt 15 lit. b", "ust. 2 pkt 15 lit. c", "ust. 2 pkt 15 lit. d", "ust. 2 pkt 2", "ust. 2 pkt 3", "ust. 2 pkt 4", "ust. 2 pkt 5", "ust. 2 pkt 6", "ust. 2 pkt 7", "ust. 2 pkt 8", "ust. 2 pkt 9", "ust. 3", "ust. 4", "ust. 5", "ust. 6"]
-  units := [⟨0, .ust⟩, ⟨1, .ust⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .lit⟩, ⟨8, .lit⟩, ⟨9, .pkt⟩, ⟨10, .lit⟩, ⟨11, .lit⟩, ⟨12, .lit⟩, ⟨13, .lit⟩, ⟨14, .lit⟩, ⟨15, .lit⟩, ⟨16, .pkt⟩, ⟨17, .lit⟩, ⟨18, .lit⟩, ⟨19, .lit⟩, ⟨20, .lit⟩, ⟨21, .pkt⟩, ⟨22, .pkt⟩, ⟨23, .pkt⟩, ⟨24, .pkt⟩, ⟨25, .pkt⟩, ⟨26, .pkt⟩, ⟨27, .pkt⟩, ⟨28, .pkt⟩, ⟨29, .ust⟩, ⟨30, .ust⟩, ⟨31, .ust⟩, ⟨32, .ust⟩]
+  addrs := #["ust. 1", "ust. 2"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩]
   refs := []
   repealed := []
   artNums := []

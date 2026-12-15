@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1195: Ustawa z dnia 23 sierpnia 2001 r. o zmianie ustawy - Prawo bankowe oraz o zmianie innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-08-23), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2001_1195
 open PlLaw
 

@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2013/759"
   title := "Rozporządzenie Ministra Środowiska z dnia 20 czerwca 2013 r. w sprawie charakterystyki odpadów wydobywczych"
-  addrs := #["lit. a", "lit. b", "lit. c", "lit. d", "lit. e", "lit. f", "lit. g", "lit. h", "lit. i", "lit. j", "lit. k", "ust. 1", "ust. 1 pkt 1", "ust. 1 pkt 2", "ust. 2", "ust. 2 pkt 1", "ust. 2 pkt 2", "ust. 2 pkt 3", "ust. 2 pkt 4", "ust. 3", "ust. 4"]
-  units := [⟨0, .lit⟩, ⟨1, .lit⟩, ⟨2, .lit⟩, ⟨3, .lit⟩, ⟨4, .lit⟩, ⟨5, .lit⟩, ⟨6, .lit⟩, ⟨7, .lit⟩, ⟨8, .lit⟩, ⟨9, .lit⟩, ⟨10, .lit⟩, ⟨11, .ust⟩, ⟨12, .pkt⟩, ⟨13, .pkt⟩, ⟨14, .ust⟩, ⟨15, .pkt⟩, ⟨16, .pkt⟩, ⟨17, .pkt⟩, ⟨18, .pkt⟩, ⟨19, .ust⟩, ⟨20, .ust⟩]
+  addrs := #["ust. 1", "ust. 1 pkt 1", "ust. 1 pkt 2", "ust. 2", "ust. 2 pkt 1", "ust. 2 pkt 2", "ust. 2 pkt 3", "ust. 2 pkt 4", "ust. 3", "ust. 4"]
+  units := [⟨0, .ust⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .ust⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .ust⟩, ⟨9, .ust⟩]
   refs := []
   repealed := []
   artNums := []

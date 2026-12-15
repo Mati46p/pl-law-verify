@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/2260: Ustawa z dnia 18 grudnia 2003 r. o zmianie ustawy o Narodowym Banku Polskim oraz o zmianie innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-12-18), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2003_2260
 open PlLaw
 

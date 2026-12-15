@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/1523: Ustawa z dnia 7 grudnia 2012 r. o zmianie ustawy o składkach na ubezpieczenie zdrowotne rolników za 2012 r. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-12-07), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2012_1523
 open PlLaw
 

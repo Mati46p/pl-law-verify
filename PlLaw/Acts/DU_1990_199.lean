@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1990/199: Ustawa z dnia 18 maja 1990 r. o zmianie ustawy o samorządzie terytorialnym oraz innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1990-05-18), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1990_199
 open PlLaw
 

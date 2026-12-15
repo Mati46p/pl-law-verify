@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1595: Ustawa z dnia 10 września 2015 r. o zmianie niektórych ustaw w związku ze wspieraniem polubownych metod rozwiązywania sporów (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-09-10), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_1595
 open PlLaw
 

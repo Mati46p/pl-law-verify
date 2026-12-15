@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/773: Ustawa z dnia 24 kwietnia 2014 r. o zmianie ustawy o powszechnym obowiązku obrony Rzeczypospolitej Polskiej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-04-24), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2014_773
 open PlLaw
 

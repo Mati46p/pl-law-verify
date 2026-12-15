@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/638: Ustawa z dnia 9 czerwca 2000 r. o zmianie ustawy o Trybunale Konstytucyjnym oraz ustawy o zmianie ustawy - Prawo o ustroju sądów powszechnych oraz niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-06-09), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2000_638
 open PlLaw
 

@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2016/2265"
   title := "Rozporządzenie Ministra Rozwoju i Finansów z dnia 27 grudnia 2016 r. w sprawie zaświadczenia stwierdzającego charakter, okres i rodzaj działalności wykonywanej w Rzeczypospolitej Polskiej"
-  addrs := #["pkt 1", "pkt 2", "ust. 1", "ust. 1 pkt 1", "ust. 1 pkt 2", "ust. 2", "ust. 3", "ust. 4"]
-  units := [⟨0, .pkt⟩, ⟨1, .pkt⟩, ⟨2, .ust⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .ust⟩, ⟨6, .ust⟩, ⟨7, .ust⟩]
+  addrs := #["ust. 1", "ust. 1 pkt 1", "ust. 1 pkt 2", "ust. 2", "ust. 3", "ust. 4"]
+  units := [⟨0, .ust⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .ust⟩, ⟨4, .ust⟩, ⟨5, .ust⟩]
   refs := []
   repealed := []
   artNums := []

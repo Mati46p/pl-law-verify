@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/1300: Ustawa z dnia 26 czerwca 2003 r. o ochronie prawnej odmian roślin (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-01-22), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst jednolity DU/2021/213 (obwieszczenie), aktualnosc: tj_nieaktualny; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2003_1300
 open PlLaw

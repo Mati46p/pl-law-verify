@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/135: Ustawa z dnia 14 grudnia 2006 r. o nadaniu Akademii Medycznej im. Karola Marcinkowskiego w Poznaniu nazwy "Uniwersytet Medyczny im. Karola Marcinkowskiego w Poznaniu" (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2007-02-27), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2007_135
 open PlLaw
 

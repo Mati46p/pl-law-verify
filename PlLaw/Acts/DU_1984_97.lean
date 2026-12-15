@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1984/97: Ustawa z dnia 6 kwietnia 1984 r. o fundacjach. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-01-11), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst jednolity DU/2023/166 (obwieszczenie), aktualnosc: tj_nieaktualny; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_1984_97
 open PlLaw

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/692: Ustawa z dnia 29 sierpnia 1997 r. o zmianie ustawy o stosowaniu szczególnych rozwiązań w związku z likwidacją skutków powodzi, która miała miejsce w lipcu 1997 r., oraz ustawy o zatrudnieniu i przeciwdziałaniu bezrobociu. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1997-08-29), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1997_692
 open PlLaw
 

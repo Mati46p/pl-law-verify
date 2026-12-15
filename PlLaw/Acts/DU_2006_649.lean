@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/649: Ustawa z dnia 5 kwietnia 2006 r. o finansowaniu Papieskiego Wydziału Teologicznego we Wrocławiu z budżetu państwa (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-06-14), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2024/899 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2006_649
 open PlLaw

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/1466: Ustawa z dnia 29 października 2010 r. o zmianie ustawy - Prawo o ruchu drogowym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-10-29), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2010_1466
 open PlLaw
 

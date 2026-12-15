@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1998/431: Ustawa z dnia 8 maja 1998 r. zmieniająca ustawę o zmianie ustawy - Kodeks pracy oraz o zmianie niektórych ustaw, a także o zmianie ustaw: o zaopatrzeniu emerytalnym pracowników kolejowych i ich rodzin oraz o zatrudnieniu i przeciwdziałaniu bezrobociu. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1998-05-08), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1998_431
 open PlLaw
 

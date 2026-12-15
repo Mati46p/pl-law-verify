@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/1366: Ustawa z dnia 28 lipca 2005 r. o zmianie ustawy o promocji zatrudnienia i instytucjach rynku pracy oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-07-28), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2005_1366
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/1923: Ustawa z dnia 5 grudnia 2002 r. o zmianie ustawy o zmianach w organizacji i funkcjonowaniu centralnych organów administracji rządowej i jednostek im podporządkowanych oraz o zmianie niektórych ustaw oraz o zmianie ustawy o pomocy państwa w spłacie niektórych kredytów mieszkaniowych, refundacji bankom wypłaconych premii gwarancyjnych oraz o zmianie niektórych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-12-05), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2002_1923
 open PlLaw
 

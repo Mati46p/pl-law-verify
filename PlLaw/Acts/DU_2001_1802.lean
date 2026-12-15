@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1802: Ustawa z dnia 21 grudnia 2001 r. o zmianie ustaw: o Bankowym Funduszu Gwarancyjnym, Prawo energetyczne, o partiach politycznych, o dostosowaniu górnictwa węgla kamiennego do funkcjonowania w warunkach gospodarki rynkowej oraz szczególnych uprawnieniach i zadaniach gmin górniczych, o zmianie niektórych ustaw związanych z funkcjonowaniem administracji publicznej, Prawo telekomunikacyjne, o komercjalizacji, restrukturyzacji i prywatyzacji przedsiębiorstwa państwowego "Polskie Koleje Państwowe", o spółdzielniach mieszkaniowych, o jakości handlowej artykułów rolno-spożywczych, Ordynacja wyborcza do Sejmu Rzeczypospolitej Polskiej i do Senatu Rzeczypospolitej Polskiej, o przebudowie i modernizacji technicznej oraz finansowaniu Sił Zbrojnych Rzeczypospolitej Polskiej w latach 2001-2006, o zmianie ustawy o zamówieniach publicznych oraz o utracie mocy ustawy o kasach oszczędnościowo-budowlanych i wspieraniu przez państwo oszczędzania na cele mieszkaniowe. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-12-21), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2001_1802
 open PlLaw
 

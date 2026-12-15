@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2013/315"
   title := "Rozporządzenie Ministra Środowiska z dnia 18 lutego 2013 r. w sprawie nadania statutu Świętokrzyskiemu Parkowi Narodowemu z siedzibą w Bodzentynie"
-  addrs := #["ust. 1", "ust. 2", "ust. 2 pkt 1", "ust. 2 pkt 10", "ust. 2 pkt 11", "ust. 2 pkt 12", "ust. 2 pkt 13", "ust. 2 pkt 14", "ust. 2 pkt 14 lit. a", "ust. 2 pkt 14 lit. b", "ust. 2 pkt 14 lit. c", "ust. 2 pkt 14 lit. d", "ust. 2 pkt 14 lit. e", "ust. 2 pkt 14 lit. f", "ust. 2 pkt 14 lit. g", "ust. 2 pkt 14 lit. h", "ust. 2 pkt 2", "ust. 2 pkt 3", "ust. 2 pkt 4", "ust. 2 pkt 5", "ust. 2 pkt 6", "ust. 2 pkt 7", "ust. 2 pkt 8", "ust. 2 pkt 9", "ust. 3", "ust. 4", "ust. 5", "ust. 6"]
-  units := [⟨0, .ust⟩, ⟨1, .ust⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .lit⟩, ⟨9, .lit⟩, ⟨10, .lit⟩, ⟨11, .lit⟩, ⟨12, .lit⟩, ⟨13, .lit⟩, ⟨14, .lit⟩, ⟨15, .lit⟩, ⟨16, .pkt⟩, ⟨17, .pkt⟩, ⟨18, .pkt⟩, ⟨19, .pkt⟩, ⟨20, .pkt⟩, ⟨21, .pkt⟩, ⟨22, .pkt⟩, ⟨23, .pkt⟩, ⟨24, .ust⟩, ⟨25, .ust⟩, ⟨26, .ust⟩, ⟨27, .ust⟩]
+  addrs := #["ust. 1", "ust. 2"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩]
   refs := []
   repealed := []
   artNums := []

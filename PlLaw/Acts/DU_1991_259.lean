@@ -4,19 +4,17 @@ set_option maxRecDepth 1000000
 
 /-! DU/1991/259: Ustawa z dnia 14 czerwca 1991 r. o finansowaniu Katolickiego Uniwersytetu Lubelskiego z budżetu państwa. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1991_259
 open PlLaw
 
 def act : Act where
   eli := "DU/1991/259"
   title := "Ustawa z dnia 14 czerwca 1991 r. o finansowaniu Katolickiego Uniwersytetu Lubelskiego z budżetu państwa."
-  addrs := #["art. 2"]
-  units := [⟨0, .art⟩]
+  addrs := #["art. 1", "art. 2"]
+  units := [⟨0, .art⟩, ⟨1, .art⟩]
   refs := []
   repealed := []
-  artNums := [2]
+  artNums := [1, 2]
   gaps := []
 
 /-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
@@ -27,7 +25,7 @@ theorem refs_live_except_faults : act.refsLive :=
   Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
-def own : List Nat := [0]
+def own : List Nat := [0, 1]
 
 /-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
 theorem own_nodup : strictInc own = true := by decide +kernel

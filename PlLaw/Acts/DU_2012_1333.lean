@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/1333: Ustawa z dnia 10 października 2012 r. o zmianie zakresu obowiązywania Konwencji o prawach dziecka, przyjętej dnia 20 listopada 1989 r. w Nowym Jorku (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-10-10), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2012_1333
 open PlLaw
 

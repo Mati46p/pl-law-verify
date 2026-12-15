@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2012/483"
   title := "Rozporządzenie Ministra Transportu, Budownictwa i Gospodarki Morskiej z dnia 25 kwietnia 2012 r. w sprawie sprawozdania dotyczącego kontroli drogowego przewozu towarów niebezpiecznych"
-  addrs := #["lit. a", "lit. b", "lit. c", "ust. 1", "ust. 2"]
-  units := [⟨0, .lit⟩, ⟨1, .lit⟩, ⟨2, .lit⟩, ⟨3, .ust⟩, ⟨4, .ust⟩]
+  addrs := #["ust. 1", "ust. 2"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩]
   refs := []
   repealed := []
   artNums := []

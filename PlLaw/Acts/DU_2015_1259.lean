@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1259: Ustawa z dnia 24 lipca 2015 r. o zmianie ustawy o listach zastawnych i bankach hipotecznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-07-24), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_1259
 open PlLaw
 

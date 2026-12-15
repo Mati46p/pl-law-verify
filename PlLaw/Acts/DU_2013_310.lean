@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2013/310"
   title := "Rozporządzenie Ministra Środowiska z dnia 18 lutego 2013 r. w sprawie nadania statutu Magurskiemu Parkowi Narodowemu z siedzibą w Krempnej"
-  addrs := #["ust. 1", "ust. 2", "ust. 2 pkt 1", "ust. 2 pkt 1 lit. a", "ust. 2 pkt 1 lit. b", "ust. 2 pkt 1 lit. c", "ust. 2 pkt 10", "ust. 2 pkt 10 lit. a", "ust. 2 pkt 10 lit. b", "ust. 2 pkt 10 lit. c", "ust. 2 pkt 10 lit. d", "ust. 2 pkt 10 lit. e", "ust. 2 pkt 10 lit. f", "ust. 2 pkt 2", "ust. 2 pkt 3", "ust. 2 pkt 4", "ust. 2 pkt 5", "ust. 2 pkt 6", "ust. 2 pkt 7", "ust. 2 pkt 8", "ust. 2 pkt 9", "ust. 2 pkt 9 lit. a", "ust. 2 pkt 9 lit. b", "ust. 2 pkt 9 lit. c", "ust. 2 pkt 9 lit. d", "ust. 2 pkt 9 lit. e", "ust. 2 pkt 9 lit. f", "ust. 3", "ust. 4", "ust. 5", "ust. 6"]
-  units := [⟨0, .ust⟩, ⟨1, .ust⟩, ⟨2, .pkt⟩, ⟨3, .lit⟩, ⟨4, .lit⟩, ⟨5, .lit⟩, ⟨6, .pkt⟩, ⟨7, .lit⟩, ⟨8, .lit⟩, ⟨9, .lit⟩, ⟨10, .lit⟩, ⟨11, .lit⟩, ⟨12, .lit⟩, ⟨13, .pkt⟩, ⟨14, .pkt⟩, ⟨15, .pkt⟩, ⟨16, .pkt⟩, ⟨17, .pkt⟩, ⟨18, .pkt⟩, ⟨19, .pkt⟩, ⟨20, .pkt⟩, ⟨21, .lit⟩, ⟨22, .lit⟩, ⟨23, .lit⟩, ⟨24, .lit⟩, ⟨25, .lit⟩, ⟨26, .lit⟩, ⟨27, .ust⟩, ⟨28, .ust⟩, ⟨29, .ust⟩, ⟨30, .ust⟩]
+  addrs := #["ust. 1", "ust. 2"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩]
   refs := []
   repealed := []
   artNums := []

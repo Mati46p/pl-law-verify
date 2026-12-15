@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2020/400: Ustawa z dnia 13 lutego 2020 r. o zmianie ustawy o transporcie kolejowym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-02-13), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2020_400
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/804: Ustawa z dnia 21 maja 2010 r. o zmianie ustawy o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-05-21), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_804
 open PlLaw
 

@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2016/516"
   title := "Rozporządzenie Ministra Finansów z dnia 11 kwietnia 2016 r. w sprawie ustanowienia składu wolnocłowego na terenie Regionalnego Portu Lotniczego Olsztyn-Mazury"
-  addrs := #["pkt 1", "pkt 2", "pkt 3", "pkt 4", "ust. 1", "ust. 2", "ust. 3"]
-  units := [⟨0, .pkt⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .ust⟩, ⟨5, .ust⟩, ⟨6, .ust⟩]
+  addrs := #["ust. 1", "ust. 2", "ust. 3"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩, ⟨2, .ust⟩]
   refs := []
   repealed := []
   artNums := []

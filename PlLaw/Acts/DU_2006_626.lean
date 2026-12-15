@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/626: Ustawa z dnia 12 maja 2006 r. zmieniająca ustawę o zmianie ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych oraz ustawy o systemie ubezpieczeń społecznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-05-12), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2006_626
 open PlLaw
 

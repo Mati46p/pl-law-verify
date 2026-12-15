@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1998/375: Ustawa z dnia 26 czerwca 1997 r. o zmianie ustawy o gwarancjach wolności sumienia i wyznania oraz o zmianie niektórych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1997-06-26), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1998_375
 open PlLaw
 

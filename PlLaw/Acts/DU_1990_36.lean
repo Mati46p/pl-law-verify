@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1990/36: Ustawa z dnia 20 stycznia 1990 r. o zmianach w organizacji i działalności spółdzielczości. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1990-01-20), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1990_36
 open PlLaw
 

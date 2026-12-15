@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/760: Ustawa z dnia 17 marca 2021 r. o zmianie ustawy o wstrzymaniu sprzedaży nieruchomości Zasobu Własności Rolnej Skarbu Państwa oraz o zmianie niektórych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-03-17), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2021_760
 open PlLaw
 

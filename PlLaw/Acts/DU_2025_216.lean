@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/216: Ustawa z dnia 24 stycznia 2025 r. zmieniająca ustawę - Prawo wodne oraz ustawę o zmianie ustawy - Prawo wodne oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-01-24), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2025_216
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1084: Ustawa z dnia 27 lipca 2001 r. o zmianie ustawy o Policji, ustawy o działalności ubezpieczeniowej, ustawy - Prawo bankowe, ustawy o samorządzie powiatowym oraz ustawy - Przepisy wprowadzające ustawy reformujące administrację publiczną. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-07-27), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2001_1084
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/413: Ustawa z dnia 20 marca 2025 r. zmieniająca ustawę o zmianie ustawy o finansowym wsparciu tworzenia lokali socjalnych, mieszkań chronionych, noclegowni i domów dla bezdomnych, ustawy o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-03-20), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2025_413
 open PlLaw
 

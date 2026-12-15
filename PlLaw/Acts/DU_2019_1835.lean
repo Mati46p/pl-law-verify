@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/1835: Ustawa z dnia 30 sierpnia 2019 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz ustawy o zmianie ustawy o podatku dochodowym od osób fizycznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-08-30), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2019_1835
 open PlLaw
 

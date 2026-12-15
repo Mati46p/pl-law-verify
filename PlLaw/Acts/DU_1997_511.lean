@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/511: Ustawa z dnia 17 lipca 1997 r. o zmianie ustawy o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1997-07-17), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1997_511
 open PlLaw
 

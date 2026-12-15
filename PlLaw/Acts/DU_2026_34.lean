@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/34: Ustawa z dnia 17 grudnia 2025 r. o zmianie ustawy o finansowaniu zadań oświatowych oraz ustawy o zmianie ustawy - Prawo oświatowe oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-12-17), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2026_34
 open PlLaw
 

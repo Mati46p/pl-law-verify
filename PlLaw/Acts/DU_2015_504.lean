@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2015/504"
   title := "Rozporządzenie Ministra Finansów z dnia 27 marca 2015 r. w sprawie zmiany obszaru wolnego obszaru celnego na terenie Portu Lotniczego im. Fryderyka Chopina w Warszawie"
-  addrs := #["pkt 1", "pkt 10", "pkt 11", "pkt 12", "pkt 13", "pkt 14", "pkt 15", "pkt 16", "pkt 17", "pkt 18", "pkt 19", "pkt 2", "pkt 20", "pkt 21", "pkt 22", "pkt 23", "pkt 24", "pkt 25", "pkt 26", "pkt 27", "pkt 28", "pkt 29", "pkt 3", "pkt 30", "pkt 31", "pkt 32", "pkt 33", "pkt 34", "pkt 35", "pkt 36", "pkt 37", "pkt 38", "pkt 39", "pkt 4", "pkt 40", "pkt 41", "pkt 42", "pkt 43", "pkt 44", "pkt 45", "pkt 46", "pkt 47", "pkt 48", "pkt 49", "pkt 5", "pkt 50", "pkt 51", "pkt 52", "pkt 53", "pkt 54", "pkt 55", "pkt 56", "pkt 57", "pkt 58", "pkt 59", "pkt 6", "pkt 60", "pkt 61", "pkt 62", "pkt 63", "pkt 64", "pkt 65", "pkt 66", "pkt 67", "pkt 68", "pkt 7", "pkt 8", "pkt 9", "ust. 1", "ust. 2"]
-  units := [⟨0, .pkt⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .pkt⟩, ⟨9, .pkt⟩, ⟨10, .pkt⟩, ⟨11, .pkt⟩, ⟨12, .pkt⟩, ⟨13, .pkt⟩, ⟨14, .pkt⟩, ⟨15, .pkt⟩, ⟨16, .pkt⟩, ⟨17, .pkt⟩, ⟨18, .pkt⟩, ⟨19, .pkt⟩, ⟨20, .pkt⟩, ⟨21, .pkt⟩, ⟨22, .pkt⟩, ⟨23, .pkt⟩, ⟨24, .pkt⟩, ⟨25, .pkt⟩, ⟨26, .pkt⟩, ⟨27, .pkt⟩, ⟨28, .pkt⟩, ⟨29, .pkt⟩, ⟨30, .pkt⟩, ⟨31, .pkt⟩, ⟨32, .pkt⟩, ⟨33, .pkt⟩, ⟨34, .pkt⟩, ⟨35, .pkt⟩, ⟨36, .pkt⟩, ⟨37, .pkt⟩, ⟨38, .pkt⟩, ⟨39, .pkt⟩, ⟨40, .pkt⟩, ⟨41, .pkt⟩, ⟨42, .pkt⟩, ⟨43, .pkt⟩, ⟨44, .pkt⟩, ⟨45, .pkt⟩, ⟨46, .pkt⟩, ⟨47, .pkt⟩, ⟨48, .pkt⟩, ⟨49, .pkt⟩, ⟨50, .pkt⟩, ⟨51, .pkt⟩, ⟨52, .pkt⟩, ⟨53, .pkt⟩, ⟨54, .pkt⟩, ⟨55, .pkt⟩, ⟨56, .pkt⟩, ⟨57, .pkt⟩, ⟨58, .pkt⟩, ⟨59, .pkt⟩, ⟨60, .pkt⟩, ⟨61, .pkt⟩, ⟨62, .pkt⟩, ⟨63, .pkt⟩, ⟨64, .pkt⟩, ⟨65, .pkt⟩, ⟨66, .pkt⟩, ⟨67, .pkt⟩, ⟨68, .ust⟩, ⟨69, .ust⟩]
+  addrs := #["ust. 1", "ust. 2"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩]
   refs := []
   repealed := []
   artNums := []

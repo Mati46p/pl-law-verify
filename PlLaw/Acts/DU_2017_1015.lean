@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/1015: Ustawa z dnia 7 kwietnia 2017 r. o zmianie ustawy - Prawo farmaceutyczne (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-04-07), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2017_1015
 open PlLaw
 

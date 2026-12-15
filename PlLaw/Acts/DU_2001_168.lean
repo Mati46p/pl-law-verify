@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/168: Ustawa z dnia 3 lutego 2001 r. o ochronie dziedzictwa Fryderyka Chopina. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-08-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2021/1578 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2001_168
 open PlLaw

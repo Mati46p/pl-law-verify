@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2024/1871: Ustawa z dnia 6 grudnia 2024 r. o zmianie ustawy - Kodeks pracy oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-12-06), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2024_1871
 open PlLaw
 

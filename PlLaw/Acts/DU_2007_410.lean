@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/410: Ustawa z dnia 26 stycznia 2007 r. o zmianie ustawy - Prawo dewizowe oraz innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-01-26), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2007_410
 open PlLaw
 

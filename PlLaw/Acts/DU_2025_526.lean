@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/526: Ustawa z dnia 6 marca 2025 r. o zmianie ustawy - Prawo o ustroju sądów powszechnych oraz ustawy - Prawo o ustroju sądów wojskowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-03-06), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2025_526
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/1730: Ustawa z dnia 30 października 2002 r. o zmianie ustawy o komercjalizacji, restrukturyzacji i prywatyzacji przedsiębiorstwa państwowego "Polskie Koleje Państwowe". (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-10-30), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2002_1730
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1993/213: Ustawa z dnia 15 maja 1993 r. o zmianie ustaw - Prawo o ustroju sądów powszechnych, o prokuraturze, o Sądzie Najwyższym, o Trybunale Konstytucyjnym, o Krajowej Radzie Sądownictwa i o powołaniu sądów apelacyjnych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1993-05-15), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1993_213
 open PlLaw
 

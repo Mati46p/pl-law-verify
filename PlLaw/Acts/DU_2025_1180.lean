@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/1180: Ustawa z dnia 5 sierpnia 2025 r. o zmianie ustawy o weteranach działań poza granicami państwa, ustawy o podatku dochodowym od osób fizycznych oraz ustawy o finansach publicznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-08-05), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2025_1180
 open PlLaw
 

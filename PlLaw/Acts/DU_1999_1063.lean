@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1999/1063: Ustawa z dnia 23 września 1999 r. o zasadach pobytu wojsk obcych na terytorium Rzeczypospolitej Polskiej, zasadach ich przemieszczania się przez to terytorium oraz zasadach udzielania pomocy wojskom sojuszniczym i organizacjom międzynarodowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-11-27), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2024/1770 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_1999_1063
 open PlLaw

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/1334: Ustawa z dnia 22 lipca 2016 r. o zmianie ustawy o usługach turystycznych oraz ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-07-22), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2016_1334
 open PlLaw
 

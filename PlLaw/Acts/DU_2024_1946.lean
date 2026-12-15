@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2024/1946: Ustawa z dnia 18 grudnia 2024 r. o zmianie niektórych ustaw w celu dostosowania do nomenklatury scalonej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-12-18), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2024_1946
 open PlLaw
 

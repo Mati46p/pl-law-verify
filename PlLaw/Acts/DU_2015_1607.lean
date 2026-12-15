@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1607: Ustawa z dnia 10 września 2015 r. o zmianie ustawy o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-09-10), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_1607
 open PlLaw
 

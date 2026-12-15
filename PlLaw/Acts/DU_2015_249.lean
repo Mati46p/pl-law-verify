@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/249: Ustawa z dnia 15 stycznia 2015 r. o zmianie ustawy o zasadach finansowania nauki oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-01-15), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_249
 open PlLaw
 

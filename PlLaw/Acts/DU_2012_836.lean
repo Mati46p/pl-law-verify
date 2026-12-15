@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/836: Ustawa z dnia 28 czerwca 2012 r. o zmianie ustawy o obrocie instrumentami finansowymi oraz ustawy o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-06-28), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2012_836
 open PlLaw
 

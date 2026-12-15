@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1991/494: Ustawa z dnia 25 października 1991 r. o zmianie ustawy o podatku rolnym i ustawy o ochronie gruntów rolnych i leśnych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1991-10-25), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1991_494
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1796: Ustawa z dnia 17 grudnia 2001 r. o zmianie ustawy o powszechnym ubezpieczeniu zdrowotnym i ustawy o zmianie ustawy o powszechnym ubezpieczeniu zdrowotnym oraz niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-12-17), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2001_1796
 open PlLaw
 

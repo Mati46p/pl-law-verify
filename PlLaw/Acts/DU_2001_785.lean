@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/785: Ustawa z dnia 7 czerwca 2001 r. o utworzeniu Uniwersytetu Zielonogórskiego w Zielonej Górze. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-06-12), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2019/1269 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2001_785
 open PlLaw

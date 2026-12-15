@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2015/737"
   title := "Rozporządzenie Ministra Finansów z dnia 15 maja 2015 r. w sprawie zmiany obszaru wolnego obszaru celnego w Gliwicach"
-  addrs := #["pkt 1", "pkt 2", "pkt 3", "pkt 4", "pkt 5", "ust. 1", "ust. 2"]
-  units := [⟨0, .pkt⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .ust⟩, ⟨6, .ust⟩]
+  addrs := #["ust. 1", "ust. 2"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩]
   refs := []
   repealed := []
   artNums := []

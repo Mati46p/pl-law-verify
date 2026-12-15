@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1990/252: Ustawa z dnia 8 czerwca 1990 r. o przywróceniu Akademii Wychowania Fizycznego nazwy "Akademia Wychowania Fizycznego Józefa Piłsudskiego w Warszawie". (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1990-07-03), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1990_252
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/521: Ustawa z dnia 28 marca 2008 r. o zmianie ustawy o Policji oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-03-28), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2008_521
 open PlLaw
 

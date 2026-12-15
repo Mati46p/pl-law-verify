@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1957/173: Ustawa z dnia 13 lipca 1957 r. o uchyleniu dekretu z dnia 9 lutego 1953 r. o całkowitym zagospodarowaniu użytków rolnych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1957-07-26), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1957_173
 open PlLaw
 

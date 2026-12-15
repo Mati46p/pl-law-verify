@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/180: Ustawa z dnia 23 stycznia 2026 r. o zmianie ustawy - Prawo o ruchu drogowym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-01-23), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2026_180
 open PlLaw
 

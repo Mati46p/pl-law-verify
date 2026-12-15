@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1130: Ustawa z dnia 27 maja 2015 r. o finansowaniu wspólnej polityki rolnej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-09-05), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2022/2068 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2015_1130
 open PlLaw

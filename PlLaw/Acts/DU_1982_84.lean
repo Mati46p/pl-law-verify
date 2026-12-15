@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1982/84: Ustawa z dnia 26 marca 1982 r. o Trybunale Stanu. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-03-23), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst jednolity DU/2022/762 (obwieszczenie), aktualnosc: tj_nieaktualny; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_1982_84
 open PlLaw

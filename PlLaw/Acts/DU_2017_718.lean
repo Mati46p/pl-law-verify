@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/718: Ustawa z dnia 9 marca 2017 r. o szczególnych zasadach usuwania skutków prawnych decyzji reprywatyzacyjnych dotyczących nieruchomości warszawskich, wydanych z naruszeniem prawa (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-03-31), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2021/795 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2017_718
 open PlLaw

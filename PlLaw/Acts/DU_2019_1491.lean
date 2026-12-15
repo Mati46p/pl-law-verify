@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/1491: Ustawa z dnia 4 lipca 2019 r. o zmianie ustawy o Narodowych Obchodach Setnej Rocznicy Odzyskania Niepodległości Rzeczypospolitej Polskiej oraz ustawy o ustanowieniu Medalu Stulecia Odzyskanej Niepodległości (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-07-04), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2019_1491
 open PlLaw
 

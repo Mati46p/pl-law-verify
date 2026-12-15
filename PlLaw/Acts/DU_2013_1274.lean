@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2013/1274"
   title := "Rozporządzenie Ministra Środowiska z dnia 22 października 2013 r. w sprawie przykładowego wykazu wyrobów, które uznaje się albo nie uznaje się za opakowanie"
-  addrs := #["pkt 1", "pkt 1 lit. a", "pkt 1 lit. b", "pkt 1 lit. c", "pkt 1 lit. d", "pkt 1 lit. e", "pkt 1 lit. f", "pkt 1 lit. g", "pkt 1 lit. h", "pkt 1 lit. i", "pkt 1 lit. j", "pkt 1 lit. k", "pkt 1 lit. l", "pkt 1 lit. m", "pkt 2", "pkt 2 lit. a", "pkt 2 lit. b", "pkt 2 lit. c", "pkt 2 lit. d", "pkt 2 lit. e", "pkt 2 lit. f", "pkt 2 lit. g", "pkt 2 lit. h", "pkt 2 lit. i", "pkt 2 lit. j", "pkt 2 lit. k", "pkt 2 lit. l", "pkt 2 lit. m", "pkt 3", "ust. 1", "ust. 2", "ust. 3"]
-  units := [⟨0, .pkt⟩, ⟨1, .lit⟩, ⟨2, .lit⟩, ⟨3, .lit⟩, ⟨4, .lit⟩, ⟨5, .lit⟩, ⟨6, .lit⟩, ⟨7, .lit⟩, ⟨8, .lit⟩, ⟨9, .lit⟩, ⟨10, .lit⟩, ⟨11, .lit⟩, ⟨12, .lit⟩, ⟨13, .lit⟩, ⟨14, .pkt⟩, ⟨15, .lit⟩, ⟨16, .lit⟩, ⟨17, .lit⟩, ⟨18, .lit⟩, ⟨19, .lit⟩, ⟨20, .lit⟩, ⟨21, .lit⟩, ⟨22, .lit⟩, ⟨23, .lit⟩, ⟨24, .lit⟩, ⟨25, .lit⟩, ⟨26, .lit⟩, ⟨27, .lit⟩, ⟨28, .pkt⟩, ⟨29, .ust⟩, ⟨30, .ust⟩, ⟨31, .ust⟩]
+  addrs := #["ust. 1", "ust. 2", "ust. 3"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩, ⟨2, .ust⟩]
   refs := []
   repealed := []
   artNums := []

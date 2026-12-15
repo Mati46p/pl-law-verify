@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/2254: Ustawa z dnia 16 grudnia 2005 r. zmieniająca ustawę o zmianie ustawy o ewidencji ludności i dowodach osobistych oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-12-16), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2005_2254
 open PlLaw
 

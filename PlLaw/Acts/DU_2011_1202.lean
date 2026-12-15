@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/1202: Ustawa z dnia 28 lipca 2011 r. o zmianie ustawy o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-07-28), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2011_1202
 open PlLaw
 

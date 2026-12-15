@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1994/294: Ustawa z dnia 22 kwietnia 1994 r. o zmianie ustawy o zmianach w organizacji i działalności spółdzielczości. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1994-04-22), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1994_294
 open PlLaw
 

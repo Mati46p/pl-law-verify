@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/745: Ustawa z dnia 9 maja 2008 r. o zwrocie nadpłaty w podatku akcyzowym zapłaconym z tytułu nabycia wewnątrzwspólnotowego albo importu samochodu osobowego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-05-09), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2008_745
 open PlLaw
 

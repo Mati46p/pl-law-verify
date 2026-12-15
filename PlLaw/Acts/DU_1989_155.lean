@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1989/155: Ustawa z dnia 17 maja 1989 r. o gwarancjach wolności sumienia i wyznania. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-01-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2023/265 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_1989_155
 open PlLaw

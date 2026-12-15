@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1947/265: Ustawa z dnia 2 lipca 1947 r. o upamiętnieniu męczeństwa Narodu Polskiego i innych Narodów w Oświęcimiu. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1947-07-02), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1947_265
 open PlLaw
 

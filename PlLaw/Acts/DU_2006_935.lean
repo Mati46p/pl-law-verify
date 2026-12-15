@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/935: Ustawa z dnia 23 czerwca 2006 r. o zmianie niektórych ustaw w związku z członkostwem Rzeczypospolitej Polskiej w Unii Europejskiej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-06-23), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2006_935
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/1011: Ustawa z dnia 10 lipca 2008 r. o zmianie ustawy o lasach (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-07-10), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2008_1011
 open PlLaw
 

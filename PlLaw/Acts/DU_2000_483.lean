@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/483: Ustawa z dnia 31 marca 2000 r. o zmianie ustawy - Prawo o ruchu drogowym oraz ustawy o działalności ubezpieczeniowej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-03-31), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2000_483
 open PlLaw
 

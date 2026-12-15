@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2012/1159"
   title := "Rozporządzenie Ministra Transportu, Budownictwa i Gospodarki Morskiej z dnia 19 października 2012 r. w sprawie szczegółowego zakresu raportów sporządzanych przez Państwową Komisję Badania Wypadków Morskich"
-  addrs := #["pkt 1", "pkt 10", "pkt 11", "pkt 12", "pkt 13", "pkt 14", "pkt 15", "pkt 16", "pkt 17", "pkt 2", "pkt 3", "pkt 4", "pkt 5", "pkt 6", "pkt 7", "pkt 8", "pkt 9", "ust. 1", "ust. 1 pkt 1", "ust. 1 pkt 2", "ust. 1 pkt 3", "ust. 2"]
-  units := [⟨0, .pkt⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .pkt⟩, ⟨9, .pkt⟩, ⟨10, .pkt⟩, ⟨11, .pkt⟩, ⟨12, .pkt⟩, ⟨13, .pkt⟩, ⟨14, .pkt⟩, ⟨15, .pkt⟩, ⟨16, .pkt⟩, ⟨17, .ust⟩, ⟨18, .pkt⟩, ⟨19, .pkt⟩, ⟨20, .pkt⟩, ⟨21, .ust⟩]
+  addrs := #["ust. 1", "ust. 1 pkt 1", "ust. 1 pkt 2", "ust. 1 pkt 3", "ust. 2"]
+  units := [⟨0, .ust⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .ust⟩]
   refs := []
   repealed := []
   artNums := []

@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/1473: Ustawa z dnia 8 czerwca 2017 r. o sposobie ustalania najniższego wynagrodzenia zasadniczego niektórych pracowników zatrudnionych w podmiotach leczniczych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-09-28), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2022/2139 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2017_1473
 open PlLaw

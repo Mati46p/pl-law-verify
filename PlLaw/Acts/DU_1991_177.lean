@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1991/177: Ustawa z dnia 5 kwietnia 1991 r. o zmianie nazw niektórych szkół wyższych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1991-04-05), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1991_177
 open PlLaw
 

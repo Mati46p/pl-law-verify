@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1996/777: Ustawa z dnia 20 grudnia 1996 r. o Polskim Instytucie Spraw Międzynarodowych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-04-16), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2020/720 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_1996_777
 open PlLaw

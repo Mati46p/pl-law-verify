@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1991/149: Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne orzeczeń wydanych wobec osób represjonowanych za działalność na rzecz niepodległego bytu Państwa Polskiego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-03-21), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2024/442 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_1991_149
 open PlLaw

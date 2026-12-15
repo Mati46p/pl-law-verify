@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/919: Ustawa z dnia 7 kwietnia 2017 r. o Narodowych Obchodach Setnej Rocznicy Odzyskania Niepodległości Rzeczypospolitej Polskiej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-05-07), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2020/866 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2017_919
 open PlLaw

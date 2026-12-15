@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2016/1004"
   title := "Rozporządzenie Ministra Zdrowia z dnia 1 lipca 2016 r. w sprawie wykazu ośrodków toksykologicznych odpowiedzialnych za kontrolę zatruć produktami biobójczymi"
-  addrs := #["pkt 1", "pkt 2", "pkt 3", "pkt 4", "ust. 1", "ust. 2"]
-  units := [⟨0, .pkt⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .ust⟩, ⟨5, .ust⟩]
+  addrs := #["ust. 1", "ust. 2"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩]
   refs := []
   repealed := []
   artNums := []

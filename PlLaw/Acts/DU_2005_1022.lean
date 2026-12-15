@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/1022: Ustawa z dnia 3 czerwca 2005 r. o ustanowieniu programu wieloletniego "Wymiana śmigłowców Samodzielnego Publicznego Zakładu Opieki Zdrowotnej -Lotnicze Pogotowie Ratunkowe w latach 2005-2010" (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2005-07-22), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2005_1022
 open PlLaw
 

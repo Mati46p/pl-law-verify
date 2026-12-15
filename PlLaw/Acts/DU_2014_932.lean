@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/932: Ustawa z dnia 26 czerwca 2014 r. o niektórych umowach zawieranych w związku z realizacją zamówień o podstawowym znaczeniu dla bezpieczeństwa państwa (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-05-13), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2022/1218 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2014_932
 open PlLaw

@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/1546: Ustawa z dnia 15 czerwca 2018 r. o ustanowieniu Medalu Stulecia Odzyskanej Niepodległości (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-05-07), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2020/865 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2018_1546
 open PlLaw

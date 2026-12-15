@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2016/103"
   title := "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 15 stycznia 2016 r. w sprawie szczegółowej tematyki, formy oraz czasu trwania kursu doskonalącego umiejętności kwalifikowanych pracowników ochrony fizycznej"
-  addrs := #["pkt 1", "pkt 10", "pkt 11", "pkt 12", "pkt 13", "pkt 14", "pkt 2", "pkt 3", "pkt 4", "pkt 5", "pkt 6", "pkt 7", "pkt 8", "pkt 9", "ust. 1", "ust. 2", "ust. 3", "ust. 4"]
-  units := [⟨0, .pkt⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .pkt⟩, ⟨9, .pkt⟩, ⟨10, .pkt⟩, ⟨11, .pkt⟩, ⟨12, .pkt⟩, ⟨13, .pkt⟩, ⟨14, .ust⟩, ⟨15, .ust⟩, ⟨16, .ust⟩, ⟨17, .ust⟩]
+  addrs := #["ust. 1", "ust. 2", "ust. 3", "ust. 4"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩, ⟨2, .ust⟩, ⟨3, .ust⟩]
   refs := []
   repealed := []
   artNums := []

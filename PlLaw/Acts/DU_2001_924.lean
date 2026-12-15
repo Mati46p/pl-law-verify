@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/924: Ustawa z dnia 20 lipca 2001 r. o zmianie ustawy o szkolnictwie wyższym, ustawy o wyższych szkołach zawodowych oraz o zmianie niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2001_924
 open PlLaw
 

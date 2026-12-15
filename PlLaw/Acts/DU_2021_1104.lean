@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/1104: Ustawa z dnia 28 maja 2021 r. o zmianie ustawy o sposobie ustalania najniższego wynagrodzenia zasadniczego niektórych pracowników zatrudnionych w podmiotach leczniczych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-05-28), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2021_1104
 open PlLaw
 

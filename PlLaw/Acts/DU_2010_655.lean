@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/655: Ustawa z dnia 20 maja 2010 r. o zmianie ustawy - Kodeks pracy oraz ustawy o podatku dochodowym od osób fizycznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-05-20), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_655
 open PlLaw
 

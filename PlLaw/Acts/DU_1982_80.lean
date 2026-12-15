@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1982/80: Ustawa z dnia 26 marca 1982 r. o scalaniu i wymianie gruntów. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-05-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2023/1197 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_1982_80
 open PlLaw

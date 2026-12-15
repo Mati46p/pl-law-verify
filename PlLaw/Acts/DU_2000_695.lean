@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/695: Ustawa z dnia 7 czerwca 2000 r. o nadaniu Wyższej Szkole Pedagogicznej w Bydgoszczy nazwy "Akademia Bydgoska im. Kazimierza Wielkiego". (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2000-09-01), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2000_695
 open PlLaw
 

@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/993: Ustawa z dnia 7 kwietnia 2017 r. o czasie pracy na statkach żeglugi śródlądowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-03-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2024/362 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2017_993
 open PlLaw

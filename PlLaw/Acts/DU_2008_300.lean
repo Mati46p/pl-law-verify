@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/300: Ustawa z dnia 7 lutego 2008 r. o nadaniu nowych nazw niektórym akademiom rolniczym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2008-04-11), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2008_300
 open PlLaw
 

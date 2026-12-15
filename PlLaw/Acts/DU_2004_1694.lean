@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/1694: Ustawa z dnia 18 czerwca 2004 r. o zmianie ustawy o grupach producentów rolnych i ich związkach oraz o zmianie innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-06-18), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2004_1694
 open PlLaw
 

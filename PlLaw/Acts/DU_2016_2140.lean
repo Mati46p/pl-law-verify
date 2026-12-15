@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/2140: Ustawa z dnia 15 grudnia 2016 r. o ustanowieniu "Programu modernizacji Policji, Straży Granicznej, Państwowej Straży Pożarnej i Służby Ochrony Państwa w latach 2017-2020" (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-10-18), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2019/2198 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2016_2140
 open PlLaw

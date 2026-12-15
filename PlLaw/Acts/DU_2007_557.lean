@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/557: Ustawa z dnia 13 kwietnia 2007 r. o zmianie ustawy - Kodeks cywilny oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-04-13), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2007_557
 open PlLaw
 

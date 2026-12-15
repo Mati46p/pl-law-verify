@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1999/931: Ustawa z dnia 10 września 1999 r. Przepisy wprowadzające Kodeks karny skarbowy. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1999_931
 open PlLaw
 

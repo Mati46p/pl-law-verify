@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1970/138: Ustawa z dnia 30 czerwca 1970 r. o zmianie dekretu o świadczeniach w celu zwalczania klęsk żywiołowych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1970-06-30), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1970_138
 open PlLaw
 

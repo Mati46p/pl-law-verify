@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2013/309"
   title := "Rozporządzenie Ministra Środowiska z dnia 18 lutego 2013 r. w sprawie nadania statutu Tatrzańskiemu Parkowi Narodowemu z siedzibą w Zakopanem"
-  addrs := #["ust. 1", "ust. 2", "ust. 2 pkt 1", "ust. 2 pkt 2", "ust. 2 pkt 3", "ust. 2 pkt 4", "ust. 2 pkt 5", "ust. 2 pkt 6", "ust. 2 pkt 7", "ust. 2 pkt 8", "ust. 2 pkt 8 lit. a", "ust. 2 pkt 8 lit. b", "ust. 2 pkt 8 lit. c", "ust. 2 pkt 8 lit. d", "ust. 2 pkt 8 lit. e", "ust. 2 pkt 8 lit. f", "ust. 2 pkt 8 lit. g", "ust. 2 pkt 8 lit. h", "ust. 2 pkt 8 lit. i", "ust. 2 pkt 8 lit. j", "ust. 3", "ust. 4", "ust. 5", "ust. 6"]
-  units := [⟨0, .ust⟩, ⟨1, .ust⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .pkt⟩, ⟨9, .pkt⟩, ⟨10, .lit⟩, ⟨11, .lit⟩, ⟨12, .lit⟩, ⟨13, .lit⟩, ⟨14, .lit⟩, ⟨15, .lit⟩, ⟨16, .lit⟩, ⟨17, .lit⟩, ⟨18, .lit⟩, ⟨19, .lit⟩, ⟨20, .ust⟩, ⟨21, .ust⟩, ⟨22, .ust⟩, ⟨23, .ust⟩]
+  addrs := #["ust. 1", "ust. 2"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩]
   refs := []
   repealed := []
   artNums := []

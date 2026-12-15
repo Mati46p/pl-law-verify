@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/308: Ustawa z dnia 12 lutego 2009 r. o udzielaniu przez Skarb Państwa wsparcia instytucjom finansowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-03-10), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2023/776 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2009_308
 open PlLaw

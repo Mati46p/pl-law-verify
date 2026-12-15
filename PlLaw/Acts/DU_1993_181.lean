@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1993/181: Ustawa z dnia 29 grudnia 1992 r. o zmianie ustawy o uporządkowaniu stosunków kredytowych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1992-12-29), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1993_181
 open PlLaw
 

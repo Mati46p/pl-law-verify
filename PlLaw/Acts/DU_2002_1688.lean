@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/1688: Ustawa z dnia 13 listopada 2002 r. o zmianie ustawy o Policji, ustawy o administracji rządowej w województwie i ustawy o samorządzie powiatowym. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-11-13), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2002_1688
 open PlLaw
 

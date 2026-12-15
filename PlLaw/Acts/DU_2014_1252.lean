@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2014/1252"
   title := "Rozporządzenie Prezesa Rady Ministrów z dnia 22 września 2014 r. w sprawie szczegółowego zakresu działania Ministra Gospodarki"
-  addrs := #["pkt 1", "pkt 2", "ust. 1", "ust. 2"]
-  units := [⟨0, .pkt⟩, ⟨1, .pkt⟩, ⟨2, .ust⟩, ⟨3, .ust⟩]
+  addrs := #["ust. 1", "ust. 2"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩]
   refs := []
   repealed := []
   artNums := []

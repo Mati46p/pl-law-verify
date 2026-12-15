@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/639: Ustawa z dnia 27 kwietnia 2006 r. o zmianie ustawy o nasiennictwie oraz ustawy o ochronie roślin (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-04-27), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2006_639
 open PlLaw
 

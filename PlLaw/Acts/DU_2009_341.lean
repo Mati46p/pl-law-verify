@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/341: Ustawa z dnia 13 lutego 2009 r. o zmianie ustawy o działalności ubezpieczeniowej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-02-13), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2009_341
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1800: Ustawa z dnia 21 grudnia 2001 r. o zmianie ustawy o organizacji i trybie pracy Rady Ministrów oraz o zakresie działania ministrów, ustawy o działach administracji rządowej oraz o zmianie niektórych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-12-21), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2001_1800
 open PlLaw
 

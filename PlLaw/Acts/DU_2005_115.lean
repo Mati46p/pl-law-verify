@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/115: Ustawa z dnia 22 grudnia 2004 r. o zmianie ustawy o Agencji Rynku Rolnego i organizacji niektórych rynków rolnych oraz o zmianie innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-12-22), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2005_115
 open PlLaw
 

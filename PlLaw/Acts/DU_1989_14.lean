@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1989/14: Ustawa z dnia 31 stycznia 1989 r. o nadaniu Akademii Medycznej w Bydgoszczy imienia Ludwika Rydygiera. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1989-02-07), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1989_14
 open PlLaw
 

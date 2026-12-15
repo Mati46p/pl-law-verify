@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/1775: Ustawa z dnia 7 grudnia 2006 r. o zmianie ustawy o postępowaniu w sprawach dotyczących pomocy publicznej i niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-12-07), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2006_1775
 open PlLaw
 

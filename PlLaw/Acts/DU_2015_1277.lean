@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2015/1277"
   title := "Rozporządzenie Ministra Gospodarki z dnia 16 lipca 2015 r. w sprawie dopuszczania odpadów do składowania na składowiskach"
-  addrs := #["pkt 1", "pkt 2", "ust. 1", "ust. 1 pkt 1", "ust. 1 pkt 2", "ust. 1 pkt 3", "ust. 2", "ust. 3", "ust. 4"]
-  units := [⟨0, .pkt⟩, ⟨1, .pkt⟩, ⟨2, .ust⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .ust⟩, ⟨7, .ust⟩, ⟨8, .ust⟩]
+  addrs := #["ust. 1", "ust. 1 pkt 1", "ust. 1 pkt 2", "ust. 1 pkt 3", "ust. 2", "ust. 3", "ust. 4"]
+  units := [⟨0, .ust⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .ust⟩, ⟨5, .ust⟩, ⟨6, .ust⟩]
   refs := []
   repealed := []
   artNums := []

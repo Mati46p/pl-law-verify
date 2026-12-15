@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1989/195: Ustawa z dnia 30 maja 1989 r. o izbach gospodarczych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-03-15), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2019/579 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_1989_195
 open PlLaw

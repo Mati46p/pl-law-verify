@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2020/383: Ustawa z dnia 9 stycznia 2020 r. o zmianie ustawy o radiofonii i telewizji oraz ustawy o opłatach abonamentowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-01-09), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2020_383
 open PlLaw
 

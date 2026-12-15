@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/2246: Ustawa z dnia 9 listopada 2018 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-11-09), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2018_2246
 open PlLaw
 

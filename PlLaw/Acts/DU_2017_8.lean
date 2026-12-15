@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/8: Ustawa z dnia 15 grudnia 2016 r. o ustanowieniu Krzyża Wschodniego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-12-02), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2022/74 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2017_8
 open PlLaw

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/149: Ustawa z dnia 20 stycznia 2021 r. o zmianie zakresu obowiązywania Konwencji Rady Europy o zapobieganiu i zwalczaniu przemocy wobec kobiet i przemocy domowej, sporządzonej w Stambule dnia 11 maja 2011 r. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-01-20), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2021_149
 open PlLaw
 

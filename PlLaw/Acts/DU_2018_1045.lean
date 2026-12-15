@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/1045: Ustawa z dnia 10 maja 2018 r. o zmianie ustawy - Prawo o ustroju sądów powszechnych, ustawy o Sądzie Najwyższym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-05-10), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2018_1045
 open PlLaw
 

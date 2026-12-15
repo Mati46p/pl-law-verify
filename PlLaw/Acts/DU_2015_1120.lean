@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2015/1120"
   title := "Rozporządzenie Ministra Finansów z dnia 21 lipca 2015 r. w sprawie ustanowienia składu wolnocłowego na terenie Portu Lotniczego \"Radom\""
-  addrs := #["pkt 1", "pkt 10", "pkt 11", "pkt 12", "pkt 13", "pkt 14", "pkt 15", "pkt 16", "pkt 17", "pkt 2", "pkt 3", "pkt 4", "pkt 5", "pkt 6", "pkt 7", "pkt 8", "pkt 9", "ust. 1", "ust. 2", "ust. 3"]
-  units := [⟨0, .pkt⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .pkt⟩, ⟨9, .pkt⟩, ⟨10, .pkt⟩, ⟨11, .pkt⟩, ⟨12, .pkt⟩, ⟨13, .pkt⟩, ⟨14, .pkt⟩, ⟨15, .pkt⟩, ⟨16, .pkt⟩, ⟨17, .ust⟩, ⟨18, .ust⟩, ⟨19, .ust⟩]
+  addrs := #["ust. 1", "ust. 2", "ust. 3"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩, ⟨2, .ust⟩]
   refs := []
   repealed := []
   artNums := []

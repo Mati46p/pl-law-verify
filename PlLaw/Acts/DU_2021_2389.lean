@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/2389: Ustawa z dnia 2 grudnia 2021 r. o wsparciu przygotowania III Igrzysk Europejskich w 2023 roku (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-01-16), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2024/75 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2021_2389
 open PlLaw

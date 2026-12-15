@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2024/492: Ustawa z dnia 7 marca 2024 r. o zmianie zakresu obowiązywania Traktatu o konwencjonalnych siłach zbrojnych w Europie, podpisanego w Paryżu dnia 19 listopada 1990 r. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-03-07), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2024_492
 open PlLaw
 

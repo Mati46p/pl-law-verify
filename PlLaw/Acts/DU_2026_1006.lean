@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/1006: Ustawa z dnia 3 lipca 2026 r. o zmianie ustawy o imprezach turystycznych i powiązanych usługach turystycznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-07-03), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2026_1006
 open PlLaw
 

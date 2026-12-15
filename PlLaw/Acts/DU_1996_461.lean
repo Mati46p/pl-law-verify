@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1996/461: Ustawa z dnia 28 czerwca 1996 r. o zmianie niektórych ustaw o zaopatrzeniu emerytalnym i o ubezpieczeniu społecznym. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1996-06-28), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1996_461
 open PlLaw
 

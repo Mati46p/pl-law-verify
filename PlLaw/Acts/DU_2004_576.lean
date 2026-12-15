@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/576: Ustawa z dnia 5 marca 2004 r. o zmianie ustawy o usługach turystycznych oraz o zmianie ustawy - Kodeks wykroczeń (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-03-05), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2004_576
 open PlLaw
 

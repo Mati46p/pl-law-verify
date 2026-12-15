@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2015/1032"
   title := "Rozporządzenie Ministra Finansów z dnia 29 czerwca 2015 r. zmieniające rozporządzenie w sprawie ustanowienia składu wolnocłowego na terenie Portu Lotniczego Lublin"
-  addrs := #["pkt 1", "pkt 2", "pkt 3", "pkt 4", "ust. 1", "ust. 2"]
-  units := [⟨0, .pkt⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .ust⟩, ⟨5, .ust⟩]
+  addrs := #["ust. 1", "ust. 2"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩]
   refs := []
   repealed := []
   artNums := []

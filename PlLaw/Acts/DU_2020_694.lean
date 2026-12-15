@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2020/694: Ustawa z dnia 3 kwietnia 2020 r. o szczególnych rozwiązaniach wspierających realizację programów operacyjnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-07-22), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2022/1758 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2020_694
 open PlLaw

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/2128: Ustawa z dnia 16 października 2019 r. o zmianie ustawy - Kodeks karny oraz ustawy - Kodeks postępowania cywilnego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-10-16), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2019_2128
 open PlLaw
 

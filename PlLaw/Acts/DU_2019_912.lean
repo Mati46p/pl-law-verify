@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/912: Ustawa z dnia 4 kwietnia 2019 r. o zmianie ustawy o licencji doradcy restrukturyzacyjnego oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-04-04), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2019_912
 open PlLaw
 

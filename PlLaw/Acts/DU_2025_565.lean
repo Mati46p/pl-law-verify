@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/565: Ustawa z dnia 23 kwietnia 2025 r. o zmianie ustawy o szczególnych rozwiązaniach służących ochronie odbiorców energii elektrycznej w 2023 roku oraz w 2024 roku w związku z sytuacją na rynku energii elektrycznej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-04-23), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2025_565
 open PlLaw
 

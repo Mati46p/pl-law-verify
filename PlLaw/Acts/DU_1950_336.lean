@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1950/336: Ustawa z dnia 20 lipca 1950 r. o zawodzie felczera. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-07-07), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2022/1529 (obwieszczenie), aktualnosc: tj_nieaktualny; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_1950_336
 open PlLaw

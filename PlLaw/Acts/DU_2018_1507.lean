@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/1507: Ustawa z dnia 15 czerwca 2018 r. o zmianie ustawy - Prawo łowieckie oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-06-15), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2018_1507
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/2303: Ustawa z dnia 7 października 2022 r. zmieniająca ustawę o zmianie ustawy o repatriacji oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-10-07), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2022_2303
 open PlLaw
 

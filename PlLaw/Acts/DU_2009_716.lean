@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/716: Ustawa z dnia 24 kwietnia 2009 r. o zmianie ustawy - Prawo telekomunikacyjne oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-04-24), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2009_716
 open PlLaw
 

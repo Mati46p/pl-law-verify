@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/760: Ustawa z dnia 21 maja 2010 r. o zmianie ustawy o wyrobach budowlanych oraz ustawy o systemie oceny zgodności (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-05-21), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_760
 open PlLaw
 

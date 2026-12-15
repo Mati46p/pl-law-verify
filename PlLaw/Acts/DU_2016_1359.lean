@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2016/1359"
   title := "Rozporządzenie Prezesa Rady Ministrów z dnia 24 sierpnia 2016 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra Rozwoju"
-  addrs := #["pkt 1", "pkt 2", "pkt 3", "ust. 1", "ust. 2"]
-  units := [⟨0, .pkt⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .ust⟩, ⟨4, .ust⟩]
+  addrs := #["ust. 1", "ust. 2"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩]
   refs := []
   repealed := []
   artNums := []

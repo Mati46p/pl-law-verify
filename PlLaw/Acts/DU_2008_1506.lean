@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/1506: Ustawa z dnia 23 października 2008 r. o zmianie ustawy - Kodeks cywilny oraz ustawy - Prawo dewizowe (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-10-23), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2008_1506
 open PlLaw
 

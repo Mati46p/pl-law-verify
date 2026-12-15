@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/911: Ustawa z dnia 9 maja 2014 r. o zmianie ustawy o finansach publicznych oraz ustawy o zmianie ustawy o finansach publicznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-05-09), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2014_911
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/1609: Ustawa z dnia 23 lipca 2003 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-07-23), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2003_1609
 open PlLaw
 

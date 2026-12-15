@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/780: Ustawa z dnia 13 kwietnia 2016 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz ustawy o swobodzie działalności gospodarczej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-04-13), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2016_780
 open PlLaw
 

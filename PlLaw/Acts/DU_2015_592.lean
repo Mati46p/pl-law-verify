@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2015/592"
   title := "Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 8 kwietnia 2015 r. w sprawie wykazu przejść granicznych, na których jest dokonywana kontrola jakości handlowej artykułów rolno-spożywczych sprowadzanych z zagranicy"
-  addrs := #["lit. a", "lit. b", "ust. 1", "ust. 2", "ust. 3"]
-  units := [⟨0, .lit⟩, ⟨1, .lit⟩, ⟨2, .ust⟩, ⟨3, .ust⟩, ⟨4, .ust⟩]
+  addrs := #["ust. 1", "ust. 2", "ust. 3"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩, ⟨2, .ust⟩]
   refs := []
   repealed := []
   artNums := []

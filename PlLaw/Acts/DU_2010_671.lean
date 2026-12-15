@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/671: Ustawa z dnia 29 kwietnia 2010 r. o zmianie ustawy - Przepisy wprowadzające ustawę o Krajowym Rejestrze Sądowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-04-29), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_671
 open PlLaw
 

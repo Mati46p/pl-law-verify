@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2013/306"
   title := "Rozporządzenie Ministra Środowiska z dnia 18 lutego 2013 r. w sprawie nadania statutu Kampinoskiemu Parkowi Narodowemu z siedzibą w Izabelinie"
-  addrs := #["ust. 1", "ust. 2", "ust. 2 pkt 1", "ust. 2 pkt 1 lit. a", "ust. 2 pkt 1 lit. b", "ust. 2 pkt 1 lit. c", "ust. 2 pkt 1 lit. d", "ust. 2 pkt 1 lit. e", "ust. 2 pkt 1 lit. f", "ust. 2 pkt 1 lit. g", "ust. 2 pkt 1 lit. h", "ust. 2 pkt 1 lit. i", "ust. 2 pkt 10", "ust. 2 pkt 11", "ust. 2 pkt 11 lit. a", "ust. 2 pkt 11 lit. b", "ust. 2 pkt 11 lit. c", "ust. 2 pkt 11 lit. d", "ust. 2 pkt 11 lit. e", "ust. 2 pkt 11 lit. f", "ust. 2 pkt 12", "ust. 2 pkt 12 lit. a", "ust. 2 pkt 12 lit. b", "ust. 2 pkt 12 lit. c", "ust. 2 pkt 12 lit. d", "ust. 2 pkt 12 lit. e", "ust. 2 pkt 12 lit. f", "ust. 2 pkt 13", "ust. 2 pkt 13 lit. a", "ust. 2 pkt 13 lit. b", "ust. 2 pkt 13 lit. c", "ust. 2 pkt 13 lit. d", "ust. 2 pkt 13 lit. e", "ust. 2 pkt 2", "ust. 2 pkt 2 lit. a", "ust. 2 pkt 2 lit. b", "ust. 2 pkt 2 lit. c", "ust. 2 pkt 3", "ust. 2 pkt 3 lit. a", "ust. 2 pkt 3 lit. b", "ust. 2 pkt 3 lit. c", "ust. 2 pkt 3 lit. d", "ust. 2 pkt 3 lit. e", "ust. 2 pkt 4", "ust. 2 pkt 5", "ust. 2 pkt 6", "ust. 2 pkt 7", "ust. 2 pkt 8", "ust. 2 pkt 9", "ust. 3", "ust. 4", "ust. 5", "ust. 6"]
-  units := [⟨0, .ust⟩, ⟨1, .ust⟩, ⟨2, .pkt⟩, ⟨3, .lit⟩, ⟨4, .lit⟩, ⟨5, .lit⟩, ⟨6, .lit⟩, ⟨7, .lit⟩, ⟨8, .lit⟩, ⟨9, .lit⟩, ⟨10, .lit⟩, ⟨11, .lit⟩, ⟨12, .pkt⟩, ⟨13, .pkt⟩, ⟨14, .lit⟩, ⟨15, .lit⟩, ⟨16, .lit⟩, ⟨17, .lit⟩, ⟨18, .lit⟩, ⟨19, .lit⟩, ⟨20, .pkt⟩, ⟨21, .lit⟩, ⟨22, .lit⟩, ⟨23, .lit⟩, ⟨24, .lit⟩, ⟨25, .lit⟩, ⟨26, .lit⟩, ⟨27, .pkt⟩, ⟨28, .lit⟩, ⟨29, .lit⟩, ⟨30, .lit⟩, ⟨31, .lit⟩, ⟨32, .lit⟩, ⟨33, .pkt⟩, ⟨34, .lit⟩, ⟨35, .lit⟩, ⟨36, .lit⟩, ⟨37, .pkt⟩, ⟨38, .lit⟩, ⟨39, .lit⟩, ⟨40, .lit⟩, ⟨41, .lit⟩, ⟨42, .lit⟩, ⟨43, .pkt⟩, ⟨44, .pkt⟩, ⟨45, .pkt⟩, ⟨46, .pkt⟩, ⟨47, .pkt⟩, ⟨48, .pkt⟩, ⟨49, .ust⟩, ⟨50, .ust⟩, ⟨51, .ust⟩, ⟨52, .ust⟩]
+  addrs := #["ust. 1", "ust. 2"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩]
   refs := []
   repealed := []
   artNums := []

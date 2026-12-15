@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1983/177: Ustawa z dnia 21 lipca 1983 r. o amnestii. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1983-07-21), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1983_177
 open PlLaw
 

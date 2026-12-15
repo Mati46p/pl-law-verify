@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/595: Ustawa z dnia 2 kwietnia 2009 r. o zmianie ustawy o gromadzeniu, przetwarzaniu i przekazywaniu informacji kryminalnych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-04-02), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2009_595
 open PlLaw
 

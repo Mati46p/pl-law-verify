@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2024/232: Ustawa z dnia 9 lutego 2024 r. o zmianie ustawy o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa, ustawy o podatku dochodowym od osób fizycznych oraz ustawy o podatku dochodowym od osób prawnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-02-09), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2024_232
 open PlLaw
 

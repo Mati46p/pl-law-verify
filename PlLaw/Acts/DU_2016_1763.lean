@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2016/1763"
   title := "Rozporządzenie Ministra Energii z dnia 14 października 2016 r. w sprawie metod badania jakości sprężonego gazu ziemnego (CNG)"
-  addrs := #["pkt 1", "pkt 2", "pkt 3", "pkt 4", "ust. 1", "ust. 2"]
-  units := [⟨0, .pkt⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .ust⟩, ⟨5, .ust⟩]
+  addrs := #["ust. 1", "ust. 2"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩]
   refs := []
   repealed := []
   artNums := []

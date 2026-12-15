@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1996/395: Ustawa z dnia 31 maja 1996 r. o osobach deportowanych do pracy przymusowej oraz osadzonych w obozach pracy przez III Rzeszę i Związek Socjalistycznych Republik Radzieckich (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-09-16), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2021/1818 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_1996_395
 open PlLaw

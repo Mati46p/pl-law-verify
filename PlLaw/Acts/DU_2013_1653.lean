@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/1653: Ustawa z dnia 6 grudnia 2013 r. o zmianie ustawy o ustanowieniu programu wieloletniego "Program budowy Zbiornika Wodnego Świnna Poręba w latach 2006-2013" (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-12-06), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2013_1653
 open PlLaw
 

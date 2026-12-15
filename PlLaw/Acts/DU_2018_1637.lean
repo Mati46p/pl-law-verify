@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/1637: Ustawa z dnia 5 lipca 2018 r. o zmianie ustawy o zwalczaniu nieuczciwej konkurencji oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-07-05), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2018_1637
 open PlLaw
 

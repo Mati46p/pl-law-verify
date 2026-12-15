@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/1021: Ustawa z dnia 9 lipca 2025 r. o zmianie ustawy o mniejszościach narodowych i etnicznych oraz o języku regionalnym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-07-09), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2025_1021
 open PlLaw
 

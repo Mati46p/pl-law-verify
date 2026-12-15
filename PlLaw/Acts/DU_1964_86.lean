@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1964/86: Ustawa z dnia 22 kwietnia 1964 r. w sprawie wstrzymania biegu przedawnienia w stosunku do sprawców najcięższych zbrodni hitlerowskich popełnionych w okresie drugiej wojny światowej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1964-04-27), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1964_86
 open PlLaw
 

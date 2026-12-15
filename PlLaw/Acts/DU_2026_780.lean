@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/780: Ustawa z dnia 30 kwietnia 2026 r. o zmianie ustawy o mniejszościach narodowych i etnicznych oraz o języku regionalnym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-04-30), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2026_780
 open PlLaw
 

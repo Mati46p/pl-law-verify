@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/1070: Ustawa z dnia 5 lipca 2002 r. o zmianie ustawy o listach zastawnych i bankach hipotecznych oraz o zmianie niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-07-05), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2002_1070
 open PlLaw
 

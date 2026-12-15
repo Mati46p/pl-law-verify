@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/763: Ustawa z dnia 28 kwietnia 2011 r. o zmianie ustawy - Prawo bankowe, ustawy o obrocie instrumentami finansowymi oraz ustawy o nadzorze nad rynkiem finansowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-04-28), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2011_763
 open PlLaw
 

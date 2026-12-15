@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2015/2166"
   title := "Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 15 grudnia 2015 r. zmieniające rozporządzenie w sprawie opłat za złożenie wniosku o przyznanie prawa do ochrony wyhodowanej albo odkrytej i wyprowadzonej odmiany, a także zarobkowego korzystania z niej, badanie odrębności, wyrównania i trwałości, przyznanie i utrzymywanie wyłącznego prawa"
-  addrs := #["pkt 1", "pkt 2", "pkt 3", "pkt 3 lit. a", "pkt 3 lit. b", "pkt 3 lit. c", "pkt 4", "pkt 4 lit. a", "pkt 4 lit. b", "pkt 4 lit. c", "pkt 5", "pkt 6", "pkt 7", "ust. 1", "ust. 2"]
-  units := [⟨0, .pkt⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .lit⟩, ⟨4, .lit⟩, ⟨5, .lit⟩, ⟨6, .pkt⟩, ⟨7, .lit⟩, ⟨8, .lit⟩, ⟨9, .lit⟩, ⟨10, .pkt⟩, ⟨11, .pkt⟩, ⟨12, .pkt⟩, ⟨13, .ust⟩, ⟨14, .ust⟩]
+  addrs := #["ust. 1", "ust. 2"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩]
   refs := []
   repealed := []
   artNums := []

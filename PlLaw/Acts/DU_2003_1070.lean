@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/1070: Ustawa z dnia 22 maja 2003 r. o zmianie ustawy - Prawa telekomunikacyjne oraz o zmianie niektórych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-05-22), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2003_1070
 open PlLaw
 

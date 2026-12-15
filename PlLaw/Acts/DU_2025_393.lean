@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/393: Ustawa z dnia 20 lutego 2025 r. o zmianie ustawy o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących oraz ustawy o wpłatach z zysku przez jednoosobowe spółki Skarbu Państwa (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-02-20), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2025_393
 open PlLaw
 

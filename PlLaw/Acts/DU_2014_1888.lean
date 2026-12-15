@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/1888: Ustawa z dnia 19 grudnia 2014 r. o zmianie ustawy o dowodach osobistych, ustawy o ewidencji ludności oraz ustawy - Prawo o aktach stanu cywilnego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-12-19), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2014_1888
 open PlLaw
 

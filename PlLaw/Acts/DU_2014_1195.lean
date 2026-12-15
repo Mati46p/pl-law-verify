@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/1195: Ustawa z dnia 11 lipca 2014 r. o petycjach (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-04-13), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2018/870 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2014_1195
 open PlLaw

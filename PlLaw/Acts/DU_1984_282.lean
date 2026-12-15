@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1984/282: Ustawa z dnia 3 grudnia 1984 r. o uznaniu ważności umów o przekazanie gospodarstwa rolnego następcy. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1984-12-11), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1984_282
 open PlLaw
 

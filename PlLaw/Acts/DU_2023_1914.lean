@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2023/1914: Ustawa z dnia 28 lipca 2023 r. o zmianie ustawy o współpracy Rady Ministrów z Sejmem i Senatem w sprawach związanych z członkostwem Rzeczypospolitej Polskiej w Unii Europejskiej oraz ustawy o Komitecie do Spraw Europejskich (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-07-28), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2023_1914
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/656: Ustawa z dnia 23 maja 2002 r. o zmianie ustawy o ochronie osób i mienia. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-05-23), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2002_656
 open PlLaw
 

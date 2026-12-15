@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/355: Ustawa z dnia 21 stycznia 2021 r. o zmianie ustawy o obrocie instrumentami finansowymi oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-01-21), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2021_355
 open PlLaw
 

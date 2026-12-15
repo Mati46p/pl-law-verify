@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2014/1803"
   title := "Rozporządzenie Ministra Finansów z dnia 4 grudnia 2014 r. w sprawie wniosków o zwrot podatku od wartości dodanej naliczonego w innym niż Rzeczpospolita Polska państwie członkowskim Unii Europejskiej"
-  addrs := #["pkt 1", "pkt 1 lit. a", "pkt 1 lit. b", "pkt 2", "pkt 3", "pkt 4", "pkt 5", "pkt 6", "pkt 7", "pkt 8", "pkt 9", "ust. 1", "ust. 2", "ust. 3", "ust. 4", "ust. 5"]
-  units := [⟨0, .pkt⟩, ⟨1, .lit⟩, ⟨2, .lit⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .pkt⟩, ⟨9, .pkt⟩, ⟨10, .pkt⟩, ⟨11, .ust⟩, ⟨12, .ust⟩, ⟨13, .ust⟩, ⟨14, .ust⟩, ⟨15, .ust⟩]
+  addrs := #["ust. 1", "ust. 2", "ust. 3", "ust. 4", "ust. 5"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩, ⟨2, .ust⟩, ⟨3, .ust⟩, ⟨4, .ust⟩]
   refs := []
   repealed := []
   artNums := []

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/5: Ustawa z dnia 15 grudnia 2016 r. o zmianie ustawy o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014-2020 oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-12-15), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2017_5
 open PlLaw
 

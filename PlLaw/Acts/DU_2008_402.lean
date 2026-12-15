@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/402: Ustawa z dnia 18 marca 2008 r. o zmianie ustawy o Biurze Ochrony Rządu oraz ustawy o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Biura Ochrony Rządu, Państwowej Straży Pożarnej i Służby Więziennej oraz ich rodzin (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-03-18), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2008_402
 open PlLaw
 

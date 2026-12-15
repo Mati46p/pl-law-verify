@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/2048: Ustawa z dnia 21 października 2016 r. o zmianie ustawy o Agencji Restrukturyzacji i Modernizacji Rolnictwa oraz ustawy o podatku dochodowym od osób fizycznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-10-21), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2016_2048
 open PlLaw
 

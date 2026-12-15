@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/870: Ustawa z dnia 1 kwietnia 2004 r. o zmianie ustawy - Prawo bankowe oraz o zmianie innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-04-01), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2004_870
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/619: Ustawa z dnia 21 marca 2014 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-03-21), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2014_619
 open PlLaw
 

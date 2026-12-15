@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/118: Ustawa z dnia 13 stycznia 2012 r. o zmianie ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-01-13), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2012_118
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/635: Ustawa z dnia 11 maja 2001 r. o zmianie ustawy o księgach wieczystych i hipotece, ustawy - Kodeks postępowania cywilnego, ustawy o kosztach sądowych w sprawach cywilnych oraz ustawy - Prawo o notariacie. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-05-11), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2001_635
 open PlLaw
 

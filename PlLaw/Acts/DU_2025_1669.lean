@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/1669: Ustawa z dnia 17 października 2025 r. o zmianie ustawy o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-10-17), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2025_1669
 open PlLaw
 

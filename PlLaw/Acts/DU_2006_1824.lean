@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/1824: Ustawa z dnia 16 listopada 2006 r. o świadczeniu pieniężnym i uprawnieniach przysługującym cywilnym niewidomym ofiarom działań wojennych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-09-17), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2021/1820 (obwieszczenie), aktualnosc: tj_nieaktualny; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2006_1824
 open PlLaw

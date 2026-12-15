@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2024/1834: Ustawa z dnia 21 listopada 2024 r. o zmianie ustawy o odpadach oraz ustawy o zmianie ustawy o odpadach oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-11-21), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2024_1834
 open PlLaw
 

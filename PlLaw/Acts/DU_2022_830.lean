@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/830: Ustawa z dnia 8 kwietnia 2022 r. o zmianie ustawy o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-04-08), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2022_830
 open PlLaw
 

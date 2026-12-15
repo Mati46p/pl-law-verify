@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2012/289"
   title := "Rozporządzenie Ministra Obrony Narodowej z dnia 5 marca 2012 r. w sprawie umundurowania i wyekwipowania wyjściowego weteranów poszkodowanych-żołnierzy"
-  addrs := #["pkt 1", "pkt 2", "pkt 3", "pkt 4", "pkt 5", "pkt 6", "pkt 7", "pkt 8", "ust. 1", "ust. 2", "ust. 3", "ust. 4", "ust. 5", "ust. 6", "ust. 7"]
-  units := [⟨0, .pkt⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .ust⟩, ⟨9, .ust⟩, ⟨10, .ust⟩, ⟨11, .ust⟩, ⟨12, .ust⟩, ⟨13, .ust⟩, ⟨14, .ust⟩]
+  addrs := #["ust. 1", "ust. 2", "ust. 3", "ust. 4", "ust. 5", "ust. 6", "ust. 7"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩, ⟨2, .ust⟩, ⟨3, .ust⟩, ⟨4, .ust⟩, ⟨5, .ust⟩, ⟨6, .ust⟩]
   refs := []
   repealed := []
   artNums := []

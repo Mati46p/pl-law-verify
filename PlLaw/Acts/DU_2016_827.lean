@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/827: Ustawa z dnia 29 kwietnia 2016 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z ochroną miejsc pracy oraz ustawy o ochronie roszczeń pracowniczych w razie niewypłacalności pracodawcy (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-04-29), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2016_827
 open PlLaw
 

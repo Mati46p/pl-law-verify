@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/1463: Ustawa z dnia 21 listopada 2008 r. o zmianie ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych, ustawy o podatkach i opłatach lokalnych oraz ustawy o bezpieczeństwie żywności i żywienia (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-11-21), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2008_1463
 open PlLaw
 

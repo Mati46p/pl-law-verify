@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1989/386: Ustawa z dnia 23 listopada 1989 r. o nadaniu Akademii Medycznej we Wrocławiu imienia Piastów Śląskich. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1989-12-11), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1989_386
 open PlLaw
 

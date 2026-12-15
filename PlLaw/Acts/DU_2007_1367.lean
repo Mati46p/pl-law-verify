@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/1367: Ustawa z dnia 7 września 2007 r. o zasadach nabywania od Skarbu Państwa akcji w procesie konsolidacji spółek sektora elektroenergetycznego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-12-17), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2021/116 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2007_1367
 open PlLaw

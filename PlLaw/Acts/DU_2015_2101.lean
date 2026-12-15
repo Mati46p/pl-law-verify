@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2015/2101"
   title := "Rozporządzenie Ministra Zdrowia z dnia 3 grudnia 2015 r. w sprawie wymagań Dobrej Praktyki Dystrybucyjnej substancji czynnych"
-  addrs := #["pkt 1", "pkt 10", "pkt 11", "pkt 2", "pkt 3", "pkt 4", "pkt 5", "pkt 6", "pkt 7", "pkt 8", "pkt 9", "ust. 1", "ust. 2"]
-  units := [⟨0, .pkt⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .pkt⟩, ⟨9, .pkt⟩, ⟨10, .pkt⟩, ⟨11, .ust⟩, ⟨12, .ust⟩]
+  addrs := #["ust. 1", "ust. 2"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩]
   refs := []
   repealed := []
   artNums := []

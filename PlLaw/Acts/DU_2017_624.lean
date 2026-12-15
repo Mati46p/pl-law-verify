@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/624: Ustawa z dnia 10 lutego 2017 r. - Przepisy wprowadzające ustawę o Krajowym Ośrodku Wsparcia Rolnictwa (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-02-10), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2017_624
 open PlLaw
 

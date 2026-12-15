@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/494: Ustawa z dnia 17 lipca 1997 r. o szczególnych zasadach postępowania administracyjnego i sądowego w związku z usuwaniem skutków powodzi z lipca 1997 r. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1997-07-17), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1997_494
 open PlLaw
 

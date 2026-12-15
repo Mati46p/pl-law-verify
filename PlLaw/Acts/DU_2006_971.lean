@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/971: Ustawa z dnia 9 czerwca 2006 r. o zmianie ustawy o pomocy publicznej i restrukturyzacji publicznych zakładów opieki zdrowotnej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-06-09), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2006_971
 open PlLaw
 

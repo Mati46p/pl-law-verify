@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/1387: Ustawa z dnia 7 lipca 2017 r. o zmianie ustawy o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-07-07), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2017_1387
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/2414: Ustawa z dnia 4 listopada 2022 r. o zmianie ustawy o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych oraz ustawy o finansach publicznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-11-04), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2022_2414
 open PlLaw
 

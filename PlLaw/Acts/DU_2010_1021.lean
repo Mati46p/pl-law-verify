@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/1021: Ustawa z dnia 22 lipca 2010 r. o zmianie ustawy o bezpieczeństwie imprez masowych oraz ustawy - Kodeks karny (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-07-22), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_1021
 open PlLaw
 

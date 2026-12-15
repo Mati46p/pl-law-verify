@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/64: Ustawa z dnia 18 listopada 2004 r. o zmianie ustawy o utworzeniu Agencji Restrukturyzacji i Modernizacji Rolnictwa oraz o zmianie innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-11-18), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2005_64
 open PlLaw
 

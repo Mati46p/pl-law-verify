@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/390: Ustawa z dnia 20 lutego 2015 r. o zmianie ustawy o transporcie drogowym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-02-20), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_390
 open PlLaw
 

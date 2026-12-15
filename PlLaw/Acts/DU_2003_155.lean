@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/155: Ustawa z dnia 10 stycznia 2003 r. o zmianie ustawy - kodeks postępowania karnego, ustawy - Przepisy wprowadzające Kodeks postępowania karnego, ustawy o świadku koronnym oraz ustawy o ochronie informacji niejawnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2003_155
 open PlLaw
 

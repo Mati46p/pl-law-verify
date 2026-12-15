@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/1872: Ustawa z dnia 23 października 2014 r. o zmianie ustawy o krajowym systemie ewidencji producentów, ewidencji gospodarstw rolnych oraz ewidencji wniosków o przyznanie płatności (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-10-23), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2014_1872
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/824: Ustawa z dnia 27 kwietnia 2006 r. o zmianie ustawy o prawie pomocy w postępowaniu w sprawach cywilnych prowadzonym w państwach członkowskich Unii Europejskiej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-04-27), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2006_824
 open PlLaw
 

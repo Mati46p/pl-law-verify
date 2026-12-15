@@ -152371,7 +152371,7 @@
  },
  {
   "eli": "DU/2010/277",
-  "przepis": "pass_16",
+  "przepis": "zal_2-pass_16",
   "cel": "DU/2004/1800",
   "status": "uchylony",
   "cytat": "ekomunikacyjnych w rozumieniu przepisów ustawy z dnia 16 lipca 2004 r. - Prawo telekomunikacyjne przekażą Prezesowi Głównego Urzędu Statystycznego, w terminie d",
@@ -162963,6 +162963,33 @@
   "rodzina": "nieaktualne"
  },
  {
+  "eli": "DU/2012/184",
+  "przepis": "zal_1-part_III-pass_3~137",
+  "cel": "DU/2007/921",
+  "status": "uchylony",
+  "cytat": "stra właściwego dla rolnictwa zgodnie z ustawą z dnia 29 czerwca 2007 roku o organizacji hodowli i rozrodzie zwierząt gospodarskich (Dz. U. Nr 133, poz. 921, z ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2012_184.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2012/184",
+  "przepis": "zal_1-part_III-pass_3~141",
+  "cel": "DU/2007/921",
+  "status": "uchylony",
+  "cytat": "właściwego do spraw rolnictwa zgodnie z ustawą z dnia 29 czerwca 2007 roku o organizacji hodowli i rozrodzie zwierząt gospodarskich (Dz. U. Nr 133, poz. 921, z ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2012_184.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2012/184",
+  "przepis": "zal_1-part_III-pass_3~146",
+  "cel": "DU/2007/921",
+  "status": "uchylony",
+  "cytat": "stra właściwego dla rolnictwa zgodnie z ustawą z dnia 29 czerwca 2007 r. o organizacji hodowli i rozrodzie zwierząt gospodarskich (Dz. U. Nr 133, poz. 921, z pó",
+  "twierdzenie": "PlLaw.ExtActs.DU_2012_184.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
   "eli": "DU/2012/186",
   "przepis": "para_2-pint_6",
   "cel": "DU/1998/94",
@@ -166393,7 +166420,16 @@
  },
  {
   "eli": "DU/2013/1248",
-  "przepis": "part_I-pass_3-pint_1",
+  "przepis": "zal_1-part_I-pass_3",
+  "cel": "DU/2001/1083",
+  "status": "uchylony",
+  "cytat": "mi wydanymi na podstawie art. 17 ust. 4 ustawy z dnia 27 lipca 2001 r. o diagnostyce laboratoryjnej (Dz. U. z 2004 r. Nr 144, poz. 1529, z późn. zm.). Świadczen",
+  "twierdzenie": "PlLaw.ExtActs.DU_2013_1248.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2013/1248",
+  "przepis": "zal_1-part_I-pass_3-pint_1",
   "cel": "DU/2001/1083",
   "status": "uchylony",
   "cytat": "ających wymogom określonym w przepisach ustawy z dnia 27 lipca 2001 r. o diagnostyce laboratoryjnej;",
@@ -166402,7 +166438,7 @@
  },
  {
   "eli": "DU/2013/1248",
-  "przepis": "part_I-pass_4-pint_1",
+  "przepis": "zal_2-part_I-pass_4-pint_1",
   "cel": "DU/2001/1083",
   "status": "uchylony",
   "cytat": "ających wymogom określonym w przepisach ustawy z dnia 27 lipca 2001 r. o diagnostyce laboratoryjnej (Dz. U. z 2004 r. Nr 144, poz. 1529, z późn. zm.);",
@@ -167180,6 +167216,15 @@
   "cel": "DU/2010/278",
   "status": "uchylony",
   "cytat": "0 r. o świadczeniu usług na terytorium Rzeczypospolitej Polskiej (Dz. U. Nr 47, poz. 278, z późn. zm.).",
+  "twierdzenie": "PlLaw.ExtActs.DU_2013_1638.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2013/1638",
+  "przepis": "zal_1-pass_5",
+  "cel": "DU/1997/883",
+  "status": "uchylony",
+  "cytat": "rna związana z niezachowaniem przepisów ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych.",
   "twierdzenie": "PlLaw.ExtActs.DU_2013_1638.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
@@ -170569,7 +170614,7 @@
  },
  {
   "eli": "DU/2014/115",
-  "przepis": "none_4-none_4.4-none_4.4.3",
+  "przepis": "zal_1-none_4-none_4.4-none_4.4.3",
   "cel": "DU/2004/872",
   "status": "uchylony",
   "cytat": "cji Rolnictwa. Zgodnie z art. 17 ust. 4 ustawy z dnia 2 kwietnia 2004 r. o systemie identyfikacji i rejestracji zwierząt koszty związane z oznakowaniem świń pon",
@@ -170578,7 +170623,7 @@
  },
  {
   "eli": "DU/2014/115",
-  "przepis": "none_4-none_4.4-none_4.4.3",
+  "przepis": "zal_1-none_4-none_4.4-none_4.4.3",
   "cel": "DU/2007/921",
   "status": "uchylony",
   "cytat": "wiń, dla których na podstawie przepisów ustawy z dnia 29 czerwca 2007 r. o organizacji hodowli i rozrodzie zwierząt gospodarskich istnieje obowiązek prowadzenia",
@@ -170587,7 +170632,7 @@
  },
  {
   "eli": "DU/2014/115",
-  "przepis": "none_4-none_4.4-none_4.4.3-pint_1",
+  "przepis": "zal_1-none_4-none_4.4-none_4.4.3-pint_1",
   "cel": "DU/2004/872",
   "status": "uchylony",
   "cytat": "1) ustawa z dnia 2 kwietnia 2004 r. o systemie identyfikacji i rejestracji zwierząt (Dz. U. z 2008 r. Nr 204, poz. 1281, z ",
@@ -170596,7 +170641,7 @@
  },
  {
   "eli": "DU/2014/115",
-  "przepis": "none_4-none_4.4-none_4.4.3-pint_2",
+  "przepis": "zal_1-none_4-none_4.4-none_4.4.3-pint_2",
   "cel": "DU/2007/921",
   "status": "uchylony",
   "cytat": "2) ustawa z dnia 29 czerwca 2007 r. o organizacji hodowli i rozrodzie zwierząt gospodarskich (Dz. U. Nr 133, poz. 921, z pó",
@@ -175888,7 +175933,7 @@
  },
  {
   "eli": "DU/2014/897",
-  "przepis": "pass_3-pint_1-lett_b",
+  "przepis": "zal_1-pass_3-pint_1-lett_b",
   "cel": "DU/2004/1001",
   "status": "uchylony",
   "cytat": "a szkolenia, w rozumieniu art. 2 pkt 37 ustawy z dnia 20 kwietnia 2004 r. - o promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2013 r. poz. 674, z póź",
@@ -175897,7 +175942,7 @@
  },
  {
   "eli": "DU/2014/897",
-  "przepis": "pass_4-pint_2",
+  "przepis": "zal_1-pass_4-pint_2",
   "cel": "DU/2004/1807",
   "status": "uchylony",
   "cytat": "ci gospodarczej, w rozumieniu przepisów ustawy z dnia 2 lipca 2004 r. o swobodzie działalności gospodarczej, lub w celu publikacji w sieci Internet pochodnych t",
@@ -182119,7 +182164,7 @@
   "przepis": "para_2",
   "cel": "DU/2011/1654",
   "status": "uchylony",
-  "cytat": "§ 2.",
+  "cytat": "ku dla cudzoziemców ubiegających się o nadanie statusu uchodźcy (Dz. U. Nr 282, poz. 1654).",
   "twierdzenie": "PlLaw.ExtActs.DU_2015_1828.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
@@ -186682,7 +186727,7 @@
   "przepis": "para_7-pass_2",
   "cel": "DU/2013/217",
   "status": "uchylony",
-  "cytat": "2. W przypadku odmowy lub niemożności złożenia podpisu przez cudzoziemca funkcjonariusz, w obecności innego funkcjonariusza, zamieszcza na kwicie depozytowym …",
+  "cytat": "3 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2013 r. poz. 217, z późn. zm.).",
   "twierdzenie": "PlLaw.ExtActs.DU_2015_596.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
@@ -186691,7 +186736,25 @@
   "przepis": "para_8",
   "cel": "DU/2014/243",
   "status": "uchylony",
-  "cytat": "§ 8.",
+  "cytat": "isów ustawy z dnia 16 lipca 2004 r. - Prawo telekomunikacyjne (Dz. U. z 2014 r. poz. 243, 827 i 1198), w których połączenie opłacane jest automatycznie za pomoc",
+  "twierdzenie": "PlLaw.ExtActs.DU_2015_596.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2015/596",
+  "przepis": "para_8",
+  "cel": "DU/2004/1800",
+  "status": "uchylony",
+  "cytat": "paraty publiczne w rozumieniu przepisów ustawy z dnia 16 lipca 2004 r. - Prawo telekomunikacyjne (Dz. U. z 2014 r. poz. 243, 827 i 1198), w których połączenie o",
+  "twierdzenie": "PlLaw.ExtActs.DU_2015_596.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2015/596",
+  "przepis": "para_19",
+  "cel": "DU/2004/1800",
+  "status": "uchylony",
+  "cytat": "aparat publiczny w rozumieniu przepisów ustawy z dnia 16 lipca 2004 r. - Prawo telekomunikacyjne, w którym połączenie opłacane jest automatycznie za pomocą kart",
   "twierdzenie": "PlLaw.ExtActs.DU_2015_596.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
@@ -191089,7 +191152,7 @@
  },
  {
   "eli": "DU/2016/1527",
-  "przepis": "chpt_3-para_24-pass_2",
+  "przepis": "zal_1-chpt_3-para_24-pass_2",
   "cel": "DU/2009/649",
   "status": "uchylony",
   "cytat": "warunki niezależności, o których mowa w ustawie z dnia 7 maja 2009 r. o biegłych rewidentach i ich samorządzie, podmiotach uprawnionych do badania sprawozdań fi",
@@ -191926,7 +191989,7 @@
  },
  {
   "eli": "DU/2016/1801",
-  "przepis": "none_A-pass_4",
+  "przepis": "zal_1-none_A-pass_4",
   "cel": "DU/2010/615",
   "status": "uchylony",
   "cytat": "wą, o której mowa w art. 2 pkt 9 lit. f ustawy z dnia 30 kwietnia 2010 r. o zasadach finansowania nauki.",
@@ -191935,7 +191998,7 @@
  },
  {
   "eli": "DU/2016/1801",
-  "przepis": "none_B-pass_4",
+  "przepis": "zal_1-none_B-pass_4",
   "cel": "DU/2003/595",
   "status": "uchylony",
   "cytat": "ami wydanymi na podstawie art. 3 ust. 1 ustawy z dnia 14 marca 2003 r. o stopniach naukowych i tytule naukowym oraz o stopniach i tytule w zakresie sztuki, oraz",
@@ -191944,7 +192007,7 @@
  },
  {
   "eli": "DU/2016/1801",
-  "przepis": "none_B-pass_9",
+  "przepis": "zal_1-none_B-pass_9",
   "cel": "DU/2010/615",
   "status": "uchylony",
   "cytat": ", o której mowa w art. 2 pkt 9 lit. a-e ustawy z dnia 30 kwietnia 2010 r. o zasadach finansowania nauki, albo organu reprezentującego jednostkę naukową, o które",
@@ -191953,7 +192016,7 @@
  },
  {
   "eli": "DU/2016/1801",
-  "przepis": "none_B-pass_10-pint_1",
+  "przepis": "zal_1-none_B-pass_10-pint_1",
   "cel": "DU/1997/883",
   "status": "uchylony",
   "cytat": "rzanie tych danych zgodnie z przepisami ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych (Dz. U. z 2016 r. poz. 922);",
@@ -194485,7 +194548,7 @@
   "przepis": "para_3",
   "cel": "DU/2014/1225",
   "status": "uchylony",
-  "cytat": "§ 3.",
+  "cytat": " nadania statutu Polskiemu Instytutowi Spraw Międzynarodowych (Dz. U. z 2014 r. poz. 1225).",
   "twierdzenie": "PlLaw.ExtActs.DU_2016_1975.ext_faults_broken",
   "rodzina": "nieaktualne"
  },

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/177: Ustawa z dnia 9 stycznia 2026 r. o zmianie ustawy o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-01-09), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2026_177
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/758: Ustawa z dnia 22 kwietnia 2005 r. o zmianie ustawy - Prawo geologiczne i górnicze oraz ustawy o odpadach (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-04-22), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2005_758
 open PlLaw
 

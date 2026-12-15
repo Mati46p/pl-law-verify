@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/84: Ustawa z dnia 17 listopada 2021 r. o zmianie ustawy o lasach oraz ustawy o ochronie przyrody (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-11-17), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2022_84
 open PlLaw
 

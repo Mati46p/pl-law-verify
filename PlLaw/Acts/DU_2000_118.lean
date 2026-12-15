@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/118: Ustawa z dnia 21 stycznia 2000 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-01-21), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2000_118
 open PlLaw
 

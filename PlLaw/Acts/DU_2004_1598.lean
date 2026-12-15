@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/1598: Ustawa z dnia 28 maja 2004 r. o zmianie ustawy o szkolnictwie wyższym, ustawy o wyższych szkołach zawodowych, ustawy o pożyczkach i kredytach studenckich oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-05-28), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2004_1598
 open PlLaw
 

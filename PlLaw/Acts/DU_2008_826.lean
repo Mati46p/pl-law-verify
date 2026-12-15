@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/826: Ustawa z dnia 30 maja 2008 r. o zmianie ustawy o podatku od towarów i usług (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-05-30), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2008_826
 open PlLaw
 

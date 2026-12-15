@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/605: Ustawa z dnia 9 kwietnia 2015 r. o zmianie ustawy o podatku od towarów i usług oraz ustawy - Prawo zamówień publicznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-04-09), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_605
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/1037: Ustawa z dnia 22 lipca 2010 r. o zmianie ustawy - Kodeks cywilny, ustawy - Kodeks postępowania cywilnego oraz ustawy - Prawo upadłościowe i naprawcze (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-07-22), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_1037
 open PlLaw
 

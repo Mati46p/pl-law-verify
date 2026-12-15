@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/726: Ustawa z dnia 7 czerwca 2001 r. o ustanowieniu Medalu za Zasługi dla Policji oraz Medalu imienia podkomisarza Policji Andrzeja Struja (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-08-01), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2024/1187 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2001_726
 open PlLaw

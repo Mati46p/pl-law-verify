@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/766: Ustawa z dnia 15 marca 2007 r. o zmianie ustawy - Kodeks postępowania cywilnego, ustawy - Kodeks postępowania karnego oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-03-15), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2007_766
 open PlLaw
 

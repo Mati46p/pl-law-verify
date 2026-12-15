@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1186: Ustawa z dnia 12 czerwca 2015 r. o zmianie ustawy - Kodeks postępowania karnego oraz ustawy - Kodeks postępowania w sprawach o wykroczenia (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-06-12), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_1186
 open PlLaw
 

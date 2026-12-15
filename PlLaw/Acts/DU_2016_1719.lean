@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2016/1719"
   title := "Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 12 października 2016 r. zmieniające rozporządzenie w sprawie wysokości limitów środków dostępnych w poszczególnych województwach lub latach w ramach określonych działań lub poddziałań Programu Rozwoju Obszarów Wiejskich na lata 2014-2020"
-  addrs := #["pkt 1", "pkt 2", "pkt 3", "ust. 1", "ust. 1 pkt 1", "ust. 1 pkt 1 lit. a", "ust. 1 pkt 1 lit. b", "ust. 1 pkt 1 lit. c", "ust. 1 pkt 1 lit. d", "ust. 1 pkt 2", "ust. 1 pkt 3", "ust. 2", "ust. 2 pkt 1", "ust. 2 pkt 2", "ust. 3"]
-  units := [⟨0, .pkt⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .ust⟩, ⟨4, .pkt⟩, ⟨5, .lit⟩, ⟨6, .lit⟩, ⟨7, .lit⟩, ⟨8, .lit⟩, ⟨9, .pkt⟩, ⟨10, .pkt⟩, ⟨11, .ust⟩, ⟨12, .pkt⟩, ⟨13, .pkt⟩, ⟨14, .ust⟩]
+  addrs := #["ust. 1", "ust. 1 pkt 1", "ust. 1 pkt 1 lit. a", "ust. 1 pkt 1 lit. b", "ust. 1 pkt 1 lit. c", "ust. 1 pkt 1 lit. d", "ust. 1 pkt 2", "ust. 1 pkt 3", "ust. 2", "ust. 2 pkt 1", "ust. 2 pkt 2", "ust. 3"]
+  units := [⟨0, .ust⟩, ⟨1, .pkt⟩, ⟨2, .lit⟩, ⟨3, .lit⟩, ⟨4, .lit⟩, ⟨5, .lit⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .ust⟩, ⟨9, .pkt⟩, ⟨10, .pkt⟩, ⟨11, .ust⟩]
   refs := []
   repealed := []
   artNums := []

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/1616: Ustawa z dnia 7 lipca 2022 r. o zmianie ustawy o zasadach uznawania kwalifikacji zawodowych nabytych w państwach członkowskich Unii Europejskiej oraz ustawy o zawodzie lekarza weterynarii i izbach lekarsko-weterynaryjnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-07-07), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2022_1616
 open PlLaw
 

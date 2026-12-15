@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1991/287: Ustawa z dnia 4 lipca 1991 r. o stosunku Państwa do Polskiego Autokefalicznego Kościoła Prawosławnego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-02-09), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2023/544 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_1991_287
 open PlLaw

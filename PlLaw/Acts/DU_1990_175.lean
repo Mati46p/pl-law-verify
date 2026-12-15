@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1990/175: Ustawa z dnia 27 kwietnia 1990 r. o zmianie ustawy o zmianach w organizacji i działalności spółdzielczości. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1990-04-27), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1990_175
 open PlLaw
 

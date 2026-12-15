@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/1312: Ustawa z dnia 8 grudnia 2000 r. o zmianie ustawy - Przepisy wprowadzające ustawy reformujące administrację publiczną oraz ustawy - Przepisy wprowadzające reformę ustroju szkolnego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-12-08), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2000_1312
 open PlLaw
 

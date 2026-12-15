@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2016/1158"
   title := "Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 1 sierpnia 2016 r. w sprawie wykazu państwowych muzeów martyrologicznych, do których wstęp jest bezpłatny"
-  addrs := #["pkt 1", "pkt 2", "pkt 3", "ust. 1", "ust. 2"]
-  units := [⟨0, .pkt⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .ust⟩, ⟨4, .ust⟩]
+  addrs := #["ust. 1", "ust. 2"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩]
   refs := []
   repealed := []
   artNums := []

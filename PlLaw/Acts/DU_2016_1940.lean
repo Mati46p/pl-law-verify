@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/1940: Ustawa z dnia 6 października 2016 r. o zmianie ustawy o promocji zatrudnienia i instytucjach rynku pracy oraz ustawy o świadczeniach przedemerytalnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-10-06), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2016_1940
 open PlLaw
 

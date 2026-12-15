@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/556: Ustawa z dnia 19 marca 2009 r. o nadaniu Akademii Medycznej w Gdańsku nazwy "Gdański Uniwersytet Medyczny" (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2009-05-19), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2009_556
 open PlLaw
 

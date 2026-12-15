@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/1006: Ustawa z dnia 25 czerwca 2025 r. o zmianie ustawy o informatyzacji działalności podmiotów realizujących zadania publiczne oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-06-25), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2025_1006
 open PlLaw
 

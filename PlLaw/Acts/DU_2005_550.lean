@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/550: Ustawa z dnia 3 marca 2005 r. o zmianie ustawy o zmianie imion i nazwisk oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-03-03), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2005_550
 open PlLaw
 

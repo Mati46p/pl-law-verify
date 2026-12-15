@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1983/203: Ustawa z dnia 28 lipca 1983 r. o zmianie niektórych przepisów z zakresu prawa karnego i prawa o wykroczeniach. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1983-07-28), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1983_203
 open PlLaw
 

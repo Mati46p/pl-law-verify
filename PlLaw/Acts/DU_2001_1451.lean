@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1451: Ustawa z dnia 18 września 2001 r. o fundacji - Zakłady Kórnickie. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-09-16), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2020/1705 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2001_1451
 open PlLaw

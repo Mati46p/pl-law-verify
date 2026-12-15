@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/1248: Ustawa z dnia 13 czerwca 2019 r. o zmianie ustawy o Polskiej Agencji Kosmicznej oraz ustawy o działach administracji rządowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-06-13), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2019_1248
 open PlLaw
 

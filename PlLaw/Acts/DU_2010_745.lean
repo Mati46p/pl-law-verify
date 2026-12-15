@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/745: Ustawa z dnia 10 czerwca 2010 r. o zmianie ustawy o świadczeniach odszkodowawczych przysługujących w razie wypadków i chorób pozostających w związku ze służbą wojskową oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-06-10), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_745
 open PlLaw
 

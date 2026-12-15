@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1434: Ustawa z dnia 23 lipca 2015 r. o zmianie ustawy - Prawo ochrony środowiska oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-07-23), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_1434
 open PlLaw
 

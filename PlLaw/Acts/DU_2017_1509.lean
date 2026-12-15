@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/1509: Ustawa z dnia 20 lipca 2017 r. o zmianie ustawy o gospodarce nieruchomościami oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-07-20), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2017_1509
 open PlLaw
 

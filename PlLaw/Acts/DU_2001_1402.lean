@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1402: Ustawa z dnia 27 lipca 2001 r. o ochronie baz danych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-11-27), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2024/1769 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2001_1402
 open PlLaw

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/829: Ustawa z dnia 30 maja 2014 r. o zmianie ustawy o mniejszościach narodowych i etnicznych oraz o języku regionalnym oraz ustawy o działach administracji rządowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-05-30), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2014_829
 open PlLaw
 

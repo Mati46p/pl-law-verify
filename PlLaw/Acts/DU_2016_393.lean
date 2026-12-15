@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/393: Ustawa z dnia 18 marca 2016 r. o szczególnych rozwiązaniach związanych z organizacją wizyty Jego Świątobliwości Papieża Franciszka w Rzeczypospolitej Polskiej oraz Światowych Dni Młodzieży - Kraków 2016 (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-03-09), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2017/685 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2016_393
 open PlLaw

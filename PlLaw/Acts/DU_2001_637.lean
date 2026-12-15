@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/637: Ustawa z dnia 11 maja 2001 r. o zmianie ustawy o restrukturyzacji finansowej przedsiębiorstw i banków oraz o zmianie niektórych ustaw, ustawy o narodowych funduszach inwestycyjnych i ich prywatyzacji oraz ustawy o komercjalizacji i prywatyzacji przedsiębiorstw państwowych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-05-11), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2001_637
 open PlLaw
 

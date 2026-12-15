@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/615: Ustawa z dnia 31 marca 2016 r. o zmianie ustawy o funduszach inwestycyjnych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-03-31), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2016_615
 open PlLaw
 

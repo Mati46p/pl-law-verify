@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/1793: Ustawa z dnia 21 listopada 2025 r. o zmianie ustawy - Prawo o notariacie oraz ustawy o księgach wieczystych i hipotece (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-11-21), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2025_1793
 open PlLaw
 

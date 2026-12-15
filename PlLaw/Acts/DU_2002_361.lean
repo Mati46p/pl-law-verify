@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/361: Ustawa z dnia 15 marca 2002 r. o ustroju miasta stołecznego Warszawy. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-09-14), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2018/1817 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2002_361
 open PlLaw

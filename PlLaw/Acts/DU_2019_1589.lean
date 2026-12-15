@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/1589: Ustawa z dnia 19 lipca 2019 r. o inwestycjach w zakresie budowy Muzeum Westerplatte i Wojny 1939 - Oddziału Muzeum II Wojny Światowej w Gdańsku (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-01-24), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2024/100 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2019_1589
 open PlLaw

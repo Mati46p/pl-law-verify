@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/1609: Ustawa z dnia 9 października 2025 r. o zmianie ustawy - Prawo o ustroju sądów powszechnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-10-09), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2025_1609
 open PlLaw
 

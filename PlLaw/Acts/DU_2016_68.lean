@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/68: Ustawa z dnia 15 stycznia 2016 r. o podatku od niektórych instytucji finansowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-03-10), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2023/623 (obwieszczenie), aktualnosc: tj_nieaktualny; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2016_68
 open PlLaw

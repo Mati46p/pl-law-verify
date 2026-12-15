@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/51: Ustawa z dnia 4 września 2008 r. o zmianie ustawy o dokumentach paszportowych oraz ustawy o opłacie skarbowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-09-04), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_51
 open PlLaw
 

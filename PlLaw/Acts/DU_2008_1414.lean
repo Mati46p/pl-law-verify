@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/1414: Ustawa z dnia 17 października 2008 r. o zmianie imienia i nazwiska (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-10-14), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2021/1988 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2008_1414
 open PlLaw

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/29: Ustawa z dnia 23 listopada 2018 r. o świadczeniu rekompensacyjnym z tytułu utraty prawa do bezpłatnego węgla oraz z tytułu zaprzestania pobierania bezpłatnego węgla przez osoby niebędące pracownikami przedsiębiorstwa górniczego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-11-23), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2019_29
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/1873: Ustawa z dnia 17 września 2021 r. o zmianie ustawy o odnawialnych źródłach energii oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-09-17), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2021_1873
 open PlLaw
 

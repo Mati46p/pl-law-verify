@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/1701: Ustawa z dnia 3 grudnia 2010 r. o zmianie ustawy o zmianie ustawy o orderach i odznaczeniach (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-12-03), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_1701
 open PlLaw
 

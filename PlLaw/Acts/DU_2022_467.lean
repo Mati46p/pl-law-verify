@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/467: Ustawa z dnia 27 stycznia 2022 r. o zmianie ustawy o odnawialnych źródłach energii oraz ustawy o zmianie ustawy o odnawialnych źródłach energii oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-01-27), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2022_467
 open PlLaw
 

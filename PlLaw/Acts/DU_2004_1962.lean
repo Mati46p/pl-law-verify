@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/1962: Ustawa z dnia 22 lipca 2004 r. o ustanowieniu programu wieloletniego "Uniwersytet im. Adama Mickiewicza w Poznaniu 2004-2019" (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-06-06), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2019/1137 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2004_1962
 open PlLaw

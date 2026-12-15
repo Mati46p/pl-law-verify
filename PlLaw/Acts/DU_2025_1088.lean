@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/1088: Ustawa z dnia 25 lipca 2025 r. o Instytucie imienia Wincentego Witosa (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-07-25), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2025_1088
 open PlLaw
 

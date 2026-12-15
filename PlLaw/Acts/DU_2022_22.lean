@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/22: Ustawa z dnia 17 grudnia 2021 r. o zmianie ustawy o Narodowym Banku Polskim oraz ustawy - Kodeks karny wykonawczy (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-12-17), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2022_22
 open PlLaw
 

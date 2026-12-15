@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/262: Ustawa z dnia 6 lutego 2015 r. o zmianie ustawy - Prawo o aktach stanu cywilnego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-02-06), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_262
 open PlLaw
 

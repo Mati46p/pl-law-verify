@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/1573: Ustawa z dnia 11 października 2002 r. o uchyleniu ustawy o likwidacji Robotniczej Spółdzielni Wydawniczej "Prasa-Książka-Ruch". (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2002-11-29), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2002_1573
 open PlLaw
 

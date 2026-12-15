@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2016/2146"
   title := "Rozporządzenie Ministra Rozwoju i Finansów z dnia 20 grudnia 2016 r. w sprawie ustalenia regulaminu Rady Bankowego Funduszu Gwarancyjnego"
-  addrs := #["ust. 1", "ust. 10", "ust. 11", "ust. 11 pkt 1", "ust. 11 pkt 2", "ust. 11 pkt 2 lit. a", "ust. 11 pkt 2 lit. b", "ust. 12", "ust. 13", "ust. 14", "ust. 15", "ust. 16", "ust. 17", "ust. 18", "ust. 19", "ust. 2", "ust. 20", "ust. 3", "ust. 4", "ust. 5", "ust. 6", "ust. 7", "ust. 8", "ust. 9"]
-  units := [⟨0, .ust⟩, ⟨1, .ust⟩, ⟨2, .ust⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .lit⟩, ⟨6, .lit⟩, ⟨7, .ust⟩, ⟨8, .ust⟩, ⟨9, .ust⟩, ⟨10, .ust⟩, ⟨11, .ust⟩, ⟨12, .ust⟩, ⟨13, .ust⟩, ⟨14, .ust⟩, ⟨15, .ust⟩, ⟨16, .ust⟩, ⟨17, .ust⟩, ⟨18, .ust⟩, ⟨19, .ust⟩, ⟨20, .ust⟩, ⟨21, .ust⟩, ⟨22, .ust⟩, ⟨23, .ust⟩]
+  addrs := #["ust. 1", "ust. 2"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩]
   refs := []
   repealed := []
   artNums := []

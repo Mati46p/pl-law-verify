@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1150: Ustawa z dnia 6 września 2001 r. o zmianie ustaw: o podatku dochodowym od osób fizycznych, o podatku dochodowym od osób prawnych oraz o podatku od towarów i usług oraz o podatku akcyzowym. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-09-06), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2001_1150
 open PlLaw
 

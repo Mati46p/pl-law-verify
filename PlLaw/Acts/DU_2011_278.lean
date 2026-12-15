@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/278: Ustawa z dnia 4 lutego 2011 r. o zmianie ustawy o płatnościach w ramach systemów wsparcia bezpośredniego oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-02-04), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2011_278
 open PlLaw
 

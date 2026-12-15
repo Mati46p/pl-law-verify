@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2015/2095"
   title := "Rozporządzenie Prezesa Rady Ministrów z dnia 9 grudnia 2015 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra Środowiska"
-  addrs := #["pkt 1", "pkt 2", "pkt 3", "pkt 4", "ust. 1", "ust. 2"]
-  units := [⟨0, .pkt⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .ust⟩, ⟨5, .ust⟩]
+  addrs := #["ust. 1", "ust. 2"]
+  units := [⟨0, .ust⟩, ⟨1, .ust⟩]
   refs := []
   repealed := []
   artNums := []

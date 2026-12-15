@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1995/77: Ustawa z dnia 3 lutego 1995 r. o zmianie ustawy o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa oraz o zmianie ustawy - Kodeks pracy. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1995-02-03), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1995_77
 open PlLaw
 

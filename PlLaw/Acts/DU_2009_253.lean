@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/253: Ustawa z dnia 10 lipca 2008 r. o upoważnieniu Prezydenta Rzeczypospolitej Polskiej do złożenia oświadczenia o uznaniu właściwości Trybunału Sprawiedliwości Wspólnot Europejskich na podstawie art. 35 ust. 2 Traktatu o Unii Europejskiej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2009-03-15), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2009_253
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/1100: Ustawa z dnia 17 lipca 2026 r. o ratyfikacji Umowy między Rzecząpospolitą Polską a Republiką Albanii o zabezpieczeniu społecznym, podpisanej w Warszawie dnia 23 lutego 2026 r. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-07-17), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2026_1100
 open PlLaw
 

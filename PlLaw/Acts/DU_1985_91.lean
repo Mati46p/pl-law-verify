@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1985/91: Ustawa z dnia 18 kwietnia 1985 r. o rybactwie śródlądowym. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-03-23), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2022/883 (obwieszczenie), aktualnosc: tj_nieaktualny; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_1985_91
 open PlLaw

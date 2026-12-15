@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/779: Ustawa z dnia 15 maja 2026 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-05-15), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2026_779
 open PlLaw
 

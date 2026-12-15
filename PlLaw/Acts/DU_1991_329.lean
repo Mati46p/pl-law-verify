@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1991/329: Ustawa z dnia 19 lipca 1991 r. o zmianie ustaw o przedsiębiorstwach państwowych oraz o gospodarce finansowej przedsiębiorstw państwowych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1991-07-19), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1991_329
 open PlLaw
 

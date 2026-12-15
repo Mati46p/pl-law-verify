@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2024/647: Ustawa z dnia 12 kwietnia 2024 r. zmieniająca ustawę o zmianie ustawy o ochronie zabytków i opiece nad zabytkami (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-04-12), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2024_647
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2023/1088: Ustawa z dnia 14 kwietnia 2023 r. o zmianie nazw uczelni służb państwowych nadzorowanych przez ministra właściwego do spraw wewnętrznych, o zmianie ustawy o Policji, ustawy o Straży Granicznej, ustawy o Państwowej Straży Pożarnej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-04-14), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2023_1088
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/41: Ustawa z dnia 10 grudnia 2020 r. o zmianie ustawy o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi oraz ustawy o postępowaniu egzekucyjnym w administracji (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-12-10), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2021_41
 open PlLaw
 

@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/1155: Ustawa z dnia 6 lipca 2016 r. o podatku od sprzedaży detalicznej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-01-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2023/148 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2016_1155
 open PlLaw

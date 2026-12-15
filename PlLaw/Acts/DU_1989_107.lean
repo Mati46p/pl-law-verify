@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1989/107: Ustawa z dnia 7 kwietnia 1989 r. o zmianie ustawy - Kodeks pracy oraz o zmianie niektórych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1989-04-07), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1989_107
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/2141: Ustawa z dnia 1 października 2021 r. o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce oraz ustawy o szczególnych instrumentach wsparcia w związku z rozprzestrzenianiem się wirusa SARS-CoV-2 (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-10-01), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2021_2141
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/759: Ustawa z dnia 21 maja 2025 r. o zmianie niektórych ustaw w związku z wprowadzaniem centralnego systemu informacji rynku energii i innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-05-21), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2025_759
 open PlLaw
 

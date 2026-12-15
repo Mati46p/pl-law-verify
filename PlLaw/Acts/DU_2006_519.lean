@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/519: Ustawa z dnia 23 marca 2006 r. o zmianie ustawy o ubezpieczeniu społecznym rolników oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-03-23), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2006_519
 open PlLaw
 

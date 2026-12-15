@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1985/90: Ustawa z dnia 18 kwietnia 1985 r. o Narodowym Funduszu Rewaloryzacji Zabytków Krakowa. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1985_90
 open PlLaw
 

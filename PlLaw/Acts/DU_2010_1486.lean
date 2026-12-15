@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/1486: Ustawa z dnia 22 października 2010 r. o zmianie ustawy o organizacji rynków owoców i warzyw, rynku chmielu, rynku tytoniu oraz rynku suszu paszowego oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-10-22), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_1486
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1440: Ustawa z dnia 27 lipca 2001 r. o zmianie ustawy o bibliotekach. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-07-27), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2001_1440
 open PlLaw
 

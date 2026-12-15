@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/1845: Ustawa z dnia 15 lipca 2004 r. o zmianie ustawy - Karta Nauczyciela oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-07-15), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2004_1845
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1998/715: Ustawa z dnia 24 lipca 1998 r. zmieniająca ustawę - Przepisy wprowadzające Kodeks karny. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1998-07-24), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1998_715
 open PlLaw
 

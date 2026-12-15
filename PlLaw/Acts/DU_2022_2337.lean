@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/2337: Ustawa z dnia 4 listopada 2022 r. o zmianie ustawy o prawach konsumenta, ustawy - Kodeks cywilny oraz ustawy - Prawo prywatne międzynarodowe (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-11-04), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2022_2337
 open PlLaw
 

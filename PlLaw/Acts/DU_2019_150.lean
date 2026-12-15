@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/150: Ustawa z dnia 6 grudnia 2018 r. o zmianie ustawy o zawodach lekarza i lekarza dentysty oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-12-06), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2019_150
 open PlLaw
 

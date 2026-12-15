@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/1517: Ustawa z dnia 22 października 2026 r. o zmianie ustawy o działaniach antyterrorystycznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (ocr_uklad, wersja 2026-10-22), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2026_1517
 open PlLaw
 

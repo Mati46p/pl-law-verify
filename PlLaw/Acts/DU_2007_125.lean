@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/125: Ustawa z dnia 12 stycznia 2007 r. o zmianie ustawy o działach administracji rządowej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-01-12), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2007_125
 open PlLaw
 

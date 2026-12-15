@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1989/55: Ustawa z dnia 24 lutego 1989 r. o zmianie ustawy o scalaniu gruntów. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1989-02-24), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1989_55
 open PlLaw
 

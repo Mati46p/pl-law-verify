@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/2511: Ustawa z dnia 14 grudnia 2018 r. zmieniająca ustawę o zmianie ustawy o podatku akcyzowym oraz ustawy - Prawo celne (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-12-14), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2018_2511
 open PlLaw
 

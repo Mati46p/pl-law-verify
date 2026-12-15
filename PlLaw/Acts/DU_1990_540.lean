@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1990/540: Ustawa z dnia 14 grudnia 1990 r. o rewaloryzacji emerytur i rent dla osób, które ukończyły 80 lat, oraz o zmianie niektórych przepisów o zaopatrzeniu emerytalnym. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1990-12-14), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1990_540
 open PlLaw
 

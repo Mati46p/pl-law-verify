@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/963: Ustawa z dnia 16 kwietnia 2004 r. o administrowaniu obrotem towarowym z zagranicą (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-08-01), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2019/1606 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2004_963
 open PlLaw

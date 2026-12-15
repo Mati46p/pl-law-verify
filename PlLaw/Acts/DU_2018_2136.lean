@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/2136: Ustawa z dnia 4 października 2018 r. o zmianie ustawy o produktach pochodzenia zwierzęcego oraz ustawy o bezpieczeństwie żywności i żywienia (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-10-04), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2018_2136
 open PlLaw
 
@@ -14,7 +12,7 @@ def act : Act where
   title := "Ustawa z dnia 4 października 2018 r. o zmianie ustawy o produktach pochodzenia zwierzęcego oraz ustawy o bezpieczeństwie żywności i żywienia"
   addrs := #["art. 1", "art. 2", "art. 3", "art. 3 pkt 1", "art. 3 pkt 1 lit. a", "art. 3 pkt 1 lit. b", "art. 3 pkt 2", "art. 4", "art. 5"]
   units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .art⟩, ⟨3, .pkt⟩, ⟨4, .lit⟩, ⟨5, .lit⟩, ⟨6, .pkt⟩, ⟨7, .art⟩, ⟨8, .art⟩]
-  refs := [⟨6, 0⟩, ⟨7, 0⟩]
+  refs := [⟨2, 0⟩, ⟨7, 0⟩]
   repealed := []
   artNums := [1, 2, 3, 4, 5]
   gaps := []

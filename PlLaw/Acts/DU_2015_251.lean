@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/251: Ustawa z dnia 16 stycznia 2015 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz ustawy - Ordynacja podatkowa (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-01-16), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_251
 open PlLaw
 

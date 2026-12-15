@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1964/276: Ustawa z dnia 16 listopada 1964 r. o Polskim Czerwonym Krzyżu. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-01-17), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2019/179 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_1964_276
 open PlLaw

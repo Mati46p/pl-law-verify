@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/1042: Ustawa z dnia 5 sierpnia 2010 r. o zmianie ustawy o ustanowieniu programu wieloletniego "Uniwersytet im. Adama Mickiewicza w Poznaniu 2004-2011" (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-08-05), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_1042
 open PlLaw
 

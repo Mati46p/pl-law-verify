@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/760: Ustawa z dnia 7 czerwca 2001 r. o utworzeniu Uniwersytetu Rzeszowskiego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-06-12), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2019/1233 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2001_760
 open PlLaw

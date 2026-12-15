@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/290: Ustawa z dnia 21 stycznia 2005 r. o zmianie ustawy o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej oraz o zmianie ustawy o zmianie ustawy o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-01-21), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2005_290
 open PlLaw
 

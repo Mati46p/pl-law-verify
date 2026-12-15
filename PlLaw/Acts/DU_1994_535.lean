@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1994/535: Ustawa z dnia 19 sierpnia 1994 r. o ochronie zdrowia psychicznego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-06-14), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2024/917 (obwieszczenie), aktualnosc: tj_nieaktualny; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_1994_535
 open PlLaw

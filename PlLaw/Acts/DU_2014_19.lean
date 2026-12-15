@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/19: Ustawa z dnia 22 listopada 2013 r. zmieniająca ustawę o zmianie ustawy o podatku od spadków i darowizn oraz ustawy o podatku od czynności cywilnoprawnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-11-22), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2014_19
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/1282: Ustawa z dnia 25 maja 2017 r. o zmianie ustawy o podatku rolnym, ustawy o podatkach i opłatach lokalnych oraz ustawy o podatku leśnym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-05-25), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2017_1282
 open PlLaw
 

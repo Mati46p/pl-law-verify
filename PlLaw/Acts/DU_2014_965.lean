@@ -10,8 +10,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2014/965"
   title := "Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 30 czerwca 2014 r. w sprawie wykazu badań laboratoryjnych, których wyniki są wykorzystywane do celów kontroli urzędowej"
-  addrs := #["pkt 1", "pkt 2", "pkt 3", "pkt 4", "pkt 5", "pkt 6", "pkt 7", "pkt 8", "pkt 9", "ust. 1", "ust. 1 pkt 1", "ust. 1 pkt 2", "ust. 2"]
-  units := [⟨0, .pkt⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .pkt⟩, ⟨9, .ust⟩, ⟨10, .pkt⟩, ⟨11, .pkt⟩, ⟨12, .ust⟩]
+  addrs := #["ust. 1", "ust. 1 pkt 1", "ust. 1 pkt 2", "ust. 2"]
+  units := [⟨0, .ust⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .ust⟩]
   refs := []
   repealed := []
   artNums := []

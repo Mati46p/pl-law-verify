@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1336: Ustawa z dnia 9 lipca 2015 r. o zmianie ustawy o Straży Granicznej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-07-09), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_1336
 open PlLaw
 

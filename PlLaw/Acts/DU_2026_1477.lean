@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/1477: Ustawa z dnia 18 września 2026 r. o zmianie ustawy o prawie autorskim i prawach pokrewnych oraz ustawy o zmianie ustawy o prawie autorskim i prawach pokrewnych oraz ustawy o grach hazardowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (ocr_uklad, wersja 2026-09-18), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2026_1477
 open PlLaw
 

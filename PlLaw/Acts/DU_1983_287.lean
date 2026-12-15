@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1983/287: Ustawa z dnia 22 listopada 1983 r. o zmianie ustawy o amnestii. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1983-11-22), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1983_287
 open PlLaw
 

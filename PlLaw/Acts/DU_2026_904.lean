@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/904: Ustawa z dnia 29 maja 2026 r. o zmianie ustawy - Prawo oświatowe (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-05-29), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2026_904
 open PlLaw
 

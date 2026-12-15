@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/1491: Ustawa z dnia 10 października 2014 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-10-10), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2014_1491
 open PlLaw
 

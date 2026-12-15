@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/447: Ustawa z dnia 17 lutego 2006 r. o zmianie ustawy o dodatkach mieszkaniowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-02-17), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2006_447
 open PlLaw
 

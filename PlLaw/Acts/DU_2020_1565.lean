@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2020/1565: Ustawa z dnia 14 sierpnia 2020 r. o zmianie ustawy o biokomponentach i biopaliwach ciekłych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-08-14), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2020_1565
 open PlLaw
 

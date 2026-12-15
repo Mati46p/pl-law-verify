@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/802: Ustawa z dnia 30 marca 2021 r. o zmianie ustawy - Prawo celne oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-03-30), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2021_802
 open PlLaw
 

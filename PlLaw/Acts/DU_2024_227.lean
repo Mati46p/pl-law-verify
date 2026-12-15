@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2024/227: Ustawa z dnia 26 stycznia 2024 r. o zmianie ustawy o Narodowym Centrum Badań i Rozwoju oraz ustawy - Prawo o szkolnictwie wyższym i nauce (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-01-26), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2024_227
 open PlLaw
 

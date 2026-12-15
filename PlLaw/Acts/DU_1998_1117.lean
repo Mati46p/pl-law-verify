@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1998/1117: Ustawa z dnia 17 grudnia 1998 r. o zasadach użycia lub pobytu Sił Zbrojnych Rzeczypospolitej Polskiej poza granicami państwa. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-03-10), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst jednolity DU/2023/755 (obwieszczenie), aktualnosc: tj_nieaktualny; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_1998_1117
 open PlLaw

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/1112: Ustawa z dnia 5 września 2008 r. o zmianie niektórych ustaw w związku z wejściem w życie Protokołu do Umowy między Wspólnotą Europejską i jej Państwami Członkowskimi, z jednej strony, a Konfederacją Szwajcarską, z drugiej strony, w sprawie swobodnego przepływu osób (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-09-05), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2008_1112
 open PlLaw
 

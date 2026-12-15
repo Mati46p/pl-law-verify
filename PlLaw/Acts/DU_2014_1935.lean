@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/1935: Ustawa z dnia 5 grudnia 2014 r. o zmianie ustawy o składkach na ubezpieczenie zdrowotne rolników za lata 2012-2014 (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-12-05), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2014_1935
 open PlLaw
 

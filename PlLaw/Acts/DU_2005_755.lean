@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/755: Ustawa z dnia 21 kwietnia 2005 r. o utworzeniu Uniwersytetu Kazimierza Wielkiego w Bydgoszczy (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-06-12), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2019/1463 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2005_755
 open PlLaw

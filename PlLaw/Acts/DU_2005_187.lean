@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/187: Ustawa z dnia 7 stycznia 2005 r. o zmianie ustawy o szkolnictwie wyższym, ustawy o wyższych szkołach zawodowych oraz ustawy o pożyczkach i kredytach studenckich (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-01-07), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2005_187
 open PlLaw
 

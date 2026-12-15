@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1995/479: Ustawa z dnia 30 czerwca 1995 r. o stosunku Państwa do Kościoła Ewangelicko-Metodystycznego w Rzeczypospolitej Polskiej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-12-02), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2023/85 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_1995_479
 open PlLaw

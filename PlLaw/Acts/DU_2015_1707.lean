@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1707: Ustawa z dnia 11 września 2015 r. o zmianie ustawy o bezpieczeństwie imprez masowych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-09-11), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_1707
 open PlLaw
 

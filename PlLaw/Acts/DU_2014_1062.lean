@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/1062: Ustawa z dnia 10 czerwca 2014 r. o ochronie Znaku Polski Walczącej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2014-08-22), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2014_1062
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/587: Ustawa z dnia 4 kwietnia 2014 r. o zmianie ustawy - Prawo atomowe oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-04-04), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2014_587
 open PlLaw
 

@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/451: Ustawa z dnia 18 marca 2011 r. o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-05-25), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst jednolity DU/2023/1223 (obwieszczenie), aktualnosc: tj_nieaktualny; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2011_451
 open PlLaw

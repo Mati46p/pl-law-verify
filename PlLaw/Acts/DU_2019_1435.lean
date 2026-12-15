@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/1435: Ustawa z dnia 4 lipca 2019 r. o zmianie ustawy - Prawo energetyczne (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-07-04), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2019_1435
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/1046: Ustawa z dnia 19 czerwca 2026 r. o zmianie ustawy - Kodeks pracy oraz ustawy - Kodeks postępowania cywilnego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-06-19), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2026_1046
 open PlLaw
 

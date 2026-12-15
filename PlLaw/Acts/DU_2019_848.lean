@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/848: Ustawa z dnia 4 kwietnia 2019 r. o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-07-07), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2023/1440 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2019_848
 open PlLaw

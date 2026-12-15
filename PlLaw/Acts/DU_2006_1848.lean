@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/1848: Ustawa z dnia 15 grudnia 2006 r. zmieniająca ustawę o zmianie niektórych ustaw w związku ze zmianami w podziale zadań i kompetencji administracji terenowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-12-15), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2006_1848
 open PlLaw
 

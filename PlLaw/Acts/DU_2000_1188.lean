@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/1188: Ustawa z dnia 26 października 2000 r. o sposobie obliczania wartości rocznego produktu krajowego brutto. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-01-20), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2021/151 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2000_1188
 open PlLaw
@@ -12,8 +12,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2000/1188"
   title := "Ustawa z dnia 26 października 2000 r. o sposobie obliczania wartości rocznego produktu krajowego brutto."
-  addrs := #["art. 1", "art. 2", "art. 2 pkt 1", "art. 2 pkt 2", "art. 2 pkt 3", "art. 3", "art. 3 ust. 1", "art. 3 ust. 2", "art. 3 ust. 3", "art. 4", "art. 5", "art. 6", "art. 7"]
-  units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .art⟩, ⟨6, .ust⟩, ⟨7, .ust⟩, ⟨8, .ust⟩, ⟨9, .art⟩, ⟨10, .art⟩, ⟨11, .art⟩, ⟨12, .art⟩]
+  addrs := #["art. 1", "art. 2", "art. 2 pkt 1", "art. 2 pkt 2", "art. 2 pkt 3", "art. 3", "art. 3 ust. 1", "art. 3 ust. 2", "art. 3 ust. 3", "art. 4", "art. 5", "art. 6", "art. 7", "pkt 1", "pkt 2"]
+  units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .art⟩, ⟨6, .ust⟩, ⟨7, .ust⟩, ⟨8, .ust⟩, ⟨9, .art⟩, ⟨10, .art⟩, ⟨11, .art⟩, ⟨12, .art⟩, ⟨13, .pkt⟩, ⟨14, .pkt⟩]
   refs := [⟨10, 1⟩, ⟨6, 2⟩, ⟨7, 3⟩, ⟨8, 4⟩, ⟨10, 5⟩]
   repealed := [9]
   artNums := [1, 2, 3, 4, 5, 6, 7]

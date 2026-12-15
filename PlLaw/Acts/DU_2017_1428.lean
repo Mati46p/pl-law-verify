@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/1428: Ustawa z dnia 7 lipca 2017 r. o zmianie niektórych ustaw związanych z systemami wsparcia rodzin (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-07-07), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2017_1428
 open PlLaw
 

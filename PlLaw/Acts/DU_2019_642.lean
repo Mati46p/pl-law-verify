@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/642: Ustawa z dnia 15 marca 2019 r. o zmianie ustawy o żegludze śródlądowej, ustawy o organizacji rynku rybnego oraz ustawy o rybołówstwie morskim (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-03-15), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2019_642
 open PlLaw
 

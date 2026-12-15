@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/2182: Ustawa z dnia 4 października 2018 r. o zmianie ustawy o urzędzie Ministra Obrony Narodowej oraz ustawy o powszechnym obowiązku obrony Rzeczypospolitej Polskiej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-10-04), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2018_2182
 open PlLaw
 

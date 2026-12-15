@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/1030: Ustawa z dnia 5 lipca 2007 r. o zmianie ustawy o kształtowaniu wynagrodzeń w państwowej sferze budżetowej oraz o zmianie niektórych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-07-05), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2007_1030
 open PlLaw
 

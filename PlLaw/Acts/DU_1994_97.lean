@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1994/97: Ustawa z dnia 21 stycznia 1994 r. o zmianie ustawy o utracie mocy obowiązującej przez ustawę z dnia 22 grudnia 1990 r. o opodatkowaniu wzrostu wynagrodzeń. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1994-01-21), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1994_97
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1993/67: Ustawa z dnia 29 grudnia 1992 r. o zmianie ustawy o zwrocie korzyści uzyskanych niesłusznie kosztem Skarbu Państwa lub innych państwowych osób prawnych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1992-12-29), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1993_67
 open PlLaw
 

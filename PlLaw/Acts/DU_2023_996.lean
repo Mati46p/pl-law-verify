@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2023/996: Ustawa z dnia 14 kwietnia 2023 r. o zmianie ustawy o podatku od towarów i usług oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-04-14), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2023_996
 open PlLaw
 

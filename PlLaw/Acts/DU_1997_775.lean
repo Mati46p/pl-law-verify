@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/775: Ustawa z dnia 22 sierpnia 1997 r. o zmianie ustawy o samorządzie terytorialnym oraz ustawy - Prawo budżetowe. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1997-08-22), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1997_775
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/285: Ustawa z dnia 22 stycznia 2004 r. o zmianie ustawy o ochronie danych osobowych oraz ustawy o wynagrodzeniu osób zajmujących kierownicze stanowiska państwowe (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-01-22), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2004_285
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1989/184: Ustawa z dnia 29 maja 1989 r. o nadaniu Uniwersytetowi Wrocławskiemu im. Bolesława Bieruta nazwy "Uniwersytet Wrocławski". (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1989-06-06), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1989_184
 open PlLaw
 

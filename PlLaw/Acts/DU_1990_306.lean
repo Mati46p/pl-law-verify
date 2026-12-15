@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1990/306: Ustawa z dnia 13 lipca 1990 r. o powołaniu sądów apelacyjnych oraz o zmianie ustawy - Prawo o ustroju sądów powszechnych, Kodeks postępowania cywilnego, Kodeks postępowania karnego, o Sądzie Najwyższym, o Naczelnym Sądzie Administracyjnym i o Krajowej Radzie Sądownictwa. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1990-07-13), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1990_306
 open PlLaw
 

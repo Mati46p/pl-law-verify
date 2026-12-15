@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/1454: Ustawa z dnia 24 lipca 2003 r. o zmianie ustawy o regionalnych izbach obrachunkowych, ustawy o kształtowaniu wynagrodzeń w państwowej sferze budżetowej oraz o zmianie niektórych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-07-24), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2003_1454
 open PlLaw
 

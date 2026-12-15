@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/1187: Ustawa z dnia 21 maja 2003 r. o zmianie ustawy o organizmach genetycznie zmodyfikowanych oraz ustawy o warunkach zdrowotnych żywności i żywienia (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-05-21), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2003_1187
 open PlLaw
 

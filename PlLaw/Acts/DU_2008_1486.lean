@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/1486: Ustawa z dnia 21 listopada 2008 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-11-21), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2008_1486
 open PlLaw
 

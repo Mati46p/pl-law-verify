@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/1031: Ustawa z dnia 6 lipca 2007 r. o ekwiwalencie pieniężnym z tytułu prawa do bezpłatnego węgla dla osób uprawnionych z przedsiębiorstw robót górniczych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-09-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst jednolity DU/2024/1376 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
 
 namespace PlLaw.Acts.DU_2007_1031
 open PlLaw

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/2282: Ustawa z dnia 24 listopada 2017 r. o zmianie ustawy o repatriacji, ustawy o Karcie Polaka oraz ustawy o cudzoziemcach (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-11-24), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2017_2282
 open PlLaw
 

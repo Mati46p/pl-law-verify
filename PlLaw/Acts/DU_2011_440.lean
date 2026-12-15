@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/440: Ustawa z dnia 18 marca 2011 r. o zmianie ustawy o pomocy społecznej oraz ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-03-18), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2011_440
 open PlLaw
 
