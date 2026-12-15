@@ -255,6 +255,7 @@ class Parser(HTMLParser):
         self.nr_czesci = 0                  # ile div.part widziano; pierwsza to tresc aktu (bez prefiksu)
         self.czesci = 0                     # glebokosc wewnatrz div.part
         self.uzyte_zal: set[str] = set()
+        self.wystapienia: dict[str, int] = {}  # id jednostki zalacznika -> ile razy wystapilo (sufiks "~k", #74)
         self.w_h2 = False
         self.h2_tekst = ""
         self.obwieszczenie = False          # pierwsza czesc to obwieszczenie o t.j.: "Załącznik" bez numeru = tekst aktu
@@ -311,9 +312,25 @@ class Parser(HTMLParser):
                 rodzaj = "ust"
                 jid = NAWIAS_USTEP_RE.sub(r"-para_\g<1>", jid)
             jid = self.prefiks + jid
-            jednostka = {"id": jid, "rodzaj": rodzaj, "tekst": ""}
+            surowe = jid
+            if self.prefiks:
+                jid = self._unikalne_w_zal(jid)
+            jednostka = {"id": jid, "rodzaj": rodzaj, "tekst": "", "_surowe": surowe}
             self.jednostki.append(jednostka)
         self.stos.append(jednostka)
+
+    def _unikalne_w_zal(self, jid: str) -> str:
+        """W jednym zalaczniku ISAP numeruje lokalnie kazdy blok (zawod w 2012/184, przedmiot w 2012/977),
+        wiec "part_III-pass_1" wraca wielokrotnie (#74). Dziecko dziedziczy przemianowanie rodzica
+        (id ISAP to sciezka), a kolejne wystapienie tego samego id dostaje sufiks "~k" (k>=2; bez "-",
+        bo rodzice() i _adres() dziela po "-"). Tylko w zalacznikach: dubel w tresci aktu to usterka prawa."""
+        for j in reversed(self.stos):
+            if j is not None and j.get("_surowe") and jid.startswith(j["_surowe"] + "-"):
+                jid = j["id"] + jid[len(j["_surowe"]):]
+                break
+        k = self.wystapienia.get(jid, 0) + 1
+        self.wystapienia[jid] = k
+        return jid if k == 1 else f"{jid}~{k}"
 
     def _prefiks_zal(self, domyslny: str) -> str:
         n = domyslny
