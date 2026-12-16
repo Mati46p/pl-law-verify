@@ -1,0 +1,213 @@
+"""Miernik poprawnosci silnika nakladki: starszy t.j. + nowele vs oficjalny nowszy t.j. (Refs #92, czesc #76 i #73).
+
+Uzycie: python tools/weryfikacja_nakladki.py [--akty DU/2006/546,...] [--limit N] [--wyjscie results/weryfikacja_nakladki.json]
+Dla kazdej ustawy z >=2 tekstami (tekst pierwotny, t.j. z data/html, najnowszy t.j. z data/html_tj; lokalnie zwykle
+tylko pierwotny + najnowszy t.j.) bierzemy kolejne pary (baza, t.j. oczekiwany), nakladamy nowele ogloszone miedzy nimi (porzadek Dz.U.; wejscie w zycie <= data ogloszenia TJ_b)
+i porownujemy z TJ_b na poziomie jednostek (art/ust/pkt/lit/tiret). Klasy jednostki: zgodna / rozna / brakujaca / nadmiarowa.
+Porownanie: normalizacja bialych znakow i typografii, bez adresow publikacyjnych i przypisow t.j. (N.norm_luzna).
+Pary z nowela bez tekstu lokalnie sa pomijane (powod w `pominiete`), zeby brak danych nie liczyl sie jako blad silnika.
+Wyjscie: {"podsumowanie", "akty":[{"akt","zgodnosc"(srednia z par, 0..1),"pary":[...]}], "pominiete", "klasy_bledow"}.
+Dane (tylko odczyt): LEAN_PL_LAW_DATA albo C:\\Users\\mati0\\pl-law-verify\\data.
+"""
+import argparse
+import json
+import os
+import re
+import statistics
+import sys
+from collections import Counter
+from pathlib import Path
+
+TOOLS = Path(__file__).resolve().parent
+sys.path.insert(0, str(TOOLS))
+sys.path.insert(0, str(TOOLS / "nakladka"))
+import aktualnosc  # noqa: E402
+import eli  # noqa: E402
+import nakladka as N  # noqa: E402
+import nowele_po_tj  # noqa: E402
+import polecenia as P  # noqa: E402
+from jednostki import Tekst  # noqa: E402
+from pobierz import sciezka  # noqa: E402
+
+DANE = Path(os.environ.get("LEAN_PL_LAW_DATA") or r"C:\Users\mati0\pl-law-verify\data")
+POZIOM = {"art": "art", "ust": "ust", "pkt": "pkt", "lit": "lit", "tir": "tiret"}
+
+
+def adres(sc) -> str:
+    return "/".join(f"{k}:{v}" for k, v in sc)
+
+
+def poziom(sc) -> str:
+    return POZIOM.get(sc[-1][0], sc[-1][0]) if sc else "?"
+
+
+def _alnum(t: str) -> str:
+    return re.sub(r"[\W_]+", "", (t or "").lower())
+
+
+def klasa_roznicy(a, b) -> str:
+    """a = wynik nakladki, b = oczekiwany t.j. (oba znormalizowane luzno); None = jednostki brak."""
+    if b is None:
+        return "nadmiarowa"
+    if a is None:
+        return "brakujaca"
+    ua, ub = a.startswith("(uchylon") or a == "", b.startswith("(uchylon") or b == ""
+    if ub and not ua:
+        return "rozna:nie_uchylona_a_tj_uchylona"
+    if ua and not ub:
+        return "rozna:uchylona_a_tj_nie"
+    if _alnum(a) == _alnum(b):
+        return "rozna:tylko_interpunkcja"
+    if a in b:
+        return "rozna:wynik_krotszy"
+    if b in a:
+        return "rozna:wynik_dluzszy"
+    wa, wb = set(a.split()), set(b.split())
+    wsp = len(wa & wb) / max(1, len(wa | wb))
+    return "rozna:podobna_tresc" if wsp >= 0.6 else "rozna:inna_tresc"
+
+
+def porownaj(wynik: Tekst, oczek: Tekst, limit_roznic: int = 40) -> dict:
+    a, b = N.slownik(wynik, True), N.slownik(oczek, True)
+    pomin = {k[:1] for k, v in b.items() if len(k) == 1 and v.startswith("(pomini")}
+    klucze = sorted((k for k in set(a) | set(b) if k[:1] not in pomin), key=lambda k: adres(k))
+    roznice, klasy, poz = [], Counter(), Counter()
+    for k in klucze:
+        if a.get(k) == b.get(k):
+            continue
+        kl = klasa_roznicy(a.get(k), b.get(k))
+        klasy[kl] += 1
+        poz[poziom(k)] += 1
+        if len(roznice) < limit_roznic:
+            roznice.append({"adres": adres(k), "klasa": kl, "wynik": (a.get(k) or "")[:200], "oczekiwane": (b.get(k) or "")[:200]})
+    n = len(klucze)
+    return {"jednostek": n, "zgodne": n - sum(klasy.values()), "zgodnosc": round((n - sum(klasy.values())) / n, 4) if n else None,
+            "klasy": dict(klasy), "poziomy_bledow": dict(poz), "roznice": roznice}
+
+
+def zrodla(akt: str, meta: dict, idx: dict) -> dict[str, Path]:
+    """ELI -> plik HTML dostepny lokalnie: tekst pierwotny aktu, t.j. z data/html, a najnowszy t.j. z data/html_tj/<akt>."""
+    wyn = {}
+    f = DANE / "html" / "{}_{}.html".format(*akt.split("/")[1:])
+    if f.is_file() and f.stat().st_size > 0:
+        wyn[akt] = f
+    tj = [t for t in aktualnosc.wpisy(meta.get("references"), aktualnosc.PREFIKS_TJ)]
+    for t in tj:
+        if sciezka_tj(t):
+            wyn[t] = sciezka_tj(t)
+    najn = (idx.get(akt) or {}).get("tj") or (max(tj, key=aktualnosc.pozycja) if tj else None)
+    h = DANE / "html_tj" / "{}_{}.html".format(*akt.split("/")[1:])
+    if najn and h.is_file() and h.stat().st_size > 0 and najn not in wyn:
+        wyn[najn] = h
+    return wyn
+
+
+def pary_aktu(akt: str, meta: dict, ogl: dict, idx: dict) -> list[tuple[str, str, list[str]]]:
+    """Kolejne pary (baza, t.j. oczekiwany, nowele miedzy nimi). Baza = tekst pierwotny albo wczesniejszy t.j.;
+    lokalnie jest zwykle tylko tekst pierwotny + najnowszy t.j. (html_tj), wiec to jest para podstawowa."""
+    zr = zrodla(akt, meta, idx)
+    lancuch = sorted(zr, key=aktualnosc.pozycja)
+    wej = aktualnosc.wejscia_zmian(meta)
+    wyn = []
+    for ta, tb in zip(lancuch, lancuch[1:]):
+        db = ogl.get(tb)
+        nowele = [z for z in wej if aktualnosc.pozycja(ta) < aktualnosc.pozycja(z) < aktualnosc.pozycja(tb)
+                  and not (db and wej[z] and wej[z] > db)]
+        nowele.sort(key=lambda z: (wej.get(z) or "", aktualnosc.pozycja(z)))
+        wyn.append((ta, tb, nowele))
+    return wyn
+
+
+def sciezka_tj(t: str) -> Path | None:
+    _, r, p = t.split("/")
+    f = DANE / "html" / f"{r}_{p}.html"
+    return f if f.is_file() and f.stat().st_size > 0 else None
+
+
+def para(akt: str, cel, ta: str, tb: str, nowele: list[str], zr: dict) -> dict:
+    wynik = {"tj_a": ta, "tj_b": tb, "nowele": nowele}
+    brak = [z for z in nowele if not sciezka(z)]
+    if brak:
+        return {**wynik, "pominieta": "brak_tekstu_noweli", "brak": brak}
+    try:
+        T = Tekst(eli.do_linii(eli.wczytaj_artykuly(zr[ta])))
+        oczek = Tekst(eli.do_linii(eli.wczytaj_artykuly(zr[tb])))
+    except Exception as e:
+        return {**wynik, "pominieta": "wyjatek_parsera_tj", "tekst": repr(e)[:150]}
+    bledy_op, ok = [], 0
+    for z in nowele:
+        try:
+            r = N.nakladaj(T, sciezka(z), cel, z)
+        except Exception as e:
+            bledy_op.append({"nowela": z, "powod": "wyjatek_aplikatora", "tekst": repr(e)[:150]})
+            continue
+        ok += r["operacje_ok"]
+        bledy_op += r["bledy"]
+    p = porownaj(T, oczek)
+    return {**wynik, **p, "operacje_ok": ok, "operacje_nieudane": dict(Counter(b["powod"] for b in bledy_op))}
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--akty", default="")
+    ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--wyjscie", default=str(TOOLS.parent / "results" / "weryfikacja_nakladki.json"))
+    a = ap.parse_args()
+    listy = nowele_po_tj.wczytaj_listy()
+    ogl = {e: v["data"] for e, v in listy.items() if v.get("data")}
+    akty = a.akty.split(",") if a.akty else sorted(
+        (f"DU/{r.name}/{f.stem}" for r in (DANE / "acts").iterdir() for f in r.glob("*.json")), key=aktualnosc.pozycja)
+    idx = json.loads((DANE / "tj_index.json").read_text(encoding="utf-8")) if (DANE / "tj_index.json").is_file() else {}
+    wyniki, pominiete = [], []
+    for akt in akty:
+        _, r, p = akt.split("/")
+        fm = DANE / "acts" / r / f"{p}.json"
+        if not fm.is_file():
+            continue
+        meta = json.loads(fm.read_text(encoding="utf-8"))
+        zr = zrodla(akt, meta, idx)
+        pary = pary_aktu(akt, meta, ogl, idx)
+        if not pary:
+            continue
+        cel = P.cel_z_tytulu((listy.get(akt) or {}).get("title") or meta.get("title") or "")
+        liczone = []
+        for ta, tb, nowele in pary:
+            if cel is None and nowele:
+                pominiete.append({"akt": akt, "tj_a": ta, "tj_b": tb, "pominieta": "brak_daty_tytulu_aktu"})
+                continue
+            x = para(akt, cel, ta, tb, nowele, zr)
+            if x.get("pominieta"):
+                pominiete.append({"akt": akt, **{k: v for k, v in x.items() if k in ("tj_a", "tj_b", "pominieta", "brak")}})
+            else:
+                liczone.append(x)
+        if liczone:
+            zg = [x["zgodnosc"] for x in liczone if x["zgodnosc"] is not None]
+            wyniki.append({"akt": akt, "zgodnosc": round(statistics.mean(zg), 4) if zg else None, "pary": liczone})
+        if a.limit and len(wyniki) >= a.limit:
+            break
+    wyniki = [w for w in wyniki if w["zgodnosc"] is not None]
+    pary_l = [x for w in wyniki for x in w["pary"]]
+    klasy = Counter()
+    for x in pary_l:
+        klasy.update(x["klasy"])
+        for k, v in x["operacje_nieudane"].items():
+            klasy["operacja:" + k] += v
+    zg = [w["zgodnosc"] for w in wyniki]
+    pod = {"akty": len(wyniki), "pary": len(pary_l), "pary_pominiete": len(pominiete),
+           "pominiete_powody": dict(Counter(x["pominieta"] for x in pominiete)),
+           "zgodnosc_srednia": round(statistics.mean(zg), 4) if zg else None,
+           "zgodnosc_mediana": round(statistics.median(zg), 4) if zg else None,
+           "akty_100": sum(1 for z in zg if z == 1.0),
+           "jednostek": sum(x["jednostek"] for x in pary_l), "zgodnych": sum(x["zgodne"] for x in pary_l),
+           "pary_100": sum(1 for x in pary_l if x["zgodnosc"] == 1.0)}
+    top = klasy.most_common(10)
+    out = Path(a.wyjscie)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps({"podsumowanie": pod, "klasy_bledow": dict(klasy.most_common()), "top10_klas": top,
+                               "akty": wyniki, "pominiete": pominiete}, ensure_ascii=False, indent=1) + "\n",
+                   encoding="utf-8", newline="\n")
+    print(json.dumps({**pod, "top10": top}, ensure_ascii=False, indent=1))
+
+
+if __name__ == "__main__":
+    main()
