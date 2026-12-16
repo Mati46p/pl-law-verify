@@ -31,7 +31,7 @@ def bez_tekstu(lista: list[dict], idx: dict[str, set[str]]) -> list[str]:
             if not any(k in idx[z] for z in idx)]
 
 
-def pobierz_liste(plik: str, pauza: float) -> None:
+def pobierz_liste(plik: str, pauza: float, kolejka_json: str | None = None) -> None:
     sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
     from pokrycie_6129 import indeks_zrodel, wczytaj_lista
     PDF.mkdir(parents=True, exist_ok=True)
@@ -58,6 +58,11 @@ def pobierz_liste(plik: str, pauza: float) -> None:
         ok += 1
         kolejka.append(k)
     (PDF / "kolejka_ocr_6129.txt").write_text(",".join(kolejka), encoding="utf-8")
+    if kolejka_json:  # lista dla procesu OCR (uruchamia go osobna paczka; tu OCR sie nie odpala)
+        wyj = pathlib.Path(kolejka_json)
+        wyj.parent.mkdir(parents=True, exist_ok=True)
+        wyj.write_text(json.dumps([{"akt": "DU/" + k.replace("_", "/"), "pdf": str(PDF / f"{k}.pdf")} for k in kolejka],
+                                  ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"bez tekstu: {len(klucze)}, pdf gotowe: {ok}, bledy: {blad}")
 
 
@@ -65,9 +70,11 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--lista")
     ap.add_argument("--pauza", type=float, default=1.0)
+    ap.add_argument("--kolejka", default=str(ROOT / "results" / "kolejka_ocr_ustaw.json"),
+                    help="wynik: [{akt, pdf}] ustaw do OCR")
     a = ap.parse_args()
     if a.lista:
-        pobierz_liste(a.lista, a.pauza)
+        pobierz_liste(a.lista, a.pauza, a.kolejka)
         return
     PDF.mkdir(parents=True, exist_ok=True)
     aktualnosc = json.loads((DATA / "aktualnosc.json").read_text(encoding="utf-8"))
