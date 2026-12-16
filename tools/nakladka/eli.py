@@ -48,6 +48,8 @@ def plaski(e) -> str:
         return e
     if e.tag in ("script", "style"):
         return ""
+    if e.tag == "a" and "gloss-link" in e.klasy():
+        return ""  # odnosnik redakcyjny z tekstem przypisu w srodku ("20)Przez art. 1 pkt 2 ..."), nie tresc przepisu; jak w parse_act.py
     return "".join(plaski(c) for c in e.ch)
 
 

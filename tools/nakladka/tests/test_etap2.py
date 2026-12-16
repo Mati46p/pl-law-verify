@@ -93,3 +93,12 @@ def test_zrodlo_noweli_kolejnosc_html_pdf_ocr(tmp_path, monkeypatch):
     assert W.zrodlo_noweli("DU/2002/7")[2] == "pdf_tekst"
     assert W.zrodlo_noweli("DU/2001/5")[2] == "ocr"
     assert W.zrodlo_noweli("DU/2003/9")[2] is None
+
+
+def test_uchylenie_lit_w_rodzaju_zenskim():
+    # t.j. ELI: "c) (uchylona)", ale "3) (uchylony)" (DU/2001/18, art. 3 pkt 41 lit. c)
+    T = Tekst("Art. 1.\n1. Wstep:\n1) a:\na) x;\nb) y;\n2) z.\n")
+    assert aplikator.zastosuj(T, {"typ": "uchyl", "cel": (("art", "1"), ("ust", "1"), ("pkt", "1"), ("lit", "b"))}) is None
+    assert aplikator.zastosuj(T, {"typ": "uchyl", "cel": (("art", "1"), ("ust", "1"), ("pkt", "2"))}) is None
+    t = T.tekst()
+    assert "b) (uchylona)" in t and "2) (uchylony)" in t

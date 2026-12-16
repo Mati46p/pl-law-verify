@@ -69,17 +69,27 @@ def klasa_roznicy(a, b) -> str:
     return "rozna:podobna_tresc" if wsp >= 0.6 else "rozna:inna_tresc"
 
 
-def porownaj(wynik: Tekst, oczek: Tekst, limit_roznic: int = 40, arty_bazy: set | None = None) -> dict:
+def typo(t: str) -> str:
+    """Dodatkowa normalizacja typografii (tylko do miary pomocniczej): minus/ łączniki Unicode -> "-", "50 %" -> "50%", "1 500" -> "1500"."""
+    t = re.sub("[" + chr(0x2212) + chr(0x2010) + "-" + chr(0x2015) + "]", "-", t)
+    t = re.sub(r"\s+%", "%", t)
+    return re.sub(r"(?<=\d)\s(?=\d{3}(?!\d))", "", t)
+
+
+def porownaj(wynik: Tekst, oczek: Tekst, limit_roznic: int = 40, arty_bazy: set | None = None, baza: dict | None = None) -> dict:
     """arty_bazy = artykuly tekstu bazowego przed nalozeniem noweli (do rozpoznania wad zrodla, patrz nizej)."""
     a, b = N.slownik(wynik, True), N.slownik(oczek, True)
     pomin = {k[:1] for k, v in b.items() if len(k) == 1 and v.startswith("(pomini")}
     klucze = sorted((k for k in set(a) | set(b) if k[:1] not in pomin), key=lambda k: adres(k))
     roznice, klasy, poz = [], Counter(), Counter()
+    typo_ok = 0
     for k in klucze:
         if a.get(k) == b.get(k):
             continue
         kl = klasa_roznicy(a.get(k), b.get(k))
         klasy[kl] += 1
+        if k in a and k in b and typo(a[k]) == typo(b[k]):
+            typo_ok += 1
         poz[poziom(k)] += 1
         if len(roznice) < limit_roznic:
             roznice.append({"adres": adres(k), "klasa": kl, "wynik": (a.get(k) or "")[:200], "oczekiwane": (b.get(k) or "")[:200]})
@@ -98,10 +108,19 @@ def porownaj(wynik: Tekst, oczek: Tekst, limit_roznic: int = 40, arty_bazy: set 
                 wady["art_pominiety_w_tj"] += 1
             elif k in b and k not in a and k[:1] not in arty_a and k[:1] not in arty_bazy:
                 wady["art_poza_baza_i_wynikiem"] += 1
+    szk = nap = zm = None
+    if baza is not None:  # szkody: jednostka byla zgodna z t.j. w tekscie bazowym, a po nalozeniu noweli juz nie; naprawione: odwrotnie
+        pom = {k[:1] for k, v in b.items() if len(k) == 1 and v.startswith("(pomini")}
+        kk = [k for k in set(baza) | set(a) | set(b) if k[:1] not in pom]
+        szk = sum(1 for k in kk if baza.get(k) == b.get(k) and a.get(k) != b.get(k))
+        zm = sum(1 for k in kk if baza.get(k) != b.get(k))
+        nap = sum(1 for k in kk if baza.get(k) != b.get(k) and a.get(k) == b.get(k))
     n2 = n - wady["art_pominiety_w_tj"]
     zg_bez = round((n2 - (sum(klasy.values()) - wady["art_pominiety_w_tj"])) / n2, 4) if n2 else None
     return {"jednostek": n, "zgodne": n - sum(klasy.values()), "zgodnosc": round((n - sum(klasy.values())) / n, 4) if n else None,
             "klasy": dict(klasy), "poziomy_bledow": dict(poz), "wady_zrodla": dict(wady), "zgodnosc_bez_art_pominietych_w_tj": zg_bez,
+            "zgodnosc_typo": round((n - sum(klasy.values()) + typo_ok) / n, 4) if n else None,
+            "szkody": szk, "naprawione": nap, "do_naprawy_w_tj": zm,
             "roznice": roznice}
 
 
@@ -186,6 +205,7 @@ def para(akt: str, cel, ta: str, tb: str, nowele: list[str], zr: dict) -> dict:
     except Exception as e:
         return {**wynik, "pominieta": "wyjatek_parsera_tj", "tekst": repr(e)[:150]}
     arty_bazy = {u.sciezka[:1] for u in T.jednostki}
+    baza_slownik = N.slownik(T, True)
     bledy_op, ok = [], 0
     for z in nowele:
         try:
@@ -195,9 +215,11 @@ def para(akt: str, cel, ta: str, tb: str, nowele: list[str], zr: dict) -> dict:
             continue
         ok += r["operacje_ok"]
         bledy_op += r["bledy"]
-    p = porownaj(T, oczek, arty_bazy=arty_bazy)
+    p = porownaj(T, oczek, arty_bazy=arty_bazy, baza=baza_slownik)
     rodzaje = sorted({v[2] for v in zrd.values() if v[2] != "html"})
     return {**wynik, **p, "operacje_ok": ok, "operacje_nieudane": dict(Counter(b["powod"] for b in bledy_op)),
+            "bledy_przyklady": [{"powod": b["powod"], "nowela": b.get("nowela"), "jednostka": b.get("jednostka"),
+                                 "tekst": (b.get("tekst") or b.get("szukaj") or b.get("cel") or "")[:160]} for b in bledy_op[:6]],
             "pewnosc": "niepewna_ocr" if "ocr" in rodzaje else ("pdf_tekst" if rodzaje else "pewna_html"), "zrodla_nowel_poza_html": rodzaje}
 
 
@@ -285,6 +307,10 @@ def main() -> None:
            "jednostek": sum(x["jednostek"] for x in pary_l), "zgodnych": sum(x["zgodne"] for x in pary_l),
            "pary_100": sum(1 for x in pary_l if x["zgodnosc"] == 1.0),
            "pary_wg_pewnosci": dict(Counter(x["pewnosc"] for x in pary_l)),
+           "zgodnosc_par_po_normalizacji_typografii": round(statistics.mean(x["zgodnosc_typo"] for x in pary_l if x.get("zgodnosc_typo") is not None), 4) if pary_l else None,
+           "szkody_jednostek": sum(x.get("szkody") or 0 for x in pary_l), "naprawione_jednostek": sum(x.get("naprawione") or 0 for x in pary_l),
+           "jednostek_do_naprawy_w_tj": sum(x.get("do_naprawy_w_tj") or 0 for x in pary_l),
+           "pary_ze_szkodami": sum(1 for x in pary_l if x.get("szkody")),
            "wady_zrodla_jednostek": dict(sum((Counter(x.get("wady_zrodla") or {}) for x in pary_l), Counter())),
            "zgodnosc_par_bez_art_pominietych_w_tj": round(statistics.mean(x["zgodnosc_bez_art_pominietych_w_tj"] for x in pary_l
                                                                               if x.get("zgodnosc_bez_art_pominietych_w_tj") is not None), 4) if pary_l else None}
