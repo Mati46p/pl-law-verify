@@ -2,7 +2,8 @@
 
 Dla kazdego aktu: ELI API Sejmu (metadane, text.html, text.pdf). HTML merytoryczny -> <dane>/html/RRRR_POZ.html,
 w przeciwnym razie PDF -> <dane>/pdf/RRRR_POZ.pdf (pod OCR). Wynik: results/brak_tekstu.json
-{akt, pobrano: html|pdf|nic, przyczyna}. Tempo 1 zapytanie/s, retry z odczekaniem, cache surowych odpowiedzi w <dane>/eli_cache_brak/.
+{akt, pobrano: html|pdf|nic, przyczyna, wynik: ma_tekst|brak_tekstu, zrodlo_tekstu, ocr_stron}.
+"pobrano" = plik na dysku, "wynik" = czy akt faktycznie ma tekst (OCR ukladu w <dane>/ocr_uklad albo zrodlo z tekst_aktualny). Tempo 1 zapytanie/s, retry z odczekaniem, cache surowych odpowiedzi w <dane>/eli_cache_brak/.
 Uzycie: python tools/fetch_brak_tekstu.py [--dane DIR]   (domyslnie LEAN_PL_LAW_DATA albo ROOT/data)
 """
 import argparse
@@ -24,6 +25,51 @@ def lista_aktow() -> list[str]:
     akty = {x["eli"] for x in pok["akty"] if not x.get("zrodla")}
     akty |= {"DU/" + s.replace("_", "/", 1) for s in diag.get("akty_bez_tekstu", [])}
     return sorted(akty, key=lambda a: tuple(int(p) for p in a.split("/")[1:]))
+
+
+def zrodla_tekstu() -> dict[str, str]:
+    """akt -> zrodlo wybrane w results/tekst_aktualny.json (lawcodex, ocr_uklad, brak...); pusty slownik bez pliku."""
+    p = ROOT / "results" / "tekst_aktualny.json"
+    if not p.exists():
+        return {}
+    return {x["akt"]: x.get("zrodlo") or "brak" for x in json.loads(p.read_text(encoding="utf-8"))["akty"]}
+
+
+def stan_ocr(dane: pathlib.Path, st: str) -> tuple[int, int]:
+    """(liczba kolejnych stron p-1..p-N z niepustym tekstem OCR ukladu, znaki). Przerwa w numeracji ucina liczenie."""
+    kat = dane / "ocr_uklad" / st
+    n = znaki = 0
+    while True:
+        f = kat / f"p-{n + 1}.txt"
+        if not f.exists():
+            break
+        t = f.read_text(encoding="utf-8").strip()
+        if not t:
+            break
+        n += 1
+        znaki += len(t)
+    return n, znaki
+
+
+def ocena_wyniku(res: dict, st: str, akt: str, dane: pathlib.Path, zrodla: dict[str, str]) -> None:
+    """Dopisuje do wiersza: wynik (ma_tekst | brak_tekstu), zrodlo_tekstu, ocr_stron.
+
+    'pobrano' mowi tylko, ze plik jest na dysku; o tym, czy akt MA tekst, decyduje to, czy z pliku powstal tekst
+    (HTML, OCR ukladu) albo czy tekst_aktualny wybral inne zrodlo (np. lawcodex)."""
+    zr = zrodla.get(akt, "brak")
+    n_ocr, znaki = stan_ocr(dane, st)
+    res["ocr_stron"] = n_ocr
+    if res["pobrano"] == "html":
+        res.update(wynik="ma_tekst", zrodlo_tekstu="html")
+    elif zr != "brak":
+        res.update(wynik="ma_tekst", zrodlo_tekstu=zr)
+    elif n_ocr:
+        res.update(wynik="ma_tekst", zrodlo_tekstu="ocr_uklad")
+    elif res["pobrano"] == "pdf":
+        res.update(wynik="brak_tekstu", zrodlo_tekstu="brak", powod="PDF pobrany, OCR ukladu jeszcze nie wykonany")
+    else:
+        res.update(wynik="brak_tekstu", zrodlo_tekstu="brak",
+                   powod=res.get("przyczyna") or "ani HTML, ani PDF z ELI API")
 
 
 def pobierz(url: str, proby: int = 3) -> tuple[int, bytes]:
@@ -58,6 +104,7 @@ def main() -> None:
     for d in (html_d, pdf_d, cache):
         d.mkdir(parents=True, exist_ok=True)
     wyniki = []
+    zrodla = zrodla_tekstu()
     for akt in lista_aktow():
         _, rok, poz = akt.split("/")
         st = f"{rok}_{poz}"
@@ -73,9 +120,9 @@ def main() -> None:
             res = {"akt": akt, "pobrano": "nic", "przyczyna": ""}
             cel_h, cel_p = html_d / f"{st}.html", pdf_d / f"{st}.pdf"
             if cel_h.exists() and merytoryczny(cel_h.read_bytes()):
-                res.update(pobrano="html", przyczyna="juz pobrany")
+                res.update(pobrano="html", przyczyna="plik juz na dysku")
             elif cel_p.exists() and cel_p.read_bytes()[:4] == b"%PDF":
-                res.update(pobrano="pdf", przyczyna="juz pobrany")
+                res.update(pobrano="pdf", przyczyna="plik juz na dysku")
             else:
                 code, h = pobierz(f"{API}/{rok}/{poz}/text.html")
                 if merytoryczny(h):
@@ -92,12 +139,13 @@ def main() -> None:
                                             f"; status={meta.get('status')}")
         except Exception as e:
             res = {"akt": akt, "pobrano": "nic", "przyczyna": f"blad: {e}"}
+        ocena_wyniku(res, st, akt, dane, zrodla)
         print(res, flush=True)
         wyniki.append(res)
     out = ROOT / "results" / "brak_tekstu.json"
     out.write_text(json.dumps(wyniki, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     from collections import Counter
-    print(Counter(r["pobrano"] for r in wyniki))
+    print(Counter(r["pobrano"] for r in wyniki), Counter(r["wynik"] for r in wyniki))
 
 
 if __name__ == "__main__":
