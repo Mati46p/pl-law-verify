@@ -135,6 +135,8 @@ def zbuduj(akty, teksty, lean=None):
             s = zrodlo(o["z"])
             if d not in arty:
                 licz["poza_baza"] += 1
+                # rozporzadzenie bez artykulow: "art. N" to ustawa, nie ten akt (#70); inaczej cel naprawde brakuje
+                licz["poza_baza:" + ("brak_artykulu" if arty else "akt_bez_artykulow")] += 1
             elif s == f"{eli}#art_{d}":
                 licz["wewnatrz_artykulu"] += 1
             else:
@@ -192,7 +194,9 @@ def graf(akty, teksty, lean=None):
                   "krawedzie": dict(sorted(typy.items())),
                   "odeslania": {"zrodlo": "lean" if lean else "html", "razem": licz["razem"],
                                 "krawedzie_waga": waga_odes, "wewnatrz_artykulu": licz["wewnatrz_artykulu"],
-                                "poza_baza": licz["poza_baza"]},
+                                "poza_baza": licz["poza_baza"],
+                                "poza_baza_wg_przyczyny": {k.split(":", 1)[1]: n for k, n in sorted(licz.items())
+                                                           if k.startswith("poza_baza:")}},
                   "cykle": len(a["cycles"]), "cykle_odeslania": len(a["cycles_odeslania"]),
                   "cykle_zmiany": len(a["cycles_zmiany"]),
                   "najdluzszy_lancuch": len(a["longest_chain"])},
