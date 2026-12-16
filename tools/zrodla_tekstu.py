@@ -1,0 +1,103 @@
+"""Wybor zrodla tekstu aktu, wspolny dla build_all.py (PlLaw/Acts) i gen_ext_lean.py (PlLaw/ExtActs), Refs #82.
+
+Priorytet jak w build_all: tekst aktualny (lawcodex, lexifina, ocr_uklad) > tekst jednolity (data/html_tj)
+> pierwotny HTML (data/html, samples); akt bez jednostek w wybranym pliku dostaje zapasowo OCR skanu (data/ocr_uklad).
+Funkcje biora korzen repo i katalog danych jawnie, zeby oba generatory mogly miec rozne `--dane`.
+"""
+import json
+import pathlib
+import re
+
+from tekst_do_html import konwertuj as tekst_do_html
+
+NAZWA_RE = re.compile(r"^(\d{4})_(\d+)$")
+ZRODLA_TEKSTU_AKTUALNEGO = ("lawcodex", "lexifina", "ocr_uklad")
+
+
+def znajdz_html(root: pathlib.Path, data: pathlib.Path) -> dict[str, pathlib.Path]:
+    """RRRR_POZ -> plik; data/html ma pierwszenstwo przed samples."""
+    wynik: dict[str, pathlib.Path] = {}
+    for katalog in (root / "samples", data / "html"):
+        if katalog.is_dir():
+            for p in katalog.glob("*.html"):
+                if NAZWA_RE.match(p.stem):
+                    wynik[p.stem] = p
+    return wynik
+
+
+def znajdz_tj(data: pathlib.Path) -> dict[str, pathlib.Path]:
+    """RRRR_POZ aktu -> plik tekstu jednolitego (data/html_tj); TJ ma pierwszenstwo przed pierwotnym."""
+    k = data / "html_tj"
+    return {p.stem: p for p in k.glob("*.html") if NAZWA_RE.match(p.stem)} if k.is_dir() else {}
+
+
+def znajdz_tekst_aktualny(root: pathlib.Path, data: pathlib.Path) -> dict[str, dict]:
+    """RRRR_POZ -> {plik, czy_aktualny, zrodlo, data_wersji} dla aktow, ktorych tekst aktualny (data/tekst_aktualny/*.txt,
+    results/tekst_aktualny.json z tools/tekst_aktualny.py) pochodzi z lawcodex, lexifina (markdown z numeracja
+    jednostek) albo z OCR ukladu (ocr_uklad; konwersja z ocr=True). Teksty z html_tj zostaja przy html_tj: txt jest z nich tylko odartym z tagow tekstem bez struktury."""
+    wykaz = root / "results" / "tekst_aktualny.json"
+    katalog = next((k for k in (data / "tekst_aktualny", root / "data" / "tekst_aktualny") if k.is_dir()), None)
+    if not wykaz.is_file() or katalog is None:
+        return {}
+    wynik = {}
+    for w in json.loads(wykaz.read_text(encoding="utf-8"))["akty"]:
+        if w["zrodlo"] not in ZRODLA_TEKSTU_AKTUALNEGO:
+            continue
+        stem = w["akt"].split("/", 1)[1].replace("/", "_")
+        plik = katalog / f"{stem}.txt"
+        if plik.is_file() and plik.stat().st_size > 0:
+            wynik[stem] = {"plik": plik, "czy_aktualny": w["czy_aktualny"], "zrodlo": w["zrodlo"], "data_wersji": w["data_wersji"]}
+    return wynik
+
+
+def tekst_aktualny_do_html(ta: dict, plik: pathlib.Path) -> None:
+    """Zapisuje tekst aktualny jako HTML jednostek w `plik`."""
+    plik.write_text(tekst_do_html(ta["plik"].read_text(encoding="utf-8"), ocr=ta["zrodlo"] == "ocr_uklad"),
+                    encoding="utf-8", newline="\n")
+
+
+def tekst_z_ocr_zapasowy(data: pathlib.Path, stem: str, tmp: pathlib.Path) -> pathlib.Path | None:
+    """Akt bez jednostek w pliku tekstu (pusty HTML albo zaslepka ELI), ale z OCR skanu w data/ocr_uklad/RRRR_POZ:
+    HTML jednostek z tekstu OCR w katalogu tymczasowym, albo None. Przyczyna 10 ustaw w mocy bez modulu Lean (#76):
+    tekst_aktualny.json wskazywal zrodlo bez pliku txt, wiec OCR nie wchodzil do analizy."""
+    rok, poz = stem.split("_", 1)
+    kat = data / "ocr_uklad"
+    if not (kat / stem).is_dir():
+        return None
+    from tekst_aktualny import tekst_ocr  # import leniwy: moduł ciagnie nowele_po_tj i pokrycie_tekstu
+    tekst = tekst_ocr(kat, rok, poz)
+    if not tekst:
+        return None
+    plik = tmp / f"{stem}.ocr.html"
+    plik.write_text(tekst_do_html(tekst, ocr=True), encoding="utf-8", newline="\n")
+    return plik
+
+
+def zrodla_dla_ext(root: pathlib.Path, data: pathlib.Path, tmp: pathlib.Path) -> dict[str, pathlib.Path]:
+    """RRRR_POZ -> plik HTML jednostek, z ktorego build_all budowalby modul aktu (ten sam priorytet zrodel), dla gen_ext_lean."""
+    html = znajdz_html(root, data)
+    tj = znajdz_tj(data)
+    ta = znajdz_tekst_aktualny(root, data)
+    wynik: dict[str, pathlib.Path] = {}
+    for stem in sorted(set(html) | set(tj) | set(ta)):
+        if stem in ta:
+            plik = tmp / f"{stem}.html"
+            tekst_aktualny_do_html(ta[stem], plik)
+            wynik[stem] = plik
+            continue
+        wybrany = next((p for p in (tj.get(stem), html.get(stem)) if p and p.is_file() and p.stat().st_size > 0), None)
+        if wybrany is not None:
+            wynik[stem] = wybrany
+    # akt z wykazu tekstu aktualnego bez pliku tekstu (brak txt, pusty TJ), ale z OCR skanu: OCR zamiast braku modulu
+    wykaz = root / "results" / "tekst_aktualny.json"
+    if wykaz.is_file():
+        for w in json.loads(wykaz.read_text(encoding="utf-8"))["akty"]:
+            stem = w["akt"].split("/", 1)[1].replace("/", "_")
+            if stem not in wynik and NAZWA_RE.match(stem):
+                zap = tekst_z_ocr_zapasowy(data, stem, tmp)
+                if zap:  # nazwa pliku niesie ELI aktu (RRRR_POZ.html), wiec kopia bez sufiksu .ocr
+                    (tmp / "ocr").mkdir(exist_ok=True)
+                    cel = tmp / "ocr" / f"{stem}.html"
+                    cel.write_bytes(zap.read_bytes())
+                    wynik[stem] = cel
+    return wynik

@@ -8,26 +8,24 @@ open PlLaw
 /-- Status celu odesłania; cel spoza tabeli to `nieznany` (brak w danych). -/
 def status : String → Status
   | "DU/1946/17" => .obowiazujacy
-  | "DU/1946/389" => .uchylony
-  | "DU/1946/394" => .obowiazujacy
-  | "DU/1958/224" => .uchylony
-  | "DU/1969/95" => .uchylony
+  | "DU/1964/59" => .obowiazujacy
+  | "DU/1989/155" => .obowiazujacy
   | "DU/1990/191" => .obowiazujacy
-  | "DU/1990/253" => .obowiazujacy
-  | "DU/1990/541" => .obowiazujacy
-  | "DU/1991/151" => .obowiazujacy
-  | "DU/1992/20" => .obowiazujacy
-  | "DU/1993/180" => .obowiazujacy
   | "DU/1993/34" => .obowiazujacy
-  | "DU/1994/285" => .obowiazujacy
-  | "DU/1994/3" => .obowiazujacy
+  | "DU/1995/480" => .obowiazujacy
+  | "DU/2000/718" => .obowiazujacy
+  | "DU/2015/169" => .obowiazujacy
+  | "DU/2019/1461" => .obowiazujacy
+  | "DU/2022/1700" => .obowiazujacy
+  | "DU/2022/1722" => .obowiazujacy
+  | "DU/2023/265" => .obowiazujacy
   | _ => .nieznany
 
 /-- Odesłania zewnętrzne bez usterki (`src` = numer jednostki w kolejności tekstu). -/
-def okRefs : List ExtRef := [⟨126, "DU/1993/34"⟩, ⟨126, "DU/1995/335"⟩, ⟨179, "DU/1946/17"⟩, ⟨179, "DU/1946/394"⟩, ⟨181, "DU/1990/191"⟩, ⟨181, "DU/1990/253"⟩, ⟨181, "DU/1990/541"⟩, ⟨181, "DU/1991/151"⟩, ⟨181, "DU/1992/20"⟩, ⟨181, "DU/1993/180"⟩, ⟨181, "DU/1994/3"⟩, ⟨181, "DU/1994/285"⟩]
+def okRefs : List ExtRef := [⟨0, "DU/2019/1461"⟩, ⟨0, "DU/2015/169"⟩, ⟨0, "DU/2022/1700"⟩, ⟨0, "DU/2000/718"⟩, ⟨0, "DU/1995/480"⟩, ⟨1, "DU/2022/1700"⟩, ⟨49, "DU/1964/59"⟩, ⟨131, "DU/2022/1722"⟩, ⟨131, "DU/1993/34"⟩, ⟨178, "DU/1946/17"⟩, ⟨180, "DU/1990/191"⟩, ⟨188, "DU/2023/265"⟩, ⟨188, "DU/1989/155"⟩]
 
 /-- Odesłania do aktów uchylonych albo nieistniejących. -/
-def faults : List ExtRef := [⟨179, "DU/1946/389"⟩, ⟨179, "DU/1958/224"⟩, ⟨179, "DU/1969/95"⟩]
+def faults : List ExtRef := []
 
 /-- Jedno sprawdzenie jądra (`extCheck`, PlLaw/Ext.lean): odesłania z `okRefs` są w porządku, każde z `faults` jest usterką. -/
 theorem ext_valid : extCheck status okRefs faults = true := by decide +kernel

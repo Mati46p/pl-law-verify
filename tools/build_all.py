@@ -24,6 +24,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import aktualnosc  # noqa: E402
 import przeterminowanie  # noqa: E402
 import rodziny  # noqa: E402
+import zrodla_tekstu  # noqa: E402
 from gen_lean import generuj_pelny  # noqa: E402
 import wyroki_tk  # noqa: E402
 from parse_act import parsuj  # noqa: E402
@@ -37,39 +38,18 @@ NAZWA_RE = re.compile(r"^(\d{4})_(\d+)$")
 
 
 def znajdz_html() -> dict[str, pathlib.Path]:
-    """RRRR_POZ -> plik; data/html ma pierwszenstwo przed samples."""
-    wynik: dict[str, pathlib.Path] = {}
-    for katalog in (ROOT / "samples", DATA / "html"):
-        if katalog.is_dir():
-            for p in katalog.glob("*.html"):
-                if NAZWA_RE.match(p.stem):
-                    wynik[p.stem] = p
-    return wynik
+    """RRRR_POZ -> plik; data/html ma pierwszenstwo przed samples (tools/zrodla_tekstu.py)."""
+    return zrodla_tekstu.znajdz_html(ROOT, DATA)
 
 
 def znajdz_tj() -> dict[str, pathlib.Path]:
     """RRRR_POZ aktu -> plik tekstu jednolitego (data/html_tj); TJ ma pierwszenstwo przed pierwotnym."""
-    k = DATA / "html_tj"
-    return {p.stem: p for p in k.glob("*.html") if NAZWA_RE.match(p.stem)} if k.is_dir() else {}
+    return zrodla_tekstu.znajdz_tj(DATA)
 
 
 def znajdz_tekst_aktualny() -> dict[str, dict]:
-    """RRRR_POZ -> {plik, czy_aktualny, zrodlo, data_wersji} dla aktow, ktorych tekst aktualny (data/tekst_aktualny/*.txt,
-    results/tekst_aktualny.json z tools/tekst_aktualny.py) pochodzi z lawcodex, lexifina (markdown z numeracja
-    jednostek) albo z OCR ukladu (ocr_uklad; konwersja z ocr=True). Teksty z html_tj zostaja przy html_tj: txt jest z nich tylko odartym z tagow tekstem bez struktury."""
-    wykaz = ROOT / "results" / "tekst_aktualny.json"
-    katalog = next((k for k in (DATA / "tekst_aktualny", ROOT / "data" / "tekst_aktualny") if k.is_dir()), None)
-    if not wykaz.is_file() or katalog is None:
-        return {}
-    wynik = {}
-    for w in json.loads(wykaz.read_text(encoding="utf-8"))["akty"]:
-        if w["zrodlo"] not in ("lawcodex", "lexifina", "ocr_uklad"):
-            continue
-        stem = w["akt"].split("/", 1)[1].replace("/", "_")
-        plik = katalog / f"{stem}.txt"
-        if plik.is_file() and plik.stat().st_size > 0:
-            wynik[stem] = {"plik": plik, "czy_aktualny": w["czy_aktualny"], "zrodlo": w["zrodlo"], "data_wersji": w["data_wersji"]}
-    return wynik
+    """RRRR_POZ -> {plik, czy_aktualny, zrodlo, data_wersji}; zob. zrodla_tekstu.znajdz_tekst_aktualny."""
+    return zrodla_tekstu.znajdz_tekst_aktualny(ROOT, DATA)
 
 
 def niepusty(p: pathlib.Path | None) -> bool:
@@ -96,20 +76,8 @@ def dodatkowe_z_drzew(html: dict[str, pathlib.Path], tj_pliki: dict[str, pathlib
 
 
 def tekst_z_ocr_zapasowy(stem: str, tmp: pathlib.Path) -> pathlib.Path | None:
-    """Akt bez jednostek w pliku tekstu (pusty HTML albo zaslepka ELI), ale z OCR skanu w data/ocr_uklad/RRRR_POZ:
-    HTML jednostek z tekstu OCR w katalogu tymczasowym, albo None. Przyczyna 10 ustaw w mocy bez modulu Lean (#76):
-    tekst_aktualny.json wskazywal zrodlo bez pliku txt, wiec OCR nie wchodzil do analizy."""
-    rok, poz = stem.split("_", 1)
-    kat = DATA / "ocr_uklad"
-    if not (kat / stem).is_dir():
-        return None
-    from tekst_aktualny import tekst_ocr  # import leniwy: moduł ciagnie nowele_po_tj i pokrycie_tekstu
-    tekst = tekst_ocr(kat, rok, poz)
-    if not tekst:
-        return None
-    plik = tmp / f"{stem}.ocr.html"
-    plik.write_text(tekst_do_html(tekst, ocr=True), encoding="utf-8", newline=chr(10))
-    return plik
+    """OCR zapasowo dla aktu bez jednostek (#76); zob. zrodla_tekstu.tekst_z_ocr_zapasowy."""
+    return zrodla_tekstu.tekst_z_ocr_zapasowy(DATA, stem, tmp)
 
 
 def zrodlo_z_drzewa(stem: str, meta: dict, drzewa, tmp: pathlib.Path) -> tuple[pathlib.Path, bool] | None:
