@@ -1,272 +1,728 @@
 [
  {
+  "akt": "DU/1933/596",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 1,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
+ },
+ {
+  "akt": "DU/1946/300",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 1,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
+ },
+ {
   "akt": "DU/1947/78",
   "pobrano": "pdf",
-  "przyczyna": "text.html to zaslepka (patrz oryginal / w przygotowaniu); PDF z ELI API (1770140 B), do OCR"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 5,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "lawcodex"
  },
  {
   "akt": "DU/1950/139",
   "pobrano": "pdf",
-  "przyczyna": "text.html to zaslepka (patrz oryginal / w przygotowaniu); PDF z ELI API (1671167 B), do OCR"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 2,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "lawcodex"
  },
  {
   "akt": "DU/1950/325",
   "pobrano": "pdf",
-  "przyczyna": "text.html to zaslepka (patrz oryginal / w przygotowaniu); PDF z ELI API (732097 B), do OCR"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 1,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "lawcodex"
+ },
+ {
+  "akt": "DU/1952/285",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 1,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/1952/309",
   "pobrano": "pdf",
-  "przyczyna": "text.html to zaslepka (patrz oryginal / w przygotowaniu); PDF z ELI API (1916139 B), do OCR"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 3,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "lawcodex"
  },
  {
   "akt": "DU/1956/57",
   "pobrano": "pdf",
-  "przyczyna": "text.html to zaslepka (patrz oryginal / w przygotowaniu); PDF z ELI API (2753111 B), do OCR"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 3,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "lawcodex"
  },
  {
   "akt": "DU/1956/188",
   "pobrano": "pdf",
-  "przyczyna": "text.html to zaslepka (patrz oryginal / w przygotowaniu); PDF z ELI API (803865 B), do OCR"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 1,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "lawcodex"
+ },
+ {
+  "akt": "DU/1956/234",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 1,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/1956/245",
   "pobrano": "pdf",
-  "przyczyna": "text.html to zaslepka (patrz oryginal / w przygotowaniu); PDF z ELI API (914344 B), do OCR"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 1,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "lawcodex"
+ },
+ {
+  "akt": "DU/1957/22",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/1959/77",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
  },
  {
   "akt": "DU/1969/151",
   "pobrano": "pdf",
-  "przyczyna": "text.html to zaslepka (patrz oryginal / w przygotowaniu); PDF z ELI API (1821868 B), do OCR"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 3,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "lawcodex"
+ },
+ {
+  "akt": "DU/1973/215",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/1973/233",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/1974/132",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/1974/199",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/1974/200",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/1974/201",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/1978/99",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/1978/100",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/1978/106",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/1979/57",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/1979/126",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/1979/136",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/1981/55",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/1981/131",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/1985/331",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/1994/497",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/1996/97",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
  },
  {
   "akt": "DU/1997/650",
   "pobrano": "pdf",
-  "przyczyna": "text.html to zaslepka (patrz oryginal / w przygotowaniu); PDF z ELI API (215456 B), do OCR"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 1,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
-  "akt": "DU/2005/1538",
+  "akt": "DU/1998/688",
   "pobrano": "pdf",
-  "przyczyna": "text.html to zaslepka (patrz oryginal / w przygotowaniu); PDF z ELI API (3456822 B), do OCR"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/1999/893",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/2005/63",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/2005/1644",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/2005/1716",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/2006/43",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/2006/404",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/2006/488",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/2006/517",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
+ },
+ {
+  "akt": "DU/2006/1857",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
  },
  {
   "akt": "DU/2007/49",
   "pobrano": "pdf",
-  "przyczyna": "text.html to zaslepka (patrz oryginal / w przygotowaniu); PDF z ELI API (62345 B), do OCR"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 2,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
+ },
+ {
+  "akt": "DU/2008/942",
+  "pobrano": "pdf",
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 0,
+  "wynik": "brak_tekstu",
+  "zrodlo_tekstu": "brak",
+  "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
  },
  {
   "akt": "DU/2009/145",
   "pobrano": "pdf",
-  "przyczyna": "text.html to zaslepka (patrz oryginal / w przygotowaniu); PDF z ELI API (33912 B), do OCR"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 2,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "lawcodex"
  },
  {
   "akt": "DU/2026/1340",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 1,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1343",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 7,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1347",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 39,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1348",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 12,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1349",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 1,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1353",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 5,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1354",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 5,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1358",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 3,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1371",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 3,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1398",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 5,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1439",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 1,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1440",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 1,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1446",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 4,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1466",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 2,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1476",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 3,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1477",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 1,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1509",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 4,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1514",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 1,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1517",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 3,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1518",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 2,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1522",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 4,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1527",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 3,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1540",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 2,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1541",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 2,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1542",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 13,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1556",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 45,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1584",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 13,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1585",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 9,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1586",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 4,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1590",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 2,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1591",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 1,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1592",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 1,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1600",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 3,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1604",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 10,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1605",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 8,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1607",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 2,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1608",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 1,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1609",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 4,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1618",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 1,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1621",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 2,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1632",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 4,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  },
  {
   "akt": "DU/2026/1646",
   "pobrano": "pdf",
-  "przyczyna": "juz pobrany"
+  "przyczyna": "plik juz na dysku",
+  "ocr_stron": 7,
+  "wynik": "ma_tekst",
+  "zrodlo_tekstu": "ocr_uklad"
  }
 ]
