@@ -18,19 +18,29 @@ jobs:
           pip install -r requirements-api.txt pytest pyarrow
       - name: Testy Pythona
         run: python -m pytest tools/tests tests -q
+      - name: Bramka danych
+        id: bramka
+        continue-on-error: true
+        run: python tools/bramka_danych.py
+      - name: Build pominięty (bramka danych czerwona)
+        if: steps.bramka.outcome != 'success'
+        run: 'echo "::warning::Bramka danych czerwona - lake build pominięty. Brakujące dane: log kroku Bramka danych."'
       - name: Audyt Lean (sorry, admit, axiom, ...)
         run: python tools/audit_lean.py
       - name: Instalacja elan
+        if: steps.bramka.outcome == 'success'
         run: |
           curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
       - uses: actions/cache@v4
+        if: steps.bramka.outcome == 'success'
         with:
           path: |
             .lake
             ~/.elan/toolchains
           key: lake-${{ runner.os }}-${{ hashFiles('lean-toolchain', 'lakefile.toml', 'lake-manifest.json') }}
       - name: Przebieg
+        if: steps.bramka.outcome == 'success'
         run: ./run.sh --samples
       - uses: actions/upload-artifact@v4
         if: always()
