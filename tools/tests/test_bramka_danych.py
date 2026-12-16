@@ -55,6 +55,26 @@ class SprawdzTest(unittest.TestCase):
         self.assertEqual(wyniki(faults=[{"eli": "DU/2000/1", "rodzaj": r, "kategoria": "prawo"}])["odeslania"]["stan"], "zielone")
         self.assertEqual(wyniki(faults=[{"eli": "DU/2000/1", "rodzaj": r, "kategoria": "niepewne"}])["odeslania"]["stan"], "czerwone")
 
+    def test_wykaz_z_eli(self):
+        eli = [{"ELI": "DU/2000/1", "status": "obowiązujący"}, {"ELI": "DU/2000/3", "status": "obowiązujący"},
+               {"ELI": "DU/2000/4", "status": "akt posiada tekst jednolity"},
+               {"ELI": "DU/2000/5", "status": "akt jednorazowy"}, {"ELI": "DU/2000/6", "status": "akt objęty tekstem jednolitym"}]
+        w = wyniki(eli_w_mocy=eli)["wykaz_z_eli"]
+        self.assertEqual(w["akty"], ["DU/2000/3", "DU/2000/4"])  # jednorazowy i objety TJ to nie braki
+        i = bd.info_eli(eli)
+        self.assertEqual((i["razem"], i["jednorazowy"], i["objety_tj"], i["w_wykazie_statusy"]), (5, 1, 1, 3))
+
+    def test_wykaz_z_eli_zielony_i_bez_eli_brak_kryterium(self):
+        self.assertEqual(wyniki(eli_w_mocy=[{"ELI": "DU/2000/1", "status": "obowiązujący"}])["wykaz_z_eli"]["stan"], "zielone")
+        self.assertNotIn("wykaz_z_eli", wyniki())
+
+    def test_zapis_eli_gdy_brak_sieci(self):
+        with tempfile.TemporaryDirectory() as t:
+            z = pathlib.Path(t) / "eli.json"
+            self.assertIsNone(bd.pobierz_eli_w_mocy(z, siec=False))
+            z.write_text('{"data": "x", "items": [{"ELI": "DU/2000/1", "status": "obowiązujący"}]}', encoding="utf-8")
+            self.assertEqual(bd.pobierz_eli_w_mocy(z, siec=False)[0]["ELI"], "DU/2000/1")
+
     def test_brak_modulow(self):
         w = wyniki(moduly_acts={"DU_2000_1"}, moduly_ext=set())
         self.assertEqual(w["modul_acts"]["akty"], ["DU/2000/2"])
@@ -64,7 +84,7 @@ class SprawdzTest(unittest.TestCase):
 class ZbierzTest(unittest.TestCase):
     def test_brak_plikow_to_czerwone_a_nie_wyjatek(self):
         with tempfile.TemporaryDirectory() as t:
-            w = bd.zbierz(pathlib.Path(t))
+            w = bd.zbierz(pathlib.Path(t), siec=False)
         self.assertFalse(w["zielona"])
         self.assertTrue(any(k["id"] == "brak_pliku" for k in w["kryteria"]))
 
