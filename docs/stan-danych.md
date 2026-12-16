@@ -1,24 +1,47 @@
-# Stan danych – 2026-12-10
+# Stan danych
 
-| Dane | Stan |
+Liczby w tym pliku generują skrypty, nie ręka: bramka danych (sekcja niżej) i `tools/pokrycie_tekstu.py` (sekcja
+„Pokrycie aktualnym tekstem ustaw”). Dopóki bramka jest czerwona, nikt nie uruchamia `lake build` (Refs #76).
+
+## Bramka danych
+
+Generuje `python tools/bramka_danych.py --docs` (Refs #76); szczegóły z listami aktów w `results/bramka_danych.json`,
+kod wyjścia 1 przy czerwonej. Opisy norm (#71) nie są kryterium.
+
+<!-- bramka_danych:start -->
+Stan na 2026-12-16: bramka **czerwona**, ustaw w mocy: 3686.
+
+| Kryterium | Stan | Liczba |
+|---|---|---:|
+| liczba ustaw w mocy = 3686 | zielone | 3686 |
+| ustawa w mocy ma jakikolwiek tekst | zielone | 0 |
+| tekst aktualny, bez czesciowej nakladki | czerwone | 429 |
+| brak aktow w kolejce OCR / brak_tekstu | czerwone | 54 |
+| id_zdublowany = 0 w tresci ustaw | czerwone | 144 |
+| odeslania do nieistniejacej jednostki (poza usterkami ustawodawcy) <= 0 | czerwone | 56 |
+| ustawa ma modul PlLaw/Acts (wynik analizy) | czerwone | 10 |
+| ustawa ma modul PlLaw/ExtActs | czerwone | 637 |
+<!-- bramka_danych:end -->
+
+## Źródła danych
+
+| Dane | Skąd |
 |---|---|
-| Listy i metadane (`data/lists`, `data/acts`) | komplet: 2865 obowiązujących ustaw, 3686 kluczy w `aktualnosc.json` |
-| HTML ustaw pierwotnych (`data/html`) | komplet (`tools/fetch_texts.py`); 297 aktów tylko w PDF |
-| HTML tekstów jednolitych (`data/html_tj`) | 818 plików, w tym 422 puste (tekst tylko w PDF) |
-| Drzewa HF (`data/hf/*.parquet`, PolskiAgentW, CC0) | 4 zbiory, `tools/fetch_hf.py`; pokrywają 713 aktów bez HTML |
-| PDF aktów bez HTML (`data/pdf`) | 713 plików + `lista.tsv` (`tools/fetch_pdf.py`), pod OCR |
-| Analiza (`tools/build_all.py`) | 3677 z 3686 aktów; usterki prawa 128, niepewne 330, źródła 1542 |
-| `lake build` | 7432 zadania, bez błędów |
-| Migawka | `dist/snapshot-2026-12-10.zip`: tylko `html` i `lists` (3049 aktów), bez TJ, HF i PDF |
+| Listy i metadane (`data/lists`, `data/acts`) | ELI API Sejmu (`tools/fetch_lists.py`) |
+| HTML ustaw pierwotnych (`data/html`) | `tools/fetch_texts.py`; część aktów ma w ELI tylko PDF albo zaślepkę |
+| HTML tekstów jednolitych (`data/html_tj`) | `tools/fetch_tj.py`; część plików pusta (tekst tylko w PDF) |
+| Drzewa HF (`data/hf/*.parquet`, PolskiAgentW, CC0) | `tools/fetch_hf.py`; zapas dla aktów bez HTML |
+| PDF aktów bez HTML (`data/pdf`) | `tools/fetch_pdf.py`, pod OCR (`data/ocr_uklad`) |
+| Analiza i moduły Lean | `tools/build_all.py` (Acts), `tools/gen_ext_lean.py` (ExtActs) |
+| Migawka | `tools/snapshot.py`: tylko `html` i `lists`, bez TJ, HF i PDF |
 
-Usterki z aktów z drzewa HF mają kategorię `niepewne` i pole `tekst: drzewo_hf`: drzewa gubią jednostki
-(DU/2020/1086: 49 z 103 artykułów), więc „nieistniejąca jednostka” bywa brakiem w zbiorze.
+Usterki z aktów z drzewa HF mają kategorię `niepewne` i pole `tekst: drzewo_hf`: drzewa gubią jednostki, więc
+„nieistniejąca jednostka” bywa brakiem w zbiorze, nie w prawie. Usterki z aktów z OCR (`tekst: ocr_uklad`) też są `niepewne`.
 
 ## Dalej
 
-1. 9 aktów bez wyniku analizy: ustalić przyczynę.
+1. Kryteria czerwone w bramce wyżej: każdy brak ma listę aktów w `results/bramka_danych.json`.
 2. Migawka bez TJ, HF i PDF: rozszerzyć `snapshot.py`, jeśli tryb offline ma dawać pełny przebieg.
-3. OCR na `data/pdf` zamiast drzew HF dla aktów z lukami.
 
 ## Pokrycie aktualnym tekstem ustaw
 

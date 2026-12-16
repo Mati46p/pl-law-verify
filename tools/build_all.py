@@ -95,6 +95,23 @@ def dodatkowe_z_drzew(html: dict[str, pathlib.Path], tj_pliki: dict[str, pathlib
     return sorted(wynik, key=klucz)
 
 
+def tekst_z_ocr_zapasowy(stem: str, tmp: pathlib.Path) -> pathlib.Path | None:
+    """Akt bez jednostek w pliku tekstu (pusty HTML albo zaslepka ELI), ale z OCR skanu w data/ocr_uklad/RRRR_POZ:
+    HTML jednostek z tekstu OCR w katalogu tymczasowym, albo None. Przyczyna 10 ustaw w mocy bez modulu Lean (#76):
+    tekst_aktualny.json wskazywal zrodlo bez pliku txt, wiec OCR nie wchodzil do analizy."""
+    rok, poz = stem.split("_", 1)
+    kat = DATA / "ocr_uklad"
+    if not (kat / stem).is_dir():
+        return None
+    from tekst_aktualny import tekst_ocr  # import leniwy: moduł ciagnie nowele_po_tj i pokrycie_tekstu
+    tekst = tekst_ocr(kat, rok, poz)
+    if not tekst:
+        return None
+    plik = tmp / f"{stem}.ocr.html"
+    plik.write_text(tekst_do_html(tekst, ocr=True), encoding="utf-8", newline=chr(10))
+    return plik
+
+
 def zrodlo_z_drzewa(stem: str, meta: dict, drzewa, tmp: pathlib.Path) -> tuple[pathlib.Path, bool] | None:
     """Drzewo HF -> plik HTML w katalogu tymczasowym. (sciezka, czy_tj) albo None, gdy drzewa brak."""
     tj = aktualnosc.najnowszy_tj(meta)
@@ -362,6 +379,13 @@ def main() -> None:
             kat = "niepewne"
             akt["tekst"] = "drzewo_hf"
         w = parsuj(sciezka)
+        if not w["jednostki"] and not ta:  # tekst pusty albo zaslepka ELI ("w przygotowaniu"): zapasowo OCR skanu aktu (#76)
+            zap = tekst_z_ocr_zapasowy(stem, tmp)
+            if zap:
+                sciezka, w = str(zap), parsuj(str(zap))
+                if w["jednostki"]:
+                    ta = {"zrodlo": "ocr_uklad", "data_wersji": meta.get("announcementDate") or "brak daty", "czy_aktualny": False}
+                    akt["tekst"], kat = "ocr_uklad", "niepewne"  # OCR to najslabsze zrodlo: usterki jako niepewne
         od_usterek = len(usterki)  # usterki zrodla tego aktu leza w usterki[od_usterek:]
         for u in w["usterki_zrodla"]:
             usterki.append({"eli": eli, "przepis": u["id_html"], "cytat": u["cytat"], "link": lnk,

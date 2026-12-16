@@ -11,17 +11,30 @@ jobs:
     timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Bramka danych
+        id: bramka
+        continue-on-error: true
+        run: python tools/bramka_danych.py
+      - name: Build pominięty (bramka danych czerwona)
+        if: steps.bramka.outcome != 'success'
+        run: 'echo "::warning::Bramka danych czerwona - lake build pominięty. Brakujące dane: log kroku Bramka danych."'
       - name: Instalacja elan
+        if: steps.bramka.outcome == 'success'
         run: |
           curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
       - uses: actions/cache@v4
+        if: steps.bramka.outcome == 'success'
         with:
           path: |
             .lake
             ~/.elan/toolchains
           key: lake-${{ runner.os }}-${{ hashFiles('lean-toolchain', 'lakefile.toml', 'lake-manifest.json') }}
       - name: Lake build
+        if: steps.bramka.outcome == 'success'
         env:
           LEAN_NUM_THREADS: '4'
         run: lake build
