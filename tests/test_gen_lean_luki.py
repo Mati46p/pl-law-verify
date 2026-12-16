@@ -76,3 +76,15 @@ def test_numeracja_w_czesciach_nie_daje_falszywych_luk(tmp_path):
 
 def test_taksonomia():
     assert rodziny.rodzina("luka_numeracji") == "numeracja"
+
+
+def test_zbiorcze_uchylone_art_3_9_nie_jest_luka(tmp_path):
+    # tekst jednolity ISAP zwija uchylone artykuly do jednej jednostki "arti_3-9" (#77): 4..9 nie sa brakiem
+    kod, luki = gen(tmp_path, ("1", "a"), ("2", "b"), ("3-9", "(uchylone)"), ("10", "c"))
+    assert luki == [] and pole(kod, "gaps") == ""
+    assert pole(kod, "artNums") == "1, 2, 3, 4, 5, 6, 7, 8, 9, 10"
+
+
+def test_prawdziwa_luka_za_zakresem_zostaje(tmp_path):
+    kod, luki = gen(tmp_path, ("1", "a"), ("2-4", "(uchylone)"), ("7", "c"))
+    assert pole(kod, "gaps") == "(4, 7)"
