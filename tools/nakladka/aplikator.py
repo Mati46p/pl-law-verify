@@ -75,12 +75,90 @@ def przypisz_etykiety(elems: list[tuple], op_kind: str, labs: list[str]) -> list
     return out
 
 
+SKROTY = {"r", "poz", "art", "ust", "pkt", "lit", "nr", "np", "tj", "zm", "m.in", "tzw", "ww", "itd", "itp", "ok", "wz", "dz", "u", "ob", "s", "al", "ul"}
+
+
+def zdania(t: str) -> list[str]:
+    """Dzieli tekst jednostki na zdania: granica = ". " przed wielka litera, bez skrotow."""
+    out, start = [], 0
+    for m in re.finditer(r"\.\s+(?=[A-ZĄĆĘŁŃÓŚŹŻ])", t):
+        tok = re.search(r"([\w.]+)$", t[:m.start()])
+        if tok and (tok[1].lower().rstrip(".") in SKROTY):
+            continue
+        out.append(t[start:m.end()].rstrip())
+        start = m.end()
+    out.append(t[start:])
+    return [z for z in out if z.strip()]
+
+
+def _zdanie(T: Tekst, u, op: dict):
+    if u.wlasny_koniec != u.start + 1:
+        return "zdanie_nieobslugiwane"
+    w = T.linie[u.start]
+    k = klasyfikuj(w)
+    reszta = k[2] if k else w
+    pref = w[: len(w) - len(reszta)] if k else ""
+    zd = zdania(reszta)
+    n = op["nr"]
+    typ = op["typ"]
+    if typ == "zdanie_dodaj":
+        if n != len(zd) + 1:
+            return "zdanie_nieobslugiwane"
+        zd.append(op["tekst"])
+    elif n > len(zd):
+        return "zdanie_nie_znalezione"
+    elif typ == "zdanie_zastap":
+        zd[n - 1] = op["tekst"]
+    elif typ == "zdanie_skresl":
+        del zd[n - 1]
+    else:
+        wz = wzor_wyrazow(op["szukaj"])
+        if not wz.search(zd[n - 1]):
+            return "wyrazy_nie_znalezione"
+        zd[n - 1] = wz.sub(lambda m: op["zamien"], zd[n - 1])
+    T.podmien_wiersze(u.start, u.start + 1, [pref + " ".join(zd)])
+    return None
+
+
+def klucz_art(et: str):
+    m = re.fullmatch(r"(\d+)([a-z]*)(?:\^(\d+))?", et or "")
+    return (int(m[1]), m[2], int(m[3] or 0)) if m else None
+
+
+def _dodaj_art_wg_numeru(T: Tekst, op: dict):
+    """"dodaje sie art. 17a": wstawia po ostatnim artykule o mniejszym kluczu (numer, litery)."""
+    elems = list(op["tresc"])
+    if elems[0][0] is None and op["etykiety"]:
+        elems[0] = ("art", op["etykiety"][0], elems[0][2])
+    if any(e[0] is None for e in elems):
+        return "cytat_z_tekstem_bez_etykiety"
+    elems = przypisz_etykiety(elems, "art", op["etykiety"])
+    nowy = klucz_art(op["etykiety"][0])
+    arty = [u for u in T.jednostki if len(u.sciezka) == 1]
+    if nowy is None or not arty or any(u.sciezka[0][1] == op["etykiety"][0] for u in arty):
+        return "cel_nie_znaleziony"
+    poprz = [u for u in arty if (klucz_art(u.sciezka[0][1]) or (10 ** 9,)) < nowy]
+    if not poprz:
+        return "cel_nie_znaleziony"
+    u = max(poprz, key=lambda x: klucz_art(x.sciezka[0][1]))
+    nowe = wiersze(T, elems)
+    if T.puste_miedzy:
+        nowe = [""] + nowe
+    T.linie[u.koniec:u.koniec] = nowe
+    T.przebuduj()
+    return None
+
+
 def zastosuj(T: Tekst, op: dict):
     typ = op["typ"]
+    if typ == "dodaj_po" and op.get("tryb") == "sort":
+        return _dodaj_art_wg_numeru(T, op)
     cel = tuple(op["cel"])
     u = T.znajdz(cel) if cel else None
     if u is None:
         return "cel_nie_znaleziony"
+    if typ.startswith("zdanie_"):
+        return _zdanie(T, u, op)
     if typ == "zastap_jednostke":
         elems = list(op["tresc"])
         rod, et = cel[-1]

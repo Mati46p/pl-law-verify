@@ -55,7 +55,7 @@ def klasyfikuj(w: str):
     if (m := PAR_RE.match(c)):
         return "ust", m[1], m[2]
     if (m := USTEP_RE.match(c)):
-        return "ust", m[1], m[2]
+        return "ust", m[2], m[3]  # grupa 1 to opcjonalny znak "§" (USTEP_RE ma 3 grupy)
     if (m := USTEP2_RE.match(c)):
         return "ust", m[1], m[2]
     if (m := PKT_RE.match(c)):

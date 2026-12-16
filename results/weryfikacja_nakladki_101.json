@@ -1,0 +1,59 @@
+{
+ "zrodlo": "tools/weryfikacja_nakladki.py, 2742 pary, 723 ustawy (Refs #101)",
+ "Q4_przed": {
+  "zgodnosc_akt_srednia": 0.8602,
+  "mediana": 0.887,
+  "pary_100": 7,
+  "akty_100": 1,
+  "jednostek": 1077239,
+  "zgodnosc_globalna": 0.8926
+ },
+ "B1_tylko_naprawa_etykiety_ustepu_(metryka)": {
+  "zgodnosc_akt_srednia": 0.9055,
+  "mediana": 0.9375,
+  "pary_100": 26,
+  "akty_100": 1,
+  "jednostek": 1843224,
+  "zgodnosc_globalna": 0.9294
+ },
+ "po": {
+  "zgodnosc_akt_srednia": 0.922,
+  "mediana": 0.9536,
+  "pary_100": 193,
+  "akty_100": 24,
+  "jednostek": 1843237,
+  "zgodnosc_globalna": 0.9366
+ },
+ "klasy_Q4_po": {
+  "op:cel_nie_znaleziony": [
+   34200,
+   1838
+  ],
+  "rozna:podobna_tresc": [
+   31018,
+   12333
+  ],
+  "brakujaca": [
+   30060,
+   43700
+  ],
+  "nadmiarowa": [
+   21877,
+   29336
+  ],
+  "rozna:inna_tresc": [
+   13633,
+   6195
+  ],
+  "op:konstrukcja_nieobslugiwana": [
+   2241,
+   1349
+  ],
+  "op:brak_polecen_dla_aktu": [
+   933,
+   480
+  ]
+ },
+ "uwaga": "Q4 liczylo 1,08 mln jednostek, bo ustepy mialy etykiete None i nie wchodzily do porownania (blad jednostki.klasyfikuj); po naprawie 1,84 mln, wiec brakujaca/nadmiarowa rosna w liczbach bezwzglednych.",
+ "szkody_vs_B1": "5 par z 2742 (wszystkie nisko-zgodne lub spadek <=1 pp), 0 par z 100%"
+}

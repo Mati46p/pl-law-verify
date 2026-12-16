@@ -115,3 +115,51 @@ def test_wprowadzenie_bez_dzieci_nie_zgaduje():
     op = {"typ": "zastap_wprowadzenie", "cel": (("art", "1"), ("pkt", "1")), "tekst": "X:"}
     assert aplikator.zastosuj(T, op) == "wprowadzenie_nieobslugiwane"
     assert "Zwykły punkt." in T.tekst()
+
+
+def test_ustep_i_paragraf_kodeksu_maja_etykiete_w_sciezce():
+    """Regresja (#101): USTEP_RE ma 3 grupy (§, numer, tekst); klasyfikuj brala grupy 1-2 i ust mial etykiete None."""
+    T = Tekst("Art. 47.\n1. Pierwszy.\n2. Drugi.\n")
+    assert T.znajdz((("art", "47"), ("ust", "2"))) is not None
+    K = Tekst("Art. 47.\n§ 1. Pierwszy.\n§ 2. Drugi.\n")
+    assert K.znajdz((("art", "47"), ("ust", "2"))) is not None
+
+
+def test_naglowek_ustawy_z_samym_zakresem_i_poleceniami_w_podpunktach():
+    """Regresja (#101): "W ustawie z dnia ... w art. 4a:" nie ma czasownika, a polecenia sa w podpunktach."""
+    cel = {"data": "28 lipca 1983", "ogon": "o podatku od spadków i darowizn"}
+    w = wezel("W ustawie z dnia 28 lipca 1983 r. o podatku od spadków i darowizn (Dz. U. z 2004 r. Nr 142, poz. 1514, "
+              "z późn. zm.1)Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2004 r. Nr 146, poz. 1546.) w art. 4a:",
+              dzieci=[wezel("ust. 2 uchyla się;", uid="d")])
+    ops, nier = P.wyciagnij([w], cel)
+    assert nier == [] and ops[0]["typ"] == "uchyl" and ops[0]["cel"] == (("art", "4a"), ("ust", "2"))
+
+
+def test_dodaje_sie_art_bez_miejsca_trafia_wg_numeru():
+    cel = {"data": "1 stycznia 2000", "ogon": "o x"}
+    w = wezel("W ustawie z dnia 1 stycznia 2000 r. o x (Dz. U. poz. 1) wprowadza się następujące zmiany:",
+              dzieci=[wezel("dodaje się art. 17a w brzmieniu:", cytaty=[[jedn("arti", "17a", "Art. 17a. Nowy.")]], uid="d")])
+    ops, nier = P.wyciagnij([w], cel)
+    assert nier == [] and ops[0]["tryb"] == "sort"
+    T = Tekst("Art. 17.\n1. A.\n\nArt. 18.\n1. B.\n")
+    assert aplikator.zastosuj(T, ops[0]) is None
+    assert [u.sciezka[0][1] for u in T.jednostki if len(u.sciezka) == 1] == ["17", "17a", "18"]
+
+
+def test_naglowek_z_zakresem_i_wprowadza_sie_zmiany_oraz_sklejone_oznaczenia():
+    cel = {"data": "1 stycznia 2000", "ogon": "o x"}
+    w = wezel("W ustawie z dnia 1 stycznia 2000 r. o x (Dz. U. poz. 1) w art. 12 wprowadza się następujące zmiany:",
+              dzieci=[wezel("ust. 2 uchyla się;", uid="d")])
+    ops, nier = P.wyciagnij([w], cel)
+    assert nier == [] and ops[0]["cel"] == (("art", "12"), ("ust", "2"))
+    assert P.szkielet("w art. 223ust. 1 i art. 35a -35c")[0] == "w art. 223 ust. 1 i art. 35a-35c"
+
+
+def test_polecenia_na_poziomie_zdania():
+    T = Tekst("Art. 5.\n1. Pierwsze zdanie z art. 3 ust. 2 i poz. 12. Drugie zdanie. Trzecie zdanie.\n")
+    ops, bl = parsuj(wezel("w art. 5 ust. 1 zdanie drugie otrzymuje brzmienie:", cytaty=[[("tekst", "Nowe drugie.")]]))
+    assert bl == [] and ops[0]["typ"] == "zdanie_zastap" and ops[0]["nr"] == 2
+    assert aplikator.zastosuj(T, ops[0]) is None
+    assert T.linie[1] == "1. Pierwsze zdanie z art. 3 ust. 2 i poz. 12. Nowe drugie. Trzecie zdanie."
+    ops, bl = parsuj(wezel("w art. 5 ust. 1 skreśla się zdanie trzecie"))
+    assert aplikator.zastosuj(T, ops[0]) is None and T.linie[1].endswith("Nowe drugie.")

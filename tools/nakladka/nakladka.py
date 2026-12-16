@@ -87,6 +87,9 @@ def norm_luzna(t: str) -> str:
     t = norm(t)
     t = usun_nawiasy(t, r"Dz\.\s?U\.|M\.\s?P\.")
     t = re.sub(r"\d+\)\s*(?:Zmiany|Przez|Dodany|Ze zmian|Zmieniony|Utracił|Uchylon|Skreślon|Obecnie|Wyrok|Traci).*$", "", t)
+    t = re.sub(r"\s*zmiany\s+(?:tekstu\s+jednolitego\s+)?wymienion\w+\s+ustawy\s+zosta\w+\s+ogłoszon.*$", "", t, flags=re.I)
+    t = re.sub(r"(?<=[^\s\d(])\d{1,2}\)\s*(?:ustawa\s+(?:została|weszła)|z\s+dniem|wprowadzenie\s+do|w\s+zakresie|"
+               r"zdanie\s+(?:pierwsze|wstępne|drugie)|zamieszczon\w+\s+w|dodan\w+\s+przez|dyrektywa\s+\d|część\s+wspólna).*$", "", t, flags=re.I)
     return re.sub(r"[\s.;,:]+$", "", t.lower())
 
 
