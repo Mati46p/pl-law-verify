@@ -19,6 +19,7 @@ DATA = pathlib.Path(os.environ.get("PLV_DATA") or ROOT / "data")
 ACTS = DATA / "acts"
 HTML = DATA / "html"
 STATUS_TJ = "akt posiada tekst jednolity"
+STATUS_OBJETY = "akt objęty tekstem jednolitym"
 
 
 def do_pobrania(lista: list[dict], html: set[str], html_tj: set[str]) -> list[dict]:
@@ -32,7 +33,8 @@ def do_pobrania(lista: list[dict], html: set[str], html_tj: set[str]) -> list[di
         if x.get("status") == STATUS_TJ and k in html_tj:
             continue
         wyn.append(x)
-    return wyn
+    # najpierw nowelizacje, ktorych tekst wchodzi do TJ (potrzebne do pomiaru silnika), potem reszta; kolejnosc stabilna
+    return sorted(wyn, key=lambda x: x.get("status") != STATUS_OBJETY)
 
 
 def pobierz_liste(plik: str, pauza: float) -> None:

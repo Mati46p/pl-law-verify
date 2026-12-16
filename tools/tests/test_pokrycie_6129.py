@@ -71,6 +71,11 @@ class PokrycieTest(unittest.TestCase):
         w = fetch_texts.do_pobrania(lista, self.idx["html"], self.idx["html_tj"])
         self.assertEqual([x["ELI"] for x in w], ["DU/2020/2", "DU/2020/9"])
 
+    def test_objete_tj_pierwsze(self):
+        lista = [akt(2020, 2), akt(2020, 9, status=fetch_texts.STATUS_OBJETY), akt(2020, 10, status="akt jednorazowy")]
+        w = fetch_texts.do_pobrania(lista, set(), set())
+        self.assertEqual([x["ELI"] for x in w], ["DU/2020/9", "DU/2020/2", "DU/2020/10"])
+
     def test_pdf_tylko_dla_bez_tekstu(self):
         self.assertEqual(fetch_pdf.bez_tekstu(self.lista, self.idx), ["2020_2", "2020_5", "2020_8", "2020_9"])
 
