@@ -1,17 +1,21 @@
 """Pobiera metadane ustaw w mocy z API Sejmu ELI do data/acts/.
 
 Uzycie: python tools/fetch_acts.py [--od 1918] [--do 2026] [--typ Ustawa]
+Domyslny zakres konczy sie na biezacym roku, wiec nowe ustawy wpadaja przy kazdym przebiegu.
+Czesciowy zakres (--od ROK) dopisuje do index.json, nie kasuje wpisow z innych lat.
 Powtarzalne: plik istniejacy z tym samym changeDate nie jest pobierany ponownie.
 """
 import argparse
+import datetime
 import json
+import os
 import pathlib
 import time
 import urllib.request
 
 API = "https://api.sejm.gov.pl/eli/acts"
 W_MOCY = {"obowiązujący", "akt posiada tekst jednolity"}
-DATA = pathlib.Path(__file__).resolve().parent.parent / "data" / "acts"
+DATA = pathlib.Path(os.environ.get("LEAN_PL_LAW_DATA") or pathlib.Path(__file__).resolve().parent.parent / "data") / "acts"
 
 
 HOST_GLOWNY = "https://api.sejm.gov.pl/eli/acts"
@@ -47,11 +51,15 @@ def get_json(url: str, pauza: float = 3, przerwa: float = 300):
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--od", type=int, default=1918)
-    ap.add_argument("--do", type=int, default=2026)
+    ap.add_argument("--do", type=int, default=datetime.date.today().year)
     ap.add_argument("--typ", default="Ustawa")
     a = ap.parse_args()
 
-    indeks = []
+    sufiks = "" if a.typ == "Ustawa" else "_" + a.typ.lower().replace("ą", "a").replace("ó", "o")
+    # wpisy spoza zakresu lat zostaja (przebieg czesciowy nie moze skracac indeksu)
+    plik_indeksu = DATA / f"index{sufiks}.json"
+    stary_indeks = json.loads(plik_indeksu.read_text(encoding="utf-8")) if plik_indeksu.is_file() else []
+    indeks = [e for e in stary_indeks if not a.od <= int(e.split("/")[1]) <= a.do]
     nieudane = []
     for rok in range(a.od, a.do + 1):
         lista = get_json(f"{API}/DU/{rok}")
@@ -79,7 +87,6 @@ def main() -> None:
         print(rok, len(indeks), flush=True)
 
     # inny typ niz Ustawa idzie do osobnych plikow, zeby nie nadpisac indeksu ustaw
-    sufiks = "" if a.typ == "Ustawa" else "_" + a.typ.lower().replace("ą", "a").replace("ó", "o")
     (DATA / f"index{sufiks}.json").write_text(json.dumps(sorted(indeks), indent=0), encoding="utf-8")
     (DATA / f"failed{sufiks}.json").write_text(json.dumps(nieudane, ensure_ascii=False, indent=0), encoding="utf-8")
     print("ustaw w mocy:", len(indeks), "nieudane:", len(nieudane))
