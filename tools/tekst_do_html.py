@@ -33,9 +33,15 @@ NUM_PRZYPIS_RE = re.compile(rf"^({_NUM}\\?\.|{_NUM}\\?\)|[a-z]\\?\))\d{{1,3}}\\?
 PREFIKS_PRZYPISU_RE = re.compile(rf"^\d{{1,3}}\\?\)\s+(?={_NUM}\\?\.\s+\S)")
 
 
-def normalizuj_wiersz(w: str) -> str:
+# OCR: indeks gorny jako nawias kwadratowy tuz za liczba: "art. 94[6] pkt 2", "§ 1[1]", "3[1])" (Refs #73)
+OCR_SUP_RE = re.compile(r"(?<![\w\[])(\d+[a-z]{0,3})\[(\d{1,2}[a-z]{0,2})\](?!\()")
+
+
+def normalizuj_wiersz(w: str, ocr: bool = False) -> str:
     """Indeks gorny <sup>N</sup> -> ^N (konwencja parse_act), bez znacznikow przypisow [^N] i bez ich sklejen z numeracja."""
     w = SUP_RE.sub(lambda m: "^" + m[1], w)
+    if ocr:
+        w = OCR_SUP_RE.sub(lambda m: m[1] + "^" + m[2], w)
     w = PRZYPIS_ZNAK_RE.sub("", w)
     w = PREFIKS_PRZYPISU_RE.sub("", w)
     return NUM_PRZYPIS_RE.sub(lambda m: m[1], w)
@@ -85,7 +91,7 @@ def konwertuj(tekst: str, ocr: bool = False) -> str:
         w = surowy.strip()
         if not w or PRZYPIS_DEF_RE.match(w):
             continue
-        w = normalizuj_wiersz(w).strip()
+        w = normalizuj_wiersz(w, ocr).strip()
         if not w:
             continue
         if ocr:
