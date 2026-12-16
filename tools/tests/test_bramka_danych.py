@@ -59,7 +59,7 @@ class SprawdzTest(unittest.TestCase):
             bd.PROG_ZGODNOSCI = stary
 
     def test_gotowe(self):
-        k = list(wyniki(moduly_acts=MODULY - {"DU_2000_1"}).values())
+        k = list(wyniki(moduly_acts=MODULY - {"DU_2000_1"}, moduly_ext=MODULY - {"DU_2000_1"}).values())
         self.assertEqual(bd.gotowe(k, 4), 3)
         self.assertEqual(bd.gotowe(list(wyniki(pokrycie=None).values()), 4), 0)
 
