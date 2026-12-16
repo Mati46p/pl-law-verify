@@ -153,3 +153,13 @@ def test_naglowek_z_zakresem_i_wprowadza_sie_zmiany_oraz_sklejone_oznaczenia():
     ops, nier = P.wyciagnij([w], cel)
     assert nier == [] and ops[0]["cel"] == (("art", "12"), ("ust", "2"))
     assert P.szkielet("w art. 223ust. 1 i art. 35a -35c")[0] == "w art. 223 ust. 1 i art. 35a-35c"
+
+
+def test_polecenia_na_poziomie_zdania():
+    T = Tekst("Art. 5.\n1. Pierwsze zdanie z art. 3 ust. 2 i poz. 12. Drugie zdanie. Trzecie zdanie.\n")
+    ops, bl = parsuj(wezel("w art. 5 ust. 1 zdanie drugie otrzymuje brzmienie:", cytaty=[[("tekst", "Nowe drugie.")]]))
+    assert bl == [] and ops[0]["typ"] == "zdanie_zastap" and ops[0]["nr"] == 2
+    assert aplikator.zastosuj(T, ops[0]) is None
+    assert T.linie[1] == "1. Pierwsze zdanie z art. 3 ust. 2 i poz. 12. Nowe drugie. Trzecie zdanie."
+    ops, bl = parsuj(wezel("w art. 5 ust. 1 skreśla się zdanie trzecie"))
+    assert aplikator.zastosuj(T, ops[0]) is None and T.linie[1].endswith("Nowe drugie.")

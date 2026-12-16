@@ -350,6 +350,46 @@ def przetworz_segment(seg: str, qs, scope, wezel, ctx: Ctx):
     return "blad", "konstrukcja_nieobslugiwana"
 
 
+NUM_ZD = {"pierwsz": 1, "drug": 2, "trzec": 3, "czwart": 4, "piąt": 5}
+
+
+def _nr_zdania(x: str):
+    return next((v for k, v in NUM_ZD.items() if x.startswith(k)), None)
+
+
+def _zdanie(s: str, qs, scope, wezel, ctx: Ctx):
+    """Polecenia na poziomie zdania jednostki; -> wynik _segment albo None, gdy to nie jest polecenie o zdaniu."""
+    m = re.match(r"^(?P<c>.*?)\s*zdani\w+\s+(?P<n>pierwsz\w*|drug\w*|trzec\w*|czwart\w*)\s+"
+                 r"(?P<a>otrzymuje\s+brzmienie(?:\s+następując\w+)?|uchyla\s+się|skreśla\s+się)$", s)
+    m2 = re.match(r"^(?P<c>.*?)\s*dodaje\s+się\s+zdani\w+\s+(?P<n>drug\w*|trzec\w*|czwart\w*|piąt\w*)(?:\s+w\s+brzmieniu)?$", s)
+    m3 = re.match(r"^(?P<c>.*?)\s*w\s+zdaniu\s+(?P<n>pierwsz\w*|drug\w*|trzec\w*)\s+" + WYR + r"\s+Q(?P<a>\d+)\s+zastępuj\w+\s+się\s+(?:" + WYR + r"\s+)?Q(?P<b>\d+)$", s)
+    m4 = re.match(r"^(?P<c>.*?)\s*(?P<a>uchyla\s+się|skreśla\s+się)\s+zdani\w+\s+(?P<n>pierwsz\w*|drug\w*|trzec\w*|czwart\w*)$", s)
+    m = m or m4
+    mm = m or m2 or m3
+    if not mm:
+        return None
+    toks, ost = tokeny(mm["c"]) if mm["c"].strip() else ([], "")
+    sc = sciezki(scope, toks) if not ost else None
+    if not sc or len(sc) != 1 or not sc[0]:
+        return "blad", "cel_nieczytelny"
+    nr = _nr_zdania(mm["n"])
+    if nr is None:
+        return None
+    if m3:
+        ctx.ops.append({"typ": "zdanie_wyrazy", "cel": sc[0], "nr": nr, "szukaj": qs[int(m3["a"])], "zamien": qs[int(m3["b"])],
+                        "zrodlo": wezel["id"]})
+        return "ok", None
+    if m2 or (m and m["a"].startswith("otrzymuje")):
+        elems = splaszcz(pozycje_cytatow(wezel))
+        if len(elems) != 1 or elems[0][0] is not None or wezel["dzieci"]:
+            return "blad", "brak_cytatu" if not elems else "konstrukcja_nieobslugiwana"
+        ctx.ops.append({"typ": "zdanie_dodaj" if m2 else "zdanie_zastap", "cel": sc[0], "nr": nr, "tekst": elems[0][2],
+                        "zrodlo": wezel["id"]})
+        return "ok", None
+    ctx.ops.append({"typ": "zdanie_skresl", "cel": sc[0], "nr": nr, "zrodlo": wezel["id"]})
+    return "ok", None
+
+
 def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
     """-> ("scope", nowy_scope) | ("ok", None) | ("blad", powod)."""
     s = seg.strip().rstrip(",;.:").strip()
@@ -358,6 +398,9 @@ def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
     if not s:
         return "scope", scope
     s = re.sub(r"^(?:w\s+(?:dziale|rozdziale|oddziale|tytule|księdze|części)\s+\S+\s+)+(?=(?:po|przed)\s+art\.|dodaje\s+się\s+art\.|art\.)", "", s)
+    w = _zdanie(s, qs, scope, wezel, ctx)
+    if w:
+        return w
     if NIEOBSL.search(s) and not s.startswith("uchyla"):
         return "blad", "konstrukcja_nieobslugiwana"
     m = re.match(r"^(?P<c>.*?)\s*otrzymuj\w+\s+brzmienie(?:\s+następując\w+)?$", s)

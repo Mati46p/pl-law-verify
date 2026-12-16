@@ -75,6 +75,51 @@ def przypisz_etykiety(elems: list[tuple], op_kind: str, labs: list[str]) -> list
     return out
 
 
+SKROTY = {"r", "poz", "art", "ust", "pkt", "lit", "nr", "np", "tj", "zm", "m.in", "tzw", "ww", "itd", "itp", "ok", "wz", "dz", "u", "ob", "s", "al", "ul"}
+
+
+def zdania(t: str) -> list[str]:
+    """Dzieli tekst jednostki na zdania: granica = ". " przed wielka litera, bez skrotow."""
+    out, start = [], 0
+    for m in re.finditer(r"\.\s+(?=[A-ZĄĆĘŁŃÓŚŹŻ])", t):
+        tok = re.search(r"([\w.]+)$", t[:m.start()])
+        if tok and (tok[1].lower().rstrip(".") in SKROTY):
+            continue
+        out.append(t[start:m.end()].rstrip())
+        start = m.end()
+    out.append(t[start:])
+    return [z for z in out if z.strip()]
+
+
+def _zdanie(T: Tekst, u, op: dict):
+    if u.wlasny_koniec != u.start + 1:
+        return "zdanie_nieobslugiwane"
+    w = T.linie[u.start]
+    k = klasyfikuj(w)
+    reszta = k[2] if k else w
+    pref = w[: len(w) - len(reszta)] if k else ""
+    zd = zdania(reszta)
+    n = op["nr"]
+    typ = op["typ"]
+    if typ == "zdanie_dodaj":
+        if n != len(zd) + 1:
+            return "zdanie_nieobslugiwane"
+        zd.append(op["tekst"])
+    elif n > len(zd):
+        return "zdanie_nie_znalezione"
+    elif typ == "zdanie_zastap":
+        zd[n - 1] = op["tekst"]
+    elif typ == "zdanie_skresl":
+        del zd[n - 1]
+    else:
+        wz = wzor_wyrazow(op["szukaj"])
+        if not wz.search(zd[n - 1]):
+            return "wyrazy_nie_znalezione"
+        zd[n - 1] = wz.sub(lambda m: op["zamien"], zd[n - 1])
+    T.podmien_wiersze(u.start, u.start + 1, [pref + " ".join(zd)])
+    return None
+
+
 def klucz_art(et: str):
     m = re.fullmatch(r"(\d+)([a-z]*)(?:\^(\d+))?", et or "")
     return (int(m[1]), m[2], int(m[3] or 0)) if m else None
@@ -112,6 +157,8 @@ def zastosuj(T: Tekst, op: dict):
     u = T.znajdz(cel) if cel else None
     if u is None:
         return "cel_nie_znaleziony"
+    if typ.startswith("zdanie_"):
+        return _zdanie(T, u, op)
     if typ == "zastap_jednostke":
         elems = list(op["tresc"])
         rod, et = cel[-1]
