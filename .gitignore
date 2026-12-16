@@ -44,3 +44,5 @@ results/zgodnosc_osadzony_hf.json
 results/ocr_kolejka_slabe.json
 *.log
 *.err
+
+results/pokrycie_rozp*.json
