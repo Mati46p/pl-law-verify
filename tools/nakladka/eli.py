@@ -172,11 +172,33 @@ def jednostki_nowela(wezly: list[dict]) -> list[dict]:
 _PREF = {"para": lambda e: f"{e}. ", "pass": lambda e: f"{e}. ", "pint": lambda e: f"{e}) ", "lett": lambda e: f"{e}) ", "tire": lambda e: "- "}
 
 
-def do_linii(arts: list[dict]) -> str:
-    """Artykuly ELI -> tekst kanoniczny (Art. N. tekst / N. / N) / a) / -), ten sam co przyjmuje jednostki.Tekst."""
+def _id_dubli(arts: list[dict]) -> dict:
+    """id jednostki -> ile razy wystepuje w drzewie (ELI t.j. powtarza jednostke z wersja przyszla, np. "(uchylony)20)Przez art. 1 pkt 2 ..."
+    albo nowym brzmieniem po dacie wejscia zmiany). Parser tools/parse_act.py nadaje drugiemu wystapieniu sufiks "~2" i zapisuje
+    usterke zrodla `id_zdublowany`; tu czytamy wersje obowiazujaca, czyli pierwsze wystapienie."""
+    licz: dict = {}
+
+    def idz(n):
+        if n["id"]:
+            licz[n["id"]] = licz.get(n["id"], 0) + 1
+        for d in n["dzieci"]:
+            idz(d)
+    for a in arts:
+        idz(a)
+    return licz
+
+
+def do_linii(arts: list[dict], bez_dubli: bool = True) -> str:
+    """Artykuly ELI -> tekst kanoniczny (Art. N. tekst / N. / N) / a) / -), ten sam co przyjmuje jednostki.Tekst.
+    bez_dubli: drugie i dalsze wystapienie tego samego id (wraz z poddrzewem) jest pomijane (wersja przyszla, patrz _id_dubli)."""
     out = []
+    widziane: set = set()
 
     def w(n, art=False):
+        if bez_dubli and n["id"]:
+            if n["id"] in widziane:
+                return
+            widziane.add(n["id"])
         if n["rodzaj"] == "arti":
             out.append(f"Art. {n['etykieta']}. {n['tekst']}".rstrip())
         elif n["rodzaj"] in _PREF:

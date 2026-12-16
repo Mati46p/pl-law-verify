@@ -432,7 +432,7 @@ def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
                         "zrodlo": wezel["id"]})
         return "ok", None
     m = re.match(r"^(?P<c1>.*?)\s*(?P<k>uchyla|skreśla)\s+się(?:\s+(?P<c2>.+))?$", s)
-    if m and not re.search(r"wyraz|Q\d", s):
+    if m and not re.search(r"wyraz|Q\d|zastępuj", s):  # "zastępuj": zmiana interpunkcji z dalszym uchyleniem idzie osobna galezia
         c1, c2 = m["c1"].strip(), (m["c2"] or "").strip()
         if c1 and c2:  # "w art. 79 uchyla się ust. 1": c1 ustawia zakres, c2 jest celem
             toks, ost = tokeny(c1)
@@ -461,8 +461,8 @@ def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
         if m["reszta"]:
             return przetworz_segment(m["reszta"], qs, sc[0], wezel, ctx)
         return "ok", None
-    m = re.match(r"^(?P<c>.*?)\s*(?:na\s+końcu\s+)?(?P<z>kropk\w+|przecin\w+|średnik\w*)\s+zastępuj\w+\s+się\s+"
-                 r"(?P<do>kropk\w+|przecin\w+|średnik\w*)(?:\s+(?:oraz|i)\s+(?P<reszta>(?:dodaje(?:\s+się)?|uchyla\s+się)\s+.*))?$", s)
+    m = re.match(r"^(?P<c>.*?)\s*(?:na\s+końcu\s+)?(?P<z>kropk\w+|przecin\w+|średnik\w*)\s+(?:na\s+końcu\s+)?zastępuj\w+\s+się\s+"
+                 r"(?P<do>kropk\w+|przecin\w+|średnik\w*)(?:\s+(?:oraz|i)\s+(?P<reszta>(?:dodaje(?:\s+się)?|uchyla\s+się|skreśla\s+się)\s+.*))?$", s)
     if m and "po wyraz" not in s:
         toks, ost = tokeny(m["c"]) if m["c"].strip() else ([], "")
         sc = sciezki(scope, toks) if not ost else None
@@ -537,12 +537,12 @@ def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
 
 def _z_czasownikiem(reszta: str) -> str:
     """"pkt 5 w brzmieniu" (po "przecinek i") -> "dodaje się pkt 5 w brzmieniu"."""
-    return reszta if re.match(r"(?:dodaje|uchyla)", reszta) else "dodaje się " + reszta
+    return reszta if re.match(r"(?:dodaje|uchyla|skreśla)", reszta) else "dodaje się " + reszta
 
 
 def _scope_rodzenstwa(cel: tuple, reszta: str) -> tuple:
     """'dodaje się pkt 4' po zmianie interpunkcji w pkt 3: nowa jednostka tego samego rzedu trafia do rodzica."""
-    m = re.search(r"(?:dodaje(?:\s+się)?|uchyla\s+się)\s+(?:nowy\s+|nowe\s+|nową\s+)?(art\.|ust\.|§|pkt|lit\.|tiret)", reszta)
+    m = re.search(r"(?:dodaje(?:\s+się)?|uchyla\s+się|skreśla\s+się)\s+(?:nowy\s+|nowe\s+|nową\s+)?(art\.|ust\.|§|pkt|lit\.|tiret)", reszta)
     nazwa = {"art.": "art", "ust.": "ust", "§": "ust", "pkt": "pkt", "lit.": "lit", "tiret": "tir"}.get(m[1]) if m else None
     if nazwa and cel and RANGA[nazwa] <= RANGA[cel[-1][0]]:
         return cel[:-1]

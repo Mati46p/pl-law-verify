@@ -208,7 +208,7 @@ def zastosuj(T: Tekst, op: dict):
         return None
     if typ == "oznacz_tresc":
         rod = cel[-1][0]
-        if rod != "art" or op["nowe"] != "ust" or T.dzieci(u):
+        if rod != "art" or op["nowe"] != "ust" or any(d.sciezka[-1][0] == "ust" for d in T.dzieci(u)):
             return "oznaczenie_nieobslugiwane"
         k = klasyfikuj(T.linie[u.start])
         reszta = k[2] if k else ""
