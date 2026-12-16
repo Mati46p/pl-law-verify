@@ -147,9 +147,18 @@ def zastosuj(T: Tekst, op: dict):
             nowe[ciala[0] - u.start] = lab + nowe[ciala[0] - u.start].lstrip()
         T.podmien_wiersze(u.start, u.wlasny_koniec, nowe)
         return None
+    if typ == "zastap_wprowadzenie":
+        k = klasyfikuj(T.linie[u.start])
+        reszta = k[2] if k else ""
+        if not reszta.strip() or not T.dzieci(u):
+            return "wprowadzenie_nieobslugiwane"
+        glowa = T.linie[u.start][: len(T.linie[u.start]) - len(reszta)]
+        T.podmien_wiersze(u.start, u.start + 1, [glowa + op["tekst"]])
+        return None
     if typ in ("zamien_wyrazy", "skresl_wyrazy"):
         wz = wzor_wyrazow(op["szukaj"])
-        reg = "\n".join(T.linie[u.start:u.koniec])
+        koniec = u.start + 1 if op.get("wiersz") == "pierwszy" else u.koniec
+        reg = "\n".join(T.linie[u.start:koniec])
         if not wz.search(reg):
             return "wyrazy_nie_znalezione"
         if typ == "zamien_wyrazy":
@@ -158,6 +167,6 @@ def zastosuj(T: Tekst, op: dict):
             nowy = wz.sub("", reg)
             nowy = re.sub(r"[ \t]{2,}", " ", nowy)
             nowy = re.sub(r"[ \t]+([,.;:])", r"\1", nowy)
-        T.podmien_wiersze(u.start, u.koniec, nowy.split("\n"))
+        T.podmien_wiersze(u.start, koniec, nowy.split("\n"))
         return None
     return "typ_nieznany"

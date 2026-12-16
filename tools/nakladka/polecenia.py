@@ -28,9 +28,31 @@ def nrm(s: str) -> str:
     return re.sub(r"\s+", " ", s.replace("\xa0", " ")).strip()
 
 
+PRZYPIS = re.compile(r"(?:(?<=\s)|^)\d{1,2}\)\s+(?:Niniejsz\w*\s|Zmiany\s+(?:tekstu|wymienion)\w*)")
+ZMIANY_OGL = re.compile(r"^Zmian[ay]\s+(?:tekstu\s+jednolitego\s+)?wymienion\w+\s+\w+\s+zosta\w+\s+ogłoszon\w+\s+w\s+Dz\.")
+
+
+def bez_przypisow(t: str) -> str:
+    """Przypisy dolne (OCR/ELI dokleja je do tekstu jednostki): "... brzmienie: 1) Niniejsza ustawa ..." -> bez ogona.
+    Zdanie "Zmiany tekstu jednolitego ... zostaly ogloszone w Dz. U. ..." na poczatku jest przypisem, a po nim moze isc tekst jednostki."""
+    t = nrm(t)
+    t = re.sub(r"(?<=zm\.)\d+\)\s*Zmiany[^()]*?\.(?=\))", "", t)  # przypis w nawiasie adresu publikacyjnego
+    t = re.sub(r"(?<=zm\.)\d+\)\s+\)", ")", t)
+    if ZMIANY_OGL.match(t):
+        m = re.search(r"\.\s+(?=\d{1,2}\)\s)", t)
+        t = t[m.end():] if m else ""
+    m = PRZYPIS.search(t)
+    if m and m.start() > 0:
+        t = t[:m.start()]
+    elif m and m.start() == 0 and not re.match(r"^\d{1,2}\)\s+Zmiany", t):
+        t = ""
+    return t.strip()
+
+
 def szkielet(tekst: str):
     """Tekst polecenia -> (szkielet z Q0, Q1... w miejscu cytatow, lista cytatow)."""
     qs: list[str] = []
+    tekst = bez_przypisow(tekst)
 
     def rep(m):
         qs.append(nrm(m.group(1)))
@@ -38,6 +60,7 @@ def szkielet(tekst: str):
     s = nrm(tekst)
     s = re.sub(r"„([^„”]*)”", rep, s)
     s = re.sub(r'"([^"]*)"', rep, s)
+    s = re.sub("[‐-‒]", "-", s)  # lacznik/figure dash w zakresach "ust. 3‒5"
     return nrm(s), qs
 
 
@@ -63,6 +86,9 @@ def rozwin_liste(txt: str) -> list[str]:
             a, b = [q.strip() for q in re.split(r"\s*(?:-|–|\bdo\b)\s*", p, maxsplit=1)]
             if re.fullmatch(r"[a-z]", a) and re.fullmatch(r"[a-z]", b):
                 out += [chr(c) for c in range(ord(a), ord(b) + 1)]
+            elif (ma := re.fullmatch(r"(\d+)([a-z])", a)) and (mb := re.fullmatch(r"(\d+)([a-z])", b)) \
+                    and ma[1] == mb[1] and ma[2] <= mb[2]:
+                out += [ma[1] + chr(c) for c in range(ord(ma[2]), ord(mb[2]) + 1)]
             else:
                 out += [etykieta(a), etykieta(b)]
         elif p:
@@ -127,7 +153,7 @@ def splaszcz(pozycje: list) -> list[tuple]:
 
 
 LAB_TEKST = re.compile(
-    r"^(?:Art\.\s*(\d+[a-z]{0,3})\.|§\s*(\d+[a-z]{0,3})\.|(\d+[a-z]{0,3})\.|\((\d+[a-z]{0,3})\)|(\d+[a-z]{0,3})\)|([a-z])\)|([-–]))\s*(.*)$",
+    r"^(?:Art\.\s*(\d+[a-z]{0,3})\s?\.|§\s*(\d+[a-z]{0,3})\s?\.|(\d+[a-z]{0,3})\.|\((\d+[a-z]{0,3})\)|(\d+[a-z]{0,3})\)|([a-z])\)|([-–]))\s*(.*)$",
     re.S)
 
 
@@ -147,7 +173,16 @@ def etykietuj(elem: tuple) -> tuple:
 
 
 def pozycje_cytatow(wezel):
-    return [p for c in wezel["cytaty"] for p in c]
+    """Pozycje cytatu bez przypisow dolnych doklejonych przez OCR/ELI."""
+    out = []
+    for c in wezel["cytaty"]:
+        for typ, v in c:
+            if typ == "tekst":
+                v = bez_przypisow(v)
+                if not v:
+                    continue
+            out.append((typ, v))
+    return out
 
 
 # --- naglowek aktu ---
@@ -210,10 +245,9 @@ def znak(slowo: str):
 
 
 def _wyrazy(c, scope, ctx, wezel, typ, a, b):
-    toks, ost = tokeny(c) if c.strip() else ([], "")
-    if ost:
+    sc = sciezki_wiele(c, scope) if c.strip() else [scope]
+    if sc is None:
         return "blad", "cel_nieczytelny"
-    sc = sciezki(scope, toks) if toks else [scope]
     if not sc or not sc[0]:
         return "blad", "brak_zakresu_zmiany_wyrazow"
     for p in sc:
@@ -222,6 +256,38 @@ def _wyrazy(c, scope, ctx, wezel, typ, a, b):
             op["zamien"] = b
         ctx.ops.append(op)
     return "ok", None
+
+
+def sciezki_wiele(c: str, scope: tuple):
+    """'art. 5b i art. 5c', 'ust. 1-3', 'w art. 2 pkt 1 i 3' -> lista sciezek; None, gdy nieczytelne."""
+    czesci = re.split(r"(?:\s*,\s*|\s+(?:i|oraz)\s+)(?=(?:w\s+)?(?:art\.|ust\.|§|pkt|lit\.|tiret)\s)", c.strip())
+    out = []
+    for cz in czesci:
+        toks, ost = tokeny(cz)
+        sc = sciezki(scope, toks) if toks and not ost else None
+        if not sc or not sc[0]:
+            return None
+        out += sc
+    return out
+
+
+def rozbij_cytat(tresc: list[tuple], sc: list[tuple]) -> list[tuple]:
+    """Cytat kilku artykulow/paragrafow bywa jednym wierszem ("Art. 631. ... Art. 632. ..."): tniemy po oczekiwanych etykietach."""
+    rod = sc[0][-1][0]
+    if len(sc) < 2 or rod not in ("art", "ust") or any(p[-1][0] != rod for p in sc):
+        return tresc
+    out = []
+    for e in tresc:
+        if e[0] is not None:
+            out.append(e)
+            continue
+        wz = (r"Art\.\s*" if sc[0][-1][0] == "art" else r"§\s*") + r"(?:" + "|".join(re.escape(p[-1][1]) for p in sc) + r")\s?\."
+        pos = [m.start() for m in re.finditer(r"(?:(?<=\s)|^)" + wz, e[2])]
+        if len(pos) < 2 or pos[0] != 0:
+            out.append(e)
+            continue
+        out += [(None, None, e[2][a:b].strip()) for a, b in zip(pos, pos[1:] + [len(e[2])])]
+    return out
 
 
 def grupy(elems: list[tuple], rodzaj: str):
@@ -241,26 +307,64 @@ def zlacz(a: str, b: str) -> str:
     return a + ("" if re.match(r"^[,;.:)]", b) else " ") + b
 
 
+WPROWADZENIE = re.compile(r"\s*(?:\bwe?\s+)?\bwprowadzeni\w+\s+do\s+wyliczenia\b")
+
+
 def przetworz_segment(seg: str, qs, scope, wezel, ctx: Ctx):
+    """Polecenie dotyczace wprowadzenia do wyliczenia (tekst jednostki przed podpunktami) albo zwykle polecenie."""
+    s0 = nrm(seg).rstrip(",;.:").strip()
+    s0 = re.sub(r"^(?:oraz|a|i)\s+", "", s0)
+    s0 = re.sub(r"^[-–]\s+", "", s0)
+    if not WPROWADZENIE.search(s0):
+        return _segment(seg, qs, scope, wezel, ctx)
+    s2 = nrm(WPROWADZENIE.sub(" ", s0, count=1))
+    m = re.match(r"^(?P<c>.*?)\s*otrzymuj\w+\s+brzmienie(?:\s+następując\w+)?$", s2)
+    if m:
+        if m["c"].strip():
+            toks, ost = tokeny(m["c"])
+            sc = sciezki(scope, toks) if toks and not ost else None
+        else:
+            sc = [scope]
+        if not sc or len(sc) != 1 or not sc[0]:
+            return "blad", "cel_nieczytelny"
+        elems = splaszcz(pozycje_cytatow(wezel))
+        if len(elems) != 1:
+            return "blad", "brak_cytatu" if not elems else "konstrukcja_nieobslugiwana"
+        rod, _, tekst = etykietuj(elems[0])
+        ctx.ops.append({"typ": "zastap_wprowadzenie", "cel": sc[0], "tekst": tekst, "zrodlo": wezel["id"]})
+        return "ok", None
+    n0 = len(ctx.ops)
+    st, v = _segment(s2, qs, scope, wezel, ctx)
+    if st == "ok" and all(o["typ"] in ("zamien_wyrazy", "skresl_wyrazy") for o in ctx.ops[n0:]):
+        for o in ctx.ops[n0:]:
+            o["wiersz"] = "pierwszy"
+        return st, v
+    del ctx.ops[n0:]
+    return "blad", "konstrukcja_nieobslugiwana"
+
+
+def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
     """-> ("scope", nowy_scope) | ("ok", None) | ("blad", powod)."""
     s = seg.strip().rstrip(",;.:").strip()
     s = re.sub(r"^(?:oraz|a|i)\s+", "", s)
+    s = re.sub(r"^[-–]\s+", "", s)  # tiret otwierajacy polecenie podpunktu
     if not s:
         return "scope", scope
     if NIEOBSL.search(s) and not s.startswith("uchyla"):
         return "blad", "konstrukcja_nieobslugiwana"
-    m = re.match(r"^(?P<c>.*?)\s*otrzymuj\w+\s+brzmienie$", s)
+    m = re.match(r"^(?P<c>.*?)\s*otrzymuj\w+\s+brzmienie(?:\s+następując\w+)?$", s)
     if m:
-        toks, ost = tokeny(m["c"])
-        sc = sciezki(scope, toks) if toks and not ost else None
-        if not sc or not sc[0]:
+        sc = sciezki_wiele(m["c"], scope)
+        if not sc:
             return "blad", "cel_nieczytelny"
-        tresc = [etykietuj(e) for e in splaszcz(pozycje_cytatow(wezel))]
+        tresc = splaszcz(pozycje_cytatow(wezel))
         if not tresc:
             return "blad", "brak_cytatu"
         if len(sc) == 1:
+            tresc = [etykietuj(e) for e in tresc]
             ctx.ops.append({"typ": "zastap_jednostke", "cel": sc[0], "tresc": tresc, "zrodlo": wezel["id"]})
             return "ok", None
+        tresc = [etykietuj(e) for e in rozbij_cytat(tresc, sc)]
         gr = grupy(tresc, sc[0][-1][0])
         if not gr or len(gr) != len(sc):
             return "blad", "wiele_celow_niezgodne_z_cytatem"
@@ -276,14 +380,20 @@ def przetworz_segment(seg: str, qs, scope, wezel, ctx: Ctx):
         ctx.ops.append({"typ": "zastap_jednostke", "cel": sc[0], "tresc": [etykietuj((None, None, qs[int(m["q"])]))],
                         "zrodlo": wezel["id"]})
         return "ok", None
-    m = re.match(r"^(?:(?P<c1>.*?)\s*(?P<k>uchyla|skreśla)\s+się|(?P<k2>uchyla|skreśla)\s+się\s+(?P<c2>.*))$", s)
+    m = re.match(r"^(?P<c1>.*?)\s*(?P<k>uchyla|skreśla)\s+się(?:\s+(?P<c2>.+))?$", s)
     if m and not re.search(r"wyraz|Q\d", s):
-        c = m["c1"] if m["c1"] is not None else m["c2"]
-        toks, ost = tokeny(c)
-        sc = sciezki(scope, toks) if toks and not ost else None
-        if not sc or not sc[0]:
+        c1, c2 = m["c1"].strip(), (m["c2"] or "").strip()
+        if c1 and c2:  # "w art. 79 uchyla się ust. 1": c1 ustawia zakres, c2 jest celem
+            toks, ost = tokeny(c1)
+            sc0 = sciezki(scope, toks) if toks and not ost else None
+            if not sc0 or len(sc0) != 1 or not sc0[0]:
+                return "blad", "cel_nieczytelny"
+            sc = sciezki_wiele(c2, sc0[0])
+        else:
+            sc = sciezki_wiele(c1 or c2, scope) if (c1 or c2) else None
+        if not sc:
             return "blad", "cel_nieczytelny"
-        typ = "uchyl" if (m["k"] or m["k2"]) == "uchyla" else "usun"
+        typ = "uchyl" if m["k"] == "uchyla" else "usun"
         for p in sc:
             ctx.ops.append({"typ": typ, "cel": p, "zrodlo": wezel["id"]})
         return "ok", None
@@ -300,8 +410,8 @@ def przetworz_segment(seg: str, qs, scope, wezel, ctx: Ctx):
         if m["reszta"]:
             return przetworz_segment(m["reszta"], qs, sc[0], wezel, ctx)
         return "ok", None
-    m = re.match(r"^(?P<c>.*?)\s*(?:na\s+końcu\s+)?(?P<z>kropk\w+|przecin\w+|średnik\w+)\s+zastępuj\w+\s+się\s+"
-                 r"(?P<do>kropk\w+|przecin\w+|średnik\w+)(?:\s+(?:oraz|i)\s+(?P<reszta>dodaje\s+się\s+.*))?$", s)
+    m = re.match(r"^(?P<c>.*?)\s*(?:na\s+końcu\s+)?(?P<z>kropk\w+|przecin\w+|średnik\w*)\s+zastępuj\w+\s+się\s+"
+                 r"(?P<do>kropk\w+|przecin\w+|średnik\w*)(?:\s+(?:oraz|i)\s+(?P<reszta>dodaje\s+się\s+.*))?$", s)
     if m and "po wyraz" not in s:
         toks, ost = tokeny(m["c"]) if m["c"].strip() else ([], "")
         sc = sciezki(scope, toks) if not ost else None
@@ -322,9 +432,11 @@ def przetworz_segment(seg: str, qs, scope, wezel, ctx: Ctx):
             return przetworz_segment(m["reszta"], qs, _scope_rodzenstwa(sc[0], m["reszta"]), wezel, ctx)
         return "ok", None
     m = re.match(r"^(?P<pre>.*?)\s*dodaje\s+się\s+(?:nowy\s+|nowe\s+|nową\s+)?"
-                 r"(?P<n>(?:art\.|ust\.|§|pkt|lit\.|tiret)\s*[^Q]*?)(?:\s+w\s+brzmieniu)?$", s)
+                 r"(?P<n>(?:art\.|ust\.|§|pkt|lit\.|tiret)\s*[^Q]*?)(?:\s+(?:w|o)\s+brzmieniu(?:\s+następując\w+)?)?$", s)
     if m:
         nowe, ost = tokeny(m["n"])
+        if nowe and len({t[1] for t in nowe}) == 1:  # "art. 2a i art. 2b"
+            nowe = [(nowe[0][0], nowe[0][1], [l for t in nowe for l in t[2]])]
         if ost or len(nowe) != 1:
             return "blad", "nowy_cel_nieczytelny"
         _, nazwa, labs = nowe[0]
@@ -351,6 +463,10 @@ def przetworz_segment(seg: str, qs, scope, wezel, ctx: Ctx):
     m = re.match(r"^(?P<c>.*?)\s*" + QUAL + WYR + r"\s+Q(?P<a>\d+)\s+zastępuj\w+\s+się\s+(?:" + WYR + r"\s+)?Q(?P<b>\d+)$", s)
     if m:
         return _wyrazy(m["c"], scope, ctx, wezel, "zamien_wyrazy", qs[int(m["a"])], qs[int(m["b"])])
+    m = re.match(r"^(?P<c>.*?)\s*po\s+" + WYR + r"\s+Q(?P<a>\d+)\s+skreśla\s+się\s+" + WYR + r"\s+Q(?P<b>\d+)$", s)
+    if m:  # "po wyrazie "a" skreśla się wyrazy "b"": ciag "a b" -> "a"
+        a, b = qs[int(m["a"])], qs[int(m["b"])]
+        return _wyrazy(m["c"], scope, ctx, wezel, "zamien_wyrazy", zlacz(a, b), a)
     m = re.match(r"^(?P<c>.*?)\s*(?:" + QUAL + WYR + r"\s+Q(?P<a>\d+)\s+skreśla\s+się|skreśla\s+się\s+" + WYR + r"\s+Q(?P<a2>\d+))$", s)
     if m:
         return _wyrazy(m["c"], scope, ctx, wezel, "skresl_wyrazy", qs[int(m["a"] or m["a2"])], None)
@@ -378,6 +494,8 @@ def _scope_rodzenstwa(cel: tuple, reszta: str) -> tuple:
 def przetworz_szkielet(wezel, low: str, qs, scope, ctx: Ctx, naglowek: bool = False):
     biez = scope
     ostatni_scope = None
+    if not low.strip():  # sam przypis dolny ("Zmiany tekstu jednolitego ... ogloszone w Dz. U."): nie jest poleceniem
+        return
     for seg in podziel(low):
         n0 = len(ctx.ops)
         st, v = przetworz_segment(seg, qs, biez, wezel, ctx)
