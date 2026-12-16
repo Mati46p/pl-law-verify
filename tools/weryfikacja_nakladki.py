@@ -1,7 +1,7 @@
 """Miernik poprawnosci silnika nakladki: starszy t.j. + nowele vs oficjalny nowszy t.j. (Refs #92, czesc #76 i #73).
 
 Uzycie: python tools/weryfikacja_nakladki.py [--akty DU/2006/546,...] [--limit N] [--wyjscie results/weryfikacja_nakladki.json]
-Dla kazdej ustawy z >=2 tekstami (tekst pierwotny, t.j. z data/html, najnowszy t.j. z data/html_tj; lokalnie zwykle
+Dla kazdej ustawy z >=2 tekstami (tekst pierwotny, t.j. z data/html, wszystkie t.j. z data/html_tj_hist (i najnowszy z data/html_tj); lokalnie zwykle
 tylko pierwotny + najnowszy t.j.) bierzemy kolejne pary (baza, t.j. oczekiwany), nakladamy nowele ogloszone miedzy nimi (porzadek Dz.U.; wejscie w zycie <= data ogloszenia TJ_b)
 i porownujemy z TJ_b na poziomie jednostek (art/ust/pkt/lit/tiret). Klasy jednostki: zgodna / rozna / brakujaca / nadmiarowa.
 Porownanie: normalizacja bialych znakow i typografii, bez adresow publikacyjnych i przypisow t.j. (N.norm_luzna).
@@ -99,6 +99,17 @@ def zrodla(akt: str, meta: dict, idx: dict) -> dict[str, Path]:
     h = DANE / "html_tj" / "{}_{}.html".format(*akt.split("/")[1:])
     if najn and h.is_file() and h.stat().st_size > 0 and najn not in wyn:
         wyn[najn] = h
+    wyn.update(zrodla_historia(akt))
+    return wyn
+
+
+def zrodla_historia(akt: str) -> dict[str, Path]:
+    """Wszystkie historyczne t.j. aktu z data/html_tj_hist/<rok>_<poz>/<rok_tj>_<poz_tj>.html (fetch_tj.py --historia, #95)."""
+    kat = DANE / "html_tj_hist" / "{}_{}".format(*akt.split("/")[1:])
+    wyn = {}
+    for f in sorted(kat.glob("*.html")) if kat.is_dir() else []:
+        if f.stat().st_size > 0 and re.fullmatch(r"\d+_\d+", f.stem):
+            wyn["DU/" + f.stem.replace("_", "/")] = f
     return wyn
 
 
