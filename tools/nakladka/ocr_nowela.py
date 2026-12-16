@@ -113,8 +113,8 @@ def wezly(wiersze: list[str]) -> list[dict]:
         else:
             baza = f"arti_{art}"
             if (m := USTEP_RE.match(w)):
-                uid, rod, et, tx = f"{baza}-para_{m[1]}", "para", m[1], m[2]
-                nast = (m[1], None, None, 0)
+                uid, rod, et, tx = f"{baza}-para_{m[2]}", "para", m[2], m[3]
+                nast = (m[2], None, None, 0)
                 rodzic = arts[-1]
             elif (m := PKT_RE.match(w)):
                 b = baza + (f"-para_{ust}" if ust else "")

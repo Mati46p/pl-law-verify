@@ -115,3 +115,21 @@ def test_wprowadzenie_bez_dzieci_nie_zgaduje():
     op = {"typ": "zastap_wprowadzenie", "cel": (("art", "1"), ("pkt", "1")), "tekst": "X:"}
     assert aplikator.zastosuj(T, op) == "wprowadzenie_nieobslugiwane"
     assert "Zwykły punkt." in T.tekst()
+
+
+def test_ustep_i_paragraf_kodeksu_maja_etykiete_w_sciezce():
+    """Regresja (#101): USTEP_RE ma 3 grupy (§, numer, tekst); klasyfikuj brala grupy 1-2 i ust mial etykiete None."""
+    T = Tekst("Art. 47.\n1. Pierwszy.\n2. Drugi.\n")
+    assert T.znajdz((("art", "47"), ("ust", "2"))) is not None
+    K = Tekst("Art. 47.\n§ 1. Pierwszy.\n§ 2. Drugi.\n")
+    assert K.znajdz((("art", "47"), ("ust", "2"))) is not None
+
+
+def test_naglowek_ustawy_z_samym_zakresem_i_poleceniami_w_podpunktach():
+    """Regresja (#101): "W ustawie z dnia ... w art. 4a:" nie ma czasownika, a polecenia sa w podpunktach."""
+    cel = {"data": "28 lipca 1983", "ogon": "o podatku od spadków i darowizn"}
+    w = wezel("W ustawie z dnia 28 lipca 1983 r. o podatku od spadków i darowizn (Dz. U. z 2004 r. Nr 142, poz. 1514, "
+              "z późn. zm.1)Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2004 r. Nr 146, poz. 1546.) w art. 4a:",
+              dzieci=[wezel("ust. 2 uchyla się;", uid="d")])
+    ops, nier = P.wyciagnij([w], cel)
+    assert nier == [] and ops[0]["typ"] == "uchyl" and ops[0]["cel"] == (("art", "4a"), ("ust", "2"))

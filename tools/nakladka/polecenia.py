@@ -32,12 +32,17 @@ PRZYPIS = re.compile(r"(?:(?<=\s)|^)\d{1,2}\)\s+(?:Niniejsz\w*\s|Zmiany\s+(?:tek
 ZMIANY_OGL = re.compile(r"^Zmian[ay]\s+(?:tekstu\s+jednolitego\s+)?wymienion\w+\s+\w+\s+zosta\w+\s+ogłoszon\w+\s+w\s+Dz\.")
 
 
+def bez_przypisu_w_adresie(t: str) -> str:
+    """Przypis doklejony do adresu publikacyjnego w cytowanej jednostce: "(Dz. U. ..., z pozn. zm.6)Zmiany tekstu ... poz. 492.)"."""
+    t = re.sub(r"(?<=zm\.)\d+\)\s*Zmiany[^()]*?\.(?=\))", "", t)
+    return re.sub(r"(?<=zm\.)\d+\)\s+\)", ")", t)
+
+
 def bez_przypisow(t: str) -> str:
     """Przypisy dolne (OCR/ELI dokleja je do tekstu jednostki): "... brzmienie: 1) Niniejsza ustawa ..." -> bez ogona.
     Zdanie "Zmiany tekstu jednolitego ... zostaly ogloszone w Dz. U. ..." na poczatku jest przypisem, a po nim moze isc tekst jednostki."""
     t = nrm(t)
-    t = re.sub(r"(?<=zm\.)\d+\)\s*Zmiany[^()]*?\.(?=\))", "", t)  # przypis w nawiasie adresu publikacyjnego
-    t = re.sub(r"(?<=zm\.)\d+\)\s+\)", ")", t)
+    t = bez_przypisu_w_adresie(t)  # przypis w nawiasie adresu publikacyjnego
     if ZMIANY_OGL.match(t):
         m = re.search(r"\.\s+(?=\d{1,2}\)\s)", t)
         t = t[m.end():] if m else ""
@@ -137,7 +142,7 @@ def splaszcz(pozycje: list) -> list[tuple]:
         if rod is None:
             out.append((None, None, n["tekst"]))
         else:
-            out.append((rod, n["etykieta"] if rod != "tir" else None, n["tekst"]))
+            out.append((rod, n["etykieta"] if rod != "tir" else None, bez_przypisu_w_adresie(n["tekst"])))
         for c in n["dzieci"]:
             wezel(c)
         for cyt in n["cytaty"]:
@@ -539,6 +544,11 @@ def znajdz_bloki(wezly: list[dict], cel: dict, ctx: Ctx) -> None:
                 for d in w["dzieci"]:
                     przetworz(d, (), ctx)
                 return
+            if w["dzieci"] and not CZASOWNIK.search(r):  # "W ustawie z dnia ... w art. 4a:" - sam zakres, polecenia w podpunktach
+                toks, ost = tokeny(r)
+                if toks and not ost:
+                    przetworz_szkielet(w, r, qs, (), ctx, naglowek=True)
+                    return
             if CZASOWNIK.search(r) and not re.match(r"^(?:do czasu|upoważnia|minister|rada ministrów)", r):
                 przetworz_szkielet(w, r, qs, (), ctx, naglowek=True)
                 return
