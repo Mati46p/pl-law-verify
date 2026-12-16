@@ -14,10 +14,12 @@ import json
 import pathlib
 import re
 import sys
+import tempfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import ext_refs  # noqa: E402
 import rodziny  # noqa: E402
+import zrodla_tekstu  # noqa: E402
 
 KORZEN = pathlib.Path(__file__).resolve().parent.parent
 LEAN_STATUS = {ext_refs.OBOWIAZUJACY: ".obowiazujacy", ext_refs.UCHYLONY: ".uchylony",
@@ -98,6 +100,18 @@ def przebuduj_szablon() -> int:
     return n
 
 
+def parsuj_z_ocr(p: pathlib.Path, dane: pathlib.Path, tmp: pathlib.Path) -> dict:
+    """Parsuje plik aktu; bez jednostek (pusty tekst, zaslepka ELI) zapasowo OCR skanu (jak build_all.py, #76)."""
+    w = ext_refs.parse_act.parsuj(str(p))
+    if not w["jednostki"]:
+        zap = zrodla_tekstu.tekst_z_ocr_zapasowy(dane, p.stem, tmp)
+        if zap:
+            w2 = ext_refs.parse_act.parsuj(str(zap))
+            if w2["jednostki"]:
+                return w2
+    return w
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dane")
@@ -114,17 +128,29 @@ def main() -> None:
     if a.samples:
         dane = str(KORZEN / "data")
     meta = ext_refs.Metadane(dane, a.na_dzien)
-    html = [] if a.samples else sorted((pathlib.Path(a.html) if a.html else meta.kat / "html").glob("*.html"))
+    tmp_obj = tempfile.TemporaryDirectory(prefix="pl-law-ext-")
+    tmp = pathlib.Path(tmp_obj.name)
+    if a.samples:
+        html = []
+    elif a.html:  # jawny katalog HTML: tylko on (jak dawniej), bez wyboru zrodel
+        html = sorted(pathlib.Path(a.html).glob("*.html"))
+    else:  # to samo zrodlo tekstu co build_all.py (tekst aktualny > html_tj > html), Refs #82
+        zrodla = zrodla_tekstu.zrodla_dla_ext(KORZEN, meta.kat, tmp)
+        zrodla.pop("2024_1061", None)  # Kodeks cywilny idzie z samples
+        html = [zrodla[k] for k in sorted(zrodla)]
     if a.istniejace:
         ist = {p.stem for p in (KORZEN / "PlLaw" / "ExtActs").glob("DU_*.lean")}
         html = [p for p in html if "DU_" + p.stem in ist]
     pliki = [KORZEN / "samples" / "2024_1061.html"] + html
     (KORZEN / "PlLaw" / "ExtActs").mkdir(parents=True, exist_ok=True)
-    usterki, razem = [], 0
+    usterki, razem, bez_jednostek = [], 0, []
     for p in pliki:
         rok, poz = p.stem.split("_")
         eli = f"DU/{rok}/{poz}"
-        w = ext_refs.parse_act.parsuj(str(p))
+        w = parsuj_z_ocr(p, meta.kat, tmp)
+        if not w["jednostki"]:  # jak build_all: akt bez jednostek nie dostaje modulu
+            bez_jednostek.append(eli)
+            continue
         odesl = ext_refs.z_wyniku(w, meta, eli)
         razem += len(odesl)
         tekst, zle = generuj(eli, odesl)
@@ -141,7 +167,7 @@ def main() -> None:
     out = KORZEN / "results" / (f"ext_faults_{a.na_dzien}.json" if a.na_dzien else "ext_faults.json")
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(usterki if not a.na_dzien else {"na_dzien": a.na_dzien, "usterki": usterki}, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
-    print("akty:", len(pliki), "odeslania zewn.:", razem, "usterki:", len(usterki))
+    print("akty:", len(pliki), "odeslania zewn.:", razem, "usterki:", len(usterki), "bez jednostek (pominiete):", len(bez_jednostek))
 
 
 if __name__ == "__main__":
