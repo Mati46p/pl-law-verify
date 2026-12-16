@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/464: Ustawa z dnia 19 lutego 2004 r. o zmianie ustawy - Prawo ochrony środowiska oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-02-19), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2004_464
 open PlLaw
 

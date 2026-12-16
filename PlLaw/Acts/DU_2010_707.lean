@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/707: Ustawa z dnia 29 kwietnia 2010 r. o nadaniu nowej nazwy Akademii Sztuk Pięknych w Poznaniu (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2010-07-07), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_707
 open PlLaw
 

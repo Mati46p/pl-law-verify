@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/277: Ustawa z dnia 15 stycznia 2015 r. o zmianie ustawy o organizmach genetycznie zmodyfikowanych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-01-15), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2015_277
 open PlLaw
 

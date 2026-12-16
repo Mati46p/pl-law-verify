@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1999/728: Ustawa z dnia 8 lipca 1999 r. o nadaniu Wyższej Szkole Pedagogicznej w Krakowie nazwy "Akademia Pedagogiczna im. Komisji Edukacji Narodowej w Krakowie". (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1999-10-01), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1999_728
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/12: Ustawa z dnia 19 listopada 2009 r. o zmianie ustawy o udzielaniu przez Skarb Państwa wsparcia instytucjom finansowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-11-19), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_12
 open PlLaw
 

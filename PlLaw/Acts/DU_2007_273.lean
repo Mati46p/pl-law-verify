@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/273: Ustawa z dnia 26 stycznia 2007 r. o zmianie ustawy o systemie informacji oświatowej oraz ustawy o systemie oświaty (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-01-26), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2007_273
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2023/403: Ustawa z dnia 26 stycznia 2023 r. o zmianie ustawy - Kodeks postępowania cywilnego oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-01-26), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2023_403
 open PlLaw
 

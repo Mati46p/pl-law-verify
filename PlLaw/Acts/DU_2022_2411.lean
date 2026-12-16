@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/2411: Ustawa z dnia 27 października 2022 r. o zmianie ustawy o biokomponentach i biopaliwach ciekłych oraz ustawy o systemie monitorowania i kontrolowania jakości paliw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-10-27), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2022_2411
 open PlLaw
 

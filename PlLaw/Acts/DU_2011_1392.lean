@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/1392: Ustawa z dnia 16 września 2011 r. o zmianie ustawy o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-09-16), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_1392
 open PlLaw
 

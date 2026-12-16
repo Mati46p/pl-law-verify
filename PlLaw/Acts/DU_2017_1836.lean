@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/1836: Ustawa z dnia 15 września 2017 r. zmieniająca ustawę o zmianie ustawy o ochronie zdrowia zwierząt oraz zwalczaniu chorób zakaźnych zwierząt (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-09-15), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2017_1836
 open PlLaw
 

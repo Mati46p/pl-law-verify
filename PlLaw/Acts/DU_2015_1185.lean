@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1185: Ustawa z dnia 12 czerwca 2015 r. o zmianie ustawy - Kodeks postępowania karnego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-06-12), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2015_1185
 open PlLaw
 

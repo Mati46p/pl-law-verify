@@ -7,51 +7,29 @@ open PlLaw
 
 /-- Status celu odesłania; cel spoza tabeli to `nieznany` (brak w danych). -/
 def status : String → Status
-  | "DU/1964/93" => .obowiazujacy
+  | "DU/1974/141" => .obowiazujacy
   | "DU/1982/210" => .obowiazujacy
+  | "DU/1990/19" => .uchylony
   | "DU/1994/369" => .uchylony
-  | "DU/1994/592" => .uchylony
-  | "DU/1995/18" => .uchylony
-  | "DU/1995/288" => .uchylony
-  | "DU/1995/654" => .obowiazujacy
-  | "DU/1995/704" => .obowiazujacy
-  | "DU/1996/110" => .obowiazujacy
-  | "DU/1996/189" => .obowiazujacy
-  | "DU/1996/32" => .obowiazujacy
-  | "DU/1996/475" => .obowiazujacy
-  | "DU/1996/496" => .obowiazujacy
-  | "DU/1997/183" => .obowiazujacy
-  | "DU/1997/484" => .obowiazujacy
-  | "DU/1997/511" => .obowiazujacy
-  | "DU/1997/723" => .obowiazujacy
-  | "DU/1997/769" => .obowiazujacy
-  | "DU/1997/770" => .obowiazujacy
-  | "DU/1997/938" => .obowiazujacy
+  | "DU/1994/591" => .obowiazujacy
   | "DU/1997/939" => .obowiazujacy
-  | "DU/1998/1063" => .uchylony
-  | "DU/1998/1118" => .obowiazujacy
-  | "DU/1999/399" => .obowiazujacy
-  | "DU/1999/636" => .obowiazujacy
-  | "DU/1999/874" => .obowiazujacy
-  | "DU/1999/95" => .uchylony
-  | "DU/2000/1027" => .obowiazujacy
   | "DU/2000/1037" => .obowiazujacy
-  | "DU/2000/1191" => .uchylony
-  | "DU/2000/1216" => .uchylony
-  | "DU/2000/131" => .uchylony
-  | "DU/2000/550" => .uchylony
-  | "DU/2000/648" => .obowiazujacy
-  | "DU/2000/693" => .obowiazujacy
-  | "DU/2000/718" => .obowiazujacy
-  | "DU/2000/958" => .obowiazujacy
-  | "DU/2000/992" => .uchylony
+  | "DU/2000/1252" => .obowiazujacy
+  | "DU/2003/844" => .obowiazujacy
+  | "DU/2006/1119" => .obowiazujacy
+  | "DU/2011/1175" => .obowiazujacy
+  | "DU/2015/1513" => .obowiazujacy
+  | "DU/2016/996" => .obowiazujacy
+  | "DU/2017/1089" => .obowiazujacy
+  | "DU/2025/1191" => .obowiazujacy
+  | "DU/2026/331" => .obowiazujacy
   | _ => .nieznany
 
 /-- Odesłania zewnętrzne bez usterki (`src` = numer jednostki w kolejności tekstu). -/
-def okRefs : List ExtRef := [⟨5, "DU/1997/939"⟩, ⟨5, "DU/1998/1118"⟩, ⟨5, "DU/1999/399"⟩, ⟨5, "DU/2000/1027"⟩, ⟨5, "DU/2000/1037"⟩, ⟨7, "DU/1995/654"⟩, ⟨7, "DU/1996/32"⟩, ⟨7, "DU/1996/110"⟩, ⟨7, "DU/1996/189"⟩, ⟨7, "DU/1997/183"⟩, ⟨7, "DU/1997/723"⟩, ⟨7, "DU/1997/769"⟩, ⟨7, "DU/1999/399"⟩, ⟨7, "DU/1999/636"⟩, ⟨7, "DU/1999/874"⟩, ⟨7, "DU/1999/1151"⟩, ⟨7, "DU/1982/210"⟩, ⟨51, "DU/1996/475"⟩, ⟨51, "DU/2000/1037"⟩, ⟨117, "DU/2000/958"⟩, ⟨130, "DU/1997/938"⟩, ⟨130, "DU/2000/648"⟩, ⟨130, "DU/2000/718"⟩, ⟨131, "DU/1997/939"⟩, ⟨131, "DU/1998/1118"⟩, ⟨131, "DU/1999/399"⟩, ⟨131, "DU/2000/1027"⟩, ⟨131, "DU/2000/1037"⟩, ⟨139, "DU/1995/704"⟩, ⟨139, "DU/1996/496"⟩, ⟨139, "DU/1997/770"⟩, ⟨139, "DU/1997/939"⟩, ⟨161, "DU/1964/93"⟩, ⟨186, "DU/1997/484"⟩, ⟨186, "DU/1997/511"⟩, ⟨186, "DU/2000/693"⟩, ⟨186, "DU/2000/958"⟩, ⟨192, "DU/1995/704"⟩, ⟨192, "DU/1996/496"⟩, ⟨192, "DU/1997/770"⟩, ⟨192, "DU/1997/939"⟩]
+def okRefs : List ExtRef := [⟨7, "DU/1997/939"⟩, ⟨7, "DU/1982/210"⟩, ⟨12, "DU/1974/141"⟩, ⟨38, "DU/1994/591"⟩, ⟨60, "DU/2011/1175"⟩, ⟨84, "DU/2015/1513"⟩, ⟨108, "DU/2017/1089"⟩, ⟨163, "DU/2016/996"⟩, ⟨191, "DU/2000/1037"⟩, ⟨220, "DU/2016/996"⟩, ⟨241, "DU/2016/996"⟩, ⟨287, "DU/2006/1119"⟩, ⟨374, "DU/2016/996"⟩, ⟨399, "DU/2026/331"⟩, ⟨402, "DU/2000/1252"⟩, ⟨403, "DU/2003/844"⟩, ⟨408, "DU/2025/1191"⟩, ⟨416, "DU/2015/1513"⟩]
 
 /-- Odesłania do aktów uchylonych albo nieistniejących. -/
-def faults : List ExtRef := [⟨5, "DU/1998/1063"⟩, ⟨5, "DU/1999/95"⟩, ⟨5, "DU/2000/1191"⟩, ⟨5, "DU/2000/1216"⟩, ⟨7, "DU/1995/288"⟩, ⟨51, "DU/1994/592"⟩, ⟨51, "DU/2000/992"⟩, ⟨117, "DU/2000/131"⟩, ⟨117, "DU/1995/18"⟩, ⟨130, "DU/1998/1063"⟩, ⟨131, "DU/1998/1063"⟩, ⟨131, "DU/1999/95"⟩, ⟨131, "DU/2000/1191"⟩, ⟨131, "DU/2000/1216"⟩, ⟨139, "DU/1994/369"⟩, ⟨186, "DU/2000/550"⟩, ⟨192, "DU/1994/369"⟩]
+def faults : List ExtRef := [⟨10, "DU/1994/369"⟩, ⟨11, "DU/1990/19"⟩, ⟨331, "DU/1994/369"⟩, ⟨397, "DU/1994/369"⟩]
 
 /-- Jedno sprawdzenie jądra (`extCheck`, PlLaw/Ext.lean): odesłania z `okRefs` są w porządku, każde z `faults` jest usterką. -/
 theorem ext_valid : extCheck status okRefs faults = true := by decide +kernel

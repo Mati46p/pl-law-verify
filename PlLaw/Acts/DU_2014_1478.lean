@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/1478: Ustawa z dnia 21 października 2014 r. zmieniająca ustawę o zmianie ustawy o podatku dochodowym od osób prawnych, ustawy o podatku dochodowym od osób fizycznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-10-21), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2014_1478
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/228: Ustawa z dnia 12 grudnia 2013 r. o zmianie ustawy - Prawo łowieckie (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-12-12), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2014_228
 open PlLaw
 

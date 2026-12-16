@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/1716: Ustawa z dnia 19 lipca 2019 r. o zmianie ustawy o portach i przystaniach morskich oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-07-19), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2019_1716
 open PlLaw
 

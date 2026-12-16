@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/1169: Ustawa z dnia 5 sierpnia 2025 r. o ustalaniu wysokości emerytur z Funduszu Ubezpieczeń Społecznych ustalonych w czerwcu w latach 2009-2019 oraz rent rodzinnych po ubezpieczonych, którym ustalono emerytury w czerwcu w latach 2009-2019 (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-08-05), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2025_1169
 open PlLaw
 

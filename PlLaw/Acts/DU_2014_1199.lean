@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/1199: Ustawa z dnia 26 czerwca 2014 r. o zmianie ustawy o Policji oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-06-26), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2014_1199
 open PlLaw
 

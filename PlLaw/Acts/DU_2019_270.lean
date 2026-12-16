@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/270: Ustawa z dnia 31 stycznia 2019 r. o zmianie ustawy o gospodarce nieruchomościami oraz ustawy o przekształceniu prawa użytkowania wieczystego gruntów zabudowanych na cele mieszkaniowe w prawo własności tych gruntów (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-01-31), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2019_270
 open PlLaw
 

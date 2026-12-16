@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1996/41: Ustawa z dnia 1 grudnia 1995 r. zmieniająca ustawę o zmianie ustawy o samorządzie terytorialnym. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1995-12-01), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1996_41
 open PlLaw
 

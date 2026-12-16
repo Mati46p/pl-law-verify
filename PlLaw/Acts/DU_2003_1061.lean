@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/1061: Ustawa z dnia 13 czerwca 2003 r. o zmianie ustawy - Kodeks karny oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-06-13), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2003_1061
 open PlLaw
 

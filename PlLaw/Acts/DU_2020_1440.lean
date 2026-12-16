@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2020/1440: Ustawa z dnia 24 lipca 2020 r. o zmianie ustawy o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014-2020 oraz ustawy o krajowym systemie ewidencji producentów, ewidencji gospodarstw rolnych oraz ewidencji wniosków o przyznanie płatności (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-07-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2020_1440
 open PlLaw
 

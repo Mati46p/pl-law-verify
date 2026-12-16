@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/1113: Ustawa z dnia 5 września 2008 r. o zmianie ustawy o zastawie rejestrowym i rejestrze zastawów oraz o zmianie innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-09-05), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2008_1113
 open PlLaw
 

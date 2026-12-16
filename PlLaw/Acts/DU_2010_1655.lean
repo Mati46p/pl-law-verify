@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/1655: Ustawa z dnia 25 listopada 2010 r. o zmianie ustawy - Kodeks pracy (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-11-25), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_1655
 open PlLaw
 

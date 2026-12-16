@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/914: Ustawa z dnia 11 lipca 2013 r. zmieniająca ustawę o zmianie ustawy o transporcie drogowym oraz ustawy o czasie pracy kierowców (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-07-11), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2013_914
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/1273: Ustawa z dnia 4 września 2026 r. o zmianie ustawy o samorządzie gminnym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-09-04), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2026_1273
 open PlLaw
 

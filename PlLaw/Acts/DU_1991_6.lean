@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1991/6: Ustawa z dnia 20 grudnia 1990 r. o zmianie ustawy o przedsiębiorstwach państwowych oraz o zmianie niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1990-12-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1991_6
 open PlLaw
 

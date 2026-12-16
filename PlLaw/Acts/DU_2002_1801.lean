@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/1801: Ustawa z dnia 13 listopada 2002 r. o zmianie ustawy - Przepisy wprowadzające Kodeks postępowania karnego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-11-13), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2002_1801
 open PlLaw
 

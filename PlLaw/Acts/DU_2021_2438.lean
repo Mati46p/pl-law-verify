@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/2438: Ustawa z dnia 2 grudnia 2021 r. o zmianie ustawy o zwalczaniu dopingu w sporcie (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-12-02), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2021_2438
 open PlLaw
 

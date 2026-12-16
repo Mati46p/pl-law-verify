@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/1176: Ustawa z dnia 16 lipca 2009 r. o zmianie ustawy o Bankowym Funduszu Gwarancyjnym oraz ustawy - Prawo bankowe (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-07-16), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2009_1176
 open PlLaw
 

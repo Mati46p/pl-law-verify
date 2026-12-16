@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2020/1486: Ustawa z dnia 14 sierpnia 2020 r. o zmianie ustawy o statystyce publicznej, ustawy o powszechnym spisie rolnym w 2020 r. oraz ustawy o narodowym spisie powszechnym ludności i mieszkań w 2021 r. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-08-14), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2020_1486
 open PlLaw
 

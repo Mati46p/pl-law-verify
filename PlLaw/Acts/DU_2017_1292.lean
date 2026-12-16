@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/1292: Ustawa z dnia 22 czerwca 2017 r. o zmianie niektórych ustaw w związku z realizacją programu "Za życiem" (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-06-22), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2017_1292
 open PlLaw
 

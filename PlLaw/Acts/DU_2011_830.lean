@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/830: Ustawa z dnia 10 czerwca 2011 r. o zmianie ustawy - Prawo o adwokaturze, ustawy o radcach prawnych oraz ustawy - Prawo o notariacie (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-06-10), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_830
 open PlLaw
 

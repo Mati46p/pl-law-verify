@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1947/266: Ustawa z dnia 2 lipca 1947 r. o upamiętnieniu męczeństwa Narodu Polskiego i innych Narodów na Majdanku. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1947-08-08), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1947_266
 open PlLaw
 

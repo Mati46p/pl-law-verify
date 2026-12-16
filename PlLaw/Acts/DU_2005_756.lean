@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/756: Ustawa z dnia 21 kwietnia 2005 r. o zmianie ustawy o podatku od towarów i usług oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-04-21), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2005_756
 open PlLaw
 

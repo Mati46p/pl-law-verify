@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/1689: Ustawa z dnia 15 grudnia 2011 r. o zmianie ustawy o ewidencji ludności (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-12-15), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_1689
 open PlLaw
 

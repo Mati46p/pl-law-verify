@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2024/653: Ustawa z dnia 20 marca 2024 r. o zmianie ustawy - Kodeks cywilny, ustawy o kredycie konsumenckim oraz ustawy o konsumenckiej pożyczce lombardowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-03-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2024_653
 open PlLaw
 

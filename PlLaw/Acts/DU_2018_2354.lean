@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/2354: Ustawa z dnia 9 listopada 2018 r. o zmianie ustawy o Krajowej Administracji Skarbowej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-11-09), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2018_2354
 open PlLaw
 

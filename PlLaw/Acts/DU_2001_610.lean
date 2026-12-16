@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/610: Ustawa z dnia 27 kwietnia 2001 r. o zmianie ustawy o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi, ustawy o radiofonii i telewizji oraz ustawy o opłacie skarbowej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-04-27), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2001_610
 open PlLaw
 

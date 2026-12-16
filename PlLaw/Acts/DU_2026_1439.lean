@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/1439: Ustawa z dnia 18 września 2026 r. o ratyfikacji Międzynarodowej konwencji z Hongkongu o bezpiecznym i ekologicznie racjonalnym recyklingu statków, sporządzonej w Hongkongu dnia 15 maja 2009 r. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (ocr_uklad, wersja 2026-09-18), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2026_1439
 open PlLaw
 

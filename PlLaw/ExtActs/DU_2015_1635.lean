@@ -10,16 +10,13 @@ def status : String → Status
   | "DU/1964/296" => .obowiazujacy
   | "DU/1997/679" => .obowiazujacy
   | "DU/2005/1417" => .uchylony
-  | "DU/2006/1584" => .uchylony
-  | "DU/2013/1150" => .uchylony
-  | "DU/2014/101" => .uchylony
   | _ => .nieznany
 
 /-- Odesłania zewnętrzne bez usterki (`src` = numer jednostki w kolejności tekstu). -/
 def okRefs : List ExtRef := [⟨39, "DU/1964/296"⟩, ⟨43, "DU/1997/679"⟩]
 
 /-- Odesłania do aktów uchylonych albo nieistniejących. -/
-def faults : List ExtRef := [⟨0, "DU/2013/1150"⟩, ⟨0, "DU/2005/1417"⟩, ⟨39, "DU/2014/101"⟩, ⟨43, "DU/2006/1584"⟩]
+def faults : List ExtRef := [⟨0, "DU/2005/1417"⟩]
 
 /-- Jedno sprawdzenie jądra (`extCheck`, PlLaw/Ext.lean): odesłania z `okRefs` są w porządku, każde z `faults` jest usterką. -/
 theorem ext_valid : extCheck status okRefs faults = true := by decide +kernel

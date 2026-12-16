@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/847: Ustawa z dnia 17 marca 2021 r. o zmianie ustawy - Prawo lotnicze (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-03-17), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2021_847
 open PlLaw
 

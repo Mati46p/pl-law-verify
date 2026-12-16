@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/2698: Ustawa z dnia 1 grudnia 2022 r. o zaniechaniu ścigania za niektóre czyny związane z organizacją wyborów Prezydenta Rzeczypospolitej Polskiej, zarządzonych na dzień 10 maja 2020 r. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2022-12-22), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2022_2698
 open PlLaw
 

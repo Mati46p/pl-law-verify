@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1991/462: Ustawa z dnia 19 października 1991 r. o zmianie ustawy o kolejach i ustawy - Prawo przewozowe. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1991-10-19), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1991_462
 open PlLaw
 

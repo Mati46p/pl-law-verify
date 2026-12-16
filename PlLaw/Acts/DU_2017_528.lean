@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/528: Ustawa z dnia 9 marca 2017 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz ustawy - Kodeks karny skarbowy (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-03-09), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2017_528
 open PlLaw
 

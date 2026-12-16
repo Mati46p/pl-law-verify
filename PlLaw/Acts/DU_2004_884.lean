@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/884: Ustawa z dnia 20 kwietnia 2004 r. o zmianie ustawy - Prawo o ruchu drogowym oraz o zmianie ustawy o podatkach i opłatach lokalnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-04-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2004_884
 open PlLaw
 

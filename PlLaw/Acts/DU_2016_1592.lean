@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/1592: Ustawa z dnia 14 września 2016 r. o zmianie ustawy o funkcjonowaniu górnictwa węgla kamiennego oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-09-14), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2016_1592
 open PlLaw
 

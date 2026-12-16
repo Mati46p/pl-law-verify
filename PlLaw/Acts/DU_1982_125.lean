@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1982/125: Ustawa z dnia 26 maja 1982 r. o zmianie niektórych przepisów prawa karnego i prawa o wykroczeniach. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1982-05-26), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1982_125
 open PlLaw
 

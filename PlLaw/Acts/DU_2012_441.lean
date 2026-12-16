@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/441: Ustawa z dnia 30 marca 2012 r. o zmianie ustawy o przygotowaniu finałowego turnieju Mistrzostw Europy w Piłce Nożnej UEFA EURO 2012 (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-03-30), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2012_441
 open PlLaw
 

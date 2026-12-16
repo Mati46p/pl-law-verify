@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/693: Ustawa z dnia 7 czerwca 2000 r. o zmianie ustawy o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-06-07), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2000_693
 open PlLaw
 

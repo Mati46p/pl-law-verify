@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/430: Ustawa z dnia 7 marca 2007 r. o zmianie ustawy o przekazaniu środków finansowych świadczeniodawcom na wzrost wynagrodzeń (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-03-07), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2007_430
 open PlLaw
 

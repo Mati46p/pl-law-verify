@@ -11,22 +11,15 @@ def status : String → Status
   | "DU/1997/934" => .obowiazujacy
   | "DU/1997/939" => .obowiazujacy
   | "DU/1998/1118" => .obowiazujacy
-  | "DU/1998/25" => .uchylony
   | "DU/1998/887" => .obowiazujacy
-  | "DU/2002/665" => .uchylony
   | "DU/2004/1207" => .obowiazujacy
-  | "DU/2004/1667" => .uchylony
-  | "DU/2004/353" => .uchylony
-  | "DU/2005/1202" => .obowiazujacy
-  | "DU/2006/1119" => .obowiazujacy
-  | "DU/2007/74" => .uchylony
   | _ => .nieznany
 
 /-- Odesłania zewnętrzne bez usterki (`src` = numer jednostki w kolejności tekstu). -/
-def okRefs : List ExtRef := [⟨3, "DU/1997/939"⟩, ⟨4, "DU/1998/887"⟩, ⟨6, "DU/1991/24"⟩, ⟨7, "DU/2004/1207"⟩, ⟨7, "DU/2005/1202"⟩, ⟨7, "DU/2006/1119"⟩, ⟨9, "DU/1991/24"⟩, ⟨11, "DU/1998/887"⟩, ⟨12, "DU/2004/1207"⟩, ⟨44, "DU/1998/887"⟩, ⟨48, "DU/1998/887"⟩, ⟨51, "DU/1998/1118"⟩, ⟨52, "DU/1998/1118"⟩, ⟨58, "DU/1998/1118"⟩, ⟨66, "DU/1998/1118"⟩, ⟨81, "DU/1998/1118"⟩, ⟨96, "DU/1998/1118"⟩, ⟨101, "DU/1991/24"⟩, ⟨102, "DU/1998/1118"⟩, ⟨119, "DU/1998/1118"⟩, ⟨121, "DU/2004/1207"⟩, ⟨124, "DU/1991/24"⟩, ⟨125, "DU/1997/934"⟩, ⟨126, "DU/1998/1118"⟩, ⟨127, "DU/2004/1207"⟩]
+def okRefs : List ExtRef := [⟨2, "DU/1997/939"⟩, ⟨3, "DU/1998/887"⟩, ⟨4, "DU/1998/887"⟩, ⟨6, "DU/1991/24"⟩, ⟨9, "DU/1991/24"⟩, ⟨11, "DU/1998/887"⟩, ⟨12, "DU/2004/1207"⟩, ⟨44, "DU/1998/887"⟩, ⟨49, "DU/1998/887"⟩, ⟨52, "DU/1998/1118"⟩, ⟨53, "DU/1998/1118"⟩, ⟨62, "DU/1998/1118"⟩, ⟨68, "DU/1998/1118"⟩, ⟨84, "DU/1998/1118"⟩, ⟨99, "DU/1998/1118"⟩, ⟨104, "DU/1991/24"⟩, ⟨105, "DU/1998/1118"⟩, ⟨122, "DU/1998/1118"⟩, ⟨124, "DU/2004/1207"⟩, ⟨127, "DU/1991/24"⟩, ⟨128, "DU/1997/934"⟩, ⟨129, "DU/1998/1118"⟩, ⟨130, "DU/2004/1207"⟩]
 
 /-- Odesłania do aktów uchylonych albo nieistniejących. -/
-def faults : List ExtRef := [⟨3, "DU/2002/665"⟩, ⟨4, "DU/2007/74"⟩, ⟨6, "DU/1998/25"⟩, ⟨48, "DU/2004/353"⟩, ⟨125, "DU/2004/1667"⟩]
+def faults : List ExtRef := []
 
 /-- Jedno sprawdzenie jądra (`extCheck`, PlLaw/Ext.lean): odesłania z `okRefs` są w porządku, każde z `faults` jest usterką. -/
 theorem ext_valid : extCheck status okRefs faults = true := by decide +kernel

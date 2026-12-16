@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/202: Ustawa z dnia 3 lutego 2011 r. o zmianie ustawy - Kodeks karny wykonawczy oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-02-03), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_202
 open PlLaw
 

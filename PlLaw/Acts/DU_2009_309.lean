@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/309: Ustawa z dnia 12 lutego 2009 r. o zmianie ustawy o finansowym wsparciu tworzenia lokali socjalnych, mieszkań chronionych, noclegowni i domów dla bezdomnych oraz ustawy o niektórych formach popierania budownictwa mieszkaniowego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-02-12), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2009_309
 open PlLaw
 

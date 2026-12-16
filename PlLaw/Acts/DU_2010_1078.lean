@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/1078: Ustawa z dnia 6 sierpnia 2010 r. o zmianie ustawy - Prawo zamówień publicznych oraz ustawy - przepisy wprowadzające ustawę o finansach publicznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-08-06), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_1078
 open PlLaw
 

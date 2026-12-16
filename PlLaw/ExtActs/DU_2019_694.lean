@@ -12,33 +12,15 @@ def status : String → Status
   | "DU/2004/1546" => .obowiazujacy
   | "DU/2005/565" => .obowiazujacy
   | "DU/2015/1712" => .obowiazujacy
-  | "DU/2017/1858" => .uchylony
-  | "DU/2017/570" => .uchylony
   | "DU/2017/648" => .obowiazujacy
-  | "DU/2018/1000" => .obowiazujacy
-  | "DU/2018/1355" => .uchylony
   | "DU/2018/1499" => .obowiazujacy
-  | "DU/2018/1544" => .obowiazujacy
-  | "DU/2018/1669" => .obowiazujacy
-  | "DU/2018/1958" => .uchylony
-  | "DU/2018/2192" => .obowiazujacy
-  | "DU/2018/2193" => .obowiazujacy
-  | "DU/2018/2215" => .obowiazujacy
-  | "DU/2018/2227" => .obowiazujacy
-  | "DU/2018/2243" => .obowiazujacy
-  | "DU/2018/2244" => .obowiazujacy
-  | "DU/2018/2354" => .obowiazujacy
-  | "DU/2018/800" => .uchylony
-  | "DU/2019/534" => .obowiazujacy
-  | "DU/2019/60" => .obowiazujacy
-  | "DU/2019/648" => .uchylony
   | _ => .nieznany
 
 /-- Odesłania zewnętrzne bez usterki (`src` = numer jednostki w kolejności tekstu). -/
-def okRefs : List ExtRef := [⟨0, "DU/2017/648"⟩, ⟨36, "DU/1997/926"⟩, ⟨45, "DU/2018/2192"⟩, ⟨45, "DU/2018/2193"⟩, ⟨45, "DU/2018/2227"⟩, ⟨45, "DU/2018/2354"⟩, ⟨45, "DU/1999/930"⟩, ⟨48, "DU/2015/1712"⟩, ⟨51, "DU/2018/1499"⟩, ⟨74, "DU/2018/2215"⟩, ⟨74, "DU/2018/2243"⟩, ⟨74, "DU/2018/2244"⟩, ⟨74, "DU/2004/1546"⟩, ⟨78, "DU/2018/1000"⟩, ⟨78, "DU/2018/1544"⟩, ⟨78, "DU/2018/1669"⟩, ⟨78, "DU/2019/60"⟩, ⟨78, "DU/2019/534"⟩, ⟨78, "DU/2005/565"⟩]
+def okRefs : List ExtRef := [⟨0, "DU/2017/648"⟩, ⟨46, "DU/1997/926"⟩, ⟨55, "DU/1999/930"⟩, ⟨58, "DU/2015/1712"⟩, ⟨61, "DU/2018/1499"⟩, ⟨85, "DU/2004/1546"⟩, ⟨89, "DU/2005/565"⟩]
 
 /-- Odesłania do aktów uchylonych albo nieistniejących. -/
-def faults : List ExtRef := [⟨0, "DU/2019/648"⟩, ⟨36, "DU/2018/800"⟩, ⟨45, "DU/2018/1958"⟩, ⟨48, "DU/2017/1858"⟩, ⟨74, "DU/2018/1355"⟩, ⟨78, "DU/2017/570"⟩]
+def faults : List ExtRef := []
 
 /-- Jedno sprawdzenie jądra (`extCheck`, PlLaw/Ext.lean): odesłania z `okRefs` są w porządku, każde z `faults` jest usterką. -/
 theorem ext_valid : extCheck status okRefs faults = true := by decide +kernel

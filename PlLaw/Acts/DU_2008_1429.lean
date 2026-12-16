@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/1429: Ustawa z dnia 23 października 2008 r. zmieniająca ustawę o zmianie ustawy o dochodach jednostek samorządu terytorialnego oraz ustawy o uprawnieniach do ulgowych przejazdów środkami publicznego transportu zbiorowego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-10-23), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2008_1429
 open PlLaw
 

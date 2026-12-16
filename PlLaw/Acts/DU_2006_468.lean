@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/468: Ustawa z dnia 17 lutego 2006 r. o zmianie ustawy o ustanowieniu programu wieloletniego "Wyposażenie Sił Zbrojnych Rzeczypospolitej Polskiej w samoloty wielozadaniowe" i zapewnieniu warunków jego realizacji (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-02-17), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2006_468
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/1380: Ustawa z dnia 24 lipca 2003 r. o zmianie ustawy - Kodeks karny wykonawczy oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-07-24), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2003_1380
 open PlLaw
 

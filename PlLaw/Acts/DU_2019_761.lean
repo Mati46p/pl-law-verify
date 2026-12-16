@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/761: Ustawa z dnia 25 kwietnia 2019 r. o zmianie ustawy o systemie oświaty i ustawy - Prawo oświatowe (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-04-25), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2019_761
 open PlLaw
 

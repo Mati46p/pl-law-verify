@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/34: Ustawa z dnia 30 grudnia 2015 r. o zmianie ustawy o służbie cywilnej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-12-30), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2016_34
 open PlLaw
 

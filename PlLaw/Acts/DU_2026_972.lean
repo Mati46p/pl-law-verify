@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/972: Ustawa z dnia 19 czerwca 2026 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz ustawy o działalności leczniczej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-06-19), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2026_972
 open PlLaw
 

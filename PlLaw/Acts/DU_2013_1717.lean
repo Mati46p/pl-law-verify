@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/1717: Ustawa z dnia 6 grudnia 2013 r. o zmianie niektórych ustaw w związku z określeniem zasad wypłaty emerytur ze środków zgromadzonych w otwartych funduszach emerytalnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-12-06), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2013_1717
 open PlLaw
 

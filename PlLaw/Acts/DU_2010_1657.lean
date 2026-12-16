@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/1657: Ustawa z dnia 3 grudnia 2010 r. o zmianie ustawy - Prawo ochrony środowiska oraz ustawy o systemie zarządzania emisjami gazów cieplarnianych i innych substancji (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-12-03), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_1657
 open PlLaw
 

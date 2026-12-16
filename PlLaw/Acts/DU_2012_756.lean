@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/756: Ustawa z dnia 11 maja 2012 r. o zmianie ustawy - Przepisy wprowadzające ustawy reformujące system nauki (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-05-11), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2012_756
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/968: Ustawa z dnia 20 czerwca 2001 r. o zmianie ustawy o świadczeniu pieniężnym i uprawnieniach przysługujących żołnierzom zastępczej służby wojskowej przymusowo zatrudnianym w kopalniach węgla, kamieniołomach i zakładach wydobywania rud uranu oraz ustawy o podatku dochodowym od osób fizycznych i ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-06-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2001_968
 open PlLaw
 

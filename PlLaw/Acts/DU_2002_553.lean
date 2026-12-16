@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/553: Ustawa z dnia 14 marca 2002 r. z dnia 14 marca 2002 r. o uchyleniu ustawy o Radiofonicznym Ośrodku Nadawczym w Konstantynowie. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2002-06-06), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2002_553
 open PlLaw
 

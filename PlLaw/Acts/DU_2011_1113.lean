@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/1113: Ustawa z dnia 28 lipca 2011 r. o zmianie ustawy o Funduszu Kolejowym oraz ustawy o transporcie kolejowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-07-28), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_1113
 open PlLaw
 

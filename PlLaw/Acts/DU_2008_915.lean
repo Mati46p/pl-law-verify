@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/915: Ustawa z dnia 10 lipca 2008 r. o zmianie ustawy o podatku akcyzowym oraz ustawy o wyrobie i rozlewie wyrobów winiarskich, obrocie tymi wyrobami i organizacji rynku wina (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-07-10), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2008_915
 open PlLaw
 

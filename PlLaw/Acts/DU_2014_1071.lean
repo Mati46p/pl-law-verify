@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/1071: Ustawa z dnia 11 lipca 2014 r. o zmianie ustawy o Krajowej Szkole Sądownictwa i Prokuratury oraz ustawy - Prawo o ustroju sądów powszechnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-07-11), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2014_1071
 open PlLaw
 

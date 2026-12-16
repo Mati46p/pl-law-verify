@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/1149: Ustawa z dnia 30 sierpnia 2013 r. o zmianie ustawy - Ordynacja podatkowa, ustawy - Kodeks karny skarbowy oraz ustawy - Prawo celne (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-08-30), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2013_1149
 open PlLaw
 

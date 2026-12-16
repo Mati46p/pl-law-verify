@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1989/443: Ustawa z dnia 28 grudnia 1989 r. o zmianie niektórych ustaw regulujących zasady opodatkowania. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1989-12-28), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1989_443
 open PlLaw
 

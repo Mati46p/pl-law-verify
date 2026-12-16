@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/139: Ustawa z dnia 12 grudnia 2012 r. o zmianie ustawy o systemie zarządzania emisjami gazów cieplarnianych i innych substancji oraz ustawy - Prawo ochrony środowiska (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-12-12), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2013_139
 open PlLaw
 

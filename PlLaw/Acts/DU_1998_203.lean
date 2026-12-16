@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1998/203: Ustawa z dnia 6 lutego 1998 r. o uznaniu stopni naukowych, dyplomów i tytułów zawodowych nadanych przez Polski Uniwersytet na Obczyźnie. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1998-03-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1998_203
 open PlLaw
 

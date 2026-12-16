@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1992/78: Ustawa z dnia 14 lutego 1992 r. o zmianie ustawy - Prawo bankowe i niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1992-02-14), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1992_78
 open PlLaw
 

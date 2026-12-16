@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2023/595: Ustawa z dnia 9 marca 2023 r. o zmianie ustawy o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-03-09), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2023_595
 open PlLaw
 

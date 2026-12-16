@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/2077: Ustawa z dnia 4 października 2018 r. o zmianie ustawy - Kodeks wykroczeń oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-10-04), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2018_2077
 open PlLaw
 

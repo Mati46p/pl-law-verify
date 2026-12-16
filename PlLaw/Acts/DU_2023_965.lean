@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2023/965: Ustawa z dnia 9 maja 2023 r. o zmianie ustawy o zwrocie podatku akcyzowego zawartego w cenie oleju napędowego wykorzystywanego do produkcji rolnej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-05-09), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2023_965
 open PlLaw
 

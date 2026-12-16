@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/2433: Ustawa z dnia 4 listopada 2022 r. o zmianie ustawy o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014-2020 oraz ustawy o podatku dochodowym od osób fizycznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-11-04), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2022_2433
 open PlLaw
 

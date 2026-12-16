@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/409: Ustawa z dnia 25 marca 2011 r. o zmianie ustawy - Prawo o postępowaniu przed sądami administracyjnymi oraz ustawy o zmianie ustawy - Kodeks postępowania administracyjnego oraz ustawy - Prawo o postępowaniu przed sądami administracyjnymi (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-03-25), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_409
 open PlLaw
 

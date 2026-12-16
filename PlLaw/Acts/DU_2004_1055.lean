@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/1055: Ustawa z dnia 20 kwietnia 2004 r. o zmianie ustawy - Ordynacja wyborcza do rad gmin, rad powiatów i sejmików województw oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-04-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2004_1055
 open PlLaw
 

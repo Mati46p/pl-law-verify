@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/1541: Ustawa z dnia 17 października 2025 r. o zmianie ustawy o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy oraz ustawy o podatku od towarów i usług (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-10-17), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2025_1541
 open PlLaw
 

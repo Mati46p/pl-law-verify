@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/358: Ustawa z dnia 31 marca 2000 r. o zmianie ustawy o radiofonii i telewizji i ustawy o języku polskim. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-03-31), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2000_358
 open PlLaw
 

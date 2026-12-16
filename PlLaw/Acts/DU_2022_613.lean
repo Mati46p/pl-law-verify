@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/613: Ustawa z dnia 11 marca 2022 r. o zmianie ustawy o obrocie z zagranicą towarami, technologiami i usługami o znaczeniu strategicznym dla bezpieczeństwa państwa, a także dla utrzymania międzynarodowego pokoju i bezpieczeństwa oraz ustawy o Agencji Mienia Wojskowego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-03-11), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2022_613
 open PlLaw
 

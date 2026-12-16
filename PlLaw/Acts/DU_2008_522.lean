@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/522: Ustawa z dnia 28 marca 2008 r. o zmianie ustawy o zakładowym funduszu świadczeń socjalnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-03-28), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2008_522
 open PlLaw
 

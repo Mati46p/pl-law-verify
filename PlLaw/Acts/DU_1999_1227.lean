@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1999/1227: Ustawa z dnia 3 grudnia 1999 r. zmieniająca ustawę o zmianie ustawy o ewidencji ludności i dowodach osobistych oraz ustawy o działalności gospodarczej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1999-12-03), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1999_1227
 open PlLaw
 

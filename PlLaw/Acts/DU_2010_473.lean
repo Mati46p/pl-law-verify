@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/473: Ustawa z dnia 18 marca 2010 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-03-18), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_473
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/775: Ustawa z dnia 15 maja 2026 r. o zmianie ustawy o podatku od spadków i darowizn (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-05-15), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2026_775
 open PlLaw
 

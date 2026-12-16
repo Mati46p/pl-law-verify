@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/2254: Ustawa z dnia 7 października 2022 r. o zmianie ustawy o jakości handlowej artykułów rolno-spożywczych oraz ustawy o ochronie roślin przed agrofagami (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-10-07), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2022_2254
 open PlLaw
 

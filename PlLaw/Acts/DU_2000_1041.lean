@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/1041: Ustawa z dnia 13 października 2000 r. o zmianie ustawy o dochodach jednostek samorządu terytorialnego w latach 1999 i 2000 oraz niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-10-13), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2000_1041
 open PlLaw
 

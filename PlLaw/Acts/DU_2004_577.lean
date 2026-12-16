@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/577: Ustawa z dnia 5 marca 2004 r. o zmianie ustawy o przeciwdziałaniu wprowadzaniu do obrotu finansowego wartości majątkowych pochodzących z nielegalnych lub nieujawnionych źródeł oraz o przeciwdziałaniu finansowaniu terroryzmu oraz o zmianie niektórych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-03-05), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2004_577
 open PlLaw
 

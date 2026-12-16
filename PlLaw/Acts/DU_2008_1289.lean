@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/1289: Ustawa z dnia 24 października 2008 r. o zmianie ustawy o komercjalizacji, prywatyzacji przedsiębiorstwa państwowego "Polskie Koleje Państwowe" oraz ustawy o transporcie kolejowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-10-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2008_1289
 open PlLaw
 

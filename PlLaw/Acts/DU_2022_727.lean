@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/727: Ustawa z dnia 24 lutego 2022 r. o zmianie ustawy o dozorze technicznym oraz ustawy o transporcie kolejowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-02-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2022_727
 open PlLaw
 

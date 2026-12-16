@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1996/464: Ustawa z dnia 4 lipca 1996 r. o nadaniu Akademii Rolniczej w Poznaniu nazwy "Akademia Rolnicza im. Augusta Cieszkowskiego" w Poznaniu. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1996-09-30), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1996_464
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/1128: Ustawa z dnia 12 kwietnia 2018 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-04-12), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2018_1128
 open PlLaw
 

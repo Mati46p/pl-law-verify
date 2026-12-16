@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/1460: Ustawa z dnia 29 lipca 2005 r. o zmianie ustawy o lasach oraz ustawy o swobodzie działalności gospodarczej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-07-29), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2005_1460
 open PlLaw
 

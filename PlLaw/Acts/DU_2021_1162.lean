@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/1162: Ustawa z dnia 24 czerwca 2021 r. o zmianie niektórych ustaw związanych ze świadczeniami na rzecz rodziny (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-06-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2021_1162
 open PlLaw
 

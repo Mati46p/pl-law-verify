@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2023/825: Ustawa z dnia 14 kwietnia 2023 r. o zmianie ustawy o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi, ustawy o obligacjach, ustawy o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-04-14), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2023_825
 open PlLaw
 

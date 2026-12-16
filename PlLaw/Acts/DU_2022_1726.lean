@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/1726: Ustawa z dnia 22 lipca 2022 r. o zmianie niektórych ustaw w celu przeciwdziałania przestępczości środowiskowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-07-22), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2022_1726
 open PlLaw
 

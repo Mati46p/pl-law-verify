@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1990/318: Ustawa z dnia 13 lipca 1990 r. o zmianie ustawy - Kodeks postępowania cywilnego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1990-07-13), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1990_318
 open PlLaw
 

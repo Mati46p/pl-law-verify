@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/1346: Ustawa z dnia 24 października 2008 r. o zmianie ustawy o jakości handlowej artykułów rolno-spożywczych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-10-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2008_1346
 open PlLaw
 

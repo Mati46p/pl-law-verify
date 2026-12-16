@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/1318: Ustawa z dnia 15 grudnia 2000 r. zmieniająca ustawę o zmianie ustawy - Kodeks karny wykonawczy. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-12-15), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2000_1318
 open PlLaw
 

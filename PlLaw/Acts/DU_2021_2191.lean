@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/2191: Ustawa z dnia 17 listopada 2021 r. o zmianie ustawy o ochronie granicy państwowej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-11-17), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2021_2191
 open PlLaw
 
@@ -12,7 +14,7 @@ def act : Act where
   title := "Ustawa z dnia 17 listopada 2021 r. o zmianie ustawy o ochronie granicy państwowej oraz niektórych innych ustaw"
   addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 2", "art. 2 pkt 1", "art. 2 pkt 2", "art. 2 pkt 3", "art. 2 pkt 4", "art. 2 pkt 5", "art. 2 pkt 6", "art. 2 pkt 6 lit. a", "art. 2 pkt 6 lit. b", "art. 3", "art. 4", "art. 5", "art. 6", "art. 7", "art. 7 pkt 1", "art. 7 pkt 2", "art. 8"]
   units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .art⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .pkt⟩, ⟨9, .pkt⟩, ⟨10, .lit⟩, ⟨11, .lit⟩, ⟨12, .art⟩, ⟨13, .art⟩, ⟨14, .art⟩, ⟨15, .art⟩, ⟨16, .art⟩, ⟨17, .pkt⟩, ⟨18, .pkt⟩, ⟨19, .art⟩]
-  refs := [⟨17, 3⟩, ⟨18, 3⟩, ⟨16, 7⟩]
+  refs := [⟨17, 3⟩, ⟨18, 3⟩, ⟨18, 7⟩]
   repealed := []
   artNums := [1, 2, 3, 4, 5, 6, 7, 8]
   gaps := []

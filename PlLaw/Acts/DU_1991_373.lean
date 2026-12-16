@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1991/373: Ustawa z dnia 30 sierpnia 1991 r. o waloryzacji udziałów członkowskich w spółdzielniach i zmianie niektórych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1991-08-30), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1991_373
 open PlLaw
 

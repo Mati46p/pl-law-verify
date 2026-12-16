@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/1029: Ustawa z dnia 13 lipca 2006 r. o zmianie ustawy o podatku od towarów i usług (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-07-13), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2006_1029
 open PlLaw
 

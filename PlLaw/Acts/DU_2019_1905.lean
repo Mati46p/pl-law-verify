@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/1905: Ustawa z dnia 11 września 2019 r. o zmianie ustawy - Prawo farmaceutyczne oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-09-11), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2019_1905
 open PlLaw
 

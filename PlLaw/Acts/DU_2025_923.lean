@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/923: Ustawa z dnia 24 czerwca 2025 r. o zmianie ustawy o obrocie instrumentami finansowymi (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-06-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2025_923
 open PlLaw
 

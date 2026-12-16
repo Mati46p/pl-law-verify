@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/1436: Ustawa z dnia 12 września 2025 r. o zmianie ustawy o samorządzie gminnym oraz ustawy o funduszu sołeckim (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-09-12), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2025_1436
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/1440: Ustawa z dnia 4 września 2026 r. o zmianie ustawy - Kodeks spółek handlowych oraz ustawy o zmianie ustawy - Kodeks spółek handlowych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (ocr_uklad, wersja 2026-09-04), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2026_1440
 open PlLaw
 

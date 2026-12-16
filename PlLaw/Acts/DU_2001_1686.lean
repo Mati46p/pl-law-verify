@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1686: Ustawa z dnia 29 listopada 2001 r. zmieniająca ustawę o zmianie ustawy - Kodeks karny wykonawczy. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-11-29), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2001_1686
 open PlLaw
 

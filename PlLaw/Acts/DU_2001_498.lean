@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/498: Ustawa z dnia 11 kwietnia 2001 r. o zmianie ustawy o Straży Granicznej oraz o zmianie niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-04-11), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2001_498
 open PlLaw
 

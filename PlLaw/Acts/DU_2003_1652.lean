@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/1652: Ustawa z dnia 29 sierpnia 2003 r. o zmianie ustawy o systemie oceny zgodności oraz o zmianie niektórych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-08-29), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2003_1652
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/782: Ustawa z dnia 28 sierpnia 1997 r. o zmianie ustawy - Prawo o ustroju sądów powszechnych oraz niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1997-08-28), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1997_782
 open PlLaw
 

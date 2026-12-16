@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/1839: Ustawa z dnia 19 września 2003 r. o zmianie ustawy o dopłatach do oprocentowania niektórych kredytów bankowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-09-19), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2003_1839
 open PlLaw
 

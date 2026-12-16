@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/25: Ustawa z dnia 2 grudnia 2021 r. o zmianie ustawy - Prawo zamówień publicznych oraz ustawy o niektórych umowach zawieranych w związku z realizacją zamówień o podstawowym znaczeniu dla bezpieczeństwa państwa (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-12-02), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2022_25
 open PlLaw
 

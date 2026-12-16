@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1984/190: Ustawa z dnia 21 lipca 1984 r. o utworzeniu Uniwersytetu Szczecińskiego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1984-07-23), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1984_190
 open PlLaw
 

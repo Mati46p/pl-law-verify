@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1957/137: Ustawa z dnia 29 maja 1957 r. o uregulowaniu spraw własności niektórych nieruchomości nierolniczych na Ziemiach Odzyskanych i na terenie b. W. M. Gdańska. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1957_137
 open PlLaw
 

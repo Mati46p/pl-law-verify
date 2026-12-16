@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/359: Ustawa z dnia 5 marca 2010 r. zmieniająca ustawę o zmianie ustawy o zawodach lekarza i lekarza dentysty oraz ustawę - Prawo o szkolnictwie wyższym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-03-05), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_359
 open PlLaw
 

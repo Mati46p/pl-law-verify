@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/674: Ustawa z dnia 6 maja 2010 r. o przywróceniu terminu do wypłaty świadczeń pracowniczych z Funduszu Gwarantowanych Świadczeń Pracowniczych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2010-07-01), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_674
 open PlLaw
 

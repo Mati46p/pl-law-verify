@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/336: Ustawa z dnia 23 stycznia 2009 r. o zmianie ustawy o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-01-23), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2009_336
 open PlLaw
 

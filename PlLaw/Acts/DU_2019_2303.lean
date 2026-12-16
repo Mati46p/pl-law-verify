@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/2303: Ustawa z dnia 16 października 2019 r. o zmianie ustawy o zapobieganiu zanieczyszczaniu morza przez statki oraz ustawy o bezpieczeństwie morskim (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-10-16), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2019_2303
 open PlLaw
 

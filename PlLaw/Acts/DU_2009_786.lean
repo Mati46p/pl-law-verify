@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/786: Ustawa z dnia 23 kwietnia 2009 r. o zmianie ustawy o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Biura Ochrony Rządu, Państwowej Straży Pożarnej i Służby Więziennej oraz ich rodzin (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-04-23), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2009_786
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/1398: Ustawa z dnia 18 września 2026 r. o zmianie ustawy o podatku akcyzowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (ocr_uklad, wersja 2026-09-18), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2026_1398
 open PlLaw
 

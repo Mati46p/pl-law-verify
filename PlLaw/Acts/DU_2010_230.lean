@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/230: Ustawa z dnia 12 lutego 2010 r. o zmianie ustawy o informatyzacji działalności podmiotów realizujących zadania publiczne oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-02-12), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_230
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1998/486: Ustawa z dnia 7 maja 1998 r. o zmianie ustawy o zakładowym funduszu świadczeń socjalnych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1998-05-07), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1998_486
 open PlLaw
 

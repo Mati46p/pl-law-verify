@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/1457: Ustawa z dnia 29 sierpnia 2014 r. o zmianie ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-08-29), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2014_1457
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/1724: Ustawa z dnia 7 lipca 2022 r. zmieniająca ustawę o zmianie ustawy o radiofonii i telewizji (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-07-07), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2022_1724
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2020/2113: Ustawa z dnia 28 października 2020 r. o zmianie ustawy o zmianie niektórych ustaw w związku z przeciwdziałaniem sytuacjom kryzysowym związanym z wystąpieniem COVID-19 (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-10-28), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2020_2113
 open PlLaw
 

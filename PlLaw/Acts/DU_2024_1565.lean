@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2024/1565: Ustawa z dnia 13 września 2024 r. o zmianie ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych oraz ustawy o działalności ubezpieczeniowej i reasekuracyjnej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-09-13), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2024_1565
 open PlLaw
 

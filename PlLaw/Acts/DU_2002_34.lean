@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/34: Ustawa z dnia 21 grudnia 2001 o zmianie ustawy o uprawnieniach do bezpłatnych i ulgowych przejazdów środkami publicznego transportu zbiorowego oraz o zmianie innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-12-21), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2002_34
 open PlLaw
 

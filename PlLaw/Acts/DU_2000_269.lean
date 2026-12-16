@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/269: Ustawa z dnia 2 marca 2000 r. o zmianie ustawy - Kodeks celny oraz ustawy - Kodeks postępowania cywilnego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-03-02), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2000_269
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/892: Ustawa z dnia 13 lipca 2012 r. o zmianie ustawy o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi oraz ustawy o Państwowej Inspekcji Sanitarnej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-07-13), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2012_892
 open PlLaw
 

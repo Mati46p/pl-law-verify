@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/1472: Ustawa z dnia 22 września 2006 r. o zmianie ustawy o społeczno-zawodowych organizacjach rolników, ustawy o związkach zawodowych rolników indywidualnych oraz ustawy o izbach rolniczych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-09-22), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2006_1472
 open PlLaw
 

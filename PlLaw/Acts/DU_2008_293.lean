@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/293: Ustawa z dnia 29 lutego 2008 r. o zmianie ustawy o lekarzu sądowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-02-29), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2008_293
 open PlLaw
 

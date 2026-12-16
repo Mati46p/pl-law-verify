@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/1193: Ustawa z dnia 14 września 2012 r. o zmianie ustawy o kredycie konsumenckim oraz ustawy o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-09-14), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2012_1193
 open PlLaw
 

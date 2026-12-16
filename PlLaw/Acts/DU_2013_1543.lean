@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/1543: Ustawa z dnia 8 listopada 2013 r. o zmianie ustawy o drogach publicznych oraz ustawy o autostradach płatnych oraz o Krajowym Funduszu Drogowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-11-08), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2013_1543
 open PlLaw
 

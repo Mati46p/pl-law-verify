@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1998/1060: Ustawa z dnia 17 grudnia 1998 r. o zmianie ustawy o samorządzie województwa oraz ustawy - Ordynacja wyborcza do rad gmin, rad powiatów i sejmików województw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1998-12-17), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1998_1060
 open PlLaw
 

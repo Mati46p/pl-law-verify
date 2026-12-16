@@ -1,15 +1,16 @@
 {
  "podsumowanie": {
-  "ustawy_w_mocy": 3686,
-  "aktualne": 3257,
+  "ustawy_w_mocy": 3691,
+  "aktualne": 3262,
   "nieaktualne": 429,
   "nieaktualne_wg_przyczyny": {
    "nakladka_czesciowa": 429
   },
   "zrodlo_wybrane": {
-   "lawcodex": 3453,
+   "html_tj": 396,
    "lexifina": 189,
-   "ocr_uklad": 44
+   "lawcodex": 3057,
+   "ocr_uklad": 49
   },
   "nakladka": {
    "akty_z_nakladka_potrzebna": 566,
@@ -41,13 +42,14 @@
  "akty": [
   {
    "akt": "DU/1920/178",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2017-11-22",
    "ostatnia_nowela": "2027-12-31",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2017-11-22",
     "lawcodex": "2017-11-22",
     "lexifina": "2017-01-01"
    },
@@ -112,12 +114,13 @@
   },
   {
    "akt": "DU/1933/311",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2018-11-21",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2018-11-21",
     "lawcodex": "2018-11-21",
     "lexifina": "2018-03-01"
    },
@@ -164,12 +167,13 @@
   },
   {
    "akt": "DU/1936/282",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-12-21",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-12-21",
     "lawcodex": "2021-12-21",
     "lexifina": "2021-09-24"
    },
@@ -177,12 +181,13 @@
   },
   {
    "akt": "DU/1936/283",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2016-03-25",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2016-03-25",
     "lawcodex": "2016-03-25",
     "lexifina": "2016-01-01"
    },
@@ -375,13 +380,14 @@
   },
   {
    "akt": "DU/1950/336",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-07-07",
    "ostatnia_nowela": "2027-01-01",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2022-07-07",
     "lawcodex": "2022-07-07",
     "lexifina": "2022-05-26"
    },
@@ -542,13 +548,14 @@
   },
   {
    "akt": "DU/1958/71",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "1989-10-20",
    "ostatnia_nowela": "1992-01-01",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "1989-10-20",
     "lawcodex": "1989-10-20",
     "lexifina": "1989-06-01"
    },
@@ -584,12 +591,13 @@
   },
   {
    "akt": "DU/1960/67",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-07-23",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-07-23",
     "lawcodex": "2024-07-23",
     "lexifina": "2022-02-10"
    },
@@ -621,12 +629,13 @@
   },
   {
    "akt": "DU/1961/320",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-01-09",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-01-09",
     "lawcodex": "2020-01-09",
     "lexifina": "2019-05-04"
    },
@@ -711,12 +720,13 @@
   },
   {
    "akt": "DU/1964/276",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-01-17",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-01-17",
     "lawcodex": "2019-01-17",
     "lexifina": "2018-04-30"
    },
@@ -848,12 +858,13 @@
   },
   {
    "akt": "DU/1973/152",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-01-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-01-11",
     "lawcodex": "2023-01-11",
     "lexifina": "2022-04-23"
    },
@@ -930,12 +941,13 @@
   },
   {
    "akt": "DU/1977/163",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2018-12-07",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2018-12-07",
     "lawcodex": "2018-12-07",
     "lexifina": "2018-04-30"
    },
@@ -943,12 +955,13 @@
   },
   {
    "akt": "DU/1978/130",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-12-14",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-12-14",
     "lawcodex": "2022-12-14",
     "lexifina": "2022-04-23"
    },
@@ -968,13 +981,14 @@
   },
   {
    "akt": "DU/1981/58",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "1996-07-12",
    "ostatnia_nowela": "2014-01-19",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "1996-07-12",
     "lawcodex": "1996-07-12",
     "lexifina": "1995-09-08"
    },
@@ -986,12 +1000,13 @@
   },
   {
    "akt": "DU/1981/101",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-03-10",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-03-10",
     "lawcodex": "2023-03-10",
     "lexifina": "2023-02-26"
    },
@@ -999,12 +1014,13 @@
   },
   {
    "akt": "DU/1981/122",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-01-27",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-01-27",
     "lawcodex": "2023-01-27",
     "lexifina": "2022-10-02"
    },
@@ -1012,12 +1028,13 @@
   },
   {
    "akt": "DU/1981/123",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2015-09-17",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2015-09-17",
     "lawcodex": "2015-09-17",
     "lexifina": "2006-05-25"
    },
@@ -1042,12 +1059,13 @@
   },
   {
    "akt": "DU/1982/80",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-05-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-05-11",
     "lawcodex": "2023-05-11",
     "lexifina": "2023-03-15"
    },
@@ -1072,13 +1090,14 @@
   },
   {
    "akt": "DU/1982/84",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-03-23",
    "ostatnia_nowela": "2024-01-26",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2022-03-23",
     "lawcodex": "2022-03-23",
     "lexifina": "2021-11-26"
    },
@@ -1090,13 +1109,14 @@
   },
   {
    "akt": "DU/1982/124",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-10-11",
    "ostatnia_nowela": "2026-10-17",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-10-11",
     "lawcodex": "2024-10-11",
     "lexifina": "2024-03-14"
    },
@@ -1125,13 +1145,14 @@
   },
   {
    "akt": "DU/1982/145",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-03-21",
    "ostatnia_nowela": "2026-10-01",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-03-21",
     "lawcodex": "2024-03-21",
     "lexifina": "2024-03-14"
    },
@@ -1196,13 +1217,14 @@
   },
   {
    "akt": "DU/1982/230",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-09-04",
    "ostatnia_nowela": "2027-01-01",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-09-04",
     "lawcodex": "2023-09-04",
     "lexifina": "2023-06-22"
    },
@@ -1231,13 +1253,14 @@
   },
   {
    "akt": "DU/1983/163",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2015-04-13",
    "ostatnia_nowela": "2018-05-02",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2015-04-13",
     "lawcodex": "2015-04-13",
     "lexifina": "2011-01-02"
    },
@@ -1325,12 +1348,13 @@
   },
   {
    "akt": "DU/1984/24",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2018-09-14",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2018-09-14",
     "lawcodex": "2018-09-14",
     "lexifina": "2018-08-31"
    },
@@ -1350,13 +1374,14 @@
   },
   {
    "akt": "DU/1984/97",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-01-11",
    "ostatnia_nowela": "2026-03-27",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-01-11",
     "lawcodex": "2023-01-11",
     "lexifina": "2023-01-01"
    },
@@ -1421,13 +1446,14 @@
   },
   {
    "akt": "DU/1984/272",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-08-19",
    "ostatnia_nowela": "2026-07-31",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-08-19",
     "lawcodex": "2024-08-19",
     "lexifina": "2023-09-28"
    },
@@ -1451,13 +1477,14 @@
   },
   {
    "akt": "DU/1985/49",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-03-11",
    "ostatnia_nowela": "2026-05-21",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-03-11",
     "lawcodex": "2024-03-11",
     "lexifina": "2023-09-24"
    },
@@ -1520,13 +1547,14 @@
   },
   {
    "akt": "DU/1985/91",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-03-23",
    "ostatnia_nowela": "2026-03-18",
    "czy_aktualny": true,
    "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2022-03-23",
     "lawcodex": "2022-03-23",
     "lexifina": "2021-12-18"
    },
@@ -1641,12 +1669,13 @@
   },
   {
    "akt": "DU/1987/123",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-08-19",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-08-19",
     "lawcodex": "2024-08-19",
     "lexifina": "2023-04-26"
    },
@@ -1734,12 +1763,13 @@
   },
   {
    "akt": "DU/1989/10",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-06-23",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-06-23",
     "lawcodex": "2022-06-23",
     "lexifina": "2022-04-23"
    },
@@ -1795,13 +1825,14 @@
   },
   {
    "akt": "DU/1989/104",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-11-18",
    "ostatnia_nowela": "2028-09-30",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2020-11-18",
     "lawcodex": "2020-11-18",
     "lexifina": "2020-06-24"
    },
@@ -1813,12 +1844,13 @@
   },
   {
    "akt": "DU/1989/106",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-06-14",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-06-14",
     "lawcodex": "2024-06-14",
     "lexifina": "2024-01-01"
    },
@@ -1838,12 +1870,13 @@
   },
   {
    "akt": "DU/1989/154",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-08-02",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-08-02",
     "lawcodex": "2023-08-02",
     "lexifina": "2022-09-01"
    },
@@ -1851,12 +1884,13 @@
   },
   {
    "akt": "DU/1989/155",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-01-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-01-11",
     "lawcodex": "2023-01-11",
     "lexifina": "2022-09-01"
    },
@@ -2003,12 +2037,13 @@
   },
   {
    "akt": "DU/1989/195",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-03-15",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-03-15",
     "lawcodex": "2019-03-15",
     "lexifina": "2018-04-30"
    },
@@ -2604,13 +2639,14 @@
   },
   {
    "akt": "DU/1991/17",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "1996-10-23",
    "ostatnia_nowela": "2009-10-21",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "1996-10-23",
     "lawcodex": "1996-10-23",
     "lexifina": "1996-08-04"
    },
@@ -2674,13 +2710,14 @@
   },
   {
    "akt": "DU/1991/75",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-09-05",
    "ostatnia_nowela": "2027-01-01",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2022-09-05",
     "lawcodex": "2022-09-05",
     "lexifina": "2022-04-23"
    },
@@ -2733,12 +2770,13 @@
   },
   {
    "akt": "DU/1991/149",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-03-21",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-03-21",
     "lawcodex": "2024-03-21",
     "lexifina": "2023-09-28"
    },
@@ -2834,13 +2872,14 @@
   },
   {
    "akt": "DU/1991/266",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-08-17",
    "ostatnia_nowela": "2026-05-27",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-08-17",
     "lawcodex": "2023-08-17",
     "lexifina": "2018-10-01"
    },
@@ -2864,12 +2903,13 @@
   },
   {
    "akt": "DU/1991/287",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-02-09",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-02-09",
     "lawcodex": "2023-02-09",
     "lexifina": "2022-09-01"
    },
@@ -2901,13 +2941,14 @@
   },
   {
    "akt": "DU/1991/335",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-03-11",
    "ostatnia_nowela": "2026-12-22",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-03-11",
     "lawcodex": "2024-03-11",
     "lexifina": "2023-09-27"
    },
@@ -3291,13 +3332,14 @@
   },
   {
    "akt": "DU/1992/254",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-03-11",
    "ostatnia_nowela": "2028-01-01",
    "czy_aktualny": true,
    "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-03-11",
     "lawcodex": "2024-03-11",
     "lexifina": "2023-08-25"
    },
@@ -3333,12 +3375,13 @@
   },
   {
    "akt": "DU/1992/450",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-09-04",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-09-04",
     "lawcodex": "2023-09-04",
     "lexifina": "2023-08-12"
    },
@@ -3375,13 +3418,14 @@
   },
   {
    "akt": "DU/1993/34",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-08-05",
    "ostatnia_nowela": "2026-11-06",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2022-08-05",
     "lawcodex": "2022-08-05",
     "lexifina": "2022-04-21"
    },
@@ -3417,12 +3461,13 @@
   },
   {
    "akt": "DU/1993/78",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-07-07",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-07-07",
     "lawcodex": "2022-07-07",
     "lexifina": "2021-11-30"
    },
@@ -3430,12 +3475,13 @@
   },
   {
    "akt": "DU/1993/82",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2018-07-05",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2018-07-05",
     "lawcodex": "2018-07-05",
     "lexifina": "2017-09-01"
    },
@@ -3502,12 +3548,13 @@
   },
   {
    "akt": "DU/1993/200",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-06-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-06-11",
     "lawcodex": "2019-06-11",
     "lexifina": "2018-10-01"
    },
@@ -3704,13 +3751,14 @@
   },
   {
    "akt": "DU/1994/163",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-02-26",
    "ostatnia_nowela": "2028-01-01",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-02-26",
     "lawcodex": "2024-02-26",
     "lexifina": "2023-08-11"
    },
@@ -3758,36 +3806,39 @@
   },
   {
    "akt": "DU/1994/323",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-02-09",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-02-09",
     "lawcodex": "2023-02-09"
    },
    "baza": "DU/2023/509"
   },
   {
    "akt": "DU/1994/324",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2015-03-18",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2015-03-18",
     "lawcodex": "2015-03-18"
    },
    "baza": "DU/2015/483"
   },
   {
    "akt": "DU/1994/363",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-08-01",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-08-01",
     "lawcodex": "2024-08-01",
     "lexifina": "2023-09-24"
    },
@@ -3916,12 +3967,13 @@
   },
   {
    "akt": "DU/1994/473",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-11-24",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-11-24",
     "lawcodex": "2022-11-24",
     "lexifina": "2022-09-02"
    },
@@ -3929,13 +3981,14 @@
   },
   {
    "akt": "DU/1994/535",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-06-14",
    "ostatnia_nowela": "2028-05-19",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-06-14",
     "lawcodex": "2024-06-14",
     "lexifina": "2024-01-01"
    },
@@ -3947,12 +4000,13 @@
   },
   {
    "akt": "DU/1994/537",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-09-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-09-16",
     "lawcodex": "2021-09-16",
     "lexifina": "2021-05-30"
    },
@@ -3971,12 +4025,13 @@
   },
   {
    "akt": "DU/1994/567",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2014-09-04",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2014-09-04",
     "lawcodex": "2014-09-04",
     "lexifina": "2013-01-01"
    },
@@ -4001,12 +4056,13 @@
   },
   {
    "akt": "DU/1994/593",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2018-03-01",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2018-03-01",
     "lawcodex": "2018-03-01",
     "lexifina": "2017-06-01"
    },
@@ -4014,13 +4070,14 @@
   },
   {
    "akt": "DU/1994/600",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-07-07",
    "ostatnia_nowela": "2026-01-01",
    "czy_aktualny": true,
    "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-07-07",
     "lawcodex": "2023-07-07",
     "lexifina": "2023-05-13"
    },
@@ -4060,13 +4117,14 @@
   },
   {
    "akt": "DU/1995/59",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-03-10",
    "ostatnia_nowela": "2027-01-01",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2022-03-10",
     "lawcodex": "2022-03-10",
     "lexifina": "2021-10-05"
    },
@@ -4078,12 +4136,13 @@
   },
   {
    "akt": "DU/1995/60",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2013-02-20",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2013-02-20",
     "lawcodex": "2013-02-20",
     "lexifina": "2004-05-31"
    },
@@ -4108,13 +4167,14 @@
   },
   {
    "akt": "DU/1995/78",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-01-16",
    "ostatnia_nowela": "2027-01-01",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-01-16",
     "lawcodex": "2024-01-16",
     "lexifina": "2023-09-24"
    },
@@ -4138,12 +4198,13 @@
   },
   {
    "akt": "DU/1995/121",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2017-09-28",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2017-09-28",
     "lawcodex": "2017-09-28"
    },
    "baza": "DU/2017/1881"
@@ -4162,12 +4223,13 @@
   },
   {
    "akt": "DU/1995/243",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-11-27",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-11-27",
     "lawcodex": "2024-11-27"
    },
    "baza": "DU/2024/1786"
@@ -4215,12 +4277,13 @@
   },
   {
    "akt": "DU/1995/433",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-08-19",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-08-19",
     "lawcodex": "2024-08-19",
     "lexifina": "2023-09-29"
    },
@@ -4303,48 +4366,52 @@
   },
   {
    "akt": "DU/1995/479",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-12-02",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-12-02",
     "lawcodex": "2022-12-02"
    },
    "baza": "DU/2023/85"
   },
   {
    "akt": "DU/1995/480",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-08-02",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-08-02",
     "lawcodex": "2023-08-02"
    },
    "baza": "DU/2023/1874"
   },
   {
    "akt": "DU/1995/481",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-11-24",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-11-24",
     "lawcodex": "2022-11-24"
    },
    "baza": "DU/2022/2616"
   },
   {
    "akt": "DU/1995/482",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-11-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-11-16",
     "lawcodex": "2022-11-16"
    },
    "baza": "DU/2023/51"
@@ -4541,12 +4608,13 @@
   },
   {
    "akt": "DU/1996/3",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-12-02",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-12-02",
     "lawcodex": "2021-12-02",
     "lexifina": "2021-09-11"
    },
@@ -4554,12 +4622,13 @@
   },
   {
    "akt": "DU/1996/32",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-11-27",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-11-27",
     "lawcodex": "2024-11-27"
    },
    "baza": "DU/2024/1774"
@@ -4730,12 +4799,13 @@
   },
   {
    "akt": "DU/1996/356",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-01-13",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-01-13",
     "lawcodex": "2022-01-13",
     "lexifina": "2021-11-01"
    },
@@ -4760,12 +4830,13 @@
   },
   {
    "akt": "DU/1996/395",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-09-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-09-16",
     "lawcodex": "2021-09-16",
     "lexifina": "2021-05-30"
    },
@@ -5031,13 +5102,14 @@
   },
   {
    "akt": "DU/1996/703",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2018-10-03",
    "ostatnia_nowela": "2027-06-17",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2018-10-03",
     "lawcodex": "2018-10-03",
     "lexifina": "2018-03-15"
    },
@@ -5072,13 +5144,14 @@
   },
   {
    "akt": "DU/1996/722",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2018-03-06",
    "ostatnia_nowela": "2027-01-01",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2018-03-06",
     "lawcodex": "2018-03-06",
     "lexifina": "2017-06-01"
    },
@@ -5119,12 +5192,13 @@
   },
   {
    "akt": "DU/1996/777",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-04-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-04-16",
     "lawcodex": "2020-04-16",
     "lexifina": "2019-10-30"
    },
@@ -5132,12 +5206,13 @@
   },
   {
    "akt": "DU/1997/24",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-02-09",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-02-09",
     "lawcodex": "2022-02-09"
    },
    "baza": "DU/2022/385"
@@ -5161,12 +5236,13 @@
   },
   {
    "akt": "DU/1997/43",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-03-31",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-03-31",
     "lawcodex": "2021-03-31",
     "lexifina": "2021-01-19"
    },
@@ -5174,13 +5250,14 @@
   },
   {
    "akt": "DU/1997/44",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-07-14",
    "ostatnia_nowela": "2027-02-18",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-07-14",
     "lawcodex": "2023-07-14",
     "lexifina": "2023-02-23"
    },
@@ -5232,13 +5309,14 @@
   },
   {
    "akt": "DU/1997/164",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2000-03-14",
    "ostatnia_nowela": "2008-10-08",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2000-03-14",
     "lawcodex": "2000-03-14"
    },
    "baza": "DU/2000/294",
@@ -5273,48 +5351,52 @@
   },
   {
    "akt": "DU/1997/251",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2014-11-28",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2014-11-28",
     "lawcodex": "2014-11-28"
    },
    "baza": "DU/2014/1798"
   },
   {
    "akt": "DU/1997/252",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-11-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-11-16",
     "lawcodex": "2022-11-16"
    },
    "baza": "DU/2023/8"
   },
   {
    "akt": "DU/1997/253",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-12-14",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-12-14",
     "lawcodex": "2022-12-14"
    },
    "baza": "DU/2023/47"
   },
   {
    "akt": "DU/1997/254",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2014-12-10",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2014-12-10",
     "lawcodex": "2014-12-10"
    },
    "baza": "DU/2015/13"
@@ -5418,13 +5500,14 @@
   },
   {
    "akt": "DU/1997/484",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-02-20",
    "ostatnia_nowela": "2027-01-01",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-02-20",
     "lawcodex": "2024-02-20",
     "lexifina": "2023-07-01"
    },
@@ -5487,12 +5570,13 @@
   },
   {
    "akt": "DU/1997/539",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-11-04",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-11-04",
     "lawcodex": "2022-11-04",
     "lexifina": "2022-09-01"
    },
@@ -5530,7 +5614,7 @@
    "akt": "DU/1997/555",
    "zrodlo": "lawcodex",
    "data_wersji": "2026-03-27",
-   "ostatnia_nowela": "2026-12-18",
+   "ostatnia_nowela": "2027-03-01",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
@@ -5602,13 +5686,14 @@
   },
   {
    "akt": "DU/1997/593",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-01-13",
    "ostatnia_nowela": "2028-05-19",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2022-01-13",
     "lawcodex": "2022-01-13",
     "lexifina": "2021-12-05"
    },
@@ -5620,13 +5705,14 @@
   },
   {
    "akt": "DU/1997/602",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-06-21",
    "ostatnia_nowela": "2027-05-11",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-06-21",
     "lawcodex": "2024-06-21"
    },
    "baza": "DU/2024/1251",
@@ -5712,12 +5798,13 @@
   },
   {
    "akt": "DU/1997/674",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-05-29",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-05-29",
     "lawcodex": "2020-05-29",
     "lexifina": "2019-11-30"
    },
@@ -5759,12 +5846,13 @@
   },
   {
    "akt": "DU/1997/681",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-11-27",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-11-27",
     "lawcodex": "2024-11-27",
     "lexifina": "2024-08-27"
    },
@@ -5772,12 +5860,13 @@
   },
   {
    "akt": "DU/1997/687",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-08-01",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-08-01",
     "lawcodex": "2019-08-01",
     "lexifina": "2018-12-19"
    },
@@ -5878,12 +5967,13 @@
   },
   {
    "akt": "DU/1997/738",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2016-07-22",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2016-07-22",
     "lawcodex": "2016-07-22",
     "lexifina": "2016-03-04"
    },
@@ -6011,12 +6101,13 @@
   },
   {
    "akt": "DU/1997/777",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-07-07",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-07-07",
     "lawcodex": "2023-07-07",
     "lexifina": "2023-06-17"
    },
@@ -6024,12 +6115,13 @@
   },
   {
    "akt": "DU/1997/779",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-09-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-09-16",
     "lawcodex": "2021-09-16",
     "lexifina": "2020-11-29"
    },
@@ -6054,12 +6146,13 @@
   },
   {
    "akt": "DU/1997/884",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-08-02",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-08-02",
     "lawcodex": "2023-08-02",
     "lexifina": "2022-11-10"
    },
@@ -6102,13 +6195,14 @@
   },
   {
    "akt": "DU/1997/938",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-09-05",
    "ostatnia_nowela": "2027-01-01",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2022-09-05",
     "lawcodex": "2022-09-05",
     "lexifina": "2022-04-23"
    },
@@ -6137,13 +6231,14 @@
   },
   {
    "akt": "DU/1997/940",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-12-01",
    "ostatnia_nowela": "2030-01-10",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2022-12-01",
     "lawcodex": "2022-12-01",
     "lexifina": "2022-07-08"
    },
@@ -6562,12 +6657,13 @@
   },
   {
    "akt": "DU/1998/1016",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-11-24",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-11-24",
     "lawcodex": "2022-11-24"
    },
    "baza": "DU/2023/102"
@@ -6644,13 +6740,14 @@
   },
   {
    "akt": "DU/1998/1117",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-03-10",
    "ostatnia_nowela": "2026-01-31",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-03-10",
     "lawcodex": "2023-03-10",
     "lexifina": "2022-04-23"
    },
@@ -6731,12 +6828,13 @@
   },
   {
    "akt": "DU/1999/321",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2016-06-27",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2016-06-27",
     "lawcodex": "2016-06-27",
     "lexifina": "2016-03-04"
    },
@@ -6768,12 +6866,13 @@
   },
   {
    "akt": "DU/1999/412",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2015-11-26",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2015-11-26",
     "lawcodex": "2015-11-26",
     "lexifina": "2015-10-14"
    },
@@ -6822,12 +6921,13 @@
   },
   {
    "akt": "DU/1999/548",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2018-11-29",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2018-11-29",
     "lawcodex": "2018-11-29",
     "lexifina": "2018-05-20"
    },
@@ -6835,13 +6935,14 @@
   },
   {
    "akt": "DU/1999/549",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-03-21",
    "ostatnia_nowela": "2028-05-19",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-03-21",
     "lawcodex": "2024-03-21",
     "lexifina": "2023-08-15"
    },
@@ -6887,12 +6988,13 @@
   },
   {
    "akt": "DU/1999/688",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2018-10-25",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2018-10-25",
     "lawcodex": "2018-10-25",
     "lexifina": "2018-01-17"
    },
@@ -6900,12 +7002,13 @@
   },
   {
    "akt": "DU/1999/689",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-10-10",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-10-10",
     "lawcodex": "2024-10-10",
     "lexifina": "2024-07-23"
    },
@@ -6948,12 +7051,13 @@
   },
   {
    "akt": "DU/1999/762",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-06-12",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-06-12",
     "lawcodex": "2019-06-12",
     "lexifina": "2018-10-01"
    },
@@ -6990,12 +7094,13 @@
   },
   {
    "akt": "DU/1999/884",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-05-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-05-16",
     "lawcodex": "2019-05-16",
     "lexifina": "2018-10-01"
    },
@@ -7031,12 +7136,13 @@
   },
   {
    "akt": "DU/1999/932",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-09-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-09-16",
     "lawcodex": "2020-09-16",
     "lexifina": "2020-02-29"
    },
@@ -7078,12 +7184,13 @@
   },
   {
    "akt": "DU/1999/1063",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-11-27",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-11-27",
     "lawcodex": "2024-11-27",
     "lexifina": "2024-08-31"
    },
@@ -7127,12 +7234,13 @@
   },
   {
    "akt": "DU/1999/1255",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-07-23",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-07-23",
     "lawcodex": "2024-07-23",
     "lexifina": "2024-01-01"
    },
@@ -7162,12 +7270,13 @@
   },
   {
    "akt": "DU/2000/69",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-02-09",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-02-09",
     "lawcodex": "2023-02-09",
     "lexifina": "2023-02-01"
    },
@@ -7273,12 +7382,13 @@
   },
   {
    "akt": "DU/2000/306",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-10-14",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-10-14",
     "lawcodex": "2019-10-14",
     "lexifina": "2019-09-15"
    },
@@ -7321,12 +7431,13 @@
   },
   {
    "akt": "DU/2000/440",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-07-21",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-07-21",
     "lawcodex": "2021-07-21",
     "lexifina": "2021-01-01"
    },
@@ -7334,12 +7445,13 @@
   },
   {
    "akt": "DU/2000/443",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-12-13",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-12-13",
     "lawcodex": "2019-12-13",
     "lexifina": "2019-02-02"
    },
@@ -7438,13 +7550,14 @@
   },
   {
    "akt": "DU/2000/580",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-02-20",
    "ostatnia_nowela": "2026-07-12",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-02-20",
     "lawcodex": "2024-02-20",
     "lexifina": "2023-09-15"
    },
@@ -7592,13 +7705,14 @@
   },
   {
    "akt": "DU/2000/718",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-07-19",
    "ostatnia_nowela": "2026-07-31",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2019-07-19",
     "lawcodex": "2019-07-19",
     "lexifina": "2019-01-01"
    },
@@ -7622,12 +7736,13 @@
   },
   {
    "akt": "DU/2000/856",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-12-06",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-12-06",
     "lawcodex": "2024-12-06",
     "lexifina": "2024-07-01"
    },
@@ -7681,12 +7796,13 @@
   },
   {
    "akt": "DU/2000/983",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-05-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-05-11",
     "lawcodex": "2023-05-11",
     "lexifina": "2023-03-15"
    },
@@ -7753,13 +7869,14 @@
   },
   {
    "akt": "DU/2000/1037",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-12-07",
    "ostatnia_nowela": "2030-01-10",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-12-07",
     "lawcodex": "2023-12-07"
    },
    "baza": "DU/2024/18",
@@ -7787,13 +7904,14 @@
   },
   {
    "akt": "DU/2000/1098",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-05-11",
    "ostatnia_nowela": "2027-02-18",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-05-11",
     "lawcodex": "2023-05-11",
     "lexifina": "2023-03-11"
    },
@@ -7880,12 +7998,13 @@
   },
   {
    "akt": "DU/2000/1188",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-01-20",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-01-20",
     "lawcodex": "2021-01-20",
     "lexifina": "2020-07-09"
    },
@@ -7951,13 +8070,14 @@
   },
   {
    "akt": "DU/2000/1250",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-07-07",
    "ostatnia_nowela": "2026-04-22",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-07-07",
     "lawcodex": "2023-07-07",
     "lexifina": "2023-01-01"
    },
@@ -8078,13 +8198,14 @@
   },
   {
    "akt": "DU/2000/1321",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-08-01",
    "ostatnia_nowela": "2026-04-03",
    "czy_aktualny": true,
    "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-08-01",
     "lawcodex": "2024-08-01",
     "lexifina": "2024-07-01"
    },
@@ -8159,12 +8280,13 @@
   },
   {
    "akt": "DU/2001/24",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2015-12-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2015-12-16",
     "lawcodex": "2015-12-16",
     "lexifina": "2015-10-01"
    },
@@ -8225,13 +8347,14 @@
   },
   {
    "akt": "DU/2001/44",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-08-02",
    "ostatnia_nowela": "2026-09-16",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-08-02",
     "lawcodex": "2023-08-02",
     "lexifina": "2023-04-28"
    },
@@ -8272,12 +8395,13 @@
   },
   {
    "akt": "DU/2001/86",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-07-15",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-07-15",
     "lawcodex": "2020-07-15",
     "lexifina": "2020-01-01"
    },
@@ -8309,12 +8433,13 @@
   },
   {
    "akt": "DU/2001/168",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-08-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-08-11",
     "lawcodex": "2021-08-11",
     "lexifina": "2021-06-16"
    },
@@ -8403,13 +8528,14 @@
   },
   {
    "akt": "DU/2001/471",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2015-07-30",
    "ostatnia_nowela": "2026-09-16",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2015-07-30",
     "lawcodex": "2015-07-30",
     "lexifina": "2011-06-25"
    },
@@ -8467,13 +8593,14 @@
   },
   {
    "akt": "DU/2001/508",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-05-11",
    "ostatnia_nowela": "2026-11-06",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-05-11",
     "lawcodex": "2023-05-11",
     "lexifina": "2023-04-28"
    },
@@ -8514,12 +8641,13 @@
   },
   {
    "akt": "DU/2001/539",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2018-04-13",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2018-04-13",
     "lawcodex": "2018-04-13",
     "lexifina": "2017-09-01"
    },
@@ -8573,12 +8701,13 @@
   },
   {
    "akt": "DU/2001/636",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-09-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-09-16",
     "lawcodex": "2022-09-16",
     "lexifina": "2022-06-10"
    },
@@ -8598,13 +8727,14 @@
   },
   {
    "akt": "DU/2001/639",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-03-11",
    "ostatnia_nowela": "2027-02-18",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-03-11",
     "lawcodex": "2024-03-11"
    },
    "baza": "DU/2024/433",
@@ -8631,12 +8761,13 @@
   },
   {
    "akt": "DU/2001/677",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-06-06",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-06-06",
     "lawcodex": "2019-06-06",
     "lexifina": "2018-10-01"
    },
@@ -8644,36 +8775,39 @@
   },
   {
    "akt": "DU/2001/726",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-08-01",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-08-01",
     "lawcodex": "2024-08-01"
    },
    "baza": "DU/2024/1187"
   },
   {
    "akt": "DU/2001/733",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-03-10",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-03-10",
     "lawcodex": "2023-03-10"
    },
    "baza": "DU/2023/725"
   },
   {
    "akt": "DU/2001/734",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-07-07",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-07-07",
     "lawcodex": "2023-07-07",
     "lexifina": "2022-12-01"
    },
@@ -8693,13 +8827,14 @@
   },
   {
    "akt": "DU/2001/747",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-05-15",
    "ostatnia_nowela": "2026-05-21",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-05-15",
     "lawcodex": "2024-05-15",
     "lexifina": "2023-09-24"
    },
@@ -8728,12 +8863,13 @@
   },
   {
    "akt": "DU/2001/760",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-06-12",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-06-12",
     "lawcodex": "2019-06-12",
     "lexifina": "2018-10-01"
    },
@@ -8741,25 +8877,27 @@
   },
   {
    "akt": "DU/2001/761",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-05-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-05-16",
     "lawcodex": "2019-05-16"
    },
    "baza": "DU/2019/1097"
   },
   {
    "akt": "DU/2001/763",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-05-16",
    "ostatnia_nowela": "2026-03-05",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2019-05-16",
     "lawcodex": "2019-05-16",
     "lexifina": "2018-10-01"
    },
@@ -8771,12 +8909,13 @@
   },
   {
    "akt": "DU/2001/785",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-06-12",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-06-12",
     "lawcodex": "2019-06-12",
     "lexifina": "2018-10-01"
    },
@@ -8801,12 +8940,13 @@
   },
   {
    "akt": "DU/2001/811",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-01-28",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-01-28",
     "lawcodex": "2022-01-28",
     "lexifina": "2021-10-02"
    },
@@ -8814,12 +8954,13 @@
   },
   {
    "akt": "DU/2001/812",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2018-01-30",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2018-01-30",
     "lawcodex": "2018-01-30",
     "lexifina": "2017-03-01"
    },
@@ -8965,12 +9106,13 @@
   },
   {
    "akt": "DU/2001/1051",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2018-06-14",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2018-06-14",
     "lawcodex": "2018-06-14",
     "lexifina": "2018-01-01"
    },
@@ -9007,13 +9149,14 @@
   },
   {
    "akt": "DU/2001/1070",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-02-09",
    "ostatnia_nowela": "2028-01-01",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-02-09",
     "lawcodex": "2024-02-09"
    },
    "baza": "DU/2024/334",
@@ -9081,12 +9224,13 @@
   },
   {
    "akt": "DU/2001/1088",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-06-12",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-06-12",
     "lawcodex": "2019-06-12",
     "lexifina": "2018-10-01"
    },
@@ -9209,12 +9353,13 @@
   },
   {
    "akt": "DU/2001/1196",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-12-08",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-12-08",
     "lawcodex": "2020-12-08",
     "lexifina": "2020-02-29"
    },
@@ -9239,13 +9384,14 @@
   },
   {
    "akt": "DU/2001/1198",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-03-23",
    "ostatnia_nowela": "2026-07-01",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2022-03-23",
     "lawcodex": "2022-03-23",
     "lexifina": "2021-12-08"
    },
@@ -9274,13 +9420,14 @@
   },
   {
    "akt": "DU/2001/1351",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-04-12",
    "ostatnia_nowela": "2027-01-01",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-04-12",
     "lawcodex": "2024-04-12",
     "lexifina": "2023-09-29"
    },
@@ -9383,12 +9530,13 @@
   },
   {
    "akt": "DU/2001/1402",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-11-27",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-11-27",
     "lawcodex": "2024-11-27",
     "lexifina": "2024-09-20"
    },
@@ -9441,12 +9589,13 @@
   },
   {
    "akt": "DU/2001/1451",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-09-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-09-16",
     "lawcodex": "2020-09-16"
    },
    "baza": "DU/2020/1705"
@@ -9476,13 +9625,14 @@
   },
   {
    "akt": "DU/2001/1545",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-05-25",
    "ostatnia_nowela": "2026-08-27",
    "czy_aktualny": true,
    "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-05-25",
     "lawcodex": "2023-05-25",
     "lexifina": "2023-03-11"
    },
@@ -9829,13 +9979,14 @@
   },
   {
    "akt": "DU/2002/110",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-01-09",
    "ostatnia_nowela": "2020-10-09",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2020-01-09",
     "lawcodex": "2020-01-09",
     "lexifina": "2019-05-04"
    },
@@ -9922,12 +10073,13 @@
   },
   {
    "akt": "DU/2002/361",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2018-09-14",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2018-09-14",
     "lawcodex": "2018-09-14",
     "lexifina": "2018-01-31"
    },
@@ -9976,12 +10128,13 @@
   },
   {
    "akt": "DU/2002/556",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-09-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-09-11",
     "lawcodex": "2019-09-11",
     "lexifina": "2019-01-01"
    },
@@ -10104,12 +10257,13 @@
   },
   {
    "akt": "DU/2002/985",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2017-09-28",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2017-09-28",
     "lawcodex": "2017-09-28",
     "lexifina": "2016-12-17"
    },
@@ -10117,12 +10271,13 @@
   },
   {
    "akt": "DU/2002/1007",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-10-06",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-10-06",
     "lawcodex": "2022-10-06"
    },
    "baza": "DU/2022/2378"
@@ -10153,13 +10308,14 @@
   },
   {
    "akt": "DU/2002/1069",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-03-26",
    "ostatnia_nowela": "2026-10-17",
    "czy_aktualny": true,
    "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2020-03-26",
     "lawcodex": "2020-03-26"
    },
    "baza": "DU/2020/823",
@@ -10251,13 +10407,14 @@
   },
   {
    "akt": "DU/2002/1178",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-07-23",
    "ostatnia_nowela": "2027-01-11",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-07-23",
     "lawcodex": "2024-07-23",
     "lexifina": "2024-06-25"
    },
@@ -10315,13 +10472,14 @@
   },
   {
    "akt": "DU/2002/1204",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-10-10",
    "ostatnia_nowela": "2026-11-06",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-10-10",
     "lawcodex": "2024-10-10",
     "lexifina": "2019-05-04"
    },
@@ -10357,12 +10515,13 @@
   },
   {
    "akt": "DU/2002/1269",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-08-19",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-08-19",
     "lawcodex": "2024-08-19",
     "lexifina": "2023-11-15"
    },
@@ -10415,12 +10574,13 @@
   },
   {
    "akt": "DU/2002/1287",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-11-18",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-11-18",
     "lawcodex": "2020-11-18",
     "lexifina": "2020-02-29"
    },
@@ -10440,13 +10600,14 @@
   },
   {
    "akt": "DU/2002/1360",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-11-24",
    "ostatnia_nowela": "2026-01-03",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2022-11-24",
     "lawcodex": "2022-11-24",
     "lexifina": "2022-05-26"
    },
@@ -10470,12 +10631,13 @@
   },
   {
    "akt": "DU/2002/1386",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2015-09-08",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2015-09-08",
     "lawcodex": "2015-09-08",
     "lexifina": "2009-03-24"
    },
@@ -10529,13 +10691,14 @@
   },
   {
    "akt": "DU/2002/1661",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-12-06",
    "ostatnia_nowela": "2026-04-30",
    "czy_aktualny": true,
    "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-12-06",
     "lawcodex": "2024-12-06",
     "lexifina": "2024-11-10"
    },
@@ -10581,12 +10744,13 @@
   },
   {
    "akt": "DU/2002/1679",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-11-27",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-11-27",
     "lawcodex": "2024-11-27",
     "lexifina": "2024-01-01"
    },
@@ -11052,12 +11216,13 @@
   },
   {
    "akt": "DU/2003/449",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-07-10",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-07-10",
     "lawcodex": "2024-07-10",
     "lexifina": "2024-07-01"
    },
@@ -11117,12 +11282,13 @@
   },
   {
    "akt": "DU/2003/533",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-07-05",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-07-05",
     "lawcodex": "2019-07-05",
     "lexifina": "2018-10-01"
    },
@@ -11130,12 +11296,13 @@
   },
   {
    "akt": "DU/2003/534",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-07-05",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-07-05",
     "lawcodex": "2019-07-05",
     "lexifina": "2018-10-01"
    },
@@ -11189,12 +11356,13 @@
   },
   {
    "akt": "DU/2003/598",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2015-12-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2015-12-16",
     "lawcodex": "2015-12-16",
     "lexifina": "2015-12-01"
    },
@@ -11202,12 +11370,13 @@
   },
   {
    "akt": "DU/2003/621",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2016-05-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2016-05-11",
     "lawcodex": "2016-05-11"
    },
    "baza": "DU/2016/678"
@@ -11254,12 +11423,13 @@
   },
   {
    "akt": "DU/2003/721",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-02-26",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-02-26",
     "lawcodex": "2024-02-26"
    },
    "baza": "DU/2024/311"
@@ -11499,13 +11669,14 @@
   },
   {
    "akt": "DU/2003/1300",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-01-22",
    "ostatnia_nowela": "2026-01-05",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2021-01-22",
     "lawcodex": "2021-01-22",
     "lexifina": "2020-07-01"
    },
@@ -11615,13 +11786,14 @@
   },
   {
    "akt": "DU/2003/1568",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-08-19",
    "ostatnia_nowela": "2027-01-01",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-08-19",
     "lawcodex": "2024-08-19",
     "lexifina": "2023-09-24"
    },
@@ -11673,12 +11845,13 @@
   },
   {
    "akt": "DU/2003/1612",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-07-19",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-07-19",
     "lawcodex": "2019-07-19",
     "lexifina": "2018-10-01"
    },
@@ -11819,12 +11992,13 @@
   },
   {
    "akt": "DU/2003/1936",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-03-01",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-03-01",
     "lawcodex": "2021-03-01"
    },
    "baza": "DU/2021/612"
@@ -12054,13 +12228,14 @@
   },
   {
    "akt": "DU/2003/2221",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-05-25",
    "ostatnia_nowela": "2026-09-16",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-05-25",
     "lawcodex": "2023-05-25",
     "lexifina": "2023-04-28"
    },
@@ -12175,12 +12350,13 @@
   },
   {
    "akt": "DU/2003/2273",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-04-17",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-04-17",
     "lawcodex": "2023-04-17",
     "lexifina": "2023-03-15"
    },
@@ -12309,13 +12485,14 @@
   },
   {
    "akt": "DU/2004/287",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-12-07",
    "ostatnia_nowela": "2026-03-18",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-12-07",
     "lawcodex": "2023-12-07",
     "lexifina": "2023-04-28"
    },
@@ -12327,12 +12504,13 @@
   },
   {
    "akt": "DU/2004/386",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-07-07",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-07-07",
     "lawcodex": "2023-07-07",
     "lexifina": "2023-03-15"
    },
@@ -12446,12 +12624,13 @@
   },
   {
    "akt": "DU/2004/622",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-09-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-09-11",
     "lawcodex": "2024-09-11",
     "lexifina": "2024-01-01"
    },
@@ -12487,13 +12666,14 @@
   },
   {
    "akt": "DU/2004/625",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-04-17",
    "ostatnia_nowela": "2026-03-18",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-04-17",
     "lawcodex": "2023-04-17"
    },
    "baza": "DU/2023/1075",
@@ -12557,12 +12737,13 @@
   },
   {
    "akt": "DU/2004/871",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-02-26",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-02-26",
     "lawcodex": "2024-02-26",
     "lexifina": "2023-09-29"
    },
@@ -12634,12 +12815,13 @@
   },
   {
    "akt": "DU/2004/881",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-06-15",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-06-15",
     "lawcodex": "2021-06-15"
    },
    "baza": "DU/2021/1213"
@@ -12740,12 +12922,13 @@
   },
   {
    "akt": "DU/2004/897",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-05-25",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-05-25",
     "lawcodex": "2023-05-25"
    },
    "baza": "DU/2023/1228"
@@ -12769,12 +12952,13 @@
   },
   {
    "akt": "DU/2004/963",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-08-01",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-08-01",
     "lawcodex": "2019-08-01",
     "lexifina": "2019-01-01"
    },
@@ -12845,12 +13029,13 @@
   },
   {
    "akt": "DU/2004/1206",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-11-17",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-11-17",
     "lawcodex": "2021-11-17",
     "lexifina": "2021-01-01"
    },
@@ -13103,12 +13288,13 @@
   },
   {
    "akt": "DU/2004/1843",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-08-02",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-08-02",
     "lawcodex": "2023-08-02",
     "lexifina": "2023-07-01"
    },
@@ -13180,12 +13366,13 @@
   },
   {
    "akt": "DU/2004/1962",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-06-06",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-06-06",
     "lawcodex": "2019-06-06",
     "lexifina": "2018-10-01"
    },
@@ -13322,12 +13509,13 @@
   },
   {
    "akt": "DU/2004/2414",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-05-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-05-16",
     "lawcodex": "2019-05-16",
     "lexifina": "2018-10-01"
    },
@@ -13347,12 +13535,13 @@
   },
   {
    "akt": "DU/2004/2507",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-01-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-01-16",
     "lawcodex": "2024-01-16",
     "lexifina": "2023-10-01"
    },
@@ -13395,12 +13584,13 @@
   },
   {
    "akt": "DU/2004/2702",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-06-14",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-06-14",
     "lawcodex": "2019-06-14",
     "lexifina": "2019-05-04"
    },
@@ -13529,12 +13719,13 @@
   },
   {
    "akt": "DU/2005/67",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-12-21",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-12-21",
     "lawcodex": "2021-12-21",
     "lexifina": "2021-09-24"
    },
@@ -13680,12 +13871,13 @@
   },
   {
    "akt": "DU/2005/202",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-10-27",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-10-27",
     "lawcodex": "2020-10-27"
    },
    "baza": "DU/2020/2056"
@@ -13804,12 +13996,13 @@
   },
   {
    "akt": "DU/2005/684",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2017-11-24",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2017-11-24",
     "lawcodex": "2017-11-24",
     "lexifina": "2017-03-01"
    },
@@ -13817,13 +14010,14 @@
   },
   {
    "akt": "DU/2005/719",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-07-16",
    "ostatnia_nowela": "2030-01-10",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2020-07-16",
     "lawcodex": "2020-07-16",
     "lexifina": "2019-11-30"
    },
@@ -13882,12 +14076,13 @@
   },
   {
    "akt": "DU/2005/755",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-06-12",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-06-12",
     "lawcodex": "2019-06-12",
     "lexifina": "2018-10-01"
    },
@@ -13930,12 +14125,13 @@
   },
   {
    "akt": "DU/2005/759",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-06-21",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-06-21",
     "lawcodex": "2024-06-21",
     "lexifina": "2023-09-22"
    },
@@ -14081,13 +14277,14 @@
   },
   {
    "akt": "DU/2005/1111",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-12-15",
    "ostatnia_nowela": "2027-01-01",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2022-12-15",
     "lawcodex": "2022-12-15",
     "lexifina": "2022-11-10"
    },
@@ -14390,12 +14587,13 @@
   },
   {
    "akt": "DU/2005/1411",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-05-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-05-11",
     "lawcodex": "2023-05-11",
     "lexifina": "2022-12-10"
    },
@@ -14438,12 +14636,13 @@
   },
   {
    "akt": "DU/2005/1415",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2016-02-29",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2016-02-29",
     "lawcodex": "2016-02-29",
     "lexifina": "2016-01-13"
    },
@@ -14451,12 +14650,13 @@
   },
   {
    "akt": "DU/2005/1418",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2017-10-30",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2017-10-30",
     "lawcodex": "2017-10-30",
     "lexifina": "2017-09-01"
    },
@@ -14534,12 +14734,13 @@
   },
   {
    "akt": "DU/2005/1459",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-06-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-06-11",
     "lawcodex": "2024-06-11",
     "lexifina": "2023-08-31"
    },
@@ -14615,13 +14816,14 @@
   },
   {
    "akt": "DU/2005/1485",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-08-17",
    "ostatnia_nowela": "2026-08-27",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-08-17",
     "lawcodex": "2023-08-17"
    },
    "baza": "DU/2023/1939",
@@ -14656,13 +14858,14 @@
   },
   {
    "akt": "DU/2005/1493",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-11-07",
    "ostatnia_nowela": "2026-02-27",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-11-07",
     "lawcodex": "2024-11-07",
     "lexifina": "2024-07-01"
    },
@@ -14686,13 +14889,14 @@
   },
   {
    "akt": "DU/2005/1537",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-07-28",
    "ostatnia_nowela": "2030-01-10",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-07-28",
     "lawcodex": "2024-07-28",
     "lexifina": "2023-09-29"
    },
@@ -14704,13 +14908,14 @@
   },
   {
    "akt": "DU/2005/1538",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-03-21",
    "ostatnia_nowela": "2027-02-18",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-03-21",
     "lawcodex": "2024-03-21",
     "lexifina": "2023-10-05",
     "ocr_uklad": "2005-07-29"
@@ -14752,12 +14957,13 @@
   },
   {
    "akt": "DU/2005/2251",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-03-31",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-03-31",
     "lawcodex": "2021-03-31",
     "lexifina": "2020-10-09"
    },
@@ -14811,13 +15017,14 @@
   },
   {
    "akt": "DU/2006/61",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-07-24",
    "ostatnia_nowela": "2027-01-01",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-07-24",
     "lawcodex": "2024-07-24",
     "lexifina": "2024-01-01"
    },
@@ -15014,12 +15221,13 @@
   },
   {
    "akt": "DU/2006/546",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2017-05-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2017-05-11",
     "lawcodex": "2017-05-11",
     "lexifina": "2016-08-20"
    },
@@ -15095,12 +15303,13 @@
   },
   {
    "akt": "DU/2006/648",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-07-10",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-07-10",
     "lawcodex": "2024-07-10",
     "lexifina": "2023-02-15"
    },
@@ -15108,12 +15317,13 @@
   },
   {
    "akt": "DU/2006/649",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-06-14",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-06-14",
     "lawcodex": "2024-06-14",
     "lexifina": "2023-02-15"
    },
@@ -15121,12 +15331,13 @@
   },
   {
    "akt": "DU/2006/650",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-06-21",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-06-21",
     "lawcodex": "2024-06-21",
     "lexifina": "2023-02-15"
    },
@@ -15609,13 +15820,14 @@
   },
   {
    "akt": "DU/2006/1353",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-05-21",
    "ostatnia_nowela": "2026-09-10",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2021-05-21",
     "lawcodex": "2021-05-21",
     "lexifina": "2021-01-01"
    },
@@ -15627,13 +15839,14 @@
   },
   {
    "akt": "DU/2006/1354",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-02-23",
    "ostatnia_nowela": "2022-08-10",
    "czy_aktualny": true,
    "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2021-02-23",
     "lawcodex": "2021-02-23",
     "lexifina": "2020-09-19"
    },
@@ -15645,12 +15858,13 @@
   },
   {
    "akt": "DU/2006/1381",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2018-01-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2018-01-11",
     "lawcodex": "2018-01-11",
     "lexifina": "2017-09-01"
    },
@@ -15670,12 +15884,13 @@
   },
   {
    "akt": "DU/2006/1411",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-10-29",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-10-29",
     "lawcodex": "2021-10-29",
     "lexifina": "2021-07-01"
    },
@@ -16011,12 +16226,13 @@
   },
   {
    "akt": "DU/2006/1700",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-03-23",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-03-23",
     "lawcodex": "2022-03-23",
     "lexifina": "2021-11-30"
    },
@@ -16048,13 +16264,14 @@
   },
   {
    "akt": "DU/2006/1824",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-09-17",
    "ostatnia_nowela": "2027-01-01",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2021-09-17",
     "lawcodex": "2021-09-17",
     "lexifina": "2021-05-30"
    },
@@ -16277,13 +16494,14 @@
   },
   {
    "akt": "DU/2007/136",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-07-21",
    "ostatnia_nowela": "2027-02-18",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2021-07-21",
     "lawcodex": "2021-07-21",
     "lexifina": "2021-01-01"
    },
@@ -16441,12 +16659,13 @@
   },
   {
    "akt": "DU/2007/427",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-04-17",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-04-17",
     "lawcodex": "2023-04-17",
     "lexifina": "2023-03-15"
    },
@@ -16524,12 +16743,13 @@
   },
   {
    "akt": "DU/2007/493",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-11-18",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-11-18",
     "lawcodex": "2020-11-18",
     "lexifina": "2020-08-19"
    },
@@ -16657,13 +16877,14 @@
   },
   {
    "akt": "DU/2007/589",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-11-07",
    "ostatnia_nowela": "2026-07-08",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-11-07",
     "lawcodex": "2024-11-07",
     "lexifina": "2024-07-01"
    },
@@ -16948,12 +17169,13 @@
   },
   {
    "akt": "DU/2007/850",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-04-28",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-04-28",
     "lawcodex": "2022-04-28",
     "lexifina": "2021-12-01"
    },
@@ -16961,12 +17183,13 @@
   },
   {
    "akt": "DU/2007/859",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-05-15",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-05-15",
     "lawcodex": "2024-05-15",
     "lexifina": "2023-10-16"
    },
@@ -16985,13 +17208,14 @@
   },
   {
    "akt": "DU/2007/905",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-12-02",
    "ostatnia_nowela": "2027-02-18",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2021-12-02",
     "lawcodex": "2021-12-02"
    },
    "baza": "DU/2022/311",
@@ -17125,12 +17349,13 @@
   },
   {
    "akt": "DU/2007/1031",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-09-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-09-11",
     "lawcodex": "2024-09-11",
     "lexifina": "2024-07-01"
    },
@@ -17150,13 +17375,14 @@
   },
   {
    "akt": "DU/2007/1033",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-01-24",
    "ostatnia_nowela": "2026-03-18",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-01-24",
     "lawcodex": "2024-01-24",
     "lexifina": "2023-09-11"
    },
@@ -17204,13 +17430,14 @@
   },
   {
    "akt": "DU/2007/1206",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-04-07",
    "ostatnia_nowela": "2027-09-27",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-04-07",
     "lawcodex": "2023-04-07",
     "lexifina": "2023-01-01"
    },
@@ -17258,13 +17485,14 @@
   },
   {
    "akt": "DU/2007/1219",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-10-08",
    "ostatnia_nowela": "2026-02-27",
    "czy_aktualny": true,
    "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2020-10-08",
     "lawcodex": "2020-10-08",
     "lexifina": "2020-02-29"
    },
@@ -17437,12 +17665,13 @@
   },
   {
    "akt": "DU/2007/1365",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2012-09-27",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2012-09-27",
     "lawcodex": "2012-09-27",
     "lexifina": "2012-08-24"
    },
@@ -17450,12 +17679,13 @@
   },
   {
    "akt": "DU/2007/1367",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-12-17",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-12-17",
     "lawcodex": "2020-12-17",
     "lexifina": "2020-02-29"
    },
@@ -17930,12 +18160,13 @@
   },
   {
    "akt": "DU/2008/730",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-10-28",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-10-28",
     "lawcodex": "2022-10-28",
     "lexifina": "2022-05-21"
    },
@@ -18027,12 +18258,13 @@
   },
   {
    "akt": "DU/2008/865",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-10-06",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-10-06",
     "lawcodex": "2022-10-06"
    },
    "baza": "DU/2022/2336"
@@ -18193,13 +18425,14 @@
   },
   {
    "akt": "DU/2008/1055",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-03-21",
    "ostatnia_nowela": "2026-07-04",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-03-21",
     "lawcodex": "2024-03-21"
    },
    "baza": "DU/2024/597",
@@ -18234,12 +18467,13 @@
   },
   {
    "akt": "DU/2008/1109",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-11-13",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-11-13",
     "lawcodex": "2020-11-13",
     "lexifina": "2020-02-29"
    },
@@ -18247,12 +18481,13 @@
   },
   {
    "akt": "DU/2008/1110",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-04-12",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-04-12",
     "lawcodex": "2019-04-12",
     "lexifina": "2018-10-01"
    },
@@ -18611,12 +18846,13 @@
   },
   {
    "akt": "DU/2008/1390",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-06-25",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-06-25",
     "lawcodex": "2021-06-25",
     "lexifina": "2021-01-01"
    },
@@ -18636,12 +18872,13 @@
   },
   {
    "akt": "DU/2008/1414",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-10-14",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-10-14",
     "lawcodex": "2021-10-14",
     "lexifina": "2021-10-05"
    },
@@ -18709,12 +18946,13 @@
   },
   {
    "akt": "DU/2008/1458",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-07-23",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-07-23",
     "lawcodex": "2024-07-23",
     "lexifina": "2024-05-28"
    },
@@ -18811,12 +19049,13 @@
   },
   {
    "akt": "DU/2008/1507",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2018-04-13",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2018-04-13",
     "lawcodex": "2018-04-13",
     "lexifina": "2017-10-01"
    },
@@ -18960,12 +19199,13 @@
   },
   {
    "akt": "DU/2008/1656",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-11-07",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-11-07",
     "lawcodex": "2024-11-07"
    },
    "baza": "DU/2024/1696"
@@ -19093,13 +19333,14 @@
   },
   {
    "akt": "DU/2009/100",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-07-14",
    "ostatnia_nowela": "2026-04-14",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-07-14",
     "lawcodex": "2023-07-14",
     "lexifina": "2023-02-14"
    },
@@ -19175,13 +19416,14 @@
   },
   {
    "akt": "DU/2009/157",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-12-02",
    "ostatnia_nowela": "2026-04-16",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2021-12-02",
     "lawcodex": "2021-12-02",
     "lexifina": "2021-01-20"
    },
@@ -19229,12 +19471,13 @@
   },
   {
    "akt": "DU/2009/308",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-03-10",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-03-10",
     "lawcodex": "2023-03-10",
     "lexifina": "2023-01-01"
    },
@@ -19302,12 +19545,13 @@
   },
   {
    "akt": "DU/2009/340",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-09-26",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-09-26",
     "lawcodex": "2024-09-26",
     "lexifina": "2023-10-28"
    },
@@ -19327,13 +19571,14 @@
   },
   {
    "akt": "DU/2009/417",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-04-02",
    "ostatnia_nowela": "2027-01-01",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-04-02",
     "lawcodex": "2024-04-02",
     "lexifina": "2024-01-01"
    },
@@ -19404,13 +19649,14 @@
   },
   {
    "akt": "DU/2009/504",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-02-09",
    "ostatnia_nowela": "2027-01-01",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-02-09",
     "lawcodex": "2023-02-09",
     "lexifina": "2022-09-01"
    },
@@ -19528,12 +19774,13 @@
   },
   {
    "akt": "DU/2009/619",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-03-19",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-03-19",
     "lawcodex": "2021-03-19",
     "lexifina": "2021-01-01"
    },
@@ -19652,12 +19899,13 @@
   },
   {
    "akt": "DU/2009/741",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-03-26",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-03-26",
     "lawcodex": "2020-03-26",
     "lexifina": "2019-05-04"
    },
@@ -20072,12 +20320,13 @@
   },
   {
    "akt": "DU/2009/1277",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-04-10",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-04-10",
     "lawcodex": "2024-04-10",
     "lexifina": "2023-10-04"
    },
@@ -20345,13 +20594,14 @@
   },
   {
    "akt": "DU/2009/1708",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-06-25",
    "ostatnia_nowela": "2023-05-26",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2021-06-25",
     "lawcodex": "2021-06-25",
     "lexifina": "2020-12-30"
    },
@@ -20470,12 +20720,13 @@
   },
   {
    "akt": "DU/2010/44",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-09-30",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-09-30",
     "lawcodex": "2024-09-30",
     "lexifina": "2024-08-29"
    },
@@ -20648,13 +20899,14 @@
   },
   {
    "akt": "DU/2010/226",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-03-21",
    "ostatnia_nowela": "2027-02-18",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-03-21",
     "lawcodex": "2024-03-21",
     "lexifina": "2023-10-01"
    },
@@ -21008,12 +21260,13 @@
   },
   {
    "akt": "DU/2010/616",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-07-23",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-07-23",
     "lawcodex": "2024-07-23",
     "lexifina": "2024-07-01"
    },
@@ -21684,12 +21937,13 @@
   },
   {
    "akt": "DU/2010/1395",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-09-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-09-11",
     "lawcodex": "2024-09-11",
     "lexifina": "2023-10-04"
    },
@@ -21914,12 +22168,13 @@
   },
   {
    "akt": "DU/2010/1591",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2017-10-30",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2017-10-30",
     "lawcodex": "2017-10-30",
     "lexifina": "2017-01-01"
    },
@@ -22214,12 +22469,13 @@
   },
   {
    "akt": "DU/2011/168",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-08-17",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-08-17",
     "lawcodex": "2023-08-17",
     "lexifina": "2023-07-19"
    },
@@ -22375,12 +22631,13 @@
   },
   {
    "akt": "DU/2011/322",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-07-22",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-07-22",
     "lawcodex": "2022-07-22",
     "lexifina": "2022-01-01"
    },
@@ -22422,12 +22679,13 @@
   },
   {
    "akt": "DU/2011/408",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-09-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-09-11",
     "lawcodex": "2024-09-11",
     "lexifina": "2024-07-23"
    },
@@ -22447,12 +22705,13 @@
   },
   {
    "akt": "DU/2011/432",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-02-09",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-02-09",
     "lawcodex": "2023-02-09",
     "lexifina": "2023-01-01"
    },
@@ -22484,13 +22743,14 @@
   },
   {
    "akt": "DU/2011/451",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-05-25",
    "ostatnia_nowela": "2026-10-28",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-05-25",
     "lawcodex": "2023-05-25",
     "lexifina": "2023-04-14"
    },
@@ -22549,12 +22809,13 @@
   },
   {
    "akt": "DU/2011/529",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-02-09",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-02-09",
     "lawcodex": "2023-02-09",
     "lexifina": "2022-11-10"
    },
@@ -22791,12 +23052,13 @@
   },
   {
    "akt": "DU/2011/714",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-08-01",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-08-01",
     "lawcodex": "2024-08-01",
     "lexifina": "2023-11-15"
    },
@@ -23123,12 +23385,13 @@
   },
   {
    "akt": "DU/2011/903",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-11-27",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-11-27",
     "lawcodex": "2024-11-27",
     "lexifina": "2024-11-10"
    },
@@ -23292,12 +23555,13 @@
   },
   {
    "akt": "DU/2011/1060",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-09-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-09-16",
     "lawcodex": "2022-09-16",
     "lexifina": "2022-06-29"
    },
@@ -23418,12 +23682,13 @@
   },
   {
    "akt": "DU/2011/1133",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2018-05-10",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2018-05-10",
     "lawcodex": "2018-05-10",
     "lexifina": "2017-09-01"
    },
@@ -23626,12 +23891,13 @@
   },
   {
    "akt": "DU/2011/1240",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-03-10",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-03-10",
     "lawcodex": "2023-03-10",
     "lexifina": "2021-10-01"
    },
@@ -23639,12 +23905,13 @@
   },
   {
    "akt": "DU/2011/1241",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-05-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-05-11",
     "lawcodex": "2023-05-11",
     "lexifina": "2023-04-21"
    },
@@ -23652,12 +23919,13 @@
   },
   {
    "akt": "DU/2011/1243",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-12-01",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-12-01",
     "lawcodex": "2022-12-01",
     "lexifina": "2022-02-24"
    },
@@ -23785,12 +24053,13 @@
   },
   {
    "akt": "DU/2011/1367",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-03-21",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-03-21",
     "lawcodex": "2024-03-21"
    },
    "baza": "DU/2024/643"
@@ -24413,12 +24682,13 @@
   },
   {
    "akt": "DU/2012/891",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-01-09",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-01-09",
     "lawcodex": "2020-01-09",
     "lexifina": "2019-05-04"
    },
@@ -24546,13 +24816,14 @@
   },
   {
    "akt": "DU/2012/1068",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-07-05",
    "ostatnia_nowela": "2026-09-10",
    "czy_aktualny": true,
    "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2019-07-05",
     "lawcodex": "2019-07-05",
     "lexifina": "2019-05-04"
    },
@@ -24624,12 +24895,13 @@
   },
   {
    "akt": "DU/2012/1203",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-02-13",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-02-13",
     "lawcodex": "2020-02-13",
     "lexifina": "2019-06-19"
    },
@@ -24800,13 +25072,14 @@
   },
   {
    "akt": "DU/2012/1512",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-12-08",
    "ostatnia_nowela": "2026-01-05",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2020-12-08",
     "lawcodex": "2020-12-08",
     "lexifina": "2020-05-16"
    },
@@ -25048,12 +25321,13 @@
   },
   {
    "akt": "DU/2013/403",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-07-14",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-07-14",
     "lawcodex": "2023-07-14",
     "lexifina": "2023-05-20"
    },
@@ -25590,12 +25864,13 @@
   },
   {
    "akt": "DU/2013/1289",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-08-17",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-08-17",
     "lawcodex": "2023-08-17",
     "lexifina": "2021-10-05"
    },
@@ -25632,12 +25907,13 @@
   },
   {
    "akt": "DU/2013/1304",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-11-04",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-11-04",
     "lawcodex": "2022-11-04",
     "lexifina": "2022-08-10"
    },
@@ -25928,12 +26204,13 @@
   },
   {
    "akt": "DU/2014/24",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-07-07",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-07-07",
     "lawcodex": "2022-07-07",
     "lexifina": "2022-05-26"
    },
@@ -25953,12 +26230,13 @@
   },
   {
    "akt": "DU/2014/40",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-05-21",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-05-21",
     "lawcodex": "2021-05-21",
     "lexifina": "2020-09-19"
    },
@@ -26013,12 +26291,13 @@
   },
   {
    "akt": "DU/2014/295",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2018-09-14",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2018-09-14",
     "lawcodex": "2018-09-14",
     "lexifina": "2018-02-01"
    },
@@ -26150,12 +26429,13 @@
   },
   {
    "akt": "DU/2014/498",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-09-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-09-16",
     "lawcodex": "2020-09-16",
     "lexifina": "2019-12-22"
    },
@@ -26211,12 +26491,13 @@
   },
   {
    "akt": "DU/2014/567",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-02-20",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-02-20",
     "lawcodex": "2024-02-20",
     "lexifina": "2024-01-01"
    },
@@ -26224,12 +26505,13 @@
   },
   {
    "akt": "DU/2014/575",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2016-06-09",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2016-06-09",
     "lawcodex": "2016-06-09",
     "lexifina": "2016-01-01"
    },
@@ -26272,12 +26554,13 @@
   },
   {
    "akt": "DU/2014/616",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-08-17",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-08-17",
     "lawcodex": "2023-08-17",
     "lexifina": "2023-08-01"
    },
@@ -26490,12 +26773,13 @@
   },
   {
    "akt": "DU/2014/915",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-01-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-01-11",
     "lawcodex": "2023-01-11",
     "lexifina": "2023-01-01"
    },
@@ -26503,12 +26787,13 @@
   },
   {
    "akt": "DU/2014/932",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-05-13",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-05-13",
     "lawcodex": "2022-05-13",
     "lexifina": "2022-01-20"
    },
@@ -26649,12 +26934,13 @@
   },
   {
    "akt": "DU/2014/1146",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-04-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-04-16",
     "lawcodex": "2020-04-16",
     "lexifina": "2020-03-31"
    },
@@ -26710,12 +26996,13 @@
   },
   {
    "akt": "DU/2014/1195",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2018-04-13",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2018-04-13",
     "lawcodex": "2018-04-13",
     "lexifina": "2018-01-31"
    },
@@ -26746,12 +27033,13 @@
   },
   {
    "akt": "DU/2014/1200",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-01-24",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-01-24",
     "lawcodex": "2024-01-24",
     "lexifina": "2023-10-01"
    },
@@ -26866,13 +27154,14 @@
   },
   {
    "akt": "DU/2014/1533",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-10-21",
    "ostatnia_nowela": "2026-04-18",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2020-10-21",
     "lawcodex": "2020-10-21",
     "lexifina": "2020-02-29"
    },
@@ -27045,12 +27334,13 @@
   },
   {
    "akt": "DU/2014/1822",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-02-26",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-02-26",
     "lawcodex": "2024-02-26",
     "lexifina": "2023-04-21"
    },
@@ -27092,12 +27382,13 @@
   },
   {
    "akt": "DU/2014/1863",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-10-10",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-10-10",
     "lawcodex": "2024-10-10",
     "lexifina": "2024-10-01"
    },
@@ -27389,13 +27680,14 @@
   },
   {
    "akt": "DU/2015/266",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-01-27",
    "ostatnia_nowela": "2026-03-18",
    "czy_aktualny": true,
    "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-01-27",
     "lawcodex": "2023-01-27",
     "lexifina": "2022-06-10"
    },
@@ -27419,12 +27711,13 @@
   },
   {
    "akt": "DU/2015/337",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2017-06-22",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2017-06-22",
     "lawcodex": "2017-06-22",
     "lexifina": "2017-06-21"
    },
@@ -27432,13 +27725,14 @@
   },
   {
    "akt": "DU/2015/349",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-10-11",
    "ostatnia_nowela": "2026-06-09",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-10-11",
     "lawcodex": "2023-10-11",
     "lexifina": "2023-03-15"
    },
@@ -27496,13 +27790,14 @@
   },
   {
    "akt": "DU/2015/397",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-01-27",
    "ostatnia_nowela": "2026-05-19",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-01-27",
     "lawcodex": "2023-01-27",
     "lexifina": "2018-09-05"
    },
@@ -27752,13 +28047,14 @@
   },
   {
    "akt": "DU/2015/881",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-10-08",
    "ostatnia_nowela": "2026-01-13",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2020-10-08",
     "lawcodex": "2020-10-08",
     "lexifina": "2020-02-29"
    },
@@ -27868,12 +28164,13 @@
   },
   {
    "akt": "DU/2015/1087",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-02-13",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-02-13",
     "lawcodex": "2020-02-13",
     "lexifina": "2019-09-07"
    },
@@ -27893,12 +28190,13 @@
   },
   {
    "akt": "DU/2015/1130",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-09-05",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-09-05",
     "lawcodex": "2022-09-05",
     "lexifina": "2022-01-29"
    },
@@ -28143,12 +28441,13 @@
   },
   {
    "akt": "DU/2015/1265",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-08-01",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-08-01",
     "lawcodex": "2024-08-01"
    },
    "baza": "DU/2024/1199"
@@ -28403,12 +28702,13 @@
   },
   {
    "akt": "DU/2015/1358",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-11-20",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-11-20",
     "lawcodex": "2020-11-20",
     "lexifina": "2020-05-16"
    },
@@ -28438,13 +28738,14 @@
   },
   {
    "akt": "DU/2015/1418",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2018-03-23",
    "ostatnia_nowela": "2028-05-19",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2018-03-23",
     "lawcodex": "2018-03-23",
     "lexifina": "2017-06-21"
    },
@@ -28491,12 +28792,13 @@
   },
   {
    "akt": "DU/2015/1485",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-06-09",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-06-09",
     "lawcodex": "2022-06-09",
     "lexifina": "2022-04-23"
    },
@@ -28744,13 +29046,14 @@
   },
   {
    "akt": "DU/2015/1688",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-04-02",
    "ostatnia_nowela": "2028-01-01",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-04-02",
     "lawcodex": "2024-04-02"
    },
    "baza": "DU/2024/573",
@@ -28785,12 +29088,13 @@
   },
   {
    "akt": "DU/2015/1712",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-08-01",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-08-01",
     "lawcodex": "2024-08-01",
     "lexifina": "2024-07-01"
    },
@@ -28845,13 +29149,14 @@
   },
   {
    "akt": "DU/2015/1777",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-02-20",
    "ostatnia_nowela": "2026-07-31",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-02-20",
     "lawcodex": "2024-02-20",
     "lexifina": "2023-09-24"
    },
@@ -29062,13 +29367,14 @@
   },
   {
    "akt": "DU/2015/1925",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-09-11",
    "ostatnia_nowela": "2027-01-11",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-09-11",
     "lawcodex": "2024-09-11",
     "lexifina": "2024-05-15"
    },
@@ -29315,12 +29621,13 @@
   },
   {
    "akt": "DU/2016/64",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-09-30",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-09-30",
     "lawcodex": "2024-09-30"
    },
    "baza": "DU/2024/1606"
@@ -29339,13 +29646,14 @@
   },
   {
    "akt": "DU/2016/68",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-03-10",
    "ostatnia_nowela": "2027-01-11",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-03-10",
     "lawcodex": "2023-03-10",
     "lexifina": "2023-01-01"
    },
@@ -29397,12 +29705,13 @@
   },
   {
    "akt": "DU/2016/188",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2016-11-14",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2016-11-14",
     "lawcodex": "2016-11-14",
     "lexifina": "2016-03-01"
    },
@@ -29463,12 +29772,13 @@
   },
   {
    "akt": "DU/2016/393",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2017-03-09",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2017-03-09",
     "lawcodex": "2017-03-09"
    },
    "baza": "DU/2017/685"
@@ -29634,12 +29944,13 @@
   },
   {
    "akt": "DU/2016/669",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-05-21",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-05-21",
     "lawcodex": "2019-05-21",
     "lexifina": "2019-02-06"
    },
@@ -29682,12 +29993,13 @@
   },
   {
    "akt": "DU/2016/744",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2018-05-10",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2018-05-10",
     "lawcodex": "2018-05-10",
     "lexifina": "2018-01-07"
    },
@@ -29943,12 +30255,13 @@
   },
   {
    "akt": "DU/2016/929",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-03-31",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-03-31",
     "lawcodex": "2021-03-31",
     "lexifina": "2020-10-16"
    },
@@ -29968,12 +30281,13 @@
   },
   {
    "akt": "DU/2016/961",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-02-26",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-02-26",
     "lawcodex": "2024-02-26",
     "lexifina": "2023-09-24"
    },
@@ -30066,12 +30380,13 @@
   },
   {
    "akt": "DU/2016/1155",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-01-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-01-11",
     "lawcodex": "2023-01-11",
     "lexifina": "2022-12-31"
    },
@@ -30114,12 +30429,13 @@
   },
   {
    "akt": "DU/2016/1202",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-10-08",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-10-08",
     "lawcodex": "2020-10-08",
     "lexifina": "2020-02-29"
    },
@@ -30127,12 +30443,13 @@
   },
   {
    "akt": "DU/2016/1206",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-09-06",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-09-06",
     "lawcodex": "2021-09-06",
     "lexifina": "2021-01-01"
    },
@@ -30281,12 +30598,13 @@
   },
   {
    "akt": "DU/2016/1444",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-08-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-08-11",
     "lawcodex": "2021-08-11",
     "lexifina": "2021-01-01"
    },
@@ -30294,12 +30612,13 @@
   },
   {
    "akt": "DU/2016/1454",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2018-01-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2018-01-11",
     "lawcodex": "2018-01-11"
    },
    "baza": "DU/2018/280"
@@ -30318,13 +30637,14 @@
   },
   {
    "akt": "DU/2016/1579",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-11-14",
    "ostatnia_nowela": "2026-04-03",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-11-14",
     "lawcodex": "2024-11-14",
     "lexifina": "2024-10-18"
    },
@@ -30424,12 +30744,13 @@
   },
   {
    "akt": "DU/2016/1860",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-12-06",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-12-06",
     "lawcodex": "2024-12-06"
    },
    "baza": "DU/2024/1829"
@@ -30699,12 +31020,13 @@
   },
   {
    "akt": "DU/2016/2072",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-11-22",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-11-22",
     "lawcodex": "2019-11-22",
     "lexifina": "2019-02-06"
    },
@@ -30712,13 +31034,14 @@
   },
   {
    "akt": "DU/2016/2073",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2018-07-05",
    "ostatnia_nowela": "2027-01-01",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2018-07-05",
     "lawcodex": "2018-07-05"
    },
    "baza": "DU/2018/1422",
@@ -30776,12 +31099,13 @@
   },
   {
    "akt": "DU/2016/2140",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-10-18",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-10-18",
     "lawcodex": "2019-10-18"
    },
    "baza": "DU/2019/2198"
@@ -30835,12 +31159,13 @@
   },
   {
    "akt": "DU/2016/2176",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-05-04",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-05-04",
     "lawcodex": "2020-05-04"
    },
    "baza": "DU/2020/829"
@@ -30922,13 +31247,14 @@
   },
   {
    "akt": "DU/2016/2261",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-07-28",
    "ostatnia_nowela": "2026-04-03",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-07-28",
     "lawcodex": "2024-07-28",
     "lexifina": "2023-09-28"
    },
@@ -30969,12 +31295,13 @@
   },
   {
    "akt": "DU/2017/8",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-12-02",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-12-02",
     "lawcodex": "2021-12-02"
    },
    "baza": "DU/2022/74"
@@ -31234,13 +31561,14 @@
   },
   {
    "akt": "DU/2017/708",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-08-01",
    "ostatnia_nowela": "2024-11-01",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-08-01",
     "lawcodex": "2024-08-01",
     "lexifina": "2022-04-16"
    },
@@ -31264,12 +31592,13 @@
   },
   {
    "akt": "DU/2017/718",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-03-31",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-03-31",
     "lawcodex": "2021-03-31",
     "lexifina": "2020-10-20"
    },
@@ -31394,12 +31723,13 @@
   },
   {
    "akt": "DU/2017/820",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-02-20",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-02-20",
     "lawcodex": "2024-02-20",
     "lexifina": "2023-09-24"
    },
@@ -31442,12 +31772,13 @@
   },
   {
    "akt": "DU/2017/919",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-05-07",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-05-07",
     "lawcodex": "2020-05-07",
     "lexifina": "2019-08-23"
    },
@@ -31537,12 +31868,13 @@
   },
   {
    "akt": "DU/2017/973",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-02-24",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-02-24",
     "lawcodex": "2022-02-24"
    },
    "baza": "DU/2022/510"
@@ -31585,12 +31917,13 @@
   },
   {
    "akt": "DU/2017/993",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-03-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-03-11",
     "lawcodex": "2024-03-11",
     "lexifina": "2023-08-25"
    },
@@ -31622,12 +31955,13 @@
   },
   {
    "akt": "DU/2017/1051",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-04-28",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-04-28",
     "lawcodex": "2022-04-28",
     "lexifina": "2022-01-01"
    },
@@ -31635,12 +31969,13 @@
   },
   {
    "akt": "DU/2017/1086",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-07-19",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2019-07-19",
     "lawcodex": "2019-07-19",
     "lexifina": "2019-01-01"
    },
@@ -31867,12 +32202,13 @@
   },
   {
    "akt": "DU/2017/1473",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-09-28",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-09-28",
     "lawcodex": "2022-09-28"
    },
    "baza": "DU/2022/2139"
@@ -31891,12 +32227,13 @@
   },
   {
    "akt": "DU/2017/1491",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-09-05",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-09-05",
     "lawcodex": "2022-09-05",
     "lexifina": "2022-06-04"
    },
@@ -32305,12 +32642,13 @@
   },
   {
    "akt": "DU/2017/2184",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-11-27",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-11-27",
     "lawcodex": "2024-11-27",
     "lexifina": "2024-11-10"
    },
@@ -32406,12 +32744,13 @@
   },
   {
    "akt": "DU/2017/2303",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-02-23",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-02-23",
     "lawcodex": "2022-02-23",
     "lexifina": "2021-09-11"
    },
@@ -32600,13 +32939,14 @@
   },
   {
    "akt": "DU/2018/5",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-04-02",
    "ostatnia_nowela": "2028-01-01",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-04-02",
     "lawcodex": "2024-04-02"
    },
    "baza": "DU/2024/622",
@@ -32872,12 +33212,13 @@
   },
   {
    "akt": "DU/2018/416",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-05-25",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-05-25",
     "lawcodex": "2023-05-25",
     "lexifina": "2023-03-17"
    },
@@ -32897,12 +33238,13 @@
   },
   {
    "akt": "DU/2018/538",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-02-20",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-02-20",
     "lawcodex": "2024-02-20",
     "lexifina": "2023-08-11"
    },
@@ -33106,12 +33448,13 @@
   },
   {
    "akt": "DU/2018/770",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-03-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-03-11",
     "lawcodex": "2024-03-11",
     "lexifina": "2023-12-14"
    },
@@ -33262,13 +33605,14 @@
   },
   {
    "akt": "DU/2018/1000",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2019-08-30",
    "ostatnia_nowela": "2026-10-28",
    "czy_aktualny": true,
    "przyczyna": null,
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2019-08-30",
     "lawcodex": "2019-08-30",
     "lexifina": "2019-05-04"
    },
@@ -33462,12 +33806,13 @@
   },
   {
    "akt": "DU/2018/1137",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-10-10",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-10-10",
     "lawcodex": "2024-10-10",
     "lexifina": "2023-03-11"
    },
@@ -33550,12 +33895,13 @@
   },
   {
    "akt": "DU/2018/1293",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-11-07",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-11-07",
     "lawcodex": "2024-11-07",
     "lexifina": "2024-09-20"
    },
@@ -33657,12 +34003,13 @@
   },
   {
    "akt": "DU/2018/1480",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-06-28",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-06-28",
     "lawcodex": "2024-06-28",
     "lexifina": "2023-08-19"
    },
@@ -33739,12 +34086,13 @@
   },
   {
    "akt": "DU/2018/1540",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-03-21",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-03-21",
     "lawcodex": "2024-03-21",
     "lexifina": "2023-08-31"
    },
@@ -33763,12 +34111,13 @@
   },
   {
    "akt": "DU/2018/1546",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-05-07",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-05-07",
     "lawcodex": "2020-05-07"
    },
    "baza": "DU/2020/865"
@@ -33944,13 +34293,14 @@
   },
   {
    "akt": "DU/2018/1629",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-12-08",
    "ostatnia_nowela": "2028-11-01",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2020-12-08",
     "lawcodex": "2020-12-08",
     "lexifina": "2020-01-01"
    },
@@ -34078,12 +34428,13 @@
   },
   {
    "akt": "DU/2018/1735",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-11-07",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-11-07",
     "lawcodex": "2024-11-07",
     "lexifina": "2024-07-01"
    },
@@ -34251,13 +34602,14 @@
   },
   {
    "akt": "DU/2018/2192",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-12-06",
    "ostatnia_nowela": "2026-12-10",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-12-06",
     "lawcodex": "2024-12-06",
     "lexifina": "2024-11-01"
    },
@@ -34696,13 +35048,14 @@
   },
   {
    "akt": "DU/2019/50",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-01-20",
    "ostatnia_nowela": "2027-01-01",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2021-01-20",
     "lawcodex": "2021-01-20",
     "lexifina": "2020-03-31"
    },
@@ -35009,12 +35362,13 @@
   },
   {
    "akt": "DU/2019/630",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-11-27",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-11-27",
     "lawcodex": "2024-11-27"
    },
    "baza": "DU/2024/1839"
@@ -35092,12 +35446,13 @@
   },
   {
    "akt": "DU/2019/743",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-06-23",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-06-23",
     "lawcodex": "2022-06-23",
     "lexifina": "2021-07-13"
    },
@@ -35129,13 +35484,14 @@
   },
   {
    "akt": "DU/2019/823",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-10-10",
    "ostatnia_nowela": "2027-01-01",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-10-10",
     "lawcodex": "2024-10-10",
     "lexifina": "2024-07-23"
    },
@@ -35147,12 +35503,13 @@
   },
   {
    "akt": "DU/2019/848",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-07-07",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-07-07",
     "lawcodex": "2023-07-07"
    },
    "baza": "DU/2023/1440"
@@ -35461,13 +35818,14 @@
   },
   {
    "akt": "DU/2019/1214",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-07-07",
    "ostatnia_nowela": "2026-05-29",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-07-07",
     "lawcodex": "2023-07-07"
    },
    "baza": "DU/2023/1743",
@@ -35526,12 +35884,13 @@
   },
   {
    "akt": "DU/2019/1401",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-04-15",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-04-15",
     "lawcodex": "2021-04-15",
     "lexifina": "2020-07-01"
    },
@@ -35775,12 +36134,13 @@
   },
   {
    "akt": "DU/2019/1589",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-01-24",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-01-24",
     "lawcodex": "2024-01-24",
     "lexifina": "2023-09-24"
    },
@@ -35905,12 +36265,13 @@
   },
   {
    "akt": "DU/2019/1680",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2020-09-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2020-09-16",
     "lawcodex": "2020-09-16",
     "lexifina": "2020-02-29"
    },
@@ -35952,12 +36313,13 @@
   },
   {
    "akt": "DU/2019/1696",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-09-18",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-09-18",
     "lawcodex": "2024-09-18",
     "lexifina": "2024-08-03"
    },
@@ -36011,13 +36373,14 @@
   },
   {
    "akt": "DU/2019/1775",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-05-21",
    "ostatnia_nowela": "2024-11-10",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2021-05-21",
     "lawcodex": "2021-05-21"
    },
    "baza": "DU/2021/1143",
@@ -36078,13 +36441,14 @@
   },
   {
    "akt": "DU/2019/1820",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-01-16",
    "ostatnia_nowela": "2028-05-19",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-01-16",
     "lawcodex": "2024-01-16",
     "lexifina": "2023-02-26"
    },
@@ -36120,13 +36484,14 @@
   },
   {
    "akt": "DU/2019/1901",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-02-23",
    "ostatnia_nowela": "2026-05-27",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2021-02-23",
     "lawcodex": "2021-02-23",
     "lexifina": "2020-02-29"
    },
@@ -36308,12 +36673,13 @@
   },
   {
    "akt": "DU/2019/2200",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-04-07",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-04-07",
     "lawcodex": "2023-04-07",
     "lexifina": "2022-12-31"
    },
@@ -36544,12 +36910,13 @@
   },
   {
    "akt": "DU/2020/321",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-06-11",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-06-11",
     "lawcodex": "2024-06-11",
     "lexifina": "2023-08-08"
    },
@@ -36621,13 +36988,14 @@
   },
   {
    "akt": "DU/2020/424",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-01-11",
    "ostatnia_nowela": "2026-01-05",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-01-11",
     "lawcodex": "2023-01-11",
     "lexifina": "2022-11-19"
    },
@@ -36639,13 +37007,14 @@
   },
   {
    "akt": "DU/2020/425",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-08-17",
    "ostatnia_nowela": "2026-01-05",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-08-17",
     "lawcodex": "2023-08-17",
     "lexifina": "2023-03-15"
    },
@@ -36707,12 +37076,13 @@
   },
   {
    "akt": "DU/2020/694",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-07-22",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-07-22",
     "lawcodex": "2022-07-22",
     "lexifina": "2022-02-24"
    },
@@ -36801,12 +37171,13 @@
   },
   {
    "akt": "DU/2020/1068",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-11-17",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-11-17",
     "lawcodex": "2021-11-17",
     "lexifina": "2021-07-13"
    },
@@ -36970,12 +37341,13 @@
   },
   {
    "akt": "DU/2020/1428",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2021-10-14",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2021-10-14",
     "lawcodex": "2021-10-14",
     "lexifina": "2021-05-30"
    },
@@ -37509,12 +37881,13 @@
   },
   {
    "akt": "DU/2021/223",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-06-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-06-16",
     "lawcodex": "2023-06-16",
     "lexifina": "2022-08-10"
    },
@@ -37587,12 +37960,13 @@
   },
   {
    "akt": "DU/2021/432",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-10-07",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-10-07",
     "lawcodex": "2022-10-07",
     "lexifina": "2022-07-14"
    },
@@ -38148,13 +38522,14 @@
   },
   {
    "akt": "DU/2021/1551",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-03-21",
    "ostatnia_nowela": "2026-07-01",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-03-21",
     "lawcodex": "2024-03-21",
     "lexifina": "2023-09-24"
    },
@@ -38320,12 +38695,13 @@
   },
   {
    "akt": "DU/2021/1641",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-06-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-06-16",
     "lawcodex": "2023-06-16",
     "lexifina": "2022-09-01"
    },
@@ -38399,6 +38775,7 @@
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2023-07-12",
     "lawcodex": "2023-07-12",
     "lexifina": "2023-08-11"
    },
@@ -38433,12 +38810,13 @@
   },
   {
    "akt": "DU/2021/1803",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-02-09",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-02-09",
     "lawcodex": "2022-02-09",
     "lexifina": "2021-12-18"
    },
@@ -38563,12 +38941,13 @@
   },
   {
    "akt": "DU/2021/1992",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-07-07",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-07-07",
     "lawcodex": "2023-07-07",
     "lexifina": "2023-06-27"
    },
@@ -38786,12 +39165,13 @@
   },
   {
    "akt": "DU/2021/2262",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-07-07",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-07-07",
     "lawcodex": "2023-07-07",
     "lexifina": "2023-05-20"
    },
@@ -38932,12 +39312,13 @@
   },
   {
    "akt": "DU/2021/2389",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-01-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-01-16",
     "lawcodex": "2024-01-16",
     "lexifina": "2023-06-03"
    },
@@ -38991,12 +39372,13 @@
   },
   {
    "akt": "DU/2021/2448",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-01-16",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-01-16",
     "lawcodex": "2024-01-16"
    },
    "baza": "DU/2024/86"
@@ -39258,12 +39640,13 @@
   },
   {
    "akt": "DU/2022/501",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2022-06-09",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2022-06-09",
     "lawcodex": "2022-06-09",
     "lexifina": "2022-03-30"
    },
@@ -39517,12 +39900,13 @@
   },
   {
    "akt": "DU/2022/974",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-10-10",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-10-10",
     "lawcodex": "2024-10-10",
     "lexifina": "2023-12-01"
    },
@@ -39595,13 +39979,14 @@
   },
   {
    "akt": "DU/2022/1095",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-03-11",
    "ostatnia_nowela": "2026-02-27",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-03-11",
     "lawcodex": "2024-03-11",
     "lexifina": "2023-09-12"
    },
@@ -39801,12 +40186,13 @@
   },
   {
    "akt": "DU/2022/1370",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-05-25",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-05-25",
     "lawcodex": "2023-05-25",
     "lexifina": "2023-04-28"
    },
@@ -39850,12 +40236,13 @@
   },
   {
    "akt": "DU/2022/1459",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-03-21",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-03-21",
     "lawcodex": "2024-03-21",
     "lexifina": "2023-07-19"
    },
@@ -39955,6 +40342,7 @@
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-06-16",
     "lawcodex": "2023-06-16",
     "lexifina": "2023-07-07"
    },
@@ -40010,12 +40398,13 @@
   },
   {
    "akt": "DU/2022/1692",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-08-01",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-08-01",
     "lawcodex": "2024-08-01",
     "lexifina": "2024-06-13"
    },
@@ -40267,12 +40656,13 @@
   },
   {
    "akt": "DU/2022/2014",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2023-07-07",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2023-07-07",
     "lawcodex": "2023-07-07",
     "lexifina": "2022-08-01"
    },
@@ -40316,13 +40706,14 @@
   },
   {
    "akt": "DU/2022/2127",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-08-19",
    "ostatnia_nowela": "2026-07-04",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-08-19",
     "lawcodex": "2024-08-19"
    },
    "baza": "DU/2024/1288",
@@ -40379,12 +40770,13 @@
   },
   {
    "akt": "DU/2022/2236",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-01-24",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-01-24",
     "lawcodex": "2024-01-24",
     "lexifina": "2023-07-14"
    },
@@ -40392,13 +40784,14 @@
   },
   {
    "akt": "DU/2022/2243",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-10-11",
    "ostatnia_nowela": "2026-10-17",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-10-11",
     "lawcodex": "2024-10-11"
    },
    "baza": "DU/2024/1622",
@@ -41194,13 +41587,14 @@
   },
   {
    "akt": "DU/2023/650",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-08-01",
    "ostatnia_nowela": "2026-08-11",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-08-01",
     "lawcodex": "2024-08-01",
     "lexifina": "2024-03-31"
    },
@@ -41370,12 +41764,13 @@
   },
   {
    "akt": "DU/2023/1030",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-03-21",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-03-21",
     "lawcodex": "2024-03-21",
     "lexifina": "2023-08-08"
    },
@@ -41406,12 +41801,13 @@
   },
   {
    "akt": "DU/2023/1073",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-11-07",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-11-07",
     "lawcodex": "2024-11-07",
     "lexifina": "2024-09-16"
    },
@@ -41531,13 +41927,14 @@
   },
   {
    "akt": "DU/2023/1285",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-07-17",
    "ostatnia_nowela": "2027-01-11",
    "czy_aktualny": true,
    "przyczyna": "nowela_jeszcze_nie_obowiazuje",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-07-17",
     "lawcodex": "2024-07-17"
    },
    "baza": "DU/2024/1111",
@@ -41548,12 +41945,13 @@
   },
   {
    "akt": "DU/2023/1369",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-11-27",
    "ostatnia_nowela": null,
    "czy_aktualny": true,
    "przyczyna": null,
    "zrodla_dostepne": {
+    "html_tj": "2024-11-27",
     "lawcodex": "2024-11-27",
     "lexifina": "2024-10-05"
    },
@@ -41919,13 +42317,14 @@
   },
   {
    "akt": "DU/2023/1703",
-   "zrodlo": "lawcodex",
+   "zrodlo": "html_tj",
    "data_wersji": "2024-11-27",
    "ostatnia_nowela": "2027-01-11",
    "czy_aktualny": false,
    "przyczyna": "nakladka_czesciowa",
    "nakladka_potrzebna": true,
    "zrodla_dostepne": {
+    "html_tj": "2024-11-27",
     "lawcodex": "2024-11-27",
     "lexifina": "2024-11-10"
    },
@@ -46974,6 +47373,66 @@
     "ocr_uklad": "2026-11-06"
    },
    "baza": "DU/2026/1646"
+  },
+  {
+   "akt": "DU/2026/1656",
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-11-19",
+   "ostatnia_nowela": null,
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-11-19"
+   },
+   "baza": "DU/2026/1656"
+  },
+  {
+   "akt": "DU/2026/1657",
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-22",
+   "ostatnia_nowela": null,
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-22"
+   },
+   "baza": "DU/2026/1657"
+  },
+  {
+   "akt": "DU/2026/1668",
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-10-22",
+   "ostatnia_nowela": null,
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-10-22"
+   },
+   "baza": "DU/2026/1668"
+  },
+  {
+   "akt": "DU/2026/1669",
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-11-19",
+   "ostatnia_nowela": null,
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-11-19"
+   },
+   "baza": "DU/2026/1669"
+  },
+  {
+   "akt": "DU/2026/1680",
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-11-19",
+   "ostatnia_nowela": null,
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-11-19"
+   },
+   "baza": "DU/2026/1680"
   }
  ]
 }

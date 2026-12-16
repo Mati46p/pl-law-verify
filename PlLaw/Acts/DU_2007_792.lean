@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/792: Ustawa z dnia 15 czerwca 2007 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-06-15), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2007_792
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/816: Ustawa z dnia 26 maja 2000 r. o zmianie ustawy o grach losowych i zakładach wzajemnych oraz o zmianie niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-05-26), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2000_816
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/1592: Ustawa z dnia 25 listopada 2010 r. o zmianie ustawy o Inspekcji Ochrony Środowiska oraz ustawy o działach administracji rządowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-11-25), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_1592
 open PlLaw
 

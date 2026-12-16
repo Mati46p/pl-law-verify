@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1993/226: Ustawa z dnia 7 stycznia 1993 r. o nadaniu Wyższej Szkole Rolniczo-Pedagogicznej imienia Georgi Dymitrowa w Siedlcach nazwy "Wyższa Szkoła Rolniczo-Pedagogiczna w Siedlcach". (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1993-07-01), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1993_226
 open PlLaw
 

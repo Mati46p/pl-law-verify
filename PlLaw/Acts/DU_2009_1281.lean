@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/1281: Ustawa z dnia 28 sierpnia 2009 r. o zmianie ustawy o przygotowaniu finałowego turnieju Mistrzostw Europy w Piłce Nożnej UEFA EURO 2012 oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-08-28), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2009_1281
 open PlLaw
 

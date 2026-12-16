@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/31: Ustawa z dnia 21 listopada 1996 r. o zmianie ustaw: o broni, amunicji i materiałach wybuchowych, o powszechnym obowiązku obrony Rzeczypospolitej Polskiej, Kodeks karny, Kodeks postępowania karnego, o drogach publicznych, Prawo celne, o ochronie granicy państwowej oraz o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1996-11-21), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1997_31
 open PlLaw
 

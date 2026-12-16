@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1994/395: Ustawa z dnia 10 czerwca 1994 r. o uregulowaniu niektórych praw majątkowych Polskiej Akademii Nauk. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1994-08-19), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1994_395
 open PlLaw
 

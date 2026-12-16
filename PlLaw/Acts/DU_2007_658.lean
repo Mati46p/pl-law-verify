@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/658: Ustawa z dnia 29 marca 2007 r. o zmianie ustawy o kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego oraz ustawy o podatku dochodowym od osób fizycznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-03-29), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2007_658
 open PlLaw
 

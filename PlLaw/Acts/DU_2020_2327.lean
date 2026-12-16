@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2020/2327: Ustawa z dnia 10 grudnia 2020 r. o zmianie ustawy o szczególnych rozwiązaniach wspierających realizację programów operacyjnych w związku z wystąpieniem COVID-19 w 2020 r. oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-12-10), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2020_2327
 open PlLaw
 

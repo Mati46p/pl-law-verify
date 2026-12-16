@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/1511: Ustawa z dnia 22 października 2010 r. o zmianie ustawy o paszach oraz ustawy o bezpieczeństwie żywności i żywienia (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-10-22), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_1511
 open PlLaw
 

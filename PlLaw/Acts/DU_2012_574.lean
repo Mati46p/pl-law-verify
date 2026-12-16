@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/574: Ustawa z dnia 13 kwietnia 2012 r. o zmianie ustawy o organizacji rynku mleka i przetworów mlecznych oraz ustawy o zmianie ustawy o organizacji rynku mleka i przetworów mlecznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-04-13), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2012_574
 open PlLaw
 

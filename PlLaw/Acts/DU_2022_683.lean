@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/683: Ustawa z dnia 23 marca 2022 r. o zmianie ustawy o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-03-23), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2022_683
 open PlLaw
 

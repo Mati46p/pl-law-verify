@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/1237: Ustawa z dnia 28 maja 2021 r. o zmianie ustawy o systemie oświaty i ustawy o finansowaniu zadań oświatowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-05-28), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2021_1237
 open PlLaw
 

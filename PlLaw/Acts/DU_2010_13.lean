@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/13: Ustawa z dnia 17 grudnia 2009 r. o zmianie ustawy o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-12-17), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_13
 open PlLaw
 

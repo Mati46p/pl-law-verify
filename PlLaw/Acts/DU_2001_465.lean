@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/465: Ustawa z dnia 30 marca 2001 r. o zmianie ustawy o bezpieczeństwie imprez masowych i ustawy o Policji. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-03-30), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2001_465
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/1335: Ustawa z dnia 10 października 2012 r. o zmianie zakresu obowiązywania Protokołu fakultatywnego do Konwencji o prawach dziecka w sprawie angażowania dzieci w konflikty zbrojne, przyjętego dnia 25 maja 2000 r. w Nowym Jorku (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-10-10), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2012_1335
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/1814: Ustawa z dnia 7 listopada 2025 r. o zmianie ustawy - Kodeks wykroczeń oraz ustawy - Kodeks postępowania w sprawach o wykroczenia (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-11-07), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2025_1814
 open PlLaw
 

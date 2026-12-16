@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1999/135: Ustawa z dnia 21 stycznia 1999 r. o zmianie ustawy o stosowaniu szczególnych rozwiązań w związku z likwidacją skutków powodzi, która miała miejsce w lipcu 1997 r. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1999-01-21), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1999_135
 open PlLaw
 

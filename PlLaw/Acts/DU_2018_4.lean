@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/4: Ustawa z dnia 9 listopada 2017 r. o zmianie niektórych ustaw w celu poprawy spójności terminologicznej systemu prawnego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-11-09), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2018_4
 open PlLaw
 

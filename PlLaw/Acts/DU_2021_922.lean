@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/922: Ustawa z dnia 20 kwietnia 2021 r. o zmianie ustaw regulujących przygotowanie i realizację kluczowych inwestycji w zakresie strategicznej infrastruktury energetycznej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-04-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2021_922
 open PlLaw
 

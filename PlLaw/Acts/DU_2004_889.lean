@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/889: Ustawa z dnia 16 kwietnia 2004 r. o zmianie ustawy - kodeks karny oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-04-16), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2004_889
 open PlLaw
 

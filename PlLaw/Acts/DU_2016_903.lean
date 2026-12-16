@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/903: Ustawa z dnia 9 czerwca 2016 r. o zmianie ustawy o wspieraniu rozwoju usług i sieci telekomunikacyjnych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-06-09), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2016_903
 open PlLaw
 

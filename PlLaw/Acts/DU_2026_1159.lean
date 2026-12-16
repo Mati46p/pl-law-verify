@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/1159: Ustawa z dnia 31 lipca 2026 r. o zmianie ustawy o ochotniczych strażach pożarnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-07-31), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2026_1159
 open PlLaw
 

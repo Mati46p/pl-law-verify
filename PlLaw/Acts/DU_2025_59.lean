@@ -10,7 +10,7 @@ open PlLaw
 def act : Act where
   eli := "DU/2025/59"
   title := "Rozporządzenie Ministra Sprawiedliwości z dnia 13 stycznia 2025 r. w sprawie określenia wzorów informacji o przebiegu, sposobie i warunkach przesłuchania dla osób przesłuchiwanych w trybie określonym w art. 185a-185c k.p.k. oraz art. 185e k.p.k."
-  addrs := #["ust. 1", "ust. 1 pkt 1", "ust. 1 pkt 2", "ust. 1 pkt 3", "ust. 1 pkt 4", "ust. 2", "ust. 3", "ust. 4", "ust. 5", "ust. 6", "art. 185b", "art. 185e"]
+  addrs := #["ust. 1", "ust. 1 pkt 1", "ust. 1 pkt 2", "ust. 1 pkt 3", "ust. 1 pkt 4", "ust. 2", "ust. 3", "ust. 4", "ust. 5", "ust. 6", "art. 185a", "art. 185b", "art. 185c", "art. 185e"]
   units := [⟨0, .ust⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .ust⟩, ⟨6, .ust⟩, ⟨7, .ust⟩, ⟨8, .ust⟩, ⟨9, .ust⟩]
   refs := []
   repealed := []
@@ -31,8 +31,10 @@ def own : List Nat := []
 theorem own_nodup : strictInc own = true := by decide +kernel
 
 /-- Odesłania do jednostek, których w akcie nie ma. -/
-def faults : List Ref := [⟨6, 10⟩, ⟨8, 11⟩]
+def faults : List Ref := [⟨5, 10⟩, ⟨6, 11⟩, ⟨7, 12⟩, ⟨8, 13⟩]
+-- usterka: ust. 2 -> art. 185a
 -- usterka: ust. 3 -> art. 185b
+-- usterka: ust. 4 -> art. 185c
 -- usterka: ust. 5 -> art. 185e
 
 theorem faults_broken : ∀ r ∈ faults, act.broken r :=

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/310: Ustawa z dnia 10 stycznia 2018 r. o zmianie ustawy o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi oraz ustawy o bezpieczeństwie imprez masowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-01-10), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2018_310
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/920: Ustawa z dnia 24 maja 2007 r. o zmianie ustawy o ochronie zdrowia zwierząt oraz zwalczaniu chorób zakaźnych zwierząt oraz ustawy o weterynaryjnej kontroli granicznej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-05-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2007_920
 open PlLaw
 

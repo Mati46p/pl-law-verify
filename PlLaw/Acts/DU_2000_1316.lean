@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/1316: Ustawa z dnia 15 grudnia 2000 r. o zmianie ustawy o Bankowym Funduszu Gwarancyjnym oraz ustawy - Prawo bankowe. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-12-15), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2000_1316
 open PlLaw
 

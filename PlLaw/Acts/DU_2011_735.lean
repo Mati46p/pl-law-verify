@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/735: Ustawa z dnia 28 kwietnia 2011 r. o zmianie ustawy - Kodeks postępowania cywilnego, ustawy o prawie pomocy w postępowaniu w sprawach cywilnych prowadzonym w państwach członkowskich Unii Europejskiej oraz o prawie pomocy w celu ugodowego załatwienia sporu przed wszczęciem takiego postępowania oraz ustawy o pomocy osobom uprawnionym do alimentów (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-04-28), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_735
 open PlLaw
 

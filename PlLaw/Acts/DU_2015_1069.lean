@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1069: Ustawa z dnia 27 maja 2015 r. o zmianie ustawy o obowiązkach w zakresie informowania o zużyciu energii przez produkty wykorzystujące energię oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-05-27), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2015_1069
 open PlLaw
 

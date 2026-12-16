@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/1483: Ustawa z dnia 18 października 2006 r. o nadaniu nowych nazw niektórym publicznym uczelniom akademickim (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2006-11-23), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2006_1483
 open PlLaw
 

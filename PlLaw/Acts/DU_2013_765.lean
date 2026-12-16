@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/765: Ustawa z dnia 10 maja 2013 r. o zmianie ustawy - Kodeks postępowania karnego oraz ustawy - Kodeks postępowania w sprawach o wykroczenia (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-05-10), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2013_765
 open PlLaw
 

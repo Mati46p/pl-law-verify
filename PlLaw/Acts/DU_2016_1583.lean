@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/1583: Ustawa z dnia 5 września 2016 r. o zmianie ustawy o wspieraniu rodziny i systemie pieczy zastępczej, ustawy o pomocy społecznej oraz ustawy o zmianie ustawy o samorządzie gminnym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-09-05), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2016_1583
 open PlLaw
 

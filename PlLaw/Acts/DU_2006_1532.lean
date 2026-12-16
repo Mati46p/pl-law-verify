@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/1532: Ustawa z dnia 22 września 2006 r. o likwidacji funduszu im. Komisji Edukacji Narodowej oraz o zmianie ustawy o systemie oświaty i ustawy o komercjalizacji i prywatyzacji (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2006-12-06), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2006_1532
 open PlLaw
 

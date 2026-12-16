@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/1324: Ustawa z dnia 22 grudnia 2000 r. o zmianie ustawy o powszechnym ubezpieczeniu zdrowotnym, ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-12-22), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2000_1324
 open PlLaw
 

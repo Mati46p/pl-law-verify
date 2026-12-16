@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/691: Ustawa z dnia 29 kwietnia 2016 r. o zmianie ustawy o promocji zatrudnienia i instytucjach rynku pracy, ustawy o Państwowej Inspekcji Pracy oraz ustawy o wdrożeniu niektórych przepisów Unii Europejskiej w zakresie równego traktowania (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-04-29), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2016_691
 open PlLaw
 

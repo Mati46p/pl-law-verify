@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1996/268: Ustawa z dnia 25 kwietnia 1996 r. o zmianie ustawy o gospodarowaniu nieruchomościami rolnymi Skarbu Państwa. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1996-04-25), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1996_268
 open PlLaw
 

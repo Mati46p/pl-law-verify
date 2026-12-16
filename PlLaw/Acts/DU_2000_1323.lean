@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/1323: Ustawa z dnia 22 grudnia 2000 r. o zmianie ustawy - Karta Nauczyciela, ustawy o gospodarowaniu nieruchomościami rolnymi Skarbu Państwa, ustawy o oznaczaniu wyrobów znakami skarbowymi akcyzy, ustawy o zatrudnieniu i przeciwdziałaniu bezrobociu oraz ustawy o zmianie niektórych ustaw związanych z funkcjonowaniem administracji publicznej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-12-22), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2000_1323
 open PlLaw
 

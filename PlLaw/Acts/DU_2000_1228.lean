@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/1228: Ustawa z dnia 16 listopada 2000 r. o zmianie ustawy o specjalnych strefach ekonomicznych oraz o zmianie niektórych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-11-16), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2000_1228
 open PlLaw
 

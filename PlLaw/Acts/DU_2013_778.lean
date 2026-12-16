@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/778: Ustawa z dnia 10 maja 2013 r. o uchyleniu ustawy o przekształceniu własnościowym przedsiębiorstwa państwowego Polskie Linie Lotnicze "LOT" (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2013-07-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2013_778
 open PlLaw
 

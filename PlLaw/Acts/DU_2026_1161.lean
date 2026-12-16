@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/1161: Ustawa z dnia 31 lipca 2026 r. o zmianie ustawy o samorządach zawodowych architektów oraz inżynierów budownictwa oraz ustawy - Prawo budowlane (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-07-31), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2026_1161
 open PlLaw
 

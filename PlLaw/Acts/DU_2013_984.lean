@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/984: Ustawa z dnia 26 lipca 2013 r. o zmianie ustawy - Prawo energetyczne oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-07-26), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2013_984
 open PlLaw
 

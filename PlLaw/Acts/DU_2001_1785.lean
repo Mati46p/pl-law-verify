@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1785: Ustawa z dnia 5 grudnia 2001 r. o nadaniu Wyższej Szkole Morskiej w Gdyni nazwy Akademia Morska w Gdyni. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2002-01-01), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2001_1785
 open PlLaw
 

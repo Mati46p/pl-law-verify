@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/512: Ustawa z dnia 14 marca 2014 r. o zmianie ustawy - Prawo o ustroju sądów powszechnych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-03-14), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2014_512
 open PlLaw
 

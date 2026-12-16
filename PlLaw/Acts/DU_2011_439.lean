@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/439: Ustawa z dnia 4 lutego 2011 r. o zmianie ustawy o urzędzie Ministra Obrony Narodowej oraz ustawy o przebudowie i modernizacji technicznej oraz finansowaniu Sił Zbrojnych Rzeczypospolitej Polskiej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-02-04), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_439
 open PlLaw
 

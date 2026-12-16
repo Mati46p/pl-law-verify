@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2023/1537: Ustawa z dnia 13 lipca 2023 r. o ustanowieniu Narodowego Dnia Polskich Dzieci Wojny (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2023-08-22), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2023_1537
 open PlLaw
 

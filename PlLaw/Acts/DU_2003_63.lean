@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/63: Ustawa z dnia 22 listopada 2002 r. o zmianie ustawy o negocjacyjnym systemie kształtowania przyrostu przeciętnych wynagrodzeń u przedsiębiorców oraz o zmianie niektórych ustaw i ustawy o komercjalizacji, restrukturyzacji i prywatyzacji przedsiębiorstwa państwowego "Polskie Koleje Państwowe" (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-11-22), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2003_63
 open PlLaw
 

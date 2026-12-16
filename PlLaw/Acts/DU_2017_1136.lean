@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/1136: Ustawa z dnia 21 kwietnia 2017 r. o zmianie ustawy - Kodeks postępowania cywilnego oraz ustawy - Prawo o postępowaniu przed sądami administracyjnymi (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-04-21), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2017_1136
 open PlLaw
 

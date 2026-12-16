@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1996/646: Ustawa z dnia 30 sierpnia 1996 r. o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży oraz o zmianie niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1996-08-30), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1996_646
 open PlLaw
 

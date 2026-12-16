@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/466: Ustawa z dnia 20 lutego 2004 r. o zmianie ustawy o nabywaniu nieruchomości przez cudzoziemców oraz ustawy o opłacie skarbowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-02-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2004_466
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/422: Ustawa z dnia 11 marca 2016 r. o zmianie ustawy o lasach oraz ustawy o ochronie przyrody (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-03-11), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2016_422
 open PlLaw
 

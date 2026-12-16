@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/2473: Ustawa z dnia 20 grudnia 2019 r. o zmianie ustawy o Solidarnościowym Funduszu Wsparcia Osób Niepełnosprawnych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-12-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2019_2473
 open PlLaw
 

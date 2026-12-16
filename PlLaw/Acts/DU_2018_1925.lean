@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/1925: Ustawa z dnia 13 września 2018 r. o zmianie ustawy o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa, ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych oraz ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-09-13), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2018_1925
 open PlLaw
 

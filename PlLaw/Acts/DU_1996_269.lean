@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1996/269: Ustawa z dnia 25 kwietnia 1996 r. o zmianie ustawy o Policji oraz ustawy o Urzędzie Ochrony Państwa. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1996-04-25), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1996_269
 open PlLaw
 

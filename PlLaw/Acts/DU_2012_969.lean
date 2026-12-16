@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/969: Ustawa z dnia 27 lipca 2012 r. o nadaniu Politechnice Radomskiej im. Kazimierza Pułaskiego nazwy "Uniwersytet Technologiczno-Humanistyczny im. Kazimierza Pułaskiego w Radomiu" (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2012-09-13), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2012_969
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/1777: Ustawa z dnia 2 grudnia 2009 r. o zmianie niektórych ustaw związanych z realizacją zadań przez Policję (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-12-02), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2009_1777
 open PlLaw
 

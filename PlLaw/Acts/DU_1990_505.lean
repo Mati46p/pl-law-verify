@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1990/505: Ustawa z dnia 30 listopada 1990 r. o uchyleniu ustawy o planowaniu społeczno-gospodarczym oraz o zmianie niektórych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1990-11-30), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1990_505
 open PlLaw
 

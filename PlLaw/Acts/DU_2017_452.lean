@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/452: Ustawa z dnia 26 stycznia 2017 r. o zmianie ustawy o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-01-26), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2017_452
 open PlLaw
 

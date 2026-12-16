@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/1918: Ustawa z dnia 14 października 2021 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-10-14), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2021_1918
 open PlLaw
 

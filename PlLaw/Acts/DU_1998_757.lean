@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1998/757: Ustawa z dnia 24 lipca 1998 r. o zmianie ustaw - Kodeks rodzinny i opiekuńczy, Kodeks postępowania cywilnego, Prawo o aktach stanu cywilnego, ustawy o stosunku Państwa do Kościoła Katolickiego w Rzeczypospolitej Polskiej oraz niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1998-07-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1998_757
 open PlLaw
 

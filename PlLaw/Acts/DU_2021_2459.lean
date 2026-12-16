@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/2459: Ustawa z dnia 2 grudnia 2021 r. o zmianie ustawy - Kodeks cywilny, ustawy - Kodeks postępowania cywilnego oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-12-02), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2021_2459
 open PlLaw
 

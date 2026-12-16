@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/694: Ustawa z dnia 4 kwietnia 2019 r. o zmianie ustawy o wymianie informacji podatkowych z innymi państwami oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-04-04), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2019_694
 open PlLaw
 

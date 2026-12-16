@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/764: Ustawa z dnia 24 marca 2022 r. o zmianie ustawy o przeciwdziałaniu narkomanii oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-03-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2022_764
 open PlLaw
 

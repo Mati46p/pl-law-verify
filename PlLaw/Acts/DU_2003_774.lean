@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/774: Ustawa z dnia 10 kwietnia 2003 r. o zmianie ustawy o grach losowych, zakładach wzajemnych i grach na automatach oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-04-10), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2003_774
 open PlLaw
 

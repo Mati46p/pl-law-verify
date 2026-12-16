@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/1238: Ustawa z dnia 24 sierpnia 2007 r. o zmianie niektórych ustaw w związku z członkostwem Rzeczypospolitej Polskiej w Unii Europejskiej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-08-24), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2007_1238
 open PlLaw
 

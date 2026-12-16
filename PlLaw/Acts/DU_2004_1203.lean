@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/1203: Ustawa z dnia 16 kwietnia 2004 r. o zmianie ustawy o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-04-16), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2004_1203
 open PlLaw
 

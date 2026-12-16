@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1996/686: Ustawa z dnia 21 listopada 1996 r. o zmianie ustawy o zakładowym funduszu świadczeń socjalnych oraz o zmianie niektórych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1996-11-21), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1996_686
 open PlLaw
 

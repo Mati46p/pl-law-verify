@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1266: Ustawa z dnia 24 lipca 2015 r. o zmianie ustawy - Prawo własności przemysłowej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-07-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2015_1266
 open PlLaw
 

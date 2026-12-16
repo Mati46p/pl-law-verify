@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/2227: Ustawa z dnia 1 października 2021 r. o zmianie ustawy o zwrocie podatku akcyzowego zawartego w cenie oleju napędowego wykorzystywanego do produkcji rolnej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-10-01), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2021_2227
 open PlLaw
 

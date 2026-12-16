@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/625: Ustawa z dnia 29 kwietnia 2010 r. zmieniająca ustawę o zmianie ustawy - Kodeks karny, ustawy - Kodeks postępowania karnego, ustawy - Kodeks karny wykonawczy, ustawy - Kodeks karny skarbowy oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-04-29), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_625
 open PlLaw
 

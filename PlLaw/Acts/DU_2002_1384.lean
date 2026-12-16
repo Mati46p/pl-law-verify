@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/1384: Ustawa z dnia 30 sierpnia 2002 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-08-30), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2002_1384
 open PlLaw
 

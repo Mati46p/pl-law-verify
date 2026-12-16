@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/1558: Ustawa z dnia 8 lipca 2021 r. o zmianie ustawy o podatkach i opłatach lokalnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-07-08), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2021_1558
 open PlLaw
 

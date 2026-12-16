@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/1286: Ustawa z dnia 29 sierpnia 2002 r. o zmianie ustawy o czasie pracy kierowców oraz ustawy - Prawo o miarach. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-08-29), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2002_1286
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/165: Ustawa z dnia 9 stycznia 2025 r. o ustanowieniu Narodowego Dnia Pamięci Żołnierzy Armii Krajowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-01-09), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2025_165
 open PlLaw
 

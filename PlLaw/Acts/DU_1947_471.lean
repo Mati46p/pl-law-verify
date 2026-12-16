@@ -31,9 +31,7 @@ def own : List Nat := []
 theorem own_nodup : strictInc own = true := by decide +kernel
 
 /-- Odesłania do jednostek, których w akcie nie ma. -/
-def faults : List Ref := [⟨51, 54⟩, ⟨51, 54⟩, ⟨51, 54⟩, ⟨51, 54⟩, ⟨7, 54⟩, ⟨7, 55⟩, ⟨7, 56⟩, ⟨49, 57⟩]
--- usterka: ust. 3 -> art. 9
--- usterka: ust. 3 -> art. 9
+def faults : List Ref := [⟨51, 54⟩, ⟨51, 54⟩, ⟨7, 54⟩, ⟨7, 55⟩, ⟨7, 56⟩, ⟨49, 57⟩]
 -- usterka: ust. 3 -> art. 9
 -- usterka: ust. 3 -> art. 9
 -- usterka: ust. 2 -> art. 9

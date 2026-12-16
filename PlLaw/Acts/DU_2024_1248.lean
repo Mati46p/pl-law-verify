@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2024/1248: Ustawa z dnia 26 lipca 2024 r. o zmianie niektórych ustaw w celu usprawnienia działań Sił Zbrojnych Rzeczypospolitej Polskiej, Policji oraz Straży Granicznej na wypadek zagrożenia bezpieczeństwa państwa (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-07-26), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2024_1248
 open PlLaw
 

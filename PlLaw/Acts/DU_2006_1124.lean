@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/1124: Ustawa z dnia 21 lipca 2006 r. zmieniająca ustawę o zmianie ustawy o organizacji rynku mleka i przetworów mlecznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-07-21), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2006_1124
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1062: Ustawa z dnia 25 czerwca 2015 r. o zmianie ustawy - Kodeks rodzinny i opiekuńczy oraz ustawy - Kodeks postępowania cywilnego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-06-25), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2015_1062
 open PlLaw
 

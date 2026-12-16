@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/822: Ustawa z dnia 24 kwietnia 2014 r. o zmianie niektórych ustaw w związku ze standaryzacją niektórych wzorów pism w procedurach administracyjnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-04-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2014_822
 open PlLaw
 

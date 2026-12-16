@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/1608: Ustawa z dnia 8 listopada 2013 r. o zmianie ustawy o podatku od towarów i usług oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-11-08), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2013_1608
 open PlLaw
 

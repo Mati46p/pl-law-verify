@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1335: Ustawa z dnia 24 lipca 2015 r. o zmianie ustawy - Prawo o ruchu drogowym oraz ustawy o strażach gminnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-07-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2015_1335
 open PlLaw
 

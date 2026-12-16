@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/1631: Ustawa z dnia 19 lipca 2019 r. o szczególnych uprawnieniach osób poszkodowanych w przypadku wyczerpania sumy gwarancyjnej ustalonej na podstawie przepisów obowiązujących przed dniem 1 stycznia 2006 r. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2019-09-28), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2019_1631
 open PlLaw
 

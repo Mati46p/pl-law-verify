@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1013: Ustawa z dnia 15 maja 2015 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi oraz ustawy o wspieraniu przedsiębiorców dotkniętych skutkami powodzi z 2010 r. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-05-15), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2015_1013
 open PlLaw
 

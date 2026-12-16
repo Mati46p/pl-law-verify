@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/1551: Ustawa z dnia 18 czerwca 2004 r. o zmianie ustawy o wspieraniu rozwoju obszarów wiejskich ze środków pochodzących z Sekcji Gwarancji Europejskiego Funduszu Orientacji i Gwarancji Rolnej oraz ustawy o płatnościach bezpośrednich do gruntów rolnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-06-18), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2004_1551
 open PlLaw
 

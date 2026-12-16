@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/202: Ustawa z dnia 16 grudnia 2016 r. o zmianie ustawy o instytutach badawczych oraz ustawy - Prawo geologiczne i górnicze (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-12-16), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2017_202
 open PlLaw
 

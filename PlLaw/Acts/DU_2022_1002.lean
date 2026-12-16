@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/1002: Ustawa z dnia 28 kwietnia 2022 r. o zmianie niektórych ustaw w związku z rozwojem publicznych systemów teleinformatycznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-04-28), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2022_1002
 open PlLaw
 

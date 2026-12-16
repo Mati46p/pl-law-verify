@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1950/270: Ustawa z dnia 20 lipca 1950 r. o zniesieniu sankcji oraz ograniczeń w stosunku do obywateli, którzy zgłosili swą przynależność do narodowości niemieckiej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1950-07-22), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1950_270
 open PlLaw
 

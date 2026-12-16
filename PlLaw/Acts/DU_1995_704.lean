@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1995/704: Ustawa z dnia 13 października 1995 r. o zmianie ustawy o podatku dochodowym od osób prawnych oraz o zmianie niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1995-10-13), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1995_704
 open PlLaw
 

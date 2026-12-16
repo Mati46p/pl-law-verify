@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/523: Ustawa z dnia 28 marca 2008 r. zmieniająca ustawę o zmianie ustawy - Kodeks pracy oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-03-28), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2008_523
 open PlLaw
 

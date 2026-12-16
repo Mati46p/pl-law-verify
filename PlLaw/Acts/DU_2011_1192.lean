@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/1192: Ustawa z dnia 18 sierpnia 2011 r. o zmianie ustawy - Prawo o ustroju sądów powszechnych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-08-18), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_1192
 open PlLaw
 

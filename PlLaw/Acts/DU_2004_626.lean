@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/626: Ustawa z dnia 18 marca 2004 r. o zmianie ustawy - Kodeks karny, ustawy - Kodeks postępowania karnego oraz ustawy - Kodeks wykroczeń (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-03-18), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2004_626
 open PlLaw
 

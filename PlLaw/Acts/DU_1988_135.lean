@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1988/135: Ustawa z dnia 17 czerwca 1988 r. o zmianie niektórych przepisów prawa karnego i prawa o wykroczeniach. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1988-06-17), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1988_135
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/1639: Ustawa z dnia 22 listopada 2013 r. o zmianie ustawy o systemie informacji oświatowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-11-22), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2013_1639
 open PlLaw
 

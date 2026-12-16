@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/1121: Ustawa z dnia 19 września 2008 r. o zmianie ustawy - Prawo o aktach stanu cywilnego oraz ustawy o opłacie skarbowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-09-19), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2008_1121
 open PlLaw
 

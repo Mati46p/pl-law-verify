@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/431: Ustawa z dnia 26 stycznia 2018 r. o zmianie ustawy o szczególnych zasadach usuwania skutków prawnych decyzji reprywatyzacyjnych dotyczących nieruchomości warszawskich, wydanych z naruszeniem prawa oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-01-26), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2018_431
 open PlLaw
 

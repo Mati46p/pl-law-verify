@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2024/696: Ustawa z dnia 12 kwietnia 2024 r. o zmianie ustawy o wsparciu kredytobiorców, którzy zaciągnęli kredyt mieszkaniowy i znajdują się w trudnej sytuacji finansowej oraz ustawy o finansowaniu społecznościowym dla przedsięwzięć gospodarczych i pomocy kredytobiorcom (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-04-12), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2024_696
 open PlLaw
 

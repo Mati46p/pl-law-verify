@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/529: Ustawa z dnia 5 marca 2015 r. o zmianie ustawy o powszechnym obowiązku obrony Rzeczypospolitej Polskiej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-03-05), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2015_529
 open PlLaw
 

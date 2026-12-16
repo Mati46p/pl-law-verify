@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2024/1757: Ustawa z dnia 19 listopada 2024 r. o zmianie ustawy o podatku rolnym, ustawy o podatkach i opłatach lokalnych oraz ustawy o opłacie skarbowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-11-19), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2024_1757
 open PlLaw
 

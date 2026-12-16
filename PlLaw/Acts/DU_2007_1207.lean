@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/1207: Ustawa z dnia 23 sierpnia 2007 r. o zniesieniu Wojewódzkich Kolegiów Skarbowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2007-10-05), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2007_1207
 open PlLaw
 

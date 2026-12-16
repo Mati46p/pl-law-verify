@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/372: Ustawa z dnia 19 lutego 2010 r. o zmianie ustawy o Inspekcji Weterynaryjnej oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-02-19), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_372
 open PlLaw
 

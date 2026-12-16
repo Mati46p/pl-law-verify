@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/162: Ustawa z dnia 14 lutego 2007 r. o zmianie ustawy o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944-1990 oraz treści tych dokumentów i ustawy o Instytucie Pamięci Narodowej - Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-02-14), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2007_162
 open PlLaw
 

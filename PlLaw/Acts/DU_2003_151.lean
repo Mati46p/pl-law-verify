@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/151: Ustawa z dnia 4 grudnia 2002 r. o nadaniu Akademii Medycznej w Lublinie nazwy "Akademia Medyczna w Lublinie imienia Profesora Feliksa Skubiszewskiego" (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2003-02-19), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2003_151
 open PlLaw
 

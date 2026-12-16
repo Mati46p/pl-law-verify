@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/2130: Ustawa z dnia 4 października 2018 r. zmieniająca ustawę o zmianie ustawy o Państwowym Ratownictwie Medycznym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-10-04), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2018_2130
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/1028: Ustawa z dnia 21 września 2000 r. o zwolnieniu świadczeń z tytułu prześladowań przez nazistowskie Niemcy z podatków i opłat oraz o niezaliczaniu ich do dochodów. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2000-11-18), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2000_1028
 open PlLaw
 

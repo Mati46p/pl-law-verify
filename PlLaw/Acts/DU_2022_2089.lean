@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/2089: Ustawa z dnia 15 września 2022 r. o zmianie ustawy - Prawo oświatowe oraz ustawy o finansowaniu zadań oświatowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-09-15), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2022_2089
 open PlLaw
 

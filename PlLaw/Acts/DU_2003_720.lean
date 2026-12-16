@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/720: Ustawa z dnia 28 marca 2003 r. o zmianie ustawy o komercjalizacji, restrukturyzacji i prywatyzacji przedsiębiorstwa państwowego "Polskie Koleje Państwowe" oraz o zmianie ustawy o gospodarce nieruchomościami (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-03-28), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2003_720
 open PlLaw
 

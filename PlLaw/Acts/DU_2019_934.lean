@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/934: Ustawa z dnia 12 kwietnia 2019 r. o zmianie ustawy - Prawo o postępowaniu przed sądami administracyjnymi oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-04-12), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2019_934
 open PlLaw
 

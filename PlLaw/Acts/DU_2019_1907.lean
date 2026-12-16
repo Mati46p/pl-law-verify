@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/1907: Ustawa z dnia 11 września 2019 r. o zmianie ustawy o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na rok 2019, ustawy o zakładowym funduszu świadczeń socjalnych oraz ustawy o Karcie Dużej Rodziny (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-09-11), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2019_1907
 open PlLaw
 

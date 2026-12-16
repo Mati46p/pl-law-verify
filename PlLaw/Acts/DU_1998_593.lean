@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1998/593: Ustawa z dnia 18 czerwca 1998 r. o zmianie ustawy o stosowaniu szczególnych rozwiązań podatkowych w związku z likwidacją skutków powodzi, która miała miejsce w lipcu 1997 r. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1998-06-18), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1998_593
 open PlLaw
 

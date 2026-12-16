@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/1453: Ustawa z dnia 24 lipca 2003 r. o spłacie pożyczek udzielonych w 2000 r. kasom chorych z budżetu państwa (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2003-09-12), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2003_1453
 open PlLaw
 

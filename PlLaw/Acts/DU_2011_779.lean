@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/779: Ustawa z dnia 26 maja 2011 r. o zmianie ustawy o grach hazardowych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-05-26), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_779
 open PlLaw
 

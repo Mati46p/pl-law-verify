@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/1881: Ustawa z dnia 4 grudnia 2025 r. o zmianie ustawy o dokumentach publicznych oraz ustawy o podatku akcyzowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-12-04), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2025_1881
 open PlLaw
 

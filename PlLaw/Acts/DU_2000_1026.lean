@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/1026: Ustawa z dnia 9 września 2000 r. o zmianie ustawy o narodowym spisie powszechnym ludności i mieszkań w 2001 r. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-09-09), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2000_1026
 open PlLaw
 

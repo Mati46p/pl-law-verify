@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/1650: Ustawa z dnia 5 grudnia 2008 r. o zmianie ustawy o pomocy państwa w spłacie niektórych kredytów mieszkaniowych, udzielaniu premii gwarancyjnych oraz refundacji bankom wypłaconych premii gwarancyjnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-12-05), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2008_1650
 open PlLaw
 

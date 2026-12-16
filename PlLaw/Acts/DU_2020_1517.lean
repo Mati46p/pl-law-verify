@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2020/1517: Ustawa z dnia 14 sierpnia 2020 r. o zmianie ustawy - Prawo o ruchu drogowym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2020_1517
 open PlLaw
 

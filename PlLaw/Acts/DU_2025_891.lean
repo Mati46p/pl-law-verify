@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/891: Ustawa z dnia 4 czerwca 2025 r. o ustanowieniu 11 lipca Narodowym Dniem Pamięci o Polakach - Ofiarach Ludobójstwa dokonanego przez OUN i UPA na ziemiach wschodnich II Rzeczypospolitej Polskiej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-06-04), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2025_891
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1323: Ustawa z dnia 18 września 2001 r. o zmianie ustawy o zatrudnieniu i przeciwdziałaniu bezrobociu oraz ustawy o gospodarowaniu nieruchomościami rolnymi Skarbu Państwa. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-09-18), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2001_1323
 open PlLaw
 

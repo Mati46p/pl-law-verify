@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1787: Ustawa z dnia 14 grudnia 2001 r. zmieniająca ustawę - Prawo o ustroju sądów powszechnych, ustawę o prokuraturze oraz ustawę o kuratorach sądowych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-12-14), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2001_1787
 open PlLaw
 

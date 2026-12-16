@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/1277: Ustawa z dnia 27 czerwca 2018 r. o zmianie ustawy o Instytucie Pamięci Narodowej - Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu oraz ustawy o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-06-27), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2018_1277
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/345: Ustawa z dnia 16 lutego 2007 r. o zmianie ustawy o systemie identyfikacji i rejestracji zwierząt oraz ustawy o Inspekcji Weterynaryjnej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-02-16), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2007_345
 open PlLaw
 

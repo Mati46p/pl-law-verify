@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2024/124: Ustawa z dnia 16 stycznia 2024 r. o zmianie ustawy - Przepisy wprowadzające ustawę - Prawo o szkolnictwie wyższym i nauce oraz ustawy - Prawo o szkolnictwie wyższym i nauce (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-01-16), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2024_124
 open PlLaw
 

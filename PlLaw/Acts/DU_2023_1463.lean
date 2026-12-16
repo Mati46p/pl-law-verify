@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2023/1463: Ustawa z dnia 26 maja 2023 r. o zmianie ustawy o samorządzie gminnym, ustawy o społecznych formach rozwoju mieszkalnictwa, ustawy o gospodarce nieruchomościami, ustawy o podatku od czynności cywilnoprawnych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-05-26), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2023_1463
 open PlLaw
 

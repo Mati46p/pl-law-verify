@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/1648: Ustawa z dnia 16 listopada 2006 r. o zmianie ustawy - Kodeks karny oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-11-16), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2006_1648
 open PlLaw
 

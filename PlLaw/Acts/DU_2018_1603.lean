@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/1603: Ustawa z dnia 20 lipca 2018 r. zmieniająca ustawę - Prawo zamówień publicznych oraz ustawę o zmianie ustawy - Prawo zamówień publicznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-07-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2018_1603
 open PlLaw
 

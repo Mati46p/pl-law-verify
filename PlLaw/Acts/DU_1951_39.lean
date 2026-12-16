@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1951/39: Ustawa z dnia 8 stycznia 1951 r. o zniesieniu powiatowych i wojewódzkich komisji osadnictwa rolnego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1951-01-25), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1951_39
 open PlLaw
 

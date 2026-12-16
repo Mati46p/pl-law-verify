@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2024/1940: Ustawa z dnia 27 listopada 2024 r. o zmianie ustawy - Prawo ochrony środowiska oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-11-27), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2024_1940
 open PlLaw
 

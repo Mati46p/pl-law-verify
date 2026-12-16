@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2023/1872: Ustawa z dnia 17 sierpnia 2023 r. o zmianie ustawy o Agencji Mienia Wojskowego oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-08-17), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2023_1872
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/1271: Ustawa z dnia 12 października 2012 r. o zmianie ustawy - Prawo zamówień publicznych oraz ustawy o koncesji na roboty budowlane lub usługi (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-10-12), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2012_1271
 open PlLaw
 

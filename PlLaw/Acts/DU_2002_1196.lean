@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/1196: Ustawa z dnia 18 lipca 2002 r. o zmianie ustawy o wprowadzeniu ustawy - Prawo ochrony środowiska, ustawy o odpadach oraz o zmianie niektórych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-07-18), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2002_1196
 open PlLaw
 

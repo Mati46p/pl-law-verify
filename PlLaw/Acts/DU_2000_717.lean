@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/717: Ustawa z dnia 20 lipca 2000 r. o zmianie ustawy - Kodeks postępowania karnego, ustawy - Przepisy wprowadzające Kodeks postępowania karnego oraz ustawy - Kodeks karny skarbowy. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-07-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2000_717
 open PlLaw
 

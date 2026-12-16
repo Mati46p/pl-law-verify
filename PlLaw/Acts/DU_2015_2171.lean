@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/2171: Ustawa z dnia 16 grudnia 2015 r. zmieniająca ustawę o zmianie ustawy o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-12-16), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2015_2171
 open PlLaw
 

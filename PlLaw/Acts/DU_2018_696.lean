@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/696: Ustawa z dnia 1 marca 2018 r. o zmianie ustawy o ewidencji ludności, ustawy o zmianie ustawy o informatyzacji działalności podmiotów realizujących zadania publiczne oraz niektórych innych ustaw oraz ustawy - Prawo o aktach stanu cywilnego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-03-01), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2018_696
 open PlLaw
 

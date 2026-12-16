@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/643: Ustawa z dnia 15 marca 2019 r. o zmianie ustawy - Prawo telekomunikacyjne oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-03-15), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2019_643
 open PlLaw
 

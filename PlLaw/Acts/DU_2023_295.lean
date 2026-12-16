@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2023/295: Ustawa z dnia 8 lutego 2023 r. o zmianie ustawy o szczególnych rozwiązaniach w zakresie niektórych źródeł ciepła w związku z sytuacją na rynku paliw oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-02-08), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2023_295
 open PlLaw
 

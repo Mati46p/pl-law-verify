@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1932/277: Ustawa z dnia 18 lutego 1932 r. w sprawie przystąpienia Polski do konwencji o ochronie ptaków pożytecznych dla rolnictwa, podpisanej w Paryżu dnia 19 marca 1902 r. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1932-04-07), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1932_277
 open PlLaw
 

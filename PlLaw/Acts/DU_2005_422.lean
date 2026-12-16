@@ -4,14 +4,16 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/422: Ustawa z dnia 21 stycznia 2005 r. zmieniająca ustawę o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych i ustawę o zmianie ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-01-21), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2005_422
 open PlLaw
 
 def act : Act where
   eli := "DU/2005/422"
   title := "Ustawa z dnia 21 stycznia 2005 r. zmieniająca ustawę o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych i ustawę o zmianie ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych oraz o zmianie niektórych innych ustaw"
-  addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 1 pkt 3", "art. 1 pkt 4", "art. 2", "art. 2 lit. a", "art. 2 lit. b", "art. 3"]
-  units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .art⟩, ⟨6, .lit⟩, ⟨7, .lit⟩, ⟨8, .art⟩]
+  addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 1 pkt 3", "art. 1 pkt 4", "art. 2", "art. 3"]
+  units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .art⟩, ⟨6, .art⟩]
   refs := []
   repealed := []
   artNums := [1, 2, 3]
@@ -25,7 +27,7 @@ theorem refs_live_except_faults : act.refsLive :=
   Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
-def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8]
+def own : List Nat := [0, 1, 2, 3, 4, 5, 6]
 
 /-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
 theorem own_nodup : strictInc own = true := by decide +kernel

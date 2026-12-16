@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/1480: Ustawa z dnia 28 lipca 2005 r. o zmianie ustawy o warunkach zdrowotnych żywności i żywienia oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-07-28), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2005_1480
 open PlLaw
 

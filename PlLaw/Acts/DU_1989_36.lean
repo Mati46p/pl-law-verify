@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1989/36: Ustawa z dnia 15 lutego 1989 r. o nadaniu Wyższej Szkole Pedagogicznej w Zielonej Górze imienia Tadeusza Kotarbińskiego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1989-02-21), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1989_36
 open PlLaw
 

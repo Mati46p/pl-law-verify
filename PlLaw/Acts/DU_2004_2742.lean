@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/2742: Ustawa z dnia 25 listopada 2004 r. o zmianie ustawy o Policji oraz ustawy o powszechnym obowiązku obrony Rzeczypospolitej Polskiej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-11-25), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2004_2742
 open PlLaw
 

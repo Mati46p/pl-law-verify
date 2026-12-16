@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/1102: Ustawa z dnia 17 lipca 2026 r. o zmianie ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-07-17), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2026_1102
 open PlLaw
 

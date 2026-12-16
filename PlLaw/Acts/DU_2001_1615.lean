@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1615: Ustawa z dnia 21 listopada 2001 r. o zmianie ustawy - Karta Nauczyciela, ustawy o systemie oświaty oraz ustawy - Przepisy wprowadzające reformę ustroju szkolnego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-11-21), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2001_1615
 open PlLaw
 

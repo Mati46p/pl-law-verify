@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1987/157: Ustawa z dnia 25 września 1987 r. o nadaniu Państwowej Wyższej Szkole Sztuk Plastycznych w Łodzi imienia Władysława Strzemińskiego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1987-10-01), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1987_157
 open PlLaw
 

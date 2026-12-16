@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2020/843: Ustawa z dnia 30 kwietnia 2020 r. o zmianie ustawy - Prawo energetyczne oraz ustawy o promowaniu energii elektrycznej z wysokosprawnej kogeneracji (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-04-30), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2020_843
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/2496: Ustawa z dnia 12 grudnia 2019 r. zmieniająca ustawę o zmianie ustawy o podatku akcyzowym oraz ustawy - Prawo celne (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-12-12), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2019_2496
 open PlLaw
 

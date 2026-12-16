@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/977: Ustawa z dnia 20 czerwca 2002 r. o zmianie ustawy o uprawnieniach do ulgowych przejazdów środkami publicznego transportu zbiorowego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-06-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2002_977
 open PlLaw
 

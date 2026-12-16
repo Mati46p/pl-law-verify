@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/459: Ustawa z dnia 11 kwietnia 2001 r. o zmianie ustawy - Ordynacja podatkowa oraz zmianie niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-04-11), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2001_459
 open PlLaw
 

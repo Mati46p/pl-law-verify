@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1169: Ustawa z dnia 12 czerwca 2015 r. zmieniająca ustawę o niektórych formach popierania budownictwa mieszkaniowego oraz ustawę o zmianie ustawy o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, ustawy o Banku Gospodarstwa Krajowego oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-06-12), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2015_1169
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1996/463: Ustawa z dnia 4 lipca 1996 r. o zmianie nazw niektórych wyższych szkół inżynierskich. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1996-07-04), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1996_463
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/566: Ustawa z dnia 1 kwietnia 2016 r. o zmianie ustawy - Prawo geologiczne i górnicze oraz ustawy o zmianie ustawy - Prawo geologiczne i górnicze oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-04-01), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2016_566
 open PlLaw
 

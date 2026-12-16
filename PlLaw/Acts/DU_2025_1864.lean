@@ -4,14 +4,16 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/1864: Ustawa z dnia 4 grudnia 2025 r. o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-12-04), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2025_1864
 open PlLaw
 
 def act : Act where
   eli := "DU/2025/1864"
   title := "Ustawa z dnia 4 grudnia 2025 r. o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce"
-  addrs := #["art. 1", "art. 2"]
-  units := [⟨0, .art⟩, ⟨1, .art⟩]
+  addrs := #["art. 1", "art. 2", "art. 2 pkt 1"]
+  units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .pkt⟩]
   refs := []
   repealed := []
   artNums := [1, 2]
@@ -25,7 +27,7 @@ theorem refs_live_except_faults : act.refsLive :=
   Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
-def own : List Nat := [0, 1]
+def own : List Nat := [0, 1, 2]
 
 /-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
 theorem own_nodup : strictInc own = true := by decide +kernel

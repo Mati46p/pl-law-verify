@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/989: Ustawa z dnia 29 maja 2026 r. o zmianie ustawy o pracowniczych planach kapitałowych oraz ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-05-29), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2026_989
 open PlLaw
 

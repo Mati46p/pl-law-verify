@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1623: Ustawa z dnia 14 listopada 2001 r. o zmianie ustawy o dochodach jednostek samorządu terytorialnego w latach 1999-2001 oraz niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-11-14), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2001_1623
 open PlLaw
 

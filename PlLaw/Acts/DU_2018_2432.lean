@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/2432: Ustawa z dnia 6 grudnia 2018 r. o zmianie niektórych ustaw w celu poprawy skuteczności egzekucji świadczeń alimentacyjnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-12-06), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2018_2432
 open PlLaw
 

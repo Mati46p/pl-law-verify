@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/829: Ustawa z dnia 13 czerwca 2013 r. o zmianie ustaw regulujących wykonywanie niektórych zawodów (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-06-13), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2013_829
 open PlLaw
 

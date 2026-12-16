@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1995/791: Ustawa z dnia 1 grudnia 1995 r. o zmianie ustawy o gospodarce finansowej przedsiębiorstw państwowych oraz ustawy o przedsiębiorstwach państwowych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1995-12-01), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1995_791
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1996/148: Ustawa z dnia 2 lutego 1996 r. o zmianie ustawy o zakładowym funduszu świadczeń socjalnych, ustawy o organizacjach pracodawców oraz ustawy o wprowadzeniu częściowej odpłatności za koszty wyżywienia i zakwaterowania w sanatoriach uzdrowiskowych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1996-02-02), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1996_148
 open PlLaw
 

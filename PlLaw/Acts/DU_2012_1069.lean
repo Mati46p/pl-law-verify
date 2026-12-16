@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/1069: Ustawa z dnia 31 sierpnia 2012 r. o zmianie ustawy - Kodeks morski oraz ustawy o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-08-31), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2012_1069
 open PlLaw
 

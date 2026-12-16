@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/2339: Ustawa z dnia 22 listopada 2018 r. o zmianie ustawy o prawie autorskim i prawach pokrewnych oraz ustawy o ochronie baz danych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-11-22), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2018_2339
 open PlLaw
 

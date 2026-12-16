@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/665: Ustawa z dnia 10 maja 2007 r. o zmianie ustawy - Prawo budowlane oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-05-10), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2007_665
 open PlLaw
 

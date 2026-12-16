@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/586: Ustawa z dnia 24 kwietnia 2014 r. o zmianie ustawy o nadzorze uzupełniającym nad instytucjami kredytowymi, zakładami ubezpieczeń, zakładami reasekuracji i firmami inwestycyjnymi wchodzącymi w skład konglomeratu finansowego oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-04-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2014_586
 open PlLaw
 

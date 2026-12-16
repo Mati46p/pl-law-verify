@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/935: Ustawa z dnia 15 maja 2015 r. o zmianie ustawy o cmentarzach i chowaniu zmarłych, ustawy o grobach i cmentarzach wojennych oraz ustawy o Instytucie Pamięci Narodowej - Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-05-15), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2015_935
 open PlLaw
 

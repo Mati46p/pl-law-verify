@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/2049: Ustawa z dnia 17 października 2003 r. o zmianie ustawy - Prawo przewozowe oraz ustawy o żegludze śródlądowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-10-17), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2003_2049
 open PlLaw
 

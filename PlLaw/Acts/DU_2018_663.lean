@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/663: Ustawa z dnia 6 marca 2018 r. o zmianie ustawy o ochronie zwierząt oraz ustawy - Kodeks karny (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-03-06), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2018_663
 open PlLaw
 

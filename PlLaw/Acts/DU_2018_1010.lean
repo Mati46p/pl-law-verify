@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/1010: Ustawa z dnia 12 kwietnia 2018 r. o zmianie ustawy - Kodeks karny wykonawczy i ustawy o Służbie Więziennej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-04-12), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2018_1010
 open PlLaw
 

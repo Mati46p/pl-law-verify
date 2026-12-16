@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/2313: Ustawa z dnia 29 października 2021 r. o zmianie ustawy o podatku akcyzowym oraz ustawy o zmianie ustawy o podatku akcyzowym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-10-29), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2021_2313
 open PlLaw
 

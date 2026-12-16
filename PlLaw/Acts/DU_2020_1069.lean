@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2020/1069: Ustawa z dnia 7 maja 2020 r. o zmianie ustawy o nawozach i nawożeniu oraz ustawy o Państwowej Inspekcji Ochrony Roślin i Nasiennictwa (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-05-07), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2020_1069
 open PlLaw
 

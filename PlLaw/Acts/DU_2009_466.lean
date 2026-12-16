@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/466: Ustawa z dnia 5 marca 2009 r. o zmianie ustawy - Ordynacja podatkowa oraz ustawy o opłacie skarbowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-03-05), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2009_466
 open PlLaw
 

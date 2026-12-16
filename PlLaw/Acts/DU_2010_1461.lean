@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/1461: Ustawa z dnia 24 września 2010 r. o zmianie ustawy o podatkach i opłatach lokalnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-09-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_1461
 open PlLaw
 

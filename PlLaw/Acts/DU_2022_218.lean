@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/218: Ustawa z dnia 13 stycznia 2022 r. o zmianie ustawy o zatrudnieniu socjalnym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-01-13), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2022_218
 open PlLaw
 

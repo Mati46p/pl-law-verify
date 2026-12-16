@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/1135: Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Kodeks karny, ustawy - Kodeks postępowania karnego oraz ustawy o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-07-29), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_1135
 open PlLaw
 

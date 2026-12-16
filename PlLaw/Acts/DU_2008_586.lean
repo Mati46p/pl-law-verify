@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/586: Ustawa z dnia 9 maja 2008 r. zmieniająca ustawę - Kodeks pracy oraz ustawę o zmianie ustawy - Kodeks pracy oraz o zmianie niektórych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-05-09), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2008_586
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/777: Ustawa z dnia 26 maja 2011 r. o zmianie ustawy o samorządzie gminnym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-05-26), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_777
 open PlLaw
 

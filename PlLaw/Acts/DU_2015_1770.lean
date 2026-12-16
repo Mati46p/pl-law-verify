@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1770: Ustawa z dnia 25 września 2015 r. o finansowaniu niektórych świadczeń zdrowotnych w latach 2015-2018 (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2015-11-17), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2015_1770
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/1486: Ustawa z dnia 29 lipca 2005 r. o zmianie ustawy o drogach publicznych oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-07-29), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2005_1486
 open PlLaw
 

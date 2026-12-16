@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1985/100: Ustawa z dnia 10 maja 1985 r. o zmianie niektórych przepisów prawa karnego i prawa o wykroczeniach. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1985-05-10), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1985_100
 open PlLaw
 

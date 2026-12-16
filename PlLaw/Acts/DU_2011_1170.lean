@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/1170: Ustawa z dnia 19 sierpnia 2011 r. o zmianie ustawy o ochronie roszczeń pracowniczych w razie niewypłacalności pracodawcy oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-08-19), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_1170
 open PlLaw
 

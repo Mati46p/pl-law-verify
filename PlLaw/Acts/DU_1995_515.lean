@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1995/515: Ustawa z dnia 21 lipca 1995 r. o zmianie ustaw: o urzędzie Ministra Spraw Wewnętrznych, o Policji, o Urzędzie Ochrony Państwa, o Straży Granicznej oraz niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1995-07-21), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1995_515
 open PlLaw
 

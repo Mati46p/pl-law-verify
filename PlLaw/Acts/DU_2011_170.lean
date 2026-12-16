@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/170: Ustawa z dnia 17 grudnia 2010 r. o zmianie ustawy o lasach oraz ustawy o ochronie przyrody (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-12-17), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_170
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/144: Ustawa z dnia 22 stycznia 2010 r. o zmianie ustawy o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne oraz ustawy o komercjalizacji i prywatyzacji (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-01-22), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_144
 open PlLaw
 

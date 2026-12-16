@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/1559: Ustawa z dnia 23 października 2014 r. o zmianie ustawy o autostradach płatnych oraz o Krajowym Funduszu Drogowym, ustawy o Funduszu Kolejowym oraz ustawy o podatku akcyzowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-10-23), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2014_1559
 open PlLaw
 

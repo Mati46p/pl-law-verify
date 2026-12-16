@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/2405: Ustawa z dnia 8 października 2004 r. o zmianie ustawy - Kodeks postępowania karnego oraz ustawy - Kodeks karny wykonawczy (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-10-08), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2004_2405
 open PlLaw
 

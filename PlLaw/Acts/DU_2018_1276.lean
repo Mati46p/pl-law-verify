@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/1276: Ustawa z dnia 7 czerwca 2018 r. o zmianie ustawy o odnawialnych źródłach energii oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-06-07), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2018_1276
 open PlLaw
 

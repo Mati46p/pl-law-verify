@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/318: Ustawa z dnia 23 stycznia 2026 r. o zmianie ustawy o gospodarowaniu nieruchomościami rolnymi Skarbu Państwa (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-01-23), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2026_318
 open PlLaw
 

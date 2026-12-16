@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/166: Ustawa z dnia 3 lutego 2001 r. o zmianie ustawy o nabywaniu nieruchomości przez cudzoziemców oraz ustawy - Ordynacja Podatkowa - w związku z dostosowaniem do prawa Unii Europejskiej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-02-03), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2001_166
 open PlLaw
 

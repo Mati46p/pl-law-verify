@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/1381: Ustawa z dnia 19 września 2007 r. o zmianie ustawy o transporcie drogowym oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-09-19), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2007_1381
 open PlLaw
 

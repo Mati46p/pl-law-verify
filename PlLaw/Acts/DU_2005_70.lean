@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/70: Ustawa z dnia 17 grudnia 2004 r. o zmianie ustawy o Policji oraz ustawy - Kodeks postępowania karnego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-12-17), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2005_70
 open PlLaw
 

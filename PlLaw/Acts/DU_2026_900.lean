@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/900: Ustawa z dnia 11 czerwca 2026 r. o zmianie niektórych ustaw w celu dokonania deregulacji w zakresie energetyki (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-06-11), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2026_900
 open PlLaw
 

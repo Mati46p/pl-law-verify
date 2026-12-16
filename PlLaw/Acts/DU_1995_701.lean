@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1995/701: Ustawa z dnia 29 czerwca 1995 r. o zmianie ustawy o radiofonii i telewizji oraz o zmianie niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1995-06-29), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1995_701
 open PlLaw
 

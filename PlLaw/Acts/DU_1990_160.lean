@@ -4,14 +4,16 @@ set_option maxRecDepth 1000000
 
 /-! DU/1990/160: Ustawa z dnia 6 kwietnia 1990 r. o przywróceniu Święta Narodowego Trzeciego Maja. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1990-04-28), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1990_160
 open PlLaw
 
 def act : Act where
   eli := "DU/1990/160"
   title := "Ustawa z dnia 6 kwietnia 1990 r. o przywróceniu Święta Narodowego Trzeciego Maja."
-  addrs := #["art. 1", "art. 2", "art. 3", "art. 3 lit. a", "art. 3 lit. b", "art. 4"]
-  units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .art⟩, ⟨3, .lit⟩, ⟨4, .lit⟩, ⟨5, .art⟩]
+  addrs := #["art. 1", "art. 2", "art. 3", "art. 4"]
+  units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .art⟩, ⟨3, .art⟩]
   refs := []
   repealed := []
   artNums := [1, 2, 3, 4]
@@ -25,7 +27,7 @@ theorem refs_live_except_faults : act.refsLive :=
   Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
-def own : List Nat := [0, 1, 2, 3, 4, 5]
+def own : List Nat := [0, 1, 2, 3]
 
 /-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
 theorem own_nodup : strictInc own = true := by decide +kernel

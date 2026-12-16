@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/1600: Ustawa z dnia 20 lipca 2017 r. o zmianie ustawy o sporcie oraz ustawy o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944-1990 oraz treści tych dokumentów (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-07-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2017_1600
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/411: Ustawa z dnia 28 marca 2008 r. o zmianie ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-03-28), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2008_411
 open PlLaw
 

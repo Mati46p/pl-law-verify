@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/1825: Ustawa z dnia 23 listopada 2002 r. o zmianie ustawy - Prawo o ruchu drogowym oraz o zmianie ustawy o zmianie ustawy - Prawo o ruchu drogowym. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-11-23), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2002_1825
 open PlLaw
 

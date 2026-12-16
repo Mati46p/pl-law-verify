@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/592: Ustawa z dnia 19 marca 2009 r. o zmianie ustawy - Kodeks postępowania cywilnego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-03-19), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2009_592
 open PlLaw
 

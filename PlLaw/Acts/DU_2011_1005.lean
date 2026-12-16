@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/1005: Ustawa z dnia 15 lipca 2011 r. o zmianie ustawy o czasie pracy kierowców oraz ustawy o transporcie drogowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-07-15), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_1005
 open PlLaw
 

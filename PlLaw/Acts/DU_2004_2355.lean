@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/2355: Ustawa z dnia 10 września 2004 r. o zmianie ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych oraz o zmianie ustawy o ubezpieczeniu społecznym rolników (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-09-10), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2004_2355
 open PlLaw
 

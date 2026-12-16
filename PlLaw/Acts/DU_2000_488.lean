@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/488: Ustawa z dnia 28 kwietnia 2000 r. o zmianie ustawy o wyborze Prezydenta Rzeczypospolitej Polskiej oraz niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-04-28), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2000_488
 open PlLaw
 

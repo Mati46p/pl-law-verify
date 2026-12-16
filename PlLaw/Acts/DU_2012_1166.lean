@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/1166: Ustawa z dnia 10 października 2012 r. o zmianie ustawy o spółdzielczych kasach oszczędnościowo-kredytowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-10-10), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2012_1166
 open PlLaw
 

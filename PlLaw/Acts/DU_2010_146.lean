@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/146: Ustawa z dnia 22 stycznia 2010 r. o zmianie ustawy o działalności pożytku publicznego i o wolontariacie oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-01-22), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_146
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1991/273: Ustawa z dnia 28 czerwca 1991 r. o uchyleniu ustawy o Narodowej Radzie Kultury. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1991-07-18), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1991_273
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1635: Ustawa z dnia 5 sierpnia 2015 r. o zmianie ustawy o Prokuratorii Generalnej Skarbu Państwa oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-08-05), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2015_1635
 open PlLaw
 

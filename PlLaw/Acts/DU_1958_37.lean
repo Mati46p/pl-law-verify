@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1958/37: Ustawa z dnia 25 lutego 1958 r. o uregulowaniu stanu prawnego mienia pozostającego pod zarządem państwowym. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1958-02-25), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1958_37
 open PlLaw
 
@@ -12,7 +14,7 @@ def act : Act where
   title := "Ustawa z dnia 25 lutego 1958 r. o uregulowaniu stanu prawnego mienia pozostającego pod zarządem państwowym."
   addrs := #["art. 1", "art. 2", "art. 3", "art. 4", "art. 5", "art. 5 ust. 1", "art. 5 ust. 2", "art. 6", "art. 7", "art. 7 ust. 1", "art. 7 ust. 2", "art. 7 ust. 3", "art. 7 ust. 4", "art. 8", "art. 8 ust. 1", "art. 8 ust. 2", "art. 9", "art. 9 ust. 1", "art. 9 ust. 2", "art. 10", "art. 11", "art. 12", "art. 12 ust. 1", "art. 12 ust. 2", "art. 12 ust. 3", "art. 12 ust. 4", "art. 12 ust. 5", "art. 13", "art. 14", "art. 15", "art. 15 ust. 1", "art. 15 ust. 2", "art. 16", "art. 16 ust. 1", "art. 16 ust. 1 pkt 1", "art. 16 ust. 1 pkt 2", "art. 16 ust. 1 pkt 2 lit. a", "art. 16 ust. 1 pkt 2 lit. b", "art. 16 ust. 1 pkt 2 lit. c", "art. 16 ust. 2", "art. 17", "art. 17 pkt 1", "art. 17 pkt 2", "art. 17 pkt 2 lit. a", "art. 17 pkt 2 lit. b", "art. 18", "art. 19", "art. 19 ust. 1", "art. 19 ust. 2", "art. 20", "art. 21", "art. 22"]
   units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .art⟩, ⟨3, .art⟩, ⟨4, .art⟩, ⟨5, .ust⟩, ⟨6, .ust⟩, ⟨7, .art⟩, ⟨8, .art⟩, ⟨9, .ust⟩, ⟨10, .ust⟩, ⟨11, .ust⟩, ⟨12, .ust⟩, ⟨13, .art⟩, ⟨14, .ust⟩, ⟨15, .ust⟩, ⟨16, .art⟩, ⟨17, .ust⟩, ⟨18, .ust⟩, ⟨19, .art⟩, ⟨20, .art⟩, ⟨21, .art⟩, ⟨22, .ust⟩, ⟨23, .ust⟩, ⟨24, .ust⟩, ⟨25, .ust⟩, ⟨26, .ust⟩, ⟨27, .art⟩, ⟨28, .art⟩, ⟨29, .art⟩, ⟨30, .ust⟩, ⟨31, .ust⟩, ⟨32, .art⟩, ⟨33, .ust⟩, ⟨34, .pkt⟩, ⟨35, .pkt⟩, ⟨36, .lit⟩, ⟨37, .lit⟩, ⟨38, .lit⟩, ⟨39, .ust⟩, ⟨40, .art⟩, ⟨41, .pkt⟩, ⟨42, .pkt⟩, ⟨43, .lit⟩, ⟨44, .lit⟩, ⟨45, .art⟩, ⟨46, .art⟩, ⟨47, .ust⟩, ⟨48, .ust⟩, ⟨49, .art⟩, ⟨50, .art⟩, ⟨51, .art⟩]
-  refs := [⟨1, 0⟩, ⟨42, 0⟩, ⟨5, 2⟩, ⟨14, 2⟩, ⟨6, 3⟩, ⟨14, 3⟩, ⟨9, 4⟩, ⟨45, 5⟩, ⟨45, 8⟩, ⟨26, 9⟩, ⟨27, 19⟩, ⟨45, 44⟩, ⟨47, 45⟩]
+  refs := [⟨1, 0⟩, ⟨44, 0⟩, ⟨5, 2⟩, ⟨14, 2⟩, ⟨6, 3⟩, ⟨14, 3⟩, ⟨9, 4⟩, ⟨45, 5⟩, ⟨45, 8⟩, ⟨26, 9⟩, ⟨27, 19⟩, ⟨45, 44⟩, ⟨47, 45⟩]
   repealed := []
   artNums := [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
   gaps := []

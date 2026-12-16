@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1994/406: Ustawa z dnia 28 maja 1994 r. o zmianie ustawy o podatku dochodowym od osób prawnych oraz o zmianie ustawy o zmianie niektórych ustaw regulujących zasady opodatkowania oraz niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1994-05-28), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1994_406
 open PlLaw
 

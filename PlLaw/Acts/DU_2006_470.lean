@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/470: Ustawa z dnia 24 lutego 2006 r. o zmianie ustawy o kontroli skarbowej oraz ustawy - Ordynacja podatkowa (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-02-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2006_470
 open PlLaw
 

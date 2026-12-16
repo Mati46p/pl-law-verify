@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/1363: Ustawa z dnia 7 września 2007 r. o czasowym posługiwaniu się dowodami osobistymi wydanymi przed dniem 1 stycznia 2001 r. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2007-12-31), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2007_1363
 open PlLaw
 

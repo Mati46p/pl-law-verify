@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/1351: Ustawa z dnia 27 września 2013 r. o zmianie ustawy o Policji oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-09-27), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2013_1351
 open PlLaw
 

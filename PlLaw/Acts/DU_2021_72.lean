@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/72: Ustawa z dnia 10 grudnia 2020 r. o zmianie ustawy o podatku akcyzowym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-12-10), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2021_72
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/33: Ustawa z dnia 17 grudnia 2001 o zmianie ustawy o szkolnictwie wyższym oraz o zmianie niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-12-17), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2002_33
 open PlLaw
 

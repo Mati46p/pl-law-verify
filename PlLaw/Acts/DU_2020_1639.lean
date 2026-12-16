@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2020/1639: Ustawa z dnia 17 września 2020 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-09-17), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2020_1639
 open PlLaw
 

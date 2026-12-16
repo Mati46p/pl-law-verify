@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/918: Ustawa z dnia 25 lipca 2008 r. o zmianie ustawy o ubezpieczeniach upraw rolnych i zwierząt gospodarskich oraz ustawy o krajowym systemie ewidencji producentów, ewidencji gospodarstw rolnych oraz ewidencji wniosków o przyznanie płatności (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-07-25), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2008_918
 open PlLaw
 

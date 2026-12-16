@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/702: Ustawa z dnia 29 czerwca 2000 r. o zmianie ustawy o obligacjach oraz niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-06-29), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2000_702
 open PlLaw
 

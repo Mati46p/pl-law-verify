@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/700: Ustawa z dnia 24 maja 2013 r. o zmianie ustawy o kierujących pojazdami oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-05-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2013_700
 open PlLaw
 

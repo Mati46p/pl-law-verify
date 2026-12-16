@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1999/1152: Ustawa z dnia 19 listopada 1999 r. o zmianie ustawy - Kodeks pracy. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1999-11-19), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1999_1152
 open PlLaw
 

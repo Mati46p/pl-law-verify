@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/1847: Ustawa z dnia 15 grudnia 2006 r. o zmianie ustawy o grupach producentów rolnych i ich związkach oraz o zmianie innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-12-15), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2006_1847
 open PlLaw
 

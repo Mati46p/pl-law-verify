@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/666: Ustawa z dnia 11 maja 2007 r. o zmianie ustawy o podatku akcyzowym oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-05-11), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2007_666
 open PlLaw
 

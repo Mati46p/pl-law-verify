@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/1805: Ustawa z dnia 2 lipca 2004 r. o zmianie ustawy o ochronie granicy państwowej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-07-02), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2004_1805
 open PlLaw
 

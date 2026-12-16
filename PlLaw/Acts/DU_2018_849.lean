@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/849: Ustawa z dnia 12 kwietnia 2018 r. o zmianie ustawy - Przepisy wprowadzające ustawę o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym oraz ustawę o statusie sędziów Trybunału Konstytucyjnego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-04-12), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2018_849
 open PlLaw
 

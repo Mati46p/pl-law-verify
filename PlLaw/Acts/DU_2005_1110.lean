@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/1110: Ustawa z dnia 17 czerwca 2005 r. o zmianie ustawy o służbie cywilnej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-06-17), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2005_1110
 open PlLaw
 

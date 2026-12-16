@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1983/33: Ustawa z dnia 1 lutego 1983 r. o zmianie niektórych przepisów o świadczeniach z ubezpieczenia społecznego i o zaopatrzeniu emerytalnym. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1983-02-01), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1983_33
 open PlLaw
 

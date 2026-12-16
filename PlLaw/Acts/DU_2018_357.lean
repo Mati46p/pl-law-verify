@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/357: Ustawa z dnia 10 stycznia 2018 r. o zmianie niektórych ustaw w związku ze skróceniem okresu przechowywania akt pracowniczych oraz ich elektronizacją (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-01-10), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2018_357
 open PlLaw
 

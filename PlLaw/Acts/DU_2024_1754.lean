@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2024/1754: Ustawa z dnia 8 listopada 2024 r. o zmianie ustawy budżetowej na rok 2024 (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-11-08), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2024_1754
 open PlLaw
 

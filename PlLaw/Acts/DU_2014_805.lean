@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/805: Ustawa z dnia 24 kwietnia 2014 r. o zmianie ustawy o autostradach płatnych oraz o Krajowym Funduszu Drogowym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-04-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2014_805
 open PlLaw
 

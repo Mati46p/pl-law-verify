@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1990/251: Ustawa z dnia 8 czerwca 1990 r. o zmianie ustaw: Kodeks postępowania karnego, Kodeks postępowania w sprawach o wykroczenia, o ustroju kolegiów do spraw wykroczeń i Kodeks pracy. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1990-06-08), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1990_251
 open PlLaw
 

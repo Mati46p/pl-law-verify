@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2023/1414: Ustawa z dnia 16 czerwca 2023 r. zmieniająca ustawę o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz niektórych innych ustaw oraz ustawę o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-06-16), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2023_1414
 open PlLaw
 

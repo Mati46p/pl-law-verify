@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/1824: Ustawa z dnia 30 sierpnia 2019 r. o zmianie niektórych ustaw w celu usprawnienia procesu wydatkowania środków finansowych w ramach systemów wsparcia bezpośredniego oraz w ramach działań objętych zintegrowanym systemem zarządzania i kontroli (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-08-30), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2019_1824
 open PlLaw
 

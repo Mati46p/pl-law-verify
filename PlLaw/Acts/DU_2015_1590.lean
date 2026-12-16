@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1590: Ustawa z dnia 5 sierpnia 2015 r. o zmianie ustawy o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-08-05), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2015_1590
 open PlLaw
 

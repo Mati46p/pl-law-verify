@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/2060: Ustawa z dnia 20 grudnia 2002 r. o zmianie o ustawy o pracy na morskich statkach handlowych oraz o zmianie ustawy o bezpieczeństwie morskim. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-12-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2002_2060
 open PlLaw
 

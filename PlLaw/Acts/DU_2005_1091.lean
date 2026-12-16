@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/1091: Ustawa z dnia 17 czerwca 2005 r. o zmianie ustawy o organizowaniu i prowadzeniu działalności kulturalnej oraz o zmianie ustawy o systemie oświaty (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-06-17), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2005_1091
 open PlLaw
 

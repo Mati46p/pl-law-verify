@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/1596: Ustawa z dnia 20 lipca 2017 r. o zmianie ustawy o spółdzielniach mieszkaniowych, ustawy - Kodeks postępowania cywilnego oraz ustawy - Prawo spółdzielcze (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-07-20), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2017_1596
 open PlLaw
 

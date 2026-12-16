@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/829: Ustawa z dnia 9 czerwca 2011 r. o zmianie ustawy o Państwowej Inspekcji Pracy oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-06-09), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_829
 open PlLaw
 

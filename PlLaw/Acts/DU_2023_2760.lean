@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2023/2760: Ustawa z dnia 7 grudnia 2023 r. o zmianie ustaw w celu wsparcia odbiorców energii elektrycznej, paliw gazowych i ciepła (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-12-07), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2023_2760
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/553: Ustawa z dnia 12 maj 2000 r. o zmianie ustawy o prokuraturze, ustawy o dyscyplinie wojskowej oraz ustawy o Instytucie Pamięci Narodowej - Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-05-12), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2000_553
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/2127: Ustawa z dnia 1 października 2021 r. o zmianie ustawy - Prawo ochrony środowiska oraz ustawy o systemie zarządzania emisjami gazów cieplarnianych i innych substancji (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-10-01), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2021_2127
 open PlLaw
 

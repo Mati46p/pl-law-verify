@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/1399: Ustawa z dnia 12 października 2012 r. o zmianie ustawy - Przepisy wprowadzające ustawę - Kodeks wyborczy (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-10-12), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2012_1399
 open PlLaw
 

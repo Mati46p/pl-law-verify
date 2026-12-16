@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/45: Ustawa z dnia 17 grudnia 2009 r. o zmianie ustawy - Kodeks postępowania cywilnego oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-12-17), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_45
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/173: Ustawa z dnia 27 stycznia 2012 r. o zmianie ustawy o ostateczności rozrachunku w systemach płatności i systemach rozrachunku papierów wartościowych oraz zasadach nadzoru nad tymi systemami, ustawy o niektórych zabezpieczeniach finansowych oraz ustawy - Prawo upadłościowe i naprawcze (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-01-27), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2012_173
 open PlLaw
 

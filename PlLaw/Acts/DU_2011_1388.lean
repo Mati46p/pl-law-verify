@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/1388: Ustawa z dnia 16 września 2011 r. o zmianie ustawy o nadzorze ubezpieczeniowym i emerytalnym oraz Rzeczniku Ubezpieczonych oraz ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-09-16), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_1388
 open PlLaw
 

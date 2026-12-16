@@ -4,14 +4,16 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/497: Ustawa z dnia 4 kwietnia 2025 r. o zmianie ustawy - Ordynacja podatkowa oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-04-04), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2025_497
 open PlLaw
 
 def act : Act where
   eli := "DU/2025/497"
   title := "Ustawa z dnia 4 kwietnia 2025 r. o zmianie ustawy - Ordynacja podatkowa oraz niektórych innych ustaw"
-  addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 1 pkt 3", "art. 2", "art. 3", "art. 4", "art. 5"]
-  units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .art⟩, ⟨5, .art⟩, ⟨6, .art⟩, ⟨7, .art⟩]
+  addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 1 pkt 3", "art. 2", "art. 3", "art. 4", "art. 5", "art. 5 pkt 1"]
+  units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .art⟩, ⟨5, .art⟩, ⟨6, .art⟩, ⟨7, .art⟩, ⟨8, .pkt⟩]
   refs := [⟨6, 0⟩]
   repealed := []
   artNums := [1, 2, 3, 4, 5]
@@ -25,7 +27,7 @@ theorem refs_live_except_faults : act.refsLive :=
   Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
-def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7]
+def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8]
 
 /-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
 theorem own_nodup : strictInc own = true := by decide +kernel

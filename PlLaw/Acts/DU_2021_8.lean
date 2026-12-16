@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/8: Ustawa z dnia 10 grudnia 2020 r. o zmianie ustawy o przedsiębiorstwach państwowych oraz ustawy o gospodarce komunalnej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-12-10), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2021_8
 open PlLaw
 

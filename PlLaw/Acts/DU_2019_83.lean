@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/83: Ustawa z dnia 22 listopada 2018 r. o zmianie ustawy o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014-2020 oraz ustawy o lasach (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-11-22), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2019_83
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/2066: Ustawa z dnia 15 listopada 2016 r. o zmianie ustawy o Karcie Polaka oraz ustawy o cudzoziemcach (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-11-15), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2016_2066
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/1924: Ustawa z dnia 28 listopada 2014 r. o zmianie ustawy o Krajowym Rejestrze Sądowym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-11-28), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2014_1924
 open PlLaw
 

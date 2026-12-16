@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/896: Ustawa z dnia 24 czerwca 2025 r. o zmianie ustawy o podatku od towarów i usług (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-06-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2025_896
 open PlLaw
 

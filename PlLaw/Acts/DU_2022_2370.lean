@@ -4,15 +4,17 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/2370: Ustawa z dnia 29 września 2022 r. o zmianie ustawy - Prawo energetyczne oraz ustawy o odnawialnych źródłach energii (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2022_2370
 open PlLaw
 
 def act : Act where
   eli := "DU/2022/2370"
   title := "Ustawa z dnia 29 września 2022 r. o zmianie ustawy - Prawo energetyczne oraz ustawy o odnawialnych źródłach energii"
-  addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 1 pkt 3", "art. 1 pkt 4", "art. 1 pkt 5", "art. 1 pkt 5 lit. a", "art. 1 pkt 5 lit. b", "art. 1 pkt 6", "art. 2", "art. 3", "art. 4"]
-  units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .lit⟩, ⟨7, .lit⟩, ⟨8, .pkt⟩, ⟨9, .art⟩, ⟨10, .art⟩, ⟨11, .art⟩]
-  refs := []
+  addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 1 pkt 3", "art. 1 pkt 4", "art. 1 pkt 5", "art. 1 pkt 5 lit. a", "art. 1 pkt 5 lit. b", "art. 1 pkt 6", "art. 2", "art. 3", "art. 3a", "art. 3a ust. 1", "art. 3a ust. 1 pkt 1", "art. 3a ust. 1 pkt 2", "art. 3a ust. 1 pkt 3", "art. 3a ust. 1 pkt 4", "art. 3a ust. 2", "art. 4", "art. 4 pkt 1"]
+  units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .lit⟩, ⟨7, .lit⟩, ⟨8, .pkt⟩, ⟨9, .art⟩, ⟨10, .art⟩, ⟨11, .art⟩, ⟨12, .ust⟩, ⟨13, .pkt⟩, ⟨14, .pkt⟩, ⟨15, .pkt⟩, ⟨16, .pkt⟩, ⟨17, .ust⟩, ⟨18, .art⟩, ⟨19, .pkt⟩]
+  refs := [⟨14, 0⟩, ⟨15, 0⟩, ⟨16, 0⟩, ⟨16, 0⟩, ⟨17, 0⟩]
   repealed := []
   artNums := [1, 2, 3, 4]
   gaps := []
@@ -25,7 +27,7 @@ theorem refs_live_except_faults : act.refsLive :=
   Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
-def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
 
 /-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
 theorem own_nodup : strictInc own = true := by decide +kernel

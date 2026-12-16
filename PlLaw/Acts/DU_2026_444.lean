@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/444: Ustawa z dnia 27 lutego 2026 r. o zmianie ustawy o Krajowej Szkole Sądownictwa i Prokuratury (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-02-27), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2026_444
 open PlLaw
 

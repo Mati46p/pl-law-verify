@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/979: Ustawa z dnia 27 lipca 2012 r. o zmianie ustawy o systemie oświaty oraz ustawy o zmianie ustawy o systemie oświaty oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-07-27), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2012_979
 open PlLaw
 

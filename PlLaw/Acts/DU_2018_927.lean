@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/927: Ustawa z dnia 22 marca 2018 r. o zmianie ustawy o komercjalizacji i restrukturyzacji przedsiębiorstwa państwowego "Polskie Koleje Państwowe" oraz ustawy o transporcie kolejowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-03-22), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2018_927
 open PlLaw
 

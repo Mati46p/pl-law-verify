@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/32: Ustawa z dnia 2 grudnia 2021 r. o zmianie ustawy o scalaniu i wymianie gruntów, ustawy o utracie mocy prawnej niektórych ksiąg wieczystych oraz ustawy o drogach publicznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-12-02), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2022_32
 open PlLaw
 

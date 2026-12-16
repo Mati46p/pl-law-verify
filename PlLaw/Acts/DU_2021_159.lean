@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/159: Ustawa z dnia 21 stycznia 2021 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-01-21), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2021_159
 open PlLaw
 

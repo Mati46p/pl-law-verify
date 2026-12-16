@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/1452: Ustawa z dnia 23 lipca 2003 r. o zmianie ustawy o transporcie drogowym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-07-23), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2003_1452
 open PlLaw
 

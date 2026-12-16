@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/2184: Ustawa z dnia 16 grudnia 2015 r. o zmianie ustawy o administracji podatkowej oraz ustawy o zmianie ustawy - Ordynacja podatkowa oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-12-16), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2015_2184
 open PlLaw
 

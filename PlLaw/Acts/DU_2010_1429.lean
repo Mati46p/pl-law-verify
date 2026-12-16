@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/1429: Ustawa z dnia 8 października 2010 r. o zmianie ustawy - Prawo o adwokaturze oraz ustawy o radcach prawnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-10-08), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_1429
 open PlLaw
 

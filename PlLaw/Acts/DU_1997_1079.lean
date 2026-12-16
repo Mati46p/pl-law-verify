@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/1079: Ustawa z dnia 11 grudnia 1997 r. zmieniająca ustawę o zmianie ustawy o lasach oraz o zmianie niektórych ustaw i ustawę o ochronie gruntów rolnych i leśnych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1997-12-11), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1997_1079
 open PlLaw
 

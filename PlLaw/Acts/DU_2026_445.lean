@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/445: Ustawa z dnia 27 lutego 2026 r. o zmianie ustawy o zmianie ustawy o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi oraz niektórych innych ustaw oraz ustawy - Prawo wodne (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-02-27), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2026_445
 open PlLaw
 

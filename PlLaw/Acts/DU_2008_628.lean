@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/628: Ustawa z dnia 25 kwietnia 2008 r. o nadaniu nowej nazwy Akademii Muzycznej im. Fryderyka Chopina w Warszawie (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2008-06-21), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2008_628
 open PlLaw
 

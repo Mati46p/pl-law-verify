@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/153: Ustawa z dnia 14 grudnia 2012 r. o zmianie ustawy o referendum lokalnym oraz ustawy o samorządzie gminnym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-12-14), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2013_153
 open PlLaw
 

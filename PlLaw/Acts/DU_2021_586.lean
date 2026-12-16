@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/586: Ustawa z dnia 25 lutego 2021 r. zmieniająca ustawę o zmianie ustawy - Prawo łowieckie oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-02-25), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2021_586
 open PlLaw
 

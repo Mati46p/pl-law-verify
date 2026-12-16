@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/1552: Ustawa z dnia 20 lipca 2018 r. o zmianie ustawy o świadczeniu pieniężnym przysługującym osobom deportowanym do pracy przymusowej oraz osadzonym w obozach pracy przez III Rzeszę i Związek Socjalistycznych Republik Radzieckich, ustawy o podatku dochodowym od osób fizycznych oraz ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-07-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2018_1552
 open PlLaw
 

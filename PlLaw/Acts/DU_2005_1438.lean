@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/1438: Ustawa z dnia 28 lipca 2005 r. o zmianie ustawy - Kodeks postępowania cywilnego oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-07-28), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2005_1438
 open PlLaw
 

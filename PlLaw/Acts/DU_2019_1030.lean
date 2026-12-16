@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/1030: Ustawa z dnia 12 kwietnia 2019 r. o zmianie ustawy o informowaniu o zużyciu energii przez produkty wykorzystujące energię oraz o kontroli realizacji programu znakowania urządzeń biurowych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-04-12), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2019_1030
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/855: Ustawa z dnia 9 kwietnia 2015 r. o zmianie ustawy o statystyce publicznej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-04-09), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2015_855
 open PlLaw
 

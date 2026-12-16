@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/1181: Ustawa z dnia 19 sierpnia 2011 r. o zmianie ustawy - Prawo bankowe oraz ustawy o kredycie konsumenckim (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-08-19), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_1181
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/767: Ustawa z dnia 10 maja 2007 r. o zmianie ustawy o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych oraz o zmianie ustawy o zmianie ustawy o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg krajowych oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-05-10), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2007_767
 open PlLaw
 

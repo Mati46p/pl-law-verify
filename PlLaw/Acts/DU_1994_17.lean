@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1994/17: Ustawa z dnia 29 grudnia 1993 r. o zmianie ustawy - Prawo o publicznym obrocie papierami wartościowymi i funduszach powierniczych oraz o zmianie niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1993-12-29), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1994_17
 open PlLaw
 

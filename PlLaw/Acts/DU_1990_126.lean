@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1990/126: Ustawa z dnia 23 marca 1990 r. o zmianie ustawy o postępowaniu egzekucyjnym w administracji. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1990-03-23), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1990_126
 open PlLaw
 

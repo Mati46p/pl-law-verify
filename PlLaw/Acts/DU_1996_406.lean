@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1996/406: Ustawa z dnia 14 czerwca 1996 r. o łączeniu i grupowaniu niektórych banków w formie spółki akcyjnej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1996_406
 open PlLaw
 

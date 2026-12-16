@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/1693: Ustawa z dnia 17 czerwca 2004 r. o zmianie ustawy o zwalczaniu nieuczciwej konkurencji oraz ustawy o kredycie konsumenckim (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-06-17), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2004_1693
 open PlLaw
 

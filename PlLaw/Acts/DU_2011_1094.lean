@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/1094: Ustawa z dnia 28 lipca 2011 r. o zmianie ustawy o zapobieganiu zanieczyszczaniu morza przez statki oraz o zmianie ustawy o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-07-28), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_1094
 open PlLaw
 

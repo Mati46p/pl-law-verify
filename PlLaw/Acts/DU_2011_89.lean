@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/89: Ustawa z dnia 16 grudnia 2010 r. o zmianie ustawy o stosunku Państwa do Kościoła Katolickiego w Rzeczypospolitej Polskiej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-12-16), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_89
 open PlLaw
 

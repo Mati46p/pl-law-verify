@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1986/193: Ustawa z dnia 24 października 1986 r. o zmianie niektórych przepisów prawa o wykroczeniach. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1986-10-24), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1986_193
 open PlLaw
 

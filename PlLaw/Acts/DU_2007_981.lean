@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/981: Ustawa z dnia 29 czerwca 2007 r. o zmianie ustawy o Policji (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-06-29), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2007_981
 open PlLaw
 

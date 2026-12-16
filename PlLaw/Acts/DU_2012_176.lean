@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/176: Ustawa z dnia 27 stycznia 2012 r. zmieniająca ustawę o zmianie ustawy o systemie oświaty oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-01-27), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2012_176
 open PlLaw
 

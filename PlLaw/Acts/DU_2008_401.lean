@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/401: Ustawa z dnia 18 marca 2008 r. o nadaniu nowej nazwy Akademii Ekonomicznej im. Oskara Langego we Wrocławiu (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2008-05-06), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2008_401
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1986/226: Ustawa z dnia 18 grudnia 1986 r. o zmianie niektórych ustaw określających funkcjonowanie gospodarki uspołecznionej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1986-12-18), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1986_226
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2020/1709: Ustawa z dnia 17 września 2020 r. o zmianie ustawy o szczególnych zasadach usuwania skutków prawnych decyzji reprywatyzacyjnych dotyczących nieruchomości warszawskich, wydanych z naruszeniem prawa, ustawy o komercjalizacji i niektórych uprawnieniach pracowników oraz ustawy o gospodarce nieruchomościami (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-09-17), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2020_1709
 open PlLaw
 

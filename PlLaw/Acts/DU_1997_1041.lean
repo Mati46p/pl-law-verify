@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/1041: Ustawa z dnia 4 grudnia 1997 r. zmieniająca ustawę o zmianie ustawy o zakładach opieki zdrowotnej oraz o zmianie niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1997-12-04), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1997_1041
 open PlLaw
 

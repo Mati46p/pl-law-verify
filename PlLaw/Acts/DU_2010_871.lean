@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/871: Ustawa z dnia 25 czerwca 2010 r. o zmianie ustawy o planowaniu i zagospodarowaniu przestrzennym, ustawy o Państwowej Inspekcji Sanitarnej oraz ustawy o ochronie zabytków i opiece nad zabytkami (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-06-25), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_871
 open PlLaw
 

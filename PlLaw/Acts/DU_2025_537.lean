@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/537: Ustawa z dnia 4 kwietnia 2025 r. zmieniająca ustawę o zmianie ustawy o ochronie zabytków i opiece nad zabytkami (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-04-04), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2025_537
 open PlLaw
 

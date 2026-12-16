@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/1806: Ustawa z dnia 23 listopada 2002 r. o zmianie ustawy o samorządzie gminnym oraz o zmianie niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-11-23), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2002_1806
 open PlLaw
 

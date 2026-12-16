@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/1776: Ustawa z dnia 20 listopada 2009 r. o zmianie ustawy o autostradach płatnych oraz o Krajowym Funduszu Drogowym oraz ustawy o obrocie instrumentami finansowymi (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-11-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2009_1776
 open PlLaw
 

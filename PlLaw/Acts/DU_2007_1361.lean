@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/1361: Ustawa z dnia 5 września 2007 r. o zmianie ustawy o podatku dochodowym od osób fizycznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-09-05), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2007_1361
 open PlLaw
 

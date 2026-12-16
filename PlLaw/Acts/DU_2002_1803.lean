@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/1803: Ustawa z dnia 4 grudnia 2002 r. zmieniająca ustawę o podatku od towarów i usług oraz o podatku akcyzowym, ustawę o oznaczaniu wyrobów znakami skarbowymi akcyzy oraz ustawę - Kodeks karny skarbowy. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-12-04), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2002_1803
 open PlLaw
 

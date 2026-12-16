@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/875: Ustawa z dnia 2 kwietnia 2004 r. o zmianie ustawy - Prawo energetyczne oraz ustawy - Prawo ochrony środowiska (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-04-02), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2004_875
 open PlLaw
 

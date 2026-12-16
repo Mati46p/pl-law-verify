@@ -4,14 +4,16 @@ set_option maxRecDepth 1000000
 
 /-! DU/1971/156: Ustawa z dnia 23 czerwca 1971 r. o przejściu na osoby prawne Kościoła Rzymskokatolickiego oraz innych kościołów i związków wyznaniowych własności niektórych nieruchomości położonych na Ziemiach Zachodnich i Północnych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1971-06-29), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1971_156
 open PlLaw
 
 def act : Act where
   eli := "DU/1971/156"
   title := "Ustawa z dnia 23 czerwca 1971 r. o przejściu na osoby prawne Kościoła Rzymskokatolickiego oraz innych kościołów i związków wyznaniowych własności niektórych nieruchomości położonych na Ziemiach Zachodnich i Północnych."
-  addrs := #["art. 1", "art. 1 ust. 1", "art. 1 ust. 2", "art. 1 ust. 3", "art. 1 ust. 4", "art. 2", "art. 2 ust. 1", "art. 2 ust. 2", "art. 3", "art. 3 pkt 1", "art. 3 pkt 2", "art. 4"]
-  units := [⟨0, .art⟩, ⟨1, .ust⟩, ⟨2, .ust⟩, ⟨3, .ust⟩, ⟨4, .ust⟩, ⟨5, .art⟩, ⟨6, .ust⟩, ⟨7, .ust⟩, ⟨8, .art⟩, ⟨9, .pkt⟩, ⟨10, .pkt⟩, ⟨11, .art⟩]
+  addrs := #["art. 1", "art. 1 ust. 1", "art. 1 ust. 2", "art. 1 ust. 3", "art. 1 ust. 4", "art. 2", "art. 2 ust. 1", "art. 2 ust. 2", "art. 3", "art. 4"]
+  units := [⟨0, .art⟩, ⟨1, .ust⟩, ⟨2, .ust⟩, ⟨3, .ust⟩, ⟨4, .ust⟩, ⟨5, .art⟩, ⟨6, .ust⟩, ⟨7, .ust⟩, ⟨8, .art⟩, ⟨9, .art⟩]
   refs := [⟨6, 1⟩, ⟨8, 1⟩]
   repealed := []
   artNums := [1, 2, 3, 4]
@@ -25,7 +27,7 @@ theorem refs_live_except_faults : act.refsLive :=
   Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
-def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
 
 /-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
 theorem own_nodup : strictInc own = true := by decide +kernel

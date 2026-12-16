@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1998/860: Ustawa z dnia 18 czerwca 1998 r. o zmianie ustawy o ujawnieniu pracy lub służby w organach bezpieczeństwa państwa lub współpracy z nimi w latach 1944-1990 osób pełniących funkcje publiczne oraz o zmianie niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1998-06-18), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1998_860
 open PlLaw
 

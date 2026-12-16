@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/412: Ustawa z dnia 21 lutego 2019 r. zmieniająca ustawę o zmianie ustawy o podatku akcyzowym oraz niektórych innych ustaw, ustawę - Prawo ochrony środowiska, ustawę o systemie zarządzania emisjami gazów cieplarnianych i innych substancji, ustawę o zmianie ustawy o biokomponentach i biopaliwach ciekłych oraz niektórych innych ustaw oraz ustawę o promowaniu energii elektrycznej z wysokosprawnej kogeneracji (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-02-21), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2019_412
 open PlLaw
 

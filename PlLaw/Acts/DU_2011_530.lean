@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/530: Ustawa z dnia 1 kwietnia 2011 r. o zmianie ustawy - Prawo o ruchu drogowym oraz ustawy o kierujących pojazdami (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-04-01), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_530
 open PlLaw
 

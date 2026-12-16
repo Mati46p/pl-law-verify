@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/2703: Ustawa z dnia 25 listopada 2004 r. o zmianie ustawy o finansach publicznych oraz o zmianie niektórych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-11-25), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2004_2703
 open PlLaw
 

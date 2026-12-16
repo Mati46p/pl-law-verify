@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1069: Ustawa z dnia 19 lipca 2001 r. o zmianie ustawy - Kodeks postępowania cywilnego, ustawy o kosztach sądowych w sprawach cywilnych oraz ustawy o komornikach sądowych i egzekucji. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-07-19), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2001_1069
 open PlLaw
 

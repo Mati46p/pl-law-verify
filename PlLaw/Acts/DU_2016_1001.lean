@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/1001: Ustawa z dnia 10 czerwca 2016 r. o zmianie ustawy o rejestracji i ochronie nazw i oznaczeń produktów rolnych i środków spożywczych oraz o produktach tradycyjnych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-06-10), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2016_1001
 open PlLaw
 

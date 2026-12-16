@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1994/419: Ustawa z dnia 7 lipca 1994 r. o zmianie ustawy - Prawo spółdzielcze oraz o zmianie niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1994-07-07), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1994_419
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/142: Ustawa z dnia 17 grudnia 2009 r. o zmianie ustawy o samorządzie gminnym, ustawy o samorządzie województwa oraz ustawy o samorządzie powiatowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-12-17), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_142
 open PlLaw
 

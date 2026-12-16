@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/585: Ustawa z dnia 25 kwietnia 2008 r. o zmianie ustawy o postępowaniu w sprawach dotyczących pomocy publicznej oraz ustawy o podatkach i opłatach lokalnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-04-25), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2008_585
 open PlLaw
 

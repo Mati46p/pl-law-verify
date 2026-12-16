@@ -11,31 +11,17 @@ def status : String → Status
   | "DU/1997/152" => .obowiazujacy
   | "DU/1997/484" => .obowiazujacy
   | "DU/2004/2135" => .obowiazujacy
+  | "DU/2011/657" => .obowiazujacy
   | "DU/2018/1668" => .obowiazujacy
   | "DU/2018/1669" => .obowiazujacy
   | "DU/2020/1291" => .obowiazujacy
-  | "DU/2020/1493" => .obowiazujacy
-  | "DU/2020/2112" => .obowiazujacy
-  | "DU/2020/2345" => .obowiazujacy
-  | "DU/2020/2401" => .obowiazujacy
-  | "DU/2021/1128" => .uchylony
-  | "DU/2021/1285" => .uchylony
-  | "DU/2021/1535" => .obowiazujacy
-  | "DU/2021/1559" => .obowiazujacy
-  | "DU/2021/1630" => .obowiazujacy
-  | "DU/2021/2133" => .obowiazujacy
-  | "DU/2021/2141" => .obowiazujacy
-  | "DU/2021/442" => .uchylony
-  | "DU/2021/478" => .uchylony
-  | "DU/2021/619" => .obowiazujacy
-  | "DU/2021/790" => .uchylony
   | _ => .nieznany
 
 /-- Odesłania zewnętrzne bez usterki (`src` = numer jednostki w kolejności tekstu). -/
-def okRefs : List ExtRef := [⟨0, "DU/2021/619"⟩, ⟨0, "DU/2021/1630"⟩, ⟨0, "DU/2021/2141"⟩, ⟨0, "DU/2018/1668"⟩, ⟨18, "DU/1991/350"⟩, ⟨19, "DU/2021/1559"⟩, ⟨19, "DU/1997/152"⟩, ⟨32, "DU/2021/1535"⟩, ⟨32, "DU/2021/2133"⟩, ⟨32, "DU/1997/484"⟩, ⟨33, "DU/2004/2135"⟩, ⟨34, "DU/2018/1669"⟩, ⟨37, "DU/2020/1291"⟩, ⟨37, "DU/2020/1493"⟩, ⟨37, "DU/2020/2112"⟩, ⟨37, "DU/2020/2345"⟩, ⟨37, "DU/2020/2401"⟩]
+def okRefs : List ExtRef := [⟨0, "DU/2018/1668"⟩, ⟨6, "DU/1997/484"⟩, ⟨18, "DU/1991/350"⟩, ⟨19, "DU/1997/152"⟩, ⟨28, "DU/2018/1668"⟩, ⟨32, "DU/1997/484"⟩, ⟨33, "DU/2004/2135"⟩, ⟨34, "DU/2018/1669"⟩, ⟨37, "DU/2020/1291"⟩, ⟨43, "DU/2011/657"⟩, ⟨67, "DU/1991/350"⟩, ⟨67, "DU/2004/2135"⟩, ⟨67, "DU/2020/1291"⟩]
 
 /-- Odesłania do aktów uchylonych albo nieistniejących. -/
-def faults : List ExtRef := [⟨0, "DU/2021/478"⟩, ⟨18, "DU/2021/1128"⟩, ⟨19, "DU/2021/790"⟩, ⟨32, "DU/2021/442"⟩, ⟨33, "DU/2021/1285"⟩]
+def faults : List ExtRef := []
 
 /-- Jedno sprawdzenie jądra (`extCheck`, PlLaw/Ext.lean): odesłania z `okRefs` są w porządku, każde z `faults` jest usterką. -/
 theorem ext_valid : extCheck status okRefs faults = true := by decide +kernel

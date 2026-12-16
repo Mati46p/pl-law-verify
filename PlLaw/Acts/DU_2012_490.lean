@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/490: Ustawa z dnia 13 kwietnia 2012 r. o zmianie ustawy o godle, barwach i hymnie Rzeczypospolitej Polskiej oraz o pieczęciach państwowych oraz ustawy o sporcie (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-04-13), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2012_490
 open PlLaw
 

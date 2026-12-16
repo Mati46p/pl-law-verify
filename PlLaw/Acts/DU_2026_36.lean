@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/36: Ustawa z dnia 18 grudnia 2025 r. zmieniająca ustawę o zmianie ustawy o dotacji przeznaczonej dla niektórych podmiotów (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-12-18), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2026_36
 open PlLaw
 

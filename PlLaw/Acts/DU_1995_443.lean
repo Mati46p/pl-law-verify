@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1995/443: Ustawa z dnia 29 czerwca 1995 r. o zmianie Kodeksu postępowania karnego, ustawy o ustroju sądów wojskowych, ustawy o opłatach w sprawach karnych i ustawy o postępowaniu w sprawach nieletnich. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1995-06-29), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1995_443
 open PlLaw
 

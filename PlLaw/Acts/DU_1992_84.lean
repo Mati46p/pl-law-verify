@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1992/84: Ustawa z dnia 15 lutego 1992 r. o zmianie niektórych ustaw dotyczących zatrudnienia oraz zaopatrzenia emerytalnego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1992-02-15), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1992_84
 open PlLaw
 

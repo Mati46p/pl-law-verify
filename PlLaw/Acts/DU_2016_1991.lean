@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/1991: Ustawa z dnia 30 listopada 2016 r. o zmianie ustawy o funkcjonowaniu górnictwa węgla kamiennego oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-11-30), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2016_1991
 open PlLaw
 

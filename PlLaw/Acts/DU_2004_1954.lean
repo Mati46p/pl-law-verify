@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/1954: Ustawa z dnia 16 lipca 2004 r. o zmianie ustawy o emeryturach i rentach z Funduszu Społecznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-07-16), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2004_1954
 open PlLaw
 

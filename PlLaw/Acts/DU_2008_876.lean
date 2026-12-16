@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/876: Ustawa z dnia 12 czerwca 2008 r. o zmianie ustawy o społeczno-zawodowych organizacjach rolników, ustawy o związkach zawodowych rolników indywidualnych oraz ustawy o izbach rolniczych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-06-12), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2008_876
 open PlLaw
 

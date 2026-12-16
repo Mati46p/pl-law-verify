@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1998/683: Ustawa z dnia 16 lipca 1998 r. o zmianie ustawy o waloryzacji udziałów członkowskich w spółdzielniach i zmianie niektórych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1998-07-16), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1998_683
 open PlLaw
 

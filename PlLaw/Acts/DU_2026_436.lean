@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/436: Ustawa z dnia 13 marca 2026 r. o zmianie ustawy o szczególnych zasadach przygotowania do realizacji inwestycji w zakresie budowli przeciwpowodziowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-03-13), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2026_436
 open PlLaw
 

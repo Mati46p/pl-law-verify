@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/558: Ustawa z dnia 24 lutego 2022 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych oraz ustawy o podatku od wydobycia niektórych kopalin (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-02-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2022_558
 open PlLaw
 

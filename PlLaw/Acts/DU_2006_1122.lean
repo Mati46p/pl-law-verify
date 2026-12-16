@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/1122: Ustawa z dnia 21 lipca 2006 r. o zmianie ustawy o Policji oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-07-21), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2006_1122
 open PlLaw
 

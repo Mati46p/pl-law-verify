@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/332: Ustawa z dnia 18 marca 2011 r. o zmianie ustawy o podatku od towarów i usług oraz ustawy - Prawo o miarach (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-03-18), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_332
 open PlLaw
 

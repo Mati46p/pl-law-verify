@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/659: Ustawa z dnia 28 kwietnia 2011 r. o zmianie ustawy - Prawo o ustroju sądów wojskowych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-04-28), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_659
 open PlLaw
 

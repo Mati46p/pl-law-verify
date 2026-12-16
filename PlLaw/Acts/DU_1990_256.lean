@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1990/256: Ustawa z dnia 21 czerwca 1990 r. o zniesieniu Akademii Nauk Społecznych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1990-07-10), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1990_256
 open PlLaw
 

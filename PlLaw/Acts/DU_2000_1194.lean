@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/1194: Ustawa z dnia 30 listopada 2000 r. o zmianie ustawy - Przepisy wprowadzające ustawę o Krajowym Rejestrze Sądowym. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-11-30), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2000_1194
 open PlLaw
 

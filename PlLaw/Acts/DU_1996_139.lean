@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1996/139: Ustawa z dnia 7 lipca 1994 r. o zmianie ustawy o przejęciu majątku byłej Polskiej Zjednoczonej Partii Robotniczej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1994-07-07), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1996_139
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/1443: Ustawa z dnia 20 lipca 2018 r. o zmianie ustawy - Prawo o ustroju sądów powszechnych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-07-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2018_1443
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/1024: Ustawa z dnia 3 czerwca 2005 r. o zmianie ustawy o spółdzielniach mieszkaniowych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-06-03), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2005_1024
 open PlLaw
 

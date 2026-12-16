@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/2067: Ustawa z dnia 30 lipca 2004 r. o zmianie ustawy - Prawo o adwokaturze, ustawy o radcach prawnych, ustawy - Prawo o notariacie oraz ustawy o komornikach sądowych i egzekucji (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-07-30), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2004_2067
 open PlLaw
 

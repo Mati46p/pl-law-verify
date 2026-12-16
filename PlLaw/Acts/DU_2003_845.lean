@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/845: Ustawa z dnia 10 kwietnia 2003 r. o zmianie ustawy o zawodzie lekarza oraz ustawy o zmianie ustawy o zawodzie lekarza oraz o zmianie innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-04-10), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2003_845
 open PlLaw
 

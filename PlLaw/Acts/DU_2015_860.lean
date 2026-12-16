@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/860: Ustawa z dnia 24 kwietnia 2015 r. o zmianie ustawy - Prawo o szkolnictwie wyższym oraz ustawy o podatku dochodowym od osób fizycznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-04-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2015_860
 open PlLaw
 

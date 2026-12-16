@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1998/1116: Ustawa z dnia 16 grudnia 1998 r. o zmianie ustawy o powszechnym ubezpieczeniu zdrowotnym oraz o zmianie niektórych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1998-12-16), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1998_1116
 open PlLaw
 

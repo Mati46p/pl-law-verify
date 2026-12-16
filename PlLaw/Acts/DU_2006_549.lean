@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/549: Ustawa z dnia 10 marca 2006 r. o zmianie ustawy o pracownikach samorządowych, ustawy o Najwyższej Izbie Kontroli oraz ustawy o służbie cywilnej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-03-10), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2006_549
 open PlLaw
 

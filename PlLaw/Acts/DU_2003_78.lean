@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/78: Ustawa z dnia 19 grudnia 2002 r. o zmianie ustawy o odpadach oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-12-19), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2003_78
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1644: Ustawa z dnia 7 listopada 2001 r. o zmianie ustawy - Przepisy wprowadzające reformę ustroju szkolnego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-11-07), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2001_1644
 open PlLaw
 

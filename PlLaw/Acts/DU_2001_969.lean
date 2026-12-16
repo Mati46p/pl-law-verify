@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/969: Ustawa z dnia 21 czerwca 2001 r. o zmianie ustawy o zawodach pielęgniarki i położnej oraz ustawy o zawodzie lekarza. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-06-21), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2001_969
 open PlLaw
 

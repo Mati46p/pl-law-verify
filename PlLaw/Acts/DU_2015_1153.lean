@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1153: Ustawa z dnia 25 czerwca 2015 r. o zmianie ustawy o zmianie ustawy - Prawo zamówień publicznych oraz ustawy o zmianie ustawy o systemie ubezpieczeń społecznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-06-25), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2015_1153
 open PlLaw
 

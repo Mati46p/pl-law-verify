@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/2662: Ustawa z dnia 8 października 2004 r. o ustanowieniu Medalu za Zasługi dla Straży Granicznej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-10-08), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2004_2662
 open PlLaw
 

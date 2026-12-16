@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/1530: Ustawa z dnia 12 grudnia 2012 r. o zmianie ustawy o finansach publicznych oraz ustawy o podatku od towarów i usług (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-12-12), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2012_1530
 open PlLaw
 

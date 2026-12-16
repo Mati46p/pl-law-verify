@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/908: Ustawa z dnia 13 lipca 2012 r. o zmianie ustawy o działach administracji rządowej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-07-13), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2012_908
 open PlLaw
 

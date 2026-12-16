@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/2125: Ustawa z dnia 14 listopada 2003 r. o zmianie ustawy - Prawo działalności gospodarczej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-11-14), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2003_2125
 open PlLaw
 

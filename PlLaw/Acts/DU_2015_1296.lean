@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1296: Ustawa z dnia 10 lipca 2015 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz ustawy o podatku dochodowym od osób prawnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-07-10), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2015_1296
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/77: Ustawa z dnia 18 grudnia 2003 r. o zmianie ustawy - Przepisy wprowadzające ustawę - Prawo farmaceutyczne, ustawę o wyrobach medycznych oraz ustawę o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-12-18), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2004_77
 open PlLaw
 

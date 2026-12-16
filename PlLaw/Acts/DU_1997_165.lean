@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/165: Ustawa z dnia 6 marca 1997 r. o przekazaniu środków na jednorazowe wyrównanie poziomu wynagrodzeń pracownikom szkół podstawowych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1997-03-28), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1997_165
 open PlLaw
 

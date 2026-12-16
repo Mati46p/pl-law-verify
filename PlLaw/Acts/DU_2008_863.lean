@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/863: Ustawa z dnia 12 czerwca 2008 r. uchylająca ustawę o klasyfikacji drewna surowego nieodrobionego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2009-01-01), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2008_863
 open PlLaw
 

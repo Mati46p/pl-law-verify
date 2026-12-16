@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/409: Ustawa z dnia 20 marca 2025 r. o zmianie ustawy o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej oraz ustawy o inwestycjach w zakresie budowy portów zewnętrznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-03-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2025_409
 open PlLaw
 

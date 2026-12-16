@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/1358: Ustawa z dnia 22 lipca 2016 r. o zmianie ustawy - Kodeks postępowania cywilnego, ustawy - Prawo o notariacie oraz ustawy o zmianie ustawy - Kodeks cywilny, ustawy - Kodeks postępowania cywilnego oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-07-22), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2016_1358
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/770: Ustawa z dnia 13 maja 2016 r. o zmianie ustawy o drogach publicznych oraz ustawy o autostradach płatnych oraz o Krajowym Funduszu Drogowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-05-13), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2016_770
 open PlLaw
 

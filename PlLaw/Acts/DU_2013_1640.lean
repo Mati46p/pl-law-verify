@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/1640: Ustawa z dnia 22 listopada 2013 r. o zmianie ustawy o składkach na ubezpieczenie zdrowotne rolników za lata 2012 i 2013 (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-11-22), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2013_1640
 open PlLaw
 

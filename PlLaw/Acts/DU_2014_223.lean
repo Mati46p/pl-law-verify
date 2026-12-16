@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/223: Ustawa z dnia 24 stycznia 2014 r. o zmianie ustawy o działalności pożytku publicznego i o wolontariacie oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-01-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2014_223
 open PlLaw
 

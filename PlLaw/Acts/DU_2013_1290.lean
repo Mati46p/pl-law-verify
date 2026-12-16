@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/1290: Ustawa z dnia 11 października 2013 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-10-11), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2013_1290
 open PlLaw
 

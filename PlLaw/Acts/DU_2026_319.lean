@@ -4,15 +4,17 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/319: Ustawa z dnia 13 lutego 2026 r. o zmianie ustawy o systemie oświaty oraz ustawy o finansowaniu zadań oświatowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-02-13), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2026_319
 open PlLaw
 
 def act : Act where
   eli := "DU/2026/319"
   title := "Ustawa z dnia 13 lutego 2026 r. o zmianie ustawy o systemie oświaty oraz ustawy o finansowaniu zadań oświatowych"
-  addrs := #["art. 1", "art. 2", "art. 2 pkt 1", "art. 2 pkt 2", "art. 3", "art. 3 ust. 1", "art. 3 ust. 2", "art. 4"]
-  units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .art⟩, ⟨5, .ust⟩, ⟨6, .ust⟩, ⟨7, .art⟩]
-  refs := [⟨5, 1⟩, ⟨5, 1⟩, ⟨5, 1⟩, ⟨6, 1⟩, ⟨6, 1⟩]
+  addrs := #["art. 1", "art. 2", "art. 2 pkt 1", "art. 2 pkt 2", "art. 3", "art. 3 ust. 1", "art. 4"]
+  units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .art⟩, ⟨5, .ust⟩, ⟨6, .art⟩]
+  refs := [⟨5, 1⟩, ⟨5, 1⟩, ⟨5, 1⟩, ⟨5, 1⟩, ⟨5, 1⟩]
   repealed := []
   artNums := [1, 2, 3, 4]
   gaps := []
@@ -25,7 +27,7 @@ theorem refs_live_except_faults : act.refsLive :=
   Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
-def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7]
+def own : List Nat := [0, 1, 2, 3, 4, 5, 6]
 
 /-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
 theorem own_nodup : strictInc own = true := by decide +kernel

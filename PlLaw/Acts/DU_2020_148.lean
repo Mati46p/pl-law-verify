@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2020/148: Ustawa z dnia 20 grudnia 2019 r. o zmianie niektórych ustaw w celu ułatwienia zwalczania chorób zakaźnych zwierząt (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-12-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2020_148
 open PlLaw
 

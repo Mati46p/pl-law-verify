@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/64: Ustawa z dnia 17 grudnia 2021 r. o zmianie ustawy o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-12-17), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2022_64
 open PlLaw
 

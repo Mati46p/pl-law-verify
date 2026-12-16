@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/574: Ustawa z dnia 3 kwietnia 2009 r. o zmianie ustawy o działach administracji rządowej oraz ustawy o systemie ubezpieczeń społecznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-04-03), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2009_574
 open PlLaw
 

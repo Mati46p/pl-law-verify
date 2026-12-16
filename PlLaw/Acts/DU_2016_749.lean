@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/749: Ustawa z dnia 29 kwietnia 2016 r. o zmianie ustawy o Instytucie Pamięci Narodowej - Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-04-29), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2016_749
 open PlLaw
 

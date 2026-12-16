@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1998/631: Ustawa z dnia 24 lipca 1998 r. o wejściu w życie ustawy o samorządzie powiatowym, ustawy o samorządzie województwa oraz ustawy o administracji rządowej w województwie. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1998-08-04), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1998_631
 open PlLaw
 

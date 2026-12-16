@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/41: Ustawa z dnia 18 grudnia 2003 r. o zmianie ustawy o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-12-18), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2004_41
 open PlLaw
 

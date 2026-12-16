@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/1424: Ustawa z dnia 12 września 2025 r. o zmianie ustawy o produktach pochodzenia zwierzęcego oraz ustawy o bezpieczeństwie żywności i żywienia (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-09-12), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2025_1424
 open PlLaw
 

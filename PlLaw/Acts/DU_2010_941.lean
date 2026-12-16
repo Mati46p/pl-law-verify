@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/941: Ustawa z dnia 10 czerwca 2010 r. o nadaniu Pomorskiej Akademii Medycznej w Szczecinie nazwy "Pomorski Uniwersytet Medyczny w Szczecinie" (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2010-08-21), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_941
 open PlLaw
 

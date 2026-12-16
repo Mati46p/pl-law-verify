@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1991/514: Ustawa z dnia 18 października 1991 r. o zmianie Konstytucji Rzeczypospolitej Polskiej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1991-10-18), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1991_514
 open PlLaw
 

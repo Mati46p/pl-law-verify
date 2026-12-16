@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/739: Ustawa z dnia 5 marca 2009 r. o zmianie ustawy - Prawo o ruchu drogowym oraz ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-03-05), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2009_739
 open PlLaw
 

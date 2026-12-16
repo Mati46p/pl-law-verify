@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/900: Ustawa z dnia 4 czerwca 2025 r. o zmianie ustawy o ochotniczych strażach pożarnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-06-04), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2025_900
 open PlLaw
 

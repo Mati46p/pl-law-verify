@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/2: Ustawa z dnia 9 listopada 2012 r. o zmianie ustawy - Kodeks pracy oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-11-09), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2013_2
 open PlLaw
 

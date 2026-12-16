@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1117: Ustawa z dnia 10 lipca 2015 r. o zmianie ustawy o przebudowie i modernizacji technicznej oraz finansowaniu Sił Zbrojnych Rzeczypospolitej Polskiej oraz ustawy o finansach publicznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-07-10), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2015_1117
 open PlLaw
 

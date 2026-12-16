@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/529: Ustawa z dnia 8 kwietnia 2010 r. o zmianie ustawy o ochronie zdrowia przed następstwami używania tytoniu i wyrobów tytoniowych oraz ustawę o Państwowej Inspekcji Sanitarnej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-04-08), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_529
 open PlLaw
 

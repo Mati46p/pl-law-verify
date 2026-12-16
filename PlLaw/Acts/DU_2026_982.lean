@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/982: Ustawa z dnia 29 maja 2026 r. o zmianie ustawy o drogach publicznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-05-29), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2026_982
 open PlLaw
 

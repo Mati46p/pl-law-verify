@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/1347: Ustawa z dnia 24 października 2008 r. o zmianie ustawy o wykonywaniu działalności gospodarczej w zakresie wytwarzania i obrotu materiałami wybuchowymi, bronią, amunicją oraz wyrobami i technologią o przeznaczeniu wojskowym lub policyjnym oraz ustawy o materiałach wybuchowych przeznaczonych do użytku cywilnego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-10-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2008_1347
 open PlLaw
 

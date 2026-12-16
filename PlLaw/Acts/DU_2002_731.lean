@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/731: Ustawa z dnia 23 maja 2002 r. o zmianie ustawy o gromadzeniu, przetwarzaniu i przekazywaniu informacji kryminalnych, ustawy o Policji, ustawy o cudzoziemcach i ustawy o zmianie ustawy o cudzoziemcach oraz o zmianie niektórych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-05-23), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2002_731
 open PlLaw
 

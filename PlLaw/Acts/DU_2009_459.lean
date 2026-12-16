@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/459: Ustawa z dnia 20 marca 2009 r. o zmianie ustawy - Prawo o ustroju sądów powszechnych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-03-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2009_459
 open PlLaw
 

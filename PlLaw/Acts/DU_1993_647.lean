@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1993/647: Ustawa z dnia 29 grudnia 1993 r. o zmianie ustawy o zwrocie korzyści uzyskanych niesłusznie kosztem Skarbu Państwa lub innych państwowych osób prawnych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1993-12-29), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1993_647
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1995/478: Ustawa z dnia 8 czerwca 1995 r. o zmianie ustawy o działalności ubezpieczeniowej, o zmianie rozporządzenia Prezydenta Rzeczypospolitej - Kodeks handlowy oraz o zmianie ustawy o podatku dochodowym od osób prawnych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1995-06-08), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1995_478
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2025/973: Ustawa z dnia 9 lipca 2025 r. o zmianie ustawy o kontroli niektórych inwestycji oraz ustawy o dopłatach do oprocentowania kredytów bankowych udzielanych przedsiębiorcom dotkniętym skutkami COVID-19 oraz o uproszczonym postępowaniu o zatwierdzenie układu w związku z wystąpieniem COVID-19 (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2025-07-09), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2025_973
 open PlLaw
 

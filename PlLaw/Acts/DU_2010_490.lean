@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/490: Ustawa z dnia 4 marca 2010 r. o zmianie ustawy o Agencji Restrukturyzacji i Modernizacji Rolnictwa oraz ustawy o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-03-04), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_490
 open PlLaw
 

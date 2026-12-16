@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/1676: Ustawa z dnia 11 sierpnia 2021 r. o zmianie ustawy o radiofonii i telewizji oraz ustawy o kinematografii (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-08-11), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2021_1676
 open PlLaw
 

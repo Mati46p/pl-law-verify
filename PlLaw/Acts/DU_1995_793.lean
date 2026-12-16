@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1995/793: Ustawa z dnia 1 grudnia 1995 r. zmieniająca ustawę o zmianie Kodeksu postępowania karnego, ustawy o ustroju sądów wojskowych, ustawy o opłatach w sprawach karnych i ustawy o postępowaniu w sprawach nieletnich. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1995-12-01), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1995_793
 open PlLaw
 

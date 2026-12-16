@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/1443: Ustawa z dnia 22 października 2010 r. o zmianie ustawy o Państwowym Ratownictwie Medycznym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-10-22), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_1443
 open PlLaw
 

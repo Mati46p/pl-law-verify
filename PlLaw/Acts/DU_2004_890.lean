@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/890: Ustawa z dnia 16 kwietnia 2004 r. o zmianie ustawy o finansach publicznych oraz ustawy o uruchamianiu środków pochodzących z Sekcji Gwarancji Europejskiego Funduszu Orientacji i Gwarancji Rolnej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-04-16), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2004_890
 open PlLaw
 

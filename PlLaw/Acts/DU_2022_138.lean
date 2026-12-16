@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/138: Ustawa z dnia 15 grudnia 2021 r. o zmianie niektórych ustaw w celu ułatwienia prowadzenia przez rolników rolniczego handlu detalicznego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-12-15), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2022_138
 open PlLaw
 

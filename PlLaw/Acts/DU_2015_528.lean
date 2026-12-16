@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/528: Ustawa z dnia 20 marca 2015 r. o zmianie ustawy - Prawo budowlane oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-03-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2015_528
 open PlLaw
 

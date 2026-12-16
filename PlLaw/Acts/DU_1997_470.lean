@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/470: Ustawa z dnia 9 maja 1997 r. o zmianie ustawy o udzielaniu dotacji z budżetu państwa na przygotowanie gruntów przeznaczonych pod budownictwo mieszkaniowe. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1997-05-09), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1997_470
 open PlLaw
 

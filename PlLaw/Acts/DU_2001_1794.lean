@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1794: Ustawa z dnia 17 grudnia 2001 r. zmieniająca ustawę o zmianie ustawy - Karta Nauczyciela oraz o zmianie niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-12-17), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2001_1794
 open PlLaw
 

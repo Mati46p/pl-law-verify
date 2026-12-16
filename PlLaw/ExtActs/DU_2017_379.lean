@@ -9,13 +9,10 @@ open PlLaw
 def status : String → Status
   | "DU/2016/1947" => .obowiazujacy
   | "DU/2016/1948" => .obowiazujacy
-  | "DU/2016/2255" => .obowiazujacy
-  | "DU/2017/244" => .obowiazujacy
-  | "DU/2017/88" => .obowiazujacy
   | _ => .nieznany
 
 /-- Odesłania zewnętrzne bez usterki (`src` = numer jednostki w kolejności tekstu). -/
-def okRefs : List ExtRef := [⟨0, "DU/2016/1948"⟩, ⟨0, "DU/2016/2255"⟩, ⟨38, "DU/2016/1947"⟩, ⟨38, "DU/2016/2255"⟩, ⟨38, "DU/2017/88"⟩, ⟨38, "DU/2017/244"⟩]
+def okRefs : List ExtRef := [⟨0, "DU/2016/1948"⟩, ⟨38, "DU/2016/1947"⟩]
 
 /-- Odesłania do aktów uchylonych albo nieistniejących. -/
 def faults : List ExtRef := []

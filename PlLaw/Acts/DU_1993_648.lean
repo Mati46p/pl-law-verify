@@ -4,14 +4,16 @@ set_option maxRecDepth 1000000
 
 /-! DU/1993/648: Ustawa z dnia 29 grudnia 1993 r. o utracie mocy obowiązującej przez ustawę z dnia 22 grudnia 1990 r. o opodatkowaniu wzrostu wynagrodzeń. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1993_648
 open PlLaw
 
 def act : Act where
   eli := "DU/1993/648"
   title := "Ustawa z dnia 29 grudnia 1993 r. o utracie mocy obowiązującej przez ustawę z dnia 22 grudnia 1990 r. o opodatkowaniu wzrostu wynagrodzeń."
-  addrs := #["art. 1", "art. 2", "art. 3", "art. 3 pkt 1", "art. 3 pkt 2", "art. 3 pkt 3", "art. 3 pkt 4", "art. 3 pkt 5", "art. 3 pkt 6", "art. 3 pkt 7", "art. 3 pkt 8", "art. 4"]
-  units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .art⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .pkt⟩, ⟨9, .pkt⟩, ⟨10, .pkt⟩, ⟨11, .art⟩]
+  addrs := #["art. 1", "art. 2", "art. 3", "art. 3 pkt 5", "art. 3 pkt 6", "art. 3 pkt 7", "art. 3 pkt 8", "art. 4", "art. 4 pkt 1", "art. 4 pkt 2", "art. 4 pkt 3", "art. 4 pkt 4"]
+  units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .art⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .art⟩, ⟨8, .pkt⟩, ⟨9, .pkt⟩, ⟨10, .pkt⟩, ⟨11, .pkt⟩]
   refs := [⟨1, 0⟩, ⟨2, 0⟩]
   repealed := []
   artNums := [1, 2, 3, 4]

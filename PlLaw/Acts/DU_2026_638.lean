@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/638: Ustawa z dnia 27 marca 2026 r. o zmianie ustawy - Kodeks postępowania karnego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-03-27), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2026_638
 open PlLaw
 

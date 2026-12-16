@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/70: Ustawa z dnia 13 czerwca 2008 r. o zmianie ustawy o opłatach abonamentowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-06-13), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_70
 open PlLaw
 
@@ -12,7 +14,7 @@ def act : Act where
   title := "Ustawa z dnia 13 czerwca 2008 r. o zmianie ustawy o opłatach abonamentowych"
   addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 1 lit. a", "art. 1 pkt 1 lit. b", "art. 1 pkt 2", "art. 2", "art. 2 ust. 1", "art. 2 ust. 2", "art. 2 ust. 3", "art. 3", "art. 4"]
   units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .lit⟩, ⟨3, .lit⟩, ⟨4, .pkt⟩, ⟨5, .art⟩, ⟨6, .ust⟩, ⟨7, .ust⟩, ⟨8, .ust⟩, ⟨9, .art⟩, ⟨10, .art⟩]
-  refs := [⟨7, 0⟩]
+  refs := [⟨7, 0⟩, ⟨10, 1⟩, ⟨10, 5⟩, ⟨10, 9⟩]
   repealed := []
   artNums := [1, 2, 3, 4]
   gaps := []

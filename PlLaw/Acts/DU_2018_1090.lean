@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/1090: Ustawa z dnia 13 kwietnia 2018 r. o zmianie ustawy o działach administracji rządowej oraz ustawy o infrastrukturze informacji przestrzennej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-04-13), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2018_1090
 open PlLaw
 

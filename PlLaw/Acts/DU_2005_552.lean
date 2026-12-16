@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/552: Ustawa z dnia 4 marca 2005 r. o zmianie ustawy - Prawo energetyczne oraz ustawy - Prawo ochrony środowiska (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-03-04), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2005_552
 open PlLaw
 

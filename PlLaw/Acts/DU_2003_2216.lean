@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/2216: Ustawa z dnia 26 listopada 2003 r. o zmianie ustawy o giełdach towarowych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-11-26), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2003_2216
 open PlLaw
 

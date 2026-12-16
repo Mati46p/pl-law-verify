@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/1564: Ustawa z dnia 20 lipca 2018 r. o zmianie ustawy - Prawo ochrony środowiska oraz ustawy o odpadach (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-07-20), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2018_1564
 open PlLaw
 

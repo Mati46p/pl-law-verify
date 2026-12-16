@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/777: Ustawa z dnia 19 kwietnia 2013 r. o zmianie ustawy - Prawo bankowe oraz ustawy o funduszach inwestycyjnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-04-19), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2013_777
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2024/721: Ustawa z dnia 26 kwietnia 2024 r. o zmianie ustawy o samorządzie gminnym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-04-26), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2024_721
 open PlLaw
 

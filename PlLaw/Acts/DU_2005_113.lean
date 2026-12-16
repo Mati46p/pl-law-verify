@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/113: Ustawa z dnia 16 grudnia 2004 r. o zmianie ustawy o podatku od towarów i usług oraz ustawy o zasadach ewidencji i identyfikacji podatników i płatników (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-12-16), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2005_113
 open PlLaw
 

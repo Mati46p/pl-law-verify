@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/1441: Ustawa z dnia 28 lipca 2005 r. o zmianie ustawy o samorządzie gminnym oraz o drogach publicznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-07-28), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2005_1441
 open PlLaw
 

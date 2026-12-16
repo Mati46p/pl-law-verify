@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1999/360: Ustawa z dnia 9 kwietnia 1999 r. o zmianie ustawy o Instytucie Pamięci Narodowej - Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu, ustawy o kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego, ustawy o finansach publicznych oraz ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1999-04-09), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1999_360
 open PlLaw
 

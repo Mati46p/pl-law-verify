@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1999/484: Ustawa z dnia 6 maja 1999 r. o zmianie ustawy o gospodarowaniu nieruchomościami rolnymi Skarbu Państwa oraz o zmianie niektórych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1999-05-06), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1999_484
 open PlLaw
 

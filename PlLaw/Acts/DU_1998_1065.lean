@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1998/1065: Ustawa z dnia 18 grudnia 1998 r. o zmianie ustawy o wynagrodzeniu osób zajmujących kierownicze stanowiska państwowe oraz o zmianie ustawy o uposażeniu byłego Prezydenta Rzeczypospolitej Polskiej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1998-12-18), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1998_1065
 open PlLaw
 

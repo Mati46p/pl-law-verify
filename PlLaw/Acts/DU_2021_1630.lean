@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/1630: Ustawa z dnia 23 lipca 2021 r. o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce oraz ustawy - Przepisy wprowadzające ustawę - Prawo o szkolnictwie wyższym i nauce (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-07-23), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2021_1630
 open PlLaw
 

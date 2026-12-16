@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/1169: Ustawa z dnia 23 sierpnia 2007 r. o zmianie ustawy o podatku dochodowym od osób prawnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-08-23), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2007_1169
 open PlLaw
 

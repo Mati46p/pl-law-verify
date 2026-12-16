@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/579: Ustawa z dnia 27 kwietnia 2012 r. o zmianie ustawy o wspieraniu rodziny i systemie pieczy zastępczej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-04-27), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2012_579
 open PlLaw
 

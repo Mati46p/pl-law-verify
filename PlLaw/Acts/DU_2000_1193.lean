@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/1193: Ustawa z dnia 30 listopada 2000 r. o zmianie ustawy o Krajowym Rejestrze Sądowym, Prawa upadłościowego, ustawy o postępowaniu egzekucyjnym w administracji, ustawy o wydawaniu Monitora Sądowego i Gospodarczego oraz ustawy - Prawo działalności gospodarczej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-11-30), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2000_1193
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1991/496: Ustawa z dnia 25 października 1991 r. o zmianie ustawy - Kodeks cywilny oraz ustaw - o księgach wieczystych i hipotece, Prawo spółdzielcze, Kodeks postępowania cywilnego, Prawo lokalowe. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1991-10-25), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1991_496
 open PlLaw
 

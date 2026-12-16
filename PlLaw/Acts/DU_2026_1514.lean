@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2026/1514: Ustawa z dnia 22 października 2026 r. o zmianie ustawy o Centralnym Porcie Komunikacyjnym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (ocr_uklad, wersja 2026-10-22), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2026_1514
 open PlLaw
 

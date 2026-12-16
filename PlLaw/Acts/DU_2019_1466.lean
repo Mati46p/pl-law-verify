@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/1466: Ustawa z dnia 13 czerwca 2019 r. o zmianie ustawy - Prawo o ruchu drogowym oraz ustawy o transporcie drogowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-06-13), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2019_1466
 open PlLaw
 

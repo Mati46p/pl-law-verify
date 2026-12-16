@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/1751: Ustawa z dnia 5 sierpnia 2022 r. o zmianie ustawy o Polskiej Organizacji Turystycznej oraz ustawy o grach hazardowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-08-05), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2022_1751
 open PlLaw
 

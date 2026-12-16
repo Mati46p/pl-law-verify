@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1116: Ustawa z dnia 27 lipca 2001 r. o zmianie ustawy o finansach publicznych, ustawy o organizacji i trybie pracy Rady Ministrów oraz o zakresie działania ministrów, ustawy o działaniach administracji rządowej oraz ustawy o służbie cywilnej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-07-27), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_2001_1116
 open PlLaw
 

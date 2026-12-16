@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/1778: Ustawa z dnia 7 listopada 2014 r. o zmianie ustawy - Prawo o adwokaturze oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-11-07), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2014_1778
 open PlLaw
 

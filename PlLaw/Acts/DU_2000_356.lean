@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/356: Ustawa z dnia 16 marca 2000 r. o zmianie ustawy o zwalczaniu nieuczciwej konkurencji oraz o zmianie ustawy o radiofonii i telewizji. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-03-16), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2000_356
 open PlLaw
 

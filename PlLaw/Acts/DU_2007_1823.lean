@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/1823: Ustawa z dnia 19 grudnia 2007 r. o zmianie ustawy - Przepisy wprowadzające Kodeks postępowania karnego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-12-19), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2007_1823
 open PlLaw
 

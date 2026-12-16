@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/381: Ustawa z dnia 11 marca 2016 r. o zmianie ustawy o Bankowym Funduszu Gwarancyjnym oraz ustawy o funkcjonowaniu banków spółdzielczych, ich zrzeszaniu się i bankach zrzeszających (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-03-11), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2016_381
 open PlLaw
 

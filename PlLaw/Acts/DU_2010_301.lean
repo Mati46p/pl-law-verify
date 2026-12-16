@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/301: Ustawa z dnia 5 marca 2010 r. o zmianie ustawy o świadczeniach rodzinnych oraz ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-03-05), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_301
 open PlLaw
 

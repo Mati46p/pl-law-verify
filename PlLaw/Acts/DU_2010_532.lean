@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/532: Ustawa z dnia 9 kwietnia 2010 r. o zmianie ustawy o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-04-09), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_532
 open PlLaw
 

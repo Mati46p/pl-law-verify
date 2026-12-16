@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/2021: Ustawa z dnia 5 grudnia 2002 r. o zmianie ustawy o usługach detektywistycznych oraz ustawy - Prawo o ruchu drogowym. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-12-05), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2002_2021
 open PlLaw
 

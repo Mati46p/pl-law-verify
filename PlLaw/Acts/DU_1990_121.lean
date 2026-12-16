@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1990/121: Ustawa z dnia 22 marca 1990 r. o zmianie ustawy o Prokuraturze Polskiej Rzeczypospolitej Ludowej, Kodeksu postępowania w sprawach o wykroczenia oraz ustawy o Sądzie Najwyższym. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1990-03-22), aktualnosc: tj_nieaktualny.
+
 namespace PlLaw.Acts.DU_1990_121
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/1907: Ustawa z dnia 23 lipca 2004 r. o zmianie ustawy - Prawo o ustroju sądów powszechnych oraz ustawy - Prawo o ustroju sądów wojskowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-07-23), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2004_1907
 open PlLaw
 

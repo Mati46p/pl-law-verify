@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/504: Ustawa z dnia 22 lutego 2019 r. o zmianie ustawy o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014-2020 oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-02-22), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2019_504
 open PlLaw
 

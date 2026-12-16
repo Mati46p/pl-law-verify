@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/526: Ustawa z dnia 24 lutego 2022 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-02-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2022_526
 open PlLaw
 

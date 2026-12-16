@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1789: Ustawa z dnia 14 grudnia 2001 r. o zmianie ustawy o obrocie z zagranica towarami, technologiami i usługami o znaczeniu strategicznym dla bezpieczeństwa państwa, a także dla utrzymania międzynarodowego pokoju i bezpieczeństwa oraz o zmianie niektórych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-12-14), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2001_1789
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/1559: Ustawa z dnia 24 czerwca 2021 r. o zmianie ustawy o Agencji Badań Medycznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-06-24), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2021_1559
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1999/1226: Ustawa z dnia 4 listopada 1999 r. o zmianie ustawy o niektórych formach popierania budownictwa mieszkaniowego oraz o zmianie niektórych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1999-11-04), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1999_1226
 open PlLaw
 

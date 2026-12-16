@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1989/391: Ustawa z dnia 7 grudnia 1989 r. o zmianie ustawy o szczególnych uprawnieniach niektórych osób do ponownego nawiązania stosunku pracy. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1989-12-07), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1989_391
 open PlLaw
 

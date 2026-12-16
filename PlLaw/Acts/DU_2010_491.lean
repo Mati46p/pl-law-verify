@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/491: Ustawa z dnia 5 marca 2010 r. o zmianie zakresu obowiązywania Europejskiej Karty Społecznej sporządzonej w Turynie dnia 18 października 1961 r. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-03-05), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2010_491
 open PlLaw
 

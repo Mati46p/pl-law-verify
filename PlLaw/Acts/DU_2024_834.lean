@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2024/834: Ustawa z dnia 15 maja 2024 r. o zmianie niektórych ustaw związanych z funkcjonowaniem administracji rządowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-05-15), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2024_834
 open PlLaw
 

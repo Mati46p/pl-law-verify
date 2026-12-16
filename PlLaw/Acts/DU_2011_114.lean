@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/114: Ustawa z dnia 3 grudnia 2010 r. o zmianie ustawy o wojewodzie i administracji rządowej w województwie oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-12-03), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2011_114
 open PlLaw
 

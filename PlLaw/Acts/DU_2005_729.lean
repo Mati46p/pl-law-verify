@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/729: Ustawa z dnia 22 kwietnia 2005 r. o zmianie ustawy o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-04-22), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2005_729
 open PlLaw
 

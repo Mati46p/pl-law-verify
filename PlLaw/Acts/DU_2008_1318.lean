@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/1318: Ustawa z dnia 7 listopada 2008 r. o zmianie ustawy - Ordynacja podatkowa oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-11-07), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2008_1318
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/1626: Ustawa z dnia 26 września 2014 r. o zmianie ustawy o finansach publicznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-09-26), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2014_1626
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/87: Ustawa z dnia 28 listopada 2014 r. o zmianie ustawy o utrzymaniu czystości i porządku w gminach oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-11-28), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2015_87
 open PlLaw
 

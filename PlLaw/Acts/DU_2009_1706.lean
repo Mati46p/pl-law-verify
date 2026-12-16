@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/1706: Ustawa z dnia 19 listopada 2009 r. o zmianie niektórych ustaw związanych z realizacją wydatków budżetowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-11-19), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_2009_1706
 open PlLaw
 

@@ -4,6 +4,8 @@ set_option maxRecDepth 1000000
 
 /-! DU/1995/473: Ustawa z dnia 6 lipca 1995 r. o zmianie ustawy o rewaloryzacji emerytur i rent, o zasadach ustalania emerytur i rent oraz o zmianie niektórych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1995-07-06), aktualnosc: aktualny_tj.
+
 namespace PlLaw.Acts.DU_1995_473
 open PlLaw
 
