@@ -49,12 +49,21 @@ def plaski(e) -> str:
     if e.tag in ("script", "style"):
         return ""
     if e.tag == "a" and "gloss-link" in e.klasy():
-        return ""  # odnosnik redakcyjny z tekstem przypisu w srodku ("20)Przez art. 1 pkt 2 ..."), nie tresc przepisu; jak w parse_act.py
-    return "".join(plaski(c) for c in e.ch)
+        return " "  # odnosnik redakcyjny z tekstem przypisu w srodku ("20)Przez art. 1 pkt 2 ..."), nie tresc przepisu; jak w parse_act.py
+    out = []
+    for c in e.ch:
+        t = plaski(c)
+        # sasiednie <I>..</I><I>..</I> w t.j. (zmienione wyrazy) nie maja miedzy soba spacji: "I grupy" + "inwalidow"
+        if out and isinstance(c, _El) and c.tag == "i" and out[-1][0] == "i" and not out[-1][1].endswith(" ") and not t.startswith(" "):
+            out.append(("", " "))
+        out.append((c.tag if isinstance(c, _El) else "", t))
+    return "".join(t for _, t in out)
 
 
 def spacja(s: str) -> str:
-    return re.sub(r"\s+", " ", s.replace("\xa0", " ")).strip()
+    s = re.sub(r"\s+", " ", s.replace("\xa0", " ")).strip()
+    s = re.sub(r" (?=[,;.:)”])", "", s)
+    return re.sub(r"(?<=[(„]) ", "", s)  # po wycieciu przypisu zostaje spacja przed znakiem interpunkcyjnym
 
 
 RODZAJE = {"arti": "arti", "para": "para", "pint": "pint", "lett": "lett", "tire": "tire"}

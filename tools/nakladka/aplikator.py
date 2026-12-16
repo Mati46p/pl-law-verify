@@ -76,7 +76,7 @@ def przypisz_etykiety(elems: list[tuple], op_kind: str, labs: list[str]) -> list
     return out
 
 
-SKROTY = {"r", "poz", "art", "ust", "pkt", "lit", "nr", "np", "tj", "zm", "m.in", "tzw", "ww", "itd", "itp", "ok", "wz", "dz", "u", "ob", "s", "al", "ul"}
+SKROTY = {"r", "poz", "art", "ust", "pkt", "lit", "nr", "np", "tj", "zm", "m.in", "tzw", "ww", "itd", "itp", "ok", "wz", "dz", "urz", "u", "ob", "s", "al", "ul"}
 
 
 def zdania(t: str) -> list[str]:
