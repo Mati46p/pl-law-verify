@@ -15,6 +15,7 @@ import os
 import re
 import statistics
 import sys
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
@@ -45,6 +46,39 @@ def _alnum(t: str) -> str:
     return re.sub(r"[\W_]+", "", (t or "").lower())
 
 
+# Normalizacja TYLKO typograficzna (Refs #103): znaczniki przypisow t.j. "N)" przyklejone do slowa albo interpunkcji
+# (np. "zm.)2)zmiana", "ust.2)"), indeksy gorne/ligatury (NFKC), "^" w "7^a", rozne myslniki. Slow nie rusza:
+# numer przyklejony do cyfry ("17927)") zostaje, bo moze byc trescia (etykieta scalonej jednostki).
+WZORCE_TYPOGRAFII = {
+    "przypis_po_literze": lambda t: re.sub(r"(?<=[^\W\d_.,;:)])\d{1,3}\)(?=\s|[^\W\d_]|$)", " ", t),
+    "przypis_po_interpunkcji": lambda t: re.sub(r"(?<=[.,;:)\"”])\d{1,3}\)(?=\s|[^\W\d_]|$)", " ", t),
+    "nfkc_indeksy_gorne": lambda t: unicodedata.normalize("NFKC", t),
+    "daszek_w_indeksie": lambda t: t.replace("^", ""),
+    "myslniki": lambda t: re.sub(r"[‐-―−]", "-", t),
+}
+
+
+def _spacje(t: str) -> str:
+    """Biale znaki wokol interpunkcji nie niosa slow (slowa nadal rozdzielone spacja)."""
+    return re.sub(r"\s*([.,;:()\"”])\s*", lambda m: m.group(1), re.sub(r"\s+", " ", t)).strip()
+
+
+def norm_typografia(t: str) -> str:
+    for f in WZORCE_TYPOGRAFII.values():
+        t = f(t)
+    return _spacje(t)
+
+
+def wzorzec_typografii(a: str, b: str) -> str | None:
+    """Ktory wzorzec (pojedynczo) zrownuje a i b; "kombinacja" gdy dopiero razem; None gdy nie zrownuje."""
+    if norm_typografia(a) != norm_typografia(b):
+        return None
+    for n, f in WZORCE_TYPOGRAFII.items():
+        if _spacje(f(a)) == _spacje(f(b)):
+            return n
+    return "kombinacja"
+
+
 def klasa_roznicy(a, b) -> str:
     """a = wynik nakladki, b = oczekiwany t.j. (oba znormalizowane luzno); None = jednostki brak."""
     if b is None:
@@ -71,10 +105,15 @@ def porownaj(wynik: Tekst, oczek: Tekst, limit_roznic: int = 40) -> dict:
     a, b = N.slownik(wynik, True), N.slownik(oczek, True)
     pomin = {k[:1] for k, v in b.items() if len(k) == 1 and v.startswith("(pomini")}
     klucze = sorted((k for k in set(a) | set(b) if k[:1] not in pomin), key=lambda k: adres(k))
-    roznice, klasy, poz = [], Counter(), Counter()
+    roznice, klasy, poz, typo = [], Counter(), Counter(), Counter()
     for k in klucze:
         if a.get(k) == b.get(k):
             continue
+        if a.get(k) is not None and b.get(k) is not None:
+            w = wzorzec_typografii(a[k], b[k])
+            if w:  # roznica czysto typograficzna: liczymy jako zgodna, wzorzec do raportu
+                typo[w] += 1
+                continue
         kl = klasa_roznicy(a.get(k), b.get(k))
         klasy[kl] += 1
         poz[poziom(k)] += 1
@@ -82,7 +121,7 @@ def porownaj(wynik: Tekst, oczek: Tekst, limit_roznic: int = 40) -> dict:
             roznice.append({"adres": adres(k), "klasa": kl, "wynik": (a.get(k) or "")[:200], "oczekiwane": (b.get(k) or "")[:200]})
     n = len(klucze)
     return {"jednostek": n, "zgodne": n - sum(klasy.values()), "zgodnosc": round((n - sum(klasy.values())) / n, 4) if n else None,
-            "klasy": dict(klasy), "poziomy_bledow": dict(poz), "roznice": roznice}
+            "klasy": dict(klasy), "typografia_wzorce": dict(typo), "poziomy_bledow": dict(poz), "roznice": roznice}
 
 
 def zrodla(akt: str, meta: dict, idx: dict) -> dict[str, Path]:
@@ -204,7 +243,10 @@ def main() -> None:
         for k, v in x["operacje_nieudane"].items():
             klasy["operacja:" + k] += v
     zg = [w["zgodnosc"] for w in wyniki]
-    pod = {"akty": len(wyniki), "pary": len(pary_l), "pary_pominiete": len(pominiete),
+    typo_sum = Counter()
+    for x in pary_l:
+        typo_sum.update(x["typografia_wzorce"])
+    pod = {"typografia_wzorce": dict(typo_sum.most_common()), "akty": len(wyniki), "pary": len(pary_l), "pary_pominiete": len(pominiete),
            "pominiete_powody": dict(Counter(x["pominieta"] for x in pominiete)),
            "zgodnosc_srednia": round(statistics.mean(zg), 4) if zg else None,
            "zgodnosc_mediana": round(statistics.median(zg), 4) if zg else None,
