@@ -133,3 +133,23 @@ def test_naglowek_ustawy_z_samym_zakresem_i_poleceniami_w_podpunktach():
               dzieci=[wezel("ust. 2 uchyla się;", uid="d")])
     ops, nier = P.wyciagnij([w], cel)
     assert nier == [] and ops[0]["typ"] == "uchyl" and ops[0]["cel"] == (("art", "4a"), ("ust", "2"))
+
+
+def test_dodaje_sie_art_bez_miejsca_trafia_wg_numeru():
+    cel = {"data": "1 stycznia 2000", "ogon": "o x"}
+    w = wezel("W ustawie z dnia 1 stycznia 2000 r. o x (Dz. U. poz. 1) wprowadza się następujące zmiany:",
+              dzieci=[wezel("dodaje się art. 17a w brzmieniu:", cytaty=[[jedn("arti", "17a", "Art. 17a. Nowy.")]], uid="d")])
+    ops, nier = P.wyciagnij([w], cel)
+    assert nier == [] and ops[0]["tryb"] == "sort"
+    T = Tekst("Art. 17.\n1. A.\n\nArt. 18.\n1. B.\n")
+    assert aplikator.zastosuj(T, ops[0]) is None
+    assert [u.sciezka[0][1] for u in T.jednostki if len(u.sciezka) == 1] == ["17", "17a", "18"]
+
+
+def test_naglowek_z_zakresem_i_wprowadza_sie_zmiany_oraz_sklejone_oznaczenia():
+    cel = {"data": "1 stycznia 2000", "ogon": "o x"}
+    w = wezel("W ustawie z dnia 1 stycznia 2000 r. o x (Dz. U. poz. 1) w art. 12 wprowadza się następujące zmiany:",
+              dzieci=[wezel("ust. 2 uchyla się;", uid="d")])
+    ops, nier = P.wyciagnij([w], cel)
+    assert nier == [] and ops[0]["cel"] == (("art", "12"), ("ust", "2"))
+    assert P.szkielet("w art. 223ust. 1 i art. 35a -35c")[0] == "w art. 223 ust. 1 i art. 35a-35c"

@@ -75,8 +75,39 @@ def przypisz_etykiety(elems: list[tuple], op_kind: str, labs: list[str]) -> list
     return out
 
 
+def klucz_art(et: str):
+    m = re.fullmatch(r"(\d+)([a-z]*)(?:\^(\d+))?", et or "")
+    return (int(m[1]), m[2], int(m[3] or 0)) if m else None
+
+
+def _dodaj_art_wg_numeru(T: Tekst, op: dict):
+    """"dodaje sie art. 17a": wstawia po ostatnim artykule o mniejszym kluczu (numer, litery)."""
+    elems = list(op["tresc"])
+    if elems[0][0] is None and op["etykiety"]:
+        elems[0] = ("art", op["etykiety"][0], elems[0][2])
+    if any(e[0] is None for e in elems):
+        return "cytat_z_tekstem_bez_etykiety"
+    elems = przypisz_etykiety(elems, "art", op["etykiety"])
+    nowy = klucz_art(op["etykiety"][0])
+    arty = [u for u in T.jednostki if len(u.sciezka) == 1]
+    if nowy is None or not arty or any(u.sciezka[0][1] == op["etykiety"][0] for u in arty):
+        return "cel_nie_znaleziony"
+    poprz = [u for u in arty if (klucz_art(u.sciezka[0][1]) or (10 ** 9,)) < nowy]
+    if not poprz:
+        return "cel_nie_znaleziony"
+    u = max(poprz, key=lambda x: klucz_art(x.sciezka[0][1]))
+    nowe = wiersze(T, elems)
+    if T.puste_miedzy:
+        nowe = [""] + nowe
+    T.linie[u.koniec:u.koniec] = nowe
+    T.przebuduj()
+    return None
+
+
 def zastosuj(T: Tekst, op: dict):
     typ = op["typ"]
+    if typ == "dodaj_po" and op.get("tryb") == "sort":
+        return _dodaj_art_wg_numeru(T, op)
     cel = tuple(op["cel"])
     u = T.znajdz(cel) if cel else None
     if u is None:
