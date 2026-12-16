@@ -1,0 +1,52 @@
+# Nocne przeliczenie 6129 ustaw (#104): fetch_brak_tekstu -> tekst_aktualny -> build_all
+#   -> gen_ext_lean -> pokrycie_6129 (po build_all: czyta PlLaw/Acts) -> weryfikacja_nakladki -> bramka.
+# Bez lake build i bez OCR obok (RAM). Logi i podsumowanie: results/noc/.
+# Uzycie: ./tools/noc_przeliczenie.ps1 [--proba]   (--proba: limit 20 tam, gdzie skrypt go ma)
+$ErrorActionPreference = 'Stop'
+Set-Location (Split-Path $PSScriptRoot -Parent)
+$proba = $args -contains '--proba'
+
+$zajete = Get-CimInstance Win32_Process |
+    Where-Object { $_.CommandLine -match 'ocr_uklad|lake(\.exe)?\s+build' -and $_.ProcessId -ne $PID }
+if ($zajete) {
+    Write-Host "STOP: dziala OCR albo lake build (PID $($zajete.ProcessId -join ', '))" -ForegroundColor Red
+    exit 3
+}
+
+$data = Get-Date -Format 'yyyy-MM-dd_HHmm'
+New-Item -ItemType Directory -Force results/noc | Out-Null
+$lim = if ($proba) { @('--limit', '20') } else { @() }
+$kroki = @(
+    @('fetch_brak_tekstu', @()),
+    @('tekst_aktualny', $lim),
+    @('build_all', @()),
+    @('gen_ext_lean', @()),
+    @('pokrycie_6129', @()),
+    @('weryfikacja_nakladki', $lim),
+    @('bramka_danych', @('--docs'))
+)
+if ($proba) { $kroki = $kroki | Where-Object { $_[0] -in 'tekst_aktualny', 'weryfikacja_nakladki' } }
+
+$wyniki = @()
+foreach ($k in $kroki) {
+    $nazwa, $arg = $k
+    $log = "results/noc/${data}_$nazwa.log"
+    Write-Host "== $nazwa $($arg -join ' ')"
+    $t = [Diagnostics.Stopwatch]::StartNew()
+    & python "tools/$nazwa.py" @arg *>&1 | Tee-Object -FilePath $log | Select-Object -Last 3
+    $kod = $LASTEXITCODE
+    $wyniki += [ordered]@{ krok = $nazwa; kod = $kod; sekundy = [int]$t.Elapsed.TotalSeconds }
+    # bramka: kod 1 = czerwona, to wynik; pozostale kroki: kod != 0 przerywa
+    if ($kod -ne 0 -and -not ($nazwa -eq 'bramka_danych' -and $kod -eq 1)) {
+        Write-Host "BLAD: $nazwa kod $kod, log $log" -ForegroundColor Red
+        break
+    }
+}
+
+$pods = [ordered]@{ start = $data; proba = $proba; kroki = $wyniki }
+if (Test-Path results/bramka_danych.json) {
+    $pods.bramka = Get-Content results/bramka_danych.json -Raw | ConvertFrom-Json
+}
+$pods | ConvertTo-Json -Depth 8 | Set-Content "results/noc/${data}_podsumowanie.json" -Encoding utf8
+if ($wyniki[-1].kod -ne 0 -and $wyniki[-1].krok -ne 'bramka_danych') { exit 1 }
+exit 0
