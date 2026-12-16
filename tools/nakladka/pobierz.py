@@ -53,8 +53,69 @@ def pobierz(eli: str) -> Path | None:
     return None
 
 
+API = "https://api.sejm.gov.pl/eli/acts/DU"
+PDF_U = DANE / "pdf_u"
+
+
+def _get(url: str) -> tuple[int, bytes]:
+    """GET z ponowieniami i backoffem; zwraca (kod, tresc), kod 0 = blad sieci."""
+    for proba in range(4):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "pl-law-verify/0.1"})
+            with urllib.request.urlopen(req, timeout=120) as r:
+                return r.status, r.read()
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410):
+                return e.code, b""
+            time.sleep(2 * 2**proba)
+        except Exception:
+            time.sleep(2 * 2**proba)
+    return 0, b""
+
+
+def pobierz_api(klucz: str) -> str:
+    """Nowela rok_poz z API ELI Sejmu: HTML do nowele_html, inaczej PDF do pdf_u.
+    Zwraca: html | pdf | brak_w_eli | blad."""
+    rok, poz = klucz.split("_")
+    if sciezka(f"DU/{rok}/{poz}"):
+        return "html"
+    if (PDF_U / f"{klucz}.pdf").is_file() or (DANE / "pdf" / f"{klucz}.pdf").is_file():
+        return "pdf"
+    kod, meta = _get(f"{API}/{rok}/{poz}")
+    if kod in (404, 410):
+        return "brak_w_eli"
+    if kod != 200:
+        return "blad"
+    import json
+    m = json.loads(meta)
+    for ma, rozsz, cel in ((m.get("textHTML"), "html", CACHE), (m.get("textPDF"), "pdf", PDF_U)):
+        if not ma:
+            continue
+        kod, t = _get(f"{API}/{rok}/{poz}/text.{rozsz}")
+        if kod == 200 and t and b"Request Rejected" not in t[:500]:
+            cel.mkdir(parents=True, exist_ok=True)
+            (cel / f"{klucz}.{rozsz}").write_bytes(t)
+            return rozsz
+        if kod == 0:
+            return "blad"
+    return "brak_w_eli"
+
+
+def pobierz_liste(klucze: list[str], rownolegle: int = 4) -> dict[str, str]:
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(rownolegle) as ex:
+        return dict(zip(klucze, ex.map(pobierz_api, klucze)))
+
+
 if __name__ == "__main__":
     import json
+    if len(sys.argv) > 2 and sys.argv[1] == "--lista":
+        L = json.loads(Path(sys.argv[2]).read_text(encoding="utf-8"))
+        W = pobierz_liste(L)
+        from collections import Counter
+        print(Counter(W.values()))
+        Path(sys.argv[2]).with_name("pobranie_nowele_103.json").write_text(json.dumps(W, indent=1), encoding="utf-8")
+        sys.exit()
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     from wybor import krok0, ROOT
     nie = json.loads((ROOT / "results" / "tekst_aktualny_nieaktualne.json").read_text(encoding="utf-8"))
