@@ -67,6 +67,76 @@ def klasyfikuj(w: str):
     return None
 
 
+_SKR = {"art", "ust", "pkt", "poz", "lit", "nr", "r", "zm", "tj", "w", "s", "ok", "cz", "tiret", "oraz", "i", "lub", "z", "do", "od", "na", "po"}
+_KAND = re.compile(r"(?<=[.;:] )(\d+)([a-z]{0,3})(\.|\))(?= \S)|(?<=[.;:] )([a-z])(\))(?= \S)")
+
+
+def _nastepnik(poprz, num: int, suf: str) -> bool:
+    """Czy (num, suf) jest naturalnym nastepnikiem etykiety poprz = (num, suf)."""
+    pn, ps = poprz
+    if num == pn and suf and (ps == "" and suf == "a" or ps and len(suf) == len(ps) and ord(suf[-1]) == ord(ps[-1]) + 1 and suf[:-1] == ps[:-1]):
+        return True
+    return num == pn + 1 and suf == ""
+
+
+def podziel_scalone(w: str) -> list[str]:
+    """Wiersz z kilkoma jednostkami w jednym akapicie ('7a. ... 7b. ...', '1) ... 2) ...') -> osobne wiersze.
+
+    Dzieli tylko na etykiecie po koncu zdania ('.', ';', ':'), poza cudzyslowem, gdy poprzedni wyraz nie jest
+    skrotem odesla (art., ust., poz., nr...) i etykieta jest nastepnikiem poprzedniej tego samego rodzaju
+    (albo poczatkiem listy pkt/lit). Fragment poprzedzony czyms innym zostaje w jednym wierszu."""
+    if len(w) < 12 or w[0] in " >#*|":
+        return [w]
+    k = klasyfikuj(w)
+    if not k or k[0] == "tir":
+        return [w]
+    ost = {}
+    if k[0] in ("ust", "pkt"):
+        m = re.match(r"^\(?(\d+)([a-z]{0,3})", czysc(w)[1].lstrip("§ "))
+        if m:
+            ost[k[0]] = (int(m[1]), m[2])
+    elif k[0] == "lit":
+        ost["lit"] = (ord(k[1]) - 96, "")
+    cuts = []
+    gleb = 0
+    pos = 0
+    kand = list(_KAND.finditer(w))
+    if not kand:
+        return [w]
+    for m in kand:
+        gleb = w.count("„", 0, m.start()) - w.count("”", 0, m.start())
+        if gleb > 0:
+            continue
+        pre = w[:m.start() - 2]
+        mw = re.search(r"([^\W\d_]+)$", pre)
+        if mw and mw[1].lower() in _SKR and w[m.start() - 2] == ".":
+            continue
+        if m[1]:
+            num, suf, kon = int(m[1]), m[2], m[3]
+            rodz = "ust" if kon == "." else "pkt"
+            lab = (num, suf)
+        else:
+            rodz, num, suf = "lit", ord(m[4]) - 96, ""
+            lab = (num, "")
+        prev = ost.get(rodz)
+        if prev is None:
+            if rodz == "ust" or lab != (1, ""):
+                continue
+        elif not _nastepnik(prev, *lab):
+            continue
+        ost[rodz] = lab
+        if rodz == "pkt":
+            ost.pop("lit", None)
+        if rodz == "ust":
+            ost.pop("pkt", None)
+            ost.pop("lit", None)
+        cuts.append(m.start())
+    if not cuts:
+        return [w]
+    pts = [0] + cuts + [len(w)]
+    return [w[a:b].strip() for a, b in zip(pts, pts[1:])]
+
+
 class Jednostka:
     __slots__ = ("sciezka", "start", "wlasny_koniec", "koniec")
 
@@ -79,6 +149,7 @@ class Tekst:
         self.linie = tekst.split("\n")
         if self.linie and self.linie[-1] == "":
             self.linie.pop()
+        self.linie = [x for w in self.linie for x in podziel_scalone(w)]
         self.przebuduj()
 
     def przebuduj(self) -> None:
