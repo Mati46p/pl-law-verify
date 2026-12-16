@@ -79,3 +79,18 @@ def test_definicje_przypisow_nie_sa_trescia():
 def test_znacznik_przypisu_w_tresci_znika():
     h = konwertuj("Art. 2.\n\nOpłata za usunięcie - 440 [^160] zł; dalej.[^42] Opłatę pobiera.\n")
     assert "[^" not in h and "440 zł" in h and "dalej. Opłatę" in h
+
+
+# --- OCR: indeks gorny jako [N] za liczba (Refs #73), fragmenty z data/ocr_uklad ---
+def test_ocr_indeks_gorny_w_nawiasie_w_tresci():
+    h = konwertuj("Art. 5.\n\n1. w terminie, o którym mowa w art. 94[6] pkt 2 oraz w art. 94[9]§ 3 ustawy\n", ocr=True)
+    assert "art. 94^6 pkt 2" in h and "art. 94^9§ 3" in h and "[6]" not in h
+
+
+def test_ocr_indeks_gorny_w_numeracji_punktu_i_artykulu():
+    h = konwertuj("Art. 23[1].\n\n1. Treść.\n\n3[1]) punkt.\n", ocr=True)
+    assert {"arti_23_1", "arti_23_1-para_1", "arti_23_1-para_1-pint_3_1"} <= _ids(h)
+
+
+def test_bez_ocr_nawias_kwadratowy_zostaje():
+    assert "[6]" in konwertuj("Art. 5.\n\nTreść 94[6] tekst.\n")
