@@ -1,29 +1,29 @@
 {
  "graf": {
-  "cycles": 1172,
-  "cycles_odeslania": 1169,
+  "cycles": 1165,
+  "cycles_odeslania": 1162,
   "cycles_zmiany": 3
  },
- "graf_stats_cykle": 1172,
- "faults": 18392,
+ "graf_stats_cykle": 1165,
+ "faults": 4302,
  "faults_wg_rodzaju": {
-  "brak_tekstu": 40,
-  "id_zdublowany": 15707,
-  "luka_numeracji": 643,
-  "niezgodny_w_zakresie": 174,
-  "odeslanie_do_nieistniejacej_jednostki": 1411,
-  "odeslanie_do_niezgodnego": 14,
-  "odeslanie_do_uchylonego": 169,
-  "przeterminowany": 155,
-  "uznany_niezgodny": 79
+  "brak_tekstu": 44,
+  "id_zdublowany": 2664,
+  "luka_numeracji": 572,
+  "niezgodny_w_zakresie": 200,
+  "odeslanie_do_nieistniejacej_jednostki": 372,
+  "odeslanie_do_niezgodnego": 17,
+  "odeslanie_do_uchylonego": 199,
+  "przeterminowany": 139,
+  "uznany_niezgodny": 95
  },
- "ext_faults": 29463,
+ "ext_faults": 29470,
  "ext_faults_wg_statusu": {
-  "uchylony": 29463
+  "uchylony": 29470
  },
  "diagnostics_zrodla": {
-  "brak_tekstu": 11,
-  "id_zdublowany": 14992
+  "brak_tekstu": 44,
+  "id_zdublowany": 2664
  },
  "diagnostics_prawa": {
   "odeslanie_do_nieistniejacej_jednostki": 91,

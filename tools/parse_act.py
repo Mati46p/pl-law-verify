@@ -313,8 +313,7 @@ class Parser(HTMLParser):
                 jid = NAWIAS_USTEP_RE.sub(r"-para_\g<1>", jid)
             jid = self.prefiks + jid
             surowe = jid
-            if self.prefiks:
-                jid = self._unikalne_w_zal(jid)
+            jid = self._unikalne_w_zal(jid)
             jednostka = {"id": jid, "rodzaj": rodzaj, "tekst": "", "_surowe": surowe}
             self.jednostki.append(jednostka)
         self.stos.append(jednostka)
@@ -323,7 +322,8 @@ class Parser(HTMLParser):
         """W jednym zalaczniku ISAP numeruje lokalnie kazdy blok (zawod w 2012/184, przedmiot w 2012/977),
         wiec "part_III-pass_1" wraca wielokrotnie (#74). Dziecko dziedziczy przemianowanie rodzica
         (id ISAP to sciezka), a kolejne wystapienie tego samego id dostaje sufiks "~k" (k>=2; bez "-",
-        bo rodzice() i _adres() dziela po "-"). Tylko w zalacznikach: dubel w tresci aktu to usterka prawa."""
+        bo rodzice() i _adres() dziela po "-"). W tresci aktu to samo (#77): id jednostek sa unikalne w akcie, a dubel
+        surowego id z ISAP nadal zglasza usterki_zrodla (id_zdublowany), bo to wada zrodla, nie parsera."""
         for j in reversed(self.stos):
             if j is not None and j.get("_surowe") and jid.startswith(j["_surowe"] + "-"):
                 jid = j["id"] + jid[len(j["_surowe"]):]
@@ -406,10 +406,13 @@ def usterki_zrodla(p: Parser, jednostki: list[dict]) -> list[dict]:
     for rodzaj in p.bez_id:
         u.append({"rodzaj": "jednostka_bez_id", "id_html": "", "cytat": f"unit_{rodzaj}"})
     widziane: set[str] = set()
+    for j in p.jednostki:
+        surowe = j["_surowe"]
+        # dubel w zalaczniku to lokalna numeracja ISAP (#74), nie usterka; dubel w tresci aktu zostaje usterka zrodla
+        if surowe in widziane and not surowe.startswith("zal_"):
+            u.append({"rodzaj": "id_zdublowany", "id_html": surowe, "cytat": _cytat(normalizuj(j["tekst"]))})
+        widziane.add(surowe)
     for j in jednostki:
-        if j["id"] in widziane:
-            u.append({"rodzaj": "id_zdublowany", "id_html": j["id"], "cytat": _cytat(j["tekst"])})
-        widziane.add(j["id"])
         if j["rodzaj"] == "art" and not ART_NUM_RE.match(j["tekst"]):
             u.append({"rodzaj": "art_bez_numeru", "id_html": j["id"], "cytat": _cytat(j["tekst"])})
         elif j["rodzaj"] == "pkt" and j["tekst"] and not PAR_NUM_RE.match(j["tekst"]):

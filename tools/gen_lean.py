@@ -62,14 +62,23 @@ def wycinek(tekst: str, fragment: str) -> str:
     return czysc_cytat(tekst[p:k], ucieta_lewo=p > 0, ucieta_prawo=k < len(tekst))
 
 
-def numery_artykulow(wlasne: list) -> tuple[list[int], str | None]:
+ZAKRES_UCHYLONY_RE = re.compile(r"(?:^|-)arti_(\d+)-(\d+)$")
+
+
+def numery_artykulow(wlasne: list, zakresy: dict[int, int] | None = None) -> tuple[list[int], str | None]:
     """Numery glowne artykulow aktu (rosnaco) i powod, dla ktorego numeracji nie badamy (albo None).
 
     Numer glowny to czysta liczba: art. 5a i art. 152^6 nie sa ani luka, ani wypelnieniem.
     Luki badamy tylko w akcie z jedna ciagla numeracja: numery glowne w kolejnosci tekstu musza
     byc scisle rosnace. Akt z czesciami o osobnej numeracji (numer wraca do 1) albo z dublami
-    dostaje pusta liste i powod, zamiast falszywych luk. Poczatek numeracji > 1 nie jest luka."""
-    glowne = [int(a[0][1]) for a in wlasne if len(a) == 1 and re.fullmatch(r"\d+", a[0][1])]
+    dostaje pusta liste i powod, zamiast falszywych luk. Poczatek numeracji > 1 nie jest luka.
+    `zakresy` ({lo: hi}): zbiorcza jednostka "Art. 3-9. (uchylone)" (id `arti_3-9`) pokrywa numery lo..hi,
+    wiec nie zostawia luki (#77); bez tego adres widzi tylko "3", a 4..9 wygladaja na brakujace."""
+    glowne = []
+    for a in wlasne:
+        if len(a) == 1 and re.fullmatch(r"\d+", a[0][1]):
+            n = int(a[0][1])
+            glowne.extend(range(n, max(n, (zakresy or {}).get(n, n)) + 1))
     if any(x >= y for x, y in zip(glowne, glowne[1:])):
         return [], "numeracja nieciagla (czesci z osobna numeracja albo dubel): luk nie badamy"
     return glowne, None
@@ -143,9 +152,11 @@ def generuj_pelny(html: str, eli: str, title: str,
         return tuple((k, norm(v)) for k, v in zip(("art", "ust", "pkt", "lit"), wartosci) if v is not None)
 
     def src(jid: str) -> tuple:
-        return oznacz(adres(jid))
+        # sufiks "~k" (kolejne wystapienie tego samego id ISAP, #77) nie jest czescia adresu: dubel ma ten sam adres
+        return oznacz(adres(re.sub(r"~\d+(?=-|$)", "", jid)))
 
     istniejace = set()
+    zakresy: dict[int, int] = {}  # zbiorcze "Art. 3-9. (uchylone)": lo -> hi (#77)
     wlasne = []  # adres kazdej jednostki art./ust./pkt/lit. z osobna, w kolejnosci tekstu
     id_adresu: dict[tuple, list] = {}  # id_html jednostek o danym adresie (dla `dup_k`)
     lacznie: dict[tuple, int] = {}  # ile jednostek ma dany adres
@@ -160,6 +171,9 @@ def generuj_pelny(html: str, eli: str, title: str,
         a = src(j["id"])
         if j["rodzaj"] in ("art", "ust", "pkt", "lit") and a and a[0][0] == "art":
             wlasne.append(a)
+            zr = ZAKRES_UCHYLONY_RE.search(j["id"]) if j["rodzaj"] == "art" else None
+            if zr:
+                zakresy[int(zr[1])] = int(zr[2])
             id_adresu.setdefault(a, []).append(j["id"])
             nr(a)  # numeracja w kolejnosci tekstu: bez dubli lista `own` jest scisle rosnaca
         for i in range(1, len(a) + 1):
@@ -217,7 +231,7 @@ def generuj_pelny(html: str, eli: str, title: str,
     duble = [a for a, n in collections.Counter(wlasne).items() if n > 1]
     if duble_out is not None:
         duble_out.extend((k, id_adresu[a]) for k, a in enumerate(duble))
-    art_nums, powod_luk = numery_artykulow(wlasne)
+    art_nums, powod_luk = numery_artykulow(wlasne, zakresy)
     pary_luk = luki(art_nums)
     if luki_out is not None:
         for lo, hi in pary_luk:
