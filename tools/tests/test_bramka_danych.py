@@ -8,38 +8,65 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 import bramka_danych as bd  # noqa: E402
 import build_all  # noqa: E402
 
-USTAWY = {"DU/2000/1", "DU/2000/2"}
+ELI = [{"ELI": "DU/2000/1", "status": "obowiązujący"}, {"ELI": "DU/2000/2", "status": "akt posiada tekst jednolity"},
+       {"ELI": "DU/2000/3", "status": "akt objęty tekstem jednolitym"}, {"ELI": "DU/2000/4", "status": "akt jednorazowy"}]
+WSZ = {i["ELI"] for i in ELI}
+MODULY = {e.replace("/", "_") for e in WSZ}
 
 
 def wyniki(**nadpisz):
-    dane = dict(ustawy=USTAWY,
-                tekst_aktualny=[{"akt": e, "zrodlo": "lawcodex", "czy_aktualny": True} for e in USTAWY],
-                brak_tekstu=[], ocr_slabe=[], faults=[],
-                moduly_acts={"DU_2000_1", "DU_2000_2"}, moduly_ext={"DU_2000_1", "DU_2000_2"})
+    dane = dict(eli_w_mocy=ELI,
+                tekst_aktualny=[{"akt": e, "zrodlo": "lawcodex", "czy_aktualny": True} for e in WSZ],
+                brak_tekstu=[], ocr_slabe=[], faults=[], moduly_acts=MODULY, moduly_ext=MODULY,
+                pokrycie={"akty": [{"akt": e, "zrodlo": "lawcodex", "sparsowany": True} for e in WSZ]},
+                weryfikacja={"akty": [{"akt": e, "zgodnosc": 1.0} for e in WSZ]})
     dane.update(nadpisz)
     return {k["id"]: k for k in bd.sprawdz(**dane)}
 
 
 class SprawdzTest(unittest.TestCase):
-    def setUp(self):
-        self._lic = bd.OCZEKIWANA_LICZBA_USTAW
-        bd.OCZEKIWANA_LICZBA_USTAW = 2
-
-    def tearDown(self):
-        bd.OCZEKIWANA_LICZBA_USTAW = self._lic
-
     def test_zielona(self):
         self.assertTrue(all(k["stan"] == "zielone" for k in wyniki().values()))
+        self.assertEqual(wyniki()["liczba_ustaw"]["liczba"], 4)
 
-    def test_zla_liczba_ustaw(self):
-        bd.OCZEKIWANA_LICZBA_USTAW = 3
-        self.assertEqual(wyniki()["liczba_ustaw"]["stan"], "czerwone")
+    def test_brak_pokrycia_i_weryfikacji_to_czerwone_z_komunikatem(self):
+        w = wyniki(pokrycie=None, weryfikacja=None)
+        for kid in ("ma_tekst", "tekst_pierwotny", "zgodnosc_silnika"):
+            self.assertEqual(w[kid]["stan"], "czerwone")
+            self.assertIn("brak results/", w[kid]["uwaga"])
+        self.assertEqual(w["ma_tekst"]["liczba"], 4)
+        self.assertEqual(w["tekst_pierwotny"]["liczba"], 2)
+
+    def test_ma_tekst_dotyczy_wszystkich_a_pierwotny_tylko_niesamodzielnych(self):
+        p = {"akty": [{"akt": "DU/2000/1", "zrodlo": "x", "sparsowany": False},
+                      {"akt": "DU/2000/3", "zrodlo": "x", "sparsowany": False},
+                      {"akt": "DU/2000/4", "zrodlo": None, "sparsowany": False}]}
+        w = wyniki(pokrycie=p)
+        self.assertEqual(w["ma_tekst"]["akty"], ["DU/2000/2", "DU/2000/4"])
+        self.assertEqual(w["tekst_pierwotny"]["akty"], ["DU/2000/3", "DU/2000/4"])
+        self.assertEqual(wyniki(pokrycie=p["akty"])["ma_tekst"]["liczba"], 2)  # sama lista tez dziala
+
+    def test_zgodnosc_ponizej_progu(self):
+        w = wyniki(weryfikacja={"akty": [{"akt": "DU/2000/1", "zgodnosc": 0.99}, {"akt": "DU/2000/2", "zgodnosc": 1.0}]})
+        self.assertEqual(w["zgodnosc_silnika"]["akty"], ["DU/2000/1"])
+
+    def test_prog_zgodnosci_jest_sterowalny(self):
+        stary = bd.PROG_ZGODNOSCI
+        bd.PROG_ZGODNOSCI = 0.9
+        try:
+            self.assertEqual(wyniki(weryfikacja=[{"akt": "DU/2000/1", "zgodnosc": 0.95}])["zgodnosc_silnika"]["stan"], "zielone")
+        finally:
+            bd.PROG_ZGODNOSCI = stary
+
+    def test_gotowe(self):
+        k = list(wyniki(moduly_acts=MODULY - {"DU_2000_1"}).values())
+        self.assertEqual(bd.gotowe(k, 4), 3)
+        self.assertEqual(bd.gotowe(list(wyniki(pokrycie=None).values()), 4), 0)
 
     def test_brak_tekstu_i_nakladka(self):
         w = wyniki(tekst_aktualny=[{"akt": "DU/2000/1", "zrodlo": None, "czy_aktualny": False},
                                    {"akt": "DU/2000/2", "zrodlo": "lawcodex", "czy_aktualny": False}])
-        self.assertEqual(w["ma_tekst"]["akty"], ["DU/2000/1"])
-        self.assertEqual(w["tekst_pelny"]["akty"], ["DU/2000/2"])
+        self.assertEqual(w["tekst_pelny"]["akty"], ["DU/2000/1", "DU/2000/2"])  # tylko samodzielne, pierwotne nie wchodza
 
     def test_kolejka_ocr_tylko_ustawy_w_mocy(self):
         w = wyniki(brak_tekstu=[{"akt": "DU/2000/1"}, {"akt": "DU/1999/9"}], ocr_slabe=["2000_2", "2026_5"])
@@ -55,18 +82,9 @@ class SprawdzTest(unittest.TestCase):
         self.assertEqual(wyniki(faults=[{"eli": "DU/2000/1", "rodzaj": r, "kategoria": "prawo"}])["odeslania"]["stan"], "zielone")
         self.assertEqual(wyniki(faults=[{"eli": "DU/2000/1", "rodzaj": r, "kategoria": "niepewne"}])["odeslania"]["stan"], "czerwone")
 
-    def test_wykaz_z_eli(self):
-        eli = [{"ELI": "DU/2000/1", "status": "obowiązujący"}, {"ELI": "DU/2000/3", "status": "obowiązujący"},
-               {"ELI": "DU/2000/4", "status": "akt posiada tekst jednolity"},
-               {"ELI": "DU/2000/5", "status": "akt jednorazowy"}, {"ELI": "DU/2000/6", "status": "akt objęty tekstem jednolitym"}]
-        w = wyniki(eli_w_mocy=eli)["wykaz_z_eli"]
-        self.assertEqual(w["akty"], ["DU/2000/3", "DU/2000/4"])  # jednorazowy i objety TJ to nie braki
-        i = bd.info_eli(eli)
-        self.assertEqual((i["razem"], i["jednorazowy"], i["objety_tj"], i["w_wykazie_statusy"]), (5, 1, 1, 3))
-
-    def test_wykaz_z_eli_zielony_i_bez_eli_brak_kryterium(self):
-        self.assertEqual(wyniki(eli_w_mocy=[{"ELI": "DU/2000/1", "status": "obowiązujący"}])["wykaz_z_eli"]["stan"], "zielone")
-        self.assertNotIn("wykaz_z_eli", wyniki())
+    def test_info_eli(self):
+        i = bd.info_eli(ELI)
+        self.assertEqual((i["razem"], i["samodzielne"], i["wg_statusu"]["akt jednorazowy"]), (4, 2, 1))
 
     def test_zapis_eli_gdy_brak_sieci(self):
         with tempfile.TemporaryDirectory() as t:
@@ -76,9 +94,8 @@ class SprawdzTest(unittest.TestCase):
             self.assertEqual(bd.pobierz_eli_w_mocy(z, siec=False)[0]["ELI"], "DU/2000/1")
 
     def test_brak_modulow(self):
-        w = wyniki(moduly_acts={"DU_2000_1"}, moduly_ext=set())
-        self.assertEqual(w["modul_acts"]["akty"], ["DU/2000/2"])
-        self.assertEqual(w["modul_extacts"]["liczba"], 2)
+        w = wyniki(moduly_acts={"DU_2000_1"}, moduly_ext={"DU_2000_2"})
+        self.assertEqual(w["modul_lean"]["akty"], ["DU/2000/3", "DU/2000/4"])  # wystarczy Acts albo ExtActs
 
 
 class ZbierzTest(unittest.TestCase):
@@ -89,7 +106,7 @@ class ZbierzTest(unittest.TestCase):
         self.assertTrue(any(k["id"] == "brak_pliku" for k in w["kryteria"]))
 
     def test_sekcja_docs_podmienia_miedzy_znacznikami(self):
-        w = {"data": "2026-12-16", "zielona": False, "ustawy_w_mocy": 5,
+        w = {"data": "2026-12-16", "zielona": False, "ustawy_w_zakresie": 5, "gotowe": 1,
              "kryteria": [{"opis": "x", "stan": "czerwone", "liczba": 2}]}
         with tempfile.TemporaryDirectory() as t:
             p = pathlib.Path(t) / "s.md"

@@ -1,28 +1,36 @@
-"""Bramka danych (Refs #76): czy dane sa kompletne, zanim ktokolwiek odpali `lake build`.
+"""Bramka danych (Refs #76, #90): czy dane sa kompletne, zanim ktokolwiek odpali `lake build`.
 
-Uzycie: python tools/bramka_danych.py [--root KAT] [--out PLIK] [--docs]
+Uzycie: python tools/bramka_danych.py [--root KAT] [--out PLIK] [--docs] [--offline]
 Kod wyjscia: 0 = zielona, 1 = czerwona (co najmniej jedno kryterium nie przeszlo albo brakuje pliku wejsciowego).
 
-Wejscie (wzgledem --root, domyslnie korzen repo): data/lists (ustawy w mocy), results/tekst_aktualny.json,
-results/brak_tekstu.json, results/ocr_kolejka_slabe.json (opcjonalny), results/faults.json,
-PlLaw/Acts i PlLaw/ExtActs (moduly Lean).
+Zakres (decyzja wlasciciela, faza 1 = 100% ustaw): WSZYSTKIE ustawy, ktore ELI (DU, type=Ustawa, inForce=1) podaje,
+bez wyjatkow (dzis 6129). Liczba z ELI /acts/search; bez sieci ostatni zapis results/eli_w_mocy.json; brak i sieci,
+i zapisu = czerwone. Grupy wg statusu ELI:
+  samodzielne  `obowiazujacy` + `akt posiada tekst jednolity` (wymagaja pelnego tekstu aktualnego),
+  pierwotne    reszta: `akt objety tekstem jednolitym`, `akt jednorazowy`, inne (wymagaja tekstu pierwotnego
+               sparsowanego na jednostki).
+
+Wejscie (wzgledem --root): results/tekst_aktualny.json, results/brak_tekstu.json, results/ocr_kolejka_slabe.json
+(opcjonalny), results/faults.json, PlLaw/Acts i PlLaw/ExtActs (moduly Lean) oraz dwa pliki z innych paczek:
+  results/pokrycie_6129.json        {"akty": [{"akt": "DU/R/P", "zrodlo": str|null, "sparsowany": bool}]}
+                                    (dopuszczalna tez sama lista); `zrodlo` niepuste = akt ma tekst, `sparsowany` =
+                                    tekst rozbity na jednostki; brak wpisu = brak tekstu,
+  results/weryfikacja_nakladki.json {"akty": [{"akt": "DU/R/P", "zgodnosc": 0..1}]} (zgodnosc silnika z oficjalnym TJ).
+Brak ktoregos pliku = czerwone z komunikatem (bramka niczego z nich nie liczy sama).
 Wyjscie: results/bramka_danych.json oraz, z --docs, sekcja liczb w docs/stan-danych.md miedzy znacznikami.
 
-Kryteria (kazdy brak: liczba + lista aktow):
-  1. liczba_ustaw      liczba ustaw w mocy = OCZEKIWANA_LICZBA_USTAW,
-  2. ma_tekst          kazda ustawa w mocy ma jakikolwiek tekst (tekst_aktualny.json: zrodlo niepuste),
-  3. tekst_pelny       tekst aktualny, bez czesciowej nakladki (czy_aktualny = true),
-  4. kolejka_ocr       zadna ustawa w mocy nie czeka w brak_tekstu.json ani w kolejce slabego OCR,
-  5. id_zdublowany     zero usterek `id_zdublowany` w tresci ustaw w mocy,
-  6. odeslania         odeslania do nieistniejacej jednostki poza usterkami ustawodawcy (kategoria `prawo`)
+Kryteria (kazde czerwone: liczba + lista aktow; podsumowanie "X/N gotowych"):
+  1. liczba_ustaw      liczba ustaw z ELI inForce=1 (zrodlo wykazu, > 0),
+  2. ma_tekst          KAZDA ustawa z ELI ma jakikolwiek tekst (pokrycie_6129.json),
+  3. tekst_pelny       samodzielne: pelny tekst aktualny, bez czesciowej nakladki (tekst_aktualny.json),
+  4. tekst_pierwotny   pierwotne: tekst pierwotny sparsowany na jednostki (pokrycie_6129.json),
+  5. kolejka_ocr       zadna ustawa nie czeka w brak_tekstu.json ani w kolejce slabego OCR,
+  6. id_zdublowany     zero usterek `id_zdublowany` w tresci ustaw,
+  7. odeslania         odeslania do nieistniejacej jednostki poza usterkami ustawodawcy (kategoria `prawo`)
                        nie przekraczaja PROG_ODESLAN_DO_NIEISTNIEJACEJ,
-  7. modul_acts        kazda ustawa ma modul PlLaw/Acts (wynik analizy parsera),
-  8. modul_extacts     kazda ustawa ma modul PlLaw/ExtActs,
-  9. wykaz_z_eli       kazda ustawa z ELI (inForce=1) o statusie `obowiazujacy` / `akt posiada tekst jednolity`
-                       jest w wykazie (data/lists). Liczba z ELI /acts/search; bez sieci ostatni zapis
-                       results/eli_w_mocy.json; brak i sieci, i zapisu = czerwone.
-Informacyjnie (nie kryterium, decyzja wlasciciela): liczba ustaw ELI inForce=1 o statusach `akt objety tekstem
-jednolitym` i `akt jednorazowy` (celowo poza wykazem), pole `info_eli` w wyniku.
+  8. modul_lean        kazda z ustaw ma modul Lean: PlLaw/Acts lub PlLaw/ExtActs,
+  9. zgodnosc_silnika  poprawnosc silnika nakladki: zgodnosc z oficjalnym TJ >= PROG_ZGODNOSCI dla kazdej ustawy
+                       we weryfikacja_nakladki.json (wypisuje ustawy ponizej progu).
 Opisy norm (#71) NIE sa kryterium.
 """
 import argparse
@@ -35,9 +43,9 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-OCZEKIWANA_LICZBA_USTAW = 3691  # zmierzone 2026-12-16: wykaz z ELI (obowiazujacy + posiada TJ), 3686 + 5 swiezych
+PROG_ZGODNOSCI = 1.0  # minimalna zgodnosc silnika nakladki z oficjalnym tekstem jednolitym (100%)
 PROG_ODESLAN_DO_NIEISTNIEJACEJ = 0  # akceptowalna liczba odeslan do nieistniejacej jednostki (bez kategorii `prawo`)
-STATUSY_W_MOCY = ("obowiązujący", "akt posiada tekst jednolity")
+STATUSY_SAMODZIELNE = ("obowiązujący", "akt posiada tekst jednolity")
 ZNACZNIK_OD = "<!-- bramka_danych:start -->"
 ZNACZNIK_DO = "<!-- bramka_danych:end -->"
 LIMIT_WYPISU = 20
@@ -54,47 +62,75 @@ def kryterium(kid: str, opis: str, akty: list[str], uwaga: str = "") -> dict:
             "akty": akty, **({"uwaga": uwaga} if uwaga else {})}
 
 
-def sprawdz(ustawy: set[str], tekst_aktualny: list[dict], brak_tekstu: list[dict], ocr_slabe: list[str],
+def bez_danych(kid: str, opis: str, n: int, plik: str) -> dict:
+    """Kryterium, ktorego wejscie nie istnieje: czerwone dla calego zakresu, bez listy aktow."""
+    return {"id": kid, "opis": opis, "stan": "czerwone", "liczba": n, "akty": [], "brak_danych": True,
+            "uwaga": f"brak {plik}"}
+
+
+def _lista(dane, klucz="akty"):
+    return dane.get(klucz, []) if isinstance(dane, dict) else dane
+
+
+def sprawdz(eli_w_mocy: list[dict], tekst_aktualny: list[dict], brak_tekstu: list[dict], ocr_slabe: list[str],
             faults: list[dict], moduly_acts: set[str], moduly_ext: set[str],
-            eli_w_mocy: list[dict] | None = None) -> list[dict]:
-    """Czysta funkcja: wejscia juz wczytane, wynik to lista kryteriow."""
+            pokrycie=None, weryfikacja=None) -> list[dict]:
+    """Czysta funkcja: wejscia juz wczytane (pokrycie / weryfikacja None = brak pliku), wynik to lista kryteriow."""
+    wszystkie = {i["ELI"] for i in eli_w_mocy}
+    samodzielne = {i["ELI"] for i in eli_w_mocy if i.get("status") in STATUSY_SAMODZIELNE}
+    pierwotne = wszystkie - samodzielne
+    n = len(wszystkie)
     wpisy = {w["akt"]: w for w in tekst_aktualny}
-    k = []
-    k.append({"id": "liczba_ustaw", "opis": f"liczba ustaw w mocy = {OCZEKIWANA_LICZBA_USTAW}",
-              "stan": "zielone" if len(ustawy) == OCZEKIWANA_LICZBA_USTAW else "czerwone",
-              "liczba": len(ustawy), "akty": []})
-    k.append(kryterium("ma_tekst", "ustawa w mocy ma jakikolwiek tekst",
-                       [e for e in ustawy if not (wpisy.get(e) or {}).get("zrodlo")]))
-    k.append(kryterium("tekst_pelny", "tekst aktualny, bez czesciowej nakladki",
-                       [e for e in ustawy if e in wpisy and wpisy[e].get("zrodlo") and not wpisy[e].get("czy_aktualny")]))
-    kolejka = {b["akt"] for b in brak_tekstu if b["akt"] in ustawy}
+    k = [{"id": "liczba_ustaw", "opis": "liczba ustaw z ELI (inForce=1), zakres bramki", "stan": "zielone" if n else "czerwone",
+          "liczba": n, "akty": []}]
+    if pokrycie is None:
+        k.append(bez_danych("ma_tekst", "kazda ustawa ma jakikolwiek tekst", n, "results/pokrycie_6129.json"))
+        k.append(bez_danych("tekst_pierwotny", "objete TJ / jednorazowe / inne: tekst pierwotny sparsowany", len(pierwotne),
+                            "results/pokrycie_6129.json"))
+    else:
+        p = {w["akt"]: w for w in _lista(pokrycie)}
+        k.append(kryterium("ma_tekst", "kazda ustawa ma jakikolwiek tekst", [e for e in wszystkie if not (p.get(e) or {}).get("zrodlo")]))
+        k.append(kryterium("tekst_pierwotny", "objete TJ / jednorazowe / inne: tekst pierwotny sparsowany",
+                           [e for e in pierwotne if not (p.get(e) or {}).get("sparsowany")]))
+    k.append(kryterium("tekst_pelny", "samodzielne (obowiazujace + posiada TJ): pelny tekst aktualny",
+                       [e for e in samodzielne if not (wpisy.get(e) or {}).get("zrodlo") or not wpisy[e].get("czy_aktualny")]))
+    kolejka = {b["akt"] for b in brak_tekstu if b["akt"] in wszystkie}
     slabe = {"DU/" + s.replace("_", "/", 1) for s in ocr_slabe}
-    k.append(kryterium("kolejka_ocr", "brak aktow w kolejce OCR / brak_tekstu", list(kolejka | (slabe & ustawy))))
+    k.append(kryterium("kolejka_ocr", "brak aktow w kolejce OCR / brak_tekstu", list(kolejka | (slabe & wszystkie))))
     k.append(kryterium("id_zdublowany", "id_zdublowany = 0 w tresci ustaw",
-                       [u["eli"] for u in faults if u["rodzaj"] == "id_zdublowany" and u["eli"] in ustawy]))
+                       [u["eli"] for u in faults if u["rodzaj"] == "id_zdublowany" and u["eli"] in wszystkie]))
     nieistn = [u["eli"] for u in faults if u["rodzaj"] == "odeslanie_do_nieistniejacej_jednostki"
-               and u["kategoria"] != "prawo" and u["eli"] in ustawy]
+               and u["kategoria"] != "prawo" and u["eli"] in wszystkie]
     k.append(kryterium(
         "odeslania", f"odeslania do nieistniejacej jednostki (poza usterkami ustawodawcy) <= {PROG_ODESLAN_DO_NIEISTNIEJACEJ}",
         nieistn if len(nieistn) > PROG_ODESLAN_DO_NIEISTNIEJACEJ else [],
         uwaga=f"{len(nieistn)} odeslan" if len(nieistn) > PROG_ODESLAN_DO_NIEISTNIEJACEJ else ""))
-    k.append(kryterium("modul_acts", "ustawa ma modul PlLaw/Acts (wynik analizy)",
-                       [e for e in ustawy if stem(e) not in moduly_acts]))
-    k.append(kryterium("modul_extacts", "ustawa ma modul PlLaw/ExtActs",
-                       [e for e in ustawy if stem(e) not in moduly_ext]))
-    if eli_w_mocy is not None:
-        k.append(kryterium("wykaz_z_eli", "ustawa z ELI (inForce, status obowiazujacy / posiada TJ) jest w wykazie",
-                           [i["ELI"] for i in eli_w_mocy if i.get("status") in STATUSY_W_MOCY and i["ELI"] not in ustawy]))
+    k.append(kryterium("modul_lean", "kazda ustawa ma modul Lean (PlLaw/Acts lub PlLaw/ExtActs)",
+                       [e for e in wszystkie if stem(e) not in moduly_acts and stem(e) not in moduly_ext]))
+    opis_z = f"poprawnosc silnika: zgodnosc z oficjalnym TJ >= {PROG_ZGODNOSCI:.0%}"
+    if weryfikacja is None:
+        k.append(bez_danych("zgodnosc_silnika", opis_z, n, "results/weryfikacja_nakladki.json"))
+    else:
+        k.append(kryterium("zgodnosc_silnika", opis_z, [w["akt"] for w in _lista(weryfikacja)
+                                                        if w["akt"] in wszystkie and w.get("zgodnosc", 0) < PROG_ZGODNOSCI]))
     return k
 
 
+def gotowe(kryteria: list[dict], n: int) -> int:
+    """Liczba ustaw bez zadnego czerwonego kryterium; kryterium bez danych wejsciowych = 0 gotowych."""
+    if n == 0 or any(c.get("brak_danych") for c in kryteria):
+        return 0
+    niegotowe = set()
+    for c in kryteria:
+        niegotowe |= set(c["akty"])
+    return n - len(niegotowe)
+
+
 def info_eli(eli_w_mocy: list[dict]) -> dict:
-    """Liczby ustaw ELI inForce wg statusu (informacja dla wlasciciela, nie kryterium)."""
+    """Liczby ustaw ELI inForce wg statusu (informacja, nie kryterium)."""
     from collections import Counter
-    c = Counter(i.get("status") for i in eli_w_mocy)
-    return {"razem": len(eli_w_mocy), "w_wykazie_statusy": sum(c[x] for x in STATUSY_W_MOCY),
-            "objety_tj": c["akt objęty tekstem jednolitym"], "jednorazowy": c["akt jednorazowy"],
-            "inne": len(eli_w_mocy) - sum(c[x] for x in STATUSY_W_MOCY) - c["akt objęty tekstem jednolitym"] - c["akt jednorazowy"]}
+    return {"razem": len(eli_w_mocy), "wg_statusu": dict(Counter(i.get("status") or "bez statusu" for i in eli_w_mocy)),
+            "samodzielne": sum(1 for i in eli_w_mocy if i.get("status") in STATUSY_SAMODZIELNE)}
 
 
 def pobierz_eli_w_mocy(zapis: pathlib.Path, strona: int = 1000, pauza: float = 0.25, siec: bool = True) -> list[dict] | None:
@@ -134,36 +170,27 @@ def wczytaj_json(p: pathlib.Path, brakujace: list[str], opcjonalny: bool = False
     return json.loads(p.read_text(encoding="utf-8"))
 
 
-def ustawy_w_mocy(lists: pathlib.Path) -> set[str]:
-    out = set()
-    for f in sorted(lists.glob("DU_*.json")):
-        for i in json.loads(f.read_text(encoding="utf-8")).get("items", []):
-            if i.get("type") == "Ustawa" and i.get("status") in STATUSY_W_MOCY:
-                out.add(i["ELI"])
-    return out
-
-
 def zbierz(root: pathlib.Path, siec: bool = True) -> dict:
     brak: list[str] = []
-    ustawy = ustawy_w_mocy(root / "data" / "lists") if (root / "data" / "lists").is_dir() else set()
-    if not ustawy:
-        brak.append(str(root / "data" / "lists"))
+    eli = pobierz_eli_w_mocy(root / "results" / "eli_w_mocy.json", siec=siec)
+    if eli is None:
+        brak.append("ELI /acts/search (siec) i results/eli_w_mocy.json")
     ta = wczytaj_json(root / "results" / "tekst_aktualny.json", brak)
     bt = wczytaj_json(root / "results" / "brak_tekstu.json", brak)
     slabe = wczytaj_json(root / "results" / "ocr_kolejka_slabe.json", brak, opcjonalny=True) or []
     fa = wczytaj_json(root / "results" / "faults.json", brak)
+    pokrycie = wczytaj_json(root / "results" / "pokrycie_6129.json", brak, opcjonalny=True)  # brak = kryterium bez_danych
+    weryf = wczytaj_json(root / "results" / "weryfikacja_nakladki.json", brak, opcjonalny=True)
     acts = {p.stem for p in (root / "PlLaw" / "Acts").glob("DU_*.lean")}
     ext = {p.stem for p in (root / "PlLaw" / "ExtActs").glob("DU_*.lean")}
-    eli = pobierz_eli_w_mocy(root / "results" / "eli_w_mocy.json", siec=siec)
-    if eli is None:
-        brak.append("ELI /acts/search (siec) i results/eli_w_mocy.json")
-    kryteria = sprawdz(ustawy, (ta or {}).get("akty", []), bt or [], slabe, fa or [], acts, ext, eli)
+    kryteria = sprawdz(eli or [], (ta or {}).get("akty", []), bt or [], slabe, fa or [], acts, ext, pokrycie, weryf)
     for b in brak:  # brak pliku wejsciowego = czerwone, nie wyjatek
         kryteria.append({"id": "brak_pliku", "opis": "plik wejsciowy bramki istnieje", "stan": "czerwone",
-                         "liczba": 1, "akty": [], "uwaga": b})
+                         "liczba": 1, "akty": [], "uwaga": b, "brak_danych": True})
+    n = len(eli or [])
     zielona = all(c["stan"] == "zielone" for c in kryteria)
-    return {"data": datetime.date.today().isoformat(), "zielona": zielona, "ustawy_w_mocy": len(ustawy),
-            **({"info_eli": info_eli(eli)} if eli is not None else {}), "kryteria": kryteria}
+    return {"data": datetime.date.today().isoformat(), "zielona": zielona, "ustawy_w_zakresie": n,
+            "gotowe": gotowe(kryteria, n), **({"info_eli": info_eli(eli)} if eli is not None else {}), "kryteria": kryteria}
 
 
 def wypisz(w: dict, out=sys.stdout) -> None:
@@ -178,17 +205,18 @@ def wypisz(w: dict, out=sys.stdout) -> None:
                 print(f"       akty ({len(lista)}): {', '.join(lista[:LIMIT_WYPISU])}" + (" ..." if len(lista) > LIMIT_WYPISU else ""), file=out)
     if w.get("info_eli"):
         i = w["info_eli"]
-        print(f"INFO ELI inForce: razem {i['razem']}, w wykazie {i['w_wykazie_statusy']}, objety TJ {i['objety_tj']}, "
-              f"jednorazowy {i['jednorazowy']}, inne {i['inne']} (poza wykazem decyduje wlasciciel)", file=out)
+        st = ", ".join(f"{k} {v}" for k, v in sorted(i["wg_statusu"].items(), key=lambda x: -x[1]))
+        print(f"INFO ELI inForce: razem {i['razem']} ({st}); samodzielne {i['samodzielne']}", file=out)
+    print(f"GOTOWE: {w['gotowe']}/{w['ustawy_w_zakresie']}", file=out)
     print("BRAMKA: " + ("ZIELONA" if w["zielona"] else "CZERWONA"), file=out)
 
 
 def sekcja_docs(w: dict) -> str:
-    wiersze = ["| Kryterium | Stan | Liczba |", "|---|---|---:|"]
+    wiersze = ["| Kryterium | Stan | Liczba | Uwaga |", "|---|---|---:|---|"]
     for c in w["kryteria"]:
-        wiersze.append(f"| {c['opis']} | {c['stan']} | {c['liczba']} |")
+        wiersze.append(f"| {c['opis']} | {c['stan']} | {c['liczba']} | {c.get('uwaga', '')} |")
     return (f"{ZNACZNIK_OD}\n"
-            f"Stan na {w['data']}: bramka **{'zielona' if w['zielona'] else 'czerwona'}**, ustaw w mocy: {w['ustawy_w_mocy']}.\n\n"
+            f"Stan na {w['data']}: bramka **{'zielona' if w['zielona'] else 'czerwona'}**, gotowych {w['gotowe']}/{w['ustawy_w_zakresie']} ustaw (zakres: wszystkie z ELI inForce=1).\n\n"
             + "\n".join(wiersze) + f"\n{ZNACZNIK_DO}")
 
 
