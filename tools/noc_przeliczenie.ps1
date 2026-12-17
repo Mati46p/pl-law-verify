@@ -1,7 +1,7 @@
 # Nocne przeliczenie 6129 ustaw (#104): fetch_brak_tekstu -> tekst_aktualny -> build_all
 #   -> gen_ext_lean -> pokrycie_6129 (po build_all: czyta PlLaw/Acts) -> weryfikacja_nakladki -> bramka.
 # Bez lake build i bez OCR obok (RAM). Logi i podsumowanie: results/noc/.
-# Uzycie: ./tools/noc_przeliczenie.ps1 [--proba]   (--proba: limit 20 tam, gdzie skrypt go ma)
+# Uzycie: ./tools/noc_przeliczenie.ps1 [--proba] [--po-silniku]   (--proba: limit 20 tam, gdzie skrypt go ma)
 $ErrorActionPreference = 'Stop'
 Set-Location (Split-Path $PSScriptRoot -Parent)
 $proba = $args -contains '--proba'
@@ -26,6 +26,8 @@ $kroki = @(
     @('bramka_danych', @('--docs'))
 )
 if ($proba) { $kroki = $kroki | Where-Object { $_[0] -in 'tekst_aktualny', 'weryfikacja_nakladki' } }
+# --po-silniku: powtorka tylko krokow zaleznych od silnika nakladki (po zmianie silnika)
+if ($args -contains '--po-silniku') { $kroki = $kroki | Where-Object { $_[0] -in 'tekst_aktualny', 'weryfikacja_nakladki', 'bramka_danych' } }
 
 $wyniki = @()
 foreach ($k in $kroki) {
