@@ -47,9 +47,21 @@ def etykieta_wiersza(T: Tekst, rodzaj: str, et: str | None):
     return DOMYSLNE[rodzaj].format(e=et or ""), False
 
 
+def domknij_cudzyslow(tekst: str) -> str:
+    """Wstawiany tekst z otwartym „ bez zamykajacego ” (zrodlo ELI gubi zamkniecie przy zdaniu "- zwanych dalej „X”.")
+    zaslepialby w Tekst.przebuduj wszystkie dalsze jednostki (wiersze po nim liczone jako cytat), wiec cel kolejnych
+    polecen znika. Domykamy przed koncowa interpunkcja (jak w t.j.); zbalansowany tekst zostaje bez zmian."""
+    brak = tekst.count("„") - tekst.count("”")
+    if brak <= 0:
+        return tekst
+    m = re.search(r"[.;,:]*\s*$", tekst)
+    return tekst[: m.start()] + "”" * brak + tekst[m.start():]
+
+
 def wiersze(T: Tekst, elems: list[tuple]) -> list[str]:
     out: list[str] = []
     for i, (rod, et, tekst) in enumerate(elems):
+        tekst = domknij_cudzyslow(tekst)
         lab, naglowek = etykieta_wiersza(T, rod, et)
         if naglowek:
             out.append(lab)
