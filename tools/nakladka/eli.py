@@ -43,12 +43,21 @@ class _P(HTMLParser):
         self.st[-1].ch.append(d)
 
 
-def plaski(e) -> str:
+def plaski(e, przed: str = "") -> str:
     if isinstance(e, str):
         return e
     if e.tag in ("script", "style"):
         return ""
-    return "".join(plaski(c) for c in e.ch)
+    t = ""
+    for c in e.ch:
+        x = plaski(c, przed + t)
+        if x and t and re.search(r"\^\d+[a-z]{0,2}$", t) and x[0].isalpha() and not re.match(r"[a-z]{1,2}", x):
+            t += " "  # '23^1dodaje' -> '23^1 dodaje': indeks gorny skleja sie z nastepnym wyrazem
+        t += x
+    if (e.tag == "sup" and re.fullmatch(r"\s*\d{1,2}[a-z]{0,2}\s*", t)
+            and re.search(r"\d[a-z]{0,2}$", przed) and not re.search(r"(?<![A-Za-z])[kcdm]?m$", przed)):
+        return "^" + t.strip()  # indeks gorny (art. 449^1), konwencja jak w tekst_do_html
+    return t
 
 
 def spacja(s: str) -> str:
@@ -92,7 +101,7 @@ def _wezel(e: _El) -> dict:
     uid = e.attrs.get("id") or ""
     rodzaj = next((k[5:] for k in e.klasy() if k.startswith("unit_")), "inny")
     ost = uid.rsplit("-", 1)[-1]
-    etyk = ost.split("_", 1)[1] if "_" in ost else ""
+    etyk = ost.split("_", 1)[1].replace("_", "^") if "_" in ost else ""  # id arti_449_1 = art. 449^1
     w = {"id": uid, "rodzaj": rodzaj, "etykieta": etyk, "_t": [], "cytaty": [], "dzieci": []}
     h = next((c for c in e.ch if isinstance(c, _El) and c.tag == "h3"), None)
     w["naglowek"] = spacja(plaski(h)) if h is not None else ""
