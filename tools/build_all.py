@@ -270,6 +270,7 @@ def main() -> None:
         plik = tmp / f"{stem}.html"
         plik.write_text(tekst_do_html(ta["plik"].read_text(encoding="utf-8"), ocr=ta["zrodlo"] == "ocr_uklad"), encoding="utf-8", newline=chr(10))
         html[stem] = plik
+    html.update(zrodla_tekstu.lawcodex_zapasowy(ROOT, DATA, tmp, html))  # zaslepka ISAP -> lawcodex (#105)
     tj_pliki = znajdz_tj()
     drzewa = wczytaj_drzewa(DATA) if (DATA / "hf").is_dir() else {}
     dodatkowe = set(dodatkowe_z_drzew(html, tj_pliki, drzewa)) if drzewa else set()

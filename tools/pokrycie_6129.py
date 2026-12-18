@@ -17,6 +17,8 @@ import pathlib
 import re
 from collections import Counter
 
+import zrodla_tekstu
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 KOLEJNOSC = ("html", "html_tj", "ocr", "pdf_tekst", "lawcodex")
 LAWCODEX_RE = re.compile(r"^du-(\d{4})-(\d+)(?:-|\.md$)")
@@ -50,6 +52,11 @@ def _niepuste_pliki(kat: pathlib.Path, rozsz: str) -> set[str]:
     return wyn
 
 
+def _niepuste_html(kat: pathlib.Path) -> set[str]:
+    """Niepuste pliki HTML bez zaslepek ISAP (zaslepka to brak tekstu, #105)."""
+    return {k for k in _niepuste_pliki(kat, ".html") if not zrodla_tekstu.jest_zaslepka(kat / f"{k}.html")}
+
+
 def _katalogi_z_tekstem(kat: pathlib.Path) -> set[str]:
     wyn = set()
     if kat.is_dir():
@@ -75,7 +82,7 @@ def indeks_zrodel(dane: pathlib.Path) -> dict[str, set[str]]:
     """zrodlo -> zbior kluczy RRRR_POZ, dla ktorych istnieje tekst."""
     ocr = _katalogi_z_tekstem(dane / "ocr_uklad") | _katalogi_z_tekstem(dane / "ocr_poprawione")
     return {
-        "html": _niepuste_pliki(dane / "html", ".html"),
+        "html": _niepuste_html(dane / "html"),
         "html_tj": _niepuste_pliki(dane / "html_tj", ".html"),
         "ocr": ocr,
         "pdf_tekst": _niepuste_pliki(dane / "pdf_tekst", ".txt"),

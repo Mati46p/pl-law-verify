@@ -5,6 +5,7 @@ Priorytet jak w build_all: tekst aktualny (lawcodex, lexifina, ocr_uklad) > teks
 Funkcje biora korzen repo i katalog danych jawnie, zeby oba generatory mogly miec rozne `--dane`.
 """
 import json
+import os
 import pathlib
 import re
 
@@ -14,14 +15,67 @@ NAZWA_RE = re.compile(r"^(\d{4})_(\d+)$")
 ZRODLA_TEKSTU_AKTUALNEGO = ("lawcodex", "lexifina", "ocr_uklad")
 
 
+ZASLEPKA_MAX_BAJTOW = 8192
+LAWCODEX_RE = re.compile(r"^du-(\d{4})-(\d+)(?:-|\.md$)")
+
+
+def jest_zaslepka(plik: pathlib.Path) -> bool:
+    """Strona-zaslepka ISAP (~1,6 KB): tylko link "patrz oryginal" do text.pdf, zero jednostek (drzewo `children` puste).
+    Normalny HTML aktu ma jednostki (id="arti_..."), wiec nigdy nie jest zaslepka. Refs #105."""
+    try:
+        if plik.stat().st_size > ZASLEPKA_MAX_BAJTOW:
+            return False
+        h = plik.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return False
+    return "patrz orygina" in h and 'id="arti_' not in h and 'id="chpt_' not in h
+
+
 def znajdz_html(root: pathlib.Path, data: pathlib.Path) -> dict[str, pathlib.Path]:
-    """RRRR_POZ -> plik; data/html ma pierwszenstwo przed samples."""
+    """RRRR_POZ -> plik; data/html ma pierwszenstwo przed samples. Zaslepka ISAP = brak HTML (#105)."""
     wynik: dict[str, pathlib.Path] = {}
     for katalog in (root / "samples", data / "html"):
         if katalog.is_dir():
             for p in katalog.glob("*.html"):
                 if NAZWA_RE.match(p.stem):
-                    wynik[p.stem] = p
+                    if jest_zaslepka(p):
+                        wynik.pop(p.stem, None)
+                    else:
+                        wynik[p.stem] = p
+    return wynik
+
+
+def znajdz_zaslepki(root: pathlib.Path, data: pathlib.Path) -> set[str]:
+    """RRRR_POZ aktow, ktorych jedyny pierwotny plik w data/html (samples) to zaslepka ISAP."""
+    wynik: set[str] = set()
+    for katalog in (root / "samples", data / "html"):
+        if katalog.is_dir():
+            wynik |= {p.stem for p in katalog.glob("*.html") if NAZWA_RE.match(p.stem) and jest_zaslepka(p)}
+    return wynik
+
+
+def lawcodex_zapasowy(root: pathlib.Path, data: pathlib.Path, tmp: pathlib.Path,
+                      html: dict[str, pathlib.Path] | None = None) -> dict[str, pathlib.Path]:
+    """Akty z zaslepka zamiast HTML dostaja tekst lawcodex (data/lawcodex/**/du-RRRR-POZ-*.md) jako HTML jednostek w `tmp`.
+    Akt, ktory ma juz plik w `html` (prawdziwy HTML), pomijany. Refs #105."""
+    zasl = znajdz_zaslepki(root, data) - set(html or {})
+    kat = data / "lawcodex"
+    if not zasl or not kat.is_dir():
+        return {}
+    wynik: dict[str, pathlib.Path] = {}
+    for dp, _, pliki in os.walk(kat):
+        for n in sorted(pliki):
+            m = LAWCODEX_RE.match(n)
+            stem = f"{m.group(1)}_{int(m.group(2))}" if m else ""
+            if stem in zasl and stem not in wynik:
+                t = (pathlib.Path(dp) / n).read_text(encoding="utf-8")
+                koniec = t.find(chr(10) + "---", 3) if t.startswith("---") else -1
+                t = t[koniec + 4:].lstrip(chr(10)) if koniec > 0 else t
+                if not t.strip():
+                    continue
+                plik = tmp / f"{stem}.html"
+                plik.write_text(tekst_do_html(t), encoding="utf-8", newline=chr(10))
+                wynik[stem] = plik
     return wynik
 
 
@@ -79,6 +133,7 @@ def zrodla_dla_ext(root: pathlib.Path, data: pathlib.Path, tmp: pathlib.Path) ->
     tj = znajdz_tj(data)
     ta = znajdz_tekst_aktualny(root, data)
     wynik: dict[str, pathlib.Path] = {}
+    html = {**html, **lawcodex_zapasowy(root, data, tmp, html)}
     for stem in sorted(set(html) | set(tj) | set(ta)):
         if stem in ta:
             plik = tmp / f"{stem}.html"
