@@ -14,8 +14,8 @@ if str(TOOLS) not in sys.path:
     sys.path.insert(0, str(TOOLS))
 from tekst_do_html import ART_RE, LIT_RE, PKT_RE, TIRET_RE, USTEP_RE  # noqa: E402
 
-USTEP2_RE = re.compile(r"^\((\d+[a-z]{0,3})\)\s+(\S.*)$")
-PAR_RE = re.compile(r"^§\s*(\d+[a-z]{0,3})\s*\?\.\s*(.*)$")
+USTEP2_RE = re.compile(r"^\((\d+[a-z]{0,3}(?:\^\d+)?)\)\s+(\S.*)$")
+PAR_RE = re.compile(r"^§\s*(\d+[a-z]{0,3}(?:\^\d+)?)\s*\?\.\s*(.*)$")
 NAGLOWEK_RE = re.compile(r"^(?:#+\s*(?!Art\.)|(?:DZIAŁ|Dział|Rozdział|ROZDZIAŁ|Oddział|ODDZIAŁ|Tytuł|TYTUŁ|Księga|KSIĘGA|Część|CZĘŚĆ)\b)")
 RANGA = {"art": 0, "ust": 1, "pkt": 2, "lit": 3, "tir": 4}
 ODWROT = {v: k for k, v in RANGA.items()}
@@ -27,7 +27,7 @@ def normalizuj_html_tj(tekst: str) -> str:
     w = [re.sub(r"[ \t]+", " ", x).strip() for x in t.split("\n")]
     w = [x for x in w if x]
     out, i = [], 0
-    et = re.compile(r"^(Art\. ?\d+[a-z]{0,3}\.|\d+[a-z]{0,3}\.|\d+[a-z]{0,3}\)|[a-z]\)|[-–])$")
+    et = re.compile(r"^(Art\. ?\d+[a-z]{0,3}(?:\^\d+)?\.|\d+[a-z]{0,3}(?:\^\d+)?\.|\d+[a-z]{0,3}(?:\^\d+)?\)|[a-z]\)|[-–])$")
     while i < len(w):
         x = w[i]
         if et.match(x) and i + 1 < len(w):
@@ -41,7 +41,7 @@ def normalizuj_html_tj(tekst: str) -> str:
 def czysc(w: str) -> tuple[str, str]:
     """Wiersz -> (prefiks dekoracji, wiersz bez dekoracji markdown: wciecie, punktor listy)."""
     m = re.match(r"^(\s*(?:[-*]\s+)?)(.*)$", w)
-    if m and re.match(r"^(\d+[a-z]{0,3}|[a-z])\s*\?\)", m[2]):
+    if m and re.match(r"^(\d+[a-z]{0,3}(?:\^\d+)?|[a-z])\s*\?\)", m[2]):
         return m[1], m[2]
     return "", w.strip()
 
@@ -68,7 +68,7 @@ def klasyfikuj(w: str):
 
 
 _SKR = {"art", "ust", "pkt", "poz", "lit", "nr", "r", "zm", "tj", "w", "s", "ok", "cz", "tiret", "oraz", "i", "lub", "z", "do", "od", "na", "po"}
-_KAND = re.compile(r"(?<=[.;:] )(\d+)([a-z]{0,3})(\.|\))(?= \S)|(?<=[.;:] )([a-z])(\))(?= \S)")
+_KAND = re.compile(r"(?<=[.;:] )(\d+)([a-z]{0,3}(?:\^\d+)?)(\.|\))(?= \S)|(?<=[.;:] )([a-z])(\))(?= \S)")
 
 
 def _nastepnik(poprz, num: int, suf: str) -> bool:
@@ -92,7 +92,7 @@ def podziel_scalone(w: str) -> list[str]:
         return [w]
     ost = {}
     if k[0] in ("ust", "pkt"):
-        m = re.match(r"^\(?(\d+)([a-z]{0,3})", czysc(w)[1].lstrip("§ "))
+        m = re.match(r"^\(?(\d+)([a-z]{0,3}(?:\^\d+)?)", czysc(w)[1].lstrip("§ "))
         if m:
             ost[k[0]] = (int(m[1]), m[2])
     elif k[0] == "lit":
@@ -152,6 +152,14 @@ class Tekst:
         self.linie = [x for w in self.linie for x in podziel_scalone(w)]
         self.przebuduj()
 
+    def _cytat_sie_zamyka(self, i: int, gleb: int) -> bool:
+        """Czy cudzyslow otwarty przed wierszem i zamyka sie gdzies dalej (cytat wieloartykulowy w nowelizacji)."""
+        for x in self.linie[i:]:
+            gleb = max(0, gleb + x.count("„") - x.count("”"))
+            if gleb == 0:
+                return True
+        return False
+
     def przebuduj(self) -> None:
         L = self.linie
         art = ust = pkt = lit = None
@@ -166,6 +174,8 @@ class Tekst:
                 continue
             if s.startswith(">"):
                 continue
+            if gleb > 0 and s[0] not in "„\"“" and ART_RE.match(s) and not self._cytat_sie_zamyka(i, gleb):
+                gleb = 0  # zbedny „ w tekscie bazowym (np. KC art. 619) nie przecieka na reszte kodeksu
             w_cyt = gleb > 0 or s[0] in "„\"“"
             gleb = max(0, gleb + s.count("„") - s.count("”"))
             if w_cyt:

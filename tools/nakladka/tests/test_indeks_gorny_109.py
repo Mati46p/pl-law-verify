@@ -1,0 +1,29 @@
+"""Refs #109: indeks gorny (art. 449^1) i zbedny cudzyslow w tekscie bazowym."""
+from tools.nakladka import eli
+from tools.nakladka.jednostki import Tekst
+
+HTML = ('<div class="unit unit_arti" id="book_T-titl_VI_1-arti_449_1" data-id="arti_449_1">'
+        '<h3><B>Art.&nbsp;449<SUP>1</SUP>.</B></h3><div class="unit-inner"><div data-template="xText" class="pro-text">'
+        'Zob. art. 449<sup>1</sup> oraz art. 5.</div></div></div>')
+
+
+def test_etykieta_i_tekst_z_indeksem():
+    a = eli.parsuj(HTML)[0]
+    assert a["etykieta"] == "449^1"
+    assert "art. 449^1 oraz" in a["tekst"]
+    T = Tekst(eli.do_linii([a]))
+    assert T.znajdz((("art", "449^1"),)) is not None
+
+
+def test_zbedny_cudzyslow_nie_przecieka():
+    t = "Art. 619. Tekst z „zbednym cudzyslowem.\nArt. 620. Kolejny.\n1. Ustep.\n"
+    T = Tekst(t)
+    assert T.znajdz((("art", "620"),)) is not None
+    assert T.znajdz((("art", "620"), ("ust", "1"))) is not None
+
+
+def test_cytat_wieloartykulowy_zostaje_cytatem():
+    t = "Art. 1. Dodaje sie:\n„Art. 5. Pierwszy.\nArt. 6. Drugi.”\nArt. 2. Inny.\n"
+    T = Tekst(t)
+    assert T.znajdz((("art", "6"),)) is None
+    assert T.znajdz((("art", "2"),)) is not None
