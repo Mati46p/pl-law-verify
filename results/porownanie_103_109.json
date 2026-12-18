@@ -1,0 +1,258 @@
+{
+ "a_wspolne": {
+  "przed": {
+   "pary": 3461,
+   "srednia": 0.9151,
+   "pary_100": 240
+  },
+  "po": {
+   "pary": 3461,
+   "srednia": 0.922,
+   "pary_100": 253
+  },
+  "spadki": 58,
+  "spadki_wg_przyczyny": {
+   "scalone": 57,
+   "normalizacja": 1
+  },
+  "top_spadki": [
+   {
+    "para": "DU/2006/631 -> DU/2016/666",
+    "przed": 0.8148,
+    "po": 0.621,
+    "spadek": 0.1938,
+    "przyczyna": "scalone"
+   },
+   {
+    "para": "DU/2019/505 -> DU/2020/1526",
+    "przed": 0.8965,
+    "po": 0.7497,
+    "spadek": 0.1468,
+    "przyczyna": "scalone"
+   },
+   {
+    "para": "DU/2020/944 -> DU/2021/974",
+    "przed": 0.9958,
+    "po": 0.8728,
+    "spadek": 0.123,
+    "przyczyna": "scalone"
+   },
+   {
+    "para": "DU/2020/2320 -> DU/2022/569",
+    "przed": 0.5821,
+    "po": 0.5114,
+    "spadek": 0.0707,
+    "przyczyna": "scalone"
+   },
+   {
+    "para": "DU/2022/2587 -> DU/2023/2805",
+    "przed": 0.9602,
+    "po": 0.8969,
+    "spadek": 0.0633,
+    "przyczyna": "scalone"
+   },
+   {
+    "para": "DU/1964/296 -> DU/2014/101",
+    "przed": 0.6565,
+    "po": 0.6031,
+    "spadek": 0.0534,
+    "przyczyna": "scalone"
+   },
+   {
+    "para": "DU/2012/1112 -> DU/2015/233",
+    "przed": 0.9786,
+    "po": 0.9268,
+    "spadek": 0.0518,
+    "przyczyna": "scalone"
+   },
+   {
+    "para": "DU/2021/2158 -> DU/2023/1351",
+    "przed": 0.9583,
+    "po": 0.915,
+    "spadek": 0.0433,
+    "przyczyna": "scalone"
+   },
+   {
+    "para": "DU/1964/59 -> DU/2012/788",
+    "przed": 0.7288,
+    "po": 0.6861,
+    "spadek": 0.0427,
+    "przyczyna": "scalone"
+   },
+   {
+    "para": "DU/2022/2647 -> DU/2024/226",
+    "przed": 0.9658,
+    "po": 0.9257,
+    "spadek": 0.0401,
+    "przyczyna": "scalone"
+   },
+   {
+    "para": "DU/2017/880 -> DU/2018/1191",
+    "przed": 0.9929,
+    "po": 0.9555,
+    "spadek": 0.0374,
+    "przyczyna": "scalone"
+   },
+   {
+    "para": "DU/1974/141 -> DU/1998/94",
+    "przed": 0.4652,
+    "po": 0.4311,
+    "spadek": 0.0341,
+    "przyczyna": "scalone"
+   },
+   {
+    "para": "DU/2022/1467 -> DU/2024/18",
+    "przed": 0.9332,
+    "po": 0.8994,
+    "spadek": 0.0338,
+    "przyczyna": "scalone"
+   },
+   {
+    "para": "DU/2000/1037 -> DU/2013/1030",
+    "przed": 0.9407,
+    "po": 0.9078,
+    "spadek": 0.0329,
+    "przyczyna": "scalone"
+   },
+   {
+    "para": "DU/2001/508 -> DU/2003/1117",
+    "przed": 0.9201,
+    "po": 0.8918,
+    "spadek": 0.0283,
+    "przyczyna": "scalone"
+   }
+  ]
+ },
+ "b_nowe": {
+  "pary": 0,
+  "srednia": null,
+  "pary_100": 0
+ },
+ "c_wszystkie": {
+  "przed": {
+   "pary": 3461,
+   "srednia": 0.9151,
+   "pary_100": 240
+  },
+  "po": {
+   "pary": 3461,
+   "srednia": 0.922,
+   "pary_100": 253
+  }
+ },
+ "pary_usuniete": 0,
+ "d_klasy_przed_po": {
+  "brakujaca": [
+   84788,
+   73517
+  ],
+  "nadmiarowa": [
+   48853,
+   40342
+  ],
+  "rozna:podobna_tresc": [
+   17867,
+   18173
+  ],
+  "rozna:wynik_krotszy": [
+   13496,
+   13525
+  ],
+  "rozna:inna_tresc": [
+   11921,
+   12279
+  ],
+  "rozna:wynik_dluzszy": [
+   10865,
+   11250
+  ],
+  "rozna:tylko_interpunkcja": [
+   9351,
+   9274
+  ],
+  "operacja:cel_nie_znaleziony": [
+   5754,
+   2880
+  ],
+  "rozna:nie_uchylona_a_tj_uchylona": [
+   3823,
+   3973
+  ],
+  "operacja:konstrukcja_nieobslugiwana": [
+   2797,
+   2796
+  ],
+  "operacja:brak_polecen_dla_aktu": [
+   1558,
+   1558
+  ],
+  "operacja:cel_nieczytelny": [
+   1457,
+   1456
+  ],
+  "operacja:polecenie_nierozpoznane": [
+   1202,
+   1200
+  ],
+  "rozna:uchylona_a_tj_nie": [
+   547,
+   591
+  ],
+  "operacja:wyrazy_nie_znalezione": [
+   395,
+   398
+  ],
+  "operacja:nowy_cel_nieczytelny": [
+   332,
+   332
+  ],
+  "operacja:wiele_celow_niezgodne_z_cytatem": [
+   185,
+   190
+  ],
+  "operacja:oznaczenie_nieobslugiwane": [
+   153,
+   159
+  ],
+  "operacja:interpunkcja_nie_zgadza_sie": [
+   94,
+   94
+  ],
+  "operacja:brak_cytatu": [
+   67,
+   67
+  ],
+  "operacja:cytat_z_tekstem_bez_etykiety": [
+   45,
+   47
+  ],
+  "operacja:naglowek_bez_polecen": [
+   29,
+   29
+  ],
+  "operacja:zdanie_nieobslugiwane": [
+   28,
+   20
+  ],
+  "operacja:wprowadzenie_nieobslugiwane": [
+   19,
+   19
+  ],
+  "operacja:zdanie_nie_znalezione": [
+   11,
+   11
+  ],
+  "operacja:cytat_niezgodny_z_celem": [
+   7,
+   7
+  ],
+  "operacja:brak_zakresu_zmiany_wyrazow": [
+   2,
+   2
+  ],
+  "operacja:dzieci_przy_poleceniu": [
+   2,
+   2
+  ]
+ }
+}
