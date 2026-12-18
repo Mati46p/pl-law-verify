@@ -1,37 +1,39 @@
 {
- "data": "2026-12-16",
+ "data": "2026-12-18",
  "zielona": false,
- "ustawy_w_zakresie": 6131,
+ "ustawy_w_zakresie": 6133,
  "gotowe": 4979,
  "info_eli": {
-  "razem": 6131,
+  "razem": 6133,
   "wg_statusu": {
-   "obowiązujący": 2872,
+   "obowiązujący": 2873,
    "akt jednorazowy": 1128,
-   "akt objęty tekstem jednolitym": 1305,
+   "akt objęty tekstem jednolitym": 1306,
    "akt posiada tekst jednolity": 821,
    "uchylony": 3,
    "wygaśnięcie aktu": 1,
    "bez statusu": 1
   },
-  "samodzielne": 3693
+  "samodzielne": 3694
  },
  "kryteria": [
   {
    "id": "liczba_ustaw",
    "opis": "liczba ustaw z ELI (inForce=1), zakres bramki",
    "stan": "zielone",
-   "liczba": 6131,
+   "liczba": 6133,
    "akty": []
   },
   {
    "id": "ma_tekst",
    "opis": "kazda ustawa ma jakikolwiek tekst",
    "stan": "czerwone",
-   "liczba": 2,
+   "liczba": 4,
    "akty": [
     "DU/2026/1686",
-    "DU/2026/1703"
+    "DU/2026/1703",
+    "DU/2026/1709",
+    "DU/2026/1713"
    ]
   },
   {
@@ -137,7 +139,7 @@
    "id": "tekst_pelny",
    "opis": "samodzielne (obowiazujace + posiada TJ): pelny tekst aktualny",
    "stan": "czerwone",
-   "liczba": 431,
+   "liczba": 433,
    "akty": [
     "DU/1920/178",
     "DU/1932/236",
@@ -569,7 +571,9 @@
     "DU/2025/759",
     "DU/2026/900",
     "DU/2026/1686",
-    "DU/2026/1703"
+    "DU/2026/1703",
+    "DU/2026/1709",
+    "DU/2026/1713"
    ]
   },
   {
@@ -750,7 +754,7 @@
    "id": "modul_lean",
    "opis": "kazda ustawa ma modul Lean (PlLaw/Acts lub PlLaw/ExtActs)",
    "stan": "czerwone",
-   "liczba": 94,
+   "liczba": 96,
    "akty": [
     "DU/1945/115",
     "DU/1945/195",
@@ -845,7 +849,9 @@
     "DU/2008/59",
     "DU/2024/858",
     "DU/2026/1686",
-    "DU/2026/1703"
+    "DU/2026/1703",
+    "DU/2026/1709",
+    "DU/2026/1713"
    ]
   },
   {
