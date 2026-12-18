@@ -17,6 +17,7 @@ import html
 import re
 
 ART_RE = re.compile(r"^(?:#+\s*|\*\*)?Art\.[\s ]*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.(?:\*\*)?\s*(.*)$")
+NAGLOWEK_ART_RE = re.compile(r"^#+\s*Art\.[\s ]*\d")
 USTEP_RE = re.compile(r"^(§\s*)?(\d+[a-z]{0,3}(?:\^\d+[a-z]{0,2})?)\s*\\?\.\s+(\S.*)$")  # "§ 2." (kodeksy) = ustep, jak w parse_act
 PKT_RE = re.compile(r"^(\d+[a-z]{0,3}(?:\^\d+[a-z]{0,2})?)\s*\\?\)\s*(.*)$")
 LIT_RE = re.compile(r"^([a-z])\s*\\?\)\s*(.*)$")
@@ -99,6 +100,16 @@ def konwertuj(tekst: str, ocr: bool = False) -> str:
             ma = ART_RE.match(w)
             if gleb > 0 and ma and ma[1] == str(ost_art + 1) and w[0] not in "„\"“":
                 gleb = 0
+        if NAGLOWEK_ART_RE.match(w) and gleb > 0:
+            # naglowek markdown "### Art. N." to struktura lawcodex; niedomkniety cudzyslow nie moze go polknac. Ale cytat
+            # nowelizacji tez bywa z wewnetrznym "### Art. 5": reset tylko dla kolejnego numeru (N = ost+1) albo artykulu z litera
+            # o numerze <= ost+1 (57a, 63c: ISAP wstawia je po wyzszych numerach, DU/2024/858 ma 63c po 68) albo gdy nie bylo jeszcze artykulu (pierwszy naglowek po wstepie).
+            mh = ART_RE.match(w)
+            if mh:
+                baza = re.match(r"\d+", mh[1])
+                n = int(baza[0]) if baza else -1
+                if ost_art == 0 or n == ost_art + 1 or (mh[1] != baza[0] and n <= ost_art + 1):
+                    gleb = 0
         if w.startswith(">"):
             dopisz(f'<div class="pro-cite-text">{html.escape(w.lstrip("> ").strip())}</div>')
             continue

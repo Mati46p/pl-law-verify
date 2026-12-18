@@ -61,3 +61,37 @@ def test_akt_z_wykazu_bez_pliku_dostaje_ocr():
         {"akt": "DU/2020/5", "zrodlo": "ocr_uklad", "czy_aktualny": False, "data_wersji": "2020-01-01"}]}), encoding="utf-8")
     w = zrodla_tekstu.zrodla_dla_ext(root, data, tmp)
     assert w["2020_5"].name == "2020_5.html" and "arti_1" in w["2020_5"].read_text(encoding="utf-8")
+
+
+ZASLEPKA = ('<html><body><div class="parts"><section id="part_1"><a HREF="https://api.sejm.gov.pl/eli/acts//text.pdf">'
+            'patrz oryginał</a></section></div><script>var tree=[{"id":"part_1","children":[]}];</script></body></html>')
+
+
+def test_zaslepka_wykryta_a_normalny_html_nie():
+    root, data, tmp = uklad()
+    (data / "html" / "1945_1.html").write_text(ZASLEPKA, encoding="utf-8")
+    (data / "html" / "2020_1.html").write_text('<div id="arti_1">Art. 1.</div> patrz oryginał', encoding="utf-8")
+    (data / "html" / "2020_2.html").write_text("<p>" + "x " * 6000 + "patrz oryginał</p>", encoding="utf-8")
+    assert zrodla_tekstu.jest_zaslepka(data / "html" / "1945_1.html")
+    assert not zrodla_tekstu.jest_zaslepka(data / "html" / "2020_1.html")
+    assert not zrodla_tekstu.jest_zaslepka(data / "html" / "2020_2.html")
+    assert set(zrodla_tekstu.znajdz_html(root, data)) == {"2020_1", "2020_2"}
+
+
+def test_zaslepka_zastepowana_lawcodex_a_bez_lawcodex_odpada():
+    root, data, tmp = uklad()
+    (data / "html" / "1945_115.html").write_text(ZASLEPKA, encoding="utf-8")
+    (data / "html" / "1945_116.html").write_text(ZASLEPKA, encoding="utf-8")
+    (data / "lawcodex" / "ustawy" / "1945").mkdir(parents=True)
+    (data / "lawcodex" / "ustawy" / "1945" / "du-1945-115-o-czyms.md").write_text(
+        '---\ntitle: "x"\n---\n\n# Ustawa\n\n## Art. 1.\n\nTresc.\n\n## Art. 2.\n\nInna.\n', encoding="utf-8")
+    w = zrodla_tekstu.zrodla_dla_ext(root, data, tmp)
+    assert 'id="arti_1"' in w["1945_115"].read_text(encoding="utf-8") and w["1945_115"].parent == tmp
+    assert "1945_116" not in w
+
+
+def test_krotki_akt_z_para_i_patrz_oryginal_nie_jest_zaslepka():
+    root, data, tmp = uklad()
+    f = data / "html" / "2020_9.html"
+    f.write_text('<div id="para_1">Tresc.</div> patrz oryginał', encoding="utf-8")
+    assert not zrodla_tekstu.jest_zaslepka(f)

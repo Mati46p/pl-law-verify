@@ -69,8 +69,16 @@ class SprawdzTest(unittest.TestCase):
         self.assertEqual(w["tekst_pelny"]["akty"], ["DU/2000/1", "DU/2000/2"])  # tylko samodzielne, pierwotne nie wchodza
 
     def test_kolejka_ocr_tylko_ustawy_w_mocy(self):
-        w = wyniki(brak_tekstu=[{"akt": "DU/2000/1"}, {"akt": "DU/1999/9"}], ocr_slabe=["2000_2", "2026_5"])
+        w = wyniki(brak_tekstu=[{"akt": "DU/2000/1"}, {"akt": "DU/1999/9"}], ocr_slabe=["2000_2", "2026_5"],
+                   tekst_aktualny=[{"akt": "DU/2000/2", "zrodlo": None, "czy_aktualny": False}])
         self.assertEqual(w["kolejka_ocr"]["akty"], ["DU/2000/1", "DU/2000/2"])
+
+    def test_kolejka_ocr_pomija_ma_tekst_i_akty_z_aktualnym_tekstem(self):
+        w = wyniki(brak_tekstu=[{"akt": "DU/2000/1", "wynik": "ma_tekst"}, {"akt": "DU/2000/3", "wynik": "brak"}],
+                   ocr_slabe=["2000_2", "2000_4"],
+                   tekst_aktualny=[{"akt": "DU/2000/2", "zrodlo": "lawcodex", "czy_aktualny": True},
+                                   {"akt": "DU/2000/4", "zrodlo": "lawcodex", "czy_aktualny": False}])
+        self.assertEqual(sorted(w["kolejka_ocr"]["akty"]), ["DU/2000/3", "DU/2000/4"])
 
     def test_id_zdublowany(self):
         f = [{"eli": "DU/2000/2", "rodzaj": "id_zdublowany", "kategoria": "zrodlo"},

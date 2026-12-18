@@ -102,6 +102,35 @@ class TestUstepPass(unittest.TestCase):
                           ("arti_5-para_2", "ust"), ("pass_9", "fragment")])
 
 
+class TestDubelBrzmieniaPrzyszlego(unittest.TestCase):
+    """#105: t.j. z ISAP ma jednostke w dwoch brzmieniach (do wejscia w zycie zmiany i przyszlym) pod tym samym id."""
+
+    HTML = """<html><body><div class="parts"><section id="part_1"><div class="part" id="_001">
+    <div class="unit unit_arti pro-text false" id="arti_1"><h3><B>Art. 1<A class="gloss-link tooltip" href="#gloss-0:1:"><sup>1)</sup><span class="tooltip-text">x</span></A></B></h3>
+    <div class="unit-inner"><div class="unit unit_pass pro-text false" id="arti_1-pass_1"><h3>1.</h3><div class="unit-inner"><div class="pro-text">Stare brzmienie.</div></div></div></div></div>
+    <div class="unit unit_arti pro-text false" id="arti_1"><h3><B>Art. 1<A class="gloss-link tooltip" href="#gloss-0:2:"><sup>2)</sup><span class="tooltip-text">y</span></A></B></h3>
+    <div class="unit-inner"><div class="unit unit_pass pro-text false" id="arti_1-pass_1"><h3>1.</h3><div class="unit-inner"><div class="pro-text">Nowe brzmienie.</div></div></div></div></div>
+    <div class="unit unit_arti pro-text false" id="arti_2"><h3>Art. 2.</h3><div class="unit-inner"><div class="pro-text">Tresc.</div></div></div>
+    <div class="unit unit_arti pro-text false" id="arti_2"><h3>Art. 2.</h3><div class="unit-inner"><div class="pro-text">Prawdziwy dubel.</div></div></div>
+    </div></section>
+    <div class="gloss-section"><DIV CLASS="gloss" ID="gloss-0:1:"><div>1)</div><div><span class="pro-gloss-inner">W tym brzmieniu obowiązuje do wejścia w życie zmiany, o której mowa w odnośniku 2.</span></div></DIV>
+    <DIV CLASS="gloss" ID="gloss-0:2:"><div>2)</div><div><span class="pro-gloss-inner">W brzmieniu ustalonym przez art. 3, która wejdzie w życie.</span></div></DIV></div></div></body></html>"""
+
+    def test_wariant_przyszly_nie_jest_usterka_a_zwykly_dubel_tak(self):
+        import tempfile
+        with tempfile.NamedTemporaryFile(suffix=".html", delete=False, mode="w", encoding="utf-8") as f:
+            f.write(self.HTML)
+        try:
+            w = parse_act.parsuj(f.name)
+        finally:
+            os.unlink(f.name)
+        ids = [j["id"] for j in w["jednostki"]]
+        self.assertEqual(len(ids), len(set(ids)))           # id unikalne, nic nie zniknelo
+        self.assertEqual(len(ids), 6)                       # 2x art_1, 2x pass_1, 2x art_2
+        dubel = [u["id_html"] for u in w["usterki_zrodla"] if u["rodzaj"] == "id_zdublowany"]
+        self.assertEqual(dubel, ["arti_2"])                 # tylko prawdziwy dubel bez przypisu o brzmieniu
+
+
 if __name__ == "__main__":
     unittest.main()
 

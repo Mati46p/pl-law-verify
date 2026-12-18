@@ -82,3 +82,10 @@ class PokrycieTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_zaslepka_isap_nie_jest_zrodlem_html(tmp_path):
+    (tmp_path / "html").mkdir()
+    (tmp_path / "html" / "1945_115.html").write_text('<a>patrz oryginał</a><script>var tree=[]</script>', encoding="utf-8")
+    (tmp_path / "html" / "2020_1.html").write_text('<div id="arti_1">Art. 1.</div>', encoding="utf-8")
+    assert pk.indeks_zrodel(tmp_path)["html"] == {"2020_1"}

@@ -256,6 +256,9 @@ class Parser(HTMLParser):
         self.czesci = 0                     # glebokosc wewnatrz div.part
         self.uzyte_zal: set[str] = set()
         self.wystapienia: dict[str, int] = {}  # id jednostki zalacznika -> ile razy wystapilo (sufiks "~k", #74)
+        self.gl_id: str | None = None       # id przypisu, ktorego tekst wlasnie czytamy
+        self.gl_gleb = 0
+        self.glosy: dict[str, str] = {}     # id przypisu ("gloss-0:1:") -> tekst
         self.w_h2 = False
         self.h2_tekst = ""
         self.obwieszczenie = False          # pierwsza czesc to obwieszczenie o t.j.: "Załącznik" bez numeru = tekst aktu
@@ -271,6 +274,9 @@ class Parser(HTMLParser):
         klasa = (a.get("class") or "").lower()
         if tag == "a" and "gloss-link" in klasa:
             self.przypis += 1  # odnosnik redakcyjny z tekstem przypisu, nie tresc przepisu
+            j = self.biezaca()
+            if j is not None and not self.cytat and (a.get("href") or "").lower().startswith("#gloss-"):
+                j.setdefault("_gloss", []).append(a["href"][1:].lower())
             return
         if self.przypis:
             if tag == "a":
@@ -288,6 +294,11 @@ class Parser(HTMLParser):
                 self.linki.append({"z": j["id"], "do": f"{m[1]}/{m[2]}/{m[3]}"})
         if tag != "div":
             return
+        if klasa == "gloss" and (a.get("id") or "").lower().startswith("gloss-"):
+            self.gl_id, self.gl_gleb = a["id"].lower(), 0  # tekst przypisu redakcyjnego (sekcja na koncu czesci)
+            self.glosy[self.gl_id] = ""
+        if self.gl_id:
+            self.gl_gleb += 1
         jednostka = None
         if "part" in klasa.split() and not self.cytat:
             self.nr_czesci += 1
@@ -314,7 +325,8 @@ class Parser(HTMLParser):
             jid = self.prefiks + jid
             surowe = jid
             jid = self._unikalne_w_zal(jid)
-            jednostka = {"id": jid, "rodzaj": rodzaj, "tekst": "", "_surowe": surowe}
+            jednostka = {"id": jid, "rodzaj": rodzaj, "tekst": "", "_surowe": surowe,
+                         "_nadrzedna": self.biezaca()}
             self.jednostki.append(jednostka)
         self.stos.append(jednostka)
 
@@ -361,6 +373,10 @@ class Parser(HTMLParser):
             self.w_sup = False
         if tag != "div" or not self.stos:
             return
+        if self.gl_id:
+            self.gl_gleb -= 1
+            if self.gl_gleb <= 0:
+                self.gl_id = None
         j = self.stos.pop()
         if isinstance(j, dict) and j.get("_czesc"):
             self.czesci -= 1
@@ -373,6 +389,8 @@ class Parser(HTMLParser):
                     u["_po_cytacie"] = True  # dalszy tekst jednostki stoi POZA cytatem (ogon: patrz OGON_LISTA_RE)
 
     def handle_data(self, data):
+        if self.gl_id:
+            self.glosy[self.gl_id] += data
         if self.w_h2:
             self.h2_tekst += data
         if not self.cytat and not self.przypis:
@@ -398,6 +416,21 @@ def _cytat(tekst: str, poz: int = 0) -> str:
     return tekst[max(0, poz - 80):poz + 80]
 
 
+BRZMIENIE_DO_ZMIANY_RE = re.compile(r"(?:W tym brzmieniu )?obowiązuje do wejścia w życie", re.I)
+
+
+def _brzmienie_do_zmiany(p: Parser, j: dict) -> bool:
+    """#105: t.j. z ISAP powtarza jednostke w dwoch brzmieniach: obowiazujacym do wejscia w zycie zmiany (przypis
+    "[W tym brzmieniu] obowiazuje do wejscia w zycie zmiany...") i przyszlym (z tym samym id). Jednostka (albo jej
+    przodek) z takim przypisem to pierwsze z pary; jej duble w brzmieniu przyszlym nie sa usterka numeracji.
+    Id nadal sa unikalne (sufiks "~k" z _unikalne_w_zal), wiec zadna jednostka nie znika."""
+    while j is not None:
+        if any(BRZMIENIE_DO_ZMIANY_RE.search(p.glosy.get(g, "")) for g in j.get("_gloss", ())):
+            return True
+        j = j.get("_nadrzedna")
+    return False
+
+
 def usterki_zrodla(p: Parser, jednostki: list[dict]) -> list[dict]:
     """Problemy tekstu zrodlowego (nie bledy parsera): zwracane, nie rzucane."""
     u = []
@@ -406,10 +439,18 @@ def usterki_zrodla(p: Parser, jednostki: list[dict]) -> list[dict]:
     for rodzaj in p.bez_id:
         u.append({"rodzaj": "jednostka_bez_id", "id_html": "", "cytat": f"unit_{rodzaj}"})
     widziane: set[str] = set()
+    stare: set[str] = set()  # surowe id jednostek brzmienia "do wejscia w zmiany" (a tym samym ich potomkow)
+    wyciszone: set[str] = set()  # id, ktorego JEDEN dubel (brzmienie przyszle) juz wyciszono; trzecia kopia to usterka
     for j in p.jednostki:
         surowe = j["_surowe"]
-        # dubel w zalaczniku to lokalna numeracja ISAP (#74), nie usterka; dubel w tresci aktu zostaje usterka zrodla
-        if surowe in widziane and not surowe.startswith("zal_"):
+        if _brzmienie_do_zmiany(p, j):
+            stare.add(surowe)
+        # dubel w zalaczniku to lokalna numeracja ISAP (#74), nie usterka; dubel w tresci aktu zostaje usterka zrodla.
+        # Dubel brzmienia przyszlego (#105) to druga wersja tej samej jednostki, nie wada numeracji: patrz _brzmienie_do_zmiany.
+        # Potomek przodka z przypisem tez jest "stary", wiec jego dubel w kopii przyszlej tez jest wyciszany (raz na id).
+        if surowe in widziane and surowe in stare and surowe not in wyciszone and not surowe.startswith("zal_"):
+            wyciszone.add(surowe)
+        elif surowe in widziane and not surowe.startswith("zal_"):
             u.append({"rodzaj": "id_zdublowany", "id_html": surowe, "cytat": _cytat(normalizuj(j["tekst"]))})
         widziane.add(surowe)
     for j in jednostki:
