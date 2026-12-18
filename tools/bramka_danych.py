@@ -24,7 +24,8 @@ Kryteria (kazde czerwone: liczba + lista aktow; podsumowanie "X/N gotowych"):
   2. ma_tekst          KAZDA ustawa z ELI ma jakikolwiek tekst (pokrycie_6129.json),
   3. tekst_pelny       samodzielne: pelny tekst aktualny, bez czesciowej nakladki (tekst_aktualny.json),
   4. tekst_pierwotny   pierwotne: tekst pierwotny sparsowany na jednostki (pokrycie_6129.json),
-  5. kolejka_ocr       zadna ustawa nie czeka w brak_tekstu.json ani w kolejce slabego OCR,
+  5. kolejka_ocr       zadna ustawa nie czeka w brak_tekstu.json (wpisy wynik=="ma_tekst" pomijane) ani w kolejce
+                       slabego OCR (ocr_kolejka_slabe.json, bez producenta; liczy sie tylko akt bez aktualnego tekstu),
   6. id_zdublowany     zero usterek `id_zdublowany` w tresci ustaw,
   7. odeslania         odeslania do nieistniejacej jednostki poza usterkami ustawodawcy (kategoria `prawo`)
                        nie przekraczaja PROG_ODESLAN_DO_NIEISTNIEJACEJ,
@@ -94,8 +95,12 @@ def sprawdz(eli_w_mocy: list[dict], tekst_aktualny: list[dict], brak_tekstu: lis
                            [e for e in pierwotne if not (p.get(e) or {}).get("sparsowany")]))
     k.append(kryterium("tekst_pelny", "samodzielne (obowiazujace + posiada TJ): pelny tekst aktualny",
                        [e for e in samodzielne if not (wpisy.get(e) or {}).get("zrodlo") or not wpisy[e].get("czy_aktualny")]))
-    kolejka = {b["akt"] for b in brak_tekstu if b["akt"] in wszystkie}
+    # brak_tekstu.json: wpis z wynik=="ma_tekst" juz ma tekst, wiec nie czeka w kolejce.
+    kolejka = {b["akt"] for b in brak_tekstu if b["akt"] in wszystkie and b.get("wynik") != "ma_tekst"}
+    # ocr_kolejka_slabe.json: lista slugow "RRRR_POZ" zapisana jednorazowo, BEZ producenta (nic jej nie odswieza);
+    # sama obecnosc w niej nie dowodzi braku tekstu, wiec liczy sie tylko akt bez aktualnego tekstu w tekst_aktualny.
     slabe = {"DU/" + s.replace("_", "/", 1) for s in ocr_slabe}
+    slabe = {e for e in slabe if not ((wpisy.get(e) or {}).get("zrodlo") and wpisy[e].get("czy_aktualny"))}
     k.append(kryterium("kolejka_ocr", "brak aktow w kolejce OCR / brak_tekstu", list(kolejka | (slabe & wszystkie))))
     k.append(kryterium("id_zdublowany", "id_zdublowany = 0 w tresci ustaw",
                        [u["eli"] for u in faults if u["rodzaj"] == "id_zdublowany" and u["eli"] in wszystkie]))
