@@ -14,11 +14,16 @@ import re
 import subprocess
 import sys
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import kolejka_ocr_rozp  # noqa: E402
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PADDLE = r"C:\models\venv-paddle\Scripts\python.exe"
 IDLE = 0x00000040
-KOLIDUJACE = re.compile(r"lake(\.exe)?\s+build|\blean(\.exe)?\b|noc_przeliczenie|tools[\\/](build_all|pokrycie_6129|"
-                        r"bramka_danych|tekst_aktualny|gen_ext_lean)\.py", re.I)
+MODULY = "build_all|pokrycie_6129|bramka_danych|tekst_aktualny|gen_ext_lean|noc_przeliczenie"
+# lean/lake tylko jako nazwa pliku wykonywalnego (pierwszy token), nie slowo w sciezce
+_EXE = re.compile(r'^\s*"?(?:[^"]*[\\/])?(lake|lean)(?:\.exe)?"?(?:\s+(.*))?$', re.I)
+_MOD = re.compile(r"""(?:^|[\s\\/"'.])(""" + MODULY + r""")(?:\.py|\.ps1)?(?=$|[\s"'])""", re.I)
 PACZKA = 10
 ZAPYTANIE = 'Get-CimInstance Win32_Process | ForEach-Object { "$($_.ProcessId)`t$($_.CommandLine)" }'
 
@@ -34,8 +39,23 @@ def procesy() -> list:
     return res
 
 
+def koliduje(cmd: str) -> bool:
+    m = _EXE.match(cmd or "")
+    if m:
+        if m.group(1).lower() == "lean":
+            return True
+        arg = (m.group(2) or "").split()
+        return bool(arg) and arg[0].lower() in ("build", "env", "exe")
+    return bool(_MOD.search(cmd or ""))
+
+
 def kolidujace(lista=None) -> list:
-    return [p for p, c in (procesy() if lista is None else lista) if c and KOLIDUJACE.search(c)]
+    return [p for p, c in (procesy() if lista is None else lista) if koliduje(c)]
+
+
+def dane() -> pathlib.Path:
+    """Ten sam katalog danych co kolejka_ocr_rozp.py (PLV_DATA / ROOT/data / glowne repo)."""
+    return kolejka_ocr_rozp.dane()
 
 
 def ustaw_idle() -> None:
@@ -52,7 +72,7 @@ def main() -> int:
     a = ap.parse_args()
     kol = json.loads((ROOT / "results" / "kolejka_ocr_rozp.json").read_text(encoding="utf-8"))["skany_do_ocr"]
     zajete = kolidujace()
-    print("kolejka:", len(kol), "blokada:", zajete or "brak")
+    print("kolejka:", len(kol), "dane:", dane(), "blokada:", zajete or "brak")
     if zajete:
         print("STOP: dziala lake/lean albo przeliczenie", file=sys.stderr)
         return 3
@@ -63,12 +83,14 @@ def main() -> int:
     koniec = datetime.datetime.now().replace(hour=h, minute=m, second=0, microsecond=0)
     if koniec < datetime.datetime.now():
         koniec += datetime.timedelta(days=1)
+    d = dane()
     akty = [x["akt"] for x in kol]
     for i in range(0, len(akty), PACZKA):
         if datetime.datetime.now() >= koniec or kolidujace():
             break
         p = subprocess.run([PADDLE, "-m", "tools.ocr_korekta.ocr_uklad", "ocr", "--akty", ",".join(akty[i:i + PACZKA]),
-                            "--zrodlo", "data/pdf_rozp"], cwd=ROOT, creationflags=IDLE if sys.platform == "win32" else 0)
+                            "--zrodlo", str(d / "pdf_rozp"),
+                            "--wyjscie", str(d / "ocr_uklad")], cwd=ROOT, creationflags=IDLE if sys.platform == "win32" else 0)
         print("paczka", i, "rc", p.returncode, flush=True)
     return 0
 

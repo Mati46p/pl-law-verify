@@ -27,6 +27,17 @@ class TestKolejka(unittest.TestCase):
             self.assertEqual(r["brak_tekstu"], ["2020_4"])
             self.assertEqual(r["ocr_wykonany"], 1)
 
+    def test_warianty_linii(self):
+        tak = [r'C:\Users\x\.elan\bin\lake.exe build PlLaw', 'lake env lean X.lean', r'"C:\a b\lake.exe" exe foo',
+               'lean --run x.lean', 'python tools/build_all.py', 'python build_all.py --x', 'python -m tools.pokrycie_6129',
+               r'C:\py\python.exe C:\wt\r\tools\bramka_danych.py --docs', r'pwsh -File tools\noc_przeliczenie.ps1']
+        nie = [r'python C:\lean-us-law\skrypt.py', 'python tools/fetch_rozp_eli.py raport', 'lake --version',
+               r'notepad C:\x\lean\a.txt', 'python tools/kolejka_ocr_rozp.py']
+        for c in tak:
+            self.assertTrue(o.koliduje(c), c)
+        for c in nie:
+            self.assertFalse(o.koliduje(c), c)
+
     def test_blokada(self):
         self.assertEqual(o.kolidujace([(5, "lake build PlLaw"), (6, "python x.py"), (7, "pwsh noc_przeliczenie.ps1")]), [5, 7])
         self.assertEqual(o.kolidujace([(6, "python tools/fetch_rozp_eli.py")]), [])
