@@ -16,6 +16,8 @@ ZRODLA_TEKSTU_AKTUALNEGO = ("lawcodex", "lexifina", "ocr_uklad")
 
 
 ZASLEPKA_MAX_BAJTOW = 8192
+# Prefiksy id jednostek w HTML ISAP (zmierzone na data/html); "part_" celowo pominiete: stub tez ma <section id="part_1">.
+JEDNOSTKA_ID_RE = re.compile(r'id="(?:arti|chpt|para|pint|pass|lett|bran|titl|book|schp|slet|unit)_', re.I)
 LAWCODEX_RE = re.compile(r"^du-(\d{4})-(\d+)(?:-|\.md$)")
 
 
@@ -28,7 +30,7 @@ def jest_zaslepka(plik: pathlib.Path) -> bool:
         h = plik.read_text(encoding="utf-8", errors="replace")
     except OSError:
         return False
-    return "patrz orygina" in h and 'id="arti_' not in h and 'id="chpt_' not in h
+    return "patrz orygina" in h and not JEDNOSTKA_ID_RE.search(h)
 
 
 def znajdz_html(root: pathlib.Path, data: pathlib.Path) -> dict[str, pathlib.Path]:

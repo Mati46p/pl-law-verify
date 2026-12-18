@@ -88,3 +88,10 @@ def test_zaslepka_zastepowana_lawcodex_a_bez_lawcodex_odpada():
     w = zrodla_tekstu.zrodla_dla_ext(root, data, tmp)
     assert 'id="arti_1"' in w["1945_115"].read_text(encoding="utf-8") and w["1945_115"].parent == tmp
     assert "1945_116" not in w
+
+
+def test_krotki_akt_z_para_i_patrz_oryginal_nie_jest_zaslepka():
+    root, data, tmp = uklad()
+    f = data / "html" / "2020_9.html"
+    f.write_text('<div id="para_1">Tresc.</div> patrz oryginał', encoding="utf-8")
+    assert not zrodla_tekstu.jest_zaslepka(f)

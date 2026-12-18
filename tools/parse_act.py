@@ -275,8 +275,8 @@ class Parser(HTMLParser):
         if tag == "a" and "gloss-link" in klasa:
             self.przypis += 1  # odnosnik redakcyjny z tekstem przypisu, nie tresc przepisu
             j = self.biezaca()
-            if j is not None and not self.cytat and (a.get("href") or "").startswith("#gloss-"):
-                j.setdefault("_gloss", []).append(a["href"][1:])
+            if j is not None and not self.cytat and (a.get("href") or "").lower().startswith("#gloss-"):
+                j.setdefault("_gloss", []).append(a["href"][1:].lower())
             return
         if self.przypis:
             if tag == "a":
@@ -440,13 +440,17 @@ def usterki_zrodla(p: Parser, jednostki: list[dict]) -> list[dict]:
         u.append({"rodzaj": "jednostka_bez_id", "id_html": "", "cytat": f"unit_{rodzaj}"})
     widziane: set[str] = set()
     stare: set[str] = set()  # surowe id jednostek brzmienia "do wejscia w zmiany" (a tym samym ich potomkow)
+    wyciszone: set[str] = set()  # id, ktorego JEDEN dubel (brzmienie przyszle) juz wyciszono; trzecia kopia to usterka
     for j in p.jednostki:
         surowe = j["_surowe"]
         if _brzmienie_do_zmiany(p, j):
             stare.add(surowe)
         # dubel w zalaczniku to lokalna numeracja ISAP (#74), nie usterka; dubel w tresci aktu zostaje usterka zrodla.
         # Dubel brzmienia przyszlego (#105) to druga wersja tej samej jednostki, nie wada numeracji: patrz _brzmienie_do_zmiany.
-        if surowe in widziane and not surowe.startswith("zal_") and surowe not in stare:
+        # Potomek przodka z przypisem tez jest "stary", wiec jego dubel w kopii przyszlej tez jest wyciszany (raz na id).
+        if surowe in widziane and surowe in stare and surowe not in wyciszone and not surowe.startswith("zal_"):
+            wyciszone.add(surowe)
+        elif surowe in widziane and not surowe.startswith("zal_"):
             u.append({"rodzaj": "id_zdublowany", "id_html": surowe, "cytat": _cytat(normalizuj(j["tekst"]))})
         widziane.add(surowe)
     for j in jednostki:

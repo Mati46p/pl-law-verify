@@ -34,3 +34,45 @@ def test_naglowek_art_po_niedomknietym_cudzyslowie():
     assert 'id="arti_59"' in h
     assert 'id="arti_59-para_1"' in h
     assert 'id="arti_57"' not in h  # art. 57 to cytat obwieszczenia
+
+
+def test_wewnetrzny_naglowek_w_cytacie_nowelizacji_zostaje_cytatem():
+    t = """# Ustawa
+
+## Art. 12.
+
+W ustawie wprowadza sie zmiany:
+
+„Art. 1. Tresc nowego artykulu:
+
+### Art. 5.
+
+Tresc cytowana.”.
+
+## Art. 13.
+
+Inna tresc.
+"""
+    h = konwertuj(t)
+    assert 'id="arti_12"' in h and 'id="arti_13"' in h
+    assert 'id="arti_5"' not in h
+    assert "Tresc cytowana" in h.split('id="arti_13"')[0]
+
+
+def test_naglowek_z_litera_po_tym_samym_numerze_resetuje_cytat():
+    t = """# Ustawa
+
+## Art. 57.
+
+Tresc: „niedomkniety
+
+### Art. 57a.
+
+Tresc nowa.
+"""
+    assert 'id="arti_57a"' in konwertuj(t)
+
+
+def test_naglowek_z_litera_po_wyzszym_numerze_resetuje_cytat():
+    t = "# Ustawa\n\n### Art. 68.\n\nTresc: „niedomkniety\n\n### Art. 63c.\n\nTresc nowa.\n"
+    assert 'id="arti_63c"' in konwertuj(t)
