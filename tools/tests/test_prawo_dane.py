@@ -77,6 +77,34 @@ class TestPrawoDane(unittest.TestCase):
         self.assertIsNone(l["lean_us_law"])
         self.assertNotIn(EM, json.dumps(l, ensure_ascii=False))
 
+    def test_artykuly_i_sorry(self):
+        tekst = LEAN.format(t="A").replace(f"{K}1, .art{Z}", f"{K}1, .ust{Z}") + "-- sorry w komentarzu\n  x := sorry -- ok\n"
+        self.assertEqual(prawo_dane.licz_artykuly_i_sorry(tekst), (2, 1))
+
+    def test_zlicz_katalog_i_cztery_pary(self):
+        with tempfile.TemporaryDirectory() as t:
+            acts = pathlib.Path(t) / "PlLaw" / "Acts"
+            acts.mkdir(parents=True)
+            (acts / "DU_2000_1.lean").write_text(LEAN.format(t="A"), encoding="utf-8")
+            (acts / "DU_2000_2.lean").write_text(LEAN.format(t="B") + "theorem t : x := by sorry\n", encoding="utf-8")
+            (pathlib.Path(t) / "PlLaw" / "Basic.lean").write_text("x", encoding="utf-8")
+            z = prawo_dane.zlicz_katalog(acts)
+            self.assertEqual(z, {"artykuly": 6, "sorry": 1, "pliki_lean": 3})
+            wezly, _ = prawo_dane.zbuduj(*self.sample())
+            l = prawo_dane.licznik(wezly, t, {"jednostki": 100, "twierdzenia": 50, "sorry": 1, "pliki_lean": 9}, z)
+        p = {x["miara"]: x for x in l["porownanie"]}
+        self.assertEqual(list(p), ["jednostka_redakcyjna", "twierdzenia", "sorry", "pliki_lean"])
+        self.assertEqual((p["jednostka_redakcyjna"]["pl"], p["jednostka_redakcyjna"]["lean_us_law"]), (6, 100))
+        self.assertEqual((p["sorry"]["pl"], p["sorry"]["lean_us_law"]), (1, 1))
+        self.assertEqual((p["pliki_lean"]["pl"], p["pliki_lean"]["lean_us_law"]), (3, 9))
+        self.assertNotIn("suma", json.dumps(l))
+
+    def test_porownanie_bez_benchmarku_i_katalogu(self):
+        self.assertEqual(prawo_dane.zlicz_katalog(None), {"artykuly": None, "sorry": None, "pliki_lean": None})
+        for x in prawo_dane.porownanie({}, None):
+            self.assertIsNone(x["lean_us_law"])
+            self.assertIsNone(x["pl"])
+
 
 if __name__ == "__main__":
     unittest.main()

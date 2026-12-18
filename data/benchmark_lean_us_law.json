@@ -7,5 +7,12 @@
   "jednostki_opis": "Sekcje kodeksowe z data/summary.json (pole structure): 70418 sekcji USC + 231951 sekcji CFR. Bez Konstytucji (74 jednostki), ustaw ze statutów, prezydenckich, SCOTUS i wytycznych agencji, ktore repo modeluje w osobnych katalogach. Wartosc z pliku summary.json w repo, nie z mojego przeliczenia.",
   "twierdzenia": 127630,
   "sorry": 1,
-  "uwagi": "Pliki .lean: liczone find w pobranym archiwum tarball main (commit 07d1dc1): UsLaw 6599, States 77436, pozostale 117 w katalogu glownym. Repo dzieli prawo na katalogi: UsLaw (Usc, Cfr, Stat, Pres, Scotus, Guid, Const, Faults, Rules, Kernel) i States/<stan>. Twierdzenia: grep -rEh '^(theorem|lemma)\b' --include=*.lean. Sorry: 1 wystapienie w 1 pliku (regex \bsorry\b po wszystkich .lean, wlicza komentarze, wiec gorna granica). Klon git --depth 1 zawiesil sie (zablokowany pack), uzyto gh api tarball."
+  "uwagi": "Pliki .lean: liczone find w pobranym archiwum tarball main (commit 07d1dc1): UsLaw 6599, States 77436, pozostale 117 w katalogu glownym. Repo dzieli prawo na katalogi: UsLaw (Usc, Cfr, Stat, Pres, Scotus, Guid, Const, Faults, Rules, Kernel) i States/<stan>. Twierdzenia: grep -rEh '^(theorem|lemma)\b' --include=*.lean. Sorry: 1 wystapienie w 1 pliku (regex \bsorry\b po wszystkich .lean, wlicza komentarze, wiec gorna granica). Klon git --depth 1 zawiesil sie (zablokowany pack), uzyto gh api tarball.",
+  "pary_porownania": {
+    "jednostka_redakcyjna": "jednostki",
+    "twierdzenia": "twierdzenia",
+    "sorry": "sorry",
+    "pliki_lean": "pliki_lean"
+  },
+  "pary_opis": "Cztery osobne pary, bez sumy: najnizsza jednostka redakcyjna (PL: artykuly .art; lean-us-law: sekcje USC+CFR = pole jednostki), twierdzenia, sorry, pliki .lean. Strona PL: licznik.json pl.artykuly/sorry/pliki_lean liczone z PlLaw bez buildu."
 }

@@ -78,6 +78,50 @@ def czytaj_lean_tekst(tekst):
     return tytul, jednostki, odeslania, tw
 
 
+SORRY_RE = re.compile(r"\bsorry\b")
+
+
+def licz_artykuly_i_sorry(tekst):
+    """Z tresci pliku aktu: (liczba jednostek `.art`, liczba `sorry` poza komentarzami `--`).
+    Artykul to najnizsza jednostka redakcyjna porownywana z sekcja USC/CFR (spec 002)."""
+    art, sorry = 0, 0
+    for l in tekst.splitlines():
+        if l.startswith("  units :="):
+            art = l.count(", .art" + "⟩")
+        kod = l.split("--", 1)[0]
+        sorry += len(SORRY_RE.findall(kod))
+    return art, sorry
+
+
+def zlicz_katalog(katalog_acts):
+    """Liczby po stronie PL bez buildu: artykuly, sorry (pliki aktow) i pliki .lean calego PlLaw
+    (rodzic katalogu aktow, rekurencyjnie). Brak katalogu -> pola None."""
+    if katalog_acts is None:
+        return {"artykuly": None, "sorry": None, "pliki_lean": None}
+    art = sorry = 0
+    for p in sorted(pathlib.Path(katalog_acts).glob("DU_*.lean")):
+        a, s = licz_artykuly_i_sorry(p.read_text(encoding="utf-8"))
+        art += a
+        sorry += s
+    return {"artykuly": art, "sorry": sorry,
+            "pliki_lean": sum(1 for _ in pathlib.Path(katalog_acts).parent.rglob("*.lean"))}
+
+
+def porownanie(pl, lean):
+    """4 osobne pary PL vs lean-us-law, bez sumy i bez wspolnego wyniku (spec 002).
+    Pole lean None (brak benchmarku) albo brak liczby -> None po tej stronie."""
+    lean = lean if isinstance(lean, dict) else {}
+    return [
+        {"miara": "jednostka_redakcyjna", "opis": "artykuly PL vs sekcje USC+CFR",
+         "pl": pl.get("artykuly"), "lean_us_law": lean.get("jednostki")},
+        {"miara": "twierdzenia", "opis": "twierdzenia", "pl": pl.get("twierdzenia"),
+         "lean_us_law": lean.get("twierdzenia")},
+        {"miara": "sorry", "opis": "sorry", "pl": pl.get("sorry"), "lean_us_law": lean.get("sorry")},
+        {"miara": "pliki_lean", "opis": "pliki .lean", "pl": pl.get("pliki_lean"),
+         "lean_us_law": lean.get("pliki_lean")},
+    ]
+
+
 def stan(faults, martwe):
     if faults > 0:
         return "usterki"
@@ -116,19 +160,22 @@ def zbuduj(wezly_lean, graf, usterki):
     return wezly, krawedzie
 
 
-def licznik(wezly, katalog, benchmark):
+def licznik(wezly, katalog, benchmark, dodatkowe=None):
     czyste = sum(1 for w in wezly if w["stan"] == "czysty")
     czasy = wczytaj(katalog, "build_times.json", {})
     meta = wczytaj(katalog, "meta.json", {})
     diag = wczytaj(katalog, "diagnostics.json", {})
     data = str(meta.get("data") or diag.get("data_uruchomienia") or "")[:10] or None
     n = len(wezly)
-    return {"pl": {"akty": n, "jednostki": sum(w["jednostki"] for w in wezly),
+    dod = dodatkowe or {}
+    pl = {"akty": n, "jednostki": sum(w["jednostki"] for w in wezly),
                    "odeslania": sum(w["odeslania"] for w in wezly),
                    "twierdzenia": sum(w["twierdzenia"] for w in wezly),
                    "akty_czyste": czyste, "proc_czystych": round(100 * czyste / n, 1) if n else 0.0,
-                   "czas_buildu_s": round(sum(czasy.values()), 1), "data": data},
-            "lean_us_law": benchmark}
+                   "czas_buildu_s": round(sum(czasy.values()), 1), "data": data,
+                   "artykuly": dod.get("artykuly"), "sorry": dod.get("sorry"),
+                   "pliki_lean": dod.get("pliki_lean")}
+    return {"pl": pl, "lean_us_law": benchmark, "porownanie": porownanie(pl, benchmark)}
 
 
 def zapisz(sciezka, obj):
@@ -156,7 +203,7 @@ def main():
     out = kat / "prawo"
     out.mkdir(parents=True, exist_ok=True)
     zapisz(out / "graf.json", {"wezly": wezly, "krawedzie": krawedzie})
-    zapisz(out / "licznik.json", licznik(wezly, kat, bench))
+    zapisz(out / "licznik.json", licznik(wezly, kat, bench, zlicz_katalog(lean)))
     print(f"prawo: {len(wezly)} wezlow, {len(krawedzie)} krawedzi -> {out}")
 
 

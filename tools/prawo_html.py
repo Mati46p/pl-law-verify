@@ -201,17 +201,21 @@ def licznik_html(lic):
         karta(_wart(pl.get("czas_buildu_s")), "czas buildu (s)"),
     ]
 
-    def lean_cell(k):
+    def lean_cell(v):
         if lean is None:
             return '<span class="brak">brak danych</span>'
-        return e(_wart(lean.get(k)))
+        return e(_wart(v))
 
-    wiersze = [
-        ["jednostki", e(_wart(pl.get("jednostki"))), lean_cell("jednostki")],
-        ["twierdzenia", e(_wart(pl.get("twierdzenia"))), lean_cell("twierdzenia")],
-        ["sorry", "0", lean_cell("sorry")],
-    ]
-    tab = tabela("t-licznik", ["Wskaźnik", "PL", "lean-us-law"], wiersze, filtr=False)
+    pary = lic.get("porownanie") if isinstance(lic.get("porownanie"), list) else None
+    if pary is None:  # starszy licznik.json bez pol 4 par: tylko to, co jest
+        pary = [{"opis": "jednostki (stary format)", "pl": pl.get("jednostki"),
+                 "lean_us_law": lean.get("jednostki") if lean else None},
+                {"opis": "twierdzenia", "pl": pl.get("twierdzenia"),
+                 "lean_us_law": lean.get("twierdzenia") if lean else None},
+                {"opis": "sorry", "pl": pl.get("sorry"), "lean_us_law": lean.get("sorry") if lean else None}]
+    wiersze = [[e(str(p.get("opis", p.get("miara", "")))), e(_wart(p.get("pl"))), lean_cell(p.get("lean_us_law"))]
+               for p in pary if isinstance(p, dict)]
+    tab = tabela("t-licznik", ["Miara (osobna para, bez sumy)", "PL", "lean-us-law"], wiersze, filtr=False)
 
     if lean is None:
         opis = brak("lean_us_law")
