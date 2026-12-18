@@ -180,9 +180,12 @@ def sciezka_tj(t: str) -> Path | None:
     return f if f.is_file() and f.stat().st_size > 0 else None
 
 
+POBIERAJ_BAZE = False  # --pobieraj-baze; domyslnie bez sieci, bo pelny pomiar obejmuje tysiace aktow bez bazy
+
+
 def sciezka_baza(t: str) -> Path | None:
-    """Tekst bazowy aktu: lokalnie, a gdy brak/pusty - pobranie z ELI (jak dla nowel). Tylko dla tekstu pierwotnego."""
-    return sciezka_tj(t) or pobierz_akt(t)
+    """Tekst bazowy aktu: lokalnie, a gdy brak/pusty i --pobieraj-baze - pobranie z ELI (jak dla nowel)."""
+    return sciezka_tj(t) or (pobierz_akt(t) if POBIERAJ_BAZE else None)
 
 
 def para(akt: str, cel, ta: str, tb: str, nowele: list[str], zr: dict) -> dict:
@@ -213,7 +216,10 @@ def main() -> None:
     ap.add_argument("--akty", default="")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--wyjscie", default=str(TOOLS.parent / "results" / "weryfikacja_nakladki.json"))
+    ap.add_argument("--pobieraj-baze", action="store_true", help="brakujacy tekst pierwotny pobierz z ELI")
     a = ap.parse_args()
+    global POBIERAJ_BAZE
+    POBIERAJ_BAZE = a.pobieraj_baze
     listy = nowele_po_tj.wczytaj_listy()
     ogl = {e: v["data"] for e, v in listy.items() if v.get("data")}
     akty = a.akty.split(",") if a.akty else sorted(

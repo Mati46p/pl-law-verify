@@ -30,6 +30,7 @@ def test_pusty_plik_pobrany_tekst_uzyty(tmp_path, monkeypatch):
         return pobrany
 
     monkeypatch.setattr(W, "pobierz_akt", fake)
+    monkeypatch.setattr(W, "POBIERAJ_BAZE", True)
     brak = []
     zr = W.zrodla(AKT, {"references": {}}, {}, brak)
     assert wywolania == [AKT]
@@ -40,6 +41,7 @@ def test_pusty_plik_pobrany_tekst_uzyty(tmp_path, monkeypatch):
 def test_pusty_plik_brak_pobrania_powod_brak_tekstu_bazy(tmp_path, monkeypatch):
     dane = _przygotuj(tmp_path, monkeypatch)
     monkeypatch.setattr(W, "pobierz_akt", lambda eli: None)
+    monkeypatch.setattr(W, "POBIERAJ_BAZE", True)
     brak = []
     zr = W.zrodla(AKT, {"references": {}}, {}, brak)
     assert AKT not in zr
