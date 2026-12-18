@@ -28,6 +28,7 @@ import nakladka as N  # noqa: E402
 import nowele_po_tj  # noqa: E402
 import polecenia as P  # noqa: E402
 from jednostki import Tekst  # noqa: E402
+from pobierz import pobierz as pobierz_akt  # noqa: E402
 from pobierz import sciezka  # noqa: E402
 
 DANE = Path(os.environ.get("LEAN_PL_LAW_DATA") or r"C:\Users\mati0\pl-law-verify\data")
@@ -124,16 +125,20 @@ def porownaj(wynik: Tekst, oczek: Tekst, limit_roznic: int = 40) -> dict:
             "klasy": dict(klasy), "typografia_wzorce": dict(typo), "poziomy_bledow": dict(poz), "roznice": roznice}
 
 
-def zrodla(akt: str, meta: dict, idx: dict) -> dict[str, Path]:
-    """ELI -> plik HTML dostepny lokalnie: tekst pierwotny aktu, t.j. z data/html, a najnowszy t.j. z data/html_tj/<akt>."""
+def zrodla(akt: str, meta: dict, idx: dict, brak: list | None = None) -> dict[str, Path]:
+    """ELI -> plik HTML dostepny lokalnie: tekst pierwotny aktu, t.j. z data/html, a najnowszy t.j. z data/html_tj/<akt>.
+    Brak tekstu pierwotnego (takze po probie pobrania) dopisuje akt do `brak` (powod brak_tekstu_bazy)."""
     wyn = {}
-    f = DANE / "html" / "{}_{}.html".format(*akt.split("/")[1:])
-    if f.is_file() and f.stat().st_size > 0:
+    f = sciezka_tj(akt)
+    if f:
         wyn[akt] = f
+    elif brak is not None:
+        brak.append(akt)
     tj = [t for t in aktualnosc.wpisy(meta.get("references"), aktualnosc.PREFIKS_TJ)]
     for t in tj:
-        if sciezka_tj(t):
-            wyn[t] = sciezka_tj(t)
+        p = sciezka_tj(t)
+        if p:
+            wyn[t] = p
     najn = (idx.get(akt) or {}).get("tj") or (max(tj, key=aktualnosc.pozycja) if tj else None)
     h = DANE / "html_tj" / "{}_{}.html".format(*akt.split("/")[1:])
     if najn and h.is_file() and h.stat().st_size > 0 and najn not in wyn:
@@ -152,10 +157,10 @@ def zrodla_historia(akt: str) -> dict[str, Path]:
     return wyn
 
 
-def pary_aktu(akt: str, meta: dict, ogl: dict, idx: dict) -> list[tuple[str, str, list[str]]]:
+def pary_aktu(akt: str, meta: dict, ogl: dict, idx: dict, zr: dict | None = None) -> list[tuple[str, str, list[str]]]:
     """Kolejne pary (baza, t.j. oczekiwany, nowele miedzy nimi). Baza = tekst pierwotny albo wczesniejszy t.j.;
     lokalnie jest zwykle tylko tekst pierwotny + najnowszy t.j. (html_tj), wiec to jest para podstawowa."""
-    zr = zrodla(akt, meta, idx)
+    zr = zrodla(akt, meta, idx) if zr is None else zr
     lancuch = sorted(zr, key=aktualnosc.pozycja)
     wej = aktualnosc.wejscia_zmian(meta)
     wyn = []
@@ -169,9 +174,12 @@ def pary_aktu(akt: str, meta: dict, ogl: dict, idx: dict) -> list[tuple[str, str
 
 
 def sciezka_tj(t: str) -> Path | None:
+    """Plik HTML aktu/t.j. z data/html; pusty albo brak -> pobierz (ta sama funkcja co dla nowel). None, gdy i to sie nie udalo."""
     _, r, p = t.split("/")
     f = DANE / "html" / f"{r}_{p}.html"
-    return f if f.is_file() and f.stat().st_size > 0 else None
+    if f.is_file() and f.stat().st_size > 0:
+        return f
+    return pobierz_akt(t)
 
 
 def para(akt: str, cel, ta: str, tb: str, nowele: list[str], zr: dict) -> dict:
@@ -215,8 +223,12 @@ def main() -> None:
         if not fm.is_file():
             continue
         meta = json.loads(fm.read_text(encoding="utf-8"))
-        zr = zrodla(akt, meta, idx)
-        pary = pary_aktu(akt, meta, ogl, idx)
+        brak = []
+        zr = zrodla(akt, meta, idx, brak)
+        if brak:
+            pominiete.append({"akt": akt, "pominieta": "brak_tekstu_bazy"})
+            continue
+        pary = pary_aktu(akt, meta, ogl, idx, zr)
         if not pary:
             continue
         cel = P.cel_z_tytulu((listy.get(akt) or {}).get("title") or meta.get("title") or "")
