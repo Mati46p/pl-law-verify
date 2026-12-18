@@ -153,15 +153,22 @@ class Tekst:
         self.przebuduj()
 
     def _cytat_sie_zamyka(self, i: int, gleb: int) -> bool:
-        """Czy cudzyslow otwarty przed wierszem i zamyka sie gdzies dalej (cytat wieloartykulowy w nowelizacji)."""
-        for x in self.linie[i:]:
-            gleb = max(0, gleb + x.count("„") - x.count("”"))
-            if gleb == 0:
-                return True
-        return False
+        """Czy cudzyslow otwarty przed wierszem i zamyka sie gdzies dalej (cytat wieloartykulowy w nowelizacji).
+        Bilans wierszy liczony raz na przebieg (suma prefiksowa + minimum sufiksowe), bez przeszukiwania od i za kazdym razem.
+        Przeciecie zera konczy sprawdzanie, wiec obcinanie do 0 nie wplywa na wynik: wystarczy min(P[j+1]) <= P[i] - gleb."""
+        pref, sufmin = self._bilans
+        return sufmin[i] <= pref[i] - gleb
 
     def przebuduj(self) -> None:
         L = self.linie
+        pref = [0]
+        for x in L:
+            pref.append(pref[-1] + x.count("„") - x.count("”"))
+        sufmin = [0] * (len(L) + 1)
+        sufmin[len(L)] = float("inf")
+        for j in range(len(L) - 1, -1, -1):
+            sufmin[j] = min(sufmin[j + 1], pref[j + 1])
+        self._bilans = (pref, sufmin)
         art = ust = pkt = lit = None
         tir = 0
         gleb = 0

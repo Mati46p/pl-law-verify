@@ -43,13 +43,16 @@ class _P(HTMLParser):
         self.st[-1].ch.append(d)
 
 
-def plaski(e) -> str:
+def plaski(e, przed: str = "") -> str:
     if isinstance(e, str):
         return e
     if e.tag in ("script", "style"):
         return ""
-    t = "".join(plaski(c) for c in e.ch)
-    if e.tag == "sup" and re.fullmatch(r"\s*\d{1,2}[a-z]{0,2}\s*", t):
+    t = ""
+    for c in e.ch:
+        t += plaski(c, przed + t)
+    if (e.tag == "sup" and re.fullmatch(r"\s*\d{1,2}[a-z]{0,2}\s*", t)
+            and re.search(r"\d[a-z]{0,2}$", przed) and not re.search(r"(?<![A-Za-z])[kcdm]?m$", przed)):
         return "^" + t.strip()  # indeks gorny (art. 449^1), konwencja jak w tekst_do_html
     return t
 

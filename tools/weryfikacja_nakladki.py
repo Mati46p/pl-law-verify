@@ -129,7 +129,7 @@ def zrodla(akt: str, meta: dict, idx: dict, brak: list | None = None) -> dict[st
     """ELI -> plik HTML dostepny lokalnie: tekst pierwotny aktu, t.j. z data/html, a najnowszy t.j. z data/html_tj/<akt>.
     Brak tekstu pierwotnego (takze po probie pobrania) dopisuje akt do `brak` (powod brak_tekstu_bazy)."""
     wyn = {}
-    f = sciezka_tj(akt)
+    f = sciezka_baza(akt)
     if f:
         wyn[akt] = f
     elif brak is not None:
@@ -174,12 +174,15 @@ def pary_aktu(akt: str, meta: dict, ogl: dict, idx: dict, zr: dict | None = None
 
 
 def sciezka_tj(t: str) -> Path | None:
-    """Plik HTML aktu/t.j. z data/html; pusty albo brak -> pobierz (ta sama funkcja co dla nowel). None, gdy i to sie nie udalo."""
+    """Plik HTML t.j. z data/html, tylko lokalnie (brak/pusty = None, bez sieci)."""
     _, r, p = t.split("/")
     f = DANE / "html" / f"{r}_{p}.html"
-    if f.is_file() and f.stat().st_size > 0:
-        return f
-    return pobierz_akt(t)
+    return f if f.is_file() and f.stat().st_size > 0 else None
+
+
+def sciezka_baza(t: str) -> Path | None:
+    """Tekst bazowy aktu: lokalnie, a gdy brak/pusty - pobranie z ELI (jak dla nowel). Tylko dla tekstu pierwotnego."""
+    return sciezka_tj(t) or pobierz_akt(t)
 
 
 def para(akt: str, cel, ta: str, tb: str, nowele: list[str], zr: dict) -> dict:
@@ -216,7 +219,7 @@ def main() -> None:
     akty = a.akty.split(",") if a.akty else sorted(
         (f"DU/{r.name}/{f.stem}" for r in (DANE / "acts").iterdir() for f in r.glob("*.json")), key=aktualnosc.pozycja)
     idx = json.loads((DANE / "tj_index.json").read_text(encoding="utf-8")) if (DANE / "tj_index.json").is_file() else {}
-    wyniki, pominiete = [], []
+    wyniki, pominiete, bez_bazy = [], [], []
     for akt in akty:
         _, r, p = akt.split("/")
         fm = DANE / "acts" / r / f"{p}.json"
@@ -226,8 +229,7 @@ def main() -> None:
         brak = []
         zr = zrodla(akt, meta, idx, brak)
         if brak:
-            pominiete.append({"akt": akt, "pominieta": "brak_tekstu_bazy"})
-            continue
+            bez_bazy.append(akt)  # informacyjnie; pary z lancucha t.j. nadal budowane
         pary = pary_aktu(akt, meta, ogl, idx, zr)
         if not pary:
             continue
@@ -244,7 +246,7 @@ def main() -> None:
                 liczone.append(x)
         if liczone:
             zg = [x["zgodnosc"] for x in liczone if x["zgodnosc"] is not None]
-            wyniki.append({"akt": akt, "zgodnosc": round(statistics.mean(zg), 4) if zg else None, "pary": liczone})
+            wyniki.append({"akt": akt, "zgodnosc": round(statistics.mean(zg), 4) if zg else None, "pary": liczone, **({"brak_tekstu_bazy": True} if brak else {})})
         if a.limit and len(wyniki) >= a.limit:
             break
     wyniki = [w for w in wyniki if w["zgodnosc"] is not None]
@@ -269,7 +271,7 @@ def main() -> None:
     out = Path(a.wyjscie)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({"podsumowanie": pod, "klasy_bledow": dict(klasy.most_common()), "top10_klas": top,
-                               "akty": wyniki, "pominiete": pominiete}, ensure_ascii=False, indent=1) + "\n",
+                               "akty": wyniki, "pominiete": pominiete, "brak_tekstu_bazy": bez_bazy}, ensure_ascii=False, indent=1) + "\n",
                    encoding="utf-8", newline="\n")
     print(json.dumps({**pod, "top10": top}, ensure_ascii=False, indent=1))
 

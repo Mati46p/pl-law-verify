@@ -27,3 +27,15 @@ def test_cytat_wieloartykulowy_zostaje_cytatem():
     T = Tekst(t)
     assert T.znajdz((("art", "6"),)) is None
     assert T.znajdz((("art", "2"),)) is not None
+
+
+def test_indeks_gorny_tylko_po_numerze_nie_po_slowie_ani_jednostce():
+    def tekst(wnetrze):
+        h = ('<div class="unit unit_arti" id="book_T-arti_1" data-id="arti_1"><h3>Art. 1.</h3><div class="unit-inner">'
+             '<div data-template="xText" class="pro-text">' + wnetrze + '</div></div></div>')
+        return eli.parsuj(h)[0]["tekst"]
+    assert "art. 449^1" in tekst("art. 449<sup>1</sup>")
+    assert "^" not in tekst("slowo<sup>1</sup> dalej")
+    assert "^" not in tekst("powierzchnia 5 m<sup>2</sup>")
+    assert "^" not in tekst("10 km<sup>2</sup>")
+    assert "^" not in tekst("10km<sup>2</sup> i 3m<sup>3</sup>")

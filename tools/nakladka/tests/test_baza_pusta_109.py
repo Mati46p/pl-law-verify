@@ -54,4 +54,13 @@ def test_pusty_plik_brak_pobrania_powod_brak_tekstu_bazy(tmp_path, monkeypatch):
     monkeypatch.setattr(sys, "argv", ["weryfikacja", "--akty", AKT, "--wyjscie", str(wyjscie)])
     W.main()
     wynik = json.loads(wyjscie.read_text(encoding="utf-8"))
-    assert {"akt": AKT, "pominieta": "brak_tekstu_bazy"} in wynik["pominiete"]
+    assert AKT in wynik["brak_tekstu_bazy"]  # informacyjnie, akt nie jest pomijany w calosci
+    assert {"akt": AKT, "pominieta": "brak_tekstu_bazy"} not in wynik["pominiete"]
+
+
+def test_tj_z_references_bez_sieci(tmp_path, monkeypatch):
+    _przygotuj(tmp_path, monkeypatch)
+    wywolania = []
+    monkeypatch.setattr(W, "pobierz_akt", lambda eli: wywolania.append(eli))
+    assert W.sciezka_tj("DU/2010/5") is None
+    assert wywolania == []
