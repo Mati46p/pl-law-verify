@@ -81,30 +81,60 @@ def czytaj_lean_tekst(tekst):
 SORRY_RE = re.compile(r"\bsorry\b")
 
 
+def kod_bez_komentarzy(tekst):
+    """Tresc Lean bez komentarzy `--`, blokowych `/- -/` (zagniezdzonych) i literalow stringow `"..."`
+    (w miejsce wycietych znakow zostaje spacja, nowe linie zostaja)."""
+    out, i, n, glebokosc = [], 0, len(tekst), 0
+    while i < n:
+        c, d = tekst[i], tekst[i + 1:i + 2]
+        if glebokosc:
+            if c == "/" and d == "-":
+                glebokosc, i = glebokosc + 1, i + 2
+            elif c == "-" and d == "/":
+                glebokosc, i = glebokosc - 1, i + 2
+            else:
+                out.append(c if c == "\n" else " ")
+                i += 1
+        elif c == "/" and d == "-":
+            glebokosc, i = 1, i + 2
+        elif c == "-" and d == "-":
+            while i < n and tekst[i] != "\n":
+                i += 1
+        elif c == '"':
+            i += 1
+            while i < n and tekst[i] != '"':
+                i += 2 if tekst[i] == "\\" else 1
+            i += 1
+            out.append(" ")
+        else:
+            out.append(c)
+            i += 1
+    return "".join(out)
+
+
 def licz_artykuly_i_sorry(tekst):
-    """Z tresci pliku aktu: (liczba jednostek `.art`, liczba `sorry` poza komentarzami `--`).
+    """Z tresci pliku: (liczba jednostek `.art` z linii `units`, liczba `sorry` w kodzie).
     Artykul to najnizsza jednostka redakcyjna porownywana z sekcja USC/CFR (spec 002)."""
-    art, sorry = 0, 0
+    art = 0
     for l in tekst.splitlines():
         if l.startswith("  units :="):
             art = l.count(", .art" + "⟩")
-        kod = l.split("--", 1)[0]
-        sorry += len(SORRY_RE.findall(kod))
-    return art, sorry
+    return art, len(SORRY_RE.findall(kod_bez_komentarzy(tekst)))
 
 
 def zlicz_katalog(katalog_acts):
-    """Liczby po stronie PL bez buildu: artykuly, sorry (pliki aktow) i pliki .lean calego PlLaw
-    (rodzic katalogu aktow, rekurencyjnie). Brak katalogu -> pola None."""
+    """Liczby po stronie PL bez buildu: artykuly (pliki aktow), sorry i pliki .lean w calym PlLaw
+    (rodzic katalogu aktow, rekurencyjnie; ten sam zakres co lean-us-law, ktore liczy cale repo).
+    Brak katalogu -> pola None."""
     if katalog_acts is None:
         return {"artykuly": None, "sorry": None, "pliki_lean": None}
     art = sorry = 0
     for p in sorted(pathlib.Path(katalog_acts).glob("DU_*.lean")):
-        a, s = licz_artykuly_i_sorry(p.read_text(encoding="utf-8"))
-        art += a
-        sorry += s
-    return {"artykuly": art, "sorry": sorry,
-            "pliki_lean": sum(1 for _ in pathlib.Path(katalog_acts).parent.rglob("*.lean"))}
+        art += licz_artykuly_i_sorry(p.read_text(encoding="utf-8"))[0]
+    pliki = sorted(pathlib.Path(katalog_acts).parent.rglob("*.lean"))
+    for p in pliki:
+        sorry += licz_artykuly_i_sorry(p.read_text(encoding="utf-8"))[1]
+    return {"artykuly": art, "sorry": sorry, "pliki_lean": len(pliki)}
 
 
 def porownanie(pl, lean):

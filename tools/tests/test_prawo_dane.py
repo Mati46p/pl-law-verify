@@ -105,6 +105,26 @@ class TestPrawoDane(unittest.TestCase):
             self.assertIsNone(x["lean_us_law"])
             self.assertIsNone(x["pl"])
 
+    def test_sorry_komentarze_blokowe_i_stringi(self):
+        f = prawo_dane.licz_artykuly_i_sorry
+        self.assertEqual(f("/- sorry -/ x"), (0, 0))
+        self.assertEqual(f("/- a /- sorry -/ sorry -/ x := 1"), (0, 0))  # zagniezdzony
+        self.assertEqual(f("/- a -/ sorry"), (0, 1))
+        self.assertEqual(f('s := "sorry" ; y := sorry'), (0, 1))
+        self.assertEqual(f('s := "a -- b" ; y := sorry'), (0, 1))  # -- w stringu nie tnie linii
+        self.assertEqual(f('s := "a \\" -- b" ; y := sorry'), (0, 1))
+        self.assertEqual(f("x := 1 -- sorry"), (0, 0))
+        self.assertEqual(f("sorry_not sorryx"), (0, 0))
+
+    def test_sorry_w_calym_plaw(self):
+        with tempfile.TemporaryDirectory() as t:
+            acts = pathlib.Path(t) / "PlLaw" / "Acts"
+            acts.mkdir(parents=True)
+            (acts / "DU_2000_1.lean").write_text(LEAN.format(t="A"), encoding="utf-8")
+            (pathlib.Path(t) / "PlLaw" / "Norms.lean").write_text("theorem a : x := by sorry\n", encoding="utf-8")
+            (pathlib.Path(t) / "PlLaw" / "Ext.lean").write_text("/- sorry -/\n", encoding="utf-8")
+            self.assertEqual(prawo_dane.zlicz_katalog(acts), {"artykuly": 3, "sorry": 1, "pliki_lean": 3})
+
 
 if __name__ == "__main__":
     unittest.main()
