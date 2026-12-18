@@ -17,6 +17,7 @@ import html
 import re
 
 ART_RE = re.compile(r"^(?:#+\s*|\*\*)?Art\.[\s ]*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.(?:\*\*)?\s*(.*)$")
+NAGLOWEK_ART_RE = re.compile(r"^#+\s*Art\.[\s ]*\d")
 USTEP_RE = re.compile(r"^(§\s*)?(\d+[a-z]{0,3}(?:\^\d+[a-z]{0,2})?)\s*\\?\.\s+(\S.*)$")  # "§ 2." (kodeksy) = ustep, jak w parse_act
 PKT_RE = re.compile(r"^(\d+[a-z]{0,3}(?:\^\d+[a-z]{0,2})?)\s*\\?\)\s*(.*)$")
 LIT_RE = re.compile(r"^([a-z])\s*\\?\)\s*(.*)$")
@@ -99,6 +100,8 @@ def konwertuj(tekst: str, ocr: bool = False) -> str:
             ma = ART_RE.match(w)
             if gleb > 0 and ma and ma[1] == str(ost_art + 1) and w[0] not in "„\"“":
                 gleb = 0
+        if NAGLOWEK_ART_RE.match(w):
+            gleb = 0  # naglowek markdown "### Art. N." to struktura lawcodex, nigdy tresc cytatu; niedomkniety cudzyslow nie moze go polknac
         if w.startswith(">"):
             dopisz(f'<div class="pro-cite-text">{html.escape(w.lstrip("> ").strip())}</div>')
             continue
