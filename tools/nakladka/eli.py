@@ -50,7 +50,10 @@ def plaski(e, przed: str = "") -> str:
         return ""
     t = ""
     for c in e.ch:
-        t += plaski(c, przed + t)
+        x = plaski(c, przed + t)
+        if x and t and re.search(r"\^\d+[a-z]{0,2}$", t) and x[0].isalpha() and not re.match(r"[a-z]{1,2}", x):
+            t += " "  # '23^1dodaje' -> '23^1 dodaje': indeks gorny skleja sie z nastepnym wyrazem
+        t += x
     if (e.tag == "sup" and re.fullmatch(r"\s*\d{1,2}[a-z]{0,2}\s*", t)
             and re.search(r"\d[a-z]{0,2}$", przed) and not re.search(r"(?<![A-Za-z])[kcdm]?m$", przed)):
         return "^" + t.strip()  # indeks gorny (art. 449^1), konwencja jak w tekst_do_html

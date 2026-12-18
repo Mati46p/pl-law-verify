@@ -172,6 +172,7 @@ class Tekst:
         art = ust = pkt = lit = None
         tir = 0
         gleb = 0
+        od_poczatku = False  # cudzyslow otwarty na poczatku wiersza (cytat nowelizacji) vs w srodku zdania (zbedny w tekscie)
         widziane = set()
         jedn: list[Jednostka] = []
         self.styl = {}
@@ -181,10 +182,13 @@ class Tekst:
                 continue
             if s.startswith(">"):
                 continue
-            if gleb > 0 and s[0] not in "„\"“" and ART_RE.match(s) and not self._cytat_sie_zamyka(i, gleb):
+            if gleb > 0 and s[0] not in "„\"“" and ART_RE.match(s)                     and not (od_poczatku and self._cytat_sie_zamyka(i, gleb)):
                 gleb = 0  # zbedny „ w tekscie bazowym (np. KC art. 619) nie przecieka na reszte kodeksu
             w_cyt = gleb > 0 or s[0] in "„\"“"
+            przed = gleb
             gleb = max(0, gleb + s.count("„") - s.count("”"))
+            if przed == 0 and gleb > 0:
+                od_poczatku = s[0] in "„\"“"
             if w_cyt:
                 continue
             k = klasyfikuj(w)

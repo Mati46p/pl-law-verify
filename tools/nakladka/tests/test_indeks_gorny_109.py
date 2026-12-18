@@ -39,3 +39,12 @@ def test_indeks_gorny_tylko_po_numerze_nie_po_slowie_ani_jednostce():
     assert "^" not in tekst("powierzchnia 5 m<sup>2</sup>")
     assert "^" not in tekst("10 km<sup>2</sup>")
     assert "^" not in tekst("10km<sup>2</sup> i 3m<sup>3</sup>")
+
+
+def test_blakany_zamykajacy_cudzyslow_daleko_nie_blokuje_resetu():
+    # zbedny „ w srodku zdania + zbedny ” w innym miejscu (blad zrodla) nie moga ukryc reszty aktu
+    t = ("Art. 1. Tekst z „otwarciem bez zamkniecia.\nArt. 2. Drugi.\n1. Ustep.\n"
+         "Art. 3. Trzeci.\n1. Ustep z zamknieciem.”\n")
+    T = Tekst(t)
+    assert T.znajdz((("art", "2"), ("ust", "1"))) is not None
+
