@@ -261,6 +261,8 @@ class Parser(HTMLParser):
         self.glosy: dict[str, str] = {}     # id przypisu ("gloss-0:1:") -> tekst
         self.w_h2 = False
         self.h2_tekst = ""
+        self.zal_start: int | None = None   # indeks pierwszej jednostki kolejnego nienumerowanego zalacznika obwieszczenia
+        self.tekst_aktu_zajety = False      # obwieszczenie: pierwszy nienumerowany "Załącznik" to tekst aktu, kolejne to prawdziwe zalaczniki
         self.obwieszczenie = False          # pierwsza czesc to obwieszczenie o t.j.: "Załącznik" bez numeru = tekst aktu
 
     def biezaca(self) -> dict | None:
@@ -344,6 +346,25 @@ class Parser(HTMLParser):
         self.wystapienia[jid] = k
         return jid if k == 1 else f"{jid}~{k}"
 
+    def _przemianuj_zalacznik(self, od: int) -> None:
+        """Nienumerowany zalacznik obwieszczenia (po tekscie aktu) z id kolidujacymi z wczesniejsza trescia albo w sobie
+        ("~k") dostaje prefiks zal_ (lokalna numeracja ISAP, #74). Bez kolizji id zostaja bez zmian."""
+        czesc = self.jednostki[od:]
+        wczesniej = {j["_surowe"] for j in self.jednostki[:od]}
+        if not any(j["_surowe"] in wczesniej or "~" in j["id"] for j in czesc):
+            return
+        pref = self._prefiks_zal(str(self.nr_czesci - 1))
+        stare: dict[str, str] = {}
+        licznik: dict[str, int] = {}
+        for j in czesc:
+            surowe = pref + j["_surowe"]
+            licznik[surowe] = licznik.get(surowe, 0) + 1
+            nowe = surowe if licznik[surowe] == 1 else f"{surowe}~{licznik[surowe]}"
+            stare[j["id"]] = nowe
+            j["_surowe"], j["id"] = surowe, nowe
+        for l in self.linki:
+            l["z"] = stare.get(l["z"], l["z"])
+
     def _prefiks_zal(self, domyslny: str) -> str:
         n = domyslny
         if n in self.uzyte_zal:  # dwa zalaczniki o tym samym numerze: numer czesci rozstrzyga
@@ -367,8 +388,13 @@ class Parser(HTMLParser):
                     self.prefiks = self._prefiks_zal(m[1].lower())
                 elif self.obwieszczenie and re.match(r"\s*Załącznik\b(?!\s+nr)",self.h2_tekst, re.I):
                     self.prefiks = ""  # obwieszczenie: nienumerowany "Załącznik" to sam tekst jednolity aktu
+                    if self.tekst_aktu_zajety:
+                        # kolejny nienumerowany "Załącznik" to prawdziwy zalacznik; prefiks dostanie dopiero przy kolizji id
+                        # z wczesniejsza trescia (2001/761, 2005/202, 2019/1214), reszta aktow zachowuje dotychczasowe id
+                        self.zal_start = len(self.jednostki)
+                    self.tekst_aktu_zajety = True
                 else:
-                    self._prefiks_zal(self.prefiks[4:-1])
+                    self.prefiks = self._prefiks_zal(self.prefiks[4:-1])
         if tag == "sup":
             self.w_sup = False
         if tag != "div" or not self.stos:
@@ -380,6 +406,9 @@ class Parser(HTMLParser):
         j = self.stos.pop()
         if isinstance(j, dict) and j.get("_czesc"):
             self.czesci -= 1
+            if self.zal_start is not None:
+                self._przemianuj_zalacznik(self.zal_start)
+                self.zal_start = None
             self.prefiks = ""
         if isinstance(j, dict) and j.get("_cytat"):
             self.cytat -= 1
@@ -427,7 +456,7 @@ def _cytat(tekst: str, poz: int = 0) -> str:
     return tekst[max(0, poz - 80):poz + 80]
 
 
-BRZMIENIE_DO_ZMIANY_RE = re.compile(r"(?:W tym brzmieniu )?obowiązuje do wejścia w życie", re.I)
+BRZMIENIE_DO_ZMIANY_RE = re.compile(r"(?:W tym brzmieniu )?obowiązuje do (?:wejścia w życie|dnia, o którym mowa)", re.I)
 
 
 def _brzmienie_do_zmiany(p: Parser, j: dict) -> bool:
@@ -442,6 +471,20 @@ def _brzmienie_do_zmiany(p: Parser, j: dict) -> bool:
     return False
 
 
+WERSJA_RE = re.compile(r"obowiązuje do|Ze zmianą wprowadzoną|W brzmieniu ustalonym|Wejdzie w życie", re.I)
+
+
+def _kotwica_wersji(p: Parser, j: dict) -> dict | None:
+    """#105: najblizsza jednostka (j albo przodek) z przypisem opisujacym brzmienie ("obowiazuje do", "Ze zmiana
+    wprowadzona", "W brzmieniu ustalonym", "Wejdzie w zycie"). T.j. z kilkoma zmianami powtarza id wiecej niz dwa razy
+    (1997/602, 2005/202): kazde kolejne brzmienie ma wlasna kotwice, wiec dubel pod ta sama kotwica to prawdziwy dubel."""
+    while j is not None:
+        if any(WERSJA_RE.search(p.glosy.get(g, "")) for g in j.get("_gloss", ())):
+            return j
+        j = j.get("_nadrzedna")
+    return None
+
+
 def usterki_zrodla(p: Parser, jednostki: list[dict]) -> list[dict]:
     """Problemy tekstu zrodlowego (nie bledy parsera): zwracane, nie rzucane."""
     u = []
@@ -451,6 +494,7 @@ def usterki_zrodla(p: Parser, jednostki: list[dict]) -> list[dict]:
         u.append({"rodzaj": "jednostka_bez_id", "id_html": "", "cytat": f"unit_{rodzaj}"})
     widziane: set[str] = set()
     stare: set[str] = set()  # surowe id jednostek brzmienia "do wejscia w zmiany" (a tym samym ich potomkow)
+    kotwice: set[tuple] = set()  # (id, kotwica brzmienia) juz widziane: druga kopia pod ta sama kotwica to dubel
     wyciszone: set[str] = set()  # id, ktorego JEDEN dubel (brzmienie przyszle) juz wyciszono; trzecia kopia to usterka
     for j in p.jednostki:
         surowe = j["_surowe"]
@@ -459,7 +503,12 @@ def usterki_zrodla(p: Parser, jednostki: list[dict]) -> list[dict]:
         # dubel w zalaczniku to lokalna numeracja ISAP (#74), nie usterka; dubel w tresci aktu zostaje usterka zrodla.
         # Dubel brzmienia przyszlego (#105) to druga wersja tej samej jednostki, nie wada numeracji: patrz _brzmienie_do_zmiany.
         # Potomek przodka z przypisem tez jest "stary", wiec jego dubel w kopii przyszlej tez jest wyciszany (raz na id).
-        if surowe in widziane and surowe in stare and surowe not in wyciszone and not surowe.startswith("zal_"):
+        kotwica = _kotwica_wersji(p, j)
+        nowa_wersja = kotwica is not None and (surowe, id(kotwica)) not in kotwice
+        if kotwica is not None:
+            kotwice.add((surowe, id(kotwica)))
+        if surowe in widziane and surowe in stare and not surowe.startswith("zal_") and (
+                surowe not in wyciszone or nowa_wersja):
             wyciszone.add(surowe)
         elif surowe in widziane and not surowe.startswith("zal_"):
             u.append({"rodzaj": "id_zdublowany", "id_html": surowe, "cytat": _cytat(normalizuj(j["tekst"]))})
