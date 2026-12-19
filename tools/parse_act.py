@@ -261,6 +261,7 @@ class Parser(HTMLParser):
         self.glosy: dict[str, str] = {}     # id przypisu ("gloss-0:1:") -> tekst
         self.w_h2 = False
         self.h2_tekst = ""
+        self.tekst_aktu_zajety = False      # obwieszczenie: pierwszy nienumerowany "Załącznik" to tekst aktu, kolejne to prawdziwe zalaczniki
         self.obwieszczenie = False          # pierwsza czesc to obwieszczenie o t.j.: "Załącznik" bez numeru = tekst aktu
 
     def biezaca(self) -> dict | None:
@@ -366,7 +367,11 @@ class Parser(HTMLParser):
                 if m:
                     self.prefiks = self._prefiks_zal(m[1].lower())
                 elif self.obwieszczenie and re.match(r"\s*Załącznik\b(?!\s+nr)",self.h2_tekst, re.I):
-                    self.prefiks = ""  # obwieszczenie: nienumerowany "Załącznik" to sam tekst jednolity aktu
+                    if not self.tekst_aktu_zajety:
+                        self.prefiks = ""  # obwieszczenie: pierwszy nienumerowany "Załącznik" to sam tekst jednolity aktu
+                        self.tekst_aktu_zajety = True
+                    else:  # kolejny nienumerowany "Załącznik" to prawdziwy zalacznik (2001/761, 2005/202, 2019/1214): lokalne id
+                        self._prefiks_zal(self.prefiks[4:-1])
                 else:
                     self._prefiks_zal(self.prefiks[4:-1])
         if tag == "sup":
@@ -427,7 +432,7 @@ def _cytat(tekst: str, poz: int = 0) -> str:
     return tekst[max(0, poz - 80):poz + 80]
 
 
-BRZMIENIE_DO_ZMIANY_RE = re.compile(r"(?:W tym brzmieniu )?obowiązuje do wejścia w życie", re.I)
+BRZMIENIE_DO_ZMIANY_RE = re.compile(r"(?:W tym brzmieniu )?obowiązuje do (?:wejścia w życie|dnia, o którym mowa)", re.I)
 
 
 def _brzmienie_do_zmiany(p: Parser, j: dict) -> bool:
@@ -437,6 +442,19 @@ def _brzmienie_do_zmiany(p: Parser, j: dict) -> bool:
     Id nadal sa unikalne (sufiks "~k" z _unikalne_w_zal), wiec zadna jednostka nie znika."""
     while j is not None:
         if any(BRZMIENIE_DO_ZMIANY_RE.search(p.glosy.get(g, "")) for g in j.get("_gloss", ())):
+            return True
+        j = j.get("_nadrzedna")
+    return False
+
+
+WERSJA_RE = re.compile(r"Ze zmianą wprowadzoną|W brzmieniu ustalonym|Wejdzie w życie|Zmieniony przez|Przez art\.|dodan[aey] przez", re.I)
+
+
+def _wersja_nastepna(p: Parser, j: dict) -> bool:
+    """#105: kolejne brzmienie jednostki (przypis "Ze zmiana wprowadzona...", "W brzmieniu ustalonym...", "Wejdzie w zycie...")
+    na jej wlasnym albo przodka. T.j. z kilkoma zmianami powtarza id wiecej niz dwa razy (1997/602, 2005/202)."""
+    while j is not None:
+        if any(WERSJA_RE.search(p.glosy.get(g, "")) for g in j.get("_gloss", ())):
             return True
         j = j.get("_nadrzedna")
     return False
@@ -459,7 +477,8 @@ def usterki_zrodla(p: Parser, jednostki: list[dict]) -> list[dict]:
         # dubel w zalaczniku to lokalna numeracja ISAP (#74), nie usterka; dubel w tresci aktu zostaje usterka zrodla.
         # Dubel brzmienia przyszlego (#105) to druga wersja tej samej jednostki, nie wada numeracji: patrz _brzmienie_do_zmiany.
         # Potomek przodka z przypisem tez jest "stary", wiec jego dubel w kopii przyszlej tez jest wyciszany (raz na id).
-        if surowe in widziane and surowe in stare and surowe not in wyciszone and not surowe.startswith("zal_"):
+        if surowe in widziane and surowe in stare and not surowe.startswith("zal_") and (
+                surowe not in wyciszone or _wersja_nastepna(p, j)):
             wyciszone.add(surowe)
         elif surowe in widziane and not surowe.startswith("zal_"):
             u.append({"rodzaj": "id_zdublowany", "id_html": surowe, "cytat": _cytat(normalizuj(j["tekst"]))})

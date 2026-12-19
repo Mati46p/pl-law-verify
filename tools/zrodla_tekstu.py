@@ -129,6 +129,24 @@ def tekst_z_ocr_zapasowy(data: pathlib.Path, stem: str, tmp: pathlib.Path) -> pa
     return plik
 
 
+def ocr_bez_pliku_tekstu(data: pathlib.Path, znane) -> list[str]:
+    """RRRR_POZ aktow z OCR skanu (data/ocr_uklad/RRRR_POZ/p-N.txt) i metadanymi (data/acts), ktorych nie ma wsrod `znane`
+    (pliki tekstu: html, TJ, tekst aktualny). Akt bez tekstu HTML w ISAP (textHTML=false, tylko skan PDF: DU/2026/1686,
+    1703, 1709, 1713, DU/2008/59) nie mial pliku w data/html, wiec petla build_all / gen_ext_lean w ogole go nie widziala
+    i OCR zapasowy (tekst_z_ocr_zapasowy) nie mial szansy zadzialac (#105)."""
+    kat = data / "ocr_uklad"
+    if not kat.is_dir():
+        return []
+    wyn = []
+    for d in sorted(kat.iterdir()):
+        m = NAZWA_RE.match(d.name)
+        if (not m or d.name in znane or not d.is_dir() or not any(d.glob("p-*.txt"))
+                or not (data / "acts" / m[1] / f"{m[2]}.json").is_file()):
+            continue
+        wyn.append(d.name)
+    return wyn
+
+
 def zrodla_dla_ext(root: pathlib.Path, data: pathlib.Path, tmp: pathlib.Path) -> dict[str, pathlib.Path]:
     """RRRR_POZ -> plik HTML jednostek, z ktorego build_all budowalby modul aktu (ten sam priorytet zrodel), dla gen_ext_lean."""
     html = znajdz_html(root, data)
@@ -157,4 +175,12 @@ def zrodla_dla_ext(root: pathlib.Path, data: pathlib.Path, tmp: pathlib.Path) ->
                     cel = tmp / "ocr" / f"{stem}.html"
                     cel.write_bytes(zap.read_bytes())
                     wynik[stem] = cel
+    # akt z OCR skanu, ale bez pliku tekstu w ISAP (textHTML=false) i bez wpisu w wykazie: OCR zamiast braku modulu (#105)
+    for stem in ocr_bez_pliku_tekstu(data, set(wynik) | set(html) | set(tj) | set(ta)):
+        zap = tekst_z_ocr_zapasowy(data, stem, tmp)
+        if zap:
+            (tmp / "ocr").mkdir(exist_ok=True)
+            cel = tmp / "ocr" / f"{stem}.html"
+            cel.write_bytes(zap.read_bytes())
+            wynik[stem] = cel
     return wynik
