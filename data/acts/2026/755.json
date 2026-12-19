@@ -1,7 +1,7 @@
 {
  "address": "WDU20260000755",
  "announcementDate": "2026-05-15",
- "changeDate": "2026-10-26T10:02:14",
+ "changeDate": "2026-12-10T09:09:53",
  "displayAddress": "Dz.U. 2026 poz. 755",
  "pos": 755,
  "promulgation": "2026-06-10",
@@ -48,6 +48,12 @@
   }
  ],
  "references": {
+  "Akty uznane za uchylone": [
+   {
+    "id": "DU/2026/154",
+    "date": "2026-12-11"
+   }
+  ],
   "Akty zmienione": [
    {
     "id": "DU/1997/724",

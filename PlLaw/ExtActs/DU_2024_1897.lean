@@ -7,6 +7,7 @@ open PlLaw
 
 /-- Status celu odesłania; cel spoza tabeli to `nieznany` (brak w danych). -/
 def status : String → Status
+  | "DU/1974/141" => .obowiazujacy
   | "DU/1997/152" => .obowiazujacy
   | "DU/2001/18" => .obowiazujacy
   | "DU/2006/1592" => .obowiazujacy
@@ -15,12 +16,24 @@ def status : String → Status
   | "DU/2011/1039" => .obowiazujacy
   | "DU/2011/654" => .obowiazujacy
   | "DU/2011/657" => .obowiazujacy
+  | "DU/2016/2259" => .obowiazujacy
+  | "DU/2017/2217" => .obowiazujacy
+  | "DU/2017/599" => .obowiazujacy
   | "DU/2018/1668" => .obowiazujacy
   | "DU/2018/2024" => .obowiazujacy
+  | "DU/2019/447" => .obowiazujacy
+  | "DU/2020/1291" => .obowiazujacy
+  | "DU/2021/2469" => .obowiazujacy
+  | "DU/2021/97" => .obowiazujacy
+  | "DU/2022/2280" => .obowiazujacy
+  | "DU/2022/2705" => .obowiazujacy
+  | "DU/2022/2731" => .obowiazujacy
+  | "DU/2023/1831" => .obowiazujacy
+  | "DU/2023/1972" => .obowiazujacy
   | _ => .nieznany
 
 /-- Odesłania zewnętrzne bez usterki (`src` = numer jednostki w kolejności tekstu). -/
-def okRefs : List ExtRef := [⟨0, "DU/2018/2024"⟩, ⟨5, "DU/2011/1039"⟩, ⟨19, "DU/2018/1668"⟩, ⟨26, "DU/1997/152"⟩, ⟨55, "DU/2001/18"⟩, ⟨56, "DU/2006/1592"⟩, ⟨59, "DU/2009/419"⟩, ⟨62, "DU/2008/1570"⟩, ⟨63, "DU/2011/654"⟩, ⟨72, "DU/2011/657"⟩, ⟨75, "DU/2011/1039"⟩, ⟨76, "DU/2018/2024"⟩]
+def okRefs : List ExtRef := [⟨0, "DU/2018/2024"⟩, ⟨5, "DU/2011/1039"⟩, ⟨19, "DU/2018/1668"⟩, ⟨26, "DU/1997/152"⟩, ⟨55, "DU/2001/18"⟩, ⟨56, "DU/2006/1592"⟩, ⟨59, "DU/2009/419"⟩, ⟨62, "DU/2008/1570"⟩, ⟨63, "DU/2011/654"⟩, ⟨72, "DU/2011/657"⟩, ⟨75, "DU/2011/1039"⟩, ⟨76, "DU/2018/2024"⟩, ⟨77, "DU/2016/2259"⟩, ⟨78, "DU/2017/599"⟩, ⟨81, "DU/2017/2217"⟩, ⟨91, "DU/2018/1668"⟩, ⟨137, "DU/2018/2024"⟩, ⟨149, "DU/2019/447"⟩, ⟨150, "DU/2020/1291"⟩, ⟨151, "DU/2021/97"⟩, ⟨152, "DU/2021/2469"⟩, ⟨153, "DU/2022/2280"⟩, ⟨156, "DU/2022/2705"⟩, ⟨168, "DU/2022/2731"⟩, ⟨169, "DU/2023/1831"⟩, ⟨170, "DU/2023/1972"⟩, ⟨182, "DU/1974/141"⟩]
 
 /-- Odesłania do aktów uchylonych albo nieistniejących. -/
 def faults : List ExtRef := []

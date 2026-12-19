@@ -96,7 +96,10 @@ def sprawdz(eli_w_mocy: list[dict], tekst_aktualny: list[dict], brak_tekstu: lis
     k.append(kryterium("tekst_pelny", "samodzielne (obowiazujace + posiada TJ): pelny tekst aktualny",
                        [e for e in samodzielne if not (wpisy.get(e) or {}).get("zrodlo") or not wpisy[e].get("czy_aktualny")]))
     # brak_tekstu.json: wpis z wynik=="ma_tekst" juz ma tekst, wiec nie czeka w kolejce.
-    kolejka = {b["akt"] for b in brak_tekstu if b["akt"] in wszystkie and b.get("wynik") != "ma_tekst"}
+    # pokrycie_6129.json: akt ze zrodlem i sparsowanym tekstem (np. lawcodex po zaslepce ISAP) tez juz nie czeka na OCR.
+    pokr = {w["akt"]: w for w in _lista(pokrycie)} if pokrycie is not None else {}
+    kolejka = {b["akt"] for b in brak_tekstu if b["akt"] in wszystkie and b.get("wynik") != "ma_tekst"
+               and not ((pokr.get(b["akt"]) or {}).get("zrodlo") and (pokr.get(b["akt"]) or {}).get("sparsowany"))}
     # ocr_kolejka_slabe.json: lista slugow "RRRR_POZ" zapisana jednorazowo, BEZ producenta (nic jej nie odswieza);
     # sama obecnosc w niej nie dowodzi braku tekstu, wiec liczy sie tylko akt bez aktualnego tekstu w tekst_aktualny.
     slabe = {"DU/" + s.replace("_", "/", 1) for s in ocr_slabe}

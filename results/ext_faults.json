@@ -333,6 +333,15 @@
   "rodzina": "nieaktualne"
  },
  {
+  "eli": "DU/1949/305",
+  "przepis": "arti_5",
+  "cel": "DU/1939/195",
+  "status": "uchylony",
+  "cytat": "iązującą art. 33 do 37 i 39 rozdziału V ustawy z dnia 30 marca 1939 r, o komunikacjach w służbie obrony Państwa (Dz.U.R.P. Nr 29, , poz. 195), przy czym stosuje",
+  "twierdzenie": "PlLaw.ExtActs.DU_1949_305.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
   "eli": "DU/1950/336",
   "przepis": "pass_1",
   "cel": "DU/2021/742",
@@ -645,6 +654,15 @@
   "status": "uchylony",
   "cytat": "Art. 23. Traci moc ustawa z dnia 17 marca 1932 r. o chowaniu zmarłych i stwierdzaniu przyczyny zgonu (Dz. U. poz. 359, z późn. zm.).",
   "twierdzenie": "PlLaw.ExtActs.DU_1959_62.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1960/165",
+  "przepis": "arti_6",
+  "cel": "DU/1935/199",
+  "status": "uchylony",
+  "cytat": "a. praktyki pielęgniarskiej określone w ustawie z dnia 21 lutego 1935 r. o pielęgniarstwie.",
+  "twierdzenie": "PlLaw.ExtActs.DU_1960_165.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
  {
@@ -1122,6 +1140,15 @@
   "status": "uchylony",
   "cytat": " Traci moc dekret z dnia 2 października 1935 r. o odznakach i mundurach (Dz. U. poz. 455 oraz z 1971 r. poz. 115).",
   "twierdzenie": "PlLaw.ExtActs.DU_1978_130.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1978/59",
+  "przepis": "arti_9-para_1",
+  "cel": "DU/1960/65",
+  "status": "uchylony",
+  "cytat": "1. Traci moc ustawa z dnia 17 lutego 1960 r. o organizacji spraw kultury fizycznej i turystyki (Dz. U. Nr 10, poz. 65).",
+  "twierdzenie": "PlLaw.ExtActs.DU_1978_59.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
  {
@@ -2372,6 +2399,87 @@
   "cel": "DU/1982/55",
   "status": "uchylony",
   "cytat": "Art. 2. W ustawie z dnia 26 lutego 1982 r. o opodatkowaniu jednostek gospodarki uspołecznionej (Dz. U. z 1984 r. Nr 16, poz. 75 i ",
+  "twierdzenie": "PlLaw.ExtActs.DU_1985_174.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1985/174",
+  "przepis": "arti_3",
+  "cel": "DU/1982/54",
+  "status": "uchylony",
+  "cytat": "Art. 3. W ustawie z dnia 26 lutego 1982 r. o gospodarce finansowej przedsiębiorstw państwowych (Dz. U. z 1984 r. Nr 16, poz. 74, N",
+  "twierdzenie": "PlLaw.ExtActs.DU_1985_174.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1985/174",
+  "przepis": "arti_3-pint_1",
+  "cel": "DU/1982/55",
+  "status": "uchylony",
+  "cytat": "rodzeń, o którym mowa w art. 29a ust. 1 ustawy z dnia 26 lutego 1982 r. o opodatkowaniu jednostek gospodarki uspołecznionej (Dz. U. z 1984 r. Nr 16, poz. 75 i z",
+  "twierdzenie": "PlLaw.ExtActs.DU_1985_174.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1985/174",
+  "przepis": "arti_4",
+  "cel": "DU/1982/51",
+  "status": "uchylony",
+  "cytat": "Art. 4. W ustawie z dnia 26 lutego 1982 r. o planowaniu społeczno-gospodarczym (Dz. U. Nr 7, poz. 51 i z 1983 r. Nr 71, poz. 318) ",
+  "twierdzenie": "PlLaw.ExtActs.DU_1985_174.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1985/174",
+  "przepis": "arti_5",
+  "cel": "DU/1983/165",
+  "status": "uchylony",
+  "cytat": "Art. 5. W ustawie z dnia 29 czerwca 1983 r. o poprawie gospodarki przedsiębiorstwa państwowego oraz o jego upadłości (Dz. U. Nr 36",
+  "twierdzenie": "PlLaw.ExtActs.DU_1985_174.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1985/174",
+  "przepis": "arti_6",
+  "cel": "DU/1983/334",
+  "status": "uchylony",
+  "cytat": "Art. 6. W ustawie z dnia 29 grudnia 1983 r. o Państwowym Funduszu Aktywizacji Zawodowej (Dz. U. Nr 75, poz. 334) wprowadza się nas",
+  "twierdzenie": "PlLaw.ExtActs.DU_1985_174.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1985/174",
+  "przepis": "arti_7-para_1",
+  "cel": "DU/1982/52",
+  "status": "uchylony",
+  "cytat": "głosi w Dzienniku Ustaw jednolity tekst ustawy z dnia 26 lutego 1982 r. o cenach, z uwzględnieniem zmian wynikających z przepisów ogłoszonych przed dniem wydani",
+  "twierdzenie": "PlLaw.ExtActs.DU_1985_174.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1985/174",
+  "przepis": "arti_7-para_2-pint_1",
+  "cel": "DU/1982/54",
+  "status": "uchylony",
+  "cytat": "1) ustawy z dnia 26 lutego 1982 r. o gospodarce finansowej przedsiębiorstw państwowych,",
+  "twierdzenie": "PlLaw.ExtActs.DU_1985_174.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1985/174",
+  "przepis": "arti_7-para_2-pint_2",
+  "cel": "DU/1982/55",
+  "status": "uchylony",
+  "cytat": "2) ustawy z dnia 26 lutego 1982 r. o opodatkowaniu jednostek gospodarki uspołecznionej,",
+  "twierdzenie": "PlLaw.ExtActs.DU_1985_174.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1985/174",
+  "przepis": "arti_7-para_2-pint_3",
+  "cel": "DU/1983/165",
+  "status": "uchylony",
+  "cytat": "3) ustawy z dnia 29 czerwca 1983 r. o poprawie gospodarki przedsiębiorstwa państwowego oraz o jego upadłości, z uwzględnien",
   "twierdzenie": "PlLaw.ExtActs.DU_1985_174.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
@@ -7632,6 +7740,78 @@
   "rodzina": "nieaktualne"
  },
  {
+  "eli": "DU/1991/350",
+  "przepis": "arti_52-pint_1-lett_b",
+  "cel": "DU/1997/754",
+  "status": "uchylony",
+  "cytat": "onego w trybie art. 92 lub 93 przepisów ustawy z dnia 21 sierpnia 1997 r. – Prawo o publicznym obrocie papierami wartościowymi (Dz. U. poz. 754, z późn. zm.46))",
+  "twierdzenie": "PlLaw.ExtActs.DU_1991_350.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1991/350",
+  "przepis": "arti_52-pint_1-lett_d",
+  "cel": "DU/1997/754",
+  "status": "uchylony",
+  "cytat": "ciowych, o których mowa w art. 3 ust. 3 ustawy z dnia 21 sierpnia 1997 r. – Prawo o publicznym obrocie papierami wartościowymi;",
+  "twierdzenie": "PlLaw.ExtActs.DU_1991_350.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1991/350",
+  "przepis": "arti_54-para_1-pint_1",
+  "cel": "DU/1949/41",
+  "status": "uchylony",
+  "cytat": "1) ustawa z dnia 4 lutego 1949 r. o podatku od wynagrodzeń ( Dz. U. poz. 41, z 1956 r. poz. 201, z 1959 r. poz. 69 oraz z 1",
+  "twierdzenie": "PlLaw.ExtActs.DU_1991_350.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1991/350",
+  "przepis": "arti_54-para_1-pint_2",
+  "cel": "DU/1982/55",
+  "status": "uchylony",
+  "cytat": "2) ustawa z dnia 26 lutego 1982 r. o opodatkowaniu jednostek gospodarki uspołecznionej ( Dz. U. z 1987 r. poz. 77, z 1989 r",
+  "twierdzenie": "PlLaw.ExtActs.DU_1991_350.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1991/350",
+  "przepis": "arti_54-para_1-pint_3",
+  "cel": "DU/1983/188",
+  "status": "uchylony",
+  "cytat": "3) ustawa z dnia 28 lipca 1983 r. o podatku wyrównawczym ( Dz. U. poz. 188, z 1984 r. poz. 268, z 1988 r. poz. 254, z 1989 ",
+  "twierdzenie": "PlLaw.ExtActs.DU_1991_350.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1991/350",
+  "przepis": "arti_54-para_1-pint_4",
+  "cel": "DU/1972/339",
+  "status": "uchylony",
+  "cytat": "4) ustawa z dnia 16 grudnia 1972 r. o podatku dochodowym (Dz. U. z 1989 r. poz. 147 i 443 oraz z 1991 r. poz. 30, 155 i 253",
+  "twierdzenie": "PlLaw.ExtActs.DU_1991_350.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1991/350",
+  "przepis": "arti_54-para_1-pint_6",
+  "cel": "DU/1991/253",
+  "status": "uchylony",
+  "cytat": "6) art. 27 ustawy z dnia 14 czerwca 1991 r. o spółkach z udziałem zagranicznym (Dz. U. poz. 253);",
+  "twierdzenie": "PlLaw.ExtActs.DU_1991_350.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1991/350",
+  "przepis": "arti_58-para_8-pint_39",
+  "cel": "DU/1999/1178",
+  "status": "uchylony",
+  "cytat": "utraciła moc na podstawie art. 99 pkt 3 ustawy z dnia 19 listopada 1999 r. – Prawo działalności gospodarczej (Dz. U. poz. 1178, z 2000 r. poz. 958 i 1193, z 200",
+  "twierdzenie": "PlLaw.ExtActs.DU_1991_350.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
   "eli": "DU/1991/351",
   "przepis": "arti_46",
   "cel": "DU/1975/106",
@@ -8979,6 +9159,42 @@
   "status": "uchylony",
   "cytat": "znia 2001 r. na podstawie art. 99 pkt 3 ustawy z dnia 19 listopada 1999 r. – Prawo działalności gospodarczej (Dz. U. poz. 1178), która weszła w życie z dniem 1 ",
   "twierdzenie": "PlLaw.ExtActs.DU_1992_85.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1992/86",
+  "przepis": "arti_17b-para_2-pint_3",
+  "cel": "DU/1991/253",
+  "status": "uchylony",
+  "cytat": "3) art. 23 i 37 ustawy z dnia 14 czerwca 1991 r. o spółkach z udziałem zagranicznym (Dz. U. z 1997 r. poz. 143, z 1998 r. poz. 1063 oraz",
+  "twierdzenie": "PlLaw.ExtActs.DU_1992_86.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1992/86",
+  "przepis": "arti_39-para_1-pint_1",
+  "cel": "DU/1989/12",
+  "status": "uchylony",
+  "cytat": "1) ustawa z dnia 31 stycznia 1989 r. o podatku dochodowym od osób prawnych (Dz. U. z 1991 r. poz. 216, 350 i 444);",
+  "twierdzenie": "PlLaw.ExtActs.DU_1992_86.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1992/86",
+  "przepis": "arti_42-para_8-pint_9",
+  "cel": "DU/2003/2037",
+  "status": "uchylony",
+  "cytat": "stawa utraciła moc na podstawie art. 55 ustawy z dnia 28 listopada 2003 r. o restrukturyzacji górnictwa węgla kamiennego w latach 2003–2006 (Dz. U. poz. 2037), ",
+  "twierdzenie": "PlLaw.ExtActs.DU_1992_86.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1992/86",
+  "przepis": "arti_42-para_8-pint_45",
+  "cel": "DU/1999/1178",
+  "status": "uchylony",
+  "cytat": "utraciła moc na podstawie art. 99 pkt 3 ustawy z dnia 19 listopada 1999 r. – Prawo działalności gospodarczej (Dz. U. poz. 1178, z 2000 r. poz. 958 i 1193, z 200",
+  "twierdzenie": "PlLaw.ExtActs.DU_1992_86.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
  {
@@ -12173,6 +12389,42 @@
   "cel": "DU/1991/473",
   "status": "uchylony",
   "cytat": "Art. 4. W ustawie z dnia 11 października 1991 r. o referendum gminnym (Dz. U. Nr 110, poz. 473) wprowadza się następujące zmiany:",
+  "twierdzenie": "PlLaw.ExtActs.DU_1995_601.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1995/601",
+  "przepis": "arti_6",
+  "cel": "DU/1993/600",
+  "status": "uchylony",
+  "cytat": "Art. 6. W ustawie z dnia 10 grudnia 1993 r. o finansowaniu gmin (Dz. U. Nr 129, poz. 600, z 1994 r. Nr 105, poz. 509 i z 1995 r. N",
+  "twierdzenie": "PlLaw.ExtActs.DU_1995_601.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1995/601",
+  "przepis": "arti_7",
+  "cel": "DU/1994/195",
+  "status": "uchylony",
+  "cytat": "Art. 7. W ustawie z dnia 25 marca 1994 r. o ustroju miasta stołecznego Warszawy (Dz. U. Nr 48, poz. 195 i Nr 86, poz. 396) wprowad",
+  "twierdzenie": "PlLaw.ExtActs.DU_1995_601.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1995/601",
+  "przepis": "arti_14-pint_2",
+  "cel": "DU/1990/96",
+  "status": "uchylony",
+  "cytat": "2) ustawy z dnia 8 marca 1990 r. - Ordynacja wyborcza do rad gmin,",
+  "twierdzenie": "PlLaw.ExtActs.DU_1995_601.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1995/601",
+  "przepis": "arti_14-pint_3",
+  "cel": "DU/1991/473",
+  "status": "uchylony",
+  "cytat": "3) ustawy z dnia 11 października 1991 r. o referendum gminnym, z uwzględnieniem zmian wynikających z przepisów ogłoszonych ",
   "twierdzenie": "PlLaw.ExtActs.DU_1995_601.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
@@ -18297,6 +18549,60 @@
   "rodzina": "nieaktualne"
  },
  {
+  "eli": "DU/1998/1126",
+  "przepis": "arti_15-pint_3",
+  "cel": "DU/1990/506",
+  "status": "uchylony",
+  "cytat": "ekuńczo-wychowawczych, o których mowa w ustawie z dnia 29 listopada 1990 r. o pomocy społecznej (Dz.U. z 1998 r. Nr 64, poz. 414 i Nr 106, poz. 668).”;",
+  "twierdzenie": "PlLaw.ExtActs.DU_1998_1126.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1998/1126",
+  "przepis": "arti_8b",
+  "cel": "DU/1997/591",
+  "status": "uchylony",
+  "cytat": "acj ę przedmiotową na podstawie art. 22 ustawy z dnia 27 czerwca 1997 r. o transporcie kolejowym (D z.U. Nr 96, poz. 591 oraz z 1998 r. Nr 106, poz. 668).”.",
+  "twierdzenie": "PlLaw.ExtActs.DU_1998_1126.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1998/1126",
+  "przepis": "arti_19",
+  "cel": "DU/1995/368",
+  "status": "uchylony",
+  "cytat": "Art. 19. W ustawie z dnia 11 maja 1995 r. o Naczelnym S ądzie Administracyjnym (Dz.U. Nr 74, poz. 368 i Nr 104, poz. 515 oraz z 199",
+  "twierdzenie": "PlLaw.ExtActs.DU_1998_1126.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1998/1126",
+  "przepis": "arti_20-pint_2-lett_b",
+  "cel": "DU/1996/402",
+  "status": "uchylony",
+  "cytat": "b) pkt 7 otrzymuje brzmienie: Art. 21 W ustawie z dnia 5 lipca 1996 r. o s łużbie cywilnej (Dz.U. Nr 89, poz. 402, z 1997 r. Nr 106, poz. 679 oraz z 1998 r. Nr ",
+  "twierdzenie": "PlLaw.ExtActs.DU_1998_1126.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1998/1126",
+  "przepis": "arti_24",
+  "cel": "DU/1997/739",
+  "status": "uchylony",
+  "cytat": "Art. 24. W ustawie z dnia 25 czerwca 1997 r. o cudzoziemcach (Dz.U. Nr 114, poz. 739 i z 1998 r. Nr 106, poz. 668) w art. 88 ust. 2",
+  "twierdzenie": "PlLaw.ExtActs.DU_1998_1126.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1998/1126",
+  "przepis": "arti_29-pint_5",
+  "cel": "DU/1991/408",
+  "status": "uchylony",
+  "cytat": "cznej do wymaga ń określonych w art. 45 ustawy z dnia 30 sierpnia 1991 r. o zak ładach opieki zdrowotnej (Dz.U. Nr 91, poz. 408, z 1992 r. Nr 63, poz. 315; z 19",
+  "twierdzenie": "PlLaw.ExtActs.DU_1998_1126.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
   "eli": "DU/1998/203",
   "przepis": "arti_2",
   "cel": "DU/1990/386",
@@ -19995,6 +20301,15 @@
   "status": "uchylony",
   "cytat": "waniu środków na wynagrodzenia w państwowej sferze budżetowej (Dz. U. z 1995 r. poz. 163, z późn. zm.).",
   "twierdzenie": "PlLaw.ExtActs.DU_1999_1255.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/1999/1256",
+  "przepis": "arti_3",
+  "cel": "DU/1997/153",
+  "status": "uchylony",
+  "cytat": "Art. 3. W ustawie z dnia 6 lutego 1997 r. o powszechnym ubezpieczeniu zdrowotnym (Dz.U. Nr 28, poz. 153 i Nr 75, poz. 468, z 1998 ",
+  "twierdzenie": "PlLaw.ExtActs.DU_1999_1256.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
  {
@@ -21987,6 +22302,267 @@
   "rodzina": "nieaktualne"
  },
  {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_18",
+  "cel": "DU/1974/230",
+  "status": "uchylony",
+  "cytat": "Art. 18. W ustawie z dnia 24 października 1974 r. - Prawo wodne (Dz. U. Nr 38, poz. 230, z 1980 r. Nr 3, poz. 6, z 1983 r. Nr 44, p",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_21",
+  "cel": "DU/1982/52",
+  "status": "uchylony",
+  "cytat": "Art. 21. W ustawie z dnia 26 lutego 1982 r. o cenach (Dz. U. z 1988 r. Nr 27, poz. 195, z 1990 r. Nr 34, poz. 198, z 1991 r. Nr 100",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_25",
+  "cel": "DU/1984/34",
+  "status": "uchylony",
+  "cytat": "Art. 25. W ustawie z dnia 13 lutego 1984 r. o funkcjach konsulów Rzeczypospolitej Polskiej (Dz. U. Nr 9, poz. 34, z 1997 r. Nr 114,",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_29",
+  "cel": "DU/1985/137",
+  "status": "uchylony",
+  "cytat": "Art. 29. W ustawie z dnia 20 czerwca 1985 r. - Prawo o ustroju sądów powszechnych (Dz. U. z 1994 r. Nr 7, poz. 25, Nr 77, poz. 355,",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_32",
+  "cel": "DU/1990/385",
+  "status": "uchylony",
+  "cytat": "Art. 32. W ustawie z dnia 12 września 1990 r. o szkolnictwie wyższym (Dz. U. Nr 65, poz. 385, z 1992 r. Nr 54, poz. 254 i Nr 63, po",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_33",
+  "cel": "DU/1990/386",
+  "status": "uchylony",
+  "cytat": "Art. 33. W ustawie z dnia 12 września 1990 r. o tytule naukowym i stopniach naukowych (Dz. U. Nr 65, poz. 386 i z 1997 r. Nr 43, po",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_35",
+  "cel": "DU/1990/504",
+  "status": "uchylony",
+  "cytat": "Art. 35. W ustawie z dnia 23 listopada 1990 r. o łączności (Dz. U. z 1995 r. Nr 117, poz. 564, z 1996 r. Nr 106, poz. 496, z 1997 r",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_38",
+  "cel": "DU/1991/178",
+  "status": "uchylony",
+  "cytat": "Art. 38. W ustawie z dnia 19 kwietnia 1991 r. o samorządzie pielęgniarek i położnych (Dz. U. Nr 41, poz. 178, z 1996 r. Nr 24, poz.",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_42",
+  "cel": "DU/1991/408",
+  "status": "uchylony",
+  "cytat": "Art. 42. W ustawie z dnia 30 sierpnia 1991 r. o zakładach opieki zdrowotnej (Dz. U. Nr 91, poz. 408, z 1992 r. Nr 63, poz. 315, z 1",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_45",
+  "cel": "DU/1991/452",
+  "status": "uchylony",
+  "cytat": "Art. 45. W ustawie z dnia 10 października 1991 r. o środkach farmaceutycznych, materiałach medycznych, aptekach, hurtowniach i Insp",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_46",
+  "cel": "DU/1993/247",
+  "status": "uchylony",
+  "cytat": "Art. 46. W ustawie z dnia 3 kwietnia 1993 r. o utworzeniu Głównego Urzędu Miar (Dz. U. Nr 55, poz. 247 i z 1998 r. Nr 37, poz. 202)",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_47",
+  "cel": "DU/1993/248",
+  "status": "uchylony",
+  "cytat": "Art. 47. W ustawie z dnia 3 kwietnia 1993 r. - Prawo o miarach (Dz. U. Nr 55, poz. 248, z 1997 r. Nr 43, poz. 272 i Nr 121, poz. 77",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_48",
+  "cel": "DU/1993/249",
+  "status": "uchylony",
+  "cytat": "Art. 48. W ustawie z dnia 3 kwietnia 1993 r. - Prawo probiercze (Dz. U. Nr 55, poz. 249) wprowadza się następujące zmiany:",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_49",
+  "cel": "DU/1993/584",
+  "status": "uchylony",
+  "cytat": "Art. 49. W ustawie z dnia 2 grudnia 1993 r. o oznaczaniu wyrobów znakami skarbowymi akcyzy (Dz. U. Nr 127, poz. 584, z 1997 r. Nr 8",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_50",
+  "cel": "DU/1994/96",
+  "status": "uchylony",
+  "cytat": "Art. 50. W ustawie z dnia 4 lutego 1994 r. - Prawo geologiczne i górnicze (Dz. U. Nr 27, poz. 96, z 1996 r. Nr 106, poz. 496, z 199",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_51",
+  "cel": "DU/1994/160",
+  "status": "uchylony",
+  "cytat": "Art. 51. W ustawie z dnia 4 lutego 1994 r. o opłacie wyrównawczej od niektórych towarów rolnych i spożywczych przywożonych z zagran",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_52",
+  "cel": "DU/1994/288",
+  "status": "uchylony",
+  "cytat": "Art. 52. W ustawie z dnia 11 maja 1994 r. o zadaniach zleconych gminie, związanych z organizacją i prowadzeniem spisów rolnych (Dz.",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_54",
+  "cel": "DU/1994/415",
+  "status": "uchylony",
+  "cytat": "Art. 54. W ustawie z dnia 7 lipca 1994 r. o zagospodarowaniu przestrzennym (Dz. U. z 1999 r. Nr 15, poz. 139, Nr 41, poz. 412 i Nr ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_59",
+  "cel": "DU/1995/682",
+  "status": "uchylony",
+  "cytat": "Art. 59. W ustawie z dnia 26 października 1995 r. o pobieraniu i przeszczepianiu komórek, tkanek i narządów (Dz. U. Nr 138, poz. 68",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_60",
+  "cel": "DU/1996/113",
+  "status": "uchylony",
+  "cytat": "Art. 60. W ustawie z dnia 18 stycznia 1996 r. o kulturze fizycznej (Dz. U. Nr 25, poz. 113 i Nr 137, poz. 639, z 1997 r. Nr 106, po",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_61",
+  "cel": "DU/1996/489",
+  "status": "uchylony",
+  "cytat": "Art. 61. W ustawie z dnia 21 czerwca 1996 r. o urzędach i izbach skarbowych (Dz. U. Nr 106, poz. 489 oraz z 1997 r. Nr 121, poz. 77",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_62",
+  "cel": "DU/1996/410",
+  "status": "uchylony",
+  "cytat": "Art. 62. W ustawie z dnia 5 lipca 1996 r. o zawodach pielęgniarki i położnej (Dz. U. Nr 91, poz. 410, z 1998 r. Nr 106, poz. 668, N",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_64",
+  "cel": "DU/1996/495",
+  "status": "uchylony",
+  "cytat": "Art. 64. W ustawie z dnia 8 sierpnia 1996 r. o Rządowym Centrum Studiów Strategicznych (Dz. U. Nr 106, poz. 495, z 1998 r. Nr 106, ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_67",
+  "cel": "DU/1997/117",
+  "status": "uchylony",
+  "cytat": "Art. 67. W ustawie z dnia 9 stycznia 1997 r. - Kodeks celny (Dz. U. Nr 23, poz. 117, Nr 64, poz. 407, Nr 121, poz. 770, Nr 157, poz",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_69",
+  "cel": "DU/1997/590",
+  "status": "uchylony",
+  "cytat": "Art. 69. W ustawie z dnia 26 czerwca 1997 r. o wyższych szkołach zawodowych (Dz. U. Nr 96, poz. 590 i z 1998 r. Nr 106, poz. 668) w",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_70",
+  "cel": "DU/1997/591",
+  "status": "uchylony",
+  "cytat": "Art. 70. W ustawie z dnia 27 czerwca 1997 r. o transporcie kolejowym (Dz. U. Nr 96, poz. 591, z 1998 r. Nr 106, poz. 668, z 1999 r.",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_71",
+  "cel": "DU/1997/675",
+  "status": "uchylony",
+  "cytat": "Art. 71. W ustawie z dnia 30 lipca 1997 r. o państwowym przedsiębiorstwie użyteczności publicznej „Poczta Polska” (Dz. U. Nr 106, p",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_72",
+  "cel": "DU/1997/677",
+  "status": "uchylony",
+  "cytat": "Art. 72. W ustawie z dnia 2 sierpnia 1997 r. o warunkach wykonywania międzynarodowego transportu drogowego (Dz. U. Nr 106, poz. 677",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1268",
+  "przepis": "arti_74",
+  "cel": "DU/2000/6",
+  "status": "uchylony",
+  "cytat": "Art. 74. W ustawie z dnia 22 grudnia 1999 r. o czasowym podporządkowaniu niektórych jednostek wojskowych (Dz. U. z 2000 r. Nr 2, po",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1268.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
   "eli": "DU/2000/1314",
   "przepis": "arti_2",
   "cel": "DU/1997/590",
@@ -22002,6 +22578,42 @@
   "status": "uchylony",
   "cytat": "Art. 3. W ustawie z dnia 27 czerwca 1997 r. o tran sporcie kolejowym (Dz.U. Nr 96, poz. 591, z 1998 r. Nr 106, poz. 668, z 1999 r.",
   "twierdzenie": "PlLaw.ExtActs.DU_2000_1314.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1315",
+  "przepis": "arti_4",
+  "cel": "DU/1997/754",
+  "status": "uchylony",
+  "cytat": "Art. 4. W ustawie z dnia 21 sierpnia 1997 r. – Prawo o publicznym obroc ie papierami wartościowymi (Dz.U. Nr 118, poz. 754 i Nr 14",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1315.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1315",
+  "przepis": "arti_4-pint_10",
+  "cel": "DU/1985/138",
+  "status": "uchylony",
+  "cytat": "iem wydanym na podstawie art. 17 ust. 5 ustawy z dnia 20 czerwca 1985 r. o prokuraturze (Dz.U. z 1994 r . Nr 19, poz. 70 i Nr 105, poz. 509, z 1995 r. Nr 34, po",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1315.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1315",
+  "przepis": "arti_6",
+  "cel": "DU/1998/1014",
+  "status": "uchylony",
+  "cytat": "Art. 6. W ustawie z dnia 26 listopada 1998 r. o finansach publicznych ( Dz.U. Nr 155, poz. 1014, z 1999 r. Nr 38, poz. 360, Nr 49,",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1315.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/1315",
+  "przepis": "arti_9-para_7",
+  "cel": "DU/1997/754",
+  "status": "uchylony",
+  "cytat": " czypospolitej Polskiej jednolity tekst ustawy z dnia 21 sierpnia 1997 r . – Prawo o publicznym obrocie papierami wartościowymi – z uwzględnieniem zmi an wynika",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_1315.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
  {
@@ -22695,6 +23307,24 @@
   "status": "uchylony",
   "cytat": "Art. 2. W ustawie z dnia 4 września 1997 r. o dyscyplinie wojskowej (Dz. U. Nr 141, poz. 944 i Nr 160, poz. 1083) art. 116 otrzymu",
   "twierdzenie": "PlLaw.ExtActs.DU_2000_553.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/554",
+  "przepis": "arti_2",
+  "cel": "DU/1967/110",
+  "status": "uchylony",
+  "cytat": "Art. 2. W ustawie z dnia 13 czerwca 1967 r. o kosztach sądowych w spraw ach cywilnych (Dz.U. Nr 24, poz. 110, z 1982 r. Nr 31, poz",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_554.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2000/554",
+  "przepis": "arti_4",
+  "cel": "DU/1997/882",
+  "status": "uchylony",
+  "cytat": "Art. 4. W ustawie z dnia 29 sierpnia 1997 r. o komornikach sądowych i e gzekucji (Dz.U. Nr 133, poz. 882 i z 1999 r. Nr 110, poz. ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2000_554.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
  {
@@ -24003,6 +24633,42 @@
   "rodzina": "nieaktualne"
  },
  {
+  "eli": "DU/2001/1194",
+  "przepis": "arti_9",
+  "cel": "DU/1993/250",
+  "status": "uchylony",
+  "cytat": "Art. 9. W ustawie z dnia 3 kwietnia 1993 r. o bada niach i certyfikacji (Dz.U. Nr 55, poz. 250, z 1994 r. Nr 27, poz. 96, z 1997 r",
+  "twierdzenie": "PlLaw.ExtActs.DU_2001_1194.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2001/1194",
+  "przepis": "arti_10",
+  "cel": "DU/1997/468",
+  "status": "uchylony",
+  "cytat": "Art. 10. W ustawie z dnia 24 kwietnia 1997 r. o przeciwdzia łaniu narkomanii (Dz.U. Nr 75, poz. 468, z 1998 r. Nr 106, poz. 668 i N",
+  "twierdzenie": "PlLaw.ExtActs.DU_2001_1194.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2001/1194",
+  "przepis": "arti_13",
+  "cel": "DU/1997/590",
+  "status": "uchylony",
+  "cytat": "Art. 13. W ustawie z dnia 26 czerwca 1997 r. o wy ższych szkołach zawodowych (Dz.U. Nr 96, poz. 590, z 1998 r. Nr 106, poz. 668, z ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2001_1194.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2001/1194",
+  "przepis": "arti_19",
+  "cel": "DU/1999/483",
+  "status": "uchylony",
+  "cytat": "Art. 19. W ustawie z dnia 18 grudnia 1998 r. o s łużbie cywilnej (Dz.U. z 1999 r. Nr 49, poz. 483, Nr 70, poz. 778 i Nr 110, poz. 1",
+  "twierdzenie": "PlLaw.ExtActs.DU_2001_1194.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
   "eli": "DU/2001/1196",
   "przepis": "chpt_2-arti_4-para_2",
   "cel": "DU/2020/1406",
@@ -24540,6 +25206,15 @@
   "status": "uchylony",
   "cytat": "Art. 3. W ustawie z dnia 30 sierpnia 1991 r. o zak ładach opieki zdrowotnej (Dz.U. Nr 91, poz. 408, z 1992 r. Nr 63, poz. 315, z 1",
   "twierdzenie": "PlLaw.ExtActs.DU_2001_1407.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2001/1438",
+  "przepis": "arti_3",
+  "cel": "DU/1997/774",
+  "status": "uchylony",
+  "cytat": "Art. 3. W ustawie z dnia 20 sierpnia 1997 r. o organizacji hodowli i ro zrodzie zwierząt gospodarskich ( Dz.U. Nr 123, poz. 774, z",
+  "twierdzenie": "PlLaw.ExtActs.DU_2001_1438.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
  {
@@ -25525,7 +26200,7 @@
  },
  {
   "eli": "DU/2001/497",
-  "przepis": "arti_2-pint_40",
+  "przepis": "arti_3d-para_2-pint_40",
   "cel": "DU/1995/368",
   "status": "uchylony",
   "cytat": "nie stosuje się przepisu art. 34 ust. 3 ustawy z dnia 11 maja 1995 r. o Naczelnym S ądzie Administracyjnym (Dz.U. Nr 74, poz. 368 i Nr 104, poz. 515, z 1997 r. ",
@@ -27738,6 +28413,42 @@
   "rodzina": "nieaktualne"
  },
  {
+  "eli": "DU/2002/1145",
+  "przepis": "arti_5",
+  "cel": "DU/1993/250",
+  "status": "uchylony",
+  "cytat": "Art. 5. W ustawie z dnia 3 kwietnia 1993 r. o bada niach i certyfikacji (Dz.U. Nr 55, poz. 250, z 1994 r. Nr 27, poz. 96, z 1997 r",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_1145.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/1145",
+  "przepis": "arti_6",
+  "cel": "DU/1993/251",
+  "status": "uchylony",
+  "cytat": "Art. 6. W ustawie z dnia 3 kwietnia 1993 r. o normalizacji (Dz.U. Nr 55, poz. 251, z 1995 r. Nr 95, poz. 471, z 1997 r. Nr 121, po",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_1145.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/1145",
+  "przepis": "arti_12",
+  "cel": "DU/2001/84",
+  "status": "uchylony",
+  "cytat": "Art. 12. W ustawie z dnia 11 stycznia 2001 r. o s ubstancjach i preparatach chemicznych (Dz.U. Nr 11, poz. 84, Nr 100, poz. 1085 i ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_1145.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/1145",
+  "przepis": "arti_14-para_2",
+  "cel": "DU/1970/245",
+  "status": "uchylony",
+  "cytat": "Decyzje zezwalające wydane na podstawie ustawy z dnia 25 listopada 1970 r. o warunkach zdrowotnych żywności i żywienia (Dz.U. Nr 29, poz. 245, z 1971 r. Nr 12, ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_1145.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
   "eli": "DU/2002/1146",
   "przepis": "arti_2",
   "cel": "DU/1990/19",
@@ -28548,6 +29259,51 @@
   "rodzina": "nieaktualne"
  },
  {
+  "eli": "DU/2002/1387",
+  "przepis": "arti_5",
+  "cel": "DU/1984/241",
+  "status": "uchylony",
+  "cytat": "Art. 5. W ustawie z dnia 20 września 1984 r. o Sądzie Najwyższym (Dz.U. z 2002 r. Nr 101, poz. 924 i Nr 153, poz. 1271) w art. 16 ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_1387.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/1387",
+  "przepis": "arti_7",
+  "cel": "DU/1993/50",
+  "status": "uchylony",
+  "cytat": "Art. 7. W ustawie z dnia 8 stycznia 1993 r. o podatku od towarów i us ług oraz o podatku akcyzowym (Dz.U. Nr 11, poz. 50, Nr 28, p",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_1387.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/1387",
+  "przepis": "arti_8",
+  "cel": "DU/1995/368",
+  "status": "uchylony",
+  "cytat": "Art. 8. W ustawie z dnia 11 maja 1995 r. o Naczelnym S ądzie Administracyjnym (Dz.U. Nr 74, poz. 368 i Nr 104, poz. 515, z 1997 r.",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_1387.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/1387",
+  "przepis": "arti_9",
+  "cel": "DU/1996/2",
+  "status": "uchylony",
+  "cytat": "Art. 9. W ustawie z dnia 14 grudnia 1995 r. o spó łdzielczych kasach oszcz ędnościowokredytowych (Dz.U. z 1996 r. Nr 1 poz. 2, z 1",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_1387.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/1387",
+  "przepis": "arti_12",
+  "cel": "DU/1997/117",
+  "status": "uchylony",
+  "cytat": "Art. 12. W ustawie z dnia 9 stycznia 1997 r. - Kodeks celny (Dz.U. z 2001 r. Nr 75, poz. 802, Nr 89, poz. 972, Nr 110, poz. 1189, N",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_1387.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
   "eli": "DU/2002/1515",
   "przepis": "arti_23b-para_1",
   "cel": "DU/1990/344",
@@ -29277,6 +30033,33 @@
   "rodzina": "nieaktualne"
  },
  {
+  "eli": "DU/2002/2074",
+  "przepis": "arti_2",
+  "cel": "DU/1974/157",
+  "status": "uchylony",
+  "cytat": "Art. 2. W ustawie z dnia 18 lipca 1974 r. o funduszu alimentacyjnym (Dz.U. z 1991 r. Nr 45, poz. 200, z 1997 r. Nr 121, poz. 770, ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_2074.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/2074",
+  "przepis": "arti_4",
+  "cel": "DU/1996/2",
+  "status": "uchylony",
+  "cytat": "Art. 4. W ustawie z dnia 14 grudnia 1995 r. o spó łdzielczych kasach oszcz ędnościowokredytowych (Dz.U. z 1996 r. Nr 1, poz. 2, z ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_2074.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/2074",
+  "przepis": "arti_5",
+  "cel": "DU/1997/153",
+  "status": "uchylony",
+  "cytat": "Art. 5. W ustawie z dnia 6 lutego 1997 r. o powszechnym ubezpieczeniu zdrowotnym (Dz.U. Nr 28, poz. 153 z późn. zm.)6) wprowadza s",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_2074.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
   "eli": "DU/2002/220",
   "przepis": "arti_4",
   "cel": "DU/1998/602",
@@ -29296,10 +30079,10 @@
  },
  {
   "eli": "DU/2002/253",
-  "przepis": "arti_18",
+  "przepis": "arti_18-para_4-pint_7",
   "cel": "DU/1987/127",
   "status": "uchylony",
-  "cytat": "Art. 18. W ustawie z dnia 16 lipca 1987 r. o kinematografii (Dz. U. Nr 22, poz. 127, z 1989 r. Nr 6, poz. 33 i Nr 35, poz. 192, z 1",
+  "cytat": "t. 4 otrzymuje brzmienie: ## Art. 18. W ustawie z dnia 16 lipca 1987 r. o kinematografii (Dz. U. Nr 22, poz. 127, z 1989 r. Nr 6, poz. 33 i Nr 35, poz. 192, z 1",
   "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
@@ -29336,6 +30119,195 @@
   "cel": "DU/1995/446",
   "status": "uchylony",
   "cytat": "Art. 32. W ustawie z dnia 12 lipca 1995 r. o ochronie roślin uprawnych (Dz. U. z 1999 r. Nr 66, poz. 751 i Nr 101, poz. 1178 oraz z",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/253",
+  "przepis": "arti_34",
+  "cel": "DU/1995/724",
+  "status": "uchylony",
+  "cytat": "Art. 34. W ustawie z dnia 24 listopada 1995 r. o nasiennictwie (Dz. U. z 2001 r. Nr 53, poz. 563 i Nr 76, poz. 811) wprowadza się n",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/253",
+  "przepis": "arti_36",
+  "cel": "DU/1996/113",
+  "status": "uchylony",
+  "cytat": "Art. 36. W ustawie z dnia 18 stycznia 1996 r. o kulturze fizycznej (Dz. U. z 2001 r. Nr 81, poz. 889 i Nr 102, poz. 1115 oraz z 200",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/253",
+  "przepis": "arti_37",
+  "cel": "DU/1996/404",
+  "status": "uchylony",
+  "cytat": "Art. 37. W ustawie z dnia 30 maja 1996 r. o rezerwach państwowych oraz zapasach obowiązkowych paliw (Dz. U. Nr 90, poz. 404 i Nr 15",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/253",
+  "przepis": "arti_38",
+  "cel": "DU/1996/493",
+  "status": "uchylony",
+  "cytat": "Art. 38. W ustawie z dnia 8 sierpnia 1996 r. o zasadach wykonywania uprawnień przysługujących Skarbowi Państwa (Dz. U. Nr 106, poz.",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/253",
+  "przepis": "arti_41",
+  "cel": "DU/1997/468",
+  "status": "uchylony",
+  "cytat": "Art. 41. W ustawie z dnia 24 kwietnia 1997 r. o przeciwdziałaniu narkomanii (Dz. U. Nr 75, poz. 468 i Nr 88, poz. 554, z 1998 r. Nr",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/253",
+  "przepis": "arti_44",
+  "cel": "DU/1997/675",
+  "status": "uchylony",
+  "cytat": "Art. 44. W ustawie z dnia 30 lipca 1997 r. o państwowym przedsiębiorstwie użyteczności publicznej „Poczta Polska” (Dz. U. Nr 106, p",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/253",
+  "przepis": "arti_45",
+  "cel": "DU/1997/754",
+  "status": "uchylony",
+  "cytat": "Art. 45. W ustawie z dnia 21 sierpnia 1997 r. – Prawo o publicznym obrocie papierami wartościowymi (Dz. U. Nr 118, poz. 754 i Nr 14",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/253",
+  "przepis": "arti_47",
+  "cel": "DU/1997/932",
+  "status": "uchylony",
+  "cytat": "Art. 47. W ustawie z dnia 22 sierpnia 1997 r. o pracowniczych programach emerytalnych (Dz. U. z 2001 r. Nr 60, poz. 623) wprowadza ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/253",
+  "przepis": "arti_48",
+  "cel": "DU/1997/680",
+  "status": "uchylony",
+  "cytat": "Art. 48. W ustawie z dnia 22 sierpnia 1997 r. o bezpieczeństwie imprez masowych (Dz. U. z 2001 r. Nr 120, poz. 1298 i Nr 123, poz. ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/253",
+  "przepis": "arti_49",
+  "cel": "DU/1997/933",
+  "status": "uchylony",
+  "cytat": "Art. 49. W ustawie z dnia 28 sierpnia 1997 r. o funduszach inwestycyjnych (Dz. U. Nr 139, poz. 933, z 1999 r. Nr 72, poz. 801 i z 2",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/253",
+  "przepis": "arti_49",
+  "cel": "DU/1990/344",
+  "status": "uchylony",
+  "cytat": "ym funduszem inwestycyjnym w rozumieniu ustawy z dnia 28 lipca 1990 r. o działalności ubezpieczeniowej (Dz. U. z 1996 r. Nr 11, poz. 62, z 1997 r. Nr 43, poz. 2",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/253",
+  "przepis": "arti_54",
+  "cel": "DU/1998/1121",
+  "status": "uchylony",
+  "cytat": "Art. 54. W ustawie z dnia 18 grudnia 1998 r. o wspieraniu przedsięwzięć termomodernizacyjnych (Dz. U. Nr 162, poz. 1121, z 2000 r. ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/253",
+  "przepis": "arti_55",
+  "cel": "DU/2000/550",
+  "status": "uchylony",
+  "cytat": "Art. 55. W ustawie z dnia 12 maja 2000 r. o zasadach wspierania rozwoju regionalnego (Dz. U. Nr 48, poz. 550, Nr 95, poz. 1041 i Nr",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/253",
+  "przepis": "arti_56",
+  "cel": "DU/2000/852",
+  "status": "uchylony",
+  "cytat": "Art. 56. W ustawie z dnia 21 lipca 2000 r. – Prawo telekomunikacyjne (Dz. U. Nr 73, poz. 852 oraz z 2001 r. Nr 122, poz. 1321 i Nr ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/253",
+  "przepis": "arti_58",
+  "cel": "DU/2000/1216",
+  "status": "uchylony",
+  "cytat": "Art. 58. W ustawie z dnia 16 listopada 2000 r. o przeciwdziałaniu wprowadzaniu do obrotu finansowego wartości majątkowych pochodząc",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/253",
+  "przepis": "arti_59",
+  "cel": "DU/2001/475",
+  "status": "uchylony",
+  "cytat": "Art. 59. W ustawie z dnia 11 kwietnia 2001 r. o zmianie ustawy o cudzoziemcach oraz o zmianie niektórych ustaw (Dz. U. Nr 42, poz. ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/253",
+  "przepis": "arti_71-para_6",
+  "cel": "DU/1999/483",
+  "status": "uchylony",
+  "cytat": "wilnej, do których stosuje się przepisy ustawy z dnia 18 grudnia 1998 r. o służbie cywilnej (Dz. U. z 1999 r. Nr 49, poz. 483, Nr 70, poz. 778 i Nr 110, poz. 12",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/253",
+  "przepis": "arti_78",
+  "cel": "DU/1993/202",
+  "status": "uchylony",
+  "cytat": "utworzonego na podstawie art. 39 ust. 1 ustawy z dnia 30 kwietnia 1993 r. o narodowych funduszach inwestycyjnych i ich prywatyzacji (Dz. U. Nr 44, poz. 202, z 1",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/253",
+  "przepis": "arti_80-para_1-pint_1",
+  "cel": "DU/1991/74",
+  "status": "uchylony",
+  "cytat": "1) ustawa z dnia 25 stycznia 1991 r. o utworzeniu Urzędu Kultury Fizycznej i Sportu (Dz. U. Nr 16, poz. 74, z 1997 r. Nr 14",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/253",
+  "przepis": "arti_80-para_1-pint_2",
+  "cel": "DU/1996/352",
+  "status": "uchylony",
+  "cytat": "2) ustawa z dnia 12 kwietnia 1996 r. o utworzeniu Agencji Techniki i Technologii (Dz. U. Nr 74, poz. 352, z 1997 r. Nr 121,",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/253",
+  "przepis": "arti_80-para_2",
+  "cel": "DU/1991/253",
+  "status": "uchylony",
+  "cytat": "2. Traci moc art. 42 ustawy z dnia 14 czerwca 1991 r. o spółkach z udziałem zagranicznym (Dz. U. z 1997 r. Nr 26, poz. 143, z 1998 r. Nr 160,",
   "twierdzenie": "PlLaw.ExtActs.DU_2002_253.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
@@ -29787,6 +30759,96 @@
   "status": "uchylony",
   "cytat": "Art. 4. W ustawie z dnia 11 kwietnia 2001 r. o zmianie ustawy o cudzoziemcach oraz o zmianie niektórych ustaw (Dz. U. Nr 42, poz. ",
   "twierdzenie": "PlLaw.ExtActs.DU_2002_731.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/804",
+  "przepis": "arti_8",
+  "cel": "DU/1996/489",
+  "status": "uchylony",
+  "cytat": "Art. 8. W ustawie z dnia 21 czerwca 1996 r. o urzędach i izbach skarbowych (Dz.U. Nr 106, poz. 489, z 1997 r. Nr 121, poz. 770 i N",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_804.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/804",
+  "przepis": "arti_9",
+  "cel": "DU/1997/117",
+  "status": "uchylony",
+  "cytat": "Art. 9. W ustawie z dnia z dnia 9 stycznia 1997 r. - Kodeks celny (Dz.U. z 2001 r. Nr 75, poz. 82, Nr 89, poz. 927, Nr 110, poz. 1189",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_804.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/804",
+  "przepis": "arti_11",
+  "cel": "DU/1997/739",
+  "status": "uchylony",
+  "cytat": "Art. 11. W ustawie z dnia 25 czerwca 1997 r. o cudzoziemcach (Dz.U. z 2001 r. N 127, poz. 1400 oraz z 2002 r. Nr 41, poz. 365, Nr 7",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_804.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/804",
+  "przepis": "arti_14",
+  "cel": "DU/1997/1026",
+  "status": "uchylony",
+  "cytat": "Art. 14. W ustawie z dnia 11 grudnia 1997 r. o ad ministrowaniu obrotem z zagranic ą towarami i us ługami (Dz.U. Nr 157, poz. 1026,",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_804.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/804",
+  "przepis": "arti_16",
+  "cel": "DU/1999/95",
+  "status": "uchylony",
+  "cytat": "Art. 16. W ustawie z dnia 22 stycznia 1999 r. o oc hronie informacji niejawnych (Dz.U. Nr 11, poz. 95, z 2000 r. Nr 12, poz. 136 i ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_804.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/804",
+  "przepis": "arti_17",
+  "cel": "DU/1999/802",
+  "status": "uchylony",
+  "cytat": "Art. 17. W ustawie z dnia 24 lipca 1999 r. o S łużbie Celnej (Dz.U. Nr 72, poz. 802 i Nr 110, poz. 1255 oraz z 2002 r. Nr 41, poz. ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_804.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/804",
+  "przepis": "arti_17-pint_2",
+  "cel": "DU/1997/117",
+  "status": "uchylony",
+  "cytat": "podejmuj ąc czynno ści operacyjno-rozpoznawcze i kontrolne zgodnie z przepisami Kodeksu celnego oraz prowadz ąc post ępowanie przygotowawcze zgodnie z przepisam",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_804.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/804",
+  "przepis": "arti_27-para_7",
+  "cel": "DU/1999/483",
+  "status": "uchylony",
+  "cytat": "ilnej, do których stosuje si ę przepisy ustawy z dnia 18 grudnia 1998 r. o służbie cywilnej (Dz.U. z 1999 r. Nr 49, poz. 483, Nr 70, poz. 778 i Nr 110, poz. 125",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_804.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/804",
+  "przepis": "arti_28-para_2",
+  "cel": "DU/1998/1014",
+  "status": "uchylony",
+  "cytat": "graniczeń wynikających z art. 96 ust. 2 ustawy z dnia 26 listopada 1998 r. o finansach publicznych (Dz.U. Nr 155, poz. 1014, z 1999 r. Nr 38, poz. 360, Nr 49, p",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_804.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2002/804",
+  "przepis": "arti_31",
+  "cel": "DU/1997/449",
+  "status": "uchylony",
+  "cytat": "Art. 31. Traci moc ustawa z dnia 6 czerwca 1997 r. o Inspekcji Celnej (Dz.U. Nr 71, poz. 449, z 1998 r. Nr 137, poz. 886, z 1999 r. Nr 49, ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2002_804.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
  {
@@ -30534,6 +31596,15 @@
   "status": "uchylony",
   "cytat": "tów fizjograficznych oraz o numeracji nieruchomości (Dz. U. poz. 850, z 1948 r. poz. 251, z 1971 r. poz. 115 oraz z 1990 r. poz. 198).",
   "twierdzenie": "PlLaw.ExtActs.DU_2003_1612.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2003/1651",
+  "przepis": "arti_2",
+  "cel": "DU/1997/754",
+  "status": "uchylony",
+  "cytat": "Art. 2. W ustawie z dnia 21 sierpnia 1997 r. - Prawo o publicznym obrocie papierami wartościowymi (Dz.U. z 2002 r. Nr 49, poz. 447",
+  "twierdzenie": "PlLaw.ExtActs.DU_2003_1651.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
  {
@@ -34192,7 +35263,7 @@
  },
  {
   "eli": "DU/2004/623",
-  "przepis": "arti_20-pint_3",
+  "przepis": "arti_1g-para_2-pint_3",
   "cel": "DU/1997/117",
   "status": "uchylony",
   "cytat": "3) w art. 6e skreśla się wyrazy „Kodeksu celnego”;",
@@ -36095,6 +37166,15 @@
   "cel": "DU/2001/628",
   "status": "uchylony",
   "cytat": "o R1-R9 i R13-R15 w za łączniku nr 5 do ustawy z dnia 27 kwietnia 2001 r. o odpadach (Dz.U. Nr 62, poz. 628 z późn. zm.16)).",
+  "twierdzenie": "PlLaw.ExtActs.DU_2005_1458.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2005/1458",
+  "przepis": "arti_12",
+  "cel": "DU/2001/628",
+  "status": "uchylony",
+  "cytat": "to sowaniem odpadów wydane na podstawie ustawy z dnia 27 kwietnia 2001r. o odpadach, ustawy z dnia 3 lutego 1995r. o ochronie gruntów rolnych i le śnych (Dz. U.",
   "twierdzenie": "PlLaw.ExtActs.DU_2005_1458.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
@@ -38277,6 +39357,42 @@
   "rodzina": "nieaktualne"
  },
  {
+  "eli": "DU/2005/757",
+  "przepis": "arti_13",
+  "cel": "DU/2002/1180",
+  "status": "uchylony",
+  "cytat": "Art. 13. W ustawie z dnia 27 lipca 2002 r. o zasadach i warunkach wjazdu i pobytu obywateli państw cz łonkowskich Unii Europejskiej",
+  "twierdzenie": "PlLaw.ExtActs.DU_2005_757.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2005/757",
+  "przepis": "arti_15",
+  "cel": "DU/2003/1175",
+  "status": "uchylony",
+  "cytat": "Art. 15. W ustawie z dnia 13 czerwca 2003 r. o c udzoziemcach (Dz. U. Nr 128, poz. 1175 oraz z 2004 r. Nr 96, poz. 959 i Nr 179, po",
+  "twierdzenie": "PlLaw.ExtActs.DU_2005_757.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2005/757",
+  "przepis": "arti_26-pint_3",
+  "cel": "DU/2000/960",
+  "status": "uchylony",
+  "cytat": "administracji rz ądowej w województwie, ustawę z dnia 9 września 2000 r. o opłacie skarbowej, ustawę z dnia 3 lipca 2002 r. - Prawo lotnicze, ustaw ę z dnia 27 ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2005_757.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2005/757",
+  "przepis": "arti_26-pint_3",
+  "cel": "DU/2003/1175",
+  "status": "uchylony",
+  "cytat": "ozie dr ogowym towarów niebezpiecznych, ustawę z dnia 13 czerwca 2003 r. o cudzoziemcach, ustaw ę z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na",
+  "twierdzenie": "PlLaw.ExtActs.DU_2005_757.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
   "eli": "DU/2005/758",
   "przepis": "arti_1",
   "cel": "DU/1994/96",
@@ -39039,6 +40155,15 @@
   "status": "uchylony",
   "cytat": " 1. W ustawie z dnia 26 czerwca 1974 r. - Kodeks pracy (Dz. U. z 1998 r. Nr 21, poz. 94, z późn. zm.) wprowadza się następujące zmiany:",
   "twierdzenie": "PlLaw.ExtActs.DU_2006_1587.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2006/1588",
+  "przepis": "arti_4",
+  "cel": "DU/2004/1001",
+  "status": "uchylony",
+  "cytat": "Art. 4. W ustawie z dnia 20 kwietnia 2004 r. o pr omocji zatrudnienia i instytucjach rynku pracy (Dz. U. Nr 99, poz. 1001, z późn.",
+  "twierdzenie": "PlLaw.ExtActs.DU_2006_1588.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
  {
@@ -44937,6 +46062,42 @@
   "rodzina": "nieaktualne"
  },
  {
+  "eli": "DU/2009/106",
+  "przepis": "arti_5",
+  "cel": "DU/2001/473",
+  "status": "uchylony",
+  "cytat": "Art. 5. W ustawie z dnia 30 marca 2001 r. o kosmetykach (Dz. U. Nr 42, poz. 473, z późn. zm.) w art. 11 ust. 2 otrzymuje brzmienie",
+  "twierdzenie": "PlLaw.ExtActs.DU_2009_106.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2009/106",
+  "przepis": "arti_7",
+  "cel": "DU/2002/1433",
+  "status": "uchylony",
+  "cytat": "Art. 7. W ustawie z dnia 13 września 2002 r. o produktach biobójczych (Dz. U. z 2007 r. Nr 39, poz. 252 oraz z 2008 r. Nr 171, poz",
+  "twierdzenie": "PlLaw.ExtActs.DU_2009_106.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2009/106",
+  "przepis": "arti_9",
+  "cel": "DU/2003/2275",
+  "status": "uchylony",
+  "cytat": "Art. 9. W ustawie z dnia 12 grudnia 2003 r. o ogólnym bezpieczeństwie produktów (Dz. U. Nr 229, poz. 2275, z 2007 r. Nr 35, poz. 2",
+  "twierdzenie": "PlLaw.ExtActs.DU_2009_106.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2009/106",
+  "przepis": "arti_10",
+  "cel": "DU/2004/94",
+  "status": "uchylony",
+  "cytat": "Art. 10. W ustawie z dnia 18 grudnia 2003 r. o ochronie roślin (Dz. U. z 2008 r. Nr 133, poz. 849 i Nr 227, poz. 1505) w art. 39 wp",
+  "twierdzenie": "PlLaw.ExtActs.DU_2009_106.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
   "eli": "DU/2009/1075",
   "przepis": "arti_5",
   "cel": "DU/1995/420",
@@ -45618,6 +46779,15 @@
   "status": "uchylony",
   "cytat": " dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2006 r. Nr 139, poz. 992, z późn. zm.), jednak nie dłużej niż do końca miesiąca poprzedzającego ",
   "twierdzenie": "PlLaw.ExtActs.DU_2009_1551.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2009/156",
+  "przepis": "arti_50530-para_2",
+  "cel": "DU/2001/1450",
+  "status": "uchylony",
+  "cytat": "lektronicznym w rozumieniu art. 3 pkt 2 ustawy z dnia 18 września 2001 r. o podpisie elektronicznym.",
+  "twierdzenie": "PlLaw.ExtActs.DU_2009_156.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
  {
@@ -46607,6 +47777,15 @@
   "cel": "DU/2003/1175",
   "status": "uchylony",
   "cytat": "Art. 12. W ustawie z dnia 13 czerwca 2003 r. o cudzoziemcach (Dz. U. z 2006 r. Nr 234, poz. 1694, z późn. zm.19)) wprowadza się nas",
+  "twierdzenie": "PlLaw.ExtActs.DU_2009_33.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2009/33",
+  "przepis": "arti_38-para_3-pint_4",
+  "cel": "DU/1996/410",
+  "status": "uchylony",
+  "cytat": " kształcenia, o których mowa w art. 10w ustawy z dnia 5 lipca 1996 r. o zawodach pielęgniarki i położnej",
   "twierdzenie": "PlLaw.ExtActs.DU_2009_33.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
@@ -48025,6 +49204,15 @@
  },
  {
   "eli": "DU/2009/97",
+  "przepis": "arti_22o",
+  "cel": "DU/2004/1807",
+  "status": "uchylony",
+  "cytat": "orcy stosuje si ę przepisy rozdzia łu 5 ustawy z dnia 2 lipca 2004 r. o swobodzie działalności gospodarczej (Dz. U. z 2007 r. Nr 155, poz. 1095, z późn. zm.65))",
+  "twierdzenie": "PlLaw.ExtActs.DU_2009_97.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2009/97",
   "przepis": "arti_36-pint_2",
   "cel": "DU/2004/1807",
   "status": "uchylony",
@@ -48065,6 +49253,15 @@
   "cel": "DU/2003/1154",
   "status": "uchylony",
   "cytat": "Art. 45. W ustawie z dnia 22 maja 2003 r. o po średnictwie ubezpieczeniowym (Dz. U. Nr 124, poz. 1154, z późn. zm.87)) wprowadza si",
+  "twierdzenie": "PlLaw.ExtActs.DU_2009_97.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2009/97",
+  "przepis": "arti_19i",
+  "cel": "DU/2004/1807",
+  "status": "uchylony",
+  "cytat": "orcy stosuje si ę przepisy rozdzia łu 5 ustawy z dnia 2 lipca 2004 r. o swobodzie działalności gospodarczej.”;",
   "twierdzenie": "PlLaw.ExtActs.DU_2009_97.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
@@ -48124,7 +49321,7 @@
  },
  {
   "eli": "DU/2009/97",
-  "przepis": "arti_52-pint_6",
+  "przepis": "arti_21b-para_2-pint_6",
   "cel": "DU/2004/1807",
   "status": "uchylony",
   "cytat": "orcy stosuje si ę przepisy rozdzia łu 5 ustawy z dnia 2 lipca 2004 r. o swobodzie działalności gospodarczej.”;",
@@ -48178,7 +49375,7 @@
  },
  {
   "eli": "DU/2009/97",
-  "przepis": "arti_59-pint_14",
+  "przepis": "arti_34b-para_3-pint_14",
   "cel": "DU/2004/1807",
   "status": "uchylony",
   "cytat": "orcy stosuje si ę przepisy rozdzia łu 5 ustawy z dnia 2 lipca 2004 r. o swobodzie działalności gospodarczej (Dz. U. z 2007 r. Nr 155, poz. 1095, z późn. zm.104)",
@@ -51984,6 +53181,60 @@
   "rodzina": "nieaktualne"
  },
  {
+  "eli": "DU/2011/455",
+  "przepis": "arti_2",
+  "cel": "DU/2003/595",
+  "status": "uchylony",
+  "cytat": "Art. 2. W ustawie z dnia 14 marca 2003 r. o stopniach naukowych i tytule naukowym oraz o stopniach i tytule w zakresie sztuki (Dz.",
+  "twierdzenie": "PlLaw.ExtActs.DU_2011_455.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2011/455",
+  "przepis": "arti_6",
+  "cel": "DU/1998/685",
+  "status": "uchylony",
+  "cytat": "Art. 6. W ustawie z dnia 17 lipca 1998 r. o pożyczkach i kredytach studenckich (Dz. U. Nr 108, poz. 685, z późn. zm.19)) wprowadza",
+  "twierdzenie": "PlLaw.ExtActs.DU_2011_455.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2011/455",
+  "przepis": "arti_13",
+  "cel": "DU/2010/615",
+  "status": "uchylony",
+  "cytat": "Art. 13. W ustawie z dnia 30 kwietnia 2010 r. o zasadach finansowania nauki (Dz. U. Nr 96, poz. 615) wprowadza się następujące zmia",
+  "twierdzenie": "PlLaw.ExtActs.DU_2011_455.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2011/455",
+  "przepis": "arti_13-pint_1-lett_b",
+  "cel": "DU/2005/1365",
+  "status": "uchylony",
+  "cytat": " – centrum naukowe uczelni w rozumieniu ustawy z dnia 27 lipca 2005 r. – Prawo o szkolnictwie wyższym;”;",
+  "twierdzenie": "PlLaw.ExtActs.DU_2011_455.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2011/455",
+  "przepis": "arti_15",
+  "cel": "DU/2005/1365",
+  "status": "uchylony",
+  "cytat": " doktoranckie na zasadach określonych w ustawie z dnia 27 lipca 2005 r. – Prawo o szkolnictwie wyższym (Dz. U. Nr 164, poz. 1365, z późn. zm.27));”.",
+  "twierdzenie": "PlLaw.ExtActs.DU_2011_455.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2011/455",
+  "przepis": "arti_38-pint_5",
+  "cel": "DU/1998/685",
+  "status": "uchylony",
+  "cytat": " o zawodach lekarza i lekarza dentysty, ustawę z dnia 17 lipca 1998 r. o pożyczkach i kredytach studenckich, ustawę z dnia 7 października 1999 r. o języku polsk",
+  "twierdzenie": "PlLaw.ExtActs.DU_2011_455.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
   "eli": "DU/2011/457",
   "przepis": "arti_2-para_1",
   "cel": "DU/2005/1484",
@@ -54231,6 +55482,33 @@
   "status": "uchylony",
   "cytat": "pieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2008 r. Nr 164, poz. 1027, z późn. zm.) dotyczących świadczeń z zakresu leczenia szpitalnego, od",
   "twierdzenie": "PlLaw.ExtActs.DU_2012_1545.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2012/1548",
+  "przepis": "arti_5",
+  "cel": "DU/2004/1001",
+  "status": "uchylony",
+  "cytat": "Art. 5. W ustawie z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2008 r. Nr 69, poz. 415,",
+  "twierdzenie": "PlLaw.ExtActs.DU_2012_1548.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2012/1548",
+  "przepis": "arti_8-pint_2-lett_b",
+  "cel": "DU/1997/883",
+  "status": "uchylony",
+  "cytat": "ny na zasadach określonych w przepisach ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych (Dz. U. z 2002 r. Nr 101, poz. 926, z późn. zm. 14)). Orga",
+  "twierdzenie": "PlLaw.ExtActs.DU_2012_1548.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2012/1548",
+  "przepis": "arti_15-pint_1",
+  "cel": "DU/2004/1001",
+  "status": "uchylony",
+  "cytat": "a 12 marca 2004 r. o pomocy społecznej, ustawę z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy, ustawę z dnia 27 sierpnia 2004 r. ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2012_1548.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
  {
@@ -61092,6 +62370,15 @@
   "rodzina": "nieaktualne"
  },
  {
+  "eli": "DU/2014/183",
+  "przepis": "arti_3f-para_1",
+  "cel": "DU/2001/1450",
+  "status": "uchylony",
+  "cytat": " przy zachowaniu zasad przewidzianych w ustawie z dnia 18 września 2001 r. o podpisie elektronicznym (Dz. U. z 2013 r. poz. 262) lub przez zastosowanie profilu ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2014_183.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
   "eli": "DU/2014/1830",
   "przepis": "para_1-pint_2",
   "cel": "DU/2012/931",
@@ -63294,6 +64581,15 @@
   "status": "uchylony",
   "cytat": "iu art. 97 ustawy z dnia 23 kwietnia 1964 r. - Kodeks cywilny (Dz. U. z 2014 r. poz. 121 i 827);",
   "twierdzenie": "PlLaw.ExtActs.DU_2014_879.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2014/897",
+  "przepis": "arti_16-para_3-pint_1-lett_b",
+  "cel": "DU/2004/1001",
+  "status": "uchylony",
+  "cytat": "a szkolenia, w rozumieniu art. 2 pkt 37 ustawy z dnia 20 kwietnia 2004 r. – o promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2013 r. poz. 674, z póź",
+  "twierdzenie": "PlLaw.ExtActs.DU_2014_897.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
  {
@@ -74142,6 +75438,213 @@
   "rodzina": "nieaktualne"
  },
  {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_53",
+  "cel": "DU/2000/1216",
+  "status": "uchylony",
+  "cytat": "Art. 53. W ustawie z dnia 16 listopada 2000 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu (Dz. U. z 2016 r. p",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_58",
+  "cel": "DU/2001/679",
+  "status": "uchylony",
+  "cytat": "Art. 58. W ustawie z dnia 22 czerwca 2001 r. o wykonywaniu działalności gospodarczej w zakresie wytwarzania i obrotu materiałami wy",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_61",
+  "cel": "DU/2001/1229",
+  "status": "uchylony",
+  "cytat": "Art. 61. W ustawie z dnia 18 lipca 2001 r. – Prawo wodne (Dz. U. z 2015 r. poz. 469, 1590, 1642 i 2295 oraz z 2016 r. poz. 352 i 12",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_79",
+  "cel": "DU/2003/1590",
+  "status": "uchylony",
+  "cytat": "Art. 79. W ustawie z dnia 27 sierpnia 2003 r. o weterynaryjnej kontroli granicznej (Dz. U. z 2014 r. poz. 424 i 1662 oraz z 2016 r.",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_80",
+  "cel": "DU/2004/94",
+  "status": "uchylony",
+  "cytat": "Art. 80. W ustawie z dnia 18 grudnia 2003 r. o ochronie roślin (Dz. U. z 2016 r. poz. 17, 50 i 1228) wprowadza się następujące zmia",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_86",
+  "cel": "DU/2004/1001",
+  "status": "uchylony",
+  "cytat": "Art. 86. W ustawie z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2016 r. poz. 645, z późn",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_90",
+  "cel": "DU/2004/1807",
+  "status": "uchylony",
+  "cytat": "Art. 90. W ustawie z dnia 2 lipca 2004 r. o swobodzie działalności gospodarczej (Dz. U. z 2016 r. poz. 1829) wprowadza się następuj",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_90-pint_3-lett_b",
+  "cel": "DU/2004/94",
+  "status": "uchylony",
+  "cytat": "arną dokonywaną na p odstawie przepisów ustawy z dnia 18 grudnia 2003 r. o ochronie roślin (Dz. U. z 2016 r. poz. 17, 50, 1228 i 1948);",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_91",
+  "cel": "DU/2004/1800",
+  "status": "uchylony",
+  "cytat": "Art. 91. W ustawie z dnia 16 lipca 2004 r. – Prawo telekomunikacyjne (Dz. U. 2016 r. poz. 1489, 1579 i 1823) wprowadza się następuj",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_117",
+  "cel": "DU/2009/649",
+  "status": "uchylony",
+  "cytat": "Art. 117. W ustawie z dnia 7 maja 2009 r. o biegłych rewidentach i ich samorządzie, podmiotach uprawnionych do badania sprawozdań fi",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_119",
+  "cel": "DU/2009/1323",
+  "status": "uchylony",
+  "cytat": "Art. 119. W ustawie z dnia 27 sierpnia 2009 r. o Służbie Celnej (Dz. U. z 2016 r. poz. 1799) wprowadza się następujące zmiany:",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_122",
+  "cel": "DU/2010/278",
+  "status": "uchylony",
+  "cytat": "Art. 122. W ustawie z dnia 4 marca 2010 r. o świadczeniu usług na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2016 r. poz. 893) w",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_124",
+  "cel": "DU/2010/679",
+  "status": "uchylony",
+  "cytat": "Art. 124. W ustawie z dnia 20 maja 2010 r. o wyrobach medycznych (Dz. U. z 2015 r. poz. 876 i 1918 oraz z 2016 r. poz. 542, 1228 i 1",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_140",
+  "cel": "DU/2014/1215",
+  "status": "uchylony",
+  "cytat": "Art. 140. W ustawie z dnia 25 lipca 2014 r. o specjalnym podatku węglowodorowym (Dz. U. z 2016 r. poz. 979) art. 6 otrzymuje brzmien",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_148",
+  "cel": "DU/2015/1269",
+  "status": "uchylony",
+  "cytat": "Art. 148. W ustawie z dnia 10 lipca 2015 r. o administracji podatkowej (Dz. U. poz. 1269, 1513 i 2184 oraz z 2016 r. poz. 394 i 905)",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_149a-pint_2",
+  "cel": "DU/1991/442",
+  "status": "uchylony",
+  "cytat": "u i komórkom, o których mowa w art. 11g ustawy z dnia 28 września 1991 r. o kontroli skarbowej (Dz. U. z 2015 r. poz. 553, 788 i 1269)” zastępuje się wyrazami „",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_159-pint_1",
+  "cel": "DU/1991/442",
+  "status": "uchylony",
+  "cytat": "1) ustawa z dnia 28 września 1991 r. o kontroli skarbowej (Dz. U. z 2016 r. poz. 720 i 1165);",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_159-pint_3",
+  "cel": "DU/2009/1323",
+  "status": "uchylony",
+  "cytat": "3) ustawa z dnia 27 sierpnia 2009 r. o Służbie Celnej (Dz. U. z 2016 r. poz. 1799);",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_159-pint_4",
+  "cel": "DU/2015/1269",
+  "status": "uchylony",
+  "cytat": "4) ustawa z dnia 10 lipca 2015 r. o administracji podatkowej (Dz. U. poz. 1269, 1513 i 2184 oraz z 2016 r. poz. 394 i 905).",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_217-para_4",
+  "cel": "DU/1997/117",
+  "status": "uchylony",
+  "cytat": "UE) nr 952/2013 04.01.2019 z dnia 9 października 2013 r. ustanawiającego unijny kodeks celny (Dz. Urz. UE L 269 z 10.10.2013, str. 1, z późn. zm. 36)), wszczęte",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_253-para_1",
+  "cel": "DU/2016/352",
+  "status": "uchylony",
+  "cytat": "ioski o przekazanie informacji w trybie ustawy z dnia 25 lutego 2016 r. o ponownym wykorzystywaniu informacji sektora publicznego (Dz. U. poz. 352) złożone do G",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_253-para_2",
+  "cel": "DU/2016/352",
+  "status": "uchylony",
+  "cytat": "ioski o przekazanie informacji w trybie ustawy z dnia 25 lutego 2016 r. o ponownym wykorzystywaniu informacji sektora publicznego złożone do dyrektora izby skar",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2016/1948",
+  "przepis": "arti_253-para_3",
+  "cel": "DU/2016/352",
+  "status": "uchylony",
+  "cytat": "ioski o przekazanie informacji w trybie ustawy z dnia 25 lutego 2016 r. o ponownym wykorzystywaniu informacji sektora publicznego złożone do naczelnika urzędu c",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_1948.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
   "eli": "DU/2016/195",
   "przepis": "arti_56",
   "cel": "DU/2005/1365",
@@ -77868,6 +79371,15 @@
   "rodzina": "nieaktualne"
  },
  {
+  "eli": "DU/2016/823",
+  "przepis": "arti_2",
+  "cel": "DU/2010/679",
+  "status": "uchylony",
+  "cytat": "ji wyrobów medycznych, o których mowa w ustawie z dnia 20 maja 2010 r. o wyrobach medycznych (Dz. U. z 2015 r. poz. 876 i 1918 oraz z 2016 r. poz. 542).",
+  "twierdzenie": "PlLaw.ExtActs.DU_2016_823.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
   "eli": "DU/2016/830",
   "przepis": "para_2-pint_1",
   "cel": "DU/2015/196",
@@ -81060,6 +82572,24 @@
   "status": "uchylony",
   "cytat": "ernatywnymi funduszami inwestycyjnymi , ustawę z dnia 16 lipca 2004 r. – Prawo telekomunikacyjne, ustawę z dnia 29 lipca 2005 r. o obrocie instrumentami finanso",
   "twierdzenie": "PlLaw.ExtActs.DU_2018_106.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2018/107",
+  "przepis": "arti_4",
+  "cel": "DU/2004/1001",
+  "status": "uchylony",
+  "cytat": "Art. 4. W ustawie z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2017 r. poz. 1065, z póź",
+  "twierdzenie": "PlLaw.ExtActs.DU_2018_107.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2018/107",
+  "przepis": "arti_5",
+  "cel": "DU/2004/1807",
+  "status": "uchylony",
+  "cytat": "Art. 5. W ustawie z dnia 2 lipca 2004 r. o swobodzie działalności gospodarczej (Dz. U. z 2017 r. poz. 2168, 2290 i 2486) w art. 13",
+  "twierdzenie": "PlLaw.ExtActs.DU_2018_107.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
  {
@@ -84358,6 +85888,33 @@
  },
  {
   "eli": "DU/2019/125",
+  "przepis": "arti_58-pint_3-lett_b",
+  "cel": "DU/1997/883",
+  "status": "uchylony",
+  "cytat": "b) w ust. 4 wyrazy „ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych (Dz. U. z 2016 r. poz. 922)” zastępuje się wyrazami „ustaw",
+  "twierdzenie": "PlLaw.ExtActs.DU_2019_125.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2019/125",
+  "przepis": "arti_15c-pint_12",
+  "cel": "DU/1997/883",
+  "status": "uchylony",
+  "cytat": "12) w art. 20f w ust. 4 wyrazy „ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych (Dz. U. z 2016 r. poz. 922 oraz z 2018 r. poz. 138, 723 i ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2019_125.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2019/125",
+  "przepis": "arti_59-pint_3-lett_b",
+  "cel": "DU/1997/883",
+  "status": "uchylony",
+  "cytat": "b) w ust. 1a wyrazy „ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych (Dz. U. z 2016 r. poz. 922)” zastępuje się wyrazami „ustaw",
+  "twierdzenie": "PlLaw.ExtActs.DU_2019_125.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2019/125",
   "przepis": "arti_99-para_1",
   "cel": "DU/1997/883",
   "status": "uchylony",
@@ -85488,6 +87045,15 @@
   "status": "uchylony",
   "cytat": "Art. 11. W ustawie z dnia 16 lipca 2004 r. – Prawo telekomunikacyjne (Dz. U. z 2018 r. poz. 1954, z późn. zm.6)) wprowadza się nast",
   "twierdzenie": "PlLaw.ExtActs.DU_2019_1815.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2019/1818",
+  "przepis": "arti_65",
+  "cel": "DU/2004/1001",
+  "status": "uchylony",
+  "cytat": "Art. 65. W ustawie z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2019 r. poz. 1482 i 1622",
+  "twierdzenie": "PlLaw.ExtActs.DU_2019_1818.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
  {
@@ -87057,6 +88623,24 @@
   "rodzina": "nieaktualne"
  },
  {
+  "eli": "DU/2019/577",
+  "przepis": "arti_7",
+  "cel": "DU/2004/1001",
+  "status": "uchylony",
+  "cytat": "Art. 7. W ustawie z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2018 r. poz. 1265, z póź",
+  "twierdzenie": "PlLaw.ExtActs.DU_2019_577.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2019/577",
+  "przepis": "arti_14-para_1",
+  "cel": "DU/2005/1365",
+  "status": "uchylony",
+  "cytat": "ktoranckie, o których mowa w przepisach ustawy z dnia 27 lipca 2005 r. - Prawo o szkolnictwie wyższym (Dz. U. z 2017 r. poz. 2183, z późn. zm.).",
+  "twierdzenie": "PlLaw.ExtActs.DU_2019_577.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
   "eli": "DU/2019/60",
   "przepis": "arti_13",
   "cel": "DU/2001/1083",
@@ -87774,6 +89358,15 @@
   "status": "uchylony",
   "cytat": "Art. 1. W ustawie z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2018 r. poz. 1265, z póź",
   "twierdzenie": "PlLaw.ExtActs.DU_2019_986.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2020/1065",
+  "przepis": "arti_6",
+  "cel": "DU/2004/1001",
+  "status": "uchylony",
+  "cytat": "Art. 6. W ustawie z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2019 r. poz. 1482, 1622,",
+  "twierdzenie": "PlLaw.ExtActs.DU_2020_1065.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
  {
@@ -89560,6 +91153,15 @@
  },
  {
   "eli": "DU/2021/11",
+  "przepis": "arti_15zzzif-para_7",
+  "cel": "DU/2003/1966",
+  "status": "uchylony",
+  "cytat": "k samorządu terytorialnego w rozumieniu ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego.",
+  "twierdzenie": "PlLaw.ExtActs.DU_2021_11.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2021/11",
   "przepis": "arti_43",
   "cel": "DU/2004/1533",
   "status": "uchylony",
@@ -90240,6 +91842,33 @@
   "status": "uchylony",
   "cytat": " stycznia 2009 r. o Krajowej Szkole Sądownictwa i Prokuratury (Dz. U. z 2020 r. poz. 1366) wprowadza się następujące zmiany:",
   "twierdzenie": "PlLaw.ExtActs.DU_2021_21.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2021/2105",
+  "przepis": "arti_8-pint_1",
+  "cel": "DU/2004/1001",
+  "status": "uchylony",
+  "cytat": " rozumieniu art. 2 ust. 1 pkt 13 lit. a ustawy z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2021 r. poz. 1100, 1162 i",
+  "twierdzenie": "PlLaw.ExtActs.DU_2021_2105.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2021/2105",
+  "przepis": "arti_69-para_1",
+  "cel": "DU/2004/1001",
+  "status": "uchylony",
+  "cytat": " rozumieniu art. 2 ust. 1 pkt 13 lit. a ustawy z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2021 r. poz. 1100, 1162 i",
+  "twierdzenie": "PlLaw.ExtActs.DU_2021_2105.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2021/2105",
+  "przepis": "arti_69-para_2",
+  "cel": "DU/2004/1001",
+  "status": "uchylony",
+  "cytat": " rozumieniu art. 2 ust. 1 pkt 13 lit. a ustawy z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy oraz przypadk ów nieujawniania właś",
+  "twierdzenie": "PlLaw.ExtActs.DU_2021_2105.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
  {
@@ -91179,6 +92808,15 @@
   "rodzina": "nieaktualne"
  },
  {
+  "eli": "DU/2022/1079",
+  "przepis": "arti_106",
+  "cel": "DU/2004/1001",
+  "status": "uchylony",
+  "cytat": "Art. 106. W ustawie z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2022 r. poz. 690 i 830) ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2022_1079.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
   "eli": "DU/2022/1095",
   "przepis": "arti_2-pint_1",
   "cel": "DU/2023/991",
@@ -91275,6 +92913,15 @@
   "status": "uchylony",
   "cytat": "Art. 39. Traci moc ustawa z dnia 12 września 2002 r. o portowych urządzeniach do odbioru odpadów oraz pozostałości ładunkowych ze statków (",
   "twierdzenie": "PlLaw.ExtActs.DU_2022_1250.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2022/1265",
+  "przepis": "arti_8",
+  "cel": "DU/2003/1966",
+  "status": "uchylony",
+  "cytat": "Art. 8. W ustawie z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego (Dz. U. z 2021 r. poz. 1672, 1901 i 1",
+  "twierdzenie": "PlLaw.ExtActs.DU_2022_1265.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
  {
@@ -92889,6 +94536,15 @@
   "rodzina": "nieaktualne"
  },
  {
+  "eli": "DU/2022/2581",
+  "przepis": "arti_3",
+  "cel": "DU/2004/1800",
+  "status": "uchylony",
+  "cytat": "Art. 3. W ustawie z dnia 16 lipca 2004 r. - Prawo telekomunikacyjne (Dz. U. z 2022 r. poz. 1648 i 1933) w art. 172:",
+  "twierdzenie": "PlLaw.ExtActs.DU_2022_2581.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
   "eli": "DU/2022/271",
   "przepis": "arti_1",
   "cel": "DU/2019/1783",
@@ -93426,6 +95082,15 @@
   "status": "uchylony",
   "cytat": " o samorządzie województwa oraz art. 16 ustawy z dnia 9 października 2015 r. o związkach metropolitalnych stosuje się odpowiednio.",
   "twierdzenie": "PlLaw.ExtActs.DU_2022_857.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2022/91",
+  "przepis": "arti_3",
+  "cel": "DU/2004/1001",
+  "status": "uchylony",
+  "cytat": "Art. 3. W ustawie z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2021 r. poz. 1100, 1162,",
+  "twierdzenie": "PlLaw.ExtActs.DU_2022_91.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
  {
@@ -93969,6 +95634,15 @@
   "rodzina": "nieaktualne"
  },
  {
+  "eli": "DU/2023/1429",
+  "przepis": "arti_44",
+  "cel": "DU/2004/1001",
+  "status": "uchylony",
+  "cytat": "Art. 44. W ustawie z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2023 r. poz. 735) wprowa",
+  "twierdzenie": "PlLaw.ExtActs.DU_2023_1429.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
   "eli": "DU/2023/1457",
   "przepis": "arti_1",
   "cel": "DU/2022/1031",
@@ -94344,6 +96018,15 @@
   "status": "uchylony",
   "cytat": "Art. 25. W ustawie z dnia 5 lipca 2018 r. o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji tow",
   "twierdzenie": "PlLaw.ExtActs.DU_2023_2029.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2023/240",
+  "przepis": "arti_8",
+  "cel": "DU/2004/1001",
+  "status": "uchylony",
+  "cytat": "Art. 8. W ustawie z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2022 r. poz. 690, z późn",
+  "twierdzenie": "PlLaw.ExtActs.DU_2023_240.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
  {
@@ -95374,6 +97057,159 @@
  },
  {
   "eli": "DU/2024/1572",
+  "przepis": "arti_55-pint_1",
+  "cel": "DU/2003/1966",
+  "status": "uchylony",
+  "cytat": "1) w art. 4c w ust. 3 w pkt 1 wyrazy „ustawą z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego (Dz. U. z 2024 r. poz. 356)” zastępuje",
+  "twierdzenie": "PlLaw.ExtActs.DU_2024_1572.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2024/1572",
+  "przepis": "arti_55-pint_2",
+  "cel": "DU/2003/1966",
+  "status": "uchylony",
+  "cytat": "2) w art. 4d w pkt 1 wyrazy „ustawą z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego” zastępuje się wyrazami „ustawą z dnia",
+  "twierdzenie": "PlLaw.ExtActs.DU_2024_1572.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2024/1572",
+  "przepis": "arti_61-pint_1",
+  "cel": "DU/2003/1966",
+  "status": "uchylony",
+  "cytat": "1) w art. 151 w ust. 3 wyrazy „ustawie z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego (Dz. U. z 2024 r. poz. 356)” zastępuj",
+  "twierdzenie": "PlLaw.ExtActs.DU_2024_1572.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2024/1572",
+  "przepis": "arti_61-pint_2",
+  "cel": "DU/2003/1966",
+  "status": "uchylony",
+  "cytat": "2) w art. 155 w ust. 2 wyrazy „art. 87 ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego” zastępuje się wyrazami „art. 53 ustaw",
+  "twierdzenie": "PlLaw.ExtActs.DU_2024_1572.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2024/1572",
+  "przepis": "arti_62",
+  "cel": "DU/2004/1001",
+  "status": "uchylony",
+  "cytat": "Art. 62. W ustawie z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2024 r. poz. 475, 742, 8",
+  "twierdzenie": "PlLaw.ExtActs.DU_2024_1572.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2024/1572",
+  "przepis": "arti_62-pint_1",
+  "cel": "DU/2003/1966",
+  "status": "uchylony",
+  "cytat": " art. 9 w ust. 2c wyrazy „art. 8 ust. 3 ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego (Dz. U. z 2022 r. poz. 2267, z 2023 r.",
+  "twierdzenie": "PlLaw.ExtActs.DU_2024_1572.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2024/1572",
+  "przepis": "arti_62-pint_2",
+  "cel": "DU/2003/1966",
+  "status": "uchylony",
+  "cytat": "rt. 108g w ust. 4 wyrazy „art. 8 ust. 3 ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego” zastępuje się wyrazami „art. 10 ust. ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2024_1572.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2024/1572",
+  "przepis": "arti_63",
+  "cel": "DU/2003/1966",
+  "status": "uchylony",
+  "cytat": " poprzedzającym rok bazowy w rozumieniu ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego (Dz. U. z 2024 r. poz. 356)” zastępuje",
+  "twierdzenie": "PlLaw.ExtActs.DU_2024_1572.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2024/1572",
+  "przepis": "arti_64",
+  "cel": "DU/2003/1966",
+  "status": "uchylony",
+  "cytat": "1222 i 1473) w art. 26 w ust. 6 wyrazy „ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego (Dz. U. z 2022 r. poz. 2267)” zastępuj",
+  "twierdzenie": "PlLaw.ExtActs.DU_2024_1572.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2024/1572",
+  "przepis": "arti_65",
+  "cel": "DU/2003/1966",
+  "status": "uchylony",
+  "cytat": "446 i 1473) w art. 22c w ust. 7 wyrazy „ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego (Dz. U. z 2024 r. poz. 356)” zastępuje",
+  "twierdzenie": "PlLaw.ExtActs.DU_2024_1572.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2024/1572",
+  "przepis": "arti_69",
+  "cel": "DU/2003/1966",
+  "status": "uchylony",
+  "cytat": "art. 197 w ust. 7 wyrazy „art. 8 ust. 3 ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego (Dz. U. z 2022 r. poz. 2267 oraz z 202",
+  "twierdzenie": "PlLaw.ExtActs.DU_2024_1572.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2024/1572",
+  "przepis": "arti_71",
+  "cel": "DU/2003/1966",
+  "status": "uchylony",
+  "cytat": "w art. 9 w ust. 5 wyrazy „art. 8 ust. 3 ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego (Dz. U. z 2022 r. poz. 2267 oraz z 202",
+  "twierdzenie": "PlLaw.ExtActs.DU_2024_1572.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2024/1572",
+  "przepis": "arti_73-pint_1-lett_c",
+  "cel": "DU/2003/1966",
+  "status": "uchylony",
+  "cytat": "c) w pkt 35 wyrazy „art. 20 ust. 2 i 4 ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego” zastępuje się wyrazami „art. 24 ust. ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2024_1572.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2024/1572",
+  "przepis": "arti_73-pint_1-lett_d",
+  "cel": "DU/2003/1966",
+  "status": "uchylony",
+  "cytat": "d) w pkt 36 wyrazy „art. 22 ust. 2 i 4 ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego” zastępuje się wyrazami „art. 24 ust. ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2024_1572.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2024/1572",
+  "przepis": "arti_73-pint_2",
+  "cel": "DU/2003/1966",
+  "status": "uchylony",
+  "cytat": "2) w art. 3 w ust. 1 wyrazy „ustawie z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego” zastępuje się wyrazami „ustawie o do",
+  "twierdzenie": "PlLaw.ExtActs.DU_2024_1572.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2024/1572",
+  "przepis": "arti_75",
+  "cel": "DU/2003/1966",
+  "status": "uchylony",
+  "cytat": "i 1089) w art. 10 wyrazy „art. 8 ust. 3 ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego (Dz. U. z 2022 r. poz. 2267, z 2023 r.",
+  "twierdzenie": "PlLaw.ExtActs.DU_2024_1572.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2024/1572",
+  "przepis": "arti_76-pint_1",
+  "cel": "DU/2003/1966",
+  "status": "uchylony",
+  "cytat": " art. 20 w pkt 6 wyrazy „art. 42 ust. 3 ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego (Dz. U. z 2022 r. poz. 2267 oraz z 202",
+  "twierdzenie": "PlLaw.ExtActs.DU_2024_1572.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2024/1572",
   "przepis": "arti_120",
   "cel": "DU/2003/1966",
   "status": "uchylony",
@@ -95622,6 +97458,42 @@
   "status": "uchylony",
   "cytat": "Art. 47. W ustawie z dnia 17 stycznia 2019 r. o Fundacji Platforma Przemysłu Przyszłości (Dz. U. z 2023 r. poz. 489) wprowadza się ",
   "twierdzenie": "PlLaw.ExtActs.DU_2024_834.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2024/858",
+  "przepis": "arti_58-pint_1-lett_a",
+  "cel": "DU/2021/2270",
+  "status": "uchylony",
+  "cytat": "nny kapitał opiekuńczy, o którym mowa w ustawie z dnia 17 listopada 2021 r. o rodzinnym kapitale opiekuńczym (Dz. U. z 2023 r. poz. 883), dofinansowanie obniżen",
+  "twierdzenie": "PlLaw.ExtActs.DU_2024_858.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2024/858",
+  "przepis": "arti_58-pint_2-lett_a",
+  "cel": "DU/2021/2270",
+  "status": "uchylony",
+  "cytat": " kapitału opiekuńczego, o którym mowa w ustawie z dnia 17 listopada 2021 r. o rodzinnym kapitale opiekuńczym, dofinansowania obniżenia opłaty rodzica za pobyt d",
+  "twierdzenie": "PlLaw.ExtActs.DU_2024_858.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2024/858",
+  "przepis": "arti_65",
+  "cel": "DU/2004/1001",
+  "status": "uchylony",
+  "cytat": "Art. 65. W ustawie z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2024 r. poz. 475 i 742) ",
+  "twierdzenie": "PlLaw.ExtActs.DU_2024_858.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2024/858",
+  "przepis": "arti_87",
+  "cel": "DU/2021/2270",
+  "status": "uchylony",
+  "cytat": "Art. 87. Traci moc ustawa z dnia 17 listopada 2021 r. o rodzinnym kapitale opiekuńczym (Dz. U. z 2023 r. poz. 883).",
+  "twierdzenie": "PlLaw.ExtActs.DU_2024_858.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
  {

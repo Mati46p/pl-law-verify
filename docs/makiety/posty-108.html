@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Posty o API Sejmu</title>
+<style>
+:root{--bg:#f7f6f2;--fg:#1c1c1a;--mut:#6b6a64;--card:#fff;--line:#e3e1d9;--acc:#b3261e}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141413;--fg:#ecebe6;--mut:#9d9b93;--card:#1d1d1b;--line:#2f2e2b;--acc:#ef6b5f}}
+:root[data-theme="dark"]{--bg:#141413;--fg:#ecebe6;--mut:#9d9b93;--card:#1d1d1b;--line:#2f2e2b;--acc:#ef6b5f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:30px;margin:0 0 6px}
+h2{font-size:20px;margin:36px 0 4px}
+.mut{color:var(--mut);font-size:14px;margin:0 0 12px}
+.post{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:0 10px 10px 0;padding:14px 18px;margin:10px 0;white-space:pre-line}
+.n{font-size:12px;color:var(--mut);float:right}
+</style>
+</head>
+<body>
+<main>
+<h1>Posty #108: w jakiej formie Sejm udostępnia prawo</h1>
+<p class="mut">Trzy warianty do akceptacji. Liczby z raportu api-sejmu-formaty (API ELI, stan 16.12.2026).</p>
+
+<h2>a) Wątek na X (5 wpisów, liczba na start)</h2>
+<p class="mut">Każdy wpis jedna liczba, dobre do udostępniania pojedynczo.</p>
+<div class="post"><span class="n">1/5</span>Od stycznia 2025 r. żadna nowa ustawa nie ma w API Sejmu wersji, którą komputer przeczyta wprost. 417 ustaw, wszystkie wyłącznie w PDF.</div>
+<div class="post"><span class="n">2/5</span>Monitor Polski: 40 875 obowiązujących aktów i ani jednego w HTML.</div>
+<div class="post"><span class="n">3/5</span>Rozporządzenia sprzed 2010 r.: 6 219 aktów, HTML ma jeden. Reszta to głównie skany stron gazety, bez warstwy tekstowej.</div>
+<div class="post"><span class="n">4/5</span>API podaje 6 129 ustaw „w mocy”. Samodzielnie obowiązuje 3 691. Reszta to nowelizacje wchłonięte w tekst jednolity i jednorazowe zgody na ratyfikację.</div>
+<div class="post"><span class="n">5/5</span>I jeszcze: API nie daje tekstu na dziś. Jest tekst ogłoszony i ostatni tekst jednolity. Nowelizacje po nim każdy nakłada sam.
+Samo API jest otwarte i darmowe. Problem leży w formie, nie w dostępie.</div>
+
+<h2>b) Jeden post na LinkedIn (opowieść)</h2>
+<p class="mut">Dłuższy, z wnioskiem dla branży legaltech i administracji.</p>
+<div class="post">Budujemy maszynowo sprawdzalną bazę polskiego prawa. Po drodze policzyliśmy, w jakiej formie Sejm je udostępnia.
+
+Do końca 2024 r. prawie każda ustawa i rozporządzenie trafiały do API także jako HTML. Od stycznia 2025 r. nowe akty są wyłącznie w PDF: 417 ustaw i 1 905 rozporządzeń, HTML pojawił się raz.
+
+Monitor Polski nie ma HTML wcale (40 875 aktów w mocy). Rozporządzenia sprzed 2010 r. to w większości skany, które trzeba przepuścić przez OCR.
+
+Do tego statusy: 6 129 ustaw ma flagę „w mocy”, a samodzielnie obowiązuje 3 691. Prawo bankowe z 1989 r. jest jednocześnie „w mocy” i „uchylone”.
+
+API jest otwarte, darmowe i ma dobre metadane. Brakuje jednego: tekstu prawa podanego jak dane, a nie jak skan z urzędu.</div>
+
+<h2>c) Krótki, jedna teza (X albo LinkedIn)</h2>
+<p class="mut">Najmniej ryzyka, jedna liczba bez kontekstu sporu.</p>
+<div class="post">Od stycznia 2025 r. nowe polskie ustawy trafiają do API Sejmu wyłącznie jako PDF. 417 z 417. Do końca 2024 r. prawie każda miała też wersję HTML, którą komputer czyta bez zgadywania.</div>
+</main>
+</body>
+</html>

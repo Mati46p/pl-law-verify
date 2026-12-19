@@ -70,7 +70,8 @@ class SprawdzTest(unittest.TestCase):
 
     def test_kolejka_ocr_tylko_ustawy_w_mocy(self):
         w = wyniki(brak_tekstu=[{"akt": "DU/2000/1"}, {"akt": "DU/1999/9"}], ocr_slabe=["2000_2", "2026_5"],
-                   tekst_aktualny=[{"akt": "DU/2000/2", "zrodlo": None, "czy_aktualny": False}])
+                   tekst_aktualny=[{"akt": "DU/2000/2", "zrodlo": None, "czy_aktualny": False}],
+                   pokrycie={"akty": []})
         self.assertEqual(w["kolejka_ocr"]["akty"], ["DU/2000/1", "DU/2000/2"])
 
     def test_kolejka_ocr_pomija_ma_tekst_i_akty_z_aktualnym_tekstem(self):
@@ -78,7 +79,13 @@ class SprawdzTest(unittest.TestCase):
                    ocr_slabe=["2000_2", "2000_4"],
                    tekst_aktualny=[{"akt": "DU/2000/2", "zrodlo": "lawcodex", "czy_aktualny": True},
                                    {"akt": "DU/2000/4", "zrodlo": "lawcodex", "czy_aktualny": False}])
-        self.assertEqual(sorted(w["kolejka_ocr"]["akty"]), ["DU/2000/3", "DU/2000/4"])
+        self.assertEqual(sorted(w["kolejka_ocr"]["akty"]), ["DU/2000/4"])
+
+    def test_kolejka_ocr_pomija_akt_ze_sparsowanym_tekstem_z_pokrycia(self):
+        pokr = {"akty": [{"akt": e, "zrodlo": "lawcodex", "sparsowany": e != "DU/2000/3"} for e in WSZ]}
+        w = wyniki(brak_tekstu=[{"akt": "DU/2000/1", "wynik": "brak_tekstu"}, {"akt": "DU/2000/3", "wynik": "brak_tekstu"}],
+                   pokrycie=pokr)
+        self.assertEqual(w["kolejka_ocr"]["akty"], ["DU/2000/3"])
 
     def test_id_zdublowany(self):
         f = [{"eli": "DU/2000/2", "rodzaj": "id_zdublowany", "kategoria": "zrodlo"},

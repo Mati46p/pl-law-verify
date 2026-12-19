@@ -1,7 +1,7 @@
 {
  "address": "WDU20260001646",
  "announcementDate": "2026-11-06",
- "changeDate": "2026-12-09T12:56:38",
+ "changeDate": "2026-12-09T13:21:39",
  "displayAddress": "Dz.U. 2026 poz. 1646",
  "pos": 1646,
  "promulgation": "2026-12-08",
@@ -36,7 +36,15 @@
  ],
  "obligated": [],
  "previousTitle": [],
- "prints": [],
+ "prints": [
+  {
+   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3146",
+   "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/3146",
+   "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/3146",
+   "number": "3146",
+   "term": 10
+  }
+ ],
  "references": {
   "Akty zmienione": [
    {

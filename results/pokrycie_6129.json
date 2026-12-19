@@ -5178,62 +5178,57 @@
   {
    "akt": "DU/1945/115",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1945/195",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1946/5",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1946/6",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1946/7",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1946/17",
@@ -5250,69 +5245,63 @@
   {
    "akt": "DU/1946/125",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1946/126",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1946/127",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1946/337",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1946/338",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1947/78",
    "status": "obowiązujący",
-   "zrodlo": "html",
+   "zrodlo": "ocr",
    "zrodla": [
-    "html",
     "ocr",
     "lawcodex"
    ],
@@ -5323,38 +5312,35 @@
   {
    "akt": "DU/1947/176",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
    "sparsowany": false,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1947/222",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1947/223",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1947/225",
@@ -5371,26 +5357,24 @@
   {
    "akt": "DU/1947/246",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1947/247",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1947/265",
@@ -5419,350 +5403,321 @@
   {
    "akt": "DU/1947/445",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1947/446",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1947/447",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1947/448",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1947/449",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1947/450",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1947/451",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1947/452",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1947/453",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/14",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/15",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/69",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/70",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/71",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/72",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/92",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/93",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/211",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/212",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/213",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/214",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/215",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/226",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/227",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/228",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/230",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/231",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/232",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/233",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/456",
@@ -5779,50 +5734,46 @@
   {
    "akt": "DU/1948/457",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/458",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/459",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1948/460",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1949/22",
@@ -5839,86 +5790,79 @@
   {
    "akt": "DU/1949/52",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1949/60",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1949/61",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1949/66",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1949/111",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1949/115",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1949/116",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1949/118",
@@ -5947,14 +5891,13 @@
   {
    "akt": "DU/1949/181",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1949/238",
@@ -5971,98 +5914,90 @@
   {
    "akt": "DU/1949/296",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1949/300",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1949/301",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1949/305",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1949/312",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1949/498",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1949/499",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1949/531",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1950/49",
@@ -6103,9 +6038,8 @@
   {
    "akt": "DU/1950/139",
    "status": "obowiązujący",
-   "zrodlo": "html",
+   "zrodlo": "ocr",
    "zrodla": [
-    "html",
     "ocr",
     "lawcodex"
    ],
@@ -6128,14 +6062,13 @@
   {
    "akt": "DU/1950/181",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1950/270",
@@ -6152,9 +6085,8 @@
   {
    "akt": "DU/1950/325",
    "status": "obowiązujący",
-   "zrodlo": "html",
+   "zrodlo": "ocr",
    "zrodla": [
-    "html",
     "ocr",
     "lawcodex"
    ],
@@ -6178,50 +6110,46 @@
   {
    "akt": "DU/1950/465",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
    "sparsowany": false,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1950/466",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1950/467",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1950/526",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1951/1",
@@ -6262,129 +6190,118 @@
   {
    "akt": "DU/1951/132",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1951/133",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
    "sparsowany": false,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1951/242",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1951/392",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1951/393",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1951/465",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1952/6",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1952/77",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1952/78",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1952/169",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1952/309",
    "status": "obowiązujący",
-   "zrodlo": "html",
+   "zrodlo": "ocr",
    "zrodla": [
-    "html",
     "ocr",
     "lawcodex"
    ],
@@ -6395,9 +6312,8 @@
   {
    "akt": "DU/1956/57",
    "status": "obowiązujący",
-   "zrodlo": "html",
+   "zrodlo": "ocr",
    "zrodla": [
-    "html",
     "ocr",
     "lawcodex"
    ],
@@ -6408,9 +6324,8 @@
   {
    "akt": "DU/1956/188",
    "status": "obowiązujący",
-   "zrodlo": "html",
+   "zrodlo": "ocr",
    "zrodla": [
-    "html",
     "ocr",
     "lawcodex"
    ],
@@ -6421,14 +6336,13 @@
   {
    "akt": "DU/1956/240",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1956/243",
@@ -6445,9 +6359,8 @@
   {
    "akt": "DU/1956/245",
    "status": "obowiązujący",
-   "zrodlo": "html",
+   "zrodlo": "ocr",
    "zrodla": [
-    "html",
     "ocr",
     "lawcodex"
    ],
@@ -6458,14 +6371,13 @@
   {
    "akt": "DU/1957/76",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1957/137",
@@ -6554,26 +6466,24 @@
   {
    "akt": "DU/1958/222",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1958/382",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
    "sparsowany": false,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1959/62",
@@ -6590,14 +6500,13 @@
   {
    "akt": "DU/1959/76",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1960/67",
@@ -6615,14 +6524,13 @@
   {
    "akt": "DU/1960/165",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1960/168",
@@ -6651,14 +6559,13 @@
   {
    "akt": "DU/1960/304",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1961/320",
@@ -6809,9 +6716,8 @@
   {
    "akt": "DU/1969/151",
    "status": "obowiązujący",
-   "zrodlo": "html",
+   "zrodlo": "ocr",
    "zrodla": [
-    "html",
     "ocr",
     "lawcodex"
    ],
@@ -6834,14 +6740,13 @@
   {
    "akt": "DU/1971/75",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1971/114",
@@ -6928,14 +6833,13 @@
   {
    "akt": "DU/1973/87",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1973/152",
@@ -7001,14 +6905,13 @@
   {
    "akt": "DU/1975/233",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1975/234",
@@ -7038,14 +6941,13 @@
   {
    "akt": "DU/1978/59",
    "status": "akt jednorazowy",
-   "zrodlo": "html",
+   "zrodlo": "lawcodex",
    "zrodla": [
-    "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1978/130",
@@ -32823,9 +32725,8 @@
   {
    "akt": "DU/2009/145",
    "status": "obowiązujący",
-   "zrodlo": "html",
+   "zrodlo": "ocr",
    "zrodla": [
-    "html",
     "ocr",
     "lawcodex"
    ],
@@ -66553,7 +66454,7 @@
     "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
    "pdf": true
   },
@@ -72442,12 +72343,12 @@
   "ustaw": 6129,
   "bez_tekstu": 0,
   "czeka_na_ocr": 0,
-  "sparsowanych": 6032,
+  "sparsowanych": 6119,
   "wg_zrodla": {
-   "html": 5560,
+   "html": 5461,
    "html_tj": 147,
-   "lawcodex": 101,
-   "ocr": 196,
+   "lawcodex": 191,
+   "ocr": 205,
    "pdf_tekst": 125
   },
   "wg_statusu": {

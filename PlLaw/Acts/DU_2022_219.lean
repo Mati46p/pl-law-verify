@@ -12,11 +12,11 @@ open PlLaw
 def act : Act where
   eli := "DU/2022/219"
   title := "Ustawa z dnia 13 stycznia 2022 r. o zmianie ustawy o płatnościach w ramach systemów wsparcia bezpośredniego oraz ustawy o krajowym systemie ewidencji producentów, ewidencji gospodarstw rolnych oraz ewidencji wniosków o przyznanie płatności"
-  addrs := #["art. 1", "art. 1 pkt 1"]
-  units := [⟨0, .art⟩, ⟨1, .pkt⟩]
-  refs := []
+  addrs := #["art. 1", "art. 1 pkt 1", "art. 2", "art. 3", "art. 4"]
+  units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .art⟩, ⟨3, .art⟩, ⟨4, .art⟩]
+  refs := [⟨3, 0⟩]
   repealed := []
-  artNums := [1]
+  artNums := [1, 2, 3, 4]
   gaps := []
 
 /-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
@@ -27,7 +27,7 @@ theorem refs_live_except_faults : act.refsLive :=
   Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
-def own : List Nat := [0, 1]
+def own : List Nat := [0, 1, 2, 3, 4]
 
 /-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
 theorem own_nodup : strictInc own = true := by decide +kernel
