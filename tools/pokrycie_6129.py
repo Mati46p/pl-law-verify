@@ -42,6 +42,20 @@ def wczytaj_lista(sciezka: pathlib.Path) -> list[dict]:
     return sorted(wyn.values(), key=lambda x: tuple(int(c) for c in x["ELI"].split("/")[1:]))
 
 
+def dopelnij_z_eli_w_mocy(lista: list[dict], sciezka: pathlib.Path) -> list[dict]:
+    """Zakres spojny z bramka: ELI z results/eli_w_mocy.json, ktorych nie ma w (starszym) wykazie, dochodza do listy
+    (nowe ustawy po dacie wykazu, np. DU/2026/1686 – bez wpisu pokrycie nie widzialo ich w ogole, #105).
+    Nie znamy wtedy textHTML, wiec zakladamy HTML (tylko_pdf=False)."""
+    p = pathlib.Path(sciezka)
+    if not p.is_file():
+        return lista
+    d = json.loads(p.read_text(encoding="utf-8"))
+    ma = {x["ELI"] for x in lista}
+    dod = [{"ELI": i["ELI"], "status": i.get("status"), "textHTML": True, "type": "Ustawa"}
+           for i in (d.get("items", []) if isinstance(d, dict) else d) if i["ELI"] not in ma]
+    return sorted(lista + dod, key=lambda x: tuple(int(c) for c in x["ELI"].split("/")[1:]))
+
+
 def _niepuste_pliki(kat: pathlib.Path, rozsz: str) -> set[str]:
     wyn = set()
     if kat.is_dir():
@@ -146,7 +160,8 @@ def main() -> None:
     a = ap.parse_args()
     lean_kat = pathlib.Path(a.repo) / "PlLaw" / "Acts"
     lean = {n[3:-5] for n in os.listdir(lean_kat) if n.startswith("DU_") and n.endswith(".lean")} if lean_kat.is_dir() else set()
-    wynik = zbuduj(wczytaj_lista(a.lista), indeks_zrodel(dane), pdfy(dane), lean)
+    lista = dopelnij_z_eli_w_mocy(wczytaj_lista(a.lista), ROOT / "results" / "eli_w_mocy.json")
+    wynik = zbuduj(lista, indeks_zrodel(dane), pdfy(dane), lean)
     out = pathlib.Path(a.wyjscie)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(wynik, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -13,9 +13,13 @@ def test_zrodla_dla_ext_bierze_ocr_aktu_bez_html(tmp_path):
     (d / "ocr_uklad" / "2008_59").mkdir(parents=True)
     (d / "ocr_uklad" / "2008_59" / "p-1.txt").write_text("USTAWA\nArt. 1. Tresc ustawy.\nArt. 2. Druga.\n", encoding="utf-8")
     (d / "acts" / "2008").mkdir(parents=True)
-    (d / "acts" / "2008" / "59.json").write_text(json.dumps({"ELI": "DU/2008/59"}), encoding="utf-8")
+    (d / "acts" / "2008" / "59.json").write_text(json.dumps({"ELI": "DU/2008/59", "type": "Ustawa"}), encoding="utf-8")
     (d / "ocr_uklad" / "2009_1").mkdir()  # bez metadanych: pomijany
     (d / "ocr_uklad" / "2009_1" / "p-1.txt").write_text("x", encoding="utf-8")
+    (d / "ocr_uklad" / "2000_5").mkdir()  # rozporzadzenie: poza zakresem ustaw (#105)
+    (d / "ocr_uklad" / "2000_5" / "p-1.txt").write_text("x", encoding="utf-8")
+    (d / "acts" / "2000").mkdir()
+    (d / "acts" / "2000" / "5.json").write_text(json.dumps({"ELI": "DU/2000/5", "type": "Rozporządzenie"}), encoding="utf-8")
     assert zrodla_tekstu.ocr_bez_pliku_tekstu(d, set()) == ["2008_59"]
     assert zrodla_tekstu.ocr_bez_pliku_tekstu(d, {"2008_59"}) == []
     tmp = tmp_path / "t"

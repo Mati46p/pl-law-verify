@@ -104,6 +104,9 @@ def sprawdz(eli_w_mocy: list[dict], tekst_aktualny: list[dict], brak_tekstu: lis
     # sama obecnosc w niej nie dowodzi braku tekstu, wiec liczy sie tylko akt bez aktualnego tekstu w tekst_aktualny.
     slabe = {"DU/" + s.replace("_", "/", 1) for s in ocr_slabe}
     slabe = {e for e in slabe if not ((wpisy.get(e) or {}).get("zrodlo") and wpisy[e].get("czy_aktualny"))}
+    # slaby OCR przestaje blokowac, gdy akt ma sparsowany tekst z lepszego (nie-OCR) zrodla, np. lawcodex (DU/2025/303, #105)
+    slabe = {e for e in slabe if not ((pokr.get(e) or {}).get("sparsowany")
+                                      and any(z != "ocr" for z in (pokr.get(e) or {}).get("zrodla", [])))}
     k.append(kryterium("kolejka_ocr", "brak aktow w kolejce OCR / brak_tekstu", list(kolejka | (slabe & wszystkie))))
     k.append(kryterium("id_zdublowany", "id_zdublowany = 0 w tresci ustaw",
                        [u["eli"] for u in faults if u["rodzaj"] == "id_zdublowany" and u["eli"] in wszystkie]))
