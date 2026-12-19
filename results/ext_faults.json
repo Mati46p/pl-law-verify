@@ -414,6 +414,15 @@
   "rodzina": "nieaktualne"
  },
  {
+  "eli": "DU/1950/465",
+  "przepis": "arti_3",
+  "cel": "DU/1950/468",
+  "status": "uchylony",
+  "cytat": "Zagranicznych w z. St. Skrzeszewski 468 USTAWA z dnia 28 października 1950 r. o zmianie niektórych przepisów prawa o aktach stanu cywilnego. Art. 1. W prawie o ",
+  "twierdzenie": "PlLaw.ExtActs.DU_1950_465.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
   "eli": "DU/1950/49",
   "przepis": "arti_1-pint_1",
   "cel": "DU/1923/726",

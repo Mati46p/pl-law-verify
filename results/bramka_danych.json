@@ -2,7 +2,7 @@
  "data": "2026-12-19",
  "zielona": false,
  "ustawy_w_zakresie": 6134,
- "gotowe": 5176,
+ "gotowe": 5180,
  "info_eli": {
   "razem": 6134,
   "wg_statusu": {
@@ -41,12 +41,8 @@
    "id": "tekst_pierwotny",
    "opis": "objete TJ / jednorazowe / inne: tekst pierwotny sparsowany",
    "stan": "czerwone",
-   "liczba": 5,
+   "liczba": 1,
    "akty": [
-    "DU/1947/176",
-    "DU/1950/465",
-    "DU/1951/133",
-    "DU/1958/382",
     "DU/2008/59"
    ]
   },
@@ -54,7 +50,7 @@
    "id": "tekst_pelny",
    "opis": "samodzielne (obowiazujace + posiada TJ): pelny tekst aktualny",
    "stan": "czerwone",
-   "liczba": 434,
+   "liczba": 429,
    "akty": [
     "DU/1920/178",
     "DU/1932/236",
@@ -484,24 +480,15 @@
     "DU/2024/1221",
     "DU/2025/303",
     "DU/2025/759",
-    "DU/2026/900",
-    "DU/2026/1686",
-    "DU/2026/1703",
-    "DU/2026/1709",
-    "DU/2026/1713",
-    "DU/2026/1728"
+    "DU/2026/900"
    ]
   },
   {
    "id": "kolejka_ocr",
    "opis": "brak aktow w kolejce OCR / brak_tekstu",
    "stan": "czerwone",
-   "liczba": 5,
+   "liczba": 1,
    "akty": [
-    "DU/1947/176",
-    "DU/1950/465",
-    "DU/1951/133",
-    "DU/1958/382",
     "DU/2025/303"
    ]
   },
@@ -509,18 +496,12 @@
    "id": "id_zdublowany",
    "opis": "id_zdublowany = 0 w tresci ustaw",
    "stan": "czerwone",
-   "liczba": 10,
+   "liczba": 4,
    "akty": [
-    "DU/1997/602",
     "DU/2000/1037",
-    "DU/2001/761",
-    "DU/2005/202",
     "DU/2007/905",
-    "DU/2012/891",
     "DU/2016/64",
-    "DU/2016/1202",
-    "DU/2018/1137",
-    "DU/2019/1214"
+    "DU/2018/1137"
    ]
   },
   {
@@ -533,20 +514,9 @@
   {
    "id": "modul_lean",
    "opis": "kazda ustawa ma modul Lean (PlLaw/Acts lub PlLaw/ExtActs)",
-   "stan": "czerwone",
-   "liczba": 10,
-   "akty": [
-    "DU/1947/176",
-    "DU/1950/465",
-    "DU/1951/133",
-    "DU/1958/382",
-    "DU/2008/59",
-    "DU/2026/1686",
-    "DU/2026/1703",
-    "DU/2026/1709",
-    "DU/2026/1713",
-    "DU/2026/1728"
-   ]
+   "stan": "zielone",
+   "liczba": 0,
+   "akty": []
   },
   {
    "id": "zgodnosc_silnika",

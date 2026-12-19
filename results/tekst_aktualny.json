@@ -1,7 +1,7 @@
 {
  "podsumowanie": {
-  "ustawy_w_mocy": 3691,
-  "aktualne": 3262,
+  "ustawy_w_mocy": 3696,
+  "aktualne": 3267,
   "nieaktualne": 429,
   "nieaktualne_wg_przyczyny": {
    "nakladka_czesciowa": 429
@@ -10,7 +10,7 @@
    "html_tj": 396,
    "lexifina": 189,
    "lawcodex": 3057,
-   "ocr_uklad": 49
+   "ocr_uklad": 54
   },
   "nakladka": {
    "akty_z_nakladka_potrzebna": 566,
@@ -47433,6 +47433,66 @@
     "ocr_uklad": "2026-11-19"
    },
    "baza": "DU/2026/1680"
+  },
+  {
+   "akt": "DU/2026/1686",
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-11-19",
+   "ostatnia_nowela": null,
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-11-19"
+   },
+   "baza": "DU/2026/1686"
+  },
+  {
+   "akt": "DU/2026/1703",
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-11-19",
+   "ostatnia_nowela": null,
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-11-19"
+   },
+   "baza": "DU/2026/1703"
+  },
+  {
+   "akt": "DU/2026/1709",
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-11-19",
+   "ostatnia_nowela": null,
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-11-19"
+   },
+   "baza": "DU/2026/1709"
+  },
+  {
+   "akt": "DU/2026/1713",
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-11-19",
+   "ostatnia_nowela": null,
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-11-19"
+   },
+   "baza": "DU/2026/1713"
+  },
+  {
+   "akt": "DU/2026/1728",
+   "zrodlo": "ocr_uklad",
+   "data_wersji": "2026-11-06",
+   "ostatnia_nowela": null,
+   "czy_aktualny": true,
+   "przyczyna": null,
+   "zrodla_dostepne": {
+    "ocr_uklad": "2026-11-06"
+   },
+   "baza": "DU/2026/1728"
   }
  ]
 }

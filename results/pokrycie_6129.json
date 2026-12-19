@@ -5312,11 +5312,12 @@
   {
    "akt": "DU/1947/176",
    "status": "akt jednorazowy",
-   "zrodlo": "lawcodex",
+   "zrodlo": "ocr",
    "zrodla": [
+    "ocr",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
    "pdf": true
   },
@@ -6110,11 +6111,12 @@
   {
    "akt": "DU/1950/465",
    "status": "akt jednorazowy",
-   "zrodlo": "lawcodex",
+   "zrodlo": "ocr",
    "zrodla": [
+    "ocr",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
    "pdf": true
   },
@@ -6201,11 +6203,12 @@
   {
    "akt": "DU/1951/133",
    "status": "akt jednorazowy",
-   "zrodlo": "lawcodex",
+   "zrodlo": "ocr",
    "zrodla": [
+    "ocr",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
    "pdf": true
   },
@@ -6477,11 +6480,12 @@
   {
    "akt": "DU/1958/382",
    "status": "akt jednorazowy",
-   "zrodlo": "lawcodex",
+   "zrodlo": "ocr",
    "zrodla": [
+    "ocr",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
    "pdf": true
   },
@@ -72343,12 +72347,12 @@
   "ustaw": 6129,
   "bez_tekstu": 0,
   "czeka_na_ocr": 0,
-  "sparsowanych": 6119,
+  "sparsowanych": 6123,
   "wg_zrodla": {
    "html": 5461,
    "html_tj": 147,
-   "lawcodex": 191,
-   "ocr": 205,
+   "lawcodex": 187,
+   "ocr": 209,
    "pdf_tekst": 125
   },
   "wg_statusu": {
