@@ -86,3 +86,11 @@ def test_drugi_nienumerowany_zalacznik_obwieszczenia_ma_prefiks():
     ids = [j["_surowe"] for j in p.jednostki]
     assert ids[1] == "pass_1" and ids[2].startswith("zal_") and ids[2].endswith("pass_1")
     assert not [x for x in parse_act.usterki_zrodla(p, p.jednostki) if x["rodzaj"] == "id_zdublowany"]
+
+
+def test_trzy_kopie_pod_jednym_przodkiem_z_przypisem_to_usterka():
+    GL["gloss-0:2:"] = "Ze zmianą wprowadzoną przez art. 1 ustawy"
+    a = jed("arti_2", "gloss-0:1:")
+    b = jed("arti_2", "gloss-0:2:")
+    k = [a, jed("arti_2-pint_1", nad=a), b, jed("arti_2-pint_1", nad=b), jed("arti_2-pint_1", nad=b)]
+    assert usterki(k) == ["arti_2-pint_1"]

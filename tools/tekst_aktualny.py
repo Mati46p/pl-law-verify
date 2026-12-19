@@ -140,22 +140,28 @@ def wpis(eli: str, meta: dict, ogl: dict, zr: dict, na_dzien: str | None) -> tup
     return w, najlepszy["wczytaj"]()
 
 
-def uzupelnij_z_acts(acts: Path, ustawy: dict, ogl: dict) -> list[str]:
+def uzupelnij_z_acts(acts: Path, ustawy: dict, ogl: dict, od_roku: int = 0) -> list[str]:
     """Ustawy w mocy z metadanych (data/acts/RRRR/POZ.json), ktorych nie ma jeszcze w wykazach roczników (data/lists):
     swieze akty (DU/2026/1686, 1703, 1709, 1713 #105) mialy OCR, ale bez wpisu w wykazie nie mialy daty ogloszenia,
-    wiec zrodlo ocr_uklad nie wchodzilo do wyboru. Dopisuje do `ustawy` i `ogl` w miejscu; zwraca dopisane ELI."""
+    wiec zrodlo ocr_uklad nie wchodzilo do wyboru. Filtr jak ustawy_w_mocy (ustawa, status w mocy) plus data ogloszenia
+    (bez niej brak wersji tekstu) i rok >= `od_roku` (pierwszy rok wykazow). Uszkodzony JSON jest pomijany. Dopisuje do `ustawy` i `ogl` w miejscu; zwraca dopisane ELI."""
     nowe = []
     for f in sorted(acts.glob("*/*.json")):
         try:
             m = json.loads(f.read_text(encoding="utf-8"))
-        except ValueError:
+        except (ValueError, OSError):
+            continue
+        if not isinstance(m, dict):
             continue
         eli = m.get("ELI") or f"DU/{f.parent.name}/{f.stem}"
         if m.get("type") != "Ustawa" or m.get("status") not in pt.STATUSY_W_MOCY or eli in ustawy:
             continue
+        data_ogl = m.get("announcementDate")
+        if not data_ogl or not str(f.parent.name).isdigit() or int(f.parent.name) < od_roku:
+            continue
         ustawy[eli] = {"tytul": m.get("title"), "status": m["status"]}
-        if m.get("announcementDate") and not ogl.get(eli):
-            ogl[eli] = m["announcementDate"]
+        if not ogl.get(eli):
+            ogl[eli] = data_ogl
         nowe.append(eli)
     return nowe
 
@@ -175,7 +181,8 @@ def main() -> None:
     a = ap.parse_args()
     ustawy = pt.ustawy_w_mocy(d / "lists")
     ogl = pt.daty_ogloszen(d / "lists")
-    uzupelnij_z_acts(d / "acts", ustawy, ogl)
+    lata = [int(f.stem[3:]) for f in (d / "lists").glob("DU_*.json") if f.stem[3:].isdigit()]
+    uzupelnij_z_acts(d / "acts", ustawy, ogl, min(lata, default=0))
     lc_meta, _ = pt.wczytaj_lawcodex(Path(a.lawcodex))
     zr = {"html_tj": pt.wczytaj_html_tj(Path(a.html_tj)), "html_tj_kat": Path(a.html_tj),
           "lawcodex_meta": lc_meta, "lawcodex_kat": Path(a.lawcodex),
