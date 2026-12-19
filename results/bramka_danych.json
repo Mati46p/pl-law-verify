@@ -2,7 +2,7 @@
  "data": "2026-12-19",
  "zielona": false,
  "ustawy_w_zakresie": 6134,
- "gotowe": 5180,
+ "gotowe": 5186,
  "info_eli": {
   "razem": 6134,
   "wg_statusu": {
@@ -27,24 +27,16 @@
   {
    "id": "ma_tekst",
    "opis": "kazda ustawa ma jakikolwiek tekst",
-   "stan": "czerwone",
-   "liczba": 5,
-   "akty": [
-    "DU/2026/1686",
-    "DU/2026/1703",
-    "DU/2026/1709",
-    "DU/2026/1713",
-    "DU/2026/1728"
-   ]
+   "stan": "zielone",
+   "liczba": 0,
+   "akty": []
   },
   {
    "id": "tekst_pierwotny",
    "opis": "objete TJ / jednorazowe / inne: tekst pierwotny sparsowany",
-   "stan": "czerwone",
-   "liczba": 1,
-   "akty": [
-    "DU/2008/59"
-   ]
+   "stan": "zielone",
+   "liczba": 0,
+   "akty": []
   },
   {
    "id": "tekst_pelny",
@@ -486,11 +478,9 @@
   {
    "id": "kolejka_ocr",
    "opis": "brak aktow w kolejce OCR / brak_tekstu",
-   "stan": "czerwone",
-   "liczba": 1,
-   "akty": [
-    "DU/2025/303"
-   ]
+   "stan": "zielone",
+   "liczba": 0,
+   "akty": []
   },
   {
    "id": "id_zdublowany",

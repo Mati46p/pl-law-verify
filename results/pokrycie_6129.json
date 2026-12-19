@@ -30020,7 +30020,7 @@
     "ocr",
     "pdf_tekst"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
    "pdf": true
   },
@@ -72341,18 +72341,73 @@
    "sparsowany": true,
    "tylko_pdf": true,
    "pdf": true
+  },
+  {
+   "akt": "DU/2026/1686",
+   "status": "obowiązujący",
+   "zrodlo": "ocr",
+   "zrodla": [
+    "ocr"
+   ],
+   "sparsowany": true,
+   "tylko_pdf": false,
+   "pdf": true
+  },
+  {
+   "akt": "DU/2026/1703",
+   "status": "obowiązujący",
+   "zrodlo": "ocr",
+   "zrodla": [
+    "ocr"
+   ],
+   "sparsowany": true,
+   "tylko_pdf": false,
+   "pdf": true
+  },
+  {
+   "akt": "DU/2026/1709",
+   "status": "obowiązujący",
+   "zrodlo": "ocr",
+   "zrodla": [
+    "ocr"
+   ],
+   "sparsowany": true,
+   "tylko_pdf": false,
+   "pdf": true
+  },
+  {
+   "akt": "DU/2026/1713",
+   "status": "obowiązujący",
+   "zrodlo": "ocr",
+   "zrodla": [
+    "ocr"
+   ],
+   "sparsowany": true,
+   "tylko_pdf": false,
+   "pdf": true
+  },
+  {
+   "akt": "DU/2026/1728",
+   "status": "obowiązujący",
+   "zrodlo": "ocr",
+   "zrodla": [
+    "ocr"
+   ],
+   "sparsowany": true,
+   "tylko_pdf": false,
+   "pdf": true
   }
  ],
  "podsumowanie": {
-  "ustaw": 6129,
+  "ustaw": 6134,
   "bez_tekstu": 0,
   "czeka_na_ocr": 0,
-  "sparsowanych": 6123,
+  "sparsowanych": 6129,
   "wg_zrodla": {
    "html": 5461,
    "html_tj": 147,
    "lawcodex": 187,
-   "ocr": 209,
+   "ocr": 214,
    "pdf_tekst": 125
   },
   "wg_statusu": {
@@ -72360,7 +72415,7 @@
    "akt objęty tekstem jednolitym": 1305,
    "akt posiada tekst jednolity": 821,
    "bez statusu": 1,
-   "obowiązujący": 2870,
+   "obowiązujący": 2875,
    "uchylony": 3,
    "wygaśnięcie aktu": 1
   }

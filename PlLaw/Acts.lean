@@ -7514,6 +7514,7 @@ import PlLaw.Acts.DU_2008_49
 import PlLaw.Acts.DU_2008_50
 import PlLaw.Acts.DU_2008_55
 import PlLaw.Acts.DU_2008_56
+import PlLaw.Acts.DU_2008_59
 import PlLaw.Acts.DU_2008_61
 import PlLaw.Acts.DU_2008_62
 import PlLaw.Acts.DU_2008_63
