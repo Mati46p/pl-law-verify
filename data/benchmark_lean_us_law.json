@@ -7,5 +7,27 @@
   "jednostki_opis": "Sekcje kodeksowe z data/summary.json (pole structure): 70418 sekcji USC + 231951 sekcji CFR. Bez Konstytucji (74 jednostki), ustaw ze statutów, prezydenckich, SCOTUS i wytycznych agencji, ktore repo modeluje w osobnych katalogach. Wartosc z pliku summary.json w repo, nie z mojego przeliczenia.",
   "twierdzenia": 127630,
   "sorry": 1,
-  "uwagi": "Pliki .lean: liczone find w pobranym archiwum tarball main (commit 07d1dc1): UsLaw 6599, States 77436, pozostale 117 w katalogu glownym. Repo dzieli prawo na katalogi: UsLaw (Usc, Cfr, Stat, Pres, Scotus, Guid, Const, Faults, Rules, Kernel) i States/<stan>. Twierdzenia: grep -rEh '^(theorem|lemma)\b' --include=*.lean. Sorry: 1 wystapienie w 1 pliku (regex \bsorry\b po wszystkich .lean, wlicza komentarze, wiec gorna granica). Klon git --depth 1 zawiesil sie (zablokowany pack), uzyto gh api tarball."
+  "uwagi": "Pliki .lean: liczone find w pobranym archiwum tarball main (commit 07d1dc1): UsLaw 6599, States 77436, pozostale 117 w katalogu glownym. Repo dzieli prawo na katalogi: UsLaw (Usc, Cfr, Stat, Pres, Scotus, Guid, Const, Faults, Rules, Kernel) i States/<stan>. Twierdzenia: grep -rEh '^(theorem|lemma)\b' --include=*.lean. Sorry: 1 wystapienie w 1 pliku (regex \bsorry\b po wszystkich .lean, wlicza komentarze, wiec gorna granica). Klon git --depth 1 zawiesil sie (zablokowany pack), uzyto gh api tarball.",
+  "miara": "Jednostka porownania = najmniejsza adresowalna jednostka kodeksowa: artykul ustawy (PL) <-> sekcja USC/CFR (lean-us-law). PL: liczba jednostek rodzaju .art w polu units plikow PlLaw/Acts/*.lean (ust., pkt, lit i tiret to jednostki nizsze niz sekcja i NIE sa liczone; 'jednostki_wszystkie' w licznik.json to inna, szersza miara). Pliki, twierdzenia i sorry liczone ta sama regula po obu stronach: pliki *.lean, linie ^(theorem|lemma)\b, wystapienia \bsorry\b (wlicza komentarze, gorna granica). Strona PL obejmuje caly katalog PlLaw (Acts, ExtActs i pliki glowne). Strona lean-us-law: wartosci z tego pliku, bez ponownego pobrania.",
+  "pl": {
+    "metoda": "Jednostka porownania = najmniejsza adresowalna jednostka kodeksowa: artykul ustawy (PL) <-> sekcja USC/CFR (lean-us-law). PL: liczba jednostek rodzaju .art w polu units plikow PlLaw/Acts/*.lean (ust., pkt, lit i tiret to jednostki nizsze niz sekcja i NIE sa liczone; 'jednostki_wszystkie' w licznik.json to inna, szersza miara). Pliki, twierdzenia i sorry liczone ta sama regula po obu stronach: pliki *.lean, linie ^(theorem|lemma)\b, wystapienia \bsorry\b (wlicza komentarze, gorna granica). Strona PL obejmuje caly katalog PlLaw (Acts, ExtActs i pliki glowne). Strona lean-us-law: wartosci z tego pliku, bez ponownego pobrania.",
+    "jednostka": "artykul ustawy (units rodzaju .art w PlLaw/Acts)",
+    "pliki_lean": {
+      "wartosc": 24169,
+      "zrodlo": "policzone z PlLaw/**/*.lean przez tools/benchmark_jednostki.py (wszystkie *.lean w PlLaw)"
+    },
+    "jednostki": {
+      "wartosc": 126201,
+      "zrodlo": "policzone z PlLaw/**/*.lean przez tools/benchmark_jednostki.py (suma .art w units, 16432 plikow PlLaw/Acts)"
+    },
+    "twierdzenia": {
+      "wartosc": 171344,
+      "zrodlo": "policzone z PlLaw/**/*.lean przez tools/benchmark_jednostki.py (linie ^(theorem|lemma)\b)"
+    },
+    "sorry": {
+      "wartosc": 1,
+      "zrodlo": "policzone z PlLaw/**/*.lean przez tools/benchmark_jednostki.py (\bsorry\b)"
+    }
+  },
+  "lean_us_law_zrodlo_liczb": "pola pliki_lean, jednostki, twierdzenia, sorry tego pliku (summary.json repo i grep po tarballu commit 07d1dc1)"
 }

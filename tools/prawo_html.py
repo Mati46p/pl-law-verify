@@ -206,10 +206,18 @@ def licznik_html(lic):
             return '<span class="brak">brak danych</span>'
         return e(_wart(lean.get(k)))
 
+    # Wspolna miara (#106): artykul <-> sekcja; PL z bloku "pl" benchmarku (tools/benchmark_jednostki.py).
+    blok = lean.get("pl") if lean and isinstance(lean.get("pl"), dict) else {}
+
+    def pl_cell(k, domyslnie):
+        w = blok.get(k)
+        return e(_wart(w.get("wartosc") if isinstance(w, dict) else domyslnie))
+
     wiersze = [
-        ["jednostki", e(_wart(pl.get("jednostki"))), lean_cell("jednostki")],
-        ["twierdzenia", e(_wart(pl.get("twierdzenia"))), lean_cell("twierdzenia")],
-        ["sorry", "0", lean_cell("sorry")],
+        ["pliki .lean", pl_cell("pliki_lean", None), lean_cell("pliki_lean")],
+        ["jednostki (artykuł ↔ sekcja)", pl_cell("jednostki", None), lean_cell("jednostki")],
+        ["twierdzenia", pl_cell("twierdzenia", pl.get("twierdzenia")), lean_cell("twierdzenia")],
+        ["sorry", pl_cell("sorry", 0), lean_cell("sorry")],
     ]
     tab = tabela("t-licznik", ["Wskaźnik", "PL", "lean-us-law"], wiersze, filtr=False)
 
@@ -217,7 +225,7 @@ def licznik_html(lic):
         opis = brak("lean_us_law")
     else:
         pola = (("zrodlo", "źródło"), ("commit", "commit"), ("data_pobrania", "data pobrania"),
-                ("pliki_lean", "pliki Lean"), ("jednostki_opis", "jednostki"), ("uwagi", "uwagi"))
+                ("pliki_lean", "pliki Lean"), ("miara", "miara porównania"), ("jednostki_opis", "jednostki"), ("uwagi", "uwagi"))
         opis = "<dl>%s</dl>" % "".join("<dt>%s</dt><dd>%s</dd>" % (e(n), e(_wart(lean.get(k))))
                                        for k, n in pola if k in lean)
 
