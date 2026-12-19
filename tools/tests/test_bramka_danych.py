@@ -87,6 +87,13 @@ class SprawdzTest(unittest.TestCase):
                    pokrycie=pokr)
         self.assertEqual(w["kolejka_ocr"]["akty"], ["DU/2000/3"])
 
+    def test_kolejka_ocr_slaby_ocr_pomijany_gdy_jest_sparsowane_zrodlo_nie_ocr(self):
+        ta = [{"akt": e, "zrodlo": "lawcodex", "czy_aktualny": False} for e in WSZ]
+        pokr = {"akty": [{"akt": "DU/2000/2", "zrodlo": "ocr", "zrodla": ["ocr", "lawcodex"], "sparsowany": True},
+                         {"akt": "DU/2000/4", "zrodlo": "ocr", "zrodla": ["ocr"], "sparsowany": True}]}
+        w = wyniki(tekst_aktualny=ta, ocr_slabe=["2000_2", "2000_4"], pokrycie=pokr)
+        self.assertEqual(w["kolejka_ocr"]["akty"], ["DU/2000/4"])
+
     def test_id_zdublowany(self):
         f = [{"eli": "DU/2000/2", "rodzaj": "id_zdublowany", "kategoria": "zrodlo"},
              {"eli": "DU/1999/9", "rodzaj": "id_zdublowany", "kategoria": "zrodlo"}]

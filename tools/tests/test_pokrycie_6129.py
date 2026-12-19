@@ -89,3 +89,13 @@ def test_zaslepka_isap_nie_jest_zrodlem_html(tmp_path):
     (tmp_path / "html" / "1945_115.html").write_text('<a>patrz oryginał</a><script>var tree=[]</script>', encoding="utf-8")
     (tmp_path / "html" / "2020_1.html").write_text('<div id="arti_1">Art. 1.</div>', encoding="utf-8")
     assert pk.indeks_zrodel(tmp_path)["html"] == {"2020_1"}
+
+
+def test_dopelnij_z_eli_w_mocy(tmp_path):
+    z = tmp_path / "eli_w_mocy.json"
+    z.write_text(json.dumps({"items": [{"ELI": "DU/2020/1", "status": "x"}, {"ELI": "DU/2026/1686", "status": "obowiązujący"}]}),
+                 encoding="utf-8")
+    w = pk.dopelnij_z_eli_w_mocy([akt(2020, 1)], z)
+    assert [x["ELI"] for x in w] == ["DU/2020/1", "DU/2026/1686"]
+    assert w[1]["textHTML"] is True
+    assert pk.dopelnij_z_eli_w_mocy([akt(2020, 1)], tmp_path / "brak.json") == [akt(2020, 1)]

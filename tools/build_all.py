@@ -276,6 +276,16 @@ def main() -> None:
     dodatkowe = set(dodatkowe_z_drzew(html, tj_pliki, drzewa)) if drzewa else set()
     for stem in dodatkowe:
         html[stem] = DATA / "hf"  # znacznik: tekst z drzewa (bez pliku HTML)
+    ocr_bez_pliku: set[str] = set()
+    if not a.samples_only and a.limit is None:  # ustawa z samym OCR skanu (textHTML=false, np. DU/2008/59) tez dostaje modul (#105)
+        for stem in zrodla_tekstu.ocr_bez_pliku_tekstu(DATA, set(html) | set(tj_pliki) | dodatkowe):
+            zap = tekst_z_ocr_zapasowy(stem, tmp)
+            if zap:
+                (tmp / "ocr").mkdir(exist_ok=True)
+                cel = tmp / "ocr" / f"{stem}.html"
+                cel.write_bytes(zap.read_bytes())
+                html[stem] = cel
+                ocr_bez_pliku.add(stem)
     if a.samples_only:
         html = {k: v for k, v in html.items() if v.parent.name == "samples"}
     if a.limit is not None:
@@ -348,6 +358,9 @@ def main() -> None:
             kat = "niepewne"
             akt["tekst"] = "drzewo_hf"
         w = parsuj(sciezka)
+        if stem in ocr_bez_pliku and w["jednostki"] and not ta:  # jedyne zrodlo to OCR: usterki jako niepewne (#105)
+            ta = {"zrodlo": "ocr_uklad", "data_wersji": meta.get("announcementDate") or "brak daty", "czy_aktualny": False}
+            akt["tekst"], kat = "ocr_uklad", "niepewne"
         if not w["jednostki"] and not ta:  # tekst pusty albo zaslepka ELI ("w przygotowaniu"): zapasowo OCR skanu aktu (#76)
             zap = tekst_z_ocr_zapasowy(stem, tmp)
             if zap:

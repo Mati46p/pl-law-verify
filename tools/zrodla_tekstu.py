@@ -130,7 +130,7 @@ def tekst_z_ocr_zapasowy(data: pathlib.Path, stem: str, tmp: pathlib.Path) -> pa
 
 
 def ocr_bez_pliku_tekstu(data: pathlib.Path, znane) -> list[str]:
-    """RRRR_POZ aktow z OCR skanu (data/ocr_uklad/RRRR_POZ/p-N.txt) i metadanymi (data/acts), ktorych nie ma wsrod `znane`
+    """RRRR_POZ aktow z OCR skanu (data/ocr_uklad/RRRR_POZ/p-N.txt) i metadanymi ustawy (data/acts, type == Ustawa), ktorych nie ma wsrod `znane`
     (pliki tekstu: html, TJ, tekst aktualny). Akt bez tekstu HTML w ISAP (textHTML=false, tylko skan PDF: DU/2026/1686,
     1703, 1709, 1713, DU/2008/59) nie mial pliku w data/html, wiec petla build_all / gen_ext_lean w ogole go nie widziala
     i OCR zapasowy (tekst_z_ocr_zapasowy) nie mial szansy zadzialac (#105)."""
@@ -140,8 +140,14 @@ def ocr_bez_pliku_tekstu(data: pathlib.Path, znane) -> list[str]:
     wyn = []
     for d in sorted(kat.iterdir()):
         m = NAZWA_RE.match(d.name)
-        if (not m or d.name in znane or not d.is_dir() or not any(d.glob("p-*.txt"))
-                or not (data / "acts" / m[1] / f"{m[2]}.json").is_file()):
+        if not m or d.name in znane or not d.is_dir() or not any(d.glob("p-*.txt")):
+            continue
+        meta = data / "acts" / m[1] / f"{m[2]}.json"
+        try:
+            typ = json.loads(meta.read_text(encoding="utf-8")).get("type")
+        except (OSError, ValueError):
+            continue
+        if typ != "Ustawa":  # zakres to ustawy; 116 rozporzadzen z samym OCR dawalo 114 aktow "bez jednostek" w gen_ext_lean (#105)
             continue
         wyn.append(d.name)
     return wyn
