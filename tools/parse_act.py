@@ -399,7 +399,18 @@ class Parser(HTMLParser):
     def _tekst(self, s: str) -> None:
         j = self.biezaca()
         if j is not None and not j.get("_cytat"):
-            j["_ogon" if j.get("_po_cytacie") else "tekst"] = j.get("_ogon" if j.get("_po_cytacie") else "tekst", "") + s
+            # kawalki do listy, sklejane raz w domknij_teksty (konkatenacja w petli byla kwadratowa: 2013_1520 >100 s)
+            j.setdefault("_ok" if j.get("_po_cytacie") else "_tk", []).append(s)
+
+    def domknij_teksty(self) -> None:
+        """Skleja zebrane kawalki do j["tekst"] / j["_ogon"]; wolac po feed(), przed pierwszym odczytem."""
+        for j in self.jednostki:
+            tk = j.pop("_tk", None)
+            if tk:
+                j["tekst"] = j.get("tekst", "") + "".join(tk)
+            ok = j.pop("_ok", None)
+            if ok:
+                j["_ogon"] = j.get("_ogon", "") + "".join(ok)
 
 
 def normalizuj(t: str) -> str:
@@ -483,6 +494,7 @@ def parsuj(sciezka: str) -> dict:
     with open(sciezka, encoding="utf-8", errors="replace") as f:
         p.feed(f.read())
     p.close()
+    p.domknij_teksty()
     jednostki = []
     odeslania = []
     obce = []   # odeslania do przepisow INNEGO aktu (zmienianego/cytowanego): zewnetrzne, nie wewnetrzne
