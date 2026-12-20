@@ -57,8 +57,58 @@ def popraw_cudzyslowy_ocr(w: str) -> str:
     return re.sub(r'(^|[\s(\[])"(?=\S)|"', lambda m: (m[1] + "„") if m[0] != '"' else "”", w)
 
 
+_BS = chr(92) * 2 + "?"  # opcjonalny backslash (markdown: "1\.", "a\)")
+ETYKIETA_SAMA_RE = re.compile(r"^(?:(?:§\s*)?\d+[a-z]{0,3}(?:\^\d+[a-z]{0,2})?\s*" + _BS + r"\.|\d+[a-z]{0,3}(?:\^\d+[a-z]{0,2})?\s*" + _BS + r"\)|[a-z]\s*" + _BS + r"\)|" + _BS + r"[-–])$")
+# naglowek artykulu ze sklejonym przypisem: "Art. 1112)W brzmieniu ustalonym..." = Art. 11 + przypis 12) (Refs #112)
+ART_PRZYPIS_RE = re.compile(r"^Art\.\s*(\d+)([a-z]{0,3})(\d*)\)\s*(?=[A-ZĄĆĘŁŃÓŚŹŻ])")
+NBSP_RE = re.compile(r"&nbsp;|&#160;|&#xa0;", re.I)
+
+
+def przygotuj_tekst(tekst: str) -> str:
+    """Zrodlo w stylu ISAP (np. 1920_178.txt, Refs #112): twarde spacje jako literalne "&nbsp;" (psuja "Art.&nbsp;5.") oraz
+    etykieta jednostki ("2.", "1)", "a)", "-") sama w wierszu, a tresc w kolejnych. Etykieta sklejana z nastepnym niepustym wierszem."""
+    if not NBSP_RE.search(tekst):
+        return tekst  # markdown lawcodex/lexifina i OCR zostaja bez zmian (etykieta sama w wierszu bywa tam czyms innym)
+    tekst = NBSP_RE.sub(" ", tekst)
+    wiersze = tekst.split(chr(10))
+    out: list[str] = []
+    i = 0
+    ost = 0  # numer ostatniego artykulu glownego (do rozcinania "Art. 1112)" na art. 11 + przypis 12)
+    while i < len(wiersze):
+        w = wiersze[i].strip()
+        mp = ART_PRZYPIS_RE.match(w)
+        if mp:
+            cyfry, lit, ogon = mp[1], mp[2], mp[3]
+            art = None
+            if lit and ogon:
+                art = cyfry + lit
+            elif not lit:
+                for k in range(1, len(cyfry + ogon)):
+                    if int((cyfry + ogon)[:k]) == ost + 1:
+                        art = (cyfry + ogon)[:k]
+                        break
+            if art:
+                w = f"Art. {art}."
+                wiersze[i] = w
+        ma = ART_RE.match(w)
+        if ma and ma[1].isdigit():
+            ost = int(ma[1])
+        if w and ETYKIETA_SAMA_RE.match(w):
+            j = i + 1
+            while j < len(wiersze) and not wiersze[j].strip():
+                j += 1
+            if j < len(wiersze) and wiersze[j].strip() and not ETYKIETA_SAMA_RE.match(wiersze[j].strip()):
+                out.append(w + " " + wiersze[j].strip())
+                i = j + 1
+                continue
+        out.append(wiersze[i])
+        i += 1
+    return chr(10).join(out)
+
+
 def konwertuj(tekst: str, ocr: bool = False) -> str:
     """ocr=True: tekst z OCR (data/ocr_uklad): ASCII cudzyslowy -> „ ” oraz reset cytatu na artykule o kolejnym numerze."""
+    tekst = przygotuj_tekst(tekst)
     out: list[str] = []
     widziane: set[str] = set()
     art = ust = pkt = lit = None
