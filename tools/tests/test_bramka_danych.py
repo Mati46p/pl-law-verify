@@ -164,3 +164,20 @@ class OcrZapasowyTest(unittest.TestCase):
             finally:
                 build_all.DATA = stare
             self.assertTrue(plik and plik.read_text(encoding="utf-8").strip())
+
+
+class WyjatkiIdZdublowanyTest(unittest.TestCase):
+    """#105: 4 dubele id z tekstu aktu (dowod w komentarzu WYJATKI_ID_ZDUBLOWANY) nie czerwienia kryterium."""
+
+    def test_kazdy_wyjatek_pominiety(self):
+        self.assertEqual(len(bd.WYJATKI_ID_ZDUBLOWANY), 4)
+        for (eli, przepis) in bd.WYJATKI_ID_ZDUBLOWANY:
+            f = [{"eli": eli, "przepis": przepis, "rodzaj": "id_zdublowany", "kategoria": "zrodlo"}]
+            eli_w = [{"ELI": eli, "status": "obowiązujący"}]
+            dane = dict(eli_w_mocy=eli_w, tekst_aktualny=[], brak_tekstu=[], ocr_slabe=[], faults=f,
+                        moduly_acts=set(), moduly_ext=set())
+            k = {x["id"]: x for x in bd.sprawdz(**dane)}["id_zdublowany"]
+            self.assertEqual(k["akty"], [], eli)
+            f.append({"eli": eli, "przepis": "arti_1-para_1", "rodzaj": "id_zdublowany", "kategoria": "zrodlo"})
+            k = {x["id"]: x for x in bd.sprawdz(**dane)}["id_zdublowany"]
+            self.assertEqual(k["akty"], [eli], eli)
