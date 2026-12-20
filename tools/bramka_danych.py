@@ -26,7 +26,7 @@ Kryteria (kazde czerwone: liczba + lista aktow; podsumowanie "X/N gotowych"):
   4. tekst_pierwotny   pierwotne: tekst pierwotny sparsowany na jednostki (pokrycie_6129.json),
   5. kolejka_ocr       zadna ustawa nie czeka w brak_tekstu.json (wpisy wynik=="ma_tekst" pomijane) ani w kolejce
                        slabego OCR (ocr_kolejka_slabe.json, bez producenta; liczy sie tylko akt bez aktualnego tekstu),
-  6. id_zdublowany     zero usterek `id_zdublowany` w tresci ustaw,
+  6. id_zdublowany     zero usterek `id_zdublowany` w tresci ustaw poza udokumentowanymi wada zrodla (WYJATKI_ID_ZDUBLOWANY),
   7. odeslania         odeslania do nieistniejacej jednostki poza usterkami ustawodawcy (kategoria `prawo`)
                        nie przekraczaja PROG_ODESLAN_DO_NIEISTNIEJACEJ,
   8. modul_lean        kazda z ustaw ma modul Lean: PlLaw/Acts lub PlLaw/ExtActs,
@@ -46,6 +46,22 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PROG_ZGODNOSCI = 1.0  # minimalna zgodnosc silnika nakladki z oficjalnym tekstem jednolitym (100%)
 PROG_ODESLAN_DO_NIEISTNIEJACEJ = 0  # akceptowalna liczba odeslan do nieistniejacej jednostki (bez kategorii `prawo`)
+# id_zdublowany, ktorego zrodlem jest sam tekst aktu (a nie parser): usterka zostaje w results/faults.json (kategoria
+# `zrodlo`, z twierdzeniem dup_k, gdy jest), ale nie czerwieni kryterium. Klucz: (ELI, surowe id jednostki z ISAP).
+# Dowod: dwa niezalezne zrodla tekstu (data/html_tj ISAP i data/tekst_aktualny z obwieszczenia) maja ten sam dubel; id w
+# module Lean sa mimo to unikalne (sufiks "~2", tools/parse_act.py:_unikalne_w_zal). Nowy wpis wymaga takiego dowodu (#105).
+WYJATKI_ID_ZDUBLOWANY = {
+    # KSH: dwa rozdzialy z numerem "Rozdzial 4" (Przeksztalcenie spolki kapitalowej w inna / Transgraniczne
+    # przeksztalcenie spolek kapitalowych, dodany przypisem 107); spis tresci obwieszczenia ma oba jako "Rozdzial 4".
+    ("DU/2000/1037", "titl_IV-bran_III-chpt_4"): "usterka ustawodawcy: dwa rozdzialy o numerze 4",
+    # art. 59 ust. 3: pkt 1, 2, 2 (drugi powinien miec numer 3); obwieszczenie ma "2)" dwa razy.
+    ("DU/2016/64", "chpt_5-arti_59-para_3-pint_2"): "usterka ustawodawcy: ust. 3 ma dwa pkt 2",
+    # art. 9 ust. 4: pkt 1, 2, 3, 3 (czlon "jest to uzasadnione..." ma ponownie "3)"); obwieszczenie ma "3)" dwa razy.
+    ("DU/2018/1137", "arti_9-para_4-pint_3"): "usterka ustawodawcy: ust. 4 ma dwa pkt 3",
+    # art. 46 ust. 1: legenda wzoru (Jkgs(i-1), Jkgk(i-1)) zapisana w zrodle jako dwie jednostki "1)" z tekstem
+    # "-kgs(i" / "-kgk(i"; ten sam artefakt wzoru w obu zrodlach, tresc normatywna bez zmian (to nie numeracja pkt).
+    ("DU/2007/905", "chpt_6-arti_46-para_1-pint_1"): "artefakt zapisu wzoru w zrodle: legenda wzoru jako dwa pkt 1",
+}
 STATUSY_SAMODZIELNE = ("obowiązujący", "akt posiada tekst jednolity")
 ZNACZNIK_OD = "<!-- bramka_danych:start -->"
 ZNACZNIK_DO = "<!-- bramka_danych:end -->"
@@ -108,8 +124,9 @@ def sprawdz(eli_w_mocy: list[dict], tekst_aktualny: list[dict], brak_tekstu: lis
     slabe = {e for e in slabe if not ((pokr.get(e) or {}).get("sparsowany")
                                       and any(z != "ocr" for z in (pokr.get(e) or {}).get("zrodla", [])))}
     k.append(kryterium("kolejka_ocr", "brak aktow w kolejce OCR / brak_tekstu", list(kolejka | (slabe & wszystkie))))
-    k.append(kryterium("id_zdublowany", "id_zdublowany = 0 w tresci ustaw",
-                       [u["eli"] for u in faults if u["rodzaj"] == "id_zdublowany" and u["eli"] in wszystkie]))
+    k.append(kryterium("id_zdublowany", "id_zdublowany = 0 w tresci ustaw (poza WYJATKI_ID_ZDUBLOWANY)",
+                       [u["eli"] for u in faults if u["rodzaj"] == "id_zdublowany" and u["eli"] in wszystkie
+                        and (u["eli"], u.get("przepis")) not in WYJATKI_ID_ZDUBLOWANY]))
     nieistn = [u["eli"] for u in faults if u["rodzaj"] == "odeslanie_do_nieistniejacej_jednostki"
                and u["kategoria"] != "prawo" and u["eli"] in wszystkie]
     k.append(kryterium(
