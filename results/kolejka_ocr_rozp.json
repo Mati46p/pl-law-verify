@@ -2,26 +2,6 @@
  "rozporzadzen": 21331,
  "skany_do_ocr": [
   {
-   "akt": "2011_1103",
-   "strony": 6
-  },
-  {
-   "akt": "2009_268",
-   "strony": 6
-  },
-  {
-   "akt": "2008_86",
-   "strony": 3
-  },
-  {
-   "akt": "2006_1364",
-   "strony": 92
-  },
-  {
-   "akt": "2006_753",
-   "strony": 22
-  },
-  {
    "akt": "2006_44",
    "strony": 78
   },
@@ -80,17 +60,9 @@
   {
    "akt": "1996_100",
    "strony": 5
-  },
-  {
-   "akt": "1993_411",
-   "strony": 1
-  },
-  {
-   "akt": "1993_373",
-   "strony": 1
   }
  ],
- "ocr_wykonany": 94,
+ "ocr_wykonany": 101,
  "brak_tekstu": [
   "2004_317"
  ],

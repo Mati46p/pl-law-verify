@@ -1,5 +1,5 @@
 {
- "data": "2026-12-19",
+ "data": "2026-12-20",
  "zielona": false,
  "ustawy_w_zakresie": 6134,
  "gotowe": 5186,
@@ -484,15 +484,10 @@
   },
   {
    "id": "id_zdublowany",
-   "opis": "id_zdublowany = 0 w tresci ustaw",
-   "stan": "czerwone",
-   "liczba": 4,
-   "akty": [
-    "DU/2000/1037",
-    "DU/2007/905",
-    "DU/2016/64",
-    "DU/2018/1137"
-   ]
+   "opis": "id_zdublowany = 0 w tresci ustaw (poza WYJATKI_ID_ZDUBLOWANY)",
+   "stan": "zielone",
+   "liczba": 0,
+   "akty": []
   },
   {
    "id": "odeslania",

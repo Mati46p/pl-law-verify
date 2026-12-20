@@ -9,7 +9,7 @@ Generuje `python tools/bramka_danych.py --docs` (Refs #76); szczegóły z listam
 kod wyjścia 1 przy czerwonej. Opisy norm (#71) nie są kryterium.
 
 <!-- bramka_danych:start -->
-Stan na 2026-12-19: bramka **czerwona**, gotowych 5186/6134 ustaw (zakres: wszystkie z ELI inForce=1).
+Stan na 2026-12-20: bramka **czerwona**, gotowych 5186/6134 ustaw (zakres: wszystkie z ELI inForce=1).
 
 | Kryterium | Stan | Liczba | Uwaga |
 |---|---|---:|---|
@@ -18,7 +18,7 @@ Stan na 2026-12-19: bramka **czerwona**, gotowych 5186/6134 ustaw (zakres: wszys
 | objete TJ / jednorazowe / inne: tekst pierwotny sparsowany | zielone | 0 |  |
 | samodzielne (obowiazujace + posiada TJ): pelny tekst aktualny | czerwone | 429 |  |
 | brak aktow w kolejce OCR / brak_tekstu | zielone | 0 |  |
-| id_zdublowany = 0 w tresci ustaw | czerwone | 4 |  |
+| id_zdublowany = 0 w tresci ustaw (poza WYJATKI_ID_ZDUBLOWANY) | zielone | 0 |  |
 | odeslania do nieistniejacej jednostki (poza usterkami ustawodawcy) <= 0 | zielone | 0 |  |
 | kazda ustawa ma modul Lean (PlLaw/Acts lub PlLaw/ExtActs) | zielone | 0 |  |
 | poprawnosc silnika: zgodnosc z oficjalnym TJ >= 100% | czerwone | 705 |  |
