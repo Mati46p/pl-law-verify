@@ -86,7 +86,7 @@ def klasa_roznicy(a, b) -> str:
         return "nadmiarowa"
     if a is None:
         return "brakujaca"
-    ua, ub = a.startswith("(uchylon") or a == "", b.startswith("(uchylon") or b == ""
+    ua, ub = uchylony(a), uchylony(b)
     if ub and not ua:
         return "rozna:nie_uchylona_a_tj_uchylona"
     if ua and not ub:
@@ -102,15 +102,33 @@ def klasa_roznicy(a, b) -> str:
     return "rozna:podobna_tresc" if wsp >= 0.6 else "rozna:inna_tresc"
 
 
+ZMIENIA_INNA_USTAWE = re.compile(r"^W (ustawie|rozporz|kodeksie|dekrecie|ustawach)\b.{0,300}?(z dnia\b|wprowadza si. nast.puj.ce zmiany)", re.I | re.S)
+
+
+def zmienia_inna_ustawe(tekst: str) -> bool:
+    """Artykul-nowelizacja cudzego aktu ("W ustawie z dnia ... wprowadza sie nastepujace zmiany"): t.j. go pomija bez znacznika (#101)."""
+    return bool(ZMIENIA_INNA_USTAWE.match((tekst or "").strip()))
+
+
+def uchylony(t: str | None) -> bool:
+    """"(skreslony)" w tekscie bazowym to to samo co "(uchylony)" w t.j. (#101)."""
+    return t is not None and (t.startswith("(uchylon") or t.startswith("(skre") or t == "")
+
+
 def porownaj(wynik: Tekst, oczek: Tekst, limit_roznic: int = 40) -> dict:
     a, b = N.slownik(wynik, True), N.slownik(oczek, True)
     pomin = {k[:1] for k, v in b.items() if len(k) == 1 and v.startswith("(pomini")}
+    b_art = {k[:1] for k in b}
+    pomin |= {k[:1] for k, v in a.items() if len(k) == 1 and k[:1] not in b_art and zmienia_inna_ustawe(v)}
     klucze = sorted((k for k in set(a) | set(b) if k[:1] not in pomin), key=lambda k: adres(k))
     roznice, klasy, poz, typo = [], Counter(), Counter(), Counter()
     for k in klucze:
         if a.get(k) == b.get(k):
             continue
         if a.get(k) is not None and b.get(k) is not None:
+            if uchylony(a[k]) and uchylony(b[k]):  # "(skreslony)" == "(uchylony)" (#101)
+                typo["skreslony_jako_uchylony"] += 1
+                continue
             w = wzorzec_typografii(a[k], b[k])
             if w:  # roznica czysto typograficzna: liczymy jako zgodna, wzorzec do raportu
                 typo[w] += 1
@@ -157,6 +175,13 @@ def zrodla_historia(akt: str) -> dict[str, Path]:
     return wyn
 
 
+def ogloszona_przed(z: str, db: str | None, ogl: dict) -> bool:
+    """Nowela wchodzi do t.j., gdy ogloszona (data ogloszenia) nie pozniej niz obwieszczenie t.j. (#101). Data WEJSCIA w zycie
+    nie odcina: t.j. uwzglednia tez nowele wchodzace w zycie po obwieszczeniu. Brak dat = porzadek Dz.U. (juz sprawdzony wyzej)."""
+    dz = ogl.get(z)
+    return not (db and dz and dz > db)
+
+
 def pary_aktu(akt: str, meta: dict, ogl: dict, idx: dict, zr: dict | None = None) -> list[tuple[str, str, list[str]]]:
     """Kolejne pary (baza, t.j. oczekiwany, nowele miedzy nimi). Baza = tekst pierwotny albo wczesniejszy t.j.;
     lokalnie jest zwykle tylko tekst pierwotny + najnowszy t.j. (html_tj), wiec to jest para podstawowa."""
@@ -167,7 +192,7 @@ def pary_aktu(akt: str, meta: dict, ogl: dict, idx: dict, zr: dict | None = None
     for ta, tb in zip(lancuch, lancuch[1:]):
         db = ogl.get(tb)
         nowele = [z for z in wej if aktualnosc.pozycja(ta) < aktualnosc.pozycja(z) < aktualnosc.pozycja(tb)
-                  and not (db and wej[z] and wej[z] > db)]
+                  and ogloszona_przed(z, db, ogl)]
         nowele.sort(key=lambda z: (wej.get(z) or "", aktualnosc.pozycja(z)))
         wyn.append((ta, tb, nowele))
     return wyn
@@ -188,16 +213,36 @@ def sciezka_baza(t: str) -> Path | None:
     return sciezka_tj(t) or (pobierz_akt(t) if POBIERAJ_BAZE else None)
 
 
+def powod_pominiecia_tekstu(f: Path) -> str | None:
+    """Wyrok TK / pusty parse zamiast ustawy: para nie jest miara silnika, wiec idzie do `pominiete` z powodem (#101)."""
+    try:
+        h = f.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return "brak_pliku_tekstu"
+    if re.search(r"\btree\s*=\s*\[?\s*\]", h):
+        return "pusty_parse_bazy"
+    m = re.search(r'class="head-type">\s*([^<]*)', h)
+    if m and re.match(r"(wyrok|postanowienie|uchwa)", m.group(1).strip(), re.I):
+        return "wyrok_tk_bez_artykulow"
+    return None
+
+
 def para(akt: str, cel, ta: str, tb: str, nowele: list[str], zr: dict) -> dict:
     wynik = {"tj_a": ta, "tj_b": tb, "nowele": nowele}
     brak = [z for z in nowele if not sciezka(z)]
     if brak:
         return {**wynik, "pominieta": "brak_tekstu_noweli", "brak": brak}
+    for t in (ta, tb):
+        pw = powod_pominiecia_tekstu(zr[t])
+        if pw:
+            return {**wynik, "pominieta": pw, "tekst_ref": t}
     try:
         T = Tekst(eli.do_linii(eli.wczytaj_artykuly(zr[ta])))
         oczek = Tekst(eli.do_linii(eli.wczytaj_artykuly(zr[tb])))
     except Exception as e:
         return {**wynik, "pominieta": "wyjatek_parsera_tj", "tekst": repr(e)[:150]}
+    if not T.jednostki or not oczek.jednostki:
+        return {**wynik, "pominieta": "pusty_parse_tekstu", "tekst_ref": ta if not T.jednostki else tb}
     bledy_op, ok = [], 0
     for z in nowele:
         try:
