@@ -15,6 +15,10 @@ if str(TOOLS) not in sys.path:
 from tekst_do_html import ART_RE, LIT_RE, PKT_RE, TIRET_RE, USTEP_RE  # noqa: E402
 
 USTEP2_RE = re.compile(r"^\((\d+[a-z]{0,3}(?:\^\d+)?)\)\s+(\S.*)$")
+# Zakres pominietych/uchylonych artykulow w t.j. ELI (id arti_23-27): "Art. 23-27. (pominiete)" to jedna jednostka (Refs #101).
+ART_ZAKRES_RE = re.compile(r"^Art\.\s*(\d+[a-z]{0,3}(?:\^\d+[a-z]{0,2})?-\d+[a-z]{0,3}(?:\^\d+[a-z]{0,2})?)\s*\.\s*(.*)$")
+# Podpunkty z litera podwojna ("aa)", "da)"); LIT_RE z tekst_do_html lapie tylko pojedyncza litere (Refs #101).
+LIT2_RE = re.compile(r"^([a-z]{2,3})\s*\)\s*(.*)$")
 PAR_RE = re.compile(r"^§\s*(\d+[a-z]{0,3}(?:\^\d+)?)\s*\?\.\s*(.*)$")
 NAGLOWEK_RE = re.compile(r"^(?:#+\s*(?!Art\.)|(?:DZIAŁ|Dział|Rozdział|ROZDZIAŁ|Oddział|ODDZIAŁ|Tytuł|TYTUŁ|Księga|KSIĘGA|Część|CZĘŚĆ)\b)")
 RANGA = {"art": 0, "ust": 1, "pkt": 2, "lit": 3, "tir": 4}
@@ -52,6 +56,8 @@ def klasyfikuj(w: str):
     m = ART_RE.match(c)
     if m:
         return "art", m[1], m[2]
+    if (m := ART_ZAKRES_RE.match(c)):
+        return "art", m[1], m[2]
     if (m := PAR_RE.match(c)):
         return "ust", m[1], m[2]
     if (m := USTEP_RE.match(c)):
@@ -60,7 +66,7 @@ def klasyfikuj(w: str):
         return "ust", m[1], m[2]
     if (m := PKT_RE.match(c)):
         return "pkt", m[1], m[2]
-    if (m := LIT_RE.match(c)):
+    if (m := LIT_RE.match(c)) or (m := LIT2_RE.match(c)):
         return "lit", m[1], m[2]
     if (m := TIRET_RE.match(c)):
         return "tir", None, m[1]
@@ -95,7 +101,7 @@ def podziel_scalone(w: str) -> list[str]:
         m = re.match(r"^\(?(\d+)([a-z]{0,3}(?:\^\d+)?)", czysc(w)[1].lstrip("§ "))
         if m:
             ost[k[0]] = (int(m[1]), m[2])
-    elif k[0] == "lit":
+    elif k[0] == "lit" and len(k[1]) == 1:
         ost["lit"] = (ord(k[1]) - 96, "")
     cuts = []
     gleb = 0
