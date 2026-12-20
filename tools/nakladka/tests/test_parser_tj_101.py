@@ -84,3 +84,13 @@ def test_druga_wersja_jedynym_nosnikiem_punktow_zostaje():
                 + j("pass", "arti_5-pass_1", "1.", "Wstęp:", j("pint", "arti_5-pass_1-pint_1", "1)", "a; 2) b; 3) c."))))
     T = Tekst(t)
     assert T.znajdz((("art", "5"), ("ust", "1"), ("pkt", "2"))) is not None
+
+
+def test_zakres_nie_pochlania_ustepow_poprzedniego_artykulu():
+    """Ustepy przed linia zakresu zostaja w art. 98; ustepy-zaslepki bedace dziecmi wezla zakresu naleza do zakresu."""
+    t = tekst(j("arti", "arti_98", "Art. 98.", "", j("pass", "arti_98-pass_1", "1.", "Jeden.") + j("pass", "arti_98-pass_2", "2.", "Dwa."))
+              + j("arti", "arti_99-102", "Art. 99-102.", "(pominięte)", j("pass", "arti_99-102-pass_2", "2.", "(pominięty)")))
+    T = Tekst(t)
+    assert T.znajdz((("art", "98"), ("ust", "1"))) is not None
+    assert T.znajdz((("art", "98"), ("ust", "2"))) is not None
+    assert T.znajdz((("art", "99-102"), ("ust", "2"))) is not None
