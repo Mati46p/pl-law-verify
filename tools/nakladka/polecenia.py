@@ -192,6 +192,33 @@ def pozycje_cytatow(wezel):
     return out
 
 
+SLOWO = re.compile(r"[\wąćęłńóśźż]+")
+
+
+def _koniec_slow(reszta: str, n: int) -> int:
+    """Pozycja konca n-tego slowa od poczatku `reszta`."""
+    ms = list(SLOWO.finditer(reszta))
+    return ms[n - 1].end() if len(ms) >= n else 0
+
+
+def _zgodny_poczatek_tytulu(reszta: str, slowa: list[str]) -> int:
+    """Nowela cytuje dawny tytul ustawy (data ta sama, nazwa pozniej zmieniona): cytowany tytul to poczatek
+    dzisiejszego (>= 2 slowa), dzisiejszy rozszerza go spojnikiem albo "im." ("i ...", "oraz ...") i zaraz po cytowanym idzie adres publikacyjny
+    "(Dz. U. ...)". Dopisek rzeczownikowy ("Kodeks karny" vs "Kodeks karny wykonawczy" to dwie ustawy z ta sama data) nie jest zmiana nazwy.
+    Inny tytul z ta sama data nie konczy sie adresem po wspolnym prefiksie; wyjatek: tytuly "o zmianie ...", gdzie jeden bywa
+    poczatkiem drugiego (np. "o zmianie ustawy - Kodeks cywilny" i "... oraz ustawy - Prawo dewizowe"), wiec tam tolerancji nie ma.
+    -> liczba zgodnych slow albo 0."""
+    ms = list(SLOWO.finditer(reszta[:600]))
+    n = 0
+    while n < len(slowa) and n < len(ms) and ms[n].group(0) == slowa[n]:
+        n += 1
+    if n < 2 or n == len(slowa) or slowa[n] not in ("i", "oraz", "im") or slowa[:2] == ["o", "zmianie"] or slowa[0].startswith("zmieniaj"):
+        return 0  # ustawy zmieniajace maja czesto tytul bedacy poczatkiem tytulu innej z ta sama data: bez tolerancji
+    if re.match(r"\s*\(\s*dz\.", reszta[ms[n - 1].end():]):
+        return n
+    return 0
+
+
 # --- naglowek aktu ---
 def usun_naglowek(s: str, cel: dict):
     """Usuwa ze szkieletu (male litery) odwolanie do ustawy bazowej; -> (reszta, znaleziono)."""
@@ -201,10 +228,13 @@ def usun_naglowek(s: str, cel: dict):
         return s, False
     reszta = s[m.end():]
     slowa = re.findall(r"[\wąćęłńóśźż]+", cel["ogon"].lower())[:10]
+    skrocony = 0  # liczba slow tytulu cytowanego inaczej niz dzisiejszy (zmiana nazwy ustawy)
     if slowa:
         wystapienia = re.findall(r"[\wąćęłńóśźż]+", reszta[:600])[:len(slowa)]
         if wystapienia != slowa:
-            return s, False
+            skrocony = _zgodny_poczatek_tytulu(reszta, slowa)
+            if not skrocony:
+                return s, False
     i = reszta.find("(dz.")
     if 0 <= i <= 260:
         j, g = i, 0
@@ -220,7 +250,10 @@ def usun_naglowek(s: str, cel: dict):
     else:
         t = nrm(cel["ogon"]).lower()
         k = reszta.find(t)
-        reszta2 = reszta[k + len(t):] if 0 <= k < 20 else reszta
+        if skrocony:
+            reszta2 = reszta[_koniec_slow(reszta, skrocony):]
+        else:
+            reszta2 = reszta[k + len(t):] if 0 <= k < 20 else reszta
     return nrm(s[:m.start()] + " " + reszta2.lstrip(" ,:;")).strip(" ,"), True
 
 
