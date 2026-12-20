@@ -181,17 +181,53 @@ def jednostki_nowela(wezly: list[dict]) -> list[dict]:
 _PREF = {"para": lambda e: f"{e}. ", "pass": lambda e: f"{e}. ", "pint": lambda e: f"{e}) ", "lett": lambda e: f"{e}) ", "tire": lambda e: "- "}
 
 
-def do_linii(arts: list[dict]) -> str:
-    """Artykuly ELI -> tekst kanoniczny (Art. N. tekst / N. / N) / a) / -), ten sam co przyjmuje jednostki.Tekst."""
-    out = []
+def _etykieta_zakresu(n: dict) -> str:
+    """Etykieta artykulu-zakresu z id ELI ('...-arti_23-27' -> '23-27', 'arti_62d-62u' -> '62d-62u'); '' gdy to nie zakres."""
+    m = re.search(r"(?:^|-)arti_([^-_]+(?:_\d+)?)-([^-_]+(?:_\d+)?)$", n.get("id") or "")
+    return f"{m[1]}-{m[2]}".replace("_", "^") if m else ""
 
-    def w(n, art=False):
-        if n["rodzaj"] == "arti":
-            out.append(f"Art. {n['etykieta']}. {n['tekst']}".rstrip())
-        elif n["rodzaj"] in _PREF:
-            out.append(_PREF[n["rodzaj"]](n["etykieta"]) + n["tekst"])
-        for d in n["dzieci"]:
-            w(d)
-    for a in arts:
-        w(a)
-    return "\n".join(out) + "\n"
+
+def _id_poddrzewa(n: dict) -> set:
+    out = {n["id"]}
+    for d in n["dzieci"]:
+        out |= _id_poddrzewa(d)
+    return out
+
+
+def do_linii(arts: list[dict]) -> str:
+    """Artykuly ELI -> tekst kanoniczny (Art. N. tekst / N. / N) / a) / -), ten sam co przyjmuje jednostki.Tekst.
+
+    Refs #101: zakres pominietych artykulow (id arti_23-27) ma etykiete "23-27" (wczesniej "Art. ." doklejone do poprzedniej
+    jednostki). Druga wersja czasowa tej samej jednostki (to samo id rodzenstwa, np. "(uchylony)" po zmianie z przyszla data)
+    jest pomijana, bo Tekst i tak widzi tylko pierwsza, a reszta doklejala sie do jej tresci. Pominiecie zostaje tylko wtedy,
+    gdy nie zmienia zbioru jednostek dokumentu (druga wersja bywa jedynym nosnikiem punktow): inaczej tekst jak bez pomijania."""
+    def render(pomijaj: bool):
+        out = []
+        pominieto = [False]
+
+        def w(n):
+            if n["rodzaj"] == "arti":
+                et = n["etykieta"] or _etykieta_zakresu(n)
+                out.append(f"Art. {et}. {n['tekst']}".rstrip())
+            elif n["rodzaj"] in _PREF:
+                out.append(_PREF[n["rodzaj"]](n["etykieta"]) + n["tekst"])
+            wiele(n["dzieci"])
+
+        def wiele(lista):
+            widziane = {}
+            for d in lista:
+                if pomijaj and d["id"] and d["rodzaj"] in _PREF:
+                    if d["id"] in widziane and _id_poddrzewa(d) <= widziane[d["id"]]:
+                        pominieto[0] = True
+                        continue
+                    widziane.setdefault(d["id"], _id_poddrzewa(d))
+                w(d)
+        wiele(arts)
+        return "\n".join(out) + "\n", pominieto[0]
+
+    t, pominieto = render(True)
+    if not pominieto:
+        return t
+    from jednostki import Tekst
+    t0, _ = render(False)
+    return t if {u.sciezka for u in Tekst(t).jednostki} == {u.sciezka for u in Tekst(t0).jednostki} else t0
