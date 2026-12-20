@@ -76,3 +76,11 @@ def test_druga_wersja_z_nowymi_jednostkami_zostaje():
                 + j("pass", "arti_5-pass_1", "1.", "Wstęp:", p1 + p2)))
     T = Tekst(t)
     assert T.znajdz((("art", "5"), ("ust", "1"), ("pkt", "2"))) is not None
+
+
+def test_druga_wersja_jedynym_nosnikiem_punktow_zostaje():
+    """Druga wersja ze scalonym tekstem '1) a; 2) b' (punkt 2 tylko tam) nie moze zgubic jednostek: tekst jak bez pomijania."""
+    t = tekst(j("arti", "arti_5", "Art. 5.", "", j("pass", "arti_5-pass_1", "1.", "Wstęp:", j("pint", "arti_5-pass_1-pint_1", "1)", "a"))
+                + j("pass", "arti_5-pass_1", "1.", "Wstęp:", j("pint", "arti_5-pass_1-pint_1", "1)", "a; 2) b; 3) c."))))
+    T = Tekst(t)
+    assert T.znajdz((("art", "5"), ("ust", "1"), ("pkt", "2"))) is not None
