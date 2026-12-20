@@ -423,6 +423,38 @@ def _zdanie(s: str, qs, scope, wezel, ctx: Ctx):
     return "ok", None
 
 
+STRUKT = r"(?:rozdział|dział|oddział|tytuł|księga|część)"
+STRUKT_DOP = r"(?:rozdziale|dziale|oddziale|tytule|księdze|części)"
+STRUKT_DOP2 = r"(?:rozdziału|działu|oddziału|księgi|części)"
+NAZWA_RANGI = {"art.": "art", "ust.": "ust", "§": "ust", "pkt": "pkt", "lit.": "lit", "tiret": "tir"}
+
+
+def _strukturalne(s: str, qs, scope, wezel, ctx: Ctx):
+    """Rozdzialy, dzialy, tytuly: tekst bazowy (jednostki.Tekst) nie ma naglowkow strukturalnych, wiec
+    - "tytul rozdzialu N otrzymuje brzmienie" nie zmienia jednostek (op zmiana_naglowka, bez skutku w tekscie),
+    - "po rozdziale X dodaje sie rozdzial Xa w brzmieniu" wstawia jego artykuly wg numerow (jak "dodaje sie art. 17a"),
+    - "po art. 2a skresla sie wyrazy "Rozdzial 2 ..." i dodaje sie art. 2b" skresla tylko naglowek (bez skutku), reszta jak zwykle.
+    -> None, gdy to nie jest taka konstrukcja."""
+    if re.match(r"^(?:tytuł|nazwa)\s+" + STRUKT_DOP2 + r"\s+\S+\s+otrzymuje\s+brzmienie:?(?:\s+(?:następując\w+|Q\d+))?$", s):
+        ctx.ops.append({"typ": "zmiana_naglowka", "cel": (), "zrodlo": wezel["id"]})
+        return "ok", None
+    m = re.match(r"^(?P<pre>(?:po|przed)\s+art\.\s*\S+)\s+skreśla\s+się\s+wyraz\w*\s+Q(?P<q>\d+)\s+(?:oraz|i)\s+(?P<r>dodaje\s+się\s+.*)$", s)
+    if m and re.match(r"[„\"“]?\s*(?:rozdział|dział|oddział|tytuł|księga|część)", qs[int(m["q"])], re.I):
+        ctx.ops.append({"typ": "zmiana_naglowka", "cel": (), "zrodlo": wezel["id"]})
+        return _segment(m["pre"] + " " + m["r"], qs, scope, wezel, ctx)
+    if re.match(r"^(?:(?:po|przed)\s+(?:" + STRUKT_DOP + r"\s+\S+|art\.\s*\S+)\s+)?dodaje\s+się\s+(?:nowy\s+|nowa\s+|nowe\s+)?"
+                + STRUKT + r"\s+\S+\s+(?:w|o)\s+brzmieniu(?:\s+następując\w+)?$", s):
+        elems = [etykietuj(e) for e in splaszcz(pozycje_cytatow(wezel)) if e[0] is not None or e[2].strip()]
+        if not elems:
+            return "blad", "brak_cytatu"
+        if elems[0][0] != "art" or any(e[0] is None for e in elems):
+            return "blad", "konstrukcja_nieobslugiwana"
+        ctx.ops.append({"typ": "dodaj_po", "cel": (), "tryb": "sort", "nowe": "art", "etykiety": [elems[0][1]], "tresc": elems,
+                        "zrodlo": wezel["id"]})
+        return "ok", None
+    return None
+
+
 def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
     """-> ("scope", nowy_scope) | ("ok", None) | ("blad", powod)."""
     s = seg.strip().rstrip(",;.:").strip()
@@ -432,6 +464,9 @@ def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
         return "scope", scope
     s = re.sub(r"^(?:w\s+(?:dziale|rozdziale|oddziale|tytule|księdze|części)\s+\S+\s+)+(?=(?:po|przed)\s+art\.|dodaje\s+się\s+art\.|art\.)", "", s)
     w = _zdanie(s, qs, scope, wezel, ctx)
+    if w:
+        return w
+    w = _strukturalne(s, qs, scope, wezel, ctx)
     if w:
         return w
     if NIEOBSL.search(s) and not s.startswith("uchyla"):
@@ -481,10 +516,11 @@ def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
         for p in sc:
             ctx.ops.append({"typ": typ, "cel": p, "zrodlo": wezel["id"]})
         return "ok", None
-    m = re.match(r"^(?P<c>.*?)\s*dotychczasow\w+\s+treść\s+(?:otrzymuje\s+oznaczenie|oznacza\s+się\s+jako)\s+"
-                 r"(?P<n>(?:ust\.|pkt|§)\s*\w+)(?:\s+(?:oraz|i)\s+(?P<reszta>dodaje\s+się\s+.*))?$", s)
+    m = re.match(r"^(?P<c>.*?)\s*dotychczasow\w+\s+treść(?P<c2>(?:\s+(?:art\.|ust\.|§|pkt|lit\.)\s*\w+)*)\s+(?:otrzymuje\s+oznaczenie|oznacza\s+się\s+jako)\s+"
+                 r"(?P<n>(?:ust\.|pkt|§)\s*\w+)(?:\s*,?\s*(?:oraz|i)\s+(?P<reszta>\S.*))?$", s)
     if m:
-        toks, ost = tokeny(m["c"]) if m["c"].strip() else ([], "")
+        cc = (m["c"] + " " + m["c2"]).strip()
+        toks, ost = tokeny(cc) if cc else ([], "")
         sc = sciezki(scope, toks) if not ost else None
         nowe, o2 = tokeny(m["n"])
         if not sc or len(sc) != 1 or not sc[0] or o2 or len(nowe) != 1 or len(nowe[0][2]) != 1:
@@ -492,7 +528,16 @@ def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
         ctx.ops.append({"typ": "oznacz_tresc", "cel": sc[0], "nowe": nowe[0][1], "etykieta": nowe[0][2][0],
                         "zrodlo": wezel["id"]})
         if m["reszta"]:
-            return przetworz_segment(m["reszta"], qs, sc[0], wezel, ctx)
+            nowa = sc[0] + ((nowe[0][1], nowe[0][2][0]),)
+            r = m["reszta"]
+            mt = re.match(r"^w\s+(?:ustępie|punkcie|paragrafie)\s+tym\s+(?P<r>\S.*)$", r)
+            if mt:
+                sc_r, r = nowa, mt["r"]
+            else:
+                mu = re.match(r"^(?:(?:po|przed|w)\s+)?(?:dodaje(?:\s+się)?\s+)?(?:nowy\s+|nowe\s+)?(art\.|ust\.|§|pkt|lit\.|tiret)", r)
+                # po oznaczeniu tresci jako ust. 1 jednostki nizszej rangi (pkt, lit.) leza juz w tym ustepie
+                sc_r = nowa if mu and RANGA[NAZWA_RANGI[mu[1]]] > RANGA[nowe[0][1]] else sc[0]
+            return przetworz_segment(r, qs, sc_r, wezel, ctx)
         return "ok", None
     m = re.match(r"^(?P<c>.*?)\s*(?:na\s+końcu\s+)?(?P<z>kropk\w+|przecin\w+|średnik\w*)\s+zastępuj\w+\s+się\s+"
                  r"(?P<do>kropk\w+|przecin\w+|średnik\w*)(?:\s+(?:oraz|i)\s+(?P<reszta>(?:dodaje(?:\s+się)?|uchyla\s+się)\s+.*))?$", s)
