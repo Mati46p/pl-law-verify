@@ -192,6 +192,33 @@ def pozycje_cytatow(wezel):
     return out
 
 
+SLOWO = re.compile(r"[\wąćęłńóśźż]+")
+
+
+def _koniec_slow(reszta: str, n: int) -> int:
+    """Pozycja konca n-tego slowa od poczatku `reszta`."""
+    ms = list(SLOWO.finditer(reszta))
+    return ms[n - 1].end() if len(ms) >= n else 0
+
+
+def _zgodny_poczatek_tytulu(reszta: str, slowa: list[str]) -> int:
+    """Nowela cytuje dawny tytul ustawy (data ta sama, nazwa pozniej zmieniona): cytowany tytul to poczatek
+    dzisiejszego (>= 2 slowa), dzisiejszy rozszerza go spojnikiem albo "im." ("i ...", "oraz ...") i zaraz po cytowanym idzie adres publikacyjny
+    "(Dz. U. ...)". Dopisek rzeczownikowy ("Kodeks karny" vs "Kodeks karny wykonawczy" to dwie ustawy z ta sama data) nie jest zmiana nazwy.
+    Inny tytul z ta sama data nie konczy sie adresem po wspolnym prefiksie; wyjatek: tytuly "o zmianie ...", gdzie jeden bywa
+    poczatkiem drugiego (np. "o zmianie ustawy - Kodeks cywilny" i "... oraz ustawy - Prawo dewizowe"), wiec tam tolerancji nie ma.
+    -> liczba zgodnych slow albo 0."""
+    ms = list(SLOWO.finditer(reszta[:600]))
+    n = 0
+    while n < len(slowa) and n < len(ms) and ms[n].group(0) == slowa[n]:
+        n += 1
+    if n < 2 or n == len(slowa) or slowa[n] not in ("i", "oraz", "im") or slowa[:2] == ["o", "zmianie"] or slowa[0].startswith("zmieniaj"):
+        return 0  # ustawy zmieniajace maja czesto tytul bedacy poczatkiem tytulu innej z ta sama data: bez tolerancji
+    if re.match(r"\s*\(\s*dz\.", reszta[ms[n - 1].end():]):
+        return n
+    return 0
+
+
 # --- naglowek aktu ---
 def usun_naglowek(s: str, cel: dict):
     """Usuwa ze szkieletu (male litery) odwolanie do ustawy bazowej; -> (reszta, znaleziono)."""
@@ -201,10 +228,13 @@ def usun_naglowek(s: str, cel: dict):
         return s, False
     reszta = s[m.end():]
     slowa = re.findall(r"[\wąćęłńóśźż]+", cel["ogon"].lower())[:10]
+    skrocony = 0  # liczba slow tytulu cytowanego inaczej niz dzisiejszy (zmiana nazwy ustawy)
     if slowa:
         wystapienia = re.findall(r"[\wąćęłńóśźż]+", reszta[:600])[:len(slowa)]
         if wystapienia != slowa:
-            return s, False
+            skrocony = _zgodny_poczatek_tytulu(reszta, slowa)
+            if not skrocony:
+                return s, False
     i = reszta.find("(dz.")
     if 0 <= i <= 260:
         j, g = i, 0
@@ -220,7 +250,10 @@ def usun_naglowek(s: str, cel: dict):
     else:
         t = nrm(cel["ogon"]).lower()
         k = reszta.find(t)
-        reszta2 = reszta[k + len(t):] if 0 <= k < 20 else reszta
+        if skrocony:
+            reszta2 = reszta[_koniec_slow(reszta, skrocony):]
+        else:
+            reszta2 = reszta[k + len(t):] if 0 <= k < 20 else reszta
     return nrm(s[:m.start()] + " " + reszta2.lstrip(" ,:;")).strip(" ,"), True
 
 
@@ -390,6 +423,38 @@ def _zdanie(s: str, qs, scope, wezel, ctx: Ctx):
     return "ok", None
 
 
+STRUKT = r"(?:rozdział|dział|oddział|tytuł|księga|część)"
+STRUKT_DOP = r"(?:rozdziale|dziale|oddziale|tytule|księdze|części)"
+STRUKT_DOP2 = r"(?:rozdziału|działu|oddziału|księgi|części)"
+NAZWA_RANGI = {"art.": "art", "ust.": "ust", "§": "ust", "pkt": "pkt", "lit.": "lit", "tiret": "tir"}
+
+
+def _strukturalne(s: str, qs, scope, wezel, ctx: Ctx):
+    """Rozdzialy, dzialy, tytuly: tekst bazowy (jednostki.Tekst) nie ma naglowkow strukturalnych, wiec
+    - "tytul rozdzialu N otrzymuje brzmienie" nie zmienia jednostek (op zmiana_naglowka, bez skutku w tekscie),
+    - "po rozdziale X dodaje sie rozdzial Xa w brzmieniu" wstawia jego artykuly wg numerow (jak "dodaje sie art. 17a"),
+    - "po art. 2a skresla sie wyrazy "Rozdzial 2 ..." i dodaje sie art. 2b" skresla tylko naglowek (bez skutku), reszta jak zwykle.
+    -> None, gdy to nie jest taka konstrukcja."""
+    if re.match(r"^(?:tytuł|nazwa)\s+" + STRUKT_DOP2 + r"\s+\S+\s+otrzymuje\s+brzmienie:?(?:\s+(?:następując\w+|Q\d+))?$", s):
+        ctx.ops.append({"typ": "zmiana_naglowka", "cel": (), "zrodlo": wezel["id"]})
+        return "ok", None
+    m = re.match(r"^(?P<pre>(?:po|przed)\s+art\.\s*\S+)\s+skreśla\s+się\s+wyraz\w*\s+Q(?P<q>\d+)\s+(?:oraz|i)\s+(?P<r>dodaje\s+się\s+.*)$", s)
+    if m and re.match(r"[„\"“]?\s*(?:rozdział|dział|oddział|tytuł|księga|część)", qs[int(m["q"])], re.I):
+        ctx.ops.append({"typ": "zmiana_naglowka", "cel": (), "zrodlo": wezel["id"]})
+        return _segment(m["pre"] + " " + m["r"], qs, scope, wezel, ctx)
+    if re.match(r"^(?:(?:po|przed)\s+(?:" + STRUKT_DOP + r"\s+\S+|art\.\s*\S+)\s+)?dodaje\s+się\s+(?:nowy\s+|nowa\s+|nowe\s+)?"
+                + STRUKT + r"\s+\S+\s+(?:w|o)\s+brzmieniu(?:\s+następując\w+)?$", s):
+        elems = [etykietuj(e) for e in splaszcz(pozycje_cytatow(wezel)) if e[0] is not None or e[2].strip()]
+        if not elems:
+            return "blad", "brak_cytatu"
+        if elems[0][0] != "art" or any(e[0] is None for e in elems):
+            return "blad", "konstrukcja_nieobslugiwana"
+        ctx.ops.append({"typ": "dodaj_po", "cel": (), "tryb": "sort", "nowe": "art", "etykiety": [elems[0][1]], "tresc": elems,
+                        "zrodlo": wezel["id"]})
+        return "ok", None
+    return None
+
+
 def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
     """-> ("scope", nowy_scope) | ("ok", None) | ("blad", powod)."""
     s = seg.strip().rstrip(",;.:").strip()
@@ -399,6 +464,9 @@ def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
         return "scope", scope
     s = re.sub(r"^(?:w\s+(?:dziale|rozdziale|oddziale|tytule|księdze|części)\s+\S+\s+)+(?=(?:po|przed)\s+art\.|dodaje\s+się\s+art\.|art\.)", "", s)
     w = _zdanie(s, qs, scope, wezel, ctx)
+    if w:
+        return w
+    w = _strukturalne(s, qs, scope, wezel, ctx)
     if w:
         return w
     if NIEOBSL.search(s) and not s.startswith("uchyla"):
@@ -448,10 +516,11 @@ def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
         for p in sc:
             ctx.ops.append({"typ": typ, "cel": p, "zrodlo": wezel["id"]})
         return "ok", None
-    m = re.match(r"^(?P<c>.*?)\s*dotychczasow\w+\s+treść\s+(?:otrzymuje\s+oznaczenie|oznacza\s+się\s+jako)\s+"
-                 r"(?P<n>(?:ust\.|pkt|§)\s*\w+)(?:\s+(?:oraz|i)\s+(?P<reszta>dodaje\s+się\s+.*))?$", s)
+    m = re.match(r"^(?P<c>.*?)\s*dotychczasow\w+\s+treść(?P<c2>(?:\s+(?:art\.|ust\.|§|pkt|lit\.)\s*\w+)*)\s+(?:otrzymuje\s+oznaczenie|oznacza\s+się\s+jako)\s+"
+                 r"(?P<n>(?:ust\.|pkt|§)\s*\w+)(?:\s*,?\s*(?:oraz|i)\s+(?P<reszta>\S.*))?$", s)
     if m:
-        toks, ost = tokeny(m["c"]) if m["c"].strip() else ([], "")
+        cc = (m["c"] + " " + m["c2"]).strip()
+        toks, ost = tokeny(cc) if cc else ([], "")
         sc = sciezki(scope, toks) if not ost else None
         nowe, o2 = tokeny(m["n"])
         if not sc or len(sc) != 1 or not sc[0] or o2 or len(nowe) != 1 or len(nowe[0][2]) != 1:
@@ -459,7 +528,16 @@ def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
         ctx.ops.append({"typ": "oznacz_tresc", "cel": sc[0], "nowe": nowe[0][1], "etykieta": nowe[0][2][0],
                         "zrodlo": wezel["id"]})
         if m["reszta"]:
-            return przetworz_segment(m["reszta"], qs, sc[0], wezel, ctx)
+            nowa = sc[0] + ((nowe[0][1], nowe[0][2][0]),)
+            r = m["reszta"]
+            mt = re.match(r"^w\s+(?:ustępie|punkcie|paragrafie)\s+tym\s+(?P<r>\S.*)$", r)
+            if mt:
+                sc_r, r = nowa, mt["r"]
+            else:
+                mu = re.match(r"^(?:(?:po|przed|w)\s+)?(?:dodaje(?:\s+się)?\s+)?(?:nowy\s+|nowe\s+)?(art\.|ust\.|§|pkt|lit\.|tiret)", r)
+                # po oznaczeniu tresci jako ust. 1 jednostki nizszej rangi (pkt, lit.) leza juz w tym ustepie
+                sc_r = nowa if mu and RANGA[NAZWA_RANGI[mu[1]]] > RANGA[nowe[0][1]] else sc[0]
+            return przetworz_segment(r, qs, sc_r, wezel, ctx)
         return "ok", None
     m = re.match(r"^(?P<c>.*?)\s*(?:na\s+końcu\s+)?(?P<z>kropk\w+|przecin\w+|średnik\w*)\s+zastępuj\w+\s+się\s+"
                  r"(?P<do>kropk\w+|przecin\w+|średnik\w*)(?:\s+(?:oraz|i)\s+(?P<reszta>(?:dodaje(?:\s+się)?|uchyla\s+się)\s+.*))?$", s)

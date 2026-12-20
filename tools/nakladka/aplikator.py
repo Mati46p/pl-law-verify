@@ -163,6 +163,8 @@ def _dodaj_art_wg_numeru(T: Tekst, op: dict):
 
 def zastosuj(T: Tekst, op: dict):
     typ = op["typ"]
+    if typ == "zmiana_naglowka":
+        return None  # tekst bazowy nie ma naglowkow rozdzialow/dzialow: nic do zmiany w jednostkach
     if typ == "dodaj_po" and op.get("tryb") == "sort":
         return _dodaj_art_wg_numeru(T, op)
     cel = tuple(op["cel"])
@@ -220,8 +222,8 @@ def zastosuj(T: Tekst, op: dict):
         return None
     if typ == "oznacz_tresc":
         rod = cel[-1][0]
-        if rod != "art" or op["nowe"] != "ust" or T.dzieci(u):
-            return "oznaczenie_nieobslugiwane"
+        if rod != "art" or op["nowe"] != "ust" or any(v.sciezka[-1][0] != "pkt" for v in T.dzieci(u)):
+            return "oznaczenie_nieobslugiwane"  # art. z ust. nie przyjmie kolejnego "ust. 1"; same pkt wchodza pod nowy ustep
         k = klasyfikuj(T.linie[u.start])
         reszta = k[2] if k else ""
         if reszta.strip():
@@ -230,7 +232,7 @@ def zastosuj(T: Tekst, op: dict):
             nowe = [glowa] + ([""] if T.puste_miedzy else []) + [lab + reszta] + T.linie[u.start + 1:u.wlasny_koniec]
         else:
             ciala = [j for j in range(u.start + 1, u.wlasny_koniec) if T.linie[j].strip()]
-            if not ciala:
+            if not ciala or T.dzieci(u):  # art. bez wstepu, tylko z pkt: nie ma tekstu, ktory dostalby etykiete ustepu
                 return "oznaczenie_nieobslugiwane"
             lab, _ = etykieta_wiersza(T, "ust", op["etykieta"])
             nowe = list(T.linie[u.start:u.wlasny_koniec])
