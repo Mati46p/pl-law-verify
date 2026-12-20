@@ -1,0 +1,76 @@
+{
+ "data": "2026-12-20",
+ "zielona": false,
+ "akty_w_zakresie": 21331,
+ "pokrycie": {
+  "ok_html": 12226,
+  "ok_pdf": 9104,
+  "brak": 0,
+  "bez_tekstu": 1,
+  "brak_meta": 0
+ },
+ "info": {
+  "brak_tekstu_wg_eli": {
+   "2004_317": "akt jednorazowy"
+  },
+  "bledy_odczytu_pdf": []
+ },
+ "kryteria": [
+  {
+   "id": "liczba_aktow",
+   "opis": "liczba rozporzadzen z ELI (inForce), zakres bramki",
+   "stan": "zielone",
+   "liczba": 21331,
+   "akty": [],
+   "uwaga": "oczekiwana wg speca 21331"
+  },
+  {
+   "id": "ma_tekst",
+   "opis": "kazdy akt z textHTML/textPDF w ELI ma plik HTML lub PDF",
+   "stan": "zielone",
+   "liczba": 0,
+   "akty": []
+  },
+  {
+   "id": "kolejka_ocr",
+   "opis": "brak skanow czekajacych na OCR",
+   "stan": "czerwone",
+   "liczba": 22,
+   "akty": [
+    "1993_373",
+    "1993_411",
+    "1996_100",
+    "2000_100",
+    "2000_104",
+    "2000_121",
+    "2000_122",
+    "2000_196",
+    "2000_55",
+    "2000_62",
+    "2000_63",
+    "2000_785",
+    "2000_83",
+    "2000_98",
+    "2001_1772",
+    "2002_830",
+    "2006_1364",
+    "2006_44",
+    "2006_753",
+    "2008_86",
+    "2009_268",
+    "2011_1103"
+   ],
+   "uwaga": "OCR wykonany: 94"
+  },
+  {
+   "id": "brak_tekstu",
+   "opis": "akty bez tekstu w ELI (status bez_tekstu), informacja",
+   "stan": "zielone",
+   "liczba": 1,
+   "akty": [
+    "2004_317"
+   ],
+   "informacja": true
+  }
+ ]
+}
