@@ -30,7 +30,8 @@ Kryteria (kazde czerwone: liczba + lista aktow; podsumowanie "X/N gotowych"):
   7. odeslania         odeslania do nieistniejacej jednostki poza usterkami ustawodawcy (kategoria `prawo`)
                        nie przekraczaja PROG_ODESLAN_DO_NIEISTNIEJACEJ,
   8. modul_lean        kazda z ustaw ma modul Lean: PlLaw/Acts lub PlLaw/ExtActs,
-  9. zgodnosc_silnika  poprawnosc silnika nakladki: zgodnosc z oficjalnym TJ >= PROG_ZGODNOSCI dla kazdej ustawy
+  9. zgodnosc_silnika  poprawnosc silnika nakladki: zgodnosc_silnika (liczy rozbieznosci przyczyna silnik/nieustalona; wada danych
+                       tylko z dowodem przy rozbieznosci, #115; fallback na `zgodnosc`) >= PROG_ZGODNOSCI dla kazdej ustawy
                        we weryfikacja_nakladki.json (wypisuje ustawy ponizej progu).
 Opisy norm (#71) NIE sa kryterium.
 """
@@ -140,7 +141,8 @@ def sprawdz(eli_w_mocy: list[dict], tekst_aktualny: list[dict], brak_tekstu: lis
         k.append(bez_danych("zgodnosc_silnika", opis_z, n, "results/weryfikacja_nakladki.json"))
     else:
         k.append(kryterium("zgodnosc_silnika", opis_z, [w["akt"] for w in _lista(weryfikacja)
-                                                        if w["akt"] in wszystkie and w.get("zgodnosc", 0) < PROG_ZGODNOSCI]))
+                                                        if w["akt"] in wszystkie
+                                                        and w.get("zgodnosc_silnika", w.get("zgodnosc", 0)) < PROG_ZGODNOSCI]))
     return k
 
 
