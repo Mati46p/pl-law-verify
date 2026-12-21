@@ -85,6 +85,8 @@ def _zbierz(e: _El, w: dict) -> None:
             continue
         elif c.tag == "h3":
             continue
+        elif c.tag == "ul" and c.attrs.get("data-template") == "xEnum":
+            _lista_tiret(c, w)
         elif c.tag == "div" and ("unit-inner" in k or "cite-body" in k):
             _zbierz(c, w)
         elif c.tag == "div" and (c.attrs.get("data-template") == "xText" or "pro-text" in k or "pro-rplc-text" in k
@@ -95,6 +97,47 @@ def _zbierz(e: _El, w: dict) -> None:
                 w["_t"].append(plaski(c))
         elif c.tag == "div":
             _zbierz(c, w)
+
+
+def _ma_cytat_lub_jednostke(e: _El) -> bool:
+    for x in e.ch:
+        if isinstance(x, _El) and x.tag == "div":
+            k = x.klasy()
+            if "cite-box" in k or _jednostka(x) or _ma_cytat_lub_jednostke(x):
+                return True
+    return False
+
+
+def _tiret_zbierz(e: _El, w: dict) -> None:
+    """Jak _zbierz, ale schodzi przez dowolnie zagniezdzone div-y (li > div > div > xText + cite-box) i pomija sam znacznik '-'."""
+    for c in e.ch:
+        if isinstance(c, str):
+            continue
+        if c.tag == "div" and not _jednostka(c) and "cite-box" not in c.klasy() and "unit-inner" not in c.klasy() \
+                and c.attrs.get("data-template") != "xText":
+            if re.fullmatch(r"[\s\-–]*", plaski(c).replace("\xa0", " ")):
+                continue  # znacznik tiretu
+            if _ma_cytat_lub_jednostke(c):
+                _tiret_zbierz(c, w)
+                continue
+        _zbierz(_owin(c), w)
+
+
+def _owin(c: _El) -> _El:
+    o = _El("div", [])
+    o.ch.append(c)
+    return o
+
+
+def _lista_tiret(ul: _El, w: dict) -> None:
+    """Refs #101: lista <ul data-template="xEnum"> (tiret bez wlasnej jednostki, np. polecenia '- pkt 1 otrzymuje brzmienie:'
+    pod 'w ust. 1:') -> dzieci rodzaju tire; ich tekst i cytaty trafiaja do polecen z kontekstem rodzica."""
+    for i, li in enumerate((x for x in ul.ch if isinstance(x, _El) and x.tag == "li"), 1):
+        d = {"id": f"{w.get('id', '')}-tire_{i}", "rodzaj": "tire", "etykieta": str(i), "naglowek": "",
+             "_t": [], "cytaty": [], "dzieci": []}
+        _tiret_zbierz(li, d)
+        d["tekst"] = spacja(" ".join(d.pop("_t")))
+        w["dzieci"].append(d)
 
 
 def _wezel(e: _El) -> dict:

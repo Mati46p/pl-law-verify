@@ -14,12 +14,12 @@ if str(TOOLS) not in sys.path:
     sys.path.insert(0, str(TOOLS))
 from tekst_do_html import ART_RE, LIT_RE, PKT_RE, TIRET_RE, USTEP_RE  # noqa: E402
 
-USTEP2_RE = re.compile(r"^\((\d+[a-z]{0,3}(?:\^\d+)?)\)\s+(\S.*)$")
+USTEP2_RE = re.compile(r"^\((\d+[a-z]{0,6}(?:\^\d+)?)\)\s+(\S.*)$")
 # Zakres pominietych/uchylonych artykulow w t.j. ELI (id arti_23-27): "Art. 23-27. (pominiete)" to jedna jednostka (Refs #101).
-ART_ZAKRES_RE = re.compile(r"^Art\.\s*(\d+[a-z]{0,3}(?:\^\d+[a-z]{0,2})?-\d+[a-z]{0,3}(?:\^\d+[a-z]{0,2})?)\s*\.\s*(.*)$")
+ART_ZAKRES_RE = re.compile(r"^Art\.\s*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?-\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.\s*(.*)$")
 # Podpunkty z litera podwojna ("aa)", "da)"); LIT_RE z tekst_do_html lapie tylko pojedyncza litere (Refs #101).
 LIT2_RE = re.compile(r"^([a-z]{2,3})\s*\)\s*(.*)$")
-PAR_RE = re.compile(r"^§\s*(\d+[a-z]{0,3}(?:\^\d+)?)\s*\?\.\s*(.*)$")
+PAR_RE = re.compile(r"^§\s*(\d+[a-z]{0,6}(?:\^\d+)?)\s*\?\.\s*(.*)$")
 NAGLOWEK_RE = re.compile(r"^(?:#+\s*(?!Art\.)|(?:DZIAŁ|Dział|Rozdział|ROZDZIAŁ|Oddział|ODDZIAŁ|Tytuł|TYTUŁ|Księga|KSIĘGA|Część|CZĘŚĆ)\b)")
 RANGA = {"art": 0, "ust": 1, "pkt": 2, "lit": 3, "tir": 4}
 ODWROT = {v: k for k, v in RANGA.items()}
@@ -31,7 +31,7 @@ def normalizuj_html_tj(tekst: str) -> str:
     w = [re.sub(r"[ \t]+", " ", x).strip() for x in t.split("\n")]
     w = [x for x in w if x]
     out, i = [], 0
-    et = re.compile(r"^(Art\. ?\d+[a-z]{0,3}(?:\^\d+)?\.|\d+[a-z]{0,3}(?:\^\d+)?\.|\d+[a-z]{0,3}(?:\^\d+)?\)|[a-z]\)|[-–])$")
+    et = re.compile(r"^(Art\. ?\d+[a-z]{0,6}(?:\^\d+)?\.|\d+[a-z]{0,6}(?:\^\d+)?\.|\d+[a-z]{0,6}(?:\^\d+)?\)|[a-z]\)|[-–])$")
     while i < len(w):
         x = w[i]
         if et.match(x) and i + 1 < len(w):
@@ -45,7 +45,7 @@ def normalizuj_html_tj(tekst: str) -> str:
 def czysc(w: str) -> tuple[str, str]:
     """Wiersz -> (prefiks dekoracji, wiersz bez dekoracji markdown: wciecie, punktor listy)."""
     m = re.match(r"^(\s*(?:[-*]\s+)?)(.*)$", w)
-    if m and re.match(r"^(\d+[a-z]{0,3}(?:\^\d+)?|[a-z])\s*\?\)", m[2]):
+    if m and re.match(r"^(\d+[a-z]{0,6}(?:\^\d+)?|[a-z])\s*\?\)", m[2]):
         return m[1], m[2]
     return "", w.strip()
 
@@ -74,7 +74,7 @@ def klasyfikuj(w: str):
 
 
 _SKR = {"art", "ust", "pkt", "poz", "lit", "nr", "r", "zm", "tj", "w", "s", "ok", "cz", "tiret", "oraz", "i", "lub", "z", "do", "od", "na", "po"}
-_KAND = re.compile(r"(?<=[.;:] )(\d+)([a-z]{0,3}(?:\^\d+)?)(\.|\))(?= \S)|(?<=[.;:] )([a-z])(\))(?= \S)")
+_KAND = re.compile(r"(?<=[.;:] )(\d+)([a-z]{0,6}(?:\^\d+)?)(\.|\))(?= \S)|(?<=[.;:] )([a-z])(\))(?= \S)")
 
 
 def _nastepnik(poprz, num: int, suf: str) -> bool:
@@ -98,7 +98,7 @@ def podziel_scalone(w: str) -> list[str]:
         return [w]
     ost = {}
     if k[0] in ("ust", "pkt"):
-        m = re.match(r"^\(?(\d+)([a-z]{0,3}(?:\^\d+)?)", czysc(w)[1].lstrip("§ "))
+        m = re.match(r"^\(?(\d+)([a-z]{0,6}(?:\^\d+)?)", czysc(w)[1].lstrip("§ "))
         if m:
             ost[k[0]] = (int(m[1]), m[2])
     elif k[0] == "lit" and len(k[1]) == 1:
