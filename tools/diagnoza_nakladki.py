@@ -66,8 +66,11 @@ def odczyt_tj(a: str | None, b: str | None) -> str | None:
     """Dowod (tekst), gdy a i b rozni sie wylacznie artefaktem odczytu: przypisem/adresem publ., etykieta, sklejeniem jednostek, urwaniem."""
     if a is None or b is None or not a or not b:
         return None
-    if _alnum(PRZYPIS.sub("", NAWIAS_PUBL.sub("", a))) == _alnum(PRZYPIS.sub("", NAWIAS_PUBL.sub("", b))):
+    ca, cb = PRZYPIS.sub("", NAWIAS_PUBL.sub("", a)), PRZYPIS.sub("", NAWIAS_PUBL.sub("", b))
+    if slowa(ca) == slowa(cb):
         return "roznica tylko w przypisach/adresie publikacyjnym"
+    if _alnum(ca) == _alnum(cb):
+        return "roznica tylko w pisowni lacznej/rozlacznej slow (redakcja t.j. albo odczyt spacji)"
     if _alnum(ETYKIETA.sub("", a)) == _alnum(ETYKIETA.sub("", b)):
         return "roznica tylko w etykiecie jednostki"
     kr, dl, kto = (a, b, "t.j.") if _alnum(b).startswith(_alnum(a)) and len(_alnum(b)) > len(_alnum(a)) else \
@@ -106,10 +109,10 @@ def id_przesuniete(k, a, b, a_pelny: dict, b_pelny: dict) -> str | None:
 
 def baza_inna_wersja(k, a, b, slow: dict, lancuch: list, ta: str, tb: str, nowele: list, nowele_poprz: list | None) -> str | None:
     """Dowod: tresc t.j. docelowego jest w tej jednostce innej wersji; baza != poprzedni t.j. mimo braku noweli; albo para bez noweli."""
-    if b is not None:
-        for v in lancuch:
-            if v not in (ta, tb) and slow.get(v) is not None and slow[v].get(k) == b:
-                return f"tresc t.j. {tb} dla {W.adres(k)} jest identyczna w t.j. {v} ({'wczesniejszy niz baza' if aktualnosc.pozycja(v) < aktualnosc.pozycja(ta) else 'pozniejszy niz t.j.'})"
+    if b:
+        for v in lancuch:  # tylko wersje wczesniejsze niz baza: pozniejsze maja ten sam tekst trywialnie (jednostka trwa)
+            if aktualnosc.pozycja(v) < aktualnosc.pozycja(ta) and slow.get(v) is not None and slow[v].get(k) == b:
+                return f"tresc t.j. {tb} dla {W.adres(k)} jest identyczna w wczesniejszym t.j. {v}, a baza {ta} ma inny tekst tej jednostki"
     i = lancuch.index(ta)
     if i > 0 and nowele_poprz == [] and slow.get(lancuch[i - 1]) is not None and slow[lancuch[i - 1]].get(k) != a:
         return f"baza {ta} rozni sie od poprzedniego t.j. {lancuch[i - 1]} w {W.adres(k)}, a miedzy nimi nie ma noweli"
@@ -172,11 +175,13 @@ def sklasyfikuj_reszte(pozycje: list, nowele_akt: list, cel, wynik: list) -> Non
         if w_parze:
             z = max(sorted(w_parze), key=w_parze.get)
             wynik.append((p, "nowela_w_parze_niezastosowana", f"{len(p['gramy'])} nowych 3-gramow, {w_parze[z]:.0%} w {z} (z pary); {polecenie_dla(z, p['k'], cel)}", z))
-        elif poza:
+        elif any(polozenie(z, p["ta"], p["tb"]) != "po_tj" for z in poza):
+            poza = {z: c for z, c in poza.items() if polozenie(z, p["ta"], p["tb"]) != "po_tj"}
             z = max(sorted(poza), key=poza.get)
             wynik.append((p, "nowela_spoza_pary", f"{len(p['gramy'])} nowych 3-gramow, {poza[z]:.0%} w {z} ({polozenie(z, p['ta'], p['tb'])})", z))
         else:
-            wynik.append((p, "brak_dowodu", "brak: " + ("za malo nowych 3-gramow (<2)" if len(p["gramy"]) < MIN_GRAMOW else "zaden 3-gram z noweli aktu"), None))
+            wynik.append((p, "brak_dowodu", "brak: " + ("jednostka pusta w t.j. (kontener bez wlasnej tresci)" if p["b"] == "" else "za malo nowych 3-gramow (<2)" if len(p["gramy"]) < MIN_GRAMOW
+                                     else "tresc jest tylko w noweli pozniejszej niz t.j." if p["kand"] else "zaden 3-gram z noweli aktu"), None))
 
 
 def _klucz_probki(akt: str, ad: str) -> str:
@@ -244,9 +249,7 @@ def diagnozuj_akt(akt: str, listy: dict, ogl: dict, idx: dict, probki: int = 15)
                 continue
             mierniku += len(cap)
             a_pelny, b_pelny = N.slownik(T, True), slow[tb]
-            gb = set()
-            for t in baza.values():
-                gb |= gramy(slowa(t))
+            gb = None
             for k, a, b in cap:
                 dow = id_przesuniete(k, a, b, a_pelny, b_pelny)
                 if dow:
@@ -260,6 +263,10 @@ def diagnozuj_akt(akt: str, listy: dict, ogl: dict, idx: dict, probki: int = 15)
                 if dow:
                     wyniki.append(({"k": k, "a": a, "b": b, "ta": ta, "tb": tb}, "baza_inna_wersja", dow, None))
                     continue
+                if gb is None:
+                    gb = set()
+                    for t in baza.values():
+                        gb |= gramy(slowa(t))
                 pozycje.append({"k": k, "a": a, "b": b, "ta": ta, "tb": tb, "gramy": nowe_gramy(a, b, gb), "nowele_pary": set(nowele)})
     finally:
         W.przyczyna = _ORYG

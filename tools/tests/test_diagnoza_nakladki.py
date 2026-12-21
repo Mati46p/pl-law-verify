@@ -33,6 +33,10 @@ def test_odczyt_tj_przypis():
     assert D.odczyt_tj("tekst ustawy 12) dalej", "tekst ustawy dalej")
 
 
+def test_odczyt_tj_pisownia_nie_jest_przypisem():
+    assert "pisowni" in D.odczyt_tj("nie karany", "niekarany")
+
+
 def test_odczyt_tj_sklejone_jednostki():
     d = D.odczyt_tj("podatnik placi podatek", "podatnik placi podatek 3) organ wydaje decyzje")
     assert d and "sklejone" in d
@@ -48,10 +52,12 @@ def test_odczyt_tj_dopisane_zdanie_nie_jest_odczytem():
 
 
 def test_baza_inna_wersja_tresc_w_innym_tj():
-    slow = {"DU/2000/1": {K: "stary"}, "DU/2005/2": {K: "stary"}, "DU/2010/3": {K: "nowy"}, "DU/2015/4": {K: "nowy"}}
+    slow = {"DU/2000/1": {K: "nowy"}, "DU/2005/2": {K: "stary"}, "DU/2010/3": {K: "nowy"}, "DU/2015/4": {K: "nowy"}}
     lan = list(slow)
+    assert "DU/2000/1" in D.baza_inna_wersja(K, "stary", "nowy", slow, lan, "DU/2005/2", "DU/2010/3", ["DU/2008/9"], None)
+    slow["DU/2000/1"] = {K: "stary"}
     d = D.baza_inna_wersja(K, "stary", "nowy", slow, lan, "DU/2005/2", "DU/2010/3", ["DU/2008/9"], [])
-    assert "DU/2015/4" in d and "pozniejszy" in d
+    assert d is None  # pozniejszy t.j. to nie dowod
 
 
 def test_baza_inna_wersja_baza_zmieniona_bez_nowel():
