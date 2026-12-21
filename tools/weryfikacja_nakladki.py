@@ -119,7 +119,7 @@ def uchylony(t: str | None) -> bool:
     return t is not None and (t.startswith("(uchylon") or t.startswith("(skre") or t == "")
 
 
-PRZYCZYNY = ("silnik", "dane_ocr_bazy", "dane_brak_noweli", "dane_usterka_zrodla", "dane_redakcja_tj", "nieustalona")
+PRZYCZYNY = ("silnik", "dane_ocr_bazy", "dane_brak_noweli", "dane_usterka_zrodla", "dane_redakcja_tj", "dane_odczyt_tj", "dane_baza_zepsuta", "nieustalona")
 BLEDY_SILNIKA = ("silnik", "nieustalona")  # nieustalona liczy sie jak silnik (decyzja #115)
 _DIAKRYTYKI = str.maketrans("ąćęłńóśźż", "acelnoszz")
 RAW_ID = {"art": "arti", "ust": "para", "pkt": "pint", "lit": "lett", "tir": "tirt"}
@@ -220,8 +220,105 @@ def przyczyna(akt, k, a, b, baza, slownik_tj, brak_nowel, cele_nieudane, niepewn
     return "nieustalona", "jednostka nietknieta, brak dowodu wady danych"
 
 
+class Kontekst:
+    """Kontekst pary (baza ta -> t.j. tb) do doprecyzowania przyczyn "nieustalona" regulami z `diagnoza_nakladki` (#101, runda 4):
+    wersje lancucha t.j. (parsowane leniwie, wspolny `cache` aktu) i teksty noweli pary."""
+
+    def __init__(self, zr: dict, ta: str, tb: str, nowele: list[str], baza: dict, cache: dict | None = None):
+        self.zr, self.ta, self.tb, self.nowele, self.baza = zr, ta, tb, nowele, baza
+        self.cache = {} if cache is None else cache
+
+    def slownik(self, t: str) -> dict | None:
+        if t not in self.cache:
+            try:
+                self.cache[t] = N.slownik(Tekst(eli.do_linii(eli.wczytaj_artykuly(self.zr[t]))), True)
+            except Exception:  # noqa: BLE001
+                self.cache[t] = None
+        return self.cache[t]
+
+    def poprzedni(self) -> str | None:
+        wczesniejsze = [t for t in self.zr if aktualnosc.pozycja(t) < aktualnosc.pozycja(self.ta)]
+        return max(wczesniejsze, key=aktualnosc.pozycja) if wczesniejsze else None
+
+    def gramy_bazy(self) -> set:
+        if not hasattr(self, "_gb"):
+            import diagnoza_nakladki as D
+            self._gb = set()
+            for t in self.baza.values():
+                self._gb |= D.gramy(D.slowa(t))
+        return self._gb
+
+    def pokrycie(self, pozycje: list[dict]) -> None:
+        """Dla kazdej pozycji ({"gramy"}) dopisuje "z": (nowela pary, udzial 3-gramow) najlepiej pokrywajaca (>= PROG_POKRYCIA)."""
+        import diagnoza_nakladki as D
+        for z in self.nowele:
+            sc = sciezka(z)
+            if not sc:
+                continue
+            try:
+                S = D.gramy(D.slowa(D._tekst_html(sc)))
+            except OSError:
+                continue
+            for p in pozycje:
+                g = p["gramy"]
+                if len(g) >= D.MIN_GRAMOW:
+                    c = len(S.intersection(g)) / len(g)
+                    if c >= D.PROG_POKRYCIA and c > p.get("z", (None, 0))[1]:
+                        p["z"] = (z, c)
+
+
+def odczyt_tj_spacje(a: str | None, b: str | None) -> str | None:
+    """Dowod (tekst), gdy a i b rozni sie WYLACZNIE przypisami/adresem publ. albo spacjami i laczeniem slow ("wzycie", "nie karany",
+    "m1in1"); sklejone jednostki, ucieta tresc i zmiana etykiety to nie ta regula (nie zmieniamy slow, #101)."""
+    import diagnoza_nakladki as D
+    dow = D.odczyt_tj(a, b)
+    return dow if dow and dow.startswith(("roznica tylko w przypisach", "roznica tylko w pisowni")) else None
+
+
+def baza_zepsuta(k, a: str | None, b: str | None, baza: dict, kontekst: Kontekst) -> str | None:
+    """Dowod (tekst), gdy jednostki NIE MA w bazie (ani w wyniku), a jest w poprzednim t.j. (przed baza) i w nastepnym (t.j. docelowym):
+    baza zgubila jednostke przy odczycie (np. DU/2016/672 gubi art:3 pkt 30-39 ustawy DU/2001/627)."""
+    if a is not None or not b or uchylony(b) or baza.get(k) is not None:
+        return None
+    pop = kontekst.poprzedni()
+    sl = kontekst.slownik(pop) if pop else None
+    if not sl or not sl.get(k) or uchylony(sl[k]):
+        return None
+    return f"jednostki {adres(k)} brak w bazie {kontekst.ta}, jest w poprzednim t.j. {pop} i w nastepnym {kontekst.tb}"
+
+
+def doprecyz_nieustalona(k, a: str | None, b: str | None, a_pelny: dict, b_pelny: dict, baza: dict, kontekst: Kontekst) -> tuple[str, str] | None:
+    """Regula po regule jak w `diagnoza_nakladki` (pierwsza pasujaca wygrywa); None = zostaje "nieustalona" albo do rozstrzygniecia
+    wg pokrycia 3-gramami (`rozstrzygnij_3gramy`). id_przesuniete i baza w innej wersji (poza `baza_zepsuta`) blokuja dalsze reguly."""
+    import diagnoza_nakladki as D
+    if D.id_przesuniete(k, a, b, a_pelny, b_pelny):
+        return ("nieustalona", "tresc pod innym id (parser/numeracja)")
+    dow = odczyt_tj_spacje(a, b)
+    if dow:
+        return ("dane_odczyt_tj", dow)
+    dz = baza_zepsuta(k, a, b, baza, kontekst)
+    if dz:
+        return ("dane_baza_zepsuta", dz)
+    lancuch = sorted(kontekst.zr, key=aktualnosc.pozycja)
+    slow = {t: kontekst.slownik(t) for t in lancuch if aktualnosc.pozycja(t) <= aktualnosc.pozycja(kontekst.tb)}
+    if D.baza_inna_wersja(k, a, b, slow, lancuch, kontekst.ta, kontekst.tb, kontekst.nowele, None):
+        return ("nieustalona", "baza w innej wersji (zob. diagnoza_nakladki)")
+    return None
+
+
+def rozstrzygnij_3gramy(pozycje: list[dict], kontekst: Kontekst) -> None:
+    """Pozycje z `doprecyz_nieustalona` == None: >= 2 nowe 3-gramy t.j. w >= 80% w tekscie noweli Z PARY, a nie wpadly do wyniku
+    => nakladka powinna byla zastosowac nowele (`silnik`). Brak pokrycia w pary => zostaje nieustalona."""
+    import diagnoza_nakladki as D
+    gb = kontekst.gramy_bazy()
+    for p in pozycje:
+        p["gramy"] = D.nowe_gramy(p["a"], p["b"], gb)
+    kontekst.pokrycie(pozycje)
+
+
 def porownaj(wynik: Tekst, oczek: Tekst, limit_roznic: int = 40, baza: dict | None = None, akt: str | None = None,
-             brak_nowel: list[str] | None = None, cele_nieudane: list[str] | None = None, niepewna_para: bool = False) -> dict:
+             brak_nowel: list[str] | None = None, cele_nieudane: list[str] | None = None, niepewna_para: bool = False,
+             kontekst: Kontekst | None = None) -> dict:
     a, b = N.slownik(wynik, True), N.slownik(oczek, True)
     slownik_tj = {w for t in b.values() for w in _tok(t)}
     przyc, ile_przyc = Counter(), Counter()
@@ -229,7 +326,7 @@ def porownaj(wynik: Tekst, oczek: Tekst, limit_roznic: int = 40, baza: dict | No
     b_art = {k[:1] for k in b}
     pomin |= {k[:1] for k, v in a.items() if len(k) == 1 and k[:1] not in b_art and zmienia_inna_ustawe(v)}
     klucze = sorted((k for k in set(a) | set(b) if k[:1] not in pomin), key=lambda k: adres(k))
-    roznice, klasy, poz, typo = [], Counter(), Counter(), Counter()
+    roznice, klasy, poz, typo, odl = [], Counter(), Counter(), Counter(), []
     for k in klucze:
         if a.get(k) == b.get(k):
             continue
@@ -245,10 +342,27 @@ def porownaj(wynik: Tekst, oczek: Tekst, limit_roznic: int = 40, baza: dict | No
         klasy[kl] += 1
         poz[poziom(k)] += 1
         pr, dow = przyczyna(akt, k, a.get(k), b.get(k), baza, slownik_tj, brak_nowel or [], cele_nieudane or [], niepewna_para)
+        decyzja = doprecyz_nieustalona(k, a.get(k), b.get(k), a, b, baza or {}, kontekst) if pr == "nieustalona" and kontekst and baza is not None else None
+        if decyzja:
+            pr, dow = decyzja
         przyc[pr] += 1
+        wpis = None
         if ile_przyc[pr] < limit_roznic:
             ile_przyc[pr] += 1
-            roznice.append({"adres": adres(k), "klasa": kl, "przyczyna": pr, "dowod": dow, "wynik": (a.get(k) or "")[:200], "oczekiwane": (b.get(k) or "")[:200]})
+            wpis = {"adres": adres(k), "klasa": kl, "przyczyna": pr, "dowod": dow, "wynik": (a.get(k) or "")[:200], "oczekiwane": (b.get(k) or "")[:200]}
+            roznice.append(wpis)
+        if pr == "nieustalona" and kontekst and baza is not None and not decyzja:
+            odl.append({"a": a.get(k), "b": b.get(k), "wpis": wpis})
+    if odl:  # brak dowodu 1-3: pokrycie nowymi 3-gramami w nowelach pary
+        rozstrzygnij_3gramy(odl, kontekst)
+        for p in odl:
+            if p.get("z"):
+                z, c = p["z"]
+                przyc["nieustalona"] -= 1
+                przyc["silnik"] += 1
+                if p["wpis"]:
+                    p["wpis"].update(przyczyna="silnik", dowod=f"nowela z pary {z} zawiera tekst: {len(p['gramy'])} nowych 3-gramow, {c:.0%} w jej tekscie; nakladka jej nie zastosowala")
+    przyc = Counter({x: v for x, v in przyc.items() if v})
     n = len(klucze)
     bl = sum(przyc[x] for x in BLEDY_SILNIKA)
     return {"jednostek": n, "zgodne": n - sum(klasy.values()), "zgodnosc": round((n - sum(klasy.values())) / n, 4) if n else None,
@@ -401,7 +515,7 @@ def powod_pominiecia_tekstu(f: Path) -> str | None:
     return None
 
 
-def para(akt: str, cel, ta: str, tb: str, nowele: list[str], zr: dict) -> dict:
+def para(akt: str, cel, ta: str, tb: str, nowele: list[str], zr: dict, cache: dict | None = None) -> dict:
     wynik = {"tj_a": ta, "tj_b": tb, "nowele": nowele}
     brak = [z for z in nowele if not sciezka(z)]
     nowele_ok = [z for z in nowele if z not in brak]  # para z nowela bez tekstu nadal liczona (#115): rozbieznosci dostaja przyczyne
@@ -428,7 +542,8 @@ def para(akt: str, cel, ta: str, tb: str, nowele: list[str], zr: dict) -> dict:
         bledy_op += r["bledy"]
     cele = [b["cel"] for b in bledy_op if b.get("cel")]
     niepewna = any(not b.get("cel") for b in bledy_op)  # nieudana operacja bez celu: nie wiadomo, co dotyka
-    p = porownaj(T, oczek, baza=baza, akt=akt, brak_nowel=brak, cele_nieudane=cele, niepewna_para=niepewna)
+    p = porownaj(T, oczek, baza=baza, akt=akt, brak_nowel=brak, cele_nieudane=cele, niepewna_para=niepewna,
+                 kontekst=Kontekst(zr, ta, tb, nowele_ok, baza, cache))
     return {**wynik, **p, **({"brak_tekstu_noweli": brak} if brak else {}), "operacje_ok": ok, "operacje_nieudane": dict(Counter(b["powod"] for b in bledy_op))}
 
 
@@ -468,12 +583,12 @@ def main() -> None:
         if not pary:
             continue
         cel = cel_aktu(akt, (listy.get(akt) or {}).get("title") or meta.get("title") or "")
-        liczone = []
+        liczone, cache = [], {}
         for ta, tb, nowele in pary:
             if cel is None and nowele:
                 pominiete.append({"akt": akt, "tj_a": ta, "tj_b": tb, "pominieta": "brak_daty_tytulu_aktu"})
                 continue
-            x = para(akt, cel, ta, tb, nowele, zr)
+            x = para(akt, cel, ta, tb, nowele, zr, cache)
             if x.get("pominieta"):
                 pominiete.append({"akt": akt, **{k: v for k, v in x.items() if k in ("tj_a", "tj_b", "pominieta", "brak")}})
             else:

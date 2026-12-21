@@ -106,3 +106,61 @@ def test_ocr_koncowka_to_fleksja_nie_ocr():
 def test_brak_noweli_nie_dla_samej_interpunkcji():
     assert _p("kul tura", "kultura", brak=["DU/1938/612"]) == "nieustalona"
     assert _p(None, "nowa tresc", baza=None, brak=["DU/1938/612"]) == "dane_brak_noweli"
+
+
+# --- runda 4 (#101): doprecyzowanie "nieustalona" regulami diagnozy ---
+class _Ctx(W.Kontekst):
+    def __init__(self, wersje: dict, ta: str, tb: str, nowele=(), baza=None):
+        super().__init__({t: None for t in wersje}, ta, tb, list(nowele), baza or {})
+        self.cache = wersje
+
+
+_K = (("art", "3"), ("pkt", "30"))
+
+
+def test_odczyt_tj_spacje_tylko_spacje_i_przypisy():
+    assert W.odczyt_tj_spacje("osoba nie karana, w życie", "osoba niekarana, wżycie")
+    assert W.odczyt_tj_spacje("ustawy 12) dalej", "ustawy dalej")
+
+
+def test_odczyt_tj_spacje_nie_zmiana_slow_ani_etykiety():
+    assert W.odczyt_tj_spacje("podatnik placi podatek", "podatnik placi oplate") is None
+    assert W.odczyt_tj_spacje("podatnik placi podatek oraz", "podatnik placi podatek oraz odsetki") is None
+
+
+def test_baza_zepsuta_jednostki_brak_w_bazie_jest_w_poprzednim_i_nastepnym():
+    c = _Ctx({"DU/2001/1": {_K: "pkt trzydziesty"}, "DU/2016/672": {}, "DU/2020/5": {_K: "pkt trzydziesty"}}, "DU/2016/672", "DU/2020/5")
+    assert "poprzednim t.j. DU/2001/1" in W.baza_zepsuta(_K, None, "pkt trzydziesty", {}, c)
+    assert W.doprecyz_nieustalona(_K, None, "pkt trzydziesty", {}, {_K: "pkt trzydziesty"}, {}, c)[0] == "dane_baza_zepsuta"
+
+
+def test_baza_zepsuta_nie_gdy_poprzedni_tez_nie_ma_albo_jednostka_jest_w_bazie():
+    c = _Ctx({"DU/2001/1": {}, "DU/2016/672": {}, "DU/2020/5": {_K: "x y z"}}, "DU/2016/672", "DU/2020/5")
+    assert W.baza_zepsuta(_K, None, "x y z", {}, c) is None
+    c2 = _Ctx({"DU/2001/1": {_K: "x y z"}, "DU/2016/672": {_K: "stary"}, "DU/2020/5": {_K: "x y z"}}, "DU/2016/672", "DU/2020/5")
+    assert W.baza_zepsuta(_K, "stary", "x y z", {_K: "stary"}, c2) is None
+
+
+def test_doprecyz_id_przesuniete_zostaje_nieustalona_i_blokuje_dalsze_reguly():
+    k2 = (("art", "3"), ("pkt", "31"))
+    tekst = "podatnik sklada deklaracje w terminie trzydziestu dni"
+    c = _Ctx({"DU/2001/1": {_K: tekst}, "DU/2016/672": {}, "DU/2020/5": {_K: tekst}}, "DU/2016/672", "DU/2020/5")
+    assert W.doprecyz_nieustalona(_K, "inna tresc jednostki", tekst, {k2: tekst, _K: "inna tresc jednostki"}, {_K: tekst, k2: "zupelnie co innego"}, {}, c)[0] == "nieustalona"
+
+
+def test_rozstrzygnij_3gramy_nowela_z_pary_zawiera_tekst(tmp_path, monkeypatch):
+    f = tmp_path / "n.html"
+    f.write_text("<p>art 1 wprowadza obowiazek zlozenia deklaracji elektronicznej w urzedzie skarbowym</p>", encoding="utf-8")
+    monkeypatch.setattr(W, "sciezka", lambda z: f if z == "DU/2020/9" else None)
+    c = _Ctx({"DU/2016/672": {}, "DU/2020/5": {}}, "DU/2016/672", "DU/2020/5", nowele=["DU/2020/9"], baza={_K: "stary tekst"})
+    poz = [{"a": "stary tekst", "b": "obowiazek zlozenia deklaracji elektronicznej w urzedzie skarbowym"},
+           {"a": "stary tekst", "b": "zupelnie inne slowa nigdzie niewystepujace w zadnej noweli pary"}]
+    W.rozstrzygnij_3gramy(poz, c)
+    assert poz[0]["z"][0] == "DU/2020/9" and "z" not in poz[1]
+
+
+def test_porownaj_bez_kontekstu_bez_zmian():
+    a = W.Tekst("Art. 1. Tresc jeden dwa trzy." + chr(10))
+    b = W.Tekst("Art. 1. Zupelnie inna tresc cztery piec." + chr(10))
+    r = W.porownaj(a, b, baza=W.N.slownik(a, True), akt="DU/1/1")
+    assert r["przyczyny"] == {"nieustalona": 1}
