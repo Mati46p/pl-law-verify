@@ -40,3 +40,25 @@ def test_zdanie_wstepne_to_wprowadzenie_do_wyliczenia():
     assert [o["typ"] for o in ctx.ops] == ["zastap_wprowadzenie"] and ctx.ops[0]["cel"] == (("art", "5"), ("ust", "2"))
     ops, bl = parsuj("w ust. 5 w zdaniu wstępnym wyrazy „A” zastępuje się wyrazami „B”")
     assert bl == [] and ops[0]["typ"] == "zamien_wyrazy" and ops[0]["wiersz"] == "pierwszy"
+
+
+def test_interpunkcja_po_lit_srednik_przecinek_i_dodaje_lit():
+    ops, bl = parsuj("w art. 4 w ust. 1 w pkt 1 po lit. d średnik zastępuje się przecinkiem i dodaje lit. e w brzmieniu:")
+    assert bl == ["brak_cytatu"]  # sama interpunkcja zostaje, brak cytatu lit. e (w teście nie ma węzła cytatu)
+    assert ops[0]["typ"] == "interpunkcja" and ops[0]["cel"] == (("art", "4"), ("ust", "1"), ("pkt", "1"), ("lit", "d"))
+    assert (ops[0]["z"], ops[0]["do"]) == (";", ",")
+
+
+def test_dodaje_sie_przecinek_bez_na_koncu_i_skresla_przecinek_i_uchyla():
+    ops, bl = parsuj("w art. 4a w ust. 5 w pkt 6 dodaje się przecinek i dodaje się pkt 7 w brzmieniu:")
+    assert ops and ops[0]["typ"] == "interpunkcja" and ops[0]["do"] == ","
+    ops, bl = parsuj("w art. 15l w pkt 4 w lit. d skreśla się przecinek i uchyla się lit. e.")
+    assert bl == [] and [o["typ"] for o in ops] == ["interpunkcja", "uchyl"]
+    assert (ops[0]["z"], ops[0]["do"]) == (",", "") and ops[1]["cel"][-1] == ("lit", "e")
+
+
+def test_skresla_sie_przecinek_i_wyrazy_oraz_po_wyrazach_przecinek_i_wyrazy():
+    ops, bl = parsuj("w art. 411 w pkt 3 skreśla się przecinek i wyrazy „chyba że wygasło”;")
+    assert bl == [] and ops[0]["typ"] == "skresl_wyrazy" and ops[0]["szukaj"] == ", chyba że wygasło"
+    ops, bl = parsuj("w art. 103 w ust. 2 po wyrazach „art. 64” dodaje się przecinek oraz wyrazy „art. 64a albo art. 64b”;")
+    assert bl == [] and ops[0]["typ"] == "zamien_wyrazy" and ops[0]["zamien"] == "art. 64, art. 64a albo art. 64b"

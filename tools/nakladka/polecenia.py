@@ -514,6 +514,20 @@ def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
         ctx.ops.append({"typ": "zastap_jednostke", "cel": sc[0], "tresc": [etykietuj((None, None, qs[int(m["q"])]))],
                         "zrodlo": wezel["id"]})
         return "ok", None
+    m = re.match(r"^(?P<c>.*?)\s*(?:na\s+końcu\s+)?skreśla\s+się\s+(?P<z>przecin\w+|średnik\w*|kropk\w+)"
+                 r"(?:\s+(?:i|oraz)\s+(?P<reszta>(?:uchyla|skreśla)\s+się\s+.*|wyraz\w*\s+Q(?P<q>\d+)))?$", s)
+    if m:  # "w pkt 4 w lit. d skreśla się przecinek i uchyla się lit. e" / "... przecinek i wyrazy „X”"
+        toks, ost = tokeny(m["c"]) if m["c"].strip() else ([], "")
+        sc = sciezki(scope, toks) if not ost else None
+        if not sc or len(sc) != 1 or not sc[0]:
+            return "blad", "cel_nieczytelny"
+        if m["q"] is not None:
+            ctx.ops.append({"typ": "skresl_wyrazy", "cel": sc[0], "szukaj": znak(m["z"]) + " " + qs[int(m["q"])], "zrodlo": wezel["id"]})
+            return "ok", None
+        ctx.ops.append({"typ": "interpunkcja", "cel": sc[0], "z": znak(m["z"]), "do": "", "zrodlo": wezel["id"]})
+        if m["reszta"]:
+            return przetworz_segment(m["reszta"], qs, _scope_rodzenstwa(sc[0], m["reszta"]), wezel, ctx)
+        return "ok", None
     m = re.match(r"^(?P<c1>.*?)\s*(?P<k>uchyla|skreśla)\s+się(?:\s+(?P<c2>.+))?$", s)
     if m and not re.search(r"wyraz|Q\d", s):
         c1, c2 = m["c1"].strip(), (m["c2"] or "").strip()
@@ -554,8 +568,9 @@ def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
                 sc_r = nowa if mu and RANGA[NAZWA_RANGI[mu[1]]] > RANGA[nowe[0][1]] else sc[0]
             return przetworz_segment(r, qs, sc_r, wezel, ctx)
         return "ok", None
+    s = re.sub(r"\bpo\s+((?:art\.|ust\.|§|pkt|lit\.|tiret)\s*\S+)(?=\s+(?:na\s+końcu\s+)?(?:kropk\w+|przecin\w+|średnik\w*)\s+zastępuj)", r"w \1", s)
     m = re.match(r"^(?P<c>.*?)\s*(?:na\s+końcu\s+)?(?P<z>kropk\w+|przecin\w+|średnik\w*)\s+zastępuj\w+\s+się\s+"
-                 r"(?P<do>kropk\w+|przecin\w+|średnik\w*)(?:\s+(?:oraz|i)\s+(?P<reszta>(?:dodaje(?:\s+się)?|uchyla\s+się)\s+.*))?$", s)
+                 r"(?P<do>kropk\w+|przecin\w+|średnik\w*)(?:\s+(?:oraz|i)\s+(?P<reszta>(?:dodaje(?:\s+się)?|uchyla\s+się|skreśla\s+się)\s+.*))?$", s)
     if m and "po wyraz" not in s:
         toks, ost = tokeny(m["c"]) if m["c"].strip() else ([], "")
         sc = sciezki(scope, toks) if not ost else None
@@ -565,7 +580,7 @@ def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
         if m["reszta"]:
             return przetworz_segment(_z_czasownikiem(m["reszta"]), qs, _scope_rodzenstwa(sc[0], m["reszta"]), wezel, ctx)
         return "ok", None
-    m = re.match(r"^(?P<c>.*?)\s*na\s+końcu\s+dodaje\s+się\s+(?P<p>średnik\w*|przecin\w+|kropk\w+)(?:\s+(?:oraz|i)\s+(?P<reszta>(?:dodaje(?:\s+się)?\s+)?(?:art\.|ust\.|§|pkt|lit\.|tiret)\s.*))?$", s)
+    m = re.match(r"^(?P<c>.*?)\s*(?:na\s+końcu\s+)?dodaje\s+się\s+(?P<p>średnik\w*|przecin\w+|kropk\w+)(?:\s+(?:oraz|i)\s+(?P<reszta>(?:dodaje(?:\s+się)?\s+)?(?:art\.|ust\.|§|pkt|lit\.|tiret)\s.*))?$", s)
     if m:
         toks, ost = tokeny(m["c"]) if m["c"].strip() else ([], "")
         sc = sciezki(scope, toks) if not ost else None
@@ -616,6 +631,10 @@ def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
     m = re.match(r"^(?P<c>.*?)\s*(?:" + QUAL + WYR + r"\s+Q(?P<a>\d+)\s+skreśla\s+się|skreśla\s+się\s+" + WYR + r"\s+Q(?P<a2>\d+))$", s)
     if m:
         return _wyrazy(m["c"], scope, ctx, wezel, "skresl_wyrazy", qs[int(m["a"] or m["a2"])], None)
+    m = re.match(r"^(?P<c>.*?)\s*po\s+" + WYR + r"\s+Q(?P<a>\d+)\s+dodaje\s+się\s+przecin\w+\s+(?:oraz|i)\s+(?:dodaje\s+się\s+)?" + WYR + r"\s+Q(?P<b>\d+)$", s)
+    if m:  # "po wyrazach "art. 64" dodaje się przecinek oraz wyrazy "art. 64a"": "art. 64" -> "art. 64, art. 64a"
+        a, b = qs[int(m["a"])], qs[int(m["b"])]
+        return _wyrazy(m["c"], scope, ctx, wezel, "zamien_wyrazy", a, a + ", " + b)
     m = re.match(r"^(?P<c>.*?)\s*(?P<k>po|przed)\s+" + WYR + r"\s+Q(?P<a>\d+)\s+dodaje\s+się\s+" + WYR + r"\s+Q(?P<b>\d+)$", s)
     if m:
         a, b = qs[int(m["a"])], qs[int(m["b"])]
@@ -630,12 +649,12 @@ def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
 
 def _z_czasownikiem(reszta: str) -> str:
     """"pkt 5 w brzmieniu" (po "przecinek i") -> "dodaje się pkt 5 w brzmieniu"."""
-    return reszta if re.match(r"(?:dodaje|uchyla)", reszta) else "dodaje się " + reszta
+    return reszta if re.match(r"(?:dodaje|uchyla|skreśla)", reszta) else "dodaje się " + reszta
 
 
 def _scope_rodzenstwa(cel: tuple, reszta: str) -> tuple:
     """'dodaje się pkt 4' po zmianie interpunkcji w pkt 3: nowa jednostka tego samego rzedu trafia do rodzica."""
-    m = re.search(r"(?:dodaje(?:\s+się)?|uchyla\s+się)\s+(?:nowy\s+|nowe\s+|nową\s+)?(art\.|ust\.|§|pkt|lit\.|tiret)", reszta)
+    m = re.search(r"(?:dodaje(?:\s+się)?|uchyla\s+się|skreśla\s+się)\s+(?:nowy\s+|nowe\s+|nową\s+)?(art\.|ust\.|§|pkt|lit\.|tiret)", reszta)
     nazwa = {"art.": "art", "ust.": "ust", "§": "ust", "pkt": "pkt", "lit.": "lit", "tiret": "tir"}.get(m[1]) if m else None
     if nazwa and cel and RANGA[nazwa] <= RANGA[cel[-1][0]]:
         return cel[:-1]
