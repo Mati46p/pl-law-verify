@@ -490,7 +490,7 @@ def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
         for p, g in zip(sc, gr):
             ctx.ops.append({"typ": "zastap_jednostke", "cel": p, "tresc": g, "zrodlo": wezel["id"]})
         return "ok", None
-    m = re.match(r"^(?P<c>.*?)\s*otrzymuj\w+\s+brzmienie\s+Q(?P<q>\d+)$", s)
+    m = re.match(r"^(?P<c>.*?)\s*otrzymuj\w+\s+brzmienie:?\s+Q(?P<q>\d+)$", s)
     if m:
         toks, ost = tokeny(m["c"])
         sc = sciezki(scope, toks) if toks and not ost else None
