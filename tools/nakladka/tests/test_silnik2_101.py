@@ -69,3 +69,13 @@ def test_etykiety_liter_z_nawiasem():
     assert bl == [] and ops[0]["typ"] == "usun" and ops[0]["cel"] == (("ust", "2"), ("pkt", "2"), ("lit", "a"))
     ops, bl = parsuj("w ust. 4 w pkt 1 w lit. a) i b) wyrazy „400 000 zł” zastępuje się wyrazami „250 000 euro”;")
     assert bl == [] and [o["cel"][-1] for o in ops] == [("lit", "a"), ("lit", "b")]
+
+
+def test_brakujace_albo_sklejone_w_przed_brzmieniu():
+    for t in ("po art. 34 dodaje się art. 34a i art. 34b brzmieniu:", "po art. 8 dodaje się art. 8a-8e wbrzmieniu:",
+              "po art. 34 dodaje się art. 34a w brzmieniu:"):
+        w = wezel(t)
+        w["cytaty"] = [[("jednostka", {"id": "c", "rodzaj": "arti", "etykieta": "34a", "tekst": "Treść.", "dzieci": [], "cytaty": []})]]
+        ctx = P.Ctx({})
+        P.przetworz(w, (), ctx)
+        assert ctx.nierozp == [] and ctx.ops and ctx.ops[0]["typ"] == "dodaj_po", t

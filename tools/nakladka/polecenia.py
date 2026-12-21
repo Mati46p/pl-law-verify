@@ -467,6 +467,8 @@ def bez_odmiany(s: str) -> str:
     kwalifikatory odmiany i słowo "użyte" nie zmieniają zakresu; zamieniamy dokładnie podany ciąg (inne formy zostają, aplikator
     zgłosi brak, gdy cel nie ma dokładnej formy)."""
     s = ODMIANA.sub(" ", s)
+    s = re.sub(r"\bwbrzmieniu\b", "w brzmieniu", s)  # sklejone/brakujace "w" w ELI: "dodaje się art. 8a-8e wbrzmieniu", "art. 34b brzmieniu"
+    s = re.sub(r"(?<!\bw)(?<!\bo)\s+brzmieniu\b(?!\s+następując)", " w brzmieniu", s)
     if "lit." in s:  # "uchyla się lit. a) i b)": etykiety liter z nawiasem
         s = re.sub(r"(?<![\w(])([a-z])\)(?=[\s,;.]|$)", r"\1", s)
     return nrm(re.sub(r"(?<=\bpkt )(\d+[a-z]?)\)(?=[\s,;.]|$)", r"\1", s))
