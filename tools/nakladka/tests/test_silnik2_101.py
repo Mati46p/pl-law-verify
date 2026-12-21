@@ -30,3 +30,13 @@ def test_uzyte_w_roznych_przypadkach_zamiana_wyrazow_w_wielu_celach():
                      "użytymi w odpowiedniej liczbie i przypadku wyrazami „marszałek województwa”.")
     assert bl == [] and [o["cel"] for o in ops] == [(("art", "51b"),), (("art", "51f"), ("ust", "2"))]
     assert ops[0]["typ"] == "zamien_wyrazy" and ops[0]["szukaj"] == "wojewoda" and ops[0]["zamien"] == "marszałek województwa"
+
+
+def test_zdanie_wstepne_to_wprowadzenie_do_wyliczenia():
+    w = wezel("w ust. 2 zdanie wstępne otrzymuje brzmienie:")
+    w["cytaty"] = [[("tekst", "Nowe zdanie wstępne, w którym:")]]
+    ctx = P.Ctx({})
+    P.przetworz(w, (("art", "5"),), ctx)
+    assert [o["typ"] for o in ctx.ops] == ["zastap_wprowadzenie"] and ctx.ops[0]["cel"] == (("art", "5"), ("ust", "2"))
+    ops, bl = parsuj("w ust. 5 w zdaniu wstępnym wyrazy „A” zastępuje się wyrazami „B”")
+    assert bl == [] and ops[0]["typ"] == "zamien_wyrazy" and ops[0]["wiersz"] == "pierwszy"

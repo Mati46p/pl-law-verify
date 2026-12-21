@@ -353,6 +353,8 @@ WPROWADZENIE = re.compile(r"\s*(?:\bwe?\s+)?\bwprowadzeni\w+\s+do\s+wyliczenia\b
 def przetworz_segment(seg: str, qs, scope, wezel, ctx: Ctx):
     """Polecenie dotyczace wprowadzenia do wyliczenia (tekst jednostki przed podpunktami) albo zwykle polecenie."""
     s0 = nrm(seg).rstrip(",;.:").strip()
+    s0 = re.sub(r"\bw\s+zdaniu\s+wstępnym\b", "we wprowadzeniu do wyliczenia", s0)  # zdanie wstępne = wprowadzenie do wyliczenia
+    s0 = re.sub(r"\bzdani\w+\s+wstępn\w+", "wprowadzenie do wyliczenia", s0)
     s0 = re.sub(r"^(?:oraz|a|i)\s+", "", s0)
     s0 = re.sub(r"^[-–]\s+", "", s0)
     if not WPROWADZENIE.search(s0):
