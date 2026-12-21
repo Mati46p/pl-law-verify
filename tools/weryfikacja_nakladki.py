@@ -26,6 +26,7 @@ import aktualnosc  # noqa: E402
 import eli  # noqa: E402
 import nakladka as N  # noqa: E402
 import nowele_po_tj  # noqa: E402
+from bramka_danych import WYJATKI_ID_ZDUBLOWANY  # noqa: E402
 import polecenia as P  # noqa: E402
 from jednostki import Tekst  # noqa: E402
 from pobierz import pobierz as pobierz_akt  # noqa: E402
@@ -115,8 +116,92 @@ def uchylony(t: str | None) -> bool:
     return t is not None and (t.startswith("(uchylon") or t.startswith("(skre") or t == "")
 
 
-def porownaj(wynik: Tekst, oczek: Tekst, limit_roznic: int = 40) -> dict:
+PRZYCZYNY = ("silnik", "dane_ocr_bazy", "dane_brak_noweli", "dane_usterka_zrodla", "nieustalona")
+BLEDY_SILNIKA = ("silnik", "nieustalona")  # nieustalona liczy sie jak silnik (decyzja #115)
+_DIAKRYTYKI = str.maketrans("ąćęłńóśźż", "acelnoszz")
+RAW_ID = {"art": "arti", "ust": "para", "pkt": "pint", "lit": "lett", "tir": "tirt"}
+
+
+def _lev(a: str, b: str) -> int:
+    prev = list(range(len(b) + 1))
+    for i, x in enumerate(a, 1):
+        cur = [i]
+        for j, y in enumerate(b, 1):
+            cur.append(min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (x != y)))
+        prev = cur
+    return prev[-1]
+
+
+def _kanon_ocr(w: str) -> str:
+    """Zrownuje znaki mylone przez OCR: brak diakrytykow, rn/m, n/u, l/1, o/0."""
+    w = w.lower().translate(_DIAKRYTYKI).replace("rn", "m")
+    return w.translate(str.maketrans("u10", "nlo"))
+
+
+def slowa_ocr(a: str, b: str) -> bool:
+    """Para slow (a = baza, b = t.j.) rozni sie tylko znakami typowymi dla OCR i odlegloscia edycyjna <= 2 (sam brak diakrytykow: bez limitu)."""
+    if a == b or _kanon_ocr(a) != _kanon_ocr(b):
+        return False
+    if a[:-1] == b[:-1]:
+        return False  # roznica tylko na ostatniej literze to zwykle fleksja (wspolna -> wspolna z ogonkiem), nie OCR
+    return _lev(a, b) <= 2 or a.translate(_DIAKRYTYKI) == b.translate(_DIAKRYTYKI)
+
+
+def _tok(t: str) -> list[str]:
+    return [w.strip(".,;:()\"”„") for w in t.split()]
+
+
+def roznica_ocr(baza: str, tj: str, slownik_tj: set[str], max_slow: int = 3) -> str | None:
+    """Dowod (tekst), gdy baza i t.j. rozni sie wylacznie bledami OCR w <= max_slow slowach: ta sama liczba slow, rozne slowa
+    spelniaja `slowa_ocr`, slowo bazy NIE wystepuje w slowniku t.j. (nie-slowo), a slowo t.j. wystepuje."""
+    ta, tb = _tok(baza), _tok(tj)
+    if len(ta) != len(tb):
+        return None
+    rozne = [(x, y) for x, y in zip(ta, tb) if x != y]
+    if not rozne or len(rozne) > max_slow:
+        return None
+    for x, y in rozne:
+        if not slowa_ocr(x, y) or x in slownik_tj or y not in slownik_tj:
+            return None
+    return "; ".join(f"{x}->{y}" for x, y in rozne)
+
+
+def _pod(a: str, b: str) -> bool:
+    return a == b or a.startswith(b + "/") or b.startswith(a + "/")
+
+
+def surowe_id(sc) -> str:
+    return "-".join(f"{RAW_ID.get(k, k)}_{v}" for k, v in sc)
+
+
+def przyczyna(akt, k, a, b, baza, slownik_tj, brak_nowel, cele_nieudane, niepewna_para) -> tuple[str, str]:
+    """Przyczyna rozbieznosci jednostki k (a = wynik nakladki, b = t.j., baza = tekst przed nowelami). Reguly dane_* sa wasko
+    deterministyczne i niosa dowod; reszta to silnik (dowod: nieudana operacja albo zmiana nakladki) albo nieustalona (#115)."""
+    id_surowe = surowe_id(k)
+    for (eli_, rid), opis in WYJATKI_ID_ZDUBLOWANY.items():
+        if akt == eli_ and (id_surowe == rid or rid.endswith("-" + id_surowe)):
+            return "dane_usterka_zrodla", f"WYJATKI_ID_ZDUBLOWANY {rid}: {opis}"
+    nietknieta = baza is not None and a == baza.get(k)
+    if nietknieta and a is not None and b is not None:
+        d = roznica_ocr(a, b, slownik_tj)
+        if d:
+            return "dane_ocr_bazy", f"nakladka nie zmienila jednostki; baza vs t.j. tylko OCR: {d}"
+    nieud = [c for c in cele_nieudane if _pod(adres(k), c)]
+    istotna = a is None or b is None or _alnum(a) != _alnum(b)  # sama interpunkcja/spacje to nie tresc noweli
+    if nietknieta and brak_nowel and not nieud and not niepewna_para and istotna:
+        return "dane_brak_noweli", f"nowele bez tekstu {','.join(brak_nowel)}; jednostka nietknieta, brak nieudanej operacji na niej"
+    if nieud:
+        return "silnik", f"nieudana operacja na {nieud[0]}"
+    if baza is not None and not nietknieta:
+        return "silnik", "nakladka zmienila jednostke, wynik rozny od t.j."
+    return "nieustalona", "jednostka nietknieta, brak dowodu wady danych"
+
+
+def porownaj(wynik: Tekst, oczek: Tekst, limit_roznic: int = 40, baza: dict | None = None, akt: str | None = None,
+             brak_nowel: list[str] | None = None, cele_nieudane: list[str] | None = None, niepewna_para: bool = False) -> dict:
     a, b = N.slownik(wynik, True), N.slownik(oczek, True)
+    slownik_tj = {w for t in b.values() for w in _tok(t)}
+    przyc, ile_przyc = Counter(), Counter()
     pomin = {k[:1] for k, v in b.items() if len(k) == 1 and v.startswith("(pomini")}
     b_art = {k[:1] for k in b}
     pomin |= {k[:1] for k, v in a.items() if len(k) == 1 and k[:1] not in b_art and zmienia_inna_ustawe(v)}
@@ -136,10 +221,15 @@ def porownaj(wynik: Tekst, oczek: Tekst, limit_roznic: int = 40) -> dict:
         kl = klasa_roznicy(a.get(k), b.get(k))
         klasy[kl] += 1
         poz[poziom(k)] += 1
-        if len(roznice) < limit_roznic:
-            roznice.append({"adres": adres(k), "klasa": kl, "wynik": (a.get(k) or "")[:200], "oczekiwane": (b.get(k) or "")[:200]})
+        pr, dow = przyczyna(akt, k, a.get(k), b.get(k), baza, slownik_tj, brak_nowel or [], cele_nieudane or [], niepewna_para)
+        przyc[pr] += 1
+        if ile_przyc[pr] < limit_roznic:
+            ile_przyc[pr] += 1
+            roznice.append({"adres": adres(k), "klasa": kl, "przyczyna": pr, "dowod": dow, "wynik": (a.get(k) or "")[:200], "oczekiwane": (b.get(k) or "")[:200]})
     n = len(klucze)
+    bl = sum(przyc[x] for x in BLEDY_SILNIKA)
     return {"jednostek": n, "zgodne": n - sum(klasy.values()), "zgodnosc": round((n - sum(klasy.values())) / n, 4) if n else None,
+            "bledy_silnika": bl, "zgodnosc_silnika": round(1 - bl / n, 4) if n else None, "przyczyny": dict(przyc),
             "klasy": dict(klasy), "typografia_wzorce": dict(typo), "poziomy_bledow": dict(poz), "roznice": roznice}
 
 
@@ -230,8 +320,7 @@ def powod_pominiecia_tekstu(f: Path) -> str | None:
 def para(akt: str, cel, ta: str, tb: str, nowele: list[str], zr: dict) -> dict:
     wynik = {"tj_a": ta, "tj_b": tb, "nowele": nowele}
     brak = [z for z in nowele if not sciezka(z)]
-    if brak:
-        return {**wynik, "pominieta": "brak_tekstu_noweli", "brak": brak}
+    nowele_ok = [z for z in nowele if z not in brak]  # para z nowela bez tekstu nadal liczona (#115): rozbieznosci dostaja przyczyne
     for t in (ta, tb):
         pw = powod_pominiecia_tekstu(zr[t])
         if pw:
@@ -244,7 +333,8 @@ def para(akt: str, cel, ta: str, tb: str, nowele: list[str], zr: dict) -> dict:
     if not T.jednostki or not oczek.jednostki:
         return {**wynik, "pominieta": "pusty_parse_tekstu", "tekst_ref": ta if not T.jednostki else tb}
     bledy_op, ok = [], 0
-    for z in nowele:
+    baza = N.slownik(T, True)
+    for z in nowele_ok:
         try:
             r = N.nakladaj(T, sciezka(z), cel, z)
         except Exception as e:
@@ -252,8 +342,10 @@ def para(akt: str, cel, ta: str, tb: str, nowele: list[str], zr: dict) -> dict:
             continue
         ok += r["operacje_ok"]
         bledy_op += r["bledy"]
-    p = porownaj(T, oczek)
-    return {**wynik, **p, "operacje_ok": ok, "operacje_nieudane": dict(Counter(b["powod"] for b in bledy_op))}
+    cele = [b["cel"] for b in bledy_op if b.get("cel")]
+    niepewna = any(not b.get("cel") for b in bledy_op)  # nieudana operacja bez celu: nie wiadomo, co dotyka
+    p = porownaj(T, oczek, baza=baza, akt=akt, brak_nowel=brak, cele_nieudane=cele, niepewna_para=niepewna)
+    return {**wynik, **p, **({"brak_tekstu_noweli": brak} if brak else {}), "operacje_ok": ok, "operacje_nieudane": dict(Counter(b["powod"] for b in bledy_op))}
 
 
 def main() -> None:
@@ -297,7 +389,13 @@ def main() -> None:
                 liczone.append(x)
         if liczone:
             zg = [x["zgodnosc"] for x in liczone if x["zgodnosc"] is not None]
-            wyniki.append({"akt": akt, "zgodnosc": round(statistics.mean(zg), 4) if zg else None, "pary": liczone, **({"brak_tekstu_bazy": True} if brak else {})})
+            jed = sum(x["jednostek"] for x in liczone)
+            przy = Counter()
+            for x in liczone:
+                przy.update(x["przyczyny"])
+            bl = sum(przy[x] for x in BLEDY_SILNIKA)
+            wyniki.append({"akt": akt, "zgodnosc": round(statistics.mean(zg), 4) if zg else None,
+                           "zgodnosc_silnika": round(1 - bl / jed, 4) if jed else None, "przyczyny": dict(przy), "pary": liczone, **({"brak_tekstu_bazy": True} if brak else {})})
         if a.limit and len(wyniki) >= a.limit:
             break
     wyniki = [w for w in wyniki if w["zgodnosc"] is not None]
@@ -308,11 +406,19 @@ def main() -> None:
         for k, v in x["operacje_nieudane"].items():
             klasy["operacja:" + k] += v
     zg = [w["zgodnosc"] for w in wyniki]
+    zs = [w["zgodnosc_silnika"] for w in wyniki if w["zgodnosc_silnika"] is not None]
+    przyczyny = Counter()
+    for x in pary_l:
+        przyczyny.update(x["przyczyny"])
     typo_sum = Counter()
     for x in pary_l:
         typo_sum.update(x["typografia_wzorce"])
     pod = {"typografia_wzorce": dict(typo_sum.most_common()), "akty": len(wyniki), "pary": len(pary_l), "pary_pominiete": len(pominiete),
            "pominiete_powody": dict(Counter(x["pominieta"] for x in pominiete)),
+           "przyczyny": {p: przyczyny.get(p, 0) for p in PRZYCZYNY},
+           "zgodnosc_silnika_srednia": round(statistics.mean(zs), 4) if zs else None,
+           "zgodnosc_silnika_mediana": round(statistics.median(zs), 4) if zs else None,
+           "akty_100_silnika": sum(1 for z in zs if z == 1.0),
            "zgodnosc_srednia": round(statistics.mean(zg), 4) if zg else None,
            "zgodnosc_mediana": round(statistics.median(zg), 4) if zg else None,
            "akty_100": sum(1 for z in zg if z == 1.0),

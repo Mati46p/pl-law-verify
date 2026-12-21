@@ -50,6 +50,12 @@ class SprawdzTest(unittest.TestCase):
         w = wyniki(weryfikacja={"akty": [{"akt": "DU/2000/1", "zgodnosc": 0.99}, {"akt": "DU/2000/2", "zgodnosc": 1.0}]})
         self.assertEqual(w["zgodnosc_silnika"]["akty"], ["DU/2000/1"])
 
+    def test_zgodnosc_silnika_czyta_nowe_pole_z_fallbackiem(self):
+        w = wyniki(weryfikacja={"akty": [{"akt": "DU/2000/1", "zgodnosc": 0.5, "zgodnosc_silnika": 1.0},
+                                         {"akt": "DU/2000/2", "zgodnosc": 1.0, "zgodnosc_silnika": 0.9},
+                                         {"akt": "DU/2000/3", "zgodnosc": 0.8}]})
+        self.assertEqual(w["zgodnosc_silnika"]["akty"], ["DU/2000/2", "DU/2000/3"])
+
     def test_prog_zgodnosci_jest_sterowalny(self):
         stary = bd.PROG_ZGODNOSCI
         bd.PROG_ZGODNOSCI = 0.9
