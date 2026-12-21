@@ -466,7 +466,10 @@ def bez_odmiany(s: str) -> str:
     """"użyte w art. 3 w ust. 2 ... w różnych przypadkach wyrazy "A" zastępuje się użytymi w odpowiednich przypadkach wyrazami "B"":
     kwalifikatory odmiany i słowo "użyte" nie zmieniają zakresu; zamieniamy dokładnie podany ciąg (inne formy zostają, aplikator
     zgłosi brak, gdy cel nie ma dokładnej formy)."""
-    return nrm(ODMIANA.sub(" ", s))
+    s = ODMIANA.sub(" ", s)
+    if "lit." in s:  # "uchyla się lit. a) i b)": etykiety liter z nawiasem
+        s = re.sub(r"(?<![\w(])([a-z])\)(?=[\s,;.]|$)", r"\1", s)
+    return nrm(re.sub(r"(?<=\bpkt )(\d+[a-z]?)\)(?=[\s,;.]|$)", r"\1", s))
 
 
 def _segment(seg: str, qs, scope, wezel, ctx: Ctx):

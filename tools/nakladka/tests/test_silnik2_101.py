@@ -62,3 +62,10 @@ def test_skresla_sie_przecinek_i_wyrazy_oraz_po_wyrazach_przecinek_i_wyrazy():
     assert bl == [] and ops[0]["typ"] == "skresl_wyrazy" and ops[0]["szukaj"] == ", chyba że wygasło"
     ops, bl = parsuj("w art. 103 w ust. 2 po wyrazach „art. 64” dodaje się przecinek oraz wyrazy „art. 64a albo art. 64b”;")
     assert bl == [] and ops[0]["typ"] == "zamien_wyrazy" and ops[0]["zamien"] == "art. 64, art. 64a albo art. 64b"
+
+
+def test_etykiety_liter_z_nawiasem():
+    ops, bl = parsuj("w ust. 2 w pkt 2 skreśla się lit. a).")
+    assert bl == [] and ops[0]["typ"] == "usun" and ops[0]["cel"] == (("ust", "2"), ("pkt", "2"), ("lit", "a"))
+    ops, bl = parsuj("w ust. 4 w pkt 1 w lit. a) i b) wyrazy „400 000 zł” zastępuje się wyrazami „250 000 euro”;")
+    assert bl == [] and [o["cel"][-1] for o in ops] == [("lit", "a"), ("lit", "b")]
