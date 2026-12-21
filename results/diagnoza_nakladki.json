@@ -1,0 +1,8474 @@
+{
+ "podsumowanie": {
+  "akty": 703,
+  "bledy_aktow": [],
+  "rozbieznosci_nieustalona": 119383,
+  "podprzyczyny": {
+   "id_przesuniete": {
+    "liczba": 5994,
+    "udzial": 0.0502
+   },
+   "baza_inna_wersja": {
+    "liczba": 3356,
+    "udzial": 0.0281
+   },
+   "nowela_spoza_pary": {
+    "liczba": 3980,
+    "udzial": 0.0333
+   },
+   "nowela_w_parze_niezastosowana": {
+    "liczba": 42914,
+    "udzial": 0.3595
+   },
+   "odczyt_tj": {
+    "liczba": 7732,
+    "udzial": 0.0648
+   },
+   "brak_dowodu": {
+    "liczba": 55407,
+    "udzial": 0.4641
+   }
+  }
+ },
+ "top20_aktow": [
+  {
+   "akt": "DU/1991/425",
+   "razem": 3829,
+   "podprzyczyny": {
+    "odczyt_tj": 310,
+    "id_przesuniete": 40,
+    "baza_inna_wersja": 19,
+    "nowela_w_parze_niezastosowana": 998,
+    "brak_dowodu": 2401,
+    "nowela_spoza_pary": 61
+   }
+  },
+  {
+   "akt": "DU/1997/602",
+   "razem": 3819,
+   "podprzyczyny": {
+    "odczyt_tj": 267,
+    "id_przesuniete": 297,
+    "baza_inna_wersja": 69,
+    "brak_dowodu": 2100,
+    "nowela_w_parze_niezastosowana": 996,
+    "nowela_spoza_pary": 90
+   }
+  },
+  {
+   "akt": "DU/1964/296",
+   "razem": 2452,
+   "podprzyczyny": {
+    "odczyt_tj": 272,
+    "id_przesuniete": 83,
+    "baza_inna_wersja": 35,
+    "nowela_w_parze_niezastosowana": 1132,
+    "brak_dowodu": 851,
+    "nowela_spoza_pary": 79
+   }
+  },
+  {
+   "akt": "DU/1966/151",
+   "razem": 2420,
+   "podprzyczyny": {
+    "id_przesuniete": 469,
+    "odczyt_tj": 38,
+    "baza_inna_wersja": 16,
+    "brak_dowodu": 940,
+    "nowela_w_parze_niezastosowana": 919,
+    "nowela_spoza_pary": 38
+   }
+  },
+  {
+   "akt": "DU/2001/627",
+   "razem": 2332,
+   "podprzyczyny": {
+    "odczyt_tj": 129,
+    "id_przesuniete": 246,
+    "baza_inna_wersja": 141,
+    "brak_dowodu": 1409,
+    "nowela_w_parze_niezastosowana": 358,
+    "nowela_spoza_pary": 49
+   }
+  },
+  {
+   "akt": "DU/2003/2221",
+   "razem": 1951,
+   "podprzyczyny": {
+    "id_przesuniete": 98,
+    "odczyt_tj": 7,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 1123,
+    "nowela_w_parze_niezastosowana": 720,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2001/18",
+   "razem": 1948,
+   "podprzyczyny": {
+    "odczyt_tj": 31,
+    "baza_inna_wersja": 37,
+    "id_przesuniete": 160,
+    "nowela_w_parze_niezastosowana": 936,
+    "brak_dowodu": 697,
+    "nowela_spoza_pary": 87
+   }
+  },
+  {
+   "akt": "DU/2005/1538",
+   "razem": 1907,
+   "podprzyczyny": {
+    "odczyt_tj": 141,
+    "id_przesuniete": 50,
+    "baza_inna_wersja": 26,
+    "nowela_w_parze_niezastosowana": 957,
+    "brak_dowodu": 699,
+    "nowela_spoza_pary": 34
+   }
+  },
+  {
+   "akt": "DU/1991/350",
+   "razem": 1887,
+   "podprzyczyny": {
+    "id_przesuniete": 119,
+    "odczyt_tj": 155,
+    "baza_inna_wersja": 79,
+    "brak_dowodu": 948,
+    "nowela_w_parze_niezastosowana": 481,
+    "nowela_spoza_pary": 105
+   }
+  },
+  {
+   "akt": "DU/2020/374",
+   "razem": 1878,
+   "podprzyczyny": {
+    "odczyt_tj": 76,
+    "id_przesuniete": 1,
+    "baza_inna_wersja": 10,
+    "brak_dowodu": 486,
+    "nowela_w_parze_niezastosowana": 1296,
+    "nowela_spoza_pary": 9
+   }
+  },
+  {
+   "akt": "DU/2001/1381",
+   "razem": 1727,
+   "podprzyczyny": {
+    "odczyt_tj": 48,
+    "baza_inna_wersja": 45,
+    "id_przesuniete": 52,
+    "brak_dowodu": 1240,
+    "nowela_w_parze_niezastosowana": 320,
+    "nowela_spoza_pary": 22
+   }
+  },
+  {
+   "akt": "DU/1997/939",
+   "razem": 1672,
+   "podprzyczyny": {
+    "id_przesuniete": 150,
+    "odczyt_tj": 50,
+    "baza_inna_wersja": 45,
+    "nowela_w_parze_niezastosowana": 665,
+    "brak_dowodu": 654,
+    "nowela_spoza_pary": 108
+   }
+  },
+  {
+   "akt": "DU/2004/1546",
+   "razem": 1601,
+   "podprzyczyny": {
+    "odczyt_tj": 42,
+    "id_przesuniete": 11,
+    "baza_inna_wersja": 34,
+    "brak_dowodu": 411,
+    "nowela_w_parze_niezastosowana": 1089,
+    "nowela_spoza_pary": 14
+   }
+  },
+  {
+   "akt": "DU/1997/926",
+   "razem": 1545,
+   "podprzyczyny": {
+    "odczyt_tj": 58,
+    "id_przesuniete": 50,
+    "baza_inna_wersja": 17,
+    "brak_dowodu": 701,
+    "nowela_w_parze_niezastosowana": 604,
+    "nowela_spoza_pary": 115
+   }
+  },
+  {
+   "akt": "DU/1992/86",
+   "razem": 1517,
+   "podprzyczyny": {
+    "id_przesuniete": 267,
+    "odczyt_tj": 78,
+    "baza_inna_wersja": 57,
+    "nowela_w_parze_niezastosowana": 438,
+    "brak_dowodu": 596,
+    "nowela_spoza_pary": 81
+   }
+  },
+  {
+   "akt": "DU/1974/141",
+   "razem": 1481,
+   "podprzyczyny": {
+    "id_przesuniete": 29,
+    "odczyt_tj": 158,
+    "baza_inna_wersja": 13,
+    "brak_dowodu": 559,
+    "nowela_w_parze_niezastosowana": 708,
+    "nowela_spoza_pary": 14
+   }
+  },
+  {
+   "akt": "DU/2004/535",
+   "razem": 1437,
+   "podprzyczyny": {
+    "odczyt_tj": 39,
+    "baza_inna_wersja": 22,
+    "id_przesuniete": 17,
+    "brak_dowodu": 553,
+    "nowela_w_parze_niezastosowana": 746,
+    "nowela_spoza_pary": 60
+   }
+  },
+  {
+   "akt": "DU/2009/11",
+   "razem": 1418,
+   "podprzyczyny": {
+    "odczyt_tj": 58,
+    "id_przesuniete": 12,
+    "baza_inna_wersja": 24,
+    "nowela_w_parze_niezastosowana": 474,
+    "brak_dowodu": 677,
+    "nowela_spoza_pary": 173
+   }
+  },
+  {
+   "akt": "DU/1960/168",
+   "razem": 1406,
+   "podprzyczyny": {
+    "id_przesuniete": 325,
+    "odczyt_tj": 20,
+    "baza_inna_wersja": 12,
+    "brak_dowodu": 931,
+    "nowela_w_parze_niezastosowana": 106,
+    "nowela_spoza_pary": 12
+   }
+  },
+  {
+   "akt": "DU/2004/386",
+   "razem": 1405,
+   "podprzyczyny": {
+    "odczyt_tj": 39,
+    "id_przesuniete": 26,
+    "baza_inna_wersja": 8,
+    "nowela_w_parze_niezastosowana": 571,
+    "brak_dowodu": 752,
+    "nowela_spoza_pary": 9
+   }
+  }
+ ],
+ "akty": [
+  {
+   "akt": "DU/1920/178",
+   "razem": 16,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 6,
+    "nowela_w_parze_niezastosowana": 6
+   }
+  },
+  {
+   "akt": "DU/1933/311",
+   "razem": 3,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/1936/282",
+   "razem": 15,
+   "podprzyczyny": {
+    "odczyt_tj": 7,
+    "brak_dowodu": 8
+   }
+  },
+  {
+   "akt": "DU/1936/283",
+   "razem": 1,
+   "podprzyczyny": {
+    "odczyt_tj": 1
+   }
+  },
+  {
+   "akt": "DU/1950/336",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/1958/71",
+   "razem": 84,
+   "podprzyczyny": {
+    "id_przesuniete": 71,
+    "brak_dowodu": 9,
+    "nowela_w_parze_niezastosowana": 4
+   }
+  },
+  {
+   "akt": "DU/1959/62",
+   "razem": 41,
+   "podprzyczyny": {
+    "odczyt_tj": 13,
+    "id_przesuniete": 2,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 22,
+    "nowela_w_parze_niezastosowana": 2,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/1960/168",
+   "razem": 1406,
+   "podprzyczyny": {
+    "id_przesuniete": 325,
+    "odczyt_tj": 20,
+    "baza_inna_wersja": 12,
+    "brak_dowodu": 931,
+    "nowela_w_parze_niezastosowana": 106,
+    "nowela_spoza_pary": 12
+   }
+  },
+  {
+   "akt": "DU/1960/67",
+   "razem": 6,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 5
+   }
+  },
+  {
+   "akt": "DU/1961/320",
+   "razem": 40,
+   "podprzyczyny": {
+    "odczyt_tj": 4,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 6,
+    "nowela_w_parze_niezastosowana": 27
+   }
+  },
+  {
+   "akt": "DU/1963/169",
+   "razem": 7,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 3,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/1964/276",
+   "razem": 1,
+   "podprzyczyny": {
+    "odczyt_tj": 1
+   }
+  },
+  {
+   "akt": "DU/1964/296",
+   "razem": 2452,
+   "podprzyczyny": {
+    "odczyt_tj": 272,
+    "id_przesuniete": 83,
+    "baza_inna_wersja": 35,
+    "nowela_w_parze_niezastosowana": 1132,
+    "brak_dowodu": 851,
+    "nowela_spoza_pary": 79
+   }
+  },
+  {
+   "akt": "DU/1964/59",
+   "razem": 201,
+   "podprzyczyny": {
+    "odczyt_tj": 7,
+    "id_przesuniete": 4,
+    "baza_inna_wersja": 2,
+    "nowela_w_parze_niezastosowana": 141,
+    "brak_dowodu": 45,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/1964/93",
+   "razem": 630,
+   "podprzyczyny": {
+    "odczyt_tj": 75,
+    "id_przesuniete": 22,
+    "baza_inna_wersja": 2,
+    "nowela_w_parze_niezastosowana": 245,
+    "brak_dowodu": 278,
+    "nowela_spoza_pary": 8
+   }
+  },
+  {
+   "akt": "DU/1966/151",
+   "razem": 2420,
+   "podprzyczyny": {
+    "id_przesuniete": 469,
+    "odczyt_tj": 38,
+    "baza_inna_wersja": 16,
+    "brak_dowodu": 940,
+    "nowela_w_parze_niezastosowana": 919,
+    "nowela_spoza_pary": 38
+   }
+  },
+  {
+   "akt": "DU/1968/65",
+   "razem": 2,
+   "podprzyczyny": {
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/1971/114",
+   "razem": 239,
+   "podprzyczyny": {
+    "odczyt_tj": 42,
+    "id_przesuniete": 16,
+    "baza_inna_wersja": 7,
+    "brak_dowodu": 154,
+    "nowela_w_parze_niezastosowana": 14,
+    "nowela_spoza_pary": 6
+   }
+  },
+  {
+   "akt": "DU/1973/152",
+   "razem": 26,
+   "podprzyczyny": {
+    "id_przesuniete": 3,
+    "odczyt_tj": 7,
+    "brak_dowodu": 16
+   }
+  },
+  {
+   "akt": "DU/1974/117",
+   "razem": 329,
+   "podprzyczyny": {
+    "id_przesuniete": 157,
+    "odczyt_tj": 20,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 117,
+    "nowela_w_parze_niezastosowana": 32,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/1974/141",
+   "razem": 1481,
+   "podprzyczyny": {
+    "id_przesuniete": 29,
+    "odczyt_tj": 158,
+    "baza_inna_wersja": 13,
+    "brak_dowodu": 559,
+    "nowela_w_parze_niezastosowana": 708,
+    "nowela_spoza_pary": 14
+   }
+  },
+  {
+   "akt": "DU/1977/163",
+   "razem": 2,
+   "podprzyczyny": {
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/1978/130",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/1980/18",
+   "razem": 32,
+   "podprzyczyny": {
+    "id_przesuniete": 1,
+    "odczyt_tj": 3,
+    "brak_dowodu": 22,
+    "nowela_w_parze_niezastosowana": 5,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/1981/101",
+   "razem": 4,
+   "podprzyczyny": {
+    "brak_dowodu": 4
+   }
+  },
+  {
+   "akt": "DU/1981/122",
+   "razem": 488,
+   "podprzyczyny": {
+    "id_przesuniete": 310,
+    "odczyt_tj": 6,
+    "baza_inna_wersja": 5,
+    "brak_dowodu": 113,
+    "nowela_w_parze_niezastosowana": 52,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/1981/123",
+   "razem": 6,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 3,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/1981/58",
+   "razem": 15,
+   "podprzyczyny": {
+    "id_przesuniete": 1,
+    "odczyt_tj": 1,
+    "brak_dowodu": 13
+   }
+  },
+  {
+   "akt": "DU/1982/124",
+   "razem": 163,
+   "podprzyczyny": {
+    "id_przesuniete": 20,
+    "odczyt_tj": 18,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 73,
+    "nowela_w_parze_niezastosowana": 40,
+    "nowela_spoza_pary": 11
+   }
+  },
+  {
+   "akt": "DU/1982/145",
+   "razem": 199,
+   "podprzyczyny": {
+    "odczyt_tj": 14,
+    "baza_inna_wersja": 4,
+    "brak_dowodu": 50,
+    "nowela_w_parze_niezastosowana": 119,
+    "nowela_spoza_pary": 12
+   }
+  },
+  {
+   "akt": "DU/1982/147",
+   "razem": 92,
+   "podprzyczyny": {
+    "odczyt_tj": 6,
+    "id_przesuniete": 2,
+    "brak_dowodu": 58,
+    "nowela_w_parze_niezastosowana": 25,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/1982/19",
+   "razem": 627,
+   "podprzyczyny": {
+    "odczyt_tj": 30,
+    "baza_inna_wersja": 14,
+    "id_przesuniete": 9,
+    "brak_dowodu": 223,
+    "nowela_w_parze_niezastosowana": 316,
+    "nowela_spoza_pary": 35
+   }
+  },
+  {
+   "akt": "DU/1982/210",
+   "razem": 482,
+   "podprzyczyny": {
+    "odczyt_tj": 31,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 347,
+    "nowela_w_parze_niezastosowana": 82,
+    "nowela_spoza_pary": 20
+   }
+  },
+  {
+   "akt": "DU/1982/214",
+   "razem": 117,
+   "podprzyczyny": {
+    "id_przesuniete": 7,
+    "odczyt_tj": 28,
+    "baza_inna_wersja": 12,
+    "brak_dowodu": 56,
+    "nowela_w_parze_niezastosowana": 4,
+    "nowela_spoza_pary": 10
+   }
+  },
+  {
+   "akt": "DU/1982/217",
+   "razem": 40,
+   "podprzyczyny": {
+    "odczyt_tj": 12,
+    "nowela_w_parze_niezastosowana": 1,
+    "brak_dowodu": 27
+   }
+  },
+  {
+   "akt": "DU/1982/230",
+   "razem": 93,
+   "podprzyczyny": {
+    "id_przesuniete": 4,
+    "odczyt_tj": 22,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 42,
+    "nowela_w_parze_niezastosowana": 13,
+    "nowela_spoza_pary": 9
+   }
+  },
+  {
+   "akt": "DU/1982/80",
+   "razem": 186,
+   "podprzyczyny": {
+    "id_przesuniete": 34,
+    "odczyt_tj": 5,
+    "baza_inna_wersja": 1,
+    "nowela_w_parze_niezastosowana": 79,
+    "brak_dowodu": 58,
+    "nowela_spoza_pary": 9
+   }
+  },
+  {
+   "akt": "DU/1982/84",
+   "razem": 78,
+   "podprzyczyny": {
+    "id_przesuniete": 48,
+    "odczyt_tj": 2,
+    "baza_inna_wersja": 1,
+    "nowela_w_parze_niezastosowana": 11,
+    "brak_dowodu": 16
+   }
+  },
+  {
+   "akt": "DU/1983/163",
+   "razem": 7,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 5
+   }
+  },
+  {
+   "akt": "DU/1983/173",
+   "razem": 241,
+   "podprzyczyny": {
+    "odczyt_tj": 11,
+    "id_przesuniete": 6,
+    "baza_inna_wersja": 6,
+    "brak_dowodu": 96,
+    "nowela_w_parze_niezastosowana": 91,
+    "nowela_spoza_pary": 31
+   }
+  },
+  {
+   "akt": "DU/1983/207",
+   "razem": 42,
+   "podprzyczyny": {
+    "odczyt_tj": 16,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 16,
+    "nowela_w_parze_niezastosowana": 9
+   }
+  },
+  {
+   "akt": "DU/1984/24",
+   "razem": 9,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "nowela_w_parze_niezastosowana": 1,
+    "brak_dowodu": 6
+   }
+  },
+  {
+   "akt": "DU/1984/268",
+   "razem": 44,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "baza_inna_wersja": 7,
+    "brak_dowodu": 24,
+    "nowela_w_parze_niezastosowana": 3,
+    "nowela_spoza_pary": 5
+   }
+  },
+  {
+   "akt": "DU/1984/272",
+   "razem": 79,
+   "podprzyczyny": {
+    "id_przesuniete": 2,
+    "odczyt_tj": 20,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 51,
+    "nowela_w_parze_niezastosowana": 1,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/1984/97",
+   "razem": 49,
+   "podprzyczyny": {
+    "id_przesuniete": 28,
+    "odczyt_tj": 1,
+    "brak_dowodu": 12,
+    "nowela_w_parze_niezastosowana": 5,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/1985/49",
+   "razem": 155,
+   "podprzyczyny": {
+    "odczyt_tj": 7,
+    "id_przesuniete": 9,
+    "baza_inna_wersja": 15,
+    "nowela_w_parze_niezastosowana": 52,
+    "brak_dowodu": 54,
+    "nowela_spoza_pary": 18
+   }
+  },
+  {
+   "akt": "DU/1985/60",
+   "razem": 512,
+   "podprzyczyny": {
+    "id_przesuniete": 33,
+    "odczyt_tj": 30,
+    "baza_inna_wersja": 21,
+    "brak_dowodu": 162,
+    "nowela_w_parze_niezastosowana": 249,
+    "nowela_spoza_pary": 17
+   }
+  },
+  {
+   "akt": "DU/1985/91",
+   "razem": 75,
+   "podprzyczyny": {
+    "odczyt_tj": 7,
+    "brak_dowodu": 27,
+    "nowela_w_parze_niezastosowana": 37,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/1987/123",
+   "razem": 121,
+   "podprzyczyny": {
+    "id_przesuniete": 81,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 32,
+    "nowela_w_parze_niezastosowana": 4,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/1989/10",
+   "razem": 206,
+   "podprzyczyny": {
+    "id_przesuniete": 121,
+    "brak_dowodu": 79,
+    "nowela_w_parze_niezastosowana": 6
+   }
+  },
+  {
+   "akt": "DU/1989/104",
+   "razem": 54,
+   "podprzyczyny": {
+    "id_przesuniete": 9,
+    "odczyt_tj": 17,
+    "brak_dowodu": 24,
+    "nowela_w_parze_niezastosowana": 4
+   }
+  },
+  {
+   "akt": "DU/1989/106",
+   "razem": 2,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/1989/154",
+   "razem": 81,
+   "podprzyczyny": {
+    "odczyt_tj": 21,
+    "id_przesuniete": 9,
+    "baza_inna_wersja": 2,
+    "nowela_w_parze_niezastosowana": 9,
+    "brak_dowodu": 38,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/1989/155",
+   "razem": 77,
+   "podprzyczyny": {
+    "id_przesuniete": 3,
+    "odczyt_tj": 4,
+    "brak_dowodu": 42,
+    "nowela_w_parze_niezastosowana": 28
+   }
+  },
+  {
+   "akt": "DU/1989/163",
+   "razem": 284,
+   "podprzyczyny": {
+    "odczyt_tj": 44,
+    "baza_inna_wersja": 15,
+    "id_przesuniete": 26,
+    "brak_dowodu": 115,
+    "nowela_w_parze_niezastosowana": 66,
+    "nowela_spoza_pary": 18
+   }
+  },
+  {
+   "akt": "DU/1989/195",
+   "razem": 12,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 10,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/1989/21",
+   "razem": 106,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "id_przesuniete": 4,
+    "brak_dowodu": 95,
+    "nowela_w_parze_niezastosowana": 2
+   }
+  },
+  {
+   "akt": "DU/1989/92",
+   "razem": 25,
+   "podprzyczyny": {
+    "baza_inna_wersja": 1,
+    "odczyt_tj": 6,
+    "brak_dowodu": 14,
+    "nowela_w_parze_niezastosowana": 3,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/1990/179",
+   "razem": 671,
+   "podprzyczyny": {
+    "odczyt_tj": 31,
+    "id_przesuniete": 14,
+    "baza_inna_wersja": 26,
+    "brak_dowodu": 298,
+    "nowela_w_parze_niezastosowana": 252,
+    "nowela_spoza_pary": 50
+   }
+  },
+  {
+   "akt": "DU/1990/461",
+   "razem": 25,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 11,
+    "nowela_spoza_pary": 1,
+    "nowela_w_parze_niezastosowana": 8
+   }
+  },
+  {
+   "akt": "DU/1990/462",
+   "razem": 329,
+   "podprzyczyny": {
+    "odczyt_tj": 26,
+    "id_przesuniete": 11,
+    "baza_inna_wersja": 31,
+    "brak_dowodu": 144,
+    "nowela_w_parze_niezastosowana": 94,
+    "nowela_spoza_pary": 23
+   }
+  },
+  {
+   "akt": "DU/1990/95",
+   "razem": 380,
+   "podprzyczyny": {
+    "odczyt_tj": 20,
+    "id_przesuniete": 19,
+    "baza_inna_wersja": 9,
+    "nowela_w_parze_niezastosowana": 150,
+    "brak_dowodu": 176,
+    "nowela_spoza_pary": 6
+   }
+  },
+  {
+   "akt": "DU/1991/131",
+   "razem": 289,
+   "podprzyczyny": {
+    "odczyt_tj": 22,
+    "baza_inna_wersja": 17,
+    "id_przesuniete": 29,
+    "brak_dowodu": 92,
+    "nowela_w_parze_niezastosowana": 122,
+    "nowela_spoza_pary": 7
+   }
+  },
+  {
+   "akt": "DU/1991/149",
+   "razem": 2,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/1991/17",
+   "razem": 2,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/1991/179",
+   "razem": 179,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 154,
+    "nowela_spoza_pary": 7,
+    "nowela_w_parze_niezastosowana": 12
+   }
+  },
+  {
+   "akt": "DU/1991/234",
+   "razem": 36,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 20,
+    "nowela_w_parze_niezastosowana": 10
+   }
+  },
+  {
+   "akt": "DU/1991/235",
+   "razem": 1,
+   "podprzyczyny": {
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/1991/236",
+   "razem": 10,
+   "podprzyczyny": {
+    "odczyt_tj": 4,
+    "brak_dowodu": 6
+   }
+  },
+  {
+   "akt": "DU/1991/24",
+   "razem": 271,
+   "podprzyczyny": {
+    "odczyt_tj": 55,
+    "baza_inna_wersja": 31,
+    "id_przesuniete": 16,
+    "brak_dowodu": 129,
+    "nowela_w_parze_niezastosowana": 20,
+    "nowela_spoza_pary": 20
+   }
+  },
+  {
+   "akt": "DU/1991/266",
+   "razem": 22,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "id_przesuniete": 9,
+    "nowela_w_parze_niezastosowana": 8,
+    "nowela_spoza_pary": 1,
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/1991/27",
+   "razem": 69,
+   "podprzyczyny": {
+    "odczyt_tj": 8,
+    "baza_inna_wersja": 13,
+    "id_przesuniete": 8,
+    "brak_dowodu": 33,
+    "nowela_w_parze_niezastosowana": 4,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/1991/287",
+   "razem": 32,
+   "podprzyczyny": {
+    "odczyt_tj": 9,
+    "id_przesuniete": 2,
+    "brak_dowodu": 21
+   }
+  },
+  {
+   "akt": "DU/1991/31",
+   "razem": 260,
+   "podprzyczyny": {
+    "odczyt_tj": 9,
+    "id_przesuniete": 7,
+    "baza_inna_wersja": 7,
+    "brak_dowodu": 145,
+    "nowela_w_parze_niezastosowana": 84,
+    "nowela_spoza_pary": 8
+   }
+  },
+  {
+   "akt": "DU/1991/335",
+   "razem": 232,
+   "podprzyczyny": {
+    "id_przesuniete": 14,
+    "odczyt_tj": 6,
+    "baza_inna_wersja": 7,
+    "nowela_w_parze_niezastosowana": 100,
+    "brak_dowodu": 102,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/1991/350",
+   "razem": 1887,
+   "podprzyczyny": {
+    "id_przesuniete": 119,
+    "odczyt_tj": 155,
+    "baza_inna_wersja": 79,
+    "brak_dowodu": 948,
+    "nowela_w_parze_niezastosowana": 481,
+    "nowela_spoza_pary": 105
+   }
+  },
+  {
+   "akt": "DU/1991/351",
+   "razem": 359,
+   "podprzyczyny": {
+    "odczyt_tj": 6,
+    "baza_inna_wersja": 3,
+    "id_przesuniete": 5,
+    "brak_dowodu": 163,
+    "nowela_w_parze_niezastosowana": 165,
+    "nowela_spoza_pary": 17
+   }
+  },
+  {
+   "akt": "DU/1991/400",
+   "razem": 412,
+   "podprzyczyny": {
+    "odczyt_tj": 26,
+    "id_przesuniete": 39,
+    "baza_inna_wersja": 18,
+    "nowela_spoza_pary": 13,
+    "brak_dowodu": 179,
+    "nowela_w_parze_niezastosowana": 137
+   }
+  },
+  {
+   "akt": "DU/1991/425",
+   "razem": 3829,
+   "podprzyczyny": {
+    "odczyt_tj": 310,
+    "id_przesuniete": 40,
+    "baza_inna_wersja": 19,
+    "nowela_w_parze_niezastosowana": 998,
+    "brak_dowodu": 2401,
+    "nowela_spoza_pary": 61
+   }
+  },
+  {
+   "akt": "DU/1991/444",
+   "razem": 202,
+   "podprzyczyny": {
+    "odczyt_tj": 44,
+    "baza_inna_wersja": 11,
+    "brak_dowodu": 116,
+    "nowela_w_parze_niezastosowana": 27,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/1991/464",
+   "razem": 394,
+   "podprzyczyny": {
+    "odczyt_tj": 32,
+    "id_przesuniete": 8,
+    "baza_inna_wersja": 22,
+    "brak_dowodu": 258,
+    "nowela_w_parze_niezastosowana": 64,
+    "nowela_spoza_pary": 10
+   }
+  },
+  {
+   "akt": "DU/1991/493",
+   "razem": 42,
+   "podprzyczyny": {
+    "odczyt_tj": 12,
+    "baza_inna_wersja": 2,
+    "nowela_spoza_pary": 2,
+    "brak_dowodu": 23,
+    "nowela_w_parze_niezastosowana": 3
+   }
+  },
+  {
+   "akt": "DU/1991/75",
+   "razem": 115,
+   "podprzyczyny": {
+    "odczyt_tj": 11,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 64,
+    "nowela_w_parze_niezastosowana": 30,
+    "nowela_spoza_pary": 8
+   }
+  },
+  {
+   "akt": "DU/1991/91",
+   "razem": 308,
+   "podprzyczyny": {
+    "odczyt_tj": 21,
+    "baza_inna_wersja": 4,
+    "brak_dowodu": 177,
+    "nowela_w_parze_niezastosowana": 93,
+    "nowela_spoza_pary": 13
+   }
+  },
+  {
+   "akt": "DU/1992/254",
+   "razem": 33,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "nowela_w_parze_niezastosowana": 20,
+    "brak_dowodu": 11
+   }
+  },
+  {
+   "akt": "DU/1992/428",
+   "razem": 16,
+   "podprzyczyny": {
+    "odczyt_tj": 4,
+    "id_przesuniete": 2,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 6,
+    "nowela_w_parze_niezastosowana": 3
+   }
+  },
+  {
+   "akt": "DU/1992/450",
+   "razem": 14,
+   "podprzyczyny": {
+    "odczyt_tj": 12,
+    "nowela_w_parze_niezastosowana": 1,
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/1992/86",
+   "razem": 1517,
+   "podprzyczyny": {
+    "id_przesuniete": 267,
+    "odczyt_tj": 78,
+    "baza_inna_wersja": 57,
+    "nowela_w_parze_niezastosowana": 438,
+    "brak_dowodu": 596,
+    "nowela_spoza_pary": 81
+   }
+  },
+  {
+   "akt": "DU/1993/211",
+   "razem": 41,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "brak_dowodu": 34,
+    "nowela_w_parze_niezastosowana": 1,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/1993/34",
+   "razem": 236,
+   "podprzyczyny": {
+    "odczyt_tj": 41,
+    "baza_inna_wersja": 18,
+    "id_przesuniete": 15,
+    "brak_dowodu": 109,
+    "nowela_w_parze_niezastosowana": 49,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/1993/78",
+   "razem": 3,
+   "podprzyczyny": {
+    "brak_dowodu": 1,
+    "nowela_w_parze_niezastosowana": 2
+   }
+  },
+  {
+   "akt": "DU/1993/82",
+   "razem": 48,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "brak_dowodu": 44,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/1994/163",
+   "razem": 21,
+   "podprzyczyny": {
+    "odczyt_tj": 7,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 11,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/1994/214",
+   "razem": 532,
+   "podprzyczyny": {
+    "odczyt_tj": 20,
+    "id_przesuniete": 14,
+    "baza_inna_wersja": 4,
+    "nowela_w_parze_niezastosowana": 311,
+    "brak_dowodu": 166,
+    "nowela_spoza_pary": 17
+   }
+  },
+  {
+   "akt": "DU/1994/323",
+   "razem": 18,
+   "podprzyczyny": {
+    "odczyt_tj": 4,
+    "brak_dowodu": 14
+   }
+  },
+  {
+   "akt": "DU/1994/324",
+   "razem": 7,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/1994/36",
+   "razem": 102,
+   "podprzyczyny": {
+    "odczyt_tj": 11,
+    "id_przesuniete": 6,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 32,
+    "nowela_w_parze_niezastosowana": 49,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/1994/363",
+   "razem": 2,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/1994/388",
+   "razem": 17,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "brak_dowodu": 8,
+    "nowela_w_parze_niezastosowana": 4
+   }
+  },
+  {
+   "akt": "DU/1994/398",
+   "razem": 457,
+   "podprzyczyny": {
+    "id_przesuniete": 23,
+    "odczyt_tj": 4,
+    "baza_inna_wersja": 2,
+    "nowela_w_parze_niezastosowana": 250,
+    "brak_dowodu": 177,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/1994/414",
+   "razem": 1124,
+   "podprzyczyny": {
+    "id_przesuniete": 192,
+    "odczyt_tj": 49,
+    "baza_inna_wersja": 21,
+    "nowela_w_parze_niezastosowana": 257,
+    "brak_dowodu": 536,
+    "nowela_spoza_pary": 69
+   }
+  },
+  {
+   "akt": "DU/1994/473",
+   "razem": 59,
+   "podprzyczyny": {
+    "brak_dowodu": 38,
+    "nowela_w_parze_niezastosowana": 21
+   }
+  },
+  {
+   "akt": "DU/1994/535",
+   "razem": 57,
+   "podprzyczyny": {
+    "baza_inna_wersja": 4,
+    "odczyt_tj": 6,
+    "brak_dowodu": 16,
+    "nowela_w_parze_niezastosowana": 29,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/1994/537",
+   "razem": 37,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 13,
+    "nowela_w_parze_niezastosowana": 21
+   }
+  },
+  {
+   "akt": "DU/1994/591",
+   "razem": 331,
+   "podprzyczyny": {
+    "odczyt_tj": 26,
+    "id_przesuniete": 12,
+    "baza_inna_wersja": 19,
+    "nowela_w_parze_niezastosowana": 153,
+    "brak_dowodu": 109,
+    "nowela_spoza_pary": 12
+   }
+  },
+  {
+   "akt": "DU/1994/593",
+   "razem": 27,
+   "podprzyczyny": {
+    "odczyt_tj": 7,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 16,
+    "nowela_w_parze_niezastosowana": 1,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/1994/600",
+   "razem": 47,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 33,
+    "nowela_w_parze_niezastosowana": 4,
+    "nowela_spoza_pary": 6
+   }
+  },
+  {
+   "akt": "DU/1994/627",
+   "razem": 607,
+   "podprzyczyny": {
+    "odczyt_tj": 8,
+    "id_przesuniete": 35,
+    "baza_inna_wersja": 11,
+    "nowela_spoza_pary": 16,
+    "nowela_w_parze_niezastosowana": 119,
+    "brak_dowodu": 418
+   }
+  },
+  {
+   "akt": "DU/1994/83",
+   "razem": 665,
+   "podprzyczyny": {
+    "odczyt_tj": 19,
+    "id_przesuniete": 41,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 354,
+    "nowela_w_parze_niezastosowana": 244,
+    "nowela_spoza_pary": 6
+   }
+  },
+  {
+   "akt": "DU/1995/121",
+   "razem": 1,
+   "podprzyczyny": {
+    "odczyt_tj": 1
+   }
+  },
+  {
+   "akt": "DU/1995/243",
+   "razem": 91,
+   "podprzyczyny": {
+    "odczyt_tj": 6,
+    "baza_inna_wersja": 6,
+    "brak_dowodu": 50,
+    "nowela_w_parze_niezastosowana": 29
+   }
+  },
+  {
+   "akt": "DU/1995/433",
+   "razem": 442,
+   "podprzyczyny": {
+    "odczyt_tj": 27,
+    "id_przesuniete": 2,
+    "baza_inna_wersja": 9,
+    "brak_dowodu": 373,
+    "nowela_w_parze_niezastosowana": 23,
+    "nowela_spoza_pary": 8
+   }
+  },
+  {
+   "akt": "DU/1995/439",
+   "razem": 82,
+   "podprzyczyny": {
+    "odczyt_tj": 9,
+    "baza_inna_wersja": 4,
+    "id_przesuniete": 8,
+    "brak_dowodu": 41,
+    "nowela_w_parze_niezastosowana": 18,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/1995/479",
+   "razem": 15,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "brak_dowodu": 9,
+    "nowela_w_parze_niezastosowana": 2,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/1995/480",
+   "razem": 16,
+   "podprzyczyny": {
+    "odczyt_tj": 6,
+    "brak_dowodu": 7,
+    "nowela_w_parze_niezastosowana": 2,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/1995/481",
+   "razem": 20,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "brak_dowodu": 10,
+    "nowela_w_parze_niezastosowana": 7
+   }
+  },
+  {
+   "akt": "DU/1995/482",
+   "razem": 12,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "nowela_w_parze_niezastosowana": 2,
+    "brak_dowodu": 6,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/1995/59",
+   "razem": 202,
+   "podprzyczyny": {
+    "odczyt_tj": 13,
+    "baza_inna_wersja": 5,
+    "id_przesuniete": 35,
+    "brak_dowodu": 128,
+    "nowela_w_parze_niezastosowana": 6,
+    "nowela_spoza_pary": 15
+   }
+  },
+  {
+   "akt": "DU/1995/60",
+   "razem": 4,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 3
+   }
+  },
+  {
+   "akt": "DU/1995/654",
+   "razem": 858,
+   "podprzyczyny": {
+    "id_przesuniete": 12,
+    "odczyt_tj": 6,
+    "baza_inna_wersja": 1,
+    "nowela_w_parze_niezastosowana": 489,
+    "brak_dowodu": 346,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/1995/702",
+   "razem": 31,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 4,
+    "brak_dowodu": 14,
+    "nowela_w_parze_niezastosowana": 6,
+    "nowela_spoza_pary": 6
+   }
+  },
+  {
+   "akt": "DU/1995/713",
+   "razem": 202,
+   "podprzyczyny": {
+    "odczyt_tj": 22,
+    "id_przesuniete": 17,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 100,
+    "nowela_w_parze_niezastosowana": 59,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/1995/78",
+   "razem": 69,
+   "podprzyczyny": {
+    "odczyt_tj": 12,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 51,
+    "nowela_spoza_pary": 4,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/1995/792",
+   "razem": 2,
+   "podprzyczyny": {
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/1996/113",
+   "razem": 149,
+   "podprzyczyny": {
+    "odczyt_tj": 6,
+    "brak_dowodu": 131,
+    "nowela_w_parze_niezastosowana": 12
+   }
+  },
+  {
+   "akt": "DU/1996/3",
+   "razem": 32,
+   "podprzyczyny": {
+    "odczyt_tj": 4,
+    "nowela_w_parze_niezastosowana": 6,
+    "brak_dowodu": 22
+   }
+  },
+  {
+   "akt": "DU/1996/32",
+   "razem": 131,
+   "podprzyczyny": {
+    "odczyt_tj": 15,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 22,
+    "nowela_w_parze_niezastosowana": 90,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/1996/350",
+   "razem": 108,
+   "podprzyczyny": {
+    "odczyt_tj": 9,
+    "baza_inna_wersja": 2,
+    "nowela_w_parze_niezastosowana": 64,
+    "brak_dowodu": 28,
+    "nowela_spoza_pary": 5
+   }
+  },
+  {
+   "akt": "DU/1996/356",
+   "razem": 3,
+   "podprzyczyny": {
+    "brak_dowodu": 3
+   }
+  },
+  {
+   "akt": "DU/1996/395",
+   "razem": 76,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "id_przesuniete": 12,
+    "brak_dowodu": 30,
+    "nowela_w_parze_niezastosowana": 31,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/1996/475",
+   "razem": 55,
+   "podprzyczyny": {
+    "odczyt_tj": 12,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 31,
+    "nowela_w_parze_niezastosowana": 5,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/1996/491",
+   "razem": 347,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 79,
+    "nowela_w_parze_niezastosowana": 262,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/1996/492",
+   "razem": 203,
+   "podprzyczyny": {
+    "id_przesuniete": 27,
+    "odczyt_tj": 4,
+    "baza_inna_wersja": 3,
+    "nowela_w_parze_niezastosowana": 90,
+    "brak_dowodu": 76,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/1996/55",
+   "razem": 17,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "nowela_w_parze_niezastosowana": 5,
+    "brak_dowodu": 11
+   }
+  },
+  {
+   "akt": "DU/1996/56",
+   "razem": 2,
+   "podprzyczyny": {
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/1996/561",
+   "razem": 896,
+   "podprzyczyny": {
+    "odczyt_tj": 19,
+    "id_przesuniete": 7,
+    "baza_inna_wersja": 5,
+    "nowela_w_parze_niezastosowana": 332,
+    "brak_dowodu": 531,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/1996/622",
+   "razem": 330,
+   "podprzyczyny": {
+    "odczyt_tj": 7,
+    "baza_inna_wersja": 9,
+    "id_przesuniete": 3,
+    "brak_dowodu": 108,
+    "nowela_w_parze_niezastosowana": 193,
+    "nowela_spoza_pary": 10
+   }
+  },
+  {
+   "akt": "DU/1996/703",
+   "razem": 32,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "brak_dowodu": 22,
+    "nowela_w_parze_niezastosowana": 5
+   }
+  },
+  {
+   "akt": "DU/1996/722",
+   "razem": 4,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/1996/777",
+   "razem": 2,
+   "podprzyczyny": {
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/1997/1080",
+   "razem": 6,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 5
+   }
+  },
+  {
+   "akt": "DU/1997/152",
+   "razem": 1112,
+   "podprzyczyny": {
+    "odczyt_tj": 49,
+    "id_przesuniete": 120,
+    "baza_inna_wersja": 26,
+    "brak_dowodu": 487,
+    "nowela_w_parze_niezastosowana": 325,
+    "nowela_spoza_pary": 105
+   }
+  },
+  {
+   "akt": "DU/1997/164",
+   "razem": 4,
+   "podprzyczyny": {
+    "brak_dowodu": 4
+   }
+  },
+  {
+   "akt": "DU/1997/24",
+   "razem": 63,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "brak_dowodu": 20,
+    "nowela_w_parze_niezastosowana": 40
+   }
+  },
+  {
+   "akt": "DU/1997/251",
+   "razem": 14,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "nowela_w_parze_niezastosowana": 1,
+    "brak_dowodu": 8
+   }
+  },
+  {
+   "akt": "DU/1997/252",
+   "razem": 8,
+   "podprzyczyny": {
+    "odczyt_tj": 4,
+    "brak_dowodu": 4
+   }
+  },
+  {
+   "akt": "DU/1997/253",
+   "razem": 13,
+   "podprzyczyny": {
+    "odczyt_tj": 6,
+    "brak_dowodu": 7
+   }
+  },
+  {
+   "akt": "DU/1997/254",
+   "razem": 13,
+   "podprzyczyny": {
+    "odczyt_tj": 4,
+    "brak_dowodu": 9
+   }
+  },
+  {
+   "akt": "DU/1997/348",
+   "razem": 924,
+   "podprzyczyny": {
+    "odczyt_tj": 31,
+    "baza_inna_wersja": 7,
+    "id_przesuniete": 11,
+    "brak_dowodu": 283,
+    "nowela_w_parze_niezastosowana": 561,
+    "nowela_spoza_pary": 31
+   }
+  },
+  {
+   "akt": "DU/1997/43",
+   "razem": 30,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 17,
+    "nowela_w_parze_niezastosowana": 10,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/1997/44",
+   "razem": 19,
+   "podprzyczyny": {
+    "odczyt_tj": 9,
+    "brak_dowodu": 7,
+    "nowela_spoza_pary": 2,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/1997/484",
+   "razem": 167,
+   "podprzyczyny": {
+    "odczyt_tj": 8,
+    "id_przesuniete": 5,
+    "brak_dowodu": 99,
+    "nowela_w_parze_niezastosowana": 53,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/1997/539",
+   "razem": 13,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 9,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/1997/553",
+   "razem": 89,
+   "podprzyczyny": {
+    "odczyt_tj": 20,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 32,
+    "nowela_w_parze_niezastosowana": 32,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/1997/555",
+   "razem": 1294,
+   "podprzyczyny": {
+    "odczyt_tj": 132,
+    "id_przesuniete": 57,
+    "baza_inna_wersja": 26,
+    "brak_dowodu": 357,
+    "nowela_w_parze_niezastosowana": 696,
+    "nowela_spoza_pary": 26
+   }
+  },
+  {
+   "akt": "DU/1997/557",
+   "razem": 396,
+   "podprzyczyny": {
+    "odczyt_tj": 26,
+    "id_przesuniete": 27,
+    "baza_inna_wersja": 5,
+    "brak_dowodu": 122,
+    "nowela_w_parze_niezastosowana": 137,
+    "nowela_spoza_pary": 79
+   }
+  },
+  {
+   "akt": "DU/1997/593",
+   "razem": 29,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "baza_inna_wersja": 1,
+    "nowela_w_parze_niezastosowana": 6,
+    "brak_dowodu": 16,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/1997/602",
+   "razem": 3819,
+   "podprzyczyny": {
+    "odczyt_tj": 267,
+    "id_przesuniete": 297,
+    "baza_inna_wersja": 69,
+    "brak_dowodu": 2100,
+    "nowela_w_parze_niezastosowana": 996,
+    "nowela_spoza_pary": 90
+   }
+  },
+  {
+   "akt": "DU/1997/604",
+   "razem": 41,
+   "podprzyczyny": {
+    "odczyt_tj": 10,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 25,
+    "nowela_w_parze_niezastosowana": 4,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/1997/674",
+   "razem": 4,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/1997/679",
+   "razem": 16,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "nowela_w_parze_niezastosowana": 7,
+    "brak_dowodu": 4,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/1997/681",
+   "razem": 55,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 26,
+    "nowela_w_parze_niezastosowana": 24
+   }
+  },
+  {
+   "akt": "DU/1997/687",
+   "razem": 1,
+   "podprzyczyny": {
+    "odczyt_tj": 1
+   }
+  },
+  {
+   "akt": "DU/1997/724",
+   "razem": 116,
+   "podprzyczyny": {
+    "odczyt_tj": 27,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 72,
+    "nowela_w_parze_niezastosowana": 13,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/1997/738",
+   "razem": 16,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "nowela_w_parze_niezastosowana": 2,
+    "brak_dowodu": 3,
+    "nowela_spoza_pary": 10
+   }
+  },
+  {
+   "akt": "DU/1997/740",
+   "razem": 156,
+   "podprzyczyny": {
+    "odczyt_tj": 6,
+    "id_przesuniete": 9,
+    "nowela_w_parze_niezastosowana": 95,
+    "brak_dowodu": 45,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/1997/741",
+   "razem": 406,
+   "podprzyczyny": {
+    "odczyt_tj": 50,
+    "id_przesuniete": 36,
+    "baza_inna_wersja": 28,
+    "brak_dowodu": 179,
+    "nowela_w_parze_niezastosowana": 90,
+    "nowela_spoza_pary": 23
+   }
+  },
+  {
+   "akt": "DU/1997/753",
+   "razem": 183,
+   "podprzyczyny": {
+    "odczyt_tj": 11,
+    "id_przesuniete": 1,
+    "baza_inna_wersja": 7,
+    "brak_dowodu": 136,
+    "nowela_w_parze_niezastosowana": 21,
+    "nowela_spoza_pary": 7
+   }
+  },
+  {
+   "akt": "DU/1997/769",
+   "razem": 154,
+   "podprzyczyny": {
+    "id_przesuniete": 4,
+    "odczyt_tj": 7,
+    "baza_inna_wersja": 8,
+    "brak_dowodu": 92,
+    "nowela_w_parze_niezastosowana": 23,
+    "nowela_spoza_pary": 20
+   }
+  },
+  {
+   "akt": "DU/1997/776",
+   "razem": 198,
+   "podprzyczyny": {
+    "odczyt_tj": 48,
+    "baza_inna_wersja": 26,
+    "brak_dowodu": 70,
+    "nowela_w_parze_niezastosowana": 31,
+    "nowela_spoza_pary": 23
+   }
+  },
+  {
+   "akt": "DU/1997/777",
+   "razem": 8,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 6,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/1997/779",
+   "razem": 26,
+   "podprzyczyny": {
+    "baza_inna_wersja": 2,
+    "odczyt_tj": 3,
+    "nowela_w_parze_niezastosowana": 10,
+    "brak_dowodu": 10,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/1997/884",
+   "razem": 1215,
+   "podprzyczyny": {
+    "odczyt_tj": 11,
+    "id_przesuniete": 27,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 592,
+    "nowela_w_parze_niezastosowana": 571,
+    "nowela_spoza_pary": 11
+   }
+  },
+  {
+   "akt": "DU/1997/926",
+   "razem": 1545,
+   "podprzyczyny": {
+    "odczyt_tj": 58,
+    "id_przesuniete": 50,
+    "baza_inna_wersja": 17,
+    "brak_dowodu": 701,
+    "nowela_w_parze_niezastosowana": 604,
+    "nowela_spoza_pary": 115
+   }
+  },
+  {
+   "akt": "DU/1997/934",
+   "razem": 311,
+   "podprzyczyny": {
+    "odczyt_tj": 25,
+    "baza_inna_wersja": 20,
+    "brak_dowodu": 163,
+    "nowela_w_parze_niezastosowana": 85,
+    "nowela_spoza_pary": 18
+   }
+  },
+  {
+   "akt": "DU/1997/938",
+   "razem": 85,
+   "podprzyczyny": {
+    "odczyt_tj": 13,
+    "id_przesuniete": 14,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 41,
+    "nowela_w_parze_niezastosowana": 10,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/1997/939",
+   "razem": 1672,
+   "podprzyczyny": {
+    "id_przesuniete": 150,
+    "odczyt_tj": 50,
+    "baza_inna_wersja": 45,
+    "nowela_w_parze_niezastosowana": 665,
+    "brak_dowodu": 654,
+    "nowela_spoza_pary": 108
+   }
+  },
+  {
+   "akt": "DU/1997/940",
+   "razem": 59,
+   "podprzyczyny": {
+    "odczyt_tj": 7,
+    "nowela_w_parze_niezastosowana": 5,
+    "brak_dowodu": 40,
+    "nowela_spoza_pary": 7
+   }
+  },
+  {
+   "akt": "DU/1997/943",
+   "razem": 171,
+   "podprzyczyny": {
+    "odczyt_tj": 25,
+    "id_przesuniete": 1,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 128,
+    "nowela_w_parze_niezastosowana": 13,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/1998/1016",
+   "razem": 285,
+   "podprzyczyny": {
+    "odczyt_tj": 18,
+    "id_przesuniete": 3,
+    "baza_inna_wersja": 10,
+    "nowela_w_parze_niezastosowana": 179,
+    "brak_dowodu": 72,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/1998/1117",
+   "razem": 6,
+   "podprzyczyny": {
+    "odczyt_tj": 4,
+    "brak_dowodu": 1,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/1998/1118",
+   "razem": 383,
+   "podprzyczyny": {
+    "odczyt_tj": 40,
+    "id_przesuniete": 8,
+    "baza_inna_wersja": 26,
+    "brak_dowodu": 264,
+    "nowela_w_parze_niezastosowana": 24,
+    "nowela_spoza_pary": 21
+   }
+  },
+  {
+   "akt": "DU/1998/1125",
+   "razem": 46,
+   "podprzyczyny": {
+    "id_przesuniete": 6,
+    "odczyt_tj": 9,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 17,
+    "nowela_w_parze_niezastosowana": 3,
+    "nowela_spoza_pary": 8
+   }
+  },
+  {
+   "akt": "DU/1998/576",
+   "razem": 44,
+   "podprzyczyny": {
+    "odczyt_tj": 14,
+    "baza_inna_wersja": 2,
+    "nowela_w_parze_niezastosowana": 2,
+    "brak_dowodu": 23,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/1998/578",
+   "razem": 58,
+   "podprzyczyny": {
+    "odczyt_tj": 11,
+    "id_przesuniete": 7,
+    "baza_inna_wersja": 5,
+    "brak_dowodu": 22,
+    "nowela_w_parze_niezastosowana": 7,
+    "nowela_spoza_pary": 6
+   }
+  },
+  {
+   "akt": "DU/1998/887",
+   "razem": 456,
+   "podprzyczyny": {
+    "odczyt_tj": 64,
+    "baza_inna_wersja": 44,
+    "id_przesuniete": 30,
+    "brak_dowodu": 196,
+    "nowela_w_parze_niezastosowana": 63,
+    "nowela_spoza_pary": 59
+   }
+  },
+  {
+   "akt": "DU/1998/930",
+   "razem": 266,
+   "podprzyczyny": {
+    "id_przesuniete": 14,
+    "odczyt_tj": 26,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 184,
+    "nowela_w_parze_niezastosowana": 26,
+    "nowela_spoza_pary": 15
+   }
+  },
+  {
+   "akt": "DU/1999/1063",
+   "razem": 109,
+   "podprzyczyny": {
+    "odczyt_tj": 4,
+    "baza_inna_wersja": 3,
+    "id_przesuniete": 8,
+    "nowela_w_parze_niezastosowana": 83,
+    "brak_dowodu": 11
+   }
+  },
+  {
+   "akt": "DU/1999/1255",
+   "razem": 22,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 17,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/1999/321",
+   "razem": 1,
+   "podprzyczyny": {
+    "odczyt_tj": 1
+   }
+  },
+  {
+   "akt": "DU/1999/412",
+   "razem": 3,
+   "podprzyczyny": {
+    "nowela_w_parze_niezastosowana": 1,
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/1999/548",
+   "razem": 30,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "id_przesuniete": 2,
+    "nowela_w_parze_niezastosowana": 22,
+    "brak_dowodu": 4
+   }
+  },
+  {
+   "akt": "DU/1999/549",
+   "razem": 16,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "nowela_w_parze_niezastosowana": 5,
+    "brak_dowodu": 5,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/1999/636",
+   "razem": 88,
+   "podprzyczyny": {
+    "odczyt_tj": 21,
+    "baza_inna_wersja": 10,
+    "brak_dowodu": 46,
+    "nowela_w_parze_niezastosowana": 4,
+    "nowela_spoza_pary": 7
+   }
+  },
+  {
+   "akt": "DU/1999/688",
+   "razem": 8,
+   "podprzyczyny": {
+    "odczyt_tj": 4,
+    "brak_dowodu": 4
+   }
+  },
+  {
+   "akt": "DU/1999/689",
+   "razem": 4,
+   "podprzyczyny": {
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/1999/762",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/1999/930",
+   "razem": 142,
+   "podprzyczyny": {
+    "id_przesuniete": 2,
+    "odczyt_tj": 18,
+    "baza_inna_wersja": 7,
+    "brak_dowodu": 77,
+    "nowela_w_parze_niezastosowana": 17,
+    "nowela_spoza_pary": 21
+   }
+  },
+  {
+   "akt": "DU/1999/932",
+   "razem": 23,
+   "podprzyczyny": {
+    "odczyt_tj": 6,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 14
+   }
+  },
+  {
+   "akt": "DU/1999/999",
+   "razem": 184,
+   "podprzyczyny": {
+    "nowela_w_parze_niezastosowana": 141,
+    "brak_dowodu": 42,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2000/1037",
+   "razem": 1355,
+   "podprzyczyny": {
+    "odczyt_tj": 50,
+    "baza_inna_wersja": 5,
+    "id_przesuniete": 35,
+    "brak_dowodu": 484,
+    "nowela_w_parze_niezastosowana": 707,
+    "nowela_spoza_pary": 74
+   }
+  },
+  {
+   "akt": "DU/2000/1098",
+   "razem": 8,
+   "podprzyczyny": {
+    "brak_dowodu": 6,
+    "nowela_w_parze_niezastosowana": 2
+   }
+  },
+  {
+   "akt": "DU/2000/1099",
+   "razem": 129,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "baza_inna_wersja": 1,
+    "nowela_w_parze_niezastosowana": 32,
+    "brak_dowodu": 81,
+    "nowela_spoza_pary": 10
+   }
+  },
+  {
+   "akt": "DU/2000/1118",
+   "razem": 254,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "baza_inna_wersja": 1,
+    "nowela_w_parze_niezastosowana": 184,
+    "brak_dowodu": 63,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2000/1158",
+   "razem": 95,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 34,
+    "nowela_w_parze_niezastosowana": 45,
+    "nowela_spoza_pary": 10
+   }
+  },
+  {
+   "akt": "DU/2000/1250",
+   "razem": 57,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "nowela_w_parze_niezastosowana": 29,
+    "brak_dowodu": 25,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2000/1252",
+   "razem": 184,
+   "podprzyczyny": {
+    "odczyt_tj": 10,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 37,
+    "nowela_spoza_pary": 3,
+    "nowela_w_parze_niezastosowana": 131
+   }
+  },
+  {
+   "akt": "DU/2000/1321",
+   "razem": 12,
+   "podprzyczyny": {
+    "brak_dowodu": 9,
+    "nowela_spoza_pary": 2,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2000/306",
+   "razem": 20,
+   "podprzyczyny": {
+    "brak_dowodu": 19,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2000/580",
+   "razem": 68,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 25,
+    "nowela_w_parze_niezastosowana": 36,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2000/69",
+   "razem": 2,
+   "podprzyczyny": {
+    "brak_dowodu": 1,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2000/718",
+   "razem": 53,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "id_przesuniete": 1,
+    "brak_dowodu": 36,
+    "nowela_w_parze_niezastosowana": 1,
+    "nowela_spoza_pary": 12
+   }
+  },
+  {
+   "akt": "DU/2000/856",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2000/948",
+   "razem": 704,
+   "podprzyczyny": {
+    "id_przesuniete": 2,
+    "odczyt_tj": 37,
+    "baza_inna_wersja": 9,
+    "brak_dowodu": 226,
+    "nowela_w_parze_niezastosowana": 419,
+    "nowela_spoza_pary": 11
+   }
+  },
+  {
+   "akt": "DU/2000/959",
+   "razem": 88,
+   "podprzyczyny": {
+    "odczyt_tj": 19,
+    "baza_inna_wersja": 8,
+    "brak_dowodu": 32,
+    "nowela_w_parze_niezastosowana": 28,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2000/983",
+   "razem": 16,
+   "podprzyczyny": {
+    "brak_dowodu": 6,
+    "nowela_w_parze_niezastosowana": 10
+   }
+  },
+  {
+   "akt": "DU/2000/985",
+   "razem": 38,
+   "podprzyczyny": {
+    "odczyt_tj": 6,
+    "nowela_w_parze_niezastosowana": 4,
+    "brak_dowodu": 28
+   }
+  },
+  {
+   "akt": "DU/2001/1070",
+   "razem": 787,
+   "podprzyczyny": {
+    "id_przesuniete": 6,
+    "odczyt_tj": 62,
+    "baza_inna_wersja": 52,
+    "brak_dowodu": 428,
+    "nowela_w_parze_niezastosowana": 226,
+    "nowela_spoza_pary": 13
+   }
+  },
+  {
+   "akt": "DU/2001/1071",
+   "razem": 17,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 7,
+    "nowela_w_parze_niezastosowana": 7
+   }
+  },
+  {
+   "akt": "DU/2001/1148",
+   "razem": 68,
+   "podprzyczyny": {
+    "odczyt_tj": 10,
+    "baza_inna_wersja": 4,
+    "nowela_w_parze_niezastosowana": 31,
+    "brak_dowodu": 20,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2001/1189",
+   "razem": 404,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "id_przesuniete": 45,
+    "baza_inna_wersja": 5,
+    "brak_dowodu": 211,
+    "nowela_w_parze_niezastosowana": 138,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2001/1196",
+   "razem": 14,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 13
+   }
+  },
+  {
+   "akt": "DU/2001/1198",
+   "razem": 240,
+   "podprzyczyny": {
+    "odczyt_tj": 146,
+    "baza_inna_wersja": 2,
+    "nowela_spoza_pary": 1,
+    "brak_dowodu": 88,
+    "nowela_w_parze_niezastosowana": 3
+   }
+  },
+  {
+   "akt": "DU/2001/1351",
+   "razem": 35,
+   "podprzyczyny": {
+    "odczyt_tj": 11,
+    "baza_inna_wersja": 3,
+    "nowela_w_parze_niezastosowana": 6,
+    "brak_dowodu": 13,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2001/1353",
+   "razem": 53,
+   "podprzyczyny": {
+    "odczyt_tj": 27,
+    "baza_inna_wersja": 4,
+    "brak_dowodu": 11,
+    "nowela_w_parze_niezastosowana": 11
+   }
+  },
+  {
+   "akt": "DU/2001/1371",
+   "razem": 809,
+   "podprzyczyny": {
+    "odczyt_tj": 104,
+    "id_przesuniete": 45,
+    "baza_inna_wersja": 38,
+    "brak_dowodu": 353,
+    "nowela_w_parze_niezastosowana": 253,
+    "nowela_spoza_pary": 16
+   }
+  },
+  {
+   "akt": "DU/2001/1381",
+   "razem": 1727,
+   "podprzyczyny": {
+    "odczyt_tj": 48,
+    "baza_inna_wersja": 45,
+    "id_przesuniete": 52,
+    "brak_dowodu": 1240,
+    "nowela_w_parze_niezastosowana": 320,
+    "nowela_spoza_pary": 22
+   }
+  },
+  {
+   "akt": "DU/2001/1402",
+   "razem": 3,
+   "podprzyczyny": {
+    "brak_dowodu": 3
+   }
+  },
+  {
+   "akt": "DU/2001/1545",
+   "razem": 73,
+   "podprzyczyny": {
+    "odczyt_tj": 11,
+    "baza_inna_wersja": 5,
+    "brak_dowodu": 31,
+    "nowela_w_parze_niezastosowana": 26
+   }
+  },
+  {
+   "akt": "DU/2001/18",
+   "razem": 1948,
+   "podprzyczyny": {
+    "odczyt_tj": 31,
+    "baza_inna_wersja": 37,
+    "id_przesuniete": 160,
+    "nowela_w_parze_niezastosowana": 936,
+    "brak_dowodu": 697,
+    "nowela_spoza_pary": 87
+   }
+  },
+  {
+   "akt": "DU/2001/24",
+   "razem": 2,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2001/25",
+   "razem": 68,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 17,
+    "nowela_spoza_pary": 1,
+    "nowela_w_parze_niezastosowana": 48
+   }
+  },
+  {
+   "akt": "DU/2001/27",
+   "razem": 58,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 5,
+    "nowela_w_parze_niezastosowana": 17,
+    "brak_dowodu": 32,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2001/353",
+   "razem": 58,
+   "podprzyczyny": {
+    "id_przesuniete": 6,
+    "nowela_w_parze_niezastosowana": 20,
+    "brak_dowodu": 31,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2001/42",
+   "razem": 235,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "baza_inna_wersja": 2,
+    "nowela_w_parze_niezastosowana": 154,
+    "brak_dowodu": 74,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2001/43",
+   "razem": 147,
+   "podprzyczyny": {
+    "odczyt_tj": 8,
+    "id_przesuniete": 4,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 55,
+    "nowela_w_parze_niezastosowana": 74,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2001/44",
+   "razem": 107,
+   "podprzyczyny": {
+    "odczyt_tj": 12,
+    "baza_inna_wersja": 3,
+    "nowela_w_parze_niezastosowana": 64,
+    "brak_dowodu": 28
+   }
+  },
+  {
+   "akt": "DU/2001/471",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2001/508",
+   "razem": 290,
+   "podprzyczyny": {
+    "odczyt_tj": 18,
+    "id_przesuniete": 8,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 94,
+    "nowela_w_parze_niezastosowana": 128,
+    "nowela_spoza_pary": 39
+   }
+  },
+  {
+   "akt": "DU/2001/509",
+   "razem": 18,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 3,
+    "nowela_w_parze_niezastosowana": 2,
+    "brak_dowodu": 9,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2001/539",
+   "razem": 2,
+   "podprzyczyny": {
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2001/627",
+   "razem": 2332,
+   "podprzyczyny": {
+    "odczyt_tj": 129,
+    "id_przesuniete": 246,
+    "baza_inna_wersja": 141,
+    "brak_dowodu": 1409,
+    "nowela_w_parze_niezastosowana": 358,
+    "nowela_spoza_pary": 49
+   }
+  },
+  {
+   "akt": "DU/2001/636",
+   "razem": 93,
+   "podprzyczyny": {
+    "odczyt_tj": 56,
+    "id_przesuniete": 1,
+    "baza_inna_wersja": 7,
+    "nowela_w_parze_niezastosowana": 13,
+    "brak_dowodu": 15,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2001/639",
+   "razem": 88,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 2,
+    "nowela_w_parze_niezastosowana": 21,
+    "brak_dowodu": 54,
+    "nowela_spoza_pary": 8
+   }
+  },
+  {
+   "akt": "DU/2001/677",
+   "razem": 3,
+   "podprzyczyny": {
+    "brak_dowodu": 1,
+    "nowela_w_parze_niezastosowana": 2
+   }
+  },
+  {
+   "akt": "DU/2001/726",
+   "razem": 3,
+   "podprzyczyny": {
+    "brak_dowodu": 3
+   }
+  },
+  {
+   "akt": "DU/2001/733",
+   "razem": 108,
+   "podprzyczyny": {
+    "odczyt_tj": 19,
+    "baza_inna_wersja": 3,
+    "id_przesuniete": 2,
+    "brak_dowodu": 46,
+    "nowela_w_parze_niezastosowana": 7,
+    "nowela_spoza_pary": 31
+   }
+  },
+  {
+   "akt": "DU/2001/734",
+   "razem": 63,
+   "podprzyczyny": {
+    "odczyt_tj": 20,
+    "brak_dowodu": 41,
+    "nowela_w_parze_niezastosowana": 2
+   }
+  },
+  {
+   "akt": "DU/2001/747",
+   "razem": 81,
+   "podprzyczyny": {
+    "odczyt_tj": 13,
+    "id_przesuniete": 1,
+    "baza_inna_wersja": 4,
+    "brak_dowodu": 26,
+    "nowela_w_parze_niezastosowana": 34,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2001/760",
+   "razem": 2,
+   "podprzyczyny": {
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2001/761",
+   "razem": 7,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "brak_dowodu": 4
+   }
+  },
+  {
+   "akt": "DU/2001/811",
+   "razem": 929,
+   "podprzyczyny": {
+    "odczyt_tj": 7,
+    "id_przesuniete": 5,
+    "brak_dowodu": 355,
+    "nowela_w_parze_niezastosowana": 559,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2001/86",
+   "razem": 1,
+   "podprzyczyny": {
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2001/906",
+   "razem": 141,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 27,
+    "nowela_w_parze_niezastosowana": 107,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2002/1007",
+   "razem": 432,
+   "podprzyczyny": {
+    "odczyt_tj": 14,
+    "baza_inna_wersja": 1,
+    "id_przesuniete": 4,
+    "brak_dowodu": 228,
+    "nowela_w_parze_niezastosowana": 183,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2002/1069",
+   "razem": 12,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 9,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2002/110",
+   "razem": 4,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "nowela_spoza_pary": 1,
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2002/1112",
+   "razem": 759,
+   "podprzyczyny": {
+    "id_przesuniete": 28,
+    "odczyt_tj": 27,
+    "baza_inna_wersja": 24,
+    "brak_dowodu": 231,
+    "nowela_w_parze_niezastosowana": 430,
+    "nowela_spoza_pary": 19
+   }
+  },
+  {
+   "akt": "DU/2002/1178",
+   "razem": 75,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "nowela_w_parze_niezastosowana": 37,
+    "brak_dowodu": 35
+   }
+  },
+  {
+   "akt": "DU/2002/1204",
+   "razem": 18,
+   "podprzyczyny": {
+    "baza_inna_wersja": 4,
+    "odczyt_tj": 1,
+    "brak_dowodu": 10,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2002/1269",
+   "razem": 6,
+   "podprzyczyny": {
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 3,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2002/1270",
+   "razem": 50,
+   "podprzyczyny": {
+    "baza_inna_wersja": 7,
+    "id_przesuniete": 2,
+    "odczyt_tj": 4,
+    "brak_dowodu": 15,
+    "nowela_w_parze_niezastosowana": 19,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2002/1287",
+   "razem": 6,
+   "podprzyczyny": {
+    "brak_dowodu": 5,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2002/1301",
+   "razem": 9,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 6,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2002/1360",
+   "razem": 155,
+   "podprzyczyny": {
+    "odczyt_tj": 6,
+    "brak_dowodu": 129,
+    "nowela_w_parze_niezastosowana": 18,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2002/1386",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2002/1661",
+   "razem": 17,
+   "podprzyczyny": {
+    "baza_inna_wersja": 4,
+    "odczyt_tj": 1,
+    "brak_dowodu": 7,
+    "nowela_w_parze_niezastosowana": 1,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/2002/1673",
+   "razem": 54,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "baza_inna_wersja": 10,
+    "brak_dowodu": 37,
+    "nowela_w_parze_niezastosowana": 1,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2002/1674",
+   "razem": 5,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "nowela_w_parze_niezastosowana": 1,
+    "brak_dowodu": 3
+   }
+  },
+  {
+   "akt": "DU/2002/1679",
+   "razem": 17,
+   "podprzyczyny": {
+    "brak_dowodu": 16,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2002/1682",
+   "razem": 6,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2002/1800",
+   "razem": 20,
+   "podprzyczyny": {
+    "odczyt_tj": 4,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 13,
+    "nowela_w_parze_niezastosowana": 1,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2002/1922",
+   "razem": 10,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 3,
+    "nowela_spoza_pary": 1,
+    "nowela_w_parze_niezastosowana": 5
+   }
+  },
+  {
+   "akt": "DU/2002/1956",
+   "razem": 13,
+   "podprzyczyny": {
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 9,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2002/361",
+   "razem": 5,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 2,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2002/556",
+   "razem": 9,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "nowela_w_parze_niezastosowana": 3,
+    "brak_dowodu": 2,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2002/558",
+   "razem": 2,
+   "podprzyczyny": {
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2002/676",
+   "razem": 100,
+   "podprzyczyny": {
+    "odczyt_tj": 12,
+    "baza_inna_wersja": 8,
+    "nowela_w_parze_niezastosowana": 18,
+    "brak_dowodu": 57,
+    "nowela_spoza_pary": 5
+   }
+  },
+  {
+   "akt": "DU/2002/985",
+   "razem": 9,
+   "podprzyczyny": {
+    "odczyt_tj": 4,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 4
+   }
+  },
+  {
+   "akt": "DU/2003/1143",
+   "razem": 21,
+   "podprzyczyny": {
+    "brak_dowodu": 14,
+    "nowela_w_parze_niezastosowana": 7
+   }
+  },
+  {
+   "akt": "DU/2003/1152",
+   "razem": 145,
+   "podprzyczyny": {
+    "odczyt_tj": 9,
+    "id_przesuniete": 1,
+    "baza_inna_wersja": 16,
+    "nowela_w_parze_niezastosowana": 43,
+    "brak_dowodu": 63,
+    "nowela_spoza_pary": 13
+   }
+  },
+  {
+   "akt": "DU/2003/1153",
+   "razem": 115,
+   "podprzyczyny": {
+    "brak_dowodu": 113,
+    "nowela_w_parze_niezastosowana": 2
+   }
+  },
+  {
+   "akt": "DU/2003/1176",
+   "razem": 1357,
+   "podprzyczyny": {
+    "odczyt_tj": 20,
+    "id_przesuniete": 116,
+    "baza_inna_wersja": 11,
+    "brak_dowodu": 488,
+    "nowela_w_parze_niezastosowana": 711,
+    "nowela_spoza_pary": 11
+   }
+  },
+  {
+   "akt": "DU/2003/1268",
+   "razem": 16,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 11,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2003/1300",
+   "razem": 18,
+   "podprzyczyny": {
+    "brak_dowodu": 8,
+    "nowela_w_parze_niezastosowana": 10
+   }
+  },
+  {
+   "akt": "DU/2003/1568",
+   "razem": 154,
+   "podprzyczyny": {
+    "id_przesuniete": 8,
+    "baza_inna_wersja": 9,
+    "brak_dowodu": 120,
+    "nowela_w_parze_niezastosowana": 16,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2003/1608",
+   "razem": 6,
+   "podprzyczyny": {
+    "brak_dowodu": 5,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2003/1612",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2003/1936",
+   "razem": 13,
+   "podprzyczyny": {
+    "odczyt_tj": 4,
+    "brak_dowodu": 8,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2003/2221",
+   "razem": 1951,
+   "podprzyczyny": {
+    "id_przesuniete": 98,
+    "odczyt_tj": 7,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 1123,
+    "nowela_w_parze_niezastosowana": 720,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2003/2255",
+   "razem": 257,
+   "podprzyczyny": {
+    "odczyt_tj": 98,
+    "baza_inna_wersja": 12,
+    "brak_dowodu": 93,
+    "nowela_w_parze_niezastosowana": 24,
+    "nowela_spoza_pary": 30
+   }
+  },
+  {
+   "akt": "DU/2003/2273",
+   "razem": 3,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2003/449",
+   "razem": 8,
+   "podprzyczyny": {
+    "brak_dowodu": 6,
+    "nowela_w_parze_niezastosowana": 2
+   }
+  },
+  {
+   "akt": "DU/2003/507",
+   "razem": 40,
+   "podprzyczyny": {
+    "id_przesuniete": 10,
+    "odczyt_tj": 12,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 15
+   }
+  },
+  {
+   "akt": "DU/2003/533",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2003/534",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2003/535",
+   "razem": 970,
+   "podprzyczyny": {
+    "odczyt_tj": 20,
+    "baza_inna_wersja": 14,
+    "id_przesuniete": 3,
+    "brak_dowodu": 533,
+    "nowela_w_parze_niezastosowana": 355,
+    "nowela_spoza_pary": 45
+   }
+  },
+  {
+   "akt": "DU/2003/592",
+   "razem": 127,
+   "podprzyczyny": {
+    "odczyt_tj": 8,
+    "baza_inna_wersja": 6,
+    "brak_dowodu": 37,
+    "nowela_w_parze_niezastosowana": 74,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2003/594",
+   "razem": 25,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 15,
+    "nowela_w_parze_niezastosowana": 5
+   }
+  },
+  {
+   "akt": "DU/2003/598",
+   "razem": 2,
+   "podprzyczyny": {
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2003/621",
+   "razem": 10,
+   "podprzyczyny": {
+    "brak_dowodu": 2,
+    "nowela_w_parze_niezastosowana": 8
+   }
+  },
+  {
+   "akt": "DU/2003/717",
+   "razem": 330,
+   "podprzyczyny": {
+    "odczyt_tj": 8,
+    "baza_inna_wersja": 11,
+    "nowela_w_parze_niezastosowana": 79,
+    "brak_dowodu": 222,
+    "nowela_spoza_pary": 10
+   }
+  },
+  {
+   "akt": "DU/2003/721",
+   "razem": 80,
+   "podprzyczyny": {
+    "odczyt_tj": 23,
+    "baza_inna_wersja": 5,
+    "brak_dowodu": 43,
+    "nowela_w_parze_niezastosowana": 4,
+    "nowela_spoza_pary": 5
+   }
+  },
+  {
+   "akt": "DU/2003/789",
+   "razem": 969,
+   "podprzyczyny": {
+    "id_przesuniete": 73,
+    "odczyt_tj": 64,
+    "baza_inna_wersja": 18,
+    "nowela_w_parze_niezastosowana": 331,
+    "brak_dowodu": 415,
+    "nowela_spoza_pary": 68
+   }
+  },
+  {
+   "akt": "DU/2003/844",
+   "razem": 1,
+   "podprzyczyny": {
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2003/873",
+   "razem": 213,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "baza_inna_wersja": 6,
+    "id_przesuniete": 4,
+    "brak_dowodu": 93,
+    "nowela_w_parze_niezastosowana": 99,
+    "nowela_spoza_pary": 6
+   }
+  },
+  {
+   "akt": "DU/2004/1205",
+   "razem": 79,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 6,
+    "brak_dowodu": 48,
+    "nowela_w_parze_niezastosowana": 19,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2004/1206",
+   "razem": 96,
+   "podprzyczyny": {
+    "odczyt_tj": 7,
+    "brak_dowodu": 51,
+    "nowela_w_parze_niezastosowana": 37,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2004/1207",
+   "razem": 34,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 21,
+    "nowela_w_parze_niezastosowana": 8,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2004/1252",
+   "razem": 35,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "baza_inna_wersja": 12,
+    "brak_dowodu": 20,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2004/1291",
+   "razem": 76,
+   "podprzyczyny": {
+    "baza_inna_wersja": 5,
+    "odczyt_tj": 4,
+    "brak_dowodu": 61,
+    "nowela_w_parze_niezastosowana": 3,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2004/1546",
+   "razem": 1601,
+   "podprzyczyny": {
+    "odczyt_tj": 42,
+    "id_przesuniete": 11,
+    "baza_inna_wersja": 34,
+    "brak_dowodu": 411,
+    "nowela_w_parze_niezastosowana": 1089,
+    "nowela_spoza_pary": 14
+   }
+  },
+  {
+   "akt": "DU/2004/1843",
+   "razem": 8,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "brak_dowodu": 4,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2004/1962",
+   "razem": 4,
+   "podprzyczyny": {
+    "brak_dowodu": 2,
+    "nowela_w_parze_niezastosowana": 2
+   }
+  },
+  {
+   "akt": "DU/2004/2135",
+   "razem": 1367,
+   "podprzyczyny": {
+    "odczyt_tj": 55,
+    "id_przesuniete": 55,
+    "baza_inna_wersja": 50,
+    "nowela_w_parze_niezastosowana": 636,
+    "brak_dowodu": 533,
+    "nowela_spoza_pary": 38
+   }
+  },
+  {
+   "akt": "DU/2004/2507",
+   "razem": 21,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 14,
+    "nowela_w_parze_niezastosowana": 3,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2004/2702",
+   "razem": 4,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "nowela_spoza_pary": 2,
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2004/287",
+   "razem": 170,
+   "podprzyczyny": {
+    "baza_inna_wersja": 6,
+    "id_przesuniete": 1,
+    "odczyt_tj": 17,
+    "brak_dowodu": 76,
+    "nowela_w_parze_niezastosowana": 66,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/2004/386",
+   "razem": 1405,
+   "podprzyczyny": {
+    "odczyt_tj": 39,
+    "id_przesuniete": 26,
+    "baza_inna_wersja": 8,
+    "nowela_w_parze_niezastosowana": 571,
+    "brak_dowodu": 752,
+    "nowela_spoza_pary": 9
+   }
+  },
+  {
+   "akt": "DU/2004/535",
+   "razem": 1437,
+   "podprzyczyny": {
+    "odczyt_tj": 39,
+    "baza_inna_wersja": 22,
+    "id_przesuniete": 17,
+    "brak_dowodu": 553,
+    "nowela_w_parze_niezastosowana": 746,
+    "nowela_spoza_pary": 60
+   }
+  },
+  {
+   "akt": "DU/2004/593",
+   "razem": 518,
+   "podprzyczyny": {
+    "odczyt_tj": 46,
+    "baza_inna_wersja": 14,
+    "id_przesuniete": 3,
+    "nowela_w_parze_niezastosowana": 94,
+    "brak_dowodu": 342,
+    "nowela_spoza_pary": 19
+   }
+  },
+  {
+   "akt": "DU/2004/622",
+   "razem": 64,
+   "podprzyczyny": {
+    "odczyt_tj": 17,
+    "id_przesuniete": 3,
+    "baza_inna_wersja": 14,
+    "brak_dowodu": 20,
+    "nowela_w_parze_niezastosowana": 6,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/2004/625",
+   "razem": 1321,
+   "podprzyczyny": {
+    "odczyt_tj": 27,
+    "id_przesuniete": 34,
+    "baza_inna_wersja": 7,
+    "brak_dowodu": 331,
+    "nowela_w_parze_niezastosowana": 914,
+    "nowela_spoza_pary": 8
+   }
+  },
+  {
+   "akt": "DU/2004/76",
+   "razem": 3,
+   "podprzyczyny": {
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2004/871",
+   "razem": 11,
+   "podprzyczyny": {
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 6,
+    "nowela_w_parze_niezastosowana": 2,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2004/879",
+   "razem": 10,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "brak_dowodu": 5,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2004/880",
+   "razem": 262,
+   "podprzyczyny": {
+    "id_przesuniete": 28,
+    "odczyt_tj": 29,
+    "baza_inna_wersja": 19,
+    "brak_dowodu": 114,
+    "nowela_w_parze_niezastosowana": 55,
+    "nowela_spoza_pary": 17
+   }
+  },
+  {
+   "akt": "DU/2004/881",
+   "razem": 69,
+   "podprzyczyny": {
+    "baza_inna_wersja": 1,
+    "nowela_w_parze_niezastosowana": 12,
+    "brak_dowodu": 46,
+    "nowela_spoza_pary": 10
+   }
+  },
+  {
+   "akt": "DU/2004/897",
+   "razem": 658,
+   "podprzyczyny": {
+    "odczyt_tj": 20,
+    "id_przesuniete": 6,
+    "baza_inna_wersja": 3,
+    "nowela_w_parze_niezastosowana": 97,
+    "brak_dowodu": 532
+   }
+  },
+  {
+   "akt": "DU/2004/95",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2004/963",
+   "razem": 15,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 14
+   }
+  },
+  {
+   "akt": "DU/2005/1111",
+   "razem": 10,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 7,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2005/114",
+   "razem": 40,
+   "podprzyczyny": {
+    "id_przesuniete": 3,
+    "odczyt_tj": 2,
+    "brak_dowodu": 16,
+    "nowela_w_parze_niezastosowana": 14,
+    "nowela_spoza_pary": 5
+   }
+  },
+  {
+   "akt": "DU/2005/1249",
+   "razem": 58,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 15,
+    "nowela_w_parze_niezastosowana": 42
+   }
+  },
+  {
+   "akt": "DU/2005/1398",
+   "razem": 74,
+   "podprzyczyny": {
+    "odczyt_tj": 22,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 24,
+    "nowela_w_parze_niezastosowana": 15,
+    "nowela_spoza_pary": 11
+   }
+  },
+  {
+   "akt": "DU/2005/1399",
+   "razem": 15,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 8,
+    "nowela_w_parze_niezastosowana": 3,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2005/141",
+   "razem": 3,
+   "podprzyczyny": {
+    "nowela_w_parze_niezastosowana": 1,
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2005/1411",
+   "razem": 21,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 5,
+    "nowela_w_parze_niezastosowana": 10,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2005/1414",
+   "razem": 6,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 5
+   }
+  },
+  {
+   "akt": "DU/2005/1415",
+   "razem": 54,
+   "podprzyczyny": {
+    "nowela_w_parze_niezastosowana": 44,
+    "brak_dowodu": 10
+   }
+  },
+  {
+   "akt": "DU/2005/1418",
+   "razem": 29,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 9,
+    "brak_dowodu": 19
+   }
+  },
+  {
+   "akt": "DU/2005/1459",
+   "razem": 16,
+   "podprzyczyny": {
+    "id_przesuniete": 2,
+    "nowela_w_parze_niezastosowana": 12,
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2005/1485",
+   "razem": 43,
+   "podprzyczyny": {
+    "odczyt_tj": 8,
+    "brak_dowodu": 17,
+    "nowela_w_parze_niezastosowana": 12,
+    "nowela_spoza_pary": 6
+   }
+  },
+  {
+   "akt": "DU/2005/1493",
+   "razem": 558,
+   "podprzyczyny": {
+    "id_przesuniete": 12,
+    "odczyt_tj": 2,
+    "brak_dowodu": 124,
+    "nowela_w_parze_niezastosowana": 417,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2005/1537",
+   "razem": 62,
+   "podprzyczyny": {
+    "odczyt_tj": 11,
+    "baza_inna_wersja": 8,
+    "nowela_w_parze_niezastosowana": 22,
+    "brak_dowodu": 17,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/2005/1538",
+   "razem": 1907,
+   "podprzyczyny": {
+    "odczyt_tj": 141,
+    "id_przesuniete": 50,
+    "baza_inna_wersja": 26,
+    "nowela_w_parze_niezastosowana": 957,
+    "brak_dowodu": 699,
+    "nowela_spoza_pary": 34
+   }
+  },
+  {
+   "akt": "DU/2005/1539",
+   "razem": 483,
+   "podprzyczyny": {
+    "odczyt_tj": 50,
+    "baza_inna_wersja": 10,
+    "brak_dowodu": 180,
+    "nowela_w_parze_niezastosowana": 221,
+    "nowela_spoza_pary": 22
+   }
+  },
+  {
+   "akt": "DU/2005/202",
+   "razem": 24,
+   "podprzyczyny": {
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 13,
+    "nowela_w_parze_niezastosowana": 7,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2005/2251",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2005/551",
+   "razem": 9,
+   "podprzyczyny": {
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 5,
+    "nowela_w_parze_niezastosowana": 1,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2005/565",
+   "razem": 58,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 35,
+    "nowela_w_parze_niezastosowana": 11,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/2005/719",
+   "razem": 171,
+   "podprzyczyny": {
+    "id_przesuniete": 1,
+    "odczyt_tj": 7,
+    "baza_inna_wersja": 3,
+    "nowela_w_parze_niezastosowana": 80,
+    "brak_dowodu": 78,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2005/728",
+   "razem": 10,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 6,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2005/759",
+   "razem": 2,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2006/1043",
+   "razem": 56,
+   "podprzyczyny": {
+    "baza_inna_wersja": 2,
+    "odczyt_tj": 1,
+    "brak_dowodu": 32,
+    "nowela_w_parze_niezastosowana": 21
+   }
+  },
+  {
+   "akt": "DU/2006/1045",
+   "razem": 36,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "brak_dowodu": 24,
+    "nowela_w_parze_niezastosowana": 7,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2006/1077",
+   "razem": 8,
+   "podprzyczyny": {
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 6,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2006/1119",
+   "razem": 145,
+   "podprzyczyny": {
+    "odczyt_tj": 12,
+    "baza_inna_wersja": 11,
+    "brak_dowodu": 80,
+    "nowela_w_parze_niezastosowana": 38,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/2006/1121",
+   "razem": 66,
+   "podprzyczyny": {
+    "odczyt_tj": 13,
+    "id_przesuniete": 3,
+    "brak_dowodu": 21,
+    "nowela_w_parze_niezastosowana": 24,
+    "nowela_spoza_pary": 5
+   }
+  },
+  {
+   "akt": "DU/2006/1199",
+   "razem": 610,
+   "podprzyczyny": {
+    "odczyt_tj": 15,
+    "baza_inna_wersja": 6,
+    "id_przesuniete": 27,
+    "brak_dowodu": 322,
+    "nowela_w_parze_niezastosowana": 230,
+    "nowela_spoza_pary": 10
+   }
+  },
+  {
+   "akt": "DU/2006/1200",
+   "razem": 132,
+   "podprzyczyny": {
+    "odczyt_tj": 7,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 54,
+    "nowela_w_parze_niezastosowana": 52,
+    "nowela_spoza_pary": 18
+   }
+  },
+  {
+   "akt": "DU/2006/1225",
+   "razem": 179,
+   "podprzyczyny": {
+    "odczyt_tj": 38,
+    "baza_inna_wersja": 15,
+    "brak_dowodu": 92,
+    "nowela_w_parze_niezastosowana": 29,
+    "nowela_spoza_pary": 5
+   }
+  },
+  {
+   "akt": "DU/2006/127",
+   "razem": 62,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 1,
+    "nowela_w_parze_niezastosowana": 35,
+    "brak_dowodu": 24,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2006/1353",
+   "razem": 4,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "nowela_spoza_pary": 1,
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2006/1354",
+   "razem": 73,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "id_przesuniete": 3,
+    "baza_inna_wersja": 6,
+    "brak_dowodu": 17,
+    "nowela_w_parze_niezastosowana": 42,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/2006/1381",
+   "razem": 4,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2006/1410",
+   "razem": 424,
+   "podprzyczyny": {
+    "baza_inna_wersja": 18,
+    "odczyt_tj": 3,
+    "id_przesuniete": 6,
+    "nowela_w_parze_niezastosowana": 46,
+    "brak_dowodu": 336,
+    "nowela_spoza_pary": 15
+   }
+  },
+  {
+   "akt": "DU/2006/1411",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2006/1539",
+   "razem": 120,
+   "podprzyczyny": {
+    "nowela_w_parze_niezastosowana": 10,
+    "brak_dowodu": 107,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2006/1592",
+   "razem": 279,
+   "podprzyczyny": {
+    "id_przesuniete": 35,
+    "odczyt_tj": 37,
+    "baza_inna_wersja": 5,
+    "nowela_w_parze_niezastosowana": 102,
+    "brak_dowodu": 98,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2006/1635",
+   "razem": 11,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 6,
+    "nowela_w_parze_niezastosowana": 2,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2006/1658",
+   "razem": 677,
+   "podprzyczyny": {
+    "odczyt_tj": 14,
+    "baza_inna_wersja": 5,
+    "id_przesuniete": 4,
+    "nowela_w_parze_niezastosowana": 507,
+    "brak_dowodu": 143,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/2006/1700",
+   "razem": 5,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 3,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2006/1824",
+   "razem": 53,
+   "podprzyczyny": {
+    "id_przesuniete": 1,
+    "nowela_w_parze_niezastosowana": 42,
+    "brak_dowodu": 10
+   }
+  },
+  {
+   "akt": "DU/2006/1829",
+   "razem": 5,
+   "podprzyczyny": {
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 3
+   }
+  },
+  {
+   "akt": "DU/2006/1844",
+   "razem": 650,
+   "podprzyczyny": {
+    "odczyt_tj": 7,
+    "id_przesuniete": 20,
+    "baza_inna_wersja": 9,
+    "brak_dowodu": 203,
+    "nowela_w_parze_niezastosowana": 411
+   }
+  },
+  {
+   "akt": "DU/2006/546",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2006/61",
+   "razem": 8,
+   "podprzyczyny": {
+    "brak_dowodu": 2,
+    "nowela_w_parze_niezastosowana": 5,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2006/648",
+   "razem": 1,
+   "podprzyczyny": {
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2006/650",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2006/651",
+   "razem": 5,
+   "podprzyczyny": {
+    "nowela_w_parze_niezastosowana": 5
+   }
+  },
+  {
+   "akt": "DU/2006/708",
+   "razem": 58,
+   "podprzyczyny": {
+    "baza_inna_wersja": 4,
+    "odczyt_tj": 3,
+    "brak_dowodu": 38,
+    "nowela_w_parze_niezastosowana": 7,
+    "nowela_spoza_pary": 6
+   }
+  },
+  {
+   "akt": "DU/2006/709",
+   "razem": 35,
+   "podprzyczyny": {
+    "baza_inna_wersja": 4,
+    "odczyt_tj": 4,
+    "brak_dowodu": 25,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2006/710",
+   "razem": 27,
+   "podprzyczyny": {
+    "odczyt_tj": 8,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 7,
+    "nowela_w_parze_niezastosowana": 5,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/2007/1031",
+   "razem": 3,
+   "podprzyczyny": {
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2007/1033",
+   "razem": 139,
+   "podprzyczyny": {
+    "odczyt_tj": 6,
+    "baza_inna_wersja": 28,
+    "nowela_w_parze_niezastosowana": 24,
+    "brak_dowodu": 81
+   }
+  },
+  {
+   "akt": "DU/2007/1170",
+   "razem": 214,
+   "podprzyczyny": {
+    "baza_inna_wersja": 5,
+    "odczyt_tj": 4,
+    "nowela_w_parze_niezastosowana": 68,
+    "brak_dowodu": 136,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2007/1206",
+   "razem": 7,
+   "podprzyczyny": {
+    "nowela_w_parze_niezastosowana": 4,
+    "brak_dowodu": 3
+   }
+  },
+  {
+   "akt": "DU/2007/1219",
+   "razem": 32,
+   "podprzyczyny": {
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 28,
+    "nowela_w_parze_niezastosowana": 1,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2007/1280",
+   "razem": 13,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 7,
+    "nowela_w_parze_niezastosowana": 3,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2007/136",
+   "razem": 5,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 4
+   }
+  },
+  {
+   "akt": "DU/2007/1365",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2007/1378",
+   "razem": 82,
+   "podprzyczyny": {
+    "odczyt_tj": 6,
+    "baza_inna_wersja": 8,
+    "brak_dowodu": 38,
+    "nowela_w_parze_niezastosowana": 27,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2007/1379",
+   "razem": 136,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 4,
+    "brak_dowodu": 91,
+    "nowela_w_parze_niezastosowana": 36,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/2007/331",
+   "razem": 351,
+   "podprzyczyny": {
+    "odczyt_tj": 4,
+    "baza_inna_wersja": 5,
+    "id_przesuniete": 5,
+    "brak_dowodu": 96,
+    "nowela_w_parze_niezastosowana": 234,
+    "nowela_spoza_pary": 7
+   }
+  },
+  {
+   "akt": "DU/2007/343",
+   "razem": 396,
+   "podprzyczyny": {
+    "odczyt_tj": 18,
+    "baza_inna_wersja": 19,
+    "id_przesuniete": 8,
+    "nowela_w_parze_niezastosowana": 98,
+    "brak_dowodu": 240,
+    "nowela_spoza_pary": 13
+   }
+  },
+  {
+   "akt": "DU/2007/427",
+   "razem": 9,
+   "podprzyczyny": {
+    "odczyt_tj": 6,
+    "brak_dowodu": 3
+   }
+  },
+  {
+   "akt": "DU/2007/493",
+   "razem": 18,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 13,
+    "nowela_w_parze_niezastosowana": 2
+   }
+  },
+  {
+   "akt": "DU/2007/556",
+   "razem": 18,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "baza_inna_wersja": 4,
+    "nowela_w_parze_niezastosowana": 4,
+    "brak_dowodu": 8
+   }
+  },
+  {
+   "akt": "DU/2007/589",
+   "razem": 39,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 7,
+    "brak_dowodu": 22,
+    "nowela_w_parze_niezastosowana": 5,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2007/590",
+   "razem": 80,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "baza_inna_wersja": 1,
+    "nowela_w_parze_niezastosowana": 51,
+    "brak_dowodu": 26
+   }
+  },
+  {
+   "akt": "DU/2007/850",
+   "razem": 136,
+   "podprzyczyny": {
+    "id_przesuniete": 2,
+    "nowela_w_parze_niezastosowana": 72,
+    "brak_dowodu": 58,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/2007/859",
+   "razem": 14,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 6,
+    "nowela_w_parze_niezastosowana": 4,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2007/905",
+   "razem": 83,
+   "podprzyczyny": {
+    "odczyt_tj": 29,
+    "baza_inna_wersja": 6,
+    "brak_dowodu": 38,
+    "nowela_spoza_pary": 2,
+    "nowela_w_parze_niezastosowana": 8
+   }
+  },
+  {
+   "akt": "DU/2008/1055",
+   "razem": 16,
+   "podprzyczyny": {
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 10,
+    "nowela_w_parze_niezastosowana": 4,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2008/1109",
+   "razem": 29,
+   "podprzyczyny": {
+    "id_przesuniete": 3,
+    "odczyt_tj": 2,
+    "baza_inna_wersja": 4,
+    "nowela_w_parze_niezastosowana": 13,
+    "brak_dowodu": 7
+   }
+  },
+  {
+   "akt": "DU/2008/1227",
+   "razem": 358,
+   "podprzyczyny": {
+    "odczyt_tj": 33,
+    "baza_inna_wersja": 50,
+    "id_przesuniete": 1,
+    "brak_dowodu": 151,
+    "nowela_w_parze_niezastosowana": 120,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2008/1414",
+   "razem": 2,
+   "podprzyczyny": {
+    "odczyt_tj": 2
+   }
+  },
+  {
+   "akt": "DU/2008/1458",
+   "razem": 3,
+   "podprzyczyny": {
+    "brak_dowodu": 3
+   }
+  },
+  {
+   "akt": "DU/2008/1459",
+   "razem": 353,
+   "podprzyczyny": {
+    "odczyt_tj": 19,
+    "baza_inna_wersja": 3,
+    "id_przesuniete": 13,
+    "brak_dowodu": 78,
+    "nowela_w_parze_niezastosowana": 233,
+    "nowela_spoza_pary": 7
+   }
+  },
+  {
+   "akt": "DU/2008/1505",
+   "razem": 56,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 2,
+    "id_przesuniete": 16,
+    "brak_dowodu": 29,
+    "nowela_w_parze_niezastosowana": 6,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2008/1507",
+   "razem": 3,
+   "podprzyczyny": {
+    "brak_dowodu": 3
+   }
+  },
+  {
+   "akt": "DU/2008/1569",
+   "razem": 31,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "nowela_w_parze_niezastosowana": 1,
+    "brak_dowodu": 29
+   }
+  },
+  {
+   "akt": "DU/2008/1570",
+   "razem": 96,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 5,
+    "id_przesuniete": 2,
+    "brak_dowodu": 49,
+    "nowela_w_parze_niezastosowana": 34,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2008/1656",
+   "razem": 25,
+   "podprzyczyny": {
+    "baza_inna_wersja": 5,
+    "odczyt_tj": 2,
+    "brak_dowodu": 16,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2008/634",
+   "razem": 54,
+   "podprzyczyny": {
+    "id_przesuniete": 5,
+    "odczyt_tj": 7,
+    "baza_inna_wersja": 4,
+    "brak_dowodu": 22,
+    "nowela_w_parze_niezastosowana": 15,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2008/730",
+   "razem": 85,
+   "podprzyczyny": {
+    "odczyt_tj": 7,
+    "id_przesuniete": 5,
+    "brak_dowodu": 67,
+    "nowela_w_parze_niezastosowana": 6
+   }
+  },
+  {
+   "akt": "DU/2008/865",
+   "razem": 29,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "baza_inna_wersja": 2,
+    "nowela_w_parze_niezastosowana": 15,
+    "brak_dowodu": 7
+   }
+  },
+  {
+   "akt": "DU/2009/100",
+   "razem": 18,
+   "podprzyczyny": {
+    "baza_inna_wersja": 1,
+    "nowela_w_parze_niezastosowana": 7,
+    "brak_dowodu": 6,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/2009/1052",
+   "razem": 2,
+   "podprzyczyny": {
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2009/1070",
+   "razem": 174,
+   "podprzyczyny": {
+    "id_przesuniete": 4,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 106,
+    "nowela_w_parze_niezastosowana": 60,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2009/11",
+   "razem": 1418,
+   "podprzyczyny": {
+    "odczyt_tj": 58,
+    "id_przesuniete": 12,
+    "baza_inna_wersja": 24,
+    "nowela_w_parze_niezastosowana": 474,
+    "brak_dowodu": 677,
+    "nowela_spoza_pary": 173
+   }
+  },
+  {
+   "akt": "DU/2009/1240",
+   "razem": 184,
+   "podprzyczyny": {
+    "odczyt_tj": 28,
+    "baza_inna_wersja": 6,
+    "id_przesuniete": 46,
+    "nowela_w_parze_niezastosowana": 36,
+    "brak_dowodu": 66,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2009/1277",
+   "razem": 10,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 4,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2009/1540",
+   "razem": 93,
+   "podprzyczyny": {
+    "odczyt_tj": 10,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 45,
+    "nowela_w_parze_niezastosowana": 33,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2009/157",
+   "razem": 320,
+   "podprzyczyny": {
+    "id_przesuniete": 65,
+    "baza_inna_wersja": 3,
+    "odczyt_tj": 1,
+    "brak_dowodu": 118,
+    "nowela_w_parze_niezastosowana": 129,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/2009/1708",
+   "razem": 74,
+   "podprzyczyny": {
+    "odczyt_tj": 58,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 9,
+    "nowela_spoza_pary": 1,
+    "nowela_w_parze_niezastosowana": 4
+   }
+  },
+  {
+   "akt": "DU/2009/206",
+   "razem": 2,
+   "podprzyczyny": {
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2009/308",
+   "razem": 3,
+   "podprzyczyny": {
+    "brak_dowodu": 3
+   }
+  },
+  {
+   "akt": "DU/2009/340",
+   "razem": 11,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 6
+   }
+  },
+  {
+   "akt": "DU/2009/417",
+   "razem": 221,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "baza_inna_wersja": 5,
+    "brak_dowodu": 201,
+    "nowela_spoza_pary": 3,
+    "nowela_w_parze_niezastosowana": 10
+   }
+  },
+  {
+   "akt": "DU/2009/419",
+   "razem": 4,
+   "podprzyczyny": {
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 2,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2009/504",
+   "razem": 54,
+   "podprzyczyny": {
+    "odczyt_tj": 4,
+    "baza_inna_wersja": 6,
+    "brak_dowodu": 19,
+    "nowela_w_parze_niezastosowana": 21,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/2009/619",
+   "razem": 2,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2009/666",
+   "razem": 74,
+   "podprzyczyny": {
+    "odczyt_tj": 10,
+    "baza_inna_wersja": 8,
+    "brak_dowodu": 31,
+    "nowela_w_parze_niezastosowana": 19,
+    "nowela_spoza_pary": 6
+   }
+  },
+  {
+   "akt": "DU/2009/700",
+   "razem": 178,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "baza_inna_wersja": 12,
+    "id_przesuniete": 4,
+    "brak_dowodu": 23,
+    "nowela_w_parze_niezastosowana": 124,
+    "nowela_spoza_pary": 10
+   }
+  },
+  {
+   "akt": "DU/2009/740",
+   "razem": 10,
+   "podprzyczyny": {
+    "odczyt_tj": 6,
+    "brak_dowodu": 4
+   }
+  },
+  {
+   "akt": "DU/2009/741",
+   "razem": 4,
+   "podprzyczyny": {
+    "brak_dowodu": 4
+   }
+  },
+  {
+   "akt": "DU/2009/799",
+   "razem": 25,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "baza_inna_wersja": 4,
+    "brak_dowodu": 15,
+    "nowela_w_parze_niezastosowana": 4
+   }
+  },
+  {
+   "akt": "DU/2009/800",
+   "razem": 7,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 3
+   }
+  },
+  {
+   "akt": "DU/2009/964",
+   "razem": 6,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 4
+   }
+  },
+  {
+   "akt": "DU/2010/1131",
+   "razem": 84,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 52,
+    "nowela_w_parze_niezastosowana": 14,
+    "nowela_spoza_pary": 12
+   }
+  },
+  {
+   "akt": "DU/2010/1228",
+   "razem": 42,
+   "podprzyczyny": {
+    "odczyt_tj": 10,
+    "id_przesuniete": 12,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 17,
+    "nowela_w_parze_niezastosowana": 1,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2010/1395",
+   "razem": 36,
+   "podprzyczyny": {
+    "id_przesuniete": 14,
+    "nowela_w_parze_niezastosowana": 16,
+    "brak_dowodu": 6
+   }
+  },
+  {
+   "akt": "DU/2010/1427",
+   "razem": 139,
+   "podprzyczyny": {
+    "odczyt_tj": 7,
+    "baza_inna_wersja": 2,
+    "nowela_w_parze_niezastosowana": 19,
+    "brak_dowodu": 72,
+    "nowela_spoza_pary": 39
+   }
+  },
+  {
+   "akt": "DU/2010/1591",
+   "razem": 2,
+   "podprzyczyny": {
+    "brak_dowodu": 1,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2010/1700",
+   "razem": 11,
+   "podprzyczyny": {
+    "brak_dowodu": 11
+   }
+  },
+  {
+   "akt": "DU/2010/226",
+   "razem": 205,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "id_przesuniete": 4,
+    "brak_dowodu": 74,
+    "nowela_w_parze_niezastosowana": 126
+   }
+  },
+  {
+   "akt": "DU/2010/404",
+   "razem": 43,
+   "podprzyczyny": {
+    "brak_dowodu": 31,
+    "nowela_w_parze_niezastosowana": 12
+   }
+  },
+  {
+   "akt": "DU/2010/44",
+   "razem": 3,
+   "podprzyczyny": {
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2010/489",
+   "razem": 4,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 3
+   }
+  },
+  {
+   "akt": "DU/2010/523",
+   "razem": 147,
+   "podprzyczyny": {
+    "odczyt_tj": 11,
+    "baza_inna_wersja": 10,
+    "brak_dowodu": 94,
+    "nowela_w_parze_niezastosowana": 20,
+    "nowela_spoza_pary": 12
+   }
+  },
+  {
+   "akt": "DU/2010/530",
+   "razem": 19,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 11,
+    "nowela_w_parze_niezastosowana": 4,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2010/616",
+   "razem": 60,
+   "podprzyczyny": {
+    "odczyt_tj": 10,
+    "baza_inna_wersja": 14,
+    "brak_dowodu": 20,
+    "nowela_w_parze_niezastosowana": 14,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2010/617",
+   "razem": 21,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 7,
+    "nowela_w_parze_niezastosowana": 7
+   }
+  },
+  {
+   "akt": "DU/2010/618",
+   "razem": 37,
+   "podprzyczyny": {
+    "odczyt_tj": 11,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 18,
+    "nowela_w_parze_niezastosowana": 5,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2010/619",
+   "razem": 37,
+   "podprzyczyny": {
+    "odczyt_tj": 6,
+    "baza_inna_wersja": 5,
+    "brak_dowodu": 13,
+    "nowela_w_parze_niezastosowana": 9,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/2010/675",
+   "razem": 58,
+   "podprzyczyny": {
+    "odczyt_tj": 4,
+    "baza_inna_wersja": 10,
+    "brak_dowodu": 22,
+    "nowela_w_parze_niezastosowana": 14,
+    "nowela_spoza_pary": 8
+   }
+  },
+  {
+   "akt": "DU/2010/857",
+   "razem": 120,
+   "podprzyczyny": {
+    "odczyt_tj": 4,
+    "baza_inna_wersja": 6,
+    "brak_dowodu": 86,
+    "nowela_w_parze_niezastosowana": 19,
+    "nowela_spoza_pary": 5
+   }
+  },
+  {
+   "akt": "DU/2010/963",
+   "razem": 9,
+   "podprzyczyny": {
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 6,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2010/992",
+   "razem": 9,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "id_przesuniete": 4,
+    "brak_dowodu": 4
+   }
+  },
+  {
+   "akt": "DU/2011/1038",
+   "razem": 5,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 4
+   }
+  },
+  {
+   "akt": "DU/2011/1039",
+   "razem": 104,
+   "podprzyczyny": {
+    "odczyt_tj": 14,
+    "baza_inna_wersja": 22,
+    "nowela_w_parze_niezastosowana": 11,
+    "brak_dowodu": 42,
+    "nowela_spoza_pary": 15
+   }
+  },
+  {
+   "akt": "DU/2011/1060",
+   "razem": 2,
+   "podprzyczyny": {
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2011/1092",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2011/112",
+   "razem": 488,
+   "podprzyczyny": {
+    "odczyt_tj": 35,
+    "id_przesuniete": 2,
+    "baza_inna_wersja": 26,
+    "brak_dowodu": 231,
+    "nowela_w_parze_niezastosowana": 162,
+    "nowela_spoza_pary": 32
+   }
+  },
+  {
+   "akt": "DU/2011/1175",
+   "razem": 492,
+   "podprzyczyny": {
+    "odczyt_tj": 9,
+    "baza_inna_wersja": 16,
+    "id_przesuniete": 4,
+    "nowela_w_parze_niezastosowana": 284,
+    "brak_dowodu": 174,
+    "nowela_spoza_pary": 5
+   }
+  },
+  {
+   "akt": "DU/2011/1203",
+   "razem": 16,
+   "podprzyczyny": {
+    "baza_inna_wersja": 3,
+    "odczyt_tj": 1,
+    "brak_dowodu": 11,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2011/1240",
+   "razem": 22,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "brak_dowodu": 16,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2011/1241",
+   "razem": 1,
+   "podprzyczyny": {
+    "baza_inna_wersja": 1
+   }
+  },
+  {
+   "akt": "DU/2011/1243",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2011/13",
+   "razem": 170,
+   "podprzyczyny": {
+    "odczyt_tj": 10,
+    "baza_inna_wersja": 3,
+    "id_przesuniete": 2,
+    "brak_dowodu": 131,
+    "nowela_w_parze_niezastosowana": 20,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/2011/1367",
+   "razem": 63,
+   "podprzyczyny": {
+    "baza_inna_wersja": 3,
+    "odczyt_tj": 4,
+    "nowela_w_parze_niezastosowana": 11,
+    "brak_dowodu": 45
+   }
+  },
+  {
+   "akt": "DU/2011/1368",
+   "razem": 121,
+   "podprzyczyny": {
+    "id_przesuniete": 11,
+    "odczyt_tj": 9,
+    "baza_inna_wersja": 5,
+    "brak_dowodu": 78,
+    "nowela_w_parze_niezastosowana": 15,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2011/1371",
+   "razem": 2,
+   "podprzyczyny": {
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2011/1385",
+   "razem": 41,
+   "podprzyczyny": {
+    "baza_inna_wersja": 21,
+    "brak_dowodu": 16,
+    "nowela_w_parze_niezastosowana": 4
+   }
+  },
+  {
+   "akt": "DU/2011/1386",
+   "razem": 1,
+   "podprzyczyny": {
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2011/151",
+   "razem": 183,
+   "podprzyczyny": {
+    "odczyt_tj": 21,
+    "baza_inna_wersja": 31,
+    "id_przesuniete": 2,
+    "brak_dowodu": 96,
+    "nowela_w_parze_niezastosowana": 25,
+    "nowela_spoza_pary": 8
+   }
+  },
+  {
+   "akt": "DU/2011/168",
+   "razem": 67,
+   "podprzyczyny": {
+    "nowela_w_parze_niezastosowana": 16,
+    "brak_dowodu": 51
+   }
+  },
+  {
+   "akt": "DU/2011/173",
+   "razem": 2,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2011/235",
+   "razem": 123,
+   "podprzyczyny": {
+    "baza_inna_wersja": 7,
+    "odczyt_tj": 3,
+    "id_przesuniete": 32,
+    "brak_dowodu": 35,
+    "nowela_w_parze_niezastosowana": 42,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/2011/322",
+   "razem": 44,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 40,
+    "nowela_w_parze_niezastosowana": 2
+   }
+  },
+  {
+   "akt": "DU/2011/408",
+   "razem": 59,
+   "podprzyczyny": {
+    "nowela_w_parze_niezastosowana": 26,
+    "brak_dowodu": 32,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2011/451",
+   "razem": 18,
+   "podprzyczyny": {
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 13,
+    "nowela_w_parze_niezastosowana": 4
+   }
+  },
+  {
+   "akt": "DU/2011/529",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2011/654",
+   "razem": 214,
+   "podprzyczyny": {
+    "odczyt_tj": 39,
+    "baza_inna_wersja": 40,
+    "id_przesuniete": 10,
+    "nowela_w_parze_niezastosowana": 19,
+    "brak_dowodu": 95,
+    "nowela_spoza_pary": 11
+   }
+  },
+  {
+   "akt": "DU/2011/657",
+   "razem": 208,
+   "podprzyczyny": {
+    "odczyt_tj": 11,
+    "baza_inna_wersja": 10,
+    "id_przesuniete": 2,
+    "brak_dowodu": 115,
+    "nowela_w_parze_niezastosowana": 62,
+    "nowela_spoza_pary": 8
+   }
+  },
+  {
+   "akt": "DU/2011/696",
+   "razem": 387,
+   "podprzyczyny": {
+    "odczyt_tj": 20,
+    "baza_inna_wersja": 53,
+    "id_przesuniete": 2,
+    "brak_dowodu": 274,
+    "nowela_spoza_pary": 9,
+    "nowela_w_parze_niezastosowana": 29
+   }
+  },
+  {
+   "akt": "DU/2011/714",
+   "razem": 17,
+   "podprzyczyny": {
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 8,
+    "nowela_w_parze_niezastosowana": 5,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2011/715",
+   "razem": 47,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "brak_dowodu": 17,
+    "nowela_w_parze_niezastosowana": 26,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2011/789",
+   "razem": 76,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 49,
+    "nowela_w_parze_niezastosowana": 20,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2011/814",
+   "razem": 140,
+   "podprzyczyny": {
+    "odczyt_tj": 12,
+    "baza_inna_wersja": 17,
+    "id_przesuniete": 10,
+    "nowela_w_parze_niezastosowana": 31,
+    "brak_dowodu": 66,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/2011/887",
+   "razem": 252,
+   "podprzyczyny": {
+    "odczyt_tj": 22,
+    "id_przesuniete": 11,
+    "baza_inna_wersja": 26,
+    "brak_dowodu": 124,
+    "nowela_w_parze_niezastosowana": 60,
+    "nowela_spoza_pary": 9
+   }
+  },
+  {
+   "akt": "DU/2011/903",
+   "razem": 10,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 7,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2011/981",
+   "razem": 1178,
+   "podprzyczyny": {
+    "baza_inna_wersja": 20,
+    "id_przesuniete": 53,
+    "odczyt_tj": 234,
+    "brak_dowodu": 353,
+    "nowela_w_parze_niezastosowana": 503,
+    "nowela_spoza_pary": 15
+   }
+  },
+  {
+   "akt": "DU/2012/1068",
+   "razem": 1,
+   "podprzyczyny": {
+    "odczyt_tj": 1
+   }
+  },
+  {
+   "akt": "DU/2012/1203",
+   "razem": 82,
+   "podprzyczyny": {
+    "id_przesuniete": 3,
+    "odczyt_tj": 1,
+    "brak_dowodu": 52,
+    "nowela_w_parze_niezastosowana": 26
+   }
+  },
+  {
+   "akt": "DU/2012/1512",
+   "razem": 53,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "id_przesuniete": 1,
+    "brak_dowodu": 47,
+    "nowela_spoza_pary": 1,
+    "nowela_w_parze_niezastosowana": 3
+   }
+  },
+  {
+   "akt": "DU/2012/1529",
+   "razem": 119,
+   "podprzyczyny": {
+    "odczyt_tj": 82,
+    "baza_inna_wersja": 7,
+    "brak_dowodu": 24,
+    "nowela_spoza_pary": 1,
+    "nowela_w_parze_niezastosowana": 5
+   }
+  },
+  {
+   "akt": "DU/2012/161",
+   "razem": 3,
+   "podprzyczyny": {
+    "brak_dowodu": 3
+   }
+  },
+  {
+   "akt": "DU/2012/362",
+   "razem": 12,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 8,
+    "nowela_w_parze_niezastosowana": 2
+   }
+  },
+  {
+   "akt": "DU/2012/769",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2012/855",
+   "razem": 166,
+   "podprzyczyny": {
+    "odczyt_tj": 9,
+    "baza_inna_wersja": 7,
+    "brak_dowodu": 40,
+    "nowela_w_parze_niezastosowana": 104,
+    "nowela_spoza_pary": 6
+   }
+  },
+  {
+   "akt": "DU/2012/891",
+   "razem": 2,
+   "podprzyczyny": {
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2013/1160",
+   "razem": 16,
+   "podprzyczyny": {
+    "brak_dowodu": 11,
+    "nowela_w_parze_niezastosowana": 5
+   }
+  },
+  {
+   "akt": "DU/2013/1289",
+   "razem": 20,
+   "podprzyczyny": {
+    "brak_dowodu": 20
+   }
+  },
+  {
+   "akt": "DU/2013/1291",
+   "razem": 21,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 9,
+    "nowela_w_parze_niezastosowana": 4,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2013/1304",
+   "razem": 5,
+   "podprzyczyny": {
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 3,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2013/1635",
+   "razem": 41,
+   "podprzyczyny": {
+    "odczyt_tj": 8,
+    "brak_dowodu": 17,
+    "nowela_w_parze_niezastosowana": 16
+   }
+  },
+  {
+   "akt": "DU/2013/1650",
+   "razem": 698,
+   "podprzyczyny": {
+    "odczyt_tj": 32,
+    "baza_inna_wersja": 19,
+    "id_przesuniete": 2,
+    "brak_dowodu": 291,
+    "nowela_w_parze_niezastosowana": 337,
+    "nowela_spoza_pary": 17
+   }
+  },
+  {
+   "akt": "DU/2013/21",
+   "razem": 658,
+   "podprzyczyny": {
+    "id_przesuniete": 9,
+    "odczyt_tj": 23,
+    "baza_inna_wersja": 11,
+    "brak_dowodu": 370,
+    "nowela_w_parze_niezastosowana": 231,
+    "nowela_spoza_pary": 14
+   }
+  },
+  {
+   "akt": "DU/2013/403",
+   "razem": 220,
+   "podprzyczyny": {
+    "id_przesuniete": 3,
+    "baza_inna_wersja": 3,
+    "odczyt_tj": 1,
+    "nowela_w_parze_niezastosowana": 162,
+    "brak_dowodu": 49,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2013/455",
+   "razem": 209,
+   "podprzyczyny": {
+    "odczyt_tj": 10,
+    "baza_inna_wersja": 15,
+    "brak_dowodu": 166,
+    "nowela_w_parze_niezastosowana": 18
+   }
+  },
+  {
+   "akt": "DU/2013/628",
+   "razem": 14,
+   "podprzyczyny": {
+    "baza_inna_wersja": 2,
+    "odczyt_tj": 1,
+    "brak_dowodu": 9,
+    "nowela_w_parze_niezastosowana": 2
+   }
+  },
+  {
+   "akt": "DU/2013/888",
+   "razem": 195,
+   "podprzyczyny": {
+    "odczyt_tj": 20,
+    "baza_inna_wersja": 11,
+    "brak_dowodu": 98,
+    "nowela_spoza_pary": 32,
+    "nowela_w_parze_niezastosowana": 34
+   }
+  },
+  {
+   "akt": "DU/2014/1146",
+   "razem": 14,
+   "podprzyczyny": {
+    "brak_dowodu": 12,
+    "nowela_w_parze_niezastosowana": 2
+   }
+  },
+  {
+   "akt": "DU/2014/1200",
+   "razem": 10,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 9
+   }
+  },
+  {
+   "akt": "DU/2014/1533",
+   "razem": 28,
+   "podprzyczyny": {
+    "nowela_w_parze_niezastosowana": 15,
+    "brak_dowodu": 13
+   }
+  },
+  {
+   "akt": "DU/2014/1585",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2014/1741",
+   "razem": 89,
+   "podprzyczyny": {
+    "odczyt_tj": 9,
+    "baza_inna_wersja": 4,
+    "brak_dowodu": 40,
+    "nowela_w_parze_niezastosowana": 4,
+    "nowela_spoza_pary": 32
+   }
+  },
+  {
+   "akt": "DU/2014/1822",
+   "razem": 14,
+   "podprzyczyny": {
+    "nowela_w_parze_niezastosowana": 2,
+    "brak_dowodu": 11,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2014/1863",
+   "razem": 82,
+   "podprzyczyny": {
+    "id_przesuniete": 2,
+    "nowela_spoza_pary": 12,
+    "brak_dowodu": 47,
+    "nowela_w_parze_niezastosowana": 21
+   }
+  },
+  {
+   "akt": "DU/2014/24",
+   "razem": 6,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 3
+   }
+  },
+  {
+   "akt": "DU/2014/40",
+   "razem": 15,
+   "podprzyczyny": {
+    "brak_dowodu": 15
+   }
+  },
+  {
+   "akt": "DU/2014/567",
+   "razem": 9,
+   "podprzyczyny": {
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 5,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2014/616",
+   "razem": 3,
+   "podprzyczyny": {
+    "brak_dowodu": 3
+   }
+  },
+  {
+   "akt": "DU/2014/827",
+   "razem": 143,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 24,
+    "nowela_w_parze_niezastosowana": 116,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2014/915",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2014/932",
+   "razem": 1,
+   "podprzyczyny": {
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2015/1087",
+   "razem": 1,
+   "podprzyczyny": {
+    "odczyt_tj": 1
+   }
+  },
+  {
+   "akt": "DU/2015/1130",
+   "razem": 42,
+   "podprzyczyny": {
+    "brak_dowodu": 36,
+    "nowela_spoza_pary": 3,
+    "nowela_w_parze_niezastosowana": 3
+   }
+  },
+  {
+   "akt": "DU/2015/1223",
+   "razem": 389,
+   "podprzyczyny": {
+    "odczyt_tj": 22,
+    "baza_inna_wersja": 6,
+    "brak_dowodu": 304,
+    "nowela_w_parze_niezastosowana": 55,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2015/1240",
+   "razem": 2,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2015/1255",
+   "razem": 279,
+   "podprzyczyny": {
+    "id_przesuniete": 7,
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 78,
+    "nowela_w_parze_niezastosowana": 191
+   }
+  },
+  {
+   "akt": "DU/2015/1265",
+   "razem": 70,
+   "podprzyczyny": {
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 18,
+    "nowela_w_parze_niezastosowana": 47,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2015/1272",
+   "razem": 7,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 3,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2015/1274",
+   "razem": 37,
+   "podprzyczyny": {
+    "baza_inna_wersja": 3,
+    "odczyt_tj": 2,
+    "brak_dowodu": 25,
+    "nowela_w_parze_niezastosowana": 2,
+    "nowela_spoza_pary": 5
+   }
+  },
+  {
+   "akt": "DU/2015/1322",
+   "razem": 71,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 10,
+    "brak_dowodu": 46,
+    "nowela_w_parze_niezastosowana": 9,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2015/1348",
+   "razem": 396,
+   "podprzyczyny": {
+    "odczyt_tj": 26,
+    "id_przesuniete": 29,
+    "brak_dowodu": 120,
+    "nowela_w_parze_niezastosowana": 219,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2015/1358",
+   "razem": 4,
+   "podprzyczyny": {
+    "baza_inna_wersja": 1,
+    "odczyt_tj": 1,
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2015/1485",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2015/1513",
+   "razem": 88,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 3,
+    "id_przesuniete": 6,
+    "brak_dowodu": 69,
+    "nowela_w_parze_niezastosowana": 3,
+    "nowela_spoza_pary": 6
+   }
+  },
+  {
+   "akt": "DU/2015/1569",
+   "razem": 28,
+   "podprzyczyny": {
+    "baza_inna_wersja": 4,
+    "brak_dowodu": 19,
+    "nowela_w_parze_niezastosowana": 4,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2015/1688",
+   "razem": 84,
+   "podprzyczyny": {
+    "odczyt_tj": 33,
+    "baza_inna_wersja": 4,
+    "brak_dowodu": 42,
+    "nowela_w_parze_niezastosowana": 5
+   }
+  },
+  {
+   "akt": "DU/2015/1712",
+   "razem": 8,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "brak_dowodu": 4,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2015/1777",
+   "razem": 9,
+   "podprzyczyny": {
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 4,
+    "nowela_spoza_pary": 1,
+    "nowela_w_parze_niezastosowana": 3
+   }
+  },
+  {
+   "akt": "DU/2015/1844",
+   "razem": 88,
+   "podprzyczyny": {
+    "odczyt_tj": 25,
+    "baza_inna_wersja": 10,
+    "brak_dowodu": 42,
+    "nowela_w_parze_niezastosowana": 5,
+    "nowela_spoza_pary": 6
+   }
+  },
+  {
+   "akt": "DU/2015/1916",
+   "razem": 17,
+   "podprzyczyny": {
+    "baza_inna_wersja": 4,
+    "odczyt_tj": 1,
+    "brak_dowodu": 12
+   }
+  },
+  {
+   "akt": "DU/2015/1925",
+   "razem": 118,
+   "podprzyczyny": {
+    "id_przesuniete": 18,
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 66,
+    "nowela_spoza_pary": 28,
+    "nowela_w_parze_niezastosowana": 3
+   }
+  },
+  {
+   "akt": "DU/2015/1926",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2015/1994",
+   "razem": 16,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 4,
+    "brak_dowodu": 8,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2015/222",
+   "razem": 29,
+   "podprzyczyny": {
+    "baza_inna_wersja": 3,
+    "odczyt_tj": 4,
+    "brak_dowodu": 7,
+    "nowela_w_parze_niezastosowana": 14,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2015/238",
+   "razem": 27,
+   "podprzyczyny": {
+    "baza_inna_wersja": 3,
+    "odczyt_tj": 3,
+    "brak_dowodu": 6,
+    "nowela_spoza_pary": 3,
+    "nowela_w_parze_niezastosowana": 12
+   }
+  },
+  {
+   "akt": "DU/2015/266",
+   "razem": 41,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 2,
+    "id_przesuniete": 6,
+    "brak_dowodu": 8,
+    "nowela_spoza_pary": 1,
+    "nowela_w_parze_niezastosowana": 21
+   }
+  },
+  {
+   "akt": "DU/2015/349",
+   "razem": 127,
+   "podprzyczyny": {
+    "baza_inna_wersja": 7,
+    "odczyt_tj": 13,
+    "nowela_spoza_pary": 9,
+    "brak_dowodu": 89,
+    "nowela_w_parze_niezastosowana": 9
+   }
+  },
+  {
+   "akt": "DU/2015/378",
+   "razem": 64,
+   "podprzyczyny": {
+    "nowela_w_parze_niezastosowana": 22,
+    "brak_dowodu": 42
+   }
+  },
+  {
+   "akt": "DU/2015/397",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2015/478",
+   "razem": 893,
+   "podprzyczyny": {
+    "odczyt_tj": 71,
+    "baza_inna_wersja": 101,
+    "id_przesuniete": 5,
+    "brak_dowodu": 505,
+    "nowela_w_parze_niezastosowana": 186,
+    "nowela_spoza_pary": 25
+   }
+  },
+  {
+   "akt": "DU/2015/693",
+   "razem": 13,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 9,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2015/881",
+   "razem": 114,
+   "podprzyczyny": {
+    "odczyt_tj": 14,
+    "id_przesuniete": 15,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 69,
+    "nowela_w_parze_niezastosowana": 12,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2015/978",
+   "razem": 693,
+   "podprzyczyny": {
+    "odczyt_tj": 22,
+    "baza_inna_wersja": 13,
+    "brak_dowodu": 558,
+    "nowela_w_parze_niezastosowana": 37,
+    "nowela_spoza_pary": 63
+   }
+  },
+  {
+   "akt": "DU/2016/1155",
+   "razem": 7,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2016/1202",
+   "razem": 3,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2016/1206",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2016/1340",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2016/1579",
+   "razem": 9,
+   "podprzyczyny": {
+    "odczyt_tj": 4,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 3,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2016/177",
+   "razem": 37,
+   "podprzyczyny": {
+    "odczyt_tj": 8,
+    "baza_inna_wersja": 8,
+    "nowela_w_parze_niezastosowana": 6,
+    "brak_dowodu": 14,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2016/1860",
+   "razem": 5,
+   "podprzyczyny": {
+    "nowela_w_parze_niezastosowana": 4,
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2016/1920",
+   "razem": 133,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "nowela_w_parze_niezastosowana": 88,
+    "brak_dowodu": 41,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2016/1947",
+   "razem": 476,
+   "podprzyczyny": {
+    "odczyt_tj": 18,
+    "id_przesuniete": 1,
+    "baza_inna_wersja": 5,
+    "nowela_w_parze_niezastosowana": 278,
+    "brak_dowodu": 155,
+    "nowela_spoza_pary": 19
+   }
+  },
+  {
+   "akt": "DU/2016/195",
+   "razem": 171,
+   "podprzyczyny": {
+    "odczyt_tj": 13,
+    "baza_inna_wersja": 9,
+    "brak_dowodu": 95,
+    "nowela_w_parze_niezastosowana": 37,
+    "nowela_spoza_pary": 17
+   }
+  },
+  {
+   "akt": "DU/2016/2140",
+   "razem": 15,
+   "podprzyczyny": {
+    "nowela_w_parze_niezastosowana": 15
+   }
+  },
+  {
+   "akt": "DU/2016/2176",
+   "razem": 13,
+   "podprzyczyny": {
+    "nowela_w_parze_niezastosowana": 13
+   }
+  },
+  {
+   "akt": "DU/2016/2259",
+   "razem": 35,
+   "podprzyczyny": {
+    "id_przesuniete": 3,
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 17,
+    "nowela_w_parze_niezastosowana": 12
+   }
+  },
+  {
+   "akt": "DU/2016/2261",
+   "razem": 31,
+   "podprzyczyny": {
+    "baza_inna_wersja": 8,
+    "odczyt_tj": 2,
+    "brak_dowodu": 12,
+    "nowela_spoza_pary": 7,
+    "nowela_w_parze_niezastosowana": 2
+   }
+  },
+  {
+   "akt": "DU/2016/542",
+   "razem": 24,
+   "podprzyczyny": {
+    "odczyt_tj": 10,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 11
+   }
+  },
+  {
+   "akt": "DU/2016/585",
+   "razem": 12,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "brak_dowodu": 8,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2016/64",
+   "razem": 70,
+   "podprzyczyny": {
+    "brak_dowodu": 42,
+    "nowela_spoza_pary": 3,
+    "nowela_w_parze_niezastosowana": 25
+   }
+  },
+  {
+   "akt": "DU/2016/65",
+   "razem": 11,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 9,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2016/781",
+   "razem": 38,
+   "podprzyczyny": {
+    "baza_inna_wersja": 1,
+    "nowela_w_parze_niezastosowana": 21,
+    "brak_dowodu": 16
+   }
+  },
+  {
+   "akt": "DU/2016/831",
+   "razem": 45,
+   "podprzyczyny": {
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 30,
+    "nowela_spoza_pary": 5,
+    "nowela_w_parze_niezastosowana": 7
+   }
+  },
+  {
+   "akt": "DU/2016/862",
+   "razem": 282,
+   "podprzyczyny": {
+    "odczyt_tj": 8,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 33,
+    "nowela_w_parze_niezastosowana": 238,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2016/868",
+   "razem": 13,
+   "podprzyczyny": {
+    "brak_dowodu": 5,
+    "nowela_w_parze_niezastosowana": 8
+   }
+  },
+  {
+   "akt": "DU/2016/904",
+   "razem": 39,
+   "podprzyczyny": {
+    "odczyt_tj": 4,
+    "brak_dowodu": 35
+   }
+  },
+  {
+   "akt": "DU/2016/961",
+   "razem": 140,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 20,
+    "nowela_w_parze_niezastosowana": 114
+   }
+  },
+  {
+   "akt": "DU/2016/996",
+   "razem": 356,
+   "podprzyczyny": {
+    "odczyt_tj": 16,
+    "baza_inna_wersja": 27,
+    "id_przesuniete": 67,
+    "brak_dowodu": 144,
+    "nowela_w_parze_niezastosowana": 94,
+    "nowela_spoza_pary": 8
+   }
+  },
+  {
+   "akt": "DU/2017/1051",
+   "razem": 29,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 26,
+    "nowela_w_parze_niezastosowana": 2
+   }
+  },
+  {
+   "akt": "DU/2017/1089",
+   "razem": 225,
+   "podprzyczyny": {
+    "odczyt_tj": 23,
+    "baza_inna_wersja": 8,
+    "brak_dowodu": 166,
+    "nowela_w_parze_niezastosowana": 27,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2017/1473",
+   "razem": 2,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2017/1491",
+   "razem": 6,
+   "podprzyczyny": {
+    "brak_dowodu": 2,
+    "nowela_w_parze_niezastosowana": 3,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2017/1529",
+   "razem": 405,
+   "podprzyczyny": {
+    "odczyt_tj": 23,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 343,
+    "nowela_w_parze_niezastosowana": 36,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2017/1530",
+   "razem": 20,
+   "podprzyczyny": {
+    "odczyt_tj": 7,
+    "nowela_w_parze_niezastosowana": 7,
+    "brak_dowodu": 6
+   }
+  },
+  {
+   "akt": "DU/2017/1566",
+   "razem": 447,
+   "podprzyczyny": {
+    "odczyt_tj": 129,
+    "baza_inna_wersja": 18,
+    "brak_dowodu": 182,
+    "nowela_w_parze_niezastosowana": 110,
+    "nowela_spoza_pary": 8
+   }
+  },
+  {
+   "akt": "DU/2017/1909",
+   "razem": 41,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "baza_inna_wersja": 8,
+    "brak_dowodu": 28,
+    "nowela_w_parze_niezastosowana": 3
+   }
+  },
+  {
+   "akt": "DU/2017/2184",
+   "razem": 3,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2017/2203",
+   "razem": 161,
+   "podprzyczyny": {
+    "odczyt_tj": 29,
+    "baza_inna_wersja": 6,
+    "brak_dowodu": 118,
+    "nowela_w_parze_niezastosowana": 7,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2017/2217",
+   "razem": 22,
+   "podprzyczyny": {
+    "odczyt_tj": 4,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 13,
+    "nowela_w_parze_niezastosowana": 2,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2017/2303",
+   "razem": 4,
+   "podprzyczyny": {
+    "brak_dowodu": 4
+   }
+  },
+  {
+   "akt": "DU/2017/2361",
+   "razem": 7,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 6
+   }
+  },
+  {
+   "akt": "DU/2017/2486",
+   "razem": 8,
+   "podprzyczyny": {
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 5,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2017/59",
+   "razem": 425,
+   "podprzyczyny": {
+    "odczyt_tj": 15,
+    "id_przesuniete": 93,
+    "baza_inna_wersja": 14,
+    "brak_dowodu": 188,
+    "nowela_w_parze_niezastosowana": 32,
+    "nowela_spoza_pary": 83
+   }
+  },
+  {
+   "akt": "DU/2017/599",
+   "razem": 3,
+   "podprzyczyny": {
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2017/623",
+   "razem": 2,
+   "podprzyczyny": {
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2017/648",
+   "razem": 131,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 3,
+    "id_przesuniete": 25,
+    "brak_dowodu": 55,
+    "nowela_w_parze_niezastosowana": 45
+   }
+  },
+  {
+   "akt": "DU/2017/708",
+   "razem": 60,
+   "podprzyczyny": {
+    "odczyt_tj": 7,
+    "baza_inna_wersja": 4,
+    "brak_dowodu": 37,
+    "nowela_w_parze_niezastosowana": 12
+   }
+  },
+  {
+   "akt": "DU/2017/718",
+   "razem": 5,
+   "podprzyczyny": {
+    "nowela_w_parze_niezastosowana": 3,
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2017/730",
+   "razem": 8,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2017/8",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2017/819",
+   "razem": 12,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 6
+   }
+  },
+  {
+   "akt": "DU/2017/820",
+   "razem": 4,
+   "podprzyczyny": {
+    "brak_dowodu": 4
+   }
+  },
+  {
+   "akt": "DU/2018/1089",
+   "razem": 756,
+   "podprzyczyny": {
+    "baza_inna_wersja": 6,
+    "id_przesuniete": 37,
+    "brak_dowodu": 202,
+    "nowela_spoza_pary": 3,
+    "nowela_w_parze_niezastosowana": 508
+   }
+  },
+  {
+   "akt": "DU/2018/1130",
+   "razem": 9,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 8
+   }
+  },
+  {
+   "akt": "DU/2018/1137",
+   "razem": 16,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "brak_dowodu": 11
+   }
+  },
+  {
+   "akt": "DU/2018/1162",
+   "razem": 27,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 24
+   }
+  },
+  {
+   "akt": "DU/2018/1293",
+   "razem": 10,
+   "podprzyczyny": {
+    "brak_dowodu": 10
+   }
+  },
+  {
+   "akt": "DU/2018/138",
+   "razem": 154,
+   "podprzyczyny": {
+    "odczyt_tj": 8,
+    "id_przesuniete": 8,
+    "baza_inna_wersja": 13,
+    "brak_dowodu": 110,
+    "nowela_w_parze_niezastosowana": 14,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2018/1480",
+   "razem": 21,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 19
+   }
+  },
+  {
+   "akt": "DU/2018/1540",
+   "razem": 60,
+   "podprzyczyny": {
+    "odczyt_tj": 16,
+    "id_przesuniete": 17,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 19,
+    "nowela_w_parze_niezastosowana": 2,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2018/1560",
+   "razem": 24,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 22
+   }
+  },
+  {
+   "akt": "DU/2018/1668",
+   "razem": 96,
+   "podprzyczyny": {
+    "baza_inna_wersja": 7,
+    "odczyt_tj": 7,
+    "nowela_w_parze_niezastosowana": 17,
+    "brak_dowodu": 55,
+    "nowela_spoza_pary": 10
+   }
+  },
+  {
+   "akt": "DU/2018/1716",
+   "razem": 34,
+   "podprzyczyny": {
+    "baza_inna_wersja": 7,
+    "odczyt_tj": 8,
+    "brak_dowodu": 15,
+    "nowela_w_parze_niezastosowana": 4
+   }
+  },
+  {
+   "akt": "DU/2018/2024",
+   "razem": 3,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "nowela_w_parze_niezastosowana": 2
+   }
+  },
+  {
+   "akt": "DU/2018/2073",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2018/2161",
+   "razem": 234,
+   "podprzyczyny": {
+    "id_przesuniete": 1,
+    "baza_inna_wersja": 8,
+    "odczyt_tj": 1,
+    "brak_dowodu": 75,
+    "nowela_w_parze_niezastosowana": 148,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2018/2192",
+   "razem": 19,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "brak_dowodu": 14
+   }
+  },
+  {
+   "akt": "DU/2018/2212",
+   "razem": 12,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 8,
+    "nowela_w_parze_niezastosowana": 2
+   }
+  },
+  {
+   "akt": "DU/2018/2215",
+   "razem": 33,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "baza_inna_wersja": 5,
+    "brak_dowodu": 18,
+    "nowela_w_parze_niezastosowana": 3,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2018/305",
+   "razem": 9,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "nowela_w_parze_niezastosowana": 4
+   }
+  },
+  {
+   "akt": "DU/2018/317",
+   "razem": 116,
+   "podprzyczyny": {
+    "baza_inna_wersja": 11,
+    "odczyt_tj": 9,
+    "brak_dowodu": 62,
+    "nowela_w_parze_niezastosowana": 28,
+    "nowela_spoza_pary": 6
+   }
+  },
+  {
+   "akt": "DU/2018/5",
+   "razem": 54,
+   "podprzyczyny": {
+    "odczyt_tj": 10,
+    "baza_inna_wersja": 6,
+    "brak_dowodu": 38
+   }
+  },
+  {
+   "akt": "DU/2018/646",
+   "razem": 5,
+   "podprzyczyny": {
+    "odczyt_tj": 5
+   }
+  },
+  {
+   "akt": "DU/2018/647",
+   "razem": 103,
+   "podprzyczyny": {
+    "id_przesuniete": 19,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 74,
+    "nowela_w_parze_niezastosowana": 9
+   }
+  },
+  {
+   "akt": "DU/2018/648",
+   "razem": 3,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2018/649",
+   "razem": 14,
+   "podprzyczyny": {
+    "baza_inna_wersja": 3,
+    "odczyt_tj": 3,
+    "brak_dowodu": 6,
+    "nowela_w_parze_niezastosowana": 1,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2018/723",
+   "razem": 176,
+   "podprzyczyny": {
+    "odczyt_tj": 12,
+    "baza_inna_wersja": 3,
+    "id_przesuniete": 10,
+    "brak_dowodu": 84,
+    "nowela_w_parze_niezastosowana": 32,
+    "nowela_spoza_pary": 35
+   }
+  },
+  {
+   "akt": "DU/2018/729",
+   "razem": 19,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 2,
+    "nowela_w_parze_niezastosowana": 9,
+    "brak_dowodu": 7
+   }
+  },
+  {
+   "akt": "DU/2018/770",
+   "razem": 10,
+   "podprzyczyny": {
+    "baza_inna_wersja": 3,
+    "odczyt_tj": 1,
+    "brak_dowodu": 4,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2018/771",
+   "razem": 101,
+   "podprzyczyny": {
+    "baza_inna_wersja": 23,
+    "odczyt_tj": 1,
+    "brak_dowodu": 69,
+    "nowela_w_parze_niezastosowana": 4,
+    "nowela_spoza_pary": 4
+   }
+  },
+  {
+   "akt": "DU/2018/894",
+   "razem": 9,
+   "podprzyczyny": {
+    "id_przesuniete": 1,
+    "brak_dowodu": 4,
+    "nowela_w_parze_niezastosowana": 4
+   }
+  },
+  {
+   "akt": "DU/2018/9",
+   "razem": 48,
+   "podprzyczyny": {
+    "odczyt_tj": 7,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 22,
+    "nowela_w_parze_niezastosowana": 17
+   }
+  },
+  {
+   "akt": "DU/2019/1123",
+   "razem": 16,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 3,
+    "id_przesuniete": 1,
+    "brak_dowodu": 11
+   }
+  },
+  {
+   "akt": "DU/2019/1214",
+   "razem": 127,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 2,
+    "nowela_spoza_pary": 1,
+    "brak_dowodu": 47,
+    "nowela_w_parze_niezastosowana": 74
+   }
+  },
+  {
+   "akt": "DU/2019/1532",
+   "razem": 94,
+   "podprzyczyny": {
+    "odczyt_tj": 11,
+    "baza_inna_wersja": 27,
+    "brak_dowodu": 47,
+    "nowela_w_parze_niezastosowana": 7,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2019/1572",
+   "razem": 38,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "baza_inna_wersja": 3,
+    "nowela_w_parze_niezastosowana": 22,
+    "brak_dowodu": 7,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2019/1589",
+   "razem": 4,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "nowela_spoza_pary": 1,
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2019/1622",
+   "razem": 5,
+   "podprzyczyny": {
+    "nowela_w_parze_niezastosowana": 1,
+    "brak_dowodu": 2,
+    "nowela_spoza_pary": 2
+   }
+  },
+  {
+   "akt": "DU/2019/1696",
+   "razem": 15,
+   "podprzyczyny": {
+    "odczyt_tj": 11,
+    "brak_dowodu": 4
+   }
+  },
+  {
+   "akt": "DU/2019/1820",
+   "razem": 265,
+   "podprzyczyny": {
+    "id_przesuniete": 7,
+    "nowela_w_parze_niezastosowana": 210,
+    "brak_dowodu": 48
+   }
+  },
+  {
+   "akt": "DU/2019/1924",
+   "razem": 34,
+   "podprzyczyny": {
+    "baza_inna_wersja": 15,
+    "odczyt_tj": 6,
+    "brak_dowodu": 13
+   }
+  },
+  {
+   "akt": "DU/2019/2019",
+   "razem": 43,
+   "podprzyczyny": {
+    "odczyt_tj": 7,
+    "baza_inna_wersja": 3,
+    "brak_dowodu": 22,
+    "nowela_w_parze_niezastosowana": 6,
+    "nowela_spoza_pary": 5
+   }
+  },
+  {
+   "akt": "DU/2019/2197",
+   "razem": 3,
+   "podprzyczyny": {
+    "brak_dowodu": 3
+   }
+  },
+  {
+   "akt": "DU/2019/303",
+   "razem": 5,
+   "podprzyczyny": {
+    "nowela_w_parze_niezastosowana": 3,
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2019/42",
+   "razem": 68,
+   "podprzyczyny": {
+    "baza_inna_wersja": 14,
+    "odczyt_tj": 11,
+    "brak_dowodu": 41,
+    "nowela_w_parze_niezastosowana": 2
+   }
+  },
+  {
+   "akt": "DU/2019/447",
+   "razem": 6,
+   "podprzyczyny": {
+    "baza_inna_wersja": 1,
+    "odczyt_tj": 2,
+    "brak_dowodu": 1,
+    "nowela_w_parze_niezastosowana": 2
+   }
+  },
+  {
+   "akt": "DU/2019/53",
+   "razem": 11,
+   "podprzyczyny": {
+    "baza_inna_wersja": 2,
+    "odczyt_tj": 2,
+    "brak_dowodu": 5,
+    "nowela_w_parze_niezastosowana": 1,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2019/534",
+   "razem": 128,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "brak_dowodu": 38,
+    "nowela_w_parze_niezastosowana": 85
+   }
+  },
+  {
+   "akt": "DU/2019/55",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2019/630",
+   "razem": 59,
+   "podprzyczyny": {
+    "baza_inna_wersja": 4,
+    "nowela_w_parze_niezastosowana": 27,
+    "brak_dowodu": 25,
+    "nowela_spoza_pary": 3
+   }
+  },
+  {
+   "akt": "DU/2019/823",
+   "razem": 2,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2019/848",
+   "razem": 9,
+   "podprzyczyny": {
+    "nowela_w_parze_niezastosowana": 5,
+    "brak_dowodu": 4
+   }
+  },
+  {
+   "akt": "DU/2020/1086",
+   "razem": 46,
+   "podprzyczyny": {
+    "odczyt_tj": 4,
+    "brak_dowodu": 42
+   }
+  },
+  {
+   "akt": "DU/2020/1262",
+   "razem": 6,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 4
+   }
+  },
+  {
+   "akt": "DU/2020/1875",
+   "razem": 8,
+   "podprzyczyny": {
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 6
+   }
+  },
+  {
+   "akt": "DU/2020/2320",
+   "razem": 39,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "brak_dowodu": 36
+   }
+  },
+  {
+   "akt": "DU/2020/321",
+   "razem": 1,
+   "podprzyczyny": {
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2020/374",
+   "razem": 1878,
+   "podprzyczyny": {
+    "odczyt_tj": 76,
+    "id_przesuniete": 1,
+    "baza_inna_wersja": 10,
+    "brak_dowodu": 486,
+    "nowela_w_parze_niezastosowana": 1296,
+    "nowela_spoza_pary": 9
+   }
+  },
+  {
+   "akt": "DU/2020/424",
+   "razem": 14,
+   "podprzyczyny": {
+    "nowela_spoza_pary": 8,
+    "brak_dowodu": 5,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2020/425",
+   "razem": 23,
+   "podprzyczyny": {
+    "odczyt_tj": 10,
+    "brak_dowodu": 13
+   }
+  },
+  {
+   "akt": "DU/2020/694",
+   "razem": 3,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 1
+   }
+  },
+  {
+   "akt": "DU/2020/695",
+   "razem": 141,
+   "podprzyczyny": {
+    "odczyt_tj": 15,
+    "baza_inna_wersja": 1,
+    "brak_dowodu": 117,
+    "nowela_w_parze_niezastosowana": 8
+   }
+  },
+  {
+   "akt": "DU/2021/1177",
+   "razem": 29,
+   "podprzyczyny": {
+    "brak_dowodu": 25,
+    "nowela_w_parze_niezastosowana": 4
+   }
+  },
+  {
+   "akt": "DU/2021/2133",
+   "razem": 212,
+   "podprzyczyny": {
+    "baza_inna_wersja": 2,
+    "id_przesuniete": 2,
+    "odczyt_tj": 2,
+    "brak_dowodu": 62,
+    "nowela_w_parze_niezastosowana": 144
+   }
+  },
+  {
+   "akt": "DU/2021/2262",
+   "razem": 3,
+   "podprzyczyny": {
+    "brak_dowodu": 3
+   }
+  },
+  {
+   "akt": "DU/2021/2333",
+   "razem": 3,
+   "podprzyczyny": {
+    "brak_dowodu": 3
+   }
+  },
+  {
+   "akt": "DU/2021/234",
+   "razem": 34,
+   "podprzyczyny": {
+    "odczyt_tj": 3,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 28,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2021/2389",
+   "razem": 4,
+   "podprzyczyny": {
+    "brak_dowodu": 4
+   }
+  },
+  {
+   "akt": "DU/2021/2490",
+   "razem": 5,
+   "podprzyczyny": {
+    "brak_dowodu": 5
+   }
+  },
+  {
+   "akt": "DU/2021/255",
+   "razem": 53,
+   "podprzyczyny": {
+    "nowela_w_parze_niezastosowana": 5,
+    "brak_dowodu": 48
+   }
+  },
+  {
+   "akt": "DU/2021/464",
+   "razem": 24,
+   "podprzyczyny": {
+    "id_przesuniete": 2,
+    "brak_dowodu": 18,
+    "nowela_w_parze_niezastosowana": 4
+   }
+  },
+  {
+   "akt": "DU/2021/97",
+   "razem": 36,
+   "podprzyczyny": {
+    "odczyt_tj": 10,
+    "baza_inna_wersja": 5,
+    "brak_dowodu": 20,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2022/1",
+   "razem": 18,
+   "podprzyczyny": {
+    "baza_inna_wersja": 1,
+    "odczyt_tj": 1,
+    "brak_dowodu": 4,
+    "nowela_w_parze_niezastosowana": 12
+   }
+  },
+  {
+   "akt": "DU/2022/1488",
+   "razem": 28,
+   "podprzyczyny": {
+    "brak_dowodu": 27,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2022/1692",
+   "razem": 22,
+   "podprzyczyny": {
+    "odczyt_tj": 7,
+    "brak_dowodu": 15
+   }
+  },
+  {
+   "akt": "DU/2022/1700",
+   "razem": 1,
+   "podprzyczyny": {
+    "odczyt_tj": 1
+   }
+  },
+  {
+   "akt": "DU/2022/1812",
+   "razem": 9,
+   "podprzyczyny": {
+    "brak_dowodu": 9
+   }
+  },
+  {
+   "akt": "DU/2022/1967",
+   "razem": 94,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "baza_inna_wersja": 3,
+    "nowela_w_parze_niezastosowana": 32,
+    "brak_dowodu": 56,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2022/2127",
+   "razem": 36,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 29,
+    "nowela_spoza_pary": 1,
+    "nowela_w_parze_niezastosowana": 3
+   }
+  },
+  {
+   "akt": "DU/2022/2243",
+   "razem": 32,
+   "podprzyczyny": {
+    "brak_dowodu": 21,
+    "nowela_spoza_pary": 1,
+    "nowela_w_parze_niezastosowana": 10
+   }
+  },
+  {
+   "akt": "DU/2022/2280",
+   "razem": 4,
+   "podprzyczyny": {
+    "brak_dowodu": 4
+   }
+  },
+  {
+   "akt": "DU/2022/24",
+   "razem": 7,
+   "podprzyczyny": {
+    "odczyt_tj": 4,
+    "brak_dowodu": 1,
+    "nowela_w_parze_niezastosowana": 2
+   }
+  },
+  {
+   "akt": "DU/2022/2463",
+   "razem": 1,
+   "podprzyczyny": {
+    "odczyt_tj": 1
+   }
+  },
+  {
+   "akt": "DU/2022/2687",
+   "razem": 14,
+   "podprzyczyny": {
+    "brak_dowodu": 12,
+    "nowela_w_parze_niezastosowana": 2
+   }
+  },
+  {
+   "akt": "DU/2022/2705",
+   "razem": 7,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 5
+   }
+  },
+  {
+   "akt": "DU/2022/2727",
+   "razem": 10,
+   "podprzyczyny": {
+    "odczyt_tj": 8,
+    "brak_dowodu": 1,
+    "nowela_w_parze_niezastosowana": 1
+   }
+  },
+  {
+   "akt": "DU/2022/2754",
+   "razem": 25,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "brak_dowodu": 21,
+    "nowela_w_parze_niezastosowana": 3
+   }
+  },
+  {
+   "akt": "DU/2022/350",
+   "razem": 11,
+   "podprzyczyny": {
+    "odczyt_tj": 6,
+    "nowela_w_parze_niezastosowana": 1,
+    "brak_dowodu": 4
+   }
+  },
+  {
+   "akt": "DU/2022/583",
+   "razem": 63,
+   "podprzyczyny": {
+    "id_przesuniete": 3,
+    "baza_inna_wersja": 3,
+    "odczyt_tj": 1,
+    "brak_dowodu": 31,
+    "nowela_w_parze_niezastosowana": 24,
+    "nowela_spoza_pary": 1
+   }
+  },
+  {
+   "akt": "DU/2022/655",
+   "razem": 24,
+   "podprzyczyny": {
+    "odczyt_tj": 1,
+    "baza_inna_wersja": 2,
+    "brak_dowodu": 16,
+    "nowela_w_parze_niezastosowana": 5
+   }
+  },
+  {
+   "akt": "DU/2022/835",
+   "razem": 22,
+   "podprzyczyny": {
+    "odczyt_tj": 5,
+    "baza_inna_wersja": 5,
+    "brak_dowodu": 12
+   }
+  },
+  {
+   "akt": "DU/2023/1114",
+   "razem": 57,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 55
+   }
+  },
+  {
+   "akt": "DU/2023/1234",
+   "razem": 2,
+   "podprzyczyny": {
+    "brak_dowodu": 2
+   }
+  },
+  {
+   "akt": "DU/2023/1831",
+   "razem": 1,
+   "podprzyczyny": {
+    "odczyt_tj": 1
+   }
+  },
+  {
+   "akt": "DU/2023/412",
+   "razem": 35,
+   "podprzyczyny": {
+    "odczyt_tj": 2,
+    "brak_dowodu": 33
+   }
+  }
+ ],
+ "noweli_top": [
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2016/615",
+   "liczba": 737
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2015/357",
+   "liczba": 706
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2015/1513",
+   "liczba": 652
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2022/1846",
+   "liczba": 517
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2019/1593",
+   "liczba": 468
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2015/277",
+   "liczba": 467
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2016/996",
+   "liczba": 427
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2001/1368",
+   "liczba": 399
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2022/1079",
+   "liczba": 398
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2019/1655",
+   "liczba": 392
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2008/416",
+   "liczba": 382
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2018/2193",
+   "liczba": 342
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2013/70",
+   "liczba": 339
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2014/1133",
+   "liczba": 325
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2015/1607",
+   "liczba": 310
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2011/766",
+   "liczba": 300
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2012/1448",
+   "liczba": 295
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2021/2105",
+   "liczba": 290
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2020/695",
+   "liczba": 285
+  },
+  {
+   "podprzyczyna": "nowela_spoza_pary",
+   "nowela": "DU/2016/1948",
+   "liczba": 267
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2018/106",
+   "liczba": 265
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2016/668",
+   "liczba": 261
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2006/1701",
+   "liczba": 253
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2023/1606",
+   "liczba": 249
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2018/685",
+   "liczba": 247
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2021/11",
+   "liczba": 244
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2015/1419",
+   "liczba": 237
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2011/1015",
+   "liczba": 234
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/1996/110",
+   "liczba": 229
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2023/535",
+   "liczba": 229
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2015/1505",
+   "liczba": 219
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2014/1491",
+   "liczba": 214
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2023/181",
+   "liczba": 212
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2013/829",
+   "liczba": 211
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/1998/668",
+   "liczba": 208
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2004/1808",
+   "liczba": 205
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2021/1093",
+   "liczba": 204
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2020/1086",
+   "liczba": 200
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2020/568",
+   "liczba": 195
+  },
+  {
+   "podprzyczyna": "nowela_w_parze_niezastosowana",
+   "nowela": "DU/2023/1681",
+   "liczba": 189
+  }
+ ],
+ "probki": {
+  "odczyt_tj": [
+   {
+    "akt": "DU/1994/214",
+    "adres": "art:5/ust:2",
+    "podprzyczyna": "odczyt_tj",
+    "dowod": "roznica tylko w pisowni lacznej/rozlacznej slow (redakcja t.j. albo odczyt spacji)",
+    "para": [
+     "DU/2004/67",
+     "DU/2013/667"
+    ],
+    "wynik": "podstawę wymiaru renty inwalidzkiej dla funkcjonariuszy policji, straży granicznej, biura ochrony rządu i państwowej straży pożarnej w służbie kandydackiej stanowi odpowiednie uposażenie zasadnicze przewidziane dla najniższego stanowiska służbowego wraz z dodatkiem za posiadany stopień, z miesiąca, ",
+    "tj": "podstawę wymiaru renty inwalidzkiej dla funkcjonariuszy policji, straży granicznej, biura ochrony rządu i państwowej straży pożarnej w służbie kandydackiej stanowi odpowiednie uposażenie zasadnicze przewidziane dla najniższego stanowiska służ bo we go wraz z dodatkiem za posiadany stopień, z miesiąc"
+   },
+   {
+    "akt": "DU/1994/214",
+    "adres": "art:5/ust:2",
+    "podprzyczyna": "odczyt_tj",
+    "dowod": "roznica tylko w pisowni lacznej/rozlacznej slow (redakcja t.j. albo odczyt spacji)",
+    "para": [
+     "DU/2013/667",
+     "DU/2015/900"
+    ],
+    "wynik": "podstawę wymiaru renty inwalidzkiej dla funkcjonariuszy policji, straży granicznej, biura ochrony rządu i państwowej straży pożarnej w służbie kandydackiej stanowi odpowiednie uposażenie zasadnicze przewidziane dla najniższego stanowiska służ bo we go wraz z dodatkiem za posiadany stopień, z miesiąc",
+    "tj": "podstawę wymiaru renty inwalidzkiej dla funkcjonariuszy policji, straży granicznej, biura ochrony rządu i państwowej straży pożarnej w służbie kandydackiej stanowi odpowiednie uposażenie zasadnicze przewidziane dla najniższego stanowiska służbowego wraz z dodatkiem za posiadany stopień, z miesiąca, "
+   },
+   {
+    "akt": "DU/2009/1708",
+    "adres": "art:120/ust:1",
+    "podprzyczyna": "odczyt_tj",
+    "dowod": "roznica tylko w pisowni lacznej/rozlacznej slow (redakcja t.j. albo odczyt spacji)",
+    "para": [
+     "DU/2015/651",
+     "DU/2016/522"
+    ],
+    "wynik": "okręgowe izby lekarskie działające przed dniem wejścia w życie ustawy stają się okręgowymi izbami lekarskimi w rozumieniu ustawy",
+    "tj": "okręgowe izby lekarskie działające przed dniem wejścia wżycie ustawy stają się okręgowymi izbami lekarskimi w rozumieniu ustawy"
+   },
+   {
+    "akt": "DU/2009/1708",
+    "adres": "art:120/ust:1",
+    "podprzyczyna": "odczyt_tj",
+    "dowod": "roznica tylko w pisowni lacznej/rozlacznej slow (redakcja t.j. albo odczyt spacji)",
+    "para": [
+     "DU/2016/522",
+     "DU/2018/168"
+    ],
+    "wynik": "okręgowe izby lekarskie działające przed dniem wejścia wżycie ustawy stają się okręgowymi izbami lekarskimi w rozumieniu ustawy",
+    "tj": "okręgowe izby lekarskie działające przed dniem wejścia w życie ustawy stają się okręgowymi izbami lekarskimi w rozumieniu ustawy"
+   },
+   {
+    "akt": "DU/1997/602",
+    "adres": "art:39/ust:3c",
+    "podprzyczyna": "odczyt_tj",
+    "dowod": "roznica tylko w pisowni lacznej/rozlacznej slow (redakcja t.j. albo odczyt spacji)",
+    "para": [
+     "DU/2017/1260",
+     "DU/2018/1990"
+    ],
+    "wynik": "zezwala się na przewożenie w pojeździe kategorii m1in1, o których mowa w załączniku nr 2 do ustawy, na tylnym siedzeniu pojazdu, trzeciego dziecka w wieku co najmniej 3 lat, przytrzymywanego za pomocą pasów bezpieczeństwa, w przypadku gdy dwoje dzieci jest przewożonych w fotelikach bezpieczeństwa dl",
+    "tj": "zezwala się na przewożenie w pojeździe kategorii m1 i n1, o których mowa w załączniku nr 2 do ustawy, na tylnym siedzeniu pojazdu, trzeciego dziecka w wieku co najmniej 3 lat, przytrzymywanego za pomocą pasów bezpieczeństwa, w przypadku gdy dwoje dzieci jest przewożonych w fotelikach bezpieczeństwa "
+   },
+   {
+    "akt": "DU/1997/602",
+    "adres": "art:39/ust:3c",
+    "podprzyczyna": "odczyt_tj",
+    "dowod": "roznica tylko w pisowni lacznej/rozlacznej slow (redakcja t.j. albo odczyt spacji)",
+    "para": [
+     "DU/2018/1990",
+     "DU/2020/110"
+    ],
+    "wynik": "zezwala się na przewożenie w pojeździe kategorii m1 i n1, o których mowa w załączniku nr 2 do ustawy, na tylnym siedzeniu pojazdu, trzeciego dziecka w wieku co najmniej 3 lat, przytrzymywanego za pomocą pasów bezpieczeństwa, w przypadku gdy dwoje dzieci jest przewożonych w fotelikach bezpieczeństwa ",
+    "tj": "zezwala się na przewożenie w pojeździe kategorii m1in1, o których mowa w załączniku nr 2 do ustawy, na tylnym siedzeniu pojazdu, trzeciego dziecka w wieku co najmniej 3 lat, przytrzymywanego za pomocą pasów bezpieczeństwa, w przypadku gdy dwoje dzieci jest przewożonych w fotelikach bezpieczeństwa dl"
+   },
+   {
+    "akt": "DU/1997/602",
+    "adres": "art:39/ust:3c",
+    "podprzyczyna": "odczyt_tj",
+    "dowod": "roznica tylko w pisowni lacznej/rozlacznej slow (redakcja t.j. albo odczyt spacji)",
+    "para": [
+     "DU/2020/110",
+     "DU/2021/450"
+    ],
+    "wynik": "zezwala się na przewożenie w pojeździe kategorii m1in1, o których mowa w załączniku nr 2 do ustawy, na tylnym siedzeniu pojazdu, trzeciego dziecka w wieku co najmniej 3 lat, przytrzymywanego za pomocą pasów bezpieczeństwa, w przypadku gdy dwoje dzieci jest przewożonych w fotelikach bezpieczeństwa dl",
+    "tj": "zezwala się na przewożenie w pojeździe kategorii m1 i n1, o których mowa w załączniku nr 2 do ustawy, na tylnym siedzeniu pojazdu, trzeciego dziecka w wieku co najmniej 3 lat, przytrzymywanego za pomocą pasów bezpieczeństwa, w przypadku gdy dwoje dzieci jest przewożonych w fotelikach bezpieczeństwa "
+   },
+   {
+    "akt": "DU/1997/602",
+    "adres": "art:39/ust:3c",
+    "podprzyczyna": "odczyt_tj",
+    "dowod": "roznica tylko w pisowni lacznej/rozlacznej slow (redakcja t.j. albo odczyt spacji)",
+    "para": [
+     "DU/2021/450",
+     "DU/2022/988"
+    ],
+    "wynik": "zezwala się na przewożenie w pojeździe kategorii m1 i n1, o których mowa w załączniku nr 2 do ustawy, na tylnym siedzeniu pojazdu, trzeciego dziecka w wieku co najmniej 3 lat, przytrzymywanego za pomocą pasów bezpieczeństwa, w przypadku gdy dwoje dzieci jest przewożonych w fotelikach bezpieczeństwa ",
+    "tj": "zezwala się na przewożenie w pojeździe kategorii m1in1, o których mowa w załączniku nr 2 do ustawy, na tylnym siedzeniu pojazdu, trzeciego dziecka w wieku co najmniej 3 lat, przytrzymywanego za pomocą pasów bezpieczeństwa, w przypadku gdy dwoje dzieci jest przewożonych w fotelikach bezpieczeństwa dl"
+   },
+   {
+    "akt": "DU/1997/602",
+    "adres": "art:39/ust:3c",
+    "podprzyczyna": "odczyt_tj",
+    "dowod": "roznica tylko w pisowni lacznej/rozlacznej slow (redakcja t.j. albo odczyt spacji)",
+    "para": [
+     "DU/2022/988",
+     "DU/2023/1047"
+    ],
+    "wynik": "zezwala się na przewożenie w pojeździe kategorii m1in1, o których mowa w załączniku nr 2 do ustawy, na tylnym siedzeniu pojazdu, trzeciego dziecka w wieku co najmniej 3 lat, przytrzymywanego za pomocą pasów bezpieczeństwa, w przypadku gdy dwoje dzieci jest przewożonych w fotelikach bezpieczeństwa dl",
+    "tj": "zezwala się na przewożenie w pojeździe kategorii m1 i n1, o których mowa w załączniku nr 2 do ustawy, na tylnym siedzeniu pojazdu, trzeciego dziecka w wieku co najmniej 3 lat, przytrzymywanego za pomocą pasów bezpieczeństwa, w przypadku gdy dwoje dzieci jest przewożonych w fotelikach bezpieczeństwa "
+   },
+   {
+    "akt": "DU/1990/179",
+    "adres": "art:25/ust:1",
+    "podprzyczyna": "odczyt_tj",
+    "dowod": "roznica tylko w pisowni lacznej/rozlacznej slow (redakcja t.j. albo odczyt spacji)",
+    "para": [
+     "DU/2000/1092",
+     "DU/2002/58"
+    ],
+    "wynik": "służbę w policji może pełnić obywatel polski o nieposzlakowanej opinii, nie karany, korzystający z pełni praw publicznych, posiadający co najmniej średnie wykształcenie oraz zdolność fizyczną i psychiczną do służby w formacjach uzbrojonych, podległych szczególnej dyscyplinie służbowej, której gotów ",
+    "tj": "służbę w policji może pełnić obywatel polski o nieposzlakowanej opinii, niekarany, korzystający z pełni praw publicznych, posiadający co najmniej średnie wykształcenie oraz zdolność fizyczną i psychiczną do służby w formacjach uzbrojonych, podległych szczególnej dyscyplinie służbowej, której gotów j"
+   },
+   {
+    "akt": "DU/1991/425",
+    "adres": "art:44zzzf/ust:8/pkt:4",
+    "podprzyczyna": "odczyt_tj",
+    "dowod": "sklejone jednostki: dluzszy tekst (t.j.) zawiera obca etykiete w dopisanym fragmencie: ...; 4) odpowiednim przedłużeniu czasu przewidzianego na przeprowadzenie egzaminu z",
+    "para": [
+     "DU/2018/1457",
+     "DU/2019/1481"
+    ],
+    "wynik": "odpowiednim przedłużeniu czasu przewidzianego na przeprowadzenie egzaminu potwierdzającego kwalifikacje w zawodzie",
+    "tj": "odpowiednim przedłużeniu czasu przewidzianego na przeprowadzenie egzaminu potwierdzającego kwalifikacje w zawodzie; 4) odpowiednim przedłużeniu czasu przewidzianego na przeprowadzenie egzaminu zawodowego"
+   },
+   {
+    "akt": "DU/2001/627",
+    "adres": "art:210/ust:3",
+    "podprzyczyna": "odczyt_tj",
+    "dowod": "roznica tylko w przypisach/adresie publikacyjnym",
+    "para": [
+     "DU/2001/627",
+     "DU/2006/902"
+    ],
+    "wynik": "wysokość opłaty rejestracyjnej nie może być wyższa niż 3.000 euro",
+    "tj": "wysokość opłaty rejestracyjnej nie może być wyższa niż 3 000 euro"
+   },
+   {
+    "akt": "DU/2001/627",
+    "adres": "art:210/ust:3",
+    "podprzyczyna": "odczyt_tj",
+    "dowod": "roznica tylko w pisowni lacznej/rozlacznej slow (redakcja t.j. albo odczyt spacji)",
+    "para": [
+     "DU/2008/150",
+     "DU/2013/1232"
+    ],
+    "wynik": "wysokość opłaty rejestracyjnej nie może być wyższa niż 3 000 euro",
+    "tj": "wysokość opłaty rejestracyjnej nie może być wyższa niż 3000 euro"
+   },
+   {
+    "akt": "DU/2001/627",
+    "adres": "art:2/ust:2/pkt:1",
+    "podprzyczyna": "odczyt_tj",
+    "dowod": "sklejone jednostki: dluzszy tekst (t.j.) zawiera obca etykiete w dopisanym fragmencie: ...oraz decyzji, o której mowa w art. 106ust. 2",
+    "para": [
+     "DU/2001/627",
+     "DU/2006/902"
+    ],
+    "wynik": "obowiązku posiadania pozwolenia",
+    "tj": "obowiązku posiadania pozwolenia oraz decyzji, o której mowa w art. 106ust. 2"
+   },
+   {
+    "akt": "DU/1991/425",
+    "adres": "art:44zzzt/ust:4",
+    "podprzyczyna": "odczyt_tj",
+    "dowod": "sklejone jednostki: dluzszy tekst (t.j.) zawiera obca etykiete w dopisanym fragmencie: .... 4. weryfikacji sumy punktów dokonuje się w terminie 7 dni od dnia otrzymania w",
+    "para": [
+     "DU/2018/1457",
+     "DU/2019/1481"
+    ],
+    "wynik": "weryfikacji sumy punktów dokonuje się w terminie 7 dni od dnia otrzymania wniosku, o którym mowa w ust. 3. w przypadku części praktycznej egzaminu potwierdzającego kwalifikacje w zawodzie, której jedynym rezultatem końcowym wykonania zadania egzaminacyjnego jest dokumentacja, dyrektor okręgowej komi",
+    "tj": "weryfikacji sumy punktów dokonuje się w terminie 7 dni od dnia otrzymania wniosku, o którym mowa w ust. 3. w przypadku części praktycznej egzaminu potwierdzającego kwalifikacje w zawodzie, której jedynym rezultatem końcowym wykonania zadania egzaminacyjnego jest dokumentacja, dyrektor okręgowej komi"
+   }
+  ],
+  "brak_dowodu": [
+   {
+    "akt": "DU/2018/771",
+    "adres": "art:275",
+    "podprzyczyna": "brak_dowodu",
+    "dowod": "brak: za malo nowych 3-gramow (<2)",
+    "para": [
+     "DU/2023/1691",
+     "DU/2024/1458"
+    ],
+    "wynik": "(pominięty)",
+    "tj": ""
+   },
+   {
+    "akt": "DU/1996/561",
+    "adres": "art:56/ust:3/pkt:1",
+    "podprzyczyna": "brak_dowodu",
+    "dowod": "brak: za malo nowych 3-gramow (<2)",
+    "para": [
+     "DU/2002/1397",
+     "DU/2013/216"
+    ],
+    "wynik": "",
+    "tj": "funduszu pracy"
+   },
+   {
+    "akt": "DU/1964/296",
+    "adres": "art:1142^3",
+    "podprzyczyna": "brak_dowodu",
+    "dowod": "brak: jednostka pusta w t.j. (kontener bez wlasnej tresci)",
+    "para": [
+     "DU/2014/101",
+     "DU/2016/1822"
+    ],
+    "wynik": "",
+    "tj": ""
+   },
+   {
+    "akt": "DU/2015/478",
+    "adres": "art:93/ust:2/pkt:1",
+    "podprzyczyna": "brak_dowodu",
+    "dowod": "brak: zaden 3-gram z noweli aktu",
+    "para": [
+     "DU/2018/2389",
+     "DU/2020/261"
+    ],
+    "wynik": "prowadzenia dokumentacji w ujęciu dobowym dotyczącej ilości energii elektrycznej objętej ofertą, o której mowa w art. 79, oraz podlegającej sprzedaży, o której mowa w art. 70a ust. 2 i art. 70b ust. 9 pkt 2, wyrażonej w kwh, i jej ceny, pomniejszonej o kwotę podatku od towarów i usług, wytworzonej z",
+    "tj": "prowadzenia dokumentacji w ujęciu dobowym dotyczącej ilości energii elektrycznej objętej ofertą, o której mowa w art. 79, oraz podlegającej sprzedaży, o której mowa w art. 70a ust. 2 i art. 70b ust. 9 pkt 2, wyrażonej w kwh, i jej ceny, wytworzonej z odnawialnych źródeł energii w instalacji odnawial"
+   },
+   {
+    "akt": "DU/2004/535",
+    "adres": "art:30/ust:1/pkt:4",
+    "podprzyczyna": "brak_dowodu",
+    "dowod": "brak: za malo nowych 3-gramow (<2)",
+    "para": [
+     "DU/2004/535",
+     "DU/2011/1054"
+    ],
+    "wynik": "prowadzącego przedsiębiorstwo maklerskie, zarządzającego funduszami inwestycyjnymi, agenta, zleceniobiorcy lub innej osoby świadczącej usługi o podobnym charakterze - kwota prowizji lub innych postaci wynagrodzeń za wykonanie usługi, pomniejszona o kwotę podatku",
+    "tj": "prowadzącego przedsiębiorstwo maklerskie, zarządzającego funduszami inwestycyjnymi, agenta, zleceniobiorcy lub innej osoby świadczącej usługi o podobnym charakterze - kwota prowizji lub innych postaci wynagrodzeń za wykonanie usługi, pomniejszona o kwotę podatku, z zastrzeżeniem ust. 3"
+   },
+   {
+    "akt": "DU/2015/881",
+    "adres": "art:6/ust:8",
+    "podprzyczyna": "brak_dowodu",
+    "dowod": "brak: zaden 3-gram z noweli aktu",
+    "para": [
+     "DU/2019/2158",
+     "DU/2020/2065"
+    ],
+    "wynik": "minister właściwy do spraw środowiska, po zasięgnięciu opinii wyspecjalizowanej jednostki, o której mowa w art. 16, może w terminie 30 dni od dnia złożenia wniosku wystąpić do wnioskodawcy o uzupełnienie, wyjaśnienie dotyczące informacji zawartych we wniosku lub usunięcie braków formalnych w termini",
+    "tj": "minister właściwy do spraw klimatu, po zasięgnięciu opinii wyspecjalizowanej jednostki, o której mowa w art. 16, może w terminie 30 dni od dnia złożenia wniosku wystąpić do wnioskodawcy o uzupełnienie, wyjaśnienie dotyczące informacji zawartych we wniosku lub usunięcie braków formalnych w terminie 1"
+   },
+   {
+    "akt": "DU/2011/112",
+    "adres": "art:435/ust:2",
+    "podprzyczyna": "brak_dowodu",
+    "dowod": "brak: za malo nowych 3-gramow (<2)",
+    "para": [
+     "DU/2018/754",
+     "DU/2019/684"
+    ],
+    "wynik": "obwieszczenie, o którym mowa w § 1, przekazuje się wójtowi, który zapewnia jego druk i rozplakatowanie na obszarze gminy najpóźniej w 15 dniu przed dniem wyborów.258)zdanie pierwsze w brzmieniu ustalonym przez art. 5 pkt 117 ustawy, o której mowa w odnośniku 2. jeden egzemplarz obwieszczenia przesył",
+    "tj": "obwieszczenie, o którym mowa w § 1, przekazuje się wójtowi, który zapewnia jego druk i rozplakatowanie na obszarze gminy najpóźniej w 15 dniu przed dniem wyborów. jeden egzemplarz obwieszczenia przesyła się niezwłocznie komisarzowi wyborczemu"
+   },
+   {
+    "akt": "DU/2002/1360",
+    "adres": "art:27/ust:8/pkt:6",
+    "podprzyczyna": "brak_dowodu",
+    "dowod": "brak: za malo nowych 3-gramow (<2)",
+    "para": [
+     "DU/2014/1645",
+     "DU/2016/655"
+    ],
+    "wynik": "termin i miejsce składania dokumentów",
+    "tj": ""
+   },
+   {
+    "akt": "DU/2015/1348",
+    "adres": "art:43c/ust:1/pkt:2",
+    "podprzyczyna": "brak_dowodu",
+    "dowod": "brak: za malo nowych 3-gramow (<2)",
+    "para": [
+     "DU/2022/187",
+     "DU/2023/1809"
+    ],
+    "wynik": "wpływów z tytułu kar pieniężnych, o których mowa w art. 112 ust. 2 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów",
+    "tj": ""
+   },
+   {
+    "akt": "DU/1964/296",
+    "adres": "art:394^2/ust:1^1/pkt:1",
+    "podprzyczyna": "brak_dowodu",
+    "dowod": "brak: za malo nowych 3-gramow (<2)",
+    "para": [
+     "DU/2021/1805",
+     "DU/2023/1550"
+    ],
+    "wynik": "odmowa ustanowienia adwokata lub radcy prawnego lub ich odwołanie",
+    "tj": "odmowa zwolnienia od kosztów sądowych lub cofnięcie takiego zwolnienia oraz odmowa ustanowienia adwokata lub radcy prawnego lub ich odwołanie"
+   },
+   {
+    "akt": "DU/2005/551",
+    "adres": "art:2/pkt:1",
+    "podprzyczyna": "brak_dowodu",
+    "dowod": "brak: za malo nowych 3-gramow (<2)",
+    "para": [
+     "DU/2005/551",
+     "DU/2015/2142"
+    ],
+    "wynik": "instytucja finansowa - instytucję finansową w rozumieniu art. 4 § 1 pkt 7 ustawy z dnia 15 września 2000 r. - kodeks spółek handlowych , zwanej dalej \"kodeksem spółek handlowych\"",
+    "tj": "instytucja finansowa - instytucję finansową w rozumieniu art. 4 § 1 pkt 7 ustawy z dnia 15 września 2000 r. - kodeks spółek handlowych"
+   },
+   {
+    "akt": "DU/2007/1378",
+    "adres": "art:15/ust:8c/pkt:5",
+    "podprzyczyna": "brak_dowodu",
+    "dowod": "brak: zaden 3-gram z noweli aktu",
+    "para": [
+     "DU/2017/489",
+     "DU/2018/554"
+    ],
+    "wynik": "organowi właściwemu, o którym mowa w art. 2 pkt 11 ustawy z dnia 11 lutego 2016 r. o pomocy państwa w wychowywaniu dzieci , i marszałkowi województwa - w celu weryfikacji danych dotyczących osób ubiegających się o świadczenie wychowawcze, osób pobierających świadczenie wychowawcze oraz członków ich ",
+    "tj": "organowi właściwemu, o którym mowa w art. 2 pkt 11 ustawy z dnia 11 lutego 2016 r. o pomocy państwa w wychowywaniu dzieci , i wojewodzie - w celu weryfikacji danych dotyczących osób ubiegających się o świadczenie wychowawcze, osób pobierających świadczenie wychowawcze oraz członków ich rodzin"
+   },
+   {
+    "akt": "DU/2003/2221",
+    "adres": "art:33/ust:1",
+    "podprzyczyna": "brak_dowodu",
+    "dowod": "brak: za malo nowych 3-gramow (<2)",
+    "para": [
+     "DU/2008/70",
+     "DU/2011/868"
+    ],
+    "wynik": "prawo do uzyskania płatności nabywa, z mocy ustawy, osoba fizyczna, osoba prawna albo jednostka organizacyjna nieposiadająca osobowości prawnej, która",
+    "tj": ""
+   },
+   {
+    "akt": "DU/1991/425",
+    "adres": "art:44zzzf/ust:8/pkt:4",
+    "podprzyczyna": "brak_dowodu",
+    "dowod": "brak: za malo nowych 3-gramow (<2)",
+    "para": [
+     "DU/2019/1481",
+     "DU/2020/1327"
+    ],
+    "wynik": "odpowiednim przedłużeniu czasu przewidzianego na przeprowadzenie egzaminu potwierdzającego kwalifikacje w zawodzie; 4) odpowiednim przedłużeniu czasu przewidzianego na przeprowadzenie egzaminu zawodowego",
+    "tj": "odpowiednim przedłużeniu czasu przewidzianego na przeprowadzenie egzaminu zawodowego"
+   },
+   {
+    "akt": "DU/2015/978",
+    "adres": "art:428/pkt:155",
+    "podprzyczyna": "brak_dowodu",
+    "dowod": "brak: za malo nowych 3-gramow (<2)",
+    "para": [
+     "DU/2015/978",
+     "DU/2016/1574"
+    ],
+    "wynik": "w art. 257",
+    "tj": ""
+   }
+  ],
+  "nowela_w_parze_niezastosowana": [
+   {
+    "akt": "DU/2015/978",
+    "adres": "art:213/ust:1/pkt:1a",
+    "podprzyczyna": "nowela_w_parze_niezastosowana",
+    "dowod": "4 nowych 3-gramow, 100% w DU/2019/55 (z pary); polecenie rozpoznane: dodaj_po art:213 (arti_24-pint_36-lett_b)",
+    "para": [
+     "DU/2017/1508",
+     "DU/2019/243"
+    ],
+    "wynik": "",
+    "tj": "nip, jeżeli dłużnik ma taki numer"
+   },
+   {
+    "akt": "DU/2013/21",
+    "adres": "art:35/ust:1/pkt:1/lit:h",
+    "podprzyczyna": "nowela_w_parze_niezastosowana",
+    "dowod": "19 nowych 3-gramow, 100% w DU/2021/2151 (z pary); polecenie rozpoznane: dodaj_po art:35/ust:1 (arti_1-pint_15-lett_b)",
+    "para": [
+     "DU/2021/779",
+     "DU/2022/699"
+    ],
+    "wynik": "",
+    "tj": "ocenę inwestycji i środków finansowych, w tym w odniesieniu do jednostek samorządu terytorialnego, niezbędnych do zaspokojenia potrzeb, o których mowa w lit. g tiret pierwsze"
+   },
+   {
+    "akt": "DU/2018/1089",
+    "adres": "art:120e",
+    "podprzyczyna": "nowela_w_parze_niezastosowana",
+    "dowod": "12 nowych 3-gramow, 100% w DU/2022/1846 (z pary); polecenie dla art:120e nierozpoznane (87 rozpoznanych, 7 nierozpoznanych polecen w noweli)",
+    "para": [
+     "DU/2021/1354",
+     "DU/2023/892"
+    ],
+    "wynik": "",
+    "tj": "przepisów art. 120a-120c nie stosuje się do terenów objętych aktami wydanymi na podstawie art. 28 ust. 1 lub art. 120"
+   },
+   {
+    "akt": "DU/1994/214",
+    "adres": "art:5/ust:2",
+    "podprzyczyna": "nowela_w_parze_niezastosowana",
+    "dowod": "2 nowych 3-gramow, 100% w DU/2018/912 (z pary); polecenie dla art:5/ust:2 nierozpoznane (0 rozpoznanych, 1 nierozpoznanych polecen w noweli)",
+    "para": [
+     "DU/2018/132",
+     "DU/2019/288"
+    ],
+    "wynik": "podstawę wymiaru renty inwalidzkiej dla funkcjonariuszy policji, straży granicznej, biura ochrony rządu i państwowej straży pożarnej w służbie kandydackiej stanowi odpowiednie uposażenie zasadnicze przewidziane dla najniższego stanowiska służbowego wraz z dodatkiem za posiadany stopień, z miesiąca, ",
+    "tj": "podstawę wymiaru renty inwalidzkiej dla funkcjonariuszy policji, straży granicznej, biura ochrony rządu, państwowej straży pożarnej i służby więziennej w służbie kandydackiej stanowi odpowiednie uposażenie zasadnicze przewidziane dla najniższego stanowiska służbowego wraz z dodatkiem za posiadany st"
+   },
+   {
+    "akt": "DU/2012/1203",
+    "adres": "art:17/ust:3",
+    "podprzyczyna": "nowela_w_parze_niezastosowana",
+    "dowod": "2 nowych 3-gramow, 100% w DU/2019/1030 (z pary); polecenie dla art:17/ust:3 nierozpoznane (0 rozpoznanych, 0 nierozpoznanych polecen w noweli)",
+    "para": [
+     "DU/2016/1790",
+     "DU/2020/378"
+    ],
+    "wynik": "w przypadku, o którym mowa w ust. 1 pkt 4, kara pieniężna wynosi od dwukrotnego do dziesięciokrotnego przeciętnego wynagrodzenia, o którym mowa w ust. 2",
+    "tj": "w przypadku, o którym mowa w ust. 1 pkt 3, kara pieniężna wynosi od dwukrotnego do dziesięciokrotnego przeciętnego wynagrodzenia, o którym mowa w ust. 2"
+   },
+   {
+    "akt": "DU/2015/478",
+    "adres": "art:93/ust:2/pkt:1",
+    "podprzyczyna": "nowela_w_parze_niezastosowana",
+    "dowod": "8 nowych 3-gramow, 100% w DU/2016/925 (z pary); polecenie dla art:93/ust:2/pkt:1 nierozpoznane (159 rozpoznanych, 6 nierozpoznanych polecen w noweli)",
+    "para": [
+     "DU/2015/478",
+     "DU/2017/1148"
+    ],
+    "wynik": "prowadzenia dokumentacji dotyczącej ilości, wyrażonej w mwh, i ceny energii elektrycznej zaproponowanej w ofercie, pomniejszonej o kwotę podatku od towarów i usług, wytworzonej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii sprzedanej w danym miesiącu, wyrażonej w złotych z d",
+    "tj": "prowadzenia dokumentacji w ujęciu dobowym dotyczącej ilości, wyrażonej w kwh, i ceny energii elektrycznej, pomniejszonej o kwotę podatku od towarów i usług, wytworzonej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii sprzedanej w danym miesiącu, wyrażonej w złotych z dokładnoś"
+   },
+   {
+    "akt": "DU/2015/478",
+    "adres": "art:93/ust:2/pkt:1",
+    "podprzyczyna": "nowela_w_parze_niezastosowana",
+    "dowod": "22 nowych 3-gramow, 100% w DU/2018/1276 (z pary); polecenie rozpoznane: dodaj_po art:93 (arti_1-pint_48-lett_g)",
+    "para": [
+     "DU/2018/1269",
+     "DU/2018/2389"
+    ],
+    "wynik": "prowadzenia dokumentacji w ujęciu dobowym dotyczącej ilości, wyrażonej w kwh, i ceny energii elektrycznej, pomniejszonej o kwotę podatku od towarów i usług, wytworzonej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii sprzedanej w danym miesiącu, wyrażonej w złotych z dokładnoś",
+    "tj": "prowadzenia dokumentacji w ujęciu dobowym dotyczącej ilości energii elektrycznej objętej ofertą, o której mowa w art. 79, oraz podlegającej sprzedaży, o której mowa w art. 70a ust. 2 i art. 70b ust. 9 pkt 2, wyrażonej w kwh, i jej ceny, pomniejszonej o kwotę podatku od towarów i usług, wytworzonej z"
+   },
+   {
+    "akt": "DU/1997/555",
+    "adres": "art:611fi/ust:3",
+    "podprzyczyna": "nowela_w_parze_niezastosowana",
+    "dowod": "27 nowych 3-gramow, 100% w DU/2008/1344 (z pary); polecenie dla art:611fi/ust:3 nierozpoznane (0 rozpoznanych, 2 nierozpoznanych polecen w noweli)",
+    "para": [
+     "DU/1997/555",
+     "DU/2016/1749"
+    ],
+    "wynik": "",
+    "tj": "w wypadku zawarcia porozumienia, o którym mowa w § 2, sąd, na wezwanie właściwego sądu lub innego organu państwa wydania orzeczenia, przekazuje całość albo część kwoty uzyskanej z tytułu wykonania orzeczenia, zgodnie z porozumieniem"
+   },
+   {
+    "akt": "DU/2013/1650",
+    "adres": "art:123/ust:3/pkt:3",
+    "podprzyczyna": "nowela_w_parze_niezastosowana",
+    "dowod": "2 nowych 3-gramow, 100% w DU/2022/91 (z pary); polecenie dla art:123/ust:3/pkt:3 nierozpoznane (63 rozpoznanych, 2 nierozpoznanych polecen w noweli)",
+    "para": [
+     "DU/2021/2354",
+     "DU/2023/519"
+    ],
+    "wynik": "cudzoziemiec wykaże, że dopełnił obowiązku zawiadomienia, o którym mowa w art. 121, lub że zawiadomienie nie zostało doręczone wojewodzie z powodów niezależnych od cudzoziemca",
+    "tj": "cudzoziemiec wykaże, że dopełnił obowiązku zawiadomienia, o którym mowa w art. 121 ust. 1, lub że zawiadomienie nie zostało doręczone wojewodzie z powodów niezależnych od cudzoziemca"
+   },
+   {
+    "akt": "DU/2011/981",
+    "adres": "art:49zn/ust:7/pkt:1",
+    "podprzyczyna": "nowela_w_parze_niezastosowana",
+    "dowod": "27 nowych 3-gramow, 100% w DU/2014/1133 (z pary); polecenie dla art:49zn/ust:7/pkt:1 nierozpoznane (120 rozpoznanych, 7 nierozpoznanych polecen w noweli)",
+    "para": [
+     "DU/2014/613",
+     "DU/2015/196"
+    ],
+    "wynik": "",
+    "tj": "wniosek o zatwierdzenie planu rocznego i wieloletniego, określających zakres rzeczowy i finansowy realizacji zobowiązań wynikających z koncesji, w szczególności harmonogram prac geologicznych, w tym robót geologicznych, lub robót górniczych, wraz z planowanym terminem ich realizacji"
+   },
+   {
+    "akt": "DU/1997/943",
+    "adres": "art:32/ust:1/pkt:6b",
+    "podprzyczyna": "nowela_w_parze_niezastosowana",
+    "dowod": "9 nowych 3-gramow, 100% w DU/2020/284 (z pary); polecenie rozpoznane: dodaj_po art:32 (arti_1-pint_11-lett_c)",
+    "para": [
+     "DU/2019/945",
+     "DU/2020/1220"
+    ],
+    "wynik": "",
+    "tj": "inicjowania i koordynowania działań dotyczących zatrudnienia obywateli polskich w europejskiej służbie działań zewnętrznych"
+   },
+   {
+    "akt": "DU/1982/19",
+    "adres": "art:85j/ust:5/pkt:3/lit:a",
+    "podprzyczyna": "nowela_w_parze_niezastosowana",
+    "dowod": "10 nowych 3-gramow, 100% w DU/2016/668 (z pary); polecenie dla art:85j/ust:5/pkt:3/lit:a nierozpoznane (14 rozpoznanych, 1 nierozpoznanych polecen w noweli)",
+    "para": [
+     "DU/2014/191",
+     "DU/2016/1379"
+    ],
+    "wynik": "",
+    "tj": "za popełniony czyn nauczyciel został ukarany karą porządkową zgodnie z art. 108 kodeksu pracy"
+   },
+   {
+    "akt": "DU/2015/1348",
+    "adres": "art:43c/ust:1/pkt:2",
+    "podprzyczyna": "nowela_w_parze_niezastosowana",
+    "dowod": "15 nowych 3-gramow, 100% w DU/2018/2243 (z pary); polecenie dla art:43c/ust:1/pkt:2 nierozpoznane (0 rozpoznanych, 0 nierozpoznanych polecen w noweli)",
+    "para": [
+     "DU/2018/2038",
+     "DU/2019/2279"
+    ],
+    "wynik": "",
+    "tj": "wpływów z tytułu kar pieniężnych, o których mowa w art. 112 ust. 2 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów"
+   },
+   {
+    "akt": "DU/2020/374",
+    "adres": "art:15zzzzzr/ust:11",
+    "podprzyczyna": "nowela_w_parze_niezastosowana",
+    "dowod": "35 nowych 3-gramow, 100% w DU/2020/695 (z pary); polecenie dla art:15zzzzzr/ust:11 nierozpoznane (102 rozpoznanych, 14 nierozpoznanych polecen w noweli)",
+    "para": [
+     "DU/2020/374",
+     "DU/2020/1842"
+    ],
+    "wynik": "",
+    "tj": "wypowiedzenie pracownikowi warunków pracy i płacy w sytuacjach, o których mowa w art. 41 ustawy z dnia 26 czerwca 1974 r. - kodeks pracy, jest dopuszczalne niezależnie od okresu, na który urlop jest udzielony, lub okresu trwania innej usprawiedliwionej nieobecności pracownika w pracy"
+   },
+   {
+    "akt": "DU/2018/1089",
+    "adres": "art:120l/ust:5",
+    "podprzyczyna": "nowela_w_parze_niezastosowana",
+    "dowod": "7 nowych 3-gramow, 100% w DU/2022/1846 (z pary); polecenie dla art:120l/ust:5 nierozpoznane (87 rozpoznanych, 7 nierozpoznanych polecen w noweli)",
+    "para": [
+     "DU/2021/1354",
+     "DU/2023/892"
+    ],
+    "wynik": "",
+    "tj": "do czynności prawnych, o których mowa w ust. 2, nie stosuje się art. 38-41 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym"
+   }
+  ],
+  "baza_inna_wersja": [
+   {
+    "akt": "DU/2005/551",
+    "adres": "art:2/pkt:1",
+    "podprzyczyna": "baza_inna_wersja",
+    "dowod": "tresc t.j. DU/2018/2036 dla art:2/pkt:1 jest identyczna w wczesniejszym t.j. DU/2005/551, a baza DU/2015/2142 ma inny tekst tej jednostki",
+    "para": [
+     "DU/2015/2142",
+     "DU/2018/2036"
+    ],
+    "wynik": "instytucja finansowa - instytucję finansową w rozumieniu art. 4 § 1 pkt 7 ustawy z dnia 15 września 2000 r. - kodeks spółek handlowych",
+    "tj": "instytucja finansowa - instytucję finansową w rozumieniu art. 4 § 1 pkt 7 ustawy z dnia 15 września 2000 r. - kodeks spółek handlowych , zwanej dalej \"kodeksem spółek handlowych\""
+   },
+   {
+    "akt": "DU/2001/18",
+    "adres": "art:77/ust:2",
+    "podprzyczyna": "baza_inna_wersja",
+    "dowod": "tresc t.j. DU/2021/623 dla art:77/ust:2 jest identyczna w wczesniejszym t.j. DU/2004/1689, a baza DU/2019/1792 ma inny tekst tej jednostki",
+    "para": [
+     "DU/2019/1792",
+     "DU/2021/623"
+    ],
+    "wynik": "do zadań krajowych punktów kontaktowych należy w szczególności: utracie źródła wysokoaktywnego oraz o odnalezieniu źródła niekontrolowanego, a także przyjmowanie próśb tych państw o udzielenie pomocy w przypadku takich zdarzeń i informowanie ich o tym, czy pomoc może być udzielona, oraz o warunkach ",
+    "tj": "do zadań krajowych punktów kontaktowych należy w szczególności"
+   },
+   {
+    "akt": "DU/1992/86",
+    "adres": "art:25/ust:14/pkt:4",
+    "podprzyczyna": "baza_inna_wersja",
+    "dowod": "tresc t.j. DU/2018/1036 dla art:25/ust:14/pkt:4 jest identyczna w wczesniejszym t.j. DU/2011/397, a baza DU/2017/2343 ma inny tekst tej jednostki",
+    "para": [
+     "DU/2017/2343",
+     "DU/2018/1036"
+    ],
+    "wynik": "odpowiednio w roku lub za rok korzystania ze zwolnienia lub w pięciu następnych latach podatkowych mają zaległości z tytułu podatków stanowiących dochód budżetu państwa, ceł oraz składek na ubezpieczenie społeczne i ubezpieczenie zdrowotne, o którym mowa w ustawie z dnia 27 sierpnia 2004 r. o świadc",
+    "tj": "odpowiednio w roku lub za rok korzystania ze zwolnienia lub w pięciu następnych latach podatkowych mają zaległości z tytułu podatków stanowiących dochód budżetu państwa, ceł oraz składek na ubezpieczenie społeczne i ubezpieczenie zdrowotne, o którym mowa w ustawie z dnia 27 sierpnia 2004 r. o świadc"
+   },
+   {
+    "akt": "DU/2001/627",
+    "adres": "art:3/pkt:39",
+    "podprzyczyna": "baza_inna_wersja",
+    "dowod": "tresc t.j. DU/2017/519 dla art:3/pkt:39 jest identyczna w wczesniejszym t.j. DU/2006/902, a baza DU/2016/672 ma inny tekst tej jednostki",
+    "para": [
+     "DU/2016/672",
+     "DU/2017/519"
+    ],
+    "wynik": "",
+    "tj": "środowisku - rozumie się przez to ogół elementów przyrodniczych, w tym także przekształconych w wyniku działalności człowieka, a w szczególności powierzchnię ziemi, kopaliny, wody, powietrze, krajobraz, klimat oraz pozostałe elementy różnorodności biologicznej, a także wzajemne oddziaływania pomiędz"
+   },
+   {
+    "akt": "DU/2011/151",
+    "adres": "art:16/ust:2/pkt:2/lit:b",
+    "podprzyczyna": "baza_inna_wersja",
+    "dowod": "tresc t.j. DU/2021/1212 dla art:16/ust:2/pkt:2/lit:b jest identyczna w wczesniejszym t.j. DU/2011/151, a baza DU/2020/1268 ma inny tekst tej jednostki",
+    "para": [
+     "DU/2020/1268",
+     "DU/2021/1212"
+    ],
+    "wynik": "",
+    "tj": "psychologiczne o braku przeciwwskazań psychologicznych do kierowania pojazdem"
+   },
+   {
+    "akt": "DU/2004/1546",
+    "adres": "art:102/ust:1a/pkt:4/lit:c",
+    "podprzyczyna": "baza_inna_wersja",
+    "dowod": "tresc t.j. DU/2018/56 dla art:102/ust:1a/pkt:4/lit:c jest identyczna w wczesniejszym t.j. DU/2014/157, a baza DU/2016/1896 ma inny tekst tej jednostki",
+    "para": [
+     "DU/2016/1896",
+     "DU/2018/56"
+    ],
+    "wynik": "",
+    "tj": "art. 68d ust. 2 ustawy o obrocie instrumentami finansowymi - w przypadku izby rozliczeniowej, o której mowa w art. 68a ust. 1 ustawy o obrocie instrumentami finansowymi"
+   },
+   {
+    "akt": "DU/2005/1398",
+    "adres": "art:10",
+    "podprzyczyna": "baza_inna_wersja",
+    "dowod": "tresc t.j. DU/2020/755 dla art:10 jest identyczna w wczesniejszym t.j. DU/2005/1398, a baza DU/2019/785 ma inny tekst tej jednostki",
+    "para": [
+     "DU/2019/785",
+     "DU/2020/755"
+    ],
+    "wynik": "",
+    "tj": "opłatę należy uiścić przy wniesieniu do sądu pisma podlegającego opłacie"
+   },
+   {
+    "akt": "DU/2013/455",
+    "adres": "art:68/ust:3",
+    "podprzyczyna": "baza_inna_wersja",
+    "dowod": "tresc t.j. DU/2017/50 dla art:68/ust:3 jest identyczna w wczesniejszym t.j. DU/2013/455, a baza DU/2015/547 ma inny tekst tej jednostki",
+    "para": [
+     "DU/2015/547",
+     "DU/2017/50"
+    ],
+    "wynik": "",
+    "tj": "oświadczenie, o którym mowa w ust. 2 pkt 1, powinno również zawierać"
+   },
+   {
+    "akt": "DU/2004/1546",
+    "adres": "art:102/ust:1a/pkt:4/lit:b",
+    "podprzyczyna": "baza_inna_wersja",
+    "dowod": "tresc t.j. DU/2018/56 dla art:102/ust:1a/pkt:4/lit:b jest identyczna w wczesniejszym t.j. DU/2014/157, a baza DU/2016/1896 ma inny tekst tej jednostki",
+    "para": [
+     "DU/2016/1896",
+     "DU/2018/56"
+    ],
+    "wynik": "",
+    "tj": "art. 48 ust. 15 ustawy o obrocie instrumentami finansowymi - w przypadku spółki, której krajowy depozyt papierów wartościowych spółka akcyjna przekazał wykonywanie czynności z zakresu zadań, o których mowa w art. 48 ust. 2 ustawy o obrocie instrumentami finansowymi"
+   },
+   {
+    "akt": "DU/2017/1089",
+    "adres": "art:69/ust:3",
+    "podprzyczyna": "baza_inna_wersja",
+    "dowod": "tresc t.j. DU/2023/1015 dla art:69/ust:3 jest identyczna w wczesniejszym t.j. DU/2017/1089, a baza DU/2022/1302 ma inny tekst tej jednostki",
+    "para": [
+     "DU/2022/1302",
+     "DU/2023/1015"
+    ],
+    "wynik": "zachowanie zawodowego sceptycyzmu jest szczególnie wymagane przy ocenie przez biegłego rewidenta szacunków dotyczących",
+    "tj": "zachowanie zawodowego sceptycyzmu jest szczególnie wymagane przy ocenie przez biegłego rewidenta szacunków dotyczących: - mających znaczenie dla zdolności badanej jednostki do kontynuowania działalności"
+   },
+   {
+    "akt": "DU/1991/444",
+    "adres": "art:59",
+    "podprzyczyna": "baza_inna_wersja",
+    "dowod": "tresc t.j. DU/2014/1153 dla art:59 jest identyczna w wczesniejszym t.j. DU/1991/444, a baza DU/2011/59 ma inny tekst tej jednostki",
+    "para": [
+     "DU/2011/59",
+     "DU/2014/1153"
+    ],
+    "wynik": "rada ministrów określi, w drodze rozporządzenia, szczegółowe zasady gospodarki finansowej w lasach państwowych. art. . 73 (pominięte)",
+    "tj": "rada ministrów określi, w drodze rozporządzenia, szczegółowe zasady gospodarki finansowej w lasach państwowych"
+   },
+   {
+    "akt": "DU/1984/268",
+    "adres": "art:12/ust:2/pkt:4",
+    "podprzyczyna": "baza_inna_wersja",
+    "dowod": "tresc t.j. DU/2019/1256 dla art:12/ust:2/pkt:4 jest identyczna w wczesniejszym t.j. DU/2013/1381, a baza DU/2017/1892 ma inny tekst tej jednostki",
+    "para": [
+     "DU/2017/1892",
+     "DU/2019/1256"
+    ],
+    "wynik": "prowadzących zakłady pracy chronionej spełniające warunek, o którym mowa w art. 28 ust. 1 pkt 1 lit. b ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych , lub zakłady aktywności zawodowej - w zakresie gruntów zgłoszonych wojewodzie, jeż",
+    "tj": "prowadzących zakłady pracy chronionej spełniające warunek, o którym mowa w art. 28 ust. 1 pkt 1 lit. b ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych"
+   },
+   {
+    "akt": "DU/1984/268",
+    "adres": "art:12/ust:2/pkt:4",
+    "podprzyczyna": "baza_inna_wersja",
+    "dowod": "tresc t.j. DU/2020/333 dla art:12/ust:2/pkt:4 jest identyczna w wczesniejszym t.j. DU/2017/1892, a baza DU/2019/1256 ma inny tekst tej jednostki",
+    "para": [
+     "DU/2019/1256",
+     "DU/2020/333"
+    ],
+    "wynik": "prowadzących zakłady pracy chronionej spełniające warunek, o którym mowa w art. 28 ust. 1 pkt 1 lit. b ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych",
+    "tj": "prowadzących zakłady pracy chronionej spełniające warunek, o którym mowa w art. 28 ust. 1 pkt 1 lit. b ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych , lub zakłady aktywności zawodowej - w zakresie gruntów zgłoszonych wojewodzie, jeż"
+   },
+   {
+    "akt": "DU/2006/1844",
+    "adres": "art:2/pkt:5a/lit:a",
+    "podprzyczyna": "baza_inna_wersja",
+    "dowod": "tresc t.j. DU/2022/377 dla art:2/pkt:5a/lit:a jest identyczna w wczesniejszym t.j. DU/2018/2321, a baza DU/2020/508 ma inny tekst tej jednostki",
+    "para": [
+     "DU/2020/508",
+     "DU/2022/377"
+    ],
+    "wynik": "lokale mieszkalne na wynajem",
+    "tj": "gminę"
+   },
+   {
+    "akt": "DU/2018/1089",
+    "adres": "art:3/ust:2",
+    "podprzyczyna": "baza_inna_wersja",
+    "dowod": "tresc t.j. DU/2024/545 dla art:3/ust:2 jest identyczna w wczesniejszym t.j. DU/2020/234, a baza DU/2023/892 ma inny tekst tej jednostki",
+    "para": [
+     "DU/2023/892",
+     "DU/2024/545"
+    ],
+    "wynik": "w sprawach nieuregulowanych niniejszą ustawą, stosuje się odpowiednio przepisy ustawy z dnia 7 lipca 1994 r. - prawo budowlane , ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami oraz ustawy z dnia 14 czerwca 1960 r. - kodeks postępowania administracyjnego",
+    "tj": "w sprawach nieuregulowanych niniejszą ustawą, stosuje się odpowiednio przepisy ustawy z dnia 7 lipca 1994 r. - prawo budowlane"
+   }
+  ],
+  "id_przesuniete": [
+   {
+    "akt": "DU/1974/141",
+    "adres": "art:235/pkt:1",
+    "podprzyczyna": "id_przesuniete",
+    "dowod": "tresc wyniku dla art:235/pkt:1 jest w t.j. pod art:212/pkt:1",
+    "para": [
+     "DU/1974/141",
+     "DU/1998/94"
+    ],
+    "wynik": "organizować stanowiska pracy zgodnie z przepisami i zasadami bezpieczeństwa i higieny pracy",
+    "tj": ""
+   },
+   {
+    "akt": "DU/1960/168",
+    "adres": "art:104/ust:2",
+    "podprzyczyna": "id_przesuniete",
+    "dowod": "tresc t.j. dla art:104/ust:2 jest w wyniku pod art:97/ust:2",
+    "para": [
+     "DU/1960/168",
+     "DU/1980/26"
+    ],
+    "wynik": "",
+    "tj": "decyzje rozstrzygają sprawę co do jej istoty w całości lub w części albo w inny sposób kończą sprawę w danej instancji"
+   },
+   {
+    "akt": "DU/1997/939",
+    "adres": "art:1/ust:5/pkt:6",
+    "podprzyczyna": "id_przesuniete",
+    "dowod": "tresc t.j. dla art:1/ust:5/pkt:6 jest w wyniku pod art:6/pkt:6",
+    "para": [
+     "DU/1997/939",
+     "DU/2002/665"
+    ],
+    "wynik": "",
+    "tj": "świadczyć usługi konsultacyjno-doradcze w sprawach finansowych"
+   },
+   {
+    "akt": "DU/1997/939",
+    "adres": "art:1/ust:5/pkt:6",
+    "podprzyczyna": "id_przesuniete",
+    "dowod": "tresc wyniku dla art:1/ust:5/pkt:6 jest w t.j. pod art:6/ust:1/pkt:6",
+    "para": [
+     "DU/2002/665",
+     "DU/2012/1376"
+    ],
+    "wynik": "świadczyć usługi konsultacyjno-doradcze w sprawach finansowych",
+    "tj": ""
+   },
+   {
+    "akt": "DU/1997/555",
+    "adres": "art:200/ust:2/pkt:1",
+    "podprzyczyna": "id_przesuniete",
+    "dowod": "tresc wyniku dla art:200/ust:2/pkt:1 jest w t.j. pod art:200/ust:1/pkt:1",
+    "para": [
+     "DU/1997/555",
+     "DU/2016/1749"
+    ],
+    "wynik": "imię, nazwisko, stopień i tytuł naukowy, specjalność i stanowisko zawodowe biegłego",
+    "tj": ""
+   },
+   {
+    "akt": "DU/1997/555",
+    "adres": "art:200/ust:2/pkt:1",
+    "podprzyczyna": "id_przesuniete",
+    "dowod": "tresc t.j. dla art:200/ust:2/pkt:1 jest w wyniku pod art:200/ust:1/pkt:1",
+    "para": [
+     "DU/2016/1749",
+     "DU/2017/1904"
+    ],
+    "wynik": "",
+    "tj": "imię, nazwisko, stopień i tytuł naukowy, specjalność i stanowisko zawodowe biegłego"
+   },
+   {
+    "akt": "DU/1994/398",
+    "adres": "art:7/ust:2/pkt:9",
+    "podprzyczyna": "id_przesuniete",
+    "dowod": "tresc t.j. dla art:7/ust:2/pkt:9 jest w wyniku pod art:7/ust:2/pkt:7",
+    "para": [
+     "DU/2020/1135",
+     "DU/2024/284"
+    ],
+    "wynik": "",
+    "tj": "rozpatrywanie propozycji zmian w działalności korporacji i przedstawianie ich ministrowi właściwemu do spraw gospodarki"
+   },
+   {
+    "akt": "DU/1989/10",
+    "adres": "art:7/ust:1",
+    "podprzyczyna": "id_przesuniete",
+    "dowod": "tresc t.j. dla art:7/ust:1 jest w wyniku pod art:5a/ust:1",
+    "para": [
+     "DU/1989/10",
+     "DU/1990/152"
+    ],
+    "wynik": "",
+    "tj": "w wypadku połączenia się przedsiębiorstw fundusz przedsiębiorstwa połączonego ustala się jako sumę całości lub części funduszy przedsiębiorstw połączonych"
+   },
+   {
+    "akt": "DU/1974/117",
+    "adres": "art:12/ust:1/pkt:3",
+    "podprzyczyna": "id_przesuniete",
+    "dowod": "tresc t.j. dla art:12/ust:1/pkt:3 jest w wyniku pod art:11/ust:1/pkt:3",
+    "para": [
+     "DU/1974/117",
+     "DU/1983/68"
+    ],
+    "wynik": "",
+    "tj": "z tytułu odznaczeń państwowych"
+   },
+   {
+    "akt": "DU/2016/996",
+    "adres": "art:8/ust:1/pkt:1",
+    "podprzyczyna": "id_przesuniete",
+    "dowod": "tresc t.j. dla art:8/ust:1/pkt:1 jest w wyniku pod art:8/pkt:1",
+    "para": [
+     "DU/2020/842",
+     "DU/2022/793"
+    ],
+    "wynik": "",
+    "tj": "wykonywanie nadzoru nad działalnością zarządu funduszu"
+   },
+   {
+    "akt": "DU/1997/152",
+    "adres": "art:16x/ust:1/pkt:14",
+    "podprzyczyna": "id_przesuniete",
+    "dowod": "tresc t.j. dla art:16x/ust:1/pkt:14 jest w wyniku pod art:16x/ust:1/pkt:7",
+    "para": [
+     "DU/2021/790",
+     "DU/2022/1731"
+    ],
+    "wynik": "tryb dokonywania przez dyrektora cem korekty dyplomu pes oraz sposób uiszczania opłaty za dokonanie korekty dyplomu",
+    "tj": "wzór oświadczenia, o którym mowa w art. 14b ust. 8, dla członków pke"
+   },
+   {
+    "akt": "DU/2001/627",
+    "adres": "art:3/pkt:39",
+    "podprzyczyna": "id_przesuniete",
+    "dowod": "tresc wyniku dla art:3/pkt:39 jest w t.j. pod art:3/ust:1/pkt:39",
+    "para": [
+     "DU/2022/2556",
+     "DU/2024/54"
+    ],
+    "wynik": "środowisku - rozumie się przez to ogół elementów przyrodniczych, w tym także przekształconych w wyniku działalności człowieka, a w szczególności powierzchnię ziemi, kopaliny, wody, powietrze, krajobraz, klimat oraz pozostałe elementy różnorodności biologicznej, a także wzajemne oddziaływania pomiędz",
+    "tj": ""
+   },
+   {
+    "akt": "DU/1996/561",
+    "adres": "art:56/ust:1/pkt:4",
+    "podprzyczyna": "id_przesuniete",
+    "dowod": "tresc t.j. dla art:56/ust:1/pkt:4 jest w wyniku pod art:56/ust:1/pkt:1/lit:c",
+    "para": [
+     "DU/2016/981",
+     "DU/2017/1055"
+    ],
+    "wynik": "fundusz nauki i technologii polskiej, na rachunku którego gromadzi się 2% przychodów uzyskanych z prywatyzacji w danym roku budżetowym oraz odsetki od tych środków, z przeznaczeniem na cele związane z rozwojem nauki i technologii polskiej obejmujące wspieranie szczególnie ważnych kierunków badań nau",
+    "tj": "pokrycie kosztów postępowania sądowego i egzekucyjnego, w tym wynagrodzeń biegłych sądowych za sporządzanie ekspertyz, których koszty w wyroku ponosi pozwany - skarb państwa"
+   },
+   {
+    "akt": "DU/1995/59",
+    "adres": "art:53/ust:1/pkt:1",
+    "podprzyczyna": "id_przesuniete",
+    "dowod": "tresc t.j. dla art:53/ust:1/pkt:1 jest w wyniku pod art:53/ust:2/pkt:1",
+    "para": [
+     "DU/2012/82",
+     "DU/2015/1096"
+    ],
+    "wynik": "",
+    "tj": "numer i tytuł kontroli"
+   },
+   {
+    "akt": "DU/1997/152",
+    "adres": "art:16x/ust:4/pkt:18",
+    "podprzyczyna": "id_przesuniete",
+    "dowod": "tresc t.j. dla art:16x/ust:4/pkt:18 jest w wyniku pod art:16x/ust:1/pkt:18",
+    "para": [
+     "DU/2020/514",
+     "DU/2021/790"
+    ],
+    "wynik": "",
+    "tj": "tryb uznawania dorobku zawodowego i naukowego lekarzy dentystów posiadających stopień naukowy doktora za równoważny z odbytym szkoleniem specjalizacyjnym, w tym kryteria oceny dorobku zawodowego i naukowego"
+   }
+  ],
+  "nowela_spoza_pary": [
+   {
+    "akt": "DU/1998/1125",
+    "adres": "art:12b/ust:1",
+    "podprzyczyna": "nowela_spoza_pary",
+    "dowod": "10 nowych 3-gramow, 100% w DU/2007/690 (przed_baza)",
+    "para": [
+     "DU/2015/1241",
+     "DU/2017/246"
+    ],
+    "wynik": "dyrektor sądu",
+    "tj": "dyrektor sądu lub prokurator zawiesza urzędnika lub osobę odbywającą staż urzędniczy w pełnieniu obowiązków, jeżeli"
+   },
+   {
+    "akt": "DU/2014/1741",
+    "adres": "art:53/ust:1",
+    "podprzyczyna": "nowela_spoza_pary",
+    "dowod": "3 nowych 3-gramow, 100% w DU/2020/2320 (przed_baza)",
+    "para": [
+     "DU/2021/709",
+     "DU/2022/1681"
+    ],
+    "wynik": "akt urodzenia sporządza się na podstawie karty urodzenia albo karty martwego urodzenia przekazanej przez podmiot wykonujący działalność leczniczą oraz protokołu zgłoszenia urodzenia albo zgłoszenia urodzenia w formie dokumentu elektronicznego",
+    "tj": "akt urodzenia sporządza się na podstawie karty urodzenia albo karty martwego urodzenia przekazanej przez podmiot wykonujący działalność leczniczą oraz protokołu zgłoszenia urodzenia albo zgłoszenia urodzenia dokonanego w sposób określony w art. 58a"
+   },
+   {
+    "akt": "DU/1992/86",
+    "adres": "art:25/ust:14/pkt:4",
+    "podprzyczyna": "nowela_spoza_pary",
+    "dowod": "32 nowych 3-gramow, 94% w DU/2002/1384 (przed_baza)",
+    "para": [
+     "DU/2016/1888",
+     "DU/2017/2343"
+    ],
+    "wynik": "odpowiednio w roku lub za rok korzystania ze zwolnienia lub w pięciu następnych latach podatkowych mają zaległości z tytułu podatków stanowiących dochód budżetu państwa, ceł oraz składek na ubezpieczenie społeczne i ubezpieczenie zdrowotne, o którym mowa w ustawie z dnia 27 sierpnia 2004 r. o świadc",
+    "tj": "odpowiednio w roku lub za rok korzystania ze zwolnienia lub w pięciu następnych latach podatkowych mają zaległości z tytułu podatków stanowiących dochód budżetu państwa, ceł oraz składek na ubezpieczenie społeczne i ubezpieczenie zdrowotne, o którym mowa w ustawie z dnia 27 sierpnia 2004 r. o świadc"
+   },
+   {
+    "akt": "DU/1992/86",
+    "adres": "art:25/ust:14/pkt:4",
+    "podprzyczyna": "nowela_spoza_pary",
+    "dowod": "32 nowych 3-gramow, 94% w DU/2002/1384 (przed_baza)",
+    "para": [
+     "DU/2018/1036",
+     "DU/2019/865"
+    ],
+    "wynik": "odpowiednio w roku lub za rok korzystania ze zwolnienia lub w pięciu następnych latach podatkowych mają zaległości z tytułu podatków stanowiących dochód budżetu państwa, ceł oraz składek na ubezpieczenie społeczne i ubezpieczenie zdrowotne, o którym mowa w ustawie z dnia 27 sierpnia 2004 r. o świadc",
+    "tj": "odpowiednio w roku lub za rok korzystania ze zwolnienia lub w pięciu następnych latach podatkowych mają zaległości z tytułu podatków stanowiących dochód budżetu państwa, ceł oraz składek na ubezpieczenie społeczne i ubezpieczenie zdrowotne, o którym mowa w ustawie z dnia 27 sierpnia 2004 r. o świadc"
+   },
+   {
+    "akt": "DU/2009/11",
+    "adres": "art:46/ust:8/pkt:3",
+    "podprzyczyna": "nowela_spoza_pary",
+    "dowod": "2 nowych 3-gramow, 100% w DU/2016/1948 (przed_baza)",
+    "para": [
+     "DU/2017/43",
+     "DU/2018/1114"
+    ],
+    "wynik": "warunki i sposób dostarczenia danych przez podmioty właściwemu naczelnikowi urzędu celnego celem wprowadzenia ich do systemu",
+    "tj": "warunki i sposób dostarczenia danych przez podmioty właściwemu naczelnikowi urzędu skarbowego celem wprowadzenia ich do systemu"
+   },
+   {
+    "akt": "DU/2011/657",
+    "adres": "art:30/ust:2/pkt:3",
+    "podprzyczyna": "nowela_spoza_pary",
+    "dowod": "7 nowych 3-gramow, 100% w DU/2021/97 (przed_baza)",
+    "para": [
+     "DU/2021/666",
+     "DU/2022/1555"
+    ],
+    "wynik": "art. 107zc ustawy z dnia 6 września 2001 r. - prawo farmaceutyczne",
+    "tj": "art. 71 ustawy z dnia 10 grudnia 2020 r. o zawodzie farmaceuty"
+   },
+   {
+    "akt": "DU/1997/557",
+    "adres": "art:89/ust:3a",
+    "podprzyczyna": "nowela_spoza_pary",
+    "dowod": "11 nowych 3-gramow, 100% w DU/2022/1855 (przed_baza)",
+    "para": [
+     "DU/2023/127",
+     "DU/2024/706"
+    ],
+    "wynik": "przeniesienie, o którym mowa w § 1, skazanego z zaburzeniami preferencji seksualnych za przestępstwo określone w art. 197-203 kodeksu karnego, popełnione w związku z tymi zaburzeniami, wymaga zgody sędziego penitencjarnego",
+    "tj": "przeniesienie, o którym mowa w § 1, skazanego z zaburzeniami preferencji seksualnych za przestępstwo określone w art. 197-203 kodeksu karnego, popełnione w związku z tymi zaburzeniami, wymaga przeprowadzenia również badań seksuologicznych, o których mowa w art. 83 § 1a, a także zgody sędziego penite"
+   },
+   {
+    "akt": "DU/1997/939",
+    "adres": "art:22b/ust:3",
+    "podprzyczyna": "nowela_spoza_pary",
+    "dowod": "7 nowych 3-gramow, 100% w DU/2012/855 (przed_baza)",
+    "para": [
+     "DU/2012/1376",
+     "DU/2015/128"
+    ],
+    "wynik": "komisja nadzoru finansowego",
+    "tj": "komisja nadzoru finansowego odmawia wyrażenia zgody na powołanie osoby, o której mowa w ust. 1, jeżeli"
+   },
+   {
+    "akt": "DU/2003/789",
+    "adres": "art:18d/ust:7",
+    "podprzyczyna": "nowela_spoza_pary",
+    "dowod": "2 nowych 3-gramow, 100% w DU/2021/1556 (przed_baza)",
+    "para": [
+     "DU/2021/1984",
+     "DU/2023/602"
+    ],
+    "wynik": "przewoźnik kolejowy lub zarządca organizujący szkolenie lub egzamin wydaje zainteresowanym dokument potwierdzający odbycie szkolenia lub złożenie egzaminu",
+    "tj": "przewoźnik kolejowy lub zarządca organizujący szkolenie wydaje zainteresowanym dokument potwierdzający odbycie szkolenia"
+   },
+   {
+    "akt": "DU/1997/602",
+    "adres": "art:140aa/ust:2",
+    "podprzyczyna": "nowela_spoza_pary",
+    "dowod": "6 nowych 3-gramow, 100% w DU/2016/1948 (przed_baza)",
+    "para": [
+     "DU/2017/128",
+     "DU/2017/1260"
+    ],
+    "wynik": "decyzję administracyjną o nałożeniu kary pieniężnej wydaje właściwy ze względu na miejsce przeprowadzanej kontroli organ policji, inspekcji transportu drogowego, straży granicznej, służby celnej lub zarządca drogi",
+    "tj": "decyzję administracyjną o nałożeniu kary pieniężnej wydaje właściwy ze względu na miejsce przeprowadzanej kontroli organ policji, inspekcji transportu drogowego, straży granicznej, naczelnik urzędu celno-skarbowego lub zarządca drogi"
+   },
+   {
+    "akt": "DU/2014/1741",
+    "adres": "art:54/ust:5",
+    "podprzyczyna": "nowela_spoza_pary",
+    "dowod": "2 nowych 3-gramow, 100% w DU/2020/2320 (przed_baza)",
+    "para": [
+     "DU/2022/1681",
+     "DU/2023/1378"
+    ],
+    "wynik": "minister właściwy do spraw zdrowia, w porozumieniu z ministrem właściwym do spraw informatyzacji, określi, w drodze rozporządzenia, wzór karty urodzenia oraz wzór karty martwego urodzenia, sporządzanych w formie dokumentu elektronicznego, uwzględniając przejrzystość i kompletność wymaganych danych",
+    "tj": "minister właściwy do spraw zdrowia w porozumieniu z ministrem właściwym do spraw informatyzacji określi, w drodze rozporządzenia, wzór karty urodzenia oraz wzór karty martwego urodzenia, o której mowa w ust. 4, uwzględniając przejrzystość i kompletność wymaganych danych"
+   },
+   {
+    "akt": "DU/2015/978",
+    "adres": "art:206/ust:1",
+    "podprzyczyna": "nowela_spoza_pary",
+    "dowod": "16 nowych 3-gramow, 100% w DU/2019/55 (przed_baza)",
+    "para": [
+     "DU/2021/1588",
+     "DU/2022/2309"
+    ],
+    "wynik": "akta sądowe udostępnia się w sekretariacie sądu uczestnikom postępowania oraz każdemu, kto potrzebę ich przejrzenia dostatecznie usprawiedliwi. osoby te mogą otrzymywać z akt odpisy i wyciągi oraz bez żadnych dodatkowych opłat sporządzać we własnym zakresie fotokopie",
+    "tj": "w sekretariacie sądu umożliwia się uczestnikom postępowania oraz każdemu, kto dostatecznie usprawiedliwi potrzebę przejrzenia akt sądowych, dostęp do tych akt za pośrednictwem systemu teleinformatycznego obsługującego postępowanie sądowe"
+   },
+   {
+    "akt": "DU/1983/173",
+    "adres": "art:51j/ust:2",
+    "podprzyczyna": "nowela_spoza_pary",
+    "dowod": "31 nowych 3-gramow, 94% w DU/2004/1808 (przed_baza)",
+    "para": [
+     "DU/2006/673",
+     "DU/2011/698"
+    ],
+    "wynik": "do przeprowadzania kontroli działalności przedsiębiorcy wpisanego do rejestru marszałek województwa",
+    "tj": "do przeprowadzania kontroli działalności przedsiębiorcy wpisanego do rejestru marszałek województwa może upoważnić inny organ państwowy lub państwową jednostkę organizacyjną wyspecjalizowaną w kontroli danego rodzaju działalności, zawierając z takim organem lub jednostką porozumienie określające zas"
+   },
+   {
+    "akt": "DU/2009/11",
+    "adres": "art:20",
+    "podprzyczyna": "nowela_spoza_pary",
+    "dowod": "5 nowych 3-gramow, 80% w DU/2014/1877 (przed_baza)",
+    "para": [
+     "DU/2018/1114",
+     "DU/2019/864"
+    ],
+    "wynik": "minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, wzór zgłoszenia rejestracyjnego, wzór potwierdzenia przyjęcia zgłoszenia rejestracyjnego oraz wzór zgłoszeń, o których mowa w art. 19 ust. 1 i 2, uwzględniając konieczność zapewniania organom podatkowym informacji o po",
+    "tj": "minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, wzór zgłoszenia rejestracyjnego, wzór potwierdzenia przyjęcia zgłoszenia rejestracyjnego oraz wzór zgłoszeń, o których mowa w art. 19 ust. 1, 2 i ust. 2a pkt 2, uwzględniając konieczność zapewniania organom podatkowym "
+   },
+   {
+    "akt": "DU/2000/1118",
+    "adres": "art:12b/ust:3",
+    "podprzyczyna": "nowela_spoza_pary",
+    "dowod": "17 nowych 3-gramow, 88% w DU/2003/1691 (przed_baza)",
+    "para": [
+     "DU/2014/1392",
+     "DU/2018/609"
+    ],
+    "wynik": "organy, do których minister właściwy do spraw wewnętrznych",
+    "tj": "organy, do których minister właściwy do spraw wewnętrznych zwrócił się o przekazanie informacji, w terminie 30 dni są obowiązane je udostępnić w zakresie niezbędnym do prowadzonego postępowania"
+   }
+  ]
+ },
+ "zgodnosc_z_pomiarem": {
+  "nieustalona_pomiar": 119383,
+  "nieustalona_diagnoza": 119383,
+  "akty_z_roznica": []
+ }
+}
