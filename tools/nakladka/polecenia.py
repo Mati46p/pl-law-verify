@@ -83,6 +83,8 @@ def etykieta(x: str) -> str:
 
 
 def rozwin_liste(txt: str) -> list[str]:
+    if txt.strip() == "i":  # "lit. i" to etykieta litery, nie spojnik
+        return ["i"]
     parts = re.split(r"\s*(?:,|\bi\b|\boraz\b)\s*", txt.strip())
     out = []
     for p in parts:
@@ -219,6 +221,21 @@ def _zgodny_poczatek_tytulu(reszta: str, slowa: list[str]) -> int:
     return 0
 
 
+def _przeredagowany_tytul(reszta: str, slowa: list[str]) -> int:
+    """Nowela cytuje dawny tytul, ktory pozniej przeredagowano (zmieniony szyk, spojniki, dopisane czlony): ta sama data, cytowany tytul
+    tuz przed adresem publikacyjnym "(Dz. U. ...)" dzieli z dzisiejszym te same pierwsze 2 slowa i >= 60% zbioru slow (Jaccard).
+    Dwie rozne ustawy z ta sama data maja zwykle rozlaczne tytuly; tytuly "o zmianie ..." / "zmieniajace" bez tolerancji (jak wyzej).
+    -> liczba slow cytowanego tytulu albo 0."""
+    i = reszta.find("(dz.")
+    if not 0 < i <= 260 or slowa[:2] == ["o", "zmianie"] or not slowa or slowa[0].startswith("zmieniaj"):
+        return 0
+    cyt = re.findall(r"[\wąćęłńóśźż]+", reszta[:i])
+    if len(cyt) < 4 or len(slowa) < 4 or cyt[:2] != slowa[:2] or cyt[:2] == ["o", "zmianie"]:
+        return 0
+    a, b = set(cyt), set(slowa)
+    return len(cyt) if len(a & b) / len(a | b) >= 0.6 else 0
+
+
 # --- naglowek aktu ---
 def usun_naglowek(s: str, cel: dict):
     """Usuwa ze szkieletu (male litery) odwolanie do ustawy bazowej; -> (reszta, znaleziono)."""
@@ -232,7 +249,7 @@ def usun_naglowek(s: str, cel: dict):
     if slowa:
         wystapienia = re.findall(r"[\wąćęłńóśźż]+", reszta[:600])[:len(slowa)]
         if wystapienia != slowa:
-            skrocony = _zgodny_poczatek_tytulu(reszta, slowa)
+            skrocony = _zgodny_poczatek_tytulu(reszta, slowa) or _przeredagowany_tytul(reszta, slowa)
             if not skrocony:
                 return s, False
     i = reszta.find("(dz.")
@@ -612,7 +629,7 @@ def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
             return przetworz_segment(m["reszta"], qs, _scope_rodzenstwa(sc[0], m["reszta"]), wezel, ctx)
         return "ok", None
     m = re.match(r"^(?P<c1>.*?)\s*(?P<k>uchyla|skreśla)\s+się(?:\s+(?P<c2>.+))?$", s)
-    if m and not re.search(r"wyraz|Q\d", s):
+    if m and not re.search(r"wyraz|Q\d|zastępuj", s):
         c1, c2 = m["c1"].strip(), (m["c2"] or "").strip()
         if c1 and c2:  # "w art. 79 uchyla się ust. 1": c1 ustawia zakres, c2 jest celem
             toks, ost = tokeny(c1)

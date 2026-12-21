@@ -52,3 +52,19 @@ def test_aplikator_cala_ustawa_i_wprowadzenie():
     op = {"typ": "zamien_wyrazy", "cel": (("art", "2"),), "szukaj": "Minister Pracy", "zamien": "X", "wiersz": "pierwszy"}
     assert aplikator.zastosuj(T, op) is None
     assert "X" in T.linie[1] and "Minister Pracy" in T.linie[2]
+
+
+def test_uchylenie_lit_i_i_interpunkcja_z_uchyleniem():
+    sc = (("art", "5"), ("ust", "1"))
+    ops, bl = parsuj("w pkt 3 uchyla się lit. i;", sc)
+    assert bl == [] and ops[0]["cel"][-1] == ("lit", "i")
+    ops, bl = parsuj("w pkt 6 średnik zastępuje się kropką i uchyla się pkt 7-10,", sc)
+    assert bl == [] and [o["typ"] for o in ops] == ["interpunkcja"] + ["uchyl"] * 4
+
+
+def test_tytul_przeredagowany_ta_sama_data():
+    cel = {"data": "5 sierpnia 2015", "ogon": "o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej"}
+    ok = "w ustawie z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego i o rzeczniku finansowym (dz. u. poz. 1348) w art. 20 ust. 4 otrzymuje brzmienie:"
+    assert P.usun_naglowek(ok, cel) == ("w art. 20 ust. 4 otrzymuje brzmienie:", True)
+    inna = "w ustawie z dnia 5 sierpnia 2015 r. o nadzorze makroostrożnościowym nad systemem finansowym (dz. u. poz. 1934) w art. 14 ust. 2 otrzymuje brzmienie:"
+    assert P.usun_naglowek(inna, cel)[1] is False
