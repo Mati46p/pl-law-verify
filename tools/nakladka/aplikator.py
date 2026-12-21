@@ -161,6 +161,21 @@ def _dodaj_art_wg_numeru(T: Tekst, op: dict):
     return None
 
 
+def _wyrazy_w_wierszach(T: Tekst, op: dict, start: int, koniec: int):
+    wz = wzor_wyrazow(op["szukaj"])
+    reg = "\n".join(T.linie[start:koniec])
+    if not wz.search(reg):
+        return "wyrazy_nie_znalezione"
+    if op["typ"] == "zamien_wyrazy":
+        nowy = wz.sub(lambda m: op["zamien"], reg)
+    else:
+        nowy = wz.sub("", reg)
+        nowy = re.sub(r"[ \t]{2,}", " ", nowy)
+        nowy = re.sub(r"[ \t]+([,.;:])", r"\1", nowy)
+    T.podmien_wiersze(start, koniec, nowy.split("\n"))
+    return None
+
+
 def zastosuj(T: Tekst, op: dict):
     typ = op["typ"]
     if typ == "zmiana_naglowka":
@@ -168,6 +183,8 @@ def zastosuj(T: Tekst, op: dict):
     if typ == "dodaj_po" and op.get("tryb") == "sort":
         return _dodaj_art_wg_numeru(T, op)
     cel = tuple(op["cel"])
+    if not cel and typ in ("zamien_wyrazy", "skresl_wyrazy"):  # "w ustawie ... wyrazy X zastepuje sie wyrazami Y": caly tekst
+        return _wyrazy_w_wierszach(T, op, 0, len(T.linie))
     u = T.znajdz(cel) if cel else None
     if u is None:
         return "cel_nie_znaleziony"
@@ -248,17 +265,6 @@ def zastosuj(T: Tekst, op: dict):
         T.podmien_wiersze(u.start, u.start + 1, [glowa + op["tekst"]])
         return None
     if typ in ("zamien_wyrazy", "skresl_wyrazy"):
-        wz = wzor_wyrazow(op["szukaj"])
         koniec = u.start + 1 if op.get("wiersz") == "pierwszy" else u.koniec
-        reg = "\n".join(T.linie[u.start:koniec])
-        if not wz.search(reg):
-            return "wyrazy_nie_znalezione"
-        if typ == "zamien_wyrazy":
-            nowy = wz.sub(lambda m: op["zamien"], reg)
-        else:
-            nowy = wz.sub("", reg)
-            nowy = re.sub(r"[ \t]{2,}", " ", nowy)
-            nowy = re.sub(r"[ \t]+([,.;:])", r"\1", nowy)
-        T.podmien_wiersze(u.start, koniec, nowy.split("\n"))
-        return None
+        return _wyrazy_w_wierszach(T, op, u.start, koniec)
     return "typ_nieznany"

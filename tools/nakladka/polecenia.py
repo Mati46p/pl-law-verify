@@ -83,6 +83,8 @@ def etykieta(x: str) -> str:
 
 
 def rozwin_liste(txt: str) -> list[str]:
+    if txt.strip() == "i":  # "lit. i" to etykieta litery, nie spojnik
+        return ["i"]
     parts = re.split(r"\s*(?:,|\bi\b|\boraz\b)\s*", txt.strip())
     out = []
     for p in parts:
@@ -219,6 +221,21 @@ def _zgodny_poczatek_tytulu(reszta: str, slowa: list[str]) -> int:
     return 0
 
 
+def _przeredagowany_tytul(reszta: str, slowa: list[str]) -> int:
+    """Nowela cytuje dawny tytul, ktory pozniej przeredagowano (zmieniony szyk, spojniki, dopisane czlony): ta sama data, cytowany tytul
+    tuz przed adresem publikacyjnym "(Dz. U. ...)" dzieli z dzisiejszym te same pierwsze 2 slowa i >= 60% zbioru slow (Jaccard).
+    Dwie rozne ustawy z ta sama data maja zwykle rozlaczne tytuly; tytuly "o zmianie ..." / "zmieniajace" bez tolerancji (jak wyzej).
+    -> liczba slow cytowanego tytulu albo 0."""
+    i = reszta.find("(dz.")
+    if not 0 < i <= 260 or slowa[:2] == ["o", "zmianie"] or not slowa or slowa[0].startswith("zmieniaj"):
+        return 0
+    cyt = re.findall(r"[\wąćęłńóśźż]+", reszta[:i])
+    if len(cyt) < 4 or len(slowa) < 4 or cyt[:2] != slowa[:2] or cyt[:2] == ["o", "zmianie"]:
+        return 0
+    a, b = set(cyt), set(slowa)
+    return len(cyt) if len(a & b) / len(a | b) >= 0.6 else 0
+
+
 # --- naglowek aktu ---
 def usun_naglowek(s: str, cel: dict):
     """Usuwa ze szkieletu (male litery) odwolanie do ustawy bazowej; -> (reszta, znaleziono)."""
@@ -232,7 +249,7 @@ def usun_naglowek(s: str, cel: dict):
     if slowa:
         wystapienia = re.findall(r"[\wąćęłńóśźż]+", reszta[:600])[:len(slowa)]
         if wystapienia != slowa:
-            skrocony = _zgodny_poczatek_tytulu(reszta, slowa)
+            skrocony = _zgodny_poczatek_tytulu(reszta, slowa) or _przeredagowany_tytul(reszta, slowa)
             if not skrocony:
                 return s, False
     i = reszta.find("(dz.")
@@ -357,6 +374,10 @@ def przetworz_segment(seg: str, qs, scope, wezel, ctx: Ctx):
     s0 = re.sub(r"\bzdani\w+\s+wstępn\w+", "wprowadzenie do wyliczenia", s0)
     s0 = re.sub(r"^(?:oraz|a|i)\s+", "", s0)
     s0 = re.sub(r"^[-–]\s+", "", s0)
+    if s0 and KWALIF.search(s0):  # kilka miejsc z kwalifikatorami: przed obsluga pojedynczego wprowadzenia/zdania
+        w = _wielomiejscowe(bez_odmiany(s0), qs, scope, wezel, ctx)
+        if w:
+            return w
     if not WPROWADZENIE.search(s0):
         return _segment(seg, qs, scope, wezel, ctx)
     s2 = nrm(WPROWADZENIE.sub(" ", s0, count=1))
@@ -425,6 +446,77 @@ def _zdanie(s: str, qs, scope, wezel, ctx: Ctx):
     return "ok", None
 
 
+KWALIF = re.compile(r"\s*\b(?:(?P<wpr>we?\s+wprowadzeniu\s+do\s+wyliczenia)|w\s+zdaniu\s+(?P<zd>pierwsz\w*|drug\w*|trzec\w*|czwart\w*))\b")
+PODZIAL_MIEJSC = re.compile(r"\s*(?:,|\boraz\b|\bi\b)\s*(?=w\s+(?:art\.|ust\.|§|pkt|lit\.|tiret)\s)")
+GLOBALNIE = re.compile(r"^(?:w\s+całej\s+ustawie|w\s+ustawie|w\s+całym\s+akcie)\s*,?\s*(?P<r>.*)$")
+
+
+def _zamiana_wyrazow(r: str, qs):
+    """'wyrazy "a" zastępuje się wyrazami "b"' / 'skreśla się wyrazy "a"' / 'wyrazy "a" skreśla się' -> (typ, szukaj, zamien) albo None."""
+    m = re.match(r"^" + QUAL + WYR + r"\s+Q(?P<a>\d+)\s+zastępuj\w+\s+się\s+(?:odpowiednio\s+)?(?:" + WYR + r"\s+)?Q(?P<b>\d+)$", r)
+    if m:
+        return "zamien_wyrazy", qs[int(m["a"])], qs[int(m["b"])]
+    m = re.match(r"^(?:skreśla\s+się\s+" + WYR + r"\s+Q(?P<a>\d+)|" + WYR + r"\s+Q(?P<a2>\d+)\s+skreśla\s+się)$", r)
+    if m:
+        return "skresl_wyrazy", qs[int(m["a"] or m["a2"])], None
+    return None
+
+
+def _wielomiejscowe(s: str, qs, scope, wezel, ctx: Ctx):
+    """Zamiana/skreslenie wyrazow (a) w calej ustawie ("w ustawie ... wyrazy X zastepuje sie wyrazami Y"; cel pusty = caly tekst)
+    albo (b) w wielu miejscach z kwalifikatorami "we wprowadzeniu do wyliczenia" / "w zdaniu drugim": kazde miejsce osobno.
+    -> wynik _segment albo None, gdy to nie ta konstrukcja."""
+    g = re.sub(r"\buży\w+\s+w\s+tych\s+samych\s+(?:przypadk\w+|liczb\w+)(?:\s+i\s+(?:tej\s+samej\s+)?(?:przypadk\w+|liczb\w+))?", " ", s)
+    g = nrm(re.sub(r"\bużyt\w+\s+", "", g))
+    g = re.sub(r"^(skreśla\s+się)\s+(w\s+(?:całej\s+)?ustawie)\b", r"\2 \1", g)
+    mg = GLOBALNIE.match(g)
+    if mg:
+        z = _zamiana_wyrazow(re.sub(r"^,\s*", "", mg["r"]), qs)
+        if z:
+            op = {"typ": z[0], "cel": (), "szukaj": z[1], "zrodlo": wezel["id"]}
+            if z[0] == "zamien_wyrazy":
+                op["zamien"] = z[2]
+            ctx.ops.append(op)
+            return "ok", None
+    if not KWALIF.search(s):
+        return None
+    m = re.match(r"^(?P<l>.+?)\s+(?P<z>" + QUAL + WYR + r"\s+Q\d+\s+zastępuj\w+\s+się\s+(?:" + WYR + r"\s+)?Q\d+|"
+                 r"skreśla\s+się\s+" + WYR + r"\s+Q\d+|" + WYR + r"\s+Q\d+\s+skreśla\s+się)$", s)
+    z = _zamiana_wyrazow(re.sub(r"^" + QUAL, "", m["z"]), qs) if m else None
+    if not z:
+        return None
+    ops, prev = [], None
+    kawalki = PODZIAL_MIEJSC.split(m["l"])
+    if len(kawalki) < 2:
+        return None  # jedno miejsce: obsluga istniejaca (wprowadzenie / zdanie)
+    for piece in kawalki:
+        mk = KWALIF.search(piece)
+        czyste = nrm(KWALIF.sub(" ", piece)).strip(" ,")
+        toks, ost = tokeny(czyste)
+        if not toks or ost:
+            return "blad", "konstrukcja_nieobslugiwana"
+        r0 = RANGA[toks[0][1]]
+        base = scope if prev is None or toks[0][1] == "art" else tuple(e for e in prev if RANGA[e[0]] < r0)
+        sc = sciezki(base, toks)
+        if not sc or any(not p for p in sc):
+            return "blad", "cel_nieczytelny"
+        prev = sc[-1]
+        for p in sc:
+            op = {"typ": z[0], "cel": p, "szukaj": z[1], "zrodlo": wezel["id"]}
+            if z[0] == "zamien_wyrazy":
+                op["zamien"] = z[2]
+            if mk and mk["zd"]:
+                nr = _nr_zdania(mk["zd"])
+                if nr is None:
+                    return "blad", "konstrukcja_nieobslugiwana"
+                op = {"typ": "zdanie_wyrazy", "cel": p, "nr": nr, "szukaj": z[1], "zamien": z[2] if z[2] is not None else "", "zrodlo": wezel["id"]}
+            elif mk:
+                op["wiersz"] = "pierwszy"
+            ops.append(op)
+    ctx.ops.extend(ops)
+    return "ok", None
+
+
 STRUKT = r"(?:rozdział|dział|oddział|tytuł|księga|część)"
 STRUKT_DOP = r"(?:rozdziale|dziale|oddziale|tytule|księdze|części)"
 STRUKT_DOP2 = r"(?:rozdziału|działu|oddziału|księgi|części)"
@@ -483,6 +575,9 @@ def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
         return "scope", scope
     s = bez_odmiany(s)
     s = re.sub(r"^(?:w\s+(?:dziale|rozdziale|oddziale|tytule|księdze|części)\s+\S+\s+)+(?=(?:po|przed)\s+art\.|dodaje\s+się\s+art\.|art\.)", "", s)
+    w = _wielomiejscowe(s, qs, scope, wezel, ctx)
+    if w:
+        return w
     w = _zdanie(s, qs, scope, wezel, ctx)
     if w:
         return w
@@ -534,7 +629,7 @@ def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
             return przetworz_segment(m["reszta"], qs, _scope_rodzenstwa(sc[0], m["reszta"]), wezel, ctx)
         return "ok", None
     m = re.match(r"^(?P<c1>.*?)\s*(?P<k>uchyla|skreśla)\s+się(?:\s+(?P<c2>.+))?$", s)
-    if m and not re.search(r"wyraz|Q\d", s):
+    if m and not re.search(r"wyraz|Q\d|zastępuj", s):
         c1, c2 = m["c1"].strip(), (m["c2"] or "").strip()
         if c1 and c2:  # "w art. 79 uchyla się ust. 1": c1 ustawia zakres, c2 jest celem
             toks, ost = tokeny(c1)
