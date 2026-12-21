@@ -455,6 +455,18 @@ def _strukturalne(s: str, qs, scope, wezel, ctx: Ctx):
     return None
 
 
+ODMIANA = re.compile(r"\s+w\s+różn\w+\s+(?:przypadk\w+|liczb\w+)(?:\s+i\s+(?:różn\w+\s+)?(?:przypadk\w+|liczb\w+))?"
+                     r"|\bużyt\w+\s+w\s+odpowiedni\w+\s+(?:przypadk\w+|liczb\w+)(?:\s+i\s+(?:liczb\w+|przypadk\w+))?\s+"
+                     r"|\bużyt\w+(?=\s+w\s+(?:art\.|ust\.|§|pkt|lit\.|tiret|różn\w+)|\s+(?:art\.|ust\.|§|pkt|lit\.|tiret)\s)")
+
+
+def bez_odmiany(s: str) -> str:
+    """"użyte w art. 3 w ust. 2 ... w różnych przypadkach wyrazy "A" zastępuje się użytymi w odpowiednich przypadkach wyrazami "B"":
+    kwalifikatory odmiany i słowo "użyte" nie zmieniają zakresu; zamieniamy dokładnie podany ciąg (inne formy zostają, aplikator
+    zgłosi brak, gdy cel nie ma dokładnej formy)."""
+    return nrm(ODMIANA.sub(" ", s))
+
+
 def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
     """-> ("scope", nowy_scope) | ("ok", None) | ("blad", powod)."""
     s = seg.strip().rstrip(",;.:").strip()
@@ -462,6 +474,7 @@ def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
     s = re.sub(r"^[-–]\s+", "", s)  # tiret otwierajacy polecenie podpunktu
     if not s:
         return "scope", scope
+    s = bez_odmiany(s)
     s = re.sub(r"^(?:w\s+(?:dziale|rozdziale|oddziale|tytule|księdze|części)\s+\S+\s+)+(?=(?:po|przed)\s+art\.|dodaje\s+się\s+art\.|art\.)", "", s)
     w = _zdanie(s, qs, scope, wezel, ctx)
     if w:

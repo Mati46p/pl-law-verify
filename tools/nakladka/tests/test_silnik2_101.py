@@ -23,3 +23,10 @@ def test_otrzymuje_brzmienie_z_dwukropkiem_przed_cytatem_inline():
     assert bl == [] and len(ops) == 1 and ops[0]["typ"] == "zastap_jednostke"
     assert ops[0]["cel"] == (("art", "607s"), ("ust", "5"))
     assert ops[0]["tresc"][0][:2] == ("ust", "5")
+
+
+def test_uzyte_w_roznych_przypadkach_zamiana_wyrazow_w_wielu_celach():
+    ops, bl = parsuj("użyty w art. 51b, w art. 51f w ust. 2, w różnej liczbie i przypadku, wyraz „wojewoda” zastępuje się "
+                     "użytymi w odpowiedniej liczbie i przypadku wyrazami „marszałek województwa”.")
+    assert bl == [] and [o["cel"] for o in ops] == [(("art", "51b"),), (("art", "51f"), ("ust", "2"))]
+    assert ops[0]["typ"] == "zamien_wyrazy" and ops[0]["szukaj"] == "wojewoda" and ops[0]["zamien"] == "marszałek województwa"
