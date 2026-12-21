@@ -10,6 +10,9 @@ Wyjscie: {"podsumowanie", "akty":[{"akt","zgodnosc"(srednia z par, 0..1),"pary":
 Dane (tylko odczyt): LEAN_PL_LAW_DATA albo C:\\Users\\mati0\\pl-law-verify\\data.
 """
 import argparse
+import functools
+import html as _html
+import inspect
 import json
 import os
 import re
@@ -116,7 +119,7 @@ def uchylony(t: str | None) -> bool:
     return t is not None and (t.startswith("(uchylon") or t.startswith("(skre") or t == "")
 
 
-PRZYCZYNY = ("silnik", "dane_ocr_bazy", "dane_brak_noweli", "dane_usterka_zrodla", "nieustalona")
+PRZYCZYNY = ("silnik", "dane_ocr_bazy", "dane_brak_noweli", "dane_usterka_zrodla", "dane_redakcja_tj", "nieustalona")
 BLEDY_SILNIKA = ("silnik", "nieustalona")  # nieustalona liczy sie jak silnik (decyzja #115)
 _DIAKRYTYKI = str.maketrans("ąćęłńóśźż", "acelnoszz")
 RAW_ID = {"art": "arti", "ust": "para", "pkt": "pint", "lit": "lett", "tir": "tirt"}
@@ -166,6 +169,23 @@ def roznica_ocr(baza: str, tj: str, slownik_tj: set[str], max_slow: int = 3) -> 
     return "; ".join(f"{x}->{y}" for x, y in rozne)
 
 
+def _norm_redakcja(t: str) -> str:
+    """Redakcja t.j. niezalezna od noweli (#101): "nie bedace" -> "niebedace" (pisownia laczna), "50 %" -> "50%"."""
+    t = re.sub(r"\bnie\s+(?=b[eę]d)", "nie", t, flags=re.I)
+    return re.sub(r"(?<=\d)\s+%", "%", t)
+
+
+def redakcja_tj(a: str | None, b: str | None) -> str | None:
+    """Dowod (tekst), gdy wynik nakladki i t.j. rozni sie WYLACZNIE ta redakcja (pisownia "nie bedacy", spacja przed %)."""
+    if a is None or b is None or a == b or _norm_redakcja(a) != _norm_redakcja(b):
+        return None
+    ta, tb = _tok(a), _tok(b)
+    roz = [f"{x}->{y}" for x, y in zip(ta, tb) if x != y]
+    if len(ta) != len(tb):  # "nie bedace" (2 slowa) vs "niebedace" (1 slowo): pokaz fragment przed i po
+        roz = [f"{' '.join(x for x in ta if x not in tb)[:40]}->{' '.join(y for y in tb if y not in ta)[:40]}"]
+    return "t.j. redaguje inaczej niz tekst noweli: " + "; ".join(roz)[:160]
+
+
 def _pod(a: str, b: str) -> bool:
     return a == b or a.startswith(b + "/") or b.startswith(a + "/")
 
@@ -181,6 +201,9 @@ def przyczyna(akt, k, a, b, baza, slownik_tj, brak_nowel, cele_nieudane, niepewn
     for (eli_, rid), opis in WYJATKI_ID_ZDUBLOWANY.items():
         if akt == eli_ and (id_surowe == rid or rid.endswith("-" + id_surowe)):
             return "dane_usterka_zrodla", f"WYJATKI_ID_ZDUBLOWANY {rid}: {opis}"
+    dr = redakcja_tj(a, b)
+    if dr:
+        return "dane_redakcja_tj", dr
     nietknieta = baza is not None and a == baza.get(k)
     if nietknieta and a is not None and b is not None:
         d = roznica_ocr(a, b, slownik_tj)
@@ -272,18 +295,79 @@ def ogloszona_przed(z: str, db: str | None, ogl: dict) -> bool:
     return not (db and dz and dz > db)
 
 
+MIESIACE_PL = {"sty": 1, "lut": 2, "mar": 3, "kwi": 4, "maj": 5, "cze": 6, "lip": 7, "sie": 8, "wrz": 9, "pa": 10, "lis": 11, "gru": 12}
+CYTAT_DZU = re.compile(r"Dz\.\s?U\.(?:\s+z\s+(\d{4}))?[^)]{0,40}?poz\.\s*(\d+)")
+ODCIECIE = os.environ.get("PLV_ODCIECIE", "pkt1")  # "brak" (tylko Dz.U.), "stan" (data wejscia <= dzien stanu), "pkt1" (pkt 1 obwieszczenia, potem data)
+
+
+def _data_pl(d: str, m: str, r: str) -> str | None:
+    n = next((v for k, v in MIESIACE_PL.items() if m.lower().startswith(k)), None)
+    return f"{int(r):04d}-{n:02d}-{int(d):02d}" if n else None
+
+
+@functools.lru_cache(maxsize=1024)
+def obwieszczenie(sciezka: str | None) -> dict | None:
+    """Z obwieszczenia o t.j. (poczatek pliku): dzien stanu prawnego ("przed dniem X") i pkt 1 ("z uwzglednieniem zmian
+    wprowadzonych": numery poz. nowel). Pkt 2 "nie obejmuje" wylicza przepisy (art. wchodzace w zycie pozniej, przepisy
+    przejsciowe), nie cale nowele, wiec nie odcina nowel (sprawdzone na 4235 obwieszczeniach, #101). None, gdy pliku brak
+    albo nie da sie odczytac pkt 1 (wtedy odciecie wg dat)."""
+    try:
+        raw = Path(sciezka).read_bytes()[:250000]
+    except (OSError, TypeError):
+        return None
+    t = _html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", raw.decode("utf-8", "replace"))))
+    m = re.search(r"Na podstawie art\.\s*16", t)
+    if not m:
+        return None
+    e = re.search(r"Za.{1,3}cznik\s*\S{0,4}\s*Tekst jednolity", t[m.end():])
+    tr = t[m.start(): m.end() + e.start()] if e else t[m.start(): m.start() + 20000]
+    i2 = re.search(r"nie\s+obejmuje", tr)
+    p1 = tr[: i2.start()] if i2 else tr
+    iu = re.search(r"uwzgl.dnieniem", p1)
+    if not iu:
+        return None
+    p1u = p1[iu.end():]
+    uwzgl = {(g[0] or None, g[1]) for g in CYTAT_DZU.findall(p1u)}
+    if not uwzgl:
+        return None
+    ms = re.search(r"przed\s+dniem\s+(\d{1,2})\s+([^\W\d_]+|\w{3,12})\W{1,3}(\d{4})", p1u)
+    return {"stan": _data_pl(*ms.groups()) if ms else None, "uwzglednione": uwzgl}
+
+
+def _id_z_poz(rok: str | None, poz: str, wej: dict, t: str) -> str | None:
+    kand = [z for z in wej if z.endswith("/" + poz) and aktualnosc.pozycja(z) < aktualnosc.pozycja(t)
+            and (rok is None or z.split("/")[1] == rok)]
+    return max(kand, key=aktualnosc.pozycja) if kand else None
+
+
+def w_tj(z: str, t: str, wej: dict, ogl: dict, zr: dict) -> bool:
+    """Czy nowela z jest uwzgledniona w t.j. t (#101): ogloszona przed obwieszczeniem (porzadek Dz.U. i data) oraz
+    - wymieniona w pkt 1 obwieszczenia ("z uwzglednieniem zmian wprowadzonych ..."), albo
+    - niewymieniona, gdy data jej wejscia w zycie <= dzien stanu prawnego (z obwieszczenia, a bez niego data t.j.).
+    Gdy pkt 1 nie da sie odczytac: tylko regula daty."""
+    if not aktualnosc.pozycja(z) < aktualnosc.pozycja(t) or not ogloszona_przed(z, ogl.get(t), ogl):
+        return False
+    if ODCIECIE == "brak":
+        return True
+    info = obwieszczenie(str(zr[t])) if t in zr else None
+    if info and ODCIECIE == "pkt1" and z in {_id_z_poz(r, p, wej, t) for r, p in info["uwzglednione"]}:
+        return True
+    stan = (info or {}).get("stan") or ogl.get(t)
+    d = wej.get(z)
+    return not (stan and d and d > stan)
+
+
 def pary_aktu(akt: str, meta: dict, ogl: dict, idx: dict, zr: dict | None = None) -> list[tuple[str, str, list[str]]]:
     """Kolejne pary (baza, t.j. oczekiwany, nowele miedzy nimi). Baza = tekst pierwotny albo wczesniejszy t.j.;
-    lokalnie jest zwykle tylko tekst pierwotny + najnowszy t.j. (html_tj), wiec to jest para podstawowa."""
+    nowele pary = uwzglednione w t.j. oczekiwanym MINUS uwzglednione juz w bazie (`w_tj`): nowela ogloszona przed baza, ale
+    nieobjeta nia (np. wchodzaca w zycie po stanie prawnym bazy), trafia do pary nastepnej, a nie przepada (#101)."""
     zr = zrodla(akt, meta, idx) if zr is None else zr
     lancuch = sorted(zr, key=aktualnosc.pozycja)
     wej = aktualnosc.wejscia_zmian(meta)
+    w = {t: {z for z in wej if w_tj(z, t, wej, ogl, zr)} for t in lancuch}
     wyn = []
     for ta, tb in zip(lancuch, lancuch[1:]):
-        db = ogl.get(tb)
-        nowele = [z for z in wej if aktualnosc.pozycja(ta) < aktualnosc.pozycja(z) < aktualnosc.pozycja(tb)
-                  and ogloszona_przed(z, db, ogl)]
-        nowele.sort(key=lambda z: (wej.get(z) or "", aktualnosc.pozycja(z)))
+        nowele = sorted(w[tb] - w[ta], key=lambda z: (wej.get(z) or "", aktualnosc.pozycja(z)))
         wyn.append((ta, tb, nowele))
     return wyn
 
@@ -348,6 +432,13 @@ def para(akt: str, cel, ta: str, tb: str, nowele: list[str], zr: dict) -> dict:
     return {**wynik, **p, **({"brak_tekstu_noweli": brak} if brak else {}), "operacje_ok": ok, "operacje_nieudane": dict(Counter(b["powod"] for b in bledy_op))}
 
 
+def cel_aktu(akt: str, tytul: str):
+    """`P.cel_z_tytulu` z `akt` (zmieniony tytul ustawy w cytowaniu noweli, #101); starsza sygnatura (bez `akt`) nadal dziala."""
+    if "akt" in inspect.signature(P.cel_z_tytulu).parameters:
+        return P.cel_z_tytulu(tytul, akt=akt)
+    return P.cel_z_tytulu(tytul)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--akty", default="")
@@ -376,7 +467,7 @@ def main() -> None:
         pary = pary_aktu(akt, meta, ogl, idx, zr)
         if not pary:
             continue
-        cel = P.cel_z_tytulu((listy.get(akt) or {}).get("title") or meta.get("title") or "")
+        cel = cel_aktu(akt, (listy.get(akt) or {}).get("title") or meta.get("title") or "")
         liczone = []
         for ta, tb, nowele in pary:
             if cel is None and nowele:
