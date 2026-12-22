@@ -313,8 +313,11 @@ def main() -> None:
                and (x["dowod"] == "naglowek_u" or x["do_nalozenia"] or x["baza"] != e and e not in zr["html_tj"])]
         nagl = json.loads((ROOT / "results" / "naglowki_u.json").read_text(encoding="utf-8"))
         brzm = json.loads(tekst_u.BRZMIENIA.read_text(encoding="utf-8")) if tekst_u.BRZMIENIA.is_file() else {}
-        zad = [(e, p, brzm.get(e, []), [x for z, x in aktualnosc.wejscia_zmian(nowele_po_tj.pobierz(e, True) or {}).items()
-                                        if x and zr["dowody"][e]["nowele"].get(z) == "naglowek_u"],
+        def daty(e: str) -> list[str]:  # nowele po t.j. w calosci; wczesniejsze tylko czesciami, bo t.j. tez niesie zmiany przyszle
+            w = aktualnosc.wejscia_zmian(nowele_po_tj.pobierz(e, True) or {})
+            return sorted({x for z, x in w.items() if x and zr["dowody"][e]["nowele"].get(z) == "naglowek_u"}
+                          | {x for z in w for x in aktualnosc.daty_czesciowe(nowele_po_tj.pobierz(z, True))})
+        zad = [(e, p, brzm.get(e, []), daty(e),
                 (nagl.get(e) or {}).get("akty", [])) for e, p in zad if Path(p).is_file()]
         with ProcessPoolExecutor(a.procesy) as ex:
             teksty_u = dict(ex.map(odczyt_u, zad, chunksize=2))

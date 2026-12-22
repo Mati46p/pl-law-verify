@@ -21,6 +21,7 @@ Stan na dzien (#19): `na_dzien` (ISO RRRR-MM-DD) ogranicza wszystko do tego dnia
 nowele z przyszla data wejscia sa liczone). Daty wejscia i uchylenia pochodza z ISAP; brak znanej daty
 uchylenia (akt uchylony, a jego uchylajacego nie ma w data/acts) = akt uznany za uchylony zawsze.
 """
+import re
 import argparse
 import datetime
 import json
@@ -71,6 +72,16 @@ def wejscia_zmian(meta: dict) -> dict[str, str | None]:
     Wspolne zrodlo dla aktualnosc.ocena i nowele_po_tj.wpis."""
     return {w["id"]: w.get("date") for k, v in (meta.get("references") or {}).items()
             if k.startswith(PREFIKS_ZMIENIAJACE) for w in v if w.get("id")}
+
+
+_MIESIACE = "stycznia lutego marca kwietnia maja czerwca lipca sierpnia września października listopada grudnia".split()
+_DATA_SLOWNIE = re.compile(rf"(\d{{1,2}})\s+({'|'.join(_MIESIACE)})\s+(\d{{4}})")
+
+
+def daty_czesciowe(meta: dict | None) -> list[str]:
+    """Daty wejscia w zycie czesci aktu z uwag ELI (`comments`): "1) art. 1 pkt 3-5 ... wchodza w zycie z dniem 27 kwietnia 2026 r.".
+    ELI wpisuje tu tez daty wyznaczone komunikatem i terminy przesuniete pozniejsza ustawa."""
+    return sorted({f"{r}-{_MIESIACE.index(m) + 1:02d}-{int(d):02d}" for d, m, r in _DATA_SLOWNIE.findall((meta or {}).get("comments") or "")})
 
 
 def najnowszy_tj(meta: dict, na_dzien: str | None = None, ogloszenia: dict | None = None) -> str | None:

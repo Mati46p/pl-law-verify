@@ -253,6 +253,7 @@ class _Brzmienia:
         self.uchylony = False  # biezacy "[przepis]" bez pary "< >" jest juz uchylony wg recznego rozstrzygniecia
         self.nierozstrzygniete: set[str] = set()
         self.bez_daty: set[str] = set()  # artykuly ze znakami wersji, ktorych nie wymienia zadna uwaga z marginesu
+        self.zdarzenie: set[str] = set()  # artykuly z uwaga, ktora zamiast daty wskazuje zdarzenie
         t = re.sub(r"\s+", " ", re.sub(f"[{MIEKKI}] ?", "", " ".join(dopiski)))
         self.wymienione = {n for a in _ART_DOPISKU.finditer(t) for n in [a[1], *re.findall(r"\d+[a-z]{0,6}(?:\^\d+)?", a[3] or "")]}
         self.wymienione |= {n for a, _ in self.daty for n in a}
@@ -300,6 +301,8 @@ class _Brzmienia:
                 a = nowy[1] if nowy else self.art  # "<Art. 61a. ...>": znak wersji stoi przed numerem nowego artykulu
                 if self.czynne and a and a not in self.wymienione:
                     self.bez_daty.add(a)
+                elif self.czynne and a and not any(a in x for x, _ in self.daty):
+                    self.zdarzenie.add(a)  # uwaga bez daty: "z dniem okreslonym w komunikacie"
             elif cz in (">", "]"):
                 if cz == "]" and self.zwykly:
                     out.append(cz)
@@ -324,6 +327,7 @@ class _Podzial:
         self.ost: dict[str, tuple[int, str]] = {}
         self.tiret_x: float | None = None
         self.cytat: tuple[dict, int] | None = None  # numeracja sprzed cytatu noweli („2. ...”) i glebokosc cudzyslowu
+        self.cudz_pominiety = 0
         self.pominieta: dict[str, tuple[int, str]] = {}  # ostatni numer z brzmienia, ktore nie obowiazuje („<1) ...>” przed „2)”)
         self.zalacznik = False  # za ustawa: tabele i numeracja zalacznika nie sa ustepami ostatniego artykulu
 
@@ -347,7 +351,9 @@ class _Podzial:
 
     def opuszczona(self, t: str) -> None:
         """Wiersz wycietego brzmienia: numer nie zmienia numeracji, ale pozwala uznac nastepny numer za kolejny."""
-        if m := _LICZBA.match(t.lstrip("<[ §")):
+        w_cytacie = self.cudz_pominiety > 0  # numery z brzmienia cytowanego w wycietym przepisie nie licza sie (DU/2015/357 art. 9)
+        self.cudz_pominiety = max(0, self.cudz_pominiety + t.count("\u201e") - t.count("\u201d"))
+        if not w_cytacie and (m := _LICZBA.match(t.lstrip("<[ §"))):
             self.pominieta["ust" if m[3] == "." else "pkt"] = (int(m[1]), m[2])
 
     def _nowa(self, t: str, x: float, poprz: str) -> bool:
@@ -473,10 +479,11 @@ def odczytaj(pdf: Path, na_dzien: str | None = None, rozstrzygniete: list[dict] 
         tekstowe = [i for i, w in enumerate(s) if w["x"] < MARGINES_X and not SZUM.match(_tekst_wiersza(w, tresc).strip(MIEKKI))]
         dalszy = bool(tekstowe) and tekstowe[-1] in przyp
         for i, w in enumerate(s):
-            if i in przyp or w.get("margines"):
+            uwaga = w["x"] > MARGINES_X and w["roz"] <= tresc - 1  # takze pod przypisem dolnym (DU/2007/343 art. 21c, DU/2012/637)
+            if w.get("margines") or i in przyp and not uwaga:
                 continue
             t = _tekst_wiersza(w, tresc)
-            if w["x"] > MARGINES_X and w["roz"] <= tresc - 1:
+            if uwaga:
                 dopiski.append(t)
             elif t and not SZUM.match(t.strip(MIEKKI)):
                 wiersze.append((t, w["x"]))
@@ -517,10 +524,11 @@ def odczytaj(pdf: Path, na_dzien: str | None = None, rozstrzygniete: list[dict] 
         gotowe += ["### " + m[1], m[2]] if m else ["### " + a if a.startswith("Art.") else a]
     gotowe = wstaw_czesci(gotowe, rozstrzygniete or [])
     wyd = wydanie(strony, tresc) or ""
-    # bez zadnej przyszlej daty znaki wersji nie moga juz znaczyc zmiany przyszlej (DU/2004/2155: wydanie 11.10, zmiana 24.10.2005)
-    znane = {d for _, d in brzmienie.daty} | set(daty_nowel)
-    if any(wyd < d <= na_dzien for d in znane) or znane and max(znane) <= na_dzien:
-        brzmienie.nierozstrzygniete |= {f"art. {a}" for a in brzmienie.bez_daty}
+    # kazda przyszla zmiana ma uwage, wiec znaki wersji bez uwagi to brzmienie sprzed zmiany, ktora juz obowiazuje
+    # (DU/1991/259: nowy art. 1 od 2.12.2008, wydanie z 9.12.2008), albo wyrok TK; nie zgadujemy
+    brzmienie.nierozstrzygniete |= {f"art. {a}" for a in brzmienie.bez_daty}
+    if any(wyd < d <= na_dzien for d in daty_nowel):  # komunikat mogl juz wyznaczyc date (DU/2025/1794: 27.04.2026)
+        brzmienie.nierozstrzygniete |= {f"art. {a}" for a in brzmienie.zdarzenie}
     brzmienie.nierozstrzygniete -= {f"art. {r['art']}" for r in rozstrzygniete or []}
     return {"tekst": popraw_znaki("\n".join(gotowe) + "\n"), "adnotacja": adnotacja,
             "nierozstrzygniete": sorted(brzmienie.nierozstrzygniete), "domkniete_nawiasy": naprawy, "bez_daty": sorted(brzmienie.bez_daty),
