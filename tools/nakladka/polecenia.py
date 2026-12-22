@@ -687,6 +687,22 @@ LISTA_STR = SL_STR + r"\s+" + ET_STR + r"(?:" + KOLEJNA + r"(?:" + SL_STR + r"\s
 NAGL_STR = r"(?:oznaczeni\w*(?:\s+(?:i|oraz)\s+(?:tytuł\w*|nazw\w*))?|tytuł\w*|nazw\w*)\s+(?:" + STRUKT_DOP2 + r"|tytułu)"
 
 
+def _bez_obcych_artykulow(elems: list[tuple], jeden: bool, wezel, ctx: Ctx) -> list[tuple]:
+    """ELI bywa wlewa do cytatu dalsze polecenia ("art. 63 otrzymuje brzmienie" z art. 694^1 w srodku, DU/2000/1193). Zostaje artykul
+    wskazany w poleceniu (`jeden`) albo rosnacy ciag nowych artykulow; reszta to osobny blad, nie tresc tej zmiany."""
+    from aplikator import klucz_art
+    poprz = None
+    for i, e in enumerate(elems):
+        if e[0] != "art":
+            continue
+        k = klucz_art(e[1]) if e[1] else None
+        if poprz is not None and (jeden or (k is not None and k[0] < poprz[0])):
+            ctx.blad(wezel, "obcy_artykul_w_cytacie", f"Art. {e[1]}. {e[2]}")
+            return elems[:i]
+        poprz = k or poprz or (0,)
+    return elems
+
+
 JEDNOSTKA = re.compile(r"\bart\.|\bust\.|§|\bpkt\b|\blit\.")
 
 
@@ -958,7 +974,7 @@ def _segment_podst(seg: str, qs, scope, wezel, ctx: Ctx):
             return "blad", "brak_cytatu"
         tresc = bez_rodzica(tresc, sc[0])
         if len(sc) == 1:
-            tresc = [etykietuj(e) for e in tresc]
+            tresc = _bez_obcych_artykulow([etykietuj(e) for e in tresc], sc[0][-1][0] == "art", wezel, ctx)
             ctx.ops.append({"typ": "zastap_jednostke", "cel": sc[0], "tresc": tresc, "zrodlo": wezel["id"]})
             return "ok", None
         tresc = [etykietuj(e) for e in rozbij_cytat(tresc, sc)]
@@ -1088,6 +1104,8 @@ def _segment_podst(seg: str, qs, scope, wezel, ctx: Ctx):
         elems = [etykietuj(e) for e in splaszcz(pozycje_cytatow(wezel))]
         if not elems:
             return "blad", "brak_cytatu"
+        if nazwa == "art":
+            elems = _bez_obcych_artykulow(elems, False, wezel, ctx)
         ctx.ops.append({"typ": "dodaj_po", "cel": sc[0], "tryb": tryb, "nowe": nazwa, "etykiety": labs, "tresc": elems,
                         "zrodlo": wezel["id"]})
         return "ok", None

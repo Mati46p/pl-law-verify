@@ -156,6 +156,7 @@ def _wezel(e: _El) -> dict:
     rodzaj = next((k[5:] for k in e.klasy() if k.startswith("unit_")), "inny")
     ost = uid.rsplit("-", 1)[-1]
     etyk = ost.split("_", 1)[1].replace("_", "^") if "_" in ost else ""  # id arti_449_1 = art. 449^1
+    etyk = re.sub(r"(\^\d+)\^([a-z]+)$", r"\1\2", etyk)  # id arti_479_30_a = art. 479^30a
     w = {"id": uid, "rodzaj": rodzaj, "etykieta": etyk, "_t": [], "cytaty": [], "dzieci": []}
     h = next((c for c in e.ch if isinstance(c, _El) and c.tag == "h3"), None)
     w["naglowek"] = spacja(plaski(h)) if h is not None else ""

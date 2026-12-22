@@ -281,3 +281,18 @@ def test_spojnik_i_to_nie_rozdzial_pierwszy(t, wynik):
 
 def test_zakres_strukturalny():
     assert P._lista_strukturalna("rozdziały i-iii i 5a-5c") == [("chpt", struktura.kanon("I"), struktura.kanon("III")), ("chpt", struktura.kanon("5a"), struktura.kanon("5c"))]
+
+
+def test_obcy_artykul_w_cytacie_nie_trafia_do_tekstu():
+    T = _baza()
+    assert _naloz(T, "art. 3 otrzymuje brzmienie:", [_j("arti", "3", "Nowa."), _j("arti", "694^1", "Obca.")]) == ["obcy_artykul_w_cytacie"]
+    assert "Nowa." in T.tekst() and "Obca." not in T.tekst()
+    assert _naloz(T, "po art. 5 dodaje się art. 5a w brzmieniu:", [_j("arti", "5a", "N."), _j("arti", "2", "Obca.")]) == ["obcy_artykul_w_cytacie"]
+    assert _arty(T) == ["1", "2", "3", "4", "5", "5a", "6"]
+
+
+def test_etykieta_z_litera_po_indeksie():
+    h = '<div class="unit unit_arti" id="arti_479_30_a"><h3>Art. 479<sup>30a</sup>.</h3><div class="unit-inner"><div data-template="xText">Tresc.</div></div></div>'
+    arty = eli.artykuly(eli.parsuj(h))
+    assert arty[0]["etykieta"] == "479^30a"
+    assert _arty(Tekst(eli.do_linii(arty))) == ["479^30a"]
