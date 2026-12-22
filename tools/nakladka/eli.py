@@ -43,14 +43,23 @@ class _P(HTMLParser):
         self.st[-1].ch.append(d)
 
 
+PRZYPIS = "\ue000"  # slad po wycietym przypisie redakcyjnym; `spacja` zamienia go na odstep albo nic
+
+
 def plaski(e, przed: str = "") -> str:
     if isinstance(e, str):
         return e
     if e.tag in ("script", "style"):
         return ""
-    t = ""
+    if e.tag == "a" and "gloss-link" in e.klasy():
+        return PRZYPIS  # numer i tresc przypisu ELI ("7)Zmiana wymieniona w odnosniku 6 ...") w srodku zdania; pomija go tez parse_act.py (Refs #103)
+    t, poprz = "", None
     for c in e.ch:
         x = plaski(c, przed + t)
+        if (x and t and isinstance(c, _El) and c.tag == "i" and isinstance(poprz, _El) and poprz.tag == "i"
+                and t[-1].isalnum() and x[0].isalnum()):
+            t += " "  # sasiednie <I>I grupy</I><I>inwalidow</I> w t.j.: osobne wyrazy bez odstepu w HTML
+        poprz = c
         if x and t and re.search(r"\^\d+[a-z]{0,2}$", t) and x[0].isalpha() and not re.match(r"[a-z]{1,2}", x):
             t += " "  # '23^1dodaje' -> '23^1 dodaje': indeks gorny skleja sie z nastepnym wyrazem
         t += x
@@ -61,6 +70,8 @@ def plaski(e, przed: str = "") -> str:
 
 
 def spacja(s: str) -> str:
+    if PRZYPIS in s:
+        s = re.sub(rf"\s*{PRZYPIS}[\s{PRZYPIS}]*(?=[.,;:)”]|$)", "", s).replace(PRZYPIS, " ")
     return re.sub(r"\s+", " ", s.replace("\xa0", " ")).strip()
 
 
