@@ -3,15 +3,15 @@
   "akty": 373,
   "pary": 951,
   "wyniki_par": {
-   "wskazana": 139,
-   "nie_wiadomo": 50,
-   "powiazanie_bez_zmiany": 712,
-   "orzeczenie_tk": 50
+   "wskazana": 151,
+   "nie_wiadomo": 34,
+   "powiazanie_bez_zmiany": 715,
+   "orzeczenie_tk": 51
   },
   "wyniki_aktow": {
-   "wskazana": 112,
-   "nie_wiadomo": 32,
-   "powiazanie_bez_zmiany": 229
+   "wskazana": 121,
+   "nie_wiadomo": 19,
+   "powiazanie_bez_zmiany": 233
   }
  },
  "akty": [
@@ -1665,9 +1665,9 @@
     },
     {
      "nowela": "DU/1995/724",
-     "wynik": "nie_wiadomo",
-     "dowod": "brak tekstu noweli",
-     "zrodlo": "brak"
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "wykaz przy akcie z dnia 10 pazdziernika 1987 r. (o nasiennictwie (dz. u. nr 31, poz. 166, z 1989 r. nr 6, poz. 33 oraz z 1990 r. ): cja nasienna. . art. 80. traci moc ustawa z dnia 10 pazdziernika 1987 r. o nasiennictwie (dz. u. nr 31, poz. 166, z 1989 r. nr 6, poz. 33 oraz z 1990 r. nr 34, poz. 198 i nr 89, poz. 517), z tym ze zachowuja moc przepisy wykonawcze wydane na podstawie art. 37 tej ustawy dotyczace",
+     "zrodlo": "pdf_tekst"
     },
     {
      "nowela": "DU/1996/113",
@@ -1772,7 +1772,7 @@
      "zrodlo": "html"
     }
    ],
-   "wynik_aktu": "nie_wiadomo"
+   "wynik_aktu": "powiazanie_bez_zmiany"
   },
   {
    "akt": "DU/1990/199",
@@ -1935,9 +1935,9 @@
     },
     {
      "nowela": "DU/1995/724",
-     "wynik": "nie_wiadomo",
-     "dowod": "brak tekstu noweli",
-     "zrodlo": "brak"
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "wykaz przy akcie z dnia 10 pazdziernika 1987 r. (o nasiennictwie (dz. u. nr 31, poz. 166, z 1989 r. nr 6, poz. 33 oraz z 1990 r. ): t. 80. traci moc ustawa z dnia 10 pazdziernika 1987 r. o nasiennictwie (dz. u. nr 31, poz. 166, z 1989 r. nr 6, poz. 33 oraz z 1990 r. nr 34, poz. 198 i nr 89, poz. 517), z tym ze zachowuja moc przepisy wykonawcze wydane na podstawie art. 37 tej ustawy dotyczace premii autorskiej",
+     "zrodlo": "pdf_tekst"
     },
     {
      "nowela": "DU/1996/113",
@@ -1958,7 +1958,7 @@
      "zrodlo": "html"
     }
    ],
-   "wynik_aktu": "nie_wiadomo"
+   "wynik_aktu": "powiazanie_bez_zmiany"
   },
   {
    "akt": "DU/1990/540",
@@ -2175,9 +2175,9 @@
     },
     {
      "nowela": "DU/1994/240",
-     "wynik": "nie_wiadomo",
-     "dowod": "brak tekstu noweli",
-     "zrodlo": "brak"
+     "wynik": "wskazana",
+     "dowod": "data i tytul: 40 obwieszczenie prezesa trybunalu konstytucyjnego z dnia 13 kwietnia 1994 r. o utracie mocy obowiazujacej art. 6 pkt 1 w zwiazku z art. 14 pkt 3 ustawy z dnia 15 lutego 1992 r. o zmianie ustawy - prawo budzetowe oraz niektorych innych ustaw. w wykonaniu orzeczenia trybunalu k",
+     "zrodlo": "pdf_tekst"
     },
     {
      "nowela": "DU/1994/592",
@@ -2198,7 +2198,7 @@
      "zrodlo": "html"
     }
    ],
-   "wynik_aktu": "nie_wiadomo"
+   "wynik_aktu": "wskazana"
   },
   {
    "akt": "DU/1992/101",
@@ -2595,12 +2595,12 @@
    "pary": [
     {
      "nowela": "DU/1995/794",
-     "wynik": "nie_wiadomo",
-     "dowod": "brak tekstu noweli",
-     "zrodlo": "brak"
+     "wynik": "wskazana",
+     "dowod": "data i tytul: mnozone przez wspolczynnik bedacy ilorazem podatku naleznego od podatnika i sumy podatku naleznego od zakladow, ktore osiagnely zysk.\" art. 2. w ustawie z dnia 21 lipca 1995 r. o zmianie ustawy o systemie oswiaty oraz niektorych innych ustaw (dz. u. nr 101, poz. 504) skresla ",
+     "zrodlo": "pdf_tekst"
     }
    ],
-   "wynik_aktu": "nie_wiadomo"
+   "wynik_aktu": "wskazana"
   },
   {
    "akt": "DU/1995/515",
@@ -3261,9 +3261,9 @@
     },
     {
      "nowela": "DU/1997/774",
-     "wynik": "nie_wiadomo",
-     "dowod": "brak tekstu noweli",
-     "zrodlo": "brak"
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "wykaz przy akcie z dnia 2 grudnia 1960 r. (o hodowli zwierzat gospodarskich (dz. u. nr 54, poz. 310, z 1963 r. nr 22, poz. ): y. art. 44. 1. traci moc ustawa z dnia 2 grudnia 1960 r. o hodowli zwierzat gospodarskich (dz. u. nr 54, poz. 310, z 1963 r. nr 22, poz. 113 i z 1997 r. nr 88, poz. 554). 2. przepisy wykonawcze wydane na podstawie ustawy, o ktorej mowa w ust. 1, pozostaja w mocy, jezeli nie sa sp",
+     "zrodlo": "pdf_tekst"
     },
     {
      "nowela": "DU/1997/939",
@@ -3374,7 +3374,7 @@
      "zrodlo": "html"
     }
    ],
-   "wynik_aktu": "nie_wiadomo"
+   "wynik_aktu": "powiazanie_bez_zmiany"
   },
   {
    "akt": "DU/1997/569",
@@ -4915,9 +4915,9 @@
     },
     {
      "nowela": "DU/2004/1182",
-     "wynik": "nie_wiadomo",
-     "dowod": "brak tekstu noweli",
-     "zrodlo": "brak"
+     "wynik": "wskazana",
+     "dowod": "data i tytul: acego, sejmu i prokuratora generalnego, na rozprawie w dniu 10 maja 2004 r., skargi konstytucyjnej jacka babki o zbadanie zgodnosci art. 9 ust. 3 ustawy z dnia 20 lipca 2001 r. o zmianie ustawy o szkolnictwie wyzszym, ustawy o wyzszych szkolach zawodowych oraz o zmianie niekt",
+     "zrodlo": "pdf_tekst"
     },
     {
      "nowela": "DU/2005/1365",
@@ -5899,12 +5899,12 @@
    "pary": [
     {
      "nowela": "DU/2005/1993",
-     "wynik": "nie_wiadomo",
-     "dowod": "brak tekstu noweli",
-     "zrodlo": "brak"
+     "wynik": "wskazana",
+     "dowod": "data i tytul: zeka: art. 223 § 2 ustawy z dnia 16 wrzesnia 1982 r. - prawo spoldzielcze (dz. u. z 1995 r. nr 54, poz. 288, ze zm.), uchylony przez art. 3 pkt 3 ustawy z dnia 19 grudnia 2002 r. o zmianie ustawy o spoldzielniach mieszkaniowych oraz niektorych innych ustaw (dz. u. nr 240, poz. ",
+     "zrodlo": "pdf_tekst"
     }
    ],
-   "wynik_aktu": "nie_wiadomo"
+   "wynik_aktu": "wskazana"
   },
   {
    "akt": "DU/2002/2074",
@@ -6207,12 +6207,12 @@
    "pary": [
     {
      "nowela": "DU/2005/1015",
-     "wynik": "nie_wiadomo",
-     "dowod": "brak tekstu noweli",
-     "zrodlo": "brak"
+     "wynik": "wskazana",
+     "dowod": "data, adres i tytul: sci art. 7 i art. 10a ustawy z dnia 27 lipca 2001 r. o diagnostyce laboratoryjnej (dz. u. nr 100, poz. 1083, ze zm.), w brzmieniu ustalonym przez ustawe z dnia 28 sierpnia 2003 r. o zmianie ustawy o diagnostyce laboratoryjnej oraz o zmianie innych ustaw (dz. u. nr 171, poz. 1663), z art. 2, art. 31 ",
+     "zrodlo": "pdf_tekst"
     }
    ],
-   "wynik_aktu": "nie_wiadomo"
+   "wynik_aktu": "wskazana"
   },
   {
    "akt": "DU/2003/1864",
@@ -6436,9 +6436,9 @@
    "pary": [
     {
      "nowela": "DU/2006/335",
-     "wynik": "nie_wiadomo",
-     "dowod": "brak tekstu noweli",
-     "zrodlo": "brak"
+     "wynik": "wskazana",
+     "dowod": "data i tytul: aniu, z udzialem sejmu i prokuratora generalnego, na rozprawie w dniu 13 marca 2006 r. pytania prawnego sadu apelacyjnego w rzeszowie: czy art. 5 ustawy z dnia 2 kwietnia 2004 r. o zmianie ustawy o ubezpieczeniu spolecznym rolnikow oraz o zmianie niektorych innych ustaw (dz. u.",
+     "zrodlo": "pdf_tekst"
     },
     {
      "nowela": "DU/2006/947",
@@ -6448,7 +6448,7 @@
      "zrodlo": "nowele_html"
     }
    ],
-   "wynik_aktu": "nie_wiadomo"
+   "wynik_aktu": "wskazana"
   },
   {
    "akt": "DU/2004/880",
@@ -6973,12 +6973,12 @@
    "pary": [
     {
      "nowela": "DU/2008/778",
-     "wynik": "nie_wiadomo",
-     "dowod": "brak tekstu noweli",
-     "zrodlo": "brak"
+     "wynik": "wskazana",
+     "dowod": "data i tytul: kuratora generalnego, na rozprawie w dniu 1 lipca 2008 r., wniosku konfederacji pracodawcow polskich o zbadanie zgodnosci art. 4 ust. 1, 3 oraz 5 ustawy z dnia 7 kwietnia 2006 r. o informowaniu pracownikow i przeprowadzaniu z nimi konsultacji (dz. u. nr 79, poz. 550) w zakresie",
+     "zrodlo": "pdf_tekst"
     }
    ],
-   "wynik_aktu": "nie_wiadomo"
+   "wynik_aktu": "wskazana"
   },
   {
    "akt": "DU/2006/935",
@@ -7102,12 +7102,12 @@
    "pary": [
     {
      "nowela": "DU/2008/797",
-     "wynik": "nie_wiadomo",
-     "dowod": "brak tekstu noweli",
-     "zrodlo": "brak"
+     "wynik": "wskazana",
+     "dowod": "data i tytul: udzialem wnioskodawcy oraz sejmu i prokuratora generalnego, na rozprawie w dniu 27 czerwca 2008 r., wniosku grupy poslow o zbadanie zgodnosci: 1) ustawy z dnia 14 grudnia 2006 r. o zmianie ustawy - przepisy wprowadzajace ustawe o sluzbie kontrwywiadu wojskowego oraz sluzbie wyw",
+     "zrodlo": "pdf_tekst"
     }
    ],
-   "wynik_aktu": "nie_wiadomo"
+   "wynik_aktu": "wskazana"
   },
   {
    "akt": "DU/2007/162",
@@ -7127,12 +7127,12 @@
    "pary": [
     {
      "nowela": "DU/2008/427",
-     "wynik": "nie_wiadomo",
-     "dowod": "brak tekstu noweli",
-     "zrodlo": "brak"
+     "wynik": "wskazana",
+     "dowod": "data, adres i tytul: ) art. 2a ustawy z dnia 27 lipca 2001 r. o krajowej radzie sadownictwa (dz. u. nr 100, poz. 1082, ze zm.), w brzmieniu nadanym przez art. 1 pkt 2 ustawy z dnia 16 marca 2007 r. o zmianie ustawy o krajowej radzie sadownictwa oraz o zmianie niektorych innych ustaw (dz. u. nr 73, poz. 484), z art. 2, a",
+     "zrodlo": "pdf_tekst"
     }
    ],
-   "wynik_aktu": "nie_wiadomo"
+   "wynik_aktu": "wskazana"
   },
   {
    "akt": "DU/2007/769",
@@ -7356,12 +7356,13 @@
    "pary": [
     {
      "nowela": "DU/2014/821",
-     "wynik": "nie_wiadomo",
-     "dowod": "brak tekstu noweli",
-     "zrodlo": "brak"
+     "wynik": "orzeczenie_tk",
+     "dowod": "wyrok trybunalu konstytucyjnego z dnia 5 czerwca 2014 r. sygn. akt k 35/11 trybunal konstytucyjny w skladzie: maria gintowt-jankowicz - przewodniczacy, malgorzata pyziak-szafnicka, stanislaw rymar, slawomira wronkowska-jaskiewicz - sprawozdawca, andrzej wrobel, protokolant: grazyna szalygo, po rozpo",
+     "tk_powoluje_date_aktu": true,
+     "zrodlo": "pdf_tekst"
     }
    ],
-   "wynik_aktu": "nie_wiadomo"
+   "wynik_aktu": "powiazanie_bez_zmiany"
   },
   {
    "akt": "DU/2011/897",
@@ -7731,9 +7732,9 @@
     },
     {
      "nowela": "DU/2025/1077",
-     "wynik": "nie_wiadomo",
-     "dowod": "brak tekstu noweli",
-     "zrodlo": "brak"
+     "wynik": "wskazana",
+     "dowod": "data i tytul: tych, ustawe z dnia 10 wrzesnia 2015 r. o zmianie ustawy o niektorych formach popierania budownictwa mieszkaniowego oraz niektorych innych ustaw, ustawe z dnia 22 marca 2018 r. o zmianie ustawy o finansowym wsparciu tworzenia lokali socjalnych, mieszkan chronionych, noclegown",
+     "zrodlo": "pdf_tekst"
     }
    ],
    "wynik_aktu": "wskazana"
@@ -7984,18 +7985,18 @@
    "pary": [
     {
      "nowela": "DU/2025/1837",
-     "wynik": "nie_wiadomo",
-     "dowod": "brak tekstu noweli",
-     "zrodlo": "brak"
+     "wynik": "wskazana",
+     "dowod": "data i tytul: ych innych ustaw, ustawe o systemie informacji oswiatowej, ustawe - prawo oswiatowe oraz ustawe - prawo o szkolnictwie wyzszym i nauce art. 1. w ustawie z dnia 30 sierpnia 2023 r. o zmianie ustawy - prawo oswiatowe oraz niektorych innych ustaw (dz. u. poz. 2005 oraz z 2024 r. po",
+     "zrodlo": "pdf_tekst"
     },
     {
      "nowela": "DU/2026/34",
-     "wynik": "nie_wiadomo",
-     "dowod": "brak tekstu noweli",
-     "zrodlo": "brak"
+     "wynik": "wskazana",
+     "dowod": "data i tytul: rzadu terytorialnego oraz osoby fizyczne - stosuje sie przepis art. 31a ust. 1 - w brzmieniu obowiazujacym w dniu 31 grudnia 2024 r.”. art. 2. w ustawie z dnia 30 sierpnia 2023 r. o zmianie ustawy - prawo oswiatowe oraz niektorych innych ustaw (dz. u. poz. 2005, z 2024 r. poz. 1",
+     "zrodlo": "pdf_tekst"
     }
    ],
-   "wynik_aktu": "nie_wiadomo"
+   "wynik_aktu": "wskazana"
   },
   {
    "akt": "DU/2024/647",

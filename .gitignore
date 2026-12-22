@@ -46,3 +46,4 @@ results/ocr_kolejka_slabe.json
 *.err
 
 results/pokrycie_rozp*.json
+EtapAProba.lean

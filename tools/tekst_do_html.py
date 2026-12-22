@@ -16,7 +16,9 @@ Tekst poza artykulami (tytul, spis tresci, naglowki) nie tworzy jednostek.
 import html
 import re
 
-ART_RE = re.compile(r"^(?:#+\s*|\*\*)?Art\.[\s ]*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.(?:\*\*)?\s*(.*)$")
+# naglowek jednostki systematyzacyjnej (Rozdzial 2, DZIAL Xa): konczy artykul, nie jest dalszym ciagiem jego tresci
+NAGLOWEK_RE = re.compile(r"^(?:#+\s*|\*\*)?(?:DZIAŁ|Dział|Rozdział|ROZDZIAŁ|Oddział|ODDZIAŁ|TYTUŁ|Tytuł|KSIĘGA|Księga|CZĘŚĆ)\s+(?:[IVXLC]+|\d+)[a-zA-Z]{0,3}(?:\^\d+)?\.?(?:\*\*)?(?:\s+[A-ZĄĆĘŁŃÓŚŹŻ(„*].*)?$")
+ART_RE = re.compile(r"^(?:#+\s*|\*\*)?Art\.[\s ]*(\d+[a-zł]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.(?:\*\*)?\s*(.*)$")
 NAGLOWEK_ART_RE = re.compile(r"^#+\s*Art\.[\s ]*\d")
 USTEP_RE = re.compile(r"^(§\s*)?(\d+[a-z]{0,3}(?:\^\d+[a-z]{0,2})?)\s*\\?\.\s+(\S.*)$")  # "§ 2." (kodeksy) = ustep, jak w parse_act
 PKT_RE = re.compile(r"^(\d+[a-z]{0,3}(?:\^\d+[a-z]{0,2})?)\s*\\?\)\s*(.*)$")
@@ -167,6 +169,10 @@ def konwertuj(tekst: str, ocr: bool = False) -> str:
         gleb = max(0, gleb + w.count("„") - w.count("”"))
         if w_cyt:
             dopisz(f'<div class="pro-cite-text">{html.escape(w)}</div>')
+            continue
+        if NAGLOWEK_RE.match(w):
+            zamknij()
+            out.append(f"<p>{html.escape(w.lstrip('#* ').rstrip('* '))}</p>")
             continue
         m = ART_RE.match(w)
         if m:

@@ -4,3 +4,12 @@ defaultTargets = ["PlLaw"]
 [[lean_lib]]
 name = "PlLaw"
 globs = ["PlLaw.+"]
+
+# Etap A: tylko ustawy w mocy (EtapA.lean z tools/gen_etap_a.py)
+[[lean_lib]]
+name = "EtapA"
+roots = ["EtapA"]
+
+[[lean_lib]]
+name = "EtapAProba"
+roots = ["EtapAProba"]

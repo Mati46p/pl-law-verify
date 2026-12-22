@@ -19,6 +19,7 @@ import nowele_po_tj  # noqa: E402
 import ocr_nowela  # noqa: E402
 import polecenia as P  # noqa: E402
 import wybor  # noqa: E402
+import nakladka_reczna as NR  # noqa: E402
 from jednostki import Tekst, normalizuj_html_tj  # noqa: E402
 from pobierz import sciezka  # noqa: E402
 
@@ -87,6 +88,11 @@ def main() -> None:
                     continue
                 w["operacje_ok"] += r["operacje_ok"]
                 bledy += r["bledy"]
+        reczny = None
+        if NR.plik(akt).is_file():  # rozstrzygniecia czytane recznie maja pierwszenstwo: kazde z cytatem i drugim odczytem
+            reczny, zle_r = NR.rozstrzygnij(akt, [n["id"] for n in x["do_nalozenia"]], orygin)
+            bledy = zle_r
+            w["dowod"] = "nakladka_reczna"
         w["operacje_blad"] = len(bledy)
         if bledy:
             w.update(czy_aktualny=False, przyczyna="nakladka_czesciowa", przyczyny_bledow=dict(Counter(b["powod"] for b in bledy)))
@@ -96,7 +102,7 @@ def main() -> None:
             if not a.na_sucho:
                 if not baza.is_file():
                     baza.write_text(orygin, encoding="utf-8", newline="\n")
-                txt.write_text(T.tekst(), encoding="utf-8", newline="\n")
+                txt.write_text(reczny if reczny is not None else T.tekst(), encoding="utf-8", newline="\n")
         wyniki.append(w)
     pod = {"akty_z_nakladka_potrzebna": len(wyniki),
            "odpadly_krok0_nowela_przyszla": sum(1 for w in wyniki if w["przyczyna"] == "nowela_jeszcze_nie_obowiazuje"),

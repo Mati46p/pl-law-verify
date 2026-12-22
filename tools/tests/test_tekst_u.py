@@ -120,3 +120,19 @@ def test_watpliwosc_to_brak_dowodu(wynik):
 def test_naglowek_starszej_bazy_nie_dowodzi():
     r = DA.ocen_akt(META, "DU/2000/1", "2026-12-22", {"DU/2010/50", "DU/2021/7", "DU/2022/8"}, {}, OGL)
     assert r["dowod"] is None and len(r["do_nalozenia"]) == 2
+
+
+def test_naglowek_rozdzialu_nie_wchodzi_do_artykulu():
+    from tekst_do_html import konwertuj
+    h = konwertuj("Art. 1. Tekst.\nDZIAŁ Xa Udostępnianie informacji\nArt. 2. Dalej.\n")
+    assert ">Art. 1. Tekst.</div>" in h and "<p>DZIAŁ Xa Udostępnianie informacji</p>" in h
+
+
+def test_dalszy_ciag_przypisu_na_nastepnej_stronie():
+    w = [{"roz": 12.0, "x": 71, "zn0": 12.0, "z": []}, {"roz": 10.0, "x": 71, "zn0": 10.0, "z": []}, {"roz": 10.0, "x": 493, "zn0": 10.0, "z": []}]
+    assert U._przypisy(w, 12.0) == set() and U._przypisy(w, 12.0, True) == {1}
+
+
+def test_numeracja_wraca_po_cytacie():
+    w = ["1) dodaje się pkt 4 i 5 w brzmieniu:", "\u201e4) dyrektywę A;", "5) dyrektywę B.\u201d;", "2) w art. 2:", "a) uchyla się pkt 3,"]
+    assert dziel(w) == w

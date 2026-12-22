@@ -24,7 +24,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from tekst_do_html import popraw_cudzyslowy_ocr  # noqa: E402
 
 ZEPSUTA = "zepsuta_czcionka"
-_ET = r"\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?"
+_ET = r"\d+[a-zł]{0,6}(?:\^\d+[a-z]{0,2})?"
 _ZAKRES_KON = r"(?=\s*\(?(?:uchyl|pomini|skre\u015bl|utraci))"
 ZAKRES = re.compile(rf"^(Art\.\s*|\u00a7\s*)?({_ET}|[a-z]{{1,2}})\s?[\u2013-]\s?({_ET}|[a-z]{{1,2}})\s?([.)]){_ZAKRES_KON}\s*(.*)$", re.S)
 JEDNOSTKA = re.compile(rf"^(?:Art\.\s*{_ET}\s*\.|§\s*{_ET}\s*\.|{_ET}\.\s|{_ET}\)|[a-z]{{1,3}}\)|[\u2013\u2014-]\s)")
@@ -115,9 +115,13 @@ def _tekst_wiersza(w: dict, tresc: float) -> str:
     return re.sub(r"[ \t\xa0]+", " ", "".join(out)).strip()
 
 
-def _przypisy(wiersze: list[dict], tresc: float) -> set[int]:
-    """Numery wierszy przypisow: blok mniejsza czcionka od "N)" (numer w indeksie) do konca strony albo do wiersza trescia."""
+def _przypisy(wiersze: list[dict], tresc: float, dalszy: bool = False) -> set[int]:
+    """Numery wierszy przypisow: blok mniejsza czcionka od "N)" (numer w indeksie) do konca strony albo do wiersza trescia.
+    `dalszy`: poprzednia strona konczy sie przypisem, wiec mala czcionka pod ostatnim wierszem tresci to jego dalszy ciag."""
     wyn, w_bloku = set(), False
+    if dalszy:
+        ost = max((i for i, w in enumerate(wiersze) if w["roz"] > tresc - 1), default=-1)
+        wyn = {i for i, w in enumerate(wiersze) if i > ost and w["x"] < MARGINES_X and w["roz"] > 9.2}
     for i, w in enumerate(wiersze):
         maly = w["roz"] <= tresc - 1
         if maly and w["zn0"] < w["roz"] and re.match(r"^\d{1,3}\)", "".join(q[0] for q in w["z"]).strip()):
@@ -144,7 +148,7 @@ def _adnotacja(wiersze: list[dict], tresc: float) -> str:
     return ""
 
 
-_LICZBA = re.compile(r"^(\d+)([a-z]{0,6}(?:\^\d+[a-z]{0,2})?)([.)])")
+_LICZBA = re.compile(r"^(\d+)([a-zł]{0,6}(?:\^\d+[a-z]{0,2})?)([.)])")
 _SKROT = re.compile(r"(?:\b(?:poz|str|t|rozdz|art|ust|pkt|nr|lit|r|zm|Dz|U|tj|i|oraz|lub|albo|do|z|w|o|od|a|na)\.?|,|§|[-\u2013])$", re.I)
 
 
@@ -236,7 +240,9 @@ class _Brzmienia:
         """Czy w biezacym artykule obowiazuje juz brzmienie z < >."""
         if not self.minela:
             return False
-        moje = {d <= self.na_dzien for a, d in self.daty if self.art in a} or {d <= self.na_dzien for _, d in self.daty}
+        moje = {d <= self.na_dzien for a, d in self.daty if self.art in a}
+        if not moje and all(a for a, d in self.daty if d <= self.na_dzien):
+            return False  # zadna miniona data nie dotyczy tego artykulu (uwagi wymieniaja artykul), wiec zmiana jest przyszla
         if len(moje) == 1:
             return moje.pop()
         self.nierozstrzygniete.add(f"art. {self.art}")
@@ -266,9 +272,28 @@ class _Podzial:
     def __init__(self) -> None:
         self.ost: dict[str, tuple[int, str]] = {}
         self.tiret_x: float | None = None
+        self.cytat: tuple[dict, int] | None = None  # numeracja sprzed cytatu noweli („2. ...”) i glebokosc cudzyslowu
         self.zalacznik = False  # za ustawa: tabele i numeracja zalacznika nie sa ustepami ostatniego artykulu
 
     def nowa(self, t: str, x: float, poprz: str) -> bool:
+        """Cytowane brzmienie ma wlasna numeracje; po jego zamknieciu wraca numeracja sprzed cytatu."""
+        if self.cytat is None and t[0] in CUDZ and poprz.rstrip().endswith(":"):
+            self.cytat, self.ost, self.tiret_x = (self.ost, 0), {}, None
+            if m := _LICZBA.match(t[1:].lstrip("§ ")):
+                self.ost["ust" if m[3] == "." else "pkt"] = (int(m[1]), m[2])
+            elif re.match(r"[a-z]\)", t[1:]):
+                self.ost["lit"] = (ord(t[1]) - 96, "")
+            w = True
+        else:
+            w = self._nowa(t, x, poprz)
+        if self.cytat is not None:
+            g = self.cytat[1] + sum(t.count(c) for c in "\u201e\u00f1") - sum(t.count(c) for c in "\u201d\u00ee")
+            self.cytat = (self.cytat[0], g)
+            if g <= 0:
+                self.ost, self.cytat, self.tiret_x = self.cytat[0], None, None
+        return w
+
+    def _nowa(self, t: str, x: float, poprz: str) -> bool:
         poprz = poprz.rstrip()
         if ZALACZNIK.match(t) and poprz[-1:] in ".;)\u201d":
             self.zalacznik = True
@@ -356,8 +381,11 @@ def odczytaj(pdf: Path, na_dzien: str | None = None) -> dict:
     tresc = licz.most_common(1)[0][0]
     adnotacja = next((a for s in strony[:2] if (a := _adnotacja(s, tresc))), "")
     dopiski, wiersze = [], []
+    dalszy = False
     for s in strony:
-        przyp = _przypisy(s, tresc)
+        przyp = _przypisy(s, tresc, dalszy)
+        tekstowe = [i for i, w in enumerate(s) if w["x"] < MARGINES_X and not SZUM.match(_tekst_wiersza(w, tresc).strip(MIEKKI))]
+        dalszy = bool(tekstowe) and tekstowe[-1] in przyp
         for i, w in enumerate(s):
             if i in przyp or w.get("margines"):
                 continue
@@ -373,8 +401,11 @@ def odczytaj(pdf: Path, na_dzien: str | None = None) -> dict:
     zalacznik_od = None
     for t, x in wiersze:
         t = re.sub(r"^(\d+[a-z]{0,3}|[a-z]{1,2}) ?([.)]) ?(?=[^\s\d.,)])", r"\1\2 ", brzmienie(t))
+        t = re.sub(r"^(\d+[a-z]{0,3}\)|[a-z]{1,2}\)|\d+[a-z]{0,3}\.) ?\d{1,3}\) ?(?=[^\W\d_])", r"\1 ", t)  # "8)26)przez": przypis przy etykiecie
         if not t:
             continue
+        if out and (m := re.fullmatch(rf"(Art\.\s*{_ET}\s*\.) ({_ET}\.)", out[-1])) and t.startswith(m[2] + " "):
+            out[-1] = m[1]  # "Art. 10e. 1. [stare]" + "<1. nowe>": numer ustepu zostaje z obowiazujacego brzmienia
         if out and not podzial.nowa(t, x, out[-1]):
             p = out[-1]
             if p[-1] in MIEKKI:

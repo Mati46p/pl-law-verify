@@ -268,6 +268,14 @@ def meta(dane: Path, eli: str) -> dict:
     return czytaj_json(p) if p.is_file() else {}
 
 
+# Dz.U. 2004-2009 w PDF: polskie znaki pod kodami Mac ("TRYBUNA\u00b8U", "Trybuna\u220f", "spis tre\u00caci dost\u00b4pne")
+ZNAKI_MAC = str.maketrans({"\u00b8": "Ł", "\u220f": "ł", "\u00b4": "ę", "\u00e0": "ą", "\u00ca": "ś", "\u02dd": "ż", "\u0192": "ń", "\u00e7": "ć", "\u00ea": "ź"})
+
+
+def popraw_mac(t: str) -> str:
+    return t.translate(ZNAKI_MAC) if "\u220f" in t or "TRYBUNA\u00b8U" in t else t
+
+
 def teksty(dane: Path, eli: str) -> list[tuple[str, str]]:
     """Wszystkie dostepne zrodla tekstu noweli: [(nazwa, tekst)]."""
     _, rok, poz = eli.split("/")
@@ -279,7 +287,7 @@ def teksty(dane: Path, eli: str) -> list[tuple[str, str]]:
             out.append((kat, z_html(p.read_text(encoding="utf-8", errors="replace"))))
     p = dane / "pdf_tekst" / f"{n}.txt"
     if p.is_file():
-        out.append(("pdf_tekst", p.read_text(encoding="utf-8", errors="replace")))
+        out.append(("pdf_tekst", popraw_mac(p.read_text(encoding="utf-8", errors="replace"))))
     strony = sorted((dane / "ocr_uklad" / n).glob("p-*.txt"), key=lambda s: int(s.stem.split("-")[1]))
     if strony:
         out.append(("ocr_uklad", "\n".join(s.read_text(encoding="utf-8", errors="replace") for s in strony)))

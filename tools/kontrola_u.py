@@ -58,7 +58,7 @@ def kanon(t: str) -> str:
 
 
 def sciezka_id(j: str) -> str:
-    return j[j.index("arti_"):]
+    return re.sub(r"(?<=\d)_(?=[a-z])", "", j[j.index("arti_"):])  # ELI "516_6_a" = "516_6a"
 
 
 def slownik(tekst: str, surowy_html: bool = False) -> dict[str, str]:
@@ -95,7 +95,7 @@ def luki(tekst: str) -> list[str]:
 NAGL_KONIEC = re.compile(r"(?:rozdział|dział|oddział|tytuł|księga|część|zakres|przepis).{0,300}$")
 
 
-WAZNE = ("do_wyjasnienia", "brak_w_pdf")
+WAZNE = ("do_wyjasnienia", "brak_w_pdf", "nadmiar_w_bazie")
 
 
 def klasa(p: str | None, h: str | None) -> str:
