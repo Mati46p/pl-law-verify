@@ -1,0 +1,40 @@
+[
+ {
+  "nowela": "DU/1934/842",
+  "wynik": "zmienia",
+  "cytat": "w art. 15 ustęp (5) oznacza się, jako ustęp (1) nowoutworzonego artykułu 15a",
+  "uzasadnienie": "Art. 13 rozporządzenia przenosi art. 15 ust. 5 do nowego art. 15a, dodaje wyraz pożyczek i ustępy 2-5. Baza (t.j. 1934/364) tego nie zawiera. Tekst odczytany ze skanu, poprawione błędy OCR. Wejście w życie z dniem ogłoszenia (art. 18).",
+  "operacje": [
+   {
+    "stary": "\n5. Niezahipotekowane należności Funduszu Obrotowego Reformy Rolnej z tytułu przeprowadzenia scalenia, zniesienia służebności i innych prac regulacyjno-agrarnych w nieruchomościach wiejskich, jak również przeprowadzania w tych nieruchomościach meljoracyj i innych inwestycyj przy przebudowie ustroju rolnego wraz z należnościami dodatkowemi i kosztami administrowania temi należnościami – mają w granicach 100 zł za 1 ha aż do całkowitego ich umorzenia pierwszeństwo zaspokojenia z tych nieruchomości przed prawami rzeczowemi. W przypadkach obciążenia nieruchomości pożyczkami w listach zastawnych instytucyj kredytu długoterminowego lub pożyczkami w obligacjach meljoracyjnych Państwowego Banku Rolnego przywilej powyższy przysługuje po zaspokojeniu wymienionych wierzytelności.\n### Art. 16.",
+    "nowy": "\n### Art. 15a.\n1. Niezahipotekowane należności Funduszu Obrotowego Reformy Rolnej z tytułu pożyczek, przeprowadzenia scalenia, zniesienia służebności i innych prac regulacyjno-agrarnych w nieruchomościach wiejskich, jak również przeprowadzania w tych nieruchomościach meljoracyj i innych inwestycyj przy przebudowie ustroju rolnego wraz z należnościami dodatkowemi i kosztami administrowania temi należnościami – mają w granicach 100 zł za 1 ha aż do całkowitego ich umorzenia pierwszeństwo zaspokojenia z tych nieruchomości przed prawami rzeczowemi. W przypadkach obciążenia nieruchomości pożyczkami w listach zastawnych instytucyj kredytu długoterminowego lub pożyczkami w obligacjach meljoracyjnych Państwowego Banku Rolnego przywilej powyższy przysługuje po zaspokojeniu wymienionych wierzytelności.\n2. Raty należności, powstałe z zaległości za czas do dnia 1 października 1934 r. z tytułu pożyczek b. rosyjskich państwowych Banków Ziemskich Włościańskiego i Szlacheckiego, posiadają aż do całkowitego ich umorzenia pierwszeństwo hipoteczne równe z pierwotnem zabezpieczeniem pożyczki bez potrzeby ujawnienia w księdze hipotecznej.\n3. Raty należności, wymienionych w art. 2 pkt. i) ustawy niniejszej, o ile powstały z zaległych za czas do dnia 1 października 1934 r. rent b. banków rentowych, korzystają ze służącego ratom bieżącym tych rent przywileju zaspokojenia z nieruchomości z pierwszeństwem po podatkach, ciążących na nieruchomości za ostatnie dwa lata przed licytacją, a o ile powstały z zaległych rent i z sum hipotecznych b. Komisji Kolonizacyjnej, mają pierwszeństwo hipoteczne równe z kapitałem lub z pierwotnem zabezpieczeniem renty bez potrzeby ujawnienia w księdze hipotecznej.\n4. Renty b. banków rentowych oraz raty należności, określone w ust. (3), w razie egzekucji z nieruchomości pozostają na nieruchomości wraz ze związanemi z rentą ograniczeniami (prawo odkupu, zakaz pozbywania, prawo niepodzielnego dziedziczenia, obowiązek ubezpieczenia), przyczem ograniczenia te utrzymuje się na nieruchomości bez potrącenia z ceny licytacyjnej. Należności zaległe, które ulegają pokryciu z ceny licytacyjnej, mogą być wpłacone bezpośrednio do Państwowego Banku Rolnego.\n5. Jeżeli Państwowy Bank Rolny przed terminem licytacji nie zażąda spłaty należności z tytułu pożyczek b. rosyjskich państwowych Banków Ziemskich Włościańskiego i Szlacheckiego, albo spłaty skapitalizowanej renty lub sumy hipotecznej b. Komisji Kolonizacyjnej, to obciążenia te, nie wyłączając rat należności, określonych w ust. (2) i (3), których termin płatności nie zapadł, pozostawione będą na tem samem miejscu hipotecznem, wszystkie zaś zobowiązania poprzedniego właściciela z tytułu tych obciążeń, nie wyłączając osobistej odpowiedzialności dłużnika, przechodzą z mocy samego prawa na nowego właściciela nieruchomości. Należności, które ulegają pokryciu z ceny licytacyjnej, mogą być wpłacone bezpośrednio do Państwowego Banku Rolnego. Ciążące na nieruchomości ograniczenia, związane z rentą (prawo odkupu, zakaz pozbywania, prawo niepodzielnego dziedziczenia, obowiązek ubezpieczenia), utrzymuje się na nieruchomości bez potrącenia z ceny licytacyjnej.\n### Art. 16."
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ },
+ {
+  "nowela": "DU/1937/216",
+  "wynik": "zmienia",
+  "cytat": "W ustawie z dnia 9 marca 1932 r. o Funduszu Obrotowym Reformy Rolnej",
+  "uzasadnienie": "Art. 1 nadaje nowe brzmienie art. 2 pkt i) oraz art. 3 ust. 1 pkt e). Wejście w życie z dniem ogłoszenia.",
+  "operacje": [
+   {
+    "stary": "i) należności i wpływy Skarbu Państwa z tytułów, zawartych w przepisach ustaw i rozporządzeń, wymienionych w art. 1 rozporządzenia Prezydenta Rzeczypospolitej z dnia 19 listopada 1927 r. o powierzeniu Państwowemu Bankowi Rolnemu prowadzenia likwidacji spraw instytucyj osadniczych i finansowych, które udzielały kredytów na cele agrarne w województwie pomorskiem, poznańskiem i górnośląskiej części województwa śląskiego (Dz. U. R. P. Nr. 109, poz. 924);",
+    "nowy": "i) należności i wpływy Skarbu Państwa z tytułów, zawartych w przepisach ustaw i rozporządzeń, wymienionych w art. 1 rozporządzenia Prezydenta Rzeczypospolitej z dnia 19 listopada 1927 r. o powierzeniu Państwowemu Bankowi Rolnemu prowadzenia likwidacji spraw instytucji osadniczych i finansowych, które udzielały kredytów na cele agrarne w województwie pomorskim, poznańskim i górnośląskiej części województwa śląskiego (Dz. U. R. P. Nr 109, poz. 924) oraz należności i wpływy z tytułu pożyczek, udzielonych przez b. krajową komisję dla włości rentowych na podstawie ustawy z dnia 17 lutego 1905 r. o tworzeniu włości rentowych (Dz. Ust. i Rozp. Kraj. Nr 40);"
+   },
+   {
+    "stary": "e) opłatę kuponów i wykup obligacyj państwowej renty ziemskiej oraz spłatę skryptów dłużnych Skarbu Państwa, wystawianych w związku z przejęciem ziemi na rzecz Państwa;",
+    "nowy": "e) opłatę kuponów i wykup obligacji państwowej renty ziemskiej, spłatę skryptów dłużnych Skarbu Państwa, wystawianych w związku z przejęciem ziemi na rzecz Państwa, oraz opłatę kuponów i wykup listów rentowych b. krajowej komisji dla włości rentowych;"
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ },
+ {
+  "nowela": "DU/1938/613",
+  "wynik": "nie_zmienia",
+  "cytat": "Na odzyskane zięmie Ślaska Cieşzyńskiego rozçiąga się moc obowiązującą następujących aktów ustawodawczych",
+  "uzasadnienie": "Dekret tylko rozciąga ustawę na Śląsk Cieszyński (art. 1 pkt 11), bez zmiany brzmienia.",
+  "operacje": [],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ }
+]

@@ -1,0 +1,19 @@
+[
+ {
+  "nowela": "DU/2026/1585",
+  "wynik": "zmienia",
+  "cytat": "Art. 6. Ustawa wchodzi w życie z dniem 1 stycznia 2027 r., z wyjątkiem art. 1 pkt 3 lit. a tiret drugie i pkt 5, 10, 15 i 16",
+  "uzasadnienie": "Ogłoszona 30 listopada 2026 r. Z dniem ogłoszenia obowiązują art. 2 pkt 5 lit. a (art. 16 ust. 1 pkt 4 lit. b i c) i pkt 11 tylko co do lit. f w art. 24ca ust. 14 pkt 5. Lit. e oraz pozostałe punkty art. 2 (art. 8, 11g, 12, 15, 16 ust. 1d-1e, 16b, 16h, 16i, 17, 24aa, 27a, 28e, 28h, 28j, 28m) od 1 stycznia 2027 r., nienałożone. Zamiana średnika na przecinek w lit. d także dopiero od 1 stycznia 2027 r. (z dniem ogłoszenia wchodzi pkt 11 wyłącznie w zakresie lit. f), dlatego lit. d zostaje ze średnikiem.",
+  "operacje": [
+   {
+    "stary": "b) 150 000 zł – jeśli emisja CO2 silnika spalinowego samochodu osobowego, określona na podstawie danych zawartych w centralnej ewidencji pojazdów, o której mowa w art. 80a ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2024 r. poz. 1251, z późn. zm.), wynosi mniej niż 50 g na kilometr,\nc) 100 000 zł – jeśli emisja CO2 silnika spalinowego samochodu osobowego, określona na podstawie danych zawartych w centralnej ewidencji pojazdów, o której mowa w art. 80a ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, jest równa lub wyższa niż 50 g na kilometr;",
+    "nowy": "b) 150 000 zł – jeżeli emisja CO2 samochodu osobowego wyposażonego w silnik spalinowy wynosi mniej niż 50 g na kilometr zgodnie z co najmniej jednym z następujących dowodów:\n– danymi zawartymi w centralnej ewidencji pojazdów, o której mowa w art. 80a ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, lub\n– świadectwem zgodności w rozumieniu art. 3 pkt 5 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/858 z dnia 30 maja 2018 r. w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów, zmieniającego rozporządzenie (WE) nr 715/2007 i (WE) nr 595/2009 oraz uchylającego dyrektywę 2007/46/WE (Dz. Urz. UE L 151 z 14.06.2018, str. 1, z późn. zm.), lub\n– świadectwem unijnego indywidualnego dopuszczenia pojazdu albo ze świadectwem krajowego indywidualnego dopuszczenia pojazdu w rozumieniu odpowiednio art. 2 ust. 1 pkt 32 i 33 ustawy z dnia 14 kwietnia 2023 r. o systemach homologacji pojazdów oraz ich wyposażenia (Dz. U. poz. 919), lub\n– dokumentem wydanym albo uznanym przez Dyrektora Transportowego Dozoru Technicznego na zasadach określonych w ustawie z dnia 14 kwietnia 2023 r. o systemach homologacji pojazdów oraz ich wyposażenia,\nc) 100 000 zł – w przypadku samochodu osobowego innego niż określony w lit. a i b;"
+   },
+   {
+    "stary": "d) transakcjami, o których mowa w ust. 2 pkt 2;\n6) wchodzących",
+    "nowy": "d) transakcjami, o których mowa w ust. 2 pkt 2;\nf) prowadzoną działalnością w zakresie przetwórstwa węgla koksowego i hutnictwa;\n6) wchodzących"
+   }
+  ],
+  "sprawdzil": "Claude Opus, drugi odczyt 2026-12-22"
+ }
+]

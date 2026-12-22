@@ -22,15 +22,18 @@ Wyjscie: results/bramka_danych.json oraz, z --docs, sekcja liczb w docs/stan-dan
 Kryteria (kazde czerwone: liczba + lista aktow; podsumowanie "X/N gotowych"):
   1. liczba_ustaw      liczba ustaw z ELI inForce=1 (zrodlo wykazu, > 0),
   2. ma_tekst          KAZDA ustawa z ELI ma jakikolwiek tekst (pokrycie_6129.json),
-  3. tekst_pelny       samodzielne: pelny tekst aktualny, bez czesciowej nakladki (tekst_aktualny.json),
+  3. tekst_pelny       samodzielne: pelny tekst aktualny z dowodem (`dowod_aktualnosci` w tekst_aktualny.json: kazda nowela
+                       w naglowku tekstu ujednoliconego Sejmu, nalozona albo udowodniona jako niezmieniajaca ustawy),
   4. tekst_pierwotny   pierwotne: tekst pierwotny sparsowany na jednostki (pokrycie_6129.json),
   5. kolejka_ocr       zadna ustawa nie czeka w brak_tekstu.json (wpisy wynik=="ma_tekst" pomijane) ani w kolejce
                        slabego OCR (ocr_kolejka_slabe.json, bez producenta; liczy sie tylko akt bez aktualnego tekstu),
   6. id_zdublowany     zero usterek `id_zdublowany` w tresci ustaw poza udokumentowanymi wada zrodla (WYJATKI_ID_ZDUBLOWANY),
   7. odeslania         odeslania do nieistniejacej jednostki poza usterkami ustawodawcy (kategoria `prawo`)
                        nie przekraczaja PROG_ODESLAN_DO_NIEISTNIEJACEJ,
-  8. modul_lean        kazda z ustaw ma modul Lean: PlLaw/Acts lub PlLaw/ExtActs,
-  9. zgodnosc_silnika  poprawnosc silnika nakladki: zgodnosc_silnika (liczy rozbieznosci przyczyna silnik/nieustalona; wada danych
+  8. cudza_tresc       zaden tekst nie jest trescia innej ustawy (zgodnosc_tytulu.py: zbior zrodlowy mylil pozycje Dz.U.),
+  9. modul_lean        kazda z ustaw ma modul Lean: PlLaw/Acts lub PlLaw/ExtActs,
+Informacja, nie kryterium (decyzja wlasciciela 2026-12-22, zastepuje #115 w zakresie bramki; praca nad silnikiem: #101):
+     zgodnosc_silnika  poprawnosc silnika nakladki: zgodnosc_silnika (liczy rozbieznosci przyczyna silnik/nieustalona; wada danych
                        tylko z dowodem przy rozbieznosci, #115; fallback na `zgodnosc`) >= PROG_ZGODNOSCI dla kazdej ustawy
                        we weryfikacja_nakladki.json (wypisuje ustawy ponizej progu).
 Opisy norm (#71) NIE sa kryterium.
@@ -92,8 +95,8 @@ def _lista(dane, klucz="akty"):
 
 def sprawdz(eli_w_mocy: list[dict], tekst_aktualny: list[dict], brak_tekstu: list[dict], ocr_slabe: list[str],
             faults: list[dict], moduly_acts: set[str], moduly_ext: set[str],
-            pokrycie=None, weryfikacja=None) -> list[dict]:
-    """Czysta funkcja: wejscia juz wczytane (pokrycie / weryfikacja None = brak pliku), wynik to lista kryteriow."""
+            pokrycie=None, zgodnosc_tytulu=None) -> list[dict]:
+    """Czysta funkcja: wejscia juz wczytane (pokrycie None = brak pliku), wynik to lista kryteriow."""
     wszystkie = {i["ELI"] for i in eli_w_mocy}
     samodzielne = {i["ELI"] for i in eli_w_mocy if i.get("status") in STATUSY_SAMODZIELNE}
     pierwotne = wszystkie - samodzielne
@@ -110,8 +113,9 @@ def sprawdz(eli_w_mocy: list[dict], tekst_aktualny: list[dict], brak_tekstu: lis
         k.append(kryterium("ma_tekst", "kazda ustawa ma jakikolwiek tekst", [e for e in wszystkie if not (p.get(e) or {}).get("zrodlo")]))
         k.append(kryterium("tekst_pierwotny", "objete TJ / jednorazowe / inne: tekst pierwotny sparsowany",
                            [e for e in pierwotne if not (p.get(e) or {}).get("sparsowany")]))
-    k.append(kryterium("tekst_pelny", "samodzielne (obowiazujace + posiada TJ): pelny tekst aktualny",
-                       [e for e in samodzielne if not (wpisy.get(e) or {}).get("zrodlo") or not wpisy[e].get("czy_aktualny")]))
+    k.append(kryterium("tekst_pelny", "samodzielne (obowiazujace + posiada TJ): pelny tekst aktualny z dowodem",
+                       [e for e in samodzielne if not (wpisy.get(e) or {}).get("zrodlo") or not wpisy[e].get("czy_aktualny")
+                        or not wpisy[e].get("dowod_aktualnosci")]))
     # brak_tekstu.json: wpis z wynik=="ma_tekst" juz ma tekst, wiec nie czeka w kolejce.
     # pokrycie_6129.json: akt ze zrodlem i sparsowanym tekstem (np. lawcodex po zaslepce ISAP) tez juz nie czeka na OCR.
     pokr = {w["akt"]: w for w in _lista(pokrycie)} if pokrycie is not None else {}
@@ -134,16 +138,23 @@ def sprawdz(eli_w_mocy: list[dict], tekst_aktualny: list[dict], brak_tekstu: lis
         "odeslania", f"odeslania do nieistniejacej jednostki (poza usterkami ustawodawcy) <= {PROG_ODESLAN_DO_NIEISTNIEJACEJ}",
         nieistn if len(nieistn) > PROG_ODESLAN_DO_NIEISTNIEJACEJ else [],
         uwaga=f"{len(nieistn)} odeslan" if len(nieistn) > PROG_ODESLAN_DO_NIEISTNIEJACEJ else ""))
+    if zgodnosc_tytulu is None:
+        k.append(bez_danych("cudza_tresc", "tekst kazdej ustawy jest jej trescia, nie innej ustawy", n, "results/zgodnosc_tytulu.json"))
+    else:
+        k.append(kryterium("cudza_tresc", "tekst kazdej ustawy jest jej trescia, nie innej ustawy",
+                           [x["akt"] for x in zgodnosc_tytulu["cudza_tresc"] if x["akt"] in wszystkie]))
     k.append(kryterium("modul_lean", "kazda ustawa ma modul Lean (PlLaw/Acts lub PlLaw/ExtActs)",
                        [e for e in wszystkie if stem(e) not in moduly_acts and stem(e) not in moduly_ext]))
-    opis_z = f"poprawnosc silnika: zgodnosc z oficjalnym TJ >= {PROG_ZGODNOSCI:.0%}"
-    if weryfikacja is None:
-        k.append(bez_danych("zgodnosc_silnika", opis_z, n, "results/weryfikacja_nakladki.json"))
-    else:
-        k.append(kryterium("zgodnosc_silnika", opis_z, [w["akt"] for w in _lista(weryfikacja)
-                                                        if w["akt"] in wszystkie
-                                                        and w.get("zgodnosc_silnika", w.get("zgodnosc", 0)) < PROG_ZGODNOSCI]))
     return k
+
+
+def zgodnosc_silnika(wszystkie: set[str], weryfikacja) -> dict | None:
+    """Zgodnosc silnika nakladki z historia oficjalnych t.j. (informacja o narzedziu, nie o danych); None = brak pomiaru."""
+    if weryfikacja is None:
+        return None
+    z = [w.get("zgodnosc_silnika", w.get("zgodnosc", 0)) for w in _lista(weryfikacja) if w["akt"] in wszystkie]
+    return {"ustawy_zmierzone": len(z), "w_pelni_zgodne": sum(x >= PROG_ZGODNOSCI for x in z),
+            "srednia": round(sum(z) / len(z), 4) if z else None}
 
 
 def gotowe(kryteria: list[dict], n: int) -> int:
@@ -210,17 +221,20 @@ def zbierz(root: pathlib.Path, siec: bool = True) -> dict:
     slabe = wczytaj_json(root / "results" / "ocr_kolejka_slabe.json", brak, opcjonalny=True) or []
     fa = wczytaj_json(root / "results" / "faults.json", brak)
     pokrycie = wczytaj_json(root / "results" / "pokrycie_6129.json", brak, opcjonalny=True)  # brak = kryterium bez_danych
+    tytuly = wczytaj_json(root / "results" / "zgodnosc_tytulu.json", brak, opcjonalny=True)  # brak = kryterium bez_danych
     weryf = wczytaj_json(root / "results" / "weryfikacja_nakladki.json", brak, opcjonalny=True)
     acts = {p.stem for p in (root / "PlLaw" / "Acts").glob("DU_*.lean")}
     ext = {p.stem for p in (root / "PlLaw" / "ExtActs").glob("DU_*.lean")}
-    kryteria = sprawdz(eli or [], (ta or {}).get("akty", []), bt or [], slabe, fa or [], acts, ext, pokrycie, weryf)
+    silnik = zgodnosc_silnika({i["ELI"] for i in eli or []}, weryf)
+    kryteria = sprawdz(eli or [], (ta or {}).get("akty", []), bt or [], slabe, fa or [], acts, ext, pokrycie, tytuly)
     for b in brak:  # brak pliku wejsciowego = czerwone, nie wyjatek
         kryteria.append({"id": "brak_pliku", "opis": "plik wejsciowy bramki istnieje", "stan": "czerwone",
                          "liczba": 1, "akty": [], "uwaga": b, "brak_danych": True})
     n = len(eli or [])
     zielona = all(c["stan"] == "zielone" for c in kryteria)
     return {"data": datetime.date.today().isoformat(), "zielona": zielona, "ustawy_w_zakresie": n,
-            "gotowe": gotowe(kryteria, n), **({"info_eli": info_eli(eli)} if eli is not None else {}), "kryteria": kryteria}
+            "gotowe": gotowe(kryteria, n), **({"info_eli": info_eli(eli)} if eli is not None else {}),
+            "info_silnik": silnik, "kryteria": kryteria}
 
 
 def wypisz(w: dict, out=sys.stdout) -> None:
@@ -237,6 +251,9 @@ def wypisz(w: dict, out=sys.stdout) -> None:
         i = w["info_eli"]
         st = ", ".join(f"{k} {v}" for k, v in sorted(i["wg_statusu"].items(), key=lambda x: -x[1]))
         print(f"INFO ELI inForce: razem {i['razem']} ({st}); samodzielne {i['samodzielne']}", file=out)
+    if w.get("info_silnik"):
+        s = w["info_silnik"]
+        print(f"INFO silnik nakladki (#101): {s['w_pelni_zgodne']}/{s['ustawy_zmierzone']} ustaw w pelni zgodnych, srednia {s['srednia']}", file=out)
     print(f"GOTOWE: {w['gotowe']}/{w['ustawy_w_zakresie']}", file=out)
     print("BRAMKA: " + ("ZIELONA" if w["zielona"] else "CZERWONA"), file=out)
 

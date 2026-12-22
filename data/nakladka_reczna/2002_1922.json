@@ -1,0 +1,15 @@
+[
+ {
+  "nowela": "DU/2026/1680",
+  "wynik": "zmienia",
+  "cytat": "w art. 5 w ust. 2 w pkt 4d wyrazy „Inwestycje w energooszczędne budownictwo mieszkaniowe",
+  "uzasadnienie": "art. 2 noweli: art. 5 ust. 2 pkt 4d; obowiązuje od 15.12.2026",
+  "operacje": [
+   {
+    "stary": "Inwestycje w energooszczędne budownictwo mieszkaniowe dla gospodarstw domowych o niskich i średnich dochodach",
+    "nowy": "Inwestycje w projekty mieszkaniowe"
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ }
+]

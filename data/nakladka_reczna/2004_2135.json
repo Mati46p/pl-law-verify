@@ -1,0 +1,56 @@
+[
+ {
+  "nowela": "DU/2026/1556",
+  "wynik": "zmienia",
+  "cytat": "Art. 115. W ustawie z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461",
+  "uzasadnienie": "Art. 115 dodaje pięć jednostek; art. 133: po 14 dniach od ogłoszenia (art. 115 nie jest wśród wyjątków). Ogłoszona 25 listopada 2026 r. (pole promulgation w metadanych), więc obowiązuje od 10 grudnia 2026 r.",
+  "operacje": [
+   {
+    "stary": "28d) osoby niepodejmujące zatrudnienia lub innej pracy zarobkowej ze względu na potrzebę udzielenia wsparcia osobie pobierającej świadczenie wspierające, o których mowa w art. 6c ust. 1 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych;",
+    "nowy": "28d) osoby niepodejmujące zatrudnienia lub innej pracy zarobkowej ze względu na potrzebę udzielenia wsparcia osobie pobierającej świadczenie wspierające, o których mowa w art. 6c ust. 1 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych;\n28e) asystenci osobiści, w rozumieniu ustawy z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami (Dz. U. poz. 1556), nieprowadzący pozarolniczej działalności gospodarczej, z wyłączeniem asystentów osobistych użytkowników, wobec których asystencja osobista nie jest świadczona na podstawie art. 50 ust. 1 tej ustawy;"
+   },
+   {
+    "stary": "10c) osób, o których mowa w art. 66 ust. 1 pkt 28d, powstaje od dnia określonego we wniosku, o którym mowa w art. 36c ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, jako dzień rozpoczęcia sprawowania osobistej opieki nad osobą pobierającą świadczenie wspierające przyznane na podstawie ustawy z dnia 7 lipca 2023 r. o świadczeniu wspierającym, nie wcześniej jednak niż od dnia, w którym wniosek, o którym mowa w art. 36c, został złożony, a wygasa od dnia wskazanego w tym wniosku jako dzień zakończenia sprawowania opieki nad tą osobą;",
+    "nowy": "10c) osób, o których mowa w art. 66 ust. 1 pkt 28d, powstaje od dnia określonego we wniosku, o którym mowa w art. 36c ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, jako dzień rozpoczęcia sprawowania osobistej opieki nad osobą pobierającą świadczenie wspierające przyznane na podstawie ustawy z dnia 7 lipca 2023 r. o świadczeniu wspierającym, nie wcześniej jednak niż od dnia, w którym wniosek, o którym mowa w art. 36c, został złożony, a wygasa od dnia wskazanego w tym wniosku jako dzień zakończenia sprawowania opieki nad tą osobą;\n10d) osób, o których mowa w art. 66 ust. 1 pkt 28e, powstaje z dniem oznaczonym w kontrakcie jako dzień rozpoczęcia wykonywania asystencji osobistej, a wygasa z dniem rozwiązania albo wygaśnięcia kontraktu, z wyłączeniem okresu, w którym asystencja osobista nie jest świadczona na podstawie art. 50 ust. 1 ustawy z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami;"
+   },
+   {
+    "stary": "11a. Osoby, o których mowa w art. 66 ust. 1 pkt 28c i 28d, zgłasza do ubezpieczenia zdrowotnego Zakład Ubezpieczeń Społecznych.",
+    "nowy": "11a. Osoby, o których mowa w art. 66 ust. 1 pkt 28c i 28d, zgłasza do ubezpieczenia zdrowotnego Zakład Ubezpieczeń Społecznych.\n11b. Osoby, o których mowa w art. 66 ust. 1 pkt 28e, zgłasza do ubezpieczenia zdrowotnego realizator w rozumieniu art. 2 pkt 7 ustawy z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami – w przypadku zawarcia kontraktu w rozumieniu art. 2 pkt 4 tej ustawy."
+   },
+   {
+    "stary": "9d) osób, o których mowa w art. 66 ust. 1 pkt 28c i 28d, jest kwota odpowiadająca wysokości pobieranego świadczenia wspierającego, o którym mowa w ustawie z dnia 7 lipca 2023 r. o świadczeniu wspierającym;",
+    "nowy": "9d) osób, o których mowa w art. 66 ust. 1 pkt 28c i 28d, jest kwota odpowiadająca wysokości pobieranego świadczenia wspierającego, o którym mowa w ustawie z dnia 7 lipca 2023 r. o świadczeniu wspierającym;\n9e) osób, o których mowa w art. 66 ust. 1 pkt 28e, jest kwota odpowiadająca wysokości wynagrodzenia tych osób, pobieranego z tytułu świadczenia osobiście asystencji osobistej;"
+   },
+   {
+    "stary": "9a) osób, o których mowa w art. 66 ust. 1 pkt 28c i 28d, opłaca Zakład Ubezpieczeń Społecznych;",
+    "nowy": "9a) osób, o których mowa w art. 66 ust. 1 pkt 28c i 28d, opłaca Zakład Ubezpieczeń Społecznych;\n9b) osób, o których mowa w art. 66 ust. 1 pkt 28e, opłaca w przypadku zawarcia kontraktu w rozumieniu art. 2 pkt 4 ustawy z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami realizator w rozumieniu art. 2 pkt 7 tej ustawy;"
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ },
+ {
+  "nowela": "DU/2026/1618",
+  "wynik": "zmienia",
+  "cytat": "Art. 1. W ustawie z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461, z późn. zm.1)) wprowadza się następujące zmiany:",
+  "uzasadnienie": "Art. 1 zmienia art. 48 ust. 1b i art. 97 (ust. 3 pkt 3e, ust. 3k i 3l; w OCR błędnie 31); ogłoszona 4 grudnia 2026 r., po 14 dniach weszła w życie 19 grudnia 2026 r.",
+  "operacje": [
+   {
+    "stary": "1b. Programy polityki zdrowotnej, o których mowa w ust. 1a, finansuje Fundusz w zakresie zakupu produktów leczniczych i wyrobów medycznych dokonanego przez ministra właściwego do spraw zdrowia.",
+    "nowy": "1b. Programy polityki zdrowotnej, o których mowa w ust. 1a, finansuje Fundusz w zakresie zakupu produktów leczniczych i wyrobów medycznych dokonanego przez ministra właściwego do spraw zdrowia oraz świadczeń zdrowotnych udzielanych w programie polityki zdrowotnej, o którym mowa w ust. 1a pkt 2."
+   },
+   {
+    "stary": "3e) finansowanie zakupu produktów leczniczych i wyrobów medycznych, o których mowa w art. 48 ust. 1b;",
+    "nowy": "3e) finansowanie programów polityki zdrowotnej w zakresie, o którym mowa w art. 48 ust. 1b;"
+   },
+   {
+    "stary": "3k. Zadanie, o którym mowa w ust. 3 pkt 3e, w zakresie zakupu produktów leczniczych i wyrobów medycznych, jest finansowane przez Fundusz przez przekazanie środków finansowych, w wysokości i terminach określonych przez ministra właściwego do spraw zdrowia, na wyodrębniony rachunek bankowy jednostek budżetowych właściwych w sprawach realizacji programów polityki zdrowotnej opracowanych, realizowanych i wdrażanych przez ministra właściwego do spraw zdrowia.",
+    "nowy": "3k. Finansowanie przez Fundusz programów polityki zdrowotnej w zakresie, o którym mowa w art. 48 ust. 1b, polega na przekazywaniu środków finansowych, w wysokości i terminach określonych przez ministra właściwego do spraw zdrowia, na wyodrębniony rachunek bankowy jednostek budżetowych właściwych w sprawach realizacji programów polityki zdrowotnej opracowanych, realizowanych i wdrażanych przez ministra właściwego do spraw zdrowia."
+   },
+   {
+    "stary": "3l. Jednostki, o których mowa w ust. 3k, mogą zaciągać zobowiązania niezbędne do nabycia produktów leczniczych i wyrobów medycznych, o których mowa w ust. 3k, w tym w roku poprzedzającym to nabycie, do wysokości określonej przez ministra właściwego do spraw zdrowia.",
+    "nowy": "3l. Jednostki budżetowe, o których mowa w ust. 3k, mogą zaciągać zobowiązania niezbędne do zakupu produktów leczniczych, wyrobów medycznych oraz świadczeń zdrowotnych, w zakresie określonym w art. 48 ust. 1b, w tym w roku poprzedzającym ten zakup, do wysokości określonej przez ministra właściwego do spraw zdrowia."
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ }
+]

@@ -1,0 +1,39 @@
+[
+ {
+  "nowela": "DU/1993/213",
+  "wynik": "zmienia",
+  "cytat": "w art. 1:\n 1) \n w ust. 2 po wyrazach „w pierwszej instancji” dodaje się wyrazy „oraz inne sprawy przekazane przez ustawę” ,\n 2) \n skreśla się ust. 3",
+  "uzasadnienie": "Art. 6 noweli uzupełnia art. 1 ust. 2 i skreśla ust. 3. Innych zmian tej ustawy w noweli nie ma.",
+  "operacje": [
+   {
+    "stary": "## Art. 1.\n\n1\\. Powołuje się sądy apelacyjne jako sądy powszechne.\n\n2\\. Do sądów apelacyjnych należy rozpoznawanie środków odwoławczych od orzeczeń sądów wojewódzkich, wydanych w pierwszej instancji.\n\n3\\. W postępowaniu przed sądami apelacyjnymi w sprawach, w których ustawy przewidują udział prokuratora, występuje prokurator prokuratury wojewódzkiej, wyznaczony przez Prokuratora Generalnego.\n\n",
+    "nowy": "## Art. 1.\n\n1\\. Powołuje się sądy apelacyjne jako sądy powszechne.\n\n2\\. Do sądów apelacyjnych należy rozpoznawanie środków odwoławczych od orzeczeń sądów wojewódzkich, wydanych w pierwszej instancji oraz inne sprawy przekazane przez ustawę.\n\n3\\. (skreślony)\n\n"
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ },
+ {
+  "nowela": "DU/1995/368",
+  "wynik": "nie_zmienia",
+  "cytat": "traci moc ustawa z dnia 31 stycznia 1980 r. o Naczelnym Sądzie Administracyjnym oraz o zmianie\n ustawy - Kodeks postępowania administracyjnego",
+  "uzasadnienie": "Uchyla ustawę o NSA z 1980 r.; nasza ustawa występuje tylko w wykazie zmian (Dz.U. Nr 53, poz. 306) i żaden jej przepis nie jest zmieniany.",
+  "operacje": [],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ },
+ {
+  "nowela": "DU/2001/1070",
+  "wynik": "nie_zmienia",
+  "cytat": "Traci moc ustawa z dnia 20 czerwca 1985 r. - Prawo o ustroju sądów powszechnych",
+  "uzasadnienie": "Jedyny przepis uchylający dotyczy Prawa o ustroju sądów powszechnych z 1985 r.; naszej ustawy nowela nie wymienia.",
+  "operacje": [],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ },
+ {
+  "nowela": "DU/2001/1082",
+  "wynik": "nie_zmienia",
+  "cytat": "Traci moc ustawa z dnia 20 grudnia 1989 r. o Krajowej Radzie Sądownictwa",
+  "uzasadnienie": "Uchyla ustawę o KRS z 1989 r.; poz. 306 to tylko pozycja z wykazu jej zmian, naszej ustawy nowela nie zmienia.",
+  "operacje": [],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ }
+]

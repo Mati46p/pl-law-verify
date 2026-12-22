@@ -1,0 +1,56 @@
+[
+ {
+  "nowela": "DU/1946/389",
+  "wynik": "nie_zmienia",
+  "cytat": "Jednocześnie tracą moc prawną na obszarze Ziem Odzyskanych oraz b. Wolnego miasta Gdańska sprzecıne z przepisami niniej\nazego dekretu przepisy ustawy z dnia 3 styezpia 1946 r. o przejęciu na wlaszość Państwa podstawowych galęzi gospodarki narodowei (Dz. U. R. P. Nr 3, poz. 17) oraz dekretu z dnia 8 marca 1946 r. o majątkach",
+  "uzasadnienie": "Ogólna klauzula o utracie mocy przepisów sprzecznych z dekretem, ograniczona terytorialnie (Ziemie Odzyskane i b. WMG); poza tym tylko powołania art. 3 i 4. Brzmienia żadnej jednostki nie zmienia.",
+  "operacje": [],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ },
+ {
+  "nowela": "DU/1946/394",
+  "wynik": "zmienia",
+  "cytat": "1) art. 3 ust. 6 otrzymuje brzmienie: „6. Orzeczenie w trybie niniejszego artykułu może nastąpić tylko wówczas, jeżeli przed dniem 31 marca 1947 r. zostało wszczęte",
+  "uzasadnienie": "Nowe brzmienie art. 3 ust. 6 i art. 8 (poprawiono błędy OCR, np. zlane wyrazy).",
+  "operacje": [
+   {
+    "stary": "6\\. Orzeczenie o przejęciu przez Państwo na własność w trybie niniejszego artykułu może nastąpić tylko do dnia 31 grudnia 1946 r.",
+    "nowy": "6\\. Orzeczenie w trybie niniejszego artykułu może nastąpić tylko wówczas, jeżeli przed dniem 31 marca 1947 r. zostało wszczęte postępowanie o przejęciu danego przedsiębiorstwa na własność Państwa."
+   },
+   {
+    "stary": "## Art. 8.\n\nPrzedsiębiorstwa, które w dniu wejścia w życie niniejszej ustawy znajdują się pod zarządem państwowym, a nie podlegają przejęciu na własność przez Państwo w myśl przepisów niniejszej ustawy, będą najdalej do dnia 31 grudnia 1946 r. zwolnione od zarządu państwowego, a ich posiadanie przywrócone osobom, uprawnionym w trybie przewidzianym przez obowiązujące przepisy.",
+    "nowy": "## Art. 8.\n\nPrzedsiębiorstwa, które w dniu wejścia w życie niniejszej ustawy znajdują się pod zarządem państwowym, a nie podlegają przejęciu na własność przez Państwo w myśl przepisów niniejszej ustawy, będą najdalej do dnia 31 marca 1947 r. zwolnione od zarządu państwowego, a ich posiadanie przywrócone osobom uprawnionym w trybie przewidzianym przez obowiązujące przepisy."
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ },
+ {
+  "nowela": "DU/1956/270",
+  "wynik": "nie_zmienia",
+  "cytat": "§ 20. Należące do zakresu działania Przewodniczącego Państwowej Komisji Planowania Gospodarczego sprawy związane z wykonaniem przepisów o przejęciu na własność Państwa podstawowych gałęzi gospodarki narodowej przechodzą do zakresu działania Prezesa Rady Ministrów.",
+  "uzasadnienie": "Przeniesienie kompetencji na Prezesa Rady Ministrów bez zmiany brzmienia ustawy.",
+  "operacje": [],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ },
+ {
+  "nowela": "DU/1958/224",
+  "wynik": "nie_zmienia",
+  "cytat": "W szczególności w stosunku do jednostek gospodarki nie uspołecznionej, które obowiązane\n                              są uzyskać zezwolenie na podstawie niniejszej ustawy, tracą moc przepisy",
+  "uzasadnienie": "Art. 14 ust. 2 pkt 6: art. 4 ustawy traci moc tylko w stosunku do jednostek gospodarki nieuspołecznionej obowiązanych uzyskać zezwolenie na podstawie ustawy z 1958 r. Utrata mocy wobec części adresatów nie zmienia brzmienia.",
+  "operacje": [],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ },
+ {
+  "nowela": "DU/1969/95",
+  "wynik": "zmienia",
+  "cytat": "art. 9 ustawy z dnia 3 stycznia 1946 r. o przejęciu na własność Państwa podstawowych\n                                       gałęzi gospodarki narodowej",
+  "uzasadnienie": "Art. VII pkt 3 Przepisów wprowadzających Kodeks karny uchyla art. 9 ustawy (od 1.01.1970).",
+  "operacje": [
+   {
+    "stary": "## Art. 9.\n\n1\\. Kto usuwa, ukrywa lub uszkadza majątek, podlegający przejęciu przez Państwo (art. 2 i 3) albo przedsiębierze inne czynności w celu udaremnienia przejęcia majątku przez Państwo, podlega karze więzienia do lat 5-ciu i grzywnie do 10.000.000 zł albo jednej z tych kar.\n\n2\\. Ponadto sąd orzeknie konfiskatę przedmiotu przestępstwa.",
+    "nowy": "## Art. 9. (uchylony)"
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ }
+]

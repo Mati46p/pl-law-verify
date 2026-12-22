@@ -74,6 +74,8 @@ def wytnij(tekst: str) -> str:
 
 def skanuj(plik: pathlib.Path) -> list[tuple[int, str]]:
     tekst = plik.read_text(encoding="utf-8")
+    if not any(z in tekst for z in ZAKAZANE):  # brak slowa nawet w komentarzu: bez wycinania znak po znaku (#113)
+        return []
     trafienia = []
     for nr, linia in enumerate(wytnij(tekst).splitlines(), 1):
         for m in WZORZEC.finditer(linia):

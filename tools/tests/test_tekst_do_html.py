@@ -94,3 +94,24 @@ def test_ocr_indeks_gorny_w_numeracji_punktu_i_artykulu():
 
 def test_bez_ocr_nawias_kwadratowy_zostaje():
     assert "[6]" in konwertuj("Art. 5.\n\nTreść 94[6] tekst.\n")
+
+
+def test_artykuly_rzymskie_w_przepisach_wprowadzajacych():
+    import tekst_do_html as T
+    t = "### Art. I.\nKodeks wchodzi w życie.\n### Art. II. § 1. Tracą moc:\n1) dekret;\n### Art. III.\nW kodeksie art. 5 otrzymuje brzmienie:\n„Art. 5. Nowe.\nArt. IV. Dalej."
+    ids = __import__("re").findall(r'id="([^"]+)"', T.konwertuj(t))
+    assert ids == ["arti_I", "arti_II", "arti_II-para_1", "arti_II-para_1-pint_1", "arti_III", "arti_IV"]
+    assert T.rzymska("XLIX") == 49 and not T.artykuly_rzymskie("Art. 1. Zmiana.\nArt. I. Cytat.")
+
+
+def test_ustep_z_przypisem_sklejony_z_poprzednim_przepisem():
+    t = ("### Art. 25.\n\n1\\. Środki Funduszu przeznacza się na:\n\n1\\) premie;\n\n2\\) promocję Funduszu. 2.15) Wolne środki mogą być lokowane.\n\n"
+         "### Art. 26.\n\n1\\. Stosuje się art. 5 ust. 2.15) Ustawa nie stoi temu na przeszkodzie.")
+    h = konwertuj(t)
+    assert 'id="arti_25-para_2"' in h and 'id="arti_26-para_2"' not in h
+    assert "2. Wolne środki mogą być lokowane." in h
+
+
+def test_wyliczenie_z_kropka_nie_jest_sklejonym_ustepem():
+    h = konwertuj("### Art. 1.\n\nWartości: 1.1) Opis; 1.2) Drugi.\n\n### Art. 2.\n\n1\\. Zgodnie z art. 5 lit. 2.15) Ustawa stosuje się dalej.")
+    assert "para_" not in h.split("arti_2")[0] and 'id="arti_2-para_2"' not in h

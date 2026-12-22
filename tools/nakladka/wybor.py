@@ -5,6 +5,7 @@ Nowela do nalozenia = akt zmieniajacy po bazie (porzadek Dz.U.), ktorego data we
 niz data wersji tekstu bazowego i nie pozniejsza niz DZIS. Nowele z wejsciem > DZIS (`przyszle`) nie sa brakiem.
 """
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -16,7 +17,8 @@ import nowele_po_tj  # noqa: E402
 import pokrycie_tekstu as pt  # noqa: E402
 
 ROOT = TOOLS.parent
-DZIS = "2026-12-13"
+DZIS = aktualnosc.STAN_NA
+DANE = Path(os.environ.get("LEAN_PL_LAW_DATA") or ROOT / "data")
 
 
 def baza_wpisu(w: dict) -> str | None:
@@ -27,6 +29,9 @@ def baza_wpisu(w: dict) -> str | None:
 
 def nowele_wpisu(w: dict, meta: dict, ogl: dict, dzis: str = DZIS) -> dict:
     wej = aktualnosc.wejscia_zmian(meta)
+    if "do_nalozenia" in w:  # lista z dowodu aktualnosci (dowod_aktualnosci.py): tylko nowele bez dowodu
+        do = [{"id": z, "wejscie": wej.get(z) or ogl.get(z) or ""} for z in w["do_nalozenia"]]
+        return {"do_nalozenia": sorted(do, key=lambda n: (n["wejscie"], aktualnosc.pozycja(n["id"]))), "przyszle": []}
     po = aktualnosc.nowele_po(meta, baza_wpisu(w))
     dv = w["data_wersji"]
     rel = [(z, wej.get(z) or ogl.get(z)) for z in po]
@@ -50,7 +55,7 @@ def krok0(nieaktualne: list[dict], dane: Path, dzis: str = DZIS) -> list[dict]:
 if __name__ == "__main__":
     from collections import Counter
     nie = json.loads((ROOT / "results" / "tekst_aktualny_nieaktualne.json").read_text(encoding="utf-8"))
-    k = krok0(nie, ROOT / "data")
+    k = krok0(nie, DANE)
     print(len(k), "odpada:", sum(x["odpada_krok0"] for x in k),
           "z_przyszlymi:", sum(1 for x in k if x["przyszle"]))
     print(Counter(len(x["do_nalozenia"]) for x in k))

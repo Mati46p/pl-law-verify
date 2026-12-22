@@ -1,0 +1,28 @@
+[
+ {
+  "nowela": "DU/1992/231",
+  "wynik": "zmienia",
+  "cytat": "dotychczasową treść oznacza się jako ust. 1 oraz kropkę na końcu zastępuje się przecinkiem\n i dodaje wyrazy",
+  "uzasadnienie": "Art. 1 noweli oznacza treść art. 7 jako ust. 1, uzupełnia ją i dodaje ust. 2; ustawa weszła w życie w 1992 r.",
+  "operacje": [
+   {
+    "stary": "Pierwsza waloryzacja emerytur i rent w 1992 r. może nastąpić nie wcześniej niż w kwietniu 1992 r.",
+    "nowy": "1\\. Pierwsza waloryzacja emerytur i rent w 1992 r. może nastąpić nie wcześniej niż w kwietniu 1992 r., a następna nie wcześniej niż z dniem 1 grudnia 1992 r., z zastrzeżeniem ust. 2.\n\n2\\. Z dniem 1 września 1992 r. ustala się kwoty najniższych emerytur i rent w wysokości:\n\n1\\) 35% przeciętnego wynagrodzenia z II kwartału 1992 r. w przypadku emerytury, renty rodzinnej i renty inwalidzkiej dla inwalidów I lub II grupy,\n\n2\\) 27% przeciętnego wynagrodzenia z II kwartału 1992 r. w przypadku renty inwalidzkiej dla inwalidów III grupy."
+   }
+  ],
+  "sprawdzil": "Claude Opus, drugi odczyt 2026-12-22"
+ },
+ {
+  "nowela": "DU/1994/306",
+  "wynik": "zmienia",
+  "cytat": "ogłaszam utratę mocy obowiązującej art. 7 ustawy z dnia 1 5 lutego 1992 r. o zmianie",
+  "uzasadnienie": "Utrata mocy art. 7 w brzmieniu nadanym art. 1 pkt 1 ustawy z 5 czerwca 1992 r., czyli dawnej treści jako ust. 1; ust. 2 dodany przez art. 1 pkt 2 nie jest objęty obwieszczeniem i zostaje.",
+  "operacje": [
+   {
+    "stary": "Pierwsza waloryzacja emerytur i rent w 1992 r. może nastąpić nie wcześniej niż w kwietniu 1992 r., a następna nie wcześniej niż z dniem 1 grudnia 1992 r., z zastrzeżeniem ust. 2.",
+    "nowy": "(utracił moc)"
+   }
+  ],
+  "sprawdzil": "Claude Opus, drugi odczyt 2026-12-22"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "nowela": "DU/2026/1556",
+  "wynik": "zmienia",
+  "cytat": "Art. 111. W ustawie z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych",
+  "uzasadnienie": "Art. 111 zmienia art. 6b[3], 6d ust. 4e i 34. Ogłoszenie 25 listopada 2026 r., wejście w życie po 14 dniach (art. 133; art. 111 nie jest wśród wyjątków), więc obowiązuje. Art. 123 odracza tylko stosowanie art. 6b[3] ust. 3a do 2030 r.",
+  "operacje": [
+   {
+    "stary": "3. Wniosek o wydanie decyzji ustalającej poziom potrzeby wsparcia można złożyć wraz z wnioskiem o wydanie orzeczenia o stopniu niepełnosprawności, o którym mowa w art. 1 pkt 1.",
+    "nowy": "3. Wniosek o wydanie decyzji ustalającej poziom potrzeby wsparcia można złożyć wraz z wnioskiem o wydanie orzeczenia o stopniu niepełnosprawności, o którym mowa w art. 1 pkt 1.\n3a. Osoba, o której mowa w art. 3 ust. 3 pkt 2 ustawy z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami (Dz. U. poz. 1556), której przyznano prawo do asystencji osobistej przed ukończeniem 18. roku życia, może złożyć wniosek o wydanie decyzji ustalającej poziom potrzeby wsparcia po ukończeniu 16. roku życia."
+   },
+   {
+    "stary": "4e. Dane gromadzone w systemie w bazach danych prowadzonych przez powiatowe zespoły albo wojewódzkie zespoły udostępnia się wojewódzkim zespołom, w celu weryfikacji danych osób ubiegających się o wydanie decyzji ustalającej poziom potrzeby wsparcia, w zakresie posiadania orzeczenia o stopniu niepełnosprawności, wraz z symbolem przyczyny niepełnosprawności oraz okresie, na który zostało wydane. Przepisy ust. 4b–4d stosuje się odpowiednio.",
+    "nowy": "4e. Dane gromadzone w systemie w bazach danych prowadzonych przez powiatowe zespoły albo wojewódzkie zespoły udostępnia się wojewódzkim zespołom w celu weryfikacji danych osób ubiegających się o wydanie decyzji ustalającej poziom potrzeby wsparcia, w zakresie posiadania orzeczenia o stopniu niepełnosprawności, wraz z symbolem przyczyny niepełnosprawności oraz podaniem okresu, na który zostało wydane lub w celu weryfikacji danych osób ubiegających się o wydanie decyzji przyznającej prawo do asystencji osobistej, o której mowa w art. 9 ust. 1 ustawy z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami. Przepisy ust. 4b–4d stosuje się odpowiednio."
+   },
+   {
+    "stary": "5) współpraca z organizacjami pozarządowymi i fundacjami działającymi na rzecz osób niepełnosprawnych.\n7. Zadania wynikające",
+    "nowy": "5) współpraca z organizacjami pozarządowymi i fundacjami działającymi na rzecz osób niepełnosprawnych.\n6a. Pełnomocnik realizuje również zadania określone w ustawie z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami.\n7. Zadania wynikające"
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ }
+]

@@ -1,0 +1,71 @@
+[
+ {
+  "nowela": "DU/2014/1088",
+  "wynik": "zmienia",
+  "cytat": "W ustawie z dnia 21 marca 2014 r. o zmianie ustawy o biokomponentach i biopaliwach ciekłych",
+  "uzasadnienie": "Art. 3 noweli zmienia art. 1 pkt 15, 16 i 18 (brzmienie dodawanych przepisów i polecenie nowelizacyjne), dodaje art. 5a, 11a, 11b oraz zmienia art. 8, 9 i 13. Wszystkie terminy wejścia w życie minęły (najpóźniejszy 1 stycznia 2015 r.).",
+  "operacje": [
+   {
+    "stary": "> „2a. Certyfikat jakości biokomponentu wydaje się na wniosek wytwórcy lub producenta w terminie 21 dni od dnia złożenia wniosku. Wniosek zawiera informacje o rodzaju biokomponentu przewidzianego do wprowadzenia do obrotu lub wykorzystania przez producentów do wytwarzania paliw ciekłych lub biopaliw ciekłych oraz nazwę surowców, z których biokomponent jest wytwarzany.",
+    "nowy": "> „2a. Certyfikat jakości biokomponentu wydaje się na wniosek wytwórcy lub producenta w terminie 21 dni od dnia złożenia wniosku. Wniosek zawiera w szczególności informacje o rodzaju biokomponentu przewidzianego do wprowadzenia do obrotu lub wykorzystania przez producentów do wytwarzania paliw ciekłych lub biopaliw ciekłych oraz nazwę surowców, z których biokomponent jest wytwarzany."
+   },
+   {
+    "stary": "> „1\\. Podmiot realizujący Narodowy Cel Wskaźnikowy jest obowiązany zapewnić w danym roku co najmniej minimalny udział biokomponentów i innych paliw odnawialnych sprzedawanych, zbywanych w innej formie lub zużywanych przez niego we wszystkich rodzajach transportu w ogólnej ilości paliw ciekłych i biopaliw ciekłych sprzedawanych, zbywanych w innej formie lub zużywanych przez niego w ciągu roku kalendarzowego w transporcie drogowym i kolejowym.”,",
+    "nowy": "> „1\\. Podmiot realizujący Narodowy Cel Wskaźnikowy jest obowiązany zapewnić w danym roku co najmniej minimalny udział biokomponentów i innych paliw odnawialnych sprzedawanych, zbywanych w innej formie lub zużywanych przez niego na potrzeby własne we wszystkich rodzajach transportu w ogólnej ilości paliw ciekłych i biopaliw ciekłych sprzedawanych, zbywanych w innej formie lub zużywanych przez niego w ciągu roku kalendarzowego w transporcie drogowym i kolejowym.”,"
+   },
+   {
+    "stary": "po ust. 4 dodaje się ust. 4a-4c w brzmieniu:",
+    "nowy": "po ust. 4 dodaje się ust. 4a-4d w brzmieniu:"
+   },
+   {
+    "stary": "> „4a. Udział biokomponentów wytworzonych z odpadów, pozostałości, niespożywczego materiału celulozowego oraz materiału lignocelulozowego, liczony według wartości opałowej, uznaje się za dwukrotnie wyższy w ogólnej ilości paliw ciekłych i biopaliw ciekłych sprzedawanych lub zbywanych w innej formie na terytorium Rzeczypospolitej Polskiej przez podmiot realizujący Narodowy Cel Wskaźnikowy, lub zużywanych przez ten podmiot na potrzeby własne.",
+    "nowy": "> „4a. Udział biokomponentów wytworzonych z odpadów, pozostałości, niespożywczego materiału celulozowego oraz materiału lignocelulozowego, liczony według wartości opałowej, uznaje się za dwukrotnie wyższy w ogólnej ilości paliw ciekłych i biopaliw ciekłych sprzedawanych lub zbywanych w innej formie na terytorium Rzeczypospolitej Polskiej przez podmiot realizujący Narodowy Cel Wskaźnikowy, lub zużywanych przez ten podmiot na potrzeby własne na tym terytorium."
+   },
+   {
+    "stary": "> 4c. Minister właściwy do spraw gospodarki określi, w drodze rozporządzenia, szczegółową listę surowców, o których mowa w ust. 4a, oraz limit biokomponentów wytworzonych z tych surowców, których udział w realizacji Narodowego Celu Wskaźnikowego przez podmiot realizujący Narodowy Cel Wskaźnikowy uznaje się za dwukrotnie wyższy, biorąc pod uwagę stan wiedzy technicznej w zakresie możliwości wykorzystania tych surowców do wytwarzania biokomponentów oraz ich dostępność.”;",
+    "nowy": "> 4c. Minister właściwy do spraw gospodarki określi, w drodze rozporządzenia, szczegółową listę surowców, o których mowa w ust. 4a, oraz limit biokomponentów wytworzonych z tych surowców, których udział w realizacji Narodowego Celu Wskaźnikowego przez podmiot realizujący Narodowy Cel Wskaźnikowy uznaje się za dwukrotnie wyższy, biorąc pod uwagę stan wiedzy technicznej w zakresie możliwości wykorzystania tych surowców do wytwarzania biokomponentów oraz ich dostępność.\n\n> 4d. W przypadku podmiotu realizującego Narodowy Cel Wskaźnikowy, który realizując obowiązek, o którym mowa w ust. 1, sprzedaje, zbywa w innej formie lub zużywa na potrzeby własne benzyny silnikowe, minimalny udział, o którym mowa w ust. 1, może być liczony w sposób określony w ust. 4, pod warunkiem, że nie mniej niż 60% biokomponentów zawartych w tych benzynach silnikowych zostało wytworzonych w sposób określony w ust. 4.”;"
+   },
+   {
+    "stary": "> 2\\) sprzedaży lub zbycia w innej formie lub zużycia na potrzeby własne biokomponentów",
+    "nowy": "> 2\\) sprzedaży lub zbycia w innej formie biokomponentów lub, w przypadku wytwórców, przeznaczenia biokomponentów do wytworzenia przez siebie paliw ciekłych lub biopaliw ciekłych"
+   },
+   {
+    "stary": "> 2\\. Weryfikacja, o której mowa w ust. 1, polega na ustaleniu, czy ilość biokomponentów wskazana w świadectwie odpowiada ilości biokomponentów wskazanej w wystawionych przez podmioty certyfikowane poświadczeniach lub dokumentach, o których mowa w art. 28c ust. 2, oraz czy te poświadczenia lub dokumenty są wiarygodne.",
+    "nowy": "> 2\\. Weryfikacja, o której mowa w ust. 1, polega na ustaleniu, czy ilość biokomponentów wskazana w świadectwie odpowiada ilości biokomponentów wskazanej w poświadczeniach lub dokumentach, o których mowa w art. 28c ust. 2, posiadanych przez podmiot wystawiający świadectwo, oraz czy te poświadczenia lub dokumenty są wiarygodne."
+   },
+   {
+    "stary": "> 2\\) złożył oświadczenie, o którym mowa w art. 28l ust. 5, niezgodne ze stanem faktycznym;",
+    "nowy": "> 2\\) złożył oświadczenia, o których mowa w art. 28l ust. 4 pkt 6 lub ust. 5 pkt 1 lub 2, niezgodne ze stanem faktycznym;"
+   },
+   {
+    "stary": "> 2\\) złożyła oświadczenie, o którym mowa w art. 28r ust. 5, niezgodne ze stanem faktycznym;",
+    "nowy": "> 2\\) złożyła oświadczenia, o których mowa w art. 28r ust. 4 pkt 6 lub ust. 5 pkt 1 lub 2, niezgodne ze stanem faktycznym;"
+   },
+   {
+    "stary": "Przepisów ustawy wymienionej w art. 1, w brzmieniu nadanym niniejszą ustawą, nie stosuje się do biomasy i biokomponentów, które zostały wytworzone przed dniem wejścia w życie niniejszej ustawy.",
+    "nowy": "Przepisów ustawy wymienionej w art. 1, w brzmieniu nadanym niniejszą ustawą, nie stosuje się do biomasy i biokomponentów, które zostały wytworzone przed dniem wejścia w życie niniejszej ustawy.\n\n## Art. 5a.\n\n1\\. Do dnia 31 grudnia 2016 r. jednostka certyfikująca może wykonywać działalność gospodarczą, o której mowa w art. 28q ust. 1 ustawy zmienianej w art. 1, na podstawie pisemnej zgody na korzystanie z uznanego systemu certyfikacji podmiotu, który nie posiada wpisu do rejestru administratorów systemów certyfikacji.\n\n2\\. Wniosek o wpis do rejestru jednostek certyfikujących złożony przez jednostkę certyfikującą, o której mowa w ust. 1, zawiera dane i oświadczenie, o których mowa w art. 28r ust. 4 pkt 1, 2, 5 i 6 ustawy zmienianej w art. 1, oraz:\n\n1\\) oznaczenie podmiotu, o którym mowa w ust. 1;\n\n2\\) nazwę uznanego systemu certyfikacji, na stosowanie którego jednostka certyfikująca uzyskała zgodę podmiotu, o którym mowa w ust. 1.\n\n3\\. Wpisowi do rejestru jednostek certyfikujących podlegają dane, o których mowa w ust. 2 pkt 1 i 2 oraz w art. 28r ust. 4 pkt 1 i 2 ustawy zmienianej w art. 1."
+   },
+   {
+    "stary": "Do sprawozdań, o których mowa w art. 30 ust. 1, 2 i 2a ustawy wymienionej w art. 1, oraz zbiorczych raportów kwartalnych, o których mowa w art. 30 ust. 4 tej ustawy, składanych za kwartał, w którym niniejsza ustawa weszła w życie, oraz za kwartał poprzedzający kwartał, w którym niniejsza ustawa weszła w życie, stosuje się przepisy dotychczasowe.",
+    "nowy": "Do sprawozdań, o których mowa w art. 30 ust. 1, 2 i 2a ustawy wymienionej w art. 1, oraz zbiorczych raportów kwartalnych, o których mowa w art. 30 ust. 4 tej ustawy, składanych za ostatni kwartał 2014 r. oraz za kwartał poprzedzający ten kwartał, stosuje się przepisy dotychczasowe."
+   },
+   {
+    "stary": "Sprawozdania, o których mowa w art. 30 ust. 1, 1b, 2 i 2b ustawy wymienionej w art. 1, w brzmieniu nadanym niniejszą ustawą, składa się po raz pierwszy za kwartał następujący po kwartale, w którym niniejsza ustawa weszła w życie.",
+    "nowy": "Sprawozdania, o których mowa w art. 30 ust. 1, 1b, 2 i 2b ustawy wymienionej w art. 1, w brzmieniu nadanym niniejszą ustawą, składa się po raz pierwszy za pierwszy kwartał 2015 r."
+   },
+   {
+    "stary": "Sprawozdania roczne, o których mowa w art. 31a i art. 31b ustawy wymienionej w art. 1, składa się po raz pierwszy za rok następujący po roku, w którym niniejsza ustawa weszła w życie.",
+    "nowy": "Sprawozdania roczne, o których mowa w art. 31a i art. 31b ustawy wymienionej w art. 1, składa się po raz pierwszy za rok następujący po roku, w którym niniejsza ustawa weszła w życie.\n\n## Art. 11a.\n\nDokumenty uprawniające podmioty wykonujące działalność gospodarczą w zakresie: wytwarzania biokomponentów, przetwarzania biomasy, zakupu, importu lub nabycia wewnątrzwspólnotowego biomasy lub biokomponentów, do stosowania uznanego systemu certyfikacji, wydane przed dniem 1 października 2014 r. przez podmiot posiadający zgodę na stosowanie uznanego systemu certyfikacji, zachowują ważność do upływu terminu na jaki zostały wydane, nie dłużej jednak niż do 30 września 2015 r.\n\n## Art. 11b.\n\nCertyfikaty jakości wydane przed dniem 1 stycznia 2015 r. zachowują ważność do upływu terminu na jaki zostały wydane."
+   },
+   {
+    "stary": "1\\) art. 1 pkt 14 oraz pkt 18 w zakresie dodawanych art. 28d, art. 28e i art. 28k-28y ustawy wymienionej w art. 1, które wchodzą w życie z dniem 1 października 2014 r.;",
+    "nowy": "1\\) art. 1 pkt 14 oraz pkt 18 w zakresie dodawanych art. 28d, art. 28e i art. 28k-28y ustawy wymienionej w art. 1 oraz art. 5a i art. 11a, które wchodzą w życie z dniem 1 października 2014 r.;"
+   },
+   {
+    "stary": "2\\) art. 1 pkt 2 lit. m, pkt 15-17, pkt 18 w zakresie dodawanych art. 28a, art. 28i i art. 28j ustawy wymienionej w art. 1, oraz pkt 19, które wchodzą w życie z dniem 1 stycznia 2015 r.",
+    "nowy": "2\\) art. 1 pkt 2 lit. m, pkt 15-17, pkt 18 w zakresie dodawanych art. 28a, art. 28i i art. 28j ustawy wymienionej w art. 1, pkt 19 oraz art. 11b, które wchodzą w życie z dniem 1 stycznia 2015 r."
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ }
+]

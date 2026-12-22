@@ -16,10 +16,10 @@ MODULY = {e.replace("/", "_") for e in WSZ}
 
 def wyniki(**nadpisz):
     dane = dict(eli_w_mocy=ELI,
-                tekst_aktualny=[{"akt": e, "zrodlo": "lawcodex", "czy_aktualny": True} for e in WSZ],
+                tekst_aktualny=[{"akt": e, "zrodlo": "lawcodex", "czy_aktualny": True, "dowod_aktualnosci": "brak_nowel"} for e in WSZ],
                 brak_tekstu=[], ocr_slabe=[], faults=[], moduly_acts=MODULY, moduly_ext=MODULY,
                 pokrycie={"akty": [{"akt": e, "zrodlo": "lawcodex", "sparsowany": True} for e in WSZ]},
-                weryfikacja={"akty": [{"akt": e, "zgodnosc": 1.0} for e in WSZ]})
+                zgodnosc_tytulu={"cudza_tresc": []})
     dane.update(nadpisz)
     return {k["id"]: k for k in bd.sprawdz(**dane)}
 
@@ -30,8 +30,8 @@ class SprawdzTest(unittest.TestCase):
         self.assertEqual(wyniki()["liczba_ustaw"]["liczba"], 4)
 
     def test_brak_pokrycia_i_weryfikacji_to_czerwone_z_komunikatem(self):
-        w = wyniki(pokrycie=None, weryfikacja=None)
-        for kid in ("ma_tekst", "tekst_pierwotny", "zgodnosc_silnika"):
+        w = wyniki(pokrycie=None)
+        for kid in ("ma_tekst", "tekst_pierwotny"):
             self.assertEqual(w[kid]["stan"], "czerwone")
             self.assertIn("brak results/", w[kid]["uwaga"])
         self.assertEqual(w["ma_tekst"]["liczba"], 4)
@@ -46,23 +46,22 @@ class SprawdzTest(unittest.TestCase):
         self.assertEqual(w["tekst_pierwotny"]["akty"], ["DU/2000/3", "DU/2000/4"])
         self.assertEqual(wyniki(pokrycie=p["akty"])["ma_tekst"]["liczba"], 2)  # sama lista tez dziala
 
-    def test_zgodnosc_ponizej_progu(self):
-        w = wyniki(weryfikacja={"akty": [{"akt": "DU/2000/1", "zgodnosc": 0.99}, {"akt": "DU/2000/2", "zgodnosc": 1.0}]})
-        self.assertEqual(w["zgodnosc_silnika"]["akty"], ["DU/2000/1"])
+    def test_silnik_jest_informacja_a_nie_kryterium(self):
+        """Decyzja wlasciciela 2026-12-22: bramka mierzy dane, zgodnosc silnika idzie do raportu."""
+        self.assertNotIn("zgodnosc_silnika", wyniki())
+        w = bd.zgodnosc_silnika(set(WSZ), {"akty": [{"akt": "DU/2000/1", "zgodnosc": 0.5, "zgodnosc_silnika": 1.0},
+                                                    {"akt": "DU/2000/2", "zgodnosc": 0.8}, {"akt": "DU/1900/1", "zgodnosc": 0.1}]})
+        self.assertEqual(w, {"ustawy_zmierzone": 2, "w_pelni_zgodne": 1, "srednia": 0.9})
+        self.assertIsNone(bd.zgodnosc_silnika(set(WSZ), None))
 
-    def test_zgodnosc_silnika_czyta_nowe_pole_z_fallbackiem(self):
-        w = wyniki(weryfikacja={"akty": [{"akt": "DU/2000/1", "zgodnosc": 0.5, "zgodnosc_silnika": 1.0},
-                                         {"akt": "DU/2000/2", "zgodnosc": 1.0, "zgodnosc_silnika": 0.9},
-                                         {"akt": "DU/2000/3", "zgodnosc": 0.8}]})
-        self.assertEqual(w["zgodnosc_silnika"]["akty"], ["DU/2000/2", "DU/2000/3"])
+    def test_cudza_tresc(self):
+        w = wyniki(zgodnosc_tytulu={"cudza_tresc": [{"akt": "DU/2000/1"}, {"akt": "DU/1900/1"}]})
+        self.assertEqual(w["cudza_tresc"]["akty"], ["DU/2000/1"])
+        self.assertEqual(wyniki(zgodnosc_tytulu=None)["cudza_tresc"]["stan"], "czerwone")
 
-    def test_prog_zgodnosci_jest_sterowalny(self):
-        stary = bd.PROG_ZGODNOSCI
-        bd.PROG_ZGODNOSCI = 0.9
-        try:
-            self.assertEqual(wyniki(weryfikacja=[{"akt": "DU/2000/1", "zgodnosc": 0.95}])["zgodnosc_silnika"]["stan"], "zielone")
-        finally:
-            bd.PROG_ZGODNOSCI = stary
+    def test_aktualny_bez_dowodu_jest_czerwony(self):
+        ta = [{"akt": e, "zrodlo": "lawcodex", "czy_aktualny": True} for e in WSZ]
+        self.assertEqual(wyniki(tekst_aktualny=ta)["tekst_pelny"]["stan"], "czerwone")
 
     def test_gotowe(self):
         k = list(wyniki(moduly_acts=MODULY - {"DU_2000_1"}, moduly_ext=MODULY - {"DU_2000_1"}).values())
