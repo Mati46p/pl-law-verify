@@ -16,7 +16,7 @@
    "pusty_parse_bazy": 1
   },
   "przyczyny": {
-   "silnik": 62711,
+   "silnik": 62724,
    "dane_ocr_bazy": 116,
    "dane_brak_noweli": 2647,
    "dane_usterka_zrodla": 2,
@@ -28,11 +28,11 @@
   "zgodnosc_silnika_srednia": 0.9548,
   "zgodnosc_silnika_mediana": 0.9819,
   "akty_100_silnika": 97,
-  "zgodnosc_srednia": 0.9497,
+  "zgodnosc_srednia": 0.9496,
   "zgodnosc_mediana": 0.9753,
   "akty_100": 57,
   "jednostek": 2892433,
-  "zgodnych": 2763065,
+  "zgodnych": 2763052,
   "pary_100": 775
  },
  "klasy_bledow": {
@@ -41,8 +41,8 @@
   "rozna:podobna_tresc": 19541,
   "rozna:tylko_interpunkcja": 10609,
   "rozna:inna_tresc": 10367,
-  "rozna:wynik_krotszy": 4061,
-  "rozna:wynik_dluzszy": 3574,
+  "rozna:wynik_krotszy": 4075,
+  "rozna:wynik_dluzszy": 3573,
   "operacja:wyrazy_nie_znalezione": 2911,
   "rozna:nie_uchylona_a_tj_uchylona": 2522,
   "operacja:cel_nie_znaleziony": 2454,
@@ -88,11 +88,11 @@
   ],
   [
    "rozna:wynik_krotszy",
-   4061
+   4075
   ],
   [
    "rozna:wynik_dluzszy",
-   3574
+   3573
   ],
   [
    "operacja:wyrazy_nie_znalezione",
@@ -75937,10 +75937,10 @@
   },
   {
    "akt": "DU/1990/179",
-   "zgodnosc": 0.9599,
-   "zgodnosc_silnika": 0.9745,
+   "zgodnosc": 0.9598,
+   "zgodnosc_silnika": 0.9744,
    "przyczyny": {
-    "silnik": 352,
+    "silnik": 353,
     "nieustalona": 244,
     "dane_odczyt_tj": 26,
     "dane_redakcja_tj": 3,
@@ -78215,20 +78215,20 @@
       "DU/2016/862"
      ],
      "jednostek": 1786,
-     "zgodne": 1774,
-     "zgodnosc": 0.9933,
-     "bledy_silnika": 10,
-     "zgodnosc_silnika": 0.9944,
+     "zgodne": 1773,
+     "zgodnosc": 0.9927,
+     "bledy_silnika": 11,
+     "zgodnosc_silnika": 0.9938,
      "przyczyny": {
       "nieustalona": 7,
       "dane_baza_zepsuta": 1,
-      "dane_odczyt_tj": 1,
-      "silnik": 3
+      "silnik": 4,
+      "dane_odczyt_tj": 1
      },
      "klasy": {
       "rozna:wynik_dluzszy": 2,
       "brakujaca": 6,
-      "rozna:wynik_krotszy": 1,
+      "rozna:wynik_krotszy": 2,
       "nadmiarowa": 1,
       "rozna:podobna_tresc": 1,
       "rozna:tylko_interpunkcja": 1
@@ -78237,7 +78237,7 @@
       "przypis_po_literze": 1
      },
      "poziomy_bledow": {
-      "ust": 12
+      "ust": 13
      },
      "roznice": [
       {
@@ -78295,6 +78295,14 @@
        "dowod": "nowela z pary DU/2016/904 zawiera tekst: 8 nowych 3-gramow, 100% w jej tekscie; nakladka jej nie zastosowala",
        "wynik": "w razie zagrożenia bezpieczeństwa publicznego lub zakłócenia porządku publicznego, zwłaszcza poprzez sprowadzenie: - jeżeli użycie oddziałów i pododdziałów policji okaże się niewystarczające, do pomoc",
        "oczekiwane": "w razie zagrożenia bezpieczeństwa publicznego lub zakłócenia porządku publicznego, zwłaszcza poprzez sprowadzenie: - jeżeli użycie oddziałów lub pododdziałów policji okaże się lub może okazać się niew"
+      },
+      {
+       "adres": "art:19/ust:1",
+       "klasa": "rozna:wynik_krotszy",
+       "przyczyna": "silnik",
+       "dowod": "nakladka zmienila jednostke, wynik rozny od t.j.",
+       "wynik": "przy wykonywaniu czynności operacyjno-rozpoznawczych, podejmowanych przez policję w celu zapobieżenia, wykrycia, ustalenia sprawców, a także uzyskania i utrwalenia dowodów, ściganych z oskarżenia publ",
+       "oczekiwane": "przy wykonywaniu czynności operacyjno-rozpoznawczych, podejmowanych przez policję w celu zapobieżenia, wykrycia, ustalenia sprawców, a także uzyskania i utrwalenia dowodów, ściganych z oskarżenia publ"
       },
       {
        "adres": "art:19a/ust:7",
@@ -100478,7 +100486,7 @@
    "zgodnosc_silnika": 0.9382,
    "przyczyny": {
     "nieustalona": 966,
-    "silnik": 954,
+    "silnik": 955,
     "dane_odczyt_tj": 83,
     "dane_ocr_bazy": 2,
     "dane_redakcja_tj": 8,
@@ -106447,12 +106455,12 @@
       "DU/2019/1655"
      ],
      "jednostek": 3304,
-     "zgodne": 3260,
-     "zgodnosc": 0.9867,
-     "bledy_silnika": 30,
-     "zgodnosc_silnika": 0.9909,
+     "zgodne": 3259,
+     "zgodnosc": 0.9864,
+     "bledy_silnika": 31,
+     "zgodnosc_silnika": 0.9906,
      "przyczyny": {
-      "silnik": 14,
+      "silnik": 15,
       "nieustalona": 16,
       "dane_baza_zepsuta": 12,
       "dane_odczyt_tj": 2
@@ -106460,7 +106468,7 @@
      "klasy": {
       "rozna:inna_tresc": 3,
       "rozna:podobna_tresc": 13,
-      "rozna:wynik_krotszy": 4,
+      "rozna:wynik_krotszy": 5,
       "rozna:wynik_dluzszy": 5,
       "brakujaca": 16,
       "rozna:tylko_interpunkcja": 2,
@@ -106473,7 +106481,7 @@
      },
      "poziomy_bledow": {
       "pkt": 16,
-      "ust": 26,
+      "ust": 27,
       "lit": 2
      },
      "roznice": [
@@ -106588,6 +106596,14 @@
        "dowod": "jednostka nietknieta, brak dowodu wady danych",
        "wynik": "należności z tytułów, o których mowa w art. 12 ust. 1 i 6, oraz zasiłki pieniężne z ubezpieczenia społecznego wypłacane przez zakład pracy, z zastrzeżeniem ust. 6bc, stanowią koszty uzyskania przychod",
        "oczekiwane": ""
+      },
+      {
+       "adres": "art:22/ust:6bb",
+       "klasa": "rozna:wynik_krotszy",
+       "przyczyna": "silnik",
+       "dowod": "nakladka zmienila jednostke, wynik rozny od t.j.",
+       "wynik": "składki z tytułu należności, o których mowa w ust. 6ba, określone w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, w części finansowanej przez płatnika składek, składki na ",
+       "oczekiwane": "składki z tytułu należności, o których mowa w ust. 6ba, określone w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, w części finansowanej przez płatnika składek, składki na "
       },
       {
        "adres": "art:22a/ust:2/pkt:4",
@@ -125212,9 +125228,9 @@
   {
    "akt": "DU/1992/86",
    "zgodnosc": 0.9307,
-   "zgodnosc_silnika": 0.9444,
+   "zgodnosc_silnika": 0.9443,
    "przyczyny": {
-    "silnik": 580,
+    "silnik": 581,
     "nieustalona": 783,
     "dane_odczyt_tj": 36,
     "dane_redakcja_tj": 6,
@@ -129336,18 +129352,18 @@
       "DU/2019/1655"
      ],
      "jednostek": 2628,
-     "zgodne": 2608,
-     "zgodnosc": 0.9924,
-     "bledy_silnika": 20,
-     "zgodnosc_silnika": 0.9924,
+     "zgodne": 2607,
+     "zgodnosc": 0.992,
+     "bledy_silnika": 21,
+     "zgodnosc_silnika": 0.992,
      "przyczyny": {
-      "silnik": 14,
+      "silnik": 15,
       "nieustalona": 6
      },
      "klasy": {
       "rozna:podobna_tresc": 10,
       "rozna:inna_tresc": 3,
-      "rozna:wynik_krotszy": 4,
+      "rozna:wynik_krotszy": 5,
       "brakujaca": 3
      },
      "typografia_wzorce": {
@@ -129356,7 +129372,7 @@
      },
      "poziomy_bledow": {
       "pkt": 14,
-      "ust": 3,
+      "ust": 4,
       "lit": 3
      },
      "roznice": [
@@ -129383,6 +129399,14 @@
        "dowod": "nakladka zmienila jednostke, wynik rozny od t.j.",
        "wynik": "wydania dokumentów akcji, jeżeli objęcie akcji jest związane z warunkowym podwyższeniem kapitału zakładowego, albo wpisu do rejestru akcjonariuszy, o którym mowa w art. 300^30 § 1 ustawy z dnia 15 wrz",
        "oczekiwane": "wydania dokumentów akcji, jeżeli objęcie akcji związane jest z warunkowym podwyższeniem kapitału zakładowego, albo"
+      },
+      {
+       "adres": "art:15/ust:4h",
+       "klasa": "rozna:wynik_krotszy",
+       "przyczyna": "silnik",
+       "dowod": "nakladka zmienila jednostke, wynik rozny od t.j.",
+       "wynik": "składki z tytułu należności, o których mowa w ust. 4g, określone w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, w części finansowanej przez płatnika składek, składki na f",
+       "oczekiwane": "składki z tytułu należności, o których mowa w ust. 4g, określone w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, w części finansowanej przez płatnika składek, składki na f"
       },
       {
        "adres": "art:15d/ust:1/pkt:2",
@@ -139244,11 +139268,11 @@
   },
   {
    "akt": "DU/1994/214",
-   "zgodnosc": 0.8652,
-   "zgodnosc_silnika": 0.8773,
+   "zgodnosc": 0.8649,
+   "zgodnosc_silnika": 0.8771,
    "przyczyny": {
     "nieustalona": 282,
-    "silnik": 365,
+    "silnik": 366,
     "dane_redakcja_tj": 48,
     "dane_odczyt_tj": 15
    },
@@ -139712,14 +139736,14 @@
       "DU/2013/271"
      ],
      "jednostek": 410,
-     "zgodne": 300,
-     "zgodnosc": 0.7317,
-     "bledy_silnika": 106,
-     "zgodnosc_silnika": 0.7415,
+     "zgodne": 299,
+     "zgodnosc": 0.7293,
+     "bledy_silnika": 107,
+     "zgodnosc_silnika": 0.739,
      "przyczyny": {
       "nieustalona": 35,
       "dane_odczyt_tj": 4,
-      "silnik": 71
+      "silnik": 72
      },
      "klasy": {
       "rozna:nie_uchylona_a_tj_uchylona": 1,
@@ -139727,14 +139751,14 @@
       "rozna:inna_tresc": 3,
       "rozna:tylko_interpunkcja": 4,
       "rozna:podobna_tresc": 9,
-      "rozna:wynik_krotszy": 2,
+      "rozna:wynik_krotszy": 3,
       "nadmiarowa": 2
      },
      "typografia_wzorce": {
       "przypis_po_literze": 1
      },
      "poziomy_bledow": {
-      "art": 15,
+      "art": 16,
       "ust": 54,
       "pkt": 36,
       "lit": 5
@@ -140139,6 +140163,14 @@
        "dowod": "nakladka zmienila jednostke, wynik rozny od t.j.",
        "wynik": "w przypadku ponownego przyjęcia emeryta do służby w policji, agencji bezpieczeństwa wewnętrznego, agencji wywiadu, służbie kontrwywiadu wojskowego, służbie wywiadu wojskowego, centralnym biurze antyko",
        "oczekiwane": "w przypadku ponownego przyjęcia emeryta do służby w policji, agencji bezpieczeństwa wewnętrznego, agencji wywiadu, służbie kontrwywiadu wojskowego, służbie wywiadu wojskowego, centralnym biurze antyko"
+      },
+      {
+       "adres": "art:38",
+       "klasa": "rozna:wynik_krotszy",
+       "przyczyna": "silnik",
+       "dowod": "nakladka zmienila jednostke, wynik rozny od t.j.",
+       "wynik": "minister właściwy do spraw wewnętrznych po zasięgnięciu opinii szefa agencji bezpieczeństwa wewnętrznego, szefa agencji wywiadu i szefa centralnego biura antykorupcyjnego, minister obrony narodowej po",
+       "oczekiwane": "minister właściwy do spraw wewnętrznych po zasięgnięciu opinii szefa agencji bezpieczeństwa wewnętrznego, szefa agencji wywiadu i szefa centralnego biura antykorupcyjnego, minister obrony narodowej po"
       },
       {
        "adres": "art:40a",
@@ -164234,11 +164266,11 @@
   },
   {
    "akt": "DU/1995/479",
-   "zgodnosc": 0.8376,
-   "zgodnosc_silnika": 0.8454,
+   "zgodnosc": 0.8345,
+   "zgodnosc_silnika": 0.8423,
    "przyczyny": {
     "dane_odczyt_tj": 3,
-    "silnik": 48,
+    "silnik": 49,
     "dane_redakcja_tj": 1,
     "nieustalona": 1
    },
@@ -164257,13 +164289,13 @@
       "DU/2014/498"
      ],
      "jednostek": 164,
-     "zgodne": 115,
-     "zgodnosc": 0.7012,
-     "bledy_silnika": 45,
-     "zgodnosc_silnika": 0.7256,
+     "zgodne": 114,
+     "zgodnosc": 0.6951,
+     "bledy_silnika": 46,
+     "zgodnosc_silnika": 0.7195,
      "przyczyny": {
       "dane_odczyt_tj": 3,
-      "silnik": 44,
+      "silnik": 45,
       "dane_redakcja_tj": 1,
       "nieustalona": 1
      },
@@ -164273,11 +164305,12 @@
       "rozna:inna_tresc": 12,
       "brakujaca": 15,
       "rozna:podobna_tresc": 6,
+      "rozna:wynik_krotszy": 1,
       "rozna:nie_uchylona_a_tj_uchylona": 1
      },
      "typografia_wzorce": {},
      "poziomy_bledow": {
-      "ust": 33,
+      "ust": 34,
       "art": 10,
       "pkt": 6
      },
@@ -164361,6 +164394,14 @@
        "dowod": "nakladka zmienila jednostke, wynik rozny od t.j.",
        "wynik": "studentom szkół, o których mowa w ust. 1 oraz w art. 14 ust. 2, przysługują świadczenia opieki zdrowotnej finansowane ze środków publicznych oraz ulgi w opłatach za przejazdy środkami publicznego tran",
        "oczekiwane": "wyższe seminarium teologiczne imienia jana łaskiego w warszawie jest wyższą szkołą teologiczną uprawnioną do nadawania absolwentom tytułu zawodowego licencjata teologii metodystycznej. tytuł ten jest "
+      },
+      {
+       "adres": "art:16/ust:3",
+       "klasa": "rozna:wynik_krotszy",
+       "przyczyna": "silnik",
+       "dowod": "nakladka zmienila jednostke, wynik rozny od t.j.",
+       "wynik": "osobom pozostającym w stosunku pracy w szkołach, o których mowa w ust. 1 oraz w art. 15 ust. 2, przysługują na równi z odpowiednimi pracownikami uczelni publicznych świadczenia",
+       "oczekiwane": "osobom pozostającym w stosunku pracy w szkołach, o których mowa w ust. 1 oraz w art. 15 ust. 2, przysługują na równi z odpowiednimi pracownikami uczelni publicznych świadczenia: nauczycielom przysługu"
       },
       {
        "adres": "art:17/ust:1",
@@ -164627,14 +164668,6 @@
        "oczekiwane": ""
       },
       {
-       "adres": "art:7",
-       "klasa": "rozna:inna_tresc",
-       "przyczyna": "silnik",
-       "dowod": "nakladka zmienila jednostke, wynik rozny od t.j.",
-       "wynik": "kościelne wydawnictwa, zakłady charytatywno-opiekuńcze, szkoły, placówki oświatowo-wychowawcze, a także zakłady gospodarcze nieposiadające osobowości prawnej, działają w ramach tych kościelnych osób p",
-       "oczekiwane": "inne jednostki organizacyjne kościoła mogą, na wniosek rady kościoła, uzyskać osobowość prawną w drodze rozporządzenia ministra - szefa urzędu rady ministrów"
-      },
-      {
        "adres": "art:8/ust:5",
        "klasa": "rozna:tylko_interpunkcja",
        "przyczyna": "dane_odczyt_tj",
@@ -164716,11 +164749,11 @@
   },
   {
    "akt": "DU/1995/480",
-   "zgodnosc": 0.8546,
-   "zgodnosc_silnika": 0.8687,
+   "zgodnosc": 0.8522,
+   "zgodnosc_silnika": 0.8662,
    "przyczyny": {
     "dane_odczyt_tj": 6,
-    "silnik": 50,
+    "silnik": 51,
     "dane_redakcja_tj": 1,
     "nieustalona": 2
    },
@@ -164739,13 +164772,13 @@
       "DU/2014/498"
      ],
      "jednostek": 204,
-     "zgodne": 150,
-     "zgodnosc": 0.7353,
-     "bledy_silnika": 47,
-     "zgodnosc_silnika": 0.7696,
+     "zgodne": 149,
+     "zgodnosc": 0.7304,
+     "bledy_silnika": 48,
+     "zgodnosc_silnika": 0.7647,
      "przyczyny": {
       "dane_odczyt_tj": 6,
-      "silnik": 46,
+      "silnik": 47,
       "dane_redakcja_tj": 1,
       "nieustalona": 1
      },
@@ -164756,14 +164789,14 @@
       "rozna:wynik_dluzszy": 2,
       "rozna:inna_tresc": 9,
       "nadmiarowa": 12,
-      "rozna:nie_uchylona_a_tj_uchylona": 2,
-      "rozna:wynik_krotszy": 1
+      "rozna:wynik_krotszy": 2,
+      "rozna:nie_uchylona_a_tj_uchylona": 2
      },
      "typografia_wzorce": {
       "przypis_po_literze": 1
      },
      "poziomy_bledow": {
-      "ust": 35,
+      "ust": 36,
       "pkt": 7,
       "art": 12
      },
@@ -164871,6 +164904,14 @@
        "dowod": "nieudana operacja na art:13/ust:2",
        "wynik": "",
        "oczekiwane": "do nauczycieli, wychowawców i pracowników zatrudnionych w szkołach i innych placówkach oświatowo-wychowawczych i opiekuńczo-wychowawczych, a także seminariach teologicznych i instytutach misyjnych pro"
+      },
+      {
+       "adres": "art:15/ust:3",
+       "klasa": "rozna:wynik_krotszy",
+       "przyczyna": "silnik",
+       "dowod": "nakladka zmienila jednostke, wynik rozny od t.j.",
+       "wynik": "osobom pozostającym w stosunku pracy w szkołach, o których mowa w ust. 1 oraz w art. 14 ust. 2, przysługują na równi z odpowiednimi pracownikami uczelni publicznych świadczenia",
+       "oczekiwane": "osobom pozostającym w stosunku pracy w szkołach, o których mowa w ust. 1 oraz w art. 14 ust. 2, przysługują na równi z odpowiednimi pracownikami uczelni publicznych świadczenia: nauczycielom przysługu"
       },
       {
        "adres": "art:16/ust:1",
@@ -165137,14 +165178,6 @@
        "oczekiwane": "w odniesieniu do osób wymienionych w art. 5 ust. 2 pkt 2 oraz jednostek, które otrzymały osobowość prawną w drodze rozporządzenia, o którym mowa w art. 6 - ministra - szefa urzędu rady ministrów"
       },
       {
-       "adres": "art:7/ust:2/pkt:2",
-       "klasa": "brakujaca",
-       "przyczyna": "silnik",
-       "dowod": "nakladka zmienila jednostke, wynik rozny od t.j.",
-       "wynik": "",
-       "oczekiwane": "w odniesieniu do osób wymienionych w art. 5 ust. 2 pkt 3 i 4 - wojewodę"
-      },
-      {
        "adres": "art:8",
        "klasa": "rozna:tylko_interpunkcja",
        "przyczyna": "dane_odczyt_tj",
@@ -165238,11 +165271,11 @@
   },
   {
    "akt": "DU/1995/481",
-   "zgodnosc": 0.9578,
-   "zgodnosc_silnika": 0.9669,
+   "zgodnosc": 0.9548,
+   "zgodnosc_silnika": 0.9639,
    "przyczyny": {
     "dane_odczyt_tj": 3,
-    "silnik": 9,
+    "silnik": 10,
     "nieustalona": 2
    },
    "pary": [
@@ -165260,23 +165293,24 @@
       "DU/2014/498"
      ],
      "jednostek": 166,
-     "zgodne": 153,
-     "zgodnosc": 0.9217,
-     "bledy_silnika": 11,
-     "zgodnosc_silnika": 0.9337,
+     "zgodne": 152,
+     "zgodnosc": 0.9157,
+     "bledy_silnika": 12,
+     "zgodnosc_silnika": 0.9277,
      "przyczyny": {
       "dane_odczyt_tj": 2,
-      "silnik": 9,
+      "silnik": 10,
       "nieustalona": 2
      },
      "klasy": {
       "rozna:tylko_interpunkcja": 3,
       "brakujaca": 7,
+      "rozna:wynik_krotszy": 1,
       "rozna:podobna_tresc": 3
      },
      "typografia_wzorce": {},
      "poziomy_bledow": {
-      "ust": 10,
+      "ust": 11,
       "pkt": 2,
       "art": 1
      },
@@ -165296,6 +165330,14 @@
        "dowod": "nakladka zmienila jednostke, wynik rozny od t.j.",
        "wynik": "",
        "oczekiwane": "(uchylony)"
+      },
+      {
+       "adres": "art:15/ust:3",
+       "klasa": "rozna:wynik_krotszy",
+       "przyczyna": "silnik",
+       "dowod": "nakladka zmienila jednostke, wynik rozny od t.j.",
+       "wynik": "osobom pozostającym w stosunku pracy w szkołach, o których mowa w ust. 1 oraz w art. 14 ust. 2, przysługują na równi z odpowiednimi pracownikami uczelni publicznych świadczenia",
+       "oczekiwane": "osobom pozostającym w stosunku pracy w szkołach, o których mowa w ust. 1 oraz w art. 14 ust. 2, przysługują na równi z odpowiednimi pracownikami uczelni publicznych świadczenia: nauczycielom przysługu"
       },
       {
        "adres": "art:23/ust:3",
@@ -192216,11 +192258,11 @@
   },
   {
    "akt": "DU/1997/348",
-   "zgodnosc": 0.9594,
-   "zgodnosc_silnika": 0.9582,
+   "zgodnosc": 0.9593,
+   "zgodnosc_silnika": 0.9581,
    "przyczyny": {
     "nieustalona": 227,
-    "silnik": 749,
+    "silnik": 750,
     "dane_odczyt_tj": 20,
     "dane_redakcja_tj": 7
    },
@@ -193175,12 +193217,12 @@
       "DU/2016/1948"
      ],
      "jednostek": 2678,
-     "zgodne": 2379,
-     "zgodnosc": 0.8883,
-     "bledy_silnika": 298,
-     "zgodnosc_silnika": 0.8887,
+     "zgodne": 2378,
+     "zgodnosc": 0.888,
+     "bledy_silnika": 299,
+     "zgodnosc_silnika": 0.8883,
      "przyczyny": {
-      "silnik": 262,
+      "silnik": 263,
       "dane_odczyt_tj": 1,
       "nieustalona": 36
      },
@@ -193191,7 +193233,7 @@
       "rozna:wynik_dluzszy": 5,
       "brakujaca": 12,
       "rozna:inna_tresc": 1,
-      "rozna:wynik_krotszy": 6,
+      "rozna:wynik_krotszy": 7,
       "rozna:uchylona_a_tj_nie": 1,
       "rozna:nie_uchylona_a_tj_uchylona": 1
      },
@@ -193200,7 +193242,7 @@
       "skreslony_jako_uchylony": 3
      },
      "poziomy_bledow": {
-      "ust": 163,
+      "ust": 164,
       "pkt": 84,
       "art": 32,
       "lit": 12,
@@ -239230,7 +239272,7 @@
    "zgodnosc": 0.9185,
    "zgodnosc_silnika": 0.9387,
    "przyczyny": {
-    "silnik": 1070,
+    "silnik": 1071,
     "nieustalona": 700,
     "dane_odczyt_tj": 35,
     "dane_redakcja_tj": 68,
@@ -242789,20 +242831,20 @@
       "DU/2021/1177"
      ],
      "jednostek": 2855,
-     "zgodne": 2785,
-     "zgodnosc": 0.9755,
-     "bledy_silnika": 70,
-     "zgodnosc_silnika": 0.9755,
+     "zgodne": 2784,
+     "zgodnosc": 0.9751,
+     "bledy_silnika": 71,
+     "zgodnosc_silnika": 0.9751,
      "przyczyny": {
       "nieustalona": 16,
-      "silnik": 54
+      "silnik": 55
      },
      "klasy": {
       "rozna:inna_tresc": 2,
       "brakujaca": 59,
       "rozna:podobna_tresc": 2,
       "rozna:nie_uchylona_a_tj_uchylona": 4,
-      "rozna:wynik_krotszy": 2,
+      "rozna:wynik_krotszy": 3,
       "nadmiarowa": 1
      },
      "typografia_wzorce": {
@@ -242811,7 +242853,7 @@
      },
      "poziomy_bledow": {
       "tiret": 6,
-      "ust": 21,
+      "ust": 22,
       "pkt": 30,
       "art": 8,
       "lit": 5
@@ -242856,6 +242898,14 @@
        "dowod": "jednostka nietknieta, brak dowodu wady danych",
        "wynik": "zwiększenie funduszy własnych",
        "oczekiwane": "(uchylony)"
+      },
+      {
+       "adres": "art:138/ust:4",
+       "klasa": "rozna:wynik_krotszy",
+       "przyczyna": "silnik",
+       "dowod": "nakladka zmienila jednostke, wynik rozny od t.j.",
+       "wynik": "komisja nadzoru finansowego może także zawiesić w czynnościach członka rady nadzorczej lub zarządu banku w przypadku",
+       "oczekiwane": "komisja nadzoru finansowego może także zawiesić w czynnościach członka rady nadzorczej lub zarządu banku w przypadku: postanowienia ust. 3 pkt 2 stosuje się odpowiednio"
       },
       {
        "adres": "art:141f/ust:6/pkt:1",
@@ -259556,11 +259606,11 @@
   },
   {
    "akt": "DU/1998/1118",
-   "zgodnosc": 0.9624,
-   "zgodnosc_silnika": 0.9681,
+   "zgodnosc": 0.9623,
+   "zgodnosc_silnika": 0.968,
    "przyczyny": {
     "nieustalona": 259,
-    "silnik": 229,
+    "silnik": 230,
     "dane_odczyt_tj": 28,
     "dane_redakcja_tj": 59,
     "dane_baza_zepsuta": 1
@@ -260339,16 +260389,16 @@
       "DU/2009/800"
      ],
      "jednostek": 1121,
-     "zgodne": 1101,
-     "zgodnosc": 0.9822,
-     "bledy_silnika": 20,
-     "zgodnosc_silnika": 0.9822,
+     "zgodne": 1100,
+     "zgodnosc": 0.9813,
+     "bledy_silnika": 21,
+     "zgodnosc_silnika": 0.9813,
      "przyczyny": {
       "nieustalona": 14,
-      "silnik": 6
+      "silnik": 7
      },
      "klasy": {
-      "rozna:wynik_krotszy": 2,
+      "rozna:wynik_krotszy": 3,
       "rozna:podobna_tresc": 9,
       "rozna:tylko_interpunkcja": 2,
       "rozna:inna_tresc": 2,
@@ -260358,7 +260408,7 @@
      },
      "typografia_wzorce": {},
      "poziomy_bledow": {
-      "ust": 9,
+      "ust": 10,
       "art": 2,
       "pkt": 9
      },
@@ -260370,6 +260420,14 @@
        "dowod": "nowela z pary DU/2004/1252 zawiera tekst: 8 nowych 3-gramow, 88% w jej tekscie; nakladka jej nie zastosowala",
        "wynik": "wniosek o emeryturę lub rentę może być wycofany, jednakże nie później niż do dnia uprawomocnienia się decyzji",
        "oczekiwane": "wniosek o emeryturę lub rentę może być wycofany, jednakże nie później niż do dnia uprawomocnienia się decyzji. w razie wycofania wniosku postępowanie w sprawie świadczeń podlega umorzeniu"
+      },
+      {
+       "adres": "art:131/ust:1",
+       "klasa": "rozna:wynik_krotszy",
+       "przyczyna": "silnik",
+       "dowod": "nakladka zmienila jednostke, wynik rozny od t.j.",
+       "wynik": "rentę rodzinną lub jej część, o której mowa w art. 74 ust. 2, przysługującą",
+       "oczekiwane": "rentę rodzinną lub jej część, o której mowa w art. 74 ust. 2, przysługującą: wypłaca się osobom sprawującym opiekę nad tymi osobami, po uprzednim pouczeniu o okolicznościach, o których mowa w art. 138"
       },
       {
        "adres": "art:131/ust:2",
@@ -303287,10 +303345,10 @@
   },
   {
    "akt": "DU/2001/639",
-   "zgodnosc": 0.9234,
-   "zgodnosc_silnika": 0.9277,
+   "zgodnosc": 0.9228,
+   "zgodnosc_silnika": 0.927,
    "przyczyny": {
-    "silnik": 50,
+    "silnik": 51,
     "nieustalona": 52,
     "dane_odczyt_tj": 1,
     "dane_redakcja_tj": 14
@@ -303310,12 +303368,12 @@
       "DU/2005/1495"
      ],
      "jednostek": 275,
-     "zgodne": 247,
-     "zgodnosc": 0.8982,
-     "bledy_silnika": 27,
-     "zgodnosc_silnika": 0.9018,
+     "zgodne": 246,
+     "zgodnosc": 0.8945,
+     "bledy_silnika": 28,
+     "zgodnosc_silnika": 0.8982,
      "przyczyny": {
-      "silnik": 24,
+      "silnik": 25,
       "nieustalona": 3,
       "dane_odczyt_tj": 1
      },
@@ -303323,7 +303381,7 @@
       "rozna:podobna_tresc": 19,
       "rozna:uchylona_a_tj_nie": 1,
       "rozna:tylko_interpunkcja": 2,
-      "rozna:wynik_krotszy": 1,
+      "rozna:wynik_krotszy": 2,
       "brakujaca": 5
      },
      "typografia_wzorce": {
@@ -303333,7 +303391,7 @@
       "ust": 17,
       "pkt": 6,
       "tiret": 1,
-      "art": 4
+      "art": 5
      },
      "roznice": [
       {
@@ -303511,6 +303569,14 @@
        "dowod": "jednostka nietknieta, brak dowodu wady danych",
        "wynik": "",
        "oczekiwane": "selektywnego zbierania odpadów poużytkowych z lamp wyładowczych wykonywanych przez gminy (związki gmin). art. 34. (uchylony)"
+      },
+      {
+       "adres": "art:37",
+       "klasa": "rozna:wynik_krotszy",
+       "przyczyna": "silnik",
+       "dowod": "nakladka zmienila jednostke, wynik rozny od t.j.",
+       "wynik": "kto będąc przedsiębiorcą prowadzącym organizację odzysku lub działalność polegającą na wytwarzaniu, imporcie lub wewnątrzwspólnotowym nabyciu produktów w opakowaniach lub produktów określonych w załąc",
+       "oczekiwane": "kto będąc przedsiębiorcą prowadzącym organizację odzysku lub działalność polegającą na wytwarzaniu, imporcie lub wewnątrzwspólnotowym nabyciu produktów w opakowaniach lub produktów określonych w załąc"
       },
       {
        "adres": "art:37b",
@@ -325146,7 +325212,7 @@
    "zgodnosc_silnika": 0.9511,
    "przyczyny": {
     "nieustalona": 1256,
-    "silnik": 456,
+    "silnik": 455,
     "dane_odczyt_tj": 27,
     "dane_ocr_bazy": 1,
     "dane_baza_zepsuta": 3,
@@ -328090,19 +328156,19 @@
       "DU/2020/322"
      ],
      "jednostek": 4141,
-     "zgodne": 4094,
-     "zgodnosc": 0.9887,
-     "bledy_silnika": 46,
-     "zgodnosc_silnika": 0.9889,
+     "zgodne": 4095,
+     "zgodnosc": 0.9889,
+     "bledy_silnika": 45,
+     "zgodnosc_silnika": 0.9891,
      "przyczyny": {
       "nieustalona": 23,
-      "silnik": 23,
+      "silnik": 22,
       "dane_odczyt_tj": 1
      },
      "klasy": {
       "rozna:podobna_tresc": 17,
       "rozna:tylko_interpunkcja": 2,
-      "rozna:wynik_dluzszy": 6,
+      "rozna:wynik_dluzszy": 5,
       "brakujaca": 9,
       "rozna:uchylona_a_tj_nie": 2,
       "rozna:wynik_krotszy": 3,
@@ -328116,7 +328182,7 @@
       "ust": 16,
       "pkt": 17,
       "art": 3,
-      "lit": 9,
+      "lit": 8,
       "tiret": 2
      },
      "roznice": [
@@ -328439,14 +328505,6 @@
        "dowod": "nakladka zmienila jednostke, wynik rozny od t.j.",
        "wynik": "adres poczty elektronicznej lub numer telefonu wraz z prefiksem międzynarodowym do bezpośredniego kontaktu z osobą wystawiającą receptę",
        "oczekiwane": "numer telefonu do bezpośredniego kontaktu z osobą wystawiającą receptę"
-      },
-      {
-       "adres": "art:96a/ust:1/pkt:3/lit:e",
-       "klasa": "rozna:wynik_dluzszy",
-       "przyczyna": "silnik",
-       "dowod": "nakladka zmienila jednostke, wynik rozny od t.j.",
-       "wynik": "podpis osoby wystawiającej albo osoby upoważnionej do wystawienia recepty, w przypadku recepty: − w postaci elektronicznej − kwalifikowany podpis elektroniczny, podpis zaufany albo z wykorzystaniem sp",
-       "oczekiwane": "podpis osoby wystawiającej albo osoby upoważnionej do wystawienia recepty, w przypadku recepty"
       },
       {
        "adres": "art:96a/ust:1/pkt:3/lit:e/tir:1",
@@ -430863,11 +430921,11 @@
   },
   {
    "akt": "DU/2006/1121",
-   "zgodnosc": 0.9307,
-   "zgodnosc_silnika": 0.9401,
+   "zgodnosc": 0.93,
+   "zgodnosc_silnika": 0.9394,
    "przyczyny": {
     "dane_odczyt_tj": 10,
-    "silnik": 65,
+    "silnik": 66,
     "nieustalona": 23
    },
    "pary": [
@@ -431543,19 +431601,22 @@
       "DU/2018/650"
      ],
      "jednostek": 306,
-     "zgodne": 305,
-     "zgodnosc": 0.9967,
-     "bledy_silnika": 0,
-     "zgodnosc_silnika": 1.0,
+     "zgodne": 304,
+     "zgodnosc": 0.9935,
+     "bledy_silnika": 1,
+     "zgodnosc_silnika": 0.9967,
      "przyczyny": {
-      "dane_odczyt_tj": 1
+      "dane_odczyt_tj": 1,
+      "silnik": 1
      },
      "klasy": {
-      "rozna:tylko_interpunkcja": 1
+      "rozna:tylko_interpunkcja": 1,
+      "rozna:wynik_krotszy": 1
      },
      "typografia_wzorce": {},
      "poziomy_bledow": {
-      "lit": 1
+      "lit": 1,
+      "ust": 1
      },
      "roznice": [
       {
@@ -431565,6 +431626,14 @@
        "dowod": "roznica tylko w przypisach/adresie publikacyjnym",
        "wynik": "odszkodowania, o którym mowa w art. 36^1 §1 kodeksu pracy",
        "oczekiwane": "odszkodowania, o którym mowa w art. 36^1 § 1 kodeksu pracy"
+      },
+      {
+       "adres": "art:2/ust:1",
+       "klasa": "rozna:wynik_krotszy",
+       "przyczyna": "silnik",
+       "dowod": "nakladka zmienila jednostke, wynik rozny od t.j.",
+       "wynik": "przepisy ustawy stosuje się w przypadku niewypłacalności pracodawcy będącego przedsiębiorcą, o którym mowa w art. 4 ust. 1 ustawy z dnia 6 marca 2018 r. - prawo przedsiębiorców , położonym na terytori",
+       "oczekiwane": "przepisy ustawy stosuje się w przypadku niewypłacalności pracodawcy będącego przedsiębiorcą, o którym mowa w art. 4 ust. 1 ustawy z dnia 6 marca 2018 r. - prawo przedsiębiorców , położonym na terytori"
       }
      ],
      "operacje_ok": 55,
@@ -482591,12 +482660,12 @@
   },
   {
    "akt": "DU/2009/1240",
-   "zgodnosc": 0.9898,
-   "zgodnosc_silnika": 0.9915,
+   "zgodnosc": 0.9897,
+   "zgodnosc_silnika": 0.9914,
    "przyczyny": {
     "dane_ocr_bazy": 1,
     "nieustalona": 97,
-    "silnik": 72,
+    "silnik": 74,
     "dane_odczyt_tj": 10,
     "dane_brak_noweli": 7,
     "dane_redakcja_tj": 21
@@ -482854,19 +482923,19 @@
       "DU/2016/1454"
      ],
      "jednostek": 2347,
-     "zgodne": 2330,
-     "zgodnosc": 0.9928,
-     "bledy_silnika": 16,
-     "zgodnosc_silnika": 0.9932,
+     "zgodne": 2329,
+     "zgodnosc": 0.9923,
+     "bledy_silnika": 17,
+     "zgodnosc_silnika": 0.9928,
      "przyczyny": {
-      "silnik": 11,
+      "silnik": 12,
       "nieustalona": 5,
       "dane_odczyt_tj": 1
      },
      "klasy": {
       "rozna:podobna_tresc": 5,
       "rozna:inna_tresc": 2,
-      "rozna:wynik_krotszy": 4,
+      "rozna:wynik_krotszy": 5,
       "nadmiarowa": 1,
       "rozna:wynik_dluzszy": 3,
       "rozna:tylko_interpunkcja": 2
@@ -482876,7 +482945,7 @@
      },
      "poziomy_bledow": {
       "pkt": 5,
-      "ust": 8,
+      "ust": 9,
       "tiret": 1,
       "lit": 2,
       "art": 1
@@ -482953,6 +483022,14 @@
        "dowod": "nowela z pary DU/2014/1146 zawiera tekst: 5 nowych 3-gramow, 100% w jej tekscie; nakladka jej nie zastosowala",
        "wynik": "w przypadku gdy środki przeznaczone na realizację programów finansowanych z udziałem środków europejskich są: - podlegają zwrotowi przez beneficjenta wraz z odsetkami w wysokości określonej jak dla za",
        "oczekiwane": "w przypadku gdy środki przeznaczone na realizację programów finansowanych z udziałem środków europejskich są: - podlegają zwrotowi wraz z odsetkami w wysokości określonej jak dla zaległości podatkowyc"
+      },
+      {
+       "adres": "art:207/ust:8",
+       "klasa": "rozna:wynik_krotszy",
+       "przyczyna": "silnik",
+       "dowod": "nakladka zmienila jednostke, wynik rozny od t.j.",
+       "wynik": "w przypadku stwierdzenia okoliczności, o których mowa w ust. 1, instytucja określona, odpowiednio w ust. 9 lub 11, wzywa do",
+       "oczekiwane": "w przypadku stwierdzenia okoliczności, o których mowa w ust. 1, instytucja określona, odpowiednio w ust. 9 lub 11, wzywa do: w terminie 14 dni od dnia doręczenia wezwania"
       },
       {
        "adres": "art:243/ust:1",
@@ -483044,16 +483121,16 @@
       "DU/2017/1529"
      ],
      "jednostek": 2376,
-     "zgodne": 2371,
-     "zgodnosc": 0.9979,
-     "bledy_silnika": 5,
-     "zgodnosc_silnika": 0.9979,
+     "zgodne": 2370,
+     "zgodnosc": 0.9975,
+     "bledy_silnika": 6,
+     "zgodnosc_silnika": 0.9975,
      "przyczyny": {
       "nieustalona": 4,
-      "silnik": 1
+      "silnik": 2
      },
      "klasy": {
-      "rozna:wynik_krotszy": 2,
+      "rozna:wynik_krotszy": 3,
       "rozna:wynik_dluzszy": 2,
       "brakujaca": 1
      },
@@ -483061,7 +483138,7 @@
       "przypis_po_literze": 2
      },
      "poziomy_bledow": {
-      "ust": 2,
+      "ust": 3,
       "pkt": 2,
       "lit": 1
      },
@@ -483089,6 +483166,14 @@
        "dowod": "jednostka nietknieta, brak dowodu wady danych",
        "wynik": "wartość relacji wyniku nominalnego powiększonego o koszty reformy emerytalnej, ogłoszone zgodnie z art. 38c, do produktu krajowego brutto jest w roku n−2, o którym mowa w ust. 1, nie mniejsza niż −3% ",
        "oczekiwane": "wartość relacji wyniku nominalnego powiększonego o koszty reformy emerytalnej, ogłoszone zgodnie z art. 38c, do produktu krajowego brutto jest w roku n−2, o którym mowa w ust. 1, nie mniejsza niż −3% "
+      },
+      {
+       "adres": "art:207/ust:8",
+       "klasa": "rozna:wynik_krotszy",
+       "przyczyna": "silnik",
+       "dowod": "nakladka zmienila jednostke, wynik rozny od t.j.",
+       "wynik": "w przypadku stwierdzenia okoliczności, o których mowa w ust. 1, instytucja określona odpowiednio w ust. 9, 11 i 11a lub instytucja, która podpisała z beneficjentem umowę o dofinansowanie, wzywa do",
+       "oczekiwane": "w przypadku stwierdzenia okoliczności, o których mowa w ust. 1, instytucja określona odpowiednio w ust. 9, 11 i 11a lub instytucja, która podpisała z beneficjentem umowę o dofinansowanie, wzywa do: w "
       },
       {
        "adres": "art:207/ust:9",
@@ -578454,7 +578539,7 @@
        "klasa": "rozna:wynik_krotszy",
        "przyczyna": "silnik",
        "dowod": "nakladka zmienila jednostke, wynik rozny od t.j.",
-       "wynik": "gromadzenia, analizy oraz przetwarzania danych wynikających z: ca) wyników analizy ryzyka, o której mowa w art. 119zn § 1 ordynacji podatkowej, a także danych oraz dokumentów z nimi związanych, o któr",
+       "wynik": "gromadzenia, analizy oraz przetwarzania danych wynikających z",
        "oczekiwane": "gromadzenia oraz przetwarzania danych wynikających z: gromadzenia, analizy oraz przetwarzania danych wynikających z: ca) wyników analizy ryzyka, o której mowa w art. 119zn § 1 ordynacji podatkowej, a "
       },
       {
