@@ -136,3 +136,17 @@ def test_dalszy_ciag_przypisu_na_nastepnej_stronie():
 def test_numeracja_wraca_po_cytacie():
     w = ["1) dodaje się pkt 4 i 5 w brzmieniu:", "\u201e4) dyrektywę A;", "5) dyrektywę B.\u201d;", "2) w art. 2:", "a) uchyla się pkt 3,"]
     assert dziel(w) == w
+
+
+def test_numer_po_wycietym_brzmieniu_i_odeslanie_na_koncu_wiersza():
+    p = U._Podzial()
+    p.ost = {"ust": (5, "")}
+    p.opuszczona("<1)informacji uzyskanych;>")
+    assert p.nowa("2) wyroku sądu;", 57, "5. Starosta wysyła informację na podstawie:")
+    p.ost = {"ust": (3, "")}
+    assert not p.nowa("§ 7. Przepisy stosuje się.", 57, "w sposób określony w art. 312")
+    assert p.nowa("§ 4. Przepisów nie stosuje się.", 82, "stosuje się odpowiednio.")
+
+
+def test_znaki_wzorow_i_indeks():
+    assert U.popraw_znaki("\ud835\udc3e\ud835\udc60 = 2, art. 312^1stosuje się") == "Ks = 2, art. 312^1 stosuje się"

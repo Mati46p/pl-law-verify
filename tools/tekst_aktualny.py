@@ -220,6 +220,7 @@ def main() -> None:
     ap.add_argument("--po-nakladce", action="store_true", help="wykaz po nakladka/uruchom.py; bez zapisu tekstow")
     ap.add_argument("--dowod", default=str(ROOT / "results" / "dowod_aktualnosci.json"))
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--akty", default="", help="proba na wybranych aktach (DU/R/P,...); wykaz obejmuje tylko je")
     ap.add_argument("--bez-tekstow", action="store_true", help="tylko JSON, bez zapisu data/tekst_aktualny/*.txt")
     aktualnosc.dodaj_flage(ap)
     ap.add_argument("--html-tj", default=str(d / "html_tj"))
@@ -243,6 +244,8 @@ def main() -> None:
     dowod = Path(a.dowod)
     zr["dowody"] = {x["akt"]: x for x in json.loads(dowod.read_text(encoding="utf-8"))["akty"]} if dowod.is_file() else None
     elis = sorted(ustawy, key=aktualnosc.pozycja)
+    if a.akty:
+        elis = [e for e in elis if e in set(a.akty.split(","))]
     if a.limit:
         elis = elis[:a.limit]
     tdir = Path(a.teksty)

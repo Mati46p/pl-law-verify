@@ -17,6 +17,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
@@ -43,6 +44,9 @@ ZLE_ZNAKI = str.maketrans({"û": "ó", "ß": "§", "ñ": "\u201e", "î": "\u201d
 
 def popraw_znaki(t: str) -> str:
     """Naprawia zla mape znakow tylko w dokumencie, ktory ja ma ("ß" przed numerem albo "û" w polskim slowie)."""
+    t = t.encode("utf-16", "surrogatepass").decode("utf-16", "replace")  # pdfium oddaje znaki spoza BMP jako pary zastepcze
+    t = re.sub("[\U0001d400-\U0001d7ff]", lambda m: unicodedata.normalize("NFKC", m[0]), t)  # kursywa wzorow matematycznych -> litery
+    t = re.sub(r"(\^\d+)(?=[^\W\d_]{3})", r"\1 ", t)  # „art. 312^1stosuje”
     if re.search(r"ß ?\d|[a-ząćęłńóśźż]û[a-ząćęłńóśźż]", t):
         t = t.translate(ZLE_ZNAKI)
     t = t.replace(",,", "\u201e").replace("''", "\u201d")
@@ -273,6 +277,7 @@ class _Podzial:
         self.ost: dict[str, tuple[int, str]] = {}
         self.tiret_x: float | None = None
         self.cytat: tuple[dict, int] | None = None  # numeracja sprzed cytatu noweli („2. ...”) i glebokosc cudzyslowu
+        self.pominieta: dict[str, tuple[int, str]] = {}  # ostatni numer z brzmienia, ktore nie obowiazuje („<1) ...>” przed „2)”)
         self.zalacznik = False  # za ustawa: tabele i numeracja zalacznika nie sa ustepami ostatniego artykulu
 
     def nowa(self, t: str, x: float, poprz: str) -> bool:
@@ -293,8 +298,15 @@ class _Podzial:
                 self.ost, self.cytat, self.tiret_x = self.cytat[0], None, None
         return w
 
+    def opuszczona(self, t: str) -> None:
+        """Wiersz wycietego brzmienia: numer nie zmienia numeracji, ale pozwala uznac nastepny numer za kolejny."""
+        if m := _LICZBA.match(t.lstrip("<[ §")):
+            self.pominieta["ust" if m[3] == "." else "pkt"] = (int(m[1]), m[2])
+
     def _nowa(self, t: str, x: float, poprz: str) -> bool:
         poprz = poprz.rstrip()
+        if t[0] == "§" and re.search(r"\bart\.\s*\d+[a-z]{0,6}(?:\^\d+)?$", poprz):
+            return False  # odeslanie „art. 312 / § 7.” zlamane na koncu wiersza
         if ZALACZNIK.match(t) and poprz[-1:] in ".;)\u201d":
             self.zalacznik = True
         if self.zalacznik or NAGLOWEK.match(t):
@@ -323,7 +335,8 @@ class _Podzial:
         if m:
             rodz, num = ("ust" if m[3] == "." else "pkt"), (int(m[1]), m[2])
             ost = self.ost.get(rodz)
-            kolejna = num[0] == 1 or ost is not None and (num[0] == ost[0] + 1 and not num[1] or num[0] == ost[0] and num != ost)
+            pom = self.pominieta.pop(rodz, None)
+            kolejna = num[0] == 1 or pom is not None and num[0] == pom[0] + 1 and not num[1] or ost is not None and (num[0] == ost[0] + 1 and not num[1] or num[0] == ost[0] and num != ost)
             if not kolejna and (_SKROT.search(poprz) or poprz[-1:] not in ".;:)\u201d" or ost is None or num[0] <= ost[0]):
                 return False
             self.ost[rodz] = num
@@ -400,9 +413,12 @@ def odczytaj(pdf: Path, na_dzien: str | None = None) -> dict:
     brzmienie = _Brzmienia("\n".join(t for t, _ in wiersze), dopiski, na_dzien)
     zalacznik_od = None
     for t, x in wiersze:
+        surowy = t
         t = re.sub(r"^(\d+[a-z]{0,3}|[a-z]{1,2}) ?([.)]) ?(?=[^\s\d.,)])", r"\1\2 ", brzmienie(t))
+        t = re.sub(rf"^((?:Art\.\s*{_ET}\s*\.\s+)?§\s*{_ET}\.)(?=[^\W\d_])", r"\1 ", t)  # „§ 1.Jezeli”
         t = re.sub(r"^(\d+[a-z]{0,3}\)|[a-z]{1,2}\)|\d+[a-z]{0,3}\.) ?\d{1,3}\) ?(?=[^\W\d_])", r"\1 ", t)  # "8)26)przez": przypis przy etykiecie
         if not t:
+            podzial.opuszczona(surowy)
             continue
         if out and (m := re.fullmatch(rf"(Art\.\s*{_ET}\s*\.) ({_ET}\.)", out[-1])) and t.startswith(m[2] + " "):
             out[-1] = m[1]  # "Art. 10e. 1. [stare]" + "<1. nowe>": numer ustepu zostaje z obowiazujacego brzmienia
