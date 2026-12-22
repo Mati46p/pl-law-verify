@@ -8,7 +8,7 @@ import wejscie
 from jednostki import Tekst, klasyfikuj
 
 
-DODANIA = {"dodaj_po", "oznacz_tresc"}  # nowe jednostki (i "dotychczasowa tresc oznacza sie jako ust. 1", bez ktorej nie ma gdzie dodac ust. 2)
+DODANIA = {"dodaj_po", "oznacz_tresc", "zdanie_dodaj"}  # nowe jednostki i zdania (oraz "dotychczasowa tresc oznacza sie jako ust. 1", bez ktorej nie ma gdzie dodac ust. 2)
 
 
 def nakladaj(T: Tekst, nowela_html_sciezka, cel: dict, nowela_id: str, wezly=None, wyjatki=(), wybrana=None):
