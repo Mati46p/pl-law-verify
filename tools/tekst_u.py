@@ -279,6 +279,8 @@ class _Brzmienia:
         for i, cz in enumerate(czesci):
             if cz in ("<", "["):
                 self.tryb = cz
+                if cz == "[" and not self.czynne and any(d <= self.na_dzien and (not a or self.art in a) for a, d in self.daty):
+                    self.nierozstrzygniete.add(f"art. {self.art}")  # sam "[przepis]" z minionej juz daty uchylenia: nie zgadujemy
                 nowy = re.match(r"\s*Art\.\s*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.", czesci[i + 1] if i + 1 < len(czesci) else "")
                 a = nowy[1] if nowy else self.art  # "<Art. 61a. ...>": znak wersji stoi przed numerem nowego artykulu
                 if self.czynne and a and a not in self.wymienione:

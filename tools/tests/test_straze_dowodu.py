@@ -1,0 +1,41 @@
+"""Straze przed falszywie zielona ustawa (przeglad PR #116, Refs #105)."""
+import hashlib
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import tekst_aktualny as T  # noqa: E402
+import tekst_u as U  # noqa: E402
+
+
+def test_tekst_po_nakladce_musi_byc_na_dysku(tmp_path):
+    f = tmp_path / "2020_1.txt"
+    f.write_text("po zmianie", encoding="utf-8")
+    sha = hashlib.sha256("po zmianie".encode()).hexdigest()
+    assert T.tekst_po_nakladce(tmp_path, "DU/2020/1", sha)
+    f.write_text("baza", encoding="utf-8")
+    assert not T.tekst_po_nakladce(tmp_path, "DU/2020/1", sha)
+    assert not T.tekst_po_nakladce(tmp_path, "DU/2020/1", None)
+
+
+def test_stary_html_tj_nie_udaje_nowego():
+    zr = {"html_tj": {"DU/2000/1"}, "html_tj_kat": Path("x"), "lawcodex_meta": {}, "lexifina_meta": {}}
+    ogl = {"DU/2000/1": "2000-01-01", "DU/2026/9": "2026-09-01"}
+    zrodla = lambda tj: [k["zrodlo"] for k in T.kandydaci("DU/2000/1", "DU/2026/9", ogl, {**zr, "tj_index": {"DU/2000/1": {"tj": tj}}}, None)]
+    assert zrodla("DU/2026/9") == ["html_tj"] and zrodla("DU/2020/5") == []
+
+
+def test_porazka_odczytu_u_przywraca_nowele_z_naglowka_do_nalozenia():
+    d = {"baza": "DU/2000/1", "dowod": "naglowek_u", "naglowek_u_zgodny": True, "nowele": {"DU/2026/5": "naglowek_u"}, "do_nalozenia": []}
+    kand = [{"zrodlo": "lawcodex", "baza": "DU/2000/1", "data_wersji": "2000-01-01"}]
+    w, _ = T.zastosuj_dowod({}, d, kand, {"DU/2000/1": "2000-01-01"}, ("lawcodex",), {"blad": "naglowek_u_nieodswiezony"})
+    assert not w["czy_aktualny"] and w["do_nalozenia"] == ["DU/2026/5"]
+
+
+def test_uchylenie_z_minionej_daty_w_samych_kwadratowych():
+    t = "Art. 36. [1. Uchylony przepis dawny.]"
+    uw = ["Uchylenie ust. 1 w art. 36 wejdzie w życie z dn. 30.03.2020 r."]
+    b = U._Brzmienia(t, uw, "2026-12-19")
+    b("Art. 36. Wstęp.")
+    b(t)
+    assert b.nierozstrzygniete == {"art. 36"}

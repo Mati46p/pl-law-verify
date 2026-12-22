@@ -6,6 +6,7 @@ data/tekst_aktualny/<akt>.baza.txt (oryginal) i nadpisany <akt>.txt WYLACZNIE dl
 Akt z choc jedna nieudana operacja: czy_aktualny=false, przyczyna "nakladka_czesciowa", plik .txt zostaje baza.
 """
 import argparse
+import hashlib
 import json
 import re
 import sys
@@ -73,6 +74,9 @@ def main() -> None:
             bledy.append({"nowela": None, "powod": "brak_daty_tytulu_aktu"})
         else:
             for n in x["do_nalozenia"]:
+                if n["wejscie"] > wybor.DZIS:  # przyszla nowela bez przeczytanego przepisu koncowego: silnik nalozylby ja w calosci
+                    bledy.append({"nowela": n["id"], "powod": "nowela_przyszla"})
+                    continue
                 pth = sciezka(n["id"])
                 wez = None
                 if not pth:  # ELI nie ma HTML noweli: tekst z OCR PDF (bledy OCR konczy przeglad)
@@ -99,10 +103,12 @@ def main() -> None:
             przeglad += [{"akt": akt, **b} for b in bledy]
         else:
             w.update(czy_aktualny=True, przyczyna=None)
+            wynik = reczny if reczny is not None else T.tekst()
+            w["sha256"] = hashlib.sha256(wynik.encode("utf-8")).hexdigest()  # tekst_aktualny --po-nakladce sprawdza, ze ten tekst lezy na dysku
             if not a.na_sucho:
                 if not baza.is_file():
                     baza.write_text(orygin, encoding="utf-8", newline="\n")
-                txt.write_text(reczny if reczny is not None else T.tekst(), encoding="utf-8", newline="\n")
+                txt.write_text(wynik, encoding="utf-8", newline="\n")
         wyniki.append(w)
     pod = {"akty_z_nakladka_potrzebna": len(wyniki),
            "odpadly_krok0_nowela_przyszla": sum(1 for w in wyniki if w["przyczyna"] == "nowela_jeszcze_nie_obowiazuje"),
@@ -110,9 +116,10 @@ def main() -> None:
            "do_przegladu_nakladka_czesciowa": sum(1 for w in wyniki if w["przyczyna"] == "nakladka_czesciowa"),
            "przyczyny_bledow": dict(Counter(b["powod"] for b in przeglad).most_common())}
     out = ROOT / "results"
-    (out / "nakladka.json").write_text(json.dumps({"podsumowanie": pod, "akty": wyniki}, ensure_ascii=False, indent=1) + "\n",
+    dop = "_proba" if a.na_sucho else ""  # proba nie moze dac dowodu tekstom, ktorych nie zapisano
+    (out / f"nakladka{dop}.json").write_text(json.dumps({"podsumowanie": pod, "akty": wyniki}, ensure_ascii=False, indent=1) + "\n",
                                        encoding="utf-8", newline="\n")
-    (out / "nakladka_do_przegladu.json").write_text(json.dumps(przeglad, ensure_ascii=False, indent=1) + "\n",
+    (out / f"nakladka_do_przegladu{dop}.json").write_text(json.dumps(przeglad, ensure_ascii=False, indent=1) + "\n",
                                                     encoding="utf-8", newline="\n")
     print(json.dumps(pod, ensure_ascii=False, indent=1))
 

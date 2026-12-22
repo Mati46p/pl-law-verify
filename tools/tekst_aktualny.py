@@ -28,6 +28,7 @@ Wyjscie: results/tekst_aktualny_nieaktualne.json (same nieaktualne), data/tekst_
 Dane zrodlowe sa niezaufane: czytamy tylko tekst (regex, bez wykonywania).
 """
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -105,7 +106,8 @@ def kandydaci(eli: str, tj: str | None, ogl: dict, zr: dict, na_dzien: str | Non
     """Wersje tekstu aktu: {zrodlo, data_wersji, baza, wczytaj}; wczytaj() zwraca tekst."""
     out = []
     pierwotna = ogl.get(eli)
-    if eli in zr["html_tj"] and tj:
+    # plik html_tj starszego t.j. (nowy ogloszono po pobraniu) nie jest tekstem nowego
+    if eli in zr["html_tj"] and tj and zr.get("tj_index", {}).get(eli, {}).get("tj", tj) == tj:
         _, rok, poz = eli.split("/")
         out.append({"zrodlo": "html_tj", "data_wersji": ogl.get(tj), "baza": tj,
                     "wczytaj": lambda: tekst_html(zr["html_tj_kat"] / f"{rok}_{poz}.html")})
@@ -153,11 +155,12 @@ def kandydaci(eli: str, tj: str | None, ogl: dict, zr: dict, na_dzien: str | Non
     return [k for k in out if k["data_wersji"] and not (na_dzien and k["data_wersji"] > na_dzien)]
 
 
-def odczyt_u(zadanie: tuple[str, str, list, list]) -> tuple[str, dict]:
-    """(ELI, sciezka PDF, reczne rozstrzygniecia brzmien, daty wejscia nowel z naglowka) -> (ELI, wynik tekst_u.odczytaj albo {"blad"})."""
-    eli, plik, reczne, daty = zadanie
+def odczyt_u(zadanie: tuple[str, str, list, list, list]) -> tuple[str, dict]:
+    """(ELI, sciezka PDF, reczne rozstrzygniecia brzmien, daty wejscia nowel z naglowka, akty naglowka, na ktorym stoi dowod) -> (ELI, wynik tekst_u.odczytaj albo {"blad"})."""
+    eli, plik, reczne, daty, akty = zadanie
     try:
-        return eli, tekst_u.odczytaj(Path(plik), aktualnosc.STAN_NA, reczne, daty)
+        w = tekst_u.odczytaj(Path(plik), aktualnosc.STAN_NA, reczne, daty)
+        return eli, w if tekst_u.naglowek(w["adnotacja"]) == set(akty) else {"blad": "naglowek_u_nieodswiezony"}
     except ValueError as e:
         reczny = RECZNE / f"U_{Path(plik).stem}.txt"  # zepsuta czcionka: tekst przepisany z obrazu stron
         if str(e) == tekst_u.ZEPSUTA and reczny.is_file():
@@ -261,6 +264,12 @@ def uzupelnij_z_acts(acts: Path, ustawy: dict, ogl: dict, od_roku: int = 0) -> l
     return nowe
 
 
+def tekst_po_nakladce(kat: Path, akt: str, sha: str | None) -> bool:
+    """Czy na dysku lezy dokladnie ten tekst, ktory dala nakladka (nie sama baza)."""
+    f = kat / f"{akt[3:].replace('/', '_')}.txt"
+    return bool(sha) and f.is_file() and hashlib.sha256(f.read_bytes()).hexdigest() == sha
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     d = Path(os.environ.get("LEAN_PL_LAW_DATA") or ROOT / "data")
@@ -288,6 +297,8 @@ def main() -> None:
           "lexifina_meta": pt.wczytaj_lexifina(Path(a.lexifina)), "lexifina_kat": Path(a.lexifina),
           "ocr_kat": Path(a.ocr), "html_kat": d / "html", "html": set(zrodla_tekstu.znajdz_html(ROOT, d)),
           "priorytet": ("html_tj", "lawcodex", "lexifina", "ocr_uklad", "html")}
+    tji = d / "tj_index.json"
+    zr["tj_index"] = json.loads(tji.read_text(encoding="utf-8")) if tji.is_file() else {}
     dowod = Path(a.dowod)
     zr["dowody"] = {x["akt"]: x for x in json.loads(dowod.read_text(encoding="utf-8"))["akty"]} if dowod.is_file() else None
     elis = sorted(ustawy, key=aktualnosc.pozycja)
@@ -300,9 +311,11 @@ def main() -> None:
     if zr["dowody"] and not a.na_dzien:
         zad = [(e, str(d / "pdf_u" / f"{e[3:].replace('/', '_')}.pdf")) for e in elis if (x := zr["dowody"].get(e)) and x["naglowek_u_zgodny"]
                and (x["dowod"] == "naglowek_u" or x["do_nalozenia"] or x["baza"] != e and e not in zr["html_tj"])]
+        nagl = json.loads((ROOT / "results" / "naglowki_u.json").read_text(encoding="utf-8"))
         brzm = json.loads(tekst_u.BRZMIENIA.read_text(encoding="utf-8")) if tekst_u.BRZMIENIA.is_file() else {}
         zad = [(e, p, brzm.get(e, []), [x for z, x in aktualnosc.wejscia_zmian(nowele_po_tj.pobierz(e, True) or {}).items()
-                                        if x and zr["dowody"][e]["nowele"].get(z) == "naglowek_u"]) for e, p in zad if Path(p).is_file()]
+                                        if x and zr["dowody"][e]["nowele"].get(z) == "naglowek_u"],
+                (nagl.get(e) or {}).get("akty", [])) for e, p in zad if Path(p).is_file()]
         with ProcessPoolExecutor(a.procesy) as ex:
             teksty_u = dict(ex.map(odczyt_u, zad, chunksize=2))
     wpisy, bez_metadanych = [], []
@@ -311,6 +324,8 @@ def main() -> None:
         if meta is None:
             meta, bez_metadanych = {}, bez_metadanych + [eli]  # brak metadanych: brak t.j. i noweli (akt pierwotny)
         w, tekst = wpis(eli, meta, ogl, zr, a.na_dzien, teksty_u.get(eli))
+        if w["czy_aktualny"] and not (tekst or "").strip():  # pusty odczyt nie jest tekstem, a na dysku zostalby poprzedni plik
+            w.update(czy_aktualny=False, przyczyna="pusty_tekst", dowod_aktualnosci=None)
         if tekst and not a.bez_tekstow and not a.limit and not a.po_nakladce:
             tdir.mkdir(parents=True, exist_ok=True)
             _, rok, poz = eli.split("/")
@@ -325,6 +340,9 @@ def main() -> None:
         for w in wpisy:
             n = nj.get(w["akt"])
             if n and not w["czy_aktualny"] and w.get("nakladka_potrzebna") and set(n["nowele"]) == set(w.get("do_nalozenia", n["nowele"])):
+                if n["czy_aktualny"] and "do_nalozenia" in w and not tekst_po_nakladce(tdir, w["akt"], n.get("sha256")):
+                    w["przyczyna"] = "nakladka_nie_zapisana"
+                    continue
                 if n["czy_aktualny"] and "do_nalozenia" in w:
                     w["dowod_aktualnosci"] = n.get("dowod", "nakladka")
                 w["czy_aktualny"], w["przyczyna"] = n["czy_aktualny"], n["przyczyna"]

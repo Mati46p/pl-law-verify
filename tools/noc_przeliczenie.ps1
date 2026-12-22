@@ -19,6 +19,7 @@ New-Item -ItemType Directory -Force results/noc | Out-Null
 $lim = if ($proba) { @('--limit', '20') } else { @() }
 $kroki = @(
     @('fetch_brak_tekstu', @()),
+    @('tekst_u', @('--naglowki')),
     @('dowod_aktualnosci', @()),
     @('tekst_aktualny', $lim),
     @('nakladka/uruchom', @()),
