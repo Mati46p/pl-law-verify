@@ -85,6 +85,9 @@ def test_zmiana_wprowadzenia_nie_kasuje_czesci_wspolnej():
     assert aplikator.zastosuj(T, op) is None
     assert "5. Minister nauki okresli: - majac na wzgledzie zadania." in T.tekst()
     assert aplikator.koncowka_wspolna("w tym: a: b:") == "" and aplikator.koncowka_wspolna("Bez wyliczenia.") == ""
+    # przeglad: tresc po dwukropku bez myslnika i drugie wprowadzenie nie sa czescia wspolna
+    assert aplikator.koncowka_wspolna("Organ wydaje zgode: w przypadkach okreslonych, chyba ze zachodza") == ""
+    assert aplikator.koncowka_wspolna("Okreslenia: - bank oznacza:") == ""
 
 
 def _wz(rodzaj, ident, etykieta, tekst="", dzieci=()):

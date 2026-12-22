@@ -94,13 +94,13 @@ def przypisz_etykiety(elems: list[tuple], op_kind: str, labs: list[str]) -> list
 SKROTY = {"r", "poz", "art", "ust", "pkt", "lit", "nr", "np", "tj", "zm", "m.in", "tzw", "ww", "itd", "itp", "ok", "wz", "dz", "urz", "u", "ob", "s", "al", "ul"}
 
 
-KONCOWKA = re.compile(r":(\s+[-–—]\s+\S.*)$|:(\s+[^:]*[^:\s])$")
+KONCOWKA = re.compile(r":(\s+[-–—]\s+\S.*(?<![:\s]))$")  # tylko od myslnika; tresc konczaca sie ":" to nadal wprowadzenie
 
 
 def koncowka_wspolna(wprowadzenie: str) -> str:
     """Czesc wspolna po wyliczeniu, ktora odczyt ELI dokleja do wprowadzenia ("..., w ktorym okresli: - majac na wzgledzie ...")."""
     m = KONCOWKA.search(wprowadzenie)
-    return (m[1] or m[2]) if m else ""
+    return m[1] if m else ""
 
 
 def zdania(t: str) -> list[str]:
