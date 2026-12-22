@@ -30,7 +30,7 @@ import json
 import os
 import re
 from collections import Counter
-from concurrent.futures import ProcessPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 
 import aktualnosc
@@ -193,11 +193,20 @@ def uzupelnij_z_acts(acts: Path, ustawy: dict, ogl: dict, od_roku: int = 0) -> l
     swieze akty (DU/2026/1686, 1703, 1709, 1713 #105) mialy OCR, ale bez wpisu w wykazie nie mialy daty ogloszenia,
     wiec zrodlo ocr_uklad nie wchodzilo do wyboru. Filtr jak ustawy_w_mocy (ustawa, status w mocy) plus data ogloszenia
     (bez niej brak wersji tekstu) i rok >= `od_roku` (pierwszy rok wykazow). Uszkodzony JSON jest pomijany. Dopisuje do `ustawy` i `ogl` w miejscu; zwraca dopisane ELI."""
-    nowe = []
-    for f in sorted(acts.glob("*/*.json")):
+    def bajty(f: Path) -> bytes | None:
         try:
-            m = json.loads(f.read_text(encoding="utf-8"))
-        except (ValueError, OSError):
+            return f.read_bytes()
+        except OSError:
+            return None
+
+    nowe = []
+    pliki = sorted(acts.glob("*/*.json"))
+    with ThreadPoolExecutor(16) as ex:  # 27 tys. malych plikow: po kolei trwa to minuty
+        tresci = ex.map(bajty, pliki)
+    for f, b in zip(pliki, tresci):
+        try:
+            m = json.loads(b.decode("utf-8")) if b is not None else None
+        except ValueError:
             continue
         if not isinstance(m, dict):
             continue
