@@ -174,6 +174,10 @@ def _cytat(box: _El) -> list:
                 out.append(("tekst", spacja(c)))
         elif _jednostka(c):
             out.append(("jednostka", _wezel(c)))
+        elif c.tag == "ul" and c.attrs.get("data-template") == "xEnum":  # nowe brzmienie tiretu albo czesci wspolnej ("- ...")
+            lista = {"dzieci": []}
+            _lista_tiret(c, lista)
+            out += [("jednostka", d) for d in lista["dzieci"]]
         else:
             tmp = {"_t": [], "cytaty": [], "dzieci": []}
             if c.tag == "div" and "cite-box" not in c.klasy():

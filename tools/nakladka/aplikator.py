@@ -6,6 +6,7 @@ Nigdy nie zgadujemy: gdy celu albo wyrazow nie ma, tekst zostaje bez zmian dla t
 import re
 
 import odmiana
+import struktura
 from jednostki import Tekst, klasyfikuj
 
 UCHYLONE = {"lit": "(uchylona)", "tir": "(uchylone)"}  # rodzaj gramatyczny jak w t.j. ELI; art./ust./pkt "(uchylony)"
@@ -126,28 +127,93 @@ def _zdanie(T: Tekst, u, op: dict):
     zd = zdania(reszta)
     n = op["nr"]
     typ = op["typ"]
-    if typ == "zdanie_dodaj":
-        if n != len(zd) + 1:
+    ile = op.get("ile", 1)
+    if typ == "zdanie_dodaj" and op.get("po"):
+        if n > len(zd):
+            return "zdanie_nie_znalezione"
+        zd.insert(n, op["tekst"])
+    elif typ == "zdanie_dodaj":
+        if n is None:  # "na koncu dodaje sie zdanie": w jednostce z podpunktami koniec nie jest koncem wiersza
+            if T.dzieci(u) or not reszta.rstrip().endswith("."):
+                return "zdanie_nieobslugiwane"
+        elif n != len(zd) + 1:
             return "zdanie_nieobslugiwane"
         zd.append(op["tekst"])
-    elif n > len(zd):
+    elif n + ile - 1 > len(zd):
         return "zdanie_nie_znalezione"
     elif typ == "zdanie_zastap":
-        zd[n - 1] = op["tekst"]
+        zd[n - 1:n - 1 + ile] = [op["tekst"]]
     elif typ == "zdanie_skresl":
-        del zd[n - 1]
+        del zd[n - 1:n - 1 + ile]
     else:
         wz = wzor_wyrazow(op["szukaj"])
         if not wz.search(zd[n - 1]):
             return "wyrazy_nie_znalezione"
         zd[n - 1] = wz.sub(lambda m: op["zamien"], zd[n - 1])
+        if not op["zamien"]:
+            zd[n - 1] = _czysc_po_skresleniu(zd[n - 1]).strip()
     T.podmien_wiersze(u.start, u.start + 1, [pref + " ".join(zd)])
     return None
 
 
+def _czesc_wspolna(T: Tekst, u, op: dict):
+    """Czesc wspolna wyliczenia: ogon wiersza wprowadzenia po ": - " (KONCOWKA). Bez niej w bazie: tylko dodanie."""
+    w = T.linie[u.start]
+    m = KONCOWKA.search(w)
+    typ = op["typ"]
+    if typ == "koncowka_dodaj":
+        if m or not T.dzieci(u) or not w.rstrip().endswith(":"):
+            return "czesc_wspolna_nieobslugiwana"
+        nowy = w.rstrip() + " - " + op["tekst"]
+    elif not m:
+        return "czesc_wspolna_nie_znaleziona"
+    elif typ == "koncowka_zastap":
+        nowy = w[:m.start(1)] + " - " + op["tekst"]
+    elif typ == "koncowka_uchyl":
+        nowy = w[:m.start(1)]
+    else:
+        ogon = _podmien_wyrazy(m[1], op)
+        if ogon is None:
+            return "wyrazy_nie_znalezione"
+        nowy = w[:m.start(1)] + ogon
+    T.podmien_wiersze(u.start, u.start + 1, [nowy])
+    return None
+
+
+def _dopisz_koniec(T: Tekst, u, op: dict):
+    """"na koncu dodaje sie wyrazy X" / "kropke zastepuje sie przecinkiem i dodaje sie wyrazy X": X przed koncowym znakiem jednostki,
+    chyba ze X przynosi wlasny. Jednostka z podpunktami: nie wiadomo, ktory koniec, wiec blad."""
+    if T.dzieci(u) or u.wlasny_koniec != u.start + 1:
+        return "koniec_nieobslugiwany"
+    w = T.linie[u.start].rstrip()
+    zn = w[-1] if w[-1:] in ".,;" else ""
+    if op.get("z") and zn != op["z"]:
+        return "interpunkcja_nie_zgadza_sie"
+    glowa, x = w[:len(w) - len(zn)], op["tekst"].strip()
+    if op.get("do"):
+        glowa += op["do"]
+    if x[-1:] not in ".,;" and x not in ("lub", "oraz", "i", "albo"):
+        x += zn
+    T.podmien_wiersze(u.start, u.start + 1, [glowa + ("" if re.match(r"[,;.:)]", x) else " ") + x])
+    return None
+
+
+def _zdejmij_oznaczenie(T: Tekst, u):
+    """"skresla sie oznaczenie ust. 1" (gdy to jedyny ustep): tresc wraca wprost do artykulu."""
+    art = T.znajdz(u.sciezka[:-1])
+    if (len(u.sciezka) != 2 or u.sciezka[1][0] != "ust" or art is None or u.start != art.start + 1
+            or [v.sciezka[-1][0] for v in T.dzieci(art)] != ["ust"]):
+        return "oznaczenie_nieobslugiwane"
+    k = klasyfikuj(T.linie[u.start])
+    if klasyfikuj(T.linie[art.start])[2].strip():
+        return "oznaczenie_nieobslugiwane"
+    T.podmien_wiersze(art.start, u.start + 1, [T.linie[art.start].rstrip() + " " + k[2]])
+    return None
+
+
 def klucz_art(et: str):
-    m = re.fullmatch(r"(\d+)([a-z]*)(?:\^(\d+))?", et or "")
-    return (int(m[1]), m[2], int(m[3] or 0)) if m else None
+    m = re.fullmatch(r"(\d+)([a-z]*)(?:\^(\d+)([a-z]*))?", et or "")
+    return (int(m[1]), m[2], int(m[3] or 0), m[4] or "") if m else None
 
 
 def _dodaj_art_wg_numeru(T: Tekst, op: dict):
@@ -174,26 +240,45 @@ def _dodaj_art_wg_numeru(T: Tekst, op: dict):
     return None
 
 
-def _wyrazy_w_wierszach(T: Tekst, op: dict, start: int, koniec: int):
+def _czysc_po_skresleniu(t: str) -> str:
+    return re.sub(r"[ \t]+([,.;:])", r"\1", re.sub(r"[ \t]{2,}", " ", t))
+
+
+def _podmien_wyrazy(reg: str, op: dict) -> str | None:
+    """Tekst po zamianie/skresleniu wyrazow albo None, gdy ich nie ma. `dalsze`: kolejne zamiany tego samego polecenia; dzialaja na tekst
+    sprzed calego polecenia ("IV" -> "III" oraz "III" -> "II" nie robi z IV dwojki), wiec wyniki wstawiamy dopiero na koncu."""
+    if op.get("dalsze"):
+        for i, (a, _) in enumerate([(op["szukaj"], op["zamien"])] + op["dalsze"]):
+            wz = wzor_wyrazow(a)
+            if not wz.search(reg):
+                return None
+            reg = wz.sub(chr(0xE100 + i), reg)
+        for i, (_, b) in enumerate([(op["szukaj"], op["zamien"])] + op["dalsze"]):
+            reg = reg.replace(chr(0xE100 + i), b)
+        return reg
     wz = wzor_wyrazow(op["szukaj"])
-    reg = "\n".join(T.linie[start:koniec])
     if not wz.search(reg):
         # nowela dopuszcza odmiane ("w roznych przypadkach"): dopasowanie po lematach, forma docelowa odmieniona; inaczej brak
         zam = op.get("zamien") if op["typ"] == "zamien_wyrazy" else None
         nowy = odmiana.zamien_odmienione(reg, op["szukaj"], zam) if op.get("odmiana") else None
-        if nowy is None:
-            return "wyrazy_nie_znalezione"
-        if zam is None:
-            nowy = re.sub(r"[ \t]{2,}", " ", nowy)
-            nowy = re.sub(r"[ \t]+([,.;:])", r"\1", nowy)
-        T.podmien_wiersze(start, koniec, nowy.split("\n"))
-        return None
-    if op["typ"] == "zamien_wyrazy":
-        nowy = wz.sub(lambda m: op["zamien"], reg)
+        return _czysc_po_skresleniu(nowy) if nowy is not None and zam is None else nowy
+    zam = op["zamien"] if op["typ"] == "zamien_wyrazy" else ""
+    if op.get("odmiana") and not op.get("ostatnie"):  # obok formy z polecenia moga stac odmienione ("Prezes ... prezesa")
+        reszta = wz.sub("\ue100", reg)
+        reg = (odmiana.zamien_odmienione(reszta, op["szukaj"], zam or None) or reszta).replace("\ue100", zam)
+        return reg if op["typ"] == "zamien_wyrazy" else _czysc_po_skresleniu(reg)
+    if op.get("ostatnie"):  # "na koncu wyrazy X ...": tylko ostatnie wystapienie
+        m = list(wz.finditer(reg))[-1]
+        nowy = reg[:m.start()] + zam + reg[m.end():]
     else:
-        nowy = wz.sub("", reg)
-        nowy = re.sub(r"[ \t]{2,}", " ", nowy)
-        nowy = re.sub(r"[ \t]+([,.;:])", r"\1", nowy)
+        nowy = wz.sub(lambda m: zam, reg)
+    return nowy if op["typ"] == "zamien_wyrazy" else _czysc_po_skresleniu(nowy)
+
+
+def _wyrazy_w_wierszach(T: Tekst, op: dict, start: int, koniec: int):
+    nowy = _podmien_wyrazy("\n".join(T.linie[start:koniec]), op)
+    if nowy is None:
+        return "wyrazy_nie_znalezione"
     T.podmien_wiersze(start, koniec, nowy.split("\n"))
     return None
 
@@ -202,6 +287,8 @@ def zastosuj(T: Tekst, op: dict):
     typ = op["typ"]
     if typ == "zmiana_naglowka":
         return None  # tekst bazowy nie ma naglowkow rozdzialow/dzialow: nic do zmiany w jednostkach
+    if typ in ("uchyl_strukture", "zastap_strukture") or "struktura" in op:
+        return struktura.zastosuj(T, op)
     if typ == "dodaj_po" and op.get("tryb") == "sort":
         return _dodaj_art_wg_numeru(T, op)
     cel = tuple(op["cel"])
@@ -259,6 +346,9 @@ def zastosuj(T: Tekst, op: dict):
     if typ == "interpunkcja":
         i = u.wlasny_koniec - 1
         w = T.linie[i].rstrip()
+        if op.get("z") and not w.endswith(op["z"]) and T.linie[u.koniec - 1].rstrip().endswith(op["z"]):
+            i = u.koniec - 1  # "w pkt 15c kropke ...": kropka stoi po ostatniej literze tego punktu
+            w = T.linie[i].rstrip()
         if op.get("z"):
             if not w.endswith(op["z"]):
                 return "interpunkcja_nie_zgadza_sie"
@@ -297,6 +387,12 @@ def zastosuj(T: Tekst, op: dict):
             nowe += koncowka_wspolna(reszta)
         T.podmien_wiersze(u.start, u.start + 1, [glowa + nowe])
         return None
+    if op.get("wiersz") == "koncowka" or typ.startswith("koncowka_"):
+        return _czesc_wspolna(T, u, op)
+    if typ == "dopisz_koniec":
+        return _dopisz_koniec(T, u, op)
+    if typ == "zdejmij_oznaczenie":
+        return _zdejmij_oznaczenie(T, u)
     if typ in ("zamien_wyrazy", "skresl_wyrazy"):
         koniec = u.start + 1 if op.get("wiersz") == "pierwszy" else u.koniec
         return _wyrazy_w_wierszach(T, op, u.start, koniec)

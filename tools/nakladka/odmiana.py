@@ -22,6 +22,7 @@ RODZAJE = {"m1", "m2", "m3", "f", "n", "n1", "n2", "p1", "p2", "p3"}
 LICZBY = {"sg", "pl"}
 NIEODMIENNE = {"prep", "conj", "comp", "qub", "adv", "part"}
 SLOWO = re.compile(r"\w+")
+POCZATEK_ZDANIA = re.compile(r"(?:^|\n|[.:]\s+|\.\s*\)?\s+)(?:(?:Art\.|§)?\s*\d+\w*(?:\^\w+)?[.)]\s+|[a-z]{1,3}\)\s+|[-–]\s+)*$")
 
 _M = None
 
@@ -66,6 +67,10 @@ def analizy(slowo: str):
         if i == 0 and k == 1:
             pos, li, pr, ro, re_ = _pola(tag)
             out.append((_lemat(lemat), pos, frozenset(li), frozenset(pr), frozenset(ro), re_))
+    # "minister", "prezes", "dyrektor": obok rzeczownika meskiego slownik ma nieodmienny zenski (pani minister); w ustawie to nazwa organu
+    zwykle = [a for a in out if not (a[1] == "subst" and len(a[3]) >= 6 and a[2] == LICZBY and a[4] == {"f"})]
+    if any(a[1] == "subst" for a in zwykle):
+        out = zwykle
     return tuple(dict.fromkeys(out))
 
 
@@ -112,7 +117,10 @@ def _znajdz(reg: str, szukaj: str):
         okno = toks[i:i + n]
         if any(reg[okno[j][1]:okno[j + 1][0]].strip(" \xa0\t\n") or not reg[okno[j][1]:okno[j + 1][0]] for j in range(n - 1)):
             continue
-        if any(okno[j][2][0].isupper() != tw[j][0].isupper() for j in range(n)):
+        wielka = okno[0][2][0].isupper() and tw[0][0].islower()  # poczatek zdania: "Minister ..." przy "minister" w poleceniu
+        if wielka and not POCZATEK_ZDANIA.search(reg[:okno[0][0]]):
+            continue
+        if any(okno[j][2][0].isupper() != tw[j][0].isupper() for j in range(1 if wielka else 0, n)):
             continue
         pary, ok = None, True
         for j in range(n):
@@ -120,7 +128,7 @@ def _znajdz(reg: str, szukaj: str):
             if not dop:
                 ok = False
                 break
-            if j < gr:
+            if j < gr and not any(a[1] in NIEODMIENNE for a in analizy(tw[j])):  # "i gimnazjum": spojnik nie ma przypadka
                 pj = _pary(dop)
                 pary = pj if pary is None else pary & pj
         if ok and (pary is None or pary):
@@ -199,7 +207,7 @@ def zamien_odmienione(reg: str, szukaj: str, zamien: str | None):
             f = _forma_docelowa(zamien, pary)
             if f is None:
                 return None
-            zam.append((s, k, f))
+            zam.append((s, k, f[0].upper() + f[1:] if reg[s].isupper() and szukaj.strip()[0].islower() else f))
     except Exception:  # biblioteka morfologiczna nie moze zepsuc nakladki
         return None
     out, poz = [], 0

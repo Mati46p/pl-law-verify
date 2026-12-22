@@ -14,7 +14,7 @@ if str(TOOLS) not in sys.path:
     sys.path.insert(0, str(TOOLS))
 from tekst_do_html import ART_RE, LIT_RE, PKT_RE, TIRET_RE, USTEP_RE  # noqa: E402
 
-USTEP2_RE = re.compile(r"^\((\d+[a-z]{0,6}(?:\^\d+)?)\)\s+(\S.*)$")
+USTEP2_RE = re.compile(r"^\((\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\)\s+(\S.*)$")
 # Zakres pominietych/uchylonych artykulow w t.j. ELI (id arti_23-27): "Art. 23-27. (pominiete)" to jedna jednostka (Refs #101).
 ART_ZAKRES_RE = re.compile(r"^Art\.\s*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?-\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.\s*(.*)$")
 # Podpunkty z litera podwojna ("aa)", "da)"); LIT_RE z tekst_do_html lapie tylko pojedyncza litere (Refs #101).
@@ -151,7 +151,8 @@ class Jednostka:
 
 
 class Tekst:
-    def __init__(self, tekst: str):
+    def __init__(self, tekst: str, struktura: dict | None = None):
+        self.struktura = struktura  # etykieta artykulu -> sciezka rozdzialu/dzialu (struktura.py); None = z naglowkow w tekscie
         self.linie = tekst.split("\n")
         if self.linie and self.linie[-1] == "":
             self.linie.pop()

@@ -28,6 +28,7 @@ sys.path.insert(0, str(TOOLS))
 sys.path.insert(0, str(TOOLS / "nakladka"))
 import aktualnosc  # noqa: E402
 import eli  # noqa: E402
+import struktura  # noqa: E402
 import nakladka as N  # noqa: E402
 import nowele_po_tj  # noqa: E402
 from bramka_danych import WYJATKI_ID_ZDUBLOWANY  # noqa: E402
@@ -525,7 +526,8 @@ def para(akt: str, cel, ta: str, tb: str, nowele: list[str], zr: dict, cache: di
         if pw:
             return {**wynik, "pominieta": pw, "tekst_ref": t}
     try:
-        T = Tekst(eli.do_linii(eli.wczytaj_artykuly(zr[ta])))
+        arty = eli.wczytaj_artykuly(zr[ta])
+        T = Tekst(eli.do_linii(arty), struktura.z_eli(arty))
         oczek = Tekst(eli.do_linii(eli.wczytaj_artykuly(zr[tb])))
     except Exception as e:
         return {**wynik, "pominieta": "wyjatek_parsera_tj", "tekst": repr(e)[:150]}
