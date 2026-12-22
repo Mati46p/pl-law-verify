@@ -691,13 +691,13 @@ JEDNOSTKA = re.compile(r"\bart\.|\bust\.|§|\bpkt\b|\blit\.")
 
 
 def _lista_strukturalna(txt: str) -> list[tuple]:
-    """"rozdziały 1a-1c i 3" -> [(rodzaj, od, do)]."""
-    out, r = [], None
-    for m in re.finditer(r"(" + SL_STR + r")\s+|(" + ET_STR + r")(?:\s*(?:-|–)\s*(" + ET_STR + r"))?(?=[\s,]|$)", txt):
-        if m[1]:
-            r = struktura.rodzaj(m[1])
-        else:
-            out.append((r, struktura.kanon(m[2]), struktura.kanon(m[3] or m[2])))
+    """"rozdziały 1a-1c i 3" -> [(rodzaj, od, do)]. Spojnik "i" to nie rozdzial I: "rozdziały 3a i 3b", ale "dział I i II"."""
+    out = []
+    for m in re.finditer(r"(" + SL_STR + r")\s+(.*?)(?=(?:,|\bi\b|\boraz\b)\s*" + SL_STR + r"\s|$)", txt):
+        for cz in re.split(r"\s*(?:,|\bi\b|\boraz\b)\s*", LITERA_I.sub("\\1ı", m[2].strip(" ,"))):
+            if cz:
+                kr = [struktura.kanon(x.strip().replace("ı", "i")) for x in re.split(r"[-–]", cz)]
+                out.append((struktura.rodzaj(m[1]), kr[0], kr[-1]))
     return out
 
 

@@ -270,3 +270,14 @@ def test_blad_struktury_nie_zostawia_czesciowej_zmiany():
 def test_przyimek_nie_jest_litera():
     assert P.tokeny("lit. a i na początku")[0][0][2] == ["a"]
     assert P.tokeny("lit. a, w obu")[0][0][2] == ["a"]
+
+
+@pytest.mark.parametrize("t,wynik", [("rozdziały 3a i 3b", ["3a", "3b"]), ("rozdział ii i iii", ["II", "III"]), ("dział i i ii", ["I", "II"]), ("działy ii, iii oraz i", ["II", "III", "I"]),
+                                     ("dział i", ["I"]), ("dział v i vi", ["V", "VI"]), ("rozdział 2, rozdział 4 i dział i", ["2", "4", "I"])])
+def test_spojnik_i_to_nie_rozdzial_pierwszy(t, wynik):
+    # DU/2015/478: "uchyla się rozdziały 3a i 3b" usuwalo tez rozdzial 1 Prawa energetycznego
+    assert [(a, b) for _, a, b in P._lista_strukturalna(t)] == [(struktura.kanon(x),) * 2 for x in wynik]
+
+
+def test_zakres_strukturalny():
+    assert P._lista_strukturalna("rozdziały i-iii i 5a-5c") == [("chpt", struktura.kanon("I"), struktura.kanon("III")), ("chpt", struktura.kanon("5a"), struktura.kanon("5c"))]
