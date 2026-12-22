@@ -162,3 +162,29 @@ def test_brzmienie_dodane_i_zastapione_jest_dawne(monkeypatch):
     s = U.odczytaj(Path("x"), "2026-12-19")["slady"]["17"]
     r = U.odczytaj(Path("x"), "2026-12-19", [{"art": "17", "poczatek": "", "wersja": "nowe", "znaki": s}])
     assert "nie może" in r["tekst"] and "Osoba może" not in r["tekst"] and not r["nierozstrzygniete"]
+
+
+def test_rozstrzygniecie_stare_wygasa_z_data_zmiany(monkeypatch):
+    _pdf(monkeypatch, ["Art. 5. Termin wynosi [30 dni] <60 dni> od dnia doręczenia."], ["Zmiana w art. 5 wejdzie w życie z dniem określonym w komunikacie."])
+    w = [{"art": "5", "poczatek": "", "wersja": "stare", "data": "2027-01-01", "znaki": U.odczytaj(Path("x"), "2026-12-19")["slady"]["5"]}]
+    assert not U.odczytaj(Path("x"), "2026-12-31", w)["nierozstrzygniete"]
+    assert U.odczytaj(Path("x"), "2027-01-01", w)["nierozstrzygniete"] == ["art. 5"]
+
+
+def test_rozstrzygniecie_samego_nawiasu_wymaga_tych_samych_znakow(monkeypatch):
+    t = "Art. 6. [5. Akcje organizacji są imienne.]"
+    _pdf(monkeypatch, [t], [])
+    w = [{"art": "6", "poczatek": "5. Akcje", "wersja": "stare", "znaki": U.odczytaj(Path("x"), "2026-12-19")["slady"]["*"]}]
+    assert not U.odczytaj(Path("x"), "2026-12-19", w)["nierozstrzygniete"]
+    _pdf(monkeypatch, [t.replace("są imienne", "są na okaziciela")], [])
+    assert U.odczytaj(Path("x"), "2026-12-19", w)["nierozstrzygniete"] == ["[nieaktualny odcisk]"]
+
+
+def test_krotki_nawias_z_trescia_nie_jest_wzorem_ani_jednostka():
+    for k in ("[30 dni]", "[100 zł od ha]", "[art. 7 ust. 2]", "[2) w art. 5 pkt 1;]", "[5. W ", "["):
+        b = U._Brzmienia("Art. 5. " + k, ["Przepis uchylający art. 5 wszedł w życie z dn. 1.01.2020 r."], "2026-12-19")
+        b("Art. 5. " + k)
+        assert b.nierozstrzygniete, k
+    assert U._wzor("(CC − CW)") and U._wzor("(P – G)")
+    assert U._dawne_dodane([("[<2. Dawne.]", 0.0)]) == [("[2. Dawne.]", 0.0)]
+    assert U._dawne_dodane([("[<a> dalej]", 0.0)]) == [("[<a> dalej]", 0.0)]

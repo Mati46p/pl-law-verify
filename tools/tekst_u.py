@@ -284,6 +284,13 @@ def slad(znaki: list[str]) -> str:
     return hashlib.sha256("|".join(znaki).encode("utf-8")).hexdigest()[:12]
 
 
+def _wzor(t: str) -> bool:
+    """Czy nawias to kawalek wzoru ("[(CC - CW)"): same symbole i dzialania, bez malych slow i bez etykiety jednostki. "[30 dni]",
+    "[art. 7 ust. 2]" i "[5. W" to moze byc uchylony przepis, wiec nie sa wzorem (Refs #105)."""
+    return bool(re.search(r"[-+*/=×÷·−–]", t)) and not re.search(r"[a-ząćęłńóśźż]{3}|\b(?:art|ust|pkt|lit|od|do|zł|r)\b", t) \
+        and not re.match(r"\s*(?:§|\d+[a-z]*\s*[.)]|[a-z]{1,2}\)|[-–]\s)", t)
+
+
 class _Brzmienia:
     """Kancelaria Sejmu zapisuje obok siebie [brzmienie dotychczasowe] <brzmienie nowe>, a date wejscia nowego na marginesie
     ("Nowe brzmienie ust. 2 w art. 36 wejdzie w zycie z dn. 30.03.2027 r."). Znaki te oznaczaja zmiany przyszle, wiec na `na_dzien`
@@ -344,7 +351,7 @@ class _Brzmienia:
                     r = next((r for r in self.reczne if r["poczatek"] and skrot.startswith(re.sub(r"\W+", "", r["poczatek"]))),
                              next((r for r in self.reczne if not r["poczatek"] and r["wersja"] == "nawias" and r["art"] == self.art), None))
                     self.uchylony = bool(r) and r["wersja"] == "nowe"
-                    miara = all(_JEDNOSTKA_MIARY.fullmatch(k) for k in re.split(r"\blub\b", kawalek)) or not re.search(r"[^\W\d_]{4}", kawalek)  # "[zl/MWh]", "[(CC - CW)"
+                    miara = all(_JEDNOSTKA_MIARY.fullmatch(k) for k in re.split(r"\blub\b", kawalek)) or _wzor(kawalek)  # "[zl/MWh]", "[(CC - CW)"
                     self.zwykly = r["wersja"] == "nawias" if r else miara
                     if self.zwykly:
                         out.append(cz)
@@ -367,8 +374,8 @@ class _Brzmienia:
             elif cz:
                 if m := re.match(r"\s*Art\.\s*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.", cz):
                     self.art = m[1]
-                if self.tryb and self.czynne:
-                    self.slady.setdefault(self.art or "", []).append(self.tryb + re.sub(r"\W+", "", cz))
+                if self.tryb:  # sam "[ ]" nie ma pewnego numeru artykulu, wiec odcisk "*" obejmuje caly tekst
+                    self.slady.setdefault((self.art or "") if self.czynne else "*", []).append(self.tryb + re.sub(r"\W+", "", cz))
                 if self.tryb and self.czynne and czesci[i - 1] in ("<", "["):
                     r = self.reczna(cz)
                     self.zwykly = bool(r) and r["wersja"] == "nawias"  # formularz albo jednostka miary: "[zl/GJ]"
@@ -515,6 +522,18 @@ def wstaw_czesci(wiersze: list[str], rozstrzygniete: list[dict]) -> list[str]:
     return wiersze
 
 
+def _dawne_dodane(wiersze: list[tuple[str, float]]) -> list[tuple[str, float]]:
+    """"[<" -> "[", gdy nawias "<" nie jest domkniety przed "]"; przy "[<a> dalej]" znaki zostaja (inaczej "dalej" byloby obowiazujace)."""
+    out = []
+    for i, (t, x) in enumerate(wiersze):
+        for m in reversed(list(re.finditer(r"\[\s*<", t))):
+            dalej = re.search(r"[>\]]", t[m.end():] + "".join(w for w, _ in wiersze[i + 1:i + 200]))
+            if dalej and dalej[0] == "]":
+                t = t[:m.start()] + "[" + t[m.end():]
+        out.append((t, x))
+    return out
+
+
 def odczytaj(pdf: Path, na_dzien: str | None = None, rozstrzygniete: list[dict] | None = None) -> dict:
     """-> {tekst, adnotacja, nierozstrzygniete, domkniete_nawiasy, bez_daty, daty_przyszle}: tekst jednostek wg stanu na `na_dzien` (domyslnie dzis),
     adnotacja "Opracowano na podstawie ...", artykuly z niejasna wersja, daty przyszlych zmian z marginesu.
@@ -523,6 +542,8 @@ def odczytaj(pdf: Path, na_dzien: str | None = None, rozstrzygniete: list[dict] 
     w artykule) zgadzaja sie z tekstem: nowe wydanie z inna zmiana wraca do przeczytania.
     `rozstrzygniete`: wpisy BRZMIENIA dla aktu (przeczytany przepis koncowy noweli). ValueError(ZEPSUTA), gdy czcionka nie ma mapy znakow."""
     na_dzien = na_dzien or datetime.date.today().isoformat()
+    # "stare" wygasa w dniu zmiany, "nowe" dziala od swojej daty; poza tym okresem przepis trzeba rozstrzygnac od nowa
+    rozstrzygniete = [r for r in rozstrzygniete or [] if not r.get("data") or (r["data"] <= na_dzien) != (r["wersja"] == "stare")]
     strony = [_wiersze(s) for s in strony_pdf(pdf)]
     licz: Counter = Counter()
     zle = razem = 0
@@ -552,7 +573,7 @@ def odczytaj(pdf: Path, na_dzien: str | None = None, rozstrzygniete: list[dict] 
             elif t and not SZUM.match(t.strip(MIEKKI)):
                 wiersze.append((t, w["x"]))
     # "[<6a. ...]": brzmienie dodane wczesniejsza nowela i juz zastapione nastepna (DU/2021/2328 art. 17) = dawne
-    wiersze = [(re.sub(r"\[\s*<", "[", t), x) for t, x in wiersze]
+    wiersze = _dawne_dodane(wiersze)
     wiersze, naprawy = domknij_nawiasy(wiersze)
     out: list[str] = []
     podzial = _Podzial()
@@ -600,6 +621,8 @@ def odczytaj(pdf: Path, na_dzien: str | None = None, rozstrzygniete: list[dict] 
     brzmienie.nierozstrzygniete -= {f"art. {r['art']}" for r in rozstrzygniete or []}
     # wpis dotyczy innych znakow niz te w tekscie = nikt ich nie przeczytal
     brzmienie.nierozstrzygniete |= {f"art. {r['art']}" for r in rozstrzygniete or [] if r["art"] in slady and r.get("znaki") != slady[r["art"]]}
+    if "*" in slady and any(r.get("znaki") != slady["*"] for r in rozstrzygniete):
+        brzmienie.nierozstrzygniete.add("[nieaktualny odcisk]")
     return {"tekst": popraw_znaki("\n".join(gotowe) + "\n"), "adnotacja": adnotacja,
             "nierozstrzygniete": sorted(brzmienie.nierozstrzygniete), "domkniete_nawiasy": naprawy, "bez_daty": sorted(brzmienie.bez_daty),
             "slady": slady, "daty_uwag": sorted({d for _, d in brzmienie.daty}), "wydanie": wyd or None,
