@@ -38,4 +38,31 @@ def test_uchylenie_z_minionej_daty_w_samych_kwadratowych():
     b = U._Brzmienia(t, uw, "2026-12-19")
     b("Art. 36. Wstęp.")
     b(t)
-    assert b.nierozstrzygniete == {"art. 36"}
+    assert b.nierozstrzygniete == {"[1Uchylonyprzepisdawny]"}
+
+
+def test_recznie_rozstrzygniete_uchylenie_wycina_przepis_takze_przez_kilka_artykulow():
+    uw = ["Przepis uchylający art. 12-13 wejdzie w życie z dn. 1.09.2017 r."]
+    b = U._Brzmienia("[Art. 12. Dawny przepis.\nArt. 13. Dawny.]", uw, "2026-12-19", [{"art": "12", "poczatek": "Art. 12.", "wersja": "nowe"}])
+    assert [b(w) for w in ("Art. 11. Zostaje.", "[Art. 12. Dawny przepis.", "Art. 13. Dawny.]", "Art. 14. Zostaje.")] == \
+        ["Art. 11. Zostaje.", "", "", "Art. 14. Zostaje."]
+    assert not b.nierozstrzygniete
+
+
+def test_uchylony_artykul_bez_uwagi_na_marginesie_wymaga_rozstrzygniecia():
+    t = "[Art. 10. art. 10 skreślony z dn. 1.01.2004 r. Dawny przepis.]"  # DU/1996/189: uwaga w tekscie, nie na marginesie
+    b = U._Brzmienia(t, [], "2026-12-19")
+    b(t)
+    assert len(b.nierozstrzygniete) == 1
+
+
+def test_nawias_wzoru_zostaje():
+    t = "Opłata w [zł/MWh lub euro/MWh] wynosi 5."
+    b = U._Brzmienia(t, [], "2026-12-19")
+    assert b(t) == t and not b.nierozstrzygniete
+
+
+def test_przyszle_uchylenie_zostaje_w_mocy():
+    t = "[Art. 5. Przepis jeszcze obowiązuje.]"
+    b = U._Brzmienia(t, ["Przepis uchylający art. 5 wejdzie w życie z dn. 18.02.2027 r."], "2026-12-19")
+    assert b(t) == "Art. 5. Przepis jeszcze obowiązuje." and not b.nierozstrzygniete

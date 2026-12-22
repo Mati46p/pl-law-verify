@@ -185,7 +185,7 @@ def daty_dopiskow(dopiski: list[str]) -> list[tuple[set[str], str]]:
 # "<" i ">" jako znaki wersji, nie nierownosci ("< 0,2 t/m^3") z tabel zalacznikow
 # (nowe brzmienie moze zaczynac sie liczba: "[60 dni] <120 dni>", "[1 lipca 2026 r.]<1 wrzesnia 2026 r.>")
 # nawias wzoru "[(P - Po) - (K - Am)] × 30 %" zostaje w tekscie (CIT art. 15c i 24ca)
-_NAWIAS = re.compile(r"(?<=\])<(?=\d)|(?<=\] )<(?=\d)|<(?=\d[^<>]{0,40}>(?!\s*\d))|<(?=[^\s\d=]|\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?\s?[.)])|(?:(?<=\S)|^)>(?!\s*\d+,\d)|\[(?!\d{1,3}[a-z]?\]|(?:t|g|kg|[MG]J|[kM]Wh?)\]|\([^\[\]]*\)\]\s*[\u00d7\u00b7])|(?<!\[[\dtg])(?<!\[\d\d)(?<!\[(?:kg|MJ|GJ|kW|MW))(?<!\[[kM]Wh)\](?!\s*[\u00d7\u00b7])")
+_NAWIAS = re.compile(r"<(?=\s[A-ZŁŚŻŹĆ]\w{3})|(?<=\])<(?=\d)|(?<=\] )<(?=\d)|<(?=\d[^<>]{0,40}>(?!\s*\d))|<(?=[^\s\d=]|\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?\s?[.)])|(?:(?<=\S)|^)>(?!\s*\d+,\d)|\[(?!\d{1,3}[a-z]?\]|(?:t|g|kg|[MG]J|[kM]Wh?)\]|\([^\[\]]*\)\]\s*[\u00d7\u00b7])|(?<!\[[\dtg])(?<!\[\d\d)(?<!\[(?:kg|MJ|GJ|kW|MW))(?<!\[[kM]Wh)\](?!\s*[\u00d7\u00b7])")
 
 
 def rozwin_zakres(t: str) -> list[str]:
@@ -231,6 +231,9 @@ def domknij_nawiasy(wiersze: list[tuple[str, float]]) -> tuple[list[tuple[str, f
     return wiersze, naprawy
 
 
+_POCZATEK_JEDNOSTKI = re.compile(r"\W*(?:Art\.|§|\d+[a-z]{0,3}(?:\^\d+)?[.)](?!\d)|[a-z]{1,2}\)|[-\u2013]\s|(?:uchyla|skreśla) się)")
+
+
 class _Brzmienia:
     """Kancelaria Sejmu zapisuje obok siebie [brzmienie dotychczasowe] <brzmienie nowe>, a date wejscia nowego na marginesie
     ("Nowe brzmienie ust. 2 w art. 36 wejdzie w zycie z dn. 30.03.2027 r."). Znaki te oznaczaja zmiany przyszle, wiec na `na_dzien`
@@ -241,11 +244,13 @@ class _Brzmienia:
         self.reczne = rozstrzygniete or []  # BRZMIENIA[akt]: [{art, poczatek, wersja: nowe|stare}]
         znaki = [m[0] for m in _NAWIAS.finditer(caly)]
         self.czynne = "<" in znaki
-        self.kwadrat = self.czynne or bool(re.search(r"\[[^\]]{8,}\]", caly, re.S)) and bool(dopiski)
+        self.kwadrat = self.czynne or bool(re.search(r"\[[^\]]{8,}\]", caly, re.S))
         self.daty = daty_dopiskow(dopiski)
         self.minela = any(d <= na_dzien for _, d in self.daty)
         self.na_dzien, self.tryb, self.art = na_dzien, "", None
         self.wybor: bool | None = None
+        self.zwykly = False
+        self.uchylony = False  # biezacy "[przepis]" bez pary "< >" jest juz uchylony wg recznego rozstrzygniecia
         self.nierozstrzygniete: set[str] = set()
         self.bez_daty: set[str] = set()  # artykuly ze znakami wersji, ktorych nie wymienia zadna uwaga z marginesu
         t = re.sub(r"\s+", " ", re.sub(f"[{MIEKKI}] ?", "", " ".join(dopiski)))
@@ -279,19 +284,33 @@ class _Brzmienia:
         for i, cz in enumerate(czesci):
             if cz in ("<", "["):
                 self.tryb = cz
-                if cz == "[" and not self.czynne and any(d <= self.na_dzien and (not a or self.art in a) for a, d in self.daty):
-                    self.nierozstrzygniete.add(f"art. {self.art}")  # sam "[przepis]" z minionej juz daty uchylenia: nie zgadujemy
+                if cz == "[" and not self.czynne:  # sam "[przepis]" = uchylony od daty z uwagi (na marginesie albo, przed 2012 r., w tekscie)
+                    kawalek = czesci[i + 1] if i + 1 < len(czesci) else ""
+                    skrot = re.sub(r"\W+", "", kawalek)
+                    r = next((r for r in self.reczne if r["poczatek"] and skrot.startswith(re.sub(r"\W+", "", r["poczatek"]))), None)
+                    self.uchylony = bool(r) and r["wersja"] == "nowe"
+                    przepis = bool(self.daty) or bool(_POCZATEK_JEDNOSTKI.match(kawalek))
+                    self.zwykly = r is None and not przepis  # nawias wzoru albo formularza: "[zl/MWh]"
+                    if self.zwykly:
+                        out.append(cz)
+                    # numer artykulu bywa z cytatu noweli, wiec liczy sie kazda miniona data; braku daty tez nie zgadujemy
+                    elif r is None and (self.minela or not self.daty):
+                        self.nierozstrzygniete.add(f"[{skrot[:40]}]")
                 nowy = re.match(r"\s*Art\.\s*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.", czesci[i + 1] if i + 1 < len(czesci) else "")
                 a = nowy[1] if nowy else self.art  # "<Art. 61a. ...>": znak wersji stoi przed numerem nowego artykulu
                 if self.czynne and a and a not in self.wymienione:
                     self.bez_daty.add(a)
             elif cz in (">", "]"):
-                self.tryb = ""
+                if cz == "]" and self.zwykly:
+                    out.append(cz)
+                self.tryb, self.zwykly = "", False
             elif cz:
                 if m := re.match(r"\s*Art\.\s*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.", cz):
                     self.art = m[1]
                 if self.tryb and self.czynne and czesci[i - 1] in ("<", "["):
                     self.wybor = r["wersja"] == "nowe" if (r := self.reczna(cz)) else None
+                if self.tryb == "[" and not self.czynne and self.uchylony:
+                    continue
                 if not self.tryb or not self.czynne or (self.tryb == "<") == (self.nowe() if self.wybor is None else self.wybor):
                     out.append(cz)
         return re.sub(r"\s+", " ", "".join(out)).strip()
@@ -498,7 +517,9 @@ def odczytaj(pdf: Path, na_dzien: str | None = None, rozstrzygniete: list[dict] 
         gotowe += ["### " + m[1], m[2]] if m else ["### " + a if a.startswith("Art.") else a]
     gotowe = wstaw_czesci(gotowe, rozstrzygniete or [])
     wyd = wydanie(strony, tresc) or ""
-    if any(wyd < d <= na_dzien for d in {d for _, d in brzmienie.daty} | set(daty_nowel)):
+    # bez zadnej przyszlej daty znaki wersji nie moga juz znaczyc zmiany przyszlej (DU/2004/2155: wydanie 11.10, zmiana 24.10.2005)
+    znane = {d for _, d in brzmienie.daty} | set(daty_nowel)
+    if any(wyd < d <= na_dzien for d in znane) or znane and max(znane) <= na_dzien:
         brzmienie.nierozstrzygniete |= {f"art. {a}" for a in brzmienie.bez_daty}
     brzmienie.nierozstrzygniete -= {f"art. {r['art']}" for r in rozstrzygniete or []}
     return {"tekst": popraw_znaki("\n".join(gotowe) + "\n"), "adnotacja": adnotacja,
