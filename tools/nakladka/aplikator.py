@@ -5,6 +5,7 @@ Nigdy nie zgadujemy: gdy celu albo wyrazow nie ma, tekst zostaje bez zmian dla t
 """
 import re
 
+import odmiana
 from jednostki import Tekst, klasyfikuj
 
 DOMYSLNE = {"art": "Art. {e}. ", "ust": "{e}. ", "pkt": "{e}) ", "lit": "{e}) ", "tir": "- "}
@@ -167,7 +168,16 @@ def _wyrazy_w_wierszach(T: Tekst, op: dict, start: int, koniec: int):
     wz = wzor_wyrazow(op["szukaj"])
     reg = "\n".join(T.linie[start:koniec])
     if not wz.search(reg):
-        return "wyrazy_nie_znalezione"
+        # nowela dopuszcza odmiane ("w roznych przypadkach"): dopasowanie po lematach, forma docelowa odmieniona; inaczej brak
+        zam = op.get("zamien") if op["typ"] == "zamien_wyrazy" else None
+        nowy = odmiana.zamien_odmienione(reg, op["szukaj"], zam) if op.get("odmiana") else None
+        if nowy is None:
+            return "wyrazy_nie_znalezione"
+        if zam is None:
+            nowy = re.sub(r"[ \t]{2,}", " ", nowy)
+            nowy = re.sub(r"[ \t]+([,.;:])", r"\1", nowy)
+        T.podmien_wiersze(start, koniec, nowy.split("\n"))
+        return None
     if op["typ"] == "zamien_wyrazy":
         nowy = wz.sub(lambda m: op["zamien"], reg)
     else:
