@@ -278,8 +278,8 @@ def popraw_mac(t: str) -> str:
 
 def teksty(dane: Path, eli: str) -> list[tuple[str, str]]:
     """Wszystkie dostepne zrodla tekstu noweli: [(nazwa, tekst)]."""
-    _, rok, poz = eli.split("/")
-    n = f"{rok}_{poz}"
+    wyd, rok, poz = eli.split("/")
+    n = f"{rok}_{poz}" if wyd == "DU" else f"{wyd}_{rok}_{poz}"  # pozycja Monitora Polskiego to inny akt niz ta sama pozycja Dz.U.
     out = []
     for kat in ("html", "nowele_html"):
         p = dane / kat / f"{n}.html"

@@ -118,6 +118,11 @@ def kandydaci(eli: str, tj: str | None, ogl: dict, zr: dict, na_dzien: str | Non
         # OCR skanu aktu ogloszonego: wersja = data ogloszenia (najslabsze zrodlo, wygrywa tylko gdy innych brak)
         out.append({"zrodlo": "ocr_uklad", "data_wersji": pierwotna, "baza": eli,
                     "wczytaj": lambda: tekst_ocr(zr["ocr_kat"], rok, poz) or ""})
+    if tj and tj != eli and ogl.get(tj) and zr.get("ocr_kat"):
+        _, rtj, ptj = tj.split("/")
+        if (zr["ocr_kat"] / f"{rtj}_{ptj}").is_dir():  # skan obwieszczenia z tekstem jednolitym (np. DU/1932/236 <- DU/1934/364)
+            out.append({"zrodlo": "ocr_uklad", "data_wersji": ogl[tj], "baza": tj,
+                        "wczytaj": lambda: tekst_ocr(zr["ocr_kat"], rtj, ptj) or ""})
     return [k for k in out if k["data_wersji"] and not (na_dzien and k["data_wersji"] > na_dzien)]
 
 
