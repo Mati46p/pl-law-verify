@@ -16,7 +16,7 @@ SLOWNIE = {k: i + 2 for i, k in enumerate("dwóch trzech czterech pięciu sześc
 WCHODZI = re.compile(r"wchodz\w*\s+w\s+życie")
 LICZBA = r"(\d+|" + "|".join(SLOWNIE) + r")"
 # "ogłoszenia" ustawy, a nie "ogłoszenia komunikatu ministra ...": za slowem konczy sie data
-OGL = r"ogłoszenia(?:\s+(?:niniejszej\s+)?ustawy)?(?=\s*(?:[,;:.–-]|$|(?:z|i|oraz|a|art)\b))"
+OGL = r"ogłoszenia(?:\s+(?:niniejszej\s+)?ustawy)?(?:\s+w\s+Dzienniku\s+Ustaw(?:\s+Rzeczypospolitej\s+Polskiej)?)?(?!\s*,\s*o\s+któr)(?=\s*(?:[,;:.–-]|$|(?:z|i|oraz|a|art)\b))"
 OD_OGL = r"\s+od\s+(?:dnia|daty)\s+(?:jej\s+|jego\s+)?" + OGL
 DZIEN = re.compile(r"\s*,?\s*(?:z\s+dniem|z\s+mocą\s+od(?:\s+dnia)?|od\s+dnia)\s+(\d{1,2})\s+(" + "|".join(MIES) + r")\s+(\d{4})(?:\s*r\.?|\s+roku)?")
 Z_OGL = re.compile(r"\s*,?\s*z\s+dniem\s+(?:jej\s+)?" + OGL)
@@ -182,7 +182,7 @@ def po_zmianach(wezly: list[dict], cel: dict | None, zmieniajace: list) -> list[
                 zmiany += aplikator.zastosuj(T, op) is None
     if not zmiany:
         return wezly
-    tekst = " ".join(re.sub(r"^\s*(?:Art\.\s*[^\s.]+\.|[^\s)]{1,5}\)|[-–])\s*", "", T.tekst_wlasny(u)) for u in T.jednostki)
+    tekst = " ".join(re.sub(r"^\s*(?:Art\.\s*[^\s.]+\.(?:\s*1\.)?|\d+[a-z]*\.|[^\s)]{1,5}\)|[-–])\s*", "", T.tekst_wlasny(u)) for u in T.jednostki)
     return [{**wezly[0], "tekst": re.sub(r"\(uchylon[ya]\)\s*[;,.]?", " ", tekst), "dzieci": []}]
 
 

@@ -49,13 +49,13 @@ def test_wyjatki_z_html_jak_z_calego_tekstu():
     assert J.wyjatki_z_html(h.replace("wchodzi", "obowiązuje"), "2018-02-09") == []
 
 
-def _tj(monkeypatch, info, wyj=()):
+def _tj(monkeypatch, info, wyj=(), wejscie="2019-01-01"):
     a, b, c, z = "DU/2010/1", "DU/2018/1", "DU/2020/1", "DU/2017/9"
     monkeypatch.setattr(W, "obwieszczenie", lambda f: info.get(f))
     monkeypatch.setattr(W, "wyjatki_noweli", lambda *x: wyj)
     zr = {t: t for t in (a, b, c)}
     ogl = {a: "2010-01-10", z: "2017-12-01", b: "2018-01-10", c: "2020-01-10"}
-    return [W.kroki_pary(x, y, {z: "2019-01-01"}, ogl, zr) for x, y in ((a, b), (b, c))]
+    return [W.kroki_pary(x, y, {z: wejscie}, ogl, zr) for x, y in ((a, b), (b, c))]
 
 
 def test_nowela_z_pkt1_dodaje_od_razu_a_uchyla_w_swoim_dniu(monkeypatch):
@@ -72,13 +72,39 @@ def test_nowela_spoza_pkt1_czeka_w_calosci(monkeypatch):
 def test_przepis_z_wlasna_data_przed_stanem_wchodzi_wczesniej_niz_reszta(monkeypatch):
     p = _tj(monkeypatch, {"DU/2018/1": {"stan": "2017-12-20", "uwzglednione": {("2017", "9")}}}, ((((("art", "2"),), "2018-01-05")),))
     oba = frozenset({True, False})
-    assert p == [[("DU/2017/9", None, frozenset({True})), ("DU/2017/9", "2018-01-05", oba)], [("DU/2017/9", None, frozenset({False}))]]
+    assert p == [[("DU/2017/9", "2018-01-05", oba), ("DU/2017/9", None, frozenset({True}))], [("DU/2017/9", None, frozenset({False}))]]
 
 
 def test_wyjatek_noweli_spoza_pkt1_nie_wchodzi_przed_nia(monkeypatch):
     p = _tj(monkeypatch, {"DU/2018/1": {"stan": "2017-12-20", "uwzglednione": {("2016", "3")}}}, ((((("art", "2"),), "2017-12-02")),))
     oba = frozenset({True, False})
-    assert p == [[], [("DU/2017/9", None, oba), ("DU/2017/9", "2017-12-02", oba)]]
+    assert p == [[], [("DU/2017/9", "2017-12-02", oba), ("DU/2017/9", None, oba)]]
+
+
+def test_nowela_wymieniona_w_poprzednim_tj_dalej_sie_liczy(monkeypatch):
+    # t.j. 2018 wymienia nowele, t.j. 2020 juz nie; jej wyjatek (2019-06-01) obowiazuje w 2020, choc reszta dopiero od 2025
+    i = {"DU/2018/1": {"stan": "2017-12-20", "uwzglednione": {("2017", "9")}}, "DU/2020/1": {"stan": "2019-12-20", "uwzglednione": {("2019", "3")}}}
+    p = _tj(monkeypatch, i, ((((("art", "2"),), "2019-06-01")),), wejscie="2025-01-01")
+    assert p[1] == [("DU/2017/9", "2019-06-01", frozenset({False}))]
+
+
+def test_data_przesunieta_w_przepisie_z_ustepami():
+    n = {"id": "arti_2", "etykieta": "2", "rodzaj": "arti", "naglowek": "Art. 2.", "cytaty": [], "tekst": "", "dzieci": [
+        {"id": f"arti_2-pass_{i}", "etykieta": str(i), "rodzaj": "pass", "naglowek": "", "cytaty": [], "dzieci": [], "tekst": t} for i, t in
+        ((1, "Ustawa wchodzi w życie z dniem ogłoszenia, z wyjątkiem:"), (2, "art. 1, który wchodzi w życie z dniem 1 maja 2019 r."))]}
+
+    class Plik:
+        def read_text(self, **k):
+            return ('<div class="unit unit_arti" id="arti_1"><h3>Art.&nbsp;1.</h3><div class="unit-inner"><div data-template="xText">W ustawie z dnia 5 stycznia 2018 r. '
+                    'o testach (Dz. U. poz. 9) w art. 2 w ust. 2 wyrazy „1 maja 2019 r.” zastępuje się wyrazami „1 maja 2021 r.”.</div></div></div>')
+    w = J.po_zmianach([n], P.cel_z_tytulu("Ustawa z dnia 5 stycznia 2018 r. o testach"), [Plik()])
+    assert J.wyjatki(w, "2018-02-09") == [((("art", "1"),), "2021-05-01")]
+
+
+def test_ogloszenie_w_dzienniku_ustaw_to_ogloszenie_ustawy():
+    p = "Ustawa wchodzi w życie z dniem 1 maja 2020 r., z wyjątkiem art. 2, który wchodzi w życie "
+    assert _w(p + "z dniem ogłoszenia w Dzienniku Ustaw.") == {"art2": "2018-02-09"}
+    assert _w(p + "po upływie 30 dni od dnia ogłoszenia, o którym mowa w art. 3, komunikatu ministra.") == {}
 
 
 def test_data_przesunieta_pozniejsza_ustawa(tmp_path):

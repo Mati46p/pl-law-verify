@@ -33,7 +33,7 @@ def plik_tekstu(akt: str) -> tuple[Path, Path]:
     return d / f"{r}_{p}.txt", d / f"{r}_{p}.baza.txt"
 
 
-def _artykul_wejscia(nid: str, pth, wez: list) -> list:
+def _artykul_wejscia(nid: str, pth, wez: list, bez_tekstu: list) -> list:
     """Przepis noweli o wejsciu w zycie po pozniejszych zmianach (przesuniete daty); bez metadanych noweli - w brzmieniu pierwotnym."""
     _, r, p = nid.split("/")
     fm = ROOT / "data" / "acts" / r / f"{p}.json"
@@ -43,7 +43,9 @@ def _artykul_wejscia(nid: str, pth, wez: list) -> list:
     meta = json.loads(fm.read_text(encoding="utf-8"))
     wej = aktualnosc.wejscia_zmian(meta)
     # tylko zmiany juz obowiazujace: przesuniecie daty, ktore samo jeszcze nie weszlo w zycie, nie dziala
-    pliki = [sciezka(y) for y in sorted(wej, key=lambda y: (wej[y] or "", aktualnosc.pozycja(y))) if (wej[y] or "") <= wybor.DZIS]
+    zmieniajace = sorted((y for y in wej if (wej[y] or "") <= wybor.DZIS), key=lambda y: (wej[y] or "", aktualnosc.pozycja(y)))
+    pliki = [sciezka(y) for y in zmieniajace]
+    bez_tekstu += [y for y, f in zip(zmieniajace, pliki) if not f]  # moga przesuwac date, a nie da sie tego sprawdzic
     return wejscie.po_zmianach(art, P.cel_z_tytulu(meta.get("title") or ""), [Path(f) for f in pliki if f])
 
 
@@ -98,8 +100,11 @@ def main() -> None:
                 try:
                     wez = wez or eli.wczytaj_artykuly(pth)
                     # tekst na dzis: przepisy noweli z wlasna data w przyszlosci (takze dodania) czekaja, reszta wchodzi (#101)
-                    wyj = wejscie.wyjatki(_artykul_wejscia(n["id"], pth, wez), (listy.get(n["id"]) or {}).get("data"))
+                    bez_tekstu = []
+                    wyj = wejscie.wyjatki(_artykul_wejscia(n["id"], pth, wez, bez_tekstu), (listy.get(n["id"]) or {}).get("data"))
                     r = N.nakladaj(T, pth, cel, n["id"], wez, wyj, lambda d, _: d is None or d <= wybor.DZIS)
+                    if wyj and bez_tekstu:
+                        w.setdefault("daty_niesprawdzone", {})[n["id"]] = bez_tekstu
                     if przyszle := sorted({d for _, d in wyj if d > wybor.DZIS}):
                         w.setdefault("przepisy_przyszle", {})[n["id"]] = przyszle
                 except Exception as e:  # nieoczekiwany ksztalt tekstu: nie zgadujemy

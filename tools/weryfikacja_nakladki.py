@@ -490,10 +490,17 @@ def zmiany_noweli(z: str) -> tuple[dict | None, list[Path]]:
 def wyjatki_noweli(z: str, ogloszenie: str | None) -> tuple:
     """Jednostki noweli z wlasna data wejscia w zycie (wejscie.wyjatki); () bez tekstu albo bez wyjatkow."""
     f = sciezka(z)
-    try:
-        return tuple(wejscie.wyjatki_z_html(Path(f).read_text(encoding="utf-8", errors="replace"), ogloszenie, *zmiany_noweli(z))) if f else ()
-    except Exception:  # nieczytelny tekst noweli zglasza dopiero nakladanie
-        return ()
+    for zmiany in (zmiany_noweli, lambda z: ()):  # nieczytelna pozniejsza zmiana przepisu: zostaje jego pierwotne brzmienie
+        try:
+            return tuple(wejscie.wyjatki_z_html(Path(f).read_text(encoding="utf-8", errors="replace"), ogloszenie, *zmiany(z))) if f else ()
+        except Exception:  # nieczytelny tekst noweli zglasza dopiero nakladanie
+            pass
+    return ()
+
+
+def wymienione_nowele(t: str, wej: dict, zr: dict) -> set:
+    """Nowele z pkt 1 obwieszczenia t.j. `t`."""
+    return {_id_z_poz(r, p, wej, t) for r, p in (obwieszczenie(str(zr[t])) or {}).get("uwzglednione", ())}
 
 
 def zmiana_w_tj(z: str, data: str | None, dodanie: bool, t: str, wej: dict, ogl: dict, zr: dict) -> bool:
@@ -508,7 +515,7 @@ def zmiana_w_tj(z: str, data: str | None, dodanie: bool, t: str, wej: dict, ogl:
         return False
     info = (obwieszczenie(str(zr[t])) if t in zr else None) or {}
     stan, d = info.get("stan") or ogl.get(t), data or wej.get(z)
-    if info.get("uwzglednione") and z in {_id_z_poz(r, p, wej, t) for r, p in info["uwzglednione"]}:
+    if any(z in wymienione_nowele(u, wej, zr) for u in zr if aktualnosc.pozycja(u) <= aktualnosc.pozycja(t)):  # takze we wczesniejszym t.j.
         stan = max(filter(None, (stan, ogl.get(t))), default=None)
         return dodanie or not (stan and d and d > stan)
     return not (stan and any(x and x > stan for x in (d, wej.get(z))))
@@ -528,7 +535,7 @@ def kroki_pary(ta: str, tb: str, wej: dict, ogl: dict, zr: dict) -> list[tuple[s
             if rodz:
                 wyn.append((z, d, rodz))
     # wyjatek z data wczesniejsza niz ogolna nie wyprzedza nowel, ktore ustawodawca mial juz przed soba (art. 5 pkt 3a, potem 3b)
-    return sorted(wyn, key=lambda x: (max(x[1] or "", wej.get(x[0]) or ""), aktualnosc.pozycja(x[0]), x[1] is not None))
+    return sorted(wyn, key=lambda x: (max(x[1] or "", wej.get(x[0]) or ""), aktualnosc.pozycja(x[0]), x[1] or wej.get(x[0]) or ""))
 
 
 def naloz_kroki(T: Tekst, kroki: list, cel, ogl: dict) -> tuple[int, list[dict]]:
