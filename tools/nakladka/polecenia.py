@@ -19,7 +19,7 @@ PORZ = {"pierwsz": "1", "drug": "2", "trzec": "3", "czwart": "4", "piąt": "5", 
         "ósm": "8", "dziewiąt": "9", "dziesiąt": "10"}
 WYR = r"(?:powołani\w*|kwot\w*|wyraz\w*|wyrażeni\w*|liczb\w*|określeni\w*|skrót\w*|nazw\w*|cyfr\w*|oznaczeni\w*|symbol\w*)"
 # etykieta litery ("a", "zd", "ba"); nie spojnik ani przyimek zaczynajacy dalszy ciag polecenia ("lit. a i w pkt 2", "lit. b na koncu")
-LIT = (r"(?!(?:do|po|we|od|ze|art|ust|pkt|lit|nr)\b|na\s+końcu|w\s+(?:art\.|ust\.|§|pkt|lit\.|tiret|brzm|zdan|częś|różn))[a-z]{1,3}\b")
+LIT = (r"(?!(?:do|po|we|od|ze|art|ust|pkt|lit|nr)\b|na\s+(?:końcu|początku)|w\s+(?:art\.|ust\.|§|pkt|lit\.|tiret|brzm|zdan|częś|różn|obu|każd|tym|tej))[a-z]{1,3}\b")
 LAB = r"(?:\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?|" + LIT + r"|(?:pierwsz|drug|trzec|czwart|piąt|szóst|siódm|ósm|dziewiąt|dziesiąt)\w*)"
 TOK = re.compile(r"(art\.|ust\.|§|pkt|lit\.|tiret|tir\.)\s*(" + LAB + r"(?:\s*(?:,|\bi\b|\boraz\b|-|–|\bdo\b)\s*" + LAB + r")*)")
 NIEOBSL = re.compile(
@@ -687,6 +687,9 @@ LISTA_STR = SL_STR + r"\s+" + ET_STR + r"(?:" + KOLEJNA + r"(?:" + SL_STR + r"\s
 NAGL_STR = r"(?:oznaczeni\w*(?:\s+(?:i|oraz)\s+(?:tytuł\w*|nazw\w*))?|tytuł\w*|nazw\w*)\s+(?:" + STRUKT_DOP2 + r"|tytułu)"
 
 
+JEDNOSTKA = re.compile(r"\bart\.|\bust\.|§|\bpkt\b|\blit\.")
+
+
 def _lista_strukturalna(txt: str) -> list[tuple]:
     """"rozdziały 1a-1c i 3" -> [(rodzaj, od, do)]."""
     out, r = [], None
@@ -740,7 +743,11 @@ def _strukturalne(s: str, qs, scope, wezel, ctx: Ctx):
     (op zmiana_naglowka), a polecenia na calych rozdzialach dzialaja na ich artykulach (struktura.py): uchylenie, nowe brzmienie, dodanie.
     -> None, gdy to nie jest taka konstrukcja."""
     kont = list(ctx.kontekst)
-    r = re.sub(r"^((?:po|przed)\s+art\.\s*\S+)\s+w\s+" + SL_STR + r"\s+" + ET_STR + r"(?=\s+dodaje\s+się\s+art\.)", r"\1", s)
+    r = s
+    m = re.match(r"^((?:po|przed)\s+art\.\s*\S+)\s+w\s+(" + SL_STR + r")\s+(" + ET_STR + r")(?=\s+dodaje\s+się\s+art\.)", s)
+    if m:
+        kont.append((struktura.rodzaj(m[2]), struktura.kanon(m[3])))
+        r = m[1] + s[m.end():]
     while (m := KONT_STR.match(r)):
         kont.append((struktura.rodzaj(m[1]), struktura.kanon(m[2])))
         r = r[m.end():]
@@ -751,10 +758,11 @@ def _strukturalne(s: str, qs, scope, wezel, ctx: Ctx):
     def naglowek():
         ctx.ops.append({"typ": "zmiana_naglowka", "cel": (), "zrodlo": wezel["id"]})
         return "ok", None
-    if re.match(r"^(?:" + NAGL_STR + r"\s+" + ET_STR + r"\s+otrzymuj\w+\s+brzmienie|(?:odnośnik\s+(?:nr\s+)?\S+\s+do\s+)?tytułu?\s+ustawy\s+otrzymuje\s+brzmienie"
+    m = re.match(r"^(?:" + NAGL_STR + r"\s+" + ET_STR + r"\s+otrzymuj\w+\s+brzmienie|(?:odnośnik\s+(?:nr\s+)?\S+\s+do\s+)?tytułu?\s+ustawy\s+otrzymuje\s+brzmienie"
                 r"|(?:w|do)\s+tytule?u?\s+ustawy\s+dodaje\s+się\s+odnośnik"
-                r"|(?:(?:po|przed)\s+art\.\s*\S+\s+)?dodaje\s+się\s+" + NAGL_STR + r")", r):
-        return naglowek()
+                r"|(?:(?:po|przed)\s+art\.\s*\S+\s+)?dodaje\s+się\s+" + NAGL_STR + r")", r)
+    if m:  # "dodaje sie tytul rozdzialu 3 i art. 5a": druga czesc zmienia jednostki, wiec nie wolno jej pominac
+        return ("blad", "konstrukcja_nieobslugiwana") if JEDNOSTKA.search(r[m.end():]) else naglowek()
     m = re.match(r"^(?P<pre>(?:po|przed)\s+art\.\s*\S+)\s+skreśla\s+się\s+wyraz\w*\s+Q(?P<q>\d+)\s+(?:oraz|i)\s+(?P<r>dodaje\s+się\s+.*)$", r)
     if m and re.match(r"[„\"“]?\s*(?:rozdział|dział|oddział|tytuł|księga|część)", qs[int(m["q"])], re.I):
         naglowek()
@@ -779,7 +787,12 @@ def _strukturalne(s: str, qs, scope, wezel, ctx: Ctx):
                             "struktura": (struktura.rodzaj(md["k"]), struktura.kanon(md["e"])) if md["k"] else None, **baza})
         return "ok", None
     if r != s and re.match(r"^(?:w\s+)?art\.|^(?:po|przed)\s+art\.|^(?:dodaje|uchyla|skreśla)\s+się\s+art\.", r):
-        return _segment(r, qs, scope, wezel, ctx)  # numer artykulu jest jednoznaczny bez rozdzialu
+        n0 = len(ctx.ops)
+        wynik = _segment(r, qs, scope, wezel, ctx)  # numer artykulu jest jednoznaczny bez rozdzialu
+        for op in ctx.ops[n0:]:
+            if op["typ"] == "dodaj_po" and op["nowe"] == "art":
+                op["miejsce"] = kont  # ale nowy artykul nalezy do wskazanego rozdzialu, nie do rozdzialu poprzednika
+        return wynik
     return None
 
 
@@ -872,7 +885,7 @@ def _dopisek(s: str, qs, scope, wezel, ctx: Ctx):
                   + SIE + r"\s+" + WYR + r"\s+Q(?P<q>\d+)$", s)
          or re.match(r"^(?P<c>.*?)\s*(?:na\s+końcu\s+" + SIE + r"|" + SIE + r"\s+na\s+końcu|" + SIE + r")\s+(?:(?P<do>przecin\w+)\s+(?:i|oraz)\s+(?:"
                      + SIE + r"\s+)?)?" + WYR + r"\s+Q(?P<q>\d+)$", s))
-    if m and not re.search(r"\bQ\d|" + WYR + r"|zdani|wspóln|wprowadzeni", m["c"]):
+    if m and not re.search(r"\bQ\d|" + WYR + r"|zdani|wspóln|wprowadzeni|\b(?:po|przed)\s", m["c"]):  # "przed art. 5 dodaje sie wyrazy": nie koniec art. 5
         toks, ost = tokeny(m["c"]) if m["c"].strip() else ([], "")
         sc = sciezki(scope, toks) if not ost else None
         if not sc or any(not p for p in sc):
@@ -1157,7 +1170,9 @@ def _cytat_w_zdaniu(tekst: str) -> list:
 
 
 def _przetworz_szkielet(wezel, low: str, qs, scope, ctx: Ctx, naglowek: bool):
-    if POZA_JEDNOSTKAMI.match(low.strip()):  # odnosniki, tytul i preambula nie sa jednostkami tekstu
+    odn = re.match(r"^(?:w\s+)?odnośnik", low.strip())
+    if (POZA_JEDNOSTKAMI.match(low.strip()) and not re.search(r"\bart\.|\bust\.|§", low)
+            and (odn or not wezel["dzieci"])):  # odnosniki, tytul i preambula nie sa jednostkami tekstu
         ctx.ops.append({"typ": "zmiana_naglowka", "cel": (), "zrodlo": wezel["id"]})
         return
     m = CYTAT_W_ZDANIU.match(low)

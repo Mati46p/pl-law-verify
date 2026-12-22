@@ -269,6 +269,8 @@ def _podmien_wyrazy(reg: str, op: dict) -> str | None:
         return reg if op["typ"] == "zamien_wyrazy" else _czysc_po_skresleniu(reg)
     if op.get("ostatnie"):  # "na koncu wyrazy X ...": tylko ostatnie wystapienie
         m = list(wz.finditer(reg))[-1]
+        if re.search(r"\w", reg[m.end():]):  # wyraz jest, ale nie na koncu
+            return None
         nowy = reg[:m.start()] + zam + reg[m.end():]
     else:
         nowy = wz.sub(lambda m: zam, reg)
@@ -284,6 +286,12 @@ def _wyrazy_w_wierszach(T: Tekst, op: dict, start: int, koniec: int):
 
 
 def zastosuj(T: Tekst, op: dict):
+    if op.get("miejsce"):
+        sc = struktura.miejsce(T, op["miejsce"])
+        pow_ = zastosuj(T, {k: v for k, v in op.items() if k != "miejsce"})
+        if pow_ is None and sc is not None:
+            T.struktura.update({e: sc for e in op["etykiety"]})
+        return pow_
     typ = op["typ"]
     if typ == "zmiana_naglowka":
         return None  # tekst bazowy nie ma naglowkow rozdzialow/dzialow: nic do zmiany w jednostkach

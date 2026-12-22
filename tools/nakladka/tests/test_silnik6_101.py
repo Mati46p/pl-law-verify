@@ -239,3 +239,34 @@ def test_odmiana_obok_formy_z_polecenia_i_na_poczatku_zdania():
     T = Tekst("Art. 1.\n1. Prezes powiadamia. O decyzji prezesa informuje prezes.\n")
     assert _naloz(T, "użyty w art. 1 w ust. 1 w różnych przypadkach wyraz „prezes” zastępuje się użytymi w odpowiednich przypadkach wyrazami „dyrektor sądu”;") == []
     assert "1. Dyrektor sądu powiadamia. O decyzji dyrektora sądu informuje dyrektor sądu." in T.tekst()
+
+
+# --- po przegladzie: nic nie moze zniknac ani trafic w zle miejsce po cichu ---
+@pytest.mark.parametrize("t", ["przed art. 5 dodaje się wyrazy „Rozdział 2 Nowy”;", "po art. 5 dodaje się tytuł rozdziału 3 i art. 5a w brzmieniu:",
+                               "w tytule rozdziału 2 wyraz „a” zastępuje się wyrazem „b” oraz w art. 6 wyraz „Tresc” zastępuje się wyrazem „X”;",
+                               "w art. 5 na końcu skreśla się wyraz „Tresc”;"])
+def test_nieobslugiwane_zglasza_blad_i_nie_zmienia_tekstu(t):
+    T = _baza()
+    przed = T.tekst()
+    assert _naloz(T, t, [_j("arti", "5a", "N.")] if "brzmieniu" in t else ()) != []
+    assert T.tekst() == przed
+
+
+def test_nowy_artykul_nalezy_do_wskazanego_rozdzialu():
+    T = _baza()
+    assert _naloz(T, "w dziale II po art. 4 w rozdziale 2 dodaje się art. 4a w brzmieniu:", [_j("arti", "4a", "N.")]) == []
+    assert _naloz(T, "w dziale II uchyla się rozdział 1;") == []
+    assert _arty(T) == ["1", "2", "4a", "5", "6"]
+
+
+def test_blad_struktury_nie_zostawia_czesciowej_zmiany():
+    T = _baza()
+    przed = T.tekst()
+    cyt = [_j("chpt", "1", dzieci=[_j("arti", "3", "N."), _j("arti", "0a", "Z.")])]
+    assert _naloz(T, "w dziale II rozdział 1 otrzymuje brzmienie:", cyt) == ["cel_nie_znaleziony"]
+    assert T.tekst() == przed
+
+
+def test_przyimek_nie_jest_litera():
+    assert P.tokeny("lit. a i na początku")[0][0][2] == ["a"]
+    assert P.tokeny("lit. a, w obu")[0][0][2] == ["a"]

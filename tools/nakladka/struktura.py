@@ -118,6 +118,12 @@ def znajdz(T, r: str, od, do, kontekst: list):
     return [x for x in k[a[0]:b[0] + 1] if x[:-1] == k[a[0]][:-1]], None
 
 
+def miejsce(T, kontekst: list) -> tuple | None:
+    """Pelna sciezka rozdzialu wskazanego w poleceniu ("w rozdziale 2 dodaje sie art. 4a"); None, gdy niejednoznaczna albo nieznana."""
+    k = [x for x in kontenery(T, kontekst[-1][0], kontekst[:-1]) if x[-1] == tuple(kontekst[-1])]
+    return k[0] if len(k) == 1 else None
+
+
 NIEOBECNY = re.compile(r"^\s*\(?\s*(?:uchylon|skreślon|pominięt|utracił)", re.I)
 
 
@@ -163,7 +169,7 @@ def zastosuj(T, op: dict):
         kl = klasyfikuj(T.linie[u.start])
         if u.koniec != u.start + 1 or not kl or not NIEOBECNY.match(kl[2]):
             return "artykul_juz_istnieje"
-    if not any((klucz_art(e) or (10 ** 9,)) < klucz_art(etyk[0]) for e in zostaja):
+    if not any((klucz_art(e) or (10 ** 9,)) < min(map(klucz_art, etyk)) for e in zostaja):
         return "cel_nie_znaleziony"
     for u in sorted(usuwane + kolizje, key=lambda x: -x.start):
         del T.linie[u.start:u.koniec]
