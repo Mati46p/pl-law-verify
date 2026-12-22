@@ -8,6 +8,7 @@ import re
 import odmiana
 from jednostki import Tekst, klasyfikuj
 
+UCHYLONE = {"lit": "(uchylona)", "tir": "(uchylone)"}  # rodzaj gramatyczny jak w t.j. ELI; art./ust./pkt "(uchylony)"
 DOMYSLNE = {"art": "Art. {e}. ", "ust": "{e}. ", "pkt": "{e}) ", "lit": "{e}) ", "tir": "- "}
 CUDZ = "".join(chr(c) for c in (0x22, 0x201e, 0x201d, 0x201c, 0xab, 0xbb))
 MYSL = "-" + chr(0x2013) + chr(0x2014)
@@ -90,7 +91,16 @@ def przypisz_etykiety(elems: list[tuple], op_kind: str, labs: list[str]) -> list
     return out
 
 
-SKROTY = {"r", "poz", "art", "ust", "pkt", "lit", "nr", "np", "tj", "zm", "m.in", "tzw", "ww", "itd", "itp", "ok", "wz", "dz", "u", "ob", "s", "al", "ul"}
+SKROTY = {"r", "poz", "art", "ust", "pkt", "lit", "nr", "np", "tj", "zm", "m.in", "tzw", "ww", "itd", "itp", "ok", "wz", "dz", "urz", "u", "ob", "s", "al", "ul"}
+
+
+KONCOWKA = re.compile(r":(\s+[-–—]\s+\S.*(?<![:\s]))$")  # tylko od myslnika; tresc konczaca sie ":" to nadal wprowadzenie
+
+
+def koncowka_wspolna(wprowadzenie: str) -> str:
+    """Czesc wspolna po wyliczeniu, ktora odczyt ELI dokleja do wprowadzenia ("..., w ktorym okresli: - majac na wzgledzie ...")."""
+    m = KONCOWKA.search(wprowadzenie)
+    return m[1] if m else ""
 
 
 def zdania(t: str) -> list[str]:
@@ -225,7 +235,7 @@ def zastosuj(T: Tekst, op: dict):
         return None
     if typ == "uchyl":
         rod, et = cel[-1]
-        T.podmien_wiersze(u.start, u.koniec, wiersze(T, [(rod, et if rod != "tir" else None, "(uchylony)")]))
+        T.podmien_wiersze(u.start, u.koniec, wiersze(T, [(rod, et if rod != "tir" else None, UCHYLONE.get(rod, "(uchylony)"))]))
         return None
     if typ == "dodaj_po":
         elems = list(op["tresc"])
@@ -282,7 +292,10 @@ def zastosuj(T: Tekst, op: dict):
         if not reszta.strip() or not T.dzieci(u):
             return "wprowadzenie_nieobslugiwane"
         glowa = T.linie[u.start][: len(T.linie[u.start]) - len(reszta)]
-        T.podmien_wiersze(u.start, u.start + 1, [glowa + op["tekst"]])
+        nowe = op["tekst"].rstrip()
+        if nowe.endswith(":"):  # zmienia sie samo wprowadzenie; czesc wspolna zostaje (#103)
+            nowe += koncowka_wspolna(reszta)
+        T.podmien_wiersze(u.start, u.start + 1, [glowa + nowe])
         return None
     if typ in ("zamien_wyrazy", "skresl_wyrazy"):
         koniec = u.start + 1 if op.get("wiersz") == "pierwszy" else u.koniec

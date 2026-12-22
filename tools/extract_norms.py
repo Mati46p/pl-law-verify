@@ -79,7 +79,7 @@ def szkic(jed: dict[str, str]) -> list[dict]:
     out = []
     for p, t in jed.items():
         c = tresc(t)
-        if c and c != "(uchylony)":
+        if c and c not in ("(uchylony)", "(uchylona)", "(uchylone)"):
             out.append({"przepis": p, "cytat": c})
     return out
 
