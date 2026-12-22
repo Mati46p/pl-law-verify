@@ -28,11 +28,12 @@ ZEPSUTA = "zepsuta_czcionka"
 _ET = r"\d+[a-zł]{0,6}(?:\^\d+[a-z]{0,2})?"
 _ZAKRES_KON = r"(?=\s*\(?(?:uchyl|pomini|skre\u015bl|utraci))"
 ZAKRES = re.compile(rf"^(Art\.\s*|\u00a7\s*)?({_ET}|[a-z]{{1,2}})\s?[\u2013-]\s?({_ET}|[a-z]{{1,2}})\s?([.)]){_ZAKRES_KON}\s*(.*)$", re.S)
-JEDNOSTKA = re.compile(rf"^(?:Art\.\s*{_ET}\s*\.|§\s*{_ET}\s*\.|{_ET}\.\s|{_ET}\)|[a-z]{{1,3}}\)|[\u2013\u2014-]\s)")
+_ART = rf"(?:{_ET}|[IVXLC]+[a-z]?)"  # takze „Art. IV.” w przepisach wprowadzajacych kodeksy (Refs #114)
+JEDNOSTKA = re.compile(rf"^(?:Art\.\s*{_ART}\s*\.|§\s*{_ET}\s*\.|{_ET}\.\s|{_ET}\)|[a-z]{{1,3}}\)|[\u2013\u2014-]\s)")
 NAGLOWEK = re.compile(r"^(?:DZIAŁ|Dział|Rozdział|ROZDZIAŁ|Oddział|ODDZIAŁ|TYTUŁ|Tytuł|KSIĘGA|Księga|CZĘŚĆ|Część|Załącznik|ZAŁĄCZNIK)\s*(?:[IVXLC\d]|nr\b|WST|OG|SZCZ|PIERW|DRUG|TRZEC|CZWAR|PIĄT|SZÓST|SIÓD|$)")
 ZALACZNIK = re.compile(r"^(?:Załącznik|ZAŁĄCZNIK)(?:i|I)?(?:\s+(?:nr|Nr|NR)\s*\d+[a-z]?)?(?:\s+do\s+ustawy.*)?$")
 SZUM = re.compile(r"^(?:©?\s*Kancelaria Sejmu.*|s\. ?\d+\s*/\s*\d+|\d{4}-\d{2}-\d{2}|\d{2}\.\d{2}\.\d{4}(?: r\.)?)$")
-ART_Z_RESZTA = re.compile(rf"^(Art\.\s*{_ET}\s*\.)\s+((?:§\s*)?{_ET}\.\s.*)$", re.S)
+ART_Z_RESZTA = re.compile(rf"^(Art\.\s*{_ART}\s*\.)\s+((?:§\s*)?{_ET}\.\s.*)$", re.S)
 CUDZ = "\u201e\"\u201c\u00f1"
 MARGINES_X = 480  # dopiski na marginesie ("Dodany ust. 3 wejdzie w zycie z dn. ...") stoja na prawo od tresci
 MIEKKI = "\ufffe\u00ad\uffff\x02"

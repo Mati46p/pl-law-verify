@@ -94,3 +94,11 @@ def test_ocr_indeks_gorny_w_numeracji_punktu_i_artykulu():
 
 def test_bez_ocr_nawias_kwadratowy_zostaje():
     assert "[6]" in konwertuj("Art. 5.\n\nTreść 94[6] tekst.\n")
+
+
+def test_artykuly_rzymskie_w_przepisach_wprowadzajacych():
+    import tekst_do_html as T
+    t = "### Art. I.\nKodeks wchodzi w życie.\n### Art. II. § 1. Tracą moc:\n1) dekret;\n### Art. III.\nW kodeksie art. 5 otrzymuje brzmienie:\n„Art. 5. Nowe.\nArt. IV. Dalej."
+    ids = __import__("re").findall(r'id="([^"]+)"', T.konwertuj(t))
+    assert ids == ["arti_I", "arti_II", "arti_II-para_1", "arti_II-para_1-pint_1", "arti_III", "arti_IV"]
+    assert T.rzymska("XLIX") == 49 and not T.artykuly_rzymskie("Art. 1. Zmiana.\nArt. I. Cytat.")
