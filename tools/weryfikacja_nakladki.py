@@ -503,7 +503,8 @@ def wymienione_nowele(t: str, wej: dict, zr: dict) -> set:
     return {_id_z_poz(r, p, wej, t) for r, p in (obwieszczenie(str(zr[t])) or {}).get("uwzglednione", ())}
 
 
-def zmiana_w_tj(z: str, data: str | None, dodanie: bool, t: str, wej: dict, ogl: dict, zr: dict) -> bool:
+def zmiana_w_tj(z: str, data: str | None, dodanie: bool, t: str, wej: dict, ogl: dict, zr: dict,
+                wymienione: dict | None = None) -> bool:
     """Czy tekst t.j. `t` zawiera przepisy noweli `z` z data wejscia `data` (None = data ogolna noweli).
     Praktyka obwieszczen (pomiar na 740 ustawach, #101):
     - nowela wymieniona w pkt 1: jest wszystko, co obowiazuje w dniu OGLOSZENIA t.j. (nowe brzmienia 92 z 95), a z przepisow
@@ -515,7 +516,9 @@ def zmiana_w_tj(z: str, data: str | None, dodanie: bool, t: str, wej: dict, ogl:
         return False
     info = (obwieszczenie(str(zr[t])) if t in zr else None) or {}
     stan, d = info.get("stan") or ogl.get(t), data or wej.get(z)
-    if any(z in wymienione_nowele(u, wej, zr) for u in zr if aktualnosc.pozycja(u) <= aktualnosc.pozycja(t)):  # takze we wczesniejszym t.j.
+    if wymienione is None:
+        wymienione = {u: wymienione_nowele(u, wej, zr) for u in zr}
+    if any(z in wymienione[u] for u in zr if aktualnosc.pozycja(u) <= aktualnosc.pozycja(t)):  # takze we wczesniejszym t.j.
         stan = max(filter(None, (stan, ogl.get(t))), default=None)
         return dodanie or not (stan and d and d > stan)
     return not (stan and any(x and x > stan for x in (d, wej.get(z))))
@@ -525,13 +528,14 @@ def kroki_pary(ta: str, tb: str, wej: dict, ogl: dict, zr: dict) -> list[tuple[s
     """Zmiany miedzy t.j. ta i tb: [(nowela, data wlasna przepisow | None = data ogolna, {czy dodanie})] w kolejnosci wejscia w zycie.
     Zmiana raz uwzgledniona we wczesniejszym t.j. nie wraca w nastepnych."""
     do_a = [t for t in zr if aktualnosc.pozycja(t) <= aktualnosc.pozycja(ta)]
+    wym = {t: wymienione_nowele(t, wej, zr) for t in zr}  # raz na pare, nie przy kazdym pytaniu o zmiane
     wyn = []
     for z in wej:
         if not aktualnosc.pozycja(z) < aktualnosc.pozycja(tb):
             continue
         for d in [None, *sorted({d for _, d in wyjatki_noweli(z, ogl.get(z))})]:
-            rodz = frozenset(r for r in (True, False) if zmiana_w_tj(z, d, r, tb, wej, ogl, zr)
-                             and not any(zmiana_w_tj(z, d, r, t, wej, ogl, zr) for t in do_a))
+            rodz = frozenset(r for r in (True, False) if zmiana_w_tj(z, d, r, tb, wej, ogl, zr, wym)
+                             and not any(zmiana_w_tj(z, d, r, t, wej, ogl, zr, wym) for t in do_a))
             if rodz:
                 wyn.append((z, d, rodz))
     # wyjatek z data wczesniejsza niz ogolna nie wyprzedza nowel, ktore ustawodawca mial juz przed soba (art. 5 pkt 3a, potem 3b)
