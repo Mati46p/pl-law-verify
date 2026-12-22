@@ -26,7 +26,18 @@ def test_wspolne_slowa():
 
 def test_zla_pozycja_dostaje_tekst_z_eli(tmp_path):
     zr = {"html_tj": set(), "lawcodex_meta": {"DU/1990/171": {"plik": "x.md", "retrieved": "2026-10-11"}}, "lawcodex_kat": tmp_path,
-          "lexifina_meta": {}, "html_kat": tmp_path}
+          "lexifina_meta": {}, "html_kat": tmp_path, "html": {"1990_171"}}
     (tmp_path / "1990_171.html").write_text("<p>Art. 1. Właściwa treść</p>", encoding="utf-8")
     k = T.kandydaci("DU/1990/171", None, {"DU/1990/171": "1990-04-19"}, zr, None)
     assert [x["zrodlo"] for x in k] == ["html"] and "Właściwa treść" in k[0]["wczytaj"]()
+
+
+def test_bez_nakladania_wygrywa_tekst_urzedowy():
+    def k(z, d):
+        return {"zrodlo": z, "data_wersji": d, "baza": "DU/2000/1", "wczytaj": lambda: z}
+    kand, pr = [k("html", "2000-01-01"), k("lawcodex", "2026-10-11")], ("html_tj", "lawcodex", "lexifina", "ocr_uklad", "html")
+    d = {"baza": "DU/2000/1", "dowod": "brak_nowel", "naglowek_u_zgodny": False, "nowele": {}, "do_nalozenia": []}
+    ogl = {"DU/2000/1": "2000-01-01"}
+    assert T.zastosuj_dowod({}, d, kand, ogl, pr, None)[1]["zrodlo"] == "html"
+    d = {**d, "dowod": None, "nowele": {"DU/2001/1": None}, "do_nalozenia": ["DU/2001/1"]}
+    assert T.zastosuj_dowod({}, d, kand, ogl, pr, None)[1]["zrodlo"] == "lawcodex"

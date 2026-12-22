@@ -1,0 +1,27 @@
+[
+ {
+  "nowela": "DU/1995/25",
+  "wynik": "zmienia",
+  "cytat": "w art. 17 w ust. 1 dodaje się pkt 6a w brzmieniu: \n «  \n 6a) \n dochody spółdzielczych związków rewizyjnych - w części przeznaczonej na cele statutowe,\n z wyłączeniem działalności gospodarczej»",
+  "uzasadnienie": "Nowe brzmienie art. 3 oraz art. 6 pkt 3; w życie od 1 stycznia 1995 r.",
+  "operacje": [
+   {
+    "stary": "oraz z 1994 r. Nr 43, poz. 163) w art. 41:\n\n1\\) ust. 5",
+    "nowy": "oraz z 1994 r. Nr 43, poz. 163 i Nr 90, poz. 419, Nr 113, poz. 547, Nr 123, poz. 602 i Nr 126, poz. 626) w art. 41:\n\n1\\) ust. 5"
+   },
+   {
+    "stary": "> „5\\. W razie przeznaczenia dochodu na powiększenie kapitału zakładowego lub akcyjnego płatnicy, o których mowa w ust. 4, pobierają zryczałtowany podatek dochodowy w terminie 14 dni od dnia uprawomocnienia się postanowienia sądu rejestrowego o dokonanie wpisu o podwyższeniu kapitału zakładowego lub akcyjnego.”,",
+    "nowy": "> „5\\. W razie przeznaczenia dochodu na powiększenie kapitału zakładowego lub akcyjnego, a w spółdzielniach funduszu udziałowego płatnicy, o których mowa w ust. 4, pobierają zryczałtowany podatek dochodowy w terminie 14 dni od dnia uprawomocnienia się postanowienia sądu rejestrowego o dokonaniu wpisu o podwyższeniu kapitału zakładowego lub akcyjnego, a w spółdzielniach od dnia uprawomocnienia się uchwały zgromadzenia członków o podwyższeniu funduszu udziałowego.”,"
+   },
+   {
+    "stary": "> „5a. W latach 1995-1997, w razie przeznaczenia dochodu na powiększenie funduszu udziałowego w spółdzielniach, pobierają one jako płatnicy, zryczałtowany podatek dochodowy w chwili wypłacenia tego dochodu członkom.”.",
+    "nowy": "> „5a. W latach 1995-1997 spółdzielnie nie pobierają zryczałtowanego podatku dochodowego według zasad określonych w ust. 5; w tym okresie pobierają jednak, jako płatnicy, zryczałtowany podatek dochodowy od wypłat dokonywanych z funduszu udziałowego. Podatek wynosi 20% kwoty wypłaty i jest pobierany w dniu jej dokonania. Rolnicze spółdzielnie produkcyjne i inne spółdzielnie zajmujące się produkcją rolną ustalającą kwotę wypłat podlegającą opodatkowaniu w takim stosunku, w jakim w roku poprzedzającym te wypłaty pozostają przychody z działalności innej niż wymieniona w art. 2 ust. 1 pkt 1 w ogólnej kwocie przychodów.”."
+   },
+   {
+    "stary": "> „6a) dochody spółdzielczych związków rewizyjnych\n\n> w części wydatkowanej w roku podatkowym lub w roku po nim następującym na cele statutowe, z wyjątkiem działalności gospodarczej,”.",
+    "nowy": "> „6a) dochody spółdzielczych związków rewizyjnych - w części przeznaczonej na cele statutowe, z wyłączeniem działalności gospodarczej”."
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ }
+]

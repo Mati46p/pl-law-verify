@@ -108,6 +108,16 @@ def znajdz_tekst_aktualny(root: pathlib.Path, data: pathlib.Path) -> dict[str, d
     return wynik
 
 
+def dowiedzione_urzedowe(root: pathlib.Path) -> set[str]:
+    """RRRR_POZ aktow, ktorych aktualnym tekstem jest wprost plik urzedowy (html_tj albo html) z dowodem aktualnosci."""
+    wykaz = root / "results" / "tekst_aktualny.json"
+    if not wykaz.is_file():
+        return set()
+    return {w["akt"].split("/", 1)[1].replace("/", "_") for w in json.loads(wykaz.read_text(encoding="utf-8"))["akty"]
+            if w["zrodlo"] in ("html_tj", "html") and w["czy_aktualny"] and w.get("dowod_aktualnosci")
+            and w["dowod_aktualnosci"] not in DOWODY_NAKLADKI}
+
+
 def tekst_aktualny_do_html(ta: dict, plik: pathlib.Path) -> None:
     """Zapisuje tekst aktualny jako HTML jednostek w `plik`."""
     plik.write_text(tekst_do_html(ta["plik"].read_text(encoding="utf-8"), ocr=ta["zrodlo"] == "ocr_uklad"),

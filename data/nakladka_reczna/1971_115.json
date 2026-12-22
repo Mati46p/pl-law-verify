@@ -1,0 +1,23 @@
+[
+ {
+  "nowela": "DU/1972/83",
+  "wynik": "nie_zmienia",
+  "cytat": "Traci moc ustawa z. dnia 17 czerwca 1966 r. o utworzeniu Centralnego Urzędu Jakości i Miar (Dz. U. Nr 23, poz. 147 oraz z 1971 r. Nr 12; poz. 115)",
+  "uzasadnienie": "Uchyla ustawę z 1966 r.; poz. 115 z 1971 r. to tylko adres jej zmiany. Przepis zmieniający w art. VIII § 3 naszej ustawy pozostaje bez zmiany brzmienia.",
+  "operacje": [],
+  "sprawdzil": "Claude Opus, drugi odczyt 2026-12-22"
+ },
+ {
+  "nowela": "DU/1982/228",
+  "wynik": "zmienia",
+  "cytat": "art. V ustawy z dnia 20 maja 1971 r. - Przepisy wprowadzające Kodeks wykroczeń",
+  "uzasadnienie": "Art. 103 § 2 pkt 2 uchyla art. V; ustawa dawno weszła w życie.",
+  "operacje": [
+   {
+    "stary": "### Art. V.\n\n§ 1. Do czasu odrębnego ustawowego uregulowania sprawy zapobiegania i zwalczania demoralizacji i przestępczości nieletnich zachowują moc obowiązującą dotychczasowe przepisy dotyczące nieletnich, którzy dopuścili się czynów zabronionych przez ustawę pod groźbą kary jako wykroczenia:\n\n1\\) zawarte w szczególności w art. 6 Prawa o wykroczeniach z 1932 r.,\n\n2\\) w zakresie postępowania - zawarte w szczególności w ustawie z dnia 15 grudnia 1951 r. o orzecznictwie karno-administracyjnym (Dz. U. z 1966 r. Nr 39, poz. 233) oraz w ustawie z dnia 17 czerwca 1966 r. o przekazaniu niektórych drobnych przestępstw jako wykroczeń do orzecznictwa karno-administracyjnego (Dz. U. Nr 23, poz. 149).\n\n§ 2. W sprawach o popełnione przez nieletnich czyny, które dotychczas zabronione były przez ustawę pod groźbą kary jako przestępstwa, a z dniem wejścia w życie Kodeksu wykroczeń stają się wykroczeniami, stosuje się nadal dotychczasowe przepisy o postępowaniu z nieletnimi, którzy dopuścili się czynów zabronionych przez ustawę jako przestępstwa.",
+    "nowy": "### Art. V. (uchylony)"
+   }
+  ],
+  "sprawdzil": "Claude Opus, drugi odczyt 2026-12-22"
+ }
+]

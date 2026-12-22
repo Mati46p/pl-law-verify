@@ -58,7 +58,7 @@ def _segmenty(strona) -> list[list]:
     """Segmenty strony (wiersze wg pdfium): znaki (znak, rozmiar, x, y)."""
     import pypdfium2.raw as R
     tp = strona.get_textpage()
-    x, y = ctypes.c_double(), ctypes.c_double()
+    x, y, m = ctypes.c_double(), ctypes.c_double(), R.FS_MATRIX()
     out, cur = [], []
     for i in range(tp.count_chars()):
         u = R.FPDFText_GetUnicode(tp.raw, i)
@@ -68,7 +68,10 @@ def _segmenty(strona) -> list[list]:
                 cur = []
             continue
         R.FPDFText_GetCharOrigin(tp.raw, i, x, y)
-        cur.append((chr(u) if u else MIEKKI[0], R.FPDFText_GetFontSize(tp.raw, i), x.value, y.value))
+        roz = R.FPDFText_GetFontSize(tp.raw, i)
+        if roz <= 2 and R.FPDFText_GetMatrix(tp.raw, i, m):  # czcionka "1" powiekszona macierza: inaczej uwagi z marginesu wygladaja jak tresc
+            roz *= (m.c ** 2 + m.d ** 2) ** 0.5
+        cur.append((chr(u) if u else MIEKKI[0], roz, x.value, y.value))
     if cur:
         out.append(cur)
     return [c for c in out if any(q[0].strip() for q in c)]
@@ -181,7 +184,8 @@ def daty_dopiskow(dopiski: list[str]) -> list[tuple[set[str], str]]:
 
 # "<" i ">" jako znaki wersji, nie nierownosci ("< 0,2 t/m^3") z tabel zalacznikow
 # (nowe brzmienie moze zaczynac sie liczba: "[60 dni] <120 dni>", "[1 lipca 2026 r.]<1 wrzesnia 2026 r.>")
-_NAWIAS = re.compile(r"(?<=\])<(?=\d)|(?<=\] )<(?=\d)|<(?=\d[^<>]{0,40}>(?!\s*\d))|<(?=[^\s\d=]|\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?\s?[.)])|(?:(?<=\S)|^)>(?!\s*\d+,\d)|\[(?!\d{1,3}[a-z]?\])|(?<!\[\d)(?<!\[\d\d)\]")
+# nawias wzoru "[(P - Po) - (K - Am)] × 30 %" zostaje w tekscie (CIT art. 15c i 24ca)
+_NAWIAS = re.compile(r"(?<=\])<(?=\d)|(?<=\] )<(?=\d)|<(?=\d[^<>]{0,40}>(?!\s*\d))|<(?=[^\s\d=]|\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?\s?[.)])|(?:(?<=\S)|^)>(?!\s*\d+,\d)|\[(?!\d{1,3}[a-z]?\]|(?:t|g|kg|[MG]J|[kM]Wh?)\]|\([^\[\]]*\)\]\s*[\u00d7\u00b7])|(?<!\[[\dtg])(?<!\[\d\d)(?<!\[(?:kg|MJ|GJ|kW|MW))(?<!\[[kM]Wh)\](?!\s*[\u00d7\u00b7])")
 
 
 def rozwin_zakres(t: str) -> list[str]:
@@ -409,6 +413,18 @@ def wydanie(strony: list, tresc: float) -> str | None:
 BRZMIENIA = Path(__file__).resolve().parent.parent / "data" / "brzmienia_u.json"
 
 
+def wstaw_czesci(wiersze: list[str], rozstrzygniete: list[dict]) -> list[str]:
+    """Czesc brzmienia przyszlego, ktora juz obowiazuje (pole `wstaw`, np. sam art. 56a ust. 1 z dodawanego rozdzialu): wiersze
+    trafiaja przed jedyny wiersz zaczynajacy sie od `wstaw_przed`."""
+    for r in rozstrzygniete:
+        if r.get("wstaw"):
+            gdzie = [i for i, w in enumerate(wiersze) if w.startswith(r["wstaw_przed"])]
+            if len(gdzie) != 1:
+                raise ValueError(f"miejsce wstawki art. {r['art']}: {len(gdzie)}")
+            wiersze = wiersze[:gdzie[0]] + r["wstaw"] + wiersze[gdzie[0]:]
+    return wiersze
+
+
 def odczytaj(pdf: Path, na_dzien: str | None = None, rozstrzygniete: list[dict] | None = None, daty_nowel=()) -> dict:
     """-> {tekst, adnotacja, nierozstrzygniete, domkniete_nawiasy, bez_daty, daty_przyszle}: tekst jednostek wg stanu na `na_dzien` (domyslnie dzis),
     adnotacja "Opracowano na podstawie ...", artykuly z niejasna wersja, daty przyszlych zmian z marginesu.
@@ -478,6 +494,7 @@ def odczytaj(pdf: Path, na_dzien: str | None = None, rozstrzygniete: list[dict] 
         m = ART_Z_RESZTA.match(a)
         # "### Art." jak w LawCodex: konwerter wznawia podzial po niedomknietym cudzyslowie na naglowku artykulu
         gotowe += ["### " + m[1], m[2]] if m else ["### " + a if a.startswith("Art.") else a]
+    gotowe = wstaw_czesci(gotowe, rozstrzygniete or [])
     wyd = wydanie(strony, tresc) or ""
     if any(wyd < d <= na_dzien for d in {d for _, d in brzmienie.daty} | set(daty_nowel)):
         brzmienie.nierozstrzygniete |= {f"art. {a}" for a in brzmienie.bez_daty}

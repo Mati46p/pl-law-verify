@@ -264,6 +264,7 @@ def main() -> None:
         return czasy_z_logu(a.times)
     html = znajdz_html()
     tekst_akt = {} if a.tekst_pierwotny or a.samples_only or a.limit is not None else znajdz_tekst_aktualny()
+    dowiedzione = zrodla_tekstu.dowiedzione_urzedowe(ROOT) if tekst_akt else set()
     tmp_obj = tempfile.TemporaryDirectory(prefix="pl-law-drzewa-")
     tmp = pathlib.Path(tmp_obj.name)
     for stem, ta in tekst_akt.items():  # tekst aktualny -> HTML jednostek; wchodzi tez do aktow bez pliku w data/html
@@ -343,6 +344,8 @@ def main() -> None:
         st = status_aktu(meta, plik_tj, a.na_dzien, ogloszenia, uchylenia)
         if ta and st["status"] != "brak_metadanych":  # ocena aktualnosci wprost z tools/tekst_aktualny.py (wersja tekstu vs nowele)
             st["status"] = "aktualny_tj" if ta["czy_aktualny"] else "tj_nieaktualny"
+        elif stem in dowiedzione:  # tekst urzedowy bez nakladki: dowod mowi, ze nowele go nie zmieniaja
+            st["status"] = "aktualny_tj" if plik_tj else "pierwotny_bez_zmian"
         akt = {"aktualnosc": st["status"]}
         if ta:
             akt["tekst"] = "tekst_aktualny"

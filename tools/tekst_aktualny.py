@@ -9,6 +9,8 @@ Dowod aktualnosci (decyzja wlasciciela 2026-12-22): results/dowod_aktualnosci.js
   wymienia naglowek U, dostaje tekst pdf_u; ustawa bez nowel albo z dowodem "bez zmiany" zostaje przy najlepszym tekscie bazy
   (data wersji >= data bazy); reszta wymaga nakladki brakujacych nowel (`do_nalozenia`). Bez dowodu ustawa nie jest aktualna.
 Kolejnosc: dowod_aktualnosci -> tekst_aktualny -> nakladka/uruchom -> tekst_aktualny --po-nakladce (sam wykaz, bez zapisu tekstow).
+Ustawa, ktora nie wymaga nakladania nowel, bierze tekst urzedowy (t.j. albo ogloszony z ELI) przed zbiorami wtornymi: LawCodex ma
+  akty z poprzestawiana kolejnoscia i bez art. 1 (DU/1995/504, DU/1996/409). Nowele nakladamy na tekst, na ktorym je czytano.
 Data wersji tekstu:
   lawcodex: t.j. -> data obwieszczenia t.j.; tekst ogloszony -> data ogloszenia aktu; tekst ujednolicony
     (Kancelaria Sejmu) -> data pobrania (`retrieved`, gorne ograniczenie: stan na pobranie);
@@ -37,6 +39,7 @@ import aktualnosc
 import tekst_u
 import nowele_po_tj
 import pokrycie_tekstu as pt
+import zrodla_tekstu
 from tekst_do_html import popraw_cudzyslowy_ocr
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -90,6 +93,8 @@ def tekst_ocr(kat: Path, rok: str, poz: str) -> str | None:
 RECZNE = ROOT / "data" / "tekst_reczny"  # w repo: <rok>_<poz> tekstu jednolitego
 
 
+# Akty do nalozenia nowel, ktorych tekst w LawCodex jest poprzestawiany: baza to tekst ogloszony z ELI.
+POSZATKOWANE = frozenset({"DU/1995/25", "DU/1995/504", "DU/1996/409"})
 # LawCodex ma pod tymi pozycjami tresc INNEJ ustawy (sasiednia pozycja Dz.U.); zostaje tekst ogloszony z ELI.
 # Wykryte i pilnowane przez zgodnosc_tytulu.py (Refs #105).
 CUDZA_TRESC = frozenset({"DU/1990/171", "DU/1991/7", "DU/1991/371", "DU/1992/85", "DU/1996/401", "DU/2009/1709",
@@ -105,11 +110,11 @@ def kandydaci(eli: str, tj: str | None, ogl: dict, zr: dict, na_dzien: str | Non
         out.append({"zrodlo": "html_tj", "data_wersji": ogl.get(tj), "baza": tj,
                     "wczytaj": lambda: tekst_html(zr["html_tj_kat"] / f"{rok}_{poz}.html")})
     lc = zr["lawcodex_meta"].get(eli)
-    if eli in CUDZA_TRESC and pierwotna and zr.get("html_kat"):
-        _, rok, poz = eli.split("/")
+    _, rok, poz = eli.split("/")
+    if pierwotna and f"{rok}_{poz}" in zr.get("html", ()):
         out.append({"zrodlo": "html", "data_wersji": pierwotna, "baza": eli,
                     "wczytaj": lambda: tekst_html(zr["html_kat"] / f"{rok}_{poz}.html")})
-    elif lc:
+    if lc and eli not in CUDZA_TRESC | POSZATKOWANE:
         wers = lc.get("text_version") or ""
         if lc.get("tj"):
             d, baza = ogl.get(lc["tj"]), lc["tj"]
@@ -119,7 +124,7 @@ def kandydaci(eli: str, tj: str | None, ogl: dict, zr: dict, na_dzien: str | Non
             d, baza = lc.get("retrieved"), None
         out.append({"zrodlo": "lawcodex", "data_wersji": d, "baza": baza, "wersja": wers,
                     "wczytaj": lambda lc=lc: tekst_lawcodex(zr["lawcodex_kat"], lc["plik"])})
-    lx = zr["lexifina_meta"].get(eli)
+    lx = zr["lexifina_meta"].get(eli) if eli not in CUDZA_TRESC | POSZATKOWANE else None
     if lx:
         wynik = tekst_lexifina(zr["lexifina_kat"], eli)
         if wynik:
@@ -131,6 +136,10 @@ def kandydaci(eli: str, tj: str | None, ogl: dict, zr: dict, na_dzien: str | Non
         # OCR skanu aktu ogloszonego: wersja = data ogloszenia (najslabsze zrodlo, wygrywa tylko gdy innych brak)
         out.append({"zrodlo": "ocr_uklad", "data_wersji": pierwotna, "baza": eli,
                     "wczytaj": lambda: tekst_ocr(zr["ocr_kat"], rok, poz) or ""})
+    wlasny = RECZNE / f"{rok}_{poz}.txt"
+    if pierwotna and wlasny.is_file():  # akt ogloszony przepisany z obrazu: w ELI tylko skan, a LawCodex gubil artykuly (Refs #105)
+        out = [k for k in out if k["baza"] != eli]
+        out.append({"zrodlo": "ocr_uklad", "data_wersji": pierwotna, "baza": eli, "wczytaj": lambda: wlasny.read_text(encoding="utf-8")})
     if tj and tj != eli and ogl.get(tj) and zr.get("ocr_kat"):
         _, rtj, ptj = tj.split("/")
         reczny = RECZNE / f"{rtj}_{ptj}.txt"
@@ -150,6 +159,9 @@ def odczyt_u(zadanie: tuple[str, str, list, list]) -> tuple[str, dict]:
     try:
         return eli, tekst_u.odczytaj(Path(plik), aktualnosc.STAN_NA, reczne, daty)
     except ValueError as e:
+        reczny = RECZNE / f"U_{Path(plik).stem}.txt"  # zepsuta czcionka: tekst przepisany z obrazu stron
+        if str(e) == tekst_u.ZEPSUTA and reczny.is_file():
+            return eli, {"tekst": reczny.read_text(encoding="utf-8"), "nierozstrzygniete": []}
         return eli, {"blad": str(e)}
 
 
@@ -163,6 +175,8 @@ def zastosuj_dowod(w: dict, d: dict | None, kand: list[dict], ogl: dict, prioryt
     baza = ogl.get(d["baza"]) or ""
     dobre = [k for k in kand if (k.get("baza") or d["baza"]) == d["baza"] and k["data_wersji"] >= baza]
     k = max(dobre, key=lambda x: (x["data_wersji"], -list(priorytet).index(x["zrodlo"])), default=None)
+    if not d["do_nalozenia"]:  # sam tekst bazy jest aktualny, wiec wygrywa urzedowy
+        k = next((x for z in ("html_tj", "html") for x in dobre if x["zrodlo"] == z and x["baza"] == d["baza"]), k)
     powod_u = None
     if d["naglowek_u_zgodny"] and (d["dowod"] == "naglowek_u" or d["do_nalozenia"]):
         if u and "blad" not in u and not u["nierozstrzygniete"]:
@@ -271,7 +285,7 @@ def main() -> None:
     zr = {"html_tj": pt.wczytaj_html_tj(Path(a.html_tj)), "html_tj_kat": Path(a.html_tj),
           "lawcodex_meta": lc_meta, "lawcodex_kat": Path(a.lawcodex),
           "lexifina_meta": pt.wczytaj_lexifina(Path(a.lexifina)), "lexifina_kat": Path(a.lexifina),
-          "ocr_kat": Path(a.ocr), "html_kat": d / "html",
+          "ocr_kat": Path(a.ocr), "html_kat": d / "html", "html": set(zrodla_tekstu.znajdz_html(ROOT, d)),
           "priorytet": ("html_tj", "lawcodex", "lexifina", "ocr_uklad", "html")}
     dowod = Path(a.dowod)
     zr["dowody"] = {x["akt"]: x for x in json.loads(dowod.read_text(encoding="utf-8"))["akty"]} if dowod.is_file() else None

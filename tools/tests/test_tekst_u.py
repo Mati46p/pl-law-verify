@@ -172,3 +172,15 @@ def test_numer_po_wycietym_brzmieniu_i_odeslanie_na_koncu_wiersza():
 
 def test_znaki_wzorow_i_indeks():
     assert U.popraw_znaki("\ud835\udc3e\ud835\udc60 = 2, art. 312^1stosuje się") == "Ks = 2, art. 312^1 stosuje się"
+
+
+def test_nawias_wzoru_i_jednostka_miary_nie_sa_brzmieniem():
+    t = "wzór: [(P \u2013 Po) \u2013 (K \u2013 Am)] \u00d7 30 % oraz masa [t] i energia [MJ] <nowe>"
+    assert U._Brzmienia(t, UWAGA, "2026-12-22")(t) == t.replace(" <nowe>", "")
+
+
+def test_wstawka_obowiazujacej_czesci():
+    r = [{"art": "56", "wstaw": ["### Art. 56a."], "wstaw_przed": "Rozdzia\u0142 9 "}]
+    assert U.wstaw_czesci(["a", "Rozdzia\u0142 9 Kary"], r) == ["a", "### Art. 56a.", "Rozdzia\u0142 9 Kary"]
+    with pytest.raises(ValueError):
+        U.wstaw_czesci(["a"], r)

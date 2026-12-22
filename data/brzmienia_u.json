@@ -1,0 +1,771 @@
+{
+ "DU/1920/178": [
+  {
+   "art": "2",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2026-11-19",
+   "cytat": "Zmiany w ust. 1 i \n2 w art. 2 wejdą w \nżycie z dn. \n19.11.2026 r. (Dz. \nU. z 2026 r. poz. \n1099).",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwaga z marginesu i art. 5 DU/2026/1099 (3 miesiące od ogłoszenia, ELI 2026-11-19); art. 1 pkt 1 zmienia w art. 2 ust. 1 i 2 nazwę ministra. Wszystkie miejsca w artykule."
+  }
+ ],
+ "DU/1989/104": [
+  {
+   "art": "9a",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": "2028-09-30",
+   "cytat": "Art. 4. Ustawa wchodzi w życie z dniem 30 września 2028 r.",
+   "zrodlo": "DU/2026/346",
+   "uzasadnienie": "Dodany art. 9a wchodzi 30.09.2028, czyli po 2026-12-19; na dzień badania przepis jeszcze nie obowiązuje (potwierdza uwaga z marginesu)."
+  }
+ ],
+ "DU/1990/255": [
+  {
+   "art": "2",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2006-07-24",
+   "cytat": "dodany pkt 5a w ust. \n1 w art. 2 wchodzi w \nżycie z dn. 24.07.2006 \nr. (Dz.U. z 2006 r. Nr \n104, poz. 708)",
+   "zrodlo": "U",
+   "uzasadnienie": "Dodany pkt 5a w ust. 1 obowiązuje od 24.07.2006 (DU/2006/708, art. 153)."
+  }
+ ],
+ "DU/1991/91": [
+  {
+   "art": "92a",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2026-11-19",
+   "cytat": "Art. 5. Ustawa wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia.",
+   "zrodlo": "DU/2026/1099",
+   "uzasadnienie": "Art. 2 DU/2026/1099 nadaje nowe brzmienie § 1, 3, 6 i 7 w art. 92a; 3 miesiące od ogłoszenia (ELI 2026-11-19, tak też uwagi z marginesu). Wszystkie miejsca w artykule."
+  }
+ ],
+ "DU/1992/86": [
+  {
+   "art": "15c",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": null,
+   "cytat": "[(P – Po) – (K – Am – Kfd)] × 30 %\nw którym poszczególne symbole oznaczają:\nP – zsumowaną ",
+   "zrodlo": "U",
+   "uzasadnienie": "Jedyne nawiasy kwadratowe w artykule to nawiasy we wzorach matematycznych; tekst bez wariantów brzmienia. UWAGA: \"stare\" zostawia treść, ale tools/tekst_u.py (_Brzmienia) gubi sam zewnętrzny nawias [ ], przez co zmienia się kolejność działań; nawias trzeba zachować.",
+   "uwaga": "nie znak wersji"
+  },
+  {
+   "art": "24ca",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": null,
+   "cytat": "[(P – Po) – (K – Am – Kfd)] × 30 %\nw którym poszczególne symbole oznaczają:\nP – zsumowaną ",
+   "zrodlo": "U",
+   "uzasadnienie": "Dwa wzory w artykule: [(P – Po) – (K – Am – Kfd)] × 30 % oraz [(P – Po) – (K – Am – O)] × 5 %; nawiasy matematyczne, bez wariantów brzmienia. UWAGA: \"stare\" zostawia treść, ale tools/tekst_u.py (_Brzmienia) gubi sam zewnętrzny nawias [ ], przez co zmienia się kolejność działań; nawias trzeba zachować.",
+   "uwaga": "nie znak wersji"
+  }
+ ],
+ "DU/1993/34": [
+  {
+   "art": "6",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2026-10-28",
+   "cytat": "Dodany pkt 10a \nw ust. 2 w art. 6 \nwejdzie w życie z \ndn. 28.10.2026 r. \n(Dz. U. z 2026 r. \npoz. 1003).",
+   "zrodlo": "U",
+   "uzasadnienie": "Pkt 10a w ust. 2 dodaje art. 117 DU/2026/1003, objęty ogólnym terminem 14 dni (poza wyjątkami z art. 127), ELI 2026-10-28."
+  }
+ ],
+ "DU/1995/78": [
+  {
+   "art": "7",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2026-09-01",
+   "cytat": "Dodane zdanie \ntrzecie i czwarte \nw ust. 3 w art. 7 \nwejdzie w życie z \ndn. 1.09.2026 r. \n(Dz. U. z 2023 r. \npoz. 1688, z 2025 \nr. poz. 527, z 2026 \nr. poz. 781).",
+   "zrodlo": "U",
+   "uzasadnienie": "Zdania trzecie i czwarte w ust. 3 weszły 1.09.2026. Nowele DU/2026/875 i 1155 z nagłówka nie zmieniają art. 7."
+  }
+ ],
+ "DU/2000/1037": [
+  {
+   "art": "300^35",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": "2027-02-18",
+   "cytat": "Ustawa wchodzi w życie po upływie 12 miesięcy od dnia ogłoszenia, z wyjątkiem art. 28 i art. 33, które wchodzą w życie z dniem 28 lutego 2026 r.",
+   "zrodlo": "DU/2026/176",
+   "uzasadnienie": "Dodane § 1^1 i § 4 pochodzą z art. 1 pkt 5 (DU/2026/176 ogłoszona 17.02.2026); art. 1 ustawy nie jest objęty wyjątkiem, więc wchodzi 18.02.2027, po 19.12.2026."
+  },
+  {
+   "art": "300^37",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": "2027-02-18",
+   "cytat": "Ustawa wchodzi w życie po upływie 12 miesięcy od dnia ogłoszenia, z wyjątkiem art. 28 i art. 33, które wchodzą w życie z dniem 28 lutego 2026 r.",
+   "zrodlo": "DU/2026/176",
+   "uzasadnienie": "Nowe brzmienie § 2 pochodzi z art. 1 pkt 6 (DU/2026/176 ogłoszona 17.02.2026); art. 1 ustawy nie jest objęty wyjątkiem, więc wchodzi 18.02.2027, po 19.12.2026."
+  },
+  {
+   "art": "337",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": "2027-02-18",
+   "cytat": "Ustawa wchodzi w życie po upływie 12 miesięcy od dnia ogłoszenia, z wyjątkiem art. 28 i art. 33, które wchodzą w życie z dniem 28 lutego 2026 r.",
+   "zrodlo": "DU/2026/176",
+   "uzasadnienie": "Nowe § 2, dodany § 2^1 i skreślenie wyrazu „imienna” w § 4 pochodzą z art. 1 pkt 17 (DU/2026/176 ogłoszona 17.02.2026); art. 1 ustawy nie jest objęty wyjątkiem, więc wchodzi 18.02.2027, po 19.12.2026."
+  },
+  {
+   "art": "352",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": "2027-02-18",
+   "cytat": "Ustawa wchodzi w życie po upływie 12 miesięcy od dnia ogłoszenia, z wyjątkiem art. 28 i art. 33, które wchodzą w życie z dniem 28 lutego 2026 r.",
+   "zrodlo": "DU/2026/176",
+   "uzasadnienie": "Nowe zdanie drugie pochodzi z art. 1 pkt 19 (DU/2026/176 ogłoszona 17.02.2026); art. 1 ustawy nie jest objęty wyjątkiem, więc wchodzi 18.02.2027, po 19.12.2026."
+  },
+  {
+   "art": "402^7",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": "2030-01-10",
+   "cytat": "h) art. 13–17\n– które wchodzą w życie z dniem 10 stycznia 2030 r.",
+   "zrodlo": "DU/2026/644",
+   "uzasadnienie": "Art. 402^7 dodaje art. 6 DU/2026/644; art. 19 pkt 3 lit. a (art. 3–6) wskazuje 10.01.2030."
+  },
+  {
+   "art": "594",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": "2027-02-18",
+   "cytat": "Ustawa wchodzi w życie po upływie 12 miesięcy od dnia ogłoszenia, z wyjątkiem art. 28 i art. 33, które wchodzą w życie z dniem 28 lutego 2026 r.",
+   "zrodlo": "DU/2026/176",
+   "uzasadnienie": "Skreślenie w pkt 2 i dodany pkt 2^1 w § 1 pochodzą z art. 1 pkt 30 (DU/2026/176 ogłoszona 17.02.2026); art. 1 ustawy nie jest objęty wyjątkiem, więc wchodzi 18.02.2027, po 19.12.2026."
+  }
+ ],
+ "DU/2001/1070": [
+  {
+   "art": "70",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": "2027-01-01",
+   "cytat": "Art. 43. Ustawa wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia, z wyjątkiem: 1)art. 1 pkt 3, art. 12 pkt 1 oraz art. 13 pkt 5, 6 lit. a i b oraz pkt 7, które wchodzą w życie po upływie 14 dni od dnia ogłoszenia; 2)art. 12 pkt 4 i 5, które wchodzą w życie z dniem 1 października 2026 r.; 3)art. 1 pkt 2 lit. a tiret pierwsze i drugie, lit. b, pkt 5, 6 i 9 w zakresie art. 85a ust. 1 i art. 85c85j, art. 2, art. 3 pkt 2 i 3, \nart. 411, art. 12 pkt 2, 3, 68, art. 13 pkt 1, 2 lit. b w zakresie ust. 1d i 1e, pkt 3, 4 i 6 lit. c, art. 14, art. 15, art. 1725 oraz art. 2833, które wchodzą w życie z dniem 1 stycznia 2027 r.",
+   "zrodlo": "DU/2026/26",
+   "uzasadnienie": "Nowe brzmienie § 3a w art. 70 daje art. 14 pkt 1 DU/2026/26; art. 14 jest w wyjątku z art. 43 pkt 3, wejście 1.01.2027. Obowiązuje brzmienie dotychczasowe."
+  }
+ ],
+ "DU/2001/1071": [
+  {
+   "art": "21",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": "2027-01-01",
+   "cytat": "Nowe brzmienie \nust. 1 w art. 21 \nwejdzie w życie z \ndn. 1.01.2027 r. \n(Dz. U. z 2026 r. \npoz. 26).",
+   "zrodlo": "U",
+   "uzasadnienie": "Nowe brzmienie ust. 1 (DU/2026/26) wchodzi 1.01.2027. DU/2026/794 nie zmienia art. 21."
+  }
+ ],
+ "DU/2001/1371": [
+  {
+   "art": "18",
+   "poczatek": "1c. Organy, o których mowa w u",
+   "wersja": "stare",
+   "data": "2027-01-01",
+   "cytat": "Dodany ust. 1c w \nart. 18 wejdzie w \nżycie z dn. \n1.01.2027 r. (Dz. \nU. z 2026 r. poz. \n875).",
+   "zrodlo": "U",
+   "uzasadnienie": "Dodany ust. 1c (DU/2026/875) wchodzi 1.01.2027, po dacie badania."
+  },
+  {
+   "art": "18",
+   "poczatek": "1]–g, dokonują",
+   "wersja": "stare",
+   "data": null,
+   "cytat": "<1c. Organy, o których mowa w ust. 1 pkt 1 lit. d\n[1]–g, dokonują",
+   "zrodlo": "U",
+   "uzasadnienie": "Nawias [1] to indeks górny w oznaczeniu lit. d1, nie znacznik brzmienia; całość ust. 1c i tak jeszcze nie obowiązuje.",
+   "uwaga": "nie znak wersji"
+  }
+ ],
+ "DU/2001/1438": [
+  {
+   "art": "8",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2003-04-28",
+   "cytat": "w art. 8 w ust. 5 w \npkt 2: nowe \nbrzmienie lit. b i \nuchylenie lit. g \nwchodzą w życie z \ndniem 28.04.2003 r. \n(Dz.U. z 2003 r. Nr \n52, poz. 450)",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwaga z marginesu: nowe brzmienie lit. b i uchylenie lit. g w ust. 5 pkt 2 od 28.04.2003 (art. 7 pkt 2 DU/2003/450). Cytowany w tym samym akcie inny art. 8 nie ma znaków wersji."
+  },
+  {
+   "art": "10",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2003-04-28",
+   "cytat": "Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia, z wyjątkiem:",
+   "zrodlo": "DU/2003/450",
+   "uzasadnienie": "Miejsce [7. Główny Lekarz Weterynarii ogłasza…] to ust. 7 art. 11 cytowanego w art. 2 pkt 10; art. 7 pkt 1 DU/2003/450 go uchyla (termin ogólny 30 dni, 28.04.2003). Uchylenie obowiązuje, więc tekst w [ ] odpada. Wyjątki z art. 15 DU/2003/450 nie obejmują art. 7; datę potwierdza uwaga z marginesu U („art. 11 skreśla się ust. 7 z dn. 28.04.2003 r.”)."
+  }
+ ],
+ "DU/2002/1204": [
+  {
+   "art": "1",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2026-11-06",
+   "cytat": "Nowe brzmienie \nodnośnika nr 1 \ndo tytułu ustawy \nwejdzie w życie z \ndn. 6.11.2026 r. \n(Dz. U. z 2026 r. \npoz. 1296).\nDodane pkt 1a–\n1c i przepis \nuchylający pkt 2 \nw art. 2 wejdą w \nżycie z dn. \n6.11.2026 r. (Dz. \nU. z 2026 r. poz. \n1296).\nDodane pkt 4–7 w \nart. 2 wejdą w \nżycie z dn. \n6.11.2026 r. (Dz. \nU. z 2026 r. poz. \n1296).",
+   "zrodlo": "U",
+   "uzasadnienie": "Odnośnik nr 1, dodane pkt 1a-1c, uchylenie pkt 2 i dodane pkt 4-7 (DU/2026/1296, 30 dni od ogłoszenia) obowiązują od 6.11.2026. Wszystkie miejsca w artykule."
+  },
+  {
+   "art": "11",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2026-11-06",
+   "cytat": "Przepis \nuchylający \nrozdział 3 (art. \n12–15) wejdzie w \nżycie z dn. \n6.11.2026 r. (Dz. \nU. z 2026 r. poz. \n1296).",
+   "zrodlo": "U",
+   "uzasadnienie": "Znak [ otwiera rozdział 3 (art. 12-15) uchylony przez DU/2026/1296 od 6.11.2026; sam art. 11 bez zmian."
+  },
+  {
+   "art": "19",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2026-11-06",
+   "cytat": "Dodane rozdziały \n4a–4f (art. 22a–\n22zzs) wejdą w \nżycie z dn. \n6.11.2026 r. (Dz. \nU. z 2026 r. poz. \n1296).",
+   "zrodlo": "U",
+   "uzasadnienie": "Znak < otwiera dodane rozdziały 4a-4f (art. 22a-22zzs), od 6.11.2026; sam art. 19 bez zmian."
+  }
+ ],
+ "DU/2003/2036": [
+  {
+   "art": "1",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2004-07-01",
+   "cytat": "Ustawa wchodzi w życie z dniem 1 lipca 2004 r., z wyjątkiem:",
+   "zrodlo": "DU/2004/1203",
+   "uzasadnienie": "Art. 1 pkt 8 otrzymał nowe brzmienie. Zmiana z art. 16 DU/2004/1203 nie jest objęta wyjątkami (art. 1 pkt 6, art. 5 i 6)."
+  },
+  {
+   "art": "13",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2004-07-01",
+   "cytat": "Ustawa wchodzi w życie z dniem 1 lipca 2004 r., z wyjątkiem:",
+   "zrodlo": "DU/2004/1203",
+   "uzasadnienie": "Nowe brzmienie pkt 2 (dodanie art. 25a–25c). Zmiana z art. 16 DU/2004/1203 nie jest objęta wyjątkami (art. 1 pkt 6, art. 5 i 6)."
+  },
+  {
+   "art": "25c",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2004-07-01",
+   "cytat": "Ustawa wchodzi w życie z dniem 1 lipca 2004 r., z wyjątkiem:",
+   "zrodlo": "DU/2004/1203",
+   "uzasadnienie": "Art. 25c jest częścią brzmienia art. 13 pkt 2. Zmiana z art. 16 DU/2004/1203 nie jest objęta wyjątkami (art. 1 pkt 6, art. 5 i 6)."
+  }
+ ],
+ "DU/2005/141": [
+  {
+   "art": "2",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2026-12-16",
+   "cytat": "Ustawa wchodzi w życie po upływie 6 miesięcy od dnia ogłoszenia.",
+   "zrodlo": "DU/2026/780",
+   "uzasadnienie": "Dodany pkt 2a w ust. 2; ogłoszenie 15.06.2026, wejście 16.12.2026."
+  }
+ ],
+ "DU/2007/331": [
+  {
+   "art": "31",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2026-11-06",
+   "cytat": "Dodany pkt 7ba \nw art. 31 wejdzie \nw życie z dn. \n6.11.2026 r. (Dz. \nU. z 2026 r. poz. \n1296).",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwaga z marginesu; DU/2026/1296 art. 8: 30 dni od ogłoszenia, bez wyjątków."
+  }
+ ],
+ "DU/2008/1227": [
+  {
+   "art": "72",
+   "poczatek": "1b. Wydanie decyzji o środowiskowych",
+   "wersja": "nowe",
+   "data": "2026-09-01",
+   "cytat": "Przepis \nuchylający ust. \n1b w art. 72 \nwejdzie w życie z \ndn. 1.09.2026 r. \n(Dz. U. z 2023 r. \npoz. 1688, z 2024 \nr. poz. 1824, z \n2025 r. poz. 527, z \n2026 r. poz. 781).",
+   "zrodlo": "U",
+   "uzasadnienie": "Uchylenie ust. 1b (art. 27 pkt 6 DU/2023/1688), data przesunięta przez DU/2026/781 na 1.09.2026; tekst w [ ] już nie obowiązuje."
+  },
+  {
+   "art": "72",
+   "poczatek": "4aa. W przypadku gdy organ właściwy",
+   "wersja": "stare",
+   "data": "2027-01-01",
+   "cytat": "Ustawa wchodzi w życie pierwszego dnia miesiąca następującego po upływie 6 miesięcy od dnia ogłoszenia.",
+   "zrodlo": "DU/2026/875",
+   "uzasadnienie": "Ust. 4aa dodaje DU/2026/875 (ogłoszona 30.06.2026), wejście 1.01.2027 bez wyjątków; tak też uwaga z marginesu. Na 19.12.2026 przepis jeszcze nie obowiązuje."
+  },
+  {
+   "art": "103c",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2026-09-01",
+   "cytat": "Art. 7. W ustawie z dnia 13 lipca 2023 r. o zmianie ustawy o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko oraz niektórych innych ustaw (Dz. U. poz. 1890 oraz z 2025 r. poz. 527) w art. 25 wyrazy „1 lipca 2026 r.” zastępuje się wyrazami „1 września 2026 r.”.",
+   "zrodlo": "DU/2026/781",
+   "uzasadnienie": "Lit. i w ust. 11 pkt 2 traci moc na podstawie art. 25 DU/2023/1890; art. 7 DU/2026/781 przesunął datę z 1.07.2026 na 1.09.2026. Margines U podaje jeszcze 1.07.2026; obie daty przed 19.12.2026."
+  }
+ ],
+ "DU/2008/1570": [
+  {
+   "art": "47",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": "2027-01-01",
+   "cytat": "Nowe brzmienie \nust. 3b w art. 47 \nwejdzie w życie z \ndn. 1.01.2027 r. \n(Dz. U. z 2026 r. \npoz. 26).",
+   "zrodlo": "U",
+   "uzasadnienie": "Art. 25 DU/2026/26, objęty grupą wchodzącą 1.01.2027 (art. 43 pkt 3)."
+  }
+ ],
+ "DU/2010/1652": [
+  {
+   "art": "1",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2014-01-01",
+   "cytat": "pkt 61-64 i 68 oraz art. 2, art. 3, art. 7, art. 8, art. 11 ust. 1, art. 12 i art. 14, które wchodzą w życie z dniem 1 stycznia 2014 r.",
+   "zrodlo": "DU/2013/35",
+   "uzasadnienie": "Zdanie końcowe art. 32 ust. 1 i uchylenie lit. b w pkt 13 (art. 3 DU/2013/35) od 1.01.2014; pkt 5 w ust. 2 i ust. 4 w art. 86a (art. 3 DU/2013/1027) od 31.12.2013. Wszystkie miejsca: nowe."
+  },
+  {
+   "art": "9",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2014-01-01",
+   "cytat": "pkt 61-64 i 68 oraz art. 2, art. 3, art. 7, art. 8, art. 11 ust. 1, art. 12 i art. 14, które wchodzą w życie z dniem 1 stycznia 2014 r.",
+   "zrodlo": "DU/2013/35",
+   "uzasadnienie": "Skreślenie „, pkt 13 lit. b” w pkt 2 (art. 3 pkt 2 DU/2013/35) od 1.01.2014."
+  }
+ ],
+ "DU/2011/151": [
+  {
+   "art": "109",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2026-05-18",
+   "cytat": "Art. 6. Ustawa wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia, z wyjątkiem:",
+   "zrodlo": "DU/2026/180",
+   "uzasadnienie": "Ust. 6 zmienia art. 2 pkt 5 lit. c DU/2026/180, nieobjęty wyjątkami z art. 6: wchodzi po 3 miesiącach (18.05.2026). W U.txt przy nowym ust. 6 brak znaków < i >. Usunąć całe [6. Koszty zezwoleń na kierowanie pojazdami uprzywilejowanymi ochotniczych straży pożarnych są finansowane z budżetu gminy.]; zostaje dokładnie jeden ust. 6, już bez znaczników: \"6. Wydanie zezwolenia na kierowanie pojazdami uprzywilejowanymi ochotniczych straży pożarnych, podmiotów uprawnionych do wykonywania ratownictwa wodnego, podmiotów uprawnionych do wykonywania ratownictwa górskiego i Morskiej Służby Poszukiwania i Ratownictwa jest zwolnione z opłaty.\" Pozostałe ustępy (w tym 2b-2d) bez zmian."
+  },
+  {
+   "art": "115",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": null,
+   "cytat": "29) Dodany ust. 1a w art. 115 wejdzie w życie z dniem wdrożenia rozwiązań technicznych \numożliwiających prowadzenie ewidencji i rejestrów, o których mowa:",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwaga nr 29: przepis czeka na wdrożenie systemu centralnej ewidencji kierowców. Termin to dzień wdrożenia rozwiązań technicznych ogłoszony komunikatem; w materiałach brak spełnienia warunku, więc obowiązuje stare."
+  },
+  {
+   "art": "116",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": null,
+   "cytat": "30) Dodany ust. 4a w art. 116 wejdzie w życie z dniem wdrożenia rozwiązań technicznych \numożliwiających prowadzenie ewidencji i rejestrów, o których mowa:",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwaga nr 30: przepis czeka na wdrożenie systemu centralnej ewidencji kierowców. Termin to dzień wdrożenia rozwiązań technicznych ogłoszony komunikatem; w materiałach brak spełnienia warunku, więc obowiązuje stare."
+  },
+  {
+   "art": "117",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": null,
+   "cytat": "31) Dodany ust. 3a w art. 117 wejdzie w życie z dniem wdrożenia rozwiązań technicznych \numożliwiających prowadzenie ewidencji i rejestrów, o których mowa:",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwaga nr 31: przepis czeka na wdrożenie systemu centralnej ewidencji kierowców. Termin to dzień wdrożenia rozwiązań technicznych ogłoszony komunikatem; w materiałach brak spełnienia warunku, więc obowiązuje stare."
+  },
+  {
+   "art": "16a",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": null,
+   "cytat": "4) Nowe brzmienie ust. 1 i 2 oraz przepis uchylający ust. 3–6 w art. 16a wejdą w życie z dniem \nwdrożenia rozwiązań technicznych umożliwiających organom właściwym do wydawania \ndokumentów stwierdzających uprawnienia do kierowania pojazdami",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwaga nr 4: nowe brzmienie ust. 1 i 2 oraz uchylenie ust. 3-6 czekają na wdrożenie; wszystkie miejsca w artykule. Termin to dzień wdrożenia rozwiązań technicznych ogłoszony komunikatem; w materiałach brak spełnienia warunku, więc obowiązuje stare."
+  },
+  {
+   "art": "17",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": null,
+   "cytat": "5) Dodany ust. 3 w art. 17 wejdzie w życie z dniem wdrożenia rozwiązań technicznych \numożliwiających świadczenie usługi określonej w art. 17 ust. 3",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwaga nr 5: dodany ust. 3 w art. 17 (dokument mobilny karty rowerowej) czeka na komunikat w Monitorze Polskim. Termin to dzień wdrożenia rozwiązań technicznych ogłoszony komunikatem; w materiałach brak spełnienia warunku, więc obowiązuje stare."
+  },
+  {
+   "art": "28",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": null,
+   "cytat": "8) Dodany ust. 3a w art. 28 wejdzie w życie z dniem wdrożenia rozwiązań technicznych \numożliwiających prowadzenie ewidencji i rejestrów, o których mowa:",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwagi nr 8 (ust. 3a) i nr 9 (ust. 10a): oba miejsca <...> czekają na wdrożenie systemu centralnej ewidencji kierowców ogłoszone komunikatem w Monitorze Polskim; w materiałach brak spełnienia warunku, więc obowiązuje stare."
+  },
+  {
+   "art": "30",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": null,
+   "cytat": "10) Dodany ust. 1a w art. 30 wejdzie w życie z dniem wdrożenia rozwiązań technicznych \numożliwiających prowadzenie ewidencji i rejestrów, o których mowa:",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwaga nr 10: przepis czeka na wdrożenie systemu centralnej ewidencji kierowców. Termin to dzień wdrożenia rozwiązań technicznych ogłoszony komunikatem; w materiałach brak spełnienia warunku, więc obowiązuje stare."
+  },
+  {
+   "art": "33",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": null,
+   "cytat": "11) Dodany ust. 2a w art. 33 wejdzie w życie z dniem wdrożenia rozwiązań technicznych \numożliwiających prowadzenie ewidencji i rejestrów, o których mowa:",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwaga nr 11: przepis czeka na wdrożenie systemu centralnej ewidencji kierowców. Termin to dzień wdrożenia rozwiązań technicznych ogłoszony komunikatem; w materiałach brak spełnienia warunku, więc obowiązuje stare."
+  },
+  {
+   "art": "38",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": null,
+   "cytat": "12) Dodany ust. 2a w art. 38 wejdzie w życie z dniem wdrożenia rozwiązań technicznych \numożliwiających prowadzenie ewidencji i rejestrów, o których mowa:",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwaga nr 12: przepis czeka na wdrożenie systemu centralnej ewidencji kierowców. Termin to dzień wdrożenia rozwiązań technicznych ogłoszony komunikatem; w materiałach brak spełnienia warunku, więc obowiązuje stare."
+  },
+  {
+   "art": "51",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": null,
+   "cytat": "13) Zmiana w pkt 1 w ust. 2a w art. 51 wejdzie w życie z dniem wdrożenia rozwiązań technicznych \numożliwiających organom właściwym",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwaga nr 13: zmiana w ust. 2a pkt 1. Termin to dzień wdrożenia rozwiązań technicznych ogłoszony komunikatem; w materiałach brak spełnienia warunku, więc obowiązuje stare."
+  },
+  {
+   "art": "58",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": null,
+   "cytat": "14) Dodany ust. 2a w art. 58 wejdzie w życie z dniem wdrożenia rozwiązań technicznych \numożliwiających prowadzenie ewidencji i rejestrów, o których mowa:",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwaga nr 14: przepis czeka na wdrożenie systemu centralnej ewidencji kierowców. Termin to dzień wdrożenia rozwiązań technicznych ogłoszony komunikatem; w materiałach brak spełnienia warunku, więc obowiązuje stare."
+  },
+  {
+   "art": "77",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": null,
+   "cytat": "15) Dodany pkt 1a w ust. 2 w art. 77 wejdzie w życie z dniem wdrożenia rozwiązań technicznych \numożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwagi nr 15-17 (pkt 1a, ust. 2a, ust. 3b): wszystkie zależą od wdrożenia rozwiązań technicznych. Termin to dzień wdrożenia rozwiązań technicznych ogłoszony komunikatem; w materiałach brak spełnienia warunku, więc obowiązuje stare."
+  },
+  {
+   "art": "78",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2026-06-03",
+   "cytat": "Nowe brzmienie \nart. 78 wejdzie w \nżycie z dn. \n3.06.2026 r. (Dz. \nU. z 2025 r. poz. \n1676).",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwaga z marginesu i art. 22 pkt 3 DU/2025/1676 (art. 4 pkt 18, po 6 miesiącach): od 3.06.2026."
+  },
+  {
+   "art": "79",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": null,
+   "cytat": "18) Nowe brzmienie ust. 2 w art. 79 wejdzie w życie z dniem wdrożenia rozwiązań technicznych \numożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwaga nr 18: nowe brzmienie ust. 2. Termin to dzień wdrożenia rozwiązań technicznych ogłoszony komunikatem; w materiałach brak spełnienia warunku, więc obowiązuje stare."
+  },
+  {
+   "art": "84",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": null,
+   "cytat": "19) Nowe brzmienie ust. 1 w art. 84 wejdzie w życie z dniem wdrożenia rozwiązań technicznych \numożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwaga nr 19: nowe brzmienie ust. 1. Termin to dzień wdrożenia rozwiązań technicznych ogłoszony komunikatem; w materiałach brak spełnienia warunku, więc obowiązuje stare."
+  },
+  {
+   "art": "85",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": null,
+   "cytat": "20) Dodany ust. 3a w art. 85 wejdzie w życie z dniem wdrożenia rozwiązań technicznych \numożliwiających prowadzenie ewidencji i rejestrów, o których mowa:",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwaga nr 20: przepis czeka na wdrożenie systemu centralnej ewidencji kierowców. Termin to dzień wdrożenia rozwiązań technicznych ogłoszony komunikatem; w materiałach brak spełnienia warunku, więc obowiązuje stare."
+  },
+  {
+   "art": "86",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": null,
+   "cytat": "21) Dodany ust. 4a w art. 88 wejdzie w życie z dniem wdrożenia rozwiązań technicznych \numożliwiających prowadzenie ewidencji i rejestrów, o których mowa:",
+   "zrodlo": "U",
+   "uzasadnienie": "Znacznik 21) przy <4a> w art. 86 (uwaga w tekście mówi o art. 88, lecz wymienia m.in. art. 86 ust. 4). Termin to dzień wdrożenia rozwiązań technicznych ogłoszony komunikatem; w materiałach brak spełnienia warunku, więc obowiązuje stare."
+  },
+  {
+   "art": "98a",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": null,
+   "cytat": "25) Wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających przekazywanie\ndanych na zasadach określonych w art. 100aa–100aq",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwaga nr 25: wszystkie miejsca <...> (ust. 2 pkt 2, ust. 3, ust. 5 pkt 1, ust. 6) czekają na wdrożenie. Termin to dzień wdrożenia rozwiązań technicznych ogłoszony komunikatem; w materiałach brak spełnienia warunku, więc obowiązuje stare."
+  }
+ ],
+ "DU/2011/585": [
+  {
+   "art": "2",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2013-12-31",
+   "cytat": "art. 3-5, które wchodzą w życie z dniem 31 grudnia 2013 r.",
+   "zrodlo": "DU/2013/1027",
+   "uzasadnienie": "Nowe brzmienie lit. e i ust. 2 (art. 5a pkt 19a i 5d) z art. 4 DU/2013/1027, wchodzącego 31.12.2013."
+  },
+  {
+   "art": "3",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2013-12-31",
+   "cytat": "art. 3-5, które wchodzą w życie z dniem 31 grudnia 2013 r.",
+   "zrodlo": "DU/2013/1027",
+   "uzasadnienie": "Nowe brzmienie lit. e i ust. 2 (art. 4a pkt 9a i 4c) z art. 4 DU/2013/1027, wchodzącego 31.12.2013."
+  }
+ ],
+ "DU/2014/1856": [
+  {
+   "art": "4",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2018-01-01",
+   "cytat": "Nowe brzmienie \nart. 4 wejdzie w \nżycie z dn. \n1.01.2018 r. (Dz. \nU. z 2017 r. poz. \n1566).",
+   "zrodlo": "U",
+   "uzasadnienie": "Art. 521 DU/2017/1566, wejście 1.01.2018."
+  }
+ ],
+ "DU/2014/598": [
+  {
+   "art": "31",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2015-01-01",
+   "cytat": "Ustawa wchodzi w życie z dniem 1 stycznia 2015 r., z wyjątkiem art. 1, art. 32 i art.\n                        33, które wchodzą w życie z dniem 1 kwietnia 2015 r.",
+   "zrodlo": "DU/2014/1662",
+   "uzasadnienie": "Nowe brzmienie pkt 3 w art. 31 (art. 31 pkt 2 DU/2014/1662), od 1.01.2015."
+  },
+  {
+   "art": "7",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2015-01-01",
+   "cytat": "Ustawa wchodzi w życie z dniem 1 stycznia 2015 r., z wyjątkiem art. 1, art. 32 i art.\n                        33, które wchodzą w życie z dniem 1 kwietnia 2015 r.",
+   "zrodlo": "DU/2014/1662",
+   "uzasadnienie": "Uchylenie lit. a i b w art. 7 pkt 2 (art. 31 pkt 1 DU/2014/1662), od 1.01.2015; tekst w [ ] nie obowiązuje."
+  }
+ ],
+ "DU/2017/2290": [
+  {
+   "art": "4",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": null,
+   "cytat": "obowiązku wynikającego z art. 30b ust. 1, wyrażoną w jednostkach \nenergii [MJ].",
+   "zrodlo": "U",
+   "uzasadnienie": "Jedyny nawias w art. 4 to jednostka [MJ], nie wersja przepisu.",
+   "uwaga": "nie znak wersji"
+  }
+ ],
+ "DU/2018/1544": [
+  {
+   "art": "16",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2020-01-01",
+   "cytat": "Nowe brzmienie \npkt 1 w art. 16 \nwejdzie w życie z \ndn. 1.01.2020 r. \n(Dz. U. z 2019 r. \npoz. 60).",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwaga z marginesu: nowe brzmienie pkt 1 w art. 16 (dodany profil osobisty) od 1.01.2020."
+  }
+ ],
+ "DU/2018/647": [
+  {
+   "art": "9",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": "2028-11-01",
+   "cytat": "4) art. 1 pkt 1, pkt 2 lit. c, pkt 4 lit. b tiret pierwsze i szóste, pkt 5, 7, 8, pkt 9 lit. d–h, pkt 10, 12, pkt 13 lit. b–d, f oraz g, pkt 15, 18, 19, pkt 22 lit. b oraz d, pkt 23–29, pkt 31 lit. b oraz c, pkt 32 lit. a oraz b, pkt 33 w zakresie art. 32a, pkt 35 lit. c, pkt 36, 38, 40–42, pkt 44 lit. d, pkt 45, 48, pkt 49 lit. d oraz e, art. 2, art. 3 pkt 1 lit. b, art. 4–6, art. 9, art. 26–28 i art. 30, które wchodzą w życie z dniem 1 listopada 2028 r.",
+   "zrodlo": "DU/2026/507",
+   "uzasadnienie": "Zmianę wprowadza art. 1 pkt 8 DU/2026/507, wymieniony w art. 31 pkt 4: wchodzi 1.11.2028."
+  },
+  {
+   "art": "14",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": "2028-11-01",
+   "cytat": "4) art. 1 pkt 1, pkt 2 lit. c, pkt 4 lit. b tiret pierwsze i szóste, pkt 5, 7, 8, pkt 9 lit. d–h, pkt 10, 12, pkt 13 lit. b–d, f oraz g, pkt 15, 18, 19, pkt 22 lit. b oraz d, pkt 23–29, pkt 31 lit. b oraz c, pkt 32 lit. a oraz b, pkt 33 w zakresie art. 32a, pkt 35 lit. c, pkt 36, 38, 40–42, pkt 44 lit. d, pkt 45, 48, pkt 49 lit. d oraz e, art. 2, art. 3 pkt 1 lit. b, art. 4–6, art. 9, art. 26–28 i art. 30, które wchodzą w życie z dniem 1 listopada 2028 r.",
+   "zrodlo": "DU/2026/507",
+   "uzasadnienie": "Zmianę wprowadza art. 1 pkt 12 DU/2026/507, wymieniony w art. 31 pkt 4: wchodzi 1.11.2028."
+  },
+  {
+   "art": "20a",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": "2028-11-01",
+   "cytat": "4) art. 1 pkt 1, pkt 2 lit. c, pkt 4 lit. b tiret pierwsze i szóste, pkt 5, 7, 8, pkt 9 lit. d–h, pkt 10, 12, pkt 13 lit. b–d, f oraz g, pkt 15, 18, 19, pkt 22 lit. b oraz d, pkt 23–29, pkt 31 lit. b oraz c, pkt 32 lit. a oraz b, pkt 33 w zakresie art. 32a, pkt 35 lit. c, pkt 36, 38, 40–42, pkt 44 lit. d, pkt 45, 48, pkt 49 lit. d oraz e, art. 2, art. 3 pkt 1 lit. b, art. 4–6, art. 9, art. 26–28 i art. 30, które wchodzą w życie z dniem 1 listopada 2028 r.",
+   "zrodlo": "DU/2026/507",
+   "uzasadnienie": "Zmianę wprowadza art. 1 pkt 19 DU/2026/507, wymieniony w art. 31 pkt 4: wchodzi 1.11.2028."
+  },
+  {
+   "art": "24",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": "2028-11-01",
+   "cytat": "4) art. 1 pkt 1, pkt 2 lit. c, pkt 4 lit. b tiret pierwsze i szóste, pkt 5, 7, 8, pkt 9 lit. d–h, pkt 10, 12, pkt 13 lit. b–d, f oraz g, pkt 15, 18, 19, pkt 22 lit. b oraz d, pkt 23–29, pkt 31 lit. b oraz c, pkt 32 lit. a oraz b, pkt 33 w zakresie art. 32a, pkt 35 lit. c, pkt 36, 38, 40–42, pkt 44 lit. d, pkt 45, 48, pkt 49 lit. d oraz e, art. 2, art. 3 pkt 1 lit. b, art. 4–6, art. 9, art. 26–28 i art. 30, które wchodzą w życie z dniem 1 listopada 2028 r.",
+   "zrodlo": "DU/2026/507",
+   "uzasadnienie": "Zmianę wprowadza art. 1 pkt 23 DU/2026/507, wymieniony w art. 31 pkt 4: wchodzi 1.11.2028."
+  },
+  {
+   "art": "25",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": "2028-11-01",
+   "cytat": "4) art. 1 pkt 1, pkt 2 lit. c, pkt 4 lit. b tiret pierwsze i szóste, pkt 5, 7, 8, pkt 9 lit. d–h, pkt 10, 12, pkt 13 lit. b–d, f oraz g, pkt 15, 18, 19, pkt 22 lit. b oraz d, pkt 23–29, pkt 31 lit. b oraz c, pkt 32 lit. a oraz b, pkt 33 w zakresie art. 32a, pkt 35 lit. c, pkt 36, 38, 40–42, pkt 44 lit. d, pkt 45, 48, pkt 49 lit. d oraz e, art. 2, art. 3 pkt 1 lit. b, art. 4–6, art. 9, art. 26–28 i art. 30, które wchodzą w życie z dniem 1 listopada 2028 r.",
+   "zrodlo": "DU/2026/507",
+   "uzasadnienie": "Zmianę wprowadza art. 1 pkt 24 DU/2026/507, wymieniony w art. 31 pkt 4: wchodzi 1.11.2028."
+  },
+  {
+   "art": "27",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": "2028-11-01",
+   "cytat": "4) art. 1 pkt 1, pkt 2 lit. c, pkt 4 lit. b tiret pierwsze i szóste, pkt 5, 7, 8, pkt 9 lit. d–h, pkt 10, 12, pkt 13 lit. b–d, f oraz g, pkt 15, 18, 19, pkt 22 lit. b oraz d, pkt 23–29, pkt 31 lit. b oraz c, pkt 32 lit. a oraz b, pkt 33 w zakresie art. 32a, pkt 35 lit. c, pkt 36, 38, 40–42, pkt 44 lit. d, pkt 45, 48, pkt 49 lit. d oraz e, art. 2, art. 3 pkt 1 lit. b, art. 4–6, art. 9, art. 26–28 i art. 30, które wchodzą w życie z dniem 1 listopada 2028 r.",
+   "zrodlo": "DU/2026/507",
+   "uzasadnienie": "Zmianę wprowadza art. 1 pkt 26 DU/2026/507, wymieniony w art. 31 pkt 4: wchodzi 1.11.2028."
+  },
+  {
+   "art": "27a",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": "2028-11-01",
+   "cytat": "4) art. 1 pkt 1, pkt 2 lit. c, pkt 4 lit. b tiret pierwsze i szóste, pkt 5, 7, 8, pkt 9 lit. d–h, pkt 10, 12, pkt 13 lit. b–d, f oraz g, pkt 15, 18, 19, pkt 22 lit. b oraz d, pkt 23–29, pkt 31 lit. b oraz c, pkt 32 lit. a oraz b, pkt 33 w zakresie art. 32a, pkt 35 lit. c, pkt 36, 38, 40–42, pkt 44 lit. d, pkt 45, 48, pkt 49 lit. d oraz e, art. 2, art. 3 pkt 1 lit. b, art. 4–6, art. 9, art. 26–28 i art. 30, które wchodzą w życie z dniem 1 listopada 2028 r.",
+   "zrodlo": "DU/2026/507",
+   "uzasadnienie": "Zmianę wprowadza art. 1 pkt 27 DU/2026/507, wymieniony w art. 31 pkt 4: wchodzi 1.11.2028."
+  },
+  {
+   "art": "40",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": "2028-11-01",
+   "cytat": "4) art. 1 pkt 1, pkt 2 lit. c, pkt 4 lit. b tiret pierwsze i szóste, pkt 5, 7, 8, pkt 9 lit. d–h, pkt 10, 12, pkt 13 lit. b–d, f oraz g, pkt 15, 18, 19, pkt 22 lit. b oraz d, pkt 23–29, pkt 31 lit. b oraz c, pkt 32 lit. a oraz b, pkt 33 w zakresie art. 32a, pkt 35 lit. c, pkt 36, 38, 40–42, pkt 44 lit. d, pkt 45, 48, pkt 49 lit. d oraz e, art. 2, art. 3 pkt 1 lit. b, art. 4–6, art. 9, art. 26–28 i art. 30, które wchodzą w życie z dniem 1 listopada 2028 r.",
+   "zrodlo": "DU/2026/507",
+   "uzasadnienie": "Zmianę wprowadza art. 1 pkt 41 DU/2026/507, wymieniony w art. 31 pkt 4: wchodzi 1.11.2028."
+  },
+  {
+   "art": "42",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": "2028-11-01",
+   "cytat": "4) art. 1 pkt 1, pkt 2 lit. c, pkt 4 lit. b tiret pierwsze i szóste, pkt 5, 7, 8, pkt 9 lit. d–h, pkt 10, 12, pkt 13 lit. b–d, f oraz g, pkt 15, 18, 19, pkt 22 lit. b oraz d, pkt 23–29, pkt 31 lit. b oraz c, pkt 32 lit. a oraz b, pkt 33 w zakresie art. 32a, pkt 35 lit. c, pkt 36, 38, 40–42, pkt 44 lit. d, pkt 45, 48, pkt 49 lit. d oraz e, art. 2, art. 3 pkt 1 lit. b, art. 4–6, art. 9, art. 26–28 i art. 30, które wchodzą w życie z dniem 1 listopada 2028 r.",
+   "zrodlo": "DU/2026/507",
+   "uzasadnienie": "Zmianę wprowadza art. 1 pkt 42 DU/2026/507, wymieniony w art. 31 pkt 4: wchodzi 1.11.2028."
+  }
+ ],
+ "DU/2019/1553": [
+  {
+   "art": "64f",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2021-02-20",
+   "cytat": "Nowe brzmienie \npkt 31 w art. 1\nwejdzie w życie z \ndn. 20.02.2021 r. \n(Dz. U. z 2019 r. \npoz. 2070).",
+   "zrodlo": "U",
+   "uzasadnienie": "Trzy miejsca (pkt 31: art. 71d/71ca; pkt 32 lit. b: § 7-8/§ 9; uchylenie pkt 35) mają uwagi o wejściu 20.02.2021; zmienia je art. 12 pkt 1 lit. i, j, k DU/2019/2070, a art. 29 pkt 5 tej noweli wprowadza art. 12 z dniem 20.02.2021."
+  }
+ ],
+ "DU/2019/2070": [
+  {
+   "art": "54b",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2020-07-30",
+   "cytat": "Nowe brzmienie \nlit. a w pkt 41 w \nart. 1 wejdzie w \nżycie z dn. \n30.07.2020 r. (Dz. \nU. z 2020 r. poz. \n288).",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwaga z marginesu: nowe brzmienie lit. a w pkt 41 od 30.07.2020 (DU/2020/288)."
+  }
+ ],
+ "DU/2019/2217": [
+  {
+   "art": "131r",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2020-09-03",
+   "cytat": "Nowe brzmienie \nlit. b w pkt 43 w \nart. 14 wejdzie w \nżycie z dn. \n3.09.2020 r. (Dz. \nU. z 2020 r. poz. \n288).",
+   "zrodlo": "U",
+   "uzasadnienie": "Uwaga z marginesu: nowe brzmienie lit. b w pkt 43 w art. 14 od 3.09.2020; zmienia je art. 20 DU/2020/288, a art. 24 pkt 8 tej noweli wprowadza art. 20 z dniem 3.09.2020."
+  }
+ ],
+ "DU/2020/1065": [
+  {
+   "art": "14",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2021-01-01",
+   "cytat": "Przepis \nuchylający \nzałącznik do \nustawy wejdzie w \nżycie z dn. \n1.01.2021 r. (Dz. \nU. z 2020 r. poz. \n2123).",
+   "zrodlo": "U",
+   "uzasadnienie": "Załącznik nr 2 w nawiasie [ ] został uchylony z dniem 1.01.2021, więc obowiązuje brzmienie bez załącznika."
+  }
+ ],
+ "DU/2021/1177": [
+  {
+   "art": "56",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": "2027-04-02",
+   "cytat": "Dodany rozdział \n8a (art. 56a–56f) \nwejdzie w życie z \ndn. 2.04.2027 r. \n(Dz. U. z 2025 r. \npoz. 1669).\n(ust. 1 i ust. 2 pkt \n1 wszedł w życie)",
+   "zrodlo": "U",
+   "uzasadnienie": "Rozdział 8a (art. 56a-56f) wchodzi 2.04.2027, poza art. 56a ust. 1 i ust. 2 pkt 1, które obowiązują (art. 9 pkt 1 DU/2025/1669) i są w polu wstaw.",
+   "wstaw": [
+    "Rozdział 8a Portal DOM",
+    "### Art. 56a.",
+    "1. Ubezpieczeniowy Fundusz Gwarancyjny prowadzi, w systemie teleinformatycznym, który spełnia minimalne wymagania dla systemów teleinformatycznych oraz zapewnia interoperacyjność systemu na zasadach określonych w Krajowych Ramach Interoperacyjności, Portal DOM.",
+    "2. Prowadzenie Portalu DOM obejmuje gromadzenie i przetwarzanie danych i informacji dotyczących obrotu lokalami mieszkalnymi i domami jednorodzinnymi położonymi na terytorium Rzeczypospolitej Polskiej oraz:",
+    "1) utworzenie, utrzymywanie i rozwijanie w oparciu o nie punktu dostępu do informacji statystycznych dotyczących cen transakcyjnych odnoszących się do lokali mieszkalnych i domów jednorodzinnych;"
+   ],
+   "wstaw_przed": "Rozdział 9 "
+  },
+  {
+   "art": "63",
+   "poczatek": "",
+   "wersja": "stare",
+   "data": "2027-04-02",
+   "cytat": "Zmiana w art. 63 \nwejdzie w życie z \ndn. 2.04.2027 r. \n(Dz. U. z 2025 r. \npoz. 1669).",
+   "zrodlo": "U",
+   "uzasadnienie": "Zmiana w art. 63 (dodanie art. 60c) wchodzi 2.04.2027, więc obowiązuje brzmienie w [ ]."
+  }
+ ],
+ "DU/2023/1688": [
+  {
+   "art": "14",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2026-09-01",
+   "cytat": "2) art. 5 pkt 2, pkt 6 w zakresie art. 76 ust. 1, pkt 9 w zakresie art. 75, art. 76 ust. 1 i 2 i art. 77 oraz pkt 10, które wchodzą w życie z dniem 1 września 2026 r.;",
+   "zrodlo": "DU/2026/781",
+   "uzasadnienie": "Brzmienie 120 dni nadaje art. 5 pkt 2 DU/2026/781 (zmiana art. 14 pkt 2 lit. b), wchodzi 1.09.2026."
+  },
+  {
+   "art": "75",
+   "poczatek": "",
+   "wersja": "nowe",
+   "data": "2026-09-01",
+   "cytat": "2) art. 5 pkt 2, pkt 6 w zakresie art. 76 ust. 1, pkt 9 w zakresie art. 75, art. 76 ust. 1 i 2 i art. 77 oraz pkt 10, które wchodzą w życie z dniem 1 września 2026 r.;",
+   "zrodlo": "DU/2026/781",
+   "uzasadnienie": "Art. 5 pkt 9 w zakresie art. 75 DU/2026/781 zmienia datę na 1 września 2026 r.; wchodzi 1.09.2026."
+  }
+ ]
+}
