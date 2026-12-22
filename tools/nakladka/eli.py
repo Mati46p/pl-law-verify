@@ -254,28 +254,30 @@ def do_linii(arts: list[dict]) -> str:
     Refs #101: zakres pominietych artykulow (id arti_23-27) ma etykiete "23-27" (wczesniej "Art. ." doklejone do poprzedniej
     jednostki). Druga wersja czasowa tej samej jednostki (to samo id rodzenstwa, np. "(uchylony)" po zmianie z przyszla data)
     jest pomijana, bo Tekst i tak widzi tylko pierwsza, a reszta doklejala sie do jej tresci. Pominiecie zostaje tylko wtedy,
-    gdy nie zmienia zbioru jednostek dokumentu (druga wersja bywa jedynym nosnikiem punktow): inaczej tekst jak bez pomijania."""
-    def render(pomijaj: bool):
+    gdy nie zmienia zbioru jednostek dokumentu (druga wersja bywa jedynym nosnikiem punktow): inaczej artykuly, w ktorych jednostka
+    by zniknela, zostaja bez pomijania, a reszta dokumentu z pomijaniem (#103; wczesniej jeden artykul wylaczal je wszedzie)."""
+    def render(pomijaj: bool, bez: frozenset = frozenset()):
         out = []
         pominieto = [False]
 
-        def w(n):
+        def w(n, wolno):
             if n["rodzaj"] == "arti":
+                wolno = (n["etykieta"] or _etykieta_zakresu(n)) not in bez
                 et = n["etykieta"] or _etykieta_zakresu(n)
                 out.append(f"Art. {et}. {n['tekst']}".rstrip())
             elif n["rodzaj"] in _PREF:
                 out.append(_PREF[n["rodzaj"]](n["etykieta"]) + n["tekst"])
-            wiele(n["dzieci"])
+            wiele(n["dzieci"], wolno)
 
-        def wiele(lista):
+        def wiele(lista, wolno=True):
             widziane = {}
             for d in lista:
-                if pomijaj and d["id"] and d["rodzaj"] in _PREF:
+                if pomijaj and wolno and d["id"] and d["rodzaj"] in _PREF:
                     if d["id"] in widziane and _id_poddrzewa(d) <= widziane[d["id"]]:
                         pominieto[0] = True
                         continue
                     widziane.setdefault(d["id"], _id_poddrzewa(d))
-                w(d)
+                w(d, wolno)
         wiele(arts)
         return "\n".join(out) + "\n", pominieto[0]
 
@@ -284,4 +286,13 @@ def do_linii(arts: list[dict]) -> str:
         return t
     from jednostki import Tekst
     t0, _ = render(False)
-    return t if {u.sciezka for u in Tekst(t).jednostki} == {u.sciezka for u in Tekst(t0).jednostki} else t0
+
+
+    def zbior(x: str) -> set:
+        return {u.sciezka for u in Tekst(x).jednostki}
+    pelny = zbior(t0)
+    rozne = zbior(t) ^ pelny
+    if not rozne:
+        return t
+    t1, _ = render(True, frozenset(s[0][1] for s in rozne if s and s[0][0] == "art"))
+    return t1 if zbior(t1) == pelny else t0

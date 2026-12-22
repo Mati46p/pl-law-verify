@@ -76,3 +76,26 @@ def test_wynik_miernika_nie_zalezy_od_liczby_procesow(monkeypatch):
     monkeypatch.setattr(W, "_wczytaj_wspolne", lambda *_: None)
     monkeypatch.setattr(W, "policz_akt", lambda a: (a, [], False))
     assert [x[0] for x in W.policz(["DU/2001/2", "DU/1999/1"], 1, False)] == ["DU/2001/2", "DU/1999/1"]
+
+
+def test_zmiana_wprowadzenia_nie_kasuje_czesci_wspolnej():
+    # DU/2018/947 art. 1 ust. 5 -> DU/2019/1384: nowela zmienia tylko wprowadzenie, "- majac na wzgledzie" zostaje
+    T = Tekst("Art. 1.\n5. Minister okresli: - majac na wzgledzie zadania.\n1) zakres,\n2) organizacje\n")
+    op = {"typ": "zastap_wprowadzenie", "cel": (("art", "1"), ("ust", "5")), "tekst": "Minister nauki okresli:"}
+    assert aplikator.zastosuj(T, op) is None
+    assert "5. Minister nauki okresli: - majac na wzgledzie zadania." in T.tekst()
+    assert aplikator.koncowka_wspolna("w tym: a: b:") == "" and aplikator.koncowka_wspolna("Bez wyliczenia.") == ""
+
+
+def _wz(rodzaj, ident, etykieta, tekst="", dzieci=()):
+    return {"id": ident, "rodzaj": rodzaj, "etykieta": etykieta, "tekst": tekst, "dzieci": list(dzieci)}
+
+
+def test_dubel_w_jednym_artykule_nie_wylacza_pomijania_w_innych():
+    # DU/2020/1228: art. 168 traci jednostke przy pomijaniu, a art. 13 i 157 maja zwykle duble wersji czasowych
+    a1 = _wz("arti", "arti_1", "1", "", [_wz("para", "p1", "1", "Raz."), _wz("para", "p1", "1", "Wersja przyszla.")])
+    a2 = _wz("arti", "arti_2", "2", "", [_wz("para", "q1", "1", "Raz."), _wz("para", "q1", "1", "Dwa. 2. Trzy.")])
+    t = eli.do_linii([a1, a2])
+    assert "Wersja przyszla" not in t and "Raz." in t
+    assert {u.sciezka for u in Tekst(t).jednostki} == {u.sciezka for u in Tekst(eli.do_linii([a2])).jednostki} | {
+        (("art", "1"),), (("art", "1"), ("ust", "1"))}

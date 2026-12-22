@@ -94,6 +94,15 @@ def przypisz_etykiety(elems: list[tuple], op_kind: str, labs: list[str]) -> list
 SKROTY = {"r", "poz", "art", "ust", "pkt", "lit", "nr", "np", "tj", "zm", "m.in", "tzw", "ww", "itd", "itp", "ok", "wz", "dz", "urz", "u", "ob", "s", "al", "ul"}
 
 
+KONCOWKA = re.compile(r":(\s+[-–—]\s+\S.*)$|:(\s+[^:]*[^:\s])$")
+
+
+def koncowka_wspolna(wprowadzenie: str) -> str:
+    """Czesc wspolna po wyliczeniu, ktora odczyt ELI dokleja do wprowadzenia ("..., w ktorym okresli: - majac na wzgledzie ...")."""
+    m = KONCOWKA.search(wprowadzenie)
+    return (m[1] or m[2]) if m else ""
+
+
 def zdania(t: str) -> list[str]:
     """Dzieli tekst jednostki na zdania: granica = ". " przed wielka litera, bez skrotow."""
     out, start = [], 0
@@ -283,7 +292,10 @@ def zastosuj(T: Tekst, op: dict):
         if not reszta.strip() or not T.dzieci(u):
             return "wprowadzenie_nieobslugiwane"
         glowa = T.linie[u.start][: len(T.linie[u.start]) - len(reszta)]
-        T.podmien_wiersze(u.start, u.start + 1, [glowa + op["tekst"]])
+        nowe = op["tekst"].rstrip()
+        if nowe.endswith(":"):  # zmienia sie samo wprowadzenie; czesc wspolna zostaje (#103)
+            nowe += koncowka_wspolna(reszta)
+        T.podmien_wiersze(u.start, u.start + 1, [glowa + nowe])
         return None
     if typ in ("zamien_wyrazy", "skresl_wyrazy"):
         koniec = u.start + 1 if op.get("wiersz") == "pierwszy" else u.koniec
