@@ -188,3 +188,12 @@ def test_krotki_nawias_z_trescia_nie_jest_wzorem_ani_jednostka():
     assert U._wzor("(CC − CW)") and U._wzor("(P – G)")
     assert U._dawne_dodane([("[<2. Dawne.]", 0.0)]) == [("[2. Dawne.]", 0.0)]
     assert U._dawne_dodane([("[<a> dalej]", 0.0)]) == [("[<a> dalej]", 0.0)]
+
+
+def test_nawias_wzoru_i_symbol_leku_nie_gubia_tresci():
+    b = U._Brzmienia("OF = [0,97] ∗ D\nx [0,97] y", [], "2026-12-19", [{"art": "", "poczatek": "0,97", "wersja": "nawias"}])
+    assert b("OF = [0,97] ∗ D") == "OF = [0,97] ∗ D" and b("x [0,97] y") == "x [0,97] y"
+    b = U._Brzmienia("[a]\nna napoje 245 zł.]", [], "2026-12-19")
+    assert b("na napoje 245 zł.]") == "na napoje 245 zł."
+    b = U._Brzmienia("Art. 1. Symbol <Rp> na recepcie.", [], "2026-12-19", [{"art": "1", "poczatek": "", "wersja": "nawias"}])
+    assert b("Art. 1. Symbol <Rp> na recepcie.") == "Art. 1. Symbol <Rp> na recepcie."

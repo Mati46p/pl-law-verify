@@ -307,6 +307,7 @@ class _Brzmienia:
         self.na_dzien, self.tryb, self.art = na_dzien, "", None
         self.wybor: bool | None = None
         self.zwykly = False
+        self.otwarty = False  # w tekscie zostal "[" wzoru ("= [0,97]"), ktory czeka na swoj "]"
         self.uchylony = False  # biezacy "[przepis]" bez pary "< >" jest juz uchylony wg recznego rozstrzygniecia
         self.nierozstrzygniete: set[str] = set()
         self.bez_daty: set[str] = set()  # artykuly ze znakami wersji, ktorych nie wymienia zadna uwaga z marginesu
@@ -368,10 +369,12 @@ class _Brzmienia:
                 elif self.czynne and a and (a in self.bez_dnia or not any(a in x for x, _ in self.daty)):
                     self.zdarzenie.add(a)  # uwaga bez daty: "z dniem okreslonym w komunikacie"
             elif cz in (">", "]"):
-                if self.zwykly:
+                if self.zwykly or cz == "]" and self.otwarty and not self.tryb:  # "= [0,97] ∗": poczatek wzoru nie jest znakiem, wiec koniec tez nie
                     out.append(cz)
-                self.tryb, self.zwykly = "", False
+                self.tryb, self.zwykly, self.otwarty = "", False, False
             elif cz:
+                if "[" in cz or "]" in cz:
+                    self.otwarty = cz.rfind("[") > cz.rfind("]")
                 if m := re.match(r"\s*Art\.\s*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.", cz):
                     self.art = m[1]
                 if self.tryb:  # sam "[ ]" nie ma pewnego numeru artykulu, wiec odcisk "*" obejmuje caly tekst
@@ -384,7 +387,7 @@ class _Brzmienia:
                         out.append(self.tryb)
                 if self.tryb == "[" and not self.czynne and self.uchylony:
                     continue
-                if not self.tryb or not self.czynne or (self.tryb == "<") == (self.nowe() if self.wybor is None else self.wybor):
+                if not self.tryb or not self.czynne or self.zwykly or (self.tryb == "<") == (self.nowe() if self.wybor is None else self.wybor):
                     out.append(cz)
         return re.sub(r"\s+", " ", "".join(out)).strip()
 
