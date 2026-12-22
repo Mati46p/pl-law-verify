@@ -6,6 +6,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import weryfikacja_nakladki as W  # noqa: E402
 import nakladka as N  # noqa: E402
+import polecenia as P  # noqa: E402
 import wejscie as J  # noqa: E402
 
 
@@ -69,9 +70,25 @@ def test_nowela_spoza_pkt1_czeka_w_calosci(monkeypatch):
 
 
 def test_przepis_z_wlasna_data_przed_stanem_wchodzi_wczesniej_niz_reszta(monkeypatch):
+    p = _tj(monkeypatch, {"DU/2018/1": {"stan": "2017-12-20", "uwzglednione": {("2017", "9")}}}, ((((("art", "2"),), "2018-01-05")),))
+    oba = frozenset({True, False})
+    assert p == [[("DU/2017/9", None, frozenset({True})), ("DU/2017/9", "2018-01-05", oba)], [("DU/2017/9", None, frozenset({False}))]]
+
+
+def test_wyjatek_noweli_spoza_pkt1_nie_wchodzi_przed_nia(monkeypatch):
     p = _tj(monkeypatch, {"DU/2018/1": {"stan": "2017-12-20", "uwzglednione": {("2016", "3")}}}, ((((("art", "2"),), "2017-12-02")),))
     oba = frozenset({True, False})
-    assert p == [[("DU/2017/9", "2017-12-02", oba)], [("DU/2017/9", None, oba)]]
+    assert p == [[], [("DU/2017/9", None, oba), ("DU/2017/9", "2017-12-02", oba)]]
+
+
+def test_data_przesunieta_pozniejsza_ustawa(tmp_path):
+    a = '<div class="unit unit_arti pro-text" id="arti_{0}"><h3>Art.&nbsp;{0}.</h3><div class="unit-inner"><div data-template="xText">{1}</div></div></div>'
+    h = a.format(2, "Ustawa wchodzi w życie z dniem ogłoszenia, z wyjątkiem art. 1, który wchodzi w życie z dniem 1 maja 2019 r.")
+    f = tmp_path / "y.html"
+    f.write_text(a.format(1, "W ustawie z dnia 5 stycznia 2018 r. o testach (Dz. U. poz. 9) w art. 2 wyrazy „1 maja 2019 r.” zastępuje się wyrazami „1 maja 2021 r.”."), encoding="utf-8")
+    cel = P.cel_z_tytulu("Ustawa z dnia 5 stycznia 2018 r. o testach")
+    assert J.wyjatki_z_html(h, "2018-02-09", cel, [f]) == [((("art", "1"),), "2021-05-01")]
+    assert J.wyjatki_z_html(h, "2018-02-09") == [((("art", "1"),), "2019-05-01")]
 
 
 def test_operacje_wg_daty_i_rodzaju_kazda_raz(monkeypatch):
@@ -106,6 +123,8 @@ def test_nie_zgadujemy():
     assert _w(p + "art. 1 pkt 6 w zakresie art. 27e ust. 1, które wchodzą w życie z dniem 1 maja 2020 r.") == {}
     assert _w(p + "art. 1 pkt 4, pkt 6 w zakresie art. 27e ust. 1, które wchodzą w życie z dniem 1 maja 2020 r.") == {"art1/pkt4": "2020-05-01"}
     assert _w(p + "art. 6 ust. 3, art. 10 ust. 2 ustawy zmienianej w art. 15, które wchodzą w życie z dniem 1 maja 2020 r.") == {}
+    assert _w(p + "art. 1 pkt 31, który wchodzi w życie z dniem następującym po dniu ogłoszenia w Dzienniku Urzędowym komunikatu ministra.") == {}
+    assert _w(p + "art. 2, który wchodzi w życie po upływie 30 dni od dnia ogłoszenia obwieszczenia.") == {}
     assert _w(p + "rozdziału 3, który wchodzi w życie z dniem 1 maja 2020 r.") == {}
     assert _w("Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia.") == {}
     assert _w(p + "art. 2, który wchodzi w życie po upływie 30 dni od dnia ogłoszenia.", ogl=None) == {}

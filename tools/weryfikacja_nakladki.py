@@ -474,30 +474,44 @@ def w_tj(z: str, t: str, wej: dict, ogl: dict, zr: dict) -> bool:
     return not (stan and d and d > stan)
 
 
+def zmiany_noweli(z: str) -> tuple[dict | None, list[Path]]:
+    """(cel polecen zmieniajacych nowele z, pliki ustaw, ktore ja zmieniaja, wg wejscia w zycie)."""
+    _, r, p = z.split("/")
+    fm = DANE / "acts" / r / f"{p}.json"
+    if not fm.is_file():
+        return None, []
+    meta = json.loads(fm.read_text(encoding="utf-8"))
+    wej = aktualnosc.wejscia_zmian(meta)
+    pliki = [sciezka(y) for y in sorted(wej, key=lambda y: (wej[y] or "", aktualnosc.pozycja(y)))]
+    return cel_aktu(z, meta.get("title") or ""), [Path(f) for f in pliki if f]
+
+
 @functools.lru_cache(maxsize=None)
 def wyjatki_noweli(z: str, ogloszenie: str | None) -> tuple:
     """Jednostki noweli z wlasna data wejscia w zycie (wejscie.wyjatki); () bez tekstu albo bez wyjatkow."""
     f = sciezka(z)
     try:
-        return tuple(wejscie.wyjatki_z_html(Path(f).read_text(encoding="utf-8", errors="replace"), ogloszenie)) if f else ()
+        return tuple(wejscie.wyjatki_z_html(Path(f).read_text(encoding="utf-8", errors="replace"), ogloszenie, *zmiany_noweli(z))) if f else ()
     except Exception:  # nieczytelny tekst noweli zglasza dopiero nakladanie
         return ()
 
 
 def zmiana_w_tj(z: str, data: str | None, dodanie: bool, t: str, wej: dict, ogl: dict, zr: dict) -> bool:
     """Czy tekst t.j. `t` zawiera przepisy noweli `z` z data wejscia `data` (None = data ogolna noweli).
-    Obowiazujace w dniu stanu prawnego: tak. Pozniejsze (praktyka obwieszczen, proba 150 ustaw, #101): nowela wymieniona w pkt 1
-    daje od razu przepisy DODANE (513 z 535), a uchylenia (216 z 217) i nowe brzmienia czekaja w przypisie na swoja date;
-    nowela niewymieniona nie daje nic (0 z 109)."""
+    Praktyka obwieszczen (pomiar na 740 ustawach, #101):
+    - nowela wymieniona w pkt 1: jest wszystko, co obowiazuje w dniu OGLOSZENIA t.j. (nowe brzmienia 92 z 95), a z przepisow
+      pozniejszych tylko DODANE (513 z 535); uchylenia i nowe brzmienia czekaja w przypisie na swoja date;
+    - niewymieniona: tylko gdy w dniu stanu prawnego obowiazuje cala (data ogolna); wyjatek z wczesniejsza data jej nie wprowadza."""
     if ODCIECIE != "pkt1":
         return w_tj(z, t, wej, ogl, zr)
     if not aktualnosc.pozycja(z) < aktualnosc.pozycja(t) or not ogloszona_przed(z, ogl.get(t), ogl):
         return False
     info = (obwieszczenie(str(zr[t])) if t in zr else None) or {}
     stan, d = info.get("stan") or ogl.get(t), data or wej.get(z)
-    if not (stan and d and d > stan):
-        return True
-    return dodanie and z in {_id_z_poz(r, p, wej, t) for r, p in info.get("uwzglednione", ())}
+    if info.get("uwzglednione") and z in {_id_z_poz(r, p, wej, t) for r, p in info["uwzglednione"]}:
+        stan = max(filter(None, (stan, ogl.get(t))), default=None)
+        return dodanie or not (stan and d and d > stan)
+    return not (stan and any(x and x > stan for x in (d, wej.get(z))))
 
 
 def kroki_pary(ta: str, tb: str, wej: dict, ogl: dict, zr: dict) -> list[tuple[str, str | None, frozenset]]:
@@ -513,7 +527,8 @@ def kroki_pary(ta: str, tb: str, wej: dict, ogl: dict, zr: dict) -> list[tuple[s
                              and not any(zmiana_w_tj(z, d, r, t, wej, ogl, zr) for t in do_a))
             if rodz:
                 wyn.append((z, d, rodz))
-    return sorted(wyn, key=lambda x: (x[1] or wej.get(x[0]) or "", aktualnosc.pozycja(x[0]), x[1] is not None))
+    # wyjatek z data wczesniejsza niz ogolna nie wyprzedza nowel, ktore ustawodawca mial juz przed soba (art. 5 pkt 3a, potem 3b)
+    return sorted(wyn, key=lambda x: (max(x[1] or "", wej.get(x[0]) or ""), aktualnosc.pozycja(x[0]), x[1] is not None))
 
 
 def naloz_kroki(T: Tekst, kroki: list, cel, ogl: dict) -> tuple[int, list[dict]]:

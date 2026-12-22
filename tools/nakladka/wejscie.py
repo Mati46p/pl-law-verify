@@ -15,13 +15,15 @@ SLOWNIE = {k: i + 2 for i, k in enumerate("dwóch trzech czterech pięciu sześc
 
 WCHODZI = re.compile(r"wchodz\w*\s+w\s+życie")
 LICZBA = r"(\d+|" + "|".join(SLOWNIE) + r")"
-OD_OGL = r"\s+od\s+(?:dnia|daty)\s+(?:jej\s+|jego\s+)?ogłoszenia"
+# "ogłoszenia" ustawy, a nie "ogłoszenia komunikatu ministra ...": za slowem konczy sie data
+OGL = r"ogłoszenia(?:\s+(?:niniejszej\s+)?ustawy)?(?=\s*(?:[,;:.–-]|$|(?:z|i|oraz|a|art)\b))"
+OD_OGL = r"\s+od\s+(?:dnia|daty)\s+(?:jej\s+|jego\s+)?" + OGL
 DZIEN = re.compile(r"\s*,?\s*(?:z\s+dniem|z\s+mocą\s+od(?:\s+dnia)?|od\s+dnia)\s+(\d{1,2})\s+(" + "|".join(MIES) + r")\s+(\d{4})(?:\s*r\.?|\s+roku)?")
-Z_OGL = re.compile(r"\s*,?\s*z\s+dniem\s+(?:jej\s+)?ogłoszenia")
-PO_OGL = re.compile(r"\s*,?\s*z\s+dniem\s+następującym\s+po\s+dniu\s+ogłoszenia")
+Z_OGL = re.compile(r"\s*,?\s*z\s+dniem\s+(?:jej\s+)?" + OGL)
+PO_OGL = re.compile(r"\s*,?\s*z\s+dniem\s+następującym\s+po\s+dniu\s+" + OGL)
 PO_DNIACH = re.compile(r"\s*,?\s*po\s+upływie\s+" + LICZBA + r"\s+dni" + OD_OGL)
 PO_MIES = re.compile(r"\s*,?\s*po\s+upływie\s+(?:" + LICZBA + r"\s+(miesi\w+|lat|roku)|(miesiąca|roku))" + OD_OGL)
-PIERWSZEGO = re.compile(r"\s*,?\s*(?:z\s+)?pierwszego\s+dnia\s+miesiąca\s+następującego\s+po\s+miesiącu\s+ogłoszenia")
+PIERWSZEGO = re.compile(r"\s*,?\s*(?:z\s+)?pierwszego\s+dnia\s+miesiąca\s+następującego\s+po\s+miesiącu\s+" + OGL)
 MOC = re.compile(r"\s*,?\s*z\s+mocą\s+od(?:\s+dnia)?\s+\d{1,2}\s+\w+\s+\d{4}(?:\s*r\.?|\s+roku)?")
 
 ET = r"(?:\d+[a-ząćęłńóśźżA-Z]*(?:\^\d+[a-z]*)?|[a-zćłńśźż]{1,2}(?![\w.]))"
@@ -149,15 +151,44 @@ def wyjatki(wezly: list[dict], ogloszenie: str | None) -> list[tuple[tuple, str]
 ARTYKUL_HTML = re.compile(r'<div[^>]*\bclass="unit unit_arti\b[^>]*\bid="(?!\S*arti_\S*arti_)')
 
 
-def wyjatki_z_html(html: str, ogloszenie: str | None) -> list[tuple[tuple, str]]:
-    """Jak `wyjatki`, ale rozbiera tylko artykul o wejsciu w zycie: pelny rozbior duzych nowel to sekundy na kazda."""
+def artykul_wejscia(html: str) -> list[dict]:
+    """Sam artykul o wejsciu w zycie ([] = brak): pelny rozbior duzych nowel to sekundy na kazda."""
     import eli
     poz = [m.start() for m in ARTYKUL_HTML.finditer(html)] + [len(html)]
     for a, b in zip(poz[-2::-1], poz[:0:-1]):
-        frag = html[a:b]
-        if re.search(r"wchodz", frag) and przepis(w := eli.artykuly(eli.parsuj(frag))):
-            return wyjatki(w, ogloszenie)
+        if "wchodz" in html[a:b] and przepis(w := eli.artykuly(eli.parsuj(html[a:b]))):
+            return w
     return []
+
+
+def po_zmianach(wezly: list[dict], cel: dict | None, zmieniajace: list) -> list[dict]:
+    """Artykul o wejsciu w zycie po pozniejszych zmianach (przesuniete daty): `zmieniajace` = pliki HTML ustaw zmieniajacych te nowele
+    w kolejnosci. Zmiana, ktorej nie umiemy naniesc, zostawia tekst bez zmian."""
+    import aplikator
+    import eli
+    import polecenia
+    from jednostki import Tekst
+    nr = wezly[0]["etykieta"] if wezly else None
+    if not nr or not cel or not zmieniajace:
+        return wezly
+    T, zmiany = None, 0
+    for f in zmieniajace:
+        html = f.read_text(encoding="utf-8", errors="replace")
+        if not re.search(r"art\.(?:&nbsp;|\s)*" + re.escape(nr) + r"\b", html):
+            continue
+        for op in polecenia.wyciagnij(eli.artykuly(eli.parsuj(html)), cel)[0]:
+            if op["cel"] and op["cel"][0] == ("art", nr):
+                T = T or Tekst(eli.do_linii(wezly))
+                zmiany += aplikator.zastosuj(T, op) is None
+    if not zmiany:
+        return wezly
+    tekst = " ".join(re.sub(r"^\s*(?:Art\.\s*[^\s.]+\.|[^\s)]{1,5}\)|[-–])\s*", "", T.tekst_wlasny(u)) for u in T.jednostki)
+    return [{**wezly[0], "tekst": re.sub(r"\(uchylon[ya]\)\s*[;,.]?", " ", tekst), "dzieci": []}]
+
+
+def wyjatki_z_html(html: str, ogloszenie: str | None, cel: dict | None = None, zmieniajace=()) -> list[tuple[tuple, str]]:
+    """Jak `wyjatki`, ale rozbiera tylko artykul o wejsciu w zycie, z uwzglednieniem jego pozniejszych zmian."""
+    return wyjatki(po_zmianach(artykul_wejscia(html), cel, list(zmieniajace)), ogloszenie)
 
 
 def sciezka_id(id_: str) -> tuple:

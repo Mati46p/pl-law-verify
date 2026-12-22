@@ -19,7 +19,8 @@ import nowele_po_tj  # noqa: E402
 import ocr_nowela  # noqa: E402
 import wejscie  # noqa: E402
 import polecenia as P  # noqa: E402
-import wybor  # noqa: E402
+import wybor  # noqa: E402  (doklada tools/ do sciezki)
+import aktualnosc  # noqa: E402
 from jednostki import Tekst, normalizuj_html_tj  # noqa: E402
 from pobierz import sciezka  # noqa: E402
 
@@ -30,6 +31,20 @@ def plik_tekstu(akt: str) -> tuple[Path, Path]:
     _, r, p = akt.split("/")
     d = ROOT / "data" / "tekst_aktualny"
     return d / f"{r}_{p}.txt", d / f"{r}_{p}.baza.txt"
+
+
+def _artykul_wejscia(nid: str, pth, wez: list) -> list:
+    """Przepis noweli o wejsciu w zycie po pozniejszych zmianach (przesuniete daty); bez metadanych noweli - w brzmieniu pierwotnym."""
+    _, r, p = nid.split("/")
+    fm = ROOT / "data" / "acts" / r / f"{p}.json"
+    art = wejscie.artykul_wejscia(pth.read_text(encoding="utf-8", errors="replace")) if pth else []
+    if not art or not fm.is_file():
+        return wez
+    meta = json.loads(fm.read_text(encoding="utf-8"))
+    wej = aktualnosc.wejscia_zmian(meta)
+    # tylko zmiany juz obowiazujace: przesuniecie daty, ktore samo jeszcze nie weszlo w zycie, nie dziala
+    pliki = [sciezka(y) for y in sorted(wej, key=lambda y: (wej[y] or "", aktualnosc.pozycja(y))) if (wej[y] or "") <= wybor.DZIS]
+    return wejscie.po_zmianach(art, P.cel_z_tytulu(meta.get("title") or ""), [Path(f) for f in pliki if f])
 
 
 def main() -> None:
@@ -83,7 +98,7 @@ def main() -> None:
                 try:
                     wez = wez or eli.wczytaj_artykuly(pth)
                     # tekst na dzis: przepisy noweli z wlasna data w przyszlosci (takze dodania) czekaja, reszta wchodzi (#101)
-                    wyj = wejscie.wyjatki(wez, (listy.get(n["id"]) or {}).get("data"))
+                    wyj = wejscie.wyjatki(_artykul_wejscia(n["id"], pth, wez), (listy.get(n["id"]) or {}).get("data"))
                     r = N.nakladaj(T, pth, cel, n["id"], wez, wyj, lambda d, _: d is None or d <= wybor.DZIS)
                     if przyszle := sorted({d for _, d in wyj if d > wybor.DZIS}):
                         w.setdefault("przepisy_przyszle", {})[n["id"]] = przyszle
