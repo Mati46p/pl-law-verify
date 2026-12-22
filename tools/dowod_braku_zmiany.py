@@ -157,6 +157,10 @@ def ocen(meta_aktu: dict, tekst_noweli: str | None, tytul_noweli: str) -> dict:
     nasze_daty = []
     for d, a, b in daty:
         if d != data:
+            if d[1:] == data[1:]:  # ten sam miesiac i tytul, inny dzien: OCR gubi cyfry ("1 5 lutego" w DU/1994/306)
+                n, tresc = dopasowanie(po_dacie(t, b), slowa)
+                if n >= min(len(slowa), 8) and tresc:
+                    watpliwe = watpliwe or "ten sam tytul i miesiac, inny dzien: " + cytat(t, a, b)
             continue
         nasze_daty.append(a)
         reszta = po_dacie(t, b)
@@ -200,6 +204,9 @@ def ocen(meta_aktu: dict, tekst_noweli: str | None, tytul_noweli: str) -> dict:
                 if not re.match(r"(o|w sprawie|w przedmiocie|prawo|kodeks|przepisy|ordynacja) ", nazwa):
                     watpliwe = watpliwe or "data i adres bez zgodnego tytulu: " + cytat(t, a, start)
                 continue
+            n, tresc = dopasowanie(nazwa, slowa)
+            if n >= min(len(slowa), 8) and tresc:
+                return _wynik("wskazana", "adres i tytul, data odczytana z bledem: " + cytat(t, a, start))
             if not DZU_RE.search(t[b:start + 1]) and not DZU_RE.search(t[max(0, start - 300):start + 1]):
                 watpliwe = watpliwe or "pozycja bez Dz.U. obok: " + cytat(t, start, start + 20)
                 continue

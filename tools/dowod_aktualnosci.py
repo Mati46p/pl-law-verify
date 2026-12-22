@@ -3,7 +3,11 @@
 Regula: kazda nowela z ELI, ktora weszla w zycie do dnia STAN_NA i jest ogloszona po bazie tekstu, musi miec dowod:
   naglowek_u    jest w adnotacji "Opracowano na podstawie" tekstu ujednoliconego Kancelarii Sejmu (results/naglowki_u.json),
   bez_zmiany    jej tresc nie wskazuje tej ustawy (results/dowod_braku_zmiany.json: powiazanie_bez_zmiany),
-  orzeczenie_tk to orzeczenie TK, nie nowela (status przepisu prowadzi wyroki_tk.py).
+  orzeczenie_tk to orzeczenie TK, nie nowela (status przepisu prowadzi wyroki_tk.py),
+  przyszla      ELI podaje date pozniejsza niz STAN_NA, a przepis koncowy noweli (data/wejscie_w_zycie.json, przeczytany i zacytowany)
+                nie wprowadza zadnej zmiany tej ustawy wczesniej. ELI ma jedna date na nowele, wiec sama data nie wystarcza:
+                DU/2026/1585 (2027-01-01) zmienila czesc przepisow juz z dniem ogloszenia.
+Powiazania, ktorych ELI nie podaje, dopisuje DODATKOWE.
 Baza tekstu to najnowszy t.j. z ELI, a bez niego tekst ogloszony. Ustawa bez takich nowel ma dowod `brak_nowel`.
 `naglowek_u_zgodny`: tekst U opiera sie na tej samej bazie, wiec jest najlepszym tekstem takze pod nakladke brakujacych nowel.
 Nowela bez dowodu = ustawa do nakladki (`do_nalozenia`), nigdy "aktualna na slowo".
@@ -27,6 +31,8 @@ import dowod_braku_zmiany as DB  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 STATUSY_SAMODZIELNE = ("obowiązujący", "akt posiada tekst jednolity")
+DODATKOWE = {"DU/1992/84": ["DU/1994/306"]}  # obwieszczenie o utracie mocy art. 7; w ELI powiazane tylko z DU/1992/231
+WEJSCIE = ROOT / "data" / "wejscie_w_zycie.json"
 BEZ_ZMIANY = {"powiazanie_bez_zmiany": "bez_zmiany", "orzeczenie_tk": "orzeczenie_tk"}
 
 
@@ -34,8 +40,10 @@ def czytaj(p: Path):
     return json.loads(p.read_text(encoding="utf-8"))
 
 
-def ocen_akt(meta: dict, akt: str, stan_na: str, naglowek: set[str], pary: dict[str, str], ogl: dict) -> dict:
-    """Czysta funkcja: dowod dla kazdej noweli po bazie. `pary`: nowela -> wynik dowod_braku_zmiany."""
+def ocen_akt(meta: dict, akt: str, stan_na: str, naglowek: set[str], pary: dict[str, str], ogl: dict,
+             wejscie: dict | None = None) -> dict:
+    """Czysta funkcja: dowod dla kazdej noweli po bazie. `pary`: nowela -> wynik dowod_braku_zmiany; `wejscie`: nowela o pozniejszej
+    dacie -> {"obowiazuje_dla": [ustawy zmienione juz teraz]}."""
     tj = aktualnosc.najnowszy_tj(meta, stan_na, ogl)
     wym = [z for z in aktualnosc.nowele_po(meta, tj, stan_na) if z != akt]
     # naglowek dotyczy tekstu opartego na tej samej bazie albo na nowszym t.j.; starsza baza = inny tekst
@@ -44,8 +52,15 @@ def ocen_akt(meta: dict, akt: str, stan_na: str, naglowek: set[str], pary: dict[
     nowele = {}
     for z in wym:
         nowele[z] = "naglowek_u" if zgodna and z in naglowek else BEZ_ZMIANY.get(pary.get(z, ""))
+    for z in DODATKOWE.get(akt, []):
+        nowele.setdefault(z, BEZ_ZMIANY.get(pary.get(z, "")))
+    for z in sorted(aktualnosc.wejscia_zmian(meta), key=aktualnosc.pozycja):
+        if z in nowele or z == akt or z in wym or (tj and aktualnosc.pozycja(z) <= aktualnosc.pozycja(tj)):
+            continue  # zostaja nowele po bazie z data ELI pozniejsza niz stan_na
+        w = (wejscie or {}).get(z)
+        nowele[z] = "naglowek_u" if zgodna and z in naglowek else "przyszla" if w and akt not in w["obowiazuje_dla"] else None
     do = [z for z, d in nowele.items() if d is None]
-    uzyte = {d for d in nowele.values() if d}
+    uzyte = {d for d in nowele.values() if d and d != "przyszla"}
     if do:
         dowod = None
     elif "naglowek_u" in uzyte:
@@ -86,6 +101,7 @@ def main() -> None:
     nagl = {k: set(v["akty"]) for k, v in czytaj(wyn / "naglowki_u.json").items()}
     db = czytaj(wyn / "dowod_braku_zmiany.json")
     pary = {x["akt"]: {p["nowela"]: p["wynik"] for p in x["pary"]} for x in db["akty"]}
+    wejscie = czytaj(WEJSCIE)
     metas, bez_meta = {}, []
     for e in sorted(eli, key=aktualnosc.pozycja):
         _, r, p = e.split("/")
@@ -96,7 +112,7 @@ def main() -> None:
             bez_meta.append(e)
 
     def licz() -> list[dict]:
-        return [ocen_akt(m, e, a.stan_na, nagl.get(e, set()), pary.get(e, {}), ogl) for e, m in metas.items()]
+        return [ocen_akt(m, e, a.stan_na, nagl.get(e, set()), pary.get(e, {}), ogl, wejscie) for e, m in metas.items()]
     akty = licz()
     if a.pary:
         brak = [(x["akt"], z) for x in akty for z in x["do_nalozenia"] if z not in pary.get(x["akt"], {})]

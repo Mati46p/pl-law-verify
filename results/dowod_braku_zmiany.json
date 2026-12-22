@@ -1,29 +1,23 @@
 {
  "podsumowanie": {
-  "akty": 373,
-  "pary": 951,
+  "akty": 375,
+  "pary": 940,
   "wyniki_par": {
-   "wskazana": 151,
-   "nie_wiadomo": 34,
-   "powiazanie_bez_zmiany": 715,
+   "wskazana": 145,
+   "nie_wiadomo": 28,
+   "powiazanie_bez_zmiany": 716,
    "orzeczenie_tk": 51
   },
   "wyniki_aktow": {
-   "wskazana": 121,
-   "nie_wiadomo": 19,
-   "powiazanie_bez_zmiany": 233
+   "wskazana": 126,
+   "powiazanie_bez_zmiany": 233,
+   "nie_wiadomo": 16
   }
  },
  "akty": [
   {
    "akt": "DU/1932/236",
    "pary": [
-    {
-     "nowela": "DU/1934/200",
-     "wynik": "wskazana",
-     "dowod": "data i tytul: ustawa z dnia 10 marca 1934 r. w sprawie zmian w ustawie z dnia 9 marca 1932 r. o funduszu obrotowym reformy rolnej tresc ustawy na mocy art. 44 konstytucji oglaszam ustawe nastep",
-     "zrodlo": "html"
-    },
     {
      "nowela": "DU/1934/842",
      "wynik": "wskazana",
@@ -48,12 +42,6 @@
   {
    "akt": "DU/1935/129",
    "pary": [
-    {
-     "nowela": "DU/1935/519",
-     "wynik": "wskazana",
-     "dowod": "data i tytul: marjan zyndram-koscialkowski minister skarbu: e. kwiatkowski 519, dekret prezydenta rzeczypospolitej z dnia 22 listopada 1935 r. w sprawie zmiany ustawy z dnia 18 marca 1935 r. o pobieraniu odsetek od zaleglosci w podatkach panstwowych i innych daninach publicznych. na podsta",
-     "zrodlo": "ocr_uklad"
-    },
     {
      "nowela": "DU/1938/293",
      "wynik": "wskazana",
@@ -80,9 +68,9 @@
    "pary": [
     {
      "nowela": "DU/1938/612",
-     "wynik": "nie_wiadomo",
-     "dowod": "brak tekstu noweli",
-     "zrodlo": "brak"
+     "wynik": "wskazana",
+     "dowod": "data i tytul:  u. r. p. nr 34, poz, 261); 124) ustawy z dnia 17 kwietnia 1936 r, o uboju zwierzat gospodarskich w rzezniach (dz. u. r. p. nr 29,poz, 237); 125) ustawy z dnia 21 kwietnia 1936 r. o stosunku panstwa do muzulmanskiego zwiazku religijnege w rzeczypospolitej polskiej (dz. u. r. p. ",
+     "zrodlo": "ocr_uklad"
     },
     {
      "nowela": "DU/1997/557",
@@ -91,16 +79,16 @@
      "zrodlo": "html"
     }
    ],
-   "wynik_aktu": "nie_wiadomo"
+   "wynik_aktu": "wskazana"
   },
   {
    "akt": "DU/1936/241",
    "pary": [
     {
      "nowela": "DU/1938/612",
-     "wynik": "nie_wiadomo",
-     "dowod": "brak tekstu noweli",
-     "zrodlo": "brak"
+     "wynik": "wskazana",
+     "dowod": "data i tytul: nia 21 kwietnia 1936 r. o stosunku panstwa do muzulmanskiego zwiazku religijnege w rzeczypospolitej polskiej (dz. u. r. p. nr 30, poz. 240); 126) ustawy z dnia 21 kwietnia 1936 r. o stosunku panstwa do karaimskiego zwiazku religijnego w rzeczypospolitej polskiej (dz.u. r. p. nr ",
+     "zrodlo": "ocr_uklad"
     },
     {
      "nowela": "DU/1997/557",
@@ -109,7 +97,7 @@
      "zrodlo": "html"
     }
    ],
-   "wynik_aktu": "nie_wiadomo"
+   "wynik_aktu": "wskazana"
   },
   {
    "akt": "DU/1946/17",
@@ -164,15 +152,15 @@
    "pary": [
     {
      "nowela": "DU/1974/131",
-     "wynik": "nie_wiadomo",
-     "dowod": "brak tekstu noweli",
-     "zrodlo": "brak"
+     "wynik": "wskazana",
+     "dowod": "data i tytul: zegolnych podatnikow od obowiazku prowadzenia ksiag handlowych (rachunkowych) (art. 101 ust. 5); z zakresu dzialania urzedu do spraw wyznan: 2) z ustawy z dnia 20 marca 1950 r. o przejeciu przez panstwo dobr martwej reki, poreczeniu proboszczom posiadania gospodarstw rolnych ",
+     "zrodlo": "ocr_uklad"
     },
     {
      "nowela": "DU/1975/94",
-     "wynik": "nie_wiadomo",
-     "dowod": "brak tekstu noweli",
-     "zrodlo": "brak"
+     "wynik": "wskazana",
+     "dowod": "data i tytul: zedsiebiorstwa przekracza teren, na ktorym dzialaja organy wlasciwe do wydawania uprawnien (art. 3 ust. 2); z dziedziny spraw wyznaniowych: 19) z ustawy z dnia 20 marca 1950 r. o przejeciu przez panstwo dobr martwej reki, poreczeniu proboszczom posiadania gospodarstw rolnych ",
+     "zrodlo": "ocr_uklad"
     },
     {
      "nowela": "DU/1990/354",
@@ -302,9 +290,9 @@
    "pary": [
     {
      "nowela": "DU/1972/83",
-     "wynik": "nie_wiadomo",
-     "dowod": "tekst za krotki albo zaslepka (154 znakow)",
-     "zrodlo": "nowele_html"
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "wykaz przy akcie z dnia 17 czerwca 1966 r. (o utworzeniu centralnego urzedu jakosci i miar (dz. u. nr 23, poz. 147 oraz z 19): zacji i miar.\" art. 4. traci moc ustawa z. dnia 17 czerwca 1966 r. o utworzeniu centralnego urzedu jakosci i miar (dz. u. nr 23, poz. 147 oraz z 1971 r. nr 12; poz. 115), z tym ze zachowuja moc: 1) przepisy wydane na podstawie art. 9 ust. 2 tej ustawy, do czasu wydania przepisow ",
+     "zrodlo": "ocr_uklad"
     },
     {
      "nowela": "DU/1973/283",
@@ -770,12 +758,6 @@
      "zrodlo": "html"
     },
     {
-     "nowela": "DU/1991/75",
-     "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 26 maja 1982 r. (o szczegolnych uprawnieniach kombatantow ( dz. u. nr 16, poz. 122 i nr 40, poz. ):  1982 r. o szczegolnych uprawnieniach kombatantow ( dz. u. nr 16, poz. 122 i nr 40, poz. 269 , z 1986 r. nr 42, poz. 202 oraz z 1987 r. nr 14, poz. 84 i nr 33, poz. 180 ) . art. 34. ustawa wchodzi w zycie z dniem 1 stycznia 1991 r. pokaz calosc",
-     "zrodlo": "html"
-    },
-    {
      "nowela": "DU/1990/504",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 15 listopada 1984 r. (o lacznosci ( dz. u. nr 54, poz. 275 , z 1987 r. nr 33, poz. 180 , z 1988 r. nr ): ienia przyznane przez ministra lacznosci na podstawie art. 49 ust. 3 ustawy z dnia 15 listopada 1984 r. o lacznosci ( dz. u. nr 54, poz. 275 , z 1987 r. nr 33, poz. 180 , z 1988 r. nr 41, poz. 324 i z 1989 r. nr 67, poz. 408 ) zachowuja moc obowiazujaca. 2. decyzje wydane na pods",
@@ -786,6 +768,12 @@
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 31 maja 1962 r. (o urzedzie patentowym polskiej rzeczypospolitej ludowej ( dz. u. nr 33, poz. 157):  w ustawie z dnia 31 maja 1962 r. o urzedzie patentowym polskiej rzeczypospolitej ludowej ( dz. u. nr 33, poz. 157 , z 1985 r. nr 5, poz. 17 i z 1987 r. nr 33, poz. 180 ) wprowadza sie nastepujace zmiany: 1) tytul ustawy otrzymuje brzmienie: „o urzedzie patentowym rzeczypospolite",
      "zrodlo": "nowele_html"
+    },
+    {
+     "nowela": "DU/1991/75",
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "wykaz przy akcie z dnia 26 maja 1982 r. (o szczegolnych uprawnieniach kombatantow ( dz. u. nr 16, poz. 122 i nr 40, poz. ):  1982 r. o szczegolnych uprawnieniach kombatantow ( dz. u. nr 16, poz. 122 i nr 40, poz. 269 , z 1986 r. nr 42, poz. 202 oraz z 1987 r. nr 14, poz. 84 i nr 33, poz. 180 ) . art. 34. ustawa wchodzi w zycie z dniem 1 stycznia 1991 r. pokaz calosc",
+     "zrodlo": "html"
     },
     {
      "nowela": "DU/1991/492",
@@ -806,27 +794,27 @@
      "zrodlo": "html"
     },
     {
-     "nowela": "DU/1997/468",
-     "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 31 stycznia 1985 r. (o zapobieganiu narkomanii ( dz. u. nr 4, poz. 15 i nr 15, poz. 66 , z 1987 r. nr): a sprzeczne z ustawa. art. 62. traci moc ustawa z dnia 31 stycznia 1985 r. o zapobieganiu narkomanii ( dz. u. nr 4, poz. 15 i nr 15, poz. 66 , z 1987 r. nr 33, poz. 180 , z 1989 r. nr 35, poz. 192 , z 1990 r. nr 34, poz. 198 i nr 89, poz. 517 oraz z 1991 r. nr 105, poz. 452 ) . a",
-     "zrodlo": "nowele_html"
-    },
-    {
      "nowela": "DU/1997/348",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 10 kwietnia 1986 r. (prawo atomowe ( dz. u. nr 12, poz. 70 , z 1987 r. nr 33, poz. 180 , z 1991 r. nr): 96 ) , 2) wykorzystywania energii atomowej w zakresie uregulowanym ustawa z dnia 10 kwietnia 1986 r. - prawo atomowe ( dz. u. nr 12, poz. 70 , z 1987 r. nr 33, poz. 180 , z 1991 r. nr 8, poz. 28 , z 1994 r. nr 90, poz. 418 , z 1995 r. nr 104, poz. 515 oraz z 1996 r. nr 24, poz. 1",
      "zrodlo": "html"
     },
     {
-     "nowela": "DU/2001/1085",
+     "nowela": "DU/1997/468",
      "wynik": "powiazanie_bez_zmiany",
-     "dowod": "brak daty, tytulu i adresu",
-     "zrodlo": "html"
+     "dowod": "wykaz przy akcie z dnia 31 stycznia 1985 r. (o zapobieganiu narkomanii ( dz. u. nr 4, poz. 15 i nr 15, poz. 66 , z 1987 r. nr): a sprzeczne z ustawa. art. 62. traci moc ustawa z dnia 31 stycznia 1985 r. o zapobieganiu narkomanii ( dz. u. nr 4, poz. 15 i nr 15, poz. 66 , z 1987 r. nr 33, poz. 180 , z 1989 r. nr 35, poz. 192 , z 1990 r. nr 34, poz. 198 i nr 89, poz. 517 oraz z 1991 r. nr 105, poz. 452 ) . a",
+     "zrodlo": "nowele_html"
     },
     {
      "nowela": "DU/2001/18",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 10 kwietnia 1986 r. (prawo atomowe ( dz. u. nr 12, poz. 70 , z 1987 r. nr 33, poz. 180 , z 1991 r. nr): przez 12 miesiecy od dnia jej wejscia w zycie. art. 138. traci moc ustawa z dnia 10 kwietnia 1986 r. - prawo atomowe ( dz. u. nr 12, poz. 70 , z 1987 r. nr 33, poz. 180 , z 1991 r. nr 8, poz. 28 , z 1994 r. nr 90, poz. 418 , z 1995 r. nr 104, poz. 515 oraz z 1996 r. nr 24, poz. 1",
+     "zrodlo": "html"
+    },
+    {
+     "nowela": "DU/2001/1085",
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "brak daty, tytulu i adresu",
      "zrodlo": "html"
     },
     {
@@ -944,15 +932,15 @@
      "zrodlo": "html"
     },
     {
-     "nowela": "DU/1991/493",
-     "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 26 kwietnia 1984 r. (o upowszechnianiu kultury oraz o prawach i obowiazkach pracownikow upowszechnian): dnia 26 kwietnia 1984 r. o upowszechnianiu kultury oraz o prawach i obowiazkach pracownikow upowszechniania kultury ( dz. u. nr 26, poz. 129 , z 1988 r. nr 19, poz. 132 , z 1989 r. nr 4, poz. 24 i nr 35, poz. 192 oraz z 1990 r. nr 34, poz. 198 ) , 3) ustawa z dnia 28 grudnia 1984",
-     "zrodlo": "html"
-    },
-    {
      "nowela": "DU/1991/400",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 27 grudnia 1974 r. (o sluzbie funkcjonariuszy pozarnictwa ( dz. u. nr 50, poz. 321 , z 1975 r. nr 20): h mowa w art. 2 dekretu z dnia 27 grudnia 1974 r. o sluzbie funkcjonariuszy pozarnictwa ( dz. u. nr 50, poz. 321 , z 1975 r. nr 20, poz. 106 , z 1988 r. nr 19, poz. 132 i z 1990 r. nr 34, poz. 198 ) . 2. rada ministrow okresli, w drodze rozporzadzenia, szczegolowe zasady i tryb r",
+     "zrodlo": "html"
+    },
+    {
+     "nowela": "DU/1991/493",
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "wykaz przy akcie z dnia 26 kwietnia 1984 r. (o upowszechnianiu kultury oraz o prawach i obowiazkach pracownikow upowszechnian): dnia 26 kwietnia 1984 r. o upowszechnianiu kultury oraz o prawach i obowiazkach pracownikow upowszechniania kultury ( dz. u. nr 26, poz. 129 , z 1988 r. nr 19, poz. 132 , z 1989 r. nr 4, poz. 24 i nr 35, poz. 192 oraz z 1990 r. nr 34, poz. 198 ) , 3) ustawa z dnia 28 grudnia 1984",
      "zrodlo": "html"
     },
     {
@@ -992,15 +980,15 @@
    "akt": "DU/1989/178",
    "pary": [
     {
-     "nowela": "DU/1990/191",
-     "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 20 lipca 1983 r. (o systemie rad narodowych i samorzadu terytorialnego ( dz. u. z 1988 r. nr 26, p): r 41, poz. 185 ) , 3) ustawa z dnia 20 lipca 1983 r. o systemie rad narodowych i samorzadu terytorialnego ( dz. u. z 1988 r. nr 26, poz. 183 i z 1989 r. nr 34, poz. 178 ) , chyba ze przepisy ponizsze stanowia inaczej. 2. z dniem wejscia w zycie ustawy o samorzadzie terytorialnym ",
-     "zrodlo": "html"
-    },
-    {
      "nowela": "DU/1990/173",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 31 lipca 1981 r. (o kontroli publikacji i widowisk ( dz. u. nr 20, poz. 99 , z 1983 r. nr 44, poz.):  kontroli publikacji i widowisk ( dz. u. nr 20, poz. 99 , z 1983 r. nr 44, poz. 204 , z 1984 r. nr 5, poz. 24 , z 1987 r. nr 37, poz. 209 oraz z 1989 r. nr 34, poz. 178 i 186 ) . art. 4. ustawa wchodzi w zycie po uplywie 30 dni od dnia ogloszenia. pokaz calosc",
+     "zrodlo": "html"
+    },
+    {
+     "nowela": "DU/1990/191",
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "wykaz przy akcie z dnia 20 lipca 1983 r. (o systemie rad narodowych i samorzadu terytorialnego ( dz. u. z 1988 r. nr 26, p): r 41, poz. 185 ) , 3) ustawa z dnia 20 lipca 1983 r. o systemie rad narodowych i samorzadu terytorialnego ( dz. u. z 1988 r. nr 26, poz. 183 i z 1989 r. nr 34, poz. 178 ) , chyba ze przepisy ponizsze stanowia inaczej. 2. z dniem wejscia w zycie ustawy o samorzadzie terytorialnym ",
      "zrodlo": "html"
     },
     {
@@ -1016,15 +1004,15 @@
      "zrodlo": "html"
     },
     {
-     "nowela": "DU/1994/509",
-     "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 10 kwietnia 1974 r. (prawo lokalowe ( dz. u. z 1987 r. nr 30, poz. 165 , z 1989 r. nr 10, poz. 57 , n): 34, poz. 198 ) , 2) ustawa z dnia 10 kwietnia 1974 r. - prawo lokalowe ( dz. u. z 1987 r. nr 30, poz. 165 , z 1989 r. nr 10, poz. 57 , nr 20, poz. 108 , nr 34, poz. 178 i nr 35, poz. 192 , z 1990 r. nr 4, poz. 19 , nr 32, poz. 190 i nr 34, poz. 198 , z 1991 r. nr 115, poz. 496 or",
-     "zrodlo": "nowele_html"
-    },
-    {
      "nowela": "DU/1994/415",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 12 lipca 1984 r. (o planowaniu przestrzennym ( dz. u. z 1989 r. nr 17, poz. 99 , nr 34, poz. 178 i): nia w planowaniu przestrzennym, uzyskane na mocy przepisow ustawy z dnia 12 lipca 1984 r. o planowaniu przestrzennym ( dz. u. z 1989 r. nr 17, poz. 99 , nr 34, poz. 178 i nr 35, poz. 192 , z 1990 r. nr 34, poz. 198 i nr 87, poz. 505 oraz z 1993 r. nr 47, poz. 212 ) , staja sie up",
+     "zrodlo": "nowele_html"
+    },
+    {
+     "nowela": "DU/1994/509",
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "wykaz przy akcie z dnia 10 kwietnia 1974 r. (prawo lokalowe ( dz. u. z 1987 r. nr 30, poz. 165 , z 1989 r. nr 10, poz. 57 , n): 34, poz. 198 ) , 2) ustawa z dnia 10 kwietnia 1974 r. - prawo lokalowe ( dz. u. z 1987 r. nr 30, poz. 165 , z 1989 r. nr 10, poz. 57 , nr 20, poz. 108 , nr 34, poz. 178 i nr 35, poz. 192 , z 1990 r. nr 4, poz. 19 , nr 32, poz. 190 i nr 34, poz. 198 , z 1991 r. nr 115, poz. 496 or",
      "zrodlo": "nowele_html"
     },
     {
@@ -1046,15 +1034,15 @@
      "zrodlo": "nowele_html"
     },
     {
-     "nowela": "DU/2002/1301",
-     "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 12 grudnia 1981 r. (o stanie wojennym ( dz. u. nr 29, poz. 154 , z 1982 r. nr 3, poz. 18 oraz z 1989): rojnych. ” . art. 38. traca moc: 1) dekret z dnia 12 grudnia 1981 r. o stanie wojennym ( dz. u. nr 29, poz. 154 , z 1982 r. nr 3, poz. 18 oraz z 1989 r. nr 34, poz. 178 ) ; 2) ustawa z dnia 25 stycznia 1982 r. o szczegolnej regulacji prawnej w okresie stanu wojennego ( dz. u. nr ",
-     "zrodlo": "html"
-    },
-    {
      "nowela": "DU/2002/985",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 5 grudnia 1983 r. (o stanie wyjatkowym ( dz. u. nr 66, poz. 297 , z 1989 r. nr 34, poz. 178 oraz z ): alym terytorium rzeczypospolitej polskiej. ” art. 26. traci moc ustawa z dnia 5 grudnia 1983 r. o stanie wyjatkowym ( dz. u. nr 66, poz. 297 , z 1989 r. nr 34, poz. 178 oraz z 1997 r. nr 81, poz. 512 i nr 88, poz. 554 ) . art. 27. ustawa wchodzi w zycie po uplywie 6 miesiecy od d",
+     "zrodlo": "html"
+    },
+    {
+     "nowela": "DU/2002/1301",
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "wykaz przy akcie z dnia 12 grudnia 1981 r. (o stanie wojennym ( dz. u. nr 29, poz. 154 , z 1982 r. nr 3, poz. 18 oraz z 1989): rojnych. ” . art. 38. traca moc: 1) dekret z dnia 12 grudnia 1981 r. o stanie wojennym ( dz. u. nr 29, poz. 154 , z 1982 r. nr 3, poz. 18 oraz z 1989 r. nr 34, poz. 178 ) ; 2) ustawa z dnia 25 stycznia 1982 r. o szczegolnej regulacji prawnej w okresie stanu wojennego ( dz. u. nr ",
      "zrodlo": "html"
     },
     {
@@ -1148,16 +1136,16 @@
    "akt": "DU/1989/192",
    "pary": [
     {
-     "nowela": "DU/1989/446",
-     "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 29 grudnia 1983 r. (o panstwowym funduszu aktywizacji zawodowej ( dz. u. nr 75, poz. 334 , z 1985 r.): 270 ) , 4) ustawa z dnia 29 grudnia 1983 r. o panstwowym funduszu aktywizacji zawodowej ( dz. u. nr 75, poz. 334 , z 1985 r. nr 37, poz. 174 i z 1989 r. nr 35, poz. 192 ). 2. nie zakonczone postepowania administracyjne w sprawach, o ktorych mowa w ustawie wymienionej w ust. 1 pkt",
-     "zrodlo": "nowele_html"
-    },
-    {
      "nowela": "DU/1989/443",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 19 grudnia 1975 r. (o ulgach podatkowych z tytulu inwestycji ( dz. u. nr 45, poz. 230 oraz z 1989 r.):  ” . art. 3. traci moc ustawa z dnia 19 grudnia 1975 r. o ulgach podatkowych z tytulu inwestycji ( dz. u. nr 45, poz. 230 oraz z 1989 r. nr 3, poz. 12 i nr 35, poz. 192 ) . art. 4. w ustawie z dnia 26 lutego 1982 r. o opodatkowaniu jednostek gospodarki uspolecznionej ( dz. u. z 1",
      "zrodlo": "html"
+    },
+    {
+     "nowela": "DU/1989/446",
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "wykaz przy akcie z dnia 29 grudnia 1983 r. (o panstwowym funduszu aktywizacji zawodowej ( dz. u. nr 75, poz. 334 , z 1985 r.): 270 ) , 4) ustawa z dnia 29 grudnia 1983 r. o panstwowym funduszu aktywizacji zawodowej ( dz. u. nr 75, poz. 334 , z 1985 r. nr 37, poz. 174 i z 1989 r. nr 35, poz. 192 ). 2. nie zakonczone postepowania administracyjne w sprawach, o ktorych mowa w ustawie wymienionej w ust. 1 pkt",
+     "zrodlo": "nowele_html"
     },
     {
      "nowela": "DU/1990/88",
@@ -1196,22 +1184,10 @@
      "zrodlo": "html"
     },
     {
-     "nowela": "DU/1991/351",
-     "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 12 czerwca 1975 r. (o ochronie przeciwpozarowej ( dz. u. nr 20, poz. 106 , z 1988 r. nr 19, poz. 132): ustawa. art. 46. traci moc ustawa z dnia 12 czerwca 1975 r. o ochronie przeciwpozarowej ( dz. u. nr 20, poz. 106 , z 1988 r. nr 19, poz. 132 , z 1989 r. nr 35, poz. 192 i z 1990 r. nr 34, poz. 198 ) . art. 47. ustawa wchodzi w zycie w ciagu 14 dni od dnia ogloszenia. pokaz calosc",
-     "zrodlo": "html"
-    },
-    {
      "nowela": "DU/1991/258",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 28 kwietnia 1952 r. (o pracy na polskich morskich statkach handlowych w zegludze miedzynarodowej ( dz): ich morskich statkach handlowych w zegludze miedzynarodowej ( dz. u. nr 25, poz. 171 , z 1954 r. nr 37, poz. 160 , z 1958 r. nr 68, poz. 338 i z 1989 r. nr 35, poz. 192 ) , popelnione przed dniem wejscia w zycie ustawy, stosuje sie przepisy ustawy; nalezy jednak zastosowac przepi",
      "zrodlo": "nowele_html"
-    },
-    {
-     "nowela": "DU/1991/493",
-     "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 15 lutego 1962 r. (o ochronie dobr kultury i o muzeach ( dz. u. nr 10, poz. 48 , z 1983 r. nr 38, p):  naruszaja przepisow ustawy z dnia 15 lutego 1962 r. o ochronie dobr kultury i o muzeach ( dz. u. nr 10, poz. 48 , z 1983 r. nr 38, poz. 173 , z 1989 r. nr 35, poz. 192 oraz z 1990 r. nr 34, poz. 198 i nr 56, poz. 322 ) oraz ustawy z dnia 9 kwietnia 1968 r. o bibliotekach ( dz. u",
-     "zrodlo": "html"
     },
     {
      "nowela": "DU/1991/350",
@@ -1220,9 +1196,9 @@
      "zrodlo": "html"
     },
     {
-     "nowela": "DU/1991/444",
+     "nowela": "DU/1991/351",
      "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 31 stycznia 1980 r. (o ochronie i ksztaltowaniu srodowiska ( dz. u. nr 3, poz. 6 , z 1983 r. nr 44, p): 980 r. o ochronie i ksztaltowaniu srodowiska ( dz. u. nr 3, poz. 6 , z 1983 r. nr 44, poz. 201 , z 1987 r. nr 33, poz. 180 , z 1989 r. nr 26, poz. 139 i nr 35, poz. 192 , z 1990 r. nr 34, poz. 198 i nr 39, poz. 222 oraz z 1991 r. nr 77, poz. 335 ) wprowadza sie nastepujace zmiany",
+     "dowod": "wykaz przy akcie z dnia 12 czerwca 1975 r. (o ochronie przeciwpozarowej ( dz. u. nr 20, poz. 106 , z 1988 r. nr 19, poz. 132): ustawa. art. 46. traci moc ustawa z dnia 12 czerwca 1975 r. o ochronie przeciwpozarowej ( dz. u. nr 20, poz. 106 , z 1988 r. nr 19, poz. 132 , z 1989 r. nr 35, poz. 192 i z 1990 r. nr 34, poz. 198 ) . art. 47. ustawa wchodzi w zycie w ciagu 14 dni od dnia ogloszenia. pokaz calosc",
      "zrodlo": "html"
     },
     {
@@ -1230,6 +1206,18 @@
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 28 pazdziernika 1948 r. (o zakladach spolecznych sluzby zdrowia i planowej gospodarce w sluzbie zdrowia ():  poz. 434 , z 1950 r. nr 36, poz. 327 i 334 , z 1951 r. nr 1, poz. 2 , z 1955 r. nr 11, poz. 67 , z 1975 r. nr 17, poz. 94 , z 1989 r. nr 29, poz. 154 i nr 35, poz. 192 oraz z 1990 r. nr 34, poz. 198 ) nabyly uprawnienia do swiadczen zakladow spolecznych sluzby zdrowia, zachowuja",
      "zrodlo": "nowele_html"
+    },
+    {
+     "nowela": "DU/1991/444",
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "wykaz przy akcie z dnia 31 stycznia 1980 r. (o ochronie i ksztaltowaniu srodowiska ( dz. u. nr 3, poz. 6 , z 1983 r. nr 44, p): 980 r. o ochronie i ksztaltowaniu srodowiska ( dz. u. nr 3, poz. 6 , z 1983 r. nr 44, poz. 201 , z 1987 r. nr 33, poz. 180 , z 1989 r. nr 26, poz. 139 i nr 35, poz. 192 , z 1990 r. nr 34, poz. 198 i nr 39, poz. 222 oraz z 1991 r. nr 77, poz. 335 ) wprowadza sie nastepujace zmiany",
+     "zrodlo": "html"
+    },
+    {
+     "nowela": "DU/1991/493",
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "wykaz przy akcie z dnia 15 lutego 1962 r. (o ochronie dobr kultury i o muzeach ( dz. u. nr 10, poz. 48 , z 1983 r. nr 38, p):  naruszaja przepisow ustawy z dnia 15 lutego 1962 r. o ochronie dobr kultury i o muzeach ( dz. u. nr 10, poz. 48 , z 1983 r. nr 38, poz. 173 , z 1989 r. nr 35, poz. 192 oraz z 1990 r. nr 34, poz. 198 i nr 56, poz. 322 ) oraz ustawy z dnia 9 kwietnia 1968 r. o bibliotekach ( dz. u",
+     "zrodlo": "html"
     },
     {
      "nowela": "DU/1993/50",
@@ -1256,15 +1244,21 @@
      "zrodlo": "html"
     },
     {
+     "nowela": "DU/1994/96",
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "wykaz przy akcie z dnia 20 maja 1971 r. (o ustroju kolegiow do spraw wykroczen ( dz. u. nr 12, poz. 118 , z 1972 r. nr 49): czen ( dz. u. nr 12, poz. 118 , z 1972 r. nr 49, poz. 312 , z 1974 r. nr 24, poz. 142 , z 1975 r. nr 16, poz. 91 , z 1982 r. nr 45, poz. 291 , z 1989 r. nr 35, poz. 192 , z 1990 r. nr 43, poz. 251 i z 1991 r. nr 32, poz. 131 ) wprowadza sie nastepujace zmiany: 1) w art. 2 w § 1 s",
+     "zrodlo": "nowele_html"
+    },
+    {
      "nowela": "DU/1994/214",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 10 grudnia 1959 r. (o sluzbie wieziennej ( dz. u. z 1984 r. nr 29, poz. 149 , z 1989 r. nr 35, poz. ): viii zmiany w przepisach obowiazujacych art. 52. w ustawie z dnia 10 grudnia 1959 r. o sluzbie wieziennej ( dz. u. z 1984 r. nr 29, poz. 149 , z 1989 r. nr 35, poz. 192 , z 1991 r. nr 94, poz. 422 i nr 105, poz. 453 oraz z 1992 r. nr 54, poz. 254 ) wprowadza sie nastepujace zmian",
      "zrodlo": "html"
     },
     {
-     "nowela": "DU/1994/96",
+     "nowela": "DU/1994/415",
      "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 20 maja 1971 r. (o ustroju kolegiow do spraw wykroczen ( dz. u. nr 12, poz. 118 , z 1972 r. nr 49): czen ( dz. u. nr 12, poz. 118 , z 1972 r. nr 49, poz. 312 , z 1974 r. nr 24, poz. 142 , z 1975 r. nr 16, poz. 91 , z 1982 r. nr 45, poz. 291 , z 1989 r. nr 35, poz. 192 , z 1990 r. nr 43, poz. 251 i z 1991 r. nr 32, poz. 131 ) wprowadza sie nastepujace zmiany: 1) w art. 2 w § 1 s",
+     "dowod": "wykaz przy akcie z dnia 12 lipca 1984 r. (o planowaniu przestrzennym ( dz. u. z 1989 r. nr 17, poz. 99 , nr 34, poz. 178 i): rzestrzennym, uzyskane na mocy przepisow ustawy z dnia 12 lipca 1984 r. o planowaniu przestrzennym ( dz. u. z 1989 r. nr 17, poz. 99 , nr 34, poz. 178 i nr 35, poz. 192 , z 1990 r. nr 34, poz. 198 i nr 87, poz. 505 oraz z 1993 r. nr 47, poz. 212 ) , staja sie uprawnieniami urbani",
      "zrodlo": "nowele_html"
     },
     {
@@ -1278,12 +1272,6 @@
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 26 czerwca 1974 r. (kodeks pracy ( dz. u. nr 24, poz. 141 , z 1975 r. nr 16, poz. 91 , z 1981 r. nr ): 85 r. nr 20, poz. 85 i nr 35, poz. 162 , z 1986 r. nr 42, poz. 201 , z 1987 r. nr 21, poz. 124 , z 1988 r. nr 20, poz. 134 , z 1989 r. nr 20, poz. 107 i nr 35, poz. 192 , z 1990 r. nr 4, poz. 19 , nr 43, poz. 251 i nr 55, poz. 319 oraz z 1991 r. nr 53, poz. 226 i nr 55, poz. 236 ",
      "zrodlo": "html"
-    },
-    {
-     "nowela": "DU/1994/415",
-     "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 12 lipca 1984 r. (o planowaniu przestrzennym ( dz. u. z 1989 r. nr 17, poz. 99 , nr 34, poz. 178 i): rzestrzennym, uzyskane na mocy przepisow ustawy z dnia 12 lipca 1984 r. o planowaniu przestrzennym ( dz. u. z 1989 r. nr 17, poz. 99 , nr 34, poz. 178 i nr 35, poz. 192 , z 1990 r. nr 34, poz. 198 i nr 87, poz. 505 oraz z 1993 r. nr 47, poz. 212 ) , staja sie uprawnieniami urbani",
-     "zrodlo": "nowele_html"
     },
     {
      "nowela": "DU/1995/17",
@@ -1310,9 +1298,9 @@
      "zrodlo": "nowele_html"
     },
     {
-     "nowela": "DU/1997/539",
+     "nowela": "DU/1997/348",
      "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 9 kwietnia 1968 r. (o bibliotekach ( dz. u. nr 12, poz. 63 , z 1984 r. nr 26, poz. 129 , z 1989 r. n):  art. 31. 1. traci moc ustawa z dnia 9 kwietnia 1968 r. o bibliotekach ( dz. u. nr 12, poz. 63 , z 1984 r. nr 26, poz. 129 , z 1989 r. nr 29, poz. 155 i nr 35, poz. 192 , z 1990 r. nr 34, poz. 198 oraz z 1996 r. nr 152, poz. 722 ) . 2. do czasu wydania przepisow wykonawczych prze",
+     "dowod": "wykaz przy akcie z dnia 6 kwietnia 1984 r. (o gospodarce energetycznej ( dz. u. nr 21, poz. 96 , z 1987 r. nr 33, poz. 180 ,):  ustawa z dnia 6 kwietnia 1984 r. o gospodarce energetycznej ( dz. u. nr 21, poz. 96 , z 1987 r. nr 33, poz. 180 , z 1988 r. nr 19, poz. 132 , z 1989 r. nr 35, poz. 192 oraz z 1990 r. nr 14, poz. 89 i nr 34, poz. 198 ) . 2. obowiazki i zadania likwidatora okregowych inspektoratow",
      "zrodlo": "html"
     },
     {
@@ -1328,21 +1316,21 @@
      "zrodlo": "nowele_html"
     },
     {
-     "nowela": "DU/1997/348",
+     "nowela": "DU/1997/539",
      "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 6 kwietnia 1984 r. (o gospodarce energetycznej ( dz. u. nr 21, poz. 96 , z 1987 r. nr 33, poz. 180 ,):  ustawa z dnia 6 kwietnia 1984 r. o gospodarce energetycznej ( dz. u. nr 21, poz. 96 , z 1987 r. nr 33, poz. 180 , z 1988 r. nr 19, poz. 132 , z 1989 r. nr 35, poz. 192 oraz z 1990 r. nr 14, poz. 89 i nr 34, poz. 198 ) . 2. obowiazki i zadania likwidatora okregowych inspektoratow",
-     "zrodlo": "html"
-    },
-    {
-     "nowela": "DU/1997/1080",
-     "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 10 lipca 1985 r. (o rocznych nagrodach z zakladowego funduszu nagrod w panstwowych jednostkach org): z zakladowego funduszu nagrod w panstwowych jednostkach organizacyjnych nie bedacych przedsiebiorstwami panstwowymi ( dz. u. nr 32, poz. 141 , z 1989 r. nr 35, poz. 192 i z 1991 r. nr 104, poz. 450 ) . art. 10. ustawa wchodzi w zycie z dniem 1 stycznia 1998 r. pokaz calosc",
+     "dowod": "wykaz przy akcie z dnia 9 kwietnia 1968 r. (o bibliotekach ( dz. u. nr 12, poz. 63 , z 1984 r. nr 26, poz. 129 , z 1989 r. n):  art. 31. 1. traci moc ustawa z dnia 9 kwietnia 1968 r. o bibliotekach ( dz. u. nr 12, poz. 63 , z 1984 r. nr 26, poz. 129 , z 1989 r. nr 29, poz. 155 i nr 35, poz. 192 , z 1990 r. nr 34, poz. 198 oraz z 1996 r. nr 152, poz. 722 ) . 2. do czasu wydania przepisow wykonawczych prze",
      "zrodlo": "html"
     },
     {
      "nowela": "DU/1997/740",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 31 stycznia 1961 r. (o broni, amunicji i materialach wybuchowych ( dz. u. nr 6, poz. 43 , z 1983 r. n): 31 stycznia 1961 r. o broni, amunicji i materialach wybuchowych ( dz. u. nr 6, poz. 43 , z 1983 r. nr 6, poz. 35 , z 1988 r. nr 41, poz. 324 , z 1989 r. nr 35, poz. 192 oraz z 1997 r. nr 6, poz. 31 i nr 88, poz. 554 ) w art. 14 po ust. 1 dodaje sie ust. 1a i 1b w brzmieniu: „ 1a.",
+     "zrodlo": "html"
+    },
+    {
+     "nowela": "DU/1997/1080",
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "wykaz przy akcie z dnia 10 lipca 1985 r. (o rocznych nagrodach z zakladowego funduszu nagrod w panstwowych jednostkach org): z zakladowego funduszu nagrod w panstwowych jednostkach organizacyjnych nie bedacych przedsiebiorstwami panstwowymi ( dz. u. nr 32, poz. 141 , z 1989 r. nr 35, poz. 192 i z 1991 r. nr 104, poz. 450 ) . art. 10. ustawa wchodzi w zycie z dniem 1 stycznia 1998 r. pokaz calosc",
      "zrodlo": "html"
     },
     {
@@ -1364,16 +1352,16 @@
      "zrodlo": "html"
     },
     {
-     "nowela": "DU/2001/43",
-     "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 24 pazdziernika 1974 r. (prawo wodne ( dz. u. nr 38, poz. 230 , z 1980 r. nr 3, poz. 6 , z 1983 r. nr 44,): z dnia 24 pazdziernika 1974 r. - prawo wodne ( dz. u. nr 38, poz. 230 , z 1980 r. nr 3, poz. 6 , z 1983 r. nr 44, poz. 201 , z 1989 r. nr 26, poz. 139 i nr 35, poz. 192 , z 1990 r. nr 34, poz. 198 i nr 39, poz. 222 , z 1991 r. nr 32, poz. 131 i nr 77, poz. 335 , z 1993 r. nr 40, ",
-     "zrodlo": "html"
-    },
-    {
      "nowela": "DU/2001/19",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 24 czerwca 1953 r. (o uprawie tytoniu i wytwarzaniu wyrobow tytoniowych ( dz. u. nr 34, poz. 144 , z): oc dekret z dnia 24 czerwca 1953 r. o uprawie tytoniu i wytwarzaniu wyrobow tytoniowych ( dz. u. nr 34, poz. 144 , z 1988 r. nr 41, poz. 324 , z 1989 r. nr 35, poz. 192 , z 1993 r. nr 47, poz. 211 , z 1996 r. nr 10, poz. 55 i z 1997 r. nr 88, poz. 554 ) . art. 75. ustawa wchodzi ",
      "zrodlo": "nowele_html"
+    },
+    {
+     "nowela": "DU/2001/43",
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "wykaz przy akcie z dnia 24 pazdziernika 1974 r. (prawo wodne ( dz. u. nr 38, poz. 230 , z 1980 r. nr 3, poz. 6 , z 1983 r. nr 44,): z dnia 24 pazdziernika 1974 r. - prawo wodne ( dz. u. nr 38, poz. 230 , z 1980 r. nr 3, poz. 6 , z 1983 r. nr 44, poz. 201 , z 1989 r. nr 26, poz. 139 i nr 35, poz. 192 , z 1990 r. nr 34, poz. 198 i nr 39, poz. 222 , z 1991 r. nr 32, poz. 131 i nr 77, poz. 335 , z 1993 r. nr 40, ",
+     "zrodlo": "html"
     },
     {
      "nowela": "DU/2001/508",
@@ -1508,15 +1496,15 @@
      "zrodlo": "nowele_html"
     },
     {
-     "nowela": "DU/1997/770",
-     "wynik": "wskazana",
-     "dowod": "data i tytul: z. u. nr 73, poz. 434 i z 1991 r. nr 7, poz. 24 ) w art. 2 wyrazy „podmiotow gospodarczych” zastepuje sie wyrazem „przedsiebiorcow” . art. 42. w ustawie z dnia 24 lutego 1990 r. o likwidacji wspolnoty wegla kamiennego i wspolnoty energetyki i wegla brunatnego oraz o zmianie ni",
-     "zrodlo": "html"
-    },
-    {
      "nowela": "DU/1997/348",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 6 kwietnia 1984 r. (o gospodarce energetycznej ( dz. u. nr 21, poz. 96 , z 1987 r. nr 33, poz. 180 ,): r. o gospodarce energetycznej ( dz. u. nr 21, poz. 96 , z 1987 r. nr 33, poz. 180 , z 1988 r. nr 19, poz. 132 , z 1989 r. nr 35, poz. 192 oraz z 1990 r. nr 14, poz. 89 i nr 34, poz. 198 ) . 2. obowiazki i zadania likwidatora okregowych inspektoratow gospodarki energetycznej powie",
+     "zrodlo": "html"
+    },
+    {
+     "nowela": "DU/1997/770",
+     "wynik": "wskazana",
+     "dowod": "data i tytul: z. u. nr 73, poz. 434 i z 1991 r. nr 7, poz. 24 ) w art. 2 wyrazy „podmiotow gospodarczych” zastepuje sie wyrazem „przedsiebiorcow” . art. 42. w ustawie z dnia 24 lutego 1990 r. o likwidacji wspolnoty wegla kamiennego i wspolnoty energetyki i wegla brunatnego oraz o zmianie ni",
      "zrodlo": "html"
     }
    ],
@@ -1980,14 +1968,7 @@
   },
   {
    "akt": "DU/1991/335",
-   "pary": [
-    {
-     "nowela": "DU/2026/1632",
-     "wynik": "wskazana",
-     "dowod": "data i tytul: anie pozwolenia wydanej na wniosek, o ktorym mowa w ust. 1 pkt 2 lit. a lub ust. 2, niz wskazany w ust. 4. 1)niniejsza ustawa zmienia sie ustawy: ustawe z dnia 20 lipca 1991 r. o inspekcji ochrony srodowiska oraz ustawe z dnia 20 lipca 2017 r. - prawo wodne. 6. do decyzji o o",
-     "zrodlo": "ocr_uklad"
-    }
-   ],
+   "pary": [],
    "wynik_aktu": "wskazana"
   },
   {
@@ -2016,6 +1997,12 @@
      "wynik": "wskazana",
      "dowod": "data i tytul: osobistej zawierana miedzy osoba uprawniona do asystencji osobistej, realizatorem i asystentem osobistym; 1) niniejsza ustawa zmienia sie ustawy: ustawe z dnia 26 lipca 1991 r. o podatku dochodowym od osob fizycznych, ustawe z dnia 20 czerwca 1992 r. o uprawnieniach do ulgowy",
      "zrodlo": "pdf_tekst"
+    },
+    {
+     "nowela": "DU/2026/1585",
+     "wynik": "wskazana",
+     "dowod": "data i tytul: u dochodowym od osob prawnych oraz ustawy o zryczaltowanym podatku dochodowym od niektorych przychodow osiaganych przez osoby fizyczne art. 1. w ustawie z dnia 26 lipca 1991 r. o podatku dochodowym od osob fizycznych (dz. u. z 2026 r. poz. 592, z pozn. zm.1) wprowadza sie nas",
+     "zrodlo": "ocr_uklad"
     },
     {
      "nowela": "DU/2026/1609",
@@ -2138,6 +2125,12 @@
      "zrodlo": "html"
     },
     {
+     "nowela": "DU/1994/306",
+     "wynik": "wskazana",
+     "dowod": "adres i tytul, data odczytana z bledem: 3 ) oraz uchwaly trybunalu konstytucyjnego z dnia 20 pazdziernika 1993 r. ( dz. u. nr 105, poz. 481 ) oglaszam utrate mocy obowiazujacej art. 7 ustawy z dnia 1 5 lutego 1992 r. o zmianie niektorych ustaw dotyczacych zatrudnienia oraz zaopatrzenia emerytalnego (dz. u. nr 21, poz. 84) w brzmieniu nada",
+     "zrodlo": "nowele_html"
+    },
+    {
      "nowela": "DU/1995/1",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 16 pazdziernika 1991 r. (o zatrudnieniu i bezrobociu ( dz. u. nr 106, poz. 457 , z 1992 r. nr 21, poz. 84):  rozdzial 12 przepisy koncowe art. 77. traci moc ustawa z dnia 16 pazdziernika 1991 r. o zatrudnieniu i bezrobociu ( dz. u. nr 106, poz. 457 , z 1992 r. nr 21, poz. 84 i nr 78, poz. 394 oraz z 1994 r. nr 43, poz. 165 i nr 108, poz. 516 ) . art. 78. ustawa wchodzi w zycie z dniem ",
@@ -2201,6 +2194,18 @@
    "wynik_aktu": "wskazana"
   },
   {
+   "akt": "DU/1992/86",
+   "pary": [
+    {
+     "nowela": "DU/2026/1585",
+     "wynik": "wskazana",
+     "dowod": "data i tytul:  3 stosuje sie odpowiednio do przychodow, o ktorych mowa w art. 17 ust. 1 pkt 3 i 3a, z tytulu obligacji okreslonych w ust. 1 pkt 1.\". art. 2. w ustawie z dnia 15 lutego 1992 r. o podatku dochodowym od osob prawnych (dz. u. z 2026 r. poz. 554, z pozn. zm.2) wprowadza sie naste",
+     "zrodlo": "ocr_uklad"
+    }
+   ],
+   "wynik_aktu": "wskazana"
+  },
+  {
    "akt": "DU/1992/101",
    "pary": [
     {
@@ -2226,14 +2231,7 @@
   },
   {
    "akt": "DU/1992/254",
-   "pary": [
-    {
-     "nowela": "DU/2026/1556",
-     "wynik": "wskazana",
-     "dowod": "data i tytul: lizatorem i asystentem osobistym; 1) niniejsza ustawa zmienia sie ustawy: ustawe z dnia 26 lipca 1991 r. o podatku dochodowym od osob fizycznych, ustawe z dnia 20 czerwca 1992 r. o uprawnieniach do ulgowych przejazdow srodkami publicznego transportu zbiorowego, ustawe z dnia 27",
-     "zrodlo": "pdf_tekst"
-    }
-   ],
+   "pary": [],
    "wynik_aktu": "wskazana"
   },
   {
@@ -2400,14 +2398,7 @@
   },
   {
    "akt": "DU/1994/83",
-   "pary": [
-    {
-     "nowela": "DU/2026/1477",
-     "wynik": "wskazana",
-     "dowod": "data i tytul: ie autorskim i prawach pokrewnych oraz ustawy o zmianie ustawy o prawie autorskim i prawach pokrewnych oraz ustawy o grach hazardowych art. 1. w ustawie z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych (dz. u. z 2025 r. poz. 24 oraz z 2026 r. poz. 1296) wprowad",
-     "zrodlo": "pdf_tekst"
-    }
-   ],
+   "pary": [],
    "wynik_aktu": "wskazana"
   },
   {
@@ -2612,16 +2603,16 @@
      "zrodlo": "html"
     },
     {
-     "nowela": "DU/1997/971",
-     "wynik": "wskazana",
-     "dowod": "data i tytul: obwieszczenie prezesa trybunalu konstytucyjnego z dnia 14 listopada 1997 r. o utracie mocy obowiazujacej art. 8 ustawy z dnia 21 lipca 1995 r. o zmianie ustaw: o urzedzie ministra spraw wewnetrznych, o policji, o urzedzie ochrony panstwa, o s",
-     "zrodlo": "nowele_html"
-    },
-    {
      "nowela": "DU/1997/602",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 1 lutego 1983 r. (prawo o ruchu drogowym ( dz. u. z 1992 r. nr 11, poz. 41 i nr 26, poz. 114 oraz ): dami. art. 151. 1. traci moc ustawa z dnia 1 lutego 1983 r. - prawo o ruchu drogowym ( dz. u. z 1992 r. nr 11, poz. 41 i nr 26, poz. 114 oraz z 1995 r. nr 104, poz. 515 ) , z wyjatkiem art. 69-81, ktore traca moc z dniem 30 czerwca 1998 r. 2. do czasu wydania przepisow wykonawczy",
      "zrodlo": "html"
+    },
+    {
+     "nowela": "DU/1997/971",
+     "wynik": "wskazana",
+     "dowod": "data i tytul: obwieszczenie prezesa trybunalu konstytucyjnego z dnia 14 listopada 1997 r. o utracie mocy obowiazujacej art. 8 ustawy z dnia 21 lipca 1995 r. o zmianie ustaw: o urzedzie ministra spraw wewnetrznych, o policji, o urzedzie ochrony panstwa, o s",
+     "zrodlo": "nowele_html"
     },
     {
      "nowela": "DU/2000/1321",
@@ -3044,15 +3035,15 @@
    "akt": "DU/1996/646",
    "pary": [
     {
-     "nowela": "DU/1997/1040",
-     "wynik": "wskazana",
-     "dowod": "data i tytul: iazku z orzeczeniem trybunalu konstytucyjnego z dnia 28 maja 1997 r. sygn. akt k 26/96 oglaszam utrate mocy obowiazujacej nastepujacych przepisow ustawy z dnia 30 sierpnia 1996 r. o zmianie ustawy o planowaniu rodziny, ochronie plodu ludzkiego i warunkach dopuszczalnosci przeryw",
-     "zrodlo": "nowele_html"
-    },
-    {
      "nowela": "DU/1997/153",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 27 wrzesnia 1991 r. (o zasadach odplatnosci za leki i artykuly sanitarne ( dz. u. nr 94, poz. 422 , z): 1 r. o zasadach odplatnosci za leki i artykuly sanitarne ( dz. u. nr 94, poz. 422 , z 1994 r. nr 111, poz. 535 , z 1995 r. nr 138, poz. 684 i z 1996 r. nr 139, poz. 646 ) . art. 172. ustawa wchodzi w zycie z dniem 1 stycznia 1999 r., z wyjatkiem art. 167 i 168, ktore wchodza w zy",
+     "zrodlo": "nowele_html"
+    },
+    {
+     "nowela": "DU/1997/1040",
+     "wynik": "wskazana",
+     "dowod": "data i tytul: iazku z orzeczeniem trybunalu konstytucyjnego z dnia 28 maja 1997 r. sygn. akt k 26/96 oglaszam utrate mocy obowiazujacej nastepujacych przepisow ustawy z dnia 30 sierpnia 1996 r. o zmianie ustawy o planowaniu rodziny, ochronie plodu ludzkiego i warunkach dopuszczalnosci przeryw",
      "zrodlo": "nowele_html"
     }
    ],
@@ -3152,15 +3143,15 @@
      "zrodlo": "nowele_html"
     },
     {
-     "nowela": "DU/2001/1149",
-     "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 20 maja 1971 r. (kodeks postepowania w sprawach o wykroczenia ( dz. u. nr 12, poz. 116 , z 1972 r): 2, poz. 422 , z 1991 r. nr 32, poz. 131 i nr 94, poz. 419 , z 1992 r. nr 24, poz. 101 , z 1994 r. nr 27, poz. 96 , z 1995 r. nr 95, poz. 475 , z 1997 r. nr 43, poz. 272 , nr 102, poz. 643 i nr 123, poz. 779 oraz z 1998 r. nr 113, poz. 717 ) ; 2) ustawa z dnia 20 maja 1971 r. - pr",
-     "zrodlo": "html"
-    },
-    {
      "nowela": "DU/2001/636",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 3 kwietnia 1993 r. (prawo o miarach ( dz. u. nr 55, poz. 248 , z 1997 r. nr 43, poz. 272 i nr 121, p): 7, poz. 202 i z 2000 r. nr 120, poz. 1268 ) . art. 33. traci moc ustawa z dnia 3 kwietnia 1993 r. - prawo o miarach ( dz. u. nr 55, poz. 248 , z 1997 r. nr 43, poz. 272 i nr 121, poz. 770 oraz z 2000 r. nr 43, poz. 489 i nr 120, poz. 1268 ) . art. 34. ustawa wchodzi w zycie z dni",
+     "zrodlo": "html"
+    },
+    {
+     "nowela": "DU/2001/1149",
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "wykaz przy akcie z dnia 20 maja 1971 r. (kodeks postepowania w sprawach o wykroczenia ( dz. u. nr 12, poz. 116 , z 1972 r): 2, poz. 422 , z 1991 r. nr 32, poz. 131 i nr 94, poz. 419 , z 1992 r. nr 24, poz. 101 , z 1994 r. nr 27, poz. 96 , z 1995 r. nr 95, poz. 475 , z 1997 r. nr 43, poz. 272 , nr 102, poz. 643 i nr 123, poz. 779 oraz z 1998 r. nr 113, poz. 717 ) ; 2) ustawa z dnia 20 maja 1971 r. - pr",
      "zrodlo": "html"
     },
     {
@@ -3170,15 +3161,15 @@
      "zrodlo": "nowele_html"
     },
     {
-     "nowela": "DU/2003/1188",
-     "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 23 listopada 1990 r. (o lacznosci ( dz. u. z 1995 r. nr 117, poz. 564 , z 1996 r. nr 106, poz. 496 , z): anicznym. art. 95. traci moc ustawa z dnia 23 listopada 1990 r. o lacznosci ( dz. u. z 1995 r. nr 117, poz. 564 , z 1996 r. nr 106, poz. 496 , z 1997 r. nr 43, poz. 272 , nr 88, poz. 554 , nr 106, poz. 675 , nr 121, poz. 770 i nr 137, poz. 926 , z 1998 r. nr 137, poz. 887 i nr 15",
-     "zrodlo": "nowele_html"
-    },
-    {
      "nowela": "DU/2003/1151",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "przypis ze zmianami innego aktu: r 27, poz. 96, nr 85, poz. 388 i nr 105, poz. 509, z 1995 r. nr 83, poz. 417, z 1996 r. nr 114, poz. 542, nr 139, poz. 646 i nr 149, poz. 703, z 1997 r. nr 43, poz. 272, nr 115, poz. 741, nr 117, poz. 751 i nr 157, poz. 1040, z 1998 r. nr 106, poz. 668 i nr 117, poz. 758, z 1999 ",
+     "zrodlo": "nowele_html"
+    },
+    {
+     "nowela": "DU/2003/1188",
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "wykaz przy akcie z dnia 23 listopada 1990 r. (o lacznosci ( dz. u. z 1995 r. nr 117, poz. 564 , z 1996 r. nr 106, poz. 496 , z): anicznym. art. 95. traci moc ustawa z dnia 23 listopada 1990 r. o lacznosci ( dz. u. z 1995 r. nr 117, poz. 564 , z 1996 r. nr 106, poz. 496 , z 1997 r. nr 43, poz. 272 , nr 88, poz. 554 , nr 106, poz. 675 , nr 121, poz. 770 i nr 137, poz. 926 , z 1998 r. nr 137, poz. 887 i nr 15",
      "zrodlo": "nowele_html"
     },
     {
@@ -4021,14 +4012,7 @@
   },
   {
    "akt": "DU/1998/887",
-   "pary": [
-    {
-     "nowela": "DU/2026/1556",
-     "wynik": "wskazana",
-     "dowod": "data i tytul: icznego transportu zbiorowego, ustawe z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i spolecznej oraz zatrudnianiu osob niepelnosprawnych, ustawe z dnia 13 pazdziernika 1998 r. o systemie ubezpieczen spolecznych, ustawe z dnia 11 marca 2004 r. o podatku od towarow i uslug, us",
-     "zrodlo": "pdf_tekst"
-    }
-   ],
+   "pary": [],
    "wynik_aktu": "wskazana"
   },
   {
@@ -4541,9 +4525,9 @@
      "zrodlo": "nowele_html"
     },
     {
-     "nowela": "DU/2001/1070",
+     "nowela": "DU/2001/636",
      "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 14 lutego 1991 r. (prawo o notariacie ( dz. u. nr 22, poz. 91 , z 1997 r. nr 28, poz. 153 , z 1999 ):  ( dz. u. nr 22, poz. 91 , z 1997 r. nr 28, poz. 153 , z 1999 r. nr 101, poz. 1178 , z 2000 r. nr 48, poz. 551 , nr 94, poz. 1037 , nr 116, poz. 1216 i nr 120, poz. 1268 oraz z 2001 r. nr 63, poz. 635 ) w art. 11 pkt 3 otrzymuje brzmienie: „ 3) ukonczyl wyzsze studia prawnicze w ",
+     "dowod": "wykaz przy akcie z dnia 3 kwietnia 1993 r. (prawo probiercze ( dz. u. nr 55, poz. 249 i z 2000 r. nr 120, poz. 1268 ) wprowa): ak niz przez 1 rok od dnia wejscia w zycie ustawy. art. 30. w ustawie z dnia 3 kwietnia 1993 r. - prawo probiercze ( dz. u. nr 55, poz. 249 i z 2000 r. nr 120, poz. 1268 ) wprowadza sie nastepujace zmiany: 1) w art. 1 dodaje sie ust. 3 i 4 w brzmieniu: „ 3. dyrektorow okregowych ",
      "zrodlo": "html"
     },
     {
@@ -4553,9 +4537,21 @@
      "zrodlo": "nowele_html"
     },
     {
+     "nowela": "DU/2001/1070",
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "wykaz przy akcie z dnia 14 lutego 1991 r. (prawo o notariacie ( dz. u. nr 22, poz. 91 , z 1997 r. nr 28, poz. 153 , z 1999 ):  ( dz. u. nr 22, poz. 91 , z 1997 r. nr 28, poz. 153 , z 1999 r. nr 101, poz. 1178 , z 2000 r. nr 48, poz. 551 , nr 94, poz. 1037 , nr 116, poz. 1216 i nr 120, poz. 1268 oraz z 2001 r. nr 63, poz. 635 ) w art. 11 pkt 3 otrzymuje brzmienie: „ 3) ukonczyl wyzsze studia prawnicze w ",
+     "zrodlo": "html"
+    },
+    {
      "nowela": "DU/2001/1229",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 21 marca 1991 r. (o obszarach morskich rzeczypospolitej polskiej i administracji morskiej ( dz. u.): poz. 96 , z 1995 r. nr 7, poz. 31 i nr 47, poz. 243 , z 1996 r. nr 34, poz. 145 , z 1997 r. nr 111, poz. 726 , z 1999 r. nr 70, poz. 778 oraz z 2000 r. nr 120, poz. 1268 i nr 122, poz. 1321 ) w zakresie kompetencji organow administracji morskiej. art. 8. 1. w zakresie uregulowany",
+     "zrodlo": "nowele_html"
+    },
+    {
+     "nowela": "DU/2001/1350",
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "wykaz przy akcie z dnia 29 sierpnia 1997 r. (ordynacja podatkowa ( dz. u. nr 137, poz. 926 i nr 160, poz. 1083 , z 1998 r. nr): . 926 i nr 160, poz. 1083 , z 1998 r. nr 106, poz. 668 , z 1999 r. nr 11, poz. 95 i nr 92, poz. 1062 , z 2000 r. nr 94, poz. 1037 , nr 116, poz. 1216 , nr 120, poz. 1268 i nr 122, poz. 1315 oraz z 2001 r. nr 16, poz. 166 , nr 39, poz. 459 , nr 42, poz. 475 i nr 110, poz. 1189 ) .",
      "zrodlo": "nowele_html"
     },
     {
@@ -4577,21 +4573,9 @@
      "zrodlo": "html"
     },
     {
-     "nowela": "DU/2001/1350",
-     "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 29 sierpnia 1997 r. (ordynacja podatkowa ( dz. u. nr 137, poz. 926 i nr 160, poz. 1083 , z 1998 r. nr): . 926 i nr 160, poz. 1083 , z 1998 r. nr 106, poz. 668 , z 1999 r. nr 11, poz. 95 i nr 92, poz. 1062 , z 2000 r. nr 94, poz. 1037 , nr 116, poz. 1216 , nr 120, poz. 1268 i nr 122, poz. 1315 oraz z 2001 r. nr 16, poz. 166 , nr 39, poz. 459 , nr 42, poz. 475 i nr 110, poz. 1189 ) .",
-     "zrodlo": "nowele_html"
-    },
-    {
      "nowela": "DU/2002/1112",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 7 lipca 1994 r. (o zagospodarowaniu przestrzennym ( dz. u. z 1999 r. nr 15, poz. 139 , nr 41, poz): gospodarowaniu przestrzennym ( dz. u. z 1999 r. nr 15, poz. 139 , nr 41, poz. 412 i nr 111, poz. 1279 , z 2000 r. nr 12, poz. 136 , nr 109, poz. 1157 i nr 120, poz. 1268 , z 2001 r. nr 5, poz. 42 , nr 14, poz. 124 , nr 100, poz. 1085 , nr 115, poz. 1229 i nr 154, poz. 1804 oraz z",
-     "zrodlo": "html"
-    },
-    {
-     "nowela": "DU/2001/636",
-     "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 3 kwietnia 1993 r. (prawo probiercze ( dz. u. nr 55, poz. 249 i z 2000 r. nr 120, poz. 1268 ) wprowa): ak niz przez 1 rok od dnia wejscia w zycie ustawy. art. 30. w ustawie z dnia 3 kwietnia 1993 r. - prawo probiercze ( dz. u. nr 55, poz. 249 i z 2000 r. nr 120, poz. 1268 ) wprowadza sie nastepujace zmiany: 1) w art. 1 dodaje sie ust. 3 i 4 w brzmieniu: „ 3. dyrektorow okregowych ",
      "zrodlo": "html"
     },
     {
@@ -4601,15 +4585,15 @@
      "zrodlo": "nowele_html"
     },
     {
-     "nowela": "DU/2003/789",
-     "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 27 czerwca 1997 r. (o transporcie kolejowym ( dz. u. nr 96, poz. 591 , z 1998 r. nr 106, poz. 668 , ): czerwca 1997 r. o transporcie kolejowym ( dz. u. nr 96, poz. 591 , z 1998 r. nr 106, poz. 668 , z 1999 r. nr 84, poz. 934 , z 2000 r. nr 84, poz. 948 , nr 120, poz. 1268 i nr 122, poz. 1314 oraz z 2001 r. nr 154, poz. 1800 ) . 2. dotychczasowe przepisy wykonawcze wydane na podsta",
-     "zrodlo": "html"
-    },
-    {
      "nowela": "DU/2003/717",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 17 maja 1989 r. (prawo geodezyjne i kartograficzne ( dz. u. z 2000 r. nr 100, poz. 1086 i nr 120,):  teren zamkniety, o ktorym mowa w art. 2 pkt 9 ustawy z dnia 17 maja 1989 r. - prawo geodezyjne i kartograficzne ( dz. u. z 2000 r. nr 100, poz. 1086 i nr 120, poz. 1268 oraz z 2001 r. nr 110, poz. 1189 , nr 115, poz. 1229 i nr 125, poz. 1363 ) ; 12) „dzialce budowlanej” - nalezy",
+     "zrodlo": "html"
+    },
+    {
+     "nowela": "DU/2003/789",
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "wykaz przy akcie z dnia 27 czerwca 1997 r. (o transporcie kolejowym ( dz. u. nr 96, poz. 591 , z 1998 r. nr 106, poz. 668 , ): czerwca 1997 r. o transporcie kolejowym ( dz. u. nr 96, poz. 591 , z 1998 r. nr 106, poz. 668 , z 1999 r. nr 84, poz. 934 , z 2000 r. nr 84, poz. 948 , nr 120, poz. 1268 i nr 122, poz. 1314 oraz z 2001 r. nr 154, poz. 1800 ) . 2. dotychczasowe przepisy wykonawcze wydane na podsta",
      "zrodlo": "html"
     },
     {
@@ -4643,6 +4627,12 @@
      "zrodlo": "nowele_html"
     },
     {
+     "nowela": "DU/2005/1398",
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "przypis ze zmianami innego aktu: one w dz. u. z 1998 r. nr 106, poz. 668 i nr 113, poz. 717, z 1999 r. nr 99, poz. 1152, z 2000 r. nr 19, poz. 239, nr 43, poz. 489, nr 107, poz. 1127 i nr 120, poz. 1268, z 2001 r. nr 11, poz. 84, nr 28, poz. 301, nr 52, poz. 538, nr 99, poz. 1075, nr 111, poz. 1194, nr 123, poz.",
+     "zrodlo": "html"
+    },
+    {
      "nowela": "DU/2005/1399",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "przypis ze zmianami innego aktu: 115, z 1999 r. nr 28, poz. 255 i 256 i nr 84, poz. 935, z 2000 r. nr 3, poz. 28, nr 12, poz. 136, nr 43, poz. 489, nr 84, poz. 948, nr 114, poz. 1193 i nr 120, poz. 1268, z 2001 r. nr 5, poz. 45, nr 88, poz. 961, nr 100, poz. 1083, nr 111, poz. 1193, nr 113, poz. 1207, nr 126, po",
@@ -4652,12 +4642,6 @@
      "nowela": "DU/2005/1411",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "wykaz przy akcie z dnia 26 pazdziernika 1995 r. (o pobieraniu i przeszczepianiu komorek, tkanek i narzadow ( dz. u. nr 138, poz. ): 95 r. o pobieraniu i przeszczepianiu komorek, tkanek i narzadow ( dz. u. nr 138, poz. 682 , z 1997 r. nr 88, poz. 554 i nr 104, poz. 661 oraz z 2000 r. nr 120, poz. 1268 ) . art. 59. ustawa wchodzi w zycie z dniem 1 stycznia 2006 r., z tym ze przepisy: 1) art. 22-35 ust. 1, 2 i 1",
-     "zrodlo": "html"
-    },
-    {
-     "nowela": "DU/2005/1398",
-     "wynik": "powiazanie_bez_zmiany",
-     "dowod": "przypis ze zmianami innego aktu: one w dz. u. z 1998 r. nr 106, poz. 668 i nr 113, poz. 717, z 1999 r. nr 99, poz. 1152, z 2000 r. nr 19, poz. 239, nr 43, poz. 489, nr 107, poz. 1127 i nr 120, poz. 1268, z 2001 r. nr 11, poz. 84, nr 28, poz. 301, nr 52, poz. 538, nr 99, poz. 1075, nr 111, poz. 1194, nr 123, poz.",
      "zrodlo": "html"
     }
    ],
@@ -4797,14 +4781,7 @@
   },
   {
    "akt": "DU/2001/627",
-   "pary": [
-    {
-     "nowela": "DU/2026/1632",
-     "wynik": "wskazana",
-     "dowod": "data i tytul: rudnia 2026 r. poz. 1632 ustawa z dnia 8 pazdziernika 2026 r. 0 zmianie ustawy prawo ochrony srodowiska oraz niektorych innych ustaw1) art. 1. w ustawie z dnia 27 kwietnia 2001 r. prawo ochrony srodowiska (dz. u. z 2026 r. poz. 1453 i 1604) wprowadza sie nastepujace zmiany: 1) w",
-     "zrodlo": "ocr_uklad"
-    }
-   ],
+   "pary": [],
    "wynik_aktu": "wskazana"
   },
   {
@@ -4966,14 +4943,7 @@
   },
   {
    "akt": "DU/2001/1070",
-   "pary": [
-    {
-     "nowela": "DU/2026/1621",
-     "wynik": "wskazana",
-     "dowod": "data i tytul: ej warszawa, dnia 4 grudnia 2026 r. poz. 1621 ustawa z dnia 8 pazdziernika 2026 r. o zmianie ustawy prawo o ustroju sadow powszechnych art. 1. w ustawie z dnia 27 lipca 2001 r. prawo o ustroju sadow powszechnych (dz. u. z 2024 r. poz. 334, z pozn. zm.1) wprowadza sie nastepuj",
-     "zrodlo": "ocr_uklad"
-    }
-   ],
+   "pary": [],
    "wynik_aktu": "wskazana"
   },
   {
@@ -5311,16 +5281,16 @@
      "zrodlo": "html"
     },
     {
-     "nowela": "DU/2004/1206",
-     "wynik": "powiazanie_bez_zmiany",
-     "dowod": "wykaz przy akcie z dnia 6 lipca 2001 r. (o ustanowieniu programu wieloletniego „program dla odry - 2006” ( dz. u. nr 98, ):  880 i nr 96, poz. 959. ) lub ustawy z dnia 6 lipca 2001 r. o ustanowieniu programu wieloletniego „program dla odry - 2006” ( dz. u. nr 98, poz. 1067 i nr 154, poz. 1800 oraz z 2002 r. nr 216, poz. 1827 ) . 2. przyznanie srodkow z budzetu panstwa na uzupelnienie wkladu wlasnego j",
-     "zrodlo": "html"
-    },
-    {
      "nowela": "DU/2003/1750",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "przypis ze zmianami innego aktu: dz. u. z 2000 r. nr 12, poz. 136 i nr 39, poz. 462, z 2001 r. nr 22, poz. 247, nr 27, poz. 298, nr 56, poz. 580, nr 110, poz. 1189, nr 123, poz. 1353 i nr 154, poz. 1800, z 2002 r. nr 74, poz. 676, nr 89, poz. 804 i nr 153, poz. 1271 oraz z 2003 r. nr 17, poz. 155. ) albo istotne",
      "zrodlo": "nowele_html"
+    },
+    {
+     "nowela": "DU/2004/1206",
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "wykaz przy akcie z dnia 6 lipca 2001 r. (o ustanowieniu programu wieloletniego „program dla odry - 2006” ( dz. u. nr 98, ):  880 i nr 96, poz. 959. ) lub ustawy z dnia 6 lipca 2001 r. o ustanowieniu programu wieloletniego „program dla odry - 2006” ( dz. u. nr 98, poz. 1067 i nr 154, poz. 1800 oraz z 2002 r. nr 216, poz. 1827 ) . 2. przyznanie srodkow z budzetu panstwa na uzupelnienie wkladu wlasnego j",
+     "zrodlo": "html"
     },
     {
      "nowela": "DU/2004/1800",
@@ -5541,15 +5511,15 @@
      "zrodlo": "html"
     },
     {
-     "nowela": "DU/2003/1175",
-     "wynik": "powiazanie_bez_zmiany",
-     "dowod": "przypis ze zmianami innego aktu:  r. nr 80, poz. 872 , z pozn. zm. 3) zmiany tekstu jednolitego ustawy zostaly ogloszone w dz. u. z 2001 r. nr 128, poz. 1407, z 2002 r. nr 37, poz. 329, nr 41, poz. 365, nr 62, poz. 558, nr 89, poz. 804 i nr 200, poz. 1688 oraz z 2003 r. nr 52, poz. 450. ) . art. 7. 1. do postepo",
-     "zrodlo": "nowele_html"
-    },
-    {
      "nowela": "DU/2003/1151",
      "wynik": "powiazanie_bez_zmiany",
      "dowod": "przypis ze zmianami innego aktu: z. u. nr 116, poz. 1216 , z pozn. zm. 4) zmiany ustawy zostaly ogloszone w dz. u. z 2001 r. nr 63, poz. 641, z 2002 r. nr 25, poz. 253, nr 32, poz. 299, nr 41, poz. 365, nr 74, poz. 676, nr 89, poz. 804, nr 141, poz. 1178, nr 144, poz. 1204, nr 169, poz. 1385 i nr 180, poz. 1500 ",
+     "zrodlo": "nowele_html"
+    },
+    {
+     "nowela": "DU/2003/1175",
+     "wynik": "powiazanie_bez_zmiany",
+     "dowod": "przypis ze zmianami innego aktu:  r. nr 80, poz. 872 , z pozn. zm. 3) zmiany tekstu jednolitego ustawy zostaly ogloszone w dz. u. z 2001 r. nr 128, poz. 1407, z 2002 r. nr 37, poz. 329, nr 41, poz. 365, nr 62, poz. 558, nr 89, poz. 804 i nr 200, poz. 1688 oraz z 2003 r. nr 52, poz. 450. ) . art. 7. 1. do postepo",
      "zrodlo": "nowele_html"
     },
     {
@@ -6397,14 +6367,7 @@
   },
   {
    "akt": "DU/2004/535",
-   "pary": [
-    {
-     "nowela": "DU/2026/1556",
-     "wynik": "wskazana",
-     "dowod": "data i tytul: itacji zawodowej i spolecznej oraz zatrudnianiu osob niepelnosprawnych, ustawe z dnia 13 pazdziernika 1998 r. o systemie ubezpieczen spolecznych, ustawe z dnia 11 marca 2004 r. o podatku od towarow i uslug, ustawe z dnia 16 kwietnia 2004 r. o ochronie przyrody, ustawe z dnia ",
-     "zrodlo": "pdf_tekst"
-    }
-   ],
+   "pary": [],
    "wynik_aktu": "wskazana"
   },
   {
@@ -6535,16 +6498,28 @@
    "wynik_aktu": "powiazanie_bez_zmiany"
   },
   {
+   "akt": "DU/2004/1291",
+   "pary": [
+    {
+     "nowela": "DU/2026/1605",
+     "wynik": "wskazana",
+     "dowod": "data i tytul: ia 22 pazdziernika 2026 r. o zmianie ustawy o postepowaniu w sprawach dotyczacych pomocy publicznej oraz niektorych innych ustaw1), 2) art. 1. w ustawie z dnia 30 kwietnia 2004 r. o postepowaniu w sprawach dotyczacych pomocy publicznej (dz. u. z 2026 r. poz. 500) wprowadza sie n",
+     "zrodlo": "ocr_uklad"
+    }
+   ],
+   "wynik_aktu": "wskazana"
+  },
+  {
    "akt": "DU/2004/1492",
    "pary": [
     {
      "nowela": "MP/2004/247",
-     "wynik": "nie_wiadomo",
-     "dowod": "brak tekstu noweli",
-     "zrodlo": "brak"
+     "wynik": "wskazana",
+     "dowod": "data i tytul: rca 2004 r., wniosku prezydenta rzeczypospoli￾tej polskiej zlozonego w trybie art. 122 ust. 3 konsty￾tucji, o zbadanie zgodnosci: art. 2 i art. 9 ustawy z dnia 28 listopada 2003 r. o zmianie ustawy o gospodarce nieruchomosciami oraz o zmianie niektorych innych ustaw, w czesci do￾",
+     "zrodlo": "pdf_tekst"
     }
    ],
-   "wynik_aktu": "nie_wiadomo"
+   "wynik_aktu": "wskazana"
   },
   {
    "akt": "DU/2004/1598",
@@ -7050,14 +7025,7 @@
   },
   {
    "akt": "DU/2006/1635",
-   "pary": [
-    {
-     "nowela": "DU/2026/1556",
-     "wynik": "wskazana",
-     "dowod": "data i tytul: 6 kwietnia 2004 r. o ochronie przyrody, ustawe z dnia 27 sierpnia 2004 r. o swiadczeniach opieki zdrowotnej finansowanych ze srodkow publicznych, ustawe z dnia 16 listopada 2006 r. o oplacie skarbowej, ustawe z dnia 27 sierpnia 2009 r. o finansach publicznych oraz ustawe z dnia 2",
-     "zrodlo": "pdf_tekst"
-    }
-   ],
+   "pary": [],
    "wynik_aktu": "wskazana"
   },
   {
@@ -7267,14 +7235,7 @@
   },
   {
    "akt": "DU/2009/1240",
-   "pary": [
-    {
-     "nowela": "DU/2026/1556",
-     "wynik": "wskazana",
-     "dowod": "data i tytul:  sierpnia 2004 r. o swiadczeniach opieki zdrowotnej finansowanych ze srodkow publicznych, ustawe z dnia 16 listopada 2006 r. o oplacie skarbowej, ustawe z dnia 27 sierpnia 2009 r. o finansach publicznych oraz ustawe z dnia 23 pazdziernika 2018 r. o funduszu solidarnosciowym. 5) ",
-     "zrodlo": "pdf_tekst"
-    }
-   ],
+   "pary": [],
    "wynik_aktu": "wskazana"
   },
   {
@@ -7673,14 +7634,7 @@
   },
   {
    "akt": "DU/2017/1566",
-   "pary": [
-    {
-     "nowela": "DU/2026/1632",
-     "wynik": "wskazana",
-     "dowod": "data i tytul: t. a lub ust. 2, niz wskazany w ust. 4. 1)niniejsza ustawa zmienia sie ustawy: ustawe z dnia 20 lipca 1991 r. o inspekcji ochrony srodowiska oraz ustawe z dnia 20 lipca 2017 r. - prawo wodne. 6. do decyzji o ograniczeniu pozwolenia wydanej na podstawie art. 195 ust. 1 pkt 5 s",
-     "zrodlo": "ocr_uklad"
-    }
-   ],
+   "pary": [],
    "wynik_aktu": "wskazana"
   },
   {
@@ -7880,14 +7834,7 @@
   },
   {
    "akt": "DU/2019/2019",
-   "pary": [
-    {
-     "nowela": "DU/2026/1347",
-     "wynik": "wskazana",
-     "dowod": "data i tytul: z dnia 10 kwietnia 1997 r. - prawo energetyczne, ustawe z dnia 14 grudnia 2018 r. o promowaniu energii elektrycznej z wysokosprawnej kogeneracji, ustawe z dnia 11 wrzesnia 2019 r. - prawo zamowien publicznych, ustawe z dnia 20 maja 2021 r. o zmianie ustawy - prawo energetyczne o",
-     "zrodlo": "pdf_tekst"
-    }
-   ],
+   "pary": [],
    "wynik_aktu": "wskazana"
   },
   {
@@ -7916,14 +7863,7 @@
   },
   {
    "akt": "DU/2022/1079",
-   "pary": [
-    {
-     "nowela": "DU/2026/1605",
-     "wynik": "wskazana",
-     "dowod": "data i tytul: uryzacyjne, ustawe z dnia 11 wrzesnia 2015 r. o zuzytym sprzecie elektrycznym i elektronicznym, ustawe z dnia 14 grudnia 2016 r. prawo oswiatowe, ustawe z dnia 28 kwietnia 2022 r. o zasadach realizacji zadan finansowanych ze srodkow europejskich w perspektywie finansowej 2021202",
-     "zrodlo": "ocr_uklad"
-    }
-   ],
+   "pary": [],
    "wynik_aktu": "wskazana"
   },
   {
@@ -8000,14 +7940,7 @@
   },
   {
    "akt": "DU/2024/647",
-   "pary": [
-    {
-     "nowela": "DU/2024/647",
-     "wynik": "wskazana",
-     "dowod": "data i tytul: ustawa z dnia 12 kwietnia 2024 r. zmieniajaca ustawe o zmianie ustawy o ochronie zabytkow i opiece nad zabytkami tresc ustawy art. 1.",
-     "zrodlo": "html"
-    }
-   ],
+   "pary": [],
    "wynik_aktu": "wskazana"
   }
  ]

@@ -180,7 +180,8 @@ def daty_dopiskow(dopiski: list[str]) -> list[tuple[set[str], str]]:
 
 
 # "<" i ">" jako znaki wersji, nie nierownosci ("< 0,2 t/m^3") z tabel zalacznikow
-_NAWIAS = re.compile(r"<(?=[^\s\d=]|\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?\s?[.)])|(?:(?<=\S)|^)>(?!\s*\d+,\d)|\[(?!\d{1,3}[a-z]?\])|(?<!\[\d)(?<!\[\d\d)\]")
+# (nowe brzmienie moze zaczynac sie liczba: "[60 dni] <120 dni>", "[1 lipca 2026 r.]<1 wrzesnia 2026 r.>")
+_NAWIAS = re.compile(r"(?<=\])<(?=\d)|(?<=\] )<(?=\d)|<(?=\d[^<>]{0,40}>(?!\s*\d))|<(?=[^\s\d=]|\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?\s?[.)])|(?:(?<=\S)|^)>(?!\s*\d+,\d)|\[(?!\d{1,3}[a-z]?\])|(?<!\[\d)(?<!\[\d\d)\]")
 
 
 def rozwin_zakres(t: str) -> list[str]:
@@ -232,14 +233,27 @@ class _Brzmienia:
     obowiazuje [ ], chyba ze ktoras data z marginesu juz minela: wtedy rozstrzyga data przy artykule, a artykul bez jednoznacznej
     daty trafia do `nierozstrzygniete`. Zmiana zalezna od zdarzenia ("z dniem uruchomienia systemu") nie ma daty = przyszla."""
 
-    def __init__(self, caly: str, dopiski: list[str], na_dzien: str) -> None:
+    def __init__(self, caly: str, dopiski: list[str], na_dzien: str, rozstrzygniete: list[dict] | None = None) -> None:
+        self.reczne = rozstrzygniete or []  # BRZMIENIA[akt]: [{art, poczatek, wersja: nowe|stare}]
         znaki = [m[0] for m in _NAWIAS.finditer(caly)]
         self.czynne = "<" in znaki
         self.kwadrat = self.czynne or bool(re.search(r"\[[^\]]{8,}\]", caly, re.S)) and bool(dopiski)
         self.daty = daty_dopiskow(dopiski)
         self.minela = any(d <= na_dzien for _, d in self.daty)
         self.na_dzien, self.tryb, self.art = na_dzien, "", None
+        self.wybor: bool | None = None
         self.nierozstrzygniete: set[str] = set()
+        self.bez_daty: set[str] = set()  # artykuly ze znakami wersji, ktorych nie wymienia zadna uwaga z marginesu
+        t = re.sub(r"\s+", " ", re.sub(f"[{MIEKKI}] ?", "", " ".join(dopiski)))
+        self.wymienione = {n for a in _ART_DOPISKU.finditer(t) for n in [a[1], *re.findall(r"\d+[a-z]{0,6}(?:\^\d+)?", a[3] or "")]}
+        self.wymienione |= {n for a, _ in self.daty for n in a}
+
+    def reczna(self, cz: str) -> dict | None:
+        """Reczne rozstrzygniecie dla kawalka w nawiasie: `poczatek` to jego pierwsze znaki, "" = caly artykul."""
+        moje = [r for r in self.reczne if r["art"] == self.art]
+        t = re.sub(r"\W+", "", cz)
+        return next((r for r in moje if r["poczatek"] and t.startswith(re.sub(r"\W+", "", r["poczatek"]))),
+                    next((r for r in moje if not r["poczatek"]), None))
 
     def nowe(self) -> bool:
         """Czy w biezacym artykule obowiazuje juz brzmienie z < >."""
@@ -257,15 +271,22 @@ class _Brzmienia:
         if not self.kwadrat:
             return t
         out = []
-        for cz in re.split(f"({_NAWIAS.pattern})", t):
+        czesci = re.split(f"({_NAWIAS.pattern})", t)
+        for i, cz in enumerate(czesci):
             if cz in ("<", "["):
                 self.tryb = cz
+                nowy = re.match(r"\s*Art\.\s*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.", czesci[i + 1] if i + 1 < len(czesci) else "")
+                a = nowy[1] if nowy else self.art  # "<Art. 61a. ...>": znak wersji stoi przed numerem nowego artykulu
+                if self.czynne and a and a not in self.wymienione:
+                    self.bez_daty.add(a)
             elif cz in (">", "]"):
                 self.tryb = ""
             elif cz:
                 if m := re.match(r"\s*Art\.\s*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.", cz):
                     self.art = m[1]
-                if not self.tryb or not self.czynne or (self.tryb == "<") == self.nowe():
+                if self.tryb and self.czynne and czesci[i - 1] in ("<", "["):
+                    self.wybor = r["wersja"] == "nowe" if (r := self.reczna(cz)) else None
+                if not self.tryb or not self.czynne or (self.tryb == "<") == (self.nowe() if self.wybor is None else self.wybor):
                     out.append(cz)
         return re.sub(r"\s+", " ", "".join(out)).strip()
 
@@ -376,10 +397,24 @@ def strony_pdf(pdf: Path) -> list[list[list]]:
         d.close()
 
 
-def odczytaj(pdf: Path, na_dzien: str | None = None) -> dict:
-    """-> {tekst, adnotacja, nierozstrzygniete, domkniete_nawiasy, daty_przyszle}: tekst jednostek wg stanu na `na_dzien` (domyslnie dzis),
+def wydanie(strony: list, tresc: float) -> str | None:
+    """Data wydania PDF ze stopki strony; znaki < > oznaczaja zmiany, ktore tego dnia jeszcze nie obowiazywaly."""
+    for s in strony:
+        for w in s:
+            if m := re.fullmatch(r"(\d{4}-\d{2}-\d{2})|(\d{2})\.(\d{2})\.(\d{4})(?: r\.)?", _tekst_wiersza(w, tresc).strip(MIEKKI + " ")):
+                return m[1] or f"{m[4]}-{m[3]}-{m[2]}"
+    return None
+
+
+BRZMIENIA = Path(__file__).resolve().parent.parent / "data" / "brzmienia_u.json"
+
+
+def odczytaj(pdf: Path, na_dzien: str | None = None, rozstrzygniete: list[dict] | None = None, daty_nowel=()) -> dict:
+    """-> {tekst, adnotacja, nierozstrzygniete, domkniete_nawiasy, bez_daty, daty_przyszle}: tekst jednostek wg stanu na `na_dzien` (domyslnie dzis),
     adnotacja "Opracowano na podstawie ...", artykuly z niejasna wersja, daty przyszlych zmian z marginesu.
-    ValueError(ZEPSUTA), gdy czcionka nie ma mapy znakow."""
+    Artykul ze znakami wersji bez uwagi na marginesie jest nierozstrzygniety, gdy miedzy wydaniem PDF a `na_dzien` wchodzila w zycie
+    jakakolwiek zmiana (daty uwag albo `daty_nowel` z ELI): DU/2023/1688 art. 14 mial tak stare "60 dni" zamiast 120 (Refs #105).
+    `rozstrzygniete`: wpisy BRZMIENIA dla aktu (przeczytany przepis koncowy noweli). ValueError(ZEPSUTA), gdy czcionka nie ma mapy znakow."""
     na_dzien = na_dzien or datetime.date.today().isoformat()
     strony = [_wiersze(s) for s in strony_pdf(pdf)]
     licz: Counter = Counter()
@@ -411,7 +446,7 @@ def odczytaj(pdf: Path, na_dzien: str | None = None) -> dict:
     wiersze, naprawy = domknij_nawiasy(wiersze)
     out: list[str] = []
     podzial = _Podzial()
-    brzmienie = _Brzmienia("\n".join(t for t, _ in wiersze), dopiski, na_dzien)
+    brzmienie = _Brzmienia("\n".join(t for t, _ in wiersze), dopiski, na_dzien, rozstrzygniete)
     zalacznik_od = None
     for t, x in wiersze:
         surowy = t
@@ -443,8 +478,13 @@ def odczytaj(pdf: Path, na_dzien: str | None = None) -> dict:
         m = ART_Z_RESZTA.match(a)
         # "### Art." jak w LawCodex: konwerter wznawia podzial po niedomknietym cudzyslowie na naglowku artykulu
         gotowe += ["### " + m[1], m[2]] if m else ["### " + a if a.startswith("Art.") else a]
+    wyd = wydanie(strony, tresc) or ""
+    if any(wyd < d <= na_dzien for d in {d for _, d in brzmienie.daty} | set(daty_nowel)):
+        brzmienie.nierozstrzygniete |= {f"art. {a}" for a in brzmienie.bez_daty}
+    brzmienie.nierozstrzygniete -= {f"art. {r['art']}" for r in rozstrzygniete or []}
     return {"tekst": popraw_znaki("\n".join(gotowe) + "\n"), "adnotacja": adnotacja,
-            "nierozstrzygniete": sorted(brzmienie.nierozstrzygniete), "domkniete_nawiasy": naprawy,
+            "nierozstrzygniete": sorted(brzmienie.nierozstrzygniete), "domkniete_nawiasy": naprawy, "bez_daty": sorted(brzmienie.bez_daty),
+            "daty_uwag": sorted({d for _, d in brzmienie.daty}), "wydanie": wyd or None,
             "daty_przyszle": sorted({d for _, d in brzmienie.daty if d > na_dzien})}
 
 

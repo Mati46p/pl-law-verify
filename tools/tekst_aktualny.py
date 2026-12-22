@@ -87,6 +87,15 @@ def tekst_ocr(kat: Path, rok: str, poz: str) -> str | None:
     return t or None
 
 
+RECZNE = ROOT / "data" / "tekst_reczny"  # w repo: <rok>_<poz> tekstu jednolitego
+
+
+# LawCodex ma pod tymi pozycjami tresc INNEJ ustawy (sasiednia pozycja Dz.U.); zostaje tekst ogloszony z ELI.
+# Wykryte i pilnowane przez zgodnosc_tytulu.py (Refs #105).
+CUDZA_TRESC = frozenset({"DU/1990/171", "DU/1991/7", "DU/1991/371", "DU/1992/85", "DU/1996/401", "DU/2009/1709",
+                         "DU/2013/1036", "DU/2016/738", "DU/2018/1693"})
+
+
 def kandydaci(eli: str, tj: str | None, ogl: dict, zr: dict, na_dzien: str | None) -> list[dict]:
     """Wersje tekstu aktu: {zrodlo, data_wersji, baza, wczytaj}; wczytaj() zwraca tekst."""
     out = []
@@ -96,7 +105,11 @@ def kandydaci(eli: str, tj: str | None, ogl: dict, zr: dict, na_dzien: str | Non
         out.append({"zrodlo": "html_tj", "data_wersji": ogl.get(tj), "baza": tj,
                     "wczytaj": lambda: tekst_html(zr["html_tj_kat"] / f"{rok}_{poz}.html")})
     lc = zr["lawcodex_meta"].get(eli)
-    if lc:
+    if eli in CUDZA_TRESC and pierwotna and zr.get("html_kat"):
+        _, rok, poz = eli.split("/")
+        out.append({"zrodlo": "html", "data_wersji": pierwotna, "baza": eli,
+                    "wczytaj": lambda: tekst_html(zr["html_kat"] / f"{rok}_{poz}.html")})
+    elif lc:
         wers = lc.get("text_version") or ""
         if lc.get("tj"):
             d, baza = ogl.get(lc["tj"]), lc["tj"]
@@ -120,17 +133,22 @@ def kandydaci(eli: str, tj: str | None, ogl: dict, zr: dict, na_dzien: str | Non
                     "wczytaj": lambda: tekst_ocr(zr["ocr_kat"], rok, poz) or ""})
     if tj and tj != eli and ogl.get(tj) and zr.get("ocr_kat"):
         _, rtj, ptj = tj.split("/")
+        reczny = RECZNE / f"{rtj}_{ptj}.txt"
+        if reczny.is_file():  # skan przepisany z obrazu, bo OCR gubil wiersze (Refs #105); jedyne zrodlo tej wersji
+            out = [k for k in out if k["baza"] != tj]
+            out.append({"zrodlo": "ocr_uklad", "data_wersji": ogl[tj], "baza": tj, "wczytaj": lambda: reczny.read_text(encoding="utf-8")})
+            return [k for k in out if k["data_wersji"] and not (na_dzien and k["data_wersji"] > na_dzien)]
         if (zr["ocr_kat"] / f"{rtj}_{ptj}").is_dir():  # skan obwieszczenia z tekstem jednolitym (np. DU/1932/236 <- DU/1934/364)
             out.append({"zrodlo": "ocr_uklad", "data_wersji": ogl[tj], "baza": tj,
                         "wczytaj": lambda: tekst_ocr(zr["ocr_kat"], rtj, ptj) or ""})
     return [k for k in out if k["data_wersji"] and not (na_dzien and k["data_wersji"] > na_dzien)]
 
 
-def odczyt_u(zadanie: tuple[str, str]) -> tuple[str, dict]:
-    """(ELI, sciezka PDF) -> (ELI, wynik tekst_u.odczytaj albo {"blad"})."""
-    eli, plik = zadanie
+def odczyt_u(zadanie: tuple[str, str, list, list]) -> tuple[str, dict]:
+    """(ELI, sciezka PDF, reczne rozstrzygniecia brzmien, daty wejscia nowel z naglowka) -> (ELI, wynik tekst_u.odczytaj albo {"blad"})."""
+    eli, plik, reczne, daty = zadanie
     try:
-        return eli, tekst_u.odczytaj(Path(plik), aktualnosc.STAN_NA)
+        return eli, tekst_u.odczytaj(Path(plik), aktualnosc.STAN_NA, reczne, daty)
     except ValueError as e:
         return eli, {"blad": str(e)}
 
@@ -253,8 +271,8 @@ def main() -> None:
     zr = {"html_tj": pt.wczytaj_html_tj(Path(a.html_tj)), "html_tj_kat": Path(a.html_tj),
           "lawcodex_meta": lc_meta, "lawcodex_kat": Path(a.lawcodex),
           "lexifina_meta": pt.wczytaj_lexifina(Path(a.lexifina)), "lexifina_kat": Path(a.lexifina),
-          "ocr_kat": Path(a.ocr),
-          "priorytet": ("html_tj", "lawcodex", "lexifina", "ocr_uklad")}
+          "ocr_kat": Path(a.ocr), "html_kat": d / "html",
+          "priorytet": ("html_tj", "lawcodex", "lexifina", "ocr_uklad", "html")}
     dowod = Path(a.dowod)
     zr["dowody"] = {x["akt"]: x for x in json.loads(dowod.read_text(encoding="utf-8"))["akty"]} if dowod.is_file() else None
     elis = sorted(ustawy, key=aktualnosc.pozycja)
@@ -267,7 +285,9 @@ def main() -> None:
     if zr["dowody"] and not a.na_dzien:
         zad = [(e, str(d / "pdf_u" / f"{e[3:].replace('/', '_')}.pdf")) for e in elis if (x := zr["dowody"].get(e)) and x["naglowek_u_zgodny"]
                and (x["dowod"] == "naglowek_u" or x["do_nalozenia"])]
-        zad = [z for z in zad if Path(z[1]).is_file()]
+        brzm = json.loads(tekst_u.BRZMIENIA.read_text(encoding="utf-8")) if tekst_u.BRZMIENIA.is_file() else {}
+        zad = [(e, p, brzm.get(e, []), [x for z, x in aktualnosc.wejscia_zmian(nowele_po_tj.pobierz(e, True) or {}).items()
+                                        if x and zr["dowody"][e]["nowele"].get(z) == "naglowek_u"]) for e, p in zad if Path(p).is_file()]
         with ProcessPoolExecutor(a.procesy) as ex:
             teksty_u = dict(ex.map(odczyt_u, zad, chunksize=2))
     wpisy, bez_metadanych = [], []

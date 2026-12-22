@@ -72,3 +72,14 @@ def test_brzmienie_nadane_przez_nasza_ustawe():
 
 def test_orzeczenie_bez_tytulu_w_metadanych():
     assert ocen(META, "WYROK TRYBUNAŁU KONSTYTUCYJNEGO z dnia 4 marca 2014 r. " + WSTEP, "")["wynik"] == "orzeczenie_tk"
+
+
+def test_data_z_odstepem_w_dniu_nie_daje_braku_zmiany():
+    """DU/1994/306: OCR czyta "1 5 lutego 1992", a obwieszczenie odbiera moc art. 7 naszej ustawy (Refs #105)."""
+    import dowod_braku_zmiany as D
+    meta = {"title": "Ustawa z dnia 15 lutego 1992 r. o zmianie niektórych ustaw dotyczących zatrudnienia oraz zaopatrzenia emerytalnego",
+            "address": "WDU19920210084"}
+    baza = "Stwierdza się utratę mocy obowiązującej art. 7 ustawy z dnia 1 5 lutego 1992 r. o zmianie niektórych ustaw dotyczących zatrudnienia oraz zaopatrzenia emerytalnego"
+    dalej = " w brzmieniu nadanym art. 1 pkt 1 ustawy z dnia 5 czerwca 1992 r. o czymś innym. " + "Tekst uzasadnienia. " * 30
+    assert D.ocen(meta, baza + " (Dz.U. Nr 21, poz. 84)" + dalej, "Obwieszczenie Prezesa").get("wynik") == "wskazana"
+    assert D.ocen(meta, baza + dalej, "Obwieszczenie Prezesa").get("wynik") == "nie_wiadomo"

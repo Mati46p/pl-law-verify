@@ -104,21 +104,43 @@ META = {"references": {"Inf. o tekście jednolitym": [{"id": "DU/2020/100"}],
                        "Akty zmieniające": [{"id": "DU/2019/5", "date": "2019-02-01"}, {"id": "DU/2021/7", "date": "2021-02-01"},
                                             {"id": "DU/2022/8", "date": "2022-02-01"}, {"id": "DU/2026/9", "date": "2027-01-01"}]}}
 OGL = {"DU/2020/100": "2020-01-15"}
+PRZYSZLE = {"DU/2026/9": {"obowiazuje_dla": ["DU/2000/2"]}}
+
+
+def test_nowela_z_pozniejsza_data_wymaga_przeczytanego_przepisu_koncowego():
+    """DU/2026/1585: ELI podaje 2027-01-01, a czesc zmian weszla z dniem ogloszenia."""
+    pary = {"DU/2021/7": "powiazanie_bez_zmiany", "DU/2022/8": "powiazanie_bez_zmiany"}
+    assert DA.ocen_akt(META, "DU/2000/1", "2026-12-22", set(), pary, OGL)["do_nalozenia"] == ["DU/2026/9"]
+    assert DA.ocen_akt(META, "DU/2000/2", "2026-12-22", set(), pary, OGL, PRZYSZLE)["do_nalozenia"] == ["DU/2026/9"]
+    assert DA.ocen_akt(META, "DU/2000/1", "2026-12-22", set(), pary, OGL, PRZYSZLE)["dowod"] == "powiazanie_bez_zmiany"
+
+
+def test_brzmienie_bez_uwagi_na_marginesie():
+    dop = ["Dodany art. 61a wejdzie w życie z dn. 1.09.2026 r. (Dz. U. z 2026 r. poz. 781)."]
+    t = "Art. 14. termin [60 dni]<120 dni> od dnia. [A]<B>"
+    b = U._Brzmienia(t, dop, "2026-12-19")
+    assert b(t) == "Art. 14. termin 60 dni od dnia. A" and b.bez_daty == {"14"}
+    b = U._Brzmienia(t, dop, "2026-12-19", [{"art": "14", "poczatek": "120 dni", "wersja": "nowe"}, {"art": "14", "poczatek": "60 dni", "wersja": "nowe"}])
+    assert b(t) == "Art. 14. termin 120 dni od dnia. A"
+    b = U._Brzmienia("<Art. 61a. nowy>", dop, "2026-12-19")
+    b("Art. 61. x")
+    b("<Art. 61a. nowy>")
+    assert not b.bez_daty
 
 
 def test_dowod_kazda_nowela_osobno():
-    r = DA.ocen_akt(META, "DU/2000/1", "2026-12-22", {"DU/2020/100", "DU/2021/7"}, {"DU/2022/8": "powiazanie_bez_zmiany"}, OGL)
-    assert r["nowele"] == {"DU/2021/7": "naglowek_u", "DU/2022/8": "bez_zmiany"} and r["dowod"] == "naglowek_u"
+    r = DA.ocen_akt(META, "DU/2000/1", "2026-12-22", {"DU/2020/100", "DU/2021/7"}, {"DU/2022/8": "powiazanie_bez_zmiany"}, OGL, PRZYSZLE)
+    assert r["nowele"] == {"DU/2021/7": "naglowek_u", "DU/2022/8": "bez_zmiany", "DU/2026/9": "przyszla"} and r["dowod"] == "naglowek_u"
 
 
 @pytest.mark.parametrize("wynik", ["wskazana", "nie_wiadomo"])
 def test_watpliwosc_to_brak_dowodu(wynik):
-    r = DA.ocen_akt(META, "DU/2000/1", "2026-12-22", {"DU/2020/100", "DU/2021/7"}, {"DU/2022/8": wynik}, OGL)
+    r = DA.ocen_akt(META, "DU/2000/1", "2026-12-22", {"DU/2020/100", "DU/2021/7"}, {"DU/2022/8": wynik}, OGL, PRZYSZLE)
     assert r["dowod"] is None and r["do_nalozenia"] == ["DU/2022/8"]
 
 
 def test_naglowek_starszej_bazy_nie_dowodzi():
-    r = DA.ocen_akt(META, "DU/2000/1", "2026-12-22", {"DU/2010/50", "DU/2021/7", "DU/2022/8"}, {}, OGL)
+    r = DA.ocen_akt(META, "DU/2000/1", "2026-12-22", {"DU/2010/50", "DU/2021/7", "DU/2022/8"}, {}, OGL, PRZYSZLE)
     assert r["dowod"] is None and len(r["do_nalozenia"]) == 2
 
 
