@@ -32,6 +32,10 @@ import dowod_braku_zmiany as DB  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 STATUSY_SAMODZIELNE = ("obowiązujący", "akt posiada tekst jednolity")
 DODATKOWE = {"DU/1992/84": ["DU/1994/306"]}  # obwieszczenie o utracie mocy art. 7; w ELI powiazane tylko z DU/1992/231
+# Swiezy t.j. bez tekstu w HTML, a PDF U opracowano jeszcze na poprzednim t.j. i dokladnie tych samych nowelach, ktore wymienia
+# obwieszczenie. Kodeks wykroczen: tresc U i zalacznika do DU/2026/1372 porownana slowo po slowie 2026-12-22, roznia sie tylko
+# adresy publikacyjne powolanych ustaw i odnosniki.
+TJ_ROWNY_U = {"DU/1971/114": ("DU/2026/1372", {"DU/2025/734", "DU/2025/1676", "DU/2025/1814", "DU/2025/1818", "DU/2025/1872"})}
 WEJSCIE = ROOT / "data" / "wejscie_w_zycie.json"
 BEZ_ZMIANY = {"powiazanie_bez_zmiany": "bez_zmiany", "orzeczenie_tk": "orzeczenie_tk"}
 
@@ -99,6 +103,9 @@ def main() -> None:
     eli = [i["ELI"] for i in czytaj(wyn / "eli_w_mocy.json")["items"] if i["status"] in STATUSY_SAMODZIELNE]
     ogl = aktualnosc.daty_ogloszen(a.dane)
     nagl = {k: set(v["akty"]) for k, v in czytaj(wyn / "naglowki_u.json").items()}
+    for e, (tj, z_czego) in TJ_ROWNY_U.items():
+        if nagl.get(e) == z_czego:
+            nagl[e] = z_czego | {tj}
     db = czytaj(wyn / "dowod_braku_zmiany.json")
     pary = {x["akt"]: {p["nowela"]: p["wynik"] for p in x["pary"]} for x in db["akty"]}
     wejscie = czytaj(WEJSCIE)

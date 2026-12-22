@@ -178,7 +178,8 @@ def zastosuj_dowod(w: dict, d: dict | None, kand: list[dict], ogl: dict, prioryt
     if not d["do_nalozenia"]:  # sam tekst bazy jest aktualny, wiec wygrywa urzedowy
         k = next((x for z in ("html_tj", "html") for x in dobre if x["zrodlo"] == z and x["baza"] == d["baza"]), k)
     powod_u = None
-    if d["naglowek_u_zgodny"] and (d["dowod"] == "naglowek_u" or d["do_nalozenia"]):
+    # swiezy t.j. bez HTML w ELI: tekst U opracowany na jego podstawie to jedyny tekst tej wersji (23 ustawy, 2026-12-22)
+    if d["naglowek_u_zgodny"] and (d["dowod"] == "naglowek_u" or d["do_nalozenia"] or not dobre):
         if u and "blad" not in u and not u["nierozstrzygniete"]:
             k = {"zrodlo": "pdf_u", "data_wersji": aktualnosc.STAN_NA, "baza": d["baza"], "wczytaj": lambda: u["tekst"]}
         else:
@@ -298,7 +299,7 @@ def main() -> None:
     teksty_u: dict[str, dict] = {}
     if zr["dowody"] and not a.na_dzien:
         zad = [(e, str(d / "pdf_u" / f"{e[3:].replace('/', '_')}.pdf")) for e in elis if (x := zr["dowody"].get(e)) and x["naglowek_u_zgodny"]
-               and (x["dowod"] == "naglowek_u" or x["do_nalozenia"])]
+               and (x["dowod"] == "naglowek_u" or x["do_nalozenia"] or x["baza"] != e and e not in zr["html_tj"])]
         brzm = json.loads(tekst_u.BRZMIENIA.read_text(encoding="utf-8")) if tekst_u.BRZMIENIA.is_file() else {}
         zad = [(e, p, brzm.get(e, []), [x for z, x in aktualnosc.wejscia_zmian(nowele_po_tj.pobierz(e, True) or {}).items()
                                         if x and zr["dowody"][e]["nowele"].get(z) == "naglowek_u"]) for e, p in zad if Path(p).is_file()]
