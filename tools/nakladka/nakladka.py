@@ -21,7 +21,7 @@ def nakladaj(T: Tekst, nowela_html_sciezka, cel: dict, nowela_id: str, wezly=Non
     if wybrana:
         razem = len(ops) + len(nier)
         ops = [o for o in ops if wybrana(wejscie.data_operacji(o["zrodlo"], wyjatki), o["typ"] in DODANIA)]
-        bledy = [b for b in bledy if wybrana(wejscie.data_operacji(b["jednostka"] or "", wyjatki), False)]
+        bledy = [b for b in bledy if wybrana(wejscie.data_operacji(b["jednostka"] or "", wyjatki), "dodaje" in b["tekst"])]
         if razem and not ops and not bledy:
             return {"operacje_ok": 0, "operacje_razem": 0, "bledy": [], "pominiete_data": razem}
     ok = 0
@@ -36,7 +36,7 @@ def nakladaj(T: Tekst, nowela_html_sciezka, cel: dict, nowela_id: str, wezly=Non
                           **({"szukaj": op["szukaj"]} if "szukaj" in op else {})})
         else:
             ok += 1
-    if not ops and not nier and (wybrana is None or wybrana(None, False)):  # raz na nowele, nie przy kazdej dacie
+    if not ops and not nier and (wybrana is None or wybrana(None, True)):  # raz na nowele, nie przy kazdej dacie
         bledy.append({"nowela": nowela_id, "powod": "brak_polecen_dla_aktu"})
     return {"operacje_ok": ok, "operacje_razem": len(ops) + len(nier), "bledy": bledy}
 

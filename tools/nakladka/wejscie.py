@@ -20,11 +20,11 @@ DZIEN = re.compile(r"\s*,?\s*(?:z\s+dniem|z\s+mocą\s+od(?:\s+dnia)?|od\s+dnia)\
 Z_OGL = re.compile(r"\s*,?\s*z\s+dniem\s+(?:jej\s+)?ogłoszenia")
 PO_OGL = re.compile(r"\s*,?\s*z\s+dniem\s+następującym\s+po\s+dniu\s+ogłoszenia")
 PO_DNIACH = re.compile(r"\s*,?\s*po\s+upływie\s+" + LICZBA + r"\s+dni" + OD_OGL)
-PO_MIES = re.compile(r"\s*,?\s*po\s+upływie\s+(?:" + LICZBA + r"\s+(miesięcy|lat)|(miesiąca|roku))" + OD_OGL)
+PO_MIES = re.compile(r"\s*,?\s*po\s+upływie\s+(?:" + LICZBA + r"\s+(miesi\w+|lat|roku)|(miesiąca|roku))" + OD_OGL)
 PIERWSZEGO = re.compile(r"\s*,?\s*(?:z\s+)?pierwszego\s+dnia\s+miesiąca\s+następującego\s+po\s+miesiącu\s+ogłoszenia")
 MOC = re.compile(r"\s*,?\s*z\s+mocą\s+od(?:\s+dnia)?\s+\d{1,2}\s+\w+\s+\d{4}(?:\s*r\.?|\s+roku)?")
 
-ET = r"(?:\d+[a-ząćęłńóśźż]*(?:\^\d+[a-z]*)?|[a-zćłńśźż]{1,2}(?![\w.]))"
+ET = r"(?:\d+[a-ząćęłńóśźżA-Z]*(?:\^\d+[a-z]*)?|[a-zćłńśźż]{1,2}(?![\w.]))"
 PORZ_TIR = {"pierwsz": "1", "drugi": "2", "trzeci": "3", "czwart": "4", "piąt": "5", "szóst": "6", "siódm": "7", "ósm": "8", "dziewiąt": "9", "dziesiąt": "10"}
 ET_TIR = r"(?:" + "|".join(PORZ_TIR) + r")\w*"
 ZAKRES = r"\s*[-–]\s*"
@@ -59,7 +59,7 @@ def _data(t: str, poz: int, ogl: dt.date | None) -> tuple[str | None, int]:
     elif m := PO_DNIACH.match(t, poz):
         d = ogl and ogl + dt.timedelta(days=liczba(m[1]) + 1)
     elif m := PO_MIES.match(t, poz):
-        n = 1 if m[3] == "miesiąca" else 12 if m[3] else liczba(m[1]) * (12 if m[2] == "lat" else 1)
+        n = 1 if m[3] == "miesiąca" else 12 if m[3] else liczba(m[1]) * (1 if m[2].startswith("mies") else 12)
         d = ogl and _miesiace(ogl, n) + jeden
     elif m := PIERWSZEGO.match(t, poz):
         d = ogl and _miesiace(ogl.replace(day=1), 1)
@@ -72,7 +72,7 @@ def _data(t: str, poz: int, ogl: dt.date | None) -> tuple[str | None, int]:
 def _etykiety(rodzaj: str, lista: str) -> list[str]:
     from polecenia import rozwin_liste
     if rodzaj != "tir":
-        return rozwin_liste(lista.replace(")", ""))
+        return rozwin_liste(lista.replace(")", "").lower())
     nry = [next(v for k, v in PORZ_TIR.items() if x.startswith(k)) for x in re.findall(ET_TIR, lista)]
     if len(nry) == 2 and re.search(ZAKRES, lista):
         return [str(i) for i in range(int(nry[0]), int(nry[1]) + 1)]
@@ -166,7 +166,7 @@ def sciezka_id(id_: str) -> tuple:
     for cz in id_.split("-"):
         r, _, e = cz.partition("_")
         if r in ID_RODZAJ:
-            out.append((ID_RODZAJ[r], re.sub(r"^(\d+[a-z]*)_(\d+)", r"\1^\2", e)))
+            out.append((ID_RODZAJ[r], re.sub(r"^(\d+[a-z]*)_(\d+)", r"\1^\2", e.lower())))
     return tuple(out)
 
 

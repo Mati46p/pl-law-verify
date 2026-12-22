@@ -5,6 +5,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import weryfikacja_nakladki as W  # noqa: E402
+import nakladka as N  # noqa: E402
 import wejscie as J  # noqa: E402
 
 
@@ -71,6 +72,32 @@ def test_przepis_z_wlasna_data_przed_stanem_wchodzi_wczesniej_niz_reszta(monkeyp
     p = _tj(monkeypatch, {"DU/2018/1": {"stan": "2017-12-20", "uwzglednione": {("2016", "3")}}}, ((((("art", "2"),), "2017-12-02")),))
     oba = frozenset({True, False})
     assert p == [[("DU/2017/9", "2017-12-02", oba)], [("DU/2017/9", None, oba)]]
+
+
+def test_operacje_wg_daty_i_rodzaju_kazda_raz(monkeypatch):
+    zrobione = []
+    monkeypatch.setattr(N.polecenia, "wyciagnij", lambda w, c: (
+        [{"typ": "uchyl", "cel": (("art", "2"),), "zrodlo": "arti_1-pint_1"}, {"typ": "dodaj_po", "cel": (("art", "3"),), "zrodlo": "arti_1-pint_2"}],
+        [{"jednostka": "arti_1-pint_3", "powod": "nowy_cel_nieczytelny", "tekst": "dodaje się coś"},
+         {"jednostka": "arti_1-pint_4", "powod": "cel_nieczytelny", "tekst": "uchyla się coś"}]))
+    monkeypatch.setattr(N.aplikator, "zastosuj", lambda T, op: zrobione.append(op["typ"]))
+    wyj = [((("art", "1"), ("pkt", "1")), "2030-01-01")]
+
+    def krok(f):
+        zrobione.clear()
+        r = N.nakladaj(None, None, None, "DU/2020/1", [], wyj, f)
+        return list(zrobione), [b["jednostka"][-1] for b in r["bledy"]]
+    assert krok(lambda d, dod: d is None and dod) == (["dodaj_po"], ["3"])
+    assert krok(lambda d, dod: d is None and not dod) == ([], ["4"])
+    assert krok(lambda d, dod: d == "2030-01-01") == (["uchyl"], [])
+    assert krok(lambda d, dod: d is None or d <= "2026-12-22") == (["dodaj_po"], ["3", "4"])  # tekst na dzis (uruchom.py)
+    assert krok(None) == (["uchyl", "dodaj_po"], ["3", "4"])
+
+
+def test_wielka_litera_i_jeden_miesiac():
+    assert _w("Ustawa wchodzi w życie z dniem ogłoszenia, z wyjątkiem art. 5A, który wchodzi w życie po upływie 1 miesiąca od dnia ogłoszenia.") == {"art5a": "2018-03-10"}
+    assert J.sciezka_id("arti_5A-pint_2") == (("art", "5a"), ("pkt", "2"))
+    assert J.sciezka_id("arti_22_1") == (("art", "22^1"),)
 
 
 def test_nie_zgadujemy():

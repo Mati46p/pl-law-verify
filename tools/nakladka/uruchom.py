@@ -17,6 +17,7 @@ import eli  # noqa: E402
 import nakladka as N  # noqa: E402
 import nowele_po_tj  # noqa: E402
 import ocr_nowela  # noqa: E402
+import wejscie  # noqa: E402
 import polecenia as P  # noqa: E402
 import wybor  # noqa: E402
 from jednostki import Tekst, normalizuj_html_tj  # noqa: E402
@@ -80,7 +81,12 @@ def main() -> None:
                         continue
                     w.setdefault("nowele_z_ocr", []).append(n["id"])
                 try:
-                    r = N.nakladaj(T, pth, cel, n["id"], wez)
+                    wez = wez or eli.wczytaj_artykuly(pth)
+                    # tekst na dzis: przepisy noweli z wlasna data w przyszlosci (takze dodania) czekaja, reszta wchodzi (#101)
+                    wyj = wejscie.wyjatki(wez, (listy.get(n["id"]) or {}).get("data"))
+                    r = N.nakladaj(T, pth, cel, n["id"], wez, wyj, lambda d, _: d is None or d <= wybor.DZIS)
+                    if przyszle := sorted({d for _, d in wyj if d > wybor.DZIS}):
+                        w.setdefault("przepisy_przyszle", {})[n["id"]] = przyszle
                 except Exception as e:  # nieoczekiwany ksztalt tekstu: nie zgadujemy
                     bledy.append({"nowela": n["id"], "powod": "wyjatek_parsera", "tekst": repr(e)[:200]})
                     continue
