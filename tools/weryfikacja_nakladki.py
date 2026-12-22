@@ -1,6 +1,6 @@
 """Miernik poprawnosci silnika nakladki: starszy t.j. + nowele vs oficjalny nowszy t.j. (Refs #92, czesc #76 i #73).
 
-Uzycie: python tools/weryfikacja_nakladki.py [--akty DU/2006/546,...] [--limit N] [--wyjscie results/weryfikacja_nakladki.json]
+Uzycie: python tools/weryfikacja_nakladki.py [--akty DU/2006/546,...] [--limit N] [--procesy 6] [--wyjscie results/weryfikacja_nakladki.json]
 Dla kazdej ustawy z >=2 tekstami (tekst pierwotny, t.j. z data/html, wszystkie t.j. z data/html_tj_hist (i najnowszy z data/html_tj); lokalnie zwykle
 tylko pierwotny + najnowszy t.j.) bierzemy kolejne pary (baza, t.j. oczekiwany), nakladamy nowele ogloszone miedzy nimi (porzadek Dz.U.; wejscie w zycie <= data ogloszenia TJ_b)
 i porownujemy z TJ_b na poziomie jednostek (art/ust/pkt/lit/tiret). Klasy jednostki: zgodna / rozna / brakujaca / nadmiarowa.
@@ -20,6 +20,7 @@ import statistics
 import sys
 import unicodedata
 from collections import Counter
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 TOOLS = Path(__file__).resolve().parent
@@ -554,54 +555,92 @@ def cel_aktu(akt: str, tytul: str):
     return P.cel_z_tytulu(tytul)
 
 
+_WSP: dict = {}
+
+
+def _wczytaj_wspolne(pobieraj_baze: bool = False) -> None:
+    """Dane wspolne dla wszystkich aktow (raz na proces)."""
+    global POBIERAJ_BAZE
+    POBIERAJ_BAZE = pobieraj_baze
+    listy = nowele_po_tj.wczytaj_listy()
+    f = DANE / "tj_index.json"
+    _WSP.update(listy=listy, ogl={e: v["data"] for e, v in listy.items() if v.get("data")},
+                idx=json.loads(f.read_text(encoding="utf-8")) if f.is_file() else {})
+
+
+def policz_akt(akt: str) -> tuple[dict | None, list[dict], bool]:
+    """Pomiar jednego aktu: (wynik albo None, pary pominiete, czy brak tekstu bazy). Akty sa niezalezne, wiec wynik nie zalezy od --procesy."""
+    listy, ogl, idx = _WSP["listy"], _WSP["ogl"], _WSP["idx"]
+    _, r, p = akt.split("/")
+    fm = DANE / "acts" / r / f"{p}.json"
+    if not fm.is_file():
+        return None, [], False
+    meta = json.loads(fm.read_text(encoding="utf-8"))
+    brak: list = []
+    pominiete = []
+    zr = zrodla(akt, meta, idx, brak)  # brak: informacyjnie; pary z lancucha t.j. nadal budowane
+    pary = pary_aktu(akt, meta, ogl, idx, zr)
+    if not pary:
+        return None, [], bool(brak)
+    cel = cel_aktu(akt, (listy.get(akt) or {}).get("title") or meta.get("title") or "")
+    liczone, cache = [], {}
+    for ta, tb, nowele in pary:
+        if cel is None and nowele:
+            pominiete.append({"akt": akt, "tj_a": ta, "tj_b": tb, "pominieta": "brak_daty_tytulu_aktu"})
+            continue
+        x = para(akt, cel, ta, tb, nowele, zr, cache)
+        if x.get("pominieta"):
+            pominiete.append({"akt": akt, **{k: v for k, v in x.items() if k in ("tj_a", "tj_b", "pominieta", "brak")}})
+        else:
+            liczone.append(x)
+    if not liczone:
+        return None, pominiete, bool(brak)
+    zg = [x["zgodnosc"] for x in liczone if x["zgodnosc"] is not None]
+    jed = sum(x["jednostek"] for x in liczone)
+    przy = Counter()
+    for x in liczone:
+        przy.update(x["przyczyny"])
+    bl = sum(przy[x] for x in BLEDY_SILNIKA)
+    return {"akt": akt, "zgodnosc": round(statistics.mean(zg), 4) if zg else None,
+            "zgodnosc_silnika": round(1 - bl / jed, 4) if jed else None, "przyczyny": dict(przy), "pary": liczone,
+            **({"brak_tekstu_bazy": True} if brak else {})}, pominiete, bool(brak)
+
+
+def _waga(akt: str) -> int:
+    """Przyblizony koszt aktu (rozmiar tekstu): ciezkie akty ida do puli pierwsze, zeby na koncu nie czekac na jeden proces."""
+    _, r, p = akt.split("/")
+    f = DANE / "html" / f"{r}_{p}.html"
+    return f.stat().st_size if f.is_file() else 0
+
+
+def policz(akty: list[str], procesy: int, pobieraj_baze: bool):
+    """Wyniki w kolejnosci `akty`, niezaleznie od liczby procesow."""
+    if procesy <= 1:
+        _wczytaj_wspolne(pobieraj_baze)
+        yield from map(policz_akt, akty)
+        return
+    with ProcessPoolExecutor(procesy, initializer=_wczytaj_wspolne, initargs=(pobieraj_baze,)) as pula:
+        zad = {akt: pula.submit(policz_akt, akt) for akt in sorted(akty, key=_waga, reverse=True)}
+        yield from (zad[akt].result() for akt in akty)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--akty", default="")
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--procesy", type=int, default=1, help="liczba procesow; wynik ten sam co przy 1 (z --limit zawsze 1)")
     ap.add_argument("--wyjscie", default=str(TOOLS.parent / "results" / "weryfikacja_nakladki.json"))
     ap.add_argument("--pobieraj-baze", action="store_true", help="brakujacy tekst pierwotny pobierz z ELI")
     a = ap.parse_args()
-    global POBIERAJ_BAZE
-    POBIERAJ_BAZE = a.pobieraj_baze
-    listy = nowele_po_tj.wczytaj_listy()
-    ogl = {e: v["data"] for e, v in listy.items() if v.get("data")}
-    akty = a.akty.split(",") if a.akty else sorted(
+    akty = list(dict.fromkeys(a.akty.split(","))) if a.akty else sorted(
         (f"DU/{r.name}/{f.stem}" for r in (DANE / "acts").iterdir() for f in r.glob("*.json")), key=aktualnosc.pozycja)
-    idx = json.loads((DANE / "tj_index.json").read_text(encoding="utf-8")) if (DANE / "tj_index.json").is_file() else {}
     wyniki, pominiete, bez_bazy = [], [], []
-    for akt in akty:
-        _, r, p = akt.split("/")
-        fm = DANE / "acts" / r / f"{p}.json"
-        if not fm.is_file():
-            continue
-        meta = json.loads(fm.read_text(encoding="utf-8"))
-        brak = []
-        zr = zrodla(akt, meta, idx, brak)
+    for akt, (w, pom, brak) in zip(akty, policz(akty, 1 if a.limit else a.procesy, a.pobieraj_baze)):
+        pominiete += pom
         if brak:
-            bez_bazy.append(akt)  # informacyjnie; pary z lancucha t.j. nadal budowane
-        pary = pary_aktu(akt, meta, ogl, idx, zr)
-        if not pary:
-            continue
-        cel = cel_aktu(akt, (listy.get(akt) or {}).get("title") or meta.get("title") or "")
-        liczone, cache = [], {}
-        for ta, tb, nowele in pary:
-            if cel is None and nowele:
-                pominiete.append({"akt": akt, "tj_a": ta, "tj_b": tb, "pominieta": "brak_daty_tytulu_aktu"})
-                continue
-            x = para(akt, cel, ta, tb, nowele, zr, cache)
-            if x.get("pominieta"):
-                pominiete.append({"akt": akt, **{k: v for k, v in x.items() if k in ("tj_a", "tj_b", "pominieta", "brak")}})
-            else:
-                liczone.append(x)
-        if liczone:
-            zg = [x["zgodnosc"] for x in liczone if x["zgodnosc"] is not None]
-            jed = sum(x["jednostek"] for x in liczone)
-            przy = Counter()
-            for x in liczone:
-                przy.update(x["przyczyny"])
-            bl = sum(przy[x] for x in BLEDY_SILNIKA)
-            wyniki.append({"akt": akt, "zgodnosc": round(statistics.mean(zg), 4) if zg else None,
-                           "zgodnosc_silnika": round(1 - bl / jed, 4) if jed else None, "przyczyny": dict(przy), "pary": liczone, **({"brak_tekstu_bazy": True} if brak else {})})
+            bez_bazy.append(akt)
+        if w:
+            wyniki.append(w)
         if a.limit and len(wyniki) >= a.limit:
             break
     wyniki = [w for w in wyniki if w["zgodnosc"] is not None]

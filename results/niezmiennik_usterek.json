@@ -5,25 +5,25 @@
   "cycles_zmiany": 3
  },
  "graf_stats_cykle": 1165,
- "faults": 5519,
+ "faults": 5214,
  "faults_wg_rodzaju": {
-  "brak_tekstu": 229,
-  "id_zdublowany": 2797,
-  "luka_numeracji": 493,
+  "brak_tekstu": 138,
+  "id_zdublowany": 2569,
+  "luka_numeracji": 498,
   "niezgodny_w_zakresie": 175,
-  "odeslanie_do_nieistniejacej_jednostki": 1393,
+  "odeslanie_do_nieistniejacej_jednostki": 1386,
   "odeslanie_do_niezgodnego": 14,
-  "odeslanie_do_uchylonego": 171,
-  "przeterminowany": 165,
-  "uznany_niezgodny": 82
+  "odeslanie_do_uchylonego": 180,
+  "przeterminowany": 171,
+  "uznany_niezgodny": 83
  },
- "ext_faults": 10692,
+ "ext_faults": 10901,
  "ext_faults_wg_statusu": {
-  "uchylony": 10692
+  "uchylony": 10901
  },
  "diagnostics_zrodla": {
-  "brak_tekstu": 229,
-  "id_zdublowany": 2797
+  "brak_tekstu": 138,
+  "id_zdublowany": 2569
  },
  "diagnostics_prawa": {
   "odeslanie_do_nieistniejacej_jednostki": 91,

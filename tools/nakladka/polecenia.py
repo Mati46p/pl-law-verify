@@ -683,7 +683,7 @@ def _segment_podst(seg: str, qs, scope, wezel, ctx: Ctx):
             return przetworz_segment(r, qs, sc_r, wezel, ctx)
         return "ok", None
     s = re.sub(r"\bpo\s+((?:art\.|ust\.|§|pkt|lit\.|tiret)\s*\S+)(?=\s+(?:na\s+końcu\s+)?(?:kropk\w+|przecin\w+|średnik\w*)\s+zastępuj)", r"w \1", s)
-    m = re.match(r"^(?P<c>.*?)\s*(?:na\s+końcu\s+)?(?P<z>kropk\w+|przecin\w+|średnik\w*)\s+zastępuj\w+\s+się\s+"
+    m = re.match(r"^(?P<c>.*?)\s*(?:na\s+końcu\s+)?(?P<z>kropk\w+|przecin\w+|średnik\w*)\s+(?:na\s+końcu\s+)?zastępuj\w+\s+się\s+"
                  r"(?P<do>kropk\w+|przecin\w+|średnik\w*)(?:\s+(?:oraz|i)\s+(?P<reszta>(?:dodaje(?:\s+się)?|uchyla\s+się|skreśla\s+się)\s+.*))?$", s)
     if m and "po wyraz" not in s:
         toks, ost = tokeny(m["c"]) if m["c"].strip() else ([], "")
