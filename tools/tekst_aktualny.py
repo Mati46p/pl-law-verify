@@ -29,6 +29,7 @@ Dane zrodlowe sa niezaufane: czytamy tylko tekst (regex, bez wykonywania).
 """
 import argparse
 import hashlib
+import functools
 import json
 import os
 import re
@@ -313,10 +314,12 @@ def main() -> None:
                and (x["dowod"] == "naglowek_u" or x["do_nalozenia"] or x["baza"] != e and e not in zr["html_tj"])]
         nagl = json.loads((ROOT / "results" / "naglowki_u.json").read_text(encoding="utf-8"))
         brzm = json.loads(tekst_u.BRZMIENIA.read_text(encoding="utf-8")) if tekst_u.BRZMIENIA.is_file() else {}
+        czesci = functools.cache(lambda z: aktualnosc.daty_czesciowe(nowele_po_tj.pobierz(z, True)))  # jedna nowela zmienia wiele ustaw
+
         def daty(e: str) -> list[str]:  # nowele po t.j. w calosci; wczesniejsze tylko czesciami, bo t.j. tez niesie zmiany przyszle
             w = aktualnosc.wejscia_zmian(nowele_po_tj.pobierz(e, True) or {})
             return sorted({x for z, x in w.items() if x and zr["dowody"][e]["nowele"].get(z) == "naglowek_u"}
-                          | {x for z in w for x in aktualnosc.daty_czesciowe(nowele_po_tj.pobierz(z, True))})
+                          | {x for z in w for x in czesci(z)})
         zad = [(e, p, brzm.get(e, []), daty(e),
                 (nagl.get(e) or {}).get("akty", [])) for e, p in zad if Path(p).is_file()]
         with ProcessPoolExecutor(a.procesy) as ex:

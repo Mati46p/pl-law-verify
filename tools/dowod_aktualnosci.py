@@ -7,6 +7,8 @@ Regula: kazda nowela z ELI, ktora weszla w zycie do dnia STAN_NA i jest ogloszon
   przyszla      ELI podaje date pozniejsza niz STAN_NA, a przepis koncowy noweli (data/wejscie_w_zycie.json, przeczytany i zacytowany)
                 nie wprowadza zadnej zmiany tej ustawy wczesniej. ELI ma jedna date na nowele, wiec sama data nie wystarcza:
                 DU/2026/1585 (2027-01-01) zmienila czesc przepisow juz z dniem ogloszenia.
+Nowele ogloszone po pobraniu metadanych ustawy (data/nowele_odwrotne.json) wchodza od strony aktu zmieniajacego: `przyszla`, gdy data
+glowna i wszystkie daty czesciowe z uwag ELI sa pozniejsze niz STAN_NA, inaczej tak samo jak pozostale.
 Powiazania, ktorych ELI nie podaje, dopisuje DODATKOWE.
 Baza tekstu to najnowszy t.j. z ELI, a bez niego tekst ogloszony. Ustawa bez takich nowel ma dowod `brak_nowel`.
 `naglowek_u_zgodny`: tekst U opiera sie na tej samej bazie, wiec jest najlepszym tekstem takze pod nakladke brakujacych nowel.
@@ -36,6 +38,7 @@ DODATKOWE = {"DU/1992/84": ["DU/1994/306"]}  # obwieszczenie o utracie mocy art.
 # obwieszczenie. Kodeks wykroczen: tresc U i zalacznika do DU/2026/1372 porownana slowo po slowie 2026-12-22, roznia sie tylko
 # adresy publikacyjne powolanych ustaw i odnosniki.
 TJ_ROWNY_U = {"DU/1971/114": ("DU/2026/1372", {"DU/2025/734", "DU/2025/1676", "DU/2025/1814", "DU/2025/1818", "DU/2025/1872"})}
+ODWROTNE = ROOT / "data" / "nowele_odwrotne.json"
 WEJSCIE = ROOT / "data" / "wejscie_w_zycie.json"
 BEZ_ZMIANY = {"powiazanie_bez_zmiany": "bez_zmiany", "orzeczenie_tk": "orzeczenie_tk"}
 
@@ -45,7 +48,7 @@ def czytaj(p: Path):
 
 
 def ocen_akt(meta: dict, akt: str, stan_na: str, naglowek: set[str], pary: dict[str, str], ogl: dict,
-             wejscie: dict | None = None) -> dict:
+             wejscie: dict | None = None, odwrotne: dict | None = None) -> dict:
     """Czysta funkcja: dowod dla kazdej noweli po bazie. `pary`: nowela -> wynik dowod_braku_zmiany; `wejscie`: nowela o pozniejszej
     dacie -> {"obowiazuje_dla": [ustawy zmienione juz teraz]}."""
     tj = aktualnosc.najnowszy_tj(meta, stan_na, ogl)
@@ -63,6 +66,13 @@ def ocen_akt(meta: dict, akt: str, stan_na: str, naglowek: set[str], pary: dict[
             continue  # zostaja nowele po bazie z data ELI pozniejsza niz stan_na
         w = (wejscie or {}).get(z)
         nowele[z] = "naglowek_u" if zgodna and z in naglowek else "przyszla" if w and akt not in w["obowiazuje_dla"] else None
+    for z, o in (odwrotne or {}).items():
+        if akt not in o["zmienia"] or z in nowele or z == akt or o["ogloszona"] > stan_na:
+            continue
+        daty = [o["wejscie"], *aktualnosc.daty_czesciowe({"comments": o["uwagi"]})]
+        w = (wejscie or {}).get(z)
+        pozniej = all(d and d > stan_na for d in daty) or bool(w) and akt not in w["obowiazuje_dla"]
+        nowele[z] = "naglowek_u" if zgodna and z in naglowek else "przyszla" if pozniej else BEZ_ZMIANY.get(pary.get(z, ""))
     do = sorted((z for z, d in nowele.items() if d is None), key=aktualnosc.pozycja)
     uzyte = {d for d in nowele.values() if d and d != "przyszla"}
     if do:
@@ -109,6 +119,7 @@ def main() -> None:
     db = czytaj(wyn / "dowod_braku_zmiany.json")
     pary = {x["akt"]: {p["nowela"]: p["wynik"] for p in x["pary"]} for x in db["akty"]}
     wejscie = czytaj(WEJSCIE)
+    odwrotne = czytaj(ODWROTNE)
     metas, bez_meta = {}, []
     for e in sorted(eli, key=aktualnosc.pozycja):
         _, r, p = e.split("/")
@@ -119,7 +130,7 @@ def main() -> None:
             bez_meta.append(e)
 
     def licz() -> list[dict]:
-        return [ocen_akt(m, e, a.stan_na, nagl.get(e, set()), pary.get(e, {}), ogl, wejscie) for e, m in metas.items()]
+        return [ocen_akt(m, e, a.stan_na, nagl.get(e, set()), pary.get(e, {}), ogl, wejscie, odwrotne) for e, m in metas.items()]
     akty = licz()
     if a.pary:
         brak = [(x["akt"], z) for x in akty for z in x["do_nalozenia"] if z not in pary.get(x["akt"], {})]

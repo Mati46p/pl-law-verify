@@ -48,5 +48,18 @@
    }
   ],
   "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ },
+ {
+  "nowela": "DU/2026/1728",
+  "wynik": "zmienia",
+  "cytat": "w ust. 2 wyrazy „31 grudnia 2026 r.” zastępuje się wyrazami „31 grudnia 2027 r.”",
+  "uzasadnienie": "art. 1 noweli: art. 30 ust. 2 (termin) i dodany ust. 3; obowiązuje od 18.12.2026",
+  "operacje": [
+   {
+    "stary": "w terminie do dnia 31 grudnia 2026 r., nie podlegają opłacie, o której mowa w art. 43 ust. 1 ustawy zmienianej w art. 9, w brzmieniu nadanym niniejszą ustawą.\n### Art. 31.",
+    "nowy": "w terminie do dnia 31 grudnia 2027 r., nie podlegają opłacie, o której mowa w art. 43 ust. 1 ustawy zmienianej w art. 9, w brzmieniu nadanym niniejszą ustawą.\n3. Przepisu ust. 2 nie stosuje się w przypadku gdy wniosek, o którym mowa w ust. 2, dotyczy nadania uprawnienia do certyfikowania kwalifikacji sektorowej, która została włączona do Zintegrowanego Systemu Kwalifikacji na wniosek, o którym mowa w art. 15a ustawy zmienianej w art. 9, w brzmieniu nadanym niniejszą ustawą, złożony po dniu 31 grudnia 2026 r.\n### Art. 31."
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
  }
 ]

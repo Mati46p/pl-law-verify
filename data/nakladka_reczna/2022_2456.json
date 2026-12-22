@@ -1,0 +1,15 @@
+[
+ {
+  "nowela": "DU/2026/1680",
+  "wynik": "zmienia",
+  "cytat": "w art. 7 w ust. 1 w części wspólnej wyrazy „Poprawa efektywności energetycznej w budynkach mieszkalnych wielorodzinnych”",
+  "uzasadnienie": "art. 5 noweli: art. 7 ust. 1 część wspólna; obowiązuje od 15.12.2026",
+  "operacje": [
+   {
+    "stary": "Poprawa efektywności energetycznej w budynkach mieszkalnych wielorodzinnych",
+    "nowy": "Inwestycje w poprawę efektywności energetycznej wielorodzinnych budynków mieszkalnych"
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ }
+]

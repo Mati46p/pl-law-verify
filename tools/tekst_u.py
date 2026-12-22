@@ -160,13 +160,34 @@ _LICZBA = re.compile(r"^(\d+)([a-zł]{0,6}(?:\^\d+[a-z]{0,2})?)([.)])")
 _SKROT = re.compile(r"(?:\b(?:poz|str|t|rozdz|art|ust|pkt|nr|lit|r|zm|Dz|U|tj|i|oraz|lub|albo|do|z|w|o|od|a|na)\.?|,|§|[-\u2013])$", re.I)
 
 
-DATA_WEJSCIA = re.compile(r"z\s*dn(?:iem|\.)?\s*(\d{1,2})\.\s?(\d{2})\.\s?(\d{4})")
-_ART_DOPISKU = re.compile(r"\bart\.\s*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)(?:\s*[-\u2013]\s*(\d+))?((?:\s*(?:,|i|oraz)\s*\d+[a-z]{0,6}(?:\^\d+)?)*)")
+DATA_WEJSCIA = re.compile(r"(?:z\s*dn(?:iem|\.)?|życie)\s*(\d{1,2})\.\s?(\d{2})\.\s?(\d{4})(?!\s*r\.\s*(?:o|[-\u2013])\s)")  # nie data ustawy: "ustawy z dn. 21.11.2025 r. o zmianie"
+_ART_DOPISKU = re.compile(r"\bart\.\s*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)(?:\s*[-\u2013]\s*(\d+[a-z]{0,3}\b))?((?:\s*(?:,|i|oraz)\s*\d+[a-z]{0,6}(?:\^\d+)?)*)")
+
+
+def _zlacz(dopiski: list[str]) -> str:
+    """Uwagi jako jeden tekst; miekki lacznik miedzy numerami to polpauza zakresu ("art. 92b\ufffe92d"), a w slowie znika."""
+    t = re.sub(rf"(\d[a-z]{{0,3}})[{MIEKKI}] ?(?=\d)", "\\1\u2013", " ".join(dopiski))
+    return re.sub(r"\s+", " ", re.sub(f"[{MIEKKI}] ?", "", t))
+
+
+_LITERY = ["", *"abcdefghijklmnopqrstuvwxyz", *("z" + c for c in "abcdefghijklmnopqrstuvwxyz")]
+
+
+def zakres_artykulow(od: str, do: str) -> set[str]:
+    """"83t", "83zg" -> {83t, ..., 83z, 83za, ..., 83zg}; "93", "93b" -> {93, 93a, 93b}; "5", "8" -> {5, 6, 7, 8} z artykulami
+    literowanymi pomiedzy ("5a"). Koniec przed poczatkiem albo ponad 200 numerow = sam poczatek."""
+    def k(n):
+        m = re.fullmatch(r"(\d+)([a-z]*)", n)
+        return (int(m[1]), _LITERY.index(m[2])) if m and m[2] in _LITERY else None
+    a, b = k(od), k(do)
+    if not a or not b or b < a or b[0] - a[0] > 200:
+        return {od}
+    return {f"{n}{lit}" for n in range(a[0], b[0] + 1) for i, lit in enumerate(_LITERY) if a <= (n, i) <= b}
 
 
 def daty_dopiskow(dopiski: list[str]) -> list[tuple[set[str], str]]:
     """Uwagi z marginesu ("Nowe brzmienie ust. 2 w art. 36 wejdzie w zycie z dn. 30.03.2027 r.") -> [(numery art., data ISO)]."""
-    t = re.sub(r"\s+", " ", re.sub(f"[{MIEKKI}] ?", "", " ".join(dopiski)))
+    t = _zlacz(dopiski)
     wyn, od = [], 0
     for m in DATA_WEJSCIA.finditer(t):
         # adres Dz.U. konczy poprzednia uwage: "(Dz. U. z 2026 r. poz. 1273)."
@@ -174,8 +195,8 @@ def daty_dopiskow(dopiski: list[str]) -> list[tuple[set[str], str]]:
         arty = set()
         for a in _ART_DOPISKU.finditer(t[od + kon:m.start()]):
             arty.add(a[1])
-            if a[2] and a[1].isdigit():
-                arty |= {str(n) for n in range(int(a[1]), min(int(a[2]), int(a[1]) + 200) + 1)}
+            if a[2]:
+                arty |= zakres_artykulow(a[1], a[2])
             arty |= set(re.findall(r"\d+[a-z]{0,6}(?:\^\d+)?", a[3] or ""))
         wyn.append((arty, f"{m[3]}-{m[2]}-{int(m[1]):02d}"))
         od = m.end()
@@ -234,6 +255,10 @@ def domknij_nawiasy(wiersze: list[tuple[str, float]]) -> tuple[list[tuple[str, f
 _POCZATEK_JEDNOSTKI = re.compile(r"\W*(?:Art\.|§|\d+[a-z]{0,3}(?:\^\d+)?[.)](?!\d)|[a-z]{1,2}\)|[-\u2013]\s|(?:uchyla|skreśla) się)")
 
 
+# "[zl/MWh]", "[gCO2eq/MJ]", "[%]" przy opisie wzoru: jednostka miary, nie skreslony przepis (chyba ze zaraz za nia stoi "<nowe>")
+_JEDNOSTKA_MIARY = re.compile(r"\s*(?:w\s+)?(?:%|zł|euro|t|h|lat[a]?|szt\.?|m\^?[23]?|[kMGT]?(?:W|Wh|J|VA|Nm\^?3|m\^?3)|(?:zł|euro|g\w*|kg|t|Mg|m\^?[23]?|[kMGT]?(?:W|Wh|J))\s?/\s?[\w^³²]+)\s*")
+
+
 class _Brzmienia:
     """Kancelaria Sejmu zapisuje obok siebie [brzmienie dotychczasowe] <brzmienie nowe>, a date wejscia nowego na marginesie
     ("Nowe brzmienie ust. 2 w art. 36 wejdzie w zycie z dn. 30.03.2027 r."). Znaki te oznaczaja zmiany przyszle, wiec na `na_dzien`
@@ -241,7 +266,7 @@ class _Brzmienia:
     daty trafia do `nierozstrzygniete`. Zmiana zalezna od zdarzenia ("z dniem uruchomienia systemu") nie ma daty = przyszla."""
 
     def __init__(self, caly: str, dopiski: list[str], na_dzien: str, rozstrzygniete: list[dict] | None = None) -> None:
-        self.reczne = rozstrzygniete or []  # BRZMIENIA[akt]: [{art, poczatek, wersja: nowe|stare}]
+        self.reczne = rozstrzygniete or []  # BRZMIENIA[akt]: [{art, poczatek, wersja: nowe|stare|nawias}]
         znaki = [m[0] for m in _NAWIAS.finditer(caly)]
         self.czynne = "<" in znaki
         self.kwadrat = self.czynne or bool(re.search(r"\[[^\]]{8,}\]", caly, re.S))
@@ -254,8 +279,8 @@ class _Brzmienia:
         self.nierozstrzygniete: set[str] = set()
         self.bez_daty: set[str] = set()  # artykuly ze znakami wersji, ktorych nie wymienia zadna uwaga z marginesu
         self.zdarzenie: set[str] = set()  # artykuly z uwaga, ktora zamiast daty wskazuje zdarzenie
-        t = re.sub(r"\s+", " ", re.sub(f"[{MIEKKI}] ?", "", " ".join(dopiski)))
-        self.wymienione = {n for a in _ART_DOPISKU.finditer(t) for n in [a[1], *re.findall(r"\d+[a-z]{0,6}(?:\^\d+)?", a[3] or "")]}
+        t = _zlacz(dopiski)
+        self.wymienione = {n for a in _ART_DOPISKU.finditer(t) for n in [a[1], *(zakres_artykulow(a[1], a[2]) if a[2] else ()), *re.findall(r"\d+[a-z]{0,6}(?:\^\d+)?", a[3] or "")]}
         self.wymienione |= {n for a, _ in self.daty for n in a}
 
     def reczna(self, cz: str) -> dict | None:
@@ -297,6 +322,11 @@ class _Brzmienia:
                     # numer artykulu bywa z cytatu noweli, wiec liczy sie kazda miniona data; braku daty tez nie zgadujemy
                     elif r is None and (self.minela or not self.daty):
                         self.nierozstrzygniete.add(f"[{skrot[:40]}]")
+                if cz == "[" and self.czynne and "".join(czesci[i + 2:i + 3]) == "]" and _JEDNOSTKA_MIARY.fullmatch(czesci[i + 1]) \
+                        and not "".join(czesci[i + 3:]).lstrip().startswith("<"):
+                    self.zwykly, self.tryb = True, ""
+                    out.append(cz)
+                    continue
                 nowy = re.match(r"\s*Art\.\s*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.", czesci[i + 1] if i + 1 < len(czesci) else "")
                 a = nowy[1] if nowy else self.art  # "<Art. 61a. ...>": znak wersji stoi przed numerem nowego artykulu
                 if self.czynne and a and a not in self.wymienione:
@@ -304,14 +334,18 @@ class _Brzmienia:
                 elif self.czynne and a and not any(a in x for x, _ in self.daty):
                     self.zdarzenie.add(a)  # uwaga bez daty: "z dniem okreslonym w komunikacie"
             elif cz in (">", "]"):
-                if cz == "]" and self.zwykly:
+                if self.zwykly:
                     out.append(cz)
                 self.tryb, self.zwykly = "", False
             elif cz:
                 if m := re.match(r"\s*Art\.\s*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.", cz):
                     self.art = m[1]
                 if self.tryb and self.czynne and czesci[i - 1] in ("<", "["):
-                    self.wybor = r["wersja"] == "nowe" if (r := self.reczna(cz)) else None
+                    r = self.reczna(cz)
+                    self.zwykly = bool(r) and r["wersja"] == "nawias"  # formularz albo jednostka miary: "[zl/GJ]"
+                    self.wybor = r["wersja"] == "nowe" if r else None
+                    if self.zwykly:
+                        out.append(self.tryb)
                 if self.tryb == "[" and not self.czynne and self.uchylony:
                     continue
                 if not self.tryb or not self.czynne or (self.tryb == "<") == (self.nowe() if self.wybor is None else self.wybor):
@@ -527,8 +561,9 @@ def odczytaj(pdf: Path, na_dzien: str | None = None, rozstrzygniete: list[dict] 
     # kazda przyszla zmiana ma uwage, wiec znaki wersji bez uwagi to brzmienie sprzed zmiany, ktora juz obowiazuje
     # (DU/1991/259: nowy art. 1 od 2.12.2008, wydanie z 9.12.2008), albo wyrok TK; nie zgadujemy
     brzmienie.nierozstrzygniete |= {f"art. {a}" for a in brzmienie.bez_daty}
-    if any(wyd < d <= na_dzien for d in daty_nowel):  # komunikat mogl juz wyznaczyc date (DU/2025/1794: 27.04.2026)
-        brzmienie.nierozstrzygniete |= {f"art. {a}" for a in brzmienie.zdarzenie}
+    # komunikat albo decyzja KE mogly juz wyznaczyc date, a U nadal pokazuje zmiane jako przyszla (wydanie z 22.12.2026: DU/2025/1794
+    # od 27.04.2026, DU/2024/1688 od 12.10.2025), wiec kazda taka zmiana wymaga przeczytania
+    brzmienie.nierozstrzygniete |= {f"art. {a}" for a in brzmienie.zdarzenie}
     brzmienie.nierozstrzygniete -= {f"art. {r['art']}" for r in rozstrzygniete or []}
     return {"tekst": popraw_znaki("\n".join(gotowe) + "\n"), "adnotacja": adnotacja,
             "nierozstrzygniete": sorted(brzmienie.nierozstrzygniete), "domkniete_nawiasy": naprawy, "bez_daty": sorted(brzmienie.bez_daty),

@@ -37,6 +37,10 @@ NUM_PRZYPIS_RE = re.compile(rf"^({_NUM}\\?\.|{_NUM}\\?\)|[a-z]\\?\))\d{{1,3}}\\?
 # prefiks "29\) 1. tresc": numer przypisu przed ustepem
 PREFIKS_PRZYPISU_RE = re.compile(rf"^\d{{1,3}}\\?\)\s+(?={_NUM}\\?\.\s+\S)")
 
+# "... promocji Funduszu. 2.15) Wolne srodki": ustep z numerem przypisu sklejony z koncem poprzedniej jednostki. Poprzedza go koniec
+# zdania albo punktu, nigdy skrot jednostki ("ust. 2.15) Ustawa" to odeslanie z przypisem)
+SKLEJONY_USTEP_RE = re.compile(rf"(?<=[.;”)])(?<!\b(?:art|ust|pkt|poz|str)\.)(?<!\b(?:Nr|nr|lp)\.)\s+(?={_NUM}\\?\.\d{{1,3}}\\?\)\s+[„A-ZĄĆĘŁŃÓŚŹŻ])")
+
 
 # OCR: indeks gorny jako nawias kwadratowy tuz za liczba: "art. 94[6] pkt 2", "§ 1[1]", "3[1])" (Refs #73)
 OCR_SUP_RE = re.compile(r"(?<![\w\[])(\d+[a-z]{0,3})\[(\d{1,2}[a-z]{0,2})\](?!\()")
@@ -128,6 +132,7 @@ def artykuly_rzymskie(tekst: str) -> bool:
 def konwertuj(tekst: str, ocr: bool = False) -> str:
     """ocr=True: tekst z OCR (data/ocr_uklad): ASCII cudzyslowy -> „ ” oraz reset cytatu na artykule o kolejnym numerze."""
     tekst = przygotuj_tekst(tekst)
+    tekst = SKLEJONY_USTEP_RE.sub("\n", tekst)
     rzym = artykuly_rzymskie(tekst)
     wzor_art = ART_RZYMSKI_RE if rzym else ART_RE
     out: list[str] = []

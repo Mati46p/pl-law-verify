@@ -73,3 +73,43 @@ def test_nawias_wzoru_zlamany_na_wiersze_nie_jest_znakiem_wersji():
     wiersze, naprawy = U.domknij_nawiasy(w)
     b = U._Brzmienia("\n".join(x for x, _ in wiersze), [], "2026-12-19")
     assert not naprawy and [b(x) for x, _ in wiersze[:4]] == [x for x, _ in w[:4]]
+
+
+def test_reczny_nawias_formularza_zostaje_obok_znakow_wersji():
+    t = "Art. 4. <1) nowe.>\nArt. 12. Cena [zł/GJ] i dalej."
+    b = U._Brzmienia(t, ["Nowe pkt 1 w art. 4 wejdzie w życie z dn. 11.01.2027 r."], "2026-12-19", [{"art": "12", "poczatek": "", "wersja": "nawias"}])
+    assert [b(w) for w in t.split("\n")] == ["Art. 4.", "Art. 12. Cena [zł/GJ] i dalej."]
+
+
+def test_data_w_uwadze_bez_z_dniem():
+    assert U.daty_dopiskow(["Dodany art. 28c wejdzie w życie 19.05.2028 r. (Dz. U. z 2026 r. poz. 187)."]) == [({"28c"}, "2028-05-19")]
+    uw = "Dodany pkt 2a w art. 3 wejdzie w życie z dniem określonym w komunikacie, o którym mowa w art. 17 ustawy z dn. 21.11.2025 r. o zmianie ustawy (Dz. U. poz. 1794)."
+    assert U.daty_dopiskow([uw]) == []
+
+
+def test_nowela_ogloszona_po_pobraniu_metadanych():
+    import dowod_aktualnosci as D
+    meta = {"ELI": "DU/2000/1", "references": {}}
+    def ocen(wejscie, uwagi="", akt="DU/2000/1", przepis=None):
+        o = {"DU/2026/9": {"ogloszona": "2026-12-14", "wejscie": wejscie, "uwagi": uwagi, "zmienia": ["DU/2000/1"]}}
+        return D.ocen_akt(meta, akt, "2026-12-19", set(), {}, {}, przepis, o)
+    assert ocen("2026-12-15")["do_nalozenia"] == ["DU/2026/9"]
+    assert ocen("2027-01-01")["dowod"] == "brak_nowel"
+    assert ocen("2027-01-02", "art. 1-3 wchodzą w życie z dniem 19 grudnia 2026 r.")["do_nalozenia"] == ["DU/2026/9"]
+    assert not ocen("2026-12-15", przepis={"DU/2026/9": {"obowiazuje_dla": []}})["do_nalozenia"]
+    assert not ocen("2026-12-15", akt="DU/2000/2")["nowele"]
+
+
+def test_zakres_artykulow_literowanych_w_uwadze():
+    assert U.zakres_artykulow("93", "93b") == {"93", "93a", "93b"}
+    assert {"83z", "83za", "83zg"} <= U.zakres_artykulow("83t", "83zg") and "83zh" not in U.zakres_artykulow("83t", "83zg")
+    assert {"5", "6", "8"} <= U.zakres_artykulow("5", "8") and "8a" not in U.zakres_artykulow("5", "8")
+    arty, data = U.daty_dopiskow(["Dodane art. 92b\ufffe92d wejdą w życie z dn. 10.01.2030 r. (Dz. U. z 2026 r. poz. 644)."])[0]
+    assert arty == {"92b", "92c", "92d"} and data == "2030-01-10"
+
+
+def test_jednostka_miary_w_nawiasie_obok_znakow_wersji():
+    t = "Art. 4. <1) nowe.>\nArt. 12. Cena [zł/GJ] i ilość [GJ], stawka [%] oraz [gCO2eq/MJ].\nArt. 13. Stawka [zł/GJ] <zł/MWh>."
+    b = U._Brzmienia(t, ["Nowe pkt 1 w art. 4 i zmiana w art. 13 wejdzie w życie z dn. 11.01.2027 r."], "2026-12-19")
+    assert [b(w) for w in t.split("\n")] == ["Art. 4.", "Art. 12. Cena [zł/GJ] i ilość [GJ], stawka [%] oraz [gCO2eq/MJ].", "Art. 13. Stawka zł/GJ ."]
+    assert not b.bez_daty

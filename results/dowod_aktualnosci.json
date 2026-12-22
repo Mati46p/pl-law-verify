@@ -3,12 +3,12 @@
   "stan_na": "2026-12-19",
   "ustawy": 3695,
   "dowody": {
-   "naglowek_u": 749,
-   "brak_nowel": 2642,
-   "brak": 129,
+   "naglowek_u": 746,
+   "brak_nowel": 2640,
+   "brak": 134,
    "powiazanie_bez_zmiany": 175
   },
-  "nowele_bez_dowodu": 173
+  "nowele_bez_dowodu": 179
  },
  "akty": [
   {
@@ -18,7 +18,7 @@
    "naglowek_u_zgodny": true,
    "nowele": {
     "DU/2026/1099": "naglowek_u",
-    "DU/2026/1542": "przyszla"
+    "DU/2026/1542": "naglowek_u"
    },
    "do_nalozenia": []
   },
@@ -766,7 +766,8 @@
    "dowod": "naglowek_u",
    "naglowek_u_zgodny": true,
    "nowele": {
-    "DU/2026/1527": "naglowek_u"
+    "DU/2026/1527": "naglowek_u",
+    "DU/2026/1744": "przyszla"
    },
    "do_nalozenia": []
   },
@@ -882,7 +883,8 @@
    "dowod": "naglowek_u",
    "naglowek_u_zgodny": true,
    "nowele": {
-    "DU/2026/875": "naglowek_u"
+    "DU/2026/875": "naglowek_u",
+    "DU/2026/1703": "przyszla"
    },
    "do_nalozenia": []
   },
@@ -1970,7 +1972,7 @@
     "DU/2026/864": "naglowek_u",
     "DU/2026/1281": "naglowek_u",
     "DU/2026/1123": "naglowek_u",
-    "DU/2026/1646": "przyszla"
+    "DU/2026/1646": "naglowek_u"
    },
    "do_nalozenia": []
   },
@@ -2075,7 +2077,7 @@
    "naglowek_u_zgodny": true,
    "nowele": {
     "DU/2026/1354": "naglowek_u",
-    "DU/2026/1542": "przyszla"
+    "DU/2026/1542": "naglowek_u"
    },
    "do_nalozenia": []
   },
@@ -2268,7 +2270,8 @@
     "DU/2026/1541": "przyszla",
     "DU/2026/1542": "przyszla",
     "DU/2026/1585": null,
-    "DU/2026/1586": "przyszla"
+    "DU/2026/1586": "przyszla",
+    "DU/2026/1733": "przyszla"
    },
    "do_nalozenia": [
     "DU/2026/1287",
@@ -2553,7 +2556,8 @@
    "naglowek_u_zgodny": true,
    "nowele": {
     "DU/2026/1556": "naglowek_u",
-    "DU/2026/1123": "naglowek_u"
+    "DU/2026/1123": "naglowek_u",
+    "DU/2026/1733": "przyszla"
    },
    "do_nalozenia": []
   },
@@ -2950,7 +2954,9 @@
    "baza": "DU/2026/146",
    "dowod": "brak_nowel",
    "naglowek_u_zgodny": false,
-   "nowele": {},
+   "nowele": {
+    "DU/2026/1668": "przyszla"
+   },
    "do_nalozenia": []
   },
   {
@@ -2970,7 +2976,8 @@
     "DU/2026/605": "naglowek_u",
     "DU/2026/646": "naglowek_u",
     "DU/2026/1161": "naglowek_u",
-    "DU/2026/1347": "naglowek_u"
+    "DU/2026/1347": "naglowek_u",
+    "DU/2026/1709": "przyszla"
    },
    "do_nalozenia": []
   },
@@ -3426,7 +3433,9 @@
    "baza": "DU/2022/183",
    "dowod": "brak_nowel",
    "naglowek_u_zgodny": false,
-   "nowele": {},
+   "nowele": {
+    "DU/2026/1686": "przyszla"
+   },
    "do_nalozenia": []
   },
   {
@@ -3466,7 +3475,9 @@
    "baza": "DU/2025/445",
    "dowod": "brak_nowel",
    "naglowek_u_zgodny": false,
-   "nowele": {},
+   "nowele": {
+    "DU/2026/1733": "przyszla"
+   },
    "do_nalozenia": []
   },
   {
@@ -4034,7 +4045,8 @@
     "DU/2026/607": "naglowek_u",
     "DU/2026/900": "naglowek_u",
     "DU/2026/1347": "naglowek_u",
-    "DU/2026/1348": "naglowek_u"
+    "DU/2026/1348": "naglowek_u",
+    "DU/2026/1709": "przyszla"
    },
    "do_nalozenia": []
   },
@@ -4203,7 +4215,8 @@
     "DU/2026/760": "naglowek_u",
     "DU/2026/882": "naglowek_u",
     "DU/2026/901": "naglowek_u",
-    "DU/2026/1600": "naglowek_u"
+    "DU/2026/1600": "naglowek_u",
+    "DU/2026/1657": "przyszla"
    },
    "do_nalozenia": []
   },
@@ -4280,7 +4293,7 @@
     "DU/2026/1466": "naglowek_u",
     "DU/2026/875": "naglowek_u",
     "DU/2026/1073": "naglowek_u",
-    "DU/2026/1646": "przyszla"
+    "DU/2026/1646": "naglowek_u"
    },
    "do_nalozenia": []
   },
@@ -4489,7 +4502,7 @@
    "nowele": {
     "DU/2026/912": "naglowek_u",
     "DU/2026/875": "naglowek_u",
-    "DU/2026/1542": "przyszla"
+    "DU/2026/1542": "naglowek_u"
    },
    "do_nalozenia": []
   },
@@ -4640,7 +4653,7 @@
     "DU/2026/875": "naglowek_u",
     "DU/2026/1098": "naglowek_u",
     "DU/2026/1206": "naglowek_u",
-    "DU/2026/1542": "przyszla"
+    "DU/2026/1542": "naglowek_u"
    },
    "do_nalozenia": []
   },
@@ -4677,7 +4690,8 @@
     "DU/2026/1206": "naglowek_u",
     "DU/2026/176": "naglowek_u",
     "DU/2026/644": "naglowek_u",
-    "DU/2026/1604": "naglowek_u"
+    "DU/2026/1604": "naglowek_u",
+    "DU/2026/1669": "przyszla"
    },
    "do_nalozenia": []
   },
@@ -5015,7 +5029,8 @@
    "naglowek_u_zgodny": true,
    "nowele": {
     "DU/2026/1556": "naglowek_u",
-    "DU/2026/1605": "naglowek_u"
+    "DU/2026/1605": "naglowek_u",
+    "DU/2026/1713": "przyszla"
    },
    "do_nalozenia": []
   },
@@ -5100,7 +5115,9 @@
    "baza": "DU/2026/1533",
    "dowod": "brak_nowel",
    "naglowek_u_zgodny": false,
-   "nowele": {},
+   "nowele": {
+    "DU/2026/1713": "przyszla"
+   },
    "do_nalozenia": []
   },
   {
@@ -8102,12 +8119,15 @@
   {
    "akt": "DU/2002/1922",
    "baza": "DU/2025/1224",
-   "dowod": "naglowek_u",
+   "dowod": null,
    "naglowek_u_zgodny": true,
    "nowele": {
-    "DU/2026/635": "naglowek_u"
+    "DU/2026/635": "naglowek_u",
+    "DU/2026/1680": null
    },
-   "do_nalozenia": []
+   "do_nalozenia": [
+    "DU/2026/1680"
+   ]
   },
   {
    "akt": "DU/2002/1923",
@@ -9232,7 +9252,8 @@
     "DU/2026/1446": "naglowek_u",
     "DU/2026/1556": "naglowek_u",
     "DU/2026/1270": "naglowek_u",
-    "DU/2026/1509": "naglowek_u"
+    "DU/2026/1509": "naglowek_u",
+    "DU/2026/1745": "przyszla"
    },
    "do_nalozenia": []
   },
@@ -9403,7 +9424,8 @@
    "dowod": null,
    "naglowek_u_zgodny": true,
    "nowele": {
-    "DU/2026/1556": null
+    "DU/2026/1556": null,
+    "DU/2026/1686": "przyszla"
    },
    "do_nalozenia": [
     "DU/2026/1556"
@@ -9851,7 +9873,10 @@
     "DU/2026/1618": null,
     "DU/2026/26": "naglowek_u",
     "DU/2026/1540": "przyszla",
-    "DU/2026/1542": "przyszla"
+    "DU/2026/1542": "przyszla",
+    "DU/2026/1703": "przyszla",
+    "DU/2026/1713": "przyszla",
+    "DU/2026/1733": "przyszla"
    },
    "do_nalozenia": [
     "DU/2026/1556",
@@ -9948,7 +9973,9 @@
    "baza": "DU/2024/76",
    "dowod": "brak_nowel",
    "naglowek_u_zgodny": false,
-   "nowele": {},
+   "nowele": {
+    "DU/2026/1686": "przyszla"
+   },
    "do_nalozenia": []
   },
   {
@@ -11480,7 +11507,7 @@
    "naglowek_u_zgodny": true,
    "nowele": {
     "DU/2026/1206": "naglowek_u",
-    "DU/2026/1605": "przyszla"
+    "DU/2026/1605": "naglowek_u"
    },
    "do_nalozenia": []
   },
@@ -11900,12 +11927,15 @@
   {
    "akt": "DU/2006/1844",
    "baza": "DU/2026/511",
-   "dowod": "naglowek_u",
+   "dowod": null,
    "naglowek_u_zgodny": true,
    "nowele": {
-    "DU/2026/986": "naglowek_u"
+    "DU/2026/986": "naglowek_u",
+    "DU/2026/1680": null
    },
-   "do_nalozenia": []
+   "do_nalozenia": [
+    "DU/2026/1680"
+   ]
   },
   {
    "akt": "DU/2006/1846",
@@ -13631,12 +13661,15 @@
   {
    "akt": "DU/2008/1459",
    "baza": "DU/2026/920",
-   "dowod": "brak_nowel",
+   "dowod": null,
    "naglowek_u_zgodny": true,
    "nowele": {
-    "DU/2026/1605": "przyszla"
+    "DU/2026/1605": "przyszla",
+    "DU/2026/1680": null
    },
-   "do_nalozenia": []
+   "do_nalozenia": [
+    "DU/2026/1680"
+   ]
   },
   {
    "akt": "DU/2008/1463",
@@ -15701,7 +15734,9 @@
    "dowod": "naglowek_u",
    "naglowek_u_zgodny": true,
    "nowele": {
-    "DU/2026/1206": "naglowek_u"
+    "DU/2026/1206": "naglowek_u",
+    "DU/2026/1656": "przyszla",
+    "DU/2026/1733": "przyszla"
    },
    "do_nalozenia": []
   },
@@ -16398,7 +16433,7 @@
    "naglowek_u_zgodny": true,
    "nowele": {
     "DU/2026/972": "naglowek_u",
-    "DU/2026/1607": "przyszla"
+    "DU/2026/1607": "naglowek_u"
    },
    "do_nalozenia": []
   },
@@ -16601,7 +16636,9 @@
    "baza": "DU/2026/803",
    "dowod": "brak_nowel",
    "naglowek_u_zgodny": false,
-   "nowele": {},
+   "nowele": {
+    "DU/2026/1733": "przyszla"
+   },
    "do_nalozenia": []
   },
   {
@@ -16711,7 +16748,9 @@
    "baza": "DU/2026/69",
    "dowod": "brak_nowel",
    "naglowek_u_zgodny": false,
-   "nowele": {},
+   "nowele": {
+    "DU/2026/1709": "przyszla"
+   },
    "do_nalozenia": []
   },
   {
@@ -18021,7 +18060,9 @@
    "baza": "DU/2026/624",
    "dowod": "brak_nowel",
    "naglowek_u_zgodny": false,
-   "nowele": {},
+   "nowele": {
+    "DU/2026/1739": "przyszla"
+   },
    "do_nalozenia": []
   },
   {
@@ -18586,7 +18627,7 @@
    "nowele": {
     "DU/2025/1794": "naglowek_u",
     "DU/2026/203": "naglowek_u",
-    "DU/2026/1646": "przyszla"
+    "DU/2026/1646": "naglowek_u"
    },
    "do_nalozenia": []
   },
@@ -18632,7 +18673,9 @@
    "baza": "DU/2022/1689",
    "dowod": "brak_nowel",
    "naglowek_u_zgodny": false,
-   "nowele": {},
+   "nowele": {
+    "DU/2026/1713": "przyszla"
+   },
    "do_nalozenia": []
   },
   {
@@ -19972,7 +20015,7 @@
    "naglowek_u_zgodny": true,
    "nowele": {
     "DU/2026/1206": "naglowek_u",
-    "DU/2026/1605": "przyszla"
+    "DU/2026/1605": "naglowek_u"
    },
    "do_nalozenia": []
   },
@@ -21921,7 +21964,8 @@
    "naglowek_u_zgodny": true,
    "nowele": {
     "DU/2026/1509": "naglowek_u",
-    "DU/2026/1542": "przyszla"
+    "DU/2026/1542": "naglowek_u",
+    "DU/2026/1669": "przyszla"
    },
    "do_nalozenia": []
   },
@@ -22293,7 +22337,8 @@
     "DU/2026/1036": "naglowek_u",
     "DU/2026/1123": "naglowek_u",
     "DU/2026/1527": "naglowek_u",
-    "DU/2026/1605": "przyszla"
+    "DU/2026/1605": "naglowek_u",
+    "DU/2026/1733": "przyszla"
    },
    "do_nalozenia": []
   },
@@ -22407,7 +22452,9 @@
    "baza": "DU/2025/294",
    "dowod": "brak_nowel",
    "naglowek_u_zgodny": false,
-   "nowele": {},
+   "nowele": {
+    "DU/2026/1686": "przyszla"
+   },
    "do_nalozenia": []
   },
   {
@@ -24432,7 +24479,10 @@
    "baza": "DU/2026/1362",
    "dowod": "brak_nowel",
    "naglowek_u_zgodny": true,
-   "nowele": {},
+   "nowele": {
+    "DU/2026/1733": "przyszla",
+    "DU/2026/1742": "przyszla"
+   },
    "do_nalozenia": []
   },
   {
@@ -24453,7 +24503,8 @@
     "DU/2022/2306": "naglowek_u",
     "DU/2023/212": "naglowek_u",
     "DU/2023/1672": "naglowek_u",
-    "DU/2024/124": "naglowek_u"
+    "DU/2024/124": "naglowek_u",
+    "DU/2026/1740": "przyszla"
    },
    "do_nalozenia": []
   },
@@ -25273,7 +25324,8 @@
    "naglowek_u_zgodny": true,
    "nowele": {
     "DU/2026/635": "naglowek_u",
-    "DU/2026/1604": "naglowek_u"
+    "DU/2026/1604": "naglowek_u",
+    "DU/2026/1741": "przyszla"
    },
    "do_nalozenia": []
   },
@@ -28326,7 +28378,9 @@
    "baza": "DU/2026/196",
    "dowod": "brak_nowel",
    "naglowek_u_zgodny": false,
-   "nowele": {},
+   "nowele": {
+    "DU/2026/1733": "przyszla"
+   },
    "do_nalozenia": []
   },
   {
@@ -28399,7 +28453,8 @@
     "DU/2026/635": "naglowek_u",
     "DU/2026/815": "naglowek_u",
     "DU/2026/26": "naglowek_u",
-    "DU/2026/1123": "naglowek_u"
+    "DU/2026/1123": "naglowek_u",
+    "DU/2026/1733": "przyszla"
    },
    "do_nalozenia": []
   },
@@ -29171,7 +29226,9 @@
    "baza": "DU/2025/1295",
    "dowod": "brak_nowel",
    "naglowek_u_zgodny": false,
-   "nowele": {},
+   "nowele": {
+    "DU/2026/1713": "przyszla"
+   },
    "do_nalozenia": []
   },
   {
@@ -29287,12 +29344,15 @@
   {
    "akt": "DU/2022/2456",
    "baza": "DU/2022/2456",
-   "dowod": "naglowek_u",
+   "dowod": null,
    "naglowek_u_zgodny": true,
    "nowele": {
-    "DU/2025/680": "naglowek_u"
+    "DU/2025/680": "naglowek_u",
+    "DU/2026/1680": null
    },
-   "do_nalozenia": []
+   "do_nalozenia": [
+    "DU/2026/1680"
+   ]
   },
   {
    "akt": "DU/2022/2461",
@@ -30123,7 +30183,8 @@
    "nowele": {
     "DU/2024/852": "naglowek_u",
     "DU/2024/1721": "naglowek_u",
-    "DU/2025/1203": "naglowek_u"
+    "DU/2025/1203": "naglowek_u",
+    "DU/2026/1745": "przyszla"
    },
    "do_nalozenia": []
   },
@@ -30221,7 +30282,8 @@
    "dowod": "naglowek_u",
    "naglowek_u_zgodny": true,
    "nowele": {
-    "DU/2026/1007": "naglowek_u"
+    "DU/2026/1007": "naglowek_u",
+    "DU/2026/1713": "przyszla"
    },
    "do_nalozenia": []
   },
@@ -30491,11 +30553,13 @@
    "nowele": {
     "DU/2024/1572": "naglowek_u",
     "DU/2025/1837": null,
-    "DU/2026/34": null
+    "DU/2026/34": null,
+    "DU/2026/1728": null
    },
    "do_nalozenia": [
     "DU/2025/1837",
-    "DU/2026/34"
+    "DU/2026/34",
+    "DU/2026/1728"
    ]
   },
   {
@@ -31074,7 +31138,9 @@
    "baza": "DU/2024/1826",
    "dowod": "brak_nowel",
    "naglowek_u_zgodny": false,
-   "nowele": {},
+   "nowele": {
+    "DU/2026/1747": "przyszla"
+   },
    "do_nalozenia": []
   },
   {
@@ -31208,10 +31274,14 @@
   {
    "akt": "DU/2024/1933",
    "baza": "DU/2024/1933",
-   "dowod": "brak_nowel",
+   "dowod": null,
    "naglowek_u_zgodny": false,
-   "nowele": {},
-   "do_nalozenia": []
+   "nowele": {
+    "DU/2026/1728": null
+   },
+   "do_nalozenia": [
+    "DU/2026/1728"
+   ]
   },
   {
    "akt": "DU/2024/1940",
@@ -31463,7 +31533,8 @@
    "dowod": "naglowek_u",
    "naglowek_u_zgodny": true,
    "nowele": {
-    "DU/2026/1605": "naglowek_u"
+    "DU/2026/1605": "naglowek_u",
+    "DU/2026/1728": "przyszla"
    },
    "do_nalozenia": []
   },

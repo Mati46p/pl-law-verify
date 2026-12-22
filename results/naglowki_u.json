@@ -1,9 +1,10 @@
 {
  "DU/1920/178": {
-  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2017 r. poz. 2278, z 2026 r. poz. 1099.",
+  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2017 r. poz. 2278, z 2026 r. poz. 1099, 1542.",
   "akty": [
    "DU/2017/2278",
-   "DU/2026/1099"
+   "DU/2026/1099",
+   "DU/2026/1542"
   ]
  },
  "DU/1936/240": {
@@ -417,10 +418,11 @@
   ]
  },
  "DU/1990/462": {
-  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 367, 646, 815, 821, 864, 1123, 1281.",
+  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 367, 646, 815, 821, 864, 1123, 1281, 1646.",
   "akty": [
    "DU/2026/1123",
    "DU/2026/1281",
+   "DU/2026/1646",
    "DU/2026/367",
    "DU/2026/646",
    "DU/2026/815",
@@ -480,10 +482,11 @@
   ]
  },
  "DU/1991/31": {
-  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 707, z 2026 r. poz. 1354.",
+  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 707, z 2026 r. poz. 1354, 1542.",
   "akty": [
    "DU/2025/707",
-   "DU/2026/1354"
+   "DU/2026/1354",
+   "DU/2026/1542"
   ]
  },
  "DU/1991/335": {
@@ -1010,7 +1013,7 @@
   ]
  },
  "DU/1997/602": {
-  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1251, z 2025 r. poz. 820, 1006, 1676, 1734, 1843, 1872, z 2026 r. poz. 180, 875, 982, 1073, 1466.",
+  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1251, z 2025 r. poz. 820, 1006, 1676, 1734, 1843, 1872, z 2026 r. poz. 180, 875, 982, 1073, 1466, 1646.",
   "akty": [
    "DU/2024/1251",
    "DU/2025/1006",
@@ -1021,6 +1024,7 @@
    "DU/2025/820",
    "DU/2026/1073",
    "DU/2026/1466",
+   "DU/2026/1646",
    "DU/2026/180",
    "DU/2026/875",
    "DU/2026/982"
@@ -1084,8 +1088,9 @@
   ]
  },
  "DU/1997/741": {
-  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 399, 875, 912.",
+  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 399, 875, 912, 1542.",
   "akty": [
+   "DU/2026/1542",
    "DU/2026/399",
    "DU/2026/875",
    "DU/2026/912"
@@ -1113,11 +1118,12 @@
   ]
  },
  "DU/1997/926": {
-  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 622, 825, 846, 875, 1098, 1154, 1206.",
+  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 622, 825, 846, 875, 1098, 1154, 1206, 1542.",
   "akty": [
    "DU/2026/1098",
    "DU/2026/1154",
    "DU/2026/1206",
+   "DU/2026/1542",
    "DU/2026/622",
    "DU/2026/825",
    "DU/2026/846",
@@ -1875,16 +1881,10 @@
   ]
  },
  "DU/2002/1204": {
-  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1513, z 2026 r. poz. 1296. Nowe brzmienie odnośnika nr 1 do tytułu ustawy wejdzie w życie z dn. 6.11.2026 r. (Dz. U. z 2026 r. poz. 1296). Dodane pkt 1a– 1c i przepis uchylający pkt 2 w art. 2 wejdą w życie z dn. 6.11.2026 r. (Dz. U. z 2026 r. poz. 1296). Dodane pkt 4–7 w art. 2 wejdą w życie z dn. 6.11.2026 r. (Dz. U. z 2026 r. poz. 1296).",
+  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1513, z 2026 r. poz. 1296.",
   "akty": [
    "DU/2024/1513",
-   "DU/2026/1",
-   "DU/2026/11",
-   "DU/2026/1296",
-   "DU/2026/2",
-   "DU/2026/4",
-   "DU/2026/6",
-   "DU/2026/7"
+   "DU/2026/1296"
   ]
  },
  "DU/2002/1270": {
@@ -2702,11 +2702,12 @@
   ]
  },
  "DU/2006/1121": {
-  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 186, 1206. Zmiana we wprowadzeniu do wyliczenia w ust. 1 w art. 2 wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
+  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 186, 1206, 1605. Zmiana we wprowadzeniu do wyliczenia w ust. 1 w art. 2 wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
   "akty": [
    "DU/2026/1",
    "DU/2026/11",
    "DU/2026/1206",
+   "DU/2026/1605",
    "DU/2026/186",
    "DU/2026/2"
   ]
@@ -3613,9 +3614,10 @@
   ]
  },
  "DU/2011/654": {
-  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 156, 972.",
+  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 156, 972, 1607.",
   "akty": [
    "DU/2026/156",
+   "DU/2026/1607",
    "DU/2026/972"
   ]
  },
@@ -3814,10 +3816,11 @@
   ]
  },
  "DU/2013/1650": {
-  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1079, 1794, z 2026 r. poz. 203.",
+  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1079, 1794, z 2026 r. poz. 203, 1646.",
   "akty": [
    "DU/2025/1079",
    "DU/2025/1794",
+   "DU/2026/1646",
    "DU/2026/203"
   ]
  },
@@ -4495,9 +4498,10 @@
   ]
  },
  "DU/2015/978": {
-  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 533, 1206.",
+  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 533, 1206, 1605.",
   "akty": [
    "DU/2026/1206",
+   "DU/2026/1605",
    "DU/2026/533"
   ]
  },
@@ -4594,10 +4598,11 @@
   ]
  },
  "DU/2016/1947": {
-  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1492, 1509.",
+  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1492, 1509, 1542.",
   "akty": [
    "DU/2026/1492",
-   "DU/2026/1509"
+   "DU/2026/1509",
+   "DU/2026/1542"
   ]
  },
  "DU/2016/1948": {
@@ -4888,12 +4893,13 @@
   ]
  },
  "DU/2017/59": {
-  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 820, 904, 982, 1036, 1123, 1527. Nowe brzmienie preambuły wejdzie w życie z dn. 1.03.2027 r. (Dz. U. z 2026 r. poz. 1527).",
+  "adnotacja": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 820, 904, 982, 1036, 1123, 1527, 1605. Nowe brzmienie preambuły wejdzie w życie z dn. 1.03.2027 r. (Dz. U. z 2026 r. poz. 1527).",
   "akty": [
    "DU/2026/1",
    "DU/2026/1036",
    "DU/2026/1123",
    "DU/2026/1527",
+   "DU/2026/1605",
    "DU/2026/3",
    "DU/2026/820",
    "DU/2026/904",
