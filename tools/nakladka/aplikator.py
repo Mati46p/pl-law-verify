@@ -20,11 +20,13 @@ def wzor_wyrazow(term: str) -> re.Pattern:
     t = term.replace("\xa0", " ").strip()
     out = []
     for c in re.split(r"\s+", t):
-        e = "".join(CUDZYSLOW if ZNAK_CUDZ.match(ch) else MYSLNIK if ZNAK_MYSL.match(ch) else re.escape(ch) for ch in c)
+        e = "".join(MYSLNIK + "[ \xa0]?" if ZNAK_MYSL.match(ch) and 0 < i < len(c) - 1 else CUDZYSLOW if ZNAK_CUDZ.match(ch)
+                    else MYSLNIK if ZNAK_MYSL.match(ch) else re.escape(ch) for i, ch in enumerate(c))  # zakres w bazie bywa "6- 9"
         out.append(e)
     p = r"[\s\xa0]+".join(out)
     pocz = r"(?<![\wąćęłńóśźż])" if re.match(r"\w", t) else ""
-    kon = r"(?![\wąćęłńóśźż])" if re.search(r"\w$", t) else ""
+    # za slowem moze stac przypis sklejony z tekstem ("EURO137)"): nie jest to dalszy ciag wyrazu
+    kon = r"(?:(?![\wąćęłńóśźż])|(?=\d{1,3}\)))" if re.search(r"\w$", t) else ""
     return re.compile(pocz + p + kon)
 
 
@@ -186,7 +188,15 @@ def zastosuj(T: Tekst, op: dict):
     if not cel and typ in ("zamien_wyrazy", "skresl_wyrazy"):  # "w ustawie ... wyrazy X zastepuje sie wyrazami Y": caly tekst
         return _wyrazy_w_wierszach(T, op, 0, len(T.linie))
     u = T.znajdz(cel) if cel else None
+    if (typ == "dodaj_po" and op.get("nowe") == "ust" and cel and cel[-1] == ("ust", "1") and T.idx.get(cel) is None
+            and T.idx.get(cel[:-1]) is not None):
+        # "po ust. 1 dodaje sie ust. 1a" w art. bez ustepow: tresc artykulu staje sie ust. 1 (jak w t.j. po takiej noweli)
+        if zastosuj(T, {"typ": "oznacz_tresc", "cel": cel[:-1], "nowe": "ust", "etykieta": "1"}) is None:
+            u = T.znajdz(cel)
     if u is None:
+        if typ == "dodaj_po" and op.get("nowe") == "art" and len(cel) == 1 and cel[0][0] == "art" and op.get("etykiety"):
+            # "po art. 26a dodaje sie art. 26b", a 26a nie ma w tekscie (dodany wczesniej, poza lancuchem): miejsce wynika z numeru
+            return _dodaj_art_wg_numeru(T, op)
         return "cel_nie_znaleziony"
     if typ.startswith("zdanie_"):
         return _zdanie(T, u, op)
