@@ -1,1 +1,2 @@
+# nakladka: odmiana wyrazow w poleceniach noweli (tools/nakladka/odmiana.py), Refs #101
 morfeusz2
