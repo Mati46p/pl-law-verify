@@ -31,6 +31,7 @@ sys.path.insert(0, str(TOOLS))
 sys.path.insert(0, str(TOOLS / "nakladka"))
 import aktualnosc  # noqa: E402
 import eli  # noqa: E402
+import struktura  # noqa: E402
 import nakladka as N  # noqa: E402
 import nowele_po_tj  # noqa: E402
 import polecenia as P  # noqa: E402
@@ -230,7 +231,8 @@ def diagnozuj_akt(akt: str, listy: dict, ogl: dict, idx: dict, probki: int = 15)
                 continue
             if any(W.powod_pominiecia_tekstu(zr[t]) for t in (ta, tb)) or slow.get(ta) is None or slow.get(tb) is None or not slow[ta] or not slow[tb]:
                 continue
-            T = Tekst(eli.do_linii(eli.wczytaj_artykuly(zr[ta])))
+            arty = eli.wczytaj_artykuly(zr[ta])
+            T = Tekst(eli.do_linii(arty), struktura.z_eli(arty))
             oczek = Tekst(eli.do_linii(eli.wczytaj_artykuly(zr[tb])))
             baza = N.slownik(T, True)
             brak = [z for z in nowele if not sciezka(z)]

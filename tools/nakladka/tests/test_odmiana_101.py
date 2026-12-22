@@ -36,7 +36,9 @@ def test_skreslenie_odmienionej_frazy():
 
 def test_zero_zgadywania_obcy_wyraz_i_inna_wielkosc_liter():
     assert odmiana.zamien_odmienione("dom drewniany", "podmiot gospodarczy", "x") is None
-    assert odmiana.zamien_odmienione("Podmiotem gospodarczym", "podmiot gospodarczy", "przedsiębiorca") is None
+    # wielka litera w srodku zdania to inna nazwa; na poczatku zdania to ta sama ("Minister wlasciwy ..." przy "minister wlasciwy ...")
+    assert odmiana.zamien_odmienione("wraz z Podmiotem gospodarczym", "podmiot gospodarczy", "przedsiębiorca") is None
+    assert odmiana.zamien_odmienione("Podmiotem gospodarczym", "podmiot gospodarczy", "przedsiębiorca") == "Przedsiębiorcą"
 
 
 def test_nieodmienialny_zamiennik_nie_zamienia():

@@ -156,6 +156,7 @@ def _wezel(e: _El) -> dict:
     rodzaj = next((k[5:] for k in e.klasy() if k.startswith("unit_")), "inny")
     ost = uid.rsplit("-", 1)[-1]
     etyk = ost.split("_", 1)[1].replace("_", "^") if "_" in ost else ""  # id arti_449_1 = art. 449^1
+    etyk = re.sub(r"(\^\d+)\^([a-z]+)$", r"\1\2", etyk)  # id arti_479_30_a = art. 479^30a
     w = {"id": uid, "rodzaj": rodzaj, "etykieta": etyk, "_t": [], "cytaty": [], "dzieci": []}
     h = next((c for c in e.ch if isinstance(c, _El) and c.tag == "h3"), None)
     w["naglowek"] = spacja(plaski(h)) if h is not None else ""
@@ -174,6 +175,10 @@ def _cytat(box: _El) -> list:
                 out.append(("tekst", spacja(c)))
         elif _jednostka(c):
             out.append(("jednostka", _wezel(c)))
+        elif c.tag == "ul" and c.attrs.get("data-template") == "xEnum":  # nowe brzmienie tiretu albo czesci wspolnej ("- ...")
+            lista = {"dzieci": []}
+            _lista_tiret(c, lista)
+            out += [("jednostka", d) for d in lista["dzieci"]]
         else:
             tmp = {"_t": [], "cytaty": [], "dzieci": []}
             if c.tag == "div" and "cite-box" not in c.klasy():
