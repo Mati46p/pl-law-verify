@@ -32,3 +32,20 @@ def test_wyrazy_przed_przypisem_sklejonym():
     op = {"typ": "zamien_wyrazy", "cel": [("art", "1"), ("ust", "1")], "szukaj": "10 000 EURO", "zamien": "10 000 euro"}
     assert aplikator.zastosuj(T, op) is None
     assert "euro137)" in T.tekst()
+
+
+def test_dodanie_art_po_nieistniejacym_wg_numeru():
+    T = Tekst(chr(10).join(["Art. 26.", "1. a", "Art. 27.", "1. b"]))
+    op = {"typ": "dodaj_po", "cel": [("art", "26a")], "nowe": "art", "etykiety": ["26b"], "tryb": "po",
+          "tresc": [("art", "26b", "1. nowy")]}
+    assert aplikator.zastosuj(T, op) is None
+    assert T.znajdz((("art", "26b"),)) is not None and T.znajdz((("art", "26b"),)).start < T.znajdz((("art", "27"),)).start
+
+
+def test_dodanie_ust_1a_w_artykule_bez_ustepow():
+    T = Tekst(chr(10).join(["Art. 17. Za przychody uważa się:", "1) odsetki,", "2) dywidendy."]))
+    op = {"typ": "dodaj_po", "cel": [("art", "17"), ("ust", "1")], "nowe": "ust", "etykiety": ["1a"], "tryb": "po",
+          "tresc": [("ust", "1a", "Dodatek.")]}
+    assert aplikator.zastosuj(T, op) is None
+    assert T.znajdz((("art", "17"), ("ust", "1"), ("pkt", "2"))) is not None
+    assert T.znajdz((("art", "17"), ("ust", "1a"))) is not None
