@@ -1,0 +1,91 @@
+"""Wyjatki od ogolnej daty wejscia noweli w zycie (Refs #101)."""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import weryfikacja_nakladki as W  # noqa: E402
+import wejscie as J  # noqa: E402
+
+
+def _w(t, ogl="2018-02-09", dzieci=()):
+    n = {"id": "arti_9", "tekst": t, "dzieci": [{"id": "x", "tekst": d, "dzieci": []} for d in dzieci]}
+    return {"/".join(f"{a}{b}" for a, b in s): d for s, d in J.wyjatki([n], ogl)}
+
+
+def test_lista_jednostek_i_kilka_dat():
+    assert _w("Ustawa wchodzi w życie z dniem 1 stycznia 2019 r., z wyjątkiem:",
+              dzieci=["art. 1 pkt 1, 2, pkt 7 lit. a tiret pierwsze, lit. b i lit. c tiret drugie oraz art. 7, które wchodzą w życie z dniem następującym po dniu ogłoszenia;",
+                      "art. 1 pkt 19 i pkt 26 lit. b, które wchodzą w życie po upływie 14 dni od dnia ogłoszenia;",
+                      "art. 9 ust. 5, który wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia."]) == {
+        "art1/pkt1": "2018-02-10", "art1/pkt2": "2018-02-10", "art1/pkt7/lita/tir1": "2018-02-10", "art1/pkt7/litb": "2018-02-10",
+        "art1/pkt7/litc/tir2": "2018-02-10", "art7": "2018-02-10", "art1/pkt19": "2018-02-24", "art1/pkt26/litb": "2018-02-24",
+        "art9/ust5": "2018-05-10"}
+
+
+def test_zakresy_i_litera_i():
+    assert _w("Ustawa wchodzi w życie z dniem ogłoszenia, z wyjątkiem art. 13 pkt 1-3 i 6 oraz art. 20-22, które wchodzą w życie z dniem 1 kwietnia 2022 r.").keys() == {
+        "art13/pkt1", "art13/pkt2", "art13/pkt3", "art13/pkt6", "art20", "art21", "art22"}
+    assert _w("Ustawa wchodzi w życie z dniem ogłoszenia, z tym że art. 1 pkt 1 lit. h, i oraz j wchodzi w życie z dniem 1 kwietnia 2022 r.").keys() == {
+        "art1/pkt1/lith", "art1/pkt1/liti", "art1/pkt1/litj"}
+
+
+def test_ostatni_punkt_listy_ma_litery():
+    assert _w("Ustawa wchodzi w życie z dniem ogłoszenia, z wyjątkiem art. 1 pkt 1 i 2 lit. a, które wchodzą w życie z dniem 1 maja 2020 r.").keys() == {
+        "art1/pkt1", "art1/pkt2/lita"}
+
+
+def test_wyjatek_po_dacie_ktorej_nie_znamy():
+    assert _w("Ustawa wchodzi w życie z dniem określonym w komunikacie, z wyjątkiem art. 2, który wchodzi w życie z dniem uruchomienia systemu; "
+              "art. 5 pkt 1, który wchodzi w życie z dniem jej ogłoszenia.") == {"art5/pkt1": "2018-02-09"}
+
+
+def test_wyjatki_z_html_jak_z_calego_tekstu():
+    a = '<div class="unit unit_arti pro-text" id="arti_{0}"><h3>Art.&nbsp;{0}.</h3><div class="unit-inner"><div data-template="xText">{1}</div></div></div>'
+    h = "<div>" + a.format(1, "Zmiany.") + a.format(2, "Ustawa wchodzi w życie z&nbsp;dniem ogłoszenia, z&nbsp;wyjątkiem art.&nbsp;1, który wchodzi w życie z dniem 1&nbsp;maja 2019&nbsp;r.") + "</div>"
+    assert J.wyjatki_z_html(h, "2018-02-09") == [((("art", "1"),), "2019-05-01")]
+    assert J.wyjatki_z_html(h.replace("wchodzi", "obowiązuje"), "2018-02-09") == []
+
+
+def _tj(monkeypatch, info, wyj=()):
+    a, b, c, z = "DU/2010/1", "DU/2018/1", "DU/2020/1", "DU/2017/9"
+    monkeypatch.setattr(W, "obwieszczenie", lambda f: info.get(f))
+    monkeypatch.setattr(W, "wyjatki_noweli", lambda *x: wyj)
+    zr = {t: t for t in (a, b, c)}
+    ogl = {a: "2010-01-10", z: "2017-12-01", b: "2018-01-10", c: "2020-01-10"}
+    return [W.kroki_pary(x, y, {z: "2019-01-01"}, ogl, zr) for x, y in ((a, b), (b, c))]
+
+
+def test_nowela_z_pkt1_dodaje_od_razu_a_uchyla_w_swoim_dniu(monkeypatch):
+    i = {"DU/2018/1": {"stan": "2017-12-20", "uwzglednione": {("2017", "9")}}}
+    z = "DU/2017/9"
+    assert _tj(monkeypatch, i) == [[(z, None, frozenset({True}))], [(z, None, frozenset({False}))]]
+
+
+def test_nowela_spoza_pkt1_czeka_w_calosci(monkeypatch):
+    i = {"DU/2018/1": {"stan": "2017-12-20", "uwzglednione": {("2016", "3")}}}
+    assert _tj(monkeypatch, i) == [[], [("DU/2017/9", None, frozenset({True, False}))]]
+
+
+def test_przepis_z_wlasna_data_przed_stanem_wchodzi_wczesniej_niz_reszta(monkeypatch):
+    p = _tj(monkeypatch, {"DU/2018/1": {"stan": "2017-12-20", "uwzglednione": {("2016", "3")}}}, ((((("art", "2"),), "2017-12-02")),))
+    oba = frozenset({True, False})
+    assert p == [[("DU/2017/9", "2017-12-02", oba)], [("DU/2017/9", None, oba)]]
+
+
+def test_nie_zgadujemy():
+    p = "Ustawa wchodzi w życie z dniem ogłoszenia, z wyjątkiem "
+    assert _w(p + "art. 2, który wchodzi w życie z dniem określonym w komunikacie.") == {}
+    assert _w(p + "art. 1 pkt 6 w zakresie art. 27e ust. 1, które wchodzą w życie z dniem 1 maja 2020 r.") == {}
+    assert _w(p + "art. 1 pkt 4, pkt 6 w zakresie art. 27e ust. 1, które wchodzą w życie z dniem 1 maja 2020 r.") == {"art1/pkt4": "2020-05-01"}
+    assert _w(p + "art. 6 ust. 3, art. 10 ust. 2 ustawy zmienianej w art. 15, które wchodzą w życie z dniem 1 maja 2020 r.") == {}
+    assert _w(p + "rozdziału 3, który wchodzi w życie z dniem 1 maja 2020 r.") == {}
+    assert _w("Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia.") == {}
+    assert _w(p + "art. 2, który wchodzi w życie po upływie 30 dni od dnia ogłoszenia.", ogl=None) == {}
+
+
+def test_data_operacji_najdokladniejszy_wyjatek():
+    w = [((("art", "1"),), "2020-01-01"), ((("art", "1"), ("pkt", "2")), "2021-01-01")]
+    assert J.data_operacji("chpt_1-arti_1-pint_2-lett_b", w) == "2021-01-01"
+    assert J.data_operacji("arti_1-pint_20", w) == "2020-01-01"
+    assert J.data_operacji("arti_10-pint_2", w) is None
