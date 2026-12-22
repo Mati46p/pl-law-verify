@@ -1,0 +1,27 @@
+[
+ {
+  "nowela": "DU/1998/929",
+  "wynik": "zmienia",
+  "cytat": "skreśla się w art. 1 pkt 62, w pkt 64 dodawany art. 69c, pkt 87, 134 i 135.",
+  "uzasadnienie": "Art. 2 skreśla w art. 1 pkt 62, dodawany w pkt 64 art. 69c oraz pkt 87, 134 i 135.",
+  "operacje": [
+   {
+    "stary": "62\\) w art. 67 ust. 1 i 2 otrzymują brzmienie:\n\n> „1\\. Kasy Chorych uzyskują osobowość prawną z chwilą wpisu do rejestru prowadzonego przez Sąd Rejonowy dla Miasta Stołecznego Warszawy w Warszawie.\n\n> 2\\. W postępowaniu przed Sądem Rejonowym stosuje się przepisy Kodeksu postępowania cywilnego o postępowaniu nieprocesowym.”;",
+    "nowy": "62\\) (skreślony)"
+   },
+   {
+    "stary": "> Art. 69b. Osoba objęta obowiązkiem ubezpieczenia zdrowotnego jest członkiem regionalnej Kasy Chorych właściwej dla miejsca zamieszkania lub na swój wniosek innej Kasy Chorych albo instytucji ubezpieczenia zdrowotnego, o której mowa w art. 4a.\n\n> Art. 69c.\n\n> 1\\. Branżowe Kasy Chorych tworzy i znosi Rada Ministrów, w drodze rozporządzenia, po zasięgnięciu opinii Rady Krajowego Związku Kas, na wniosek poparty przez pisemne deklaracje co najmniej 500&nbsp000 osób.\n\n> 2\\. W rozporządzeniu, o którym mowa w ust. 1, Rada Ministrów określa w szczególności:\n\n> 1\\) nazwę i siedzibę branżowej Kasy Chorych,\n\n> 2\\) ustrój Kasy Chorych i kompetencje jej organów,\n\n> 3\\) tryb powoływania i odwoływania na stanowiska w organach Kasy Chorych,\n\n> 4\\) kryteria przyjmowania członków Kasy Chorych zgodne z zasadą wolnego wyboru Kasy Chorych.\n\n> 3\\. W przypadku zniesienia branżowej Kasy Chorych, jej członkowie stają się członkami regionalnej Kasy Chorych.\n\n> 4\\. Rozporządzenie o zniesieniu branżowej Kasy Chorych określa sposób przeprowadzenia likwidacji Kasy i przeznaczenie jej mienia.”;",
+    "nowy": "> Art. 69b. Osoba objęta obowiązkiem ubezpieczenia zdrowotnego jest członkiem regionalnej Kasy Chorych właściwej dla miejsca zamieszkania lub na swój wniosek innej Kasy Chorych albo instytucji ubezpieczenia zdrowotnego, o której mowa w art. 4a.”;\n\n> Art. 69c. (skreślony)"
+   },
+   {
+    "stary": "87\\) art. 110 otrzymuje brzmienie:\n\n> „Art. 110. W skład Rady Krajowego Związku Kas Chorych wchodzą po jednym przedstawicielu regionalnej Kasy Chorych, gdy Kasa liczy do 2&nbsp000&nbsp000 członków, a w przypadku gdy liczy powyżej 2&nbsp000&nbsp000 członków - dwóch przedstawicieli.”;",
+    "nowy": "87\\) (skreślony)"
+   },
+   {
+    "stary": "134\\) skreśla się art. 168;\n\n135\\) po art. 168 dodaje się art. 168a w brzmieniu:\n\n> „Art. 168a.\n\n> 1\\. Osoby objęte obowiązkiem ubezpieczenia zdrowotnego, o których mowa w art. 8, stają się z mocy niniejszej ustawy członkami regionalnej Kasy Chorych, właściwej dla ich miejsca zamieszkania.\n\n> 2\\. Podmioty, o których mowa w art. 16, są obowiązane dokonać zgłoszenia ubezpieczonego do właściwej Kasy Chorych, nie później niż do dnia 31 grudnia 1998 r.\n\n> 3\\. Kasa Chorych od dnia rozpoczęcia działalności przejmuje finansowanie i zapewnia kontynuację świadczeń zdrowotnych zleconych ubezpieczonym przed tym dniem w publicznych zakładach opieki zdrowotnej.”;",
+    "nowy": "134\\) (skreślony)\n\n135\\) (skreślony)"
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ }
+]

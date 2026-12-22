@@ -30,7 +30,8 @@ Kryteria (kazde czerwone: liczba + lista aktow; podsumowanie "X/N gotowych"):
   6. id_zdublowany     zero usterek `id_zdublowany` w tresci ustaw poza udokumentowanymi wada zrodla (WYJATKI_ID_ZDUBLOWANY),
   7. odeslania         odeslania do nieistniejacej jednostki poza usterkami ustawodawcy (kategoria `prawo`)
                        nie przekraczaja PROG_ODESLAN_DO_NIEISTNIEJACEJ,
-  8. modul_lean        kazda z ustaw ma modul Lean: PlLaw/Acts lub PlLaw/ExtActs,
+  8. cudza_tresc       zaden tekst nie jest trescia innej ustawy (zgodnosc_tytulu.py: zbior zrodlowy mylil pozycje Dz.U.),
+  9. modul_lean        kazda z ustaw ma modul Lean: PlLaw/Acts lub PlLaw/ExtActs,
 Informacja, nie kryterium (decyzja wlasciciela 2026-12-22, zastepuje #115 w zakresie bramki; praca nad silnikiem: #101):
      zgodnosc_silnika  poprawnosc silnika nakladki: zgodnosc_silnika (liczy rozbieznosci przyczyna silnik/nieustalona; wada danych
                        tylko z dowodem przy rozbieznosci, #115; fallback na `zgodnosc`) >= PROG_ZGODNOSCI dla kazdej ustawy
@@ -94,7 +95,7 @@ def _lista(dane, klucz="akty"):
 
 def sprawdz(eli_w_mocy: list[dict], tekst_aktualny: list[dict], brak_tekstu: list[dict], ocr_slabe: list[str],
             faults: list[dict], moduly_acts: set[str], moduly_ext: set[str],
-            pokrycie=None) -> list[dict]:
+            pokrycie=None, zgodnosc_tytulu=None) -> list[dict]:
     """Czysta funkcja: wejscia juz wczytane (pokrycie None = brak pliku), wynik to lista kryteriow."""
     wszystkie = {i["ELI"] for i in eli_w_mocy}
     samodzielne = {i["ELI"] for i in eli_w_mocy if i.get("status") in STATUSY_SAMODZIELNE}
@@ -137,6 +138,11 @@ def sprawdz(eli_w_mocy: list[dict], tekst_aktualny: list[dict], brak_tekstu: lis
         "odeslania", f"odeslania do nieistniejacej jednostki (poza usterkami ustawodawcy) <= {PROG_ODESLAN_DO_NIEISTNIEJACEJ}",
         nieistn if len(nieistn) > PROG_ODESLAN_DO_NIEISTNIEJACEJ else [],
         uwaga=f"{len(nieistn)} odeslan" if len(nieistn) > PROG_ODESLAN_DO_NIEISTNIEJACEJ else ""))
+    if zgodnosc_tytulu is None:
+        k.append(bez_danych("cudza_tresc", "tekst kazdej ustawy jest jej trescia, nie innej ustawy", n, "results/zgodnosc_tytulu.json"))
+    else:
+        k.append(kryterium("cudza_tresc", "tekst kazdej ustawy jest jej trescia, nie innej ustawy",
+                           [x["akt"] for x in zgodnosc_tytulu["cudza_tresc"] if x["akt"] in wszystkie]))
     k.append(kryterium("modul_lean", "kazda ustawa ma modul Lean (PlLaw/Acts lub PlLaw/ExtActs)",
                        [e for e in wszystkie if stem(e) not in moduly_acts and stem(e) not in moduly_ext]))
     return k
@@ -215,11 +221,12 @@ def zbierz(root: pathlib.Path, siec: bool = True) -> dict:
     slabe = wczytaj_json(root / "results" / "ocr_kolejka_slabe.json", brak, opcjonalny=True) or []
     fa = wczytaj_json(root / "results" / "faults.json", brak)
     pokrycie = wczytaj_json(root / "results" / "pokrycie_6129.json", brak, opcjonalny=True)  # brak = kryterium bez_danych
+    tytuly = wczytaj_json(root / "results" / "zgodnosc_tytulu.json", brak, opcjonalny=True)  # brak = kryterium bez_danych
     weryf = wczytaj_json(root / "results" / "weryfikacja_nakladki.json", brak, opcjonalny=True)
     acts = {p.stem for p in (root / "PlLaw" / "Acts").glob("DU_*.lean")}
     ext = {p.stem for p in (root / "PlLaw" / "ExtActs").glob("DU_*.lean")}
     silnik = zgodnosc_silnika({i["ELI"] for i in eli or []}, weryf)
-    kryteria = sprawdz(eli or [], (ta or {}).get("akty", []), bt or [], slabe, fa or [], acts, ext, pokrycie)
+    kryteria = sprawdz(eli or [], (ta or {}).get("akty", []), bt or [], slabe, fa or [], acts, ext, pokrycie, tytuly)
     for b in brak:  # brak pliku wejsciowego = czerwone, nie wyjatek
         kryteria.append({"id": "brak_pliku", "opis": "plik wejsciowy bramki istnieje", "stan": "czerwone",
                          "liczba": 1, "akty": [], "uwaga": b, "brak_danych": True})

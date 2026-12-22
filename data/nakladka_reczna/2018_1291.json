@@ -1,0 +1,19 @@
+[
+ {
+  "nowela": "DU/2018/2193",
+  "wynik": "zmienia",
+  "cytat": "W  ustawie z dnia 15 czerwca 2018 r. o zmianie ustawy o podatku dochodowym od osób fizycznych",
+  "uzasadnienie": "Art. 17 nadaje nowe brzmienie art. 30g ust. 10 (art. 1 pkt 7) i art. 24b ust. 10 (art. 2 pkt 2); obowiązuje od 1.01.2019.",
+  "operacje": [
+   {
+    "stary": "> 10\\. W przypadku gdy podatnik posiada udział w kapitale innego podmiotu w rozumieniu art. 25, kwotę, o której mowa w ust. 9, ustala się w takiej proporcji, w jakiej przychód, o którym mowa w ust. 1, pozostaje do ogólnej kwoty takich przychodów podatnika oraz podmiotów z nim powiązanych.",
+    "nowy": "> 10\\. W przypadku gdy podatnik posiada udział w kapitale innego podmiotu w rozumieniu art. 23m ust. 1 pkt 4 w zakresie, o którym mowa w art. 23m ust. 2 pkt 1, kwotę, o której mowa w ust. 9, ustala się w takiej proporcji, w jakiej przychód, o którym mowa w ust. 1, pozostaje do ogólnej kwoty takich przychodów podatnika oraz podmiotów z nim powiązanych."
+   },
+   {
+    "stary": "> 10\\. W przypadku gdy podatnik posiada udział w kapitale innego podmiotu w rozumieniu art. 11, kwotę, o której mowa w ust. 9, ustala się w takiej proporcji, w jakiej przychód, o którym mowa w ust. 1, pozostaje do ogólnej kwoty takich przychodów podatnika oraz podmiotów z nim powiązanych.",
+    "nowy": "> 10\\. W przypadku gdy podatnik posiada udział w kapitale innego podmiotu w rozumieniu art. 11a ust. 1 pkt 4 w zakresie, o którym mowa w art. 11a ust. 2 pkt 1, kwotę, o której mowa w ust. 9, ustala się w takiej proporcji, w jakiej przychód, o którym mowa w ust. 1, pozostaje do ogólnej kwoty takich przychodów podatnika oraz podmiotów z nim powiązanych."
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ }
+]

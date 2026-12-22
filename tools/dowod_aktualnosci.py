@@ -59,7 +59,7 @@ def ocen_akt(meta: dict, akt: str, stan_na: str, naglowek: set[str], pary: dict[
             continue  # zostaja nowele po bazie z data ELI pozniejsza niz stan_na
         w = (wejscie or {}).get(z)
         nowele[z] = "naglowek_u" if zgodna and z in naglowek else "przyszla" if w and akt not in w["obowiazuje_dla"] else None
-    do = [z for z, d in nowele.items() if d is None]
+    do = sorted((z for z, d in nowele.items() if d is None), key=aktualnosc.pozycja)
     uzyte = {d for d in nowele.values() if d and d != "przyszla"}
     if do:
         dowod = None

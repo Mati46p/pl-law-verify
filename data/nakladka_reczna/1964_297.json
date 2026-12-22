@@ -1,0 +1,57 @@
+[
+ {
+  "nowela": "DU/1967/110",
+  "wynik": "nie_zmienia",
+  "cytat": "W szczególności traci moc  ustawa z dnia 30 grudnia 1950 r. Przepisy o kosztach sądowych w sprawach cywilnych    \n                                       \t\t      ( Dz. U. z 1961 r. Nr 10, poz. 57  i  Nr 32, poz. 159 , z  1962 r. Nr 10, poz. 46  oraz z  1964 r. Nr 43, poz. 297 )",
+  "uzasadnienie": "Uchyla ustawę z 1950 r. o kosztach sądowych; poz. 297 z 1964 r. jest tylko wskazana jako akt ją zmieniający. Tekst art. VII pkt 5 przepisów wprowadzających nie jest zmieniany.",
+  "operacje": [],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ },
+ {
+  "nowela": "DU/1985/86",
+  "wynik": "zmienia",
+  "cytat": "W  art. XII ustawy z dnia 17 listopada 1964 r. - Przepisy wprowadzające Kodeks postępowania\n                           cywilnego    \n                           \t\t      ( Dz. U. Nr 43, poz. 297 )  w zdaniu drugim dodaje się na końcu wyrazy  „oraz spraw z zakresu przepisów o przedsiębiorstwach państwowych i o samorządzie załogi\n                           przedsiębiorstwa państwowego” .",
+  "uzasadnienie": "Art. 2 dodaje wyrazy na końcu zdania drugiego art. XII; wejście w życie 1 lipca 1985 r.",
+  "operacje": [
+   {
+    "stary": "i ze stosunku pracy.",
+    "nowy": "i ze stosunku pracy oraz spraw z zakresu przepisów o przedsiębiorstwach państwowych i o samorządzie załogi przedsiębiorstwa państwowego."
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ },
+ {
+  "nowela": "DU/1990/318",
+  "wynik": "zmienia",
+  "cytat": "W  ustawie z dnia 17 listopada 1964 r. - Przepisy wprowadzające Kodeks postępowania cywilnego    \n                           \t\t      ( Dz. U. Nr 43, poz. 297  i z  1985 r. Nr 20, poz. 86 )  wprowadza się następujące zmiany:\n                      \n                      \n                         1) \n                         \n                           \n                            art. XI skreśla się, \n                         \n                      \n                     \n                      \n                         2) \n                         \n                           \n                            w art. XII wyrazy  „oraz spraw z zakresu przepisów o przedsiębiorstwach państwowych i o samorządzie załogi\n                                 przedsiębiorstwa państwowego”  skreśla się.",
+  "uzasadnienie": "Art. 2 skreśla art. XI oraz wyrazy w art. XII; wejście w życie 1 października 1990 r.",
+  "operacje": [
+   {
+    "stary": "### Art. XI.\n\nUstawą w rozumieniu Kodeksu postępowania cywilnego jest każdy obowiązujący przepis prawa.",
+    "nowy": "### Art. XI. (skreślony)"
+   },
+   {
+    "stary": " oraz spraw z zakresu przepisów o przedsiębiorstwach państwowych i o samorządzie załogi przedsiębiorstwa państwowego.",
+    "nowy": "."
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ },
+ {
+  "nowela": "DU/1996/189",
+  "wynik": "zmienia",
+  "cytat": "W  ustawie z dnia 17 listopada 1964 r. - Przepisy wprowadzające Kodeks postępowania cywilnego    \n                           \t\t      ( Dz. U. Nr 43, poz. 297 , z  1985 r. Nr 20, poz. 86  i z  1990 r. Nr 55, poz. 318 )  skreśla się art. XII i XIII.",
+  "uzasadnienie": "Art. 5 skreśla art. XII i XIII; wejście w życie 1 lipca 1996 r.",
+  "operacje": [
+   {
+    "stary": "### Art. XII.\n\nPrezes sądu powiatowego może zarządzić rozpoznanie każdej sprawy należącej do właściwości tego sądu przez jednego sędziego. Nie dotyczy to jednak spraw ze stosunków rodzinnych i ze stosunku pracy.",
+    "nowy": "### Art. XII. (skreślony)"
+   },
+   {
+    "stary": "### Art. XIII.\n\nJeżeli w siedzibie sądu powiatowego lub jego wydziału zamiejscowego nie ma państwowego biura notarialnego, czynności przekazane państwowym biurom notarialnym wykonuje sąd powiatowy lub jego wydział zamiejscowy, stosując odpowiednio przepisy o postępowaniu przed państwowymi biurami notarialnymi,",
+    "nowy": "### Art. XIII. (skreślony)"
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ }
+]

@@ -1,0 +1,31 @@
+[
+ {
+  "nowela": "DU/1938/293",
+  "wynik": "zmienia",
+  "cytat": "po wyrazach: „samoistne daniny komunalne” skreśla się średnik i dodaje się wyrazy",
+  "uzasadnienie": "Art. 28 zmienia art. 1 ust. 1 lit. f). Wejście w życie 1 stycznia 1940 r. (art. 30); w plikach paczki brak aktu przesuwającego ten termin. Kropkę na końcu dodanych wyrazów zachowano dosłownie za tekstem HTML noweli (skanu brak).",
+  "operacje": [
+   {
+    "stary": "f) samoistne daniny komunalne;",
+    "nowy": "f) samoistne daniny komunalne oraz opłaty rejestracyjne od przedsiębiorstw i zajęć."
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ },
+ {
+  "nowela": "DU/1946/173",
+  "wynik": "nie_zmienia",
+  "cytat": "w części dotyczącej tych danin publicznych, do których niniejszy dekret ma zastosowanie",
+  "uzasadnienie": "Art. 47 ust. 2 pkt 2 uchyla ustawę tylko w zakresie danin objętych dekretem (od 1 lipca 1946 r.); tekst ustawy się nie zmienia.",
+  "operacje": [],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ },
+ {
+  "nowela": "DU/1947/122",
+  "wynik": "nie_zmienia",
+  "cytat": "w części dotyczącej akcyz (państwowych podatków pośrednich)",
+  "uzasadnienie": "Art. 128 uchyla ustawę tylko w zakresie akcyz; tekst ustawy się nie zmienia.",
+  "operacje": [],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ }
+]

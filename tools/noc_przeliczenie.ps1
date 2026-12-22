@@ -1,5 +1,5 @@
 # Nocne przeliczenie 6129 ustaw (#104): fetch_brak_tekstu -> dowod_aktualnosci -> tekst_aktualny -> nakladka/uruchom
-#   -> tekst_aktualny --po-nakladce -> build_all -> gen_ext_lean -> pokrycie_6129 (po build_all: czyta PlLaw/Acts) -> bramka.
+#   -> tekst_aktualny --po-nakladce -> zgodnosc_tytulu -> build_all -> gen_ext_lean -> pokrycie_6129 (po build_all: czyta PlLaw/Acts) -> bramka.
 # --silnik: dodatkowo weryfikacja_nakladki (pomiar silnika #101, informacja w bramce, nie kryterium).
 # Bez lake build i bez OCR obok (RAM). Logi i podsumowanie: results/noc/.
 # Uzycie: ./tools/noc_przeliczenie.ps1 [--proba] [--po-silniku] [--silnik]   (--proba: limit 20 tam, gdzie skrypt go ma)
@@ -23,6 +23,7 @@ $kroki = @(
     @('tekst_aktualny', $lim),
     @('nakladka/uruchom', @()),
     @('tekst_aktualny', (@('--po-nakladce') + $lim)),
+    @('zgodnosc_tytulu', @()),
     @('build_all', @()),
     @('gen_ext_lean', @()),
     @('pokrycie_6129', @()),

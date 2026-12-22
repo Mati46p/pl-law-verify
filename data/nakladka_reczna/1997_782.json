@@ -1,0 +1,28 @@
+[
+ {
+  "nowela": "DU/1998/607",
+  "wynik": "zmienia",
+  "cytat": "art. 7 otrzymuje brzmienie:\n                      \n                      \n                         „  \n                         \n                           \n                            \n                               Art. 7. \n                               \n                                 \n                                  Przepisy art. 1 i 6 niniejszej ustawy stosuje się odpowiednio do sędziów sądów wojskowych",
+  "uzasadnienie": "Art. 4 noweli nadaje art. 7 nowe brzmienie.",
+  "operacje": [
+   {
+    "stary": "## Art. 7.\n\nPrzepisy art. 1 i 6 niniejszej ustawy stosuje się odpowiednio do sędziów sądów wojskowych, a także do tych sędziów Trybunału Konstytucyjnego, którzy do dnia zakończenia kadencji osiągnęli wiek, w którym sędziowie przechodzą w stan spoczynku, lub do osiągnięcia tego wieku mają nie więcej niż 5 lat.",
+    "nowy": "## Art. 7.\n\nPrzepisy art. 1 i 6 niniejszej ustawy stosuje się odpowiednio do sędziów sądów wojskowych, a także do sędziów Trybunału Konstytucyjnego, z tym że sędziowie Trybunału Konstytucyjnego przechodzą w stan spoczynku po ukończeniu swojej kadencji niezależnie od osiągniętego wieku. Uposażenie, o którym mowa w art. 1 pkt 6 niniejszej ustawy, przysługuje im z dniem osiągnięcia 65 roku życia."
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ },
+ {
+  "nowela": "DU/2000/638",
+  "wynik": "zmienia",
+  "cytat": "W  ustawie z dnia 28 sierpnia 1997 r. o zmianie ustawy - Prawo o ustroju sądów powszechnych\n                           oraz niektórych innych ustaw    \n                           \t\t      ( Dz. U. Nr 124, poz. 782 , z  1998 r. Nr 98, poz. 607  i z  1999 r. Nr 75, poz. 853 )  w art. 7 skreśla się zdanie drugie",
+  "uzasadnienie": "Art. 2 skreśla w art. 7 zdanie drugie (dotyczy brzmienia z DU/1998/607). Nowela DU/1999/853, wymieniona w adresie publikacyjnym, nie jest w paczce.",
+  "operacje": [
+   {
+    "stary": "## Art. 7.\n\nPrzepisy art. 1 i 6 niniejszej ustawy stosuje się odpowiednio do sędziów sądów wojskowych, a także do sędziów Trybunału Konstytucyjnego, z tym że sędziowie Trybunału Konstytucyjnego przechodzą w stan spoczynku po ukończeniu swojej kadencji niezależnie od osiągniętego wieku. Uposażenie, o którym mowa w art. 1 pkt 6 niniejszej ustawy, przysługuje im z dniem osiągnięcia 65 roku życia.",
+    "nowy": "## Art. 7.\n\nPrzepisy art. 1 i 6 niniejszej ustawy stosuje się odpowiednio do sędziów sądów wojskowych, a także do sędziów Trybunału Konstytucyjnego, z tym że sędziowie Trybunału Konstytucyjnego przechodzą w stan spoczynku po ukończeniu swojej kadencji niezależnie od osiągniętego wieku."
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ }
+]

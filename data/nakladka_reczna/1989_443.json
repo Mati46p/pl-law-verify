@@ -1,0 +1,15 @@
+[
+ {
+  "nowela": "DU/1992/86",
+  "wynik": "zmienia",
+  "cytat": "2) \n                                     \n                                       \n                                         art. 12 ust. 4 ustawy z dnia 28 grudnia 1989 r. o zmianie niektórych ustaw regulujących\n                                             zasady opodatkowania    \n                                             \t\t      ( Dz. U. Nr 74, poz. 443 )",
+  "uzasadnienie": "Art. 39 ust. 1 pkt 2 stanowi, że traci moc art. 12 ust. 4 naszej ustawy. Zachowanie nabytych odliczeń (art. 39 ust. 4) jest przepisem przejściowym poza tekstem.",
+  "operacje": [
+   {
+    "stary": "4\\. Podatnicy, którzy nabyli prawo do odliczeń z dochodu wydatków inwestycyjnych na podstawie art. 16 ust. 1 ustawy wymienionej w art. 9, zachowują prawo do tych odliczeń do czasu ich wyczerpania.",
+    "nowy": "4\\. (uchylony)"
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ }
+]

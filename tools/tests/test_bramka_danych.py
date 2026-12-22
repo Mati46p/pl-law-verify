@@ -18,7 +18,8 @@ def wyniki(**nadpisz):
     dane = dict(eli_w_mocy=ELI,
                 tekst_aktualny=[{"akt": e, "zrodlo": "lawcodex", "czy_aktualny": True, "dowod_aktualnosci": "brak_nowel"} for e in WSZ],
                 brak_tekstu=[], ocr_slabe=[], faults=[], moduly_acts=MODULY, moduly_ext=MODULY,
-                pokrycie={"akty": [{"akt": e, "zrodlo": "lawcodex", "sparsowany": True} for e in WSZ]})
+                pokrycie={"akty": [{"akt": e, "zrodlo": "lawcodex", "sparsowany": True} for e in WSZ]},
+                zgodnosc_tytulu={"cudza_tresc": []})
     dane.update(nadpisz)
     return {k["id"]: k for k in bd.sprawdz(**dane)}
 
@@ -52,6 +53,11 @@ class SprawdzTest(unittest.TestCase):
                                                     {"akt": "DU/2000/2", "zgodnosc": 0.8}, {"akt": "DU/1900/1", "zgodnosc": 0.1}]})
         self.assertEqual(w, {"ustawy_zmierzone": 2, "w_pelni_zgodne": 1, "srednia": 0.9})
         self.assertIsNone(bd.zgodnosc_silnika(set(WSZ), None))
+
+    def test_cudza_tresc(self):
+        w = wyniki(zgodnosc_tytulu={"cudza_tresc": [{"akt": "DU/2000/1"}, {"akt": "DU/1900/1"}]})
+        self.assertEqual(w["cudza_tresc"]["akty"], ["DU/2000/1"])
+        self.assertEqual(wyniki(zgodnosc_tytulu=None)["cudza_tresc"]["stan"], "czerwone")
 
     def test_aktualny_bez_dowodu_jest_czerwony(self):
         ta = [{"akt": e, "zrodlo": "lawcodex", "czy_aktualny": True} for e in WSZ]

@@ -5,7 +5,7 @@ DU/1992/85 mial w zbiorze zrodlowym tresc DU/1992/86. Dwa niezalezne dowody cudz
   tytul - na poczatku tresci nie ma slow tytulu ELI (bez tytulu dopisanego przez zbior zrodlowy).
 Cudza tresc = oba naraz. Bez tekstu ogloszonego do porownania rozstrzyga sam naglowek "USTAWA z dnia" o innym tytule.
 Akty z tej listy maja byc w tekst_aktualny.CUDZA_TRESC (tekst z ELI zamiast ze zbioru).
-Uzycie: python tools/zgodnosc_tytulu.py   -> results/zgodnosc_tytulu.json, kod 1 gdy sa
+Uzycie: python tools/zgodnosc_tytulu.py   -> results/zgodnosc_tytulu.json
 """
 import html
 import json
@@ -78,7 +78,7 @@ def main() -> int:
     out = {"sprawdzone": len(wyn), "bez_porownania": sum(x["wspolne"] is None for x in wyn), "cudza_tresc": zle}
     (ROOT / "results" / "zgodnosc_tytulu.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(f"sprawdzone {len(wyn)}, bez porownania {out['bez_porownania']}, cudza tresc {len(zle)}")
-    return 1 if zle else 0
+    return 0  # ocenia bramka_danych (kryterium cudza_tresc)
 
 
 if __name__ == "__main__":
