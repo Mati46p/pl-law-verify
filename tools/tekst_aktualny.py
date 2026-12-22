@@ -29,7 +29,6 @@ Dane zrodlowe sa niezaufane: czytamy tylko tekst (regex, bez wykonywania).
 """
 import argparse
 import hashlib
-import functools
 import json
 import os
 import re
@@ -157,10 +156,10 @@ def kandydaci(eli: str, tj: str | None, ogl: dict, zr: dict, na_dzien: str | Non
 
 
 def odczyt_u(zadanie: tuple[str, str, list, list, list]) -> tuple[str, dict]:
-    """(ELI, sciezka PDF, reczne rozstrzygniecia brzmien, daty wejscia nowel z naglowka, akty naglowka, na ktorym stoi dowod) -> (ELI, wynik tekst_u.odczytaj albo {"blad"})."""
-    eli, plik, reczne, daty, akty = zadanie
+    """(ELI, sciezka PDF, reczne rozstrzygniecia brzmien, akty naglowka, na ktorym stoi dowod) -> (ELI, wynik tekst_u.odczytaj albo {"blad"})."""
+    eli, plik, reczne, akty = zadanie
     try:
-        w = tekst_u.odczytaj(Path(plik), aktualnosc.STAN_NA, reczne, daty)
+        w = tekst_u.odczytaj(Path(plik), aktualnosc.STAN_NA, reczne)
         return eli, w if tekst_u.naglowek(w["adnotacja"]) == set(akty) else {"blad": "naglowek_u_nieodswiezony"}
     except ValueError as e:
         reczny = RECZNE / f"U_{Path(plik).stem}.txt"  # zepsuta czcionka: tekst przepisany z obrazu stron
@@ -314,14 +313,7 @@ def main() -> None:
                and (x["dowod"] == "naglowek_u" or x["do_nalozenia"] or x["baza"] != e and e not in zr["html_tj"])]
         nagl = json.loads((ROOT / "results" / "naglowki_u.json").read_text(encoding="utf-8"))
         brzm = json.loads(tekst_u.BRZMIENIA.read_text(encoding="utf-8")) if tekst_u.BRZMIENIA.is_file() else {}
-        czesci = functools.cache(lambda z: aktualnosc.daty_czesciowe(nowele_po_tj.pobierz(z, True)))  # jedna nowela zmienia wiele ustaw
-
-        def daty(e: str) -> list[str]:  # nowele po t.j. w calosci; wczesniejsze tylko czesciami, bo t.j. tez niesie zmiany przyszle
-            w = aktualnosc.wejscia_zmian(nowele_po_tj.pobierz(e, True) or {})
-            return sorted({x for z, x in w.items() if x and zr["dowody"][e]["nowele"].get(z) == "naglowek_u"}
-                          | {x for z in w for x in czesci(z)})
-        zad = [(e, p, brzm.get(e, []), daty(e),
-                (nagl.get(e) or {}).get("akty", [])) for e, p in zad if Path(p).is_file()]
+        zad = [(e, p, brzm.get(e, []), (nagl.get(e) or {}).get("akty", [])) for e, p in zad if Path(p).is_file()]
         with ProcessPoolExecutor(a.procesy) as ex:
             teksty_u = dict(ex.map(odczyt_u, zad, chunksize=2))
     wpisy, bez_metadanych = [], []

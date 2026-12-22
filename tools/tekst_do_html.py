@@ -15,6 +15,7 @@ Tekst poza artykulami (tytul, spis tresci, naglowki) nie tworzy jednostek.
 """
 import html
 import re
+from collections import Counter
 
 # naglowek jednostki systematyzacyjnej (Rozdzial 2, DZIAL Xa): konczy artykul, nie jest dalszym ciagiem jego tresci
 NAGLOWEK_RE = re.compile(r"^(?:#+\s*|\*\*)?(?:DZIAŁ|Dział|Rozdział|ROZDZIAŁ|Oddział|ODDZIAŁ|TYTUŁ|Tytuł|KSIĘGA|Księga|CZĘŚĆ)\s+(?:[IVXLC]+|\d+)[a-zA-Z]{0,3}(?:\^\d+)?\.?(?:\*\*)?(?:\s+[A-ZĄĆĘŁŃÓŚŹŻ(„*].*)?$")
@@ -39,11 +40,19 @@ PREFIKS_PRZYPISU_RE = re.compile(rf"^\d{{1,3}}\\?\)\s+(?={_NUM}\\?\.\s+\S)")
 
 # "... promocji Funduszu. 2.15) Wolne srodki": ustep z numerem przypisu sklejony z koncem poprzedniej jednostki. Poprzedza go koniec
 # zdania albo punktu, nigdy skrot jednostki ("ust. 2.15) Ustawa" to odeslanie z przypisem)
-SKLEJONY_USTEP_RE = re.compile(rf"(?<=[.;”)])(?<!\b(?:art|ust|pkt|poz|str)\.)(?<!\b(?:Nr|nr|lp)\.)\s+(?={_NUM}\\?\.\d{{1,3}}\\?\)\s+[„A-ZĄĆĘŁŃÓŚŹŻ])")
+SKLEJONY_USTEP_RE = re.compile(rf"(?<=[.;”)])(?<!\b(?:art|ust|pkt|poz|str|lit)\.)(?<!\b(?:rozdz)\.)(?<!\bzm\.)(?<!\b(?:Nr|nr|lp)\.)\s+(?={_NUM}\\?\.\d{{1,3}}\\?\)\s+[„A-ZĄĆĘŁŃÓŚŹŻ])")
 
 
 # OCR: indeks gorny jako nawias kwadratowy tuz za liczba: "art. 94[6] pkt 2", "§ 1[1]", "3[1])" (Refs #73)
 OCR_SUP_RE = re.compile(r"(?<![\w\[])(\d+[a-z]{0,3})\[(\d{1,2}[a-z]{0,2})\](?!\()")
+
+
+def rozetnij_ustepy(w: str) -> str:
+    """Kazdy ustep ma swoj numer, wiec "1.1) Opis; 1.2) Drugi" (ta sama liczba przed kropka) to wyliczenie, nie sklejone ustepy."""
+    if not SKLEJONY_USTEP_RE.search(w):
+        return w
+    ile = Counter(re.findall(rf"(?:^|\s)({_NUM})\\?\.\d{{1,3}}\\?\)\s", w))
+    return SKLEJONY_USTEP_RE.sub(lambda m: "\n" if ile[re.match(_NUM, w[m.end():])[0]] < 2 else m[0], w)
 
 
 def normalizuj_wiersz(w: str, ocr: bool = False) -> str:
@@ -132,7 +141,7 @@ def artykuly_rzymskie(tekst: str) -> bool:
 def konwertuj(tekst: str, ocr: bool = False) -> str:
     """ocr=True: tekst z OCR (data/ocr_uklad): ASCII cudzyslowy -> „ ” oraz reset cytatu na artykule o kolejnym numerze."""
     tekst = przygotuj_tekst(tekst)
-    tekst = SKLEJONY_USTEP_RE.sub("\n", tekst)
+    tekst = "\n".join(rozetnij_ustepy(w) for w in tekst.split("\n"))
     rzym = artykuly_rzymskie(tekst)
     wzor_art = ART_RZYMSKI_RE if rzym else ART_RE
     out: list[str] = []

@@ -39,6 +39,8 @@ def main() -> None:
         zm = [x["id"] for x in (m.get("references") or {}).get("Akty zmienione", []) if x.get("id")]
         if zm:
             wyn[f"DU/2026/{i['pos']}"] = {"ogloszona": m["promulgation"], "wejscie": m.get("entryIntoForce"), "uwagi": m.get("comments"), "zmienia": zm}
+        elif "o zmianie" in m["title"] or "zmieniaj" in m["title"]:
+            raise SystemExit(f"DU/2026/{i['pos']}: ustawa zmieniajaca bez listy zmienianych aktow, pobierz metadane ponownie: {f}")
     PLIK.write_text(json.dumps(wyn, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(f"nowele: {len(wyn)}, ostatnia {max(wyn, key=aktualnosc.pozycja)}")
 

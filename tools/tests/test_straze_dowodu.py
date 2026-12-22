@@ -113,3 +113,52 @@ def test_jednostka_miary_w_nawiasie_obok_znakow_wersji():
     b = U._Brzmienia(t, ["Nowe pkt 1 w art. 4 i zmiana w art. 13 wejdzie w życie z dn. 11.01.2027 r."], "2026-12-19")
     assert [b(w) for w in t.split("\n")] == ["Art. 4.", "Art. 12. Cena [zł/GJ] i ilość [GJ], stawka [%] oraz [gCO2eq/MJ].", "Art. 13. Stawka zł/GJ ."]
     assert not b.bez_daty
+
+
+def test_uwaga_bez_daty_flaguje_artykul_mimo_innej_uwagi_z_data():
+    t = "Art. 5. 1. [stare] <nowe z komunikatu>"
+    uw = ["Zmiana w ust. 1 w art. 5 wejdzie w życie z dniem określonym w komunikacie (Dz. U. poz. 7). "
+          "Dodany ust. 2 w art. 5 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. poz. 8)."]
+    b = U._Brzmienia(t, uw, "2026-12-19")
+    b("Art. 5.")
+    b(t)
+    assert b.zdarzenie == {"5"}
+
+
+def test_nawias_w_zdaniu_bez_uwagi_wymaga_rozstrzygniecia():
+    t = "Wniosek składa się [w terminie 14 dni] do organu."
+    b = U._Brzmienia(t, [], "2026-12-19")
+    b(t)
+    assert b.nierozstrzygniete == {"[wterminie14dni]"}
+
+
+def _pdf(monkeypatch, wiersze, uwagi):
+    """Strona PDF bez pliku: wiersze tresci (x=100, 12 pkt) i uwagi z marginesu (x=500, 8 pkt)."""
+    znaki = [(t, 100.0, 12.0) for t in wiersze] + [(t, 500.0, 8.0) for t in uwagi]
+    monkeypatch.setattr(U, "strony_pdf", lambda p: [znaki])
+    monkeypatch.setattr(U, "_wiersze", lambda s: [{"x": x, "roz": r, "t": t, "z": [(c, r) for c in t]} for t, x, r in s])
+    monkeypatch.setattr(U, "_tekst_wiersza", lambda w, tresc: w["t"])
+    monkeypatch.setattr(U, "_przypisy", lambda *a: set())
+    monkeypatch.setattr(U, "_adnotacja", lambda *a: "")
+    monkeypatch.setattr(U, "wydanie", lambda *a: "2026-12-01")
+
+
+def test_odczytaj_flaguje_zdarzenie_brak_uwagi_i_nieaktualne_rozstrzygniecie(monkeypatch):
+    w = ["Art. 5. Termin wynosi [30 dni] <60 dni> od dnia doręczenia.", "Art. 6. Opłata wynosi [100 zł] <200 zł> za każdy wniosek."]
+    _pdf(monkeypatch, w, ["Zmiana w art. 5 wejdzie w życie z dniem określonym w komunikacie."])
+    r = U.odczytaj(Path("x"), "2026-12-19")
+    assert r["nierozstrzygniete"] == ["art. 5", "art. 6"]
+    wpisy = [{"art": a, "poczatek": "", "wersja": "nowe", "znaki": r["slady"][a]} for a in ("5", "6")]
+    ok = U.odczytaj(Path("x"), "2026-12-19", wpisy)
+    assert not ok["nierozstrzygniete"] and "60 dni" in ok["tekst"] and "30 dni" not in ok["tekst"]
+    _pdf(monkeypatch, [w[0], w[1].replace("200", "300")], ["Zmiana w art. 5 wejdzie w życie z dniem określonym w komunikacie."])
+    assert U.odczytaj(Path("x"), "2026-12-19", wpisy)["nierozstrzygniete"] == ["art. 6"]
+    assert U.odczytaj(Path("x"), "2026-12-19", [{k: v for k, v in wpisy[0].items() if k != "znaki"}])["nierozstrzygniete"] == ["art. 5", "art. 6"]
+
+
+def test_brzmienie_dodane_i_zastapione_jest_dawne(monkeypatch):
+    _pdf(monkeypatch, ["Art. 17. Zasada ogólna.", "[<2. Osoba może uczestniczyć w szkoleniu.]", "<2. Osoba nie może uczestniczyć w szkoleniu.>"],
+         ["Dodany ust. 2 w art. 17 wejdzie w życie z dniem określonym w komunikacie."])
+    s = U.odczytaj(Path("x"), "2026-12-19")["slady"]["17"]
+    r = U.odczytaj(Path("x"), "2026-12-19", [{"art": "17", "poczatek": "", "wersja": "nowe", "znaki": s}])
+    assert "nie może" in r["tekst"] and "Osoba może" not in r["tekst"] and not r["nierozstrzygniete"]

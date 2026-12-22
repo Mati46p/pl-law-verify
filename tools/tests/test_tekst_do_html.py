@@ -110,3 +110,8 @@ def test_ustep_z_przypisem_sklejony_z_poprzednim_przepisem():
     h = konwertuj(t)
     assert 'id="arti_25-para_2"' in h and 'id="arti_26-para_2"' not in h
     assert "2. Wolne środki mogą być lokowane." in h
+
+
+def test_wyliczenie_z_kropka_nie_jest_sklejonym_ustepem():
+    h = konwertuj("### Art. 1.\n\nWartości: 1.1) Opis; 1.2) Drugi.\n\n### Art. 2.\n\n1\\. Zgodnie z art. 5 lit. 2.15) Ustawa stosuje się dalej.")
+    assert "para_" not in h.split("arti_2")[0] and 'id="arti_2-para_2"' not in h

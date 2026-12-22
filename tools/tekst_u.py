@@ -13,6 +13,7 @@ Uzycie: python tools/tekst_u.py DU/1964/296   (wypisuje naglowek i tekst)
 """
 import ctypes
 import datetime
+import hashlib
 import json
 import os
 import re
@@ -259,6 +260,30 @@ _POCZATEK_JEDNOSTKI = re.compile(r"\W*(?:Art\.|§|\d+[a-z]{0,3}(?:\^\d+)?[.)](?!
 _JEDNOSTKA_MIARY = re.compile(r"\s*(?:w\s+)?(?:%|zł|euro|t|h|lat[a]?|szt\.?|m\^?[23]?|[kMGT]?(?:W|Wh|J|VA|Nm\^?3|m\^?3)|(?:zł|euro|g\w*|kg|t|Mg|m\^?[23]?|[kMGT]?(?:W|Wh|J))\s?/\s?[\w^³²]+)\s*")
 
 
+_BEZ_DATY = re.compile(r"(?:wejd\w*|wchodz\w*)\s+w\s+życie(?!\s*(?:z\s*dn(?:iem|\.)?\s*)?\d)")
+
+
+def _arty(t: str) -> set[str]:
+    return {n for a in _ART_DOPISKU.finditer(t)
+            for n in [a[1], *(zakres_artykulow(a[1], a[2]) if a[2] else ()), *re.findall(r"\d+[a-z]{0,6}(?:\^\d+)?", a[3] or "")]}
+
+
+def arty_zdarzen(t: str) -> set[str]:
+    """Artykuly z uwag bez daty ("wejdzie w zycie z dniem okreslonym w komunikacie"), takze gdy ten sam artykul ma inna uwage z data."""
+    wyn, od = set(), 0
+    for m in re.finditer(r"(?:wejd\w*|wchodz\w*)\s+w\s+życie", t):
+        if _BEZ_DATY.match(t, m.start()):
+            kon = max((x.end() for x in re.finditer(r"poz\. [^()]*\)\.?", t[od:m.start()])), default=0)
+            wyn |= _arty(t[od + kon:m.start()])
+        od = m.end()
+    return wyn
+
+
+def slad(znaki: list[str]) -> str:
+    """Odcisk wszystkich kawalkow ze znakami wersji w artykule: reczne rozstrzygniecie dotyczy tylko tekstu, ktory przeczytano."""
+    return hashlib.sha256("|".join(znaki).encode("utf-8")).hexdigest()[:12]
+
+
 class _Brzmienia:
     """Kancelaria Sejmu zapisuje obok siebie [brzmienie dotychczasowe] <brzmienie nowe>, a date wejscia nowego na marginesie
     ("Nowe brzmienie ust. 2 w art. 36 wejdzie w zycie z dn. 30.03.2027 r."). Znaki te oznaczaja zmiany przyszle, wiec na `na_dzien`
@@ -269,7 +294,7 @@ class _Brzmienia:
         self.reczne = rozstrzygniete or []  # BRZMIENIA[akt]: [{art, poczatek, wersja: nowe|stare|nawias}]
         znaki = [m[0] for m in _NAWIAS.finditer(caly)]
         self.czynne = "<" in znaki
-        self.kwadrat = self.czynne or bool(re.search(r"\[[^\]]{8,}\]", caly, re.S))
+        self.kwadrat = "[" in znaki or self.czynne
         self.daty = daty_dopiskow(dopiski)
         self.minela = any(d <= na_dzien for _, d in self.daty)
         self.na_dzien, self.tryb, self.art = na_dzien, "", None
@@ -280,8 +305,9 @@ class _Brzmienia:
         self.bez_daty: set[str] = set()  # artykuly ze znakami wersji, ktorych nie wymienia zadna uwaga z marginesu
         self.zdarzenie: set[str] = set()  # artykuly z uwaga, ktora zamiast daty wskazuje zdarzenie
         t = _zlacz(dopiski)
-        self.wymienione = {n for a in _ART_DOPISKU.finditer(t) for n in [a[1], *(zakres_artykulow(a[1], a[2]) if a[2] else ()), *re.findall(r"\d+[a-z]{0,6}(?:\^\d+)?", a[3] or "")]}
-        self.wymienione |= {n for a, _ in self.daty for n in a}
+        self.wymienione = _arty(t) | {n for a, _ in self.daty for n in a}
+        self.bez_dnia = arty_zdarzen(t)
+        self.slady: dict[str, list[str]] = {}  # artykul -> kawalki ze znakami wersji (do `slad`)
 
     def reczna(self, cz: str) -> dict | None:
         """Reczne rozstrzygniecie dla kawalka w nawiasie: `poczatek` to jego pierwsze znaki, "" = caly artykul."""
@@ -310,28 +336,29 @@ class _Brzmienia:
         for i, cz in enumerate(czesci):
             if cz in ("<", "["):
                 self.tryb = cz
+                nowy = re.match(r"\s*Art\.\s*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.", czesci[i + 1] if i + 1 < len(czesci) else "")
+                a = nowy[1] if nowy else self.art  # "<Art. 61a. ...>": znak wersji stoi przed numerem nowego artykulu
                 if cz == "[" and not self.czynne:  # sam "[przepis]" = uchylony od daty z uwagi (na marginesie albo, przed 2012 r., w tekscie)
                     kawalek = czesci[i + 1] if i + 1 < len(czesci) else ""
                     skrot = re.sub(r"\W+", "", kawalek)
-                    r = next((r for r in self.reczne if r["poczatek"] and skrot.startswith(re.sub(r"\W+", "", r["poczatek"]))), None)
+                    r = next((r for r in self.reczne if r["poczatek"] and skrot.startswith(re.sub(r"\W+", "", r["poczatek"]))),
+                             next((r for r in self.reczne if not r["poczatek"] and r["wersja"] == "nawias" and r["art"] == self.art), None))
                     self.uchylony = bool(r) and r["wersja"] == "nowe"
-                    przepis = bool(self.daty) or bool(_POCZATEK_JEDNOSTKI.match(kawalek))
-                    self.zwykly = r is None and not przepis  # nawias wzoru albo formularza: "[zl/MWh]"
+                    miara = all(_JEDNOSTKA_MIARY.fullmatch(k) for k in re.split(r"\blub\b", kawalek)) or not re.search(r"[^\W\d_]{4}", kawalek)  # "[zl/MWh]", "[(CC - CW)"
+                    self.zwykly = r["wersja"] == "nawias" if r else miara
                     if self.zwykly:
                         out.append(cz)
-                    # numer artykulu bywa z cytatu noweli, wiec liczy sie kazda miniona data; braku daty tez nie zgadujemy
-                    elif r is None and (self.minela or not self.daty):
+                    # numer artykulu bywa z cytatu noweli, wiec liczy sie kazda miniona data; braku uwagi tez nie zgadujemy
+                    elif r is None and (self.minela or a not in self.wymienione or a in self.bez_dnia):
                         self.nierozstrzygniete.add(f"[{skrot[:40]}]")
                 if cz == "[" and self.czynne and "".join(czesci[i + 2:i + 3]) == "]" and _JEDNOSTKA_MIARY.fullmatch(czesci[i + 1]) \
                         and not "".join(czesci[i + 3:]).lstrip().startswith("<"):
                     self.zwykly, self.tryb = True, ""
                     out.append(cz)
                     continue
-                nowy = re.match(r"\s*Art\.\s*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.", czesci[i + 1] if i + 1 < len(czesci) else "")
-                a = nowy[1] if nowy else self.art  # "<Art. 61a. ...>": znak wersji stoi przed numerem nowego artykulu
                 if self.czynne and a and a not in self.wymienione:
                     self.bez_daty.add(a)
-                elif self.czynne and a and not any(a in x for x, _ in self.daty):
+                elif self.czynne and a and (a in self.bez_dnia or not any(a in x for x, _ in self.daty)):
                     self.zdarzenie.add(a)  # uwaga bez daty: "z dniem okreslonym w komunikacie"
             elif cz in (">", "]"):
                 if self.zwykly:
@@ -340,6 +367,8 @@ class _Brzmienia:
             elif cz:
                 if m := re.match(r"\s*Art\.\s*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.", cz):
                     self.art = m[1]
+                if self.tryb and self.czynne:
+                    self.slady.setdefault(self.art or "", []).append(self.tryb + re.sub(r"\W+", "", cz))
                 if self.tryb and self.czynne and czesci[i - 1] in ("<", "["):
                     r = self.reczna(cz)
                     self.zwykly = bool(r) and r["wersja"] == "nawias"  # formularz albo jednostka miary: "[zl/GJ]"
@@ -486,11 +515,12 @@ def wstaw_czesci(wiersze: list[str], rozstrzygniete: list[dict]) -> list[str]:
     return wiersze
 
 
-def odczytaj(pdf: Path, na_dzien: str | None = None, rozstrzygniete: list[dict] | None = None, daty_nowel=()) -> dict:
+def odczytaj(pdf: Path, na_dzien: str | None = None, rozstrzygniete: list[dict] | None = None) -> dict:
     """-> {tekst, adnotacja, nierozstrzygniete, domkniete_nawiasy, bez_daty, daty_przyszle}: tekst jednostek wg stanu na `na_dzien` (domyslnie dzis),
     adnotacja "Opracowano na podstawie ...", artykuly z niejasna wersja, daty przyszlych zmian z marginesu.
-    Artykul ze znakami wersji bez uwagi na marginesie jest nierozstrzygniety, gdy miedzy wydaniem PDF a `na_dzien` wchodzila w zycie
-    jakakolwiek zmiana (daty uwag albo `daty_nowel` z ELI): DU/2023/1688 art. 14 mial tak stare "60 dni" zamiast 120 (Refs #105).
+    Artykul ze znakami wersji bez uwagi na marginesie albo z uwaga bez daty jest zawsze nierozstrzygniety: DU/2023/1688 art. 14 mial
+    tak stare "60 dni" zamiast 120 (Refs #105). Rozstrzygniecie dziala tylko, gdy jego `znaki` (odcisk kawalkow ze znakami wersji
+    w artykule) zgadzaja sie z tekstem: nowe wydanie z inna zmiana wraca do przeczytania.
     `rozstrzygniete`: wpisy BRZMIENIA dla aktu (przeczytany przepis koncowy noweli). ValueError(ZEPSUTA), gdy czcionka nie ma mapy znakow."""
     na_dzien = na_dzien or datetime.date.today().isoformat()
     strony = [_wiersze(s) for s in strony_pdf(pdf)]
@@ -521,6 +551,8 @@ def odczytaj(pdf: Path, na_dzien: str | None = None, rozstrzygniete: list[dict] 
                 dopiski.append(t)
             elif t and not SZUM.match(t.strip(MIEKKI)):
                 wiersze.append((t, w["x"]))
+    # "[<6a. ...]": brzmienie dodane wczesniejsza nowela i juz zastapione nastepna (DU/2021/2328 art. 17) = dawne
+    wiersze = [(re.sub(r"\[\s*<", "[", t), x) for t, x in wiersze]
     wiersze, naprawy = domknij_nawiasy(wiersze)
     out: list[str] = []
     podzial = _Podzial()
@@ -564,10 +596,13 @@ def odczytaj(pdf: Path, na_dzien: str | None = None, rozstrzygniete: list[dict] 
     # komunikat albo decyzja KE mogly juz wyznaczyc date, a U nadal pokazuje zmiane jako przyszla (wydanie z 22.12.2026: DU/2025/1794
     # od 27.04.2026, DU/2024/1688 od 12.10.2025), wiec kazda taka zmiana wymaga przeczytania
     brzmienie.nierozstrzygniete |= {f"art. {a}" for a in brzmienie.zdarzenie}
+    slady = {a: slad(z) for a, z in brzmienie.slady.items()}
     brzmienie.nierozstrzygniete -= {f"art. {r['art']}" for r in rozstrzygniete or []}
+    # wpis dotyczy innych znakow niz te w tekscie = nikt ich nie przeczytal
+    brzmienie.nierozstrzygniete |= {f"art. {r['art']}" for r in rozstrzygniete or [] if r["art"] in slady and r.get("znaki") != slady[r["art"]]}
     return {"tekst": popraw_znaki("\n".join(gotowe) + "\n"), "adnotacja": adnotacja,
             "nierozstrzygniete": sorted(brzmienie.nierozstrzygniete), "domkniete_nawiasy": naprawy, "bez_daty": sorted(brzmienie.bez_daty),
-            "daty_uwag": sorted({d for _, d in brzmienie.daty}), "wydanie": wyd or None,
+            "slady": slady, "daty_uwag": sorted({d for _, d in brzmienie.daty}), "wydanie": wyd or None,
             "daty_przyszle": sorted({d for _, d in brzmienie.daty if d > na_dzien})}
 
 
