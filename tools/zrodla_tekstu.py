@@ -12,7 +12,8 @@ import re
 from tekst_do_html import konwertuj as tekst_do_html
 
 NAZWA_RE = re.compile(r"^(\d{4})_(\d+)$")
-ZRODLA_TEKSTU_AKTUALNEGO = ("lawcodex", "lexifina", "ocr_uklad")
+ZRODLA_TEKSTU_AKTUALNEGO = ("lawcodex", "lexifina", "ocr_uklad", "pdf_u")
+DOWODY_NAKLADKI = ("nakladka", "nakladka_reczna")
 
 
 ZASLEPKA_MAX_BAJTOW = 8192
@@ -97,7 +98,8 @@ def znajdz_tekst_aktualny(root: pathlib.Path, data: pathlib.Path) -> dict[str, d
         return {}
     wynik = {}
     for w in json.loads(wykaz.read_text(encoding="utf-8"))["akty"]:
-        if w["zrodlo"] not in ZRODLA_TEKSTU_AKTUALNEGO:
+        nalozona = w["czy_aktualny"] and w.get("dowod_aktualnosci") in DOWODY_NAKLADKI  # wynik nakladki jest tylko w .txt
+        if w["zrodlo"] not in ZRODLA_TEKSTU_AKTUALNEGO and not nalozona:
             continue
         stem = w["akt"].split("/", 1)[1].replace("/", "_")
         plik = katalog / f"{stem}.txt"

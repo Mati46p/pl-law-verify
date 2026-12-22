@@ -5,6 +5,7 @@ Regula: kazda nowela z ELI, ktora weszla w zycie do dnia STAN_NA i jest ogloszon
   bez_zmiany    jej tresc nie wskazuje tej ustawy (results/dowod_braku_zmiany.json: powiazanie_bez_zmiany),
   orzeczenie_tk to orzeczenie TK, nie nowela (status przepisu prowadzi wyroki_tk.py).
 Baza tekstu to najnowszy t.j. z ELI, a bez niego tekst ogloszony. Ustawa bez takich nowel ma dowod `brak_nowel`.
+`naglowek_u_zgodny`: tekst U opiera sie na tej samej bazie, wiec jest najlepszym tekstem takze pod nakladke brakujacych nowel.
 Nowela bez dowodu = ustawa do nakladki (`do_nalozenia`), nigdy "aktualna na slowo".
 
 Uzycie: python tools/dowod_aktualnosci.py [--dane KAT] [--stan-na RRRR-MM-DD] [--pary]
@@ -53,7 +54,7 @@ def ocen_akt(meta: dict, akt: str, stan_na: str, naglowek: set[str], pary: dict[
         dowod = "powiazanie_bez_zmiany"
     else:
         dowod = "brak_nowel"
-    return {"akt": akt, "baza": tj or akt, "dowod": dowod, "naglowek_u_zgodny": zgodna and not do, "nowele": nowele, "do_nalozenia": do}
+    return {"akt": akt, "baza": tj or akt, "dowod": dowod, "naglowek_u_zgodny": zgodna, "nowele": nowele, "do_nalozenia": do}
 
 
 @functools.lru_cache(maxsize=64)

@@ -1,7 +1,8 @@
-# Nocne przeliczenie 6129 ustaw (#104): fetch_brak_tekstu -> tekst_aktualny -> build_all
-#   -> gen_ext_lean -> pokrycie_6129 (po build_all: czyta PlLaw/Acts) -> weryfikacja_nakladki -> bramka.
+# Nocne przeliczenie 6129 ustaw (#104): fetch_brak_tekstu -> dowod_aktualnosci -> tekst_aktualny -> nakladka/uruchom
+#   -> tekst_aktualny --po-nakladce -> build_all -> gen_ext_lean -> pokrycie_6129 (po build_all: czyta PlLaw/Acts) -> bramka.
+# --silnik: dodatkowo weryfikacja_nakladki (pomiar silnika #101, informacja w bramce, nie kryterium).
 # Bez lake build i bez OCR obok (RAM). Logi i podsumowanie: results/noc/.
-# Uzycie: ./tools/noc_przeliczenie.ps1 [--proba] [--po-silniku]   (--proba: limit 20 tam, gdzie skrypt go ma)
+# Uzycie: ./tools/noc_przeliczenie.ps1 [--proba] [--po-silniku] [--silnik]   (--proba: limit 20 tam, gdzie skrypt go ma)
 $ErrorActionPreference = 'Stop'
 Set-Location (Split-Path $PSScriptRoot -Parent)
 $proba = $args -contains '--proba'
@@ -18,21 +19,25 @@ New-Item -ItemType Directory -Force results/noc | Out-Null
 $lim = if ($proba) { @('--limit', '20') } else { @() }
 $kroki = @(
     @('fetch_brak_tekstu', @()),
+    @('dowod_aktualnosci', @()),
     @('tekst_aktualny', $lim),
+    @('nakladka/uruchom', @()),
+    @('tekst_aktualny', (@('--po-nakladce') + $lim)),
     @('build_all', @()),
     @('gen_ext_lean', @()),
     @('pokrycie_6129', @()),
     @('weryfikacja_nakladki', $lim),
     @('bramka_danych', @('--docs'))
 )
+if ($args -notcontains '--silnik' -and $args -notcontains '--po-silniku') { $kroki = $kroki | Where-Object { $_[0] -ne 'weryfikacja_nakladki' } }
 if ($proba) { $kroki = $kroki | Where-Object { $_[0] -in 'tekst_aktualny', 'weryfikacja_nakladki' } }
 # --po-silniku: powtorka tylko krokow zaleznych od silnika nakladki (po zmianie silnika)
-if ($args -contains '--po-silniku') { $kroki = $kroki | Where-Object { $_[0] -in 'tekst_aktualny', 'weryfikacja_nakladki', 'bramka_danych' } }
+if ($args -contains '--po-silniku') { $kroki = $kroki | Where-Object { $_[0] -in 'tekst_aktualny', 'nakladka/uruchom', 'weryfikacja_nakladki', 'bramka_danych' } }
 
 $wyniki = @()
 foreach ($k in $kroki) {
     $nazwa, $arg = $k
-    $log = "results/noc/${data}_$nazwa.log"
+    $log = "results/noc/${data}_$($nazwa -replace '/', '_')$($arg -join '').log"
     Write-Host "== $nazwa $($arg -join ' ')"
     $t = [Diagnostics.Stopwatch]::StartNew()
     & python "tools/$nazwa.py" @arg *>&1 | Tee-Object -FilePath $log | Select-Object -Last 3

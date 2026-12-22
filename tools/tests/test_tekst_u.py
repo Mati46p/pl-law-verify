@@ -59,10 +59,30 @@ def test_brzmienie_wg_daty():
     assert U._Brzmienia(BRZ, UWAGA, "2027-03-30")(BRZ) == "Art. 36. 1. Nowe brzmienie. 2. Bez zmian."
 
 
-def test_brzmienie_bez_daty_jest_nierozstrzygniete():
-    b = U._Brzmienia(BRZ, [], "2026-12-22")
+def test_zmiana_zalezna_od_zdarzenia_jest_przyszla():
+    b = U._Brzmienia(BRZ, ["Nowe brzmienie ust. 1 w art. 36 wejdzie w życie z dniem uruchomienia systemu"], "2026-12-22")
+    assert b(BRZ) == "Art. 36. 1. Stare brzmienie. 2. Bez zmian." and not b.nierozstrzygniete
+
+
+def test_mieszane_daty_bez_artykulu_sa_nierozstrzygniete():
+    b = U._Brzmienia(BRZ, UWAGA + ["Nowe brzmienie art. 5 wejdzie w życie z dn. 1.01.2020 r.", "Nowe brzmienie art. 36 wejdzie w życie z dn. 1.02.2020 r."],
+                     "2026-12-22")
     b(BRZ)
     assert b.nierozstrzygniete == {"art. 36"}
+
+
+def test_nierownosc_nie_jest_nawiasem_wersji():
+    t = "gęstość <0,2 t/m^3 lub > 0,2 t/m^3"
+    assert U._Brzmienia(t, [], "2026-12-22")(t) == t
+
+
+@pytest.mark.parametrize("t, wyn", [
+    ("Art. 94\u201396. (pominięte)", ["Art. 94. (pominięte)", "Art. 95. (pominięte)", "Art. 96. (pominięte)"]),
+    ("2\u20133) (uchylone)", ["2) (uchylone)", "3) (uchylone)"]), ("a\u2013c) (uchylone)", ["a) (uchylone)", "b) (uchylone)", "c) (uchylone)"]),
+    ("Art. 12\u201318c. (uchylone)", ["Art. 12. (uchylone)", "Art. 18c. (uchylone)"]),
+    ("2\u20133 dni robocze.", ["2\u20133 dni robocze."])])
+def test_zakres_jednostek(t, wyn):
+    assert U.rozwin_zakres(t) == wyn
 
 
 def test_indeks_w_nawiasie_nie_jest_brzmieniem():

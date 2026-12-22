@@ -25,9 +25,9 @@ from pobierz import sciezka  # noqa: E402
 ROOT = wybor.ROOT
 
 
-def plik_tekstu(akt: str) -> tuple[Path, Path]:
+def plik_tekstu(akt: str, d: Path | None = None) -> tuple[Path, Path]:
     _, r, p = akt.split("/")
-    d = ROOT / "data" / "tekst_aktualny"
+    d = d or wybor.DANE / "tekst_aktualny"
     return d / f"{r}_{p}.txt", d / f"{r}_{p}.baza.txt"
 
 
@@ -36,9 +36,10 @@ def main() -> None:
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--akty", default="")
     ap.add_argument("--na-sucho", action="store_true", help="bez zapisu tekstow")
+    ap.add_argument("--teksty", type=Path, default=wybor.DANE / "tekst_aktualny")
     a = ap.parse_args()
     nie = json.loads((ROOT / "results" / "tekst_aktualny_nieaktualne.json").read_text(encoding="utf-8"))
-    k0 = wybor.krok0(nie, ROOT / "data")
+    k0 = wybor.krok0(nie, wybor.DANE)
     if a.akty:
         k0 = [x for x in k0 if x["akt"] in a.akty.split(",")]
     if a.limit:
@@ -53,7 +54,7 @@ def main() -> None:
             w.update(czy_aktualny=True, przyczyna="nowela_jeszcze_nie_obowiazuje")
             wyniki.append(w)
             continue
-        txt, baza = plik_tekstu(akt)
+        txt, baza = plik_tekstu(akt, a.teksty)
         zrodlo = baza if baza.is_file() else txt
         if not zrodlo.is_file():
             w.update(czy_aktualny=False, przyczyna="nakladka_czesciowa", operacje_blad=1)

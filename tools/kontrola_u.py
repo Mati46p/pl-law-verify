@@ -7,6 +7,7 @@ Uzycie: python tools/kontrola_u.py [--czesc I/N] [--akty DU/..,..] [--roznice K]
 Wynik na stdout: JSON {akty, jednostek, zgodnych, tylko_pdf, tylko_html, rozna_tresc, per_akt}.
 """
 import argparse
+import difflib
 import functools
 import html
 import json
@@ -14,6 +15,7 @@ import pickle
 import re
 import sys
 import time
+import unicodedata
 from array import array
 from pathlib import Path
 
@@ -90,6 +92,34 @@ def luki(tekst: str) -> list[str]:
     return zle
 
 
+NAGL_KONIEC = re.compile(r"(?:rozdział|dział|oddział|tytuł|księga|część|zakres|przepis).{0,300}$")
+
+
+WAZNE = ("do_wyjasnienia", "brak_w_pdf")
+
+
+def klasa(p: str | None, h: str | None) -> str:
+    """Rodzaj roznicy (kanon PDF, kanon bazy): wady bazy LawCodex rozpoznawalne mechanicznie albo "do_wyjasnienia"."""
+    if p is None or h is None:
+        return "brak_w_pdf" if p is None else "brak_w_bazie"
+    a, b = (unicodedata.normalize("NFKC", x).lower() for x in (p, h))
+    if a == b:
+        return "czcionka_wzoru"
+    if len(a) + len(b) > 60000:
+        return "do_wyjasnienia"
+    op = [(t, a[i:j], b[k:m]) for t, i, j, k, m in difflib.SequenceMatcher(None, a, b, False).get_opcodes() if t != "equal"]
+    if sorted("".join(x[1] for x in op)) == sorted("".join(x[2] for x in op)):
+        return "kolejnosc"  # czesc wspolna wyliczenia przed punktami albo po nich
+    dod = [x[2] for x in op]
+    if any(x[1] for x in op):
+        return "do_wyjasnienia"
+    if all(re.fullmatch(r"\d{1,3}", x) for x in dod):
+        return "numer_przypisu_w_bazie"
+    if b.startswith(a) and NAGL_KONIEC.match(b[len(a):]):
+        return "naglowek_w_bazie"
+    return "nadmiar_w_bazie"
+
+
 def plik_bazy(akt: str) -> Path | None:
     s = akt[3:].replace("/", "_")
     return next((f for f in (DANE / "tekst_aktualny" / f"{s}.baza.txt", DANE / "tekst_aktualny" / f"{s}.txt") if f.is_file()), None)
@@ -148,16 +178,16 @@ def art_noweli(z: str) -> set[str]:
     return wyn
 
 
-def strony_z_cache(katalog: Path, pdf: Path, czytaj) -> list[list[dict]]:
-    """Strony PDF z katalogu cache (tylko dane zrodlowe, nie wynik kontroli). Znaki wiersza jako napis i tablice, zeby plik byl maly."""
+def strony_z_cache(katalog: Path, pdf: Path, czytaj) -> list[list[list]]:
+    """Segmenty znakow stron PDF z katalogu cache (tylko dane zrodlowe). Znaki jako napis i tablice, zeby plik byl maly."""
     f = katalog / f"{pdf.stem}.pickle"
     if f.is_file():
         strony = pickle.loads(f.read_bytes())
     else:
-        strony = [[{**w, "z": ("".join(q[0] for q in w["z"]), *(array("d", (q[k] for q in w["z"])) for k in (1, 2, 3)))} for w in s] for s in czytaj(pdf)]
+        strony = [[("".join(q[0] for q in c), *(array("d", (q[k] for q in c)) for k in (1, 2, 3))) for c in s] for s in czytaj(pdf)]
         katalog.mkdir(parents=True, exist_ok=True)
         f.write_bytes(pickle.dumps(strony))
-    return [[{**w, "z": list(zip(*w["z"]))} for w in s] for s in strony]
+    return [[list(zip(*c)) for c in s] for s in strony]
 
 
 def main() -> None:
@@ -186,7 +216,7 @@ def main() -> None:
     z = [x for x in z if not a.akty or x[0] in a.akty.split(",")][i::n]
     t0 = time.time()
     r = {"kandydaci": len(z), "policzone": 0, "akty": 0, "akty_100": 0, "jednostek": 0, "zgodnych": 0,
-         "tylko_pdf": 0, "tylko_html": 0, "rozna_tresc": 0, "akty_z_lukami": 0, "luki": 0, "lista_luk": [], "nierozstrzygniete": [], "per_akt": []}
+         "tylko_pdf": 0, "tylko_html": 0, "rozna_tresc": 0, "akty_z_lukami": 0, "luki": 0, "lista_luk": [], "nierozstrzygniete": [], "klasy": {}, "per_akt": []}
     for akt, tj, plik, po in z:
         if time.time() - t0 > a.limit_s:
             break
@@ -206,6 +236,9 @@ def main() -> None:
         pomin = {art(x) for x, v in h.items() if "-" not in x and "pominiety" in v.replace("ę", "e")}
         k = {x for x in set(p) | set(h) if art(x) not in pomin and art(x) not in zm and art(x).split("^")[0] not in zm}
         zle = [x for x in sorted(k) if p.get(x) != h.get(x)]
+        kl = {x: klasa(p.get(x), h.get(x)) for x in zle}
+        for x in kl.values():
+            r["klasy"][x] = r["klasy"].get(x, 0) + 1
         r["akty"] += 1
         lk = luki(tekst)
         r["luki"] += len(lk)
@@ -216,7 +249,7 @@ def main() -> None:
         r["zgodnych"] += len(k) - len(zle)
         for x in zle:
             r["tylko_html" if x not in p else "tylko_pdf" if x not in h else "rozna_tresc"] += 1
-        r["per_akt"].append([akt, len(k), len(zle)] + [[x, (p.get(x) or "BRAK"), (h.get(x) or "BRAK")] for x in zle[:a.roznice]])
+        r["per_akt"].append([akt, len(k), len(zle)] + [[x, (p.get(x) or "BRAK"), (h.get(x) or "BRAK"), kl[x]] for x in sorted(zle, key=lambda x: kl[x] not in WAZNE)[:a.roznice]])
     print(json.dumps(r, ensure_ascii=False))
 
 

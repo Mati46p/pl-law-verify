@@ -20,7 +20,7 @@ ART_RE = re.compile(r"^(?:#+\s*|\*\*)?Art\.[\s ]*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,
 NAGLOWEK_ART_RE = re.compile(r"^#+\s*Art\.[\s ]*\d")
 USTEP_RE = re.compile(r"^(§\s*)?(\d+[a-z]{0,3}(?:\^\d+[a-z]{0,2})?)\s*\\?\.\s+(\S.*)$")  # "§ 2." (kodeksy) = ustep, jak w parse_act
 PKT_RE = re.compile(r"^(\d+[a-z]{0,3}(?:\^\d+[a-z]{0,2})?)\s*\\?\)\s*(.*)$")
-LIT_RE = re.compile(r"^([a-z])\s*\\?\)\s*(.*)$")
+LIT_RE = re.compile(r"^([a-z]|a[a-z]|[b-z][a-e])\s*\\?\)\s*(.*)$")  # takze litery wstawione i po "z": aa), ab), za), zb)
 TIRET_RE = re.compile(r"^\\?[-–]\s+(.*)$")
 
 

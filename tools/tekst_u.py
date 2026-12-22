@@ -25,6 +25,8 @@ from tekst_do_html import popraw_cudzyslowy_ocr  # noqa: E402
 
 ZEPSUTA = "zepsuta_czcionka"
 _ET = r"\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?"
+_ZAKRES_KON = r"(?=\s*\(?(?:uchyl|pomini|skre\u015bl|utraci))"
+ZAKRES = re.compile(rf"^(Art\.\s*|\u00a7\s*)?({_ET}|[a-z]{{1,2}})\s?[\u2013-]\s?({_ET}|[a-z]{{1,2}})\s?([.)]){_ZAKRES_KON}\s*(.*)$", re.S)
 JEDNOSTKA = re.compile(rf"^(?:Art\.\s*{_ET}\s*\.|§\s*{_ET}\s*\.|{_ET}\.\s|{_ET}\)|[a-z]{{1,3}}\)|[\u2013\u2014-]\s)")
 NAGLOWEK = re.compile(r"^(?:DZIAŁ|Dział|Rozdział|ROZDZIAŁ|Oddział|ODDZIAŁ|TYTUŁ|Tytuł|KSIĘGA|Księga|CZĘŚĆ|Część|Załącznik|ZAŁĄCZNIK)\s*(?:[IVXLC\d]|nr\b|WST|OG|SZCZ|PIERW|DRUG|TRZEC|CZWAR|PIĄT|SZÓST|SIÓD|$)")
 ZALACZNIK = re.compile(r"^(?:Załącznik|ZAŁĄCZNIK)(?:i|I)?(?:\s+(?:nr|Nr|NR)\s*\d+[a-z]?)?(?:\s+do\s+ustawy.*)?$")
@@ -67,16 +69,17 @@ def _segmenty(strona) -> list[list]:
     return [c for c in out if any(q[0].strip() for q in c)]
 
 
-def _wiersze(strona) -> list[dict]:
+def _wiersze(segmenty: list[list]) -> list[dict]:
     """Wiersze wizualne: segmenty tej samej linii (np. "Art. 4" + "[1]" + ". Z ...") sklejone."""
     out: list[dict] = []
-    for s in _segmenty(strona):
+    for s in segmenty:
         zn = [q for q in s if q[0].strip()]
         roz = Counter(round(q[1], 1) for q in zn).most_common(1)[0][0]
         y = Counter(round(q[3], 1) for q in zn if round(q[1], 1) == roz).most_common(1)[0][0]
         x, x1 = zn[0][2], zn[-1][2]
         p = out[-1] if out else None
-        if p and abs(y - p["y"]) <= 7 and p["x1"] <= x < p["x1"] + 40:
+        dopisek = x > MARGINES_X and p and 0.8 * p["roz"] < roz < p["roz"]  # uwaga z marginesu tuz za koncem wiersza tresci
+        if p and not dopisek and abs(y - p["y"]) <= 7 and p["x1"] <= x < p["x1"] + 40:
             p["z"] += s
             p["x1"] = x1
             continue
@@ -167,7 +170,23 @@ def daty_dopiskow(dopiski: list[str]) -> list[tuple[set[str], str]]:
     return wyn
 
 
-_NAWIAS = re.compile(r"[<>]|\[(?!\d{1,3}[a-z]?\])|(?<!\[\d)(?<!\[\d\d)\]")
+# "<" i ">" jako znaki wersji, nie nierownosci ("< 0,2 t/m^3") z tabel zalacznikow
+_NAWIAS = re.compile(r"<(?=[^\s\d=]|\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?\s?[.)])|(?:(?<=\S)|^)>(?!\s*\d+,\d)|\[(?!\d{1,3}[a-z]?\])|(?<!\[\d)(?<!\[\d\d)\]")
+
+
+def rozwin_zakres(t: str) -> list[str]:
+    """"Art. 94\u2013130. (pominiete)" -> osobna jednostka dla kazdego numeru; przy numerach z litera (12\u201318c) tylko konce zakresu."""
+    m = ZAKRES.match(t)
+    if not m:
+        return [t]
+    pre, a, b, kon, reszta = (m[1] or ""), m[2], m[3], m[4], m[5]
+    if a.isdigit() and b.isdigit() and 0 < int(b) - int(a) < 400:
+        nry = [str(n) for n in range(int(a), int(b) + 1)]
+    elif len(a) == len(b) == 1 and a.isalpha() and b.isalpha() and a < b:
+        nry = [chr(n) for n in range(ord(a), ord(b) + 1)]
+    else:
+        nry = [a, b]
+    return [f"{pre}{n}{kon} {reszta}" for n in nry]
 
 
 def _rodzaj(t: str) -> str:
@@ -200,20 +219,24 @@ def domknij_nawiasy(wiersze: list[tuple[str, float]]) -> tuple[list[tuple[str, f
 
 class _Brzmienia:
     """Kancelaria Sejmu zapisuje obok siebie [brzmienie dotychczasowe] <brzmienie nowe>, a date wejscia nowego na marginesie
-    ("Nowe brzmienie ust. 2 w art. 36 wejdzie w zycie z dn. 30.03.2027 r."). Stan na `na_dzien`: data pozniejsza = zostaje [ ],
-    data nie pozniejsza = zostaje < >. Artykul z datami po obu stronach dnia albo bez daty trafia do `nierozstrzygniete`."""
+    ("Nowe brzmienie ust. 2 w art. 36 wejdzie w zycie z dn. 30.03.2027 r."). Znaki te oznaczaja zmiany przyszle, wiec na `na_dzien`
+    obowiazuje [ ], chyba ze ktoras data z marginesu juz minela: wtedy rozstrzyga data przy artykule, a artykul bez jednoznacznej
+    daty trafia do `nierozstrzygniete`. Zmiana zalezna od zdarzenia ("z dniem uruchomienia systemu") nie ma daty = przyszla."""
 
     def __init__(self, caly: str, dopiski: list[str], na_dzien: str) -> None:
-        self.czynne = "<" in caly
-        self.kwadrat = self.czynne or bool(re.search(r"\[[^\]]{8,}\]", caly, re.S))
+        znaki = [m[0] for m in _NAWIAS.finditer(caly)]
+        self.czynne = "<" in znaki
+        self.kwadrat = self.czynne or bool(re.search(r"\[[^\]]{8,}\]", caly, re.S)) and bool(dopiski)
         self.daty = daty_dopiskow(dopiski)
+        self.minela = any(d <= na_dzien for _, d in self.daty)
         self.na_dzien, self.tryb, self.art = na_dzien, "", None
         self.nierozstrzygniete: set[str] = set()
 
     def nowe(self) -> bool:
         """Czy w biezacym artykule obowiazuje juz brzmienie z < >."""
-        wszystkie = {d <= self.na_dzien for _, d in self.daty}
-        moje = {d <= self.na_dzien for a, d in self.daty if self.art in a} or wszystkie
+        if not self.minela:
+            return False
+        moje = {d <= self.na_dzien for a, d in self.daty if self.art in a} or {d <= self.na_dzien for _, d in self.daty}
         if len(moje) == 1:
             return moje.pop()
         self.nierozstrzygniete.add(f"art. {self.art}")
@@ -254,6 +277,15 @@ class _Podzial:
             return True
         if t[0] in CUDZ and poprz.endswith(":"):
             return True
+        if m := ZAKRES.match(t):
+            self.tiret_x = None
+            if m[1] and m[1].startswith("Art"):
+                self.ost = {}
+            elif m[3].isalpha():
+                self.ost["lit"] = (ord(m[3][0]) - 96, "")
+            elif k := _LICZBA.match(m[3] + m[4]):
+                self.ost["ust" if m[4] == "." else "pkt"] = (int(k[1]), k[2])
+            return True
         if not JEDNOSTKA.match(t):
             return False
         if t[0] in "-\u2013\u2014":
@@ -290,17 +322,17 @@ def adnotacja_pdf(pdf: Path) -> str:
     import pypdfium2 as pdfium
     d = pdfium.PdfDocument(str(pdf))
     try:
-        return next((a for i in range(min(2, len(d))) if (a := _adnotacja(_wiersze(d[i]), 12.0))), "")
+        return next((a for i in range(min(2, len(d))) if (a := _adnotacja(_wiersze(_segmenty(d[i])), 12.0))), "")
     finally:
         d.close()
 
 
-def strony_pdf(pdf: Path) -> list[list[dict]]:
-    """Wiersze wizualne kazdej strony (najwolniejsza czesc odczytu; kontrola_u.py zapisuje je w cache)."""
+def strony_pdf(pdf: Path) -> list[list[list]]:
+    """Segmenty znakow kazdej strony (najwolniejsza czesc odczytu; kontrola_u.py zapisuje je w cache)."""
     import pypdfium2 as pdfium
     d = pdfium.PdfDocument(str(pdf))
     try:
-        return [_wiersze(d[i]) for i in range(len(d))]
+        return [_segmenty(d[i]) for i in range(len(d))]
     finally:
         d.close()
 
@@ -310,7 +342,7 @@ def odczytaj(pdf: Path, na_dzien: str | None = None) -> dict:
     adnotacja "Opracowano na podstawie ...", artykuly z niejasna wersja, daty przyszlych zmian z marginesu.
     ValueError(ZEPSUTA), gdy czcionka nie ma mapy znakow."""
     na_dzien = na_dzien or datetime.date.today().isoformat()
-    strony = strony_pdf(pdf)
+    strony = [_wiersze(s) for s in strony_pdf(pdf)]
     licz: Counter = Counter()
     zle = razem = 0
     for w in (w for s in strony for w in s):
@@ -340,7 +372,7 @@ def odczytaj(pdf: Path, na_dzien: str | None = None) -> dict:
     brzmienie = _Brzmienia("\n".join(t for t, _ in wiersze), dopiski, na_dzien)
     zalacznik_od = None
     for t, x in wiersze:
-        t = re.sub(r"^(\d+[a-z]{0,3}) ([.)]) ", r"\1\2 ", brzmienie(t))
+        t = re.sub(r"^(\d+[a-z]{0,3}|[a-z]{1,2}) ?([.)]) ?(?=[^\s\d.,)])", r"\1\2 ", brzmienie(t))
         if not t:
             continue
         if out and not podzial.nowa(t, x, out[-1]):
@@ -356,8 +388,7 @@ def odczytaj(pdf: Path, na_dzien: str | None = None) -> dict:
                 zalacznik_od = len(out)
             out.append(t)
     gotowe: list[str] = []
-    for nr, a in enumerate(out):
-        a = re.sub(f"[{MIEKKI}]", "", a)
+    for nr, a in ((i, c) for i, b in enumerate(out) for c in rozwin_zakres(re.sub(f"[{MIEKKI}]", "", b))):
         if zalacznik_od is not None and nr >= zalacznik_od:
             gotowe.append("> " + a)
             continue
