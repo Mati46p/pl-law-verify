@@ -732,7 +732,10 @@ def _artykuly_cytatu(wezel) -> list[dict] | None:
             biez[0] = wyzej + ((r, struktura.kanon(m[2])),)
             nagl[0] = True
             return True
-        if e[0] == "art":
+        if e[0] == "art" and out and e[2].lstrip().startswith(","):  # "stosuje sie art. 20g § 3, | art. 120, art. 123": zawiniete odeslanie
+            p = out[-1]["tresc"][-1]
+            out[-1]["tresc"][-1] = (p[0], p[1], f"{p[2].rstrip()} art. {e[1]}{e[2].lstrip()}")
+        elif e[0] == "art":
             out.append({"etykieta": e[1], "sciezka": biez[0], "tresc": [e]})
         elif e[0] is not None and out:
             out[-1]["tresc"].append(e)
@@ -974,7 +977,10 @@ def _segment_podst(seg: str, qs, scope, wezel, ctx: Ctx):
             return "blad", "brak_cytatu"
         tresc = bez_rodzica(tresc, sc[0])
         if len(sc) == 1:
-            tresc = _bez_obcych_artykulow([etykietuj(e) for e in tresc], sc[0][-1][0] == "art", wezel, ctx)
+            tresc = [etykietuj(e) for e in tresc]
+            if sc[0][-1][0] != "art" and any(e[0] == "art" for e in tresc):
+                return "blad", "obcy_artykul_w_cytacie"  # cytat ust./pkt/lit. nie zawiera artykulow: ELI wlalo inne polecenie (DU/2012/1166)
+            tresc = _bez_obcych_artykulow(tresc, sc[0][-1][0] == "art", wezel, ctx)
             ctx.ops.append({"typ": "zastap_jednostke", "cel": sc[0], "tresc": tresc, "zrodlo": wezel["id"]})
             return "ok", None
         tresc = [etykietuj(e) for e in rozbij_cytat(tresc, sc)]

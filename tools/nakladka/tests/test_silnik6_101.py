@@ -107,6 +107,14 @@ def test_dodanie_artykulu_ktory_istnieje_jest_bledem_a_uchylonego_nie():
     assert "Art. 5. Nowa." in T.tekst() and "uchylony" not in T.tekst()
 
 
+def test_zawiniete_odeslanie_w_cytacie_dzialu_nie_jest_nowym_artykulem():
+    T = _baza()
+    cyt = [_j("bran", "IIa", dzieci=[_j("arti", "5a", "Stosuje sie art. 2 i 3,"), _j("arti", "6", ", art. 7 oraz art. 8.")])]
+    assert _naloz(T, "po dziale II dodaje się dział IIa w brzmieniu:", cyt) == []
+    assert _arty(T) == ["1", "2", "3", "4", "5", "5a", "6"]
+    assert "Stosuje sie art. 2 i 3, art. 6, art. 7 oraz art. 8." in T.tekst()
+
+
 def test_struktura_z_naglowkow_tekstu():
     T = Tekst("## DZIAŁ I – Ogolne\nArt. 1. a.\n### Rozdział 2\nArt. 2. b.\n## DZIAŁ II\nArt. 3. c.\n")
     assert _naloz(T, "uchyla się rozdział 2;") == []
@@ -289,6 +297,13 @@ def test_obcy_artykul_w_cytacie_nie_trafia_do_tekstu():
     assert "Nowa." in T.tekst() and "Obca." not in T.tekst()
     assert _naloz(T, "po art. 5 dodaje się art. 5a w brzmieniu:", [_j("arti", "5a", "N."), _j("arti", "2", "Obca.")]) == ["obcy_artykul_w_cytacie"]
     assert _arty(T) == ["1", "2", "3", "4", "5", "5a", "6"]
+
+
+def test_artykul_w_cytacie_ustepu_to_blad_bez_zmiany_tekstu():
+    T = _baza()
+    przed = T.tekst()
+    assert _naloz(T, "w art. 3 ust. 1 otrzymuje brzmienie:", [_j("pass", "1", "Nowa."), _j("arti", "694^1", "Obca.")]) == ["obcy_artykul_w_cytacie"]
+    assert T.tekst() == przed
 
 
 def test_etykieta_z_litera_po_indeksie():
