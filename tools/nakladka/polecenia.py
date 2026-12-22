@@ -566,8 +566,22 @@ def bez_odmiany(s: str) -> str:
     return nrm(re.sub(r"(?<=\bpkt )(\d+[a-z]?)\)(?=[\s,;.]|$)", r"\1", s))
 
 
+DOPUSZCZA_ODMIANE = re.compile(r"\bw\s+(?:różn|odpowiedni)\w+\s+(?:przypadk|liczb)\w+")
+
+
 def _segment(seg: str, qs, scope, wezel, ctx: Ctx):
-    """-> ("scope", nowy_scope) | ("ok", None) | ("blad", powod)."""
+    """-> ("scope", nowy_scope) | ("ok", None) | ("blad", powod). Polecenie wprost dopuszczajace odmiane znakuje operacje
+    na wyrazach `odmiana` (aplikator dopasuje wtedy po lematach, gdy dokladna forma zawiedzie)."""
+    n0 = len(ctx.ops)
+    wynik = _segment_podst(seg, qs, scope, wezel, ctx)
+    if DOPUSZCZA_ODMIANE.search(seg):
+        for op in ctx.ops[n0:]:
+            if op["typ"] in ("zamien_wyrazy", "skresl_wyrazy"):
+                op["odmiana"] = True
+    return wynik
+
+
+def _segment_podst(seg: str, qs, scope, wezel, ctx: Ctx):
     s = seg.strip().rstrip(",;.:").strip()
     s = re.sub(r"^(?:oraz|a|i)\s+", "", s)
     s = re.sub(r"^[-–]\s+", "", s)  # tiret otwierajacy polecenie podpunktu
