@@ -256,7 +256,14 @@ class Tekst:
 
     # --- odczyt ---
     def znajdz(self, sciezka):
-        return self.idx.get(tuple(sciezka))
+        sc = tuple(sciezka)
+        u = self.idx.get(sc)
+        if u is None and ("ust", "1") in sc:
+            # art. bez ustepow (punkty wprost pod artykulem): nowele pisza "art. 17 ust. 1 pkt 2", tekst ma "art. 17 pkt 2"
+            i = sc.index(("ust", "1"))
+            if not any(k[i][0] == "ust" for k in self.idx if len(k) > i and k[:i] == sc[:i]):
+                u = self.idx.get(sc[:i] + sc[i + 1:])
+        return u
 
     def tekst_wlasny(self, u: Jednostka) -> str:
         return "\n".join(self.linie[u.start:u.wlasny_koniec])

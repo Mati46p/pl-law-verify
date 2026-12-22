@@ -20,11 +20,13 @@ def wzor_wyrazow(term: str) -> re.Pattern:
     t = term.replace("\xa0", " ").strip()
     out = []
     for c in re.split(r"\s+", t):
-        e = "".join(CUDZYSLOW if ZNAK_CUDZ.match(ch) else MYSLNIK if ZNAK_MYSL.match(ch) else re.escape(ch) for ch in c)
+        e = "".join(MYSLNIK + "[ \xa0]?" if ZNAK_MYSL.match(ch) and 0 < i < len(c) - 1 else CUDZYSLOW if ZNAK_CUDZ.match(ch)
+                    else MYSLNIK if ZNAK_MYSL.match(ch) else re.escape(ch) for i, ch in enumerate(c))  # zakres w bazie bywa "6- 9"
         out.append(e)
     p = r"[\s\xa0]+".join(out)
     pocz = r"(?<![\wąćęłńóśźż])" if re.match(r"\w", t) else ""
-    kon = r"(?![\wąćęłńóśźż])" if re.search(r"\w$", t) else ""
+    # za slowem moze stac przypis sklejony z tekstem ("EURO137)"): nie jest to dalszy ciag wyrazu
+    kon = r"(?:(?![\wąćęłńóśźż])|(?=\d{1,3}\)))" if re.search(r"\w$", t) else ""
     return re.compile(pocz + p + kon)
 
 
