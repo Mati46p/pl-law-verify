@@ -1,0 +1,102 @@
+"""Odczyt tekstu ujednoliconego (tools/tekst_u.py) i dowod aktualnosci (tools/dowod_aktualnosci.py), Refs #70."""
+import sys
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import dowod_aktualnosci as DA  # noqa: E402
+import tekst_u as U  # noqa: E402
+
+
+def dziel(wiersze, x=71.0):
+    p, out = U._Podzial(), ["Art. 1."]
+    for w in wiersze:
+        t, xx = w if isinstance(w, tuple) else (w, x)
+        if not p.nowa(t, xx, out[-1]):
+            out[-1] += " " + t
+        else:
+            out.append(t)
+    return out[1:]
+
+
+@pytest.mark.parametrize("adn, akty", [
+    ("Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 662, 912, 1273.", {"DU/2026/662", "DU/2026/912", "DU/2026/1273"}),
+    ("Opracowano na podstawie: Dz. U. z 1936 r. Nr 30, poz. 240, z 1945 r. Nr 48, poz. 271 i 273.",
+     {"DU/1936/240", "DU/1945/271", "DU/1945/273"}),
+    ("Dz.U. 1993 Nr 28 poz. 127, 1994 Nr 86 poz. 405, Nr 87 poz. 406", {"DU/1993/127", "DU/1994/405", "DU/1994/406"}),
+    ("", set())])
+def test_naglowek(adn, akty):
+    assert U.naglowek(adn) == akty
+
+
+def test_zlamany_adres_i_wiek_nie_sa_jednostka():
+    w = ["1. Przepis ustawy (Dz. U. poz.", "769) stosuje się do osoby, która ukończyła", "13. roku życia.", "2. Drugi ustęp."]
+    assert dziel(w) == ["1. Przepis ustawy (Dz. U. poz. 769) stosuje się do osoby, która ukończyła 13. roku życia.", "2. Drugi ustęp."]
+
+
+def test_czesc_wspolna_nie_jest_tiretem():
+    assert dziel(["1) pierwszy,", "2) drugi", "\u2013 uwzględniając potrzebę."]) == ["1) pierwszy,", "2) drugi \u2013 uwzględniając potrzebę."]
+
+
+def test_litera_po_oraz():
+    assert dziel(["1) punkt:", "a) jedno oraz", "b) drugie"]) == ["1) punkt:", "a) jedno oraz", "b) drugie"]
+
+
+def test_zalacznik_konczy_podzial_na_jednostki():
+    p = U._Podzial()
+    p.nowa("1. Ustęp.", 71, "Art. 110.")
+    p.nowa("Załącznik nr 1", 71, "Koniec.")
+    assert p.zalacznik
+
+
+BRZ = "Art. 36. [1. Stare brzmienie.] <1. Nowe brzmienie.> 2. Bez zmian."
+UWAGA = ["Nowe brzmienie ust. 1 w art. 36", "wejdzie w życie z", "dn. 30.03.2027 r.", "(Dz. U. z 2026 r.", "poz. 1273)."]
+
+
+def test_brzmienie_wg_daty():
+    assert U._Brzmienia(BRZ, UWAGA, "2026-12-22")(BRZ) == "Art. 36. 1. Stare brzmienie. 2. Bez zmian."
+    assert U._Brzmienia(BRZ, UWAGA, "2027-03-30")(BRZ) == "Art. 36. 1. Nowe brzmienie. 2. Bez zmian."
+
+
+def test_brzmienie_bez_daty_jest_nierozstrzygniete():
+    b = U._Brzmienia(BRZ, [], "2026-12-22")
+    b(BRZ)
+    assert b.nierozstrzygniete == {"art. 36"}
+
+
+def test_indeks_w_nawiasie_nie_jest_brzmieniem():
+    t = "Art. 4[1]. Tekst <nowy>."
+    assert "4[1]" in U._Brzmienia(t, UWAGA, "2026-12-22")(t)
+
+
+def test_zgubiony_nawias_domkniety_przed_nastepna_jednostka():
+    w = [("<§ 4. Nowe brzmienie", 97.0), ("dalszy ciąg.", 71.0), ("§ 5. Inny przepis.", 97.0), ("[§ 6. Stare.]", 97.0)]
+    out, naprawy = U.domknij_nawiasy(w)
+    assert out[1][0] == "dalszy ciąg.>" and out[2:] == w[2:] and len(naprawy) == 1
+
+
+def test_stara_mapa_znakow():
+    assert U.popraw_znaki("ß 1. Związek baptystûw ñgminaî") == "§ 1. Związek baptystów \u201egmina\u201d"
+
+
+META = {"references": {"Inf. o tekście jednolitym": [{"id": "DU/2020/100"}],
+                       "Akty zmieniające": [{"id": "DU/2019/5", "date": "2019-02-01"}, {"id": "DU/2021/7", "date": "2021-02-01"},
+                                            {"id": "DU/2022/8", "date": "2022-02-01"}, {"id": "DU/2026/9", "date": "2027-01-01"}]}}
+OGL = {"DU/2020/100": "2020-01-15"}
+
+
+def test_dowod_kazda_nowela_osobno():
+    r = DA.ocen_akt(META, "DU/2000/1", "2026-12-22", {"DU/2020/100", "DU/2021/7"}, {"DU/2022/8": "powiazanie_bez_zmiany"}, OGL)
+    assert r["nowele"] == {"DU/2021/7": "naglowek_u", "DU/2022/8": "bez_zmiany"} and r["dowod"] == "naglowek_u"
+
+
+@pytest.mark.parametrize("wynik", ["wskazana", "nie_wiadomo"])
+def test_watpliwosc_to_brak_dowodu(wynik):
+    r = DA.ocen_akt(META, "DU/2000/1", "2026-12-22", {"DU/2020/100", "DU/2021/7"}, {"DU/2022/8": wynik}, OGL)
+    assert r["dowod"] is None and r["do_nalozenia"] == ["DU/2022/8"]
+
+
+def test_naglowek_starszej_bazy_nie_dowodzi():
+    r = DA.ocen_akt(META, "DU/2000/1", "2026-12-22", {"DU/2010/50", "DU/2021/7", "DU/2022/8"}, {}, OGL)
+    assert r["dowod"] is None and len(r["do_nalozenia"]) == 2

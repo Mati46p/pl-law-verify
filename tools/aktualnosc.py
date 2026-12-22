@@ -28,6 +28,7 @@ import os
 import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+STAN_NA = "2026-12-22"  # dzien, na ktory liczymy stan prawa (wspolny dla dowodu aktualnosci, nakladki i tekstow U)
 PREFIKS_ZMIENIAJACE = "Akty zmieniaj"
 PREFIKS_TJ = "Inf. o tek"
 PREFIKSY_UCHYLENIA = ("Akty uchylone", "Akty uznane za uchylone")  # na akcie uchylajacym: cel + data wejscia uchylenia

@@ -1,0 +1,416 @@
+"""Tekst ujednolicony Kancelarii Sejmu (ELI typ U, data/pdf_u/RRRR_POZ.pdf) -> tekst jednostek i dowod aktualnosci (Refs #70).
+
+PDF ma staly uklad: tresc jedna czcionka (zwykle 12 pt), przypisy mniejsza na dole strony, indeksy gorne jeszcze mniejsze,
+na marginesie pierwszej strony "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 468, 473". Odczyt idzie po
+rozmiarze i polozeniu znakow (pypdfium2), nie po samym tekscie, wiec przypisy i indeksy gorne nie mieszaja sie z trescia:
+  - stopka/naglowek strony i przypisy sa pomijane, znacznik przypisu "1)" w indeksie gornym znika,
+  - inny indeks gorny ("4[1]", "4 1") zostaje jako "4^1" (konwencja parse_act),
+  - nowy wiersz wyniku = nowa jednostka (Art., ust., par., pkt, lit., tiret) albo naglowek; reszta to ciag dalszy.
+naglowek() zwraca zbior ELI z adnotacji "Opracowano na podstawie": to dowod, ktore nowele tekst obejmuje.
+
+Uzycie: python tools/tekst_u.py DU/1964/296   (wypisuje naglowek i tekst)
+        python tools/tekst_u.py --naglowki     (results/naglowki_u.json ze wszystkich PDF)
+"""
+import ctypes
+import datetime
+import json
+import os
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from tekst_do_html import popraw_cudzyslowy_ocr  # noqa: E402
+
+ZEPSUTA = "zepsuta_czcionka"
+_ET = r"\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?"
+JEDNOSTKA = re.compile(rf"^(?:Art\.\s*{_ET}\s*\.|§\s*{_ET}\s*\.|{_ET}\.\s|{_ET}\)|[a-z]{{1,3}}\)|[\u2013\u2014-]\s)")
+NAGLOWEK = re.compile(r"^(?:DZIAŁ|Dział|Rozdział|ROZDZIAŁ|Oddział|ODDZIAŁ|TYTUŁ|Tytuł|KSIĘGA|Księga|CZĘŚĆ|Część|Załącznik|ZAŁĄCZNIK)\s*(?:[IVXLC\d]|nr\b|WST|OG|SZCZ|PIERW|DRUG|TRZEC|CZWAR|PIĄT|SZÓST|SIÓD|$)")
+ZALACZNIK = re.compile(r"^(?:Załącznik|ZAŁĄCZNIK)(?:i|I)?(?:\s+(?:nr|Nr|NR)\s*\d+[a-z]?)?(?:\s+do\s+ustawy.*)?$")
+SZUM = re.compile(r"^(?:©?\s*Kancelaria Sejmu.*|s\. ?\d+\s*/\s*\d+|\d{4}-\d{2}-\d{2}|\d{2}\.\d{2}\.\d{4}(?: r\.)?)$")
+ART_Z_RESZTA = re.compile(rf"^(Art\.\s*{_ET}\s*\.)\s+((?:§\s*)?{_ET}\.\s.*)$", re.S)
+CUDZ = "\u201e\"\u201c\u00f1"
+MARGINES_X = 480  # dopiski na marginesie ("Dodany ust. 3 wejdzie w zycie z dn. ...") stoja na prawo od tresci
+MIEKKI = "\ufffe\u00ad\uffff\x02"
+
+
+# Starsze PDF (ok. 1998-2005) maja zla mape znakow: "baptystûw", "ß 1", "ñgminaî" (zmierzone w tools/kontrola_u.py)
+ZLE_ZNAKI = str.maketrans({"û": "ó", "ß": "§", "ñ": "\u201e", "î": "\u201d", "ì": "\u201e"})
+
+
+def popraw_znaki(t: str) -> str:
+    """Naprawia zla mape znakow tylko w dokumencie, ktory ja ma ("ß" przed numerem albo "û" w polskim slowie)."""
+    if re.search(r"ß ?\d|[a-ząćęłńóśźż]û[a-ząćęłńóśźż]", t):
+        t = t.translate(ZLE_ZNAKI)
+    t = t.replace(",,", "\u201e").replace("''", "\u201d")
+    return popraw_cudzyslowy_ocr(t) if '"' in t else t
+
+
+def _segmenty(strona) -> list[list]:
+    """Segmenty strony (wiersze wg pdfium): znaki (znak, rozmiar, x, y)."""
+    import pypdfium2.raw as R
+    tp = strona.get_textpage()
+    x, y = ctypes.c_double(), ctypes.c_double()
+    out, cur = [], []
+    for i in range(tp.count_chars()):
+        u = R.FPDFText_GetUnicode(tp.raw, i)
+        if u in (10, 13):
+            if cur:
+                out.append(cur)
+                cur = []
+            continue
+        R.FPDFText_GetCharOrigin(tp.raw, i, x, y)
+        cur.append((chr(u) if u else MIEKKI[0], R.FPDFText_GetFontSize(tp.raw, i), x.value, y.value))
+    if cur:
+        out.append(cur)
+    return [c for c in out if any(q[0].strip() for q in c)]
+
+
+def _wiersze(strona) -> list[dict]:
+    """Wiersze wizualne: segmenty tej samej linii (np. "Art. 4" + "[1]" + ". Z ...") sklejone."""
+    out: list[dict] = []
+    for s in _segmenty(strona):
+        zn = [q for q in s if q[0].strip()]
+        roz = Counter(round(q[1], 1) for q in zn).most_common(1)[0][0]
+        y = Counter(round(q[3], 1) for q in zn if round(q[1], 1) == roz).most_common(1)[0][0]
+        x, x1 = zn[0][2], zn[-1][2]
+        p = out[-1] if out else None
+        if p and abs(y - p["y"]) <= 7 and p["x1"] <= x < p["x1"] + 40:
+            p["z"] += s
+            p["x1"] = x1
+            continue
+        out.append({"z": list(s), "roz": roz, "y": y, "x": x, "x1": x1, "zn0": zn[0][1]})
+    return out
+
+
+def _tekst_wiersza(w: dict, tresc: float) -> str:
+    """Znaki wiersza -> tekst; indeks gorny: znacznik przypisu znika, inny indeks -> ^N."""
+    out, i, z = [], 0, w["z"]
+
+    def gorny(q):
+        return q[1] <= 0.8 * tresc and q[3] > w["y"] + 1
+    while i < len(z):
+        c = z[i]
+        if c[0].strip() and gorny(c):
+            j, ind = i, ""
+            while j < len(z) and (not z[j][0].strip() or gorny(z[j])):
+                ind += z[j][0]
+                j += 1
+            goly = re.sub(r"\s+", "", ind)
+            odstep = " " if ind[-1:].isspace() else ""
+            if re.fullmatch(r"(?:\d{1,3}\)[,;]?)+", goly):
+                out.append(odstep)
+            elif m := re.fullmatch(r"\[?(\d{1,3}[a-z]{0,2})\]?((?:\d{1,3}\))*)", goly):
+                out.append("^" + m[1] + odstep)
+            else:
+                out.append(ind)
+            i = j
+            continue
+        out.append(c[0])
+        i += 1
+    return re.sub(r"[ \t\xa0]+", " ", "".join(out)).strip()
+
+
+def _przypisy(wiersze: list[dict], tresc: float) -> set[int]:
+    """Numery wierszy przypisow: blok mniejsza czcionka od "N)" (numer w indeksie) do konca strony albo do wiersza trescia."""
+    wyn, w_bloku = set(), False
+    for i, w in enumerate(wiersze):
+        maly = w["roz"] <= tresc - 1
+        if maly and w["zn0"] < w["roz"] and re.match(r"^\d{1,3}\)", "".join(q[0] for q in w["z"]).strip()):
+            w_bloku = True
+        elif not maly:
+            w_bloku = False
+        if w_bloku:
+            wyn.add(i)
+    return wyn
+
+
+def _adnotacja(wiersze: list[dict], tresc: float) -> str:
+    """Adnotacja "Opracowano na podstawie" z marginesu; jej wiersze dostaja znacznik `margines`."""
+    for i, w in enumerate(wiersze):
+        if not _tekst_wiersza(w, tresc).startswith("Opracowano"):
+            continue
+        cz = []
+        for v in wiersze[i:]:
+            if abs(v["x"] - w["x"]) > 12:
+                break
+            v["margines"] = True
+            cz.append(_tekst_wiersza(v, tresc))
+        return re.sub(r"\s+", " ", re.sub(f"[{MIEKKI}] ?|(?<=[a-z])- (?=[a-z])", "", " ".join(cz))).strip()
+    return ""
+
+
+_LICZBA = re.compile(r"^(\d+)([a-z]{0,6}(?:\^\d+[a-z]{0,2})?)([.)])")
+_SKROT = re.compile(r"(?:\b(?:poz|str|t|rozdz|art|ust|pkt|nr|lit|r|zm|Dz|U|tj|i|oraz|lub|albo|do|z|w|o|od|a|na)\.?|,|§|[-\u2013])$", re.I)
+
+
+DATA_WEJSCIA = re.compile(r"z\s*dn(?:iem|\.)?\s*(\d{1,2})\.\s?(\d{2})\.\s?(\d{4})")
+_ART_DOPISKU = re.compile(r"\bart\.\s*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)(?:\s*[-\u2013]\s*(\d+))?((?:\s*(?:,|i|oraz)\s*\d+[a-z]{0,6}(?:\^\d+)?)*)")
+
+
+def daty_dopiskow(dopiski: list[str]) -> list[tuple[set[str], str]]:
+    """Uwagi z marginesu ("Nowe brzmienie ust. 2 w art. 36 wejdzie w zycie z dn. 30.03.2027 r.") -> [(numery art., data ISO)]."""
+    t = re.sub(r"\s+", " ", re.sub(f"[{MIEKKI}] ?", "", " ".join(dopiski)))
+    wyn, od = [], 0
+    for m in DATA_WEJSCIA.finditer(t):
+        # adres Dz.U. konczy poprzednia uwage: "(Dz. U. z 2026 r. poz. 1273)."
+        kon = max((x.end() for x in re.finditer(r"poz\. [^()]*\)\.?", t[od:m.start()])), default=0)
+        arty = set()
+        for a in _ART_DOPISKU.finditer(t[od + kon:m.start()]):
+            arty.add(a[1])
+            if a[2] and a[1].isdigit():
+                arty |= {str(n) for n in range(int(a[1]), min(int(a[2]), int(a[1]) + 200) + 1)}
+            arty |= set(re.findall(r"\d+[a-z]{0,6}(?:\^\d+)?", a[3] or ""))
+        wyn.append((arty, f"{m[3]}-{m[2]}-{int(m[1]):02d}"))
+        od = m.end()
+    return wyn
+
+
+_NAWIAS = re.compile(r"[<>]|\[(?!\d{1,3}[a-z]?\])|(?<!\[\d)(?<!\[\d\d)\]")
+
+
+def _rodzaj(t: str) -> str:
+    """Rodzaj jednostki na poczatku wiersza: "Art", "\u00a7", "1." -> ".", "1)" -> "1)", "a)" -> "a)", tiret "-", "" = ciag dalszy."""
+    if not JEDNOSTKA.match(t):
+        return ""
+    if t.startswith(("Art", "\u00a7")):
+        return t[:1]
+    m = _LICZBA.match(t)
+    return m[3] if m else "a)" if t[0].isalpha() else "-"
+
+
+def domknij_nawiasy(wiersze: list[tuple[str, float]]) -> tuple[list[tuple[str, float]], list[str]]:
+    """Zgubiony ">" albo "]" (literowka zrodla, np. KPC art. 477^14 par. 4): nawias, po ktorym nastepnym znakiem wersji nie jest jego
+    zamkniecie, konczy sie przed najblizsza jednostka tego samego rodzaju. Zwraca tez miejsca napraw."""
+    wiersze, naprawy = list(wiersze), []
+    znaki = [(i, m[0], m.end()) for i, (t, _) in enumerate(wiersze) for m in _NAWIAS.finditer(t)]
+    if not any(z == "<" for _, z, _ in znaki):
+        return wiersze, naprawy
+    for k, (i, z, kon) in enumerate(znaki):
+        if z not in "<[" or k + 1 < len(znaki) and znaki[k + 1][1] == {"<": ">", "[": "]"}[z]:
+            continue
+        rodz = _rodzaj(wiersze[i][0][kon:]) if kon == 1 else ""
+        do = znaki[k + 1][0] if k + 1 < len(znaki) else len(wiersze)
+        j = next((j for j in range(i + 1, do) if (r := _rodzaj(wiersze[j][0])) and r in (rodz, "A")), do)
+        wiersze[j - 1] = (wiersze[j - 1][0] + {"<": ">", "[": "]"}[z], wiersze[j - 1][1])
+        naprawy.append(wiersze[i][0][:60])
+    return wiersze, naprawy
+
+
+class _Brzmienia:
+    """Kancelaria Sejmu zapisuje obok siebie [brzmienie dotychczasowe] <brzmienie nowe>, a date wejscia nowego na marginesie
+    ("Nowe brzmienie ust. 2 w art. 36 wejdzie w zycie z dn. 30.03.2027 r."). Stan na `na_dzien`: data pozniejsza = zostaje [ ],
+    data nie pozniejsza = zostaje < >. Artykul z datami po obu stronach dnia albo bez daty trafia do `nierozstrzygniete`."""
+
+    def __init__(self, caly: str, dopiski: list[str], na_dzien: str) -> None:
+        self.czynne = "<" in caly
+        self.kwadrat = self.czynne or bool(re.search(r"\[[^\]]{8,}\]", caly, re.S))
+        self.daty = daty_dopiskow(dopiski)
+        self.na_dzien, self.tryb, self.art = na_dzien, "", None
+        self.nierozstrzygniete: set[str] = set()
+
+    def nowe(self) -> bool:
+        """Czy w biezacym artykule obowiazuje juz brzmienie z < >."""
+        wszystkie = {d <= self.na_dzien for _, d in self.daty}
+        moje = {d <= self.na_dzien for a, d in self.daty if self.art in a} or wszystkie
+        if len(moje) == 1:
+            return moje.pop()
+        self.nierozstrzygniete.add(f"art. {self.art}")
+        return False
+
+    def __call__(self, t: str) -> str:
+        if not self.kwadrat:
+            return t
+        out = []
+        for cz in re.split(f"({_NAWIAS.pattern})", t):
+            if cz in ("<", "["):
+                self.tryb = cz
+            elif cz in (">", "]"):
+                self.tryb = ""
+            elif cz:
+                if m := re.match(r"\s*Art\.\s*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.", cz):
+                    self.art = m[1]
+                if not self.tryb or not self.czynne or (self.tryb == "<") == self.nowe():
+                    out.append(cz)
+        return re.sub(r"\s+", " ", "".join(out)).strip()
+
+
+class _Podzial:
+    """Czy wiersz zaczyna jednostke. Sam wzorzec etykiety nie wystarcza: zlamany wiersz "... poz. / 769) stosuje sie" to ciag
+    dalszy, a "\u2013 uwzgledniajac ..." po ostatnim punkcie to czesc wspolna wyliczenia, nie tiret."""
+
+    def __init__(self) -> None:
+        self.ost: dict[str, tuple[int, str]] = {}
+        self.tiret_x: float | None = None
+        self.zalacznik = False  # za ustawa: tabele i numeracja zalacznika nie sa ustepami ostatniego artykulu
+
+    def nowa(self, t: str, x: float, poprz: str) -> bool:
+        poprz = poprz.rstrip()
+        if ZALACZNIK.match(t) and poprz[-1:] in ".;)\u201d":
+            self.zalacznik = True
+        if self.zalacznik or NAGLOWEK.match(t):
+            self.tiret_x = None
+            return True
+        if t[0] in CUDZ and poprz.endswith(":"):
+            return True
+        if not JEDNOSTKA.match(t):
+            return False
+        if t[0] in "-\u2013\u2014":
+            if poprz.endswith(":") or (self.tiret_x is not None and abs(x - self.tiret_x) < 6):
+                self.tiret_x = x
+                return True
+            self.tiret_x = None
+            return False
+        m = _LICZBA.match(t)
+        if m:
+            rodz, num = ("ust" if m[3] == "." else "pkt"), (int(m[1]), m[2])
+            ost = self.ost.get(rodz)
+            kolejna = num[0] == 1 or ost is not None and (num[0] == ost[0] + 1 and not num[1] or num[0] == ost[0] and num != ost)
+            if not kolejna and (_SKROT.search(poprz) or poprz[-1:] not in ".;:)\u201d" or ost is None or num[0] <= ost[0]):
+                return False
+            self.ost[rodz] = num
+            if rodz == "ust":
+                self.ost.pop("pkt", None)
+        elif t.startswith("Art"):
+            self.ost = {}
+            if (r := ART_Z_RESZTA.match(t)) and (m := _LICZBA.match(r[2].lstrip("§ "))):
+                self.ost["ust"] = (int(m[1]), m[2])
+        elif re.match(r"[a-z]\)", t):
+            n = (ord(t[0]) - 96, "")
+            if n[0] != 1 and n[0] != self.ost.get("lit", (0, ""))[0] + 1 and _SKROT.search(poprz) and not poprz.endswith(","):
+                return False
+            self.ost["lit"] = n
+        self.tiret_x = None
+        return True
+
+
+def adnotacja_pdf(pdf: Path) -> str:
+    """Sama adnotacja "Opracowano na podstawie" (strony 1-2), bez czytania calego PDF."""
+    import pypdfium2 as pdfium
+    d = pdfium.PdfDocument(str(pdf))
+    try:
+        return next((a for i in range(min(2, len(d))) if (a := _adnotacja(_wiersze(d[i]), 12.0))), "")
+    finally:
+        d.close()
+
+
+def strony_pdf(pdf: Path) -> list[list[dict]]:
+    """Wiersze wizualne kazdej strony (najwolniejsza czesc odczytu; kontrola_u.py zapisuje je w cache)."""
+    import pypdfium2 as pdfium
+    d = pdfium.PdfDocument(str(pdf))
+    try:
+        return [_wiersze(d[i]) for i in range(len(d))]
+    finally:
+        d.close()
+
+
+def odczytaj(pdf: Path, na_dzien: str | None = None) -> dict:
+    """-> {tekst, adnotacja, nierozstrzygniete, domkniete_nawiasy, daty_przyszle}: tekst jednostek wg stanu na `na_dzien` (domyslnie dzis),
+    adnotacja "Opracowano na podstawie ...", artykuly z niejasna wersja, daty przyszlych zmian z marginesu.
+    ValueError(ZEPSUTA), gdy czcionka nie ma mapy znakow."""
+    na_dzien = na_dzien or datetime.date.today().isoformat()
+    strony = strony_pdf(pdf)
+    licz: Counter = Counter()
+    zle = razem = 0
+    for w in (w for s in strony for w in s):
+        for q in w["z"]:
+            if q[0].strip():
+                licz[round(q[1], 1)] += 1
+                razem += 1
+                zle += (ord(q[0]) < 32 and q[0] not in MIEKKI) or 0xE000 <= ord(q[0]) < 0xF900
+    if not razem or zle / razem > 0.005:
+        raise ValueError(ZEPSUTA)
+    tresc = licz.most_common(1)[0][0]
+    adnotacja = next((a for s in strony[:2] if (a := _adnotacja(s, tresc))), "")
+    dopiski, wiersze = [], []
+    for s in strony:
+        przyp = _przypisy(s, tresc)
+        for i, w in enumerate(s):
+            if i in przyp or w.get("margines"):
+                continue
+            t = _tekst_wiersza(w, tresc)
+            if w["x"] > MARGINES_X and w["roz"] <= tresc - 1:
+                dopiski.append(t)
+            elif t and not SZUM.match(t.strip(MIEKKI)):
+                wiersze.append((t, w["x"]))
+    wiersze, naprawy = domknij_nawiasy(wiersze)
+    out: list[str] = []
+    podzial = _Podzial()
+    brzmienie = _Brzmienia("\n".join(t for t, _ in wiersze), dopiski, na_dzien)
+    zalacznik_od = None
+    for t, x in wiersze:
+        t = re.sub(r"^(\d+[a-z]{0,3}) ([.)]) ", r"\1\2 ", brzmienie(t))
+        if not t:
+            continue
+        if out and not podzial.nowa(t, x, out[-1]):
+            p = out[-1]
+            if p[-1] in MIEKKI:
+                out[-1] = p[:-1] + t
+            elif p.endswith("-") and p[-2:-1].isalpha():
+                out[-1] = p + t
+            else:
+                out[-1] = p + " " + t
+        else:
+            if podzial.zalacznik and zalacznik_od is None:
+                zalacznik_od = len(out)
+            out.append(t)
+    gotowe: list[str] = []
+    for nr, a in enumerate(out):
+        a = re.sub(f"[{MIEKKI}]", "", a)
+        if zalacznik_od is not None and nr >= zalacznik_od:
+            gotowe.append("> " + a)
+            continue
+        m = ART_Z_RESZTA.match(a)
+        # "### Art." jak w LawCodex: konwerter wznawia podzial po niedomknietym cudzyslowie na naglowku artykulu
+        gotowe += ["### " + m[1], m[2]] if m else ["### " + a if a.startswith("Art.") else a]
+    return {"tekst": popraw_znaki("\n".join(gotowe) + "\n"), "adnotacja": adnotacja,
+            "nierozstrzygniete": sorted(brzmienie.nierozstrzygniete), "domkniete_nawiasy": naprawy,
+            "daty_przyszle": sorted({d for _, d in brzmienie.daty if d > na_dzien})}
+
+
+def naglowek(adnotacja: str) -> set[str]:
+    """"t.j. Dz. U. z 2017 r. poz. 2278, z 2026 r. Nr 5, poz. 10 i 11" -> {"DU/2017/2278", "DU/2026/10", "DU/2026/11"}."""
+    wyn, rok, tryb = set(), None, None
+    for m in re.finditer(r"((?:19|20)\d{2})\s*(?:r\b|(?=Nr\b|poz\b))|\b(Nr)\b|\b(poz)\b|(\d+)", adnotacja):
+        if m[1]:
+            rok, tryb = m[1], None
+        elif m[2]:
+            tryb = "nr"
+        elif m[3]:
+            tryb = "poz"
+        elif tryb == "poz" and rok:
+            wyn.add(f"DU/{rok}/{int(m[4])}")
+    return wyn
+
+
+def _naglowek_pliku(x: tuple[str, str]) -> tuple[str, dict]:
+    adn = adnotacja_pdf(Path(x[1]))
+    return x[0], {"adnotacja": adn, "akty": sorted(naglowek(adn))}
+
+
+def zapisz_naglowki(dane: Path, out: Path, procesy: int = 3) -> dict:
+    """Naglowki wszystkich PDF ujednoliconych -> results/naglowki_u.json: {akt: {adnotacja, akty}} (dowod aktualnosci)."""
+    from concurrent.futures import ProcessPoolExecutor
+    idx = json.loads((dane / "pdf_u" / "index.json").read_text(encoding="utf-8"))
+    pliki = [(a, str(dane / "pdf_u" / w["plik"])) for a, w in sorted(idx.items()) if w["ma_u"]]
+    with ProcessPoolExecutor(procesy) as ex:
+        wyn = dict(ex.map(_naglowek_pliku, pliki, chunksize=16))
+    out.write_text(json.dumps(wyn, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    return wyn
+
+
+def main() -> None:
+    dane = Path(os.environ.get("LEAN_PL_LAW_DATA") or r"C:\Users\mati0\pl-law-verify\data")
+    if sys.argv[1:] == ["--naglowki"]:
+        w = zapisz_naglowki(dane, Path(__file__).resolve().parent.parent / "results" / "naglowki_u.json")
+        print(f"naglowki: {len(w)}, bez odczytanych pozycji: {sum(not v['akty'] for v in w.values())}")
+        return
+    for e in sys.argv[1:]:
+        _, r, p = e.split("/")
+        w = odczytaj(dane / "pdf_u" / f"{r}_{int(p)}.pdf")
+        print(w["adnotacja"], sorted(naglowek(w["adnotacja"])), w["nierozstrzygniete"], w["daty_przyszle"], w["tekst"], sep="\n")
+
+
+if __name__ == "__main__":
+    main()
