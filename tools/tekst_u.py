@@ -185,7 +185,7 @@ def daty_dopiskow(dopiski: list[str]) -> list[tuple[set[str], str]]:
 # "<" i ">" jako znaki wersji, nie nierownosci ("< 0,2 t/m^3") z tabel zalacznikow
 # (nowe brzmienie moze zaczynac sie liczba: "[60 dni] <120 dni>", "[1 lipca 2026 r.]<1 wrzesnia 2026 r.>")
 # nawias wzoru "[(P - Po) - (K - Am)] × 30 %" zostaje w tekscie (CIT art. 15c i 24ca)
-_NAWIAS = re.compile(r"<(?=\s[A-ZŁŚŻŹĆ]\w{3})|(?<=\])<(?=\d)|(?<=\] )<(?=\d)|<(?=\d[^<>]{0,40}>(?!\s*\d))|<(?=[^\s\d=]|\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?\s?[.)])|(?:(?<=\S)|^)>(?!\s*\d+,\d)|\[(?!\d{1,3}[a-z]?\]|(?:t|g|kg|[MG]J|[kM]Wh?)\]|\([^\[\]]*\)\]\s*[\u00d7\u00b7])|(?<!\[[\dtg])(?<!\[\d\d)(?<!\[(?:kg|MJ|GJ|kW|MW))(?<!\[[kM]Wh)\](?!\s*[\u00d7\u00b7])")
+_NAWIAS = re.compile(r"<(?=\s[A-ZŁŚŻŹĆ]\w{3})|(?<=\])<(?=\d)|(?<=\] )<(?=\d)|<(?=\d[^<>]{0,40}>(?!\s*\d))|<(?=[^\s\d=]|\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?\s?[.)])|(?:(?<=\S)|^)>(?!\s*\d+,\d)|(?<!=\s)\[(?!\d{1,3}[a-z]?\]|(?:t|g|kg|[MG]J|[kM]Wh?)\]|\([^\[\]]*\)\]\s*[\u00d7\u00b7])|(?<!\[[\dtg])(?<!\[\d\d)(?<!\[(?:kg|MJ|GJ|kW|MW))(?<!\[[kM]Wh)\](?!\s*[\u00d7\u00b7])")
 
 
 def rozwin_zakres(t: str) -> list[str]:

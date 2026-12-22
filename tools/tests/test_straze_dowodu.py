@@ -66,3 +66,10 @@ def test_przyszle_uchylenie_zostaje_w_mocy():
     t = "[Art. 5. Przepis jeszcze obowiązuje.]"
     b = U._Brzmienia(t, ["Przepis uchylający art. 5 wejdzie w życie z dn. 18.02.2027 r."], "2026-12-19")
     assert b(t) == "Art. 5. Przepis jeszcze obowiązuje." and not b.nierozstrzygniete
+
+
+def test_nawias_wzoru_zlamany_na_wiersze_nie_jest_znakiem_wersji():
+    w = [("oblicza się według wzoru:", 70), ("ZOr = [", 70), ("P − G − O", 90), ("× H] × W", 90), ("Art. 6. <2. Nowe.>", 70)]  # DU/2007/343 art. 5
+    wiersze, naprawy = U.domknij_nawiasy(w)
+    b = U._Brzmienia("\n".join(x for x, _ in wiersze), [], "2026-12-19")
+    assert not naprawy and [b(x) for x, _ in wiersze[:4]] == [x for x, _ in w[:4]]
