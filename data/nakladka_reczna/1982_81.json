@@ -1,0 +1,23 @@
+[
+ {
+  "nowela": "DU/1990/198",
+  "wynik": "nie_zmienia",
+  "cytat": "z ustawy z dnia 26 marca 1982 r. o zmianie ustawy - Kodeks cywilny oraz o uchyleniu\n ustawy o uregulowaniu własności gospodarstw rolnych",
+  "uzasadnienie": "Nowela wymienia ustawę tylko w liście zadań i kompetencji przechodzących na inne organy (art. 7 § 1-3), bez zmiany brzmienia.",
+  "operacje": [],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ },
+ {
+  "nowela": "DU/1991/464",
+  "wynik": "zmienia",
+  "cytat": "( Dz. U. Nr 11, poz. 81 ) w art. 8 skreśla się § 4.\n 2. \n Do ostatecznych decyzji",
+  "uzasadnienie": "Art. 63 ust. 1 noweli skreśla § 4 w art. 8; obowiązuje od 1 stycznia 1992 r.",
+  "operacje": [
+   {
+    "stary": "§ 4. Jeżeli po wejściu w życie niniejszej ustawy, w związku z uchyleniem lub stwierdzeniem nieważności ostatecznej decyzji terenowego organu administracji państwowej, ma nastąpić ponowne rozpatrzenie sprawy - podlega ona przekazaniu właściwemu sądowi.",
+    "nowy": "§ 4. (skreślony)"
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ }
+]

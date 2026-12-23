@@ -1,0 +1,15 @@
+[
+ {
+  "nowela": "DU/2010/1726",
+  "wynik": "zmienia",
+  "cytat": "w art. 1 pkt 1 otrzymuje brzmienie: „ 1) w art. 5a w pkt 25 kropkę zastępuje się średnikiem i dodaje się pkt 26 w brzmieniu: „ 26) spółce niebędącej osobą prawną",
+  "uzasadnienie": "Nowela nadaje art. 1 pkt 1 nowe brzmienie: zmieniają się numery punktów (23 na 25, 24 na 26), treść definicji bez zmian; art. 21 noweli obowiązuje od dnia ogłoszenia.",
+  "operacje": [
+   {
+    "stary": "1\\) w art. 5a w pkt 23 kropkę zastępuje się średnikiem i dodaje się pkt 24 w brzmieniu:\n\n> „24\\) spółce niebędącej",
+    "nowy": "1\\) w art. 5a w pkt 25 kropkę zastępuje się średnikiem i dodaje się pkt 26 w brzmieniu:\n\n> „26\\) spółce niebędącej"
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ }
+]

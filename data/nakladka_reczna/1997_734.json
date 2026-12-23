@@ -1,0 +1,19 @@
+[
+ {
+  "nowela": "DU/1998/1062",
+  "wynik": "zmienia",
+  "cytat": "w pkt 1 w art. 1 w ust. 2 pkt 2 skreśla się, \n 2) \n w pkt 6 w art. 10 ust. 2-4 skreśla się",
+  "uzasadnienie": "Art. 2 noweli skreśla w art. 1 naszej ustawy dwie jednostki cytowane w pkt 1 i pkt 6; obowiązuje od 1 stycznia 1999 r.",
+  "operacje": [
+   {
+    "stary": "> 2\\) Krajowego Związku Kas Powszechnego Ubezpieczenia Zdrowotnego, zwanego dalej «Krajowym Związkiem Kas», oraz kas regionalnych i kas branżowych powszechnego ubezpieczenia zdrowotnego, zwanych dalej «kasami regionalnymi» i «kasami branżowymi».",
+    "nowy": "> 2\\) (skreślony)"
+   },
+   {
+    "stary": "> 2\\. Informację o stwierdzonych nieprawidłowościach prezes izby przekazuje:\n\n> 1\\) jeżeli dotyczą działalności kasy regionalnej lub kasy branżowej - Zarządowi Krajowego Związku Kas,\n\n> 2\\) jeżeli dotyczą działalności Krajowego Związku Kas - Prezesowi Rady Ministrów, Ministrowi Finansów oraz Ministrowi Zdrowia i Opieki Społecznej.\n\n> 3\\. Informacje o stwierdzonych nieprawidłowościach w zakresie rozliczeń zadań zleconych Krajowemu Związkowi Kas, kasom regionalnym lub kasom branżowym, izba przekazuje organom zlecającym te zadania.\n\n> 4\\. Zarząd Krajowego Związku Kas jest obowiązany przedstawić kolegium izby w terminie jednego miesiąca informację o podjętych działaniach mających na celu usunięcie stwierdzonych nieprawidłowości.”;",
+    "nowy": "> 2\\. (skreślony)\n\n> 3\\. (skreślony)\n\n> 4\\. (skreślony)”;"
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ }
+]

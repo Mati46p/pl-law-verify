@@ -1,0 +1,15 @@
+[
+ {
+  "nowela": "DU/1997/325",
+  "wynik": "zmienia",
+  "cytat": "ogłaszam utratę mocy obowiązującej art. 1 pkt 1 lit. b) ustawy z dnia 7 lipca 1994 r. o zmianie ustawy o przejęciu majątku",
+  "uzasadnienie": "Obwieszczenie stwierdza utratę mocy art. 1 pkt 1 lit. b naszej ustawy.",
+  "operacje": [
+   {
+    "stary": "b) w ust. 2 skreśla się wyraz „kwot”;",
+    "nowy": "b) (utracił moc)"
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ }
+]

@@ -13,6 +13,7 @@ obwieszczenia t.j. Throttling jak fetch_acts.py: 1 zapytanie na 3 s, WAF = dluzs
 import argparse
 import glob
 import json
+import os
 import pathlib
 import time
 import urllib.request
@@ -21,7 +22,8 @@ import aktualnosc
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 API = "https://api.sejm.gov.pl/eli/acts/"
-CACHE = ROOT / "data" / "eli_cache"
+DANE = pathlib.Path(os.environ.get("LEAN_PL_LAW_DATA") or ROOT / "data")
+CACHE = DANE / "eli_cache"
 STATUS_TJ = "akt posiada tekst jednolity"
 KODEKSY = ["DU/1964/93", "DU/1964/296", "DU/1997/553", "DU/1974/141", "DU/1997/555", "DU/1964/59"]
 
@@ -29,7 +31,7 @@ KODEKSY = ["DU/1964/93", "DU/1964/296", "DU/1997/553", "DU/1974/141", "DU/1997/5
 def wczytaj_listy() -> dict:
     """ELI -> {announcementDate, status, title} ze wszystkich data/lists."""
     out = {}
-    for f in glob.glob(str(ROOT / "data" / "lists" / "DU_*.json")):
+    for f in glob.glob(str(DANE / "lists" / "DU_*.json")):
         for i in json.load(open(f, encoding="utf-8")).get("items", []):
             out[i["ELI"]] = {"data": i.get("announcementDate"), "status": i.get("status"), "title": i.get("title")}
     return out
@@ -41,7 +43,7 @@ def pobierz(akt: str, offline: bool):
     if p.is_file():
         return json.loads(p.read_text(encoding="utf-8"))
     if offline:
-        z = ROOT / "data" / "acts" / rok / f"{poz}.json"
+        z = DANE / "acts" / rok / f"{poz}.json"
         return json.loads(z.read_text(encoding="utf-8")) if z.is_file() else None
     for proba in range(4):
         try:

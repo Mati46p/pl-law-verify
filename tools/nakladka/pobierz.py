@@ -119,7 +119,7 @@ if __name__ == "__main__":
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     from wybor import krok0, ROOT
     nie = json.loads((ROOT / "results" / "tekst_aktualny_nieaktualne.json").read_text(encoding="utf-8"))
-    N = sorted({n["id"] for x in krok0(nie, ROOT / "data") for n in x["do_nalozenia"]})
+    N = sorted({n["id"] for x in krok0(nie, DANE) for n in x["do_nalozenia"]})
     for i, z in enumerate(N):
         if not sciezka(z):
             pobierz(z)

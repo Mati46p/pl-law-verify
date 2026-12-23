@@ -1,18 +1,22 @@
 """Pobiera PDF tekstu ujednoliconego (typ U, Kancelaria Sejmu) dla aktow tj_nieaktualny / pierwotny_zmieniony.
 
-Uzycie: python -I tools/fetch_u.py [DU/RRRR/POZ ...]   (bez argumentow: wszystkie z data/aktualnosc.json)
+Uzycie: python -I tools/fetch_u.py [--odswiez] [DU/RRRR/POZ ...]   (bez argumentow: wszystkie z data/aktualnosc.json)
+--odswiez: pobiera ponownie takze akty z indeksu, a nazwe pliku U bierze z ELI, nie z zapisanych metadanych (tekst U zmienia sie po kazdej noweli).
+Katalog danych: LEAN_PL_LAW_DATA, a bez niej <repo>/data.
 Zapis: data/pdf_u/RRRR_POZ.pdf, indeks data/pdf_u/index.json. Wznawialne, 1 zapytanie na 4 s.
 Szczegoly aktu bierze z data/acts/RRRR/POZ.json, gdy ma texts[]; inaczej 1 zapytanie do ELI.
 WAF (HTML zamiast JSON/PDF) = przerwa 60/120/300 s; 5 kolejnych bledow = przerwanie.
 """
 import json
+import os
 import pathlib
 import sys
 import time
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-OUT = ROOT / "data" / "pdf_u"
+DANE = pathlib.Path(os.environ.get("LEAN_PL_LAW_DATA") or ROOT / "data")
+OUT = DANE / "pdf_u"
 INDEX = OUT / "index.json"
 BASE = "https://api.sejm.gov.pl/eli/acts"
 STATUSY = {"tj_nieaktualny", "pierwotny_zmieniony"}
@@ -46,7 +50,7 @@ def zapisz_indeks(idx: dict) -> None:
 
 
 def texts_lokalnie(rok: str, poz: str):
-    p = ROOT / "data" / "acts" / rok / f"{poz}.json"
+    p = DANE / "acts" / rok / f"{poz}.json"
     if p.exists():
         t = json.loads(p.read_text(encoding="utf-8")).get("texts")
         if t:
@@ -54,15 +58,17 @@ def texts_lokalnie(rok: str, poz: str):
     return None
 
 
-def przetworz(adres: str, idx: dict) -> str:
+def przetworz(adres: str, idx: dict, odswiez: bool = False) -> str:
     _, rok, poz = adres.split("/")
-    texts = texts_lokalnie(rok, poz)
+    texts = None if odswiez else texts_lokalnie(rok, poz)
     if texts is None:
         b = pobierz(f"{BASE}/DU/{rok}/{poz}")
         if waf(b):
             raise RuntimeError("WAF (json)")
         texts = json.loads(b).get("texts") or []
     u = next((t for t in texts if t.get("type") == "U"), None)
+    if not u and odswiez and (idx.get(adres) or {}).get("ma_u"):
+        return "zniknal_u"  # zostaje poprzedni plik
     if not u:
         idx[adres] = {"ma_u": False, "plik": None, "naglowek_opracowano_na_podstawie": None}
         return "bez_u"
@@ -78,18 +84,20 @@ def przetworz(adres: str, idx: dict) -> str:
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     idx = json.loads(INDEX.read_text(encoding="utf-8")) if INDEX.exists() else {}
-    if len(sys.argv) > 1:
-        adresy = sys.argv[1:]
+    odswiez = "--odswiez" in sys.argv
+    podane = [a for a in sys.argv[1:] if a != "--odswiez"]
+    if podane:
+        adresy = podane
     else:
-        akt = json.loads((ROOT / "data" / "aktualnosc.json").read_text(encoding="utf-8"))
+        akt = json.loads((DANE / "aktualnosc.json").read_text(encoding="utf-8"))
         adresy = [a for a, v in akt.items() if v.get("status") in STATUSY]
     ok = bez = 0
     kolejne = 0
     for i, adres in enumerate(adresy, 1):
-        if adres in idx:
+        if adres in idx and not odswiez:
             continue
         try:
-            w = przetworz(adres, idx)
+            w = przetworz(adres, idx, odswiez)
             kolejne = 0
             ok += w == "ok"
             bez += w == "bez_u"

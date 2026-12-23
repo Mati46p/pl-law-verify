@@ -1,0 +1,19 @@
+[
+ {
+  "nowela": "DU/2005/2104",
+  "wynik": "zmienia",
+  "cytat": "w art. 26 pkt 2 otrzymuje brzmienie: \n „  \n 2) \n uchyla się art. 8a;",
+  "uzasadnienie": "Art. 235 noweli nadaje nowe brzmienie art. 26 pkt 2 i uchyla art. 79 ust. 4 i 5; obowiązuje od ogłoszenia (pkt 1) i od 1 stycznia 2006 r.",
+  "operacje": [
+   {
+    "stary": "2\\) art. 8a otrzymuje brzmienie:\n\n> „Art. 8a.\n\n> 1\\. Czynności i procedury wynikające z prowadzonej egzekucji administracyjnej należności pieniężnych są realizowane przez zakłady budżetowe utworzone w celu realizacji zadań nałożonych w tym zakresie na naczelników urzędów skarbowych.\n\n> 2\\. Przychodami zakładów budżetowych, o których mowa w ust. 1, są środki pochodzące z pobieranej od wierzycieli opłaty komorniczej oraz z opłat za czynności egzekucyjne naczelników urzędów skarbowych i opłaty manipulacyjnej.\n\n> 3\\. Zakłady budżetowe, o których mowa w ust. 1, otrzymują dotacje przedmiotowe z budżetu państwa na dofinansowanie działalności bieżącej związanej z wykonywaniem czynności i procedur wynikających z prowadzonej egzekucji administracyjnej.\n\n> 4\\. Minister właściwy do spraw finansów publicznych określi, w drodze zarządzenia, siedziby i terytorialny zasięg działania zakładów budżetowych, o których mowa w ust. 1, mając na uwadze potrzeby właściwego zorganizowania wykonania zadań w zakresie egzekucji administracyjnej należności pieniężnych.”.",
+    "nowy": "2\\) uchyla się art. 8a;"
+   },
+   {
+    "stary": "4\\. Z dniem 1 stycznia 2006 r. środki finansowe, należności i zobowiązania dochodów własnych, o których mowa w ust. 1, stają się odpowiednio środkami finansowymi, należnościami i zobowiązaniami zakładów budżetowych, o których mowa w art. 8a ustawy z dnia 21 czerwca 1996 r. o urzędach i izbach skarbowych, w brzmieniu nadanym niniejszą ustawą.\n\n5\\. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, zakłady budżetowe przejmujące środki finansowe, należności i zobowiązania, o których mowa w ust. 4, kierując się:\n\n1\\) terytorialnym zasięgiem działania zakładu budżetowego;\n\n2\\) niezbędnymi dla właściwej realizacji zadań potrzebami finansowymi zakładu budżetowego;\n\n3\\) ilością i złożonością postępowań egzekucyjnych prowadzonych przez zakład budżetowy.",
+    "nowy": "4\\. (uchylony)\n\n5\\. (uchylony)"
+   }
+  ],
+  "sprawdzil": "drugi niezależny odczyt 2026-12-22"
+ }
+]

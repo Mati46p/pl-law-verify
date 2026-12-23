@@ -15,12 +15,17 @@ Tekst poza artykulami (tytul, spis tresci, naglowki) nie tworzy jednostek.
 """
 import html
 import re
+from collections import Counter
 
-ART_RE = re.compile(r"^(?:#+\s*|\*\*)?Art\.[\s ]*(\d+[a-z]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.(?:\*\*)?\s*(.*)$")
+# naglowek jednostki systematyzacyjnej (Rozdzial 2, DZIAL Xa): konczy artykul, nie jest dalszym ciagiem jego tresci
+NAGLOWEK_RE = re.compile(r"^(?:#+\s*|\*\*)?(?:DZIAŁ|Dział|Rozdział|ROZDZIAŁ|Oddział|ODDZIAŁ|TYTUŁ|Tytuł|KSIĘGA|Księga|CZĘŚĆ)\s+(?:[IVXLC]+|\d+)[a-zA-Z]{0,3}(?:\^\d+)?\.?(?:\*\*)?(?:\s+[A-ZĄĆĘŁŃÓŚŹŻ(„*].*)?$")
+ART_RE = re.compile(r"^(?:#+\s*|\*\*)?Art\.[\s ]*(\d+[a-zł]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.(?:\*\*)?\s*(.*)$")
+# przepisy wprowadzajace kodeksy (5 ustaw, Refs #114) maja artykuly rzymskie; wzorzec dziala tylko w takim akcie
+ART_RZYMSKI_RE = re.compile(r"^(?:#+\s*|\*\*)?Art\.[\s\u00a0]*([IVXLC]+[a-z]?(?:\^\d+)?)\s*\.(?:\*\*)?\s*(.*)$")
 NAGLOWEK_ART_RE = re.compile(r"^#+\s*Art\.[\s ]*\d")
 USTEP_RE = re.compile(r"^(§\s*)?(\d+[a-z]{0,3}(?:\^\d+[a-z]{0,2})?)\s*\\?\.\s+(\S.*)$")  # "§ 2." (kodeksy) = ustep, jak w parse_act
 PKT_RE = re.compile(r"^(\d+[a-z]{0,3}(?:\^\d+[a-z]{0,2})?)\s*\\?\)\s*(.*)$")
-LIT_RE = re.compile(r"^([a-z])\s*\\?\)\s*(.*)$")
+LIT_RE = re.compile(r"^([a-z]|a[a-z]|[b-z][a-e])\s*\\?\)\s*(.*)$")  # takze litery wstawione i po "z": aa), ab), za), zb)
 TIRET_RE = re.compile(r"^\\?[-–]\s+(.*)$")
 
 
@@ -33,9 +38,21 @@ NUM_PRZYPIS_RE = re.compile(rf"^({_NUM}\\?\.|{_NUM}\\?\)|[a-z]\\?\))\d{{1,3}}\\?
 # prefiks "29\) 1. tresc": numer przypisu przed ustepem
 PREFIKS_PRZYPISU_RE = re.compile(rf"^\d{{1,3}}\\?\)\s+(?={_NUM}\\?\.\s+\S)")
 
+# "... promocji Funduszu. 2.15) Wolne srodki": ustep z numerem przypisu sklejony z koncem poprzedniej jednostki. Poprzedza go koniec
+# zdania albo punktu, nigdy skrot jednostki ("ust. 2.15) Ustawa" to odeslanie z przypisem)
+SKLEJONY_USTEP_RE = re.compile(rf"(?<=[.;”)])(?<!\b(?:art|ust|pkt|poz|str|lit)\.)(?<!\b(?:rozdz)\.)(?<!\bzm\.)(?<!\b(?:Nr|nr|lp)\.)\s+(?={_NUM}\\?\.\d{{1,3}}\\?\)\s+[„A-ZĄĆĘŁŃÓŚŹŻ])")
+
 
 # OCR: indeks gorny jako nawias kwadratowy tuz za liczba: "art. 94[6] pkt 2", "§ 1[1]", "3[1])" (Refs #73)
 OCR_SUP_RE = re.compile(r"(?<![\w\[])(\d+[a-z]{0,3})\[(\d{1,2}[a-z]{0,2})\](?!\()")
+
+
+def rozetnij_ustepy(w: str) -> str:
+    """Kazdy ustep ma swoj numer, wiec "1.1) Opis; 1.2) Drugi" (ta sama liczba przed kropka) to wyliczenie, nie sklejone ustepy."""
+    if not SKLEJONY_USTEP_RE.search(w):
+        return w
+    ile = Counter(re.findall(rf"(?:^|\s)({_NUM})\\?\.\d{{1,3}}\\?\)\s", w))
+    return SKLEJONY_USTEP_RE.sub(lambda m: "\n" if ile[re.match(_NUM, w[m.end():])[0]] < 2 else m[0], w)
 
 
 def normalizuj_wiersz(w: str, ocr: bool = False) -> str:
@@ -106,9 +123,27 @@ def przygotuj_tekst(tekst: str) -> str:
     return chr(10).join(out)
 
 
+def rzymska(n: str) -> int:
+    w = [{"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}[c] for c in re.match(r"[IVXLC]+", n)[0]]
+    return sum(-a if a < b else a for a, b in zip(w, w[1:] + [0]))
+
+
+def artykuly_rzymskie(tekst: str) -> bool:
+    """Pierwszy artykul aktu to „Art. I.” (nie „Art. 1.”)."""
+    for w in tekst.split(chr(10)):
+        if ART_RE.match(w.strip()):
+            return False
+        if (m := ART_RZYMSKI_RE.match(w.strip())):
+            return m[1] == "I"
+    return False
+
+
 def konwertuj(tekst: str, ocr: bool = False) -> str:
     """ocr=True: tekst z OCR (data/ocr_uklad): ASCII cudzyslowy -> „ ” oraz reset cytatu na artykule o kolejnym numerze."""
     tekst = przygotuj_tekst(tekst)
+    tekst = "\n".join(rozetnij_ustepy(w) for w in tekst.split("\n"))
+    rzym = artykuly_rzymskie(tekst)
+    wzor_art = ART_RZYMSKI_RE if rzym else ART_RE
     out: list[str] = []
     widziane: set[str] = set()
     art = ust = pkt = lit = None
@@ -150,6 +185,8 @@ def konwertuj(tekst: str, ocr: bool = False) -> str:
             ma = ART_RE.match(w)
             if gleb > 0 and ma and ma[1] == str(ost_art + 1) and w[0] not in "„\"“":
                 gleb = 0
+        if rzym and gleb > 0 and (ma := ART_RZYMSKI_RE.match(w)) and rzymska(ma[1]) == ost_art + 1:
+            gleb = 0  # cytowany kodeks ma artykuly arabskie, wiec kolejny rzymski konczy niedomkniety cytat
         if NAGLOWEK_ART_RE.match(w) and gleb > 0:
             # naglowek markdown "### Art. N." to struktura lawcodex; niedomkniety cudzyslow nie moze go polknac. Ale cytat
             # nowelizacji tez bywa z wewnetrznym "### Art. 5": reset tylko dla kolejnego numeru (N = ost+1) albo artykulu z litera
@@ -168,13 +205,17 @@ def konwertuj(tekst: str, ocr: bool = False) -> str:
         if w_cyt:
             dopisz(f'<div class="pro-cite-text">{html.escape(w)}</div>')
             continue
-        m = ART_RE.match(w)
+        if NAGLOWEK_RE.match(w):
+            zamknij()
+            out.append(f"<p>{html.escape(w.lstrip('#* ').rstrip('* '))}</p>")
+            continue
+        m = wzor_art.match(w)
         if m:
             nowy = _id_num(m[1])
             # kodeksy: "Art. 64. § 1. Tresc" - paragraf w tym samym wierszu co artykul jest osobna jednostka (ustepem)
             par = m[2] if (m[2].startswith("§") or re.match(r"\d", m[2])) and USTEP_RE.match(m[2]) else None
             if jednostka(f"arti_{nowy}", "arti", f"Art. {m[1]}. ", "" if par else m[2]):
-                ost_art = int(m[1]) if m[1].isdigit() else ost_art
+                ost_art = rzymska(m[1]) if rzym else int(m[1]) if m[1].isdigit() else ost_art
                 art, ust, pkt, lit, tir = nowy, None, None, None, 0
             else:
                 dopisz(html.escape(w))
