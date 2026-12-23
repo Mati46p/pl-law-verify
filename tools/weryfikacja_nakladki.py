@@ -31,6 +31,7 @@ import eli  # noqa: E402
 import struktura  # noqa: E402
 import nakladka as N  # noqa: E402
 import nowele_po_tj  # noqa: E402
+import wejscie  # noqa: E402
 from bramka_danych import WYJATKI_ID_ZDUBLOWANY  # noqa: E402
 import polecenia as P  # noqa: E402
 from jednostki import Tekst  # noqa: E402
@@ -473,6 +474,92 @@ def w_tj(z: str, t: str, wej: dict, ogl: dict, zr: dict) -> bool:
     return not (stan and d and d > stan)
 
 
+def zmiany_noweli(z: str) -> tuple[dict | None, list[Path]]:
+    """(cel polecen zmieniajacych nowele z, pliki ustaw, ktore ja zmieniaja, wg wejscia w zycie)."""
+    _, r, p = z.split("/")
+    fm = DANE / "acts" / r / f"{p}.json"
+    if not fm.is_file():
+        return None, []
+    meta = json.loads(fm.read_text(encoding="utf-8"))
+    wej = aktualnosc.wejscia_zmian(meta)
+    pliki = [sciezka(y) for y in sorted(wej, key=lambda y: (wej[y] or "", aktualnosc.pozycja(y)))]
+    return cel_aktu(z, meta.get("title") or ""), [Path(f) for f in pliki if f]
+
+
+@functools.lru_cache(maxsize=None)
+def wyjatki_noweli(z: str, ogloszenie: str | None) -> tuple:
+    """Jednostki noweli z wlasna data wejscia w zycie (wejscie.wyjatki); () bez tekstu albo bez wyjatkow."""
+    f = sciezka(z)
+    for zmiany in (zmiany_noweli, lambda z: ()):  # nieczytelna pozniejsza zmiana przepisu: zostaje jego pierwotne brzmienie
+        try:
+            return tuple(wejscie.wyjatki_z_html(Path(f).read_text(encoding="utf-8", errors="replace"), ogloszenie, *zmiany(z))) if f else ()
+        except Exception:  # nieczytelny tekst noweli zglasza dopiero nakladanie
+            pass
+    return ()
+
+
+def wymienione_nowele(t: str, wej: dict, zr: dict) -> set:
+    """Nowele z pkt 1 obwieszczenia t.j. `t`."""
+    return {_id_z_poz(r, p, wej, t) for r, p in (obwieszczenie(str(zr[t])) or {}).get("uwzglednione", ())}
+
+
+def zmiana_w_tj(z: str, data: str | None, dodanie: bool, t: str, wej: dict, ogl: dict, zr: dict,
+                wymienione: dict | None = None) -> bool:
+    """Czy tekst t.j. `t` zawiera przepisy noweli `z` z data wejscia `data` (None = data ogolna noweli).
+    Praktyka obwieszczen (pomiar na 740 ustawach, #101):
+    - nowela wymieniona w pkt 1: jest wszystko, co obowiazuje w dniu OGLOSZENIA t.j. (nowe brzmienia 92 z 95), a z przepisow
+      pozniejszych tylko DODANE (513 z 535); uchylenia i nowe brzmienia czekaja w przypisie na swoja date;
+    - niewymieniona: tylko gdy w dniu stanu prawnego obowiazuje cala (data ogolna); wyjatek z wczesniejsza data jej nie wprowadza."""
+    if ODCIECIE != "pkt1":
+        return w_tj(z, t, wej, ogl, zr)
+    if not aktualnosc.pozycja(z) < aktualnosc.pozycja(t) or not ogloszona_przed(z, ogl.get(t), ogl):
+        return False
+    info = (obwieszczenie(str(zr[t])) if t in zr else None) or {}
+    stan, d = info.get("stan") or ogl.get(t), data or wej.get(z)
+    if wymienione is None:
+        wymienione = {u: wymienione_nowele(u, wej, zr) for u in zr}
+    if any(z in wymienione[u] for u in zr if aktualnosc.pozycja(u) <= aktualnosc.pozycja(t)):  # takze we wczesniejszym t.j.
+        stan = max(filter(None, (stan, ogl.get(t))), default=None)
+        return dodanie or not (stan and d and d > stan)
+    return not (stan and any(x and x > stan for x in (d, wej.get(z))))
+
+
+def kroki_pary(ta: str, tb: str, wej: dict, ogl: dict, zr: dict) -> list[tuple[str, str | None, frozenset]]:
+    """Zmiany miedzy t.j. ta i tb: [(nowela, data wlasna przepisow | None = data ogolna, {czy dodanie})] w kolejnosci wejscia w zycie.
+    Zmiana raz uwzgledniona we wczesniejszym t.j. nie wraca w nastepnych."""
+    do_a = [t for t in zr if aktualnosc.pozycja(t) <= aktualnosc.pozycja(ta)]
+    wym = {t: wymienione_nowele(t, wej, zr) for t in zr}  # raz na pare, nie przy kazdym pytaniu o zmiane
+    wyn = []
+    for z in wej:
+        if not aktualnosc.pozycja(z) < aktualnosc.pozycja(tb):
+            continue
+        for d in [None, *sorted({d for _, d in wyjatki_noweli(z, ogl.get(z))})]:
+            rodz = frozenset(r for r in (True, False) if zmiana_w_tj(z, d, r, tb, wej, ogl, zr, wym)
+                             and not any(zmiana_w_tj(z, d, r, t, wej, ogl, zr, wym) for t in do_a))
+            if rodz:
+                wyn.append((z, d, rodz))
+    # wyjatek z data wczesniejsza niz ogolna nie wyprzedza nowel, ktore ustawodawca mial juz przed soba (art. 5 pkt 3a, potem 3b)
+    return sorted(wyn, key=lambda x: (max(x[1] or "", wej.get(x[0]) or ""), aktualnosc.pozycja(x[0]), x[1] or wej.get(x[0]) or ""))
+
+
+def naloz_kroki(T: Tekst, kroki: list, cel, ogl: dict) -> tuple[int, list[dict]]:
+    """Nanosi kroki pary na T -> (operacje_ok, bledy); nowele bez tekstu pomija (zglasza je `para`)."""
+    ok, bledy, wezly = 0, [], {}
+    for z, d, rodz in kroki:
+        if not sciezka(z):
+            continue
+        try:
+            if z not in wezly:
+                wezly[z] = eli.wczytaj_artykuly(sciezka(z))
+            r = N.nakladaj(T, None, cel, z, wezly[z], wyjatki_noweli(z, ogl.get(z)), lambda x, dod, d=d, rodz=rodz: x == d and dod in rodz)
+        except Exception as e:
+            bledy.append({"nowela": z, "powod": "wyjatek_aplikatora", "tekst": repr(e)[:150]})
+            continue
+        ok += r["operacje_ok"]
+        bledy += r["bledy"]
+    return ok, bledy
+
+
 def pary_aktu(akt: str, meta: dict, ogl: dict, idx: dict, zr: dict | None = None) -> list[tuple[str, str, list[str]]]:
     """Kolejne pary (baza, t.j. oczekiwany, nowele miedzy nimi). Baza = tekst pierwotny albo wczesniejszy t.j.;
     nowele pary = uwzglednione w t.j. oczekiwanym MINUS uwzglednione juz w bazie (`w_tj`): nowela ogloszona przed baza, ale
@@ -480,10 +567,9 @@ def pary_aktu(akt: str, meta: dict, ogl: dict, idx: dict, zr: dict | None = None
     zr = zrodla(akt, meta, idx) if zr is None else zr
     lancuch = sorted(zr, key=aktualnosc.pozycja)
     wej = aktualnosc.wejscia_zmian(meta)
-    w = {t: {z for z in wej if w_tj(z, t, wej, ogl, zr)} for t in lancuch}
     wyn = []
     for ta, tb in zip(lancuch, lancuch[1:]):
-        nowele = sorted(w[tb] - w[ta], key=lambda z: (wej.get(z) or "", aktualnosc.pozycja(z)))
+        nowele = list(dict.fromkeys(z for z, _, _ in kroki_pary(ta, tb, wej, ogl, zr)))
         wyn.append((ta, tb, nowele))
     return wyn
 
@@ -517,7 +603,8 @@ def powod_pominiecia_tekstu(f: Path) -> str | None:
     return None
 
 
-def para(akt: str, cel, ta: str, tb: str, nowele: list[str], zr: dict, cache: dict | None = None) -> dict:
+def para(akt: str, cel, ta: str, tb: str, nowele: list[str], zr: dict, cache: dict | None = None,
+         kroki: list | None = None, ogl: dict | None = None) -> dict:
     wynik = {"tj_a": ta, "tj_b": tb, "nowele": nowele}
     brak = [z for z in nowele if not sciezka(z)]
     nowele_ok = [z for z in nowele if z not in brak]  # para z nowela bez tekstu nadal liczona (#115): rozbieznosci dostaja przyczyne
@@ -533,16 +620,8 @@ def para(akt: str, cel, ta: str, tb: str, nowele: list[str], zr: dict, cache: di
         return {**wynik, "pominieta": "wyjatek_parsera_tj", "tekst": repr(e)[:150]}
     if not T.jednostki or not oczek.jednostki:
         return {**wynik, "pominieta": "pusty_parse_tekstu", "tekst_ref": ta if not T.jednostki else tb}
-    bledy_op, ok = [], 0
     baza = N.slownik(T, True)
-    for z in nowele_ok:
-        try:
-            r = N.nakladaj(T, sciezka(z), cel, z)
-        except Exception as e:
-            bledy_op.append({"nowela": z, "powod": "wyjatek_aplikatora", "tekst": repr(e)[:150]})
-            continue
-        ok += r["operacje_ok"]
-        bledy_op += r["bledy"]
+    ok, bledy_op = naloz_kroki(T, kroki if kroki is not None else [(z, None, frozenset((True, False))) for z in nowele], cel, ogl or {})
     cele = [b["cel"] for b in bledy_op if b.get("cel")]
     niepewna = any(not b.get("cel") for b in bledy_op)  # nieudana operacja bez celu: nie wiadomo, co dotyka
     p = porownaj(T, oczek, baza=baza, akt=akt, brak_nowel=brak, cele_nieudane=cele, niepewna_para=niepewna,
@@ -582,6 +661,7 @@ def policz_akt(akt: str) -> tuple[dict | None, list[dict], bool]:
     pominiete = []
     zr = zrodla(akt, meta, idx, brak)  # brak: informacyjnie; pary z lancucha t.j. nadal budowane
     pary = pary_aktu(akt, meta, ogl, idx, zr)
+    wej = aktualnosc.wejscia_zmian(meta)
     if not pary:
         return None, [], bool(brak)
     cel = cel_aktu(akt, (listy.get(akt) or {}).get("title") or meta.get("title") or "")
@@ -590,7 +670,7 @@ def policz_akt(akt: str) -> tuple[dict | None, list[dict], bool]:
         if cel is None and nowele:
             pominiete.append({"akt": akt, "tj_a": ta, "tj_b": tb, "pominieta": "brak_daty_tytulu_aktu"})
             continue
-        x = para(akt, cel, ta, tb, nowele, zr, cache)
+        x = para(akt, cel, ta, tb, nowele, zr, cache, kroki_pary(ta, tb, wej, ogl, zr), ogl)
         if x.get("pominieta"):
             pominiete.append({"akt": akt, **{k: v for k, v in x.items() if k in ("tj_a", "tj_b", "pominieta", "brak")}})
         else:

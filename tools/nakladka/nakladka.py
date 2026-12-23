@@ -4,42 +4,29 @@ import re
 import aplikator
 import eli
 import polecenia
+import wejscie
 from jednostki import Tekst, klasyfikuj
 
 
-def art_czesciowe(wezly: list[dict]) -> set:
-    """Numery artykulow noweli wymienionych w wyjatkach od ogolnej daty wejscia w zycie (wejscie czesciowe)."""
-    teksty = []
-
-    def idz(n):
-        teksty.append(n["tekst"])
-        for d in n["dzieci"]:
-            idz(d)
-    for n in wezly:
-        idz(n)
-    wynik = set()
-    for t in teksty:
-        if re.search(r"wchodz\w*\s+w\s+życie", t) and re.search(r"art\.\s*\d", t):
-            tail = re.sub(r"^Art\.\s*\d+\w*\.", "", t.strip())
-            for m in re.finditer(r"art\.\s*(\d+)\s*(?:[-" + chr(0x2013) + r"]\s*(\d+))?", tail):
-                a, b = int(m[1]), int(m[2] or m[1])
-                wynik |= {str(i) for i in range(a, min(b, a + 80) + 1)}
-    return wynik
+DODANIA = {"dodaj_po", "oznacz_tresc", "zdanie_dodaj"}  # nowe jednostki i zdania (oraz "dotychczasowa tresc oznacza sie jako ust. 1", bez ktorej nie ma gdzie dodac ust. 2)
 
 
-def nakladaj(T: Tekst, nowela_html_sciezka, cel: dict, nowela_id: str, wezly=None):
-    """Nanosi jedna nowele na T. -> {operacje_ok, bledy:[{powod, op/tekst}], brak_polecen}."""
+def nakladaj(T: Tekst, nowela_html_sciezka, cel: dict, nowela_id: str, wezly=None, wyjatki=(), wybrana=None):
+    """Nanosi jedna nowele na T. -> {operacje_ok, bledy:[{powod, op/tekst}], pominiete_data, operacje_razem}.
+    `wyjatki` (wejscie.wyjatki): jednostki noweli z wlasna data wejscia w zycie; `wybrana(data | None, czy_dodanie)` mowi, czy
+    operacje z ta data (None = data ogolna noweli) nalezy teraz naniesc. Bez `wybrana` cala nowela."""
     wezly = wezly if wezly is not None else eli.wczytaj_artykuly(nowela_html_sciezka)
     ops, nier = polecenia.wyciagnij(wezly, cel)
     bledy = [{"nowela": nowela_id, "jednostka": n["jednostka"], "powod": n["powod"], "tekst": n["tekst"]} for n in nier]
-    cz = art_czesciowe(wezly)
+    if wybrana:
+        razem = len(ops) + len(nier)
+        ops = [o for o in ops if wybrana(wejscie.data_operacji(o["zrodlo"], wyjatki), o["typ"] in DODANIA)]
+        bledy = [b for b in bledy if wybrana(wejscie.data_operacji(b["jednostka"] or "", wyjatki), "dodaje" in b["tekst"])]
+        if razem and not ops and not bledy:
+            return {"operacje_ok": 0, "operacje_razem": 0, "bledy": [], "pominiete_data": razem}
     ok = 0
     stara = int(nowela_id.split("/")[1]) < 1990  # przed 1990 t.j. usuwa uchylone jednostki zamiast "(uchylony)"
     for op in ops:
-        m = re.search(r"arti_(\d+)", op["zrodlo"])
-        if m and m[1] in cz:
-            bledy.append({"nowela": nowela_id, "jednostka": op["zrodlo"], "powod": "wejscie_czesciowe", "typ": op["typ"]})
-            continue
         if stara and op["typ"] == "uchyl":
             op = {**op, "typ": "usun"}
         pow_ = aplikator.zastosuj(T, op)
@@ -49,7 +36,7 @@ def nakladaj(T: Tekst, nowela_html_sciezka, cel: dict, nowela_id: str, wezly=Non
                           **({"szukaj": op["szukaj"]} if "szukaj" in op else {})})
         else:
             ok += 1
-    if not ops and not nier:
+    if not ops and not nier and (wybrana is None or wybrana(None, True)):  # raz na nowele, nie przy kazdej dacie
         bledy.append({"nowela": nowela_id, "powod": "brak_polecen_dla_aktu"})
     return {"operacje_ok": ok, "operacje_razem": len(ops) + len(nier), "bledy": bledy}
 

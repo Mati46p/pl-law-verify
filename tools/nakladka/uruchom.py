@@ -18,8 +18,10 @@ import eli  # noqa: E402
 import nakladka as N  # noqa: E402
 import nowele_po_tj  # noqa: E402
 import ocr_nowela  # noqa: E402
+import wejscie  # noqa: E402
 import polecenia as P  # noqa: E402
-import wybor  # noqa: E402
+import wybor  # noqa: E402  (doklada tools/ do sciezki)
+import aktualnosc  # noqa: E402
 import nakladka_reczna as NR  # noqa: E402
 from jednostki import Tekst, normalizuj_html_tj  # noqa: E402
 from pobierz import sciezka  # noqa: E402
@@ -31,6 +33,22 @@ def plik_tekstu(akt: str, d: Path | None = None) -> tuple[Path, Path]:
     _, r, p = akt.split("/")
     d = d or wybor.DANE / "tekst_aktualny"
     return d / f"{r}_{p}.txt", d / f"{r}_{p}.baza.txt"
+
+
+def _artykul_wejscia(nid: str, pth, wez: list, bez_tekstu: list) -> list:
+    """Przepis noweli o wejsciu w zycie po pozniejszych zmianach (przesuniete daty); bez metadanych noweli - w brzmieniu pierwotnym."""
+    _, r, p = nid.split("/")
+    fm = wybor.DANE / "acts" / r / f"{p}.json"
+    art = wejscie.artykul_wejscia(pth.read_text(encoding="utf-8", errors="replace")) if pth else []
+    if not art or not fm.is_file():
+        return wez
+    meta = json.loads(fm.read_text(encoding="utf-8"))
+    wej = aktualnosc.wejscia_zmian(meta)
+    # tylko zmiany juz obowiazujace: przesuniecie daty, ktore samo jeszcze nie weszlo w zycie, nie dziala
+    zmieniajace = sorted((y for y in wej if (wej[y] or "") <= wybor.DZIS), key=lambda y: (wej[y] or "", aktualnosc.pozycja(y)))
+    pliki = [sciezka(y) for y in zmieniajace]
+    bez_tekstu += [y for y, f in zip(zmieniajace, pliki) if not f]  # moga przesuwac date, a nie da sie tego sprawdzic
+    return wejscie.po_zmianach(art, P.cel_z_tytulu(meta.get("title") or ""), [Path(f) for f in pliki if f])
 
 
 def main() -> None:
@@ -86,7 +104,15 @@ def main() -> None:
                         continue
                     w.setdefault("nowele_z_ocr", []).append(n["id"])
                 try:
-                    r = N.nakladaj(T, pth, cel, n["id"], wez)
+                    wez = wez or eli.wczytaj_artykuly(pth)
+                    # tekst na dzis: przepisy noweli z wlasna data w przyszlosci (takze dodania) czekaja, reszta wchodzi (#101)
+                    bez_tekstu = []
+                    wyj = wejscie.wyjatki(_artykul_wejscia(n["id"], pth, wez, bez_tekstu), (listy.get(n["id"]) or {}).get("data"))
+                    r = N.nakladaj(T, pth, cel, n["id"], wez, wyj, lambda d, _: d is None or d <= wybor.DZIS)
+                    if bez_tekstu:  # takze bez wyjatkow: nieczytelna zmiana mogla je dopiero dodac
+                        w.setdefault("daty_niesprawdzone", {})[n["id"]] = bez_tekstu
+                    if przyszle := sorted({d for _, d in wyj if d > wybor.DZIS}):
+                        w.setdefault("przepisy_przyszle", {})[n["id"]] = przyszle
                 except Exception as e:  # nieoczekiwany ksztalt tekstu: nie zgadujemy
                     bledy.append({"nowela": n["id"], "powod": "wyjatek_parsera", "tekst": repr(e)[:200]})
                     continue
