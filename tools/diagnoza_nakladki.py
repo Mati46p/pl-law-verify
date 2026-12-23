@@ -236,12 +236,7 @@ def diagnozuj_akt(akt: str, listy: dict, ogl: dict, idx: dict, probki: int = 15)
             oczek = Tekst(eli.do_linii(eli.wczytaj_artykuly(zr[tb])))
             baza = N.slownik(T, True)
             brak = [z for z in nowele if not sciezka(z)]
-            bledy_op = []
-            for z in [z for z in nowele if z not in brak]:
-                try:
-                    bledy_op += N.nakladaj(T, sciezka(z), cel, z)["bledy"]
-                except Exception:  # noqa: BLE001
-                    bledy_op.append({"nowela": z, "powod": "wyjatek_aplikatora"})
+            bledy_op = W.naloz_kroki(T, W.kroki_pary(ta, tb, aktualnosc.wejscia_zmian(meta), ogl, zr), cel, ogl)[1]
             cele = [x["cel"] for x in bledy_op if x.get("cel")]
             niepewna = any(not x.get("cel") for x in bledy_op)
             _CAP = []
