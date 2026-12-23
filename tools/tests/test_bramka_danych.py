@@ -175,7 +175,7 @@ class WyjatkiIdZdublowanyTest(unittest.TestCase):
     """#105: 4 dubele id z tekstu aktu (dowod w komentarzu WYJATKI_ID_ZDUBLOWANY) nie czerwienia kryterium."""
 
     def test_kazdy_wyjatek_pominiety(self):
-        self.assertEqual(len(bd.WYJATKI_ID_ZDUBLOWANY), 4)
+        self.assertEqual(len(bd.WYJATKI_ID_ZDUBLOWANY), 11)
         for (eli, przepis) in bd.WYJATKI_ID_ZDUBLOWANY:
             f = [{"eli": eli, "przepis": przepis, "rodzaj": "id_zdublowany", "kategoria": "zrodlo"}]
             eli_w = [{"ELI": eli, "status": "obowiązujący"}]

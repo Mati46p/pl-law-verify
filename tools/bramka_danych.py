@@ -46,6 +46,7 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import aktualnosc  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PROG_ZGODNOSCI = 1.0  # minimalna zgodnosc silnika nakladki z oficjalnym tekstem jednolitym (100%)
@@ -64,6 +65,17 @@ WYJATKI_ID_ZDUBLOWANY = {
     ("DU/2018/1137", "arti_9-para_4-pint_3"): "usterka ustawodawcy: ust. 4 ma dwa pkt 3",
     # art. 46 ust. 1: legenda wzoru (Jkgs(i-1), Jkgk(i-1)) zapisana w zrodle jako dwie jednostki "1)" z tekstem
     # "-kgs(i" / "-kgk(i"; ten sam artefakt wzoru w obu zrodlach, tresc normatywna bez zmian (to nie numeracja pkt).
+    # art. 3 pkt 10 ma dwa razy "b)" (po ust. 3 dodaje sie ust. 3a-3h; ust. 10 otrzymuje brzmienie); tak samo w PDF Dziennika Ustaw, s. 5 i 7.
+    ("DU/2012/1385", "arti_3-pint_10-lett_b"): "usterka ustawodawcy: art. 3 pkt 10 ma dwie lit. b",
+    # art. 15 ma dwa razy "3)" (w art. 24 i w art. 44); tak samo w PDF Dziennika Ustaw.
+    ("DU/2018/1608", "arti_15-pint_3"): "usterka ustawodawcy: art. 15 ma dwa pkt 3",
+    # art. 1 ma dwa razy "10)" (w art. 23 i w art. 24); tak samo w PDF Dziennika Ustaw. Litery drugiego pkt 10 powtarzaja id pierwszego.
+    ("DU/2019/1726", "arti_1-pint_10"): "usterka ustawodawcy: art. 1 ma dwa pkt 10",
+    ("DU/2019/1726", "arti_1-pint_10-lett_a"): "usterka ustawodawcy: litera drugiego pkt 10",
+    ("DU/2019/1726", "arti_1-pint_10-lett_b"): "usterka ustawodawcy: litera drugiego pkt 10",
+    ("DU/2019/1726", "arti_1-pint_10-lett_c"): "usterka ustawodawcy: litera drugiego pkt 10",
+    # zalacznik (tabela oplat): HTML ELI zawiera wiersz 17.12 dwa razy, raz zagniezdzony w grupie 17; tresc ta sama.
+    ("DU/2004/895", "none_I-none_17-none_17.12"): "wada zapisu HTML ELI: wiersz tabeli zapisany dwa razy",
     ("DU/2007/905", "chpt_6-arti_46-para_1-pint_1"): "artefakt zapisu wzoru w zrodle: legenda wzoru jako dwa pkt 1",
 }
 STATUSY_SAMODZIELNE = ("obowiązujący", "akt posiada tekst jednolity")
@@ -174,6 +186,12 @@ def info_eli(eli_w_mocy: list[dict]) -> dict:
             "samodzielne": sum(1 for i in eli_w_mocy if i.get("status") in STATUSY_SAMODZIELNE)}
 
 
+def w_zakresie(eli: list[dict]) -> list[dict]:
+    """Zakres = ustawy ogloszone w Dz.U. do dnia STAN_NA, na ktory liczymy stan prawa; pozniejsze wejda po jego przesunieciu.
+    Filtr dziala przy zapisie, bo eli_w_mocy.json czytaja tez dowod_aktualnosci, pokrycie_6129 i gen_etap_a. Bez niego bramka czerwieniala z kazda nowa ustawa (2026-12-21: DU/2026/1752-1755)."""
+    return [i for i in eli if (i.get("ogloszona") or "") <= aktualnosc.STAN_NA]
+
+
 def pobierz_eli_w_mocy(zapis: pathlib.Path, strona: int = 1000, pauza: float = 0.25, siec: bool = True) -> list[dict] | None:
     """Wszystkie ustawy DU z ELI inForce=1 (ELI + status). Siec nie dziala -> ostatni zapis; brak zapisu -> None.
     Tempo ~4 zapytan/s (limit ~5/s). Udany odczyt nadpisuje zapis."""
@@ -188,10 +206,13 @@ def pobierz_eli_w_mocy(zapis: pathlib.Path, strona: int = 1000, pauza: float = 0
             razem = d["totalCount"]
             if not d["items"]:
                 break
-            pozycje += [{"ELI": i["ELI"], "status": i["status"]} for i in d["items"]]
+            pozycje += [{"ELI": i["ELI"], "status": i["status"], "ogloszona": i.get("promulgation")} for i in d["items"]]
             offset += len(d["items"])
         if len(pozycje) != razem:
             raise RuntimeError(f"ELI: {len(pozycje)} z {razem}")
+        po_dniu = len(pozycje)
+        pozycje = w_zakresie(pozycje)
+        print(f"ELI inForce=1: {po_dniu}, w zakresie (ogloszone do {aktualnosc.STAN_NA}): {len(pozycje)}")
         zapis.parent.mkdir(parents=True, exist_ok=True)
         zapis.write_text(json.dumps({"data": datetime.date.today().isoformat(), "items": pozycje}, ensure_ascii=False) + "\n",
                          encoding="utf-8", newline="\n")
@@ -232,7 +253,7 @@ def zbierz(root: pathlib.Path, siec: bool = True) -> dict:
                          "liczba": 1, "akty": [], "uwaga": b, "brak_danych": True})
     n = len(eli or [])
     zielona = all(c["stan"] == "zielone" for c in kryteria)
-    return {"data": datetime.date.today().isoformat(), "zielona": zielona, "ustawy_w_zakresie": n,
+    return {"data": datetime.date.today().isoformat(), "stan_na": aktualnosc.STAN_NA, "zielona": zielona, "ustawy_w_zakresie": n,
             "gotowe": gotowe(kryteria, n), **({"info_eli": info_eli(eli)} if eli is not None else {}),
             "info_silnik": silnik, "kryteria": kryteria}
 
@@ -263,7 +284,7 @@ def sekcja_docs(w: dict) -> str:
     for c in w["kryteria"]:
         wiersze.append(f"| {c['opis']} | {c['stan']} | {c['liczba']} | {c.get('uwaga', '')} |")
     return (f"{ZNACZNIK_OD}\n"
-            f"Stan na {w['data']}: bramka **{'zielona' if w['zielona'] else 'czerwona'}**, gotowych {w['gotowe']}/{w['ustawy_w_zakresie']} ustaw (zakres: wszystkie z ELI inForce=1).\n\n"
+            f"Stan na {w['data']}: bramka **{'zielona' if w['zielona'] else 'czerwona'}**, gotowych {w['gotowe']}/{w['ustawy_w_zakresie']} ustaw (zakres: wszystkie z ELI inForce=1 ogłoszone do {w.get('stan_na', aktualnosc.STAN_NA)}).\n\n"
             + "\n".join(wiersze) + f"\n{ZNACZNIK_DO}")
 
 

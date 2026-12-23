@@ -55,6 +55,21 @@ def rozetnij_ustepy(w: str) -> str:
     return SKLEJONY_USTEP_RE.sub(lambda m: "\n" if ile[re.match(_NUM, w[m.end():])[0]] < 2 else m[0], w)
 
 
+def rozetnij_artykuly(tekst: str) -> str:
+    """OCR: kolejny artykul doklejony do konca poprzedniego wiersza („... zachowuja moc. Art. 3. Ustawa”, DU/2026/1656). Tylko numer
+    nastepny po ostatnim i nieobecny na poczatku zadnego wiersza, wiec cytat ani odeslanie sie nie rozetnie."""
+    maja = set(re.findall(r"(?m)^\W*Art\. ?(\d+)\.", tekst))
+    out, ost = [], None
+    for w in tekst.split("\n"):
+        if m := re.match(r"Art\. ?(\d+)[a-z]*\.", w):
+            ost = int(m[1])
+        while ost is not None and str(ost + 1) not in maja and (m := re.search(rf"(?<=[.;)\u201d]) +(?=Art\. ?{ost + 1}\. [A-ZŁŚŻ\d])", w)):
+            out.append(w[:m.start()])
+            w, ost = w[m.end():], ost + 1
+        out.append(w)
+    return "\n".join(out)
+
+
 def normalizuj_wiersz(w: str, ocr: bool = False) -> str:
     """Indeks gorny <sup>N</sup> -> ^N (konwencja parse_act), bez znacznikow przypisow [^N] i bez ich sklejen z numeracja."""
     w = SUP_RE.sub(lambda m: "^" + m[1], w)
@@ -141,6 +156,8 @@ def artykuly_rzymskie(tekst: str) -> bool:
 def konwertuj(tekst: str, ocr: bool = False) -> str:
     """ocr=True: tekst z OCR (data/ocr_uklad): ASCII cudzyslowy -> „ ” oraz reset cytatu na artykule o kolejnym numerze."""
     tekst = przygotuj_tekst(tekst)
+    if ocr:
+        tekst = rozetnij_artykuly(tekst)
     tekst = "\n".join(rozetnij_ustepy(w) for w in tekst.split("\n"))
     rzym = artykuly_rzymskie(tekst)
     wzor_art = ART_RZYMSKI_RE if rzym else ART_RE

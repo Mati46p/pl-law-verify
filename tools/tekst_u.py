@@ -33,8 +33,9 @@ _ART = rf"(?:{_ET}|[IVXLC]+[a-z]?)"  # takze „Art. IV.” w przepisach wprowad
 JEDNOSTKA = re.compile(rf"^(?:Art\.\s*{_ART}\s*\.|§\s*{_ET}\s*\.|{_ET}\.\s|{_ET}\)|[a-z]{{1,3}}\)|[\u2013\u2014-]\s)")
 NAGLOWEK = re.compile(r"^(?:DZIAŁ|Dział|Rozdział|ROZDZIAŁ|Oddział|ODDZIAŁ|TYTUŁ|Tytuł|KSIĘGA|Księga|CZĘŚĆ|Część|Załącznik|ZAŁĄCZNIK)\s*(?:[IVXLC\d]|nr\b|WST|OG|SZCZ|PIERW|DRUG|TRZEC|CZWAR|PIĄT|SZÓST|SIÓD|$)")
 ZALACZNIK = re.compile(r"^(?:Załącznik|ZAŁĄCZNIK)(?:i|I)?(?:\s+(?:nr|Nr|NR)\s*\d+[a-z]?)?(?:\s+do\s+ustawy.*)?$")
-SZUM = re.compile(r"^(?:©?\s*Kancelaria Sejmu.*|s\. ?\d+\s*/\s*\d+|\d{4}-\d{2}-\d{2}|\d{2}\.\d{2}\.\d{4}(?: r\.)?)$")
+SZUM = re.compile(r"^(?:©?\s*Kancelaria Sejmu.*|s\. ?\d+\s*/\s*\d+|\d{4}-\d{2}-\d{2}|\d{2}\.\d{2}\.\d{4}(?: r\.)?|\d{2}([-/])\d{2}\1\d{2})$")  # ostatnie: data wydruku w stopce starych PDF ("04-07-19")
 ART_Z_RESZTA = re.compile(rf"^(Art\.\s*{_ART}\s*\.)\s+((?:§\s*)?{_ET}\.\s.*)$", re.S)
+ART_NR = re.compile(r"^(?:###\s*)?Art\.\s*(\d+)[a-zł]{0,6}(?:\^\d+[a-z]{0,2})?\s*\.")
 CUDZ = "\u201e\"\u201c\u00f1"
 MARGINES_X = 480  # dopiski na marginesie ("Dodany ust. 3 wejdzie w zycie z dn. ...") stoja na prawo od tresci
 MIEKKI = "\ufffe\u00ad\uffff\x02"
@@ -403,6 +404,7 @@ class _Podzial:
         self.cudz_pominiety = 0
         self.pominieta: dict[str, tuple[int, str]] = {}  # ostatni numer z brzmienia, ktore nie obowiazuje („<1) ...>” przed „2)”)
         self.zalacznik = False  # za ustawa: tabele i numeracja zalacznika nie sa ustepami ostatniego artykulu
+        self.art: int | None = None  # ostatni artykul samej ustawy (poza cytatem i zalacznikiem)
 
     def nowa(self, t: str, x: float, poprz: str) -> bool:
         """Cytowane brzmienie ma wlasna numeracje; po jego zamknieciu wraca numeracja sprzed cytatu."""
@@ -431,6 +433,12 @@ class _Podzial:
 
     def _nowa(self, t: str, x: float, poprz: str) -> bool:
         poprz = poprz.rstrip()
+        if (m := ART_NR.match(t)) and (self.zalacznik or self.cytat is None):
+            if self.zalacznik and self.art is not None and int(m[1]) == self.art + 1:
+                self.zalacznik = False  # zalacznik byl czescia cytowanego brzmienia, ustawa biegnie dalej (DU/2004/885 art. 6-13)
+                self.cytat = None
+            if not self.zalacznik:
+                self.art = int(m[1])
         if t[0] == "§" and re.search(r"\bart\.\s*\d+[a-z]{0,6}(?:\^\d+)?$", poprz):
             return False  # odeslanie „art. 312 / § 7.” zlamane na koncu wiersza
         if ZALACZNIK.match(t) and poprz[-1:] in ".;)\u201d":
@@ -479,6 +487,21 @@ class _Podzial:
             self.ost["lit"] = n
         self.tiret_x = None
         return True
+
+
+def bez_cyfr_przypisu(wiersze: list[tuple[str, float]]) -> list[tuple[str, float]]:
+    """Cyfra przed "Art. N." po koncu przepisu to znacznik przypisu; doklejona zlewala oba artykuly (DU/1996/496 art. 73-82).
+    Stoi w tym samym wierszu ("1Art. 73.") albo w osobnym."""
+    art = re.compile(rf"[<\[]?Art\.\s*{_ART}\s*\.")
+    out: list[tuple[str, float]] = []
+    for i, (t, x) in enumerate(wiersze):
+        if i and wiersze[i - 1][0].rstrip()[-1:] in ".;)\u201d\"":
+            if re.fullmatch(r"\^?\d{1,2}\)?", t.strip()) and i + 1 < len(wiersze) and art.match(wiersze[i + 1][0]):
+                continue
+            if (m := re.match(r"\^?\d{1,2}\)?\s*", t)) and art.match(t[m.end():]):
+                t = t[m.end():]
+        out.append((t, x))
+    return out
 
 
 def adnotacja_pdf(pdf: Path) -> str:
@@ -576,12 +599,12 @@ def odczytaj(pdf: Path, na_dzien: str | None = None, rozstrzygniete: list[dict] 
             elif t and not SZUM.match(t.strip(MIEKKI)):
                 wiersze.append((t, w["x"]))
     # "[<6a. ...]": brzmienie dodane wczesniejsza nowela i juz zastapione nastepna (DU/2021/2328 art. 17) = dawne
-    wiersze = _dawne_dodane(wiersze)
+    wiersze = _dawne_dodane(bez_cyfr_przypisu(wiersze))
     wiersze, naprawy = domknij_nawiasy(wiersze)
     out: list[str] = []
     podzial = _Podzial()
     brzmienie = _Brzmienia("\n".join(t for t, _ in wiersze), dopiski, na_dzien, rozstrzygniete)
-    zalacznik_od = None
+    w_zalaczniku: set[int] = set()
     for t, x in wiersze:
         surowy = t
         t = re.sub(r"^(\d+[a-z]{0,3}|[a-z]{1,2}) ?([.)]) ?(?=[^\s\d.,)])", r"\1\2 ", brzmienie(t))
@@ -601,12 +624,12 @@ def odczytaj(pdf: Path, na_dzien: str | None = None, rozstrzygniete: list[dict] 
             else:
                 out[-1] = p + " " + t
         else:
-            if podzial.zalacznik and zalacznik_od is None:
-                zalacznik_od = len(out)
+            if podzial.zalacznik:
+                w_zalaczniku.add(len(out))
             out.append(t)
     gotowe: list[str] = []
     for nr, a in ((i, c) for i, b in enumerate(out) for c in rozwin_zakres(re.sub(f"[{MIEKKI}]", "", b))):
-        if zalacznik_od is not None and nr >= zalacznik_od:
+        if nr in w_zalaczniku:
             gotowe.append("> " + a)
             continue
         m = ART_Z_RESZTA.match(a)

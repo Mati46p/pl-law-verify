@@ -195,6 +195,8 @@ def zastosuj_dowod(w: dict, d: dict | None, kand: list[dict], ogl: dict, prioryt
         w["tekst_u"] = powod_u
     else:
         do = d["do_nalozenia"]
+    if d.get("odlozone_nieznane") or powod_u and not do and d["baza"] != w["akt"]:  # t.j. z odlozonymi zmianami, a tekstu U brak (#120)
+        return {**w, "przyczyna": "odlozone_zmiany_tj"}, k
     if do:
         return {**w, "przyczyna": "nowela_po_wersji", "nakladka_potrzebna": True, "do_nalozenia": do}, k
     return {**w, "czy_aktualny": True, "dowod_aktualnosci": d["dowod"]}, k
@@ -310,7 +312,7 @@ def main() -> None:
     teksty_u: dict[str, dict] = {}
     if zr["dowody"] and not a.na_dzien:
         zad = [(e, str(d / "pdf_u" / f"{e[3:].replace('/', '_')}.pdf")) for e in elis if (x := zr["dowody"].get(e)) and x["naglowek_u_zgodny"]
-               and (x["dowod"] == "naglowek_u" or x["do_nalozenia"] or x["baza"] != e and e not in zr["html_tj"])]
+               and (x["dowod"] == "naglowek_u" or x["do_nalozenia"] or x["baza"] != e)]
         nagl = json.loads((ROOT / "results" / "naglowki_u.json").read_text(encoding="utf-8"))
         brzm = json.loads(tekst_u.BRZMIENIA.read_text(encoding="utf-8")) if tekst_u.BRZMIENIA.is_file() else {}
         zad = [(e, p, brzm.get(e, []), (nagl.get(e) or {}).get("akty", [])) for e, p in zad if Path(p).is_file()]

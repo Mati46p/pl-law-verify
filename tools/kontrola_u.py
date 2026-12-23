@@ -214,6 +214,7 @@ def main() -> None:
         if a.zbior:
             Path(a.zbior).write_text(json.dumps([[x, y, str(p), q] for x, y, p, q in z]), encoding="utf-8")
     z = [x for x in z if not a.akty or x[0] in a.akty.split(",")][i::n]
+    brzm = json.loads(tekst_u.BRZMIENIA.read_text(encoding="utf-8")) if tekst_u.BRZMIENIA.is_file() else {}
     t0 = time.time()
     r = {"kandydaci": len(z), "policzone": 0, "akty": 0, "akty_100": 0, "jednostek": 0, "zgodnych": 0,
          "tylko_pdf": 0, "tylko_html": 0, "rozna_tresc": 0, "akty_z_lukami": 0, "luki": 0, "lista_luk": [], "nierozstrzygniete": [], "klasy": {}, "per_akt": []}
@@ -223,7 +224,7 @@ def main() -> None:
         r["policzone"] += 1
         s = akt[3:].replace("/", "_")
         try:
-            w = tekst_u.odczytaj(DANE / "pdf_u" / f"{s}.pdf")
+            w = tekst_u.odczytaj(DANE / "pdf_u" / f"{s}.pdf", aktualnosc.STAN_NA, brzm.get(akt, []))  # jak tekst_aktualny.py
             tekst = w["tekst"]
             r["nierozstrzygniete"] += [[akt, x] for x in w["nierozstrzygniete"]]
         except ValueError as e:

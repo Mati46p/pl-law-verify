@@ -115,3 +115,10 @@ def test_ustep_z_przypisem_sklejony_z_poprzednim_przepisem():
 def test_wyliczenie_z_kropka_nie_jest_sklejonym_ustepem():
     h = konwertuj("### Art. 1.\n\nWartości: 1.1) Opis; 1.2) Drugi.\n\n### Art. 2.\n\n1\\. Zgodnie z art. 5 lit. 2.15) Ustawa stosuje się dalej.")
     assert "para_" not in h.split("arti_2")[0] and 'id="arti_2-para_2"' not in h
+
+
+def test_ocr_doklejony_kolejny_artykul():
+    from tekst_do_html import rozetnij_artykuly
+    t = "Art. 1. Zmiana.\nArt. 2. Przepisy zachowują moc. Art. 3. Ustawa wchodzi w życie. Art. 9. Cytat."
+    assert rozetnij_artykuly(t).split("\n") == ["Art. 1. Zmiana.", "Art. 2. Przepisy zachowują moc.", "Art. 3. Ustawa wchodzi w życie. Art. 9. Cytat."]
+    assert rozetnij_artykuly(t + "\nArt. 3. Inny.") == t + "\nArt. 3. Inny."

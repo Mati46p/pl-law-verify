@@ -112,7 +112,18 @@ def test_nowela_z_pozniejsza_data_wymaga_przeczytanego_przepisu_koncowego():
     pary = {"DU/2021/7": "powiazanie_bez_zmiany", "DU/2022/8": "powiazanie_bez_zmiany"}
     assert DA.ocen_akt(META, "DU/2000/1", "2026-12-22", set(), pary, OGL)["do_nalozenia"] == ["DU/2026/9"]
     assert DA.ocen_akt(META, "DU/2000/2", "2026-12-22", set(), pary, OGL, PRZYSZLE)["do_nalozenia"] == ["DU/2026/9"]
-    assert DA.ocen_akt(META, "DU/2000/1", "2026-12-22", set(), pary, OGL, PRZYSZLE)["dowod"] == "powiazanie_bez_zmiany"
+    r = DA.ocen_akt(META, "DU/2000/1", "2026-12-22", set(), pary, OGL, PRZYSZLE)
+    assert r["do_nalozenia"] == [] and r["dowod"] is None and r["odlozone_nieznane"]
+    assert DA.ocen_akt(META, "DU/2000/1", "2026-12-22", set(), pary, OGL, PRZYSZLE, tj_przeczytany="DU/2020/100")["dowod"] == "powiazanie_bez_zmiany"
+
+
+def test_sam_tj_nie_dowodzi_ze_odlozone_zmiany_weszly():
+    """#120: obwieszczenie zostawia uchylenia i nowe brzmienia z pozniejsza data w przypisie."""
+    meta = {"references": {"Inf. o tekście jednolitym": [{"id": "DU/2020/100"}]}}
+    assert DA.ocen_akt(meta, "DU/2000/1", "2026-12-22", set(), {}, {})["dowod"] is None
+    assert DA.ocen_akt(meta, "DU/2000/1", "2026-12-22", {"DU/2020/100"}, {}, {})["dowod"] == "naglowek_u"
+    assert DA.ocen_akt(meta, "DU/2000/1", "2026-12-22", set(), {}, {}, tj_przeczytany="DU/2019/5")["dowod"] is None
+    assert DA.ocen_akt({}, "DU/2000/1", "2026-12-22", set(), {}, {})["dowod"] == "brak_nowel"
 
 
 def test_brzmienie_bez_uwagi_na_marginesie():
@@ -184,3 +195,20 @@ def test_wstawka_obowiazujacej_czesci():
     assert U.wstaw_czesci(["a", "Rozdzia\u0142 9 Kary"], r) == ["a", "### Art. 56a.", "Rozdzia\u0142 9 Kary"]
     with pytest.raises(ValueError):
         U.wstaw_czesci(["a"], r)
+
+
+def test_ustawa_biegnie_dalej_po_zalaczniku_z_cytatu():
+    p = U._Podzial()
+    w = ["Art. 5.", "W ustawie dodaje się załącznik w brzmieniu nadanym niniejszą ustawą.", "Załącznik nr 2", "1) wykaz", "Art. 1.", "Art. 6.", "Traci moc art. 3."]
+    stan, poprz = [], "Koniec."
+    for x in w:
+        p.nowa(x, 71.0, poprz)
+        stan.append(p.zalacznik)
+        poprz = x if x[-1] in ".:" else x + "."
+    assert stan[2:] == [True, True, True, False, False]
+    assert not p.zalacznik and p.art == 6
+
+
+def test_cyfra_przypisu_przed_artykulem():
+    w = [("wejścia w życie.", 71.0), ("3", 71.0), ("Art. 76.", 71.0), ("w art. 5 ust.", 71.0), ("2", 71.0), ("i art. 7.", 71.0), ("wchodzi w życie.", 71.0), ("1Art. 80.", 71.0)]
+    assert [t for t, _ in U.bez_cyfr_przypisu(w)] == ["wejścia w życie.", "Art. 76.", "w art. 5 ust.", "2", "i art. 7.", "wchodzi w życie.", "Art. 80."]
