@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/1504: Ustawa z dnia 31 lipca 2019 r. o zmianie ustawy - Kodeks wyborczy oraz ustawy o referendum ogólnokrajowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-07-31), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2019_1504
 open PlLaw
 

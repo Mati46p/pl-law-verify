@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/1271: Ustawa z dnia 25 czerwca 2015 r. o zmianie ustawy o gospodarce nieruchomościami oraz ustawy - Kodeks rodzinny i opiekuńczy (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-06-25), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2016_1271
 open PlLaw
 

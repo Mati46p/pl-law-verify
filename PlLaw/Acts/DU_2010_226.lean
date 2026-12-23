@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/226: Ustawa z dnia 12 lutego 2010 r. o rekapitalizacji niektórych instytucji oraz o rządowych instrumentach stabilizacji finansowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2024/505 (obwieszczenie), aktualnosc: tj_nieaktualny; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2010_226
 open PlLaw

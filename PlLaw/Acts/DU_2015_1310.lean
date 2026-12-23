@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1310: Ustawa z dnia 5 sierpnia 2015 r. o zmianie ustawy o pomocy społecznej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2015_1310
 open PlLaw

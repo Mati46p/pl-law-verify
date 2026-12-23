@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1987/181: Ustawa z dnia 23 października 1987 r. o zmianie niektórych ustaw regulujących zasady funkcjonowania gospodarki narodowej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1987-10-23), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1987_181
 open PlLaw
 

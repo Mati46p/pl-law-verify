@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/1954: Ustawa z dnia 16 listopada 2016 r. o zmianie ustawy o działach administracji rządowej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-11-16), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2016_1954
 open PlLaw
 

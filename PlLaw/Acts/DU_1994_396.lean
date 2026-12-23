@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1994/396: Ustawa z dnia 24 czerwca 1994 r. o przedłużeniu kadencji kolegiów odwoławczych przy sejmikach samorządowych oraz o zmianie ustawy o ustroju miasta stołecznego Warszawy. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1994_396
 open PlLaw

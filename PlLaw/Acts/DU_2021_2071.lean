@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/2071: Ustawa z dnia 1 października 2021 r. o zmianie ustawy o funkcjonowaniu górnictwa węgla kamiennego oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-10-01), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2021_2071
 open PlLaw
 

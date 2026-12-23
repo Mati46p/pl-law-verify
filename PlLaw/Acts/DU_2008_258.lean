@@ -4,16 +4,14 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/258: Ustawa z dnia stycznia 2008 r. o zmianie ustawy o zawodzie lekarza weterynarii i izbach lekarsko-weterynaryjnych oraz o zmianie ustawy o systemie identyfikacji i rejestracji zwierząt (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2008-03-14), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2008_258
 open PlLaw
 
 def act : Act where
   eli := "DU/2008/258"
   title := "Ustawa z dnia stycznia 2008 r. o zmianie ustawy o zawodzie lekarza weterynarii i izbach lekarsko-weterynaryjnych oraz o zmianie ustawy o systemie identyfikacji i rejestracji zwierząt"
-  addrs := #["art. 1", "art. 2", "art. 3"]
-  units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .art⟩]
+  addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 1 lit. a", "art. 1 pkt 1 lit. b", "art. 1 pkt 2", "art. 1 pkt 3", "art. 1 pkt 4", "art. 1 pkt 5", "art. 1 pkt 6", "art. 1 pkt 7", "art. 1 pkt 8", "art. 1 pkt 9", "art. 2", "art. 3"]
+  units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .lit⟩, ⟨3, .lit⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .pkt⟩, ⟨9, .pkt⟩, ⟨10, .pkt⟩, ⟨11, .pkt⟩, ⟨12, .art⟩, ⟨13, .art⟩]
   refs := []
   repealed := []
   artNums := [1, 2, 3]
@@ -27,7 +25,7 @@ theorem refs_live_except_faults : act.refsLive :=
   Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
-def own : List Nat := [0, 1, 2]
+def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
 
 /-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
 theorem own_nodup : strictInc own = true := by decide +kernel

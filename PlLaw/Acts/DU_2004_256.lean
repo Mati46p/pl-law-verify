@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/256: Ustawa z dnia 9 stycznia 2004 r. o nadaniu Wyższej Szkole Morskiej w Szczecinie nazwy Akademia Morska w Szczecinie (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2004-03-12), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2004_256
 open PlLaw
 

@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1989/194: Ustawa z dnia 30 maja 1989 r. o samorządzie zawodowym niektórych podmiotów gospodarczych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1989_194
 open PlLaw

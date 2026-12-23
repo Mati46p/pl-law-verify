@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2023/181: Ustawa z dnia 13 stycznia 2023 r. o zmianie ustawy o Państwowej Komisji do spraw wyjaśniania przypadków czynności skierowanych przeciwko wolności seksualnej i obyczajności wobec małoletniego poniżej lat 15 oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-01-13), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2023_181
 open PlLaw
 

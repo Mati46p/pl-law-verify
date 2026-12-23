@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/1550: Ustawa z dnia 27 maja 2004 r. o zmianie ustawy - Przepisy wprowadzające Kodeks postępowania w sprawach o wykroczenia (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-05-27), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2004_1550
 open PlLaw
 

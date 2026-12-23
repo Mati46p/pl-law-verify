@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/859: Ustawa z dnia 29 czerwca 2007 r. o międzynarodowym przemieszczaniu odpadów (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2024/746 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2007_859
 open PlLaw

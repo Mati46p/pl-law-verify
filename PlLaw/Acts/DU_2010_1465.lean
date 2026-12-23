@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/1465: Ustawa z dnia 29 października 2010 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz ustawy o świadczeniu pieniężnym i uprawnieniach przysługujących cywilnym niewidomym ofiarom działań wojennych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-10-29), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_1465
 open PlLaw
 

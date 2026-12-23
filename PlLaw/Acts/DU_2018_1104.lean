@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/1104: Ustawa z dnia 13 kwietnia 2018 r. o zmianie ustawy - Kodeks cywilny oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-04-13), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2018_1104
 open PlLaw
 

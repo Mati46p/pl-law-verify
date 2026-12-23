@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/1087: Ustawa z dnia 18 grudnia 1997 r. o zmianie ustawy o stosowaniu szczególnych rozwiązań w związku z likwidacją skutków powodzi, która miała miejsce w lipcu 1997 r. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1997-12-18), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1997_1087
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2024/1562: Ustawa z dnia 1 października 2024 r. o zmianie niektórych ustaw w związku z utworzeniem oddziałów o profilu mundurowym oraz ułatwieniem powrotu do służby w Policji i Straży Granicznej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-10-01), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2024_1562
 open PlLaw
 

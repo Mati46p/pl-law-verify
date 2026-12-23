@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1990/159: Ustawa z dnia 6 kwietnia 1990 r. o zniesieniu 22 lipca jako Narodowego Święta Odrodzenia Polski. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1990-04-28), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1990_159
 open PlLaw
 

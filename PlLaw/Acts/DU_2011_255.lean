@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/255: Ustawa z dnia 5 stycznia 2011 r. o zmianie ustawy o ochronie granicy państwowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-01-05), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2011_255
 open PlLaw
 

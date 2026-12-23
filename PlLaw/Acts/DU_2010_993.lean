@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/993: Ustawa z dnia 12 sierpnia 2010 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi z maja i czerwca 2010 r. oraz ustawy o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-08-12), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_993
 open PlLaw
 

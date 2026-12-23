@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/1325: Ustawa z dnia 27 czerwca 2003 r. o zmianie ustawy o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne oraz o zmianie niektórych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-06-27), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2003_1325
 open PlLaw
 

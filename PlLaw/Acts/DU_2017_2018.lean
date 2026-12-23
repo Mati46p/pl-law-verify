@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/2018: Ustawa z dnia 29 września 2017 r. o zmianie ustawy o przebudowie i modernizacji technicznej oraz finansowaniu Sił Zbrojnych Rzeczypospolitej Polskiej oraz ustawy - Prawo zamówień publicznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-09-29), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2017_2018
 open PlLaw
 

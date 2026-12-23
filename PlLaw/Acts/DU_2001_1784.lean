@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1784: Ustawa z dnia 21 listopada 2001 r. o zmianie ustawy o wynagrodzeniu osób zajmujących kierownicze stanowiska państwowe oraz niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-11-21), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2001_1784
 open PlLaw
 

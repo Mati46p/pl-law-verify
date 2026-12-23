@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/69: Ustawa z dnia 5 grudnia 2008 r. o zmianie ustawy - Kodeks spółek handlowych oraz ustawy o obrocie instrumentami finansowymi (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-12-05), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2009_69
 open PlLaw
 

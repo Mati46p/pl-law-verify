@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/859: Ustawa z dnia 21 kwietnia 2017 r. o zmianie ustawy o stopniach naukowych i tytule naukowym oraz o stopniach i tytule w zakresie sztuki oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-04-21), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2017_859
 open PlLaw
 

@@ -10,14 +10,22 @@ def status : String → Status
   | "DU/1991/425" => .obowiazujacy
   | "DU/2003/1966" => .uchylony
   | "DU/2013/827" => .obowiazujacy
+  | "DU/2014/7" => .obowiazujacy
+  | "DU/2014/811" => .obowiazujacy
+  | "DU/2015/357" => .obowiazujacy
   | "DU/2016/1010" => .obowiazujacy
+  | "DU/2016/1609" => .uchylony
+  | "DU/2016/1943" => .uchylony
+  | "DU/2016/1954" => .obowiazujacy
+  | "DU/2016/198" => .uchylony
+  | "DU/2016/35" => .obowiazujacy
   | _ => .nieznany
 
 /-- Odesłania zewnętrzne bez usterki (`src` = numer jednostki w kolejności tekstu). -/
-def okRefs : List ExtRef := [⟨5, "DU/1991/425"⟩, ⟨12, "DU/2013/827"⟩, ⟨13, "DU/2016/1010"⟩]
+def okRefs : List ExtRef := [⟨5, "DU/2016/1954"⟩, ⟨5, "DU/1991/425"⟩, ⟨12, "DU/2013/827"⟩, ⟨12, "DU/2014/7"⟩, ⟨12, "DU/2014/811"⟩, ⟨12, "DU/2015/357"⟩, ⟨12, "DU/2016/35"⟩, ⟨13, "DU/2016/1010"⟩]
 
 /-- Odesłania do aktów uchylonych albo nieistniejących. -/
-def faults : List ExtRef := [⟨0, "DU/2003/1966"⟩]
+def faults : List ExtRef := [⟨0, "DU/2016/198"⟩, ⟨0, "DU/2016/1609"⟩, ⟨0, "DU/2003/1966"⟩, ⟨5, "DU/2016/1943"⟩]
 
 /-- Jedno sprawdzenie jądra (`extCheck`, PlLaw/Ext.lean): odesłania z `okRefs` są w porządku, każde z `faults` jest usterką. -/
 theorem ext_valid : extCheck status okRefs faults = true := by decide +kernel

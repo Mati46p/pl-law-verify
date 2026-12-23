@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/2785: Ustawa z dnia 22 grudnia 2004 r. o zmianie ustawy o utworzeniu Polskiej Agencji Rozwoju Przedsiębiorczości oraz ustawy o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-12-22), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2004_2785
 open PlLaw
 

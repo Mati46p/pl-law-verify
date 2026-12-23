@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/901: Ustawa z dnia 10 lipca 2008 r. o zmianie ustawy o gospodarowaniu niektórymi składnikami mienia Skarbu Państwa oraz o Agencji Mienia Wojskowego oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-07-10), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2008_901
 open PlLaw
 
@@ -14,7 +12,7 @@ def act : Act where
   title := "Ustawa z dnia 10 lipca 2008 r. o zmianie ustawy o gospodarowaniu niektórymi składnikami mienia Skarbu Państwa oraz o Agencji Mienia Wojskowego oraz o zmianie niektórych innych ustaw"
   addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 1 pkt 2 lit. a", "art. 1 pkt 2 lit. b", "art. 1 pkt 2 lit. c", "art. 1 pkt 3", "art. 2", "art. 3", "art. 4", "art. 4 ust. 1", "art. 4 ust. 2", "art. 4 ust. 3", "art. 4 ust. 4", "art. 4 ust. 4 pkt 1", "art. 4 ust. 4 pkt 2", "art. 4 ust. 4 pkt 3", "art. 4 ust. 5", "art. 4 ust. 6", "art. 5"]
   units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .lit⟩, ⟨4, .lit⟩, ⟨5, .lit⟩, ⟨6, .pkt⟩, ⟨7, .art⟩, ⟨8, .art⟩, ⟨9, .art⟩, ⟨10, .ust⟩, ⟨11, .ust⟩, ⟨12, .ust⟩, ⟨13, .ust⟩, ⟨14, .pkt⟩, ⟨15, .pkt⟩, ⟨16, .pkt⟩, ⟨17, .ust⟩, ⟨18, .ust⟩, ⟨19, .art⟩]
-  refs := [⟨10, 0⟩, ⟨10, 0⟩, ⟨11, 0⟩, ⟨12, 0⟩, ⟨16, 0⟩, ⟨17, 0⟩]
+  refs := [⟨10, 0⟩, ⟨10, 0⟩, ⟨11, 0⟩, ⟨12, 0⟩, ⟨13, 0⟩, ⟨17, 0⟩]
   repealed := []
   artNums := [1, 2, 3, 4, 5]
   gaps := []

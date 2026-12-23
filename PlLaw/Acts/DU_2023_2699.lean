@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2023/2699: Ustawa z dnia 12 grudnia 2023 r. o zmianie ustawy o doręczeniach elektronicznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-12-12), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2023_2699
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/1431: Ustawa z dnia 6 listopada 2008 r. o zmianie ustawy - Kodeks rodzinny i opiekuńczy oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-11-06), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2008_1431
 open PlLaw
 

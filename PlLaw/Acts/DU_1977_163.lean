@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1977/163: Ustawa z dnia 17 grudnia 1977 r. o polskiej strefie rybołówstwa morskiego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2018/2357 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1977_163
 open PlLaw
@@ -12,10 +12,10 @@ open PlLaw
 def act : Act where
   eli := "DU/1977/163"
   title := "Ustawa z dnia 17 grudnia 1977 r. o polskiej strefie rybołówstwa morskiego."
-  addrs := #["art. 1", "art. 2", "art. 2 ust. 1", "art. 2 ust. 2", "art. 2 ust. 3", "art. 2 ust. 4", "art. 3", "art. 10", "art. 11", "pkt 1", "pkt 2"]
-  units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .ust⟩, ⟨3, .ust⟩, ⟨4, .ust⟩, ⟨5, .ust⟩, ⟨6, .art⟩, ⟨7, .art⟩, ⟨8, .art⟩, ⟨9, .pkt⟩, ⟨10, .pkt⟩]
+  addrs := #["art. 1", "art. 2", "art. 2 ust. 1", "art. 2 ust. 2", "art. 2 ust. 3", "art. 2 ust. 4", "art. 3", "art. 4", "art. 5", "art. 6", "art. 7", "art. 8", "art. 9", "art. 10", "art. 11"]
+  units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .ust⟩, ⟨3, .ust⟩, ⟨4, .ust⟩, ⟨5, .ust⟩, ⟨6, .art⟩, ⟨7, .art⟩, ⟨8, .art⟩, ⟨9, .art⟩, ⟨10, .art⟩, ⟨11, .art⟩, ⟨12, .art⟩, ⟨13, .art⟩, ⟨14, .art⟩]
   refs := []
-  repealed := [0, 2, 3, 6]
+  repealed := [0, 2, 3, 6, 7, 8, 9, 10, 11, 12]
   artNums := [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
   gaps := []
 
@@ -27,7 +27,7 @@ theorem refs_live_except_faults : act.refsLive :=
   Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
-def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8]
+def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
 
 /-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
 theorem own_nodup : strictInc own = true := by decide +kernel

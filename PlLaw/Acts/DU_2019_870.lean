@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/870: Ustawa z dnia 15 marca 2019 r. o zmianie ustawy - Prawo o ruchu drogowym oraz ustawy - Kodeks karny (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-03-15), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2019_870
 open PlLaw
 

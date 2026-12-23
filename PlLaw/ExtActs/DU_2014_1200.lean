@@ -9,32 +9,16 @@ open PlLaw
 def status : String → Status
   | "DU/1983/173" => .obowiazujacy
   | "DU/1994/414" => .obowiazujacy
-  | "DU/2000/718" => .obowiazujacy
   | "DU/2001/1148" => .obowiazujacy
   | "DU/2005/565" => .obowiazujacy
-  | "DU/2014/1200" => .obowiazujacy
   | "DU/2016/831" => .obowiazujacy
-  | "DU/2019/1461" => .obowiazujacy
-  | "DU/2020/164" => .uchylony
-  | "DU/2021/2166" => .uchylony
-  | "DU/2021/497" => .uchylony
-  | "DU/2022/1124" => .uchylony
-  | "DU/2022/2206" => .obowiazujacy
-  | "DU/2023/1123" => .obowiazujacy
-  | "DU/2023/1234" => .obowiazujacy
-  | "DU/2023/1681" => .obowiazujacy
-  | "DU/2023/1703" => .obowiazujacy
-  | "DU/2023/1762" => .obowiazujacy
-  | "DU/2023/1963" => .obowiazujacy
-  | "DU/2023/57" => .uchylony
-  | "DU/2023/682" => .uchylony
   | _ => .nieznany
 
 /-- Odesłania zewnętrzne bez usterki (`src` = numer jednostki w kolejności tekstu). -/
-def okRefs : List ExtRef := [⟨0, "DU/2019/1461"⟩, ⟨0, "DU/2000/718"⟩, ⟨0, "DU/2014/1200"⟩, ⟨1, "DU/2022/2206"⟩, ⟨2, "DU/2023/1762"⟩, ⟨4, "DU/2022/2206"⟩, ⟨5, "DU/2023/1762"⟩, ⟨13, "DU/1994/414"⟩, ⟨38, "DU/1994/414"⟩, ⟨40, "DU/1994/414"⟩, ⟨41, "DU/1994/414"⟩, ⟨85, "DU/1994/414"⟩, ⟨144, "DU/2023/1681"⟩, ⟨144, "DU/2016/831"⟩, ⟨198, "DU/2023/1123"⟩, ⟨198, "DU/2023/1234"⟩, ⟨198, "DU/2023/1703"⟩, ⟨198, "DU/2005/565"⟩, ⟨252, "DU/1983/173"⟩, ⟨296, "DU/2023/1963"⟩, ⟨296, "DU/2001/1148"⟩]
+def okRefs : List ExtRef := [⟨6, "DU/1994/414"⟩, ⟨30, "DU/1994/414"⟩, ⟨32, "DU/1994/414"⟩, ⟨33, "DU/1994/414"⟩, ⟨77, "DU/1994/414"⟩, ⟨135, "DU/2016/831"⟩, ⟨188, "DU/2005/565"⟩, ⟨242, "DU/1983/173"⟩, ⟨284, "DU/2001/1148"⟩]
 
 /-- Odesłania do aktów uchylonych albo nieistniejących. -/
-def faults : List ExtRef := [⟨0, "DU/2021/497"⟩, ⟨13, "DU/2023/682"⟩, ⟨144, "DU/2021/2166"⟩, ⟨198, "DU/2023/57"⟩, ⟨252, "DU/2020/164"⟩, ⟨296, "DU/2022/1124"⟩]
+def faults : List ExtRef := []
 
 /-- Jedno sprawdzenie jądra (`extCheck`, PlLaw/Ext.lean): odesłania z `okRefs` są w porządku, każde z `faults` jest usterką. -/
 theorem ext_valid : extCheck status okRefs faults = true := by decide +kernel

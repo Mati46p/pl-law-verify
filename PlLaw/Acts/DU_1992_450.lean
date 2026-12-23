@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1992/450: Ustawa z dnia 16 października 1992 r. o orderach i odznaczeniach. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2023/2053 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1992_450
 open PlLaw

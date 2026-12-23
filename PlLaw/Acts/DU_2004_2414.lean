@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/2414: Ustawa z dnia 8 października 2004 r. o włączeniu Akademii Medycznej im. Ludwika Rydygiera w Bydgoszczy do Uniwersytetu Mikołaja Kopernika w Toruniu (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2019/1013 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2004_2414
 open PlLaw

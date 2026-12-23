@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/1095: Ustawa z dnia 28 lipca 2011 r. zmieniająca ustawę o zmianie ustawy o systemie ubezpieczeń społecznych oraz ustawy - Prawo bankowe oraz ustawę o zmianie ustawy o promocji zatrudnienia i instytucjach rynku pracy oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-07-28), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2011_1095
 open PlLaw
 

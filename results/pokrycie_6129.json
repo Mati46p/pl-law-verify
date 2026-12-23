@@ -3132,7 +3132,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1934/33",
@@ -4009,7 +4009,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1936/283",
@@ -4022,7 +4022,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1936/411",
@@ -6175,7 +6175,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1951/39",
@@ -6499,7 +6499,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1959/76",
@@ -6523,7 +6523,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1960/165",
@@ -6546,7 +6546,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1960/297",
@@ -6582,7 +6582,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1963/169",
@@ -6594,7 +6594,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1964/59",
@@ -6606,7 +6606,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1964/60",
@@ -6616,7 +6616,7 @@
     "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
    "pdf": false
   },
@@ -6642,7 +6642,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1964/94",
@@ -6652,7 +6652,7 @@
     "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
    "pdf": true
   },
@@ -6667,7 +6667,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1964/296",
@@ -6689,7 +6689,7 @@
     "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
    "pdf": true
   },
@@ -6703,7 +6703,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1968/65",
@@ -6715,7 +6715,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1969/151",
@@ -6762,7 +6762,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1971/115",
@@ -6772,7 +6772,7 @@
     "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
    "pdf": true
   },
@@ -6856,7 +6856,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1974/117",
@@ -6880,7 +6880,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1974/142",
@@ -6890,7 +6890,7 @@
     "html",
     "lawcodex"
    ],
-   "sparsowany": false,
+   "sparsowany": true,
    "tylko_pdf": false,
    "pdf": true
   },
@@ -6940,7 +6940,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1978/59",
@@ -6964,7 +6964,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1980/18",
@@ -6976,7 +6976,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1981/58",
@@ -7002,7 +7002,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1981/122",
@@ -7015,7 +7015,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1981/123",
@@ -7028,7 +7028,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1981/136",
@@ -7065,7 +7065,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1982/81",
@@ -7163,7 +7163,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1982/210",
@@ -7175,7 +7175,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1982/214",
@@ -7199,7 +7199,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1982/230",
@@ -7271,7 +7271,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1983/177",
@@ -7332,7 +7332,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1984/26",
@@ -7669,7 +7669,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1987/157",
@@ -7765,7 +7765,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1989/11",
@@ -7869,7 +7869,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1989/104",
@@ -7895,7 +7895,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1989/107",
@@ -7920,7 +7920,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1989/155",
@@ -7933,7 +7933,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1989/162",
@@ -7956,7 +7956,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1989/169",
@@ -8111,7 +8111,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1989/386",
@@ -8808,7 +8808,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1991/25",
@@ -8831,7 +8831,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1991/31",
@@ -8938,7 +8938,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1991/149",
@@ -8951,7 +8951,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1991/151",
@@ -8987,7 +8987,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1991/226",
@@ -9022,7 +9022,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1991/236",
@@ -9034,7 +9034,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1991/237",
@@ -9106,7 +9106,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1991/329",
@@ -9227,7 +9227,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1991/419",
@@ -9274,7 +9274,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1991/446",
@@ -9639,7 +9639,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1992/450",
@@ -9652,7 +9652,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1992/451",
@@ -9782,7 +9782,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1993/82",
@@ -9795,7 +9795,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1993/127",
@@ -9830,7 +9830,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1993/159",
@@ -9901,7 +9901,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1993/211",
@@ -9913,7 +9913,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1993/212",
@@ -10149,7 +10149,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1994/215",
@@ -10209,7 +10209,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1994/324",
@@ -10222,7 +10222,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1994/363",
@@ -10235,7 +10235,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1994/369",
@@ -10282,7 +10282,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1994/395",
@@ -10329,7 +10329,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1994/406",
@@ -10378,7 +10378,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1994/535",
@@ -10415,7 +10415,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1994/547",
@@ -10440,7 +10440,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1994/591",
@@ -10465,7 +10465,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1994/594",
@@ -10584,7 +10584,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1995/62",
@@ -10646,7 +10646,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1995/143",
@@ -10695,7 +10695,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1995/261",
@@ -10811,7 +10811,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1995/439",
@@ -10823,7 +10823,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1995/443",
@@ -10884,7 +10884,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1995/480",
@@ -10897,7 +10897,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1995/481",
@@ -10910,7 +10910,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1995/482",
@@ -10923,7 +10923,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1995/486",
@@ -11040,7 +11040,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1995/681",
@@ -11135,7 +11135,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1995/793",
@@ -11171,7 +11171,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1996/32",
@@ -11184,7 +11184,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1996/40",
@@ -11220,7 +11220,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1996/55",
@@ -11232,7 +11232,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1996/56",
@@ -11244,7 +11244,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1996/102",
@@ -11419,7 +11419,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1996/355",
@@ -11443,7 +11443,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1996/367",
@@ -11468,7 +11468,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1996/396",
@@ -11619,7 +11619,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1996/491",
@@ -12007,7 +12007,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1997/24",
@@ -12020,7 +12020,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1997/30",
@@ -12068,7 +12068,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1997/44",
@@ -12235,7 +12235,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1997/252",
@@ -12248,7 +12248,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1997/253",
@@ -12261,7 +12261,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1997/254",
@@ -12274,7 +12274,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1997/255",
@@ -12564,7 +12564,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1997/553",
@@ -12697,7 +12697,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1997/628",
@@ -12709,7 +12709,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1997/629",
@@ -12803,7 +12803,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1997/678",
@@ -12840,7 +12840,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1997/682",
@@ -12886,7 +12886,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1997/689",
@@ -12966,7 +12966,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1997/725",
@@ -13060,7 +13060,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1997/740",
@@ -13108,7 +13108,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1997/769",
@@ -13120,7 +13120,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1997/770",
@@ -13169,7 +13169,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1997/779",
@@ -13182,7 +13182,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1997/782",
@@ -13218,7 +13218,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1997/926",
@@ -13292,7 +13292,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1997/1041",
@@ -13362,7 +13362,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1997/1082",
@@ -13547,7 +13547,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1998/578",
@@ -13946,7 +13946,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1998/1018",
@@ -14075,7 +14075,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1998/1122",
@@ -14109,7 +14109,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1998/1126",
@@ -14357,7 +14357,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1999/360",
@@ -14416,7 +14416,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1999/436",
@@ -14557,7 +14557,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1999/549",
@@ -14654,7 +14654,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1999/689",
@@ -14667,7 +14667,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1999/690",
@@ -14727,7 +14727,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1999/774",
@@ -14785,7 +14785,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1999/862",
@@ -14820,7 +14820,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1999/902",
@@ -14868,7 +14868,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1999/980",
@@ -14928,7 +14928,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1999/1064",
@@ -15105,7 +15105,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/1999/1256",
@@ -15164,7 +15164,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2000/70",
@@ -15319,7 +15319,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2000/354",
@@ -15412,7 +15412,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2000/441",
@@ -15448,7 +15448,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2000/482",
@@ -15945,7 +15945,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2000/857",
@@ -15968,7 +15968,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2000/958",
@@ -16005,7 +16005,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2000/985",
@@ -16017,7 +16017,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2000/986",
@@ -16138,7 +16138,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2000/1103",
@@ -16174,7 +16174,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2000/1127",
@@ -16198,7 +16198,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2000/1186",
@@ -16222,7 +16222,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2000/1189",
@@ -16317,7 +16317,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2000/1268",
@@ -16498,7 +16498,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/25",
@@ -16510,7 +16510,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/27",
@@ -16522,7 +16522,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/40",
@@ -16557,7 +16557,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/44",
@@ -16618,7 +16618,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/148",
@@ -16666,7 +16666,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/249",
@@ -16712,7 +16712,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/423",
@@ -16882,7 +16882,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/574",
@@ -16954,7 +16954,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/637",
@@ -17004,7 +17004,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/726",
@@ -17017,7 +17017,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/733",
@@ -17030,7 +17030,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/734",
@@ -17043,7 +17043,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/744",
@@ -17115,7 +17115,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/761",
@@ -17128,7 +17128,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/763",
@@ -17154,7 +17154,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/805",
@@ -17212,7 +17212,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/812",
@@ -17225,7 +17225,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/874",
@@ -17284,7 +17284,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/907",
@@ -17428,7 +17428,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/1065",
@@ -17585,7 +17585,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/1089",
@@ -17655,7 +17655,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/1149",
@@ -17691,7 +17691,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/1190",
@@ -17739,7 +17739,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/1197",
@@ -17954,7 +17954,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/1405",
@@ -18048,7 +18048,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2001/1452",
@@ -18587,7 +18587,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2002/362",
@@ -18682,7 +18682,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2002/558",
@@ -18694,7 +18694,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2002/596",
@@ -18848,7 +18848,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2002/994",
@@ -18884,7 +18884,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2002/1031",
@@ -18953,7 +18953,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2002/1069",
@@ -19071,7 +19071,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2002/1141",
@@ -19331,7 +19331,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2002/1270",
@@ -19380,7 +19380,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2002/1301",
@@ -19392,7 +19392,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2002/1360",
@@ -19441,7 +19441,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2002/1387",
@@ -19645,7 +19645,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2002/1680",
@@ -19679,7 +19679,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2002/1683",
@@ -19917,7 +19917,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2002/1957",
@@ -20228,7 +20228,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2003/450",
@@ -20298,7 +20298,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2003/516",
@@ -20334,7 +20334,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2003/534",
@@ -20347,7 +20347,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2003/535",
@@ -20382,7 +20382,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2003/594",
@@ -20418,7 +20418,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2003/621",
@@ -20431,7 +20431,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2003/661",
@@ -20526,7 +20526,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2003/758",
@@ -20596,7 +20596,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2003/845",
@@ -20772,7 +20772,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2003/1144",
@@ -20796,7 +20796,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2003/1153",
@@ -20808,7 +20808,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2003/1176",
@@ -20820,7 +20820,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2003/1185",
@@ -20880,7 +20880,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2003/1300",
@@ -21130,7 +21130,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2003/1609",
@@ -21178,7 +21178,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2003/1651",
@@ -21462,7 +21462,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2003/1937",
@@ -21879,7 +21879,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2003/2274",
@@ -21985,7 +21985,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2004/77",
@@ -22009,7 +22009,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2004/96",
@@ -22198,7 +22198,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2004/389",
@@ -22342,7 +22342,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2004/623",
@@ -22509,7 +22509,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2004/873",
@@ -22579,7 +22579,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2004/880",
@@ -22604,7 +22604,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2004/882",
@@ -22735,7 +22735,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2004/959",
@@ -22760,7 +22760,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2004/964",
@@ -22854,7 +22854,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2004/1206",
@@ -22867,7 +22867,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2004/1207",
@@ -22879,7 +22879,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2004/1252",
@@ -22891,7 +22891,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2004/1264",
@@ -23420,7 +23420,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2004/1844",
@@ -23529,7 +23529,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2004/1963",
@@ -23862,7 +23862,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2004/2426",
@@ -23911,7 +23911,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2004/2533",
@@ -24042,7 +24042,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2004/2703",
@@ -24266,7 +24266,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2005/69",
@@ -24360,7 +24360,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2005/115",
@@ -24432,7 +24432,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2005/288",
@@ -24549,7 +24549,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2005/552",
@@ -24573,7 +24573,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2005/567",
@@ -24619,7 +24619,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2005/719",
@@ -24680,7 +24680,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2005/729",
@@ -24705,7 +24705,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2005/756",
@@ -24754,7 +24754,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2005/784",
@@ -25627,7 +25627,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2005/1411",
@@ -25640,7 +25640,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2005/1412",
@@ -25676,7 +25676,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2005/1415",
@@ -25689,7 +25689,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2005/1416",
@@ -25713,7 +25713,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2005/1421",
@@ -25809,7 +25809,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2005/1460",
@@ -26028,7 +26028,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2005/2252",
@@ -26180,7 +26180,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2006/128",
@@ -26333,7 +26333,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2006/385",
@@ -26543,7 +26543,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2006/547",
@@ -26711,7 +26711,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2006/649",
@@ -26724,7 +26724,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2006/650",
@@ -26737,7 +26737,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2006/651",
@@ -27091,7 +27091,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2006/1044",
@@ -27115,7 +27115,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2006/1046",
@@ -27209,7 +27209,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2006/1078",
@@ -27304,7 +27304,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2006/1225",
@@ -27316,7 +27316,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2006/1353",
@@ -27355,7 +27355,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2006/1400",
@@ -27389,7 +27389,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2006/1411",
@@ -27402,7 +27402,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2006/1412",
@@ -27614,7 +27614,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2006/1540",
@@ -27697,7 +27697,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2006/1600",
@@ -27876,7 +27876,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2006/1701",
@@ -28031,7 +28031,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2006/1830",
@@ -28499,7 +28499,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2007/428",
@@ -28595,7 +28595,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2007/512",
@@ -28702,7 +28702,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2007/557",
@@ -29151,7 +29151,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2007/851",
@@ -29175,7 +29175,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2007/873",
@@ -29398,7 +29398,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2007/1032",
@@ -29469,7 +29469,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2007/1171",
@@ -29671,7 +29671,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2007/1286",
@@ -29812,7 +29812,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2007/1367",
@@ -29824,7 +29824,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2007/1368",
@@ -29917,7 +29917,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2007/1379",
@@ -29929,7 +29929,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2007/1381",
@@ -30681,7 +30681,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2008/731",
@@ -30904,7 +30904,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2008/876",
@@ -31294,7 +31294,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2008/1110",
@@ -31307,7 +31307,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2008/1111",
@@ -31859,7 +31859,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2008/1391",
@@ -31928,7 +31928,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2008/1415",
@@ -32148,7 +32148,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2008/1459",
@@ -32286,7 +32286,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2008/1506",
@@ -32311,7 +32311,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2008/1546",
@@ -32347,7 +32347,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2008/1570",
@@ -32489,7 +32489,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2008/1657",
@@ -32795,7 +32795,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2009/253",
@@ -32877,7 +32877,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2009/309",
@@ -32972,7 +32972,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2009/341",
@@ -33009,7 +33009,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2009/432",
@@ -33347,7 +33347,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2009/620",
@@ -33496,7 +33496,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2009/716",
@@ -33544,7 +33544,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2009/741",
@@ -33557,7 +33557,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2009/742",
@@ -33672,7 +33672,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2009/800",
@@ -33684,7 +33684,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2009/802",
@@ -34079,7 +34079,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2009/1070",
@@ -34243,7 +34243,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2009/1278",
@@ -35013,7 +35013,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2010/45",
@@ -35635,7 +35635,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2010/490",
@@ -35706,7 +35706,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2010/527",
@@ -35824,7 +35824,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2010/617",
@@ -35836,7 +35836,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2010/618",
@@ -35848,7 +35848,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2010/619",
@@ -35860,7 +35860,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2010/620",
@@ -36188,7 +36188,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2010/842",
@@ -36341,7 +36341,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2010/993",
@@ -36738,7 +36738,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2010/1306",
@@ -36832,7 +36832,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2010/1396",
@@ -37195,7 +37195,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2010/1592",
@@ -37347,7 +37347,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2010/1701",
@@ -37430,7 +37430,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/17",
@@ -37511,7 +37511,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/113",
@@ -37595,7 +37595,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/170",
@@ -37631,7 +37631,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/181",
@@ -37819,7 +37819,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/332",
@@ -37912,7 +37912,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/409",
@@ -37936,7 +37936,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/438",
@@ -38090,7 +38090,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/530",
@@ -38408,7 +38408,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/715",
@@ -38655,7 +38655,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/815",
@@ -38819,7 +38819,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/897",
@@ -38867,7 +38867,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/945",
@@ -38902,7 +38902,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/984",
@@ -39056,7 +39056,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/1039",
@@ -39068,7 +39068,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/1055",
@@ -39140,7 +39140,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/1061",
@@ -39164,7 +39164,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/1093",
@@ -39350,7 +39350,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/1135",
@@ -39481,7 +39481,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/1204",
@@ -39620,7 +39620,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/1241",
@@ -39632,7 +39632,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/1243",
@@ -39644,7 +39644,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/1244",
@@ -39868,7 +39868,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/1368",
@@ -39880,7 +39880,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/1370",
@@ -39987,7 +39987,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2011/1387",
@@ -40223,7 +40223,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2012/173",
@@ -40283,7 +40283,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2012/430",
@@ -40627,7 +40627,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2012/789",
@@ -40743,7 +40743,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2012/892",
@@ -41049,7 +41049,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2012/1209",
@@ -41473,7 +41473,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2012/1530",
@@ -41789,7 +41789,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2013/404",
@@ -41836,7 +41836,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2013/480",
@@ -42647,7 +42647,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2013/1165",
@@ -42844,7 +42844,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2013/1290",
@@ -42880,7 +42880,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2013/1317",
@@ -43140,7 +43140,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2013/1639",
@@ -43293,7 +43293,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2014/29",
@@ -43328,7 +43328,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2014/47",
@@ -43581,7 +43581,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2014/301",
@@ -43781,7 +43781,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2014/500",
@@ -43886,7 +43886,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2014/575",
@@ -43898,7 +43898,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2014/579",
@@ -44027,7 +44027,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2014/619",
@@ -44277,7 +44277,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2014/923",
@@ -44322,7 +44322,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2014/942",
@@ -44647,7 +44647,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2014/1161",
@@ -44730,7 +44730,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2014/1198",
@@ -44766,7 +44766,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2014/1296",
@@ -45123,7 +45123,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2014/1778",
@@ -45158,7 +45158,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2014/1831",
@@ -45206,7 +45206,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2014/1870",
@@ -45381,7 +45381,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2015/28",
@@ -45583,7 +45583,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2015/238",
@@ -45595,7 +45595,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2015/249",
@@ -45679,7 +45679,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2015/349",
@@ -45716,7 +45716,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2015/390",
@@ -46117,7 +46117,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2015/694",
@@ -46570,7 +46570,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2015/1098",
@@ -46605,7 +46605,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2015/1132",
@@ -46963,7 +46963,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2015/1224",
@@ -46987,7 +46987,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2015/1255",
@@ -46999,7 +46999,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2015/1259",
@@ -47035,7 +47035,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2015/1266",
@@ -47106,7 +47106,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2015/1276",
@@ -47398,7 +47398,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2015/1359",
@@ -47494,7 +47494,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2015/1505",
@@ -47882,7 +47882,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2015/1713",
@@ -48237,7 +48237,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2015/1932",
@@ -48308,7 +48308,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2015/2150",
@@ -48543,7 +48543,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/65",
@@ -48555,7 +48555,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/68",
@@ -48627,7 +48627,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/189",
@@ -48650,7 +48650,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/266",
@@ -48709,7 +48709,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/394",
@@ -48813,7 +48813,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/544",
@@ -48944,7 +48944,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/677",
@@ -49028,7 +49028,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/749",
@@ -49100,7 +49100,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/783",
@@ -49147,7 +49147,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/832",
@@ -49206,7 +49206,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/888",
@@ -49313,7 +49313,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/960",
@@ -49337,7 +49337,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/967",
@@ -49466,7 +49466,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/1159",
@@ -49570,7 +49570,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/1203",
@@ -49593,7 +49593,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/1221",
@@ -49746,7 +49746,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/1342",
@@ -49826,7 +49826,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/1454",
@@ -49838,7 +49838,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/1550",
@@ -50017,7 +50017,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/1862",
@@ -50053,7 +50053,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/1921",
@@ -50417,7 +50417,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/2073",
@@ -50500,7 +50500,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/2149",
@@ -50582,7 +50582,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2016/2181",
@@ -50759,7 +50759,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2017/30",
@@ -50783,7 +50783,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2017/38",
@@ -51040,7 +51040,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2017/623",
@@ -51052,7 +51052,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2017/624",
@@ -51181,7 +51181,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2017/724",
@@ -51356,7 +51356,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2017/836",
@@ -51437,7 +51437,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2017/924",
@@ -51567,7 +51567,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2017/976",
@@ -51615,7 +51615,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2017/1015",
@@ -51651,7 +51651,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2017/1074",
@@ -51674,7 +51674,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2017/1089",
@@ -52025,7 +52025,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2017/1475",
@@ -52060,7 +52060,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2017/1501",
@@ -52333,7 +52333,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2017/1926",
@@ -52661,7 +52661,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2017/2201",
@@ -52685,7 +52685,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2017/2216",
@@ -52836,7 +52836,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2017/2312",
@@ -53085,7 +53085,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2018/10",
@@ -53296,7 +53296,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2018/310",
@@ -53332,7 +53332,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2018/357",
@@ -53413,7 +53413,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2018/431",
@@ -53448,7 +53448,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2018/589",
@@ -53496,7 +53496,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2018/649",
@@ -53508,7 +53508,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2018/650",
@@ -53731,7 +53731,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2018/771",
@@ -53743,7 +53743,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2018/810",
@@ -53827,7 +53827,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2018/907",
@@ -54204,7 +54204,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2018/1150",
@@ -54309,7 +54309,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2018/1306",
@@ -54697,7 +54697,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2018/1481",
@@ -54814,7 +54814,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2018/1544",
@@ -54838,7 +54838,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2018/1552",
@@ -55181,7 +55181,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2018/1669",
@@ -55240,7 +55240,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2018/1717",
@@ -55276,7 +55276,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2018/1925",
@@ -55334,7 +55334,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2018/2041",
@@ -55358,7 +55358,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2018/2077",
@@ -55535,7 +55535,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2018/2192",
@@ -55572,7 +55572,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2018/2215",
@@ -56122,7 +56122,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2019/37",
@@ -56195,7 +56195,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2019/55",
@@ -56320,7 +56320,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2019/150",
@@ -56509,7 +56509,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2019/452",
@@ -56567,7 +56567,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2019/566",
@@ -56650,7 +56650,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2019/638",
@@ -56825,7 +56825,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2019/752",
@@ -56896,7 +56896,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2019/857",
@@ -57426,7 +57426,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2019/1403",
@@ -57651,7 +57651,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2019/1542",
@@ -57778,7 +57778,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2019/1590",
@@ -57826,7 +57826,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2019/1631",
@@ -57910,7 +57910,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2019/1681",
@@ -57969,7 +57969,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2019/1702",
@@ -58220,7 +58220,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2019/1929",
@@ -58453,7 +58453,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2019/2200",
@@ -58465,7 +58465,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2019/2202",
@@ -58819,7 +58819,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2020/322",
@@ -58987,7 +58987,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2020/695",
@@ -58999,7 +58999,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2020/782",
@@ -59106,7 +59106,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2020/1069",
@@ -59259,7 +59259,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2020/1273",
@@ -59294,7 +59294,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2020/1337",
@@ -59366,7 +59366,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2020/1440",
@@ -59614,7 +59614,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2020/1899",
@@ -60121,7 +60121,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2021/149",
@@ -60192,7 +60192,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2021/230",
@@ -60216,7 +60216,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2021/255",
@@ -60264,7 +60264,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2021/463",
@@ -61266,7 +61266,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2021/1642",
@@ -61397,7 +61397,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2021/1814",
@@ -61563,7 +61563,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2021/1997",
@@ -61717,7 +61717,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2021/2140",
@@ -61906,7 +61906,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2021/2269",
@@ -62012,7 +62012,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2021/2338",
@@ -62083,7 +62083,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2021/2427",
@@ -62143,7 +62143,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2021/2459",
@@ -62191,7 +62191,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2022/22",
@@ -62215,7 +62215,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2022/25",
@@ -62450,7 +62450,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2022/366",
@@ -62518,7 +62518,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2022/526",
@@ -62813,7 +62813,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2022/847",
@@ -62907,7 +62907,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2022/975",
@@ -63253,7 +63253,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2022/1374",
@@ -63323,7 +63323,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2022/1477",
@@ -63515,7 +63515,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2022/1695",
@@ -63538,7 +63538,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2022/1713",
@@ -63790,7 +63790,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2022/2015",
@@ -63921,7 +63921,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2022/2243",
@@ -63958,7 +63958,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2022/2303",
@@ -64113,7 +64113,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2022/2411",
@@ -64221,7 +64221,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2022/2475",
@@ -64351,7 +64351,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2022/2698",
@@ -64375,7 +64375,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2022/2707",
@@ -64411,7 +64411,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2022/2731",
@@ -64423,7 +64423,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2022/2745",
@@ -64458,7 +64458,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2022/2770",
@@ -64564,7 +64564,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2023/212",
@@ -64707,7 +64707,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2023/497",
@@ -64851,7 +64851,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2023/614",
@@ -65103,7 +65103,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2023/1053",
@@ -65139,7 +65139,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2023/1088",
@@ -65163,7 +65163,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2023/1114",
@@ -65175,7 +65175,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2023/1123",
@@ -65235,7 +65235,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2023/1273",
@@ -65272,7 +65272,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2023/1394",
@@ -65307,7 +65307,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2023/1414",
@@ -65355,7 +65355,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2023/1450",
@@ -65438,7 +65438,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2023/1527",
@@ -65856,7 +65856,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2023/1762",
@@ -65927,7 +65927,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2023/1834",
@@ -66094,7 +66094,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2023/2005",
@@ -66472,7 +66472,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2024/862",
@@ -66886,7 +66886,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2024/1585",
@@ -67560,7 +67560,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": true,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2025/129",
@@ -67994,7 +67994,7 @@
    ],
    "sparsowany": true,
    "tylko_pdf": true,
-   "pdf": false
+   "pdf": true
   },
   {
    "akt": "DU/2025/622",
@@ -68467,8 +68467,9 @@
   {
    "akt": "DU/2025/1077",
    "status": "obowiązujący",
-   "zrodlo": "lawcodex",
+   "zrodlo": "pdf_tekst",
    "zrodla": [
+    "pdf_tekst",
     "lawcodex"
    ],
    "sparsowany": true,
@@ -69841,8 +69842,9 @@
   {
    "akt": "DU/2025/1837",
    "status": "obowiązujący",
-   "zrodlo": "lawcodex",
+   "zrodlo": "pdf_tekst",
    "zrodla": [
+    "pdf_tekst",
     "lawcodex"
    ],
    "sparsowany": true,
@@ -70095,8 +70097,9 @@
   {
    "akt": "DU/2026/34",
    "status": "obowiązujący",
-   "zrodlo": "lawcodex",
+   "zrodlo": "pdf_tekst",
    "zrodla": [
+    "pdf_tekst",
     "lawcodex"
    ],
    "sparsowany": true,
@@ -72396,26 +72399,107 @@
    "sparsowany": true,
    "tylko_pdf": false,
    "pdf": true
+  },
+  {
+   "akt": "DU/2026/1733",
+   "status": "obowiązujący",
+   "zrodlo": "brak",
+   "zrodla": [],
+   "sparsowany": true,
+   "tylko_pdf": false,
+   "pdf": true,
+   "brak": "PDF pobrany, czeka na OCR"
+  },
+  {
+   "akt": "DU/2026/1739",
+   "status": "obowiązujący",
+   "zrodlo": "brak",
+   "zrodla": [],
+   "sparsowany": true,
+   "tylko_pdf": false,
+   "pdf": true,
+   "brak": "PDF pobrany, czeka na OCR"
+  },
+  {
+   "akt": "DU/2026/1740",
+   "status": "obowiązujący",
+   "zrodlo": "brak",
+   "zrodla": [],
+   "sparsowany": true,
+   "tylko_pdf": false,
+   "pdf": true,
+   "brak": "PDF pobrany, czeka na OCR"
+  },
+  {
+   "akt": "DU/2026/1741",
+   "status": "obowiązujący",
+   "zrodlo": "brak",
+   "zrodla": [],
+   "sparsowany": true,
+   "tylko_pdf": false,
+   "pdf": true,
+   "brak": "PDF pobrany, czeka na OCR"
+  },
+  {
+   "akt": "DU/2026/1742",
+   "status": "obowiązujący",
+   "zrodlo": "brak",
+   "zrodla": [],
+   "sparsowany": true,
+   "tylko_pdf": false,
+   "pdf": true,
+   "brak": "PDF pobrany, czeka na OCR"
+  },
+  {
+   "akt": "DU/2026/1744",
+   "status": "obowiązujący",
+   "zrodlo": "brak",
+   "zrodla": [],
+   "sparsowany": true,
+   "tylko_pdf": false,
+   "pdf": true,
+   "brak": "PDF pobrany, czeka na OCR"
+  },
+  {
+   "akt": "DU/2026/1745",
+   "status": "obowiązujący",
+   "zrodlo": "brak",
+   "zrodla": [],
+   "sparsowany": true,
+   "tylko_pdf": false,
+   "pdf": true,
+   "brak": "PDF pobrany, czeka na OCR"
+  },
+  {
+   "akt": "DU/2026/1747",
+   "status": "obowiązujący",
+   "zrodlo": "brak",
+   "zrodla": [],
+   "sparsowany": true,
+   "tylko_pdf": false,
+   "pdf": true,
+   "brak": "PDF pobrany, czeka na OCR"
   }
  ],
  "podsumowanie": {
-  "ustaw": 6134,
-  "bez_tekstu": 0,
-  "czeka_na_ocr": 0,
-  "sparsowanych": 6129,
+  "ustaw": 6142,
+  "bez_tekstu": 8,
+  "czeka_na_ocr": 8,
+  "sparsowanych": 6142,
   "wg_zrodla": {
+   "brak": 8,
    "html": 5461,
    "html_tj": 147,
-   "lawcodex": 187,
+   "lawcodex": 184,
    "ocr": 214,
-   "pdf_tekst": 125
+   "pdf_tekst": 128
   },
   "wg_statusu": {
    "akt jednorazowy": 1128,
    "akt objęty tekstem jednolitym": 1305,
    "akt posiada tekst jednolity": 821,
    "bez statusu": 1,
-   "obowiązujący": 2875,
+   "obowiązujący": 2883,
    "uchylony": 3,
    "wygaśnięcie aktu": 1
   }

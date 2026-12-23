@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1996/367: Ustawa z dnia 10 maja 1996 r. o zmianie ustaw o prokuraturze, Sądzie Najwyższym, o Trybunale Konstytucyjnym oraz ustawy - Prawo o ustroju sądów powszechnych i ustawy - Prawo o adwokaturze. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1996-05-10), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1996_367
 open PlLaw
 

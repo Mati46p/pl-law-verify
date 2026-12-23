@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/2230: Ustawa z dnia 17 października 2003 r. o ustanowieniu Krzyża Zesłańców Sybiru (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-10-17), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2003_2230
 open PlLaw
 

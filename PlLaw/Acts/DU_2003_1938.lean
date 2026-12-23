@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/1938: Ustawa z dnia 17 października 2003 r. o zmianie ustawy o służbie medycyny pracy oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-10-17), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2003_1938
 open PlLaw
 

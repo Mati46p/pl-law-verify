@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1990/422: Ustawa z dnia 28 września 1990 r. o zmianie niektórych przepisów prawa karnego i prawa o wykroczeniach. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1990-09-28), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1990_422
 open PlLaw
 

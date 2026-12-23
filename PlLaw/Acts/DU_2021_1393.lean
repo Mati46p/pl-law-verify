@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/1393: Ustawa z dnia 8 lipca 2021 r. zmieniająca ustawę o zmianie ustawy o dowodach osobistych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-07-08), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2021_1393
 open PlLaw
 

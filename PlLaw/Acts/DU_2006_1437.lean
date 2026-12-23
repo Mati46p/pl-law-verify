@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/1437: Ustawa z dnia 8 września 2006 r. o zmianie ustawy o realizacji prawa do rekompensaty z tytułu pozostawienia nieruchomości poza obecnymi granicami Rzeczypospolitej Polskiej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-09-08), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2006_1437
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1989/185: Ustawa z dnia 29 maja 1989 r. o nadaniu Akademii Rolniczo-Technicznej w Olsztynie imienia Michała Oczapowskiego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1989-06-06), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1989_185
 open PlLaw
 

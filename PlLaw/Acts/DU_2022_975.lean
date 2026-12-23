@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/975: Ustawa z dnia 24 marca 2022 r. o zmianie ustawy o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego oraz ustawy o zapewnianiu dostępności osobom ze szczególnymi potrzebami (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-03-24), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2022_975
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2023/1675: Ustawa z dnia 16 czerwca 2023 r. o zmianie ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2023-06-16), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2023_1675
 open PlLaw
 

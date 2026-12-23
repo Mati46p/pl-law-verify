@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/748: Ustawa z dnia 8 czerwca 2001 r. o zmianie ustawy o pomocy społecznej oraz niektórych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-06-08), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2001_748
 open PlLaw
 

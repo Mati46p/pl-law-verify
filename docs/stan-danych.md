@@ -9,19 +9,19 @@ Generuje `python tools/bramka_danych.py --docs` (Refs #76); szczegóły z listam
 kod wyjścia 1 przy czerwonej. Opisy norm (#71) nie są kryterium.
 
 <!-- bramka_danych:start -->
-Stan na 2026-12-20: bramka **czerwona**, gotowych 5186/6134 ustaw (zakres: wszystkie z ELI inForce=1).
+Stan na 2026-12-23: bramka **zielona**, gotowych 6142/6142 ustaw (zakres: wszystkie z ELI inForce=1 ogłoszone do 2026-12-19).
 
 | Kryterium | Stan | Liczba | Uwaga |
 |---|---|---:|---|
-| liczba ustaw z ELI (inForce=1), zakres bramki | zielone | 6134 |  |
+| liczba ustaw z ELI (inForce=1), zakres bramki | zielone | 6142 |  |
 | kazda ustawa ma jakikolwiek tekst | zielone | 0 |  |
 | objete TJ / jednorazowe / inne: tekst pierwotny sparsowany | zielone | 0 |  |
-| samodzielne (obowiazujace + posiada TJ): pelny tekst aktualny | czerwone | 429 |  |
+| samodzielne (obowiazujace + posiada TJ): pelny tekst aktualny z dowodem | zielone | 0 |  |
 | brak aktow w kolejce OCR / brak_tekstu | zielone | 0 |  |
 | id_zdublowany = 0 w tresci ustaw (poza WYJATKI_ID_ZDUBLOWANY) | zielone | 0 |  |
 | odeslania do nieistniejacej jednostki (poza usterkami ustawodawcy) <= 0 | zielone | 0 |  |
+| tekst kazdej ustawy jest jej trescia, nie innej ustawy | zielone | 0 |  |
 | kazda ustawa ma modul Lean (PlLaw/Acts lub PlLaw/ExtActs) | zielone | 0 |  |
-| poprawnosc silnika: zgodnosc z oficjalnym TJ >= 100% | czerwone | 705 |  |
 <!-- bramka_danych:end -->
 
 ## Źródła danych

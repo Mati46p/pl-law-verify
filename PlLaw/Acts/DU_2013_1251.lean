@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/1251: Ustawa z dnia 30 sierpnia 2013 r. o likwidacji Funduszu Rozwoju Inwestycji Komunalnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2013-11-29), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2013_1251
 open PlLaw
 

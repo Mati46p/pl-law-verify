@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/955: Ustawa z dnia 15 czerwca 2007 r. o zmianie ustawy o finansowym wsparciu rodzin w nabywaniu własnego mieszkania (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-06-15), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2007_955
 open PlLaw
 

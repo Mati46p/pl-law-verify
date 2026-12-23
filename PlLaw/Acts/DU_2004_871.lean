@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/871: Ustawa z dnia 2 kwietnia 2004 r. o niektórych zabezpieczeniach finansowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2024/294 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2004_871
 open PlLaw

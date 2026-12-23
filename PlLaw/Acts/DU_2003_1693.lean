@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/1693: Ustawa z dnia 29 sierpnia 2003 r. o zmianie ustawy o restrukturyzacji finansowej górnictwa siarki oraz ustawy - Prawo ochrony środowiska (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-08-29), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2003_1693
 open PlLaw
 

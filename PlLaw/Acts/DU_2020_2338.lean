@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2020/2338: Ustawa z dnia 19 listopada 2020 r. o zmianie ustawy o Funduszu Dróg Samorządowych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-11-19), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2020_2338
 open PlLaw
 

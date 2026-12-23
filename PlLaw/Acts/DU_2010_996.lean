@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/996: Ustawa z dnia 6 sierpnia 2010 r. o zmianie ustawy o szczególnych zasadach odbudowy, remontów i rozbiórek obiektów budowlanych zniszczonych lub uszkodzonych w wyniku działania żywiołu oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-08-06), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_996
 open PlLaw
 

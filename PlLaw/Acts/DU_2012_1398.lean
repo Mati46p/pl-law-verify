@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/1398: Ustawa z dnia 12 października 2012 r. o uchyleniu dekretu o obszarach szczególnie ważnych dla obrony kraju oraz o zmianie ustawy - Kodeks morski (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2012-12-27), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2012_1398
 open PlLaw
 

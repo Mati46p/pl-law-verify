@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/875: Ustawa z dnia 12 maja 2006 r. o zmianie ustawy o ochronie zabytków i opiece nad zabytkami oraz o zmianie ustawy o samorządzie województwa (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-05-12), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2006_875
 open PlLaw
 

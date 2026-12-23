@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/2251: Ustawa z dnia 16 grudnia 2005 r. o finansowaniu infrastruktury transportu lądowego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2021/688 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2005_2251
 open PlLaw

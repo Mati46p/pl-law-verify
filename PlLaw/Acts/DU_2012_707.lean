@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/707: Ustawa z dnia 25 maja 2012 r. o zmianie ustawy o obrocie z zagranicą towarami, technologiami i usługami o znaczeniu strategicznym dla bezpieczeństwa państwa, a także dla utrzymania międzynarodowego pokoju i bezpieczeństwa oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-05-25), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2012_707
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/323: Ustawa z dnia 20 lutego 2009 r. o zmianie ustawy o zawodach lekarza i lekarza dentysty oraz ustawy o zmianie ustawy o zawodach lekarza i lekarza dentysty (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-02-20), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2009_323
 open PlLaw
 

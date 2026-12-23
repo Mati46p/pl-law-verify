@@ -4,16 +4,14 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/254: Ustawa z dnia 8 stycznia 2004 r. o wycofaniu zastrzeżeń do Konwencji o ochronie ofiar wojny, podpisanych w Genewie dnia 12 sierpnia 1949 r. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2004-03-12), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2004_254
 open PlLaw
 
 def act : Act where
   eli := "DU/2004/254"
   title := "Ustawa z dnia 8 stycznia 2004 r. o wycofaniu zastrzeżeń do Konwencji o ochronie ofiar wojny, podpisanych w Genewie dnia 12 sierpnia 1949 r."
-  addrs := #["art. 1", "art. 2"]
-  units := [⟨0, .art⟩, ⟨1, .art⟩]
+  addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 1 pkt 3", "art. 1 pkt 4", "art. 2"]
+  units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .art⟩]
   refs := []
   repealed := []
   artNums := [1, 2]
@@ -27,7 +25,7 @@ theorem refs_live_except_faults : act.refsLive :=
   Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
-def own : List Nat := [0, 1]
+def own : List Nat := [0, 1, 2, 3, 4, 5]
 
 /-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
 theorem own_nodup : strictInc own = true := by decide +kernel

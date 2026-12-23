@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/1542: Ustawa z dnia 23 października 2009 r. zmieniająca ustawę o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-10-23), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2009_1542
 open PlLaw
 

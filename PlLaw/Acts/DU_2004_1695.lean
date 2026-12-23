@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/1695: Ustawa z dnia 2 lipca 2004 r. o zmianie ustawy o obrocie z zagranicą towarami, technologiami i usługami o znaczeniu strategicznym dla bezpieczeństwa państwa, a także dla utrzymania międzynarodowego pokoju i bezpieczeństwa oraz o zmianie niektórych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-07-02), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2004_1695
 open PlLaw
 

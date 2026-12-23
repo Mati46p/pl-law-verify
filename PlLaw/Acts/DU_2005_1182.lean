@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/1182: Ustawa z dnia 3 czerwca 2005 r. o zmianie ustawy o organizacji niektórych rynków rolnych, ustawy o organizacji rynków owoców i warzyw, rynku chmielu, rynku tytoniu oraz rynku suszu paszowego oraz ustawy o Agencji Rynku Rolnego i organizacji niektórych rynków rolnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-06-03), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2005_1182
 open PlLaw
 

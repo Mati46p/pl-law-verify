@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/1358: Ustawa z dnia 4 lipca 2019 r. o zmianie ustawy o wsparciu kredytobiorców znajdujących się w trudnej sytuacji finansowej, którzy zaciągnęli kredyt mieszkaniowy oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-07-04), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2019_1358
 open PlLaw
 

@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/1936: Ustawa z dnia 17 października 2003 r. o wykonywaniu prac podwodnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2021/612 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2003_1936
 open PlLaw

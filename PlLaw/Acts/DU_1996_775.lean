@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1996/775: Ustawa z dnia 20 grudnia 1996 r. o zmianie niektórych ustaw związanych z reformą funkcjonowania gospodarki i administracji publicznej oraz o zmianie ustawy o komercjalizacji i prywatyzacji przedsiębiorstw państwowych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1996-12-20), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1996_775
 open PlLaw
 

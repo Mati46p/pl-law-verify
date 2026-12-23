@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/626: Ustawa z dnia 20 maja 2010 r. o zmianie ustawy - Kodeks karny, ustawy o Policji, ustawy - Przepisy wprowadzające Kodeks karny oraz ustawy - Kodeks postępowania karnego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-05-20), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_626
 open PlLaw
 

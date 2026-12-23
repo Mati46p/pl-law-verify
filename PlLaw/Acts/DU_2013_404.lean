@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/404: Ustawa z dnia 8 lutego 2013 r. o zmianie zakresu obowiązywania Konwencji o międzynarodowym handlu dzikimi zwierzętami i roślinami gatunków zagrożonych wyginięciem, sporządzonej w Waszyngtonie dnia 3 marca 1973 r. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-02-08), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2013_404
 open PlLaw
 

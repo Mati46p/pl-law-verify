@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/732: Ustawa z dnia 24 maja 2007 r. o zmianie ustawy o powszechnym obowiązku obrony Rzeczypospolitej Polskiej oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-05-24), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2007_732
 open PlLaw
 

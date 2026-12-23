@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/556: Ustawa z dnia 5 kwietnia 2002 r. o europejskich radach zakładowych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2019/1832 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2002_556
 open PlLaw

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1993/602: Ustawa z dnia 10 grudnia 1993 r. o zmianie niektórych ustaw dotyczących zaopatrzenia emerytalnego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1993-12-10), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1993_602
 open PlLaw
 

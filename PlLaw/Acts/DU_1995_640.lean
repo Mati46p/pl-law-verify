@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1995/640: Ustawa z dnia 22 września 1995 r. o zmianie ustawy - Ordynacja wyborcza do Sejmu Rzeczypospolitej Polskiej oraz niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1995-09-22), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1995_640
 open PlLaw
 

@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1956/245: Ustawa z dnia 15 listopada 1956 r. o zmianie organizacji współpracy kulturalnej z zagranicą. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1956-11-15), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst aktualny (ocr_uklad, wersja 1956-11-15), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1956_245
 open PlLaw
@@ -12,12 +12,12 @@ open PlLaw
 def act : Act where
   eli := "DU/1956/245"
   title := "Ustawa z dnia 15 listopada 1956 r. o zmianie organizacji współpracy kulturalnej z zagranicą."
-  addrs := #["art. 2", "art. 3", "art. 8"]
-  units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .art⟩]
+  addrs := #["art. 1", "art. 1 ust. 1", "art. 1 ust. 2", "art. 2", "art. 3", "art. 4", "art. 5"]
+  units := [⟨0, .art⟩, ⟨1, .ust⟩, ⟨2, .ust⟩, ⟨3, .art⟩, ⟨4, .art⟩, ⟨5, .art⟩, ⟨6, .art⟩]
   refs := []
   repealed := []
-  artNums := [2, 3, 8]
-  gaps := [(3, 8)]
+  artNums := [1, 2, 3, 4, 5]
+  gaps := []
 
 /-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
 theorem refs_valid : act.refsValid := Act.refsValid_of_check act (by decide +kernel)
@@ -27,7 +27,7 @@ theorem refs_live_except_faults : act.refsLive :=
   Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
-def own : List Nat := [0, 1, 2]
+def own : List Nat := [0, 1, 2, 3, 4, 5, 6]
 
 /-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
 theorem own_nodup : strictInc own = true := by decide +kernel
@@ -53,11 +53,9 @@ theorem gaps_def : gapList act.artNums = act.gaps := by decide +kernel
 /-- Każda luka z `act.gaps` jest prawdziwą luką: oba końce są w akcie, a numeru między nimi nie ma. -/
 theorem gaps_real : ∀ g ∈ act.gaps, act.gapAt g :=
   Act.gaps_of_check act art_nums_sorted act.gaps gaps_def
--- luka: art. 3 -> art. 8
 
-/-- Akt nie jest poprawny; usterki wyliczone jawnie (odesłania nieistniejące, uchylone, dublowane adresy). -/
-theorem sound_or_faults : ¬ act.sound own faults deadFaults ∧ (∀ r ∈ faults, act.broken r) ∧ (∀ r ∈ deadFaults, act.deadRef r) ∧ (∀ g ∈ act.gaps, act.gapAt g) :=
-  ⟨fun h => absurd ((Act.sound_iff_ok act own faults deadFaults).1 h) (by decide +kernel),
-   faults_broken, dead_faults, gaps_real⟩
+/-- Akt jest poprawny: listy w postaci kanonicznej, odesłania istnieją i są żywe, adresy się nie powtarzają. -/
+theorem sound_or_faults : act.sound own faults deadFaults :=
+  (Act.sound_iff_ok act own faults deadFaults).2 (by decide +kernel)
 
 end PlLaw.Acts.DU_1956_245

@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1088: Ustawa z dnia 19 lipca 2001 r. o utworzeniu Akademii Techniczno-Humanistycznej w Bielsku - Białej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2019/1276 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2001_1088
 open PlLaw

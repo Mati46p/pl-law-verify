@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/1267: Ustawa z dnia 12 września 2002 r. zmieniająca ustawę o zmianie ustawy - Karta Nauczyciela oraz o zmianie niektórych innych ustaw, ustawę o kształtowaniu wynagrodzeń w państwowej sferze budżetowej oraz o zmianie niektórych ustaw oraz ustawę o zmianie ustawy o kształtowaniu wynagrodzeń w państwowej sferze budżetowej oraz o zmianie niektórych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-09-12), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2002_1267
 open PlLaw
 

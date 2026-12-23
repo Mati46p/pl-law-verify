@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1989/190: Ustawa z dnia 30 maja 1989 r. o zmianie niektórych przepisów o zaopatrzeniu emerytalnym i o świadczeniach z ubezpieczenia społecznego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1989-05-30), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1989_190
 open PlLaw
 

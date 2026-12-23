@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2024/1692: Ustawa z dnia 11 października 2024 r. o zmianie ustawy o ochronie przeciwpożarowej oraz ustawy o ochotniczych strażach pożarnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-10-11), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2024_1692
 open PlLaw
 

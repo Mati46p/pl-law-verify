@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1985/142: Ustawa z dnia 10 lipca 1985 r. o przedsiębiorstwach mieszanych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1985_142
 open PlLaw

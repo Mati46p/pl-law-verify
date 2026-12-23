@@ -710,22 +710,6 @@
   "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
  },
  {
-  "akt": "DU/1964/60",
-  "pobrano": "html",
-  "przyczyna": "plik juz na dysku",
-  "ocr_stron": 0,
-  "wynik": "ma_tekst",
-  "zrodlo_tekstu": "html"
- },
- {
-  "akt": "DU/1964/94",
-  "pobrano": "html",
-  "przyczyna": "plik juz na dysku",
-  "ocr_stron": 0,
-  "wynik": "ma_tekst",
-  "zrodlo_tekstu": "html"
- },
- {
   "akt": "DU/1964/139",
   "pobrano": "pdf",
   "przyczyna": "plik juz na dysku",
@@ -733,14 +717,6 @@
   "wynik": "brak_tekstu",
   "zrodlo_tekstu": "brak",
   "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
- },
- {
-  "akt": "DU/1964/297",
-  "pobrano": "html",
-  "przyczyna": "plik juz na dysku",
-  "ocr_stron": 0,
-  "wynik": "ma_tekst",
-  "zrodlo_tekstu": "html"
  },
  {
   "akt": "DU/1965/235",
@@ -796,14 +772,6 @@
   "powod": "PDF pobrany, OCR ukladu jeszcze nie wykonany"
  },
  {
-  "akt": "DU/1971/115",
-  "pobrano": "html",
-  "przyczyna": "plik juz na dysku",
-  "ocr_stron": 0,
-  "wynik": "ma_tekst",
-  "zrodlo_tekstu": "html"
- },
- {
   "akt": "DU/1972/266",
   "pobrano": "pdf",
   "przyczyna": "plik juz na dysku",
@@ -835,14 +803,6 @@
   "ocr_stron": 1,
   "wynik": "ma_tekst",
   "zrodlo_tekstu": "ocr_uklad"
- },
- {
-  "akt": "DU/1974/142",
-  "pobrano": "html",
-  "przyczyna": "plik juz na dysku",
-  "ocr_stron": 0,
-  "wynik": "ma_tekst",
-  "zrodlo_tekstu": "html"
  },
  {
   "akt": "DU/1974/199",
@@ -1052,7 +1012,7 @@
   "przyczyna": "plik juz na dysku",
   "ocr_stron": 1,
   "wynik": "ma_tekst",
-  "zrodlo_tekstu": "ocr_uklad"
+  "zrodlo_tekstu": "pdf_u"
  },
  {
   "akt": "DU/1997/756",

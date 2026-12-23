@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/2261: Ustawa z dnia 18 grudnia 2003 r. o zmianie ustawy - Przepisy wprowadzające ustawę - Prawo o ustroju sądów administracyjnych i ustawę - Prawo o postępowaniu przed sądami administracyjnymi (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-12-18), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2003_2261
 open PlLaw
 

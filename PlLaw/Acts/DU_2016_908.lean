@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/908: Ustawa z dnia 20 maja 2016 r. o zmianie ustawy - Prawo o szkolnictwie wyższym oraz ustawy o zmianie ustawy - Prawo o szkolnictwie wyższym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-05-20), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2016_908
 open PlLaw
 

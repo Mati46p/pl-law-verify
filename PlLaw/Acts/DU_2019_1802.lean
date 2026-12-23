@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/1802: Ustawa z dnia 30 sierpnia 2019 r. o zmianie ustawy - Prawo upadłościowe oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2019_1802
 open PlLaw

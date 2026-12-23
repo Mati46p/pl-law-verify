@@ -8,16 +8,14 @@ open PlLaw
 /-- Status celu odesłania; cel spoza tabeli to `nieznany` (brak w danych). -/
 def status : String → Status
   | "DU/2000/1037" => .obowiazujacy
-  | "DU/2009/1708" => .obowiazujacy
   | "DU/2009/417" => .obowiazujacy
-  | "DU/2011/1039" => .obowiazujacy
   | "DU/2011/654" => .obowiazujacy
   | "DU/2011/657" => .obowiazujacy
   | "DU/2015/1994" => .obowiazujacy
   | _ => .nieznany
 
 /-- Odesłania zewnętrzne bez usterki (`src` = numer jednostki w kolejności tekstu). -/
-def okRefs : List ExtRef := [⟨0, "DU/2011/654"⟩, ⟨26, "DU/2009/1708"⟩, ⟨26, "DU/2011/1039"⟩, ⟨26, "DU/2015/1994"⟩, ⟨28, "DU/2000/1037"⟩, ⟨29, "DU/2009/417"⟩, ⟨32, "DU/2011/654"⟩, ⟨36, "DU/2011/657"⟩, ⟨37, "DU/2015/1994"⟩, ⟨52, "DU/2000/1037"⟩, ⟨52, "DU/2015/1994"⟩]
+def okRefs : List ExtRef := [⟨0, "DU/2011/654"⟩, ⟨26, "DU/2000/1037"⟩, ⟨27, "DU/2009/417"⟩, ⟨34, "DU/2011/657"⟩, ⟨35, "DU/2015/1994"⟩]
 
 /-- Odesłania do aktów uchylonych albo nieistniejących. -/
 def faults : List ExtRef := []

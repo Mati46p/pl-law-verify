@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1991/475: Ustawa z dnia 19 października 1991 r. o zmianie ustawy o dochodach gmin i zasadach ich subwencjonowania w 1991 r. oraz o zmianie ustawy o samorządzie terytorialnym, a także o zmianie niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1991-10-19), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1991_475
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/1020: Ustawa z dnia 6 maja 2005 r. o zmianie ustawy o pracownikach samorządowych, ustawy o samorządowych kolegiach odwoławczych i ustawy o systemie oświaty (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-05-06), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2005_1020
 open PlLaw
 

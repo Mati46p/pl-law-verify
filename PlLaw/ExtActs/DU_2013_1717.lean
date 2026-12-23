@@ -20,15 +20,31 @@ def status : String → Status
   | "DU/2004/1205" => .obowiazujacy
   | "DU/2005/565" => .obowiazujacy
   | "DU/2008/1507" => .obowiazujacy
+  | "DU/2011/1175" => .obowiazujacy
+  | "DU/2011/397" => .uchylony
   | "DU/2011/398" => .obowiazujacy
   | "DU/2012/1529" => .obowiazujacy
+  | "DU/2012/361" => .uchylony
+  | "DU/2012/931" => .uchylony
+  | "DU/2013/1289" => .obowiazujacy
+  | "DU/2013/1440" => .uchylony
+  | "DU/2013/1442" => .uchylony
+  | "DU/2013/1623" => .obowiazujacy
+  | "DU/2013/1650" => .obowiazujacy
+  | "DU/2013/235" => .uchylony
+  | "DU/2013/262" => .uchylony
+  | "DU/2013/290" => .uchylony
+  | "DU/2013/666" => .uchylony
+  | "DU/2013/667" => .uchylony
+  | "DU/2013/675" => .obowiazujacy
+  | "DU/2013/989" => .uchylony
   | _ => .nieznany
 
 /-- Odesłania zewnętrzne bez usterki (`src` = numer jednostki w kolejności tekstu). -/
-def okRefs : List ExtRef := [⟨0, "DU/1991/350"⟩, ⟨10, "DU/1994/36"⟩, ⟨13, "DU/1994/214"⟩, ⟨16, "DU/1997/934"⟩, ⟨79, "DU/1998/887"⟩, ⟨154, "DU/1998/1118"⟩, ⟨170, "DU/2003/1153"⟩, ⟨173, "DU/2004/1205"⟩, ⟨177, "DU/2008/1507"⟩, ⟨206, "DU/2011/398"⟩, ⟨209, "DU/2005/565"⟩, ⟨213, "DU/2012/1529"⟩, ⟨287, "DU/1994/627"⟩, ⟨317, "DU/1992/86"⟩]
+def okRefs : List ExtRef := [⟨0, "DU/1991/350"⟩, ⟨10, "DU/1994/36"⟩, ⟨13, "DU/2013/675"⟩, ⟨13, "DU/2013/1623"⟩, ⟨13, "DU/1994/214"⟩, ⟨16, "DU/2013/1289"⟩, ⟨16, "DU/1997/934"⟩, ⟨79, "DU/2013/1623"⟩, ⟨79, "DU/2013/1650"⟩, ⟨79, "DU/1998/887"⟩, ⟨144, "DU/1998/1118"⟩, ⟨160, "DU/2003/1153"⟩, ⟨163, "DU/2004/1205"⟩, ⟨167, "DU/2008/1507"⟩, ⟨196, "DU/2011/398"⟩, ⟨196, "DU/2011/1175"⟩, ⟨199, "DU/2005/565"⟩, ⟨203, "DU/2012/1529"⟩, ⟨275, "DU/1994/627"⟩, ⟨305, "DU/1992/86"⟩]
 
 /-- Odesłania do aktów uchylonych albo nieistniejących. -/
-def faults : List ExtRef := [⟨209, "DU/2001/1450"⟩]
+def faults : List ExtRef := [⟨0, "DU/2012/361"⟩, ⟨10, "DU/2013/666"⟩, ⟨13, "DU/2013/667"⟩, ⟨16, "DU/2013/989"⟩, ⟨79, "DU/2013/1442"⟩, ⟨144, "DU/2013/1440"⟩, ⟨160, "DU/2013/290"⟩, ⟨199, "DU/2013/262"⟩, ⟨199, "DU/2013/235"⟩, ⟨199, "DU/2001/1450"⟩, ⟨275, "DU/2012/931"⟩, ⟨305, "DU/2011/397"⟩]
 
 /-- Jedno sprawdzenie jądra (`extCheck`, PlLaw/Ext.lean): odesłania z `okRefs` są w porządku, każde z `faults` jest usterką. -/
 theorem ext_valid : extCheck status okRefs faults = true := by decide +kernel

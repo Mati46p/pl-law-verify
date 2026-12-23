@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/2409: Ustawa z dnia 24 listopada 2017 r. o zmianie ustawy o Krajowej Administracji Skarbowej oraz ustawy - Przepisy wprowadzające ustawę o Krajowej Administracji Skarbowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-11-24), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-11-24), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2017_2409
 open PlLaw
@@ -15,7 +15,7 @@ def act : Act where
   addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 1 lit. a", "art. 2", "art. 2 pkt 1", "art. 2 pkt 2", "art. 2 pkt 3", "art. 2 pkt 4", "art. 2 pkt 4 lit. a", "art. 2 pkt 4 lit. b", "art. 2 pkt 5", "art. 2 pkt 6", "art. 2 pkt 7", "art. 2 pkt 7 lit. a", "art. 2 pkt 7 lit. b", "art. 2 pkt 8", "art. 2 pkt 8 lit. a", "art. 2 pkt 8 lit. b", "art. 3"]
   units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .lit⟩, ⟨3, .art⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .lit⟩, ⟨9, .lit⟩, ⟨10, .pkt⟩, ⟨11, .pkt⟩, ⟨12, .pkt⟩, ⟨13, .lit⟩, ⟨14, .lit⟩, ⟨15, .pkt⟩, ⟨16, .lit⟩, ⟨17, .lit⟩, ⟨18, .art⟩]
   refs := []
-  repealed := []
+  repealed := [10, 14, 17]
   artNums := [1, 2, 3]
   gaps := []
 

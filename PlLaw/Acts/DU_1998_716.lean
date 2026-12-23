@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1998/716: Ustawa z dnia 24 lipca 1998 r. zmieniająca ustawę o zmianie ustawy o ewidencji ludności i dowodach osobistych oraz ustawy o działalności gospodarczej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1998-07-24), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1998_716
 open PlLaw
 

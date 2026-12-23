@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/1270: Ustawa z dnia 26 maja 2022 r. o zmianie ustawy o krajowym systemie ewidencji producentów, ewidencji gospodarstw rolnych oraz ewidencji wniosków o przyznanie płatności oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-05-26), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2022_1270
 open PlLaw
 

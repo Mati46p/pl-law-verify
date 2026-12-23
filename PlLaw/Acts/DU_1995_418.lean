@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1995/418: Ustawa z dnia 26 maja 1995 r. o zmianie ustawy o dopłatach do oprocentowania niektórych kredytów bankowych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1995-05-26), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1995_418
 open PlLaw
 

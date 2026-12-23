@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/589: Ustawa z dnia 27 kwietnia 2012 r. o zmianie ustawy o cudzoziemcach oraz ustawy o promocji zatrudnienia i instytucjach rynku pracy (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-04-27), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2012_589
 open PlLaw
 

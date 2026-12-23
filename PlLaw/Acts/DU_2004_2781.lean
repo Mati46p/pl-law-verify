@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/2781: Ustawa z dnia 16 grudnia 2004 r. o zmianie ustawy o systemie oświaty oraz ustawy o podatku dochodowym od osób fizycznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-12-16), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2004_2781
 open PlLaw
 

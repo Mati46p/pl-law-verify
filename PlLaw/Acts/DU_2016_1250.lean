@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/1250: Ustawa z dnia 7 lipca 2016 r. o zmianie ustawy o działach administracji rządowej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-07-07), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2016_1250
 open PlLaw
 

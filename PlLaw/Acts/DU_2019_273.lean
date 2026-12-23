@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/273: Ustawa z dnia 31 stycznia 2019 r. o zmianie ustawy - Kodeks wyborczy (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-01-31), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2019_273
 open PlLaw
 

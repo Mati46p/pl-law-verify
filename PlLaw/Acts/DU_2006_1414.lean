@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/1414: Ustawa z dnia 22 września 2006 r. o zmianie ustawy - Prawo o ustroju sądów wojskowych oraz ustawy o służbie wojskowej żołnierzy zawodowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-09-22), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2006_1414
 open PlLaw
 

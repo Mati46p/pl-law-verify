@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/165: Ustawa z dnia 17 grudnia 2014 r. o zmianie ustawy o organizacji rynku mleka i przetworów mlecznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-12-17), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_165
 open PlLaw
 

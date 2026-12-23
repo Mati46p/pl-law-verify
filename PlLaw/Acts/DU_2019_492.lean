@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/492: Ustawa z dnia 21 lutego 2019 r. o zmianie ustawy o zasadach zarządzania mieniem państwowym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-02-21), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2019_492
 open PlLaw
 

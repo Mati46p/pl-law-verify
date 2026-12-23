@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/960: Ustawa z dnia 21 czerwca 2013 r. o zmianie ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-06-21), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2013_960
 open PlLaw
 

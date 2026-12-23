@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/1096: Ustawa z dnia 16 maja 2019 r. o zmianie ustawy o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-05-16), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2019_1096
 open PlLaw
 

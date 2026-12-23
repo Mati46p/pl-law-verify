@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/433: Ustawa z dnia 8 marca 2013 r. o zmianie ustawy o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-03-08), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2013_433
 open PlLaw
 

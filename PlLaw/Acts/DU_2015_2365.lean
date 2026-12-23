@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/2365: Ustawa z dnia 29 grudnia 2015 r. o zmianie ustawy o odnawialnych źródłach energii oraz ustawy - Prawo energetyczne (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-12-29), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_2365
 open PlLaw
 

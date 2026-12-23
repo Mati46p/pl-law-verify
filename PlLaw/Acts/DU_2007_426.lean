@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/426: Ustawa z dnia 2 marca 2007 r. o zmianie ustawy o narodowym zasobie archiwalnym i archiwach oraz ustawy - Kodeks pracy (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-03-02), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2007_426
 open PlLaw
 

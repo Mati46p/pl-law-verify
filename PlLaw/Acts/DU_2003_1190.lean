@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/1190: Ustawa z dnia 12 czerwca 2003 r. o zmianie ustawy o strażach gminnych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-06-12), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2003_1190
 open PlLaw
 

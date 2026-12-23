@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/163: Ustawa z dnia 20 lutego 1997 r. o fundacji - Centrum Badania Opinii Społecznej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1997_163
 open PlLaw

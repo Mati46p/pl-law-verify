@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/1652: Ustawa z dnia 19 listopada 2009 r. o zmianie ustawy o wyborze Prezydenta Rzeczypospolitej Polskiej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-11-19), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2009_1652
 open PlLaw
 

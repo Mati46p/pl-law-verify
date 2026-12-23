@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/196: Ustawa z dnia 12 lutego 2010 r. o zmianie ustawy - Prawo o ustroju sądów administracyjnych oraz ustawy - Prawo o postępowaniu przed sądami administracyjnymi (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-02-12), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_196
 open PlLaw
 

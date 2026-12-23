@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/1209: Ustawa z dnia 10 października 2012 r. o zmianie ustawy o radiofonii i telewizji (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-10-10), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2012_1209
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/235: Ustawa z dnia 14 grudnia 2018 r. o zmianie ustawy - Prawo lotnicze oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-12-14), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2019_235
 open PlLaw
 

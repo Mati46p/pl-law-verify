@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/440: Ustawa z dnia 16 marca 2000 r. o Chrześcijańskiej Akademii Teologicznej w Warszawie. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2021/1365 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2000_440
 open PlLaw

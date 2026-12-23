@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1978/130: Ustawa z dnia 21 grudnia 1978 r. o odznakach i mundurach. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2023/76 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1978_130
 open PlLaw

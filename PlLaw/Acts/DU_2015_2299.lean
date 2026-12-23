@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/2299: Ustawa z dnia 22 grudnia 2015 r. zmieniająca ustawę o zmianie ustawy o podatku dochodowym od osób fizycznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-12-22), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_2299
 open PlLaw
 

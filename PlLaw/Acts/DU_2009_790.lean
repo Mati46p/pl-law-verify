@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/790: Ustawa z dnia 21 maja 2009 r. o zmianie ustawy o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej oraz ustawy o cudzoziemcach (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-05-21), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2009_790
 open PlLaw
 

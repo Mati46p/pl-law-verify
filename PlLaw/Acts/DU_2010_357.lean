@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/357: Ustawa z dnia 19 lutego 2010 r. o zmianie ustawy o podatku od towarów i usług (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-02-19), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_357
 open PlLaw
 

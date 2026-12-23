@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/509: Ustawa z dnia 22 lutego 2013 r. o zmianie ustawy o pomocy społecznej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-02-22), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2013_509
 open PlLaw
 

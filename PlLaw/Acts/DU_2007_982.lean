@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/982: Ustawa z dnia 29 czerwca 2007 r. o zmianie ustawy o ochronie granicy państwowej oraz ustawy o zmianie ustawy o Straży Granicznej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-06-29), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2007_982
 open PlLaw
 

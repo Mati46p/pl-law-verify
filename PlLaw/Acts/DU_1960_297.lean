@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1960/297: Ustawa z dnia 16 listopada 1960 r. o zmianie ustawy o dniach wolnych od pracy. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1960-11-16), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1960_297
 open PlLaw
 

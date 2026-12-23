@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/320: Ustawa z dnia 4 marca 2010 r. o zmianie ustawy o systemie oświaty (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-03-04), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_320
 open PlLaw
 

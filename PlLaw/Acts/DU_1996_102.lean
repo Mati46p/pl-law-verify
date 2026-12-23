@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1996/102: Ustawa z dnia 18 stycznia 1996 r. o zmianie ustawy - Przepisy wprowadzające ustawę o samorządzie terytorialnym i ustawę o pracownikach samorządowych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1996-01-18), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1996_102
 open PlLaw
 

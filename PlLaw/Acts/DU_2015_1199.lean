@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1199: Ustawa z dnia 24 lipca 2015 r. o zmianie ustawy - Kodeks rodzinny i opiekuńczy, ustawy - Kodeks postępowania cywilnego oraz ustawy o wspieraniu rodziny i systemie pieczy zastępczej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-07-24), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_1199
 open PlLaw
 

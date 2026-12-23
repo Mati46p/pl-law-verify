@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/992: Ustawa z dnia 12 kwietnia 2019 r. o zmianie ustawy o Instytucie Pamięci Narodowej - Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-04-12), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2019_992
 open PlLaw
 

@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/2192: Ustawa z dnia 17 listopada 2021 r. o zmianie ustawy o podatkach i opłatach lokalnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2021_2192
 open PlLaw

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/721: Ustawa z dnia 12 maja 2006 r. o zmianie ustawy o komercjalizacji i prywatyzacji oraz o zmianie innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-05-12), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2006_721
 open PlLaw
 
@@ -14,7 +12,7 @@ def act : Act where
   title := "Ustawa z dnia 12 maja 2006 r. o zmianie ustawy o komercjalizacji i prywatyzacji oraz o zmianie innych ustaw"
   addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 1 lit. a", "art. 1 pkt 1 lit. b", "art. 1 pkt 1 lit. c", "art. 1 pkt 1 lit. d", "art. 1 pkt 1 lit. e", "art. 1 pkt 2", "art. 1 pkt 3", "art. 1 pkt 4", "art. 1 pkt 5", "art. 1 pkt 6", "art. 1 pkt 7", "art. 1 pkt 8", "art. 1 pkt 9", "art. 1 pkt 10", "art. 1 pkt 10 lit. a", "art. 1 pkt 10 lit. b", "art. 1 pkt 11", "art. 1 pkt 12", "art. 1 pkt 13", "art. 1 pkt 13 lit. a", "art. 1 pkt 13 lit. b", "art. 1 pkt 14", "art. 1 pkt 15", "art. 2", "art. 2 pkt 1", "art. 2 pkt 2", "art. 3", "art. 4", "art. 5", "art. 5 ust. 1", "art. 5 ust. 2", "art. 6", "art. 7", "art. 7 pkt 1", "art. 7 pkt 2", "art. 8", "art. 9", "art. 10", "art. 11"]
   units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .lit⟩, ⟨3, .lit⟩, ⟨4, .lit⟩, ⟨5, .lit⟩, ⟨6, .lit⟩, ⟨7, .pkt⟩, ⟨8, .pkt⟩, ⟨9, .pkt⟩, ⟨10, .pkt⟩, ⟨11, .pkt⟩, ⟨12, .pkt⟩, ⟨13, .pkt⟩, ⟨14, .pkt⟩, ⟨15, .pkt⟩, ⟨16, .lit⟩, ⟨17, .lit⟩, ⟨18, .pkt⟩, ⟨19, .pkt⟩, ⟨20, .pkt⟩, ⟨21, .lit⟩, ⟨22, .lit⟩, ⟨23, .pkt⟩, ⟨24, .pkt⟩, ⟨25, .art⟩, ⟨26, .pkt⟩, ⟨27, .pkt⟩, ⟨28, .art⟩, ⟨29, .art⟩, ⟨30, .art⟩, ⟨31, .ust⟩, ⟨32, .ust⟩, ⟨33, .art⟩, ⟨34, .art⟩, ⟨35, .pkt⟩, ⟨36, .pkt⟩, ⟨37, .art⟩, ⟨38, .art⟩, ⟨39, .art⟩, ⟨40, .art⟩]
-  refs := [⟨37, 0⟩, ⟨37, 0⟩, ⟨38, 0⟩, ⟨39, 0⟩, ⟨36, 28⟩, ⟨33, 31⟩, ⟨33, 32⟩]
+  refs := [⟨37, 0⟩, ⟨37, 0⟩, ⟨38, 0⟩, ⟨39, 0⟩, ⟨34, 28⟩, ⟨33, 31⟩, ⟨33, 32⟩]
   repealed := []
   artNums := [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
   gaps := []

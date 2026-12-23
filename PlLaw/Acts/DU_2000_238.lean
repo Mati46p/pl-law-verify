@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/238: Ustawa z dnia 18 lutego 2000 r. o zmianie ustawy o pomocy społecznej oraz ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-02-18), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2000_238
 open PlLaw
 

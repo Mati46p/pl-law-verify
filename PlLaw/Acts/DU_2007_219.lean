@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/219: Ustawa z dnia 16 lutego 2007 r. o zmianie ustawy o dodatku pieniężnym dla niektórych emerytów, rencistów i osób pobierających świadczenie przedemerytalne albo zasiłek przedemerytalny oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-02-16), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2007_219
 open PlLaw
 

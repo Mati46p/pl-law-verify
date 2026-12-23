@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/1110: Ustawa z dnia 28 lipca 2011 r. o zmianie ustawy o gospodarce nieruchomościami oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-07-28), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2011_1110
 open PlLaw
 

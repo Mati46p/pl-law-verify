@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/325: Ustawa z dnia 7 lutego 2008 r. o zmianie ustawy o ustanowieniu programu wieloletniego "Narodowy program zwalczania chorób nowotworowych" (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-02-07), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2008_325
 open PlLaw
 

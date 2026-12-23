@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/1722: Ustawa z dnia 7 listopada 2014 r. o zmianie ustawy o jakości handlowej artykułów rolno-spożywczych oraz ustawy o bezpieczeństwie żywności i żywienia (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-11-07), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2014_1722
 open PlLaw
 

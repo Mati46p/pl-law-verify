@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1998/756: Ustawa z dnia 18 lipca 1998 r. o zmianie ustawy o powszechnym ubezpieczeniu zdrowotnym oraz o zmianie niektórych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1998-07-18), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1998-07-18), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1998_756
 open PlLaw

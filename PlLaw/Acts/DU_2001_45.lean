@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/45: Ustawa z dnia 22 grudnia 2000 r. o zmianie ustawy o negocjacyjnym systemie kształtowania przyrostu przeciętnych wynagrodzeń u przedsiębiorców oraz o zmianie niektórych ustaw i ustawy o zakładach opieki zdrowotnej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-12-22), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2001_45
 open PlLaw
 

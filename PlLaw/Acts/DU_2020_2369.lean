@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2020/2369: Ustawa z dnia 10 grudnia 2020 r. o zmianie ustawy o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-12-10), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2020_2369
 open PlLaw
 

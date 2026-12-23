@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/2073: Ustawa z dnia 30 listopada 2016 r. o statusie sędziów Trybunału Konstytucyjnego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2018/1422 (obwieszczenie), aktualnosc: tj_nieaktualny; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2016_2073
 open PlLaw

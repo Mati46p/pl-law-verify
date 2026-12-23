@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/621: Ustawa z dnia 28 marca 2003 r. o ustanowieniu programu wieloletniego "Program ochrony brzegów morskich" (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2016/678 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2003_621
 open PlLaw

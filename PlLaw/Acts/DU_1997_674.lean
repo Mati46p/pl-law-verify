@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/674: Ustawa z dnia 26 czerwca 1997 r. o Międzynarodowym Instytucie Biologii Molekularnej i Komórkowej w Warszawie. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2020/982 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1997_674
 open PlLaw

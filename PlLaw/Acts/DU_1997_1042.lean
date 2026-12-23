@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/1042: Ustawa z dnia 4 grudnia 1997 r. o zmianie ustawy - Prawo budżetowe i ustawy - Prawo energetyczne. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1997-12-04), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1997_1042
 open PlLaw
 

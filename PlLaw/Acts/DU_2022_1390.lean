@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/1390: Ustawa z dnia 12 maja 2022 r. o zmianie ustawy o działach administracji rządowej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-05-12), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2022_1390
 open PlLaw
 

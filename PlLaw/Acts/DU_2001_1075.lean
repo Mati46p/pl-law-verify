@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1075: Ustawa z dnia 24 sierpnia 2001 r. o zmianie ustawy - Kodeks pracy oraz ustawy o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-08-24), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2001_1075
 open PlLaw
 

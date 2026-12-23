@@ -12,11 +12,10 @@ def status : String → Status
   | "DU/2017/59" => .obowiazujacy
   | "DU/2018/646" => .obowiazujacy
   | "DU/2018/647" => .obowiazujacy
-  | "DU/2025/769" => .obowiazujacy
   | _ => .nieznany
 
 /-- Odesłania zewnętrzne bez usterki (`src` = numer jednostki w kolejności tekstu). -/
-def okRefs : List ExtRef := [⟨0, "DU/2018/646"⟩, ⟨3, "DU/2018/646"⟩, ⟨7, "DU/2018/646"⟩, ⟨8, "DU/2018/646"⟩, ⟨9, "DU/2018/646"⟩, ⟨10, "DU/2018/646"⟩, ⟨11, "DU/2018/646"⟩, ⟨20, "DU/2018/646"⟩, ⟨21, "DU/2018/646"⟩, ⟨22, "DU/2018/646"⟩, ⟨23, "DU/2000/1037"⟩, ⟨23, "DU/2018/646"⟩, ⟨25, "DU/2018/646"⟩, ⟨33, "DU/2018/647"⟩, ⟨37, "DU/2017/59"⟩, ⟨60, "DU/2016/64"⟩, ⟨123, "DU/2018/647"⟩, ⟨144, "DU/2025/769"⟩]
+def okRefs : List ExtRef := [⟨0, "DU/2018/646"⟩, ⟨3, "DU/2018/646"⟩, ⟨6, "DU/2018/646"⟩, ⟨7, "DU/2018/646"⟩, ⟨8, "DU/2018/646"⟩, ⟨9, "DU/2018/646"⟩, ⟨10, "DU/2018/646"⟩, ⟨21, "DU/2018/646"⟩, ⟨22, "DU/2018/646"⟩, ⟨23, "DU/2018/646"⟩, ⟨24, "DU/2000/1037"⟩, ⟨24, "DU/2018/646"⟩, ⟨26, "DU/2018/646"⟩, ⟨37, "DU/2018/647"⟩, ⟨41, "DU/2017/59"⟩, ⟨64, "DU/2016/64"⟩, ⟨127, "DU/2018/647"⟩]
 
 /-- Odesłania do aktów uchylonych albo nieistniejących. -/
 def faults : List ExtRef := []

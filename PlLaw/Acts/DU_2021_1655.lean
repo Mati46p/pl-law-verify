@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/1655: Ustawa z dnia 11 sierpnia 2021 r. o zmianie ustawy - Kodeks postępowania cywilnego oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-08-11), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2021_1655
 open PlLaw
 

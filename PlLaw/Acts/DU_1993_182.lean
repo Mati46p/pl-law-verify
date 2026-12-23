@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1993/182: Ustawa z dnia 2 kwietnia 1993 r. o zmianie ustawy o zmianach w organizacji i działalności spółdzielczości. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1993-04-02), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1993_182
 open PlLaw
 

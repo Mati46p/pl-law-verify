@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1629: Ustawa z dnia 11 września 2015 r. o zmianie ustawy o systemie oświaty oraz ustawy o Krajowym Rejestrze Karnym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-09-11), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_1629
 open PlLaw
 

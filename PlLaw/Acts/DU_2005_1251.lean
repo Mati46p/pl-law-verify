@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/1251: Ustawa z dnia 7 lipca 2005 r. zmieniająca ustawę o zmianie ustawy o gospodarce nieruchomościami oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-07-07), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2005_1251
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/999: Ustawa z dnia 16 maja 2019 r. zmieniająca ustawę o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-05-16), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2019_999
 open PlLaw
 

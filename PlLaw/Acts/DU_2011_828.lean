@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/828: Ustawa z dnia 9 czerwca 2011 r. o zmianie ustawy - Prawo upadłościowe i naprawcze i ustawy o Krajowym Rejestrze Sądowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-06-09), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2011_828
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1991/443: Ustawa z dnia 16 października 1991 r. o zmianie ustaw - Prawo o ustroju sądów powszechnych, o Sądzie Najwyższym, o prokuraturze, o wynagrodzeniu osób zajmujących kierownicze stanowiska państwowe. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1991-10-16), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1991_443
 open PlLaw
 

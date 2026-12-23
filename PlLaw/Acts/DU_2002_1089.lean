@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/1089: Ustawa z dnia 26 lipca 2002 r. o zmianie ustawy - Ordynacja wyborcza do rad gmin, rad powiatów i sejmików województw oraz o zmianie niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-07-26), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2002_1089
 open PlLaw
 

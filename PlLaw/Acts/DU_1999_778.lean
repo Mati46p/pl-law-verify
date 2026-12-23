@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1999/778: Ustawa z dnia 24 lipca 1999 r. o zmianie ustawy o działach administracji rządowej oraz niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1999-07-24), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1999_778
 open PlLaw
 

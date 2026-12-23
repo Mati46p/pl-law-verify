@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/1083: Ustawa z dnia 12 grudnia 1997 r. o zmianie ustawy - Przepisy wprowadzające Kodeks karny, ustawy - Przepisy wprowadzające Kodeks postępowania karnego, ustawy - Kodeks karny wykonawczy oraz o zmianie niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1997-12-12), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1997_1083
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1931/294: Ustawa z dnia 17 marca 1931 r. w sprawie przystąpienia Polski do traktatu, dotyczącego Spitsbergu, podpisanego w Paryżu dnia 9 lutego 1920 r. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1931-04-25), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1931_294
 open PlLaw
 

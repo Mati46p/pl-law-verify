@@ -2101,8 +2101,10 @@ import PlLaw.Acts.DU_1963_169
 import PlLaw.Acts.DU_1963_205
 import PlLaw.Acts.DU_1963_300
 import PlLaw.Acts.DU_1964_59
+import PlLaw.Acts.DU_1964_60
 import PlLaw.Acts.DU_1964_86
 import PlLaw.Acts.DU_1964_93
+import PlLaw.Acts.DU_1964_94
 import PlLaw.Acts.DU_1964_122
 import PlLaw.Acts.DU_1964_135
 import PlLaw.Acts.DU_1964_136
@@ -2118,6 +2120,7 @@ import PlLaw.Acts.DU_1964_283
 import PlLaw.Acts.DU_1964_284
 import PlLaw.Acts.DU_1964_286
 import PlLaw.Acts.DU_1964_296
+import PlLaw.Acts.DU_1964_297
 import PlLaw.Acts.DU_1964_305
 import PlLaw.Acts.DU_1964_306
 import PlLaw.Acts.DU_1964_320
@@ -2213,6 +2216,7 @@ import PlLaw.Acts.DU_1970_247
 import PlLaw.Acts.DU_1971_75
 import PlLaw.Acts.DU_1971_105
 import PlLaw.Acts.DU_1971_114
+import PlLaw.Acts.DU_1971_115
 import PlLaw.Acts.DU_1971_121
 import PlLaw.Acts.DU_1971_123
 import PlLaw.Acts.DU_1971_128
@@ -2282,6 +2286,7 @@ import PlLaw.Acts.DU_1974_97
 import PlLaw.Acts.DU_1974_117
 import PlLaw.Acts.DU_1974_120
 import PlLaw.Acts.DU_1974_141
+import PlLaw.Acts.DU_1974_142
 import PlLaw.Acts.DU_1974_159
 import PlLaw.Acts.DU_1974_177
 import PlLaw.Acts.DU_1974_178
@@ -16430,5 +16435,13 @@ import PlLaw.Acts.DU_2026_1703
 import PlLaw.Acts.DU_2026_1709
 import PlLaw.Acts.DU_2026_1713
 import PlLaw.Acts.DU_2026_1728
+import PlLaw.Acts.DU_2026_1733
+import PlLaw.Acts.DU_2026_1739
+import PlLaw.Acts.DU_2026_1740
+import PlLaw.Acts.DU_2026_1741
+import PlLaw.Acts.DU_2026_1742
+import PlLaw.Acts.DU_2026_1744
+import PlLaw.Acts.DU_2026_1745
+import PlLaw.Acts.DU_2026_1747
 
 /-! Wszystkie akty (wygenerowane przez tools/build_all.py, nie edytuj) -/

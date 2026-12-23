@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2020/956: Ustawa z dnia 30 kwietnia 2020 r. o zmianie ustawy - Kodeks postępowania cywilnego oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-04-30), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2020_956
 open PlLaw
 

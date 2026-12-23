@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/1278: Ustawa z dnia 27 sierpnia 2009 r. o zmianie ustawy o powszechnym obowiązku obrony Rzeczypospolitej Polskiej oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-08-27), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2009_1278
 open PlLaw
 

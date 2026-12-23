@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/1010: Ustawa z dnia 7 kwietnia 2022 r. o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce oraz ustawy - Przepisy wprowadzające ustawę - Prawo o szkolnictwie wyższym i nauce (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-04-07), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2022_1010
 open PlLaw
 

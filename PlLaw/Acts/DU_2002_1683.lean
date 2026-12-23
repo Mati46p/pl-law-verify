@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/1683: Ustawa z dnia 30 października 2002 r. o zmianie ustawy o podatkach i opłatach lokalnych oraz o zmianie niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-10-30), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2002_1683
 open PlLaw
 

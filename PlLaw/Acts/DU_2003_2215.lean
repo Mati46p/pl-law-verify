@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/2215: Ustawa z dnia 26 listopada 2003 r. o zmianie ustawy o publicznej służbie krwi oraz o zmianie ustawy o zakładach opieki zdrowotnej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-11-26), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2003_2215
 open PlLaw
 

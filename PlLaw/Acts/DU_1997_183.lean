@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/183: Ustawa z dnia 6 lutego 1997 r. o zmianie ustawy - Prawo spółdzielcze i ustawy o rachunkowości. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1997-02-06), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1997_183
 open PlLaw
 

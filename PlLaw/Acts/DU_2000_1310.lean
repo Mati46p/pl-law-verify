@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/1310: Ustawa z dnia 29 listopada 2000 r. o objęciu poręczeniami Skarbu Państwa spłaty kredytów mieszkaniowych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2000_1310
 open PlLaw

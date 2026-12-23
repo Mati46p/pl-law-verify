@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/767: Ustawa z dnia 24 lutego 2017 r. o zmianie ustawy o zawodach lekarza i lekarza dentysty oraz ustawy o pobieraniu, przechowywaniu i przeszczepianiu komórek, tkanek i narządów (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-02-24), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2017_767
 open PlLaw
 

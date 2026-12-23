@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1994/473: Ustawa z dnia 26 sierpnia 1994 r. o przekształceniach własnościowych w przemyśle cukrowniczym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2022/2612 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1994_473
 open PlLaw

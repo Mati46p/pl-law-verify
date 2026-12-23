@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/1075: Ustawa z dnia 26 czerwca 2009 r. o zmianie ustawy o księgach wieczystych i hipotece oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-06-26), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2009_1075
 open PlLaw
 

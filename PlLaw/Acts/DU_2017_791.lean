@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/791: Ustawa z dnia 9 marca 2017 r. o zmianie ustawy o obrocie instrumentami finansowymi oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-03-09), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2017_791
 open PlLaw
 

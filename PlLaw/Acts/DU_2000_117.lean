@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/117: Ustawa z dnia 20 stycznia 2000 r. o zmianie ustawy o kulturze fizycznej oraz ustawy o grach losowych i zakładach wzajemnych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-01-20), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2000_117
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1854: Ustawa z dnia 25 września 2015 r. o zmianie ustawy - Prawo bankowe oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-09-25), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_1854
 open PlLaw
 

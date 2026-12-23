@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/1338: Ustawa z dnia 30 sierpnia 2011 r. o zmianie ustawy o rencie socjalnej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-08-30), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2011_1338
 open PlLaw
 

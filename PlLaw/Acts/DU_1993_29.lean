@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1993/29: Ustawa z dnia 19 grudnia 1992 r. o zmianie ustawy - Prawo bankowe i niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1992-12-19), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1993_29
 open PlLaw
 

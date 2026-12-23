@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1855: Ustawa z dnia 9 października 2015 r. o zmianie ustawy - Kodeks karny oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-10-09), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_1855
 open PlLaw
 

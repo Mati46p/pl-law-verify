@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/98: Ustawa z dnia 22 grudnia 2004 r. o zmianie ustawy - Kodeks postępowania cywilnego oraz ustawy - Prawo o ustroju sądów powszechnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-12-22), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2005_98
 open PlLaw
 

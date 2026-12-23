@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/1101: Ustawa z dnia 31 sierpnia 2012 r. o zmianie ustawy - Kodeks postępowania karnego oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-08-31), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2012_1101
 open PlLaw
 

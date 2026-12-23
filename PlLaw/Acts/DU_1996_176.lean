@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1996/176: Ustawa z dnia 16 lutego 1996 r. o przystąpieniu Rzeczypospolitej Polskiej do Poprawek londyńskich oraz Poprawek kopenhaskich do Protokołu Montrealskiego w sprawie substancji zubożających warstwę ozonową. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1996-04-25), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1996_176
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/1705: Ustawa z dnia 5 listopada 2009 r. zmieniająca ustawę o systemie oświaty oraz ustawę o zmianie ustawy o systemie oświaty oraz o zmianie niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-11-05), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2009_1705
 open PlLaw
 

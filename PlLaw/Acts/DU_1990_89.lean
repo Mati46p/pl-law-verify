@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1990/89: Ustawa z dnia 24 lutego 1990 r. o likwidacji Wspólnoty Węgla Kamiennego i Wspólnoty Energetyki i Węgla Brunatnego oraz o zmianie niektórych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1990-02-24), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1990-02-24), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1990_89
 open PlLaw

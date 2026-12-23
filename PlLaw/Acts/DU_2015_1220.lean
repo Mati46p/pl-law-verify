@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1220: Ustawa z dnia 25 czerwca 2015 r. o zmianie ustawy - Kodeks pracy oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-06-25), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_1220
 open PlLaw
 

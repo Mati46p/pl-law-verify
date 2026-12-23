@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/2180: Ustawa z dnia 27 października 2017 r. o zmianie ustawy o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-10-27), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2017_2180
 open PlLaw
 

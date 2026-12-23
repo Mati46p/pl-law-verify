@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1990/197: Ustawa z dnia 17 maja 1990 r. o zmianie ustawy o rozwoju systemu oświaty i wychowania oraz ustawy - Karta Nauczyciela. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1990-05-17), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1990_197
 open PlLaw
 

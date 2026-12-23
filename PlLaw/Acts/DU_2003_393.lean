@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/393: Ustawa z dnia 27 lutego 2003 r. o zmianie ustawy o ustanowieniu programu wieloletniego "Wyposażenie Sił Zbrojnych Rzeczypospolitej Polskiej w samoloty wielozadaniowe" i zapewnieniu warunków jego realizacji (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-02-27), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2003_393
 open PlLaw
 

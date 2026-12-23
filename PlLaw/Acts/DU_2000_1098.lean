@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/1098: Ustawa z dnia 26 października 2000 r. o Polskim Rejestrze Statków. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2023/966 (obwieszczenie), aktualnosc: tj_nieaktualny; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2000_1098
 open PlLaw

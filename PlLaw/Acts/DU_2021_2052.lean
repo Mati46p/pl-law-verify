@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/2052: Ustawa z dnia 1 października 2021 r. o zmianie niektórych ustaw w celu poprawy spójności terminologicznej systemu prawnego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-10-01), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2021_2052
 open PlLaw
 

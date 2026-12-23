@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/677: Ustawa z dnia 23 maja 2001 r. o ustanowieniu programu wieloletniego "Budowa Kampusu 600-lecia Odnowienia Uniwersytetu Jagiellońskiego". (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2019/1130 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2001_677
 open PlLaw
@@ -12,8 +12,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2001/677"
   title := "Ustawa z dnia 23 maja 2001 r. o ustanowieniu programu wieloletniego \"Budowa Kampusu 600-lecia Odnowienia Uniwersytetu Jagiellońskiego\"."
-  addrs := #["art. 1", "art. 1 ust. 1", "art. 1 ust. 2", "art. 2", "art. 3", "art. 3 ust. 1", "art. 3 ust. 2", "art. 4", "pkt 1", "pkt 2", "pkt 3"]
-  units := [⟨0, .art⟩, ⟨1, .ust⟩, ⟨2, .ust⟩, ⟨3, .art⟩, ⟨4, .art⟩, ⟨5, .ust⟩, ⟨6, .ust⟩, ⟨7, .art⟩, ⟨8, .pkt⟩, ⟨9, .pkt⟩, ⟨10, .pkt⟩]
+  addrs := #["art. 1", "art. 1 ust. 1", "art. 1 ust. 2", "art. 2", "art. 3", "art. 3 ust. 1", "art. 3 ust. 2", "art. 4"]
+  units := [⟨0, .art⟩, ⟨1, .ust⟩, ⟨2, .ust⟩, ⟨3, .art⟩, ⟨4, .art⟩, ⟨5, .ust⟩, ⟨6, .ust⟩, ⟨7, .art⟩]
   refs := []
   repealed := []
   artNums := [1, 2, 3, 4]

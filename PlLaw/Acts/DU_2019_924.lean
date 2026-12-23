@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/924: Ustawa z dnia 26 kwietnia 2019 r. o zmianie ustawy o pomocy państwa w wychowywaniu dzieci oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-04-26), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2019_924
 open PlLaw
 

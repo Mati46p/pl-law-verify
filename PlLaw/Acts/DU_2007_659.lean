@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/659: Ustawa z dnia 30 marca 2007 r. o nadaniu Śląskiej Akademii Medycznej imienia Ludwika Waryńskiego w Katowicach nazwy "Śląski Uniwersytet Medyczny w Katowicach" (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2007-06-20), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2007_659
 open PlLaw
 

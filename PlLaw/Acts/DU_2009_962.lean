@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/962: Ustawa z dnia 18 czerwca 2009 r. o zmianie ustawy o działalności ubezpieczeniowej oraz ustawy o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-06-18), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2009_962
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/1522: Ustawa z dnia 12 września 2002 r. zmieniająca ustawę o zmianie ustawy o ewidencji ludności i dowodach osobistych oraz ustawy o działalności gospodarczej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-09-12), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2002_1522
 open PlLaw
 

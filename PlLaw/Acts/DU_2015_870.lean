@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/870: Ustawa z dnia 13 września 2013 r. o zmianie ustawy o drogach publicznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-09-13), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_870
 open PlLaw
 

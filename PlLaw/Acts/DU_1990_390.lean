@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1990/390: Ustawa z dnia 24 maja 1990 r. o zmianie ustawy o zaopatrzeniu emerytalnym pracowników i ich rodzin oraz ustawy o zmianie niektórych przepisów o zaopatrzeniu emerytalnym. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1990-05-24), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1990_390
 open PlLaw
 

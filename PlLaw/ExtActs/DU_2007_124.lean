@@ -13,7 +13,7 @@ def status : String → Status
   | _ => .nieznany
 
 /-- Odesłania zewnętrzne bez usterki (`src` = numer jednostki w kolejności tekstu). -/
-def okRefs : List ExtRef := [⟨0, "DU/1997/348"⟩, ⟨43, "DU/2001/627"⟩, ⟨44, "DU/2002/1360"⟩]
+def okRefs : List ExtRef := [⟨0, "DU/1997/348"⟩, ⟨41, "DU/2001/627"⟩, ⟨42, "DU/2002/1360"⟩]
 
 /-- Odesłania do aktów uchylonych albo nieistniejących. -/
 def faults : List ExtRef := []

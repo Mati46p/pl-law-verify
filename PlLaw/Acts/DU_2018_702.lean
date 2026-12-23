@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/702: Ustawa z dnia 1 marca 2018 r. o zmianie ustawy o zasadach zarządzania mieniem państwowym oraz ustawy o komercjalizacji i niektórych uprawnieniach pracowników (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-03-01), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2018_702
 open PlLaw
 

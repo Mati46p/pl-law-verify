@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/1200: Ustawa z dnia 1 lipca 2005 r. o ustanowieniu programu wieloletniego "Narodowy program zwalczania chorób nowotworowych" (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2005_1200
 open PlLaw

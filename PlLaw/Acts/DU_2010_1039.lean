@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/1039: Ustawa z dnia 22 lipca 2010 r. o zmianie ustawy o materiałach wybuchowych przeznaczonych do użytku cywilnego oraz ustawy o wykonywaniu działalności gospodarczej w zakresie wytwarzania i obrotu materiałami wybuchowymi, bronią, amunicją oraz wyrobami i technologią o przeznaczeniu wojskowym lub policyjnym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-07-22), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_1039
 open PlLaw
 

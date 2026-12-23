@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/2165: Ustawa z dnia 17 listopada 2021 r. o zmianie ustawy - Prawo o ruchu drogowym, ustawy o Rządowym Funduszu Rozwoju Dróg oraz ustawy o Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-11-17), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2021_2165
 open PlLaw
 

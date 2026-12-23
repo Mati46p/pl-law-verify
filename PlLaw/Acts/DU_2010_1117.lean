@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/1117: Ustawa z dnia 5 sierpnia 2010 r. o nadaniu nowej nazwy Akademii Ekonomicznej im. Karola Adamieckiego w Katowicach (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2010-10-01), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_1117
 open PlLaw
 

@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/761: Ustawa z dnia 7 czerwca 2001 r. o leśnym materiale rozmnożeniowym. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2019/1097 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2001_761
 open PlLaw

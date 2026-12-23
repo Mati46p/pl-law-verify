@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/196: Ustawa z dnia 1 lutego 2011 r. o zmianie ustawy o udzielaniu przez Skarb Państwa wsparcia instytucjom finansowym oraz ustawy o rekapitalizacji niektórych instytucji finansowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-02-01), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2011_196
 open PlLaw
 

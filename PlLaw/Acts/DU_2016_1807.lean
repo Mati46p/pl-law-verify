@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/1807: Ustawa z dnia 14 września 2016 r. o zmianie ustawy o Krajowej Szkole Administracji Publicznej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-09-14), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2016_1807
 open PlLaw
 

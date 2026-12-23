@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/1012: Ustawa z dnia 23 lipca 2008 r. o zmianie ustawy - Kodeks cywilny oraz ustawy - Prawo o notariacie (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-07-23), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2008_1012
 open PlLaw
 

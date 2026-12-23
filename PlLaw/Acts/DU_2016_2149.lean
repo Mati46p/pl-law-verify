@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/2149: Ustawa z dnia 15 grudnia 2016 r. o zmianie ustawy o Służbie Więziennej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-12-15), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2016_2149
 open PlLaw
 

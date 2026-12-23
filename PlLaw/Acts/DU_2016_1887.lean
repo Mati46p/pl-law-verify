@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/1887: Ustawa z dnia 4 listopada 2016 r. o zmianie ustawy o ochronie zabytków i opiece nad zabytkami oraz ustawy o zmianie ustawy o ochronie zabytków i opiece nad zabytkami oraz ustawy o muzeach (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2016-11-04), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2016_1887
 open PlLaw
 

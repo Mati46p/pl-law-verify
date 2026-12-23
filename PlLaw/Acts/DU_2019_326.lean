@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/326: Ustawa z dnia 17 stycznia 2019 r. o zmianie ustawy o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-01-17), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2019_326
 open PlLaw
 

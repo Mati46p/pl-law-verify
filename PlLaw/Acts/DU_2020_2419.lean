@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2020/2419: Ustawa z dnia 27 listopada 2020 r. o zmianie ustawy o podatku od towarów i usług oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-11-27), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2020_2419
 open PlLaw
 

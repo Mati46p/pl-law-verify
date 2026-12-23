@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1998/1115: Ustawa z dnia 10 grudnia 1998 r. o zmianie ustaw: o zakładach opieki zdrowotnej, o zawodzie lekarza, o zawodach pielęgniarki i położnej, o szkolnictwie wyższym oraz o zmianie niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1998-12-10), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1998_1115
 open PlLaw
 

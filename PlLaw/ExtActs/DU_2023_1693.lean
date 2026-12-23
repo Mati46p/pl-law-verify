@@ -13,15 +13,32 @@ def status : String → Status
   | "DU/2006/1844" => .obowiazujacy
   | "DU/2009/1240" => .obowiazujacy
   | "DU/2017/1529" => .obowiazujacy
+  | "DU/2022/1385" => .uchylony
   | "DU/2022/1967" => .obowiazujacy
   | "DU/2022/2243" => .obowiazujacy
+  | "DU/2022/2687" => .obowiazujacy
+  | "DU/2023/1054" => .uchylony
+  | "DU/2023/1113" => .obowiazujacy
+  | "DU/2023/1114" => .obowiazujacy
+  | "DU/2023/1270" => .uchylony
+  | "DU/2023/1273" => .obowiazujacy
+  | "DU/2023/1407" => .obowiazujacy
+  | "DU/2023/1429" => .obowiazujacy
+  | "DU/2023/1463" => .obowiazujacy
+  | "DU/2023/1641" => .obowiazujacy
+  | "DU/2023/1681" => .obowiazujacy
+  | "DU/2023/1688" => .obowiazujacy
+  | "DU/2023/295" => .obowiazujacy
+  | "DU/2023/788" => .uchylony
+  | "DU/2023/790" => .uchylony
+  | "DU/2023/901" => .uchylony
   | _ => .nieznany
 
 /-- Odesłania zewnętrzne bez usterki (`src` = numer jednostki w kolejności tekstu). -/
-def okRefs : List ExtRef := [⟨0, "DU/2004/593"⟩, ⟨51, "DU/1995/654"⟩, ⟨52, "DU/1997/348"⟩, ⟨53, "DU/2006/1844"⟩, ⟨54, "DU/2009/1240"⟩, ⟨55, "DU/2017/1529"⟩, ⟨56, "DU/2022/1967"⟩, ⟨57, "DU/2022/2243"⟩]
+def okRefs : List ExtRef := [⟨0, "DU/2004/593"⟩, ⟨47, "DU/2023/1114"⟩, ⟨47, "DU/2023/1463"⟩, ⟨47, "DU/1995/654"⟩, ⟨48, "DU/1997/348"⟩, ⟨49, "DU/2023/1463"⟩, ⟨49, "DU/2006/1844"⟩, ⟨50, "DU/2023/1273"⟩, ⟨50, "DU/2023/1407"⟩, ⟨50, "DU/2023/1429"⟩, ⟨50, "DU/2023/1641"⟩, ⟨50, "DU/2009/1240"⟩, ⟨51, "DU/2023/1688"⟩, ⟨51, "DU/2017/1529"⟩, ⟨52, "DU/2022/1967"⟩, ⟨53, "DU/2022/2243"⟩, ⟨53, "DU/2022/2687"⟩, ⟨53, "DU/2023/295"⟩, ⟨53, "DU/2023/1113"⟩, ⟨53, "DU/2023/1681"⟩]
 
 /-- Odesłania do aktów uchylonych albo nieistniejących. -/
-def faults : List ExtRef := []
+def faults : List ExtRef := [⟨0, "DU/2023/901"⟩, ⟨47, "DU/2023/790"⟩, ⟨48, "DU/2022/1385"⟩, ⟨49, "DU/2023/788"⟩, ⟨50, "DU/2023/1270"⟩, ⟨51, "DU/2023/1054"⟩]
 
 /-- Jedno sprawdzenie jądra (`extCheck`, PlLaw/Ext.lean): odesłania z `okRefs` są w porządku, każde z `faults` jest usterką. -/
 theorem ext_valid : extCheck status okRefs faults = true := by decide +kernel

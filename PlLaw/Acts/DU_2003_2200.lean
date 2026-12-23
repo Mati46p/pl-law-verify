@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/2200: Ustawa z dnia 14 listopada 2003 r. o zmianie ustawy - Przepisy wprowadzające Kodeks postępowania w sprawach o wykroczenia (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-11-14), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2003_2200
 open PlLaw
 

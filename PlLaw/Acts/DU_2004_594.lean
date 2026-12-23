@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/594: Ustawa z dnia 12 marca 2004 r. o zmianie ustawy - Prawo o publicznym obrocie papierami wartościowymi oraz o zmianie innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-03-12), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2004_594
 open PlLaw
 

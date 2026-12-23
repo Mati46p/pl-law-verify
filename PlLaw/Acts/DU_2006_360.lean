@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/360: Ustawa z dnia 24 lutego 2006 r. o zmianie ustawy - Prawo ochrony środowiska oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-02-24), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2006_360
 open PlLaw
 

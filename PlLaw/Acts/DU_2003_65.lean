@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/65: Ustawa z dnia 20 grudnia 2002 r. o zmianie ustawy o zatrudnieniu i przeciwdziałaniu bezrobociu oraz ustawy o systemie oświaty (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-12-20), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-12-20), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2003_65
 open PlLaw

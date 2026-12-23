@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/826: Ustawa z dnia 27 kwietnia 2006 r. o zmianie ustawy o przeciwdziałaniu narkomanii oraz o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-04-27), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2006_826
 open PlLaw
 

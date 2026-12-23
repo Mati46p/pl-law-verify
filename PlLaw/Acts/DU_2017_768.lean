@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/768: Ustawa z dnia 23 marca 2017 r. o zmianie ustawy - Kodeks karny oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-03-23), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2017_768
 open PlLaw
 

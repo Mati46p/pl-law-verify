@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/650: Ustawa z dnia 26 czerwca 1997 r. o finansowaniu Papieskiej Akademii Teologicznej w Krakowie z budżetu państwa. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (ocr_uklad, wersja 1997-06-26), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1997_650
 open PlLaw

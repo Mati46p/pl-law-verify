@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/332: Ustawa z dnia 20 marca 2002 r. o zmianie ustawy o ustanowieniu programu wieloletniego "Wyposażenie Sił Zbrojnych Rzeczypospolitej Polskiej w samoloty wielozadaniowe" i zapewnieniu warunków jego realizacji oraz ustawy o niektórych umowach kompensacyjnych zawieranych w związku z umowami dostaw na potrzeby obronności i bezpieczeństwa państwa. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-03-20), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2002_332
 open PlLaw
 

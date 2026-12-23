@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/2356: Ustawa z dnia 24 września 2004 r. o zmianie ustawy o komornikach sądowych i egzekucji oraz o zmianie ustawy - Kodeks postępowania cywilnego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-09-24), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2004_2356
 open PlLaw
 

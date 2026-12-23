@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/645: Ustawa z dnia 10 maja 2013 r. o zmianie ustawy o pracownikach samorządowych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-05-10), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2013_645
 open PlLaw
 

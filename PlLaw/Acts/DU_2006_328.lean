@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/328: Ustawa z dnia 26 stycznia 2006 r. o zmianie ustawy - Prawo o szkolnictwie wyższym oraz ustawy o podatku dochodowym od osób fizycznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-01-26), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2006_328
 open PlLaw
 

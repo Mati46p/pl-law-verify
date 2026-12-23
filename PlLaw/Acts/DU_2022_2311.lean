@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/2311: Ustawa z dnia 6 października 2022 r. o zmianie ustawy o lasach oraz ustawy - Kodeks wykroczeń (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-10-06), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2022_2311
 open PlLaw
 

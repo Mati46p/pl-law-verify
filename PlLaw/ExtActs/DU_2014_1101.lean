@@ -7,12 +7,10 @@ open PlLaw
 
 /-- Status celu odesłania; cel spoza tabeli to `nieznany` (brak w danych). -/
 def status : String → Status
-  | "DU/1960/168" => .obowiazujacy
   | "DU/1991/335" => .obowiazujacy
   | "DU/1995/78" => .obowiazujacy
   | "DU/1997/348" => .obowiazujacy
   | "DU/2001/1085" => .obowiazujacy
-  | "DU/2001/1148" => .obowiazujacy
   | "DU/2001/25" => .obowiazujacy
   | "DU/2001/627" => .obowiazujacy
   | "DU/2004/880" => .obowiazujacy
@@ -26,7 +24,7 @@ def status : String → Status
   | _ => .nieznany
 
 /-- Odesłania zewnętrzne bez usterki (`src` = numer jednostki w kolejności tekstu). -/
-def okRefs : List ExtRef := [⟨0, "DU/2001/627"⟩, ⟨124, "DU/1991/335"⟩, ⟨125, "DU/2001/627"⟩, ⟨134, "DU/1995/78"⟩, ⟨138, "DU/1997/348"⟩, ⟨139, "DU/2001/25"⟩, ⟨139, "DU/2001/627"⟩, ⟨140, "DU/2001/1085"⟩, ⟨141, "DU/2004/880"⟩, ⟨146, "DU/2006/1635"⟩, ⟨147, "DU/2007/493"⟩, ⟨186, "DU/1960/168"⟩, ⟨199, "DU/2001/1148"⟩, ⟨201, "DU/2008/865"⟩, ⟨201, "DU/2001/627"⟩, ⟨202, "DU/2008/1227"⟩, ⟨217, "DU/2009/1070"⟩, ⟨218, "DU/2013/21"⟩, ⟨231, "DU/2006/1658"⟩, ⟨391, "DU/1991/335"⟩, ⟨391, "DU/2001/1085"⟩, ⟨391, "DU/2007/493"⟩, ⟨391, "DU/2009/1070"⟩]
+def okRefs : List ExtRef := [⟨0, "DU/2001/627"⟩, ⟨121, "DU/1991/335"⟩, ⟨131, "DU/1995/78"⟩, ⟨135, "DU/1997/348"⟩, ⟨136, "DU/2001/25"⟩, ⟨137, "DU/2001/1085"⟩, ⟨138, "DU/2004/880"⟩, ⟨143, "DU/2006/1635"⟩, ⟨144, "DU/2007/493"⟩, ⟨198, "DU/2008/865"⟩, ⟨199, "DU/2008/1227"⟩, ⟨213, "DU/2009/1070"⟩, ⟨214, "DU/2013/21"⟩, ⟨228, "DU/2006/1658"⟩]
 
 /-- Odesłania do aktów uchylonych albo nieistniejących. -/
 def faults : List ExtRef := []

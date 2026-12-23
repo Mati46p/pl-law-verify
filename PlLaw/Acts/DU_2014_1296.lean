@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/1296: Ustawa z dnia 29 sierpnia 2014 r. o zmianie ustawy - Kodeks postępowania cywilnego oraz ustawy o kosztach sądowych w sprawach cywilnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-08-29), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2014_1296
 open PlLaw
 

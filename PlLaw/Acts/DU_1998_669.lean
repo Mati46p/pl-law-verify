@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1998/669: Ustawa z dnia 23 lipca 1998 r. o zmianie ustawy - Prawo o publicznym obrocie papierami wartościowymi, ustawy o rachunkowości oraz ustawy o listach zastawnych i bankach hipotecznych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1998-07-23), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1998_669
 open PlLaw
 

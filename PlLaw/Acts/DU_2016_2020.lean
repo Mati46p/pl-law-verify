@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2016/2020: Ustawa z dnia 21 października 2016 r. o zmianie ustawy o zawodach lekarza i lekarza dentysty oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2016_2020
 open PlLaw

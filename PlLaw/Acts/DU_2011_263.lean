@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/263: Ustawa z dnia 25 lutego 2011 r. zmieniająca ustawę o zmianie ustawy o broni i amunicji oraz ustawy o wykonywaniu działalności gospodarczej w zakresie wytwarzania i obrotu materiałami wybuchowymi, bronią, amunicją oraz wyrobami i technologią o przeznaczeniu wojskowym lub policyjnym. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-02-25), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2011_263
 open PlLaw
 

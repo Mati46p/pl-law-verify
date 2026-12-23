@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1992/20: Ustawa z dnia 23 grudnia 1991 r. o zmianie ustawy - Przepisy wprowadzające ustawę o samorządzie terytorialnym i ustawę o pracownikach samorządowych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1991-12-23), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1992_20
 open PlLaw
 

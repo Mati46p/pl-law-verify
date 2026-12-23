@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1999/1001: Ustawa z dnia 8 października 1999 r. o zmianie ustawy o pomocy społecznej i ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1999-10-08), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1999_1001
 open PlLaw
 

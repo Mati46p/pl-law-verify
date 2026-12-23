@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/882: Ustawa z dnia 20 kwietnia 2004 r. o zmianie ustawy - Prawo farmaceutyczne, ustawy o zawodzie lekarza oraz ustawy - Przepisy wprowadzające ustawę - Prawo farmaceutyczne, ustawę o wyrobach medycznych oraz ustawę o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2004-04-20), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2004_882
 open PlLaw
 

@@ -1,0 +1,151 @@
+{
+  "start": "2026-12-23_1433",
+  "proba": false,
+  "kroki": [
+    {
+      "krok": "fetch_brak_tekstu",
+      "kod": 0,
+      "sekundy": 14
+    },
+    {
+      "krok": "tekst_u",
+      "kod": 0,
+      "sekundy": 29
+    },
+    {
+      "krok": "dowod_aktualnosci",
+      "kod": 0,
+      "sekundy": 50
+    },
+    {
+      "krok": "tekst_aktualny",
+      "kod": 0,
+      "sekundy": 1439
+    },
+    {
+      "krok": "nakladka/uruchom",
+      "kod": 0,
+      "sekundy": 174
+    },
+    {
+      "krok": "tekst_aktualny",
+      "kod": 0,
+      "sekundy": 898
+    },
+    {
+      "krok": "zgodnosc_tytulu",
+      "kod": 0,
+      "sekundy": 51
+    },
+    {
+      "krok": "build_all",
+      "kod": 0,
+      "sekundy": 8380
+    },
+    {
+      "krok": "gen_ext_lean",
+      "kod": 0,
+      "sekundy": 2636
+    },
+    {
+      "krok": "pokrycie_6129",
+      "kod": 0,
+      "sekundy": 35
+    },
+    {
+      "krok": "bramka_danych",
+      "kod": 0,
+      "sekundy": 13
+    }
+  ],
+  "bramka": {
+    "data": "2026-12-23",
+    "stan_na": "2026-12-19",
+    "zielona": true,
+    "ustawy_w_zakresie": 6142,
+    "gotowe": 6142,
+    "info_eli": {
+      "razem": 6142,
+      "wg_statusu": {
+        "obowiązujący": 2882,
+        "akt jednorazowy": 1128,
+        "akt objęty tekstem jednolitym": 1306,
+        "akt posiada tekst jednolity": 821,
+        "uchylony": 3,
+        "wygaśnięcie aktu": 1,
+        "bez statusu": 1
+      },
+      "samodzielne": 3703
+    },
+    "info_silnik": {
+      "ustawy_zmierzone": 740,
+      "w_pelni_zgodne": 122,
+      "srednia": 0.9652
+    },
+    "kryteria": [
+      {
+        "id": "liczba_ustaw",
+        "opis": "liczba ustaw z ELI (inForce=1), zakres bramki",
+        "stan": "zielone",
+        "liczba": 6142,
+        "akty": []
+      },
+      {
+        "id": "ma_tekst",
+        "opis": "kazda ustawa ma jakikolwiek tekst",
+        "stan": "zielone",
+        "liczba": 0,
+        "akty": []
+      },
+      {
+        "id": "tekst_pierwotny",
+        "opis": "objete TJ / jednorazowe / inne: tekst pierwotny sparsowany",
+        "stan": "zielone",
+        "liczba": 0,
+        "akty": []
+      },
+      {
+        "id": "tekst_pelny",
+        "opis": "samodzielne (obowiazujace + posiada TJ): pelny tekst aktualny z dowodem",
+        "stan": "zielone",
+        "liczba": 0,
+        "akty": []
+      },
+      {
+        "id": "kolejka_ocr",
+        "opis": "brak aktow w kolejce OCR / brak_tekstu",
+        "stan": "zielone",
+        "liczba": 0,
+        "akty": []
+      },
+      {
+        "id": "id_zdublowany",
+        "opis": "id_zdublowany = 0 w tresci ustaw (poza WYJATKI_ID_ZDUBLOWANY)",
+        "stan": "zielone",
+        "liczba": 0,
+        "akty": []
+      },
+      {
+        "id": "odeslania",
+        "opis": "odeslania do nieistniejacej jednostki (poza usterkami ustawodawcy) <= 0",
+        "stan": "zielone",
+        "liczba": 0,
+        "akty": []
+      },
+      {
+        "id": "cudza_tresc",
+        "opis": "tekst kazdej ustawy jest jej trescia, nie innej ustawy",
+        "stan": "zielone",
+        "liczba": 0,
+        "akty": []
+      },
+      {
+        "id": "modul_lean",
+        "opis": "kazda ustawa ma modul Lean (PlLaw/Acts lub PlLaw/ExtActs)",
+        "stan": "zielone",
+        "liczba": 0,
+        "akty": []
+      }
+    ]
+  }
+}

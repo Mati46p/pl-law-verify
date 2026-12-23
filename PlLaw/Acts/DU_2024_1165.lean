@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2024/1165: Ustawa z dnia 24 lipca 2024 r. o zmianie ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2024-07-24), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2024_1165
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/676: Ustawa z dnia 4 marca 2011 r. o zmianie ustawy o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-03-04), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2011_676
 open PlLaw
 

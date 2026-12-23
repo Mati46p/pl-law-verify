@@ -10,11 +10,12 @@ def status : String → Status
   | "DU/1990/124" => .uchylony
   | "DU/1990/191" => .obowiazujacy
   | "DU/1990/198" => .obowiazujacy
+  | "DU/1990/199" => .obowiazujacy
   | "DU/1990/95" => .obowiazujacy
   | _ => .nieznany
 
 /-- Odesłania zewnętrzne bez usterki (`src` = numer jednostki w kolejności tekstu). -/
-def okRefs : List ExtRef := [⟨0, "DU/1990/95"⟩, ⟨6, "DU/1990/191"⟩, ⟨12, "DU/1990/198"⟩]
+def okRefs : List ExtRef := [⟨0, "DU/1990/95"⟩, ⟨0, "DU/1990/199"⟩, ⟨6, "DU/1990/191"⟩, ⟨12, "DU/1990/198"⟩]
 
 /-- Odesłania do aktów uchylonych albo nieistniejących. -/
 def faults : List ExtRef := [⟨3, "DU/1990/124"⟩]

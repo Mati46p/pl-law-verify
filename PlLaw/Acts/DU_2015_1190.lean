@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1190: Ustawa z dnia 22 lipca 2015 r. o zmianie ustawy o finansach publicznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-07-22), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_1190
 open PlLaw
 

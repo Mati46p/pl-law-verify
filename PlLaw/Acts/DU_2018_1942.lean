@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/1942: Ustawa z dnia 13 września 2018 r. o zmianie ustawy o sposobie ustalania najniższego wynagrodzenia zasadniczego pracowników wykonujących zawody medyczne zatrudnionych w podmiotach leczniczych oraz ustawy o zmianie ustawy o Państwowym Ratownictwie Medycznym oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-09-13), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2018_1942
 open PlLaw
 

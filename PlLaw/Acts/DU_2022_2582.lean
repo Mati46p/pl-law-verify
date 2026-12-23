@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/2582: Ustawa z dnia 27 października 2022 r. o zmianie ustawy - Kodeks postępowania karnego oraz ustawy - Prawo o prokuraturze (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-10-27), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2022_2582
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/1506: Ustawa z dnia 5 sierpnia 2015 r. o zmianie ustawy o ubezpieczeniu społecznym rolników oraz ustawy o systemie ubezpieczeń społecznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-08-05), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_1506
 open PlLaw
 

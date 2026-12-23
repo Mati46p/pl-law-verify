@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1991/72: Ustawa z dnia 9 listopada 1990 r. o przejęciu majątku byłej Polskiej Zjednoczonej Partii Robotniczej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1991_72
 open PlLaw

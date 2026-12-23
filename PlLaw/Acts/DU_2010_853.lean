@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/853: Ustawa z dnia 25 czerwca 2010 r. o zmianie ustawy - Prawo bankowe, ustawy o działalności ubezpieczeniowej, ustawy o funduszach inwestycyjnych, ustawy o obrocie instrumentami finansowymi oraz ustawy o nadzorze nad rynkiem finansowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-06-25), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_853
 open PlLaw
 

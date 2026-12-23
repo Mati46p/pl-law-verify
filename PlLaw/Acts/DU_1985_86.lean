@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1985/86: Ustawa z dnia 18 kwietnia 1985 r. o zmianie ustawy - Kodeks postępowania cywilnego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1985-04-18), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1985_86
 open PlLaw
 

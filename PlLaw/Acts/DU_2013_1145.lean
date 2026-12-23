@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/1145: Ustawa z dnia 30 sierpnia 2013 r. o zmianie ustawy - Ordynacja podatkowa oraz ustawy o kontroli skarbowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-08-30), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2013_1145
 open PlLaw
 

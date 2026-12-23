@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/673: Ustawa z dnia 25 czerwca 1997 r. o wykorzystaniu wpływów z prywatyzacji części mienia Skarbu Państwa na cele związane z reformą systemu ubezpieczeń społecznych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1997_673
 open PlLaw
@@ -14,7 +14,7 @@ def act : Act where
   title := "Ustawa z dnia 25 czerwca 1997 r. o wykorzystaniu wpływów z prywatyzacji części mienia Skarbu Państwa na cele związane z reformą systemu ubezpieczeń społecznych."
   addrs := #["art. 1", "art. 2", "art. 2 ust. 1", "art. 2 ust. 2", "art. 2 ust. 3", "art. 3", "art. 4", "art. 5", "art. 6", "art. 7", "art. 8", "art. 15", "art. 16", "art. 17", "art. 18", "art. 19", "art. 20"]
   units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .ust⟩, ⟨3, .ust⟩, ⟨4, .ust⟩, ⟨5, .art⟩, ⟨6, .art⟩, ⟨7, .art⟩, ⟨8, .art⟩, ⟨9, .art⟩, ⟨10, .art⟩, ⟨11, .art⟩, ⟨12, .art⟩, ⟨13, .art⟩, ⟨14, .art⟩, ⟨15, .art⟩, ⟨16, .art⟩]
-  refs := [⟨6, 2⟩, ⟨7, 6⟩]
+  refs := [⟨12, 1⟩, ⟨6, 2⟩, ⟨7, 6⟩]
   repealed := []
   artNums := [1, 2, 3, 4, 5, 6, 7, 8, 15, 16, 17, 18, 19, 20]
   gaps := [(8, 15)]

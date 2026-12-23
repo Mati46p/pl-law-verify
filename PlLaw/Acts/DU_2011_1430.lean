@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/1430: Ustawa z dnia 16 września 2011 r. o zmianie ustawy - Kodeks postępowania karnego, ustawy o prokuraturze oraz ustawy o Krajowym Rejestrze Karnym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-09-16), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2011_1430
 open PlLaw
 

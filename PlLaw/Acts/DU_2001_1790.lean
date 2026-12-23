@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1790: Ustawa z dnia 14 grudnia 2001 r. zmieniająca ustawę o zmianie ustawy o zawodzie lekarza weterynarii i izbach lekarsko-weterynaryjnych, ustawy o zwalczaniu chorób zakaźnych zwierząt, badaniu zwierząt rzeźnych i mięsa oraz o Inspekcji Weterynaryjnej oraz ustawy o organizacji hodowli i rozrodzie zwierząt gospodarskich. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-12-14), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2001_1790
 open PlLaw
 

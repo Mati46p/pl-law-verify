@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/596: Ustawa z dnia 8 maja 2002 r. o likwidacji Polskiej Agencji Rozwoju Regionalnego oraz o zmianie ustawy o zasadach wspierania rozwoju regionalnego i ustawy o utworzeniu Polskiej Agencji Rozwoju Przedsiębiorczości. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-05-08), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-05-08), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2002_596
 open PlLaw

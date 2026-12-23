@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/915: Ustawa z dnia 28 czerwca 2012 r. o nadaniu Akademii Medycznej im. Piastów Śląskich we Wrocławiu nazwy "Uniwersytet Medyczny im. Piastów Śląskich we Wrocławiu" (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2012-08-25), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2012_915
 open PlLaw
 

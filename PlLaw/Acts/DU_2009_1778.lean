@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2009/1778: Ustawa z dnia 2 grudnia 2009 r. o zmianie ustawy - Prawo zamówień publicznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2009-12-02), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2009_1778
 open PlLaw
 

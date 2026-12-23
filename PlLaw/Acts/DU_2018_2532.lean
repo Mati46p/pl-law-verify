@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/2532: Ustawa z dnia 14 grudnia 2018 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z organizacją w Rzeczypospolitej Polskiej sesji Konferencji Stron Ramowej konwencji Narodów Zjednoczonych w sprawie zmian klimatu (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-12-14), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2018_2532
 open PlLaw
 

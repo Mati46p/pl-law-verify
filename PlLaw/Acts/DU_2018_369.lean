@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/369: Ustawa z dnia 26 stycznia 2018 r. o zmianie ustawy o Instytucie Pamięci Narodowej - Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu, ustawy o grobach i cmentarzach wojennych, ustawy o muzeach oraz ustawy o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-01-26), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2018_369
 open PlLaw
 

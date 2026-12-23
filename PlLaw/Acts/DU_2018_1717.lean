@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2018/1717: Ustawa z dnia 20 lipca 2018 r. o zmianie ustawy o radiofonii i telewizji oraz ustawy o opłatach abonamentowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2018-07-20), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2018_1717
 open PlLaw
 

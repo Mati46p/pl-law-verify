@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/684: Ustawa z dnia 20 marca 2015 r. o zmianie ustawy o Najwyższej Izbie Kontroli (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-03-20), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_684
 open PlLaw
 

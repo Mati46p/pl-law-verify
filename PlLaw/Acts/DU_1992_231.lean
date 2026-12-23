@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1992/231: Ustawa z dnia 5 czerwca 1992 r. zmieniająca ustawę o zmianie niektórych ustaw dotyczących zatrudnienia oraz zaopatrzenia emerytalnego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1992-06-05), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1992-06-05), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1992_231
 open PlLaw

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/229: Ustawa z dnia 12 lutego 2010 r. o zmianie ustawy o pomocy społecznej oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-02-12), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_229
 open PlLaw
 

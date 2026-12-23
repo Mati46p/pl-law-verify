@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1989/169: Ustawa z dnia 24 maja 1989 r. o zmianie ustawy o ubezpieczeniu społecznym rzemieślników i niektórych innych osób prowadzących działalność zarobkową na własny rachunek oraz ich rodzin. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1989-05-24), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1989_169
 open PlLaw
 

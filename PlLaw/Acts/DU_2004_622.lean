@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/622: Ustawa z dnia 19 marca 2004 r. Prawo celne (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2024/1373 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2004_622
 open PlLaw

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/167: Ustawa z dnia 3 lutego 2001 r. o zmianie ustawy o niektórych formach popierania budownictwa mieszkaniowego i ustawy o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-02-03), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2001_167
 open PlLaw
 

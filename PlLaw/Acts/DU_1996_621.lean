@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1996/621: Ustawa z dnia 12 września 1996 r. o zmianie ustawy o grach losowych i zakładach wzajemnych oraz o zmianie innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1996-09-12), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_1996_621
 open PlLaw
 

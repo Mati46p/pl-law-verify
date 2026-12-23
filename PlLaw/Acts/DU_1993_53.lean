@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1993/53: Ustawa z dnia 16 grudnia 1992 r. o zmianie ustawy - Kodeks postępowania cywilnego. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1992-12-16), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1993_53
 open PlLaw
 

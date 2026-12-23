@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/329: Ustawa z dnia 1 marca 2002 r. o zmianie ustawy o Inspekcji Sanitarnej oraz zmianie innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-03-01), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2002_329
 open PlLaw
 

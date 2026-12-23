@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/660: Ustawa z dnia 13 kwietnia 2007 r. o zmianie ustawy o ochronie konkurencji i konsumentów i ustawy o ochronie konkurencji i konsumentów i ustawy o państwowym zasobie kadrowym i wysokich stanowiskach państwowych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-04-13), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2007_660
 open PlLaw
 

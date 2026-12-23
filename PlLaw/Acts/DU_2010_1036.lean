@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/1036: Ustawa z dnia 8 lipca 2010 r. o zmianie ustawy - Przepisy wprowadzające ustawy reformujące system nauki (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-07-08), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_1036
 open PlLaw
 

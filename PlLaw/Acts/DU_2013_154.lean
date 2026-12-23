@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/154: Ustawa z dnia 14 grudnia 2012 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz ustawy o wspieraniu rodziny i systemie pieczy zastępczej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-12-14), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2013_154
 open PlLaw
 

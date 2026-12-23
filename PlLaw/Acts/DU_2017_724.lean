@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/724: Ustawa z dnia 10 lutego 2017 r. o zmianie ustawy o obrocie instrumentami finansowymi oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-02-10), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2017_724
 open PlLaw
 

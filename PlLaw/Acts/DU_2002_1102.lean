@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2002/1102: Ustawa z dnia 5 lipca 2002 r. o zmianie ustawy o ochronie konkurencji i konsumentów, ustawy - Kodeks postępowania cywilnego oraz ustawy o zwalczaniu nieuczciwej konkurencji. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2002-07-05), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2002_1102
 open PlLaw
 

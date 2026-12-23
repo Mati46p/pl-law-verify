@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/1315: Ustawa z dnia 7 lipca 2005 r. o zmianie niektórych ustaw dotyczących nabywania własności nieruchomości (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2005-07-07), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2005_1315
 open PlLaw
 

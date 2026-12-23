@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2008/1321: Ustawa z dnia 7 listopada 2008 r. o zmianie ustawy o samorządach zawodowych architektów, inżynierów budownictwa oraz urbanistów oraz ustawy - Prawo budowlane (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2008-11-07), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2008_1321
 open PlLaw
 

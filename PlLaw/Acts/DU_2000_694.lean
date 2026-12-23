@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/694: Ustawa z dnia 7 czerwca 2000 r. o nadaniu Wyższej Szkole Pedagogiki Specjalnej im. Marii Grzegorzewskiej w Warszawie nazwy "Akademia Pedagogiki Specjalnej im. Marii Grzegorzewskiej". (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2000-09-01), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2000_694
 open PlLaw
 

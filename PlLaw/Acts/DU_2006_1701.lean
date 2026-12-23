@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/1701: Ustawa z dnia 17 listopada 2006 r. o zmianie ustawy o transporcie drogowym oraz o zmianie ustawy - Prawo o ruchu drogowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-11-17), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2006_1701
 open PlLaw
 

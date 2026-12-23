@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/1323: Ustawa z dnia 27 września 2013 r. o zmianie ustawy o wydawaniu Monitora Sądowego i Gospodarczego oraz ustawy o europejskim ugrupowaniu współpracy terytorialnej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-09-27), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2013_1323
 open PlLaw
 

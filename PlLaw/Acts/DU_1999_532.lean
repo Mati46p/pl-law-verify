@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1999/532: Ustawa z dnia 21 maja 1999 r. o zmianie ustaw Kodeks rodzinny i opiekuńczy, Kodeks cywilny, Kodeks postępowania cywilnego oraz niektórych innych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1999-05-21), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1999_532
 open PlLaw
 

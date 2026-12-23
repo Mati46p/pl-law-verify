@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/1028: Ustawa z dnia 29 czerwca 2007 r. o zmianie ustawy o zasadach uznawania nabytych w państwach członkowskich Unii Europejskiej kwalifikacji do wykonywania zawodów regulowanych oraz ustawy o świadczeniu przez prawników zagranicznych pomocy prawnej w Rzeczypospolitej Polskiej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2007-06-29), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2007_1028
 open PlLaw
 

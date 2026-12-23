@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1991/151: Ustawa z dnia 22 marca 1991 r. o zmianie ustawy - Przepisy wprowadzające ustawę o samorządzie terytorialnym i ustawę o pracownikach samorządowych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1991-03-22), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1991_151
 open PlLaw
 

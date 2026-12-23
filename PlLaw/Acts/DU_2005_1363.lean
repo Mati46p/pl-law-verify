@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2005/1363: Ustawa z dnia 27 lipca 2005 r. o zmianie ustawy - Kodeks karny, ustawy - Kodeks postępowania karnego i ustawy - Kodeks karny wykonawczy (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2005_1363
 open PlLaw
@@ -12,8 +12,8 @@ open PlLaw
 def act : Act where
   eli := "DU/2005/1363"
   title := "Ustawa z dnia 27 lipca 2005 r. o zmianie ustawy - Kodeks karny, ustawy - Kodeks postępowania karnego i ustawy - Kodeks karny wykonawczy"
-  addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 1 ust. 1a", "art. 1 ust. 1b", "art. 1 ust. 1b pkt 3", "art. 1 ust. 1b pkt 4", "art. 1 ust. 1b pkt 5", "art. 1 ust. 1b pkt 6", "art. 1 ust. 1b pkt 7", "art. 1 ust. 1b pkt 7 lit. a", "art. 1 ust. 1b pkt 7 lit. b", "art. 1 ust. 1b pkt 8", "art. 1 ust. 1b pkt 9", "art. 1 ust. 1b pkt 10", "art. 1 ust. 1b pkt 11", "art. 1 ust. 1b pkt 12", "art. 1 ust. 1b pkt 13", "art. 1 ust. 1b pkt 14", "art. 1 ust. 1b pkt 16", "art. 1 ust. 1b pkt 17", "art. 1 ust. 1b pkt 18", "art. 1 ust. 1b pkt 19", "art. 1 ust. 1b pkt 20", "art. 1 ust. 1b pkt 21", "art. 1 ust. 1b pkt 21 lit. a", "art. 1 ust. 1b pkt 21 lit. b", "art. 1 ust. 1b pkt 22", "art. 1 ust. 1b pkt 23", "art. 2", "art. 3", "art. 3 pkt 1", "art. 3 pkt 2", "art. 3 pkt 3", "art. 3 pkt 4", "art. 3 pkt 5", "art. 3 pkt 6", "art. 3 pkt 7", "art. 3 pkt 8", "art. 3 pkt 9", "art. 3 pkt 10", "art. 3 pkt 11", "art. 4", "art. 4 pkt 1", "art. 4 pkt 2", "art. 4 pkt 3"]
-  units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .ust⟩, ⟨4, .ust⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .pkt⟩, ⟨9, .pkt⟩, ⟨10, .lit⟩, ⟨11, .lit⟩, ⟨12, .pkt⟩, ⟨13, .pkt⟩, ⟨14, .pkt⟩, ⟨15, .pkt⟩, ⟨16, .pkt⟩, ⟨17, .pkt⟩, ⟨18, .pkt⟩, ⟨19, .pkt⟩, ⟨20, .pkt⟩, ⟨21, .pkt⟩, ⟨22, .pkt⟩, ⟨23, .pkt⟩, ⟨24, .pkt⟩, ⟨25, .lit⟩, ⟨26, .lit⟩, ⟨27, .pkt⟩, ⟨28, .pkt⟩, ⟨29, .art⟩, ⟨30, .art⟩, ⟨31, .pkt⟩, ⟨32, .pkt⟩, ⟨33, .pkt⟩, ⟨34, .pkt⟩, ⟨35, .pkt⟩, ⟨36, .pkt⟩, ⟨37, .pkt⟩, ⟨38, .pkt⟩, ⟨39, .pkt⟩, ⟨40, .pkt⟩, ⟨41, .pkt⟩, ⟨42, .art⟩, ⟨43, .pkt⟩, ⟨44, .pkt⟩, ⟨45, .pkt⟩]
+  addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 1 ust. 1a", "art. 1 ust. 1b", "art. 1 ust. 1b pkt 3", "art. 1 ust. 1b pkt 4", "art. 1 ust. 1b pkt 5", "art. 1 ust. 1b pkt 6", "art. 1 ust. 1b pkt 7", "art. 1 ust. 1b pkt 7 lit. a", "art. 1 ust. 1b pkt 7 lit. b", "art. 1 ust. 1b pkt 8", "art. 1 ust. 1b pkt 9", "art. 1 ust. 1b pkt 10", "art. 1 ust. 1b pkt 11", "art. 1 ust. 1b pkt 12", "art. 1 ust. 1b pkt 13", "art. 1 ust. 1b pkt 14", "art. 1 ust. 1b pkt 15", "art. 1 ust. 1b pkt 16", "art. 1 ust. 1b pkt 17", "art. 1 ust. 1b pkt 18", "art. 1 ust. 1b pkt 19", "art. 1 ust. 1b pkt 20", "art. 1 ust. 1b pkt 21", "art. 1 ust. 1b pkt 21 lit. a", "art. 1 ust. 1b pkt 21 lit. b", "art. 1 ust. 1b pkt 22", "art. 1 ust. 1b pkt 23", "art. 2", "art. 3", "art. 3 pkt 1", "art. 3 pkt 2", "art. 3 pkt 3", "art. 3 pkt 4", "art. 3 pkt 5", "art. 3 pkt 6", "art. 3 pkt 7", "art. 3 pkt 8", "art. 3 pkt 9", "art. 3 pkt 10", "art. 3 pkt 11", "art. 4"]
+  units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .ust⟩, ⟨4, .ust⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .pkt⟩, ⟨9, .pkt⟩, ⟨10, .lit⟩, ⟨11, .lit⟩, ⟨12, .pkt⟩, ⟨13, .pkt⟩, ⟨14, .pkt⟩, ⟨15, .pkt⟩, ⟨16, .pkt⟩, ⟨17, .pkt⟩, ⟨18, .pkt⟩, ⟨19, .pkt⟩, ⟨20, .pkt⟩, ⟨21, .pkt⟩, ⟨22, .pkt⟩, ⟨23, .pkt⟩, ⟨24, .pkt⟩, ⟨25, .pkt⟩, ⟨26, .lit⟩, ⟨27, .lit⟩, ⟨28, .pkt⟩, ⟨29, .pkt⟩, ⟨30, .art⟩, ⟨31, .art⟩, ⟨32, .pkt⟩, ⟨33, .pkt⟩, ⟨34, .pkt⟩, ⟨35, .pkt⟩, ⟨36, .pkt⟩, ⟨37, .pkt⟩, ⟨38, .pkt⟩, ⟨39, .pkt⟩, ⟨40, .pkt⟩, ⟨41, .pkt⟩, ⟨42, .pkt⟩, ⟨43, .art⟩]
   refs := []
   repealed := []
   artNums := [1, 2, 3, 4]
@@ -27,7 +27,7 @@ theorem refs_live_except_faults : act.refsLive :=
   Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
-def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45]
+def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43]
 
 /-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
 theorem own_nodup : strictInc own = true := by decide +kernel

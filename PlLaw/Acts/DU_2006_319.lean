@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/319: Ustawa z dnia 17 lutego 2006 r. o likwidacji Rządowego Centrum Studiów Strategicznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-02-17), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2006_319
 open PlLaw
 

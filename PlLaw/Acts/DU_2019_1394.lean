@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2019/1394: Ustawa z dnia 4 lipca 2019 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o świadczeniach rodzinnych oraz ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2019-07-04), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2019_1394
 open PlLaw
 

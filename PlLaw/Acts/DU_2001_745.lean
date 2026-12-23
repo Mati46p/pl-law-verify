@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/745: Ustawa z dnia 7 czerwca 2001 r. zmieniająca ustawę o komercjalizacji i prywatyzacji przedsiębiorstw państwowych oraz ustawę o zmianie ustawy o komercjalizacji i prywatyzacji przedsiębiorstw państwowych oraz ustawy o wykorzystaniu wpływów z prywatyzacji części mienia Skarbu Państwa na cele związane z reformą systemu ubezpieczeń społecznych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-06-07), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2001_745
 open PlLaw
 

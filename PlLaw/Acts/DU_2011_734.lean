@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/734: Ustawa z dnia 15 kwietnia 2011 r. zmieniająca ustawę o zmianie ustawy - Kodeks karny, ustawy - Kodeks karny wykonawczy oraz ustawy - Prawo ochrony środowiska (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-04-15), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2011_734
 open PlLaw
 

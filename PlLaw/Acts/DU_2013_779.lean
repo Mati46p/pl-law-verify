@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/779: Ustawa z dnia 19 kwietnia 2013 r. o zmianie ustawy o izbach lekarskich oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-04-19), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2013_779
 open PlLaw
 

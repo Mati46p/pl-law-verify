@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1990/541: Ustawa z dnia 14 grudnia 1990 r. o zmianie ustawy - Przepisy wprowadzające ustawę o samorządzie terytorialnym i ustawę o pracownikach samorządowych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1990-12-14), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1990_541
 open PlLaw
 

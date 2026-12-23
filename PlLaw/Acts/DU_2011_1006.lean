@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2011/1006: Ustawa z dnia 15 lipca 2011 r. o zmianie ustawy o finansowym wsparciu rodzin w nabywaniu własnego mieszkania oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2011-07-15), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2011_1006
 open PlLaw
 

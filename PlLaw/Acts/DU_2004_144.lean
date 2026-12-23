@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2004/144: Ustawa z dnia 10 grudnia 2003 r. o czasie urzędowym na obszarze Rzeczypospolitej Polskiej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 2004-02-19), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2004_144
 open PlLaw
 

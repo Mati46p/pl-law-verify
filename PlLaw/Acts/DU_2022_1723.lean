@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/1723: Ustawa z dnia 5 sierpnia 2022 r. o zmianie niektórych ustaw w celu wzmocnienia bezpieczeństwa gazowego państwa w związku z sytuacją na rynku gazu (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-08-05), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2022_1723
 open PlLaw
 

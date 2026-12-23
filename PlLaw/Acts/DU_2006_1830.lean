@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2006/1830: Ustawa z dnia 8 grudnia 2006 r. o zmianie ustawy o ochronie zwierząt i ustawy o ochronie zdrowia zwierząt oraz zwalczaniu chorób zakaźnych zwierząt (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2006-12-08), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2006_1830
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/1788: Ustawa z dnia 14 grudnia 2001 r. o zmianie ustawy o kombatantach oraz niektórych osobach będących ofiarami represji i okresu powojennego, ustawy o świadczeniu pieniężnym i uprawnieniach przysługujących żołnierzom zastępczej służby wojskowej, przymusowo zatrudnianym w kopalniach węgla, kamieniołomach, zakładach rud uranu i batalionach budowlanych oraz ustawy o świadczeniu pieniężnym przysługującym osobom deportowanym do pracy przymusowej oraz osadzonym w obozach pracy przez III rzeszę i Związek Socjalistycznych Republik Radzieckich. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2001-12-14), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2001_1788
 open PlLaw
 

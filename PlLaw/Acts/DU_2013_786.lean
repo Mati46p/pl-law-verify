@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/786: Ustawa z dnia 19 kwietnia 2013 r. o zmianie ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-04-19), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2013_786
 open PlLaw
 

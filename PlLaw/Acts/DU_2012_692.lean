@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2012/692: Ustawa z dnia 25 maja 2012 r. o zmianie ustawy o wykonywaniu kary pozbawienia wolności poza zakładem karnym w systemie dozoru elektronicznego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2012-05-25), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2012_692
 open PlLaw
 

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2017/2102: Ustawa z dnia 29 września 2017 r. o zmianie ustawy o nadzorze nad rynkiem finansowym oraz ustawy o działalności ubezpieczeniowej i reasekuracyjnej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2017-09-29), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2017_2102
 open PlLaw
 

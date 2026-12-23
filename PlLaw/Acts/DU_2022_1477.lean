@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/1477: Ustawa z dnia 23 czerwca 2022 r. o szczególnych rozwiązaniach służących ochronie odbiorców niektórych paliw stałych w związku z sytuacją na rynku tych paliw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2022_1477
 open PlLaw
@@ -15,7 +15,7 @@ def act : Act where
   addrs := #["art. 1", "art. 2", "art. 3", "art. 4", "art. 5", "art. 6", "art. 7", "art. 8", "art. 9", "art. 10", "art. 11", "art. 12", "art. 13", "art. 13 pkt 1", "art. 13 pkt 2", "art. 13 pkt 3", "art. 13 pkt 4", "art. 13 pkt 4 lit. a", "art. 13 pkt 4 lit. b", "art. 14", "art. 14 pkt 1", "art. 14 pkt 2", "art. 14 pkt 2 lit. a", "art. 14 pkt 2 lit. b", "art. 14 pkt 3", "art. 14 pkt 3 lit. a", "art. 14 pkt 3 lit. b", "art. 14 pkt 4", "art. 14 pkt 4 lit. a", "art. 14 pkt 4 lit. b", "art. 14 pkt 4 lit. c", "art. 14 pkt 5", "art. 14 pkt 5 lit. a", "art. 14 pkt 5 lit. b", "art. 14 pkt 5 lit. c", "art. 14 pkt 5 lit. d", "art. 14 pkt 5 lit. e", "art. 15", "art. 16", "art. 17", "art. 18", "art. 19", "art. 20", "art. 21", "art. 21 ust. 1", "art. 21 ust. 2", "art. 22", "art. 23", "art. 24", "art. 24 pkt 1", "art. 24 pkt 2", "art. 24 pkt 3"]
   units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .art⟩, ⟨3, .art⟩, ⟨4, .art⟩, ⟨5, .art⟩, ⟨6, .art⟩, ⟨7, .art⟩, ⟨8, .art⟩, ⟨9, .art⟩, ⟨10, .art⟩, ⟨11, .art⟩, ⟨12, .art⟩, ⟨13, .pkt⟩, ⟨14, .pkt⟩, ⟨15, .pkt⟩, ⟨16, .pkt⟩, ⟨17, .lit⟩, ⟨18, .lit⟩, ⟨19, .art⟩, ⟨20, .pkt⟩, ⟨21, .pkt⟩, ⟨22, .lit⟩, ⟨23, .lit⟩, ⟨24, .pkt⟩, ⟨25, .lit⟩, ⟨26, .lit⟩, ⟨27, .pkt⟩, ⟨28, .lit⟩, ⟨29, .lit⟩, ⟨30, .lit⟩, ⟨31, .pkt⟩, ⟨32, .lit⟩, ⟨33, .lit⟩, ⟨34, .lit⟩, ⟨35, .lit⟩, ⟨36, .lit⟩, ⟨37, .art⟩, ⟨38, .art⟩, ⟨39, .art⟩, ⟨40, .art⟩, ⟨41, .art⟩, ⟨42, .art⟩, ⟨43, .art⟩, ⟨44, .ust⟩, ⟨45, .ust⟩, ⟨46, .art⟩, ⟨47, .art⟩, ⟨48, .art⟩, ⟨49, .pkt⟩, ⟨50, .pkt⟩, ⟨51, .pkt⟩]
   refs := [⟨42, 19⟩, ⟨42, 19⟩, ⟨44, 19⟩, ⟨44, 19⟩, ⟨45, 19⟩, ⟨45, 19⟩, ⟨45, 19⟩, ⟨45, 19⟩, ⟨45, 19⟩, ⟨46, 19⟩, ⟨50, 19⟩, ⟨50, 42⟩, ⟨50, 43⟩, ⟨50, 46⟩]
-  repealed := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 38, 39, 40, 41, 47, 49]
+  repealed := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 38, 39, 40, 41, 47, 49, 51]
   artNums := [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
   gaps := []
 

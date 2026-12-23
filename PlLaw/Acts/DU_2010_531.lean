@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/531: Ustawa z dnia 9 kwietnia 2010 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-04-09), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_531
 open PlLaw
 

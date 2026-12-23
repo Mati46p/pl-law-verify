@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2007/49: Ustawa z dnia 14 grudnia 2006 r. o zmianie ustawy - Przepisy wprowadzające ustawę o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego oraz ustawę o służbie funkcjonariuszy Służby Kontrwywiadu wojskowego oraz Służby Wywiadu Wojskowego (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (ocr_uklad, wersja 2006-12-14), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (ocr_uklad, wersja 2006-12-14), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2007_49
 open PlLaw

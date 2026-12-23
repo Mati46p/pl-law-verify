@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1999/729: Ustawa z dnia 8 lipca 1999 r. o zmianie ustawy - Kodeks karny oraz ustawy o zawodzie lekarza. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1999-07-08), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1999_729
 open PlLaw
 

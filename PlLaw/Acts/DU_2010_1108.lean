@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2010/1108: Ustawa z dnia 6 sierpnia 2010 r. o zmianie ustawy o Policji oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2010-08-06), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2010_1108
 open PlLaw
 

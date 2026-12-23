@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/723: Ustawa z dnia 21 sierpnia 1997 r. o zmianie ustawy o najmie lokali mieszkalnych i dodatkach mieszkaniowych oraz o zmianie ustawy - Prawo spółdzielcze. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1997-08-21), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1997_723
 open PlLaw
 

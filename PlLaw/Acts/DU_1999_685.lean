@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1999/685: Ustawa z dnia 18 czerwca 1999 r. o zmianie ustawy o portach i przystaniach morskich. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1999-06-18), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1999-06-18), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1999_685
 open PlLaw

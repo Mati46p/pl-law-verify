@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1938/242: Ustawa z dnia 9 kwietnia 1938 r. o nadaniu Katolickiemu Uniwersytetowi Lubelskiemu pełnych praw państwowych szkół akademickich. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1938-04-20), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1938_242
 open PlLaw
 

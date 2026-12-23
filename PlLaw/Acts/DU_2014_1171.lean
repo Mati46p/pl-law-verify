@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/1171: Ustawa z dnia 25 lipca 2014 r. o zmianie ustawy o podatku od towarów i usług oraz ustawy - Ordynacja podatkowa (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-07-25), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2014_1171
 open PlLaw
 

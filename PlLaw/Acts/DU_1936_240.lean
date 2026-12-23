@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1936/240: Ustawa z dnia 21 kwietnia 1936 r. o stosunku Państwa do Muzułmańskiego Związku Religijnego w Rzeczypospolitej Polskiej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1936_240
 open PlLaw

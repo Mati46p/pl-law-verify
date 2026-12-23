@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1997/593: Ustawa z dnia 27 czerwca 1997 r. o służbie medycyny pracy. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2022/437 (obwieszczenie), aktualnosc: tj_nieaktualny; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1997_593
 open PlLaw

@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1993/180: Ustawa z dnia 12 grudnia 1992 r. o zmianie ustawy - Przepisy wprowadzające ustawę o samorządzie terytorialnym i ustawę o pracownikach samorządowych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1992-12-12), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1993_180
 open PlLaw
 

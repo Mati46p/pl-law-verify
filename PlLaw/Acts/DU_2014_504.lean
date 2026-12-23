@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2014/504: Ustawa z dnia 14 marca 2014 r. o zmianie ustawy o prokuraturze, ustawy - Prawo o ustroju sądów powszechnych oraz ustawy o Sądzie Najwyższym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2014-03-14), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2014_504
 open PlLaw
 

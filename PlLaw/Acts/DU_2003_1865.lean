@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/1865: Ustawa z dnia 3 października 2003 r. o zmianie ustawy - Prawo ochrony środowiska oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-10-03), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2003_1865
 open PlLaw
 

@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/1978: Ustawa z dnia 14 października 2021 r. o zmianie ustawy o dowodach osobistych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2026-10-11), aktualnosc: aktualny_tj.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2021_1978
 open PlLaw

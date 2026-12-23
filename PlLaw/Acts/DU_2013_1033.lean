@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2013/1033: Ustawa z dnia 12 lipca 2013 r. o zmianie ustawy o transporcie kolejowym oraz ustawy o zmianie ustawy o transporcie kolejowym (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2013-07-12), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2013_1033
 open PlLaw
 

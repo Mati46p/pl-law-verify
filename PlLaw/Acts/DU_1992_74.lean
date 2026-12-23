@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1992/74: Ustawa z dnia 30 stycznia 1992 r. o zmianie ustawy o waloryzacji udziałów członkowskich w spółdzielniach i zmianie niektórych ustaw. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1992-01-30), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1992_74
 open PlLaw
 

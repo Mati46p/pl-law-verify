@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2023/177: Ustawa z dnia 15 grudnia 2022 r. o zmianie ustawy o jakości handlowej artykułów rolno-spożywczych oraz ustawy o Krajowej Administracji Skarbowej (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-12-15), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2023_177
 open PlLaw
 

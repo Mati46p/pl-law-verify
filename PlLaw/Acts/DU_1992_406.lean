@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1992/406: Ustawa z dnia 7 października 1992 r. o zmianie ustawy o zmianach w organizacji i działalności spółdzielczości oraz ustawy o waloryzacji udziałów członkowskich w spółdzielniach. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1992-10-07), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1992_406
 open PlLaw
 

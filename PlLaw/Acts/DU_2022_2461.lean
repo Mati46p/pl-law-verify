@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2022/2461: Ustawa z dnia 27 października 2022 r. o zmianie ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2022-10-27), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2022_2461
 open PlLaw
 

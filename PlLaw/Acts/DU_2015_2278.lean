@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2015/2278: Ustawa z dnia 16 grudnia 2015 r. o zmianie ustawy - Prawo ochrony środowiska oraz ustawy o systemie zarządzania emisjami gazów cieplarnianych i innych substancji (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2015-12-16), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2015_2278
 open PlLaw
 

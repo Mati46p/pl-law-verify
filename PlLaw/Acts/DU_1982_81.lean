@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/1982/81: Ustawa z dnia 26 marca 1982 r. o zmianie ustawy - Kodeks cywilny oraz o uchyleniu ustawy o uregulowaniu własności gospodarstw rolnych. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1982-03-26), aktualnosc: tj_nieaktualny.
+-- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 1982-03-26), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_1982_81
 open PlLaw

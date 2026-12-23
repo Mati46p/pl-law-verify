@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2003/408: Ustawa z dnia 14 lutego 2003 r. o zmianie ustawy - Kodeks cywilny oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2003-02-14), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2003_408
 open PlLaw
 

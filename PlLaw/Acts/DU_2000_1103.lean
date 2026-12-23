@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2000/1103: Ustawa z dnia 12 października 2000 r. o zmianie ustawy o kontroli skarbowej i ustawy o Inspekcji Celnej w związku z dostosowaniem do prawa Unii Europejskiej. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2000-10-12), aktualnosc: tj_nieaktualny.
-
 namespace PlLaw.Acts.DU_2000_1103
 open PlLaw
 

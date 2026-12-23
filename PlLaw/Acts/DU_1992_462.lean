@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/1992/462: Ustawa z dnia 6 listopada 1992 r. o nadaniu Pomorskiej Akademii Medycznej imienia generała Karola Świerczewskiego nazwy "Pomorska Akademia Medyczna w Szczecinie". (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lexifina, wersja 1992-12-15), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_1992_462
 open PlLaw
 

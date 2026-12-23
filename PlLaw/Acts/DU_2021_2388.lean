@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2021/2388: Ustawa z dnia 17 listopada 2021 r. o zmianie ustawy o gospodarowaniu nieruchomościami rolnymi Skarbu Państwa (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2021-11-17), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2021_2388
 open PlLaw
 

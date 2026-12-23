@@ -4,7 +4,7 @@ set_option maxRecDepth 1000000
 
 /-! DU/2001/636: Ustawa z dnia 11 maja 2001 r. Prawo o miarach. (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst jednolity DU/2022/2063 (obwieszczenie), aktualnosc: aktualny_tj; ELI aktu = akt pierwotny.
+-- Tekst zrodlowy: tekst aktualny (pdf_u, wersja 2026-12-19), aktualnosc: aktualny_tj.
 
 namespace PlLaw.Acts.DU_2001_636
 open PlLaw

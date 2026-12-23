@@ -4,8 +4,6 @@ set_option maxRecDepth 1000000
 
 /-! DU/2020/2127: Ustawa z dnia 28 października 2020 r. o zmianie ustawy o wspieraniu termomodernizacji i remontów oraz niektórych innych ustaw (wygenerowane przez tools/gen_lean.py, nie edytuj) -/
 
--- Tekst zrodlowy: tekst aktualny (lawcodex, wersja 2020-10-28), aktualnosc: aktualny_tj.
-
 namespace PlLaw.Acts.DU_2020_2127
 open PlLaw
 
