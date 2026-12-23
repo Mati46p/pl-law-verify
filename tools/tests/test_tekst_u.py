@@ -212,3 +212,10 @@ def test_ustawa_biegnie_dalej_po_zalaczniku_z_cytatu():
 def test_cyfra_przypisu_przed_artykulem():
     w = [("wejścia w życie.", 71.0), ("3", 71.0), ("Art. 76.", 71.0), ("w art. 5 ust.", 71.0), ("2", 71.0), ("i art. 7.", 71.0), ("wchodzi w życie.", 71.0), ("1Art. 80.", 71.0)]
     assert [t for t, _ in U.bez_cyfr_przypisu(w)] == ["wejścia w życie.", "Art. 76.", "w art. 5 ust.", "2", "i art. 7.", "wchodzi w życie.", "Art. 80."]
+
+
+def test_znak_konca_po_spacji_na_koncu_wiersza():
+    t = "[2a. Dane mogą być udostępniane.] <2a. Dane udostępnia się. >\n3. Reszta."
+    r = [{"art": None, "poczatek": "", "wersja": "nowe"}]
+    assert U._Brzmienia(t, UWAGA, "2026-12-22", r)(t) == "2a. Dane udostępnia się. 3. Reszta."
+    assert not U._NAWIAS.search("gdy a > b oraz c")
