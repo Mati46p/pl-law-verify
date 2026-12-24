@@ -8,6 +8,7 @@ Numery linii są zachowane. Kod wyjścia 1, gdy coś znaleziono; 0 gdy czysto.
 import pathlib
 import re
 import sys
+from concurrent.futures import ThreadPoolExecutor
 
 KORZEN = pathlib.Path(__file__).resolve().parent.parent
 ZAKAZANE = ("sorry", "admit", "axiom", "native_decide", "extern", "implemented_by")
@@ -87,10 +88,11 @@ def main(argv: list[str]) -> int:
     korzen = pathlib.Path(argv[0]).resolve() if argv else KORZEN
     pliki = sorted((korzen / "PlLaw").rglob("*.lean"))
     znaleziska = 0
-    for plik in pliki:
-        for nr, slowo in skanuj(plik):
-            znaleziska += 1
-            print(f"{plik.relative_to(korzen).as_posix()}:{nr}: {slowo}")
+    with ThreadPoolExecutor(8) as watki:  # ponad 20 tys. malych plikow: czas to otwieranie, nie skan (#113)
+        for plik, trafienia in zip(pliki, watki.map(skanuj, pliki)):
+            for nr, slowo in trafienia:
+                znaleziska += 1
+                print(f"{plik.relative_to(korzen).as_posix()}:{nr}: {slowo}")
     if znaleziska:
         print(f"audit_lean: {znaleziska} trafień w {len(pliki)} plikach", file=sys.stderr)
         return 1
