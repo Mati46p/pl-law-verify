@@ -111,6 +111,10 @@ def _wiersze(segmenty: list[list]) -> list[dict]:
             p["x1"] = x1
             continue
         out.append({"z": list(s), "roz": roz, "y": y, "x": x, "x1": x1, "zn0": zn[0][1]})
+    for w in out:  # "56" + indeks "25)": znakow indeksu jest wiecej niz tresci, a trescia jest wiekszy znak na poczatku (DU/2006/1119 art. 81)
+        pierwszy = next(q for q in w["z"] if q[0].strip())
+        if pierwszy[1] > 1.25 * w["roz"] and w["y"] > pierwszy[3] + 1:  # nizej: indeks dolny wzoru (DU/2015/478 zal.)
+            w["roz"], w["y"] = round(pierwszy[1], 1), round(pierwszy[3], 1)
     return out
 
 

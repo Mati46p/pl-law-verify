@@ -244,3 +244,17 @@ def test_wzor_w_przyszlym_przepisie_nie_konczy_go():
     assert U.wewnetrzne_nawiasy(zgubiony) == zgubiony
     uchylany = [("<Art. 2. Nowy.", 50.0), ("[Art. 3. Stary.]", 50.0), ("[Art. 4. Stary.]", 50.0)]
     assert U.wewnetrzne_nawiasy(uchylany) == uchylany
+
+
+def test_wiersz_od_krotkiej_tresci_z_dluzszym_indeksem():
+    def seg(tresc, indeks, reszta):
+        z = [(c, 12.0, 57.0 + 6 * i, 605.0) for i, c in enumerate(tresc)]
+        z += [(c, 8.0, z[-1][2] + 6 + 4 * i, 609.7) for i, c in enumerate(indeks)]
+        return [z, [(c, 12.0, z[-1][2] + 4 + 6 * i, 605.0) for i, c in enumerate(reszta)]]
+    for tresc, indeks, wynik in (("56", "25)", "56 pkt 1"), ("8)", "26)", "8) pkt 1"), ("1a", "[1].", "1a[1]. pkt 1")):
+        w = U._wiersze(seg(tresc, indeks, " pkt 1"))
+        assert len(w) == 1 and w[0]["roz"] == 12.0
+        assert U._tekst_wiersza(w[0], 12.0) == wynik
+    dolny = seg("E", "nsur", "+ x")
+    dolny[0] = [q if q[1] == 12.0 else (*q[:3], 603.0) for q in dolny[0]]
+    assert U._wiersze(dolny)[0]["roz"] == 8.0
