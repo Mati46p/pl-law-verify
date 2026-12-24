@@ -127,12 +127,18 @@ def tree_do_html(tree) -> str:
 
 
 class Drzewa(collections.abc.Mapping):
-    """eli -> drzewo; indeks z samej kolumny eli, drzewo czytane dopiero na zadanie (filtr pyarrow)."""
+    """eli -> drzewo; indeks z kolumny eli i polozenia wiersza, drzewo czytane dopiero na zadanie.
+
+    Czytana jest cala grupa wierszy i zostaje w pamieci tylko ostatnia: sasiednie akty leza w tej samej grupie,
+    a filtr pyarrow po `eli` przegladal za kazdym razem caly plik (2 s na akt, 9 tys. aktow w build_all)."""
 
     def __init__(self, data_dir) -> None:
         self._plik: dict[str, str] = {}
+        self._miejsce: dict[tuple[str, str], tuple[int, int]] = {}  # (plik, eli) -> (grupa, wiersz) pierwszego wiersza
+        self._grupa: tuple | None = None  # ((plik, grupa), kolumna tree)
         self._cache: dict[str, dict | None] = {}
         try:
+            import pyarrow.compute as pc
             import pyarrow.parquet as pq
         except ImportError:
             print("tree_to_html: brak pyarrow, drzewa HF niedostepne")
@@ -140,18 +146,32 @@ class Drzewa(collections.abc.Mapping):
             return
         self._pq = pq
         for f in sorted(glob.glob(os.path.join(str(data_dir), "hf", "dziennik-ustaw*md.parquet"))):
-            # indeks tylko wierszy Z drzewem (batche: nie trzymamy drzew w pamieci)
-            for b in pq.ParquetFile(f).iter_batches(columns=["eli", "tree"], batch_size=500):
-                for eli, tr in zip(b.column("eli").to_pylist(), b.column("tree").to_pylist()):
-                    if tr:
+            # indeks tylko wierszy Z drzewem (po jednej grupie: nie trzymamy drzew w pamieci)
+            for g in range(pq.read_metadata(f).num_row_groups):
+                t = self._czytaj_grupe(f, g, ["eli", "tree"])
+                ma = pc.greater(pc.binary_length(t.column("tree")), 0).to_pylist()
+                for w, (eli, jest) in enumerate(zip(t.column("eli").to_pylist(), ma)):
+                    self._miejsce.setdefault((f, eli), (g, w))
+                    if jest:
                         self._plik.setdefault(eli, f)
+
+    def _czytaj_grupe(self, plik: str, grupa: int, kolumny: list[str]):
+        with self._pq.ParquetFile(plik) as p:  # zamykany od razu: Windows nie usunie otwartego pliku
+            return p.read_row_group(grupa, columns=kolumny)
+
+    def _surowe(self, eli: str) -> str | None:
+        f = self._plik[eli]
+        g, w = self._miejsce[f, eli]
+        if self._grupa is None or self._grupa[0] != (f, g):
+            self._grupa = None  # zwolnij poprzednia przed wczytaniem nastepnej
+            self._grupa = ((f, g), self._czytaj_grupe(f, g, ["tree"]).column("tree"))
+        return self._grupa[1][w].as_py()
 
     def __getitem__(self, eli: str):
         if eli not in self._plik:
             raise KeyError(eli)
         if eli not in self._cache:
-            t = self._pq.read_table(self._plik[eli], columns=["tree"], filters=[("eli", "=", eli)])
-            surowe = t.column("tree")[0].as_py() if t.num_rows else None
+            surowe = self._surowe(eli)
             self._cache[eli] = json.loads(surowe) if surowe else None
             while len(self._cache) > 4:  # drzewa bywaja duze: trzymamy tylko ostatnie
                 del self._cache[next(iter(self._cache))]

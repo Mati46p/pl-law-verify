@@ -2,8 +2,12 @@
 #   -> tekst_aktualny --po-nakladce -> zgodnosc_tytulu -> build_all -> gen_ext_lean -> pokrycie_6129 (po build_all: czyta PlLaw/Acts) -> bramka.
 # --silnik: dodatkowo weryfikacja_nakladki (pomiar silnika #101, informacja w bramce, nie kryterium).
 # Bez lake build i bez OCR obok (RAM). Logi i podsumowanie: results/noc/.
-# Uzycie: ./tools/noc_przeliczenie.ps1 [--proba] [--po-silniku] [--silnik]   (--proba: limit 20 tam, gdzie skrypt go ma)
+# Uzycie: ./tools/noc_przeliczenie.ps1 [--proba] [--po-silniku] [--silnik] [--od KROK]   (--proba: limit 20 tam, gdzie skrypt go ma)
+# --od KROK: wznowienie od wskazanego kroku po przerwanym biegu (np. --od build_all); wczesniejsze kroki musza byc skonczone.
 $ErrorActionPreference = 'Stop'
+# laptop nie usypia w trakcie biegu (2026-12-24: krok 15 min trwal 39 min); blokada znika razem z tym procesem
+Add-Type -Namespace Noc -Name Zasilanie -MemberDefinition '[DllImport("kernel32.dll")] public static extern uint SetThreadExecutionState(uint f);'
+[void][Noc.Zasilanie]::SetThreadExecutionState([uint32]2147483649)
 Set-Location (Split-Path $PSScriptRoot -Parent)
 $proba = $args -contains '--proba'
 
@@ -35,6 +39,13 @@ if ($args -notcontains '--silnik' -and $args -notcontains '--po-silniku') { $kro
 if ($proba) { $kroki = $kroki | Where-Object { $_[0] -in 'tekst_aktualny', 'weryfikacja_nakladki' } }
 # --po-silniku: powtorka tylko krokow zaleznych od silnika nakladki (po zmianie silnika)
 if ($args -contains '--po-silniku') { $kroki = $kroki | Where-Object { $_[0] -in 'tekst_aktualny', 'nakladka/uruchom', 'weryfikacja_nakladki', 'bramka_danych' } }
+
+$od = [array]::IndexOf($args, '--od')
+if ($od -ge 0) {
+    $start = [array]::IndexOf(@($kroki | ForEach-Object { $_[0] }), $args[$od + 1])
+    if ($start -lt 0) { Write-Host "STOP: nieznany krok po --od: $($args[$od + 1])" -ForegroundColor Red; exit 2 }
+    $kroki = @($kroki)[$start..(@($kroki).Count - 1)]
+}
 
 $wyniki = @()
 foreach ($k in $kroki) {
