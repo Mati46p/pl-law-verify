@@ -36,13 +36,13 @@ ZALACZNIK = re.compile(r"^(?:Załącznik|ZAŁĄCZNIK)(?:i|I)?(?:\s+(?:nr|Nr|NR)\
 SZUM = re.compile(r"^(?:©?\s*Kancelaria Sejmu.*|s\. ?\d+\s*/\s*\d+|\d{4}-\d{2}-\d{2}|\d{2}\.\d{2}\.\d{4}(?: r\.)?|\d{2}([-/])\d{2}\1\d{2})$")  # ostatnie: data wydruku w stopce starych PDF ("04-07-19")
 ART_Z_RESZTA = re.compile(rf"^(Art\.\s*{_ART}\s*\.)\s+((?:§\s*)?{_ET}\.\s.*)$", re.S)
 ART_NR = re.compile(r"^(?:###\s*)?Art\.\s*(\d+)[a-zł]{0,6}(?:\^\d+[a-z]{0,2})?\s*\.")
-CUDZ = "\u201e\"\u201c\u00f1"
+CUDZ = "\u201e\"\u201c\u00f1\u00d1"
 MARGINES_X = 480  # dopiski na marginesie ("Dodany ust. 3 wejdzie w zycie z dn. ...") stoja na prawo od tresci
 MIEKKI = "\ufffe\u00ad\uffff\x02"
 
 
 # Starsze PDF (ok. 1998-2005) maja zla mape znakow: "baptystûw", "ß 1", "ñgminaî" (zmierzone w tools/kontrola_u.py)
-ZLE_ZNAKI = str.maketrans({"û": "ó", "ß": "§", "ñ": "\u201e", "î": "\u201d", "ì": "\u201e"})
+ZLE_ZNAKI = str.maketrans({"û": "ó", "ß": "§", "ñ": "\u201e", "î": "\u201d", "ì": "\u201e", "Û": "ó", "Ñ": "\u201e"})
 
 
 def popraw_znaki(t: str) -> str:
@@ -50,8 +50,10 @@ def popraw_znaki(t: str) -> str:
     t = t.encode("utf-16", "surrogatepass").decode("utf-16", "replace")  # pdfium oddaje znaki spoza BMP jako pary zastepcze
     t = re.sub("[\U0001d400-\U0001d7ff]", lambda m: unicodedata.normalize("NFKC", m[0]), t)  # kursywa wzorow matematycznych -> litery
     t = re.sub(r"(\^\d+)(?=[^\W\d_]{3})", r"\1 ", t)  # „art. 312^1stosuje”
-    if re.search(r"ß ?\d|[a-ząćęłńóśźż]û[a-ząćęłńóśźż]", t):
+    if re.search(r"ß ?\d|[a-ząćęłńóśźż][ûÛ][a-ząćęłńóśźż]", t):  # "ktÛrych", "ÑArt. 5": DU/1998/668, DU/1996/110
         t = t.translate(ZLE_ZNAKI)
+    if re.search(r"[a-ząćęłńóśźż]¿[a-ząćęłńóśźż]", t):  # "zło¿enia" (DU/2005/1361)
+        t = t.replace("¿", "ż")
     t = t.replace(",,", "\u201e").replace("''", "\u201d")
     return popraw_cudzyslowy_ocr(t) if '"' in t else t
 
@@ -79,9 +81,21 @@ def _segmenty(strona) -> list[list]:
     return [c for c in out if any(q[0].strip() for q in c)]
 
 
+def _szerokosci(segmenty: list[list]) -> dict[str, float]:
+    """Szerokosc znaku w jednostkach rozmiaru czcionki: mediana odleglosci do nastepnego znaku na tej stronie."""
+    odl: dict[str, list[float]] = {}
+    for s in segmenty:
+        for a, b in zip(s, s[1:]):
+            if a[0].strip() and b[0].strip() and a[1] == b[1] and abs(a[3] - b[3]) < 0.1 and 0 < b[2] - a[2] < 1.2 * a[1]:
+                odl.setdefault(a[0], []).append((b[2] - a[2]) / a[1])
+    return {c: sorted(v)[len(v) // 2] for c, v in odl.items()}
+
+
 def _wiersze(segmenty: list[list]) -> list[dict]:
-    """Wiersze wizualne: segmenty tej samej linii (np. "Art. 4" + "[1]" + ". Z ...") sklejone."""
+    """Wiersze wizualne: segmenty tej samej linii (np. "Art. 4" + "[1]" + ". Z ...") sklejone. Przerwa miedzy segmentami szersza niz
+    ostatni znak to spacja, ktorej pdfium nie oddaje: "art. 47" + "i art. 50" (DU/2021/2490 art. 52)."""
     out: list[dict] = []
+    szer = _szerokosci(segmenty)
     for s in segmenty:
         zn = [q for q in s if q[0].strip()]
         roz = Counter(round(q[1], 1) for q in zn).most_common(1)[0][0]
@@ -90,6 +104,9 @@ def _wiersze(segmenty: list[list]) -> list[dict]:
         p = out[-1] if out else None
         dopisek = x > MARGINES_X and p and 0.8 * p["roz"] < roz < p["roz"]  # uwaga z marginesu tuz za koncem wiersza tresci
         if p and not dopisek and abs(y - p["y"]) <= 7 and p["x1"] <= x < p["x1"] + 40:
+            kon = [q for q in p["z"] if q[0].strip()][-1]
+            if p["z"][-1][0].strip() and s[0][0].strip() and x - kon[2] > (szer.get(kon[0], 0.5) + 0.12) * kon[1]:
+                p["z"].append((" ", kon[1], kon[2], kon[3]))
             p["z"] += s
             p["x1"] = x1
             continue
@@ -235,6 +252,37 @@ def _rodzaj(t: str) -> str:
         return t[:1]
     m = _LICZBA.match(t)
     return m[3] if m else "a)" if t[0].isalpha() else "-"
+
+
+_WEWN = str.maketrans("[]", "\ue001\ue002")
+_WEWN_WROC = str.maketrans("\ue001\ue002", "[]")
+
+
+def wewnetrzne_nawiasy(wiersze: list[tuple[str, float]]) -> list[tuple[str, float]]:
+    """"[...]" w srodku "<...>" (wzor, jednostka miary) nie jest znakiem wersji. Jego "]" konczylo przyszly przepis i reszta wychodzila
+    jako obowiazujaca (DU/2015/478 art. 83u-83zg od 17.02.2027). "]" przed "<" to para [dawne] <nowe> po zgubionym ">",
+    a "[Art. 29. ...]" to uchylany przepis (DU/2008/1505)."""
+    znaki = [(i, m[0], m.start()) for i, (t, _) in enumerate(wiersze) for m in _NAWIAS.finditer(t)]
+    zamien: dict[int, list[int]] = {}
+    otwarty, k = False, 0
+    while k < len(znaki):
+        z = znaki[k][1]
+        if z == "[" and otwarty and not _POCZATEK_JEDNOSTKI.match(wiersze[znaki[k][0]][0], znaki[k][2] + 1):
+            g, j = 0, k
+            while j < len(znaki) and znaki[j][1] in "[]":
+                g += 1 if znaki[j][1] == "[" else -1
+                j += 1
+                if not g:
+                    break
+            if not g and j < len(znaki) and znaki[j][1] in ">[":
+                for i, _, poz in znaki[k:j]:
+                    zamien.setdefault(i, []).append(poz)
+                k = j
+                continue
+        otwarty = z == "<" or otwarty and z not in ">["
+        k += 1
+    return [("".join(c.translate(_WEWN) if n in zamien[i] else c for n, c in enumerate(t)), x) if i in zamien else (t, x)
+            for i, (t, x) in enumerate(wiersze)]
 
 
 def domknij_nawiasy(wiersze: list[tuple[str, float]]) -> tuple[list[tuple[str, float]], list[str]]:
@@ -419,7 +467,7 @@ class _Podzial:
         else:
             w = self._nowa(t, x, poprz)
         if self.cytat is not None:
-            g = self.cytat[1] + sum(t.count(c) for c in "\u201e\u00f1") - sum(t.count(c) for c in "\u201d\u00ee")
+            g = self.cytat[1] + sum(t.count(c) for c in "\u201e\u00f1\u00d1") - sum(t.count(c) for c in "\u201d\u00ee")
             self.cytat = (self.cytat[0], g)
             if g <= 0:
                 self.ost, self.cytat, self.tiret_x = self.cytat[0], None, None
@@ -601,7 +649,7 @@ def odczytaj(pdf: Path, na_dzien: str | None = None, rozstrzygniete: list[dict] 
                 wiersze.append((t, w["x"]))
     # "[<6a. ...]": brzmienie dodane wczesniejsza nowela i juz zastapione nastepna (DU/2021/2328 art. 17) = dawne
     wiersze = _dawne_dodane(bez_cyfr_przypisu(wiersze))
-    wiersze, naprawy = domknij_nawiasy(wiersze)
+    wiersze, naprawy = domknij_nawiasy(wewnetrzne_nawiasy(wiersze))
     out: list[str] = []
     podzial = _Podzial()
     brzmienie = _Brzmienia("\n".join(t for t, _ in wiersze), dopiski, na_dzien, rozstrzygniete)
@@ -650,7 +698,7 @@ def odczytaj(pdf: Path, na_dzien: str | None = None, rozstrzygniete: list[dict] 
     brzmienie.nierozstrzygniete |= {f"art. {r['art']}" for r in rozstrzygniete or [] if r["art"] in slady and r.get("znaki") != slady[r["art"]]}
     if "*" in slady and any(r.get("znaki") != slady["*"] for r in rozstrzygniete):
         brzmienie.nierozstrzygniete.add("[nieaktualny odcisk]")
-    return {"tekst": popraw_znaki("\n".join(gotowe) + "\n"), "adnotacja": adnotacja,
+    return {"tekst": popraw_znaki("\n".join(gotowe).translate(_WEWN_WROC) + "\n"), "adnotacja": adnotacja,
             "nierozstrzygniete": sorted(brzmienie.nierozstrzygniete), "domkniete_nawiasy": naprawy, "bez_daty": sorted(brzmienie.bez_daty),
             "slady": slady, "daty_uwag": sorted({d for _, d in brzmienie.daty}), "wydanie": wyd or None,
             "daty_przyszle": sorted({d for _, d in brzmienie.daty if d > na_dzien})}

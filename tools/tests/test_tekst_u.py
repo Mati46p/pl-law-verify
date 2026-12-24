@@ -219,3 +219,28 @@ def test_znak_konca_po_spacji_na_koncu_wiersza():
     r = [{"art": None, "poczatek": "", "wersja": "nowe"}]
     assert U._Brzmienia(t, UWAGA, "2026-12-22", r)(t) == "2a. Dane udostępnia się. 3. Reszta."
     assert not U._NAWIAS.search("gdy a > b oraz c")
+
+
+def test_przerwa_miedzy_segmentami_wiersza_to_spacja():
+    def seg(t, x):
+        return [(c, 12.0, x + 6.0 * i, 100.0) for i, c in enumerate(t)]
+    w = U._wiersze([seg("art.47", 50.0), seg("i7art", 92.0)])
+    assert U._tekst_wiersza(w[0], 12.0) == "art.47 i7art"
+    w = U._wiersze([seg("art.47", 50.0), seg("i7art", 86.0)])
+    assert U._tekst_wiersza(w[0], 12.0) == "art.47i7art"
+
+
+def test_mapa_znakow_z_u_daszkiem():
+    assert U.popraw_znaki("ÑArt. 5. ktÛrych osÛb.”;") == "„Art. 5. których osób.”;"
+    assert U.popraw_znaki("zło¿enia") == "złożenia"
+
+
+def test_wzor_w_przyszlym_przepisie_nie_konczy_go():
+    w = [(t, 50.0) for t in ("Art. 1. Stary.", "<Art. 2. Wzór [(a + b) opis] i dalej.", "Art. 3. Przyszły.>", "Art. 4. [dawne] <nowe>.")]
+    w, naprawy = U.domknij_nawiasy(U.wewnetrzne_nawiasy(w))
+    b = U._Brzmienia("\n".join(t for t, _ in w), ["Dodane art. 2 i 3 oraz art. 4 wejdą w życie z dn. 1.01.2030 r."], "2026-12-19")
+    assert naprawy == [] and [b(t) for t, _ in w] == ["Art. 1. Stary.", "", "", "Art. 4. dawne ."]
+    zgubiony = [("<Art. 2. Nowy", 50.0), ("Art. 3. [dawne] <nowe>", 50.0)]
+    assert U.wewnetrzne_nawiasy(zgubiony) == zgubiony
+    uchylany = [("<Art. 2. Nowy.", 50.0), ("[Art. 3. Stary.]", 50.0), ("[Art. 4. Stary.]", 50.0)]
+    assert U.wewnetrzne_nawiasy(uchylany) == uchylany

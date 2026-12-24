@@ -1,4 +1,5 @@
 import pathlib
+import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
@@ -122,3 +123,52 @@ def test_ocr_doklejony_kolejny_artykul():
     t = "Art. 1. Zmiana.\nArt. 2. Przepisy zachowują moc. Art. 3. Ustawa wchodzi w życie. Art. 9. Cytat."
     assert rozetnij_artykuly(t).split("\n") == ["Art. 1. Zmiana.", "Art. 2. Przepisy zachowują moc.", "Art. 3. Ustawa wchodzi w życie. Art. 9. Cytat."]
     assert rozetnij_artykuly(t + "\nArt. 3. Inny.") == t + "\nArt. 3. Inny."
+
+
+NOWELA = """### Art. 1. W ustawie z dnia 1 maja 1990 r. wprowadza się następujące zmiany:
+1) po art. 6 dodaje się art. 6a i 6b w brzmieniu:
+„Art. 6a. Bank odpowiada.
+### Art. 6b.
+1. Pierwszy.
+2. Drugi.”;
+2) uchyla się art. 7;
+### Art. 2. Ustawa wchodzi w życie po upływie 14 dni."""
+
+
+def _id(t):
+    return re.findall(r'id="([^"]+)"', konwertuj(t))
+
+
+def test_drugi_artykul_w_cytacie_nie_jest_artykulem_noweli():
+    assert _id(NOWELA) == ["arti_1", "arti_1-pint_1", "arti_1-pint_2", "arti_2"]
+    z_rozdzialem = NOWELA.replace("„Art. 6a. Bank odpowiada.", "„Rozdział 2a\nNadzór\n### Art. 6a. Bank odpowiada.")
+    assert _id(z_rozdzialem) == ["arti_1", "arti_1-pint_1", "arti_1-pint_2", "arti_2"]
+
+
+def test_cytat_o_kolejnym_numerze_nie_przerywa_cytatu():
+    t = NOWELA.replace("Art. 6b.", "Art. 2.")
+    assert _id(t) == ["arti_1", "arti_1-pint_1", "arti_1-pint_2", "arti_2"]
+
+
+def test_niedomkniety_cudzyslow_nie_polyka_artykulu_noweli():
+    t = NOWELA.replace("Drugi.”;", "Drugi.;") + "\n### Art. 3. W ustawie zmienia się „a” na „b””."
+    assert "arti_2" in _id(t) and "arti_3" in _id(t)
+
+
+def test_oswiadczenie_cytowane_w_cytacie():
+    t = NOWELA.replace("2. Drugi.”;", "2. Składa oświadczenie o następującej treści:\n„Oświadczam, że to prawda.”.\n### Art. 6c. Koniec.\u02ee;")
+    assert _id(t) == ["arti_1", "arti_1-pint_1", "arti_1-pint_2", "arti_2"]
+
+
+def test_nietypowy_naglowek_kolejnego_artykulu():
+    t = "### Art. 1. Pierwszy. Art. 2, Drugi z art. 9.\nArt 3. Trzeci. Art. 4 W ustawie z dnia 1 maja.\nZmiany w przepisach Art. 5−7. (pominięte)\nArt. 8 i 9.(uchylone).\n### Art. 10. 1. Koniec."
+    assert _id(t) == [f"arti_{n}" for n in range(1, 11)] + ["arti_10-para_1"]
+
+
+def test_odeslanie_na_poczatku_wiersza_nie_jest_artykulem():
+    assert _id("### Art. 1. Pierwszy.\nPrzepis Art. 2 Kodeksu stosuje się.\n### Art. 2. Drugi.") == ["arti_1", "arti_2"]
+
+
+def test_naglowek_slowny_nie_wchodzi_do_przepisu():
+    h = konwertuj("### Art. 8.\n§ 3. (uchylony)\nKSIĘGA TRZECIA (zawierająca art. 695–715 – uchylona)\nDZIAŁ TRZYNASTY Odpowiedzialność\n### Art. 9. Koniec.")
+    assert 'id="arti_8-para_3">§ 3. (uchylony)</div>' in h

@@ -18,7 +18,7 @@ import re
 from collections import Counter
 
 # naglowek jednostki systematyzacyjnej (Rozdzial 2, DZIAL Xa): konczy artykul, nie jest dalszym ciagiem jego tresci
-NAGLOWEK_RE = re.compile(r"^(?:#+\s*|\*\*)?(?:DZIAŁ|Dział|Rozdział|ROZDZIAŁ|Oddział|ODDZIAŁ|TYTUŁ|Tytuł|KSIĘGA|Księga|CZĘŚĆ)\s+(?:[IVXLC]+|\d+)[a-zA-Z]{0,3}(?:\^\d+)?\.?(?:\*\*)?(?:\s+[A-ZĄĆĘŁŃÓŚŹŻ(„*].*)?$")
+NAGLOWEK_RE = re.compile(r"^(?:#+\s*|\*\*)?(?:DZIAŁ|Dział|Rozdział|ROZDZIAŁ|Oddział|ODDZIAŁ|TYTUŁ|Tytuł|KSIĘGA|Księga|CZĘŚĆ)\s+(?:(?:[IVXLC]+|\d+)[a-zA-Z]{0,3}(?:\^\d+)?|(?:PIERWSZ|DRUG|TRZEC|CZWART|PIĄT|SZÓST|SIÓDM|ÓSM|DZIEWIĄT|DZIESIĄT|\w+NAST|WSTĘPN)(?:Y|A|I|IA))\.?(?:\*\*)?(?:\s+[A-ZĄĆĘŁŃÓŚŹŻ(„*].*)?$")
 ART_RE = re.compile(r"^(?:#+\s*|\*\*)?Art\.[\s ]*(\d+[a-zł]{0,6}(?:\^\d+[a-z]{0,2})?)\s*\.(?:\*\*)?\s*(.*)$")
 # przepisy wprowadzajace kodeksy (5 ustaw, Refs #114) maja artykuly rzymskie; wzorzec dziala tylko w takim akcie
 ART_RZYMSKI_RE = re.compile(r"^(?:#+\s*|\*\*)?Art\.[\s\u00a0]*([IVXLC]+[a-z]?(?:\^\d+)?)\s*\.(?:\*\*)?\s*(.*)$")
@@ -153,11 +153,81 @@ def artykuly_rzymskie(tekst: str) -> bool:
     return False
 
 
+NIETYPOWY_ART_RE = re.compile(
+    r"(?:^(?:#+\s*)?|(?<=[.,;)”a-ząćęłńóśźż])\s+)Art[.,]?\s?(\d+)"
+    r"(?:\s?(?:[\u2010-\u2015\u2212-]|\bi\b)\s?(?P<do>\d+)\.\s*(?P<opis>\((?:pomini|uchyl|skre)\w+\))?|(?P<kon>\s*[.,]?)\s+(?=[A-ZĄĆĘŁŃÓŚŹŻ]|\d+[.,]? ?[.,]? ))")
+
+
+def popraw_naglowki_artykulow(tekst: str) -> str:
+    """Nagłówek zapisany w druku nietypowo: "Art. 14, Umorzenie", "Art 64. Informacje", "Art. 21 W ustawie", "Art. 41−45. (pominięte)",
+    "Art. 5 i 6.(uchylone)". Tylko numer następny po ostatnim artykule, którego nie ma na początku żadnego wiersza (Refs #105)."""
+    maja = {int(m[1]) for m in re.finditer(r"(?m)^(?:#+\s*|\*\*)?Art\.[\s\u00a0]*(\d+)[a-zł]{0,6}(?:\^\w+|<sup>\w+</sup>)?(?:\[\^\d+\])?\s*\.(?!\s*\d+\.\s*\()", tekst)}
+    out, ost = [], None
+    for w in tekst.split("\n"):
+        w = re.sub(r"^(\s*Art\.\s?\d+) ([a-z]\. )", r"\1\2", w)  # "Art. 1 a. 1." (DU/2008/850)
+        if m := re.match(r"(?:#+\s*|\*\*)?Art\.[\s\u00a0]*(\d+)[a-zł]{0,6}(?:\^\w+|<sup>\w+</sup>)?\s*\.", w):
+            ost = int(m[1])
+        while ost is not None and (m := next((m for m in NIETYPOWY_ART_RE.finditer(w) if int(m[1]) == ost + 1 and int(m[1]) not in maja), None)):
+            do = int(m["do"] or m[1])
+            if not ost < do < ost + 400:
+                break
+            if w[:m.start()].strip():
+                out.append(w[:m.start()])
+            reszta = w[m.end():].strip()
+            if m["do"]:
+                out += [f"### Art. {n}. {m['opis'] or '(pominięte)'}" for n in range(ost + 1, do + 1)]
+                w = reszta
+            else:
+                w = f"### Art. {m[1]}. " + re.sub(r"^(\d+), ", r"\1. ", reszta)
+                maja.add(do)
+            ost = do
+        out.append(w)
+    return "\n".join(out)
+
+
+# przepis samej noweli, nie cytat: "Art. 3. W ustawie z dnia ...", "Art. 9. Ustawa wchodzi w zycie ..."
+WLASNY_ART_RE = re.compile(r"(?:W ustawie|W dekrecie|Ustawa wchodzi|Traci moc|Tracą moc|Do spraw|Do postępowań)\b")
+
+
+def cytowane_artykuly(tekst: str) -> str:
+    """Nagłówek "### Art. 6db." wewnątrz domkniętego cytatu noweli ("w brzmieniu:" + „Art. 6da. ... ”) traci "### ": to artykuł
+    ustawy zmienianej, a jako własna jednostka zabierał noweli jej następne punkty (DU/2023/1723 art. 5 pkt 9-26, Refs #105).
+    Cytat bez pewnego końca zostaje bez zmian: nowy cytat po "w brzmieniu:" przed domknięciem poprzedniego, brak ”, albo
+    w środku kolejny artykuł samej noweli."""
+    w = tekst.split("\n")
+    od, gleb, poprz, ost, srodek = None, 0, "", 0, []
+    for i, s in enumerate(x.strip() for x in w):
+        if not s:
+            continue
+        # "o następującej treści: „Oświadczam ..." to cytat w cytacie, nie następny cytat noweli
+        if s[0] in "„\"“" and (poprz.endswith(":") if od is None else re.search(r"brzmieni[eu]\s*:$", poprz)):
+            od, gleb, srodek = i, 0, []
+        m = ART_RE.match(SUP_RE.sub(r"^\1", s)) if NAGLOWEK_ART_RE.match(s) else None
+        if m and od is None and m[1].isdigit():
+            ost = int(m[1])
+        elif m and od is not None:
+            tresc = m[2] or next((x.strip() for x in w[i + 1:i + 4] if x.strip()), "")
+            if m[1] == str(ost + 1) and WLASNY_ART_RE.match(tresc):
+                od, ost = None, ost + 1
+            else:
+                srodek.append(i)
+        if od is not None:
+            gleb += s.count("„") - s.count("”")
+            if gleb <= 0:
+                for j in srodek:
+                    w[j] = w[j].strip().lstrip("# ")
+                od = None
+        poprz = s
+    return "\n".join(w)
+
+
 def konwertuj(tekst: str, ocr: bool = False) -> str:
     """ocr=True: tekst z OCR (data/ocr_uklad): ASCII cudzyslowy -> „ ” oraz reset cytatu na artykule o kolejnym numerze."""
-    tekst = przygotuj_tekst(tekst)
+    tekst = przygotuj_tekst(tekst).replace("\u02ee", "”")  # ˮ zamiast ” (DU/2022/1265)
     if ocr:
         tekst = rozetnij_artykuly(tekst)
+    else:
+        tekst = cytowane_artykuly(popraw_naglowki_artykulow(tekst))
     tekst = "\n".join(rozetnij_ustepy(w) for w in tekst.split("\n"))
     rzym = artykuly_rzymskie(tekst)
     wzor_art = ART_RZYMSKI_RE if rzym else ART_RE
