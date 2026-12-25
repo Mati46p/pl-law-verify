@@ -1115,16 +1115,19 @@ import PlLaw.Acts.DU_1963_169
 import PlLaw.ExtActs.DU_1963_169
 import PlLaw.Acts.DU_1964_59
 import PlLaw.ExtActs.DU_1964_59
+import PlLaw.Acts.DU_1964_60
 import PlLaw.ExtActs.DU_1964_60
 import PlLaw.Acts.DU_1964_86
 import PlLaw.ExtActs.DU_1964_86
 import PlLaw.Acts.DU_1964_93
 import PlLaw.ExtActs.DU_1964_93
+import PlLaw.Acts.DU_1964_94
 import PlLaw.ExtActs.DU_1964_94
 import PlLaw.Acts.DU_1964_276
 import PlLaw.ExtActs.DU_1964_276
 import PlLaw.Acts.DU_1964_296
 import PlLaw.ExtActs.DU_1964_296
+import PlLaw.Acts.DU_1964_297
 import PlLaw.ExtActs.DU_1964_297
 import PlLaw.Acts.DU_1966_151
 import PlLaw.ExtActs.DU_1966_151
@@ -1138,6 +1141,7 @@ import PlLaw.Acts.DU_1971_75
 import PlLaw.ExtActs.DU_1971_75
 import PlLaw.Acts.DU_1971_114
 import PlLaw.ExtActs.DU_1971_114
+import PlLaw.Acts.DU_1971_115
 import PlLaw.ExtActs.DU_1971_115
 import PlLaw.Acts.DU_1971_156
 import PlLaw.ExtActs.DU_1971_156
@@ -1157,6 +1161,7 @@ import PlLaw.Acts.DU_1974_117
 import PlLaw.ExtActs.DU_1974_117
 import PlLaw.Acts.DU_1974_141
 import PlLaw.ExtActs.DU_1974_141
+import PlLaw.Acts.DU_1974_142
 import PlLaw.ExtActs.DU_1974_142
 import PlLaw.Acts.DU_1974_159
 import PlLaw.ExtActs.DU_1974_159
@@ -12233,5 +12238,21 @@ import PlLaw.Acts.DU_2026_1713
 import PlLaw.ExtActs.DU_2026_1713
 import PlLaw.Acts.DU_2026_1728
 import PlLaw.ExtActs.DU_2026_1728
+import PlLaw.Acts.DU_2026_1733
+import PlLaw.ExtActs.DU_2026_1733
+import PlLaw.Acts.DU_2026_1739
+import PlLaw.ExtActs.DU_2026_1739
+import PlLaw.Acts.DU_2026_1740
+import PlLaw.ExtActs.DU_2026_1740
+import PlLaw.Acts.DU_2026_1741
+import PlLaw.ExtActs.DU_2026_1741
+import PlLaw.Acts.DU_2026_1742
+import PlLaw.ExtActs.DU_2026_1742
+import PlLaw.Acts.DU_2026_1744
+import PlLaw.ExtActs.DU_2026_1744
+import PlLaw.Acts.DU_2026_1745
+import PlLaw.ExtActs.DU_2026_1745
+import PlLaw.Acts.DU_2026_1747
+import PlLaw.ExtActs.DU_2026_1747
 
-/-! EtapA: 6134 ustaw w mocy (wygenerowane przez tools/gen_etap_a.py, nie edytuj) -/
+/-! EtapA: 6142 ustaw w mocy (wygenerowane przez tools/gen_etap_a.py, nie edytuj) -/
