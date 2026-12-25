@@ -9,7 +9,7 @@ Generuje `python tools/bramka_danych.py --docs` (Refs #76); szczegóły z listam
 kod wyjścia 1 przy czerwonej. Opisy norm (#71) nie są kryterium.
 
 <!-- bramka_danych:start -->
-Stan na 2026-12-23: bramka **zielona**, gotowych 6142/6142 ustaw (zakres: wszystkie z ELI inForce=1 ogłoszone do 2026-12-19).
+Stan na 2026-12-25: bramka **zielona**, gotowych 6142/6142 ustaw (zakres: wszystkie z ELI inForce=1 ogłoszone do 2026-12-19).
 
 | Kryterium | Stan | Liczba | Uwaga |
 |---|---|---:|---|

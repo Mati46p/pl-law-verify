@@ -10,11 +10,11 @@ open PlLaw
 def act : Act where
   eli := "DU/1951/393"
   title := "Ustawa z dnia 30 października 1951 r. o ratyfikacji konwencji sanitarno-weterynaryjnej między Rzecząpospolitą Polską a Ludową Republiką Bułgarii, podpisanej w Warszawie dnia 26 września 1949 r."
-  addrs := #["art. 1", "art. 2"]
-  units := [⟨0, .art⟩, ⟨1, .art⟩]
+  addrs := #["art. 1", "art. 2", "art. 3"]
+  units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .art⟩]
   refs := []
   repealed := []
-  artNums := [1, 2]
+  artNums := [1, 2, 3]
   gaps := []
 
 /-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
@@ -25,7 +25,7 @@ theorem refs_live_except_faults : act.refsLive :=
   Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
-def own : List Nat := [0, 1]
+def own : List Nat := [0, 1, 2]
 
 /-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
 theorem own_nodup : strictInc own = true := by decide +kernel

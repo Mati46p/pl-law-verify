@@ -10,11 +10,11 @@ open PlLaw
 def act : Act where
   eli := "DU/1951/465"
   title := "Ustawa z dnia 15 grudnia 1951 r. o przekształceniu urzędu Ministra Szkół Wyższych i Nauki w urząd Ministra Szkolnictwa Wyższego."
-  addrs := #["art. 1", "art. 1 pkt 1"]
-  units := [⟨0, .art⟩, ⟨1, .pkt⟩]
+  addrs := #["art. 1", "art. 2", "art. 2 pkt 1", "art. 3", "art. 4"]
+  units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .pkt⟩, ⟨3, .art⟩, ⟨4, .art⟩]
   refs := []
   repealed := []
-  artNums := [1]
+  artNums := [1, 2, 3, 4]
   gaps := []
 
 /-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
@@ -25,7 +25,7 @@ theorem refs_live_except_faults : act.refsLive :=
   Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
-def own : List Nat := [0, 1]
+def own : List Nat := [0, 1, 2, 3, 4]
 
 /-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
 theorem own_nodup : strictInc own = true := by decide +kernel

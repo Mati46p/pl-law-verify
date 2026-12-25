@@ -10,11 +10,11 @@ open PlLaw
 def act : Act where
   eli := "DU/1948/233"
   title := "Ustawa z dnia 26 czerwca 1948 r. o ratyfikacji konwencji nr nr 24, 25, 35, 36, 37, 38, 39, 40 i 42, przyjętych na sesjach VIII, XVII I XVIII ogólnej konferencji Międzynarodowej Organizacji Pracy."
-  addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 1 pkt 3", "art. 1 pkt 4"]
-  units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩]
+  addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 1 pkt 3", "art. 2", "art. 2 pkt 4", "art. 3", "art. 3 pkt 6", "art. 3 pkt 7", "art. 3 pkt 8"]
+  units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .art⟩, ⟨5, .pkt⟩, ⟨6, .art⟩, ⟨7, .pkt⟩, ⟨8, .pkt⟩, ⟨9, .pkt⟩]
   refs := []
   repealed := []
-  artNums := [1]
+  artNums := [1, 2, 3]
   gaps := []
 
 /-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
@@ -25,7 +25,7 @@ theorem refs_live_except_faults : act.refsLive :=
   Act.refsLive_of_check act (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Adres każdej jednostki z osobna, w kolejności tekstu. -/
-def own : List Nat := [0, 1, 2, 3, 4]
+def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
 
 /-- Żaden numer jednostki nie powtarza się w akcie (lista ściśle rosnąca). -/
 theorem own_nodup : strictInc own = true := by decide +kernel

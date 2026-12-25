@@ -1,0 +1,21 @@
+== fetch_brak_tekstu 
+{'akt': 'DU/2026/1632', 'pobrano': 'pdf', 'przyczyna': 'plik juz na dysku', 'ocr_stron': 4, 'wynik': 'ma_tekst', 'zrodlo_tekstu': 'ocr_uklad'}
+{'akt': 'DU/2026/1646', 'pobrano': 'pdf', 'przyczyna': 'plik juz na dysku', 'ocr_stron': 7, 'wynik': 'ma_tekst', 'zrodlo_tekstu': 'ocr_uklad'}
+Counter({'pdf': 177}) Counter({'brak_tekstu': 93, 'ma_tekst': 84})
+== tekst_u --naglowki
+naglowki: 1353, bez odczytanych pozycji: 25
+== dowod_aktualnosci 
+{"stan_na": "2026-12-19", "ustawy": 3703, "dowody": {"naglowek_u": 1251, "brak_nowel": 2144, "brak": 134, "powiazanie_bez_zmiany": 174}, "nowele_bez_dowodu": 179}
+== tekst_aktualny 
+ "bez_metadanych_aktu": 0,
+ "teksty_zapisane_w": "data\\tekst_aktualny"
+}
+== nakladka/uruchom 
+ "do_przegladu_nakladka_czesciowa": 0,
+ "przyczyny_bledow": {}
+}
+== tekst_aktualny --po-nakladce
+ "bez_metadanych_aktu": 0,
+ "teksty_zapisane_w": "data\\tekst_aktualny"
+}
+== zgodnosc_tytulu 

@@ -1,0 +1,5 @@
+== build_all 
+DU/2026/1747: odeslania poprawne 0, usterki prawa 0, usterki zrodla 0
+z drzewa HF: 9036, bez tekstu (bez pliku Lean): 133
+akty z Lean: 16445, usterki prawa: 1141, niepewne: 257, usterki zrodla: 2705
+== gen_ext_lean 
