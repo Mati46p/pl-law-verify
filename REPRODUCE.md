@@ -48,6 +48,14 @@ Migawka to zamrożony stan pobranych tekstów (`data/html`) i list (`data/lists`
 
 Teksty aktów prawnych nie są utworem w rozumieniu art. 4 ustawy o prawie autorskim i prawach pokrewnych, więc mogą być swobodnie kopiowane i przechowywane w repozytorium. Kod repozytorium objęty jest licencją MIT (`LICENSE`).
 
+## Etap A: ustawy w mocy
+
+1. `pwsh tools/noc_przeliczenie.ps1` – pełny łańcuch na danych z `data/` (teksty, dowody aktualności, nakładka, moduły Lean, graf, cykle, bramka); po przerwaniu `--od KROK`.
+2. `python tools/gen_etap_a.py` – `EtapA.lean` importuje wyłącznie moduły ustaw z zakresu bramki.
+3. `LEAN_NUM_THREADS=4 lake build EtapA` – ok. 24 500 zadań; `EtapAProba` (`--proba 50`) to szybka próba.
+4. `python tools/audit_lean.py` – brak `sorry` i niedozwolonych aksjomatów.
+5. `python tools/benchmark_jednostki.py --zapisz` – porównanie z lean-us-law we wspólnej mierze (artykuł ↔ sekcja).
+
 ## Bramka scalania a pełny `lake build`
 
 Bramka scalania to testy Pythona (`python -m pytest tests tools/tests -q`, ok. 2 minuty). Pełny `lake build` (29 372 zadania, godziny, ok. 15 GB RAM) nie jest bramką: Lean sprawdza spójność plików wygenerowanych przez Pythona i niczego nie znajduje ponad `build_all`/`diagnose`. Uruchamiaj go po każdym przeliczeniu danych (`build_all`, `gen_ext_lean`, `gen_cycles_lean`), jeden proces naraz, przed publikacją wyników. Zimny cache buduje się wielokrotnie dłużej niż ciepły; przy nowym worktree skopiuj `.lake` z poprzedniego zielonego buildu.

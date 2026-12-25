@@ -31,6 +31,8 @@ $kroki = @(
     @('zgodnosc_tytulu', @()),
     @('build_all', @()),
     @('gen_ext_lean', @()),
+    @('graph_all', @()),
+    @('gen_cycles_lean', @()),
     @('pokrycie_6129', @()),
     @('weryfikacja_nakladki', $lim),
     @('bramka_danych', @('--docs'))
