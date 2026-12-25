@@ -13,15 +13,15 @@
     "metoda": "Jednostka porownania = najmniejsza adresowalna jednostka kodeksowa: artykul ustawy (PL) <-> sekcja USC/CFR (lean-us-law). PL: liczba jednostek rodzaju .art w polu units plikow PlLaw/Acts/*.lean (ust., pkt, lit i tiret to jednostki nizsze niz sekcja i NIE sa liczone; 'jednostki_wszystkie' w licznik.json to inna, szersza miara). Pliki, twierdzenia i sorry liczone ta sama regula po obu stronach: pliki *.lean, linie ^(theorem|lemma)\b, wystapienia \bsorry\b (wlicza komentarze, gorna granica). Strona PL obejmuje caly katalog PlLaw (Acts, ExtActs i pliki glowne). Strona lean-us-law: wartosci z tego pliku, bez ponownego pobrania.",
     "jednostka": "artykul ustawy (units rodzaju .art w PlLaw/Acts)",
     "pliki_lean": {
-      "wartosc": 24169,
+      "wartosc": 24190,
       "zrodlo": "policzone z PlLaw/**/*.lean przez tools/benchmark_jednostki.py (wszystkie *.lean w PlLaw)"
     },
     "jednostki": {
-      "wartosc": 126201,
-      "zrodlo": "policzone z PlLaw/**/*.lean przez tools/benchmark_jednostki.py (suma .art w units, 16432 plikow PlLaw/Acts)"
+      "wartosc": 128761,
+      "zrodlo": "policzone z PlLaw/**/*.lean przez tools/benchmark_jednostki.py (suma .art w units, 16445 plikow PlLaw/Acts)"
     },
     "twierdzenia": {
-      "wartosc": 171344,
+      "wartosc": 171320,
       "zrodlo": "policzone z PlLaw/**/*.lean przez tools/benchmark_jednostki.py (linie ^(theorem|lemma)\b)"
     },
     "sorry": {
