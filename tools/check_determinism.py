@@ -5,6 +5,7 @@ Kod 0 = identyczne, 1 = roznice (wypisane), 2 = przebieg sie nie udal.
 """
 import argparse
 import hashlib
+import json
 import os
 import pathlib
 import subprocess
@@ -14,8 +15,18 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 POMIN = {"meta.json", "build_times.json"}  # czasy budowy z natury zmienne
 
 
+def tresc(p: pathlib.Path) -> bytes:
+    """diagnostics.json niesie w lean.build czasy budowy (jak build_times.json): porownywana jest reszta pliku."""
+    if p.name != "diagnostics.json":
+        return p.read_bytes()
+    d = json.loads(p.read_text(encoding="utf-8"))
+    if isinstance(d.get("lean"), dict):
+        d["lean"].pop("build", None)
+    return json.dumps(d, ensure_ascii=False).encode("utf-8")
+
+
 def sumy(kat: pathlib.Path) -> dict[str, str]:
-    return {p.relative_to(kat).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
+    return {p.relative_to(kat).as_posix(): hashlib.sha256(tresc(p)).hexdigest()
             for p in sorted(kat.rglob("*.json")) if p.name not in POMIN}
 
 
