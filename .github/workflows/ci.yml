@@ -15,7 +15,7 @@ jobs:
           python-version: '3.11'
       - name: Zależności Pythona i pytest
         run: |
-          pip install -r requirements-api.txt pytest pyarrow
+          pip install -r requirements-api.txt pytest pyarrow numpy rapidfuzz pypdfium2 pillow morfeusz2
       - name: Testy Pythona
         run: python -m pytest tools/tests tests -q
       - name: Bramka danych
