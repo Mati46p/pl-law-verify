@@ -25,15 +25,19 @@ def main() -> None:
     ap.add_argument("--przed", type=pathlib.Path, default=ROOT / "results" / "faults.json",
                     help="usterki sprzed poprawki: z nich liczymy nowe znaleziska")
     ap.add_argument("--roboczy", type=pathlib.Path)
+    ap.add_argument("--gotowe", type=pathlib.Path, help="katalog z gotowym przebiegiem build_all --wyjscie: tylko porownanie")
+    ap.add_argument("--wypisz-akty", action="store_true", help="lista aktow probki dla build_all --akty")
     a = ap.parse_args()
     probka = json.loads(a.probka.read_text(encoding="utf-8"))["znaleziska"]
     elis = {z["eli"] for z in probka}
     akty = ",".join(sorted(e[3:].replace("/", "_") for e in elis))
+    if a.wypisz_akty:
+        return print(akty)
     with tempfile.TemporaryDirectory(prefix="pomiar-kontroli-") as t:
-        kat = a.roboczy or pathlib.Path(t)
-        r = subprocess.run([sys.executable, str(ROOT / "tools" / "build_all.py"), "--akty", akty, "--wyjscie", str(kat)],
+        kat = a.gotowe or a.roboczy or pathlib.Path(t)
+        r = None if a.gotowe else subprocess.run([sys.executable, str(ROOT / "tools" / "build_all.py"), "--akty", akty, "--wyjscie", str(kat)],
                            capture_output=True, text=True, encoding="utf-8", errors="replace")
-        if r.returncode:
+        if r and r.returncode:
             sys.exit(r.stdout[-1000:] + r.stderr[-3000:])
         po = json.loads((kat / "results" / "faults.json").read_text(encoding="utf-8"))
     prawo = lambda us: {id_wniosku(u): u for u in us if u["eli"] in elis and u["kategoria"] in ("prawo", "niepewne")}

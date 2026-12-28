@@ -22,6 +22,7 @@ import tempfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import aktualnosc  # noqa: E402
+import cel_w_zrodle  # noqa: E402
 import przeterminowanie  # noqa: E402
 import rodziny  # noqa: E402
 import zrodla_tekstu  # noqa: E402
@@ -266,7 +267,7 @@ def main() -> None:
     a = ap.parse_args()
     if a.akty and not a.wyjscie:
         ap.error("--akty wymaga --wyjscie: czesciowy przebieg skasowalby pozostale moduly z PlLaw/Acts")
-    cel = a.wyjscie or ROOT
+    wyj = a.wyjscie or ROOT
     if a.times:
         return czasy_z_logu(a.times)
     tylko = set(a.akty.split(",")) if a.akty else None
@@ -311,7 +312,7 @@ def main() -> None:
     if not html:
         sys.exit("Brak plikow HTML (samples/ ani data/html/)")
 
-    acts_dir = cel / "PlLaw" / "Acts"
+    acts_dir = wyj / "PlLaw" / "Acts"
     acts_dir.mkdir(parents=True, exist_ok=True)
     for stary in acts_dir.glob("DU_*.lean"):
         stary.unlink()  # zbior aktow = zbior tekstow; stare pliki nie zostaja
@@ -321,9 +322,6 @@ def main() -> None:
     uchylenia = aktualnosc.indeks_uchylen(
         json.loads(p.read_text(encoding="utf-8")) for p in (DATA / "acts").glob("*/*.json")) if a.na_dzien else None
     held_tk = wyroki_tk.wczytaj_held(DATA)  # wyroki TK (data/tk/held.json z tools/wyroki_tk.py); brak pliku = brak wyrokow
-    przet: dict[str, list[dict]] = {}  # przepisy z minioną datą końcową (tools/przeterminowanie.py), wg ELI
-    for p in przeterminowanie.przeterminowane_korpusu(html, {k: v for k, v in tj_pliki.items() if k not in tekst_akt}):
-        przet.setdefault(p["akt"], []).append(p)
     moduly: list[str] = []
     z_drzewa = 0
     bez_tekstu: list[str] = []  # ELI aktow bez jednostek (brak tekstu), bez pliku Lean
@@ -393,7 +391,7 @@ def main() -> None:
         luki_art: list = []
         held_art: list = []
         kod, ok, zle, szczegoly, uchylone = generuj_pelny(sciezka, eli, tytul, duble, luki_art,
-                                                          held_tk.get(eli), held_art)
+                                                          held_tk.get(eli), held_art, w)
         if ta:
             nota = (f"-- Tekst zrodlowy: tekst aktualny ({ta['zrodlo']}, wersja {ta['data_wersji']}), aktualnosc: {st['status']}."
                     + chr(10) + chr(10))
@@ -410,7 +408,21 @@ def main() -> None:
                 u["twierdzenie"] = f"PlLaw.Acts.{nazwa}.dup_{dup_id[u['przepis']]}"
         (acts_dir / f"{nazwa}.lean").write_text(kod, encoding="utf-8", newline="\n")
         moduly.append(nazwa)
+        # brak artykulu to usterka prawa dopiero, gdy nie ma go tez w innym tekscie tego aktu (#123)
         for s in szczegoly:
+            gdzie = cel_w_zrodle.artykul_w_zrodle(stem, s["brak_artykulu"], DATA) if s["brak_artykulu"] else None
+            if gdzie and ":" in gdzie:  # artykul uchylony, w naszym tekscie juz go nie ma
+                if s["jednorazowy"]:
+                    continue
+                usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
+                                "twierdzenie": f"PlLaw.Acts.{nazwa}.faults_broken", "kategoria": kat,
+                                "rodzaj": "odeslanie_do_uchylonego", **akt})
+                continue
+            if gdzie:
+                usterki.append({"eli": eli, "przepis": f"art. {s['brak_artykulu']}", "cytat": f"brak w odczycie, jest w: {gdzie}",
+                                "link": lnk, "twierdzenie": "", "kategoria": "zrodlo",
+                                "rodzaj": "artykul_zgubiony_w_odczycie", **akt})
+                continue
             usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
                             "twierdzenie": f"PlLaw.Acts.{nazwa}.faults_broken", "kategoria": kat,
                             "rodzaj": "odeslanie_do_nieistniejacej_jednostki", **akt})
@@ -419,6 +431,13 @@ def main() -> None:
                             "twierdzenie": f"PlLaw.Acts.{nazwa}.dead_faults", "kategoria": kat,
                             "rodzaj": "odeslanie_do_uchylonego", **akt})
         for s in luki_art:  # luka w numeracji artykulow: dowodzi jej `gaps_real` (Basic.lean: gapList)
+            gdzie = {n: cel_w_zrodle.artykul_w_zrodle(stem, str(n), DATA) for n in s["brakuje"]}
+            if all(gdzie.values()):  # kazdy brakujacy numer jest w innym tekscie aktu: uchylony (nie wada) albo zgubiony w odczycie
+                for n, g in gdzie.items():
+                    if ":" not in g:
+                        usterki.append({"eli": eli, "przepis": f"art. {n}", "cytat": f"brak w odczycie, jest w: {g}", "link": lnk,
+                                        "twierdzenie": "", "kategoria": "zrodlo", "rodzaj": "artykul_zgubiony_w_odczycie", **akt})
+                continue
             usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
                             "twierdzenie": f"PlLaw.Acts.{nazwa}.gaps_real", "kategoria": kat,
                             "rodzaj": "luka_numeracji", "zrodlo": "dowod_lean", **akt})
@@ -430,7 +449,16 @@ def main() -> None:
             usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
                             "twierdzenie": f"PlLaw.Acts.{nazwa}.held_faults", "kategoria": kat,
                             "rodzaj": s["rodzaj"], "zrodlo": "dowod_lean", "dopasowanie": s["dopasowanie"], **akt})
-        for p in przet.get(eli, []):  # bez twierdzenia Lean: data końcowa wyłuskana wzorcem
+        # przepisy z miniona data koncowa (tools/przeterminowanie.py): z tekstu wybranego jak w przeterminowane_korpusu; ten sam
+        # plik co wyzej = gotowe jednostki, zeby nie czytac aktu drugi raz
+        plik_daty = tj_pliki.get(stem) if stem not in tekst_akt and niepusty(tj_pliki.get(stem)) else html[stem]
+        if not niepusty(plik_daty):
+            przet = []
+        elif str(plik_daty) == sciezka:
+            przet = przeterminowanie.przeterminowane_jednostek(w["jednostki"], eli)
+        else:
+            przet = przeterminowanie.przeterminowane_aktu(plik_daty, eli)
+        for p in przet:  # bez twierdzenia Lean: data końcowa wyłuskana wzorcem
             usterki.append({"eli": eli, "przepis": re.sub(r"^(?:[a-z]{4}_[^-]+-)+(?=arti_)", "", p["adres"]),  # bez rozdzialu/dzialu: "arti_13-para_2"
                              "cytat": p["cytat"], "link": lnk,
                             "twierdzenie": "", "kategoria": kat, "rodzaj": p["rodzaj"], "zrodlo": "mechaniczne",
@@ -439,13 +467,16 @@ def main() -> None:
 
     agregat = [f"import PlLaw.Acts.{m}" for m in moduly]
     agregat += ["", "/-! Wszystkie akty (wygenerowane przez tools/build_all.py, nie edytuj) -/"]
-    (cel / "PlLaw" / "Acts.lean").write_text("\n".join(agregat) + "\n", encoding="utf-8", newline="\n")
+    (wyj / "PlLaw" / "Acts.lean").write_text("\n".join(agregat) + "\n", encoding="utf-8", newline="\n")
 
+    zgubione: set[tuple] = set()  # jeden zgubiony artykul = jeden wpis, chocby wskazywalo go wiele odeslan
+    usterki = [u for u in usterki if u["rodzaj"] != "artykul_zgubiony_w_odczycie"
+               or not ((u["eli"], u["przepis"]) in zgubione or zgubione.add((u["eli"], u["przepis"])))]
     usterki.sort(key=lambda u: (klucz(u["eli"].split("/", 1)[1].replace("/", "_")), u["kategoria"],
                                 u["rodzaj"], u["przepis"], u["cytat"]))
     for u in usterki:
         u["rodzina"] = rodziny.rodzina(u["rodzaj"])
-    out = cel / "results" / (f"faults_{a.na_dzien}.json" if a.na_dzien else "faults.json")  # z data nie nadpisuje kanonicznego
+    out = wyj / "results" / (f"faults_{a.na_dzien}.json" if a.na_dzien else "faults.json")  # z data nie nadpisuje kanonicznego
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(usterki, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     pr = sum(1 for u in usterki if u["kategoria"] == "prawo")

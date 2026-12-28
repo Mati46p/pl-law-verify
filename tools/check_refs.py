@@ -10,6 +10,7 @@ import sys
 
 sys.path.insert(0, __file__.rsplit("\\", 1)[0].rsplit("/", 1)[0])
 from parse_act import KONCOWE_RE, parsuj, rodzice  # noqa: E402
+from przeterminowanie import DZIS, MIESIACE  # noqa: E402
 
 AMBIGUOUS = "ambiguous"
 PROG_SYSTEMOWY, MIN_ODESLAN = 0.9, 5  # ulamek nieistniejacych celow w akcie, od ktorego to wada parsera
@@ -47,9 +48,41 @@ PRZYCZYNY_NASZE = {
     "zalacznik",                   # odeslanie z zalacznika (numeracja osobna, #74): nie rozstrzygamy po adresie aktu
 }
 INDEKS_SKLEJONY_RE = re.compile(r"\^\d+[a-ząćęłńóśźż]{3,}")
+# Przepis jednorazowy albo celowo wskazujacy dawne brzmienie: gdy powstal, cel istnial, wiec pozniejsze uchylenie celu nie jest
+# usterka (Refs #123). Trzy oznaki: wskazane dawne brzmienie, termin liczony od wejscia ustawy w zycie, miniony rok.
 PRZEJSCIOWY_RE = re.compile(
-    r"do\s+dnia\s+\d|w\s+brzmieniu\s+obowiązującym|obowiązującym\s+(?:przed|do)\s+dni|przed\s+dniem\s+\d|"
-    r"w\s+roku\s+\d{4}|za\s+lata?\s+obrotow|do\s+czasu|nie\s+stosuje\s+się\s+w\s+roku", re.I)
+    r"w\s+brzmieniu\s+(?:obowiązującym|dotychczasowym|sprzed|nadanym)|na\s+podstawie\s+(?:dotychczasowych\s+)?przepisów\s+dotychczasowych"
+    r"|(?:dni(?:a|em|u)|przed)\s+wejści(?:a|em|u)\s+w\s+życie\s+(?:niniejszej\s+|tej\s+)?(?:ustawy|przepisu|przepisów|rozporządzenia|art\.)"
+    r"|dni(?:a|em|u)\s+(?:ogłoszenia\s+|wejścia\s+w\s+życie\s+)(?:niniejszej\s+)?ustawy"
+    r"|po\s+raz\s+pierwszy|\bdo\s+czasu\b|pozostaj[eą]\s+w\s+mocy|zachowuj[eą]\s+moc|przepisy\s+dotychczasowe"
+    r"|\((?:zawierający|zawierająca)\s", re.I)
+# "(Dz. U. z 2001 r. ...)", "ustawy z dnia 6 czerwca 1997 r.", "rozporzadzenia ... 2017/1129": rok aktu, nie termin
+ROK_AKTU_RE = re.compile(r"\((?:Dz\.|M\.\s*P)[^)]*\)|\b(?:ustaw|rozporządze|dyrektyw|decyzj|konwencj|umow|dekret|kodeks)\w*[^.;]{0,120}?\bz\s+dnia\s+\d+\s+\w+\s+\d{4}\s*r?\.?"
+                         r"|\d{4}/\d+|\bz\s+\d{4}\s*r\.\s*(?:poz|Nr)\b", re.I)
+ROK_RE = re.compile(r"(?:\b(?:w|za|na|od|do|po|przed|roku?|lata|latach|rok(?:iem|u)?|dni(?:a|em|u)|" + "|".join(MIESIACE) + r")\s+)((?:19|20)\d{2})\b", re.I)
+USTEP_CEL_RE = re.compile(r"(?:ust\.|§)\s*(\d+[a-z]*)")
+
+
+def _jednorazowy(tekst: str, rok: int) -> bool:
+    return bool(PRZEJSCIOWY_RE.search(tekst)) or any(
+        int(m[1]) < rok for m in ROK_RE.finditer(ROK_AKTU_RE.sub(" ", tekst)))
+
+
+def przejsciowy(teksty: dict[str, str], jid: str, rok: int = DZIS.year) -> bool:
+    """Czy odeslanie z jednostki `jid` stoi w przepisie jednorazowym albo przejsciowym: ona sama, jednostka nadrzedna
+    albo ustep tego samego artykulu, do ktorego sie odwoluje ("wniosek, o ktorym mowa w ust. 1")."""
+    lancuch = [jid] + rodzice(jid)
+    if any(_jednorazowy(teksty.get(x, ""), rok) for x in lancuch):
+        return True
+    art = next((x for x in lancuch if re.search(r"(?:^|-)arti_[^-]+$", x)), None)
+    if art is None:
+        return False
+    for x in lancuch:
+        for m in USTEP_CEL_RE.finditer(re.sub(r"art\.\s*\S+\s*(?:(?:ust\.|§|pkt|lit\.|,|i|oraz|lub)\s*[\d–^-]*[a-z]?\s*)*", " ", teksty.get(x, ""))):
+            cel = f"{art}-para_{m[1]}"
+            if cel not in lancuch and _jednorazowy(teksty.get(cel, ""), rok):
+                return True
+    return False
 
 
 def oznacz(wartosci) -> tuple:
@@ -87,7 +120,7 @@ def klasyfikuj(w: dict) -> list[dict]:
         zrodlo_zal = bool(re.search(r"(?:^|-)zal_", o["z"]))
         if cel in istniejace:  # uchylona
             kontekst = [o["z"]] + rodzice(o["z"])
-            if any(KONCOWE_RE.search(teksty.get(x, "")) or PRZEJSCIOWY_RE.search(teksty.get(x, "")) for x in kontekst):
+            if any(KONCOWE_RE.search(teksty.get(x, "")) for x in kontekst) or przejsciowy(teksty, o["z"]):
                 przyczyna, status = "przepis_przejsciowy", "historia"
             else:
                 przyczyna, status = "uchylony_w_tekscie_obowiazujacym", "usterka"

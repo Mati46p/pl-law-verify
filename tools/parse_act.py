@@ -57,20 +57,25 @@ DZU_RE = re.compile(r"Dz\.\s*U\.")
 # "art. 60, 62 i 63 Kodeksu karnego", "art. 92 i 93 Traktatu ..."). Nazwa wlasna aktu (wielka litera) moze stac bez spacji
 # po indeksie gornym ("art. 77^4Kodeksu"). Grupa `nazwa`: poczatek nazwy do rozpoznania w slowniku (#21).
 _NAZWY_WLASNE = (r"Wspólnotow\w+\s+Kodeks\w*|Kodeks\w*|Prawa\s+o|Konstytucj\w*|Ordynacj\w*|Prawa|Prawie|Prawem|Prawo|Traktat\w*|Konwencj\w*|Kart[aęy]|Układ\w*"
-                 r"|TFUE|TUE|Kpa|Kpc|Kpk|Kkw|Kks|Kro|Protokoł\w*|Dyrektyw\w*|Rozporządzeni\w*|Regulamin\w*|Statut\w*|Umow\w*|Ustaw[aąęy]|Dekret\w*|Pakt\w*")
-_PRZERWNIK = (r"[\s,;]|\bi\b|\boraz\b|\blub\b|\balbo\b|\bodpowiednio\b|[-–]|\d+[a-z]*(?:\^\d+[a-z]*)?(?!\d)|\bart\.|\bust\.|\bpkt\b|§"
-              r"|\blit\.|\b(?![iw]\b)[a-z]\b|\)|\([ivx]+\)|\bw\b|\bprzepis\w*|\bwydan\w+"
-              r"|\bzdani\w+|\bakapit\w*|\b(?:dział|rozdział|oddział|tytuł|księg|część|części)\w*|\b[IVX]+[a-z]*\b|\b(?:pierwsz|drugi|trzeci|czwart|piąt|ostatni)\w+|\btiret\b"
+                 r"|TFUE|TUE|Kpa|Kpc|Kpk|Kkw|Kks|Kro|Kodek-\s*s\w+|Protokoł\w*|Dyrektyw\w*|Rozporządzeni\w*|Regulamin\w*|Statut\w*|Umow\w*|Ustaw[aąęy]|Dekret\w*|Pakt\w*")
+_PRZERWNIK = (r"[\s,;—]|\bi\b|\boraz\b|\blub\b|\balbo\b|\bodpowiednio\b|[-–]|\d+[a-z]*(?:\^\d+[a-z]*)?(?!\d)|\bart\.|\bust\.|\bpkt\b|§"
+              r"|\blit\.|\bppkt\b|\b[ivx]{2,}\b|\bzałącznik\w*(?:\s+(?:nr\s+)?(?:\d+|[IVX]+))?\s+do\b|\b(?![iw]\b)[a-z]\b|\)|\([ivx]+\)|\bw\b|\bprzepis\w*|\bwydan\w+"
+              r"|\bzdani\w+|\bakapit\w*|\b(?:dział|rozdział|oddział|tytuł|księg|część|części)\w*|\b[IVX]+[a-z]*\b|\b(?:pierwsz|drugi|trzeci|czwart|piąt|ostatni)\w*|\btiret\b"
               r"|\btymi\s+przepis\w+|\btego\s+artykułu"
               r"|\bna\s+podstawie\b|\bw\s+związku\s+z\b|\bw\s+zw\.\s+z\b")
 # akty wskazywane slowem pospolitym (nie nazwa wlasna): "art. 7 lit. b rozporzadzenia 2137/85", "art. 5 ust. 1 dyrektywy Rady"
-_AKT_POSPOLITY = (r"tego\s+rozporządzenia|tej\s+dyrektywy|wymienion\w+\s+ustaw\w+|prawa\s+o|ustawy|ustawie|ustawą|kodeksu|rozporządzenia|rozporządzeniu|dekretu|dyrektywy|dyrektywie|decyzji\s+(?:Rady|Komisji)"
-                  r"|konwencji|traktatu|umowy|porozumienia|protokołu|statutu|karty|tego\s+kodeksu|tej\s+ustawy|w\s+brzmieniu\s+nadanym")
+_AKT_POSPOLITY = (r"tego\s+rozporządzenia|tej\s+dyrektywy|wymienion\w+\s+ustaw\w+|prawa\s+o|ustawy|ustawie|ustawą|kodeksu|rozporządzenia|rozporządzeniu|dekretu|dyrektywy|dyrektywie|decyzji\s+(?:wykonawczej\s+|delegowanej\s+)?(?:Rady|Komisji|Parlamentu)"
+                  r"|konwencji|traktatu|umowy|porozumienia|protokołu|statutu|karty|tego\s+kodeksu|tej\s+ustawy|w\s+brzmieniu\s+nadanym"
+                  r"|ustaw\s+(?:wymienion|zmienian|powołan|wskazan|określon)\w+|przepisów\s+emerytalnych")
 # przymiotnik przed nazwa aktu: "art. 9 unijnego kodeksu celnego"
-_PRZYMIOTNIK_AKTU = r"(?:(?:unijn|wspólnotow|europejsk)\w+\s+)?"
+_PRZYMIOTNIK_AKTU = r"(?:(?:unijn|wspólnotow|europejsk|powyższ|cytowan|powołan|wymienion|wspomnian|wykonawcz|delegowan)\w+\s+)?"
+# skrot kodeksu, takze malymi literami i z kropkami: "art. 91-95 K.p.a.", "art. 130 § 5 kkw", "art. 1142^1 k.p.c."
+_SKROT_KODEKSU = (r"[Kk]\.?\s?(?:[Pp]\.?\s?(?:[AaCcKkWw]\.?|[Ss]\.?\s?[Ww]\.?)?|[Kk]\.?\s?[SsWw]?\.?|[Cc]\.?|[Rr]\.?\s?(?:i\s?)?[Oo]\.?"
+                  r"|[Ss]\.?\s?[Hh]\.?|[Ww]\.?)(?![\w-])")
 OGON_AKTU_RE = re.compile(
     rf"^(?:{_PRZERWNIK})*"
     rf"(?:\s{_PRZYMIOTNIK_AKTU}(?:{_AKT_POSPOLITY})\b"
+    rf"|\s*{_SKROT_KODEKSU}"
     rf"|\s*(?:tego\s+)?{_PRZYMIOTNIK_AKTU}(?P<nazwa>(?:{_NAZWY_WLASNE})\b(?:\s+[a-ząćęłńóśźż]+){{0,3}}))")
 # odeslanie poprzedzone "w zakresie/czesci dotyczacym ..." (przepisy wchodzace w zycie): dotyczy aktu zmienianego
 DOTYCZACYM_RE = re.compile(r"dotycząc\w+\s+(?:przepis\w+\s+)?$")
@@ -111,6 +116,11 @@ def _slownik() -> list:
         return _SLOWNIK
     import glob
     import os
+    zapis = os.environ.get("LEAN_PL_LAW_SLOWNIK")  # przebieg pomiarowy: gotowy slownik zamiast czytania ~27 tys. plikow
+    if zapis and os.path.isfile(zapis):
+        with open(zapis, encoding="utf-8") as fh:
+            _SLOWNIK = [(tuple(k), v) for k, v in json.load(fh)]
+        return _SLOWNIK
     kat = [os.environ.get("LEAN_PL_LAW_DATA"), os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data"),
            os.path.join(os.path.expanduser("~"), "pl-law-verify", "data")]
     wpisy: dict[tuple, tuple] = {}
@@ -133,6 +143,9 @@ def _slownik() -> list:
                 wpisy[klucz] = eli
         break
     _SLOWNIK = sorted(((k, v[1]) for k, v in wpisy.items()), key=lambda x: -len(x[0]))
+    if zapis:
+        with open(zapis, "w", encoding="utf-8") as fh:
+            json.dump(_SLOWNIK, fh, ensure_ascii=False)
     return _SLOWNIK
 
 
@@ -184,7 +197,7 @@ def _obce_w_tekscie(tekst: str, m: re.Match, tylko_ogon: bool = False) -> tuple[
 # Jednostka uchylona: caly jej tekst to numer + "(uchylony/uchylona/uchylone)", np. "Art. 5. (uchylony)",
 # "§ 2. (uchylony)", "3) (uchylony)". Zwykle zdanie z "uchylenie"/"uchyla się" nie pasuje (kotwica na caly tekst).
 UCHYLONA_RE = re.compile(
-    r"^(?:Art\.\s*\S+?\.|§\s*\S+?\.|\S+?\)|\S+?\.|[-–])?\s*\(\s*uchylon[aey]\s*\)\s*[;.,]?$", re.I)
+    r"^(?:Art\.\s*\S+?\.|§\s*\S+?\.|\S+?\)|\S+?\.|[-–])?\s*\(\s*(?:uchylon[aey]|utracił[ao]?\s+moc)\s*\)\s*[;.,]?$", re.I)
 
 
 # Tekst jednostki PO zamknietym cytacie, bedacy samym wyliczeniem numerow ("1296, 1585 i 1924."): ogon przypisu/wykazu,
@@ -664,8 +677,11 @@ def parsuj(sciezka: str) -> dict:
                    for x in [o["z"]] + rodzice(o["z"]))
         koncowe = any(KONCOWE_RE.search(teksty.get(x, "")) for x in [o["z"]] + rodzice(o["z"]))
         nowela_o = nowela_akt or _norm(o["art"]) in nowela
-        if (koncowe or nowela_o or inny) and _adres_celu(o) not in istn:
-            powod = "inny_akt" if inny else "koncowe" if koncowe else "nowela"  # kolejnosc: najmocniejsze wskazanie
+        # w ustawie kazdy przepis stoi w artykule; jednostka poza artykulem to rozporzadzenie, instrukcja albo zalacznik,
+        # a jej "art. N" bez celu wskazuje ustawe, na ktorej podstawie ja wydano (Refs #123)
+        poza_art = not any(k == "art" for k, _ in _adres(o["z"]))
+        if (koncowe or nowela_o or inny or poza_art) and _adres_celu(o) not in istn:
+            powod = "inny_akt" if inny else "koncowe" if koncowe else "nowela" if nowela_o else "zrodlo_poza_artykulem"  # kolejnosc: najmocniejsze wskazanie
             obce.append({**o, "cel": o.get("cel"), "powod": "brak_celu:" + powod})
         else:
             zostaje.append(o)

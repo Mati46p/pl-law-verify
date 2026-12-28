@@ -1,0 +1,124 @@
+"""Reguly dodane po kontroli 100 znalezisk (#123): odeslania do innych aktow, przepisy jednorazowe, luki po uchylonych
+rozdzialach, "(utracił moc)". Kazda para: przypadek falszywy z kontroli i podobny przypadek, ktory ma zostac usterka."""
+import os
+import pathlib
+import sys
+import tempfile
+import unittest
+
+KATALOG = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.dirname(KATALOG))
+import check_refs  # noqa: E402
+import gen_lean  # noqa: E402
+import parse_act  # noqa: E402
+
+
+def j(rodzaj: str, jid: str, tekst: str) -> str:
+    return f'<div class="unit unit_{rodzaj} pro-text" id="{jid}">{tekst}</div>'
+
+
+class Baza(unittest.TestCase):
+    def setUp(self):
+        self._stary = parse_act._SLOWNIK
+        parse_act._SLOWNIK = []
+
+    def tearDown(self):
+        parse_act._SLOWNIK = self._stary
+
+    def plik(self, *czesci: str) -> str:
+        with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False, encoding="utf-8") as f:
+            f.write("<html><body>" + "\n".join(czesci) + "</body></html>")
+        self.addCleanup(os.unlink, f.name)
+        return f.name
+
+    def generuj(self, *czesci: str):
+        luki: list = []
+        kod, _, _, brak, uchylone = gen_lean.generuj_pelny(self.plik(*czesci), "DU/2000/1", "Ustawa", None, luki)
+        return kod, brak, uchylone, luki
+
+
+class TestOdeslaniaObce(Baza):
+    def obce(self, tekst: str) -> bool:
+        m = parse_act.REF_RE.search(tekst)
+        return bool(m["dalej"]) or parse_act._obce_w_tekscie(tekst, m)[0]
+
+    def test_inny_akt(self):
+        for t in ("art. 91—95 K.p.a.", "art. 130 § 5 kkw.", "art. 1142^1 i art. 1142^4 k.p.c.;", "art. 185a k.p.k. jest",
+                  "art. 153 i 154 Kodek- su pracy.", "art. 22 powyższej konwencji handlowej.",
+                  "art. 24a lub art. 184 przepisów emerytalnych, dodatek", "art. 1 ust. 2 decyzji wykonawczej Komisji 2014/880/UE",
+                  "art. 6 ust. 2–4 załącznika I do rozporządzenia 651/2014/UE",
+                  "art. 39 ust. 1 lit. d ppkt iii tiret drugie rozporządzenia 2018/848",
+                  "art. 87 ust. 3 ustaw wymienionych w ust. 4.", "art. 23 ust. 2 akapit drugi lub art. 27 rozporządzenia 2017/1129",
+                  "art. 24 ust. 1—3 ustawy."):
+            self.assertTrue(self.obce(t), t)
+
+    def test_wlasny_akt(self):
+        for t in ("art. 14 pkt 1 i 2.", "art. 65 ust. 8, badania kontrolne", "art. 13 ust. 2 pkt 2 lit. a, w oprogramowaniu",
+                  "art. 4 ust. 4 i art. 6 stosuje się", "art. 5 kwotę", "art. 30i ust. 1, lub podał", "art. 7 ust. 1 lit. a, oraz wnioski"):
+            self.assertFalse(self.obce(t), t)
+
+    def test_akt_bez_artykulow(self):
+        _, brak, _, _ = self.generuj(j("para", "para_1", "§ 1. Wniosek, o którym mowa w art. 93 ust. 2a, składa się na piśmie."))
+        self.assertEqual(brak, [])
+
+    def test_cel_w_pominietym_artykule(self):
+        _, brak, _, _ = self.generuj(j("arti", "arti_1", "Art. 1. Zwolnienia, o których mowa w art. 2 pkt 2, stanowią pomoc."),
+                                     j("arti", "arti_2", "Art. 2. (pominięte)"))
+        self.assertEqual(brak, [])
+
+    def test_brak_celu_w_ustawie_zostaje(self):
+        _, brak, _, _ = self.generuj(j("arti", "arti_1", "Art. 1. Decyzja, o której mowa w art. 14, jest ostateczna."),
+                                     j("arti", "arti_2", "Art. 2. Tekst."))
+        self.assertEqual([b["przepis"] for b in brak], ["art. 1"])
+
+
+class TestPrzejsciowe(unittest.TestCase):
+    def test_wyciszane(self):
+        for t in ("Art. 86a. Przepisu art. 86 ust. 1 pkt 1 nie stosuje się w roku 2013.",
+                  "określoną w art. 34, w brzmieniu obowiązującym w dniu 31 grudnia 2006 r.",
+                  "informację, o której mowa w art. 4, przekazuje w terminie 2 miesięcy od dnia wejścia w życie ustawy.",
+                  "raport, o którym mowa w art. 88 ust. 1, za 2019 r. sporządza się do dnia 30 listopada 2020 r."):
+            self.assertTrue(check_refs.przejsciowy({"arti_9": t}, "arti_9"), t)
+
+    def test_zostaja(self):
+        for t in ("w trybie określonym w art. 92 ust. 3 i 4.",
+                  "ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2001 r. poz. 5), o której mowa w art. 65",
+                  "sprawozdanie, o którym mowa w art. 30i, przekazuje się do dnia 31 marca każdego roku",
+                  "o którym mowa w art. 7 rozporządzenia 2017/1129"):
+            self.assertFalse(check_refs.przejsciowy({"arti_9": t}, "arti_9"), t)
+
+    def test_ustep_do_ktorego_odsyla(self):
+        teksty = {"arti_84": "Art. 84.", "arti_84-para_1": "1. Prawo złożenia wniosku w okresie 2 miesięcy od dnia wejścia w życie ustawy.",
+                  "arti_84-para_2": "2. Opłata wynosi 5 zł, zgodnie z art. 7.",
+                  "arti_84-para_3": "3. Wniosek, o którym mowa w ust. 1, zawiera dane określone w art. 7 ust. 3."}
+        self.assertTrue(check_refs.przejsciowy(teksty, "arti_84-para_3"))
+        self.assertFalse(check_refs.przejsciowy(teksty, "arti_84-para_2"))
+
+
+class TestLuki(Baza):
+    def luki(self, miedzy: str) -> list:
+        kod, _, _, luki = self.generuj(j("arti", "arti_1", "Art. 1. Tekst."), miedzy, j("arti", "arti_5", "Art. 5. Tekst."))
+        self.kod = kod
+        return luki
+
+    def test_uchylony_rozdzial(self):
+        for t in ("<p>Rozdział 2 (uchylony)</p>", "<p>DZIAŁ JEDENASTY (uchylony)</p>", "<p>(Rozdział 3 – uchylony)</p>",
+                  "<p>Rozdział 2 Przepisy karne (uchylony)</p>", "<p>art. 2–4 skreślone (Dz.U. z 2001 r.)</p>"):
+            self.assertEqual(self.luki(t), [], t)
+        self.assertIn("artNums := [1, 2, 3, 4, 5]", self.kod)
+
+    def test_prawdziwa_luka(self):
+        for t in ("<p>Rozdział 2 Przepisy karne</p>", "", j("para", "arti_1-para_2", "2. (uchylony)"),
+                  "<p>Rozdział 2</p>" + j("arti", "arti_1a", "Art. 1a. (uchylony)")):
+            self.assertEqual(len(self.luki(t)), 1, t)
+
+
+class TestUtracilMoc(unittest.TestCase):
+    def test_jak_uchylony(self):
+        for t in ("Art. 5. (utracił moc).", "§ 4. (utracił moc)", "4) (utraciło moc)", "2. (uchylony)"):
+            self.assertTrue(parse_act.UCHYLONA_RE.match(t), t)
+        self.assertFalse(parse_act.UCHYLONA_RE.match("4. Decyzja, która utraciła moc, podlega zwrotowi."))
+
+
+if __name__ == "__main__":
+    unittest.main()
