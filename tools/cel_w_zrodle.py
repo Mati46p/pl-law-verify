@@ -29,6 +29,16 @@ _NAZWY_USUNIETYCH = {"uchylon": "uchylony", "pominięt": "pominięty", "skreślo
 _NOWELA_RE = re.compile(r"Art\.\s*1\.\s+(?:[^\n]*\n){0,6}?[^\n]*wprowadza\s+się\s+(?:następujące\s+)?zmiany")
 
 
+def _ciag_dalej(n: int, nastepne: list) -> bool:
+    """Duza luka (wiele pominietych artykulow) jest prawdziwa, gdy dwa kolejne naglowki ida dalej od `n`."""
+    for m in nastepne:
+        k = int(m["nr"])
+        if not n <= k <= n + 2:
+            return False
+        n = int(m["do"] or k)
+    return len(nastepne) == 2
+
+
 def artykuly_z_tekstu(tekst: str, poz: str | None = None) -> dict[str, str]:
     """Artykuly aktu w plaskim tekscie: numer ("53", "53a", "53^1") -> "" albo "uchylony"/"pominięty"/... .
     `poz` = pozycja w Dzienniku Ustaw: jesli stoi sama w wierszu, czytanie zaczyna sie od niej (skan calej strony)."""
@@ -37,24 +47,27 @@ def artykuly_z_tekstu(tekst: str, poz: str | None = None) -> dict[str, str]:
         tekst = tekst[m.end():]
     nowela = bool(_NOWELA_RE.search(tekst))
     ciagi: list[dict[str, str]] = []  # nowy ciag od "Art. 1." (inny akt na tej samej stronie)
-    ost = 0
-    for m in _NAGLOWEK_RE.finditer(tekst):
+    ost, ost_sup = 0, 0  # ostatni numer artykulu i ostatni indeks gorny przy nim
+    naglowki = list(_NAGLOWEK_RE.finditer(tekst))
+    for i, m in enumerate(naglowki):
         if m["cytat"]:
             continue
         przed = tekst[max(0, m.start() - 60):m.start()].rstrip()
         if re.search(r"brzmieni[eu]\s*:$", przed):
             continue
         n, lit, sup = int(m["nr"]), m["lit"], m["sup"] or m["sup2"]
-        if ciagi and not lit and not sup and n > ost + MAKS_SKOK:  # PDF skleja indeks gorny: "Art. 531." = art. 53^1
+        if ciagi and not lit and not sup and not m["do"] and n > ost + 1:  # PDF skleja indeks gorny: "Art. 531." = art. 53^1
             cyfry = m["nr"]
             for baza in (str(ost), str(ost + 1)):
-                if ost and cyfry.startswith(baza) and 1 <= len(cyfry) - len(baza) <= 2:
-                    n, sup = int(baza), cyfry[len(baza):]
+                # tylko indeks 1 albo nastepny po poprzednim, inaczej "Art. 30." po art. 3 udawaloby art. 3^0
+                nast = str(ost_sup + 1 if int(baza) == ost else 1)
+                if ost and cyfry == baza + nast:
+                    n, sup = int(baza), nast
                     break
         if n == 1 and not lit and not sup and (not ciagi or ost > 1):
             ciagi.append({})
             ost = 0
-        if not ciagi or not (ost <= n <= ost + MAKS_SKOK) or (nowela and (lit or sup)):
+        if not ciagi or n < ost or (n > ost + MAKS_SKOK and (nowela or not _ciag_dalej(n, naglowki[i + 1:i + 3]))) or (nowela and (lit or sup)):
             continue
         reszta = tekst[m.end():m.end() + 80]
         u = _USUNIETY_RE.match(reszta)
@@ -67,6 +80,7 @@ def artykuly_z_tekstu(tekst: str, poz: str | None = None) -> dict[str, str]:
             n = do
         else:
             ciagi[-1].setdefault(klucz, stan)
+        ost_sup = int(re.match(r"\d+", sup)[0]) if sup else ost_sup if n == ost else 0
         ost = n
     # akt bez "Art. 1." na poczatku wiersza nie daje pewnosci; przy kilku ciagach bierzemy najdluzszy
     return max(ciagi, key=len) if ciagi else {}

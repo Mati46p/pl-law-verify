@@ -122,3 +122,20 @@ class TestUtracilMoc(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_zgubiony_numer():
+    from gen_lean import zgubiony_numer
+    a47k, u2 = (("art", "47k"),), (("art", "5"), ("ust", "2"))
+    ist = {a47k, a47k + (("pkt", "8"),), a47k + (("pkt", "9"),), (("art", "5"),), u2, u2 + (("lit", "c"),)}
+    assert zgubiony_numer(a47k + (("pkt", "1"),), ist)  # art. 47k zaczyna sie od pkt 8: pkt 1 zgubil odczyt
+    assert not zgubiony_numer(a47k + (("pkt", "12"),), ist)  # za ostatnim: blad odeslania zostaje znaleziskiem
+    assert not zgubiony_numer(a47k + (("pkt", "8a"),), ist)  # numer z litera mogl nigdy nie istniec
+    assert zgubiony_numer(u2 + (("lit", "b"),), ist) and not zgubiony_numer(u2 + (("lit", "d"),), ist)
+    assert not zgubiony_numer(u2, ist) and not zgubiony_numer((("art", "7"), ("ust", "1")), {(("art", "5"),)})
+
+
+def test_termin_calego_aktu():
+    from build_all import CALY_AKT_DO_RE
+    assert CALY_AKT_DO_RE.search("§ 20. Rozporządzenie obowiązuje do dnia 30 czerwca 2021 r.")
+    assert not CALY_AKT_DO_RE.search("Przepis ust. 1 obowiązuje do dnia 30 czerwca 2021 r.")

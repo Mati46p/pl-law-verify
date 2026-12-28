@@ -12,6 +12,9 @@ Konserwatywnie (brak zgadywania): wpis powstaje tylko wtedy, gdy w jednej klauzu
   - data utraty mocy da sie wyliczyc: ogloszenie wyroku w Dz.U. (art. 190 ust. 3 Konstytucji) albo "po upływie
     N miesiecy/dni od dnia ogloszenia" albo data bezwzgledna; inne sformulowanie "traci moc" = pominiecie wyroku.
 Wyroki sprzed Konstytucji z 1997 r. (17.10.1997) pomijamy: Sejm mogl odrzucic orzeczenie TK.
+Wyrok interpretacyjny ("rozumiany w ten sposob, ze", "rozumiany jako", "w rozumieniu") dostaje w_zakresie: przepis obowiazuje.
+Wpis o przepisie zmienionym po wyroku (tools/wyroki_zmiany.py) dostaje pole "pominiety" i zostaje w pliku jako slad;
+wczytaj_held go nie zwraca. LEAN_PL_LAW_HELD = inny plik niz <dane>/tk/held.json.
 Nie ma dopasowania, gdy akt nazwany jest tylko skrotem ("ustawy o ...") albo odsylaczem ("ustawy powolanej w ...").
 """
 import argparse
@@ -22,6 +25,8 @@ import os
 import pathlib
 import re
 import sys
+
+import wyroki_zmiany
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 KONSTYTUCJA = "1997-10-17"
@@ -190,7 +195,7 @@ def dodatnie(reszta: str) -> bool:
 
 
 def zakres(podmiot: str) -> bool:
-    return bool(re.search(r"w\s+zakresie|w\s+części|w\s+rozumieniu|w\s+brzmieniu", podmiot, re.I))
+    return bool(re.search(r"w\s+zakresie|w\s+części|w\s+rozumieniu|w\s+brzmieniu|\brozumian\w*", podmiot, re.I))
 
 
 def z_wyroku(surowy_html: str, ogloszenie: str, klucze_aktow: dict, dzis: str):
@@ -288,25 +293,34 @@ def zbuduj(dane: pathlib.Path, dzis: str | None = None) -> dict:
             st["wpisy"] += 1
     for lst in held.values():
         lst.sort(key=lambda x: (x["adres"], x["wyrok"]))
+    st["pominiety_zmienione"], bez_tekstu = wyroki_zmiany.oznacz(held, dane, dzis)
+    st["nowele_bez_html"] = len(bez_tekstu)
     return {"held": dict(sorted(held.items())), "statystyki": st}
 
 
-def wczytaj_held(dane: pathlib.Path) -> dict:
-    """held.json -> {eli: [wpis]}; brak pliku = brak wyrokow."""
-    p = dane / "tk" / "held.json"
+def wczytaj_held(dane: pathlib.Path, wszystkie: bool = False) -> dict:
+    """held.json (albo LEAN_PL_LAW_HELD) -> {eli: [wpis]} bez wpisow "pominiety"; brak pliku = brak wyrokow."""
+    inny = os.environ.get("LEAN_PL_LAW_HELD")
+    p = pathlib.Path(inny) if inny else dane / "tk" / "held.json"
     if not p.exists():
         return {}
-    return json.loads(p.read_text(encoding="utf-8")).get("held", {})
+    held = json.loads(p.read_text(encoding="utf-8")).get("held", {})
+    if wszystkie:
+        return held
+    czynne = {eli: [w for w in lst if not w.get("pominiety")] for eli, lst in held.items()}
+    return {eli: lst for eli, lst in czynne.items() if lst}
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dane", default=os.environ.get("LEAN_PL_LAW_DATA") or str(ROOT / "data"))
+    ap.add_argument("--wyjscie", help="plik wynikowy zamiast <dane>/tk/held.json")
     a = ap.parse_args()
     dane = pathlib.Path(a.dane)
     w = zbuduj(dane)
-    (dane / "tk").mkdir(parents=True, exist_ok=True)
-    (dane / "tk" / "held.json").write_text(json.dumps(w, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    wyjscie = pathlib.Path(a.wyjscie) if a.wyjscie else dane / "tk" / "held.json"
+    wyjscie.parent.mkdir(parents=True, exist_ok=True)
+    wyjscie.write_text(json.dumps(w, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(json.dumps(w["statystyki"], ensure_ascii=False), "akty:", len(w["held"]))
 
 

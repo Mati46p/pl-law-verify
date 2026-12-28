@@ -101,6 +101,19 @@ BLOK_UCHYLONY_RE = re.compile(
     rf"|\(\s*{_NAGLOWEK}\s+[^()]{{1,80}}?[–-]\s*{_KONIEC_MOCY}", re.I)
 
 
+def zgubiony_numer(cel: tuple, istniejace: set) -> bool:
+    """Czy brakujacy poziom celu lezy w srodku numeracji rodzenstwa ("pkt 1", gdy art. 47k zaczyna sie od pkt 8). Prawodawca
+    uchylonej jednostki nie usuwa bez sladu, wiec dziura bez "(uchylony)" to zgubiony odczyt, nie bledne odeslanie (#123)."""
+    i = next((i for i in range(1, len(cel) + 1) if cel[:i] not in istniejace), None)
+    if i is None:
+        return False
+    poziom, n = cel[i - 1]
+    inne = {a[i - 1][1] for a in istniejace if len(a) == i and a[:-1] == cel[:i - 1] and a[-1][0] == poziom}
+    if n.isdigit():
+        return any(int(x) > int(n) for x in inne if x.isdigit())
+    return len(n) == 1 and n.isalpha() and any(len(x) == 1 and x.isalpha() and x > n for x in inne)
+
+
 def luki_wyjasnione(html: str, pary: list[tuple[int, int]]) -> list[tuple[int, int]]:
     """Luki, ktore tlumaczy sam tekst: miedzy art. lo i art. hi stoi uchylony rozdzial/dzial albo adnotacja o brakujacym
     artykule ("art. 11 skreśla się", "art. 2 i 3 skreślony"). To nie jest wada numeracji (Refs #123)."""
@@ -269,6 +282,7 @@ def generuj_pelny(html: str, eli: str, title: str,
             szczegoly.append({"przepis": tekst_adresu(s), "odeslanie": o["tekst"], "cel": tekst_adresu(cel),
                               # artykulu nie ma wcale: build_all pyta o niego inne teksty aktu (cel_w_zrodle.py)
                               "brak_artykulu": cel[0][1] if cel[:1] not in istniejace else None,
+                              "zgubiony": zgubiony_numer(cel, istniejace),
                               "jednorazowy": przejsciowy(teksty, o["z"]),
                               "cytat": wycinek(teksty.get(o["z"], ""), o["tekst"])})
 

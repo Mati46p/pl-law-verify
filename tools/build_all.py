@@ -129,6 +129,8 @@ def link(rok: str, poz: str, meta: dict) -> str:
 
 
 LIMIT_BLEDU = 2000
+# "Rozporządzenie obowiązuje do dnia 30 czerwca 2021 r.": termin calego aktu, nie jednego przepisu
+CALY_AKT_DO_RE = re.compile(r"\b(?:Rozporządzenie|Ustawa|Dekret)\s+(?:niniejsz\w+\s+)?obowiązuje\s+do\s+dnia\b")
 ANSI_RE = re.compile(r"\x1b\[[0-9;]*[A-Za-z]")
 BUDUJE_RE = re.compile(r"^\W*\[\d+/\d+\]\s+Building\s+(\S+)")
 KONIEC_BLOKU_RE = re.compile(r"^(\W*\[\d+/\d+\]|Some required builds|Build failed|error: build failed)")
@@ -368,6 +370,8 @@ def main() -> None:
             # moze byc brakiem w zbiorze, nie w prawie: 326 usterek w 713 aktach HF vs 128 w 2964 z HTML
             kat = "niepewne"
             akt["tekst"] = "drzewo_hf"
+        # tekst pierwotny nie pomija numerow, a drzewo HF gubi jednostki: tam niewyjasniona luka to blad odczytu (#123)
+        luka_to_odczyt = skad_drzewo or st["status"].startswith("pierwotny")
         w = parsuj(sciezka)
         if stem in ocr_bez_pliku and w["jednostki"] and not ta:  # jedyne zrodlo to OCR: usterki jako niepewne (#105)
             ta = {"zrodlo": "ocr_uklad", "data_wersji": meta.get("announcementDate") or "brak daty", "czy_aktualny": False}
@@ -418,6 +422,11 @@ def main() -> None:
                                 "twierdzenie": f"PlLaw.Acts.{nazwa}.faults_broken", "kategoria": kat,
                                 "rodzaj": "odeslanie_do_uchylonego", **akt})
                 continue
+            if not gdzie and s["zgubiony"] and (not s["brak_artykulu"] or luka_to_odczyt):
+                usterki.append({"eli": eli, "przepis": s["cel"], "cytat": "brak w odczycie: luka w numeracji bez śladu uchylenia",
+                                "link": lnk, "twierdzenie": "", "kategoria": "zrodlo",
+                                "rodzaj": "artykul_zgubiony_w_odczycie", **akt})
+                continue
             if gdzie:
                 usterki.append({"eli": eli, "przepis": f"art. {s['brak_artykulu']}", "cytat": f"brak w odczycie, jest w: {gdzie}",
                                 "link": lnk, "twierdzenie": "", "kategoria": "zrodlo",
@@ -437,6 +446,10 @@ def main() -> None:
                     if ":" not in g:
                         usterki.append({"eli": eli, "przepis": f"art. {n}", "cytat": f"brak w odczycie, jest w: {g}", "link": lnk,
                                         "twierdzenie": "", "kategoria": "zrodlo", "rodzaj": "artykul_zgubiony_w_odczycie", **akt})
+                continue
+            if luka_to_odczyt or akt.get("tekst") == "ocr_uklad":
+                usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk, "twierdzenie": "",
+                                "kategoria": "zrodlo", "rodzaj": "artykul_zgubiony_w_odczycie", **akt})
                 continue
             usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
                             "twierdzenie": f"PlLaw.Acts.{nazwa}.gaps_real", "kategoria": kat,
@@ -459,9 +472,11 @@ def main() -> None:
         else:
             przet = przeterminowanie.przeterminowane_aktu(plik_daty, eli)
         for p in przet:  # bez twierdzenia Lean: data końcowa wyłuskana wzorcem
+            # caly akt "obowiazuje do dnia D", a wedlug ELI nadal obowiazuje: przedluzono go, wiec stary jest tekst z drzewa HF
+            stary_tekst = skad_drzewo and meta.get("inForce") == "IN_FORCE" and CALY_AKT_DO_RE.search(p["cytat"])
             usterki.append({"eli": eli, "przepis": re.sub(r"^(?:[a-z]{4}_[^-]+-)+(?=arti_)", "", p["adres"]),  # bez rozdzialu/dzialu: "arti_13-para_2"
                              "cytat": p["cytat"], "link": lnk,
-                            "twierdzenie": "", "kategoria": kat, "rodzaj": p["rodzaj"], "zrodlo": "mechaniczne",
+                            "twierdzenie": "", "kategoria": "zrodlo" if stary_tekst else kat, "rodzaj": p["rodzaj"], "zrodlo": "mechaniczne",
                             "data_konca": p["data_konca"], **akt})
         print(f"{eli}{' [drzewo HF]' if skad_drzewo else ''}: odeslania poprawne {ok}, usterki prawa {zle}, usterki zrodla {len(w['usterki_zrodla'])}")
 

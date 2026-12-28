@@ -96,6 +96,51 @@ ART_PRZYPIS_RE = re.compile(r"^Art\.\s*(\d+)([a-z]{0,3})(\d*)\)\s*(?=[A-ZĄĆĘ�
 NBSP_RE = re.compile(r"&nbsp;|&#160;|&#xa0;", re.I)
 
 
+# cyfra 1 odczytana jako t, l, I, i ("Art. 1t.", "Art. i7.") albo numer rozbity spacja ("Art. 3 5."); "Arf." to OCR "Art."
+ZEPSUTY_ART_RE = re.compile(r"(?:^(?:#+\s*|\*\*)?|(?<=[.;”)])\s+)Ar[tf]\.[\s\u00a0]*(?P<nr>\d \d|\d\d \d|\d{0,2}[tlIi]\d{0,2}|\d+)\.(?=\s*$|\s+(?:[A-ZĄĆĘŁŃÓŚŹŻ(„]|\d+\.))")
+
+
+def popraw_numery_artykulow(tekst: str) -> str:
+    """Numer artykulu zepsuty przez OCR. Poprawka tylko wtedy, gdy daje numer nastepny po ostatnim i nie ma go na poczatku
+    zadnego wiersza (DU/2026/252, DU/1969/151, DU/1952/309)."""
+    maja = {int(n) for n in re.findall(r"(?m)^(?:#+\s*|\*\*)?Art\.[\s\u00a0]*(\d+)[a-zł]{0,6}(?:\^\w+|<sup>\w+</sup>)?(?:\[\^\d+\])?\s*\.", tekst)}
+    out, ost = [], None
+    for w in tekst.split("\n"):
+        if m := re.match(r"(?:#+\s*|\*\*)?Art\.[\s\u00a0]*(\d+)[a-hj-kmnoprsuwz]{0,3}(?:\^\w+|<sup>\w+</sup>)?\s*\.", w):
+            ost = int(m[1])
+        while ost is not None and ost + 1 not in maja:
+            cel = str(ost + 1)
+            m = next((m for m in ZEPSUTY_ART_RE.finditer(w) if re.sub(r"[tlIi]", "1", m["nr"].replace(" ", "")) == cel
+                      and (m["nr"] != cel or m[0].lstrip("#* \t").startswith("Arf"))), None)
+            if not m:
+                break
+            if w[:m.start()].strip():
+                out.append(w[:m.start()])
+            w, ost = f"### Art. {cel}. " + w[m.end():].strip(), ost + 1
+            maja.add(ost)
+        out.append(w)
+    return "\n".join(out)
+
+
+_WIELKA = r"[A-ZĄĆĘŁŃÓŚŹŻ](?=[a-ząćęłńóśźż]|\s)"
+USTEP_BEZ_SPACJI_RE = re.compile(rf"^(\d+)\.(?={_WIELKA})")
+
+
+def rozetnij_ustepy_naglowka(w: str) -> str:
+    """"### Art. 25. 1.Informacje ... 2. W przypadkach ..." -> ustepy w osobnych wierszach. Tylko ciag kolejnych numerow od 1,
+    kazdy nastepny po koncu zdania i przed wielka litera, nigdy po skrocie jednostki ("w ust. 2. Przepis")."""
+    m = re.match(rf"((?:#+\s*|\*\*)?Art\.[\s\u00a0]*\d+[a-z]{{0,3}}(?:\^\d+)?\s*\.(?:\*\*)?)\s*1\.\s*(?={_WIELKA})", w)
+    if not m:
+        return w
+    wynik, reszta, n = [m[1] + " 1. "], w[m.end():], 2
+    while nast := re.search(rf"(?<=[.;:”])(?<!\b(?:art|ust|pkt|poz|str|lit)\.)(?<!\bzm\.)(?<!\b(?:Nr|nr|lp)\.)\s+{n}\.\s*(?={_WIELKA})", reszta):
+        wynik[-1] += reszta[:nast.start()]
+        wynik.append(f"{n}. ")
+        reszta, n = reszta[nast.end():], n + 1
+    wynik[-1] += reszta
+    return "\n".join(wynik)
+
+
 def przygotuj_tekst(tekst: str) -> str:
     """Zrodlo w stylu ISAP (np. 1920_178.txt, Refs #112): twarde spacje jako literalne "&nbsp;" (psuja "Art.&nbsp;5.") oraz
     etykieta jednostki ("2.", "1)", "a)", "-") sama w wierszu, a tresc w kolejnych. Etykieta sklejana z nastepnym niepustym wierszem."""
@@ -227,7 +272,8 @@ def konwertuj(tekst: str, ocr: bool = False) -> str:
     if ocr:
         tekst = rozetnij_artykuly(tekst)
     else:
-        tekst = cytowane_artykuly(popraw_naglowki_artykulow(tekst))
+        tekst = cytowane_artykuly(popraw_numery_artykulow(popraw_naglowki_artykulow(tekst)))
+    tekst = "\n".join(rozetnij_ustepy_naglowka(w) for w in tekst.split("\n"))
     tekst = "\n".join(rozetnij_ustepy(w) for w in tekst.split("\n"))
     rzym = artykuly_rzymskie(tekst)
     wzor_art = ART_RZYMSKI_RE if rzym else ART_RE
@@ -313,6 +359,9 @@ def konwertuj(tekst: str, ocr: bool = False) -> str:
         if art is None:
             continue
         nowa = None
+        # "2.Tekst" bez spacji: tylko ustep kolejny po biezacym
+        if (m := USTEP_BEZ_SPACJI_RE.match(w)) and int(m[1]) == (int(re.match(r"\d+", ust)[0]) + 1 if ust else 1):
+            w = f"{m[1]}. {w[m.end():]}"
         if (m := USTEP_RE.match(w)):
             nowa = (f"arti_{art}-para_{_id_num(m[2])}", "para", f"{'§ ' if m[1] else ''}{m[2]}. ", m[3])
             nast = (_id_num(m[2]), None, None, 0)
