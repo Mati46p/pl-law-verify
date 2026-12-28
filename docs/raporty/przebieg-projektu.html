@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Przebieg projektu pl-law-verify</title>
+<style>
+:root{--bg:#f7f6f2;--fg:#1c1c1a;--mut:#62615b;--card:#fff;--line:#e3e1d9;--acc:#b3261e;--ok:#2e7d4f}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141413;--fg:#ecebe6;--mut:#a5a39b;--card:#1d1d1b;--line:#2f2e2b;--acc:#ef6b5f;--ok:#5fbf86}}
+:root[data-theme="dark"]{--bg:#141413;--fg:#ecebe6;--mut:#a5a39b;--card:#1d1d1b;--line:#2f2e2b;--acc:#ef6b5f;--ok:#5fbf86}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:920px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:clamp(26px,5vw,40px);line-height:1.15;margin:0 0 8px}
+h2{font-size:22px;margin:40px 0 12px}
+p{max-width:70ch}
+p.lead{font-size:18px;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.big{font-size:32px;font-weight:700;font-variant-numeric:tabular-nums}
+.big.ok{color:var(--ok)}.big.zle{color:var(--acc)}
+.lbl,.src{color:var(--mut);font-size:14px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px}
+th,td{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mut);font-weight:600}
+td.n,th.n{text-align:right;white-space:nowrap}
+.wrap{overflow-x:auto}
+li+li{margin-top:6px}
+a{color:inherit}
+</style>
+</head>
+<body>
+<main>
+<h1>Przebieg projektu pl-law-verify</h1>
+<p class="lead">Dane i kontrola struktury ustaw są gotowe. Nie wiemy natomiast, ile z opublikowanych „pewnych” znalezisk jest prawdziwych, i to jest dziś największe ryzyko projektu.</p>
+<p class="src">Okres: 9–28 grudnia 2026. Stan prawny danych: 19 grudnia 2026. Ostatnie wydanie: 28 grudnia 2026.</p>
+
+<div class="grid">
+  <div class="card"><div class="big ok">6142 z 6142</div><div class="lbl">ustaw w mocy ma tekst i moduł w Lean</div></div>
+  <div class="card"><div class="big ok">3703 z 3703</div><div class="lbl">samodzielnych ustaw ma dowód, że tekst jest aktualny</div></div>
+  <div class="card"><div class="big">1368</div><div class="lbl">znalezisk opublikowanych, w tym 1128 oznaczonych jako pewne</div></div>
+  <div class="card"><div class="big zle">brak pomiaru</div><div class="lbl">trafności obecnego wydania</div></div>
+</div>
+
+<h2>1. Jak szła praca</h2>
+<div class="wrap"><table>
+<tr><th>Kiedy</th><th>Co powstało</th><th>Czego się dowiedzieliśmy</th></tr>
+<tr><td>9 grudnia</td><td>Pobieranie ustaw, parser, dowody w Lean, graf odesłań, pierwszy raport</td><td>Pierwsze 1464 „usterki prawa” były szumem: w próbce 20 żadna nie była prawdziwa</td></tr>
+<tr><td>10–11 grudnia</td><td>Strona /prawo, publiczne wydanie danych, normy z dziewięciu aktów, wyroki TK, orzeczenia</td><td>Opisywanie norm gubi treść, a model czytający dwa razy zgadza się ze sobą w 51,5–95,2%</td></tr>
+<tr><td>12–13 grudnia</td><td>Przebudowa silnika: bez Z3, Lean tylko do struktury i odesłań</td><td>Problemem jest odczyt tekstu, nie dowodzenie</td></tr>
+<tr><td>13–16 grudnia</td><td>Przejście z tekstów pierwotnych na aktualne, zakres powiększony z 3686 do ponad 6100 ustaw</td><td>1076 ustaw wymagało nałożenia zmian, a 44 nie miały żadnego tekstu</td></tr>
+<tr><td>16–22 grudnia</td><td>Program nakładający nowelizacje, siedem rund poprawek</td><td>Program nie osiągnął 100% zgodności z historią, a do aktualnego tekstu nie jest to potrzebne</td></tr>
+<tr><td>22–25 grudnia</td><td>Dowód aktualności każdej ustawy, zielona bramka, pełna budowa w Lean (24 516 zadań, 2 h 7 min)</td><td>Urzędowe teksty jednolite też bywają nieaktualne</td></tr>
+<tr><td>28 grudnia</td><td>Dwa wydania danych, liczba zbadanych ustaw na stronie</td><td>Wśród „pewnych” znalezisk są fałszywe</td></tr>
+</table></div>
+
+<p>Liczba znalezisk najpierw spadła do 3, a potem wzrosła do 1368. Wzrost bierze się z przejścia na aktualne teksty, w których widać przepisy uchylone, z większego zakresu i z nowych rodzajów znalezisk (wyroki TK, luki w numeracji, terminy, które minęły).</p>
+
+<h2>2. Droga do kompletu ustaw</h2>
+<div class="wrap"><table>
+<tr><th>Data</th><th class="n">Gotowe ustawy</th><th>Co zmieniło wynik</th></tr>
+<tr><td>16 grudnia</td><td class="n">4979 z 6131</td><td>pierwsze przeliczenie całego zakresu</td></tr>
+<tr><td>19 grudnia rano</td><td class="n">5176 z 6134</td><td>zaślepki zamiast tekstu, OCR, niedomknięte cytaty</td></tr>
+<tr><td>19 grudnia</td><td class="n">5186 z 6134</td><td>wszystkie ustawy mają tekst i moduł w Lean</td></tr>
+<tr><td>23 grudnia</td><td class="n">6142 z 6142</td><td>warunek zmieniony: dowód aktualności zamiast zgodności programu z historią</td></tr>
+</table></div>
+<p>Ostatni skok to w dużej części zmiana warunku, a nie sama naprawa. Decyzja z 22 grudnia miała podstawę: 519 z 705 ustaw blokowanych przez program miało już aktualny tekst z innego źródła.</p>
+
+<h2>3. Problemy rozwiązane</h2>
+<div class="wrap"><table>
+<tr><th>Problem</th><th>Skutek</th><th>Rozwiązanie</th></tr>
+<tr><td>Odesłania do innych ustaw czytane jako wewnętrzne</td><td>prawie same fałszywe usterki w pierwszych dniach</td><td>rozpoznawanie nazw aktów i ustaw zmieniających; 1774 usterki spadły do 3</td></tr>
+<tr><td>Analiza na tekstach sprzed lat</td><td>wynik dotyczył prawa, które już nie obowiązuje</td><td>tekst aktualny i dowód dla każdej zmiany</td></tr>
+<tr><td>Sejm od 2025 r. publikuje nowe ustawy tylko w PDF</td><td>brak tekstu do odczytu maszynowego</td><td>teksty ujednolicone z PDF, zbiór LawCodex, OCR skanów</td></tr>
+<tr><td>Źródła zawierają błędy</td><td>9 ustaw miało treść innej ustawy, 99 plików było zaślepkami</td><td>kontrola zgodności treści z tytułem w bramce</td></tr>
+<tr><td>Nowelizacje wchodzą w życie częściami, a API podaje jedną datę</td><td>ryzyko tekstu, który wygląda na aktualny, a nie jest</td><td>daty czytane z przepisów końcowych; 102 ustawy uzupełnione ręcznie po dwóch odczytach</td></tr>
+<tr><td>Dowody w Lean trwały do 220 s na ustawę i kończyła się pamięć</td><td>przerwane budowy, dwa razy wywrócony OCR</td><td>sprawdzarka dowiedziona raz, ogólnie: poniżej 8 s i 500 MB na ustawę; jedna budowa naraz</td></tr>
+<tr><td>Automatyczne testy na GitHubie nie startowały</td><td>czerwony wynik nic nie mówił</td><td>uzupełnione biblioteki, testy zielone od 25 grudnia</td></tr>
+</table></div>
+
+<h2>4. Problemy otwarte</h2>
+<div class="wrap"><table>
+<tr><th>Problem</th><th>Co wiemy</th><th>Skutek</th></tr>
+<tr><td><strong>Fałszywe „pewne” znaleziska na stronie</strong> (<a href="https://github.com/Mati46p/pl-law-verify/issues/123">#123</a>)</td><td>„Pewne” opisuje źródło tekstu, nie sprawdzenie. Werdykt z wcześniejszych przeglądów ma 75 znalezisk: 27 prawdziwych, 29 pozornych, 19 to błędy naszego programu. Wszystkie są opublikowane jako pewne</td><td>czytelnik może powołać się na usterkę, której nie ma</td></tr>
+<tr><td><strong>Zielona bramka tego nie pokazuje</strong></td><td>kryterium odesłań pomija znaleziska uznane za błąd ustawodawcy</td><td>„6142 z 6142” mówi o komplecie danych, nie o trafności znalezisk</td></tr>
+<tr><td>Sprzeczności między przepisami (<a href="https://github.com/Mati46p/pl-law-verify/issues/71">#71</a>)</td><td>opisane 1432 normy z fragmentów dziewięciu aktów; cały zakres to ok. 140 tys. przepisów. Wynik: 0 sprzeczności, 65 par pozornych</td><td>nie można mówić, że polskie prawo jest wolne od sprzeczności</td></tr>
+<tr><td>Rozporządzenia (<a href="https://github.com/Mati46p/pl-law-verify/issues/107">#107</a>)</td><td>21 331 aktów w zakresie, jeden bez tekstu w źródle; brakuje pełnego przeliczenia</td><td>w wydaniu jest tylko część ich znalezisk</td></tr>
+<tr><td>Program nakładający nowelizacje (<a href="https://github.com/Mati46p/pl-law-verify/issues/101">#101</a>)</td><td>97,3% zgodnych jednostek, 994 z 3761 par zgodnych w całości</td><td>przy każdej aktualizacji część ustaw trzeba uzupełnić ręcznie</td></tr>
+</table></div>
+<p class="src">75 werdyktów pochodzi z próbek z 9–11 grudnia, przypisanych po ustawie i przepisie. To nie jest próbka losowa z obecnego wydania, więc nie wolno z niej liczyć odsetka błędów.</p>
+
+<h2>5. Drogi porzucone po pomiarze</h2>
+<ul>
+<li><strong>Z3 (automatyczne szukanie sprzeczności):</strong> 820 norm, 35 kandydatów, 0 prawdziwych. To samo robi prosty kod.</li>
+<li><strong>Błędy brzmienia wzorem projektu amerykańskiego:</strong> 22 kandydatów w 4589 aktach, prawie wszystkie fałszywe. Polskie ustawy nie cytują treści przepisu, do którego odsyłają.</li>
+<li><strong>Legalean i wykrywanie niespójności modelem językowym:</strong> pierwsza metoda dała 5 fałszywych alarmów na 5, druga 33% trafności.</li>
+<li><strong>Poprawianie OCR modelem językowym:</strong> brak zysku. Pomogły proste reguły: błędy w słowach spadły z 4,90% do 3,75%.</li>
+<li><strong>Historia prawa:</strong> źródła prawie nie podają dat uchylenia.</li>
+</ul>
+
+<h2>6. Wnioski na dalszą pracę</h2>
+<ol>
+<li><strong>Najpierw trafność, potem skala.</strong> Każde wydanie powinno mieć losową próbkę znalezisk sprawdzoną przez człowieka i podany wynik.</li>
+<li><strong>Dowód w Lean chroni przed błędem w rachunku, nie w odczycie.</strong> Jeśli program źle przeczyta przepis, dowód będzie poprawny, a znalezisko fałszywe.</li>
+<li><strong>Bramka mierzy to, co jej każemy.</strong> Program nakładający nowelizacje pochłonął co najmniej 53 z 331 commitów, a ostatecznie dostarczył tekst 32 ustaw. Warunek ukończenia trzeba było sprawdzić wcześniej.</li>
+<li><strong>Dwa niezależne odczyty się opłacają.</strong> Tak rozstrzygnięto ustawy, których automat nie umiał uzupełnić.</li>
+</ol>
+
+<h2>7. Metodologia</h2>
+<p>Pełny opis metody jest w repozytorium w pliku <a href="../metodologia.md">docs/metodologia.md</a>, a wersja dla czytelnika na stronie <a href="https://z-dykty.pl/prawo/metodologia">z-dykty.pl/prawo/metodologia</a>.</p>
+<p class="src">Źródła liczb: pliki <code>results/</code> z przeliczenia 25 grudnia 2026, wydanie <code>prawo-2026-12-28b</code>, dziennik zadań na GitHubie i historia commitów.</p>
+</main>
+</body>
+</html>

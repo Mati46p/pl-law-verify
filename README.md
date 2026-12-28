@@ -45,8 +45,12 @@ Wspólny indeks orzeczeń z trzech zbiorów (deduplikacja po sygnaturze, dacie i
 
 ## Ryzyka
 
-- Tekst jednolity bywa nieaktualny względem nowelizacji; stan „na dziś” może wymagać składania zmian.
+- Tekst jednolity bywa nieaktualny względem nowelizacji. Każda ustawa samodzielna ma dlatego dowód aktualności na dzień stanu prawnego ([docs/metodologia.md](docs/metodologia.md), sekcja 3).
 - API daje tekst w HTML/PDF, nie w strukturze; parser jest główną pracą.
+
+## Metodologia
+
+Pełny opis metody, rodzajów znalezisk i trafności: [docs/metodologia.md](docs/metodologia.md). Przebieg projektu i napotkane problemy: [docs/raporty/przebieg-projektu.html](docs/raporty/przebieg-projektu.html).
 
 ## Ograniczenia
 
@@ -57,6 +61,7 @@ Co dowodzi Lean (jądro sprawdza twierdzenia, nie zaufanie do skryptu):
 
 Czego Lean nie dowodzi:
 
+- trafności znaleziska: kategoria `prawo` („pewne”) opisuje źródło tekstu, nie sprawdzenie przez człowieka; trafność obecnego wydania nie jest zmierzona (#123);
 - poprawności parsera HTML/PDF ani OCR: twierdzenia dotyczą danych, które parser wyprodukował, nie zgodności z oryginałem;
 - poprawności typowania norm (podmiot, modalność, warunki, wyjątki): typowanie jest ręczne albo modelowe, Lean sprawdza dopiero jego skutki;
 - konflikty i pozorne konflikty norm (wyjątek, lex specialis): znajduje je silnik w czystym Pythonie (`tools/kandydaci.py`; warunki norm to koniunkcje atomów, konflikt to fakt wymagany i zaprzeczony naraz). Wynik jest mechaniczny, nie dowodem Lean, a trafność zależy od typowania norm; Z3 nie jest już używany;
