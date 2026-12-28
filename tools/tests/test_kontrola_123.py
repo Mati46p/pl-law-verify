@@ -139,3 +139,22 @@ def test_termin_calego_aktu():
     from build_all import CALY_AKT_DO_RE
     assert CALY_AKT_DO_RE.search("§ 20. Rozporządzenie obowiązuje do dnia 30 czerwca 2021 r.")
     assert not CALY_AKT_DO_RE.search("Przepis ust. 1 obowiązuje do dnia 30 czerwca 2021 r.")
+
+
+def test_rok_to_data_nie_kwota():
+    from check_refs import _jednorazowy
+    for t in ("Grzywna od 2000 zł do 5000 zł", "pojazd o masie do 2000 kg", "osobom urodzonym przed 1 stycznia 1949 r.",
+              "świadczenie przysługuje od 1999 r.", "od dnia 1 stycznia 2004 r. opłatę pobiera gmina"):
+        assert not _jednorazowy(t, 2026), t
+    for t in ("w 2007 r. dotację ustala się", "w latach 2004–2006", "za rok 2008", "do dnia 31 grudnia 2010 r."):
+        assert _jednorazowy(t, 2026), t
+
+
+def test_luka_nie_z_cudzej_ustawy(tmp_path):
+    from gen_lean import luki_wyjasnione
+    wzor = '<div id="arti_4"><p>Art. 4. {}</p></div><div id="arti_6"><p>Art. 6. Tekst.</p></div>'
+    p = tmp_path / "a.html"
+    p.write_text(wzor.format("W ustawie z dnia 1 maja 1990 r. o cłach art. 5 skreśla się."), encoding="utf-8")
+    assert luki_wyjasnione(str(p), [(4, 6)]) == []
+    p.write_text(wzor.format("Zadania wykonuje gmina. Art. 5 skreślony"), encoding="utf-8")
+    assert luki_wyjasnione(str(p), [(4, 6)]) == [(4, 6)]

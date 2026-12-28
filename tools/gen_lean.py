@@ -128,7 +128,10 @@ def luki_wyjasnione(html: str, pary: list[tuple[int, int]]) -> list[tuple[int, i
             continue
         t = re.sub(r"\s+", " ", html_lib.unescape(re.sub(r"<[^>]*>", " ", surowy[od[-1]:do[0]])))
         adnotacja = rf"\bart\.\s*(?:\d+\s*(?:,|i|oraz|[-–])\s*)*{lo + 1}\b[^.;]{{0,60}}?{_KONIEC_MOCY}"
-        if BLOK_UCHYLONY_RE.search(t) or re.search(adnotacja, t, re.I):
+        # "w ustawie X art. 5 skreśla się" zmienia cudza ustawe i wlasnej luki nie tlumaczy
+        wlasna = any(not re.search(r"\bw\s+(?:ustaw|dekre|rozporządz)[^.;]*(?:\.\s*(?:[a-z(]|\d)[^.;]*)*$", t[max(0, m.start() - 300):m.start()], re.I)
+                     for m in re.finditer(adnotacja, t, re.I))
+        if BLOK_UCHYLONY_RE.search(t) or wlasna:
             wynik.append((lo, hi))
     return wynik
 

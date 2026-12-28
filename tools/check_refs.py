@@ -59,13 +59,15 @@ PRZEJSCIOWY_RE = re.compile(
 # "(Dz. U. z 2001 r. ...)", "ustawy z dnia 6 czerwca 1997 r.", "rozporzadzenia ... 2017/1129": rok aktu, nie termin
 ROK_AKTU_RE = re.compile(r"\((?:Dz\.|M\.\s*P)[^)]*\)|\b(?:ustaw|rozporządze|dyrektyw|decyzj|konwencj|umow|dekret|kodeks)\w*[^.;]{0,120}?\bz\s+dnia\s+\d+\s+\w+\s+\d{4}\s*r?\.?"
                          r"|\d{4}/\d+|\bz\s+\d{4}\s*r\.\s*(?:poz|Nr)\b", re.I)
-ROK_RE = re.compile(r"(?:\b(?:w|za|na|od|do|po|przed|roku?|lata|latach|rok(?:iem|u)?|dni(?:a|em|u)|" + "|".join(MIESIACE) + r")\s+)((?:19|20)\d{2})\b", re.I)
+# Rok musi byc data ("w 2007 r.", "w latach 2004–2006", "za rok 2008"), nie kwota ani masa; "od 1999 r." to poczatek stanu trwalego
+ROK_RE = re.compile(r"(?<!\bod )(?<!\burodzon.. )(?:\b(?:w|za|na|do|po|przed|roku?|lata|latach|rok(?:iem|u)?|dni(?:a|em|u)|" + "|".join(MIESIACE) + r")\s+)((?:19|20)\d{2})\b(?=\s*(?:r\b|rok|[-–]\s*\d{4}|(?:i|oraz|,)\s*\d{4}|[.;,)]|$))", re.I)
+OD_DATY_RE = re.compile(r"\bod\s+(?:dnia\s+)?\d{1,2}\s+(?:" + "|".join(MIESIACE) + r")\s+\d{4}|\burodz\w+\s+(?:przed|po|do|w)\s+(?:dniem?\s+|dniu\s+)?(?:\d{1,2}\s+\w+\s+)?\d{4}", re.I)
 USTEP_CEL_RE = re.compile(r"(?:ust\.|§)\s*(\d+[a-z]*)")
 
 
 def _jednorazowy(tekst: str, rok: int) -> bool:
     return bool(PRZEJSCIOWY_RE.search(tekst)) or any(
-        int(m[1]) < rok for m in ROK_RE.finditer(ROK_AKTU_RE.sub(" ", tekst)))
+        int(m[1]) < rok for m in ROK_RE.finditer(OD_DATY_RE.sub(" ", ROK_AKTU_RE.sub(" ", tekst))))
 
 
 def przejsciowy(teksty: dict[str, str], jid: str, rok: int = DZIS.year) -> bool:

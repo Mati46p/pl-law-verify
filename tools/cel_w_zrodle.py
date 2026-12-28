@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Czy brakujacy artykul jest w INNYM tekscie tego samego aktu, czyli zgubil go odczyt, a nie prawodawca (Refs #123).
 
-Zrodla w kolejnosci: pdf_u (tekst ujednolicony, urzedowy PDF) -> pdf_tekst -> html_tj -> html -> pdf -> ocr_uklad.
+Zrodla w kolejnosci: pdf_u (tekst ujednolicony, urzedowy PDF) -> html_tj -> pdf_tekst -> html -> pdf -> ocr_uklad.
 W kazdym zrodle liczy sie tylko lancuch naglowkow "Art. N." z poczatku wiersza o rosnacych numerach: artykul cytowany
 w noweli albo artykul sasiedniego aktu z tej samej strony dziennika wypada z porzadku i niczego nie potwierdza.
 Jesli akt ma czytelny tekst ujednolicony (pdf_u, html_tj), pozniejszych zrodel (brzmienie pierwotne) nie pytamy: to, czego
@@ -15,7 +15,7 @@ import pathlib
 import re
 
 UJEDNOLICONE = ("pdf_u", "html_tj")
-ZRODLA = ("pdf_u", "pdf_tekst", "html_tj", "html", "pdf", "ocr_uklad")
+ZRODLA = ("pdf_u", "html_tj", "pdf_tekst", "html", "pdf", "ocr_uklad")
 MAKS_SKOK = 5  # tyle numerow moze brakowac miedzy kolejnymi naglowkami (zle odczytane naglowki w skanie)
 
 _NAGLOWEK_RE = re.compile(
