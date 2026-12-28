@@ -81,10 +81,21 @@ zwykły zapis. 678 z 1195 pętli ma dwa elementy.
 
 ## 7. Trafność
 
-- Ostatni pomiar na losowej próbce: 2026-12-11, przed wymianą tekstów na aktualne i poprawkami parsera. Trafność ścisła: 40% dla
-  odesłań do nieistniejących jednostek, 33% dla odesłań do uchylonych (po 30 przypadków).
-- **Trafność obecnego wydania nie jest zmierzona.** Werdykt z tamtych przeglądów ma 75 z 1368 znalezisk: 27 usterka, 29 usterka
-  pozorna, 19 błąd parsera. Wszystkie 75 ma kategorię „pewne”. To nie jest próbka losowa, więc nie wynika z niej odsetek błędów.
+- **Pomiar wydania `prawo-2026-12-28b`:** losowe 100 z 1368 znalezisk, 84 akty, porównane z tekstem źródłowym (2026-12-28,
+  `results/kontrola_100_2026-12-28.json`, [raport](raporty/kontrola-100-znalezisk.html)). Jeden odczyt modelu, bez drugiego czytającego.
+
+| Ocena | Znaczenie | Wszystkie (100) | „Pewne” (82) |
+|---|---|---:|---:|
+| trafne | wada jest w prawie | 25 (95%: 18–34) | 24 |
+| pozorne | fakt się zgadza, ale to nie wada (rozdział uchylony, przepis przejściowy, „utracił moc”) | 27 | 27 |
+| fałszywe | ustawa mówi co innego | 48 (95%: 38–58) | 31 |
+
+- Najgorsze rodzaje: odesłanie do nieistniejącej jednostki (5 trafnych z 32), niezgodny w zakresie (3 z 14: narzędzie nie sprawdza,
+  czy przepis zmieniono po wyroku), luka w numeracji (0 z 16). Najlepszy: termin, który minął (8 z 9).
+- **Lean w tej próbce działa poprawnie:** 84 moduły skompilowane od nowa, 65 z 65 znalezisk z dowodem jest na liście objętej
+  twierdzeniem, tylko standardowe aksjomaty, 9 z 9 celowo zepsutych modułów odrzuconych. 32 z tych 65 znalezisk są mimo to fałszywe.
+- Wcześniej: 2026-12-11, na starych tekstach, trafność ścisła 40% i 33% (po 30 przypadków). Werdykt z tamtych przeglądów ma 75
+  znalezisk; to nie próbka losowa, a co najmniej jeden werdykt „usterka” jest błędny (DU/2005/1539 art. 96c ust. 1).
 - Główne źródło fałszywych alarmów: odesłanie do innej ustawy albo aktu UE odczytane jako wewnętrzne (#123).
 - Bramka danych tego nie wykrywa: kryterium „odesłania” pomija znaleziska z kategorii `prawo`.
 
