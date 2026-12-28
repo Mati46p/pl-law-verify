@@ -37,9 +37,9 @@ ISAP = "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id="
 NAZWA_RE = re.compile(r"^(\d{4})_(\d+)$")
 
 
-def znajdz_html() -> dict[str, pathlib.Path]:
+def znajdz_html(tylko: set[str] | None = None) -> dict[str, pathlib.Path]:
     """RRRR_POZ -> plik; data/html ma pierwszenstwo przed samples (tools/zrodla_tekstu.py)."""
-    return zrodla_tekstu.znajdz_html(ROOT, DATA)
+    return zrodla_tekstu.znajdz_html(ROOT, DATA, tylko)
 
 
 def znajdz_tj() -> dict[str, pathlib.Path]:
@@ -56,14 +56,15 @@ def niepusty(p: pathlib.Path | None) -> bool:
     return bool(p) and p.is_file() and p.stat().st_size > 0
 
 
-def dodatkowe_z_drzew(html: dict[str, pathlib.Path], tj_pliki: dict[str, pathlib.Path], drzewa) -> list[str]:
+def dodatkowe_z_drzew(html: dict[str, pathlib.Path], tj_pliki: dict[str, pathlib.Path], drzewa,
+                      tylko: set[str] | None = None) -> list[str]:
     """Akty z data/acts bez pliku w data/html, ktore dzis sa pomijane, a maja drzewo HF:
     TJ pusty albo niepobrany (tekst z drzewa TJ), albo akt bez tj i bez textHTML (drzewo aktu).
     Niepusty TJ wchodzi bez pierwotnego HTML; akty z textHTML niepobranym nie wchodza."""
     wynik = []
     for p in (DATA / "acts").glob("*/*.json"):
         stem = f"{p.parent.name}_{p.stem}"
-        if stem in html or not NAZWA_RE.match(stem):
+        if stem in html or not NAZWA_RE.match(stem) or (tylko is not None and stem not in tylko):
             continue
         meta = metadane(p.parent.name, p.stem)
         tj = aktualnosc.najnowszy_tj(meta)
@@ -258,28 +259,37 @@ def main() -> None:
                     help="tylko akty, ktorych PlLaw/Acts/DU_*.lean sa sledzone w git (pomiar bez aktow pobranych pozniej)")
     ap.add_argument("--tekst-pierwotny", action="store_true",
                     help="wylacz tekst aktualny (data/tekst_aktualny) jako pierwsze zrodlo: html_tj/html/drzewa HF jak dawniej")
+    ap.add_argument("--akty", metavar="RRRR_POZ,...", help="tylko te akty (pomiar poprawki); wymaga --wyjscie")
+    ap.add_argument("--wyjscie", type=pathlib.Path,
+                    help="katalog na PlLaw/ i results/ zamiast repo (przebieg pomiarowy nie rusza kanonicznych plikow)")
     aktualnosc.dodaj_flage(ap)
     a = ap.parse_args()
+    if a.akty and not a.wyjscie:
+        ap.error("--akty wymaga --wyjscie: czesciowy przebieg skasowalby pozostale moduly z PlLaw/Acts")
+    cel = a.wyjscie or ROOT
     if a.times:
         return czasy_z_logu(a.times)
-    html = znajdz_html()
+    tylko = set(a.akty.split(",")) if a.akty else None
+    html = znajdz_html(tylko)
     tekst_akt = {} if a.tekst_pierwotny or a.samples_only or a.limit is not None else znajdz_tekst_aktualny()
     dowiedzione = zrodla_tekstu.dowiedzione_urzedowe(ROOT) if tekst_akt else set()
+    if tylko is not None:
+        tekst_akt = {k: v for k, v in tekst_akt.items() if k in tylko}
     tmp_obj = tempfile.TemporaryDirectory(prefix="pl-law-drzewa-")
     tmp = pathlib.Path(tmp_obj.name)
     for stem, ta in tekst_akt.items():  # tekst aktualny -> HTML jednostek; wchodzi tez do aktow bez pliku w data/html
         plik = tmp / f"{stem}.html"
         plik.write_text(tekst_do_html(ta["plik"].read_text(encoding="utf-8"), ocr=ta["zrodlo"] == "ocr_uklad"), encoding="utf-8", newline=chr(10))
         html[stem] = plik
-    html.update(zrodla_tekstu.lawcodex_zapasowy(ROOT, DATA, tmp, html))  # zaslepka ISAP -> lawcodex (#105)
+    html.update(zrodla_tekstu.lawcodex_zapasowy(ROOT, DATA, tmp, html, tylko))  # zaslepka ISAP -> lawcodex (#105)
     tj_pliki = znajdz_tj()
     drzewa = wczytaj_drzewa(DATA) if (DATA / "hf").is_dir() else {}
-    dodatkowe = set(dodatkowe_z_drzew(html, tj_pliki, drzewa)) if drzewa else set()
+    dodatkowe = set(dodatkowe_z_drzew(html, tj_pliki, drzewa, tylko)) if drzewa else set()
     for stem in dodatkowe:
         html[stem] = DATA / "hf"  # znacznik: tekst z drzewa (bez pliku HTML)
     ocr_bez_pliku: set[str] = set()
     if not a.samples_only and a.limit is None:  # ustawa z samym OCR skanu (textHTML=false, np. DU/2008/59) tez dostaje modul (#105)
-        for stem in zrodla_tekstu.ocr_bez_pliku_tekstu(DATA, set(html) | set(tj_pliki) | dodatkowe):
+        for stem in zrodla_tekstu.ocr_bez_pliku_tekstu(DATA, set(html) | set(tj_pliki) | dodatkowe, tylko):
             zap = tekst_z_ocr_zapasowy(stem, tmp)
             if zap:
                 (tmp / "ocr").mkdir(exist_ok=True)
@@ -301,7 +311,7 @@ def main() -> None:
     if not html:
         sys.exit("Brak plikow HTML (samples/ ani data/html/)")
 
-    acts_dir = ROOT / "PlLaw" / "Acts"
+    acts_dir = cel / "PlLaw" / "Acts"
     acts_dir.mkdir(parents=True, exist_ok=True)
     for stary in acts_dir.glob("DU_*.lean"):
         stary.unlink()  # zbior aktow = zbior tekstow; stare pliki nie zostaja
@@ -429,18 +439,18 @@ def main() -> None:
 
     agregat = [f"import PlLaw.Acts.{m}" for m in moduly]
     agregat += ["", "/-! Wszystkie akty (wygenerowane przez tools/build_all.py, nie edytuj) -/"]
-    (ROOT / "PlLaw" / "Acts.lean").write_text("\n".join(agregat) + "\n", encoding="utf-8", newline="\n")
+    (cel / "PlLaw" / "Acts.lean").write_text("\n".join(agregat) + "\n", encoding="utf-8", newline="\n")
 
     usterki.sort(key=lambda u: (klucz(u["eli"].split("/", 1)[1].replace("/", "_")), u["kategoria"],
                                 u["rodzaj"], u["przepis"], u["cytat"]))
     for u in usterki:
         u["rodzina"] = rodziny.rodzina(u["rodzaj"])
-    out = ROOT / "results" / (f"faults_{a.na_dzien}.json" if a.na_dzien else "faults.json")  # z data nie nadpisuje kanonicznego
+    out = cel / "results" / (f"faults_{a.na_dzien}.json" if a.na_dzien else "faults.json")  # z data nie nadpisuje kanonicznego
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(usterki, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     pr = sum(1 for u in usterki if u["kategoria"] == "prawo")
     nie = sum(1 for u in usterki if u["kategoria"] == "niepewne")
-    if not a.samples_only and a.limit is None:  # czesciowy przebieg nie nadpisuje diagnostyki pelnego zbioru
+    if not a.samples_only and a.limit is None and not a.wyjscie:  # czesciowy przebieg nie nadpisuje diagnostyki pelnego zbioru
         zapisz_bez_tekstu(ROOT / "results" / "diagnostics.json", bez_tekstu, usterki)
     print(f"z drzewa HF: {z_drzewa}, bez tekstu (bez pliku Lean): {len(bez_tekstu)}")
     print(f"akty z Lean: {len(moduly)}, usterki prawa: {pr}, niepewne: {nie}, usterki zrodla: {len(usterki) - pr - nie}")
