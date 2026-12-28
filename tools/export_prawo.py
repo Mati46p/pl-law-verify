@@ -310,6 +310,20 @@ def commit(korzen):
         return "nieznany"
 
 
+def ustawy_w_mocy(wejscie):
+    """Zbior ELI ustaw w mocy z results/eli_w_mocy.json (zakres bramki danych); None, gdy pliku nie ma."""
+    d = wczytaj(Path(wejscie) / "eli_w_mocy.json", None)
+    if not isinstance(d, dict) or not d.get("items"):
+        return None
+    return {e for e in (normalizuj_eli(x.get("ELI")) for x in d["items"]) if e}
+
+
+def zbadane_ustawy(ustawy, korzen):
+    """Ile ustaw w mocy automat faktycznie przeczytal: liczy sie tylko ustawa z modulem w PlLaw/Acts."""
+    moduly = {p.stem for p in (Path(korzen) / "PlLaw" / "Acts").glob("DU_*.lean")}
+    return sum(1 for e in ustawy if e.replace("/", "_") in moduly)
+
+
 def zapisz(sciezka, obj):
     Path(sciezka).write_text(json.dumps(obj, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
@@ -349,6 +363,9 @@ def eksportuj(wejscie, wyjscie, korzen=KORZEN, dane_akty=None, rejestr=None):
     for eli in elis:
         zapisz(wyjscie / f"akt_{eli.replace('/', '_')}.json",
                {"wersja": WERSJA, "eli": eli, "tytul": tytuly.get(eli), "wnioski": po_akcie[eli]})
+    ustawy = ustawy_w_mocy(wejscie)  # None = brak wykazu: pola `zbadaneUstawy` i `ustawa` pomijamy, nie zgadujemy
+    skala = {} if ustawy is None else {"zbadaneUstawy": zbadane_ustawy(ustawy, korzen)}
+    czy_ustawa = lambda e: {} if ustawy is None else {"ustawa": e in ustawy}
     wg = lambda k: {x: sum(1 for w in wnioski if w[k] == x) for x in sorted({w[k] for w in wnioski})}
     zapisz(wyjscie / "indeks.json", {
         "wersja": WERSJA, "wygenerowano": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -358,8 +375,8 @@ def eksportuj(wejscie, wyjscie, korzen=KORZEN, dane_akty=None, rejestr=None):
                        "sprzecznosci": len(sprzecznosci), "pozorne": len(pozorne),
                        "usterkiZrodla": len(usterki_zrodla),
                        "odczytPrzedFiltrem": liczniki.get("odczyt_przed", 0), "odczytPoFiltrze": liczniki.get("odczyt_po", 0),
-                       "odczytWatpliwe": len(watpliwe)},
-        "akty": [{"eli": e, "tytul": tytuly.get(e), "wnioski": len(po_akcie[e])} for e in elis]})
+                       "odczytWatpliwe": len(watpliwe), **skala},
+        "akty": [{"eli": e, "tytul": tytuly.get(e), "wnioski": len(po_akcie[e]), **czy_ustawa(e)} for e in elis]})
     zapisz(wyjscie / "wnioski.json", {"wersja": WERSJA, "wnioski": wnioski, "usterkiZrodla": usterki_zrodla,
                                   "watpliweOdczyty": watpliwe})
     zapisz(wyjscie / "sprzecznosci.json", {"wersja": WERSJA, "sprzecznosci": sprzecznosci, "pozorne": pozorne})

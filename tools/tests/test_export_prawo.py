@@ -240,3 +240,19 @@ def test_przepis_czytelny_zalacznik():
     assert e.przepis_czytelny("zal_1-pint_1") == "zał. 1 pkt 1"
     assert e.przepis_czytelny("zal_2a-none_1-pint_3") == "zał. 2a pkt 3"
     assert e.przepis_czytelny("pint_1") is None
+
+
+def test_skala_zbadane_ustawy(wejscie, tmp_path):
+    """`zbadaneUstawy` = ustawy w mocy z modulem Lean; `ustawa` odroznia ustawe od innego aktu; bez wykazu pol nie ma."""
+    jsonschema = pytest.importorskip("jsonschema")
+    korzen = _korzen(tmp_path)
+    export_prawo.eksportuj(wejscie, tmp_path / "bez", korzen=korzen)
+    bez = json.loads((tmp_path / "bez" / "indeks.json").read_text(encoding="utf-8"))
+    assert "zbadaneUstawy" not in bez["statystyki"] and all("ustawa" not in a for a in bez["akty"])
+    # DU/2020/7 jest w mocy, ale bez modulu: nie liczy sie jako zbadana
+    _zapis(wejscie / "eli_w_mocy.json", {"data": "2026-12-25", "items": [{"ELI": "DU/2001/1382"}, {"ELI": "DU/2020/7"}]})
+    export_prawo.eksportuj(wejscie, tmp_path / "z", korzen=korzen)
+    ind = json.loads((tmp_path / "z" / "indeks.json").read_text(encoding="utf-8"))
+    assert ind["statystyki"]["zbadaneUstawy"] == 1
+    assert {a["eli"]: a["ustawa"] for a in ind["akty"]} == {"DU/2001/1382": True, "DU/1999/5": False}
+    jsonschema.validate(ind, _schemat("indeks"))

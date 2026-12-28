@@ -39,6 +39,9 @@ dozwolone, gdy aktu nie da się ustalić). Indeks ma opcjonalne `statystyki.sprz
 „… r. - Kodeks …” (nowelizacje i kodeksy pokrewne, np. karny skarbowy, nie dostają skrótu); reszta `[]`.
 Zakres: akty z wnioskami, akty ze sprzecznościami i akty tytułowane w grafie.
 
+Skala (opcjonalne, gdy jest `results/eli_w_mocy.json`): `statystyki.zbadaneUstawy` = ustawy w mocy z modułem w `PlLaw/Acts`,
+także bez znalezisk; `akty[].ustawa` = `true` dla ustawy w mocy, `false` dla innego aktu (np. rozporządzenia).
+
 Zmiana jest addytywna: `wersja` zostaje `"1"` (nowe pola opcjonalne, nowe pliki).
 
 ## Wersjonowanie

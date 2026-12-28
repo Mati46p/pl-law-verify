@@ -90,6 +90,11 @@
           "type": "integer",
           "minimum": 0,
           "description": "wnioski zrodlo=odczyt z werdyktem watpliwa (wnioski.json: watpliweOdczyty)"
+        },
+        "zbadaneUstawy": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "ustawy w mocy (results/eli_w_mocy.json) z modulem w PlLaw/Acts, takze te bez znalezisk"
         }
       }
     },
@@ -116,6 +121,10 @@
           "wnioski": {
             "type": "integer",
             "minimum": 0
+          },
+          "ustawa": {
+            "type": "boolean",
+            "description": "true = ustawa w mocy; false = inny akt (np. rozporzadzenie)"
           }
         }
       }
