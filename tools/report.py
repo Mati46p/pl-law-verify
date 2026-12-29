@@ -385,6 +385,8 @@ def sekcja_meta(m):
 
 def zbuduj(katalog):
     faults = wczytaj(katalog, "faults.json")
+    if isinstance(faults, list):  # zdjete regula (#126) to nie usterki raportu
+        faults = [x for x in faults if not (isinstance(x, dict) and x.get("kategoria") == "regula")]
     ext = wczytaj(katalog, "ext_faults.json")
     graph = wczytaj(katalog, "graph.json")
     meta = wczytaj(katalog, "meta.json")

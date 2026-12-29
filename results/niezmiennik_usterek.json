@@ -5,13 +5,13 @@
   "cycles_zmiany": 3
  },
  "graf_stats_cykle": 1195,
- "faults": 3113,
+ "faults": 3115,
  "faults_wg_rodzaju": {
   "artykul_zgubiony_w_odczycie": 53,
   "brak_tekstu": 133,
   "id_zdublowany": 2572,
   "luka_numeracji": 36,
-  "niezgodny_w_zakresie": 68,
+  "niezgodny_w_zakresie": 70,
   "odeslanie_do_nieistniejacej_jednostki": 86,
   "odeslanie_do_niezgodnego": 1,
   "odeslanie_do_uchylonego": 67,

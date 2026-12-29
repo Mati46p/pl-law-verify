@@ -323,7 +323,7 @@ def main() -> None:
     ogloszenia = aktualnosc.daty_ogloszen(DATA) if a.na_dzien else None
     uchylenia = aktualnosc.indeks_uchylen(
         json.loads(p.read_text(encoding="utf-8")) for p in (DATA / "acts").glob("*/*.json")) if a.na_dzien else None
-    held_tk = wyroki_tk.wczytaj_held(DATA)  # wyroki TK (data/tk/held.json z tools/wyroki_tk.py); brak pliku = brak wyrokow
+    held_tk = wyroki_tk.wczytaj_held(DATA, wszystkie=True)  # wyroki TK (data/tk/held.json z tools/wyroki_tk.py); brak pliku = brak wyrokow
     moduly: list[str] = []
     z_drzewa = 0
     bez_tekstu: list[str] = []  # ELI aktow bez jednostek (brak tekstu), bez pliku Lean
@@ -394,8 +394,11 @@ def main() -> None:
         duble: list = []
         luki_art: list = []
         held_art: list = []
+        regula_art: list = []
+        held_eli = held_tk.get(eli, [])
         kod, ok, zle, szczegoly, uchylone = generuj_pelny(sciezka, eli, tytul, duble, luki_art,
-                                                          held_tk.get(eli), held_art, w)
+                                                          [x for x in held_eli if not x.get("pominiety")], held_art, w,
+                                                          regula_art, [x for x in held_eli if x.get("pominiety")])
         if ta:
             nota = (f"-- Tekst zrodlowy: tekst aktualny ({ta['zrodlo']}, wersja {ta['data_wersji']}), aktualnosc: {st['status']}."
                     + chr(10) + chr(10))
@@ -439,6 +442,10 @@ def main() -> None:
             usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
                             "twierdzenie": f"PlLaw.Acts.{nazwa}.dead_faults", "kategoria": kat,
                             "rodzaj": "odeslanie_do_uchylonego", **akt})
+        for s in regula_art:  # zdjete regula (#126): Lean ich nie obejmuje; pokazuje je tylko ocena "trafne"
+            usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
+                            "twierdzenie": "", "kategoria": "regula", "rodzaj": s["rodzaj"], "zrodlo": "mechaniczne",
+                            "regula": s["regula"], **({"dopasowanie": s["dopasowanie"]} if "dopasowanie" in s else {}), **akt})
         for s in luki_art:  # luka w numeracji artykulow: dowodzi jej `gaps_real` (Basic.lean: gapList)
             gdzie = {n: cel_w_zrodle.artykul_w_zrodle(stem, str(n), DATA) for n in s["brakuje"]}
             if all(gdzie.values()):  # kazdy brakujacy numer jest w innym tekscie aktu: uchylony (nie wada) albo zgubiony w odczycie
@@ -494,10 +501,11 @@ def main() -> None:
     out.write_text(json.dumps(usterki, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     pr = sum(1 for u in usterki if u["kategoria"] == "prawo")
     nie = sum(1 for u in usterki if u["kategoria"] == "niepewne")
+    reg = sum(1 for u in usterki if u["kategoria"] == "regula")
     if not a.samples_only and a.limit is None and not a.wyjscie:  # czesciowy przebieg nie nadpisuje diagnostyki pelnego zbioru
         zapisz_bez_tekstu(ROOT / "results" / "diagnostics.json", bez_tekstu, usterki)
     print(f"z drzewa HF: {z_drzewa}, bez tekstu (bez pliku Lean): {len(bez_tekstu)}")
-    print(f"akty z Lean: {len(moduly)}, usterki prawa: {pr}, niepewne: {nie}, usterki zrodla: {len(usterki) - pr - nie}")
+    print(f"akty z Lean: {len(moduly)}, usterki prawa: {pr}, niepewne: {nie}, usterki zrodla: {len(usterki) - pr - nie - reg}, zdjete regula: {reg}")
 
 
 if __name__ == "__main__":

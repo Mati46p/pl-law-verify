@@ -62,7 +62,7 @@ def wczytaj(sciezka, domyslne):
 
 
 _SEGMENTY = {"arti": "art.", "para": "§", "pass": "ust.", "pint": "pkt", "lett": "lit.", "tire": "tiret"}
-_CZYTELNY_RE = re.compile(r"^art\. \S+")
+_CZYTELNY_RE = re.compile(r"^(?:art\.|§) \S+")
 _ZAL_RE = re.compile(r"^zal_([0-9][0-9A-Za-z]*)$")
 _SEG_RE = re.compile(r"^(arti|para|pass|pint|lett|tire)_([0-9A-Za-z][0-9A-Za-z_]*)$")
 
@@ -240,6 +240,16 @@ def tytuly_z_data(katalog):
     return wynik
 
 
+def adresy_isap(elis, katalog):
+    """Link ISAP z metadanych: przed 2012 r. adres zawiera numer dziennika, ktorego z ELI nie da sie odtworzyc."""
+    wynik = {}
+    for eli in elis:
+        meta = wczytaj(Path(katalog) / f"{eli.partition('/')[2]}.json", {})
+        if meta.get("address"):
+            wynik[eli] = ISAP + meta["address"]
+    return wynik
+
+
 def indeks_werdyktow(werdykty):
     wynik = {}
     for w in werdykty:
@@ -264,7 +274,9 @@ def zbuduj_wnioski(usterki, werdykty, commit_hash="", korzen=KORZEN, rejestr=Non
     nie trafia do listy glownej; wpis `watpliwa` laduje w `watpliwe` (jesli podane) z polem `uwaga_przesiewu`.
     `liczniki` (dict) dostaje odczyt_przed / odczyt_po. `istnieje`: patrz `zrodlo_wniosku`.
     `oceny` (lista z results/oceny_znalezisk.json, tools/oceny.py): werdykt i powod pojedynczej kontroli trafiaja do `werdykt` i `uwaga`;
-    ocena "pozorne" albo "fałszywe" zdejmuje wniosek z listy glownej do `odrzucone`."""
+    ocena "pozorne" albo "fałszywe" zdejmuje wniosek z listy glownej do `odrzucone`.
+    Kategoria `regula` (#126): na liste tylko z ocena "trafne" (jako "prawo"); bez rozstrzygniecia nigdzie, sam licznik
+    `liczniki["ukryte_bez_oceny"]`. Rodzaj `przeterminowany` nie jest wnioskiem: wygasle przepisy ida z wygasle.json."""
     rejestr = rejestr or {}
     pojedyncze = Rejestr(oceny or [])
     idx = indeks_werdyktow(werdykty)
@@ -286,6 +298,16 @@ def zbuduj_wnioski(usterki, werdykty, commit_hash="", korzen=KORZEN, rejestr=Non
         if rek["id"] in widziane:
             continue
         widziane.add(rek["id"])
+        if rek["rodzaj"] == "przeterminowany" and rek["kategoria"] != "zrodlo":
+            continue
+        regula = rek["kategoria"] == "regula"
+        if regula:
+            o = pojedyncze.ocena(rek["id"])
+            if not o or o["werdykt"] not in ODRZUCONE | {"trafne"}:
+                if liczniki is not None:
+                    liczniki["ukryte_bez_oceny"] = liczniki.get("ukryte_bez_oceny", 0) + 1
+                continue
+            rek["kategoria"] = "prawo"
         if rek["zrodlo"] == "odczyt":
             wpis = rejestr.get(rek["id"])
             if liczniki is not None:
@@ -308,6 +330,26 @@ def zbuduj_wnioski(usterki, werdykty, commit_hash="", korzen=KORZEN, rejestr=Non
         else:
             zrodlo.append(rek)
     return wynik, zrodlo
+
+
+ISAP = "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id="
+
+
+def zbuduj_wygasle(rekordy, tytuly, linki):
+    """Przepisy z miniona data (results/wygasle.json, tools/wygasle.py): tylko ocenione jako "trafne"."""
+    wynik = []
+    for r in rekordy if isinstance(rekordy, list) else []:
+        if r.get("werdykt") != "trafne":
+            continue
+        eli, przepis = r.get("eli", ""), r.get("przepis", "")
+        _, _, reszta = eli.partition("/")
+        rok, _, poz = reszta.partition("/")
+        link = linki.get(eli) or (f"{ISAP}WDU{rok}{int(poz):07d}" if rok.isdigit() and poz.isdigit() else "")
+        wynik.append({"id": r.get("id", ""), "eli": eli, "tytul": tytuly.get(eli), "przepis": przepis,
+                      "przepisCzytelny": przepis_czytelny(przepis),
+                      "cytat": czysc_cytat(r.get("cytat", ""), ucieta_lewo=False, ucieta_prawo=False),
+                      "dataKonca": r.get("data_konca"), "uwaga": r.get("powod"), "link": link})
+    return wynik
 
 
 def zbuduj_graf(graf, liczniki):
@@ -350,7 +392,8 @@ def eksportuj(wejscie, wyjscie, korzen=KORZEN, dane_akty=None, rejestr=None):
     if rejestr is None:  # rejestr drugiego czytania: data/weryfikacja/*.jsonl w korzeniu repo
         rejestr = weryfikacja.wczytaj_rejestr(Path(korzen) / "data" / "weryfikacja")
     watpliwe, liczniki, odrzucone = [], {}, []
-    wnioski, usterki_zrodla = zbuduj_wnioski(wczytaj(wejscie / "faults.json", []), wczytaj(wejscie / "werdykty_usterek.json", []),
+    usterki = wczytaj(wejscie / "faults.json", [])
+    wnioski, usterki_zrodla = zbuduj_wnioski(usterki, wczytaj(wejscie / "werdykty_usterek.json", []),
                              hash_commit, korzen, rejestr, watpliwe, liczniki,
                              istnieje=twierdzenie_w_lean(korzen), oceny=wczytaj(wejscie / "oceny_znalezisk.json", []),
                              odrzucone=odrzucone)
@@ -368,8 +411,7 @@ def eksportuj(wejscie, wyjscie, korzen=KORZEN, dane_akty=None, rejestr=None):
     po_akcie = {}
     for w in wnioski:
         po_akcie.setdefault(w["eli"], []).append(w)
-    liczniki = {eli: len(v) for eli, v in po_akcie.items()}
-    wezly, kraw = zbuduj_graf(graf, liczniki)
+    wezly, kraw = zbuduj_graf(graf, {eli: len(v) for eli, v in po_akcie.items()})
     tytuly = {}
     for n in graf.get("nodes", []):
         if n.get("typ") == "akt" and n.get("etykieta") and n["etykieta"] != n["id"]:
@@ -379,6 +421,11 @@ def eksportuj(wejscie, wyjscie, korzen=KORZEN, dane_akty=None, rejestr=None):
     for eli in elis:
         zapisz(wyjscie / f"akt_{eli.replace('/', '_')}.json",
                {"wersja": WERSJA, "eli": eli, "tytul": tytuly.get(eli), "wnioski": po_akcie[eli]})
+    dane_wygasle = wczytaj(wejscie / "wygasle.json", [])
+    wygasle = zbuduj_wygasle(dane_wygasle, {**(dane_akty or tytuly_z_data(wejscie.parent / "data" / "acts")), **tytuly},
+                             {**adresy_isap({w["eli"] for w in dane_wygasle}, wejscie.parent / "data" / "acts"),
+                              **{u.get("eli"): u.get("link") for u in usterki if u.get("link")}})
+    zapisz(wyjscie / "wygasle.json", {"wersja": WERSJA, "wygasle": wygasle})
     ustawy = ustawy_w_mocy(wejscie)  # None = brak wykazu: pola `zbadaneUstawy` i `ustawa` pomijamy, nie zgadujemy
     skala = {} if ustawy is None else {"zbadaneUstawy": zbadane_ustawy(ustawy, korzen)}
     czy_ustawa = lambda e: {} if ustawy is None else {"ustawa": e in ustawy}
@@ -392,6 +439,7 @@ def eksportuj(wejscie, wyjscie, korzen=KORZEN, dane_akty=None, rejestr=None):
                        "usterkiZrodla": len(usterki_zrodla),
                        "odczytPrzedFiltrem": liczniki.get("odczyt_przed", 0), "odczytPoFiltrze": liczniki.get("odczyt_po", 0),
                        "odczytWatpliwe": len(watpliwe), "odrzucone": len(odrzucone),
+                       "ukryteBezOceny": liczniki.get("ukryte_bez_oceny", 0), "wygasle": len(wygasle),
                        "ocenioneTrafne": sum(w["werdykt"] == "trafne" for w in wnioski), **skala},
         "akty": [{"eli": e, "tytul": tytuly.get(e), "wnioski": len(po_akcie[e]), **czy_ustawa(e)} for e in elis]})
     zapisz(wyjscie / "wnioski.json", {"wersja": WERSJA, "wnioski": wnioski, "usterkiZrodla": usterki_zrodla,

@@ -129,7 +129,8 @@ def main() -> None:
         f.write("\n")
     print(f"normy: {len(dane['normy'])}, kandydaci: {len(dane['kandydaci'])}, "
           f"z twierdzeniem: {sum(1 for k in dane['kandydaci'] if k['lean_konflikt'])}")
-    faults = [{**f, "rodzina": rodziny.rodzina(f["rodzaj"])} for f in wczytaj("results/faults.json")]
+    faults = [{**f, "rodzina": rodziny.rodzina(f["rodzaj"])} for f in wczytaj("results/faults.json")
+              if f.get("kategoria") != "regula"]  # zdjete regula (#126) nie sa usterkami
     _, _, _, parquet = zapisz_faults(faults, katalog)
     pliki = "faults.csv, faults.sqlite, faults.jsonl" + (", faults.parquet" if parquet else "")
     print(f"faults: {len(faults)} wierszy -> results/{pliki}")

@@ -22,7 +22,7 @@ def wczytaj(rel):
 
 def liczby() -> dict:
     graf = wczytaj("results/graph.json")
-    usterki = wczytaj("results/faults.json")
+    usterki = [u for u in wczytaj("results/faults.json") if u.get("kategoria") != "regula"]
     ext = wczytaj("results/ext_faults.json")
     diag = wczytaj("results/diagnostics.json")
     return {

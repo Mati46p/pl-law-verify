@@ -51,7 +51,7 @@ def main() -> None:
     ap.add_argument("--seed", type=int, default=SEED)
     a = ap.parse_args()
     with open(a.faults, encoding="utf-8") as f:
-        usterki = json.load(f)
+        usterki = [u for u in json.load(f) if u.get("kategoria") != "regula"]
     probka = losuj(usterki, a.seed)
     populacja = collections.Counter(u["rodzaj"] for u in usterki)
     wyjscie = {

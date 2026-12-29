@@ -9,7 +9,7 @@ import export_prawo  # noqa: E402
 import oceny  # noqa: E402
 
 
-def u(przepis, cytat="c", rodzaj="przeterminowany", kategoria="prawo"):
+def u(przepis, cytat="c", rodzaj="luka_numeracji", kategoria="prawo"):
     return {"eli": "DU/2000/1", "przepis": przepis, "rodzaj": rodzaj, "cytat": cytat, "kategoria": kategoria, "link": "", "twierdzenie": ""}
 
 

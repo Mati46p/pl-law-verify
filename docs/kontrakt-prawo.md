@@ -8,6 +8,7 @@ Schematy JSON Schema (2020-12): `schema/prawo/*.schema.json`. Pliki są płaskie
 | `indeks.json` | `indeks.schema.json` | `wersja`, `wygenerowano`, `zrodlo{repo,commit}`, `statystyki{akty,wnioski,wg_kategorii,wg_rodzaju}`, `akty[{eli,tytul,wnioski}]` | `/prawo` |
 | `wnioski.json` | `wnioski.schema.json` | `wersja`, `wnioski[]` – wszystkie wnioski | `/prawo/wnioski` |
 | `akt_<eli z / → _>.json` | `akt.schema.json` | `wersja`, `eli`, `tytul`, `wnioski[]` (np. `akt_DU_2001_1382.json`) | `/prawo/akt/[eli]` |
+| `wygasle.json` | `wygasle.schema.json` | `wersja`, `wygasle[]` – przepisy, których własny termin minął (nie są wadami) | `/prawo/wygasle` |
 | `sprzecznosci.json` | `sprzecznosci.schema.json` | `wersja`, `sprzecznosci[]` – kandydaci na sprzeczność norm (z `norm_candidates.json`) | `/prawo/sprzecznosci` |
 | `akty_nazwy.json` | `akty_nazwy.schema.json` | tablica `[{eli,tytul,skroty[]}]` – nazwy i skróty aktów (do przypisów czatu) | – |
 | `graf.json` | `graf.schema.json` | `wersja`, `wezly[{id,etykieta,wnioski}]`, `krawedzie[{z,do,rodzaj}]` | `/prawo/graf` |
@@ -19,6 +20,14 @@ z `results/werdykty_usterek.json`; brak werdyktu = `null`.
 Ocena pojedyncza (`results/oceny_znalezisk.json`, `tools/oceny.py`) dołączana po `id` ma pierwszeństwo: `werdykt` ∈ {`trafne`, `pozorne`,
 `fałszywe`, `nierozstrzygnięte`}, `uwaga` = powód jednym zdaniem. Pozorne i fałszywe nie wchodzą do `wnioski[]`, tylko do `odrzucone[]`
 w `wnioski.json` (ten sam kształt). Indeks: `statystyki.odrzucone`, `statystyki.ocenioneTrafne` (opcjonalne).
+
+Znaleziska zdjęte regułą (`kategoria: regula` w `faults.json`, powód w polu `regula`): do `wnioski[]` wchodzą tylko z oceną `trafne`
+(wtedy `kategoria` = `prawo`, `zrodlo` = `mechaniczne`), z oceną `pozorne` albo `fałszywe` idą do `odrzucone[]`, a bez oceny zostaje sam
+licznik `statystyki.ukryteBezOceny`.
+
+Przepis wygasły (`results/wygasle.json`, `tools/wygasle_lista.py`): `id`, `eli`, `tytul|null`, `przepis`, `przepisCzytelny|null`, `cytat`,
+`dataKonca|null` (RRRR-MM-DD), `uwaga|null` (powód jednym zdaniem), `link`. Jeden wpis to jeden ustęp; punkty tego samego wyliczenia są
+połączone. Rodzaj `przeterminowany` nie występuje już w `wnioski[]` ani w `odrzucone[]`. Licznik: `statystyki.wygasle`.
 
 Pole opcjonalne wniosku: `plik_lean` – URL `https://github.com/Mati46p/pl-law-verify/blob/<commit>/PlLaw/Acts/DU_<rok>_<poz>.lean`
 (`<commit>` = `zrodlo.commit` z indeksu) albo `null`, gdy pliku `.lean` aktu nie ma w repo.
