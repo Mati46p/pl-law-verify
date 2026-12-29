@@ -33,21 +33,18 @@ def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,
 theorem own_nodup : strictInc own = true := by decide +kernel
 
 /-- Odesłania do jednostek, których w akcie nie ma. -/
-def faults : List Ref := [⟨935, 969⟩]
--- usterka: art. 203 -> art. 53 pkt 4
+def faults : List Ref := []
 
 theorem faults_broken : ∀ r ∈ faults, act.broken r :=
   Act.broken_of_check act faults (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Odesłania do jednostek, które istnieją, ale są uchylone. -/
-def deadFaults : List Ref := [⟨937, 431⟩, ⟨905, 442⟩]
--- uchylone: art. 204 ust. 1 -> art. 54 ust. 2
--- uchylone: art. 196 ust. 3 -> art. 61
+def deadFaults : List Ref := []
 
 theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r :=
   Act.deadRef_of_check act deadFaults (by decide +kernel) (by decide +kernel)
 
-/-- Numery główne artykułów, rosnąco (art. 5a i 152^6 nie wchodzą). -/
+/-- Numery główne artykułów, rosnąco (art. 5a i 152^6 nie wchodzą, numery z uchylonych rozdziałów wchodzą). -/
 theorem art_nums_sorted : sortedB act.artNums = true := by decide +kernel
 
 /-- `act.gaps` to dokładnie luki liczone z `act.artNums` (kolejne numery różne o więcej niż 1). -/

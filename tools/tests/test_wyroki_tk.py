@@ -99,3 +99,37 @@ def test_gen_wyrok_w_zakresie_nie_trafia_do_held():
     assert rodziny.rodzina("niezgodny_w_zakresie") == "nieaktualne"
     assert "niezgodny_w_zakresie" not in export_prawo.ZRODLO_RODZAJU  # zrodlo=mechaniczne
     assert export_prawo.zrodlo_wniosku({"rodzaj": "niezgodny_w_zakresie", "twierdzenie": ""}) == ("mechaniczne", None)
+
+
+def _adresy(tresc):
+    w, _ = wyroki_tk.z_wyroku(sentencja(tresc), "2005-03-31", KLUCZE, "2026-12-11")
+    return [wyroki_tk.adres_tekst(x["adres"]) for x in w]
+
+
+AKT = "ustawy z dnia 6 czerwca 1997 r. - Kodeks testowy"
+
+
+def test_przepis_tylko_przywolany_nie_jest_podmiotem():
+    assert _adresy(f"Art. 7 {AKT}, rozumiany tak, że podstawę decyzji z art. 102 ust. 1 pkt 4 i 5 {AKT} stanowi "
+                   f"informacja, dodany przez art. 2 {AKT}, do dnia wejścia w życie art. 5 pkt 2 {AKT}, "
+                   "jest niezgodny z art. 2 Konstytucji.") in ([], ["art. 7"])
+    assert _adresy(f"Art. 9zf {AKT} jest niezgodny z art. 2 Konstytucji.") == ["art. 9zf"]
+    assert _adresy(f"Przepis o którym mowa w art. 3 i art. 4 {AKT} jest niezgodny z art. 2 Konstytucji.") == []
+
+
+def test_indeks_gorny():
+    assert _adresy(f"Art. 130 § 2<SUP>1</SUP> {AKT} jest niezgodny z art. 32 Konstytucji.") == ["art. 130 ust. 2^1"]
+
+
+def test_litera_w_adresie():
+    assert _adresy(f"Art. 1 ust. 3 pkt 1 lit. b {AKT} jest niezgodny z art. 2 Konstytucji.") == [
+        "art. 1 ust. 3 pkt 1 lit. b"]
+    assert _adresy(f"Art. 1 pkt 1 lit. a i c {AKT} są niezgodne z art. 2 Konstytucji.") == [
+        "art. 1 pkt 1 lit. a", "art. 1 pkt 1 lit. c"]
+
+
+def test_skutek_w_przywolanym_i_kodeks_bez_daty():
+    assert _adresy(f"Art. 1 ustawy powołanej w punkcie 1 w zakresie, w jakim w art. 27 ust. 3 {AKT} (Dz. U. poz. 1) wyłącza udział, "
+                   "jest niezgodny z art. 2 Konstytucji.") == ["art. 27 ust. 3"]
+    assert _adresy("Art. 299 § 1 ustawy - Kodeks testowy w zakresie, w jakim pomija, jest niezgodny z art. 2 "
+                   "Konstytucji.") == ["art. 299 ust. 1"]

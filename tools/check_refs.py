@@ -4,12 +4,14 @@ Uzycie: python tools/check_refs.py samples/2024_1061.html
 To prototyp warstwy 3 przed przeniesieniem twierdzen do Lean.
 """
 import collections
+import html as html_lib
 import json
 import re
 import sys
 
 sys.path.insert(0, __file__.rsplit("\\", 1)[0].rsplit("/", 1)[0])
 from parse_act import KONCOWE_RE, parsuj, rodzice  # noqa: E402
+from przeterminowanie import DZIS, MIESIACE  # noqa: E402
 
 AMBIGUOUS = "ambiguous"
 PROG_SYSTEMOWY, MIN_ODESLAN = 0.9, 5  # ulamek nieistniejacych celow w akcie, od ktorego to wada parsera
@@ -47,9 +49,81 @@ PRZYCZYNY_NASZE = {
     "zalacznik",                   # odeslanie z zalacznika (numeracja osobna, #74): nie rozstrzygamy po adresie aktu
 }
 INDEKS_SKLEJONY_RE = re.compile(r"\^\d+[a-ząćęłńóśźż]{3,}")
+# Przepis jednorazowy albo celowo wskazujacy dawne brzmienie: gdy powstal, cel istnial, wiec pozniejsze uchylenie celu nie jest
+# usterka (Refs #123). Trzy oznaki: wskazane dawne brzmienie, termin liczony od wejscia ustawy w zycie, miniony rok.
 PRZEJSCIOWY_RE = re.compile(
-    r"do\s+dnia\s+\d|w\s+brzmieniu\s+obowiązującym|obowiązującym\s+(?:przed|do)\s+dni|przed\s+dniem\s+\d|"
-    r"w\s+roku\s+\d{4}|za\s+lata?\s+obrotow|do\s+czasu|nie\s+stosuje\s+się\s+w\s+roku", re.I)
+    r"w\s+brzmieniu\s+(?:obowiązującym|dotychczasowym|sprzed|nadanym)|na\s+podstawie\s+(?:dotychczasowych\s+)?przepisów\s+dotychczasowych"
+    r"|(?:dni(?:a|em|u)|przed)\s+wejści(?:a|em|u)\s+w\s+życie\s+(?:niniejszej\s+|tej\s+)?(?:ustawy|przepisu|przepisów|rozporządzenia|art\.)"
+    r"|dni(?:a|em|u)\s+(?:ogłoszenia\s+|wejścia\s+w\s+życie\s+)(?:niniejszej\s+)?ustawy"
+    r"|po\s+raz\s+pierwszy|\bdo\s+czasu\b|pozostaj[eą]\s+w\s+mocy|zachowuj[eą]\s+moc|przepisy\s+dotychczasowe"
+    r"|\((?:zawierający|zawierająca)\s", re.I)
+# Oznaki, przy ktorych nieistniejacy cel mial prawo istniec: samo "do czasu wydania decyzji" ani "w brzmieniu nadanym" go nie tlumaczy
+PRZEJSCIOWY_SCISLE_RE = re.compile(
+    r"w\s+brzmieniu\s+(?:obowiązującym|dotychczasowym|sprzed)|(?:dni(?:a|em|u)|przed)\s+wejści(?:a|em|u)\s+w\s+życie\s+(?:niniejszej\s+|tej\s+)?ustawy"
+    r"|po\s+raz\s+pierwszy|przepisy\s+dotychczasowe|\((?:zawierający|zawierająca)\s", re.I)
+# "(Dz. U. z 2001 r. ...)", "ustawy z dnia 6 czerwca 1997 r.", "rozporzadzenia ... 2017/1129": rok aktu, nie termin
+ROK_AKTU_RE = re.compile(r"\((?:Dz\.|M\.\s*P)[^)]*\)|\b(?:ustaw|rozporządze|dyrektyw|decyzj|konwencj|umow|dekret|kodeks)\w*[^.;]{0,120}?\bz\s+dnia\s+\d+\s+\w+\s+\d{4}\s*r?\.?"
+                         r"|\d{4}/\d+|\bz\s+\d{4}\s*r\.\s*(?:poz|Nr)\b", re.I)
+# Rok musi byc data ("w 2007 r.", "w latach 2004–2006", "za rok 2008"), nie kwota ani masa; "od 1999 r." to poczatek stanu trwalego
+ROK_RE = re.compile(r"(?<!\bod )(?<!\burodzon.. )(?:\b(?:w|za|na|do|po|przed|roku?|lata|latach|rok(?:iem|u)?|dni(?:a|em|u)|" + "|".join(MIESIACE) + r")\s+)((?:19|20)\d{2})\b(?=\s*(?:r\b|rok|[-–]\s*\d{4}|(?:i|oraz|,)\s*\d{4}|[.;,)]|$))", re.I)
+OD_DATY_RE = re.compile(r"\bod\s+(?:dnia\s+)?\d{1,2}\s+(?:" + "|".join(MIESIACE) + r")\s+\d{4}|\burodz\w+\s+(?:przed|po|do|w)\s+(?:dniem?\s+|dniu\s+)?(?:\d{1,2}\s+\w+\s+)?\d{4}", re.I)
+USTEP_CEL_RE = re.compile(r"(?:ust\.|§)\s*(\d+[a-z]*)")
+
+
+def _jednorazowy(tekst: str, rok: int) -> bool:
+    return bool(PRZEJSCIOWY_RE.search(tekst)) or any(
+        int(m[1]) < rok for m in ROK_RE.finditer(OD_DATY_RE.sub(" ", ROK_AKTU_RE.sub(" ", tekst))))
+
+
+def przejsciowy(teksty: dict[str, str], jid: str, rok: int = DZIS.year) -> bool:
+    """Czy odeslanie z jednostki `jid` stoi w przepisie jednorazowym albo przejsciowym: ona sama, jednostka nadrzedna
+    albo ustep tego samego artykulu, do ktorego sie odwoluje ("wniosek, o ktorym mowa w ust. 1")."""
+    lancuch = [jid] + rodzice(jid)
+    if any(_jednorazowy(teksty.get(x, ""), rok) for x in lancuch):
+        return True
+    art = next((x for x in lancuch if re.search(r"(?:^|-)arti_[^-]+$", x)), None)
+    if art is None:
+        return False
+    for x in lancuch:
+        for m in USTEP_CEL_RE.finditer(re.sub(r"art\.\s*\S+\s*(?:(?:ust\.|§|pkt|lit\.|,|i|oraz|lub)\s*[\d–^-]*[a-z]?\s*)*", " ", teksty.get(x, ""))):
+            cel = f"{art}-para_{m[1]}"
+            if cel not in lancuch and _jednorazowy(teksty.get(cel, ""), rok):
+                return True
+    return False
+
+
+# Rozdzial o takim tytule zbiera przepisy, ktore dzialaly przy wejsciu ustawy w zycie. Pomiar na trzech kontrolach (300 ocen, 2026-12-29):
+# z 37 odeslan z takich rozdzialow 31 nie bylo wada, a wsrod odeslan do uchylonego filtr gubi jedna wade (Refs #123)
+ROZDZIAL_RE = re.compile(r"^(?:Rozdział|Dział|Oddział|Tytuł|Część|Księga)\s+(?:[IVXLC]+|\d+)[a-z]{0,3}\b\.?\s*(.*)$", re.I)
+ROZDZIAL_PRZEJSCIOWY_RE = re.compile(
+    r"\bprzepisy?\b[^.;]{0,80}?\b(?:przejściow[ey]|epizodyczn[ey]|dostosowujące|końcow[ey]|wprowadzające)\b|^\W*(?:przejściowe|epizodyczne)\b", re.I)
+_ART_ID_RE = re.compile(r'<[^>]*\bid="((?:[^"]*-)?arti_[^"-]+)"[^>]*>')
+_BLOK_RE = re.compile(r"</?(?:p|div|h\d|li|section|table|tr|td|br)\b[^>]*>", re.I)
+
+
+def artykuly_przejsciowe(surowy: str) -> set[str]:
+    """Id artykulow, nad ktorymi najblizszy naglowek to rozdzial przepisow przejsciowych, epizodycznych albo koncowych."""
+    t = _BLOK_RE.sub("\n", _ART_ID_RE.sub(lambda m: f"\n\x01{m[1]}\n", surowy))
+    wiersze = [re.sub(r"\s+", " ", html_lib.unescape(re.sub(r"<[^>]*>", "", x))).strip() for x in t.split("\n")]
+    wiersze, wynik, w_przej, cytat = [x for x in wiersze if x], set(), False, 0
+    for i, x in enumerate(wiersze):
+        if x[0] != "\x01" and cytat > 0:  # naglowek w cytowanym brzmieniu noweli nie dzieli tej ustawy
+            cytat += x.count("„") - x.count("”")
+            continue
+        if x[0] == "\x01":
+            cytat = 0
+            if w_przej:
+                wynik.add(x[1:])
+        elif m := ROZDZIAL_RE.match(x):
+            tytul = m[1] or next((y for y in wiersze[i + 1:i + 2] if y[0] != "\x01"), "")
+            w_przej = bool(ROZDZIAL_PRZEJSCIOWY_RE.search(tytul))
+        else:
+            cytat = max(0, x.count("„") - x.count("”"))
+    return wynik
+
+
+def w_rozdziale_przejsciowym(jid: str, artykuly) -> bool:
+    return any(x in artykuly for x in [jid] + rodzice(jid))
 
 
 def oznacz(wartosci) -> tuple:
@@ -87,7 +161,8 @@ def klasyfikuj(w: dict) -> list[dict]:
         zrodlo_zal = bool(re.search(r"(?:^|-)zal_", o["z"]))
         if cel in istniejace:  # uchylona
             kontekst = [o["z"]] + rodzice(o["z"])
-            if any(KONCOWE_RE.search(teksty.get(x, "")) or PRZEJSCIOWY_RE.search(teksty.get(x, "")) for x in kontekst):
+            if (any(KONCOWE_RE.search(teksty.get(x, "")) for x in kontekst) or przejsciowy(teksty, o["z"])
+                    or w_rozdziale_przejsciowym(o["z"], w.get("art_przejsciowe", ()))):
                 przyczyna, status = "przepis_przejsciowy", "historia"
             else:
                 przyczyna, status = "uchylony_w_tekscie_obowiazujacym", "usterka"

@@ -34,7 +34,8 @@ class TestKC(unittest.TestCase):
                          ["pass_2-pint_1", "pass_2-pint_2", "pass_2-pint_3"])
         self.assertEqual(w["usterki_zrodla"], [])
         # 141 jednostek "(uchylony)" (98 artykulow); zadne z 99 odeslan wewnetrznych nie wskazuje uchylonej (#13)
-        self.assertEqual(sum(j["uchylona"] for j in w["jednostki"]), 141)
+        # 141 -> 143: art. z adnotacja "(utracił moc)" tez nie obowiazuja (#123)
+        self.assertEqual(sum(j["uchylona"] for j in w["jednostki"]), 143)
 
 
 class TestOdpornosc(unittest.TestCase):

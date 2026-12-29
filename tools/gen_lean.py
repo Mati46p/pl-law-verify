@@ -6,13 +6,15 @@ Wynik: PlLaw/Acts/DU_RRRR_POZ.lean
   - `faults`: odeslania do nieistniejacych jednostek + twierdzenie `faults_broken`.
 """
 import argparse
+import html as html_lib
 import json
 import re
 import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from check_refs import adres, norm  # noqa: E402
+from check_refs import adres, artykuly_przejsciowe, norm, PRZEJSCIOWY_SCISLE_RE, przejsciowy, w_rozdziale_przejsciowym  # noqa: E402
+from cel_w_zrodle import bez_kresek, rozbij_zakres  # noqa: E402
 from parse_act import KONCOWE_RE, parsuj, rodzice  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -62,6 +64,7 @@ def wycinek(tekst: str, fragment: str) -> str:
     return czysc_cytat(tekst[p:k], ucieta_lewo=p > 0, ucieta_prawo=k < len(tekst))
 
 
+POMINIETY_RE = re.compile(r"^Art\.\s*\S+\s*\(\s*pominięt[aey]\s*\)", re.I)
 ZAKRES_UCHYLONY_RE = re.compile(r"(?:^|-)arti_(\d+)-(\d+)$")
 
 
@@ -87,6 +90,50 @@ def numery_artykulow(wlasne: list, zakresy: dict[int, int] | None = None) -> tup
 def luki(nums: list[int]) -> list[tuple[int, int]]:
     """Dokladnie to, co liczy `gapList` w Basic.lean: pary kolejnych numerow roznych o wiecej niz 1."""
     return [(a, b) for a, b in zip(nums, nums[1:]) if a + 1 < b]
+
+
+_NAGLOWEK = r"(?:dział|rozdział|oddział|tytuł|księga|część)"
+_KONIEC_MOCY = r"(?:uchyl|skreśl|pomini|utraci|wygas)"
+# naglowek uchylony w calosci: "Rozdział 5 (uchylony)", "DZIAŁ JEDENASTY (uchylony)", "(Rozdział 3 – uchylony)",
+# "DZIAŁ XIV (zawierający art. 295^1 – uchylony)"; miedzy naglowkiem a nawiasem moze stac tytul, ale nie inny artykul
+BLOK_UCHYLONY_RE = re.compile(
+    rf"\b{_NAGLOWEK}\s+[\w^]+(?:(?!\bArt\.)[^()]){{0,200}}\(\s*(?:zawierając[^)]*?)?{_KONIEC_MOCY}"
+    rf"|\(\s*{_NAGLOWEK}\s+[^()]{{1,80}}?[–-]\s*{_KONIEC_MOCY}", re.I)
+
+
+def zgubiony_numer(cel: tuple, istniejace: set) -> bool:
+    """Czy brakujacy poziom celu lezy w srodku numeracji rodzenstwa ("pkt 1", gdy art. 47k zaczyna sie od pkt 8). Prawodawca
+    uchylonej jednostki nie usuwa bez sladu, wiec dziura bez "(uchylony)" to zgubiony odczyt, nie bledne odeslanie (#123)."""
+    i = next((i for i in range(1, len(cel) + 1) if cel[:i] not in istniejace), None)
+    if i is None:
+        return False
+    poziom, n = cel[i - 1]
+    inne = {a[i - 1][1] for a in istniejace if len(a) == i and a[:-1] == cel[:i - 1] and a[-1][0] == poziom}
+    if n.isdigit():
+        return any(int(x) > int(n) for x in inne if x.isdigit())
+    return len(n) == 1 and n.isalpha() and any(len(x) == 1 and x.isalpha() and x > n for x in inne)
+
+
+def luki_wyjasnione(html: str, pary: list[tuple[int, int]]) -> list[tuple[int, int]]:
+    """Luki, ktore tlumaczy sam tekst: miedzy art. lo i art. hi stoi uchylony rozdzial/dzial albo adnotacja o brakujacym
+    artykule ("art. 11 skreśla się", "art. 2 i 3 skreślony"). To nie jest wada numeracji (Refs #123)."""
+    wynik = []
+    if not pary:
+        return wynik
+    surowy = pathlib.Path(html).read_text(encoding="utf-8", errors="replace")
+    for lo, hi in pary:
+        od = [m.end() for m in re.finditer(rf'id="(?:[^"]*-)?arti_{lo}"', surowy)]
+        do = [m.start() for m in re.finditer(rf'id="(?:[^"]*-)?arti_{hi}"', surowy) if od and m.start() > od[-1]]
+        if not do:
+            continue
+        t = re.sub(r"\s+", " ", html_lib.unescape(re.sub(r"<[^>]*>", " ", surowy[od[-1]:do[0]])))
+        adnotacja = rf"\bart\.\s*(?:\d+\s*(?:,|i|oraz|[-–])\s*)*{lo + 1}\b[^.;]{{0,60}}?{_KONIEC_MOCY}"
+        # "w ustawie X art. 5 skreśla się" zmienia cudza ustawe i wlasnej luki nie tlumaczy
+        wlasna = any(not re.search(r"\bw\s+(?:ustaw|dekre|rozporządz)[^.;]*(?:\.\s*(?:[a-z(]|\d)[^.;]*)*$", t[max(0, m.start() - 300):m.start()], re.I)
+                     for m in re.finditer(adnotacja, t, re.I))
+        if BLOK_UCHYLONY_RE.search(t) or wlasna:
+            wynik.append((lo, hi))
+    return wynik
 
 
 def adres_z_tekstu(t: str) -> tuple:
@@ -133,13 +180,15 @@ def generuj_pelny(html: str, eli: str, title: str,
                   duble_out: list | None = None,
                   luki_out: list | None = None,
                   held: list | None = None,
-                  held_out: list | None = None) -> tuple[str, int, int, list[dict], list[dict]]:
+                  held_out: list | None = None,
+                  w: dict | None = None) -> tuple[str, int, int, list[dict], list[dict]]:
     """Jak `generuj`, plus listy usterek prawa: do nieistniejacych i do uchylonych jednostek.
     `duble_out` (opcjonalna lista) dostaje pary (k, [id_html...]) dla kazdego twierdzenia `dup_k`.
     `luki_out` (opcjonalna lista) dostaje {"przepis", "cytat"} dla kazdej luki w numeracji artykulow.
     `held` = wpisy wyrokow TK dla aktu ({"adres", "wyrok", "sygnatura", "utrata_mocy", "cytat", ...});
+    `w` = gotowy wynik parsuj(html), gdy wolajacy juz go ma.
     `held_out` dostaje usterki {"rodzaj": "uznany_niezgodny"|"odeslanie_do_niezgodnego", "przepis", "cytat", "dopasowanie"}."""
-    w = parsuj(html)
+    w = w or parsuj(html)
     teksty = {j["id"]: j["tekst"] for j in w["jednostki"]}
     numery: dict[tuple, int] = {}
 
@@ -188,6 +237,9 @@ def generuj_pelny(html: str, eli: str, title: str,
     # uchylona jest tez kazda jednostka podrzedna wzgledem uchylonej (prefiks adresu)
     martwe = {a for a in istniejace if any(a[:i] in uchylone for i in range(1, len(a) + 1))}
 
+    # "Art. 20. (pominięte)": tekst ujednolicony opuszcza tresc, ktora stoi w ogloszonej ustawie; o jego ustepach nic nie wiemy (#123)
+    pominiete = {src(j["id"]) for j in w["jednostki"] if j["rodzaj"] == "art" and POMINIETY_RE.search(j["tekst"])}
+
     held_adr: dict[tuple, dict] = {}  # adres jednostki uznanej za niezgodna -> wpis wyroku
     zakresowe: dict[tuple, dict] = {}  # wyrok "w zakresie": przepis niezgodny tylko czesciowo, NIE trafia do heldUnits
     for hw in held or []:
@@ -200,6 +252,8 @@ def generuj_pelny(html: str, eli: str, title: str,
     for ha in list(zakresowe):
         if ha in held_adr:  # wyrok pelny wygrywa nad zakresowym
             del zakresowe[ha]
+    zgubione_kreski = bez_kresek(" ".join(teksty.values()))
+    przejsciowe = artykuly_przejsciowe(pathlib.Path(html).read_text(encoding="utf-8", errors="replace"))
     dobre, zle, szczegoly = [], [], []
     dobre_szcz: dict[tuple, str] = {}
     martwe_ref, szczegoly_uch = [], []
@@ -208,11 +262,15 @@ def generuj_pelny(html: str, eli: str, title: str,
         s = src(o["z"])
         if not s:
             continue
+        if cel not in istniejace and cel[:1] in pominiete:
+            continue
         if o.get("zakres_wewn") and (cel not in istniejace or cel in martwe):
             continue  # srodek zakresu "art. a-b": uchylony/brakujacy czlon to nie usterka, tylko konce zakresu (#44)
         para = (nr(s), nr(cel), o["tekst"])
-        if cel in istniejace and cel in martwe and any(KONCOWE_RE.search(teksty.get(x, "")) for x in [o["z"]] + rodzice(o["z"])):
-            continue  # przepis koncowy ("wchodzi w zycie") wskazujacy pozniej uchylony artykul: historia, nie usterka
+        if cel in istniejace and cel in martwe and (
+                any(KONCOWE_RE.search(teksty.get(x, "")) for x in [o["z"]] + rodzice(o["z"])) or przejsciowy(teksty, o["z"])
+                or w_rozdziale_przejsciowym(o["z"], przejsciowe)):
+            continue  # przepis koncowy, jednorazowy albo wskazujacy dawne brzmienie: historia, nie usterka (check_refs.przejsciowy)
         if cel in istniejace and cel in martwe:
             martwe_ref.append(para)
             szczegoly_uch.append({"przepis": tekst_adresu(s), "odeslanie": o["tekst"],
@@ -222,9 +280,18 @@ def generuj_pelny(html: str, eli: str, title: str,
             dobre.append(para)
             if cel in held_adr:
                 dobre_szcz[para] = wycinek(teksty.get(o["z"], ""), o["tekst"])
+        elif rozbij_zakres(cel[-1][1], {a[-1][1] for a in istniejace if len(a) == len(cel) and a[:-1] == cel[:-1]
+                                        and a[-1][0] == cel[-1][0]}, 2 if zgubione_kreski else 3):
+            continue  # "ust. 1113" = "ust. 11–13" bez kreski: oba konce istnieja (#123)
+        elif any(r.search(teksty.get(x, "")) for x in [o["z"]] + rodzice(o["z"]) for r in (KONCOWE_RE, PRZEJSCIOWY_SCISLE_RE)):
+            continue  # przepis przejsciowy. Sam miniony rok nie wystarcza: blad mogl byc od poczatku (DU/2022/2687 art. 6 ust. 7)
         else:
             zle.append(para)
-            szczegoly.append({"przepis": tekst_adresu(s), "odeslanie": o["tekst"],
+            szczegoly.append({"przepis": tekst_adresu(s), "odeslanie": o["tekst"], "cel": tekst_adresu(cel),
+                              # artykulu nie ma wcale: build_all pyta o niego inne teksty aktu (cel_w_zrodle.py)
+                              "brak_artykulu": cel[0][1] if cel[:1] not in istniejace else None,
+                              "zgubiony": zgubiony_numer(cel, istniejace),
+                              "jednorazowy": przejsciowy(teksty, o["z"]),
                               "cytat": wycinek(teksty.get(o["z"], ""), o["tekst"])})
 
     import collections
@@ -232,11 +299,14 @@ def generuj_pelny(html: str, eli: str, title: str,
     if duble_out is not None:
         duble_out.extend((k, id_adresu[a]) for k, a in enumerate(duble))
     art_nums, powod_luk = numery_artykulow(wlasne, zakresy)
+    for lo, hi in luki_wyjasnione(html, luki(art_nums)):
+        art_nums.extend(range(lo + 1, hi))  # numery z uchylonego rozdzialu: znane i nieobowiazujace, jak zbiorcze "Art. 3-9. (uchylone)"
+    art_nums.sort()
     pary_luk = luki(art_nums)
     if luki_out is not None:
         for lo, hi in pary_luk:
             brak = f"art. {lo + 1}" if hi == lo + 2 else f"art. {lo + 1}-{hi - 1}"
-            luki_out.append({"przepis": f"art. {lo}", "cytat": f"brak {brak} (po art. {lo} jest art. {hi})"})
+            luki_out.append({"przepis": f"art. {lo}", "brakuje": list(range(lo + 1, hi)), "cytat": f"brak {brak} (po art. {lo} jest art. {hi})"})
     nazwa = eli.replace("/", "_")
     adresy = [None] * len(numery)
     for a, n in numery.items():
@@ -319,7 +389,7 @@ def generuj_pelny(html: str, eli: str, title: str,
         "",
         "theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r :=\n  Act.deadRef_of_check act deadFaults (by decide +kernel) (by decide +kernel)",
         "",
-        f"/-- Numery główne artykułów, rosnąco (art. 5a i 152^6 nie wchodzą){'; ' + powod_luk if powod_luk else ''}. -/",
+        f"/-- Numery główne artykułów, rosnąco (art. 5a i 152^6 nie wchodzą, numery z uchylonych rozdziałów wchodzą){'; ' + powod_luk if powod_luk else ''}. -/",
         "theorem art_nums_sorted : sortedB act.artNums = true := by decide +kernel",
         "",
         "/-- `act.gaps` to dokładnie luki liczone z `act.artNums` (kolejne numery różne o więcej niż 1). -/",

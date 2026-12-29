@@ -22,6 +22,7 @@ import tempfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import aktualnosc  # noqa: E402
+import cel_w_zrodle  # noqa: E402
 import przeterminowanie  # noqa: E402
 import rodziny  # noqa: E402
 import zrodla_tekstu  # noqa: E402
@@ -37,9 +38,9 @@ ISAP = "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id="
 NAZWA_RE = re.compile(r"^(\d{4})_(\d+)$")
 
 
-def znajdz_html() -> dict[str, pathlib.Path]:
+def znajdz_html(tylko: set[str] | None = None) -> dict[str, pathlib.Path]:
     """RRRR_POZ -> plik; data/html ma pierwszenstwo przed samples (tools/zrodla_tekstu.py)."""
-    return zrodla_tekstu.znajdz_html(ROOT, DATA)
+    return zrodla_tekstu.znajdz_html(ROOT, DATA, tylko)
 
 
 def znajdz_tj() -> dict[str, pathlib.Path]:
@@ -56,14 +57,15 @@ def niepusty(p: pathlib.Path | None) -> bool:
     return bool(p) and p.is_file() and p.stat().st_size > 0
 
 
-def dodatkowe_z_drzew(html: dict[str, pathlib.Path], tj_pliki: dict[str, pathlib.Path], drzewa) -> list[str]:
+def dodatkowe_z_drzew(html: dict[str, pathlib.Path], tj_pliki: dict[str, pathlib.Path], drzewa,
+                      tylko: set[str] | None = None) -> list[str]:
     """Akty z data/acts bez pliku w data/html, ktore dzis sa pomijane, a maja drzewo HF:
     TJ pusty albo niepobrany (tekst z drzewa TJ), albo akt bez tj i bez textHTML (drzewo aktu).
     Niepusty TJ wchodzi bez pierwotnego HTML; akty z textHTML niepobranym nie wchodza."""
     wynik = []
     for p in (DATA / "acts").glob("*/*.json"):
         stem = f"{p.parent.name}_{p.stem}"
-        if stem in html or not NAZWA_RE.match(stem):
+        if stem in html or not NAZWA_RE.match(stem) or (tylko is not None and stem not in tylko):
             continue
         meta = metadane(p.parent.name, p.stem)
         tj = aktualnosc.najnowszy_tj(meta)
@@ -127,6 +129,8 @@ def link(rok: str, poz: str, meta: dict) -> str:
 
 
 LIMIT_BLEDU = 2000
+# "Rozporządzenie obowiązuje do dnia 30 czerwca 2021 r.": termin calego aktu, nie jednego przepisu
+CALY_AKT_DO_RE = re.compile(r"\b(?:Rozporządzenie|Ustawa|Dekret)\s+(?:niniejsz\w+\s+)?obowiązuje\s+do\s+dnia\b")
 ANSI_RE = re.compile(r"\x1b\[[0-9;]*[A-Za-z]")
 BUDUJE_RE = re.compile(r"^\W*\[\d+/\d+\]\s+Building\s+(\S+)")
 KONIEC_BLOKU_RE = re.compile(r"^(\W*\[\d+/\d+\]|Some required builds|Build failed|error: build failed)")
@@ -258,28 +262,37 @@ def main() -> None:
                     help="tylko akty, ktorych PlLaw/Acts/DU_*.lean sa sledzone w git (pomiar bez aktow pobranych pozniej)")
     ap.add_argument("--tekst-pierwotny", action="store_true",
                     help="wylacz tekst aktualny (data/tekst_aktualny) jako pierwsze zrodlo: html_tj/html/drzewa HF jak dawniej")
+    ap.add_argument("--akty", metavar="RRRR_POZ,...", help="tylko te akty (pomiar poprawki); wymaga --wyjscie")
+    ap.add_argument("--wyjscie", type=pathlib.Path,
+                    help="katalog na PlLaw/ i results/ zamiast repo (przebieg pomiarowy nie rusza kanonicznych plikow)")
     aktualnosc.dodaj_flage(ap)
     a = ap.parse_args()
+    if a.akty and not a.wyjscie:
+        ap.error("--akty wymaga --wyjscie: czesciowy przebieg skasowalby pozostale moduly z PlLaw/Acts")
+    wyj = a.wyjscie or ROOT
     if a.times:
         return czasy_z_logu(a.times)
-    html = znajdz_html()
+    tylko = set(a.akty.split(",")) if a.akty else None
+    html = znajdz_html(tylko)
     tekst_akt = {} if a.tekst_pierwotny or a.samples_only or a.limit is not None else znajdz_tekst_aktualny()
     dowiedzione = zrodla_tekstu.dowiedzione_urzedowe(ROOT) if tekst_akt else set()
+    if tylko is not None:
+        tekst_akt = {k: v for k, v in tekst_akt.items() if k in tylko}
     tmp_obj = tempfile.TemporaryDirectory(prefix="pl-law-drzewa-")
     tmp = pathlib.Path(tmp_obj.name)
     for stem, ta in tekst_akt.items():  # tekst aktualny -> HTML jednostek; wchodzi tez do aktow bez pliku w data/html
         plik = tmp / f"{stem}.html"
         plik.write_text(tekst_do_html(ta["plik"].read_text(encoding="utf-8"), ocr=ta["zrodlo"] == "ocr_uklad"), encoding="utf-8", newline=chr(10))
         html[stem] = plik
-    html.update(zrodla_tekstu.lawcodex_zapasowy(ROOT, DATA, tmp, html))  # zaslepka ISAP -> lawcodex (#105)
+    html.update(zrodla_tekstu.lawcodex_zapasowy(ROOT, DATA, tmp, html, tylko))  # zaslepka ISAP -> lawcodex (#105)
     tj_pliki = znajdz_tj()
     drzewa = wczytaj_drzewa(DATA) if (DATA / "hf").is_dir() else {}
-    dodatkowe = set(dodatkowe_z_drzew(html, tj_pliki, drzewa)) if drzewa else set()
+    dodatkowe = set(dodatkowe_z_drzew(html, tj_pliki, drzewa, tylko)) if drzewa else set()
     for stem in dodatkowe:
         html[stem] = DATA / "hf"  # znacznik: tekst z drzewa (bez pliku HTML)
     ocr_bez_pliku: set[str] = set()
     if not a.samples_only and a.limit is None:  # ustawa z samym OCR skanu (textHTML=false, np. DU/2008/59) tez dostaje modul (#105)
-        for stem in zrodla_tekstu.ocr_bez_pliku_tekstu(DATA, set(html) | set(tj_pliki) | dodatkowe):
+        for stem in zrodla_tekstu.ocr_bez_pliku_tekstu(DATA, set(html) | set(tj_pliki) | dodatkowe, tylko):
             zap = tekst_z_ocr_zapasowy(stem, tmp)
             if zap:
                 (tmp / "ocr").mkdir(exist_ok=True)
@@ -301,7 +314,7 @@ def main() -> None:
     if not html:
         sys.exit("Brak plikow HTML (samples/ ani data/html/)")
 
-    acts_dir = ROOT / "PlLaw" / "Acts"
+    acts_dir = wyj / "PlLaw" / "Acts"
     acts_dir.mkdir(parents=True, exist_ok=True)
     for stary in acts_dir.glob("DU_*.lean"):
         stary.unlink()  # zbior aktow = zbior tekstow; stare pliki nie zostaja
@@ -311,9 +324,6 @@ def main() -> None:
     uchylenia = aktualnosc.indeks_uchylen(
         json.loads(p.read_text(encoding="utf-8")) for p in (DATA / "acts").glob("*/*.json")) if a.na_dzien else None
     held_tk = wyroki_tk.wczytaj_held(DATA)  # wyroki TK (data/tk/held.json z tools/wyroki_tk.py); brak pliku = brak wyrokow
-    przet: dict[str, list[dict]] = {}  # przepisy z minioną datą końcową (tools/przeterminowanie.py), wg ELI
-    for p in przeterminowanie.przeterminowane_korpusu(html, {k: v for k, v in tj_pliki.items() if k not in tekst_akt}):
-        przet.setdefault(p["akt"], []).append(p)
     moduly: list[str] = []
     z_drzewa = 0
     bez_tekstu: list[str] = []  # ELI aktow bez jednostek (brak tekstu), bez pliku Lean
@@ -360,6 +370,8 @@ def main() -> None:
             # moze byc brakiem w zbiorze, nie w prawie: 326 usterek w 713 aktach HF vs 128 w 2964 z HTML
             kat = "niepewne"
             akt["tekst"] = "drzewo_hf"
+        # tekst pierwotny nie pomija numerow, a drzewo HF gubi jednostki: tam niewyjasniona luka to blad odczytu (#123)
+        luka_to_odczyt = skad_drzewo or st["status"].startswith("pierwotny")
         w = parsuj(sciezka)
         if stem in ocr_bez_pliku and w["jednostki"] and not ta:  # jedyne zrodlo to OCR: usterki jako niepewne (#105)
             ta = {"zrodlo": "ocr_uklad", "data_wersji": meta.get("announcementDate") or "brak daty", "czy_aktualny": False}
@@ -383,7 +395,7 @@ def main() -> None:
         luki_art: list = []
         held_art: list = []
         kod, ok, zle, szczegoly, uchylone = generuj_pelny(sciezka, eli, tytul, duble, luki_art,
-                                                          held_tk.get(eli), held_art)
+                                                          held_tk.get(eli), held_art, w)
         if ta:
             nota = (f"-- Tekst zrodlowy: tekst aktualny ({ta['zrodlo']}, wersja {ta['data_wersji']}), aktualnosc: {st['status']}."
                     + chr(10) + chr(10))
@@ -400,7 +412,26 @@ def main() -> None:
                 u["twierdzenie"] = f"PlLaw.Acts.{nazwa}.dup_{dup_id[u['przepis']]}"
         (acts_dir / f"{nazwa}.lean").write_text(kod, encoding="utf-8", newline="\n")
         moduly.append(nazwa)
+        # brak artykulu to usterka prawa dopiero, gdy nie ma go tez w innym tekscie tego aktu (#123)
         for s in szczegoly:
+            gdzie = cel_w_zrodle.artykul_w_zrodle(stem, s["brak_artykulu"], DATA) if s["brak_artykulu"] else None
+            if gdzie and ":" in gdzie:  # artykul uchylony, w naszym tekscie juz go nie ma
+                if s["jednorazowy"]:
+                    continue
+                usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
+                                "twierdzenie": f"PlLaw.Acts.{nazwa}.faults_broken", "kategoria": kat,
+                                "rodzaj": "odeslanie_do_uchylonego", **akt})
+                continue
+            if not gdzie and s["zgubiony"] and (not s["brak_artykulu"] or luka_to_odczyt):
+                usterki.append({"eli": eli, "przepis": s["cel"], "cytat": "brak w odczycie: luka w numeracji bez śladu uchylenia",
+                                "link": lnk, "twierdzenie": "", "kategoria": "zrodlo",
+                                "rodzaj": "artykul_zgubiony_w_odczycie", **akt})
+                continue
+            if gdzie:
+                usterki.append({"eli": eli, "przepis": f"art. {s['brak_artykulu']}", "cytat": f"brak w odczycie, jest w: {gdzie}",
+                                "link": lnk, "twierdzenie": "", "kategoria": "zrodlo",
+                                "rodzaj": "artykul_zgubiony_w_odczycie", **akt})
+                continue
             usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
                             "twierdzenie": f"PlLaw.Acts.{nazwa}.faults_broken", "kategoria": kat,
                             "rodzaj": "odeslanie_do_nieistniejacej_jednostki", **akt})
@@ -409,8 +440,17 @@ def main() -> None:
                             "twierdzenie": f"PlLaw.Acts.{nazwa}.dead_faults", "kategoria": kat,
                             "rodzaj": "odeslanie_do_uchylonego", **akt})
         for s in luki_art:  # luka w numeracji artykulow: dowodzi jej `gaps_real` (Basic.lean: gapList)
+            gdzie = {n: cel_w_zrodle.artykul_w_zrodle(stem, str(n), DATA) for n in s["brakuje"]}
+            if all(gdzie.values()):  # kazdy brakujacy numer jest w innym tekscie aktu: uchylony (nie wada) albo zgubiony w odczycie
+                for n, g in gdzie.items():
+                    if ":" not in g:
+                        usterki.append({"eli": eli, "przepis": f"art. {n}", "cytat": f"brak w odczycie, jest w: {g}", "link": lnk,
+                                        "twierdzenie": "", "kategoria": "zrodlo", "rodzaj": "artykul_zgubiony_w_odczycie", **akt})
+                continue
+            # luka bez wyjasnienia: prawodawca nie pomija numerow, a z 18 skontrolowanych luk zadna nie byla wada prawa (0/18);
+            # Lean nadal dowodzi luki w danych, ale to sprawa zrodla, nie znalezisko o prawie
             usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
-                            "twierdzenie": f"PlLaw.Acts.{nazwa}.gaps_real", "kategoria": kat,
+                            "twierdzenie": f"PlLaw.Acts.{nazwa}.gaps_real", "kategoria": "zrodlo",
                             "rodzaj": "luka_numeracji", "zrodlo": "dowod_lean", **akt})
         for s in [x for x in held_art if x["rodzaj"] == "niezgodny_w_zakresie"]:  # bez twierdzenia Lean
             usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
@@ -420,27 +460,41 @@ def main() -> None:
             usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
                             "twierdzenie": f"PlLaw.Acts.{nazwa}.held_faults", "kategoria": kat,
                             "rodzaj": s["rodzaj"], "zrodlo": "dowod_lean", "dopasowanie": s["dopasowanie"], **akt})
-        for p in przet.get(eli, []):  # bez twierdzenia Lean: data końcowa wyłuskana wzorcem
+        # przepisy z miniona data koncowa (tools/przeterminowanie.py): z tekstu wybranego jak w przeterminowane_korpusu; ten sam
+        # plik co wyzej = gotowe jednostki, zeby nie czytac aktu drugi raz
+        plik_daty = tj_pliki.get(stem) if stem not in tekst_akt and niepusty(tj_pliki.get(stem)) else html[stem]
+        if not niepusty(plik_daty):
+            przet = []
+        elif str(plik_daty) == sciezka:
+            przet = przeterminowanie.przeterminowane_jednostek(w["jednostki"], eli)
+        else:
+            przet = przeterminowanie.przeterminowane_aktu(plik_daty, eli)
+        for p in przet:  # bez twierdzenia Lean: data końcowa wyłuskana wzorcem
+            # caly akt "obowiazuje do dnia D", a wedlug ELI nadal obowiazuje: przedluzono go, wiec stary jest tekst z drzewa HF
+            stary_tekst = skad_drzewo and meta.get("inForce") == "IN_FORCE" and CALY_AKT_DO_RE.search(p["cytat"])
             usterki.append({"eli": eli, "przepis": re.sub(r"^(?:[a-z]{4}_[^-]+-)+(?=arti_)", "", p["adres"]),  # bez rozdzialu/dzialu: "arti_13-para_2"
                              "cytat": p["cytat"], "link": lnk,
-                            "twierdzenie": "", "kategoria": kat, "rodzaj": p["rodzaj"], "zrodlo": "mechaniczne",
+                            "twierdzenie": "", "kategoria": "zrodlo" if stary_tekst else kat, "rodzaj": p["rodzaj"], "zrodlo": "mechaniczne",
                             "data_konca": p["data_konca"], **akt})
         print(f"{eli}{' [drzewo HF]' if skad_drzewo else ''}: odeslania poprawne {ok}, usterki prawa {zle}, usterki zrodla {len(w['usterki_zrodla'])}")
 
     agregat = [f"import PlLaw.Acts.{m}" for m in moduly]
     agregat += ["", "/-! Wszystkie akty (wygenerowane przez tools/build_all.py, nie edytuj) -/"]
-    (ROOT / "PlLaw" / "Acts.lean").write_text("\n".join(agregat) + "\n", encoding="utf-8", newline="\n")
+    (wyj / "PlLaw" / "Acts.lean").write_text("\n".join(agregat) + "\n", encoding="utf-8", newline="\n")
 
+    zgubione: set[tuple] = set()  # jeden zgubiony artykul = jeden wpis, chocby wskazywalo go wiele odeslan
+    usterki = [u for u in usterki if u["rodzaj"] != "artykul_zgubiony_w_odczycie"
+               or not ((u["eli"], u["przepis"]) in zgubione or zgubione.add((u["eli"], u["przepis"])))]
     usterki.sort(key=lambda u: (klucz(u["eli"].split("/", 1)[1].replace("/", "_")), u["kategoria"],
                                 u["rodzaj"], u["przepis"], u["cytat"]))
     for u in usterki:
         u["rodzina"] = rodziny.rodzina(u["rodzaj"])
-    out = ROOT / "results" / (f"faults_{a.na_dzien}.json" if a.na_dzien else "faults.json")  # z data nie nadpisuje kanonicznego
+    out = wyj / "results" / (f"faults_{a.na_dzien}.json" if a.na_dzien else "faults.json")  # z data nie nadpisuje kanonicznego
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(usterki, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     pr = sum(1 for u in usterki if u["kategoria"] == "prawo")
     nie = sum(1 for u in usterki if u["kategoria"] == "niepewne")
-    if not a.samples_only and a.limit is None:  # czesciowy przebieg nie nadpisuje diagnostyki pelnego zbioru
+    if not a.samples_only and a.limit is None and not a.wyjscie:  # czesciowy przebieg nie nadpisuje diagnostyki pelnego zbioru
         zapisz_bez_tekstu(ROOT / "results" / "diagnostics.json", bez_tekstu, usterki)
     print(f"z drzewa HF: {z_drzewa}, bez tekstu (bez pliku Lean): {len(bez_tekstu)}")
     print(f"akty z Lean: {len(moduly)}, usterki prawa: {pr}, niepewne: {nie}, usterki zrodla: {len(usterki) - pr - nie}")

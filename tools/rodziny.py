@@ -13,6 +13,8 @@ TYP_RODZINA = {
     "id_zdublowany": "numeracja",
     "art_bez_numeru": "numeracja",
     "luka_numeracji": "numeracja",  # art. n i n+2 sa, n+1 brak (dowod: gaps_real w Lean)
+    # artykul jest w innym urzedowym tekscie tego aktu: zgubil go odczyt (cel_w_zrodle.py), wiec wada zrodla (#123)
+    "artykul_zgubiony_w_odczycie": "numeracja",
     # jednostka bez id w HTML to dziura w numeracji, nie blad tresci.
     "jednostka_bez_id": "numeracja",
     # Watpliwe: akt bez tekstu (skan PDF, brak jednostek) to brak/uszkodzenie tekstu zrodlowego,

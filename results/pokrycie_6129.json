@@ -5303,7 +5303,8 @@
    "zrodlo": "ocr",
    "zrodla": [
     "ocr",
-    "lawcodex"
+    "lawcodex",
+    "tekst_reczny"
    ],
    "sparsowany": true,
    "tylko_pdf": false,
@@ -6330,7 +6331,8 @@
    "zrodlo": "ocr",
    "zrodla": [
     "ocr",
-    "lawcodex"
+    "lawcodex",
+    "tekst_reczny"
    ],
    "sparsowany": true,
    "tylko_pdf": false,
@@ -6365,7 +6367,8 @@
    "zrodlo": "ocr",
    "zrodla": [
     "ocr",
-    "lawcodex"
+    "lawcodex",
+    "tekst_reczny"
    ],
    "sparsowany": true,
    "tylko_pdf": false,
@@ -32732,7 +32735,8 @@
    "zrodlo": "ocr",
    "zrodla": [
     "ocr",
-    "lawcodex"
+    "lawcodex",
+    "tekst_reczny"
    ],
    "sparsowany": true,
    "tylko_pdf": false,
@@ -72403,96 +72407,104 @@
   {
    "akt": "DU/2026/1733",
    "status": "obowiązujący",
-   "zrodlo": "brak",
-   "zrodla": [],
+   "zrodlo": "tekst_reczny",
+   "zrodla": [
+    "tekst_reczny"
+   ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": true,
-   "brak": "PDF pobrany, czeka na OCR"
+   "pdf": true
   },
   {
    "akt": "DU/2026/1739",
    "status": "obowiązujący",
-   "zrodlo": "brak",
-   "zrodla": [],
+   "zrodlo": "tekst_reczny",
+   "zrodla": [
+    "tekst_reczny"
+   ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": true,
-   "brak": "PDF pobrany, czeka na OCR"
+   "pdf": true
   },
   {
    "akt": "DU/2026/1740",
    "status": "obowiązujący",
-   "zrodlo": "brak",
-   "zrodla": [],
+   "zrodlo": "tekst_reczny",
+   "zrodla": [
+    "tekst_reczny"
+   ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": true,
-   "brak": "PDF pobrany, czeka na OCR"
+   "pdf": true
   },
   {
    "akt": "DU/2026/1741",
    "status": "obowiązujący",
-   "zrodlo": "brak",
-   "zrodla": [],
+   "zrodlo": "tekst_reczny",
+   "zrodla": [
+    "tekst_reczny"
+   ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": true,
-   "brak": "PDF pobrany, czeka na OCR"
+   "pdf": true
   },
   {
    "akt": "DU/2026/1742",
    "status": "obowiązujący",
-   "zrodlo": "brak",
-   "zrodla": [],
+   "zrodlo": "tekst_reczny",
+   "zrodla": [
+    "tekst_reczny"
+   ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": true,
-   "brak": "PDF pobrany, czeka na OCR"
+   "pdf": true
   },
   {
    "akt": "DU/2026/1744",
    "status": "obowiązujący",
-   "zrodlo": "brak",
-   "zrodla": [],
+   "zrodlo": "tekst_reczny",
+   "zrodla": [
+    "tekst_reczny"
+   ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": true,
-   "brak": "PDF pobrany, czeka na OCR"
+   "pdf": true
   },
   {
    "akt": "DU/2026/1745",
    "status": "obowiązujący",
-   "zrodlo": "brak",
-   "zrodla": [],
+   "zrodlo": "tekst_reczny",
+   "zrodla": [
+    "tekst_reczny"
+   ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": true,
-   "brak": "PDF pobrany, czeka na OCR"
+   "pdf": true
   },
   {
    "akt": "DU/2026/1747",
    "status": "obowiązujący",
-   "zrodlo": "brak",
-   "zrodla": [],
+   "zrodlo": "tekst_reczny",
+   "zrodla": [
+    "tekst_reczny"
+   ],
    "sparsowany": true,
    "tylko_pdf": false,
-   "pdf": true,
-   "brak": "PDF pobrany, czeka na OCR"
+   "pdf": true
   }
  ],
  "podsumowanie": {
   "ustaw": 6142,
-  "bez_tekstu": 8,
-  "czeka_na_ocr": 8,
+  "bez_tekstu": 0,
+  "czeka_na_ocr": 0,
   "sparsowanych": 6142,
   "wg_zrodla": {
-   "brak": 8,
    "html": 5461,
    "html_tj": 147,
    "lawcodex": 184,
    "ocr": 214,
-   "pdf_tekst": 128
+   "pdf_tekst": 128,
+   "tekst_reczny": 8
   },
   "wg_statusu": {
    "akt jednorazowy": 1128,

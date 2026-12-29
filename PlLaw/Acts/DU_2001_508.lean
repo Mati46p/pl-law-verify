@@ -18,7 +18,6 @@ def act : Act where
   repealed := [69, 107, 134, 146, 147, 315, 474, 507, 541, 585, 605, 606, 619, 621, 629, 646, 673, 674, 681, 695, 696, 697, 707, 708, 709, 722, 723, 724, 725, 728, 770, 800, 814, 817, 819, 886, 933, 1079, 1111, 1143, 1177, 1240, 1312, 1318, 1422, 1466, 1477, 1499, 1501, 1533, 1534, 1538, 1561, 1562, 1563, 1564, 1565, 1566, 1567, 1621, 1623, 1624]
   artNums := []
   gaps := []
-  held := [1559]
 
 /-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
 theorem refs_valid : act.refsValid := Act.refsValid_of_check act (by decide +kernel)
@@ -34,9 +33,8 @@ def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,
 theorem own_nodup : strictInc own = true := by decide +kernel
 
 /-- Odesłania do jednostek, których w akcie nie ma. -/
-def faults : List Ref := [⟨547, 1692⟩, ⟨1659, 1693⟩]
+def faults : List Ref := [⟨547, 1692⟩]
 -- usterka: art. 117^1 ust. 2 -> art. 12 ust. 3
--- usterka: art. 315 ust. 3 -> art. 37 ust. 2
 
 theorem faults_broken : ∀ r ∈ faults, act.broken r :=
   Act.broken_of_check act faults (by decide +kernel) (by decide +kernel) (by decide +kernel)
@@ -47,7 +45,7 @@ def deadFaults : List Ref := []
 theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r :=
   Act.deadRef_of_check act deadFaults (by decide +kernel) (by decide +kernel)
 
-/-- Numery główne artykułów, rosnąco (art. 5a i 152^6 nie wchodzą); numeracja nieciagla (czesci z osobna numeracja albo dubel): luk nie badamy. -/
+/-- Numery główne artykułów, rosnąco (art. 5a i 152^6 nie wchodzą, numery z uchylonych rozdziałów wchodzą); numeracja nieciagla (czesci z osobna numeracja albo dubel): luk nie badamy. -/
 theorem art_nums_sorted : sortedB act.artNums = true := by decide +kernel
 
 /-- `act.gaps` to dokładnie luki liczone z `act.artNums` (kolejne numery różne o więcej niż 1). -/
@@ -61,17 +59,5 @@ theorem gaps_real : ∀ g ∈ act.gaps, act.gapAt g :=
 theorem sound_or_faults : ¬ act.sound own faults deadFaults ∧ (∀ r ∈ faults, act.broken r) ∧ (∀ r ∈ deadFaults, act.deadRef r) :=
   ⟨fun h => absurd ((Act.sound_iff_ok act own faults deadFaults).1 h) (by decide +kernel),
    faults_broken, dead_faults⟩
-
-/-- Jednostki uznane przez TK za niezgodne z Konstytucją (nadal w tekście, nieuchylone). -/
-def heldUnits : List Nat := [1559]
-
-/-- Odesłania do takich jednostek. -/
-def heldRefs : List Ref := []
--- wyrok TK: art. 286^1 ust. 1 pkt 3 (SK 19/16)
-
-/-- Wyroki TK: każda jednostka z `heldUnits` istnieje, nie jest uchylona i jest w `act.held`;
-każde odesłanie z `heldRefs` wskazuje taką jednostkę. Poza `Act.sound` (fakt zewnętrzny). -/
-theorem held_faults : (∀ n ∈ heldUnits, act.heldFault n) ∧ (∀ r ∈ heldRefs, act.heldRef r) :=
-  ⟨by decide +kernel, by decide +kernel⟩
 
 end PlLaw.Acts.DU_2001_508

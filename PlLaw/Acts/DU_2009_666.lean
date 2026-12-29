@@ -40,16 +40,12 @@ theorem faults_broken : ∀ r ∈ faults, act.broken r :=
   Act.broken_of_check act faults (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Odesłania do jednostek, które istnieją, ale są uchylone. -/
-def deadFaults : List Ref := [⟨530, 398⟩, ⟨530, 399⟩, ⟨508, 431⟩, ⟨528, 431⟩]
--- uchylone: art. 121 ust. 1 -> art. 69 ust. 1
--- uchylone: art. 121 ust. 1 -> art. 69 ust. 2
--- uchylone: art. 114a -> art. 72 ust. 2
--- uchylone: art. 120 ust. 2 -> art. 72 ust. 2
+def deadFaults : List Ref := []
 
 theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r :=
   Act.deadRef_of_check act deadFaults (by decide +kernel) (by decide +kernel)
 
-/-- Numery główne artykułów, rosnąco (art. 5a i 152^6 nie wchodzą). -/
+/-- Numery główne artykułów, rosnąco (art. 5a i 152^6 nie wchodzą, numery z uchylonych rozdziałów wchodzą). -/
 theorem art_nums_sorted : sortedB act.artNums = true := by decide +kernel
 
 /-- `act.gaps` to dokładnie luki liczone z `act.artNums` (kolejne numery różne o więcej niż 1). -/

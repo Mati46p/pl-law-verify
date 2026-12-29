@@ -66,6 +66,44 @@ NOWELIZACJA_RE = re.compile(
 UCHYLONY_RE = re.compile(r"\(\s*uchylon[aey]\s*\)", _FL)
 
 
+# "Przepisy wykonawcze/umowy/decyzje zachowuja moc do dnia D", "art. 77a ustawy zmienianej traci moc z dniem D": data konczy moc
+# czego innego niz ten przepis; dotyczy tej jednostki tylko, gdy podmiotem jest wlasna ustawa albo rozporzadzenie (Refs #123)
+MOC_RE = re.compile(r"\b(?:trac(?:i|ą)|zachowuj(?:e|ą)|pozostaj(?:e|ą)\s+w)\s+moc", _FL)
+WLASNA_MOC_RE = re.compile(r"(?:^|[.;]\s|\s)(?:niniejsz\w+\s+)?(?:ustawa|rozporządzenie|dekret|przepis(?:\s+(?:ust\.|§)\s*\d+[a-z]*)?)(?:\s+niniejsz\w+)?(?:,\s+z\s+wyjątkiem[^;]*,)?\s*$|^(?:\s*(?:Art\.|§|ust\.)?\s*\d+[a-z]*\.)*\W*$", _FL)
+UMOWA_RE = re.compile(r"(?:^|[.;]\s+)(?:Umow|Decyzj|Zezwoleni|Plan|Program)\w*\b[^;]*$")
+# "ustawy z dnia ... o ... w latach 2004-2006": lata z tytulu ustawy; "ktorzy w latach 1994-1996 nabyli prawo": lata zdarzenia
+TYTUL_RE = re.compile(r"\bustaw\w*\s+(?:z\s+dnia|o)\s[^;:]*$", _FL)
+KTORZY_RE = re.compile(r"\bktór\w+\s+$", _FL)
+
+
+# "Traci moc ustawa z dnia ..., z wyjatkiem art. 46a, ktory obowiazuje do dnia D" (takze gdy "traci moc" stoi w jednostce
+# nadrzednej): data dotyczy przepisu uchylanej ustawy
+TRACI_AKT_RE = re.compile(r"(?:\btrac(?:i|ą)\s+moc|\bmoc\s+(?:obowiązującą\s+)?trac(?:i|ą))\b[^;]{0,80}?(?:ustaw|dekret|rozporządzeni)\w*\s+z\s+dnia", _FL)
+CUDZY_ART_RE = re.compile(
+    r"(?:^\s*(?:\d+[a-z]*\)|[a-z]\)|-)?\s*|wyjątkiem\s+|wyłączeniem\s+|z\s+tym\s*,?\s*że\s+)(?:przepis\w*\s+)?art\s*\d\w*"
+    r"(?:[\s,–-]|\d\w*|\bart\b|\bust\b|\bpkt\b|\blit\b|\boraz\b|\bi\b|§)*(?:któr\w+\s+)?$", _FL)
+# "Budzety uchwalone na 1990 r. obowiazuja do 31 grudnia 1990 r.": koniec roku budzetowego, nie przepisu
+BUDZET_RE = re.compile(r"\bbudżet\w*\b[^.;]{0,80}?\bna\s+(?:rok\s+)?(\d{4})\b[^;]*$", _FL)
+# "Przepisy art. 153 obowiazuja do dnia D", a art. 153 jest juz oznaczony jako uchylony: nie ma czego zglaszac
+PRZEPIS_ART_RE = re.compile(r"\bPrzepis\w*\s+art\.\s*(\d+[a-z]*)(?:\s+ust\.\s*\d+[a-z]*)?\s*$")
+
+
+def _bez_kropek(t: str) -> str:
+    return re.sub(r"\b(art|ust|pkt|lit|r)\.", r"\1", t)
+
+
+def _cudza_data(tekst: str, m: re.Match, nadrzedne: str, uchylone_art: set) -> bool:
+    przed = tekst[:m.start()]
+    if (b := BUDZET_RE.search(_bez_kropek(przed))) and int(b[1]) == _do_daty(m).year:
+        return True
+    if (p := PRZEPIS_ART_RE.search(przed)) and p[1] in uchylone_art:
+        return True
+    if not TRACI_AKT_RE.search(nadrzedne + " " + tekst):
+        return False
+    klauzula = re.split(r"[.;:]", _bez_kropek(przed))[-1]
+    return bool(CUDZY_ART_RE.search(klauzula))
+
+
 def _do_daty(m: re.Match) -> datetime.date | None:
     g = m.groupdict()
     try:
@@ -86,7 +124,8 @@ def _klauzula_przed(tekst: str, poz: int) -> str:
     return przed[max(przed.rfind("."), przed.rfind(";"), przed.rfind(":")) + 1:]
 
 
-def trafienia(tekst: str, dzis: datetime.date = DZIS) -> list[tuple[datetime.date, str, str]]:
+def trafienia(tekst: str, dzis: datetime.date = DZIS, nadrzedne: str = "",
+              uchylone_art: set = frozenset()) -> list[tuple[datetime.date, str, str]]:
     """(data_konca, cytat, wzorzec) dla tekstu jednej jednostki; puste, gdy wykluczona."""
     if UCHYLONY_RE.search(tekst[:80]) or NOWELIZACJA_RE.search(tekst):
         return []
@@ -102,9 +141,19 @@ def trafienia(tekst: str, dzis: datetime.date = DZIS) -> list[tuple[datetime.dat
                 continue  # "od dnia D1 r. do dnia D2 r." to okres, nie koniec obowiazywania
             if TERMIN_RE.search(_klauzula_przed(tekst, m.start()) + m.group(0)):
                 continue
+            if nazwa == "do_dnia_poczatek" and re.search(r"(?:zachowuj|pozostaj)$", m[0], _FL):
+                continue
+            if MOC_RE.match(m[0]) and not WLASNA_MOC_RE.search(tekst[:m.start()]):
+                continue
+            if nazwa == "do_dnia" and m[0].lower().startswith("obowiązuj") and UMOWA_RE.search(tekst[:m.start()]):
+                continue
+            if nazwa == "do_dnia" and _cudza_data(tekst, m, nadrzedne, uchylone_art):
+                continue
             wynik.append((d, _cytat(tekst, m.start()), nazwa))
     for m in LATA_RE.finditer(tekst):
         rok = int(m["do"])
+        if TYTUL_RE.search(tekst[max(0, m.start() - 200):m.start()]) or KTORZY_RE.search(tekst[max(0, m.start() - 20):m.start()]):
+            continue
         if rok >= dzis.year or rok < int(m["od"]):
             continue
         zdanie = tekst[max(0, m.start() - 150):m.end() + 150]
@@ -119,10 +168,15 @@ def trafienia(tekst: str, dzis: datetime.date = DZIS) -> list[tuple[datetime.dat
 def przeterminowane_jednostek(jednostki: list[dict], eli: str, dzis: datetime.date = DZIS) -> list[dict]:
     """Usterki z jednostek parsera (`parsuj(...)["jednostki"]`: id, tekst, uchylona)."""
     wynik, widziane = [], set()
+    teksty = {j["id"]: j["tekst"] for j in jednostki}
+    uchylone_art = {j["id"].rsplit("arti_", 1)[1] for j in jednostki
+                    if j.get("uchylona") and re.search(r"(?:^|-)arti_[^-]+$", j["id"])}
     for j in jednostki:
         if j.get("uchylona"):
             continue
-        for d, cytat, _wzorzec in trafienia(j["tekst"], dzis):
+        czesci = j["id"].split("-")
+        nadrzedne = " ".join(teksty.get("-".join(czesci[:i]), "") for i in range(1, len(czesci)))
+        for d, cytat, _wzorzec in trafienia(j["tekst"], dzis, nadrzedne, uchylone_art):
             if (j["id"], d) in widziane:
                 continue
             widziane.add((j["id"], d))

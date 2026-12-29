@@ -34,13 +34,14 @@ def jest_zaslepka(plik: pathlib.Path) -> bool:
     return "patrz orygina" in h and not JEDNOSTKA_ID_RE.search(h)
 
 
-def znajdz_html(root: pathlib.Path, data: pathlib.Path) -> dict[str, pathlib.Path]:
-    """RRRR_POZ -> plik; data/html ma pierwszenstwo przed samples. Zaslepka ISAP = brak HTML (#105)."""
+def znajdz_html(root: pathlib.Path, data: pathlib.Path, tylko: set[str] | None = None) -> dict[str, pathlib.Path]:
+    """RRRR_POZ -> plik; data/html ma pierwszenstwo przed samples. Zaslepka ISAP = brak HTML (#105).
+    `tylko`: ogranicza czytane pliki do podanych aktow (przebieg pomiarowy)."""
     wynik: dict[str, pathlib.Path] = {}
     for katalog in (root / "samples", data / "html"):
         if katalog.is_dir():
             for p in katalog.glob("*.html"):
-                if NAZWA_RE.match(p.stem):
+                if NAZWA_RE.match(p.stem) and (tylko is None or p.stem in tylko):
                     if jest_zaslepka(p):
                         wynik.pop(p.stem, None)
                     else:
@@ -48,20 +49,22 @@ def znajdz_html(root: pathlib.Path, data: pathlib.Path) -> dict[str, pathlib.Pat
     return wynik
 
 
-def znajdz_zaslepki(root: pathlib.Path, data: pathlib.Path) -> set[str]:
+def znajdz_zaslepki(root: pathlib.Path, data: pathlib.Path, tylko: set[str] | None = None) -> set[str]:
     """RRRR_POZ aktow, ktorych jedyny pierwotny plik w data/html (samples) to zaslepka ISAP."""
     wynik: set[str] = set()
     for katalog in (root / "samples", data / "html"):
         if katalog.is_dir():
-            wynik |= {p.stem for p in katalog.glob("*.html") if NAZWA_RE.match(p.stem) and jest_zaslepka(p)}
+            wynik |= {p.stem for p in katalog.glob("*.html") if NAZWA_RE.match(p.stem)
+                      and (tylko is None or p.stem in tylko) and jest_zaslepka(p)}
     return wynik
 
 
 def lawcodex_zapasowy(root: pathlib.Path, data: pathlib.Path, tmp: pathlib.Path,
-                      html: dict[str, pathlib.Path] | None = None) -> dict[str, pathlib.Path]:
+                      html: dict[str, pathlib.Path] | None = None,
+                      tylko: set[str] | None = None) -> dict[str, pathlib.Path]:
     """Akty z zaslepka zamiast HTML dostaja tekst lawcodex (data/lawcodex/**/du-RRRR-POZ-*.md) jako HTML jednostek w `tmp`.
     Akt, ktory ma juz plik w `html` (prawdziwy HTML), pomijany. Refs #105."""
-    zasl = znajdz_zaslepki(root, data) - set(html or {})
+    zasl = znajdz_zaslepki(root, data, tylko) - set(html or {})
     kat = data / "lawcodex"
     if not zasl or not kat.is_dir():
         return {}
@@ -141,7 +144,7 @@ def tekst_z_ocr_zapasowy(data: pathlib.Path, stem: str, tmp: pathlib.Path) -> pa
     return plik
 
 
-def ocr_bez_pliku_tekstu(data: pathlib.Path, znane) -> list[str]:
+def ocr_bez_pliku_tekstu(data: pathlib.Path, znane, tylko: set[str] | None = None) -> list[str]:
     """RRRR_POZ aktow z OCR skanu (data/ocr_uklad/RRRR_POZ/p-N.txt) i metadanymi ustawy (data/acts, type == Ustawa), ktorych nie ma wsrod `znane`
     (pliki tekstu: html, TJ, tekst aktualny). Akt bez tekstu HTML w ISAP (textHTML=false, tylko skan PDF: DU/2026/1686,
     1703, 1709, 1713, DU/2008/59) nie mial pliku w data/html, wiec petla build_all / gen_ext_lean w ogole go nie widziala
@@ -152,7 +155,7 @@ def ocr_bez_pliku_tekstu(data: pathlib.Path, znane) -> list[str]:
     wyn = []
     for d in sorted(kat.iterdir()):
         m = NAZWA_RE.match(d.name)
-        if not m or d.name in znane or not d.is_dir() or not any(d.glob("p-*.txt")):
+        if not m or d.name in znane or (tylko is not None and d.name not in tylko) or not d.is_dir() or not any(d.glob("p-*.txt")):
             continue
         meta = data / "acts" / m[1] / f"{m[2]}.json"
         try:

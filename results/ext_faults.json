@@ -37,10 +37,10 @@
  },
  {
   "eli": "DU/1932/236",
-  "przepis": "arti_2",
+  "przepis": "arti_2-lett_k",
   "cel": "DU/1926/1",
   "status": "uchylony",
-  "cytat": " likwidacja przewidziana jest w art. 83 ustawy z dnia 28 grudnia 1925 r. o wykonaniu reformy rolnej (Dz. U. R. P. z 1926 r. Nr. 1, poz. 1); l) należności i wpły",
+  "cytat": " likwidacja przewidziana jest w art. 83 ustawy z dnia 28 grudnia 1925 r. o wykonaniu reformy rolnej (Dz. U. R. P. z 1926 r. Nr. 1, poz. 1);",
   "twierdzenie": "PlLaw.ExtActs.DU_1932_236.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
@@ -37576,7 +37576,7 @@
  },
  {
   "eli": "DU/2002/1184",
-  "przepis": "arti_11",
+  "przepis": "arti_11-para_1",
   "cel": "DU/1990/385",
   "status": "uchylony",
   "cytat": "tawą nie stosuje się art. 10 ust. 3 i 4 ustawy z dnia 12 września 1990 r. o szkolnictwie wyższym (Dz.U. Nr 65, poz. 385, z 1992 r. Nr 54, poz. 254 i Nr 63, poz.",
@@ -60121,10 +60121,19 @@
  },
  {
   "eli": "DU/2008/730",
-  "przepis": "arti_31",
+  "przepis": "arti_31-para_1",
   "cel": "DU/2005/1484",
   "status": "uchylony",
   "cytat": "chnologicznego utworzonego na podstawie ustawy z dnia 29 lipca 2005 r. o niektórych formach wspierania działalności innowacyjnej są przychodami Funduszu Kredytu",
+  "twierdzenie": "PlLaw.ExtActs.DU_2008_730.ext_faults_broken",
+  "rodzina": "nieaktualne"
+ },
+ {
+  "eli": "DU/2008/730",
+  "przepis": "arti_31-para_2",
+  "cel": "DU/2005/1484",
+  "status": "uchylony",
+  "cytat": "chnologicznego utworzonego na podstawie ustawy z dnia 29 lipca 2005 r. o niektórych formach wspierania działalności innowacyjnej są wpływami i wydatkami Fundusz",
   "twierdzenie": "PlLaw.ExtActs.DU_2008_730.ext_faults_broken",
   "rodzina": "nieaktualne"
  },
@@ -150679,7 +150688,7 @@
  },
  {
   "eli": "DU/2026/1476",
-  "przepis": "arti_1-para_1",
+  "przepis": "arti_1-para_1-lett_c",
   "cel": "DU/1986/202",
   "status": "uchylony",
   "cytat": "1991 r. powstałe na podstawie przepisów ustawy z dnia 25 listopada 1986 r. o organizacji i finansowaniu ubezpieczeń społecznych (Dz. U. z 1989 r. poz. 137, z pó",

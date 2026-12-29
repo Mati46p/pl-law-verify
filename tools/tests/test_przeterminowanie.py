@@ -13,11 +13,12 @@ def daty(tekst):
 
 
 def test_traci_moc_z_dniem():
-    assert daty("Art. 5. Przepis art. 7a traci moc z dniem 1 lipca 2021 r.") == ["2021-07-01"]
+    assert daty("Art. 5. Ustawa traci moc z dniem 1 lipca 2021 r.") == ["2021-07-01"]
+    assert daty("Art. 5. Przepis art. 7a traci moc z dniem 1 lipca 2021 r.") == []  # konczy sie art. 7a, nie art. 5 (#123)
 
 
 def test_traca_moc_w_dniu_data_numeryczna():
-    assert daty("Przepisy art. 3 tracą moc w dniu 31.12.2020 r.") == ["2020-12-31"]
+    assert daty("Przepis ust. 3 traci moc w dniu 31.12.2020 r.") == ["2020-12-31"]
 
 
 def test_obowiazuje_do_dnia():
@@ -29,7 +30,8 @@ def test_stosuje_sie_do():
 
 
 def test_zachowuja_moc_do_dnia():
-    assert daty("Dotychczasowe przepisy zachowują moc do dnia 30 września 2019 r.") == ["2019-09-30"]
+    assert daty("Ustawa zachowuje moc do dnia 30 września 2019 r.") == ["2019-09-30"]
+    assert daty("Dotychczasowe przepisy zachowują moc do dnia 30 września 2019 r.") == []  # termin dawnych przepisow (#123)
 
 
 def test_pozostaje_w_mocy():
@@ -87,7 +89,7 @@ def test_rekord_wyniku():
 
 
 def test_duplikat_jednostki_i_daty_raz():
-    j = [{"id": "x", "tekst": "Traci moc z dniem 1 lipca 2021 r. oraz traci moc z dniem 1 lipca 2021 r.", "uchylona": False}]
+    j = [{"id": "x", "tekst": "Ustawa traci moc z dniem 1 lipca 2021 r. Ustawa traci moc z dniem 1 lipca 2021 r.", "uchylona": False}]
     assert len(pz.przeterminowane_jednostek(j, "DU/2000/1", DZIS)) == 1
 
 

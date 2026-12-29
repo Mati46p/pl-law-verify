@@ -122,7 +122,7 @@ def sprawdz(eli_w_mocy: list[dict], tekst_aktualny: list[dict], brak_tekstu: lis
                             "results/pokrycie_6129.json"))
     else:
         p = {w["akt"]: w for w in _lista(pokrycie)}
-        k.append(kryterium("ma_tekst", "kazda ustawa ma jakikolwiek tekst", [e for e in wszystkie if not (p.get(e) or {}).get("zrodlo")]))
+        k.append(kryterium("ma_tekst", "kazda ustawa ma jakikolwiek tekst", [e for e in wszystkie if (p.get(e) or {}).get("zrodlo") in (None, "", "brak")]))  # "brak" to wpis bez tekstu, nie zrodlo (#123)
         k.append(kryterium("tekst_pierwotny", "objete TJ / jednorazowe / inne: tekst pierwotny sparsowany",
                            [e for e in pierwotne if not (p.get(e) or {}).get("sparsowany")]))
     k.append(kryterium("tekst_pelny", "samodzielne (obowiazujace + posiada TJ): pelny tekst aktualny z dowodem",
@@ -132,7 +132,7 @@ def sprawdz(eli_w_mocy: list[dict], tekst_aktualny: list[dict], brak_tekstu: lis
     # pokrycie_6129.json: akt ze zrodlem i sparsowanym tekstem (np. lawcodex po zaslepce ISAP) tez juz nie czeka na OCR.
     pokr = {w["akt"]: w for w in _lista(pokrycie)} if pokrycie is not None else {}
     kolejka = {b["akt"] for b in brak_tekstu if b["akt"] in wszystkie and b.get("wynik") != "ma_tekst"
-               and not ((pokr.get(b["akt"]) or {}).get("zrodlo") and (pokr.get(b["akt"]) or {}).get("sparsowany"))}
+               and not ((pokr.get(b["akt"]) or {}).get("zrodlo") not in (None, "", "brak") and (pokr.get(b["akt"]) or {}).get("sparsowany"))}
     # ocr_kolejka_slabe.json: lista slugow "RRRR_POZ" zapisana jednorazowo, BEZ producenta (nic jej nie odswieza);
     # sama obecnosc w niej nie dowodzi braku tekstu, wiec liczy sie tylko akt bez aktualnego tekstu w tekst_aktualny.
     slabe = {"DU/" + s.replace("_", "/", 1) for s in ocr_slabe}
