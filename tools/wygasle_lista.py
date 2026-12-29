@@ -14,7 +14,6 @@ import re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PUNKT_RE = re.compile(r"\s(?:pkt|lit\.|tiret)\s.*$")
 MIESIACE = "stycznia lutego marca kwietnia maja czerwca lipca sierpnia września października listopada grudnia".split()
-CZLON_RE = re.compile(r"\s(pkt|lit\.|tiret)\s(\S+)")
 
 
 def ustep(przepis: str) -> str:
@@ -37,12 +36,20 @@ def ostatnia_data(tekst: str) -> str | None:
 
 
 def _adres_grupy(ust: str, wpisy: list[dict]) -> str:
-    if any(w["przepis"] == ust for w in wpisy):
+    """Wspolny adres punktow jednego ustepu: "art. 5 ust. 1 pkt 1, 2", a glebiej pelne koncowki "pkt 1 lit. a, pkt 2 lit. a, b"."""
+    przepisy = list(dict.fromkeys(w["przepis"] for w in wpisy))
+    if ust in przepisy:
         return ust
-    if len(wpisy) == 1:
-        return wpisy[0]["przepis"]
-    czlony = [CZLON_RE.search(w["przepis"]) for w in wpisy]
-    return f"{ust} {czlony[0][1]} " + ", ".join(dict.fromkeys(c[2] for c in czlony))
+    # litera punktu, ktory sam jest na liscie, nie jest osobnym adresem
+    przepisy = [p for p in przepisy if not any(p.startswith(q + " ") for q in przepisy)]
+    if len(przepisy) == 1:
+        return przepisy[0]
+    czesci, poprzedni = [], None
+    for p in przepisy:
+        rodzic, _, numer = p[len(ust):].rpartition(" ")
+        czesci.append(numer if rodzic == poprzedni else (rodzic + " " + numer).strip())
+        poprzedni = rodzic
+    return f"{ust} " + ", ".join(czesci)
 
 
 def zloz(oceny: list[dict], znaleziska: list[dict]) -> list[dict]:

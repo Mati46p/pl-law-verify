@@ -240,6 +240,16 @@ def tytuly_z_data(katalog):
     return wynik
 
 
+def adresy_isap(elis, katalog):
+    """Link ISAP z metadanych: przed 2012 r. adres zawiera numer dziennika, ktorego z ELI nie da sie odtworzyc."""
+    wynik = {}
+    for eli in elis:
+        meta = wczytaj(Path(katalog) / f"{eli.partition('/')[2]}.json", {})
+        if meta.get("address"):
+            wynik[eli] = ISAP + meta["address"]
+    return wynik
+
+
 def indeks_werdyktow(werdykty):
     wynik = {}
     for w in werdykty:
@@ -411,8 +421,10 @@ def eksportuj(wejscie, wyjscie, korzen=KORZEN, dane_akty=None, rejestr=None):
     for eli in elis:
         zapisz(wyjscie / f"akt_{eli.replace('/', '_')}.json",
                {"wersja": WERSJA, "eli": eli, "tytul": tytuly.get(eli), "wnioski": po_akcie[eli]})
-    wygasle = zbuduj_wygasle(wczytaj(wejscie / "wygasle.json", []), {**(dane_akty or tytuly_z_data(wejscie.parent / "data" / "acts")), **tytuly},
-                             {u.get("eli"): u.get("link") for u in usterki if u.get("link")})
+    dane_wygasle = wczytaj(wejscie / "wygasle.json", [])
+    wygasle = zbuduj_wygasle(dane_wygasle, {**(dane_akty or tytuly_z_data(wejscie.parent / "data" / "acts")), **tytuly},
+                             {**adresy_isap({w["eli"] for w in dane_wygasle}, wejscie.parent / "data" / "acts"),
+                              **{u.get("eli"): u.get("link") for u in usterki if u.get("link")}})
     zapisz(wyjscie / "wygasle.json", {"wersja": WERSJA, "wygasle": wygasle})
     ustawy = ustawy_w_mocy(wejscie)  # None = brak wykazu: pola `zbadaneUstawy` i `ustawa` pomijamy, nie zgadujemy
     skala = {} if ustawy is None else {"zbadaneUstawy": zbadane_ustawy(ustawy, korzen)}

@@ -20,6 +20,13 @@ def test_punkty_jednego_ustepu_to_jeden_wpis():
     assert w["powod"] == "Wszystkie okresy podane w tych punktach minęły, ostatni w 2020 r."
 
 
+def test_adres_nie_szerszy_niz_ocenione_litery():
+    adres = lambda *p: zloz([_o("art. 68c ust. 2 " + x) for x in p], [])[0]["przepis"]
+    assert adres("pkt 1 lit. a", "pkt 2 lit. a", "pkt 2 lit. b") == "art. 68c ust. 2 pkt 1 lit. a, pkt 2 lit. a, b"
+    assert adres("pkt 1 lit. a", "pkt 1") == "art. 68c ust. 2 pkt 1"
+    assert adres("pkt 1", "pkt 2 lit. a", "pkt 3") == "art. 68c ust. 2 pkt 1, pkt 2 lit. a, pkt 3"
+
+
 def test_osobne_ustepy_zostaja_osobno_i_w_kolejnosci_liczbowej():
     assert [w["przepis"] for w in zloz([_o("art. 10"), _o("art. 2 ust. 1"), _o("art. 2 ust. 1a")], [])] == ["art. 2 ust. 1", "art. 2 ust. 1a", "art. 10"]
 
@@ -37,3 +44,10 @@ def test_adres_z_id():
 def test_data_z_powodu():
     assert ostatnia_data("od 1 stycznia 2005 r. tylko do 31 grudnia 2006 r.") == "2006-12-31" and ostatnia_data("dawno temu") is None
     assert ostatnia_data("tylko do końca 2006 r.") == "2006-12-31" and ostatnia_data("w latach 1999-2001, więc") == "2001-12-31"
+
+
+def test_link_z_numerem_dziennika(tmp_path):
+    from export_prawo import adresy_isap
+    (tmp_path / "2004").mkdir()
+    (tmp_path / "2004" / "567.json").write_text('{"address": "WDU20040600567"}', encoding="utf-8")
+    assert adresy_isap({"DU/2004/567", "DU/2004/1"}, tmp_path) == {"DU/2004/567": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20040600567"}
