@@ -27,17 +27,17 @@ USTEP_PASS_RE = re.compile(r"(arti_[^-]+)-pass_")
 ELI_RE = re.compile(r"/eli/acts/(DU|MP)/(\d{4})/(\d+)")
 # art. 12, art. 12a, art. 649^1 (indeks gorny zapisujemy jako ^), z opcjonalnym ust./§/pkt/lit.
 REF_RE = re.compile(
-    r"\bart\.\s*(?P<art>\d+[a-z]*(?:\^\d+(?:(?!ust\.|iart\.|iust\.|oraz|lub|pkt|lit\.|i\d)[a-z])*)?)"
-    r"(?:\s*(?:ust\.|§)\s*(?P<ust>\d+[a-z]*(?:\^\d+(?:(?!ust\.|iart\.|iust\.|oraz|lub|pkt|lit\.|i\d)[a-z])*)?))?"
-    r"(?:\s*pkt\s*(?P<pkt>\d+[a-z]*(?:\^\d+(?:(?!ust\.|iart\.|iust\.|oraz|lub|pkt|lit\.|i\d)[a-z])*)?))?"
-    r"(?:\s*lit\.\s*(?P<lit>[a-z]+))?"
+    r"\bart\.\s*(?P<art>\d+[a-zł]*(?:\^\d+(?:(?!ust\.|iart\.|iust\.|oraz|lub|pkt|lit\.|i\d)[a-z])*)?)"
+    r"(?:\s*(?:ust\.|§)\s*(?P<ust>\d+[a-zł]*(?:\^\d+(?:(?!ust\.|iart\.|iust\.|oraz|lub|pkt|lit\.|i\d)[a-z])*)?))?"
+    r"(?:\s*pkt\s*(?P<pkt>\d+[a-zł]*(?:\^\d+(?:(?!ust\.|iart\.|iust\.|oraz|lub|pkt|lit\.|i\d)[a-z])*)?))?"
+    r"(?:\s*lit\.\s*(?P<lit>[a-zł]+))?"
     r"(?P<dalej>\s+(?:ustawy|ustawie|kodeksu|Kodeksu|rozporządzenia|ustawą)\b)?"
 )
 
-NUM = r"\d+[a-z]*(?:\^\d+(?:(?!ust\.|iart\.|iust\.|oraz|lub|pkt|lit\.|i\d)[a-z])*)?"
+NUM = r"\d+[a-zł]*(?:\^\d+(?:(?!ust\.|iart\.|iust\.|oraz|lub|pkt|lit\.|i\d)[a-z])*)?"
 NUM_RE = re.compile(NUM)
 LISTA_RE = re.compile(
-    rf"\bart\.\s*{NUM}(?P<reszta>(?:\s*(?:[-–]|,|\bi\b|\boraz\b|\blub\b)\s*{NUM}(?![\w^])(?![,.]\d)(?![\s.]*(?:ust|pkt|lit|§)))+)"
+    rf"\bart\.\s*{NUM}(?P<reszta>(?:\s*(?:[-–]|,|\bi\b|\boraz\b|\blub\b)\s*{NUM}(?![\w^])(?![,.]\d)(?! \d{{3}}(?!\d))(?![\s.]*(?:ust|pkt|lit|§)))+)"
     r"(?P<dalej>\s+(?:ustawy|ustawie|kodeksu|Kodeksu|rozporządzenia|ustawą)\b)?"
 )
 
@@ -58,7 +58,7 @@ DZU_RE = re.compile(r"Dz\.\s*U\.")
 # po indeksie gornym ("art. 77^4Kodeksu"). Grupa `nazwa`: poczatek nazwy do rozpoznania w slowniku (#21).
 _NAZWY_WLASNE = (r"Wspólnotow\w+\s+Kodeks\w*|Kodeks\w*|Prawa\s+o|Konstytucj\w*|Ordynacj\w*|Prawa|Prawie|Prawem|Prawo|Traktat\w*|Konwencj\w*|Kart[aęy]|Układ\w*"
                  r"|TFUE|TUE|Kpa|Kpc|Kpk|Kkw|Kks|Kro|Kodek-\s*s\w+|Protokoł\w*|Dyrektyw\w*|Rozporządzeni\w*|Regulamin\w*|Statut\w*|Umow\w*|Ustaw[aąęy]|Dekret\w*|Pakt\w*")
-_PRZERWNIK = (r"[\s,;—]|\bi\b|\boraz\b|\blub\b|\balbo\b|\bodpowiednio\b|[-–]|\d+[a-z]*(?:\^\d+[a-z]*)?(?!\d)|\bart\.|\bust\.|\bpkt\b|§"
+_PRZERWNIK = (r"[\s,;—]|\bi\b|\boraz\b|\blub\b|\balbo\b|\bodpowiednio\b|[-–]|\d+[a-zł]*(?:\^\d+[a-z]*)?(?!\d)|\bart\.|\bust\.|\bpkt\b|§|\bl[a-d]\b|\bz\s+(?:wyłączeniem|wyjątkiem)\s+art\.\s*\d+[a-z]*\s*,\s*oraz\s+(?=(?:roz)?dział)"
               r"|\blit\.|\bppkt\b|\b[ivx]{2,}\b|\bzałącznik\w*(?:\s+(?:nr\s+)?(?:\d+|[IVX]+))?\s+do\b|\b(?![iw]\b)[a-z]\b|\)|\([ivx]+\)|\bw\b|\bprzepis\w*|\bwydan\w+"
               r"|\bzdani\w+|\bakapit\w*|\b(?:dział|rozdział|oddział|tytuł|księg|część|części)\w*|\b[IVX]+[a-z]*\b|\b(?:pierwsz|drugi|trzeci|czwart|piąt|ostatni)\w*|\btiret\b"
               r"|\btymi\s+przepis\w+|\btego\s+artykułu"
@@ -87,6 +87,17 @@ PRZED_NAZWA_RE = re.compile(
     rf"(?:{_NAZWY_WLASNE}|ustaw\w+\s+z\s+dnia|Dz\.\s*U\.)\b[^;:]{{0,250}}?(?:z\s+wyjątkiem|z\s+wyłączeniem|wyjątkiem|wyłączeniem|skreśla\s+się|uchyla\s+się"
     rf"|dodaje\s+się|zmienia\s+się|stosuje\s+się\s+odpowiednio|:)\s*(?:przepis\w*\s+)?"
     rf"(?:(?:[\s,]|\bi\b|\boraz\b|\blub\b|\bw\b|[-–]|\d+[a-z]*(?:\^\d+[a-z]*)?|\bart\.|\bust\.|\bpkt\b|§|\blit\.|[a-z]\))*+)$")
+# "na zasadach okreslonych w tym rozporzadzeniu, z wylaczeniem art. 1fb": przepisy rozporzadzenia nazwanego wczesniej
+PRZED_TYM_AKCIE_RE = re.compile(
+    r"\bw\s+(?:tym\s+rozporządzeniu|tej\s+dyrektywie|tej\s+decyzji)\s*,\s*z\s+(?:wyłączeniem|wyjątkiem)\s+" + _LISTA_NUMEROW)
+AKT_UE_NAZWANY_RE = re.compile(r"(?:rozporządzeni|dyrektyw|decyzj)\w+\s+(?:\([A-Z, ]+\)\s*)?(?:Rady|Komisji|Parlamentu|nr\b|\d+/\d+)")
+# "stosuje sie, z wyjatkiem art. 10, ..., ustawe z dnia ...": wylaczone przepisy naleza do ustawy nazwanej po wyliczeniu
+PRZED_WYJATKIEM_RE = re.compile(r"stosuj\w+\s+się(?:\s+odpowiednio)?\s*,?\s+z\s+(?:wyjątkiem|wyłączeniem)\s+" + _LISTA_NUMEROW)
+OGON_USTAWE_RE = re.compile(rf"^(?:{_PRZERWNIK})*+\s*+(?:ustawę|rozporządzenie)\s+z\s+dnia\b")
+# "o ktorych mowa w art. 13 ust. 2:" a akt stoi dopiero w punkcie: "1) lit. c oraz ust. 5 rozporzadzenia 2019/4"
+PUNKT_Z_AKTEM_RE = re.compile(
+    r"^(?:\d+[a-z]*|[a-z])\)\s*(?:(?:lit\.|ust\.|pkt|§)\s*\w+(?:\s*(?:[,–-]|\boraz\b|\bi\b|\blub\b))?\s*)++"
+    r"(?:rozporządzenia|ustawy|dyrektywy|kodeksu)\b")
 # akt wskazany posrednio: "ustawy, o ktorej mowa w art. 1", "ustawy wymienionej w art. 1", "ustawy uchylanej w art. 214"
 AKT_POSREDNI_RE = re.compile(
     r"(?:ustaw\w+|rozporządzeni\w+|dekret\w*|kodeks\w*),?\s+(?:o\s+któr\w+\s+mowa|wymienion\w+|uchylan\w+|zmienian\w+"
@@ -192,6 +203,11 @@ def _obce_w_tekscie(tekst: str, m: re.Match, tylko_ogon: bool = False) -> tuple[
     if p:
         n = re.match(rf"(?:{_NAZWY_WLASNE})\b(?:\s+[a-ząćęłńóśźż]+){{0,3}}", przed[p.start():])
         return True, cel_z_nazwy(n[0]) if n else cel
+    calosc = tekst[:m.start()]
+    if PRZED_TYM_AKCIE_RE.search(calosc[-300:]) and AKT_UE_NAZWANY_RE.search(calosc):
+        return True, cel
+    if PRZED_WYJATKIEM_RE.search(calosc[-300:]) and OGON_USTAWE_RE.match(tekst[m.end():m.end() + 1500]):
+        return True, cel
     if AKT_POSREDNI_RE.search(tekst) and not WSKAZANIE_AKTU_RE.search(tekst[max(0, m.start() - 40):m.start()]):
         return True, cel
     return bool(o), cel
@@ -611,6 +627,12 @@ def parsuj(sciezka: str) -> dict:
         obcy = obcy or any(x in linkuje or OBCY_KONTEKST_RE.search(teksty.get(x, "")) for x in rodzice_id)
         return obcy, cel
 
+    pierwsze_dziecko: dict[str, tuple] = {}
+    for x in teksty:
+        r = rodzice(x)
+        if r:
+            pierwsze_dziecko.setdefault(r[0], (x,))
+
     for j in p.jednostki:
         tekst = teksty[j["id"]]
         jednostki.append({"id": j["id"], "rodzaj": j["rodzaj"], "tekst": tekst,
@@ -634,6 +656,8 @@ def parsuj(sciezka: str) -> dict:
                 continue
             # fragmenty obwieszczenia (pass_): tylko wskazanie aktu po odeslaniu ("art. 16 i art. 26 ustawy z dnia ...")
             czy_obce, cel_nazwa = _obce_w_tekscie(tekst, m, tylko_ogon=j["id"].startswith("pass_"))
+            if not czy_obce and tekst[m.end():].strip() == ":":
+                czy_obce = any(PUNKT_Z_AKTEM_RE.match(teksty[x]) for x in pierwsze_dziecko.get(j["id"], ()))
             if czy_obce:
                 obce.append({"z": j["id"], "art": m["art"], "ust": m["ust"], "pkt": m["pkt"], "lit": m["lit"],
                               "tekst": m[0].strip(), "cel": cel_nazwa or cel})

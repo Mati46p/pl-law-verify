@@ -13,7 +13,7 @@ import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from check_refs import adres, norm, PRZEJSCIOWY_SCISLE_RE, przejsciowy  # noqa: E402
+from check_refs import adres, artykuly_przejsciowe, norm, PRZEJSCIOWY_SCISLE_RE, przejsciowy, w_rozdziale_przejsciowym  # noqa: E402
 from cel_w_zrodle import bez_kresek, rozbij_zakres  # noqa: E402
 from parse_act import KONCOWE_RE, parsuj, rodzice  # noqa: E402
 
@@ -253,6 +253,7 @@ def generuj_pelny(html: str, eli: str, title: str,
         if ha in held_adr:  # wyrok pelny wygrywa nad zakresowym
             del zakresowe[ha]
     zgubione_kreski = bez_kresek(" ".join(teksty.values()))
+    przejsciowe = artykuly_przejsciowe(pathlib.Path(html).read_text(encoding="utf-8", errors="replace"))
     dobre, zle, szczegoly = [], [], []
     dobre_szcz: dict[tuple, str] = {}
     martwe_ref, szczegoly_uch = [], []
@@ -267,7 +268,8 @@ def generuj_pelny(html: str, eli: str, title: str,
             continue  # srodek zakresu "art. a-b": uchylony/brakujacy czlon to nie usterka, tylko konce zakresu (#44)
         para = (nr(s), nr(cel), o["tekst"])
         if cel in istniejace and cel in martwe and (
-                any(KONCOWE_RE.search(teksty.get(x, "")) for x in [o["z"]] + rodzice(o["z"])) or przejsciowy(teksty, o["z"])):
+                any(KONCOWE_RE.search(teksty.get(x, "")) for x in [o["z"]] + rodzice(o["z"])) or przejsciowy(teksty, o["z"])
+                or w_rozdziale_przejsciowym(o["z"], przejsciowe)):
             continue  # przepis koncowy, jednorazowy albo wskazujacy dawne brzmienie: historia, nie usterka (check_refs.przejsciowy)
         if cel in istniejace and cel in martwe:
             martwe_ref.append(para)

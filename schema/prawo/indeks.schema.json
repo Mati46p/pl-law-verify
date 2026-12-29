@@ -95,6 +95,16 @@
           "type": "integer",
           "minimum": 0,
           "description": "ustawy w mocy (results/eli_w_mocy.json) z modulem w PlLaw/Acts, takze te bez znalezisk"
+        },
+        "odrzucone": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "wnioski.json: odrzucone"
+        },
+        "ocenioneTrafne": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "wnioski na liscie glownej z werdyktem trafne z kontroli pojedynczej"
         }
       }
     },

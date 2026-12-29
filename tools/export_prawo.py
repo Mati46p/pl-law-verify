@@ -35,6 +35,7 @@ from baza.dane import ELI_KC, normalizuj_eli  # noqa: E402
 from gen_lean import czysc_cytat  # noqa: E402
 import normy_kodeksy  # noqa: E402
 import rodziny  # noqa: E402
+from oceny import ODRZUCONE, Rejestr  # noqa: E402
 import weryfikacja  # noqa: E402
 
 KORZEN = Path(__file__).resolve().parent.parent
@@ -256,12 +257,16 @@ def wybierz_werdykt(lista, cytat):
     return lista[0]
 
 
-def zbuduj_wnioski(usterki, werdykty, commit_hash="", korzen=KORZEN, rejestr=None, watpliwe=None, liczniki=None, istnieje=None):
+def zbuduj_wnioski(usterki, werdykty, commit_hash="", korzen=KORZEN, rejestr=None, watpliwe=None, liczniki=None, istnieje=None,
+                   oceny=None, odrzucone=None):
     """(wnioski, usterki_zrodla): kategoria `zrodlo` to usterka parsowania, nie wniosek o prawie.
     `rejestr` (data/weryfikacja, tools/weryfikacja.py): wniosek `zrodlo=odczyt` bez wpisu `potwierdzona`
     nie trafia do listy glownej; wpis `watpliwa` laduje w `watpliwe` (jesli podane) z polem `uwaga_przesiewu`.
-    `liczniki` (dict) dostaje odczyt_przed / odczyt_po. `istnieje`: patrz `zrodlo_wniosku`."""
+    `liczniki` (dict) dostaje odczyt_przed / odczyt_po. `istnieje`: patrz `zrodlo_wniosku`.
+    `oceny` (lista z results/oceny_znalezisk.json, tools/oceny.py): werdykt i powod pojedynczej kontroli trafiaja do `werdykt` i `uwaga`;
+    ocena "pozorne" albo "fałszywe" zdejmuje wniosek z listy glownej do `odrzucone`."""
     rejestr = rejestr or {}
+    pojedyncze = Rejestr(oceny or [])
     idx = indeks_werdyktow(werdykty)
     wynik, zrodlo, widziane = [], [], set()
     for u in usterki:
@@ -291,7 +296,17 @@ def zbuduj_wnioski(usterki, werdykty, commit_hash="", korzen=KORZEN, rejestr=Non
                 continue
             if liczniki is not None:
                 liczniki["odczyt_po"] = liczniki.get("odczyt_po", 0) + 1
-        (wynik if rek["kategoria"] in ("prawo", "niepewne") else zrodlo).append(rek)
+        if rek["kategoria"] in ("prawo", "niepewne"):
+            o = pojedyncze.ocena(rek["id"])
+            if o:
+                rek.update(werdykt=o["werdykt"], typ=None, uwaga=o["powod"])
+                if o["werdykt"] in ODRZUCONE:
+                    if odrzucone is not None:
+                        odrzucone.append(rek)
+                    continue
+            wynik.append(rek)
+        else:
+            zrodlo.append(rek)
     return wynik, zrodlo
 
 
@@ -334,10 +349,11 @@ def eksportuj(wejscie, wyjscie, korzen=KORZEN, dane_akty=None, rejestr=None):
     hash_commit = commit(korzen)
     if rejestr is None:  # rejestr drugiego czytania: data/weryfikacja/*.jsonl w korzeniu repo
         rejestr = weryfikacja.wczytaj_rejestr(Path(korzen) / "data" / "weryfikacja")
-    watpliwe, liczniki = [], {}
+    watpliwe, liczniki, odrzucone = [], {}, []
     wnioski, usterki_zrodla = zbuduj_wnioski(wczytaj(wejscie / "faults.json", []), wczytaj(wejscie / "werdykty_usterek.json", []),
                              hash_commit, korzen, rejestr, watpliwe, liczniki,
-                             istnieje=twierdzenie_w_lean(korzen))
+                             istnieje=twierdzenie_w_lean(korzen), oceny=wczytaj(wejscie / "oceny_znalezisk.json", []),
+                             odrzucone=odrzucone)
     sprzecznosci, pozorne = zbuduj_sprzecznosci(wczytaj(wejscie / "norm_candidates.json", []))
     # modul umow (Ksiega trzecia KC): kandydaci z results/z3, twierdzenia w PlLaw/NormsKCUmowy.lean
     sprz_u, poz_u = zbuduj_sprzecznosci(wczytaj(wejscie / "z3" / "kc_ksiega3_umowy.json", []),
@@ -375,10 +391,11 @@ def eksportuj(wejscie, wyjscie, korzen=KORZEN, dane_akty=None, rejestr=None):
                        "sprzecznosci": len(sprzecznosci), "pozorne": len(pozorne),
                        "usterkiZrodla": len(usterki_zrodla),
                        "odczytPrzedFiltrem": liczniki.get("odczyt_przed", 0), "odczytPoFiltrze": liczniki.get("odczyt_po", 0),
-                       "odczytWatpliwe": len(watpliwe), **skala},
+                       "odczytWatpliwe": len(watpliwe), "odrzucone": len(odrzucone),
+                       "ocenioneTrafne": sum(w["werdykt"] == "trafne" for w in wnioski), **skala},
         "akty": [{"eli": e, "tytul": tytuly.get(e), "wnioski": len(po_akcie[e]), **czy_ustawa(e)} for e in elis]})
     zapisz(wyjscie / "wnioski.json", {"wersja": WERSJA, "wnioski": wnioski, "usterkiZrodla": usterki_zrodla,
-                                  "watpliweOdczyty": watpliwe})
+                                  "watpliweOdczyty": watpliwe, "odrzucone": odrzucone})
     zapisz(wyjscie / "sprzecznosci.json", {"wersja": WERSJA, "sprzecznosci": sprzecznosci, "pozorne": pozorne})
     tytuly_graf = {n["id"]: n["etykieta"] for n in graf.get("nodes", [])
                    if n.get("typ") == "akt" and n.get("etykieta") and n["etykieta"] != n["id"]}

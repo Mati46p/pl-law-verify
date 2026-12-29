@@ -4,6 +4,7 @@ Uzycie: python tools/check_refs.py samples/2024_1061.html
 To prototyp warstwy 3 przed przeniesieniem twierdzen do Lean.
 """
 import collections
+import html as html_lib
 import json
 import re
 import sys
@@ -91,6 +92,40 @@ def przejsciowy(teksty: dict[str, str], jid: str, rok: int = DZIS.year) -> bool:
     return False
 
 
+# Rozdzial o takim tytule zbiera przepisy, ktore dzialaly przy wejsciu ustawy w zycie. Pomiar na trzech kontrolach (300 ocen, 2026-12-29):
+# z 37 odeslan z takich rozdzialow 31 nie bylo wada, a wsrod odeslan do uchylonego filtr gubi jedna wade (Refs #123)
+ROZDZIAL_RE = re.compile(r"^(?:Rozdział|Dział|Oddział|Tytuł|Część|Księga)\s+(?:[IVXLC]+|\d+)[a-z]{0,3}\b\.?\s*(.*)$", re.I)
+ROZDZIAL_PRZEJSCIOWY_RE = re.compile(
+    r"\bprzepisy?\b[^.;]{0,80}?\b(?:przejściow[ey]|epizodyczn[ey]|dostosowujące|końcow[ey]|wprowadzające)\b|^\W*(?:przejściowe|epizodyczne)\b", re.I)
+_ART_ID_RE = re.compile(r'<[^>]*\bid="((?:[^"]*-)?arti_[^"-]+)"[^>]*>')
+_BLOK_RE = re.compile(r"</?(?:p|div|h\d|li|section|table|tr|td|br)\b[^>]*>", re.I)
+
+
+def artykuly_przejsciowe(surowy: str) -> set[str]:
+    """Id artykulow, nad ktorymi najblizszy naglowek to rozdzial przepisow przejsciowych, epizodycznych albo koncowych."""
+    t = _BLOK_RE.sub("\n", _ART_ID_RE.sub(lambda m: f"\n\x01{m[1]}\n", surowy))
+    wiersze = [re.sub(r"\s+", " ", html_lib.unescape(re.sub(r"<[^>]*>", "", x))).strip() for x in t.split("\n")]
+    wiersze, wynik, w_przej, cytat = [x for x in wiersze if x], set(), False, 0
+    for i, x in enumerate(wiersze):
+        if x[0] != "\x01" and cytat > 0:  # naglowek w cytowanym brzmieniu noweli nie dzieli tej ustawy
+            cytat += x.count("„") - x.count("”")
+            continue
+        if x[0] == "\x01":
+            cytat = 0
+            if w_przej:
+                wynik.add(x[1:])
+        elif m := ROZDZIAL_RE.match(x):
+            tytul = m[1] or next((y for y in wiersze[i + 1:i + 2] if y[0] != "\x01"), "")
+            w_przej = bool(ROZDZIAL_PRZEJSCIOWY_RE.search(tytul))
+        else:
+            cytat = max(0, x.count("„") - x.count("”"))
+    return wynik
+
+
+def w_rozdziale_przejsciowym(jid: str, artykuly) -> bool:
+    return any(x in artykuly for x in [jid] + rodzice(jid))
+
+
 def oznacz(wartosci) -> tuple:
     """Adres z poziomami: ust. 1 i pkt 1 to rozne jednostki (jak gen_lean.oznacz)."""
     return tuple((k, norm(v)) for k, v in zip(("art", "ust", "pkt", "lit"), wartosci) if v is not None)
@@ -126,7 +161,8 @@ def klasyfikuj(w: dict) -> list[dict]:
         zrodlo_zal = bool(re.search(r"(?:^|-)zal_", o["z"]))
         if cel in istniejace:  # uchylona
             kontekst = [o["z"]] + rodzice(o["z"])
-            if any(KONCOWE_RE.search(teksty.get(x, "")) for x in kontekst) or przejsciowy(teksty, o["z"]):
+            if (any(KONCOWE_RE.search(teksty.get(x, "")) for x in kontekst) or przejsciowy(teksty, o["z"])
+                    or w_rozdziale_przejsciowym(o["z"], w.get("art_przejsciowe", ()))):
                 przyczyna, status = "przepis_przejsciowy", "historia"
             else:
                 przyczyna, status = "uchylony_w_tekscie_obowiazujacym", "usterka"

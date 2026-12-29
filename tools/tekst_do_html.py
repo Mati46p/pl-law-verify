@@ -279,6 +279,40 @@ def cytowane_artykuly(tekst: str) -> str:
     return "\n".join(w)
 
 
+def rozetnij_ustepy_wyliczenia(tekst: str) -> str:
+    """"3) dzialan ...zatrudnienia. 2. Pracodawca ... 3. Pracodawca ...": kolejne ustepy doklejone do punktu albo litery
+    (DU/2006/550 art. 13, DU/2002/1800 art. 47). Tylko numer nastepny po biezacym ustepie, po koncu zdania i przed wielka
+    litera, gdy zaden wiersz tego artykulu nie zaczyna sie od tego numeru (Refs #123)."""
+    wiersze = tekst.split("\n")
+    granice = [i for i, w in enumerate(wiersze) if ART_RE.match(w.strip())] + [len(wiersze)]
+    for od, do in zip(granice, granice[1:]):
+        wlasne = {m[2] for w in wiersze[od:do] if (m := USTEP_RE.match(w.strip()))}
+        ust = None
+        for i in range(od, do):
+            w = wiersze[i].strip()
+            if i == od:
+                w = ART_RE.match(w)[2]
+            if (m := USTEP_RE.match(w)):
+                ust = int(m[2]) if m[2].isdigit() and not m[1] else None
+                continue
+            if ust is None or not (PKT_RE.match(w) or LIT_RE.match(w)):
+                continue
+            czesci, reszta = [], wiersze[i]
+            while str(ust + 1) not in wlasne and (m := re.search(
+                    rf"(?<=[.;:”])(?<!\b(?:art|ust|pkt|poz|str|lit)\.)(?<!\bzm\.)(?<!\b(?:Nr|nr|lp)\.)(?<!\b(?:tab|zał|rys|por)\.)(?<!\bppkt\.)\s+(?={ust + 1}\.\s*{_WIELKA})", reszta)):
+                if reszta[:m.start()].count("„") != reszta[:m.start()].count("”"):
+                    break
+                czesci.append(reszta[:m.start()])
+                reszta, ust = reszta[m.end():], ust + 1
+            wiersze[i] = "\n".join(czesci + [reszta])
+    return "\n".join(wiersze)
+
+
+# definicja z niedomknietym cudzyslowem ("zwanym dalej „rozporzadzeniem nr 1272/2008;") nie jest poczatkiem cytatu
+OTWARTA_DEFINICJA_RE = re.compile(r"(zwan\w+\s+dalej\s+)„(?=[^„”]*[;.]$)")
+ART_UCHYLONY_RE = re.compile(r"^Art\.\s*\S+\s*\(\s*(?:uchylon[aey]|utracił[ao]?\s+moc)\s*\)\s*\.?$")
+
+
 def konwertuj(tekst: str, ocr: bool = False) -> str:
     """ocr=True: tekst z OCR (data/ocr_uklad): ASCII cudzyslowy -> „ ” oraz reset cytatu na artykule o kolejnym numerze."""
     tekst = przygotuj_tekst(tekst).replace("\u02ee", "”")  # ˮ zamiast ” (DU/2022/1265)
@@ -289,6 +323,7 @@ def konwertuj(tekst: str, ocr: bool = False) -> str:
     tekst = "\n".join(rozetnij_ustepy_naglowka(w) for w in tekst.split("\n"))
     tekst = "\n".join(rozetnij_ustepy(w) for w in tekst.split("\n"))
     tekst = "\n".join(rozetnij_punkty(w) for w in tekst.split("\n"))
+    tekst = rozetnij_ustepy_wyliczenia(tekst)
     rzym = artykuly_rzymskie(tekst)
     wzor_art = ART_RZYMSKI_RE if rzym else ART_RE
     out: list[str] = []
@@ -298,9 +333,13 @@ def konwertuj(tekst: str, ocr: bool = False) -> str:
     gleb = 0  # glebokosc cudzyslowu „ ” (cytat)
     otwarta: list | None = None  # [id, rodzaj, [fragmenty html]] - jednostka zbiera tekst do nastepnej jednostki
 
+    uchylone_art: dict[str, int] = {}  # id artykulu bedacego sama adnotacja "(uchylony)" -> pozycja w out
+
     def zamknij() -> None:
         nonlocal otwarta
         if otwarta:
+            if otwarta[1] == "arti" and ART_UCHYLONY_RE.match(" ".join(otwarta[2])):
+                uchylone_art[otwarta[0]] = len(out)
             out.append(f'<div class="unit unit_{otwarta[1]} pro-text" id="{otwarta[0]}">' + " ".join(otwarta[2]) + "</div>")
         otwarta = None
 
@@ -348,7 +387,8 @@ def konwertuj(tekst: str, ocr: bool = False) -> str:
             dopisz(f'<div class="pro-cite-text">{html.escape(w.lstrip("> ").strip())}</div>')
             continue
         w_cyt = gleb > 0 or w[0] in "„\"“"
-        gleb = max(0, gleb + w.count("„") - w.count("”"))
+        bilans = OTWARTA_DEFINICJA_RE.sub(r"\1", w) if not w_cyt else w
+        gleb = max(0, gleb + bilans.count("„") - bilans.count("”"))
         if w_cyt:
             dopisz(f'<div class="pro-cite-text">{html.escape(w)}</div>')
             continue
@@ -359,6 +399,14 @@ def konwertuj(tekst: str, ocr: bool = False) -> str:
         m = wzor_art.match(w)
         if m:
             nowy = _id_num(m[1])
+            # "Art. 31a. (uchylony)", a zaraz po nim (po naglowku rozdzialu) nowy "Art. 31a." (DU/1997/24): obowiazuje nowy
+            aid = f"arti_{nowy}"
+            pusty = aid in uchylone_art or (otwarta and otwarta[0] == aid and ART_UCHYLONY_RE.match(" ".join(otwarta[2])))
+            if art == nowy and aid in widziane and pusty and "(uchyl" not in m[2]:
+                zamknij()
+                if (i := uchylone_art.pop(f"arti_{nowy}", None)) is not None:
+                    out[i] = ""
+                    widziane.discard(f"arti_{nowy}")
             # kodeksy: "Art. 64. § 1. Tresc" - paragraf w tym samym wierszu co artykul jest osobna jednostka (ustepem)
             par = m[2] if (m[2].startswith("§") or re.match(r"\d", m[2])) and USTEP_RE.match(m[2]) else None
             if jednostka(f"arti_{nowy}", "arti", f"Art. {m[1]}. ", "" if par else m[2]):
@@ -383,8 +431,9 @@ def konwertuj(tekst: str, ocr: bool = False) -> str:
             baza = f"arti_{art}" + (f"-para_{ust}" if ust else "")
             nowa = (f"{baza}-pint_{_id_num(m[1])}", "pint", f"{m[1]}) ", m[2])
             nast = (ust, _id_num(m[1]), None, 0)
-        elif (m := LIT_RE.match(w)) and pkt:
-            baza = f"arti_{art}" + (f"-para_{ust}" if ust else "") + f"-pint_{pkt}"
+        elif (m := LIT_RE.match(w)) and (pkt or (lit and len(m[1]) == 1 and ord(m[1]) == ord(lit[0]) + 1)
+                                         or (m[1] == "a" and otwarta and otwarta[2][-1].rstrip().endswith(":"))):
+            baza = f"arti_{art}" + (f"-para_{ust}" if ust else "") + (f"-pint_{pkt}" if pkt else "")
             nowa = (f"{baza}-lett_{m[1]}", "lett", f"{m[1]}) ", m[2])
             nast = (ust, pkt, m[1], 0)
         elif (m := TIRET_RE.match(w)):

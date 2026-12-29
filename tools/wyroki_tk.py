@@ -39,10 +39,21 @@ LICZEBNIKI = {"jednego": 1, "dwóch": 2, "trzech": 3, "czterech": 4, "pięciu": 
 DATA_RE = re.compile(r"z\s+dnia\s+(\d{1,2})\s+(\w+)\s+(\d{4})\s*r\.?", re.I)
 WERDYKT_RE = re.compile(r"\b(?:jest|są|są)\s+(nie\s+)?(niezgodn|zgodn)", re.I)
 PUNKT_RE = re.compile(r"(?:(?<=\s)|^)(?:[IVX]{1,4}\.?|\d{1,2}\.|[a-z]\))\s+(?=(?:Art\.|art\.|§|Przepis|\d))")
+_NR = r"\d+[a-z]*(?:\^\d+[a-z]*)?"
+_LIT = r"[a-z]{1,2}(?![\wąćęłńóśźż])"
+# kolejna litera listy tylko przed dalszym ciagiem adresu ("lit. a i w zakresie": "w" to nie litera)
+_LITERY = rf"{_LIT}(?:\s*(?:,|i|oraz)\s*(?:lit\.\s*)?{_LIT}(?=\s*(?:,|i\s|oraz|ustawy|rozp|dekretu|$)))*"
+_LICZBY = rf"{_NR}(?:\s*(?:,|i|oraz)\s*(?:(?:ust\.|§|pkt)\s*)?{_NR})*"
 ADRES_RE = re.compile(
-    r"(?P<art>(?:[Aa]rt\.|§)\s*(?P<n>\d+(?:\s\d+(?=\s*(?:ust|§|pkt|lit|ustawy|rozp|dekretu|kodeksu|[,]|i\s|oraz|w\s)))?[a-z]?))"
-    r"(?P<reszta>(?:\s*(?:ust\.|§|pkt|lit\.)\s*\d+[a-z]?(?:\s*(?:,|i|oraz)\s*(?:(?:ust\.|§|pkt|lit\.)\s*)?\d+[a-z]?)*"
-    r"|\s*(?:,|i|oraz)\s*\d+[a-z]?)*)")
+    r"(?P<art>(?:[Aa]rt\.|§)\s*(?P<n>\d+(?:\^\d+|\s\d+(?=\s*(?:ust|§|pkt|lit|ustawy|rozp|dekretu|kodeksu|[,]|i\s|oraz|w\s)))?[a-z]*))"
+    rf"(?P<reszta>(?:\s*(?:(?:ust\.|§|pkt)\s*{_LICZBY}|lit\.\s*{_LITERY})|\s*(?:,|i|oraz)\s*{_NR})*)")
+# adres po takim slowie jest tylko przywolany ("o ktorej mowa w art.", "dodany przez art.", "wejscia w zycie art.")
+PRZYWOLANY_RE = re.compile(r"(?<![\wąćęłńóśźż])(?:w|we|przez|z|ze|do|od|na|życie|podstawie)\s*$", re.I)
+KODEKS_RE = re.compile(r"\s*(?:ustawy\s*)?[-–]\s*(Kodeks(?:\s+(?!w\s|jest|są|rozumian)[a-ząćęłńóśźż]+){1,3})")
+LACZNIK_RE = re.compile(r"\s*(?:,|i|oraz)\s*")
+# brzmienie, ktorego juz nie ma: "w brzmieniu obowiazujacym do ...", "... od 1 stycznia 2016 r. do 8 sierpnia 2022 r."
+DAWNE_RE = re.compile(r"w\s+brzmieniu\s+(?:obowiązującym\s+)?(?:(?:do|przed|sprzed)\s|od\s+(?:dnia\s+)?\d{1,2}\s+\w+\s+\d{4}\s*r\.\s*do\s)", re.I)
+NADANE_RE = re.compile(r"w\s+brzmieniu\s+nadanym\s+(?:przez\s+art\.[^.]{0,30}?)?(?:przez\s+)?ustaw\w+\s+z\s+(?:dnia\s+)?(\d{1,2})\s+(\w+)\s+(\d{4})", re.I)
 POZIOM = {"ust.": "ust", "§": "ust", "pkt": "pkt", "lit.": "lit"}
 SLOWA_TYTULU = 3
 
@@ -68,6 +79,7 @@ def klucz_aktu(tytul: str):
 
 
 def tekst_sentencji(surowy: str) -> str:
+    surowy = re.sub(r"(?i)(?<=\d)<sup[^>]*>\s*(\d+[a-z]?)\s*</sup>", r"^\1", surowy)  # indeks gorny: § 2^1
     t = html_lib.unescape(re.sub(r"<[^>]+>", " ", surowy)).replace("\xa0", " ")
     t = re.sub(r"\s+", " ", t)
     i = t.find("orzeka")
@@ -79,7 +91,7 @@ def tekst_sentencji(surowy: str) -> str:
 
 
 def _wartosci(s: str) -> list[str]:
-    return re.findall(r"\d+[a-z]?", s)
+    return re.findall(_NR, s)
 
 
 def rozbij_adres(m) -> list[tuple] | None:
@@ -91,9 +103,12 @@ def rozbij_adres(m) -> list[tuple] | None:
     reszta = m.group("reszta") or ""
     if m.group("art").startswith("§"):
         poziomy = [("art", [art])]  # samotny § bez artykulu (rozporzadzenie): adres '§ n' traktujemy jak art
-    for blok in re.finditer(r"(ust\.|§|pkt|lit\.)\s*(\d+[a-z]?(?:\s*(?:,|i|oraz)\s*(?:(?:ust\.|§|pkt|lit\.)\s*)?\d+[a-z]?)*)",
-                            reszta):
-        poziomy.append((POZIOM[blok.group(1)], _wartosci(blok.group(2))))
+    for blok in re.finditer(rf"(ust\.|§|pkt)\s*({_LICZBY})|(lit\.)\s*({_LITERY})", reszta):
+        if blok.group(3):
+            poziomy.append(("lit", [x for x in re.findall(r"[a-z]+", blok.group(4)) if x not in ("i", "oraz", "lit")]
+                            or [blok.group(4)]))
+        else:
+            poziomy.append((POZIOM[blok.group(1)], _wartosci(blok.group(2))))
     if not poziomy[1:] and re.match(r"\s*(?:,|i|oraz)", reszta):
         poziomy[0] = ("art", [art] + _wartosci(reszta))
     for _, w in poziomy[:-1]:
@@ -124,9 +139,20 @@ def adresy_klauzuli(klauzula: str):
         return []
     trafienia = list(ADRES_RE.finditer(klauzula))
     wynik = []
+    przywolany, koniec = False, 0
     for k, m in enumerate(trafienia):
+        # "w zakresie, w jakim w art. 27 ust. 3 ... wylacza": tu przywolany przepis jest tym, ktorego dotyczy skutek
+        przywolany = bool((PRZYWOLANY_RE.search(klauzula[:m.start()])
+                           and not re.search(r"w\s+jakim\s+w\s*$", klauzula[:m.start()]))
+                          or (przywolany and LACZNIK_RE.fullmatch(klauzula[koniec:m.start()])))
+        koniec = m.end()
+        if przywolany:
+            continue
         nast = trafienia[k + 1].start() if k + 1 < len(trafienia) else len(klauzula)
         klucz = akt_za_adresem(klauzula, m.end(), nast)
+        kodeks = KODEKS_RE.match(klauzula[m.end():nast])
+        if not klucz and kodeks:  # kodeks nazwany ponownie bez daty: "ustawy - Kodeks spolek handlowych w zakresie"
+            klucz = ("", tuple(norm_tytul(kodeks.group(1))))
         if not klucz:
             continue
         adresy = rozbij_adres(m)
@@ -216,11 +242,18 @@ def z_wyroku(surowy_html: str, ogloszenie: str, klucze_aktow: dict, dzis: str):
             pominiete.append(opis)
             continue
         w_zakresie = zakres(podmiot)
+        brzmienie = {"dawne_brzmienie": True} if DAWNE_RE.search(podmiot) else {}
+        nadane = NADANE_RE.search(podmiot)
+        if nadane and data_iso(*nadane.groups()):
+            brzmienie["brzmienie_z_dnia"] = data_iso(*nadane.groups())
         for adres, klucz in pary:
             eli = klucze_aktow.get(klucz)
+            if not klucz[0]:
+                pasuje = {e for (_, slowa), e in klucze_aktow.items() if klucz[1][:len(slowa)] == slowa}
+                eli = pasuje.pop() if len(pasuje) == 1 else None
             if eli:
                 wpisy.append({"eli": eli, "adres": adres, "utrata_mocy": utrata, "opis_utraty": opis,
-                              "w_zakresie": w_zakresie, "cytat": podmiot.strip()[-240:] + " " + reszta[:60].strip()})
+                              "w_zakresie": w_zakresie, **brzmienie, "cytat": podmiot.strip()[-240:] + " " + reszta[:60].strip()})
             else:
                 pominiete.append("akt klauzuli nie jest aktem powiazanym z wyrokiem")
     return wpisy, pominiete
