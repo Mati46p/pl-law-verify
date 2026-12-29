@@ -16,6 +16,10 @@ Wniosek: `id` (sha1[:12] z eli+przepis+rodzaj+cytat, stabilny), `eli`, `przepis`
 `werdykt|null`, `typ|null`, `twierdzenie`, `cytat`, `link`, `uwaga|null`. Werdykt dołączany po (eli, przepis)
 z `results/werdykty_usterek.json`; brak werdyktu = `null`.
 
+Ocena pojedyncza (`results/oceny_znalezisk.json`, `tools/oceny.py`) dołączana po `id` ma pierwszeństwo: `werdykt` ∈ {`trafne`, `pozorne`,
+`fałszywe`, `nierozstrzygnięte`}, `uwaga` = powód jednym zdaniem. Pozorne i fałszywe nie wchodzą do `wnioski[]`, tylko do `odrzucone[]`
+w `wnioski.json` (ten sam kształt). Indeks: `statystyki.odrzucone`, `statystyki.ocenioneTrafne` (opcjonalne).
+
 Pole opcjonalne wniosku: `plik_lean` – URL `https://github.com/Mati46p/pl-law-verify/blob/<commit>/PlLaw/Acts/DU_<rok>_<poz>.lean`
 (`<commit>` = `zrodlo.commit` z indeksu) albo `null`, gdy pliku `.lean` aktu nie ma w repo.
 

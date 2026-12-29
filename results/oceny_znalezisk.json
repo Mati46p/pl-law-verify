@@ -405,9 +405,9 @@
   "przepis": "art. 257 ust. 1",
   "rodzaj": "odeslanie_do_uchylonego",
   "werdykt": "trafne",
-  "powod": "odesłanie do uchylonego przepisu zostało w tekście",
-  "dowod": null,
-  "kontrola": "kontrola_100_2026-12-28.json"
+  "powod": "Przepis o związkach spółdzielczych wyłącza stosowanie art. 33 tej samej ustawy, choć art. 33 uchylono w 2005 r., więc wyjątek odsyła do pustego miejsca.",
+  "dowod": "„stosuje się odpowiednio przepisy części I, z wyjątkiem art. 24 § 4 i 6–9, art. 32 i 33” (pdf_u/1982_210.pdf) | „Art. 33. (uchylony)” (pdf_u/1982_210.pdf)",
+  "kontrola": "kontrola_powtorna_2026-12-29e.json"
  },
  {
   "id": "a4d182da4142",
@@ -1215,9 +1215,9 @@
   "przepis": "art. 263 ust. 7",
   "rodzaj": "niezgodny_w_zakresie",
   "werdykt": "trafne",
-  "powod": "wyrok nadal niewykonany albo zapisany przy przepisie",
-  "dowod": null,
-  "kontrola": "kontrola_100_2026-12-28.json"
+  "powod": "Przepis pozwala przedłużać areszt po pierwszym wyroku, gdy „zachodzi potrzeba”, bez podania przesłanek; Trybunał uznał ten brak za niezgodny z Konstytucją w 2012 r., a brzmienia do dziś nie zmieniono.",
+  "dowod": "„§ 7. Jeżeli zachodzi potrzeba stosowania tymczasowego aresztowania po wydaniu pierwszego wyroku przez sąd pierwszej instancji, każdorazowe jego przedłużenie może następować na okres niedłuższy niż 6 miesięcy.” (pdf_u/1997_555.pdf) | „w zakresie, w jakim nie określa jednoznacznie przesłanek przedłużenia tymczasowego aresztowania po wydaniu przez sąd pierwszej instancji pierwszego wyroku w sprawie, jest niezgodny z art. 41 ust. 1” (tk/html/DU_2012_1327.html)",
+  "kontrola": "kontrola_powtorna_2026-12-29e.json"
  },
  {
   "id": "9c9bf23f2115",
@@ -1505,9 +1505,9 @@
   "przepis": "art. 39 ust. 2",
   "rodzaj": "odeslanie_do_uchylonego",
   "werdykt": "trafne",
-  "powod": "odesłanie do uchylonego przepisu zostało w tekście",
-  "dowod": null,
-  "kontrola": "kontrola_100_2026-12-28.json"
+  "powod": "Przepis każe stosować do komisji rewizyjnej towarzystwa emerytalnego m.in. art. 209, który uchylono w 2002 r., więc w tej części nie ma czego stosować.",
+  "dowod": "„art. 204 ust. 1 pkt 2 oraz art. 206 i 209” (pdf_u/1997_934.pdf) | „Art. 209. (uchylony)” (pdf_u/1997_934.pdf)",
+  "kontrola": "kontrola_powtorna_2026-12-29e.json"
  },
  {
   "id": "01bc58e6685d",
@@ -1975,9 +1975,9 @@
   "przepis": "art. 116 ust. 2",
   "rodzaj": "odeslanie_do_uchylonego",
   "werdykt": "trafne",
-  "powod": "odesłanie do uchylonego przepisu zostało w tekście",
-  "dowod": null,
-  "kontrola": "kontrola_100_2026-12-28.json"
+  "powod": "Zadania laboratoriów kontroli leków opisano przez odesłanie do art. 65 ust. 8, a ten ustęp jest uchylony, więc ustawa nie mówi już, o jakie zadania chodzi.",
+  "dowod": "„laboratoria kontroli jakości leków wykonujące zadania, określone w art. 65 ust. 8” (pdf_u/2001_1381.pdf) | „8. (uchylony) 9. Termin wykonywania kontroli seryjnej wstępnej” (pdf_u/2001_1381.pdf)",
+  "kontrola": "kontrola_powtorna_2026-12-29e.json"
  },
  {
   "id": "abed9014c0db",
@@ -2025,9 +2025,9 @@
   "przepis": "art. 81",
   "rodzaj": "odeslanie_do_uchylonego",
   "werdykt": "trafne",
-  "powod": "odesłanie do uchylonego przepisu zostało w tekście",
-  "dowod": null,
-  "kontrola": "kontrola_100_2026-12-28.json"
+  "powod": "Przepis każe informować ludność o zdarzeniu radiacyjnym w trybie z art. 92 ust. 3 i 4, ale ust. 3 jest uchylony, a ust. 4 dotyczy informacji podawanej przed zdarzeniem.",
+  "dowod": "„W przypadku zdarzenia radiacyjnego informowanie ludności następuje w trybie określonym w art. 92 ust. 3 i 4.” (pdf_u/2001_18.pdf) | „3. (uchylony) 4. Rada Ministrów określi, w drodze rozporządzenia, grupy ludności, którym jest przekazywana informacja wyprzedzająca” (pdf_u/2001_18.pdf)",
+  "kontrola": "kontrola_powtorna_2026-12-29e.json"
  },
  {
   "id": "9f488955a8d0",
@@ -2315,9 +2315,9 @@
   "przepis": "arti_11a-para_7",
   "rodzaj": "przeterminowany",
   "werdykt": "trafne",
-  "powod": "termin minął, przepis nadal stoi w tekście",
-  "dowod": null,
-  "kontrola": "kontrola_100_2026-12-28.json"
+  "powod": "Podwyżka dodatku dla samotnych rodziców z ust. 5 obowiązywała tylko do 31 sierpnia 2006 r., a mimo to ust. 5 i 7 nadal stoją w ustawie jak czynne prawo.",
+  "dowod": "„7. Przepis ust. 5 obowiązuje do dnia 31 sierpnia 2006 r.” (pdf_u/2003_2255.pdf)",
+  "kontrola": "kontrola_powtorna_2026-12-29e.json"
  },
  {
   "id": "8dcb25dd64e0",
@@ -2725,9 +2725,9 @@
   "przepis": "art. 21 ust. 1",
   "rodzaj": "odeslanie_do_uchylonego",
   "werdykt": "trafne",
-  "powod": "odesłanie do uchylonego przepisu zostało w tekście",
-  "dowod": null,
-  "kontrola": "kontrola_100_2026-12-28.json"
+  "powod": "Badanie oprogramowania ma dotyczyć rozwiązań z art. 13 ust. 2 pkt 2 lit. a, które uchylono 6 września 2025 r., a poprawione brzmienie zacznie obowiązywać dopiero 23 lutego 2027 r.",
+  "dowod": "„badanie poprawności wdrożenia rozwiązań, o których mowa w art. 13 ust. 2 pkt 2 lit. a” (pdf_u/2005_565.pdf) | „a) (uchylona) b) testy akceptacyjne, z zastrzeżeniem ust. 4.” (pdf_u/2005_565.pdf) | „Nowe brzmienie ust. 1 i pkt 2 w ust. 2 w art. 21 wejdzie w życie z dn. 23.02.2027 r.” (pdf_u/2005_565.pdf)",
+  "kontrola": "kontrola_powtorna_2026-12-29e.json"
  },
  {
   "id": "05e1435e7edb",
@@ -2784,10 +2784,10 @@
   "eli": "DU/2006/1200",
   "przepis": "art. 35a pkt 8",
   "rodzaj": "odeslanie_do_uchylonego",
-  "werdykt": "trafne",
-  "powod": "odesłanie do uchylonego przepisu zostało w tekście",
-  "dowod": null,
-  "kontrola": "kontrola_100_2026-12-28.json"
+  "werdykt": "pozorne",
+  "powod": "Kara za brak sprawozdania odsyła do uchylonego art. 30i, ale ustawodawca celowo zostawił ją do 2030 r., żeby rozliczyć dawne naruszenia według dotychczasowych przepisów.",
+  "dowod": "„sprawozdania rocznego, o którym mowa w art. 30i ust. 1” (pdf_u/2006_1200.pdf) | „Art. 30i. (uchylony)” (pdf_u/2006_1200.pdf) | „Przepisy uchylające pkt 7 i 8 w art. 35a wejdą w życie z dn. 1.01.2030 r.” (pdf_u/2006_1200.pdf) | „Do naruszeń obowiązków, o których mowa w art. 35a pkt 7, 8, 12 i 13 ustawy zmienianej w art. 4, przez podmioty realizujące Narodowy Cel Redukcyjny do dnia 31 grudnia 2024 r., do postępowań w sprawie nałożenia na nie kary pieniężnej oraz do przekazywania wpływów z tych kar stosuje się przepisy dotychczasowe.” (tekst_aktualny/2025_303.txt)",
+  "kontrola": "kontrola_powtorna_2026-12-29e.json"
  },
  {
   "id": "6d15f45ccfba",
@@ -2975,9 +2975,9 @@
   "przepis": "arti_26-para_1",
   "rodzaj": "przeterminowany",
   "werdykt": "trafne",
-  "powod": "termin minął, przepis nadal stoi w tekście",
-  "dowod": null,
-  "kontrola": "kontrola_100_2026-12-28.json"
+  "powod": "Przepis ograniczał ustawę do firm zatrudniających co najmniej 100 osób tylko do 23 marca 2008 r.; termin minął, a przepis nadal stoi w tekście.",
+  "dowod": "„1. Do dnia 23 marca 2008 r. przepisy ustawy stosuje się do pracodawców zatrudniających co najmniej 100 pracowników.” (pdf_u/2006_550.pdf)",
+  "kontrola": "kontrola_powtorna_2026-12-29e.json"
  },
  {
   "id": "e51c11cb5448",
@@ -3054,10 +3054,10 @@
   "eli": "DU/2007/873",
   "przepis": "art. 6 ust. 1",
   "rodzaj": "uznany_niezgodny",
-  "werdykt": "trafne",
-  "powod": "wyrok nadal niewykonany albo zapisany przy przepisie",
-  "dowod": null,
-  "kontrola": "kontrola_100_2026-12-28.json"
+  "werdykt": "pozorne",
+  "powod": "Trybunał uznał umorzenie niespłaconych kwot za mieszkania za niezgodne z Konstytucją, ale był to przepis jednorazowy, działający w dniu wejścia ustawy w życie, a urzędowy tekst oznacza go już jako niezgodny.",
+  "dowod": "„z dniem wejścia w życie niniejszej ustawy niespłaconą kwotę umarza się jako nienależną” (pdf_u/2007_873.pdf) | „ust. 1 niezgodny z Konstytucją - wyrok TK (Dz.U. z 2009 r. Nr 117, poz. 988)” (pdf_u/2007_873.pdf)",
+  "kontrola": "kontrola_powtorna_2026-12-29e.json"
  },
  {
   "id": "b0e2013eca62",
@@ -3565,9 +3565,9 @@
   "przepis": "arti_36-para_2",
   "rodzaj": "przeterminowany",
   "werdykt": "trafne",
-  "powod": "termin minął, przepis nadal stoi w tekście",
-  "dowod": null,
-  "kontrola": "kontrola_100_2026-12-28.json"
+  "powod": "Zwolnienie spłat długów przejętych po szpitalach z limitu zadłużenia gmin, powiatów i województw dotyczyło tylko lat 2014–2018; okres minął, a przepis nadal stoi w tekście.",
+  "dowod": "„2. W latach 2014–2018 ograniczeń w zakresie spłaty zobowiązań określonych w ustawie zmienianej w art. 8 nie stosuje się do wykupów papierów wartościowych” (pdf_u/2012_1456.pdf)",
+  "kontrola": "kontrola_powtorna_2026-12-29e.json"
  },
  {
   "id": "ae371f8554ac",
@@ -4124,10 +4124,10 @@
   "eli": "DU/2017/648",
   "przepis": "art. 103 ust. 2",
   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
-  "werdykt": "trafne",
-  "powod": "odesłanie w ustawie jest błędne",
-  "dowod": null,
-  "kontrola": "kontrola_100_2026-12-28.json"
+  "werdykt": "pozorne",
+  "powod": "Przepis odsyła do „art. 82 pkt 8” zamiast do art. 82 ust. 1 pkt 8, ale dotyczy tylko sprawozdań za lata obrotowe rozpoczęte przed 2017 r., więc jest już wyczerpany.",
+  "dowod": "„2. Obowiązek przekazania informacji zgodnie z art. 83 ust. 1 za sprawozdawczy rok obrotowy, o którym mowa w art. 82 pkt 8, rozpoczynający się po dniu 31 grudnia 2015 r., nie później jednak niż przed dniem 1 stycznia 2017 r.” (pdf_u/2017_648.pdf) | „Art. 82. 1. Ilekroć w niniejszym dziale jest mowa o:” (pdf_u/2017_648.pdf) | „8) sprawozdawczym roku obrotowym – rozumie się przez to rok obrotowy” (pdf_u/2017_648.pdf)",
+  "kontrola": "kontrola_powtorna_2026-12-29e.json"
  },
  {
   "id": "442f6794cfed",
@@ -4224,10 +4224,10 @@
   "eli": "DU/2017/648",
   "przepis": "art. 105",
   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
-  "werdykt": "trafne",
-  "powod": "odesłanie w ustawie jest błędne",
-  "dowod": null,
-  "kontrola": "kontrola_100_2026-12-28.json"
+  "werdykt": "pozorne",
+  "powod": "Przepis odsyła do „art. 82 pkt 8” zamiast do art. 82 ust. 1 pkt 8, ale reguluje jednorazowe przekazanie informacji za lata obrotowe rozpoczęte przed 2017 r., a 18-miesięczny termin na to dawno minął.",
+  "dowod": "„nie później jednak niż przed dniem 1 stycznia 2017 r., są przekazywane przez Szefa Krajowej Administracji Skarbowej w terminie 18 miesięcy od ostatniego dnia tego sprawozdawczego roku obrotowego.” (pdf_u/2017_648.pdf) | „Art. 82. 1. Ilekroć w niniejszym dziale jest mowa o:” (pdf_u/2017_648.pdf)",
+  "kontrola": "kontrola_powtorna_2026-12-29e.json"
  },
  {
   "id": "b3a550d24c6f",
@@ -4305,9 +4305,9 @@
   "przepis": "arti_30a-para_2",
   "rodzaj": "przeterminowany",
   "werdykt": "trafne",
-  "powod": "termin minął, przepis nadal stoi w tekście",
-  "dowod": null,
-  "kontrola": "kontrola_100_2026-12-28.json"
+  "powod": "Wyższą dopłatę do przewozów autobusowych, do 3 zł za wozokilometr, wolno było stosować tylko do 31 grudnia 2024 r.; termin minął, a przepis nadal stoi w tekście.",
+  "dowod": "„2. Kwotę dopłaty, o której mowa w ust. 1, stosuje się do dnia 31 grudnia 2024 r.” (pdf_u/2019_1123.pdf)",
+  "kontrola": "kontrola_powtorna_2026-12-29e.json"
  },
  {
   "id": "0dda77071ef2",
@@ -4365,9 +4365,9 @@
   "przepis": "art. 22",
   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
   "werdykt": "trafne",
-  "powod": "odesłanie w ustawie jest błędne",
-  "dowod": null,
-  "kontrola": "kontrola_100_2026-12-28.json"
+  "powod": "Przepis wskazuje decyzję z „art. 14 pkt 1 i 2”, a art. 14 dzieli się na ustępy i takich punktów wprost nie ma; chodzi zapewne o ust. 1 pkt 1 i 2.",
+  "dowod": "„ustala Dyrektor TDT w decyzji, o której mowa w art. 14 pkt 1 i 2.” (html/2020_1339.html) | „Art. 14. 1. Dyrektor TDT, w drodze decyzji, za opłatą: 1) wydaje świadectwo homologacji typu UE;” (html/2020_1339.html)",
+  "kontrola": "kontrola_powtorna_2026-12-29e.json"
  },
  {
   "id": "54caced1958d",
@@ -4615,9 +4615,9 @@
   "przepis": "art. 6 ust. 7",
   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
   "werdykt": "trafne",
-  "powod": "odesłanie w ustawie jest błędne",
-  "dowod": null,
-  "kontrola": "kontrola_100_2026-12-28.json"
+  "powod": "Przepis mówi o wniosku z art. 7 ust. 1 lit. a, a art. 7 ust. 1 ma tylko punkty 1 i 2, bez liter, więc wskazanego miejsca w ustawie nie ma.",
+  "dowod": "„o którym mowa w art. 7 ust. 1 lit. a, oraz wnioski o wypłatę rekompensaty” (pdf_u/2022_2687.pdf) | „Art. 7. 1. Podmiot uprawniony składa do zarządcy rozliczeń wniosek o rozliczenie rekompensaty: 1) za rok 2023” (pdf_u/2022_2687.pdf)",
+  "kontrola": "kontrola_powtorna_2026-12-29e.json"
  },
  {
   "id": "e010c2392ba3",

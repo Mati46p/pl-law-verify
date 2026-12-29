@@ -1,7 +1,7 @@
 # Metodologia
 
 Źródło prawdy dla strony `/prawo/metodologia` w z-dykty (Refs #124). Zmieniasz metodę albo wydajesz dane → najpierw ten plik,
-potem strona. Liczby: przeliczenie 2026-12-25, stan prawny 2026-12-19, wydanie `prawo-2026-12-28b` (commit 179090ad).
+potem strona. Liczby: przeliczenie 2026-12-29, stan prawny 2026-12-19, wydanie `prawo-2026-12-29`.
 Przebieg projektu i problemy: [raporty/przebieg-projektu.html](raporty/przebieg-projektu.html).
 
 ## 1. Zakres
@@ -10,7 +10,7 @@ Przebieg projektu i problemy: [raporty/przebieg-projektu.html](raporty/przebieg-
 - 3703 z nich to ustawy samodzielne (obowiązujące albo z tekstem jednolitym); reszta to akty zmieniające i jednorazowe,
   dla których wystarcza sparsowany tekst ogłoszony.
 - Rozporządzenia (21 331) mają teksty i zieloną bramkę danych, ale nie przeszły jeszcze pełnego przeliczenia (#107). Wydanie
-  zawiera 244 znaleziska w 89 aktach spoza zakresu ustaw.
+  zawiera 7 znalezisk w 7 aktach spoza zakresu ustaw.
 - Orzecznictwo: tylko wyroki TK o niezgodności przepisu. Prawo UE i Monitor Polski nie są sprawdzane.
 
 ## 2. Tekst
@@ -55,49 +55,71 @@ zostawia uchylenia i nowe brzmienia z późniejszą datą w przypisie (#120); zb
 
 ## 5. Rodzaje znalezisk
 
-Wydanie ma 1368 znalezisk w 539 aktach.
+Program wskazał 312 miejsc w 204 aktach. Każde ma ocenę pojedynczą (sekcja 7); wydanie pokazuje tylko trafne: 212 w 150 aktach.
 
-| Rodzaj | Liczba | Czym sprawdzone |
-|---|---:|---|
-| odesłanie do nieistniejącej jednostki | 469 | twierdzenie Lean |
-| odesłanie do przepisu uchylonego | 216 | twierdzenie Lean |
-| luka w numeracji artykułów | 203 | twierdzenie Lean |
-| przepis niezgodny w zakresie (wyrok TK) | 195 | skrypt |
-| przepis z terminem, który minął | 174 | skrypt |
-| przepis uznany za niezgodny (wyrok TK) | 93 | skrypt |
-| odesłanie do przepisu niezgodnego | 18 | skrypt |
+| Rodzaj | Trafne | Pozorne | Fałszywe | Czym sprawdzone |
+|---|---:|---:|---:|---|
+| przepis z terminem, który minął | 66 | 9 | 3 | skrypt |
+| odesłanie do przepisu uchylonego | 50 | 9 | 6 | twierdzenie Lean |
+| przepis niezgodny w zakresie (wyrok TK) | 49 | 14 | 5 | skrypt |
+| odesłanie do nieistniejącej jednostki | 40 | 29 | 15 | twierdzenie Lean |
+| przepis uznany za niezgodny (wyrok TK) | 7 | 8 | 1 | skrypt |
+| odesłanie do przepisu niezgodnego | 0 | 0 | 1 | skrypt |
 
 Pętle odesłań (1192) i zmian (3) są dowiedzione w Lean, ale nie są znaleziskami: dwa artykuły odsyłające do siebie nawzajem to
 zwykły zapis. 678 z 1195 pętli ma dwa elementy.
 
-## 6. Co znaczy „pewne”
+Luka w numeracji artykułów nie jest już znaleziskiem o prawie, tylko usterką odczytu (`zrodlo`): w pierwszej kontroli 0 z 16
+okazało się wadą.
 
-- `kategoria: prawo` (na stronie „pewne”, 1128) opisuje **źródło tekstu**: akt nie pochodzi z drzewa HF ani z samego OCR i nie
-  jest przestarzałym tekstem pierwotnym (`kategoria_prawa` w `tools/build_all.py`). Nie znaczy, że człowiek sprawdził znalezisko.
-- `niepewne` („do sprawdzenia”, 240): słabsze źródło, brak jednostki bywa brakiem w zbiorze.
-- `zrodlo`: usterka zapisu (np. zdublowany numer w pliku), liczona osobno.
+## 6. Kategorie i reguły odrzucania
+
+- `kategoria` opisuje **źródło tekstu**, nie trafność: `prawo` (tekst urzędowy albo ujednolicony), `niepewne` (słabsze źródło),
+  `zrodlo` (usterka odczytu, 2778, liczona osobno i niewidoczna jako znalezisko).
 - Twierdzenie Lean przy odesłaniu mówi: „w danych nie ma takiej jednostki”. Jeśli parser przypisał odesłanie do złego aktu albo
   zgubił jednostkę, twierdzenie jest prawdziwe, a znalezisko fałszywe.
 
+Program nie zgłasza (#123):
+
+- odesłania do innej ustawy, rozporządzenia albo aktu UE (wcześniej czytanego jako wewnętrzne), także przez „tej ustawy” po nazwie aktu,
+- wyroku TK, gdy przepis po wyroku zmieniono, uchylono albo wyrok dotyczył aktu jednorazowego lub nowelizacji już wchłoniętej,
+- odesłania do przepisu **uchylonego** z rozdziału przejściowego, epizodycznego albo końcowego; odesłania do nieistniejących zostają,
+- terminu, który dotyczy cudzego przepisu, budżetu, umowy albo zdarzenia.
+
+Znany koszt tych reguł: jedna wada oceniona wcześniej jako trafna zniknęła (DU/1995/78 art. 32 ust. 2).
+
 ## 7. Trafność
 
-- **Pomiar wydania `prawo-2026-12-28b`:** losowe 100 z 1368 znalezisk, 84 akty, porównane z tekstem źródłowym (2026-12-28,
-  `results/kontrola_100_2026-12-28.json`, [raport](raporty/kontrola-100-znalezisk.html)). Jeden odczyt modelu, bez drugiego czytającego.
+**Ocena pojedyncza (od 2026-12-29).** Każde widoczne znalezisko ocenia model na tekście ustawy, tekście ujednoliconym Sejmu,
+aktach zmieniających i wyrokach. Prawnik ocen nie sprawdzał.
 
-| Ocena | Znaczenie | Wszystkie (100) | „Pewne” (82) |
-|---|---|---:|---:|
-| trafne | wada jest w prawie | 25 (95%: 18–34) | 24 |
-| pozorne | fakt się zgadza, ale to nie wada (rozdział uchylony, przepis przejściowy, „utracił moc”) | 27 | 27 |
-| fałszywe | ustawa mówi co innego | 48 (95%: 38–58) | 31 |
+| Ocena | Znaczenie | Liczba |
+|---|---|---:|
+| trafne | wada jest w prawie, przepis nadal działa w tym brzmieniu | 212 |
+| pozorne | fakt się zgadza, ale to nie wada (przepis przejściowy, wyczerpany, wyrok wykonany) | 69 |
+| fałszywe | ustawa mówi co innego niż znalezisko | 31 |
 
-- Najgorsze rodzaje: odesłanie do nieistniejącej jednostki (5 trafnych z 32), niezgodny w zakresie (3 z 14: narzędzie nie sprawdza,
-  czy przepis zmieniono po wyroku), luka w numeracji (0 z 16). Najlepszy: termin, który minął (8 z 9).
-- **Lean w tej próbce działa poprawnie:** 84 moduły skompilowane od nowa, 65 z 65 znalezisk z dowodem jest na liście objętej
-  twierdzeniem, tylko standardowe aksjomaty, 9 z 9 celowo zepsutych modułów odrzuconych. 32 z tych 65 znalezisk są mimo to fałszywe.
-- Wcześniej: 2026-12-11, na starych tekstach, trafność ścisła 40% i 33% (po 30 przypadków). Werdykt z tamtych przeglądów ma 75
-  znalezisk; to nie próbka losowa, a co najmniej jeden werdykt „usterka” jest błędny (DU/2005/1539 art. 96c ust. 1).
-- Główne źródło fałszywych alarmów: odesłanie do innej ustawy albo aktu UE odczytane jako wewnętrzne (#123).
-- Bramka danych tego nie wykrywa: kryterium „odesłania” pomija znaleziska z kategorii `prawo`.
+- Rejestr: `results/oceny_znalezisk.json`, składany przez `tools/oceny.py` z plików `results/kontrola_*.json`. Ocena trzyma się
+  wyłącznie `id` znaleziska (akt, przepis, rodzaj, cytat); zmiana cytatu wymaga nowej oceny. Nowsza kontrola wygrywa.
+- Eksport: trafne na liście z `werdykt` i `uwaga` (powód), pozorne i fałszywe w `odrzucone[]`.
+- Powtarzalność: 30 losowych znalezisk ocenionych drugi raz bez wglądu w pierwszą ocenę, zgodnych 29. Osobno 16 najstarszych ocen
+  „trafne” zapisanych bez cytatu: zgodnych 12, cztery zmienione na pozorne. To miara spójności, nie poprawności. Każda trafna ma dziś cytat.
+
+**Kontrole losowe programu**, po 100 znalezisk, przed oceną pojedynczą:
+
+| Kontrola | Z ilu | Trafne | Pozorne | Fałszywe |
+|---|---:|---:|---:|---:|
+| wydanie `prawo-2026-12-28b` ([raport](raporty/kontrola-100-znalezisk.html)) | 1368 | 25 (95%: 18–34) | 27 | 48 |
+| po pierwszej turze poprawek | 406 | 51 | 29 | 20 |
+| po drugiej turze poprawek | 306 | 42 (95%: 33–52) | 28 | 30 |
+
+Różnica między drugą a trzecią mieści się w błędzie próby: reguły usuwały już tylko pojedyncze przypadki. Stąd ocena każdego
+znaleziska zamiast kolejnych poprawek.
+
+- **Lean działa poprawnie** (próbka z 2026-12-28): 84 moduły skompilowane od nowa, 65 z 65 znalezisk z dowodem jest na liście objętej
+  twierdzeniem, tylko standardowe aksjomaty, 9 z 9 celowo zepsutych modułów odrzuconych. 32 z tych 65 były mimo to fałszywe.
+- Bramka danych pomyłek odczytu nie wykrywa: kryterium „odesłania” pomija znaleziska z kategorii `prawo`.
+- Nie mierzymy, ile prawdziwych wad program przeoczył.
 
 ## 8. Sprzeczności
 
@@ -120,7 +142,8 @@ wynika z dowodu z sekcji 3, a silnik dostarczył tekst 32 ustaw, także objętyc
 
 ## 10. Kontrola i powtarzalność
 
-- Bramka danych (`tools/bramka_danych.py`): 9 kryteriów, zielona dla 6142 z 6142 ustaw. Bez niej nie budujemy Lean.
+- Bramka danych (`tools/bramka_danych.py`): 9 kryteriów, zielona dla 6142 z 6142 ustaw. Bez niej nie budujemy Lean. Tekst ze źródłem „brak”
+  nie zalicza kryterium (wcześniej zaliczał i bramka przepuściła przeliczenie na pustych danych).
 - Testy Pythona w CI, zdjęcie liczby usterek (`tests/test_niezmiennik_usterek.py`), dwa przebiegi generatorów dają identyczny wynik.
 - Każda poprawka silnika: pomiar przed i po na tych samych parach; par, które spadły ze 100%, ma być zero.
 - Odtworzenie: [REPRODUCE.md](../REPRODUCE.md).
@@ -128,6 +151,7 @@ wynika z dowodu z sekcji 3, a silnik dostarczył tekst 32 ustaw, także objętyc
 ## 11. Czego metoda nie obejmuje
 
 - Zgodności odczytu z oryginałem: Lean ufa danym z parsera i OCR.
-- Trafności pojedynczego znaleziska bez werdyktu człowieka.
+- Oceny prawnika: znaleziska ocenia model. Wady przeoczone przez program nie są policzone.
+- Przepisów, które wejdą w życie później, i 217 nowel bez tekstu HTML: odesłanie do nich może wyglądać na urwane.
 - Sprzeczności poza opisanymi fragmentami.
 - Orzecznictwa poza wyrokami TK, prawa UE, historii prawa (dat uchylenia w źródłach praktycznie nie ma, #65).
