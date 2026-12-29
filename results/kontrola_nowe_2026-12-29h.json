@@ -1,0 +1,17 @@
+{
+ "wydanie": "przeliczenie 2026-12-29 po #126",
+ "losowanie": "jedyna nowa pozycja widoczna po naprawie gubienia drugiego wyroku o tym samym przepisie",
+ "oceniajacy": "model, dwie niezalezne oceny na zrodlach, zgodne",
+ "znaleziska": [
+  {
+   "id": "1d0bc728a571",
+   "eli": "DU/1964/296",
+   "przepis": "art. 49 ust. 1",
+   "rodzaj": "niezgodny_w_zakresie",
+   "werdykt": "trafne",
+   "powod": "Trybunał zakwestionował w 2022 r. część znaczenia art. 49 § 1, a przepis stoi do dziś w tym samym brzmieniu, bo późniejsza zmiana z 2023 r. objęła tylko § 2.",
+   "dowod": "„sąd wyłącza sędziego na jego żądanie lub na wniosek strony, jeżeli istnieje okoliczność tego rodzaju, że mogłaby wywołać uzasadnioną wątpliwość co do bezstronności sędziego w danej sprawie.” oraz przypis 7: „Utracił moc z dniem 28 lutego 2022 r. w zakresie, w jakim za przesłankę mogącą wywołać uzasadnioną wątpliwość co do bezstronności sędziego w danej sprawie uznaje jakąkolwiek okoliczność odnoszącą się do procedury powoływania tego sędziego przez Prezydenta Rzeczypospolitej Polskiej na wniosek Krajowej Rady Sądownictwa do pełnienia urzędu, na podstawie wyroku Trybunału Konstytucyjnego z dnia 23 lutego 2022 r. sygn. akt P 10/19” (pdf_u/1964_296.pdf, s. 14)",
+   "druga_ocena": "trafne"
+  }
+ ]
+}

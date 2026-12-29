@@ -4444,10 +4444,10 @@
   "eli": "DU/2002/1270",
   "przepis": "art. 53 ust. 2",
   "rodzaj": "odeslanie_do_niezgodnego",
-  "werdykt": "trafne",
-  "powod": "Przepis liczy termin na skargę dla spraw z art. 3 § 2 pkt 4, a ten nadal ma brzmienie, którego rozumienie wykluczające skargi na wyniki konkursów dla organizacji pozarządowych Trybunał uznał w 2020 r. za niezgodne z Konstytucją.",
+  "werdykt": "pozorne",
+  "powod": "Przepis tylko wskazuje art. 3 ust. 2 pkt 4, który jest już na liście z tym samym wyrokiem.",
   "dowod": "„skargę na akty lub czynności, o których mowa w art. 3 § 2 pkt 4, wnosi się w terminie trzydziestu dni” (pdf_u/2002_1270.pdf) ; „Utracił moc z dniem 21 grudnia 2020 r. rozumiany w ten sposób, że nie obejmuje rozstrzygnięcia organu władzy publicznej w przedmiocie otwartego konkursu ofert” (pdf_u/2002_1270.pdf)",
-  "kontrola": "kontrola_ukryte_2026-12-29f.json"
+  "kontrola": "kontrola_powtorna_2026-12-29g.json"
  },
  {
   "id": "f8834080182c",

@@ -100,3 +100,12 @@ def test_brak_wygasle_to_pusta_lista(tmp_path):
 
 def test_oceny_licza_regule_osobno():
     assert oceny.policz(USTERKI, OCENY, export_prawo.id_wniosku) == ({}, {"trafne": 1, "pozorne": 1, "bez oceny": 2})
+
+
+def test_dwa_wyroki_w_zakresie_o_jednym_przepisie_nie_nadpisuja_sie(tmp_path):
+    hw = {"adres": "art. 1", "sygnatura": "K 1/01", "utrata_mocy": "2001-01-01", "cytat": "c", "w_zakresie": True}
+    czynne, regula = [], []
+    generuj(tmp_path, held=[{**hw, "wyrok": "DU/2001/5"}, {**hw, "wyrok": "DU/2017/6"}, {**hw, "wyrok": "DU/2017/6"}], held_out=czynne,
+            regula_out=regula, held_pominiete=[{**hw, "wyrok": w, "pominiety": "zmieniony po wyroku"} for w in ("DU/2017/6", "DU/2019/7")])
+    assert [x["dopasowanie"]["wyrok"] for x in czynne] == ["DU/2001/5", "DU/2017/6"]
+    assert [x["dopasowanie"]["wyrok"] for x in regula if "dopasowanie" in x] == ["DU/2019/7"]

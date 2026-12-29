@@ -244,23 +244,26 @@ def generuj_pelny(html: str, eli: str, title: str,
     # "Art. 20. (pominięte)": tekst ujednolicony opuszcza tresc, ktora stoi w ogloszonej ustawie; o jego ustepach nic nie wiemy (#123)
     pominiete = {src(j["id"]) for j in w["jednostki"] if j["rodzaj"] == "art" and POMINIETY_RE.search(j["tekst"])}
 
-    def wg_adresu(wpisy) -> tuple[dict, dict]:
+    def wg_adresu(wpisy) -> tuple[dict, list]:
         pelne: dict[tuple, dict] = {}  # adres jednostki uznanej za niezgodna -> wpis wyroku
-        czesciowe: dict[tuple, dict] = {}  # wyrok "w zakresie": przepis niezgodny tylko czesciowo, NIE trafia do heldUnits
+        # wyrok "w zakresie": przepis niezgodny tylko czesciowo, NIE trafia do heldUnits; jeden przepis moze miec kilka takich wyrokow (#126)
+        czesciowe: dict[tuple, tuple] = {}
         for hw in wpisy or []:
             ha = adres_z_tekstu(hw["adres"])
             if ha in istniejace and ha not in martwe:
-                (czesciowe if hw.get("w_zakresie") else pelne).setdefault(ha, hw)
-        for ha in list(czesciowe):
-            if ha in pelne:  # wyrok pelny wygrywa nad zakresowym
-                del czesciowe[ha]
-        return pelne, czesciowe
+                if hw.get("w_zakresie"):
+                    czesciowe.setdefault((ha, hw["wyrok"]), (ha, hw))
+                else:
+                    pelne.setdefault(ha, hw)
+        return pelne, list(czesciowe.values())
 
     held_adr, zakresowe = wg_adresu(held)
     pom_adr, pom_zakresowe = wg_adresu(held_pominiete)
     # to, co pokazuje czynny wyrok, nie wraca drugi raz jako zdjete regula
-    pom_adr = {a: hw for a, hw in pom_adr.items() if a not in held_adr}
-    pom_zakresowe = {a: hw for a, hw in pom_zakresowe.items() if a not in held_adr and a not in zakresowe}
+    zakresowe = [(a, hw) for a, hw in zakresowe if a not in held_adr]  # wyrok pelny wygrywa nad zakresowym
+    czynne = {(a, hw["wyrok"]) for a, hw in [*held_adr.items(), *zakresowe]}
+    pom_adr = {a: hw for a, hw in pom_adr.items() if a not in held_adr and (a, hw["wyrok"]) not in czynne}
+    pom_zakresowe = [(a, hw) for a, hw in pom_zakresowe if a not in held_adr and (a, hw["wyrok"]) not in czynne]
     zgubione_kreski = bez_kresek(" ".join(teksty.values()))
     przejsciowe = artykuly_przejsciowe(pathlib.Path(html).read_text(encoding="utf-8", errors="replace"))
     dobre, zle, szczegoly = [], [], []
@@ -349,16 +352,16 @@ def generuj_pelny(html: str, eli: str, title: str,
         # bez Lean: mechaniczne dopasowanie sentencji, rodzina nieaktualne
         wynik += [wpis_tk("niezgodny_w_zakresie", tekst_adresu(a),
                           f"wyrok TK {hw.get('sygnatura') or hw['wyrok']} (w zakresie): {hw.get('cytat', '')}", hw)
-                  for a, hw in czesciowe.items()]
+                  for a, hw in czesciowe]
         return wynik
 
     if held_out is not None:
         held_out.extend(usterki_tk(held_adr, zakresowe))
     if regula_out is not None:
         for adr, hw in pom_adr.items():
-            regula_out.extend({**u, "regula": hw["pominiety"]} for u in usterki_tk({adr: hw}, {}))
-        for adr, hw in pom_zakresowe.items():
-            regula_out.extend({**u, "regula": hw["pominiety"]} for u in usterki_tk({}, {adr: hw}))
+            regula_out.extend({**u, "regula": hw["pominiety"]} for u in usterki_tk({adr: hw}, []))
+        for adr, hw in pom_zakresowe:
+            regula_out.extend({**u, "regula": hw["pominiety"]} for u in usterki_tk({}, [(adr, hw)]))
     units = [f"⟨{numery[a]}, .{a[-1][0]}⟩" for a in sorted(istniejace, key=numery.__getitem__)]
     dobre.sort(key=lambda p: p[1])
     zle.sort(key=lambda p: p[1])

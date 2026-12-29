@@ -1,7 +1,7 @@
 # Metodologia
 
 Źródło prawdy dla strony `/prawo/metodologia` w z-dykty (Refs #124). Zmieniasz metodę albo wydajesz dane → najpierw ten plik,
-potem strona. Liczby: przeliczenie 2026-12-29, stan prawny 2026-12-19, wydanie `prawo-2026-12-29`.
+potem strona. Liczby: przeliczenie 2026-12-29, stan prawny 2026-12-19, wydanie `prawo-2026-12-29b`.
 Przebieg projektu i problemy: [raporty/przebieg-projektu.html](raporty/przebieg-projektu.html).
 
 ## 1. Zakres
@@ -55,16 +55,17 @@ zostawia uchylenia i nowe brzmienia z późniejszą datą w przypisie (#120); zb
 
 ## 5. Rodzaje znalezisk
 
-Program wskazał 312 miejsc w 204 aktach. Każde ma ocenę pojedynczą (sekcja 7); wydanie pokazuje tylko trafne: 212 w 150 aktach.
+Ocenę pojedynczą (sekcja 7) ma 521 miejsc wskazanych przez program, także tych zdjętych regułami. Wydanie pokazuje tylko trafne:
+134 w 90 aktach. Bez oceny zostają 103 wskazania zdjęte regułą, prawie wszystkie z przepisów końcowych (wejście w życie, utrata mocy);
+na liście ich nie ma. Przepisy, których termin minął, nie są wadami i mają osobną listę (sekcja 6).
 
 | Rodzaj | Trafne | Pozorne | Fałszywe | Czym sprawdzone |
 |---|---:|---:|---:|---|
-| przepis z terminem, który minął | 66 | 9 | 3 | skrypt |
-| odesłanie do przepisu uchylonego | 50 | 9 | 6 | twierdzenie Lean |
-| przepis niezgodny w zakresie (wyrok TK) | 49 | 14 | 5 | skrypt |
-| odesłanie do nieistniejącej jednostki | 40 | 29 | 15 | twierdzenie Lean |
-| przepis uznany za niezgodny (wyrok TK) | 7 | 8 | 1 | skrypt |
-| odesłanie do przepisu niezgodnego | 0 | 0 | 1 | skrypt |
+| odesłanie do przepisu uchylonego | 49 | 145 | 6 | twierdzenie Lean; po zdjęciu reguły skrypt |
+| przepis niezgodny w zakresie (wyrok TK) | 48 | 37 | 97 | skrypt |
+| odesłanie do nieistniejącej jednostki | 33 | 36 | 15 | twierdzenie Lean |
+| przepis uznany za niezgodny (wyrok TK) | 4 | 16 | 25 | skrypt |
+| odesłanie do przepisu niezgodnego | 0 | 1 | 9 | skrypt |
 
 Pętle odesłań (1192) i zmian (3) są dowiedzione w Lean, ale nie są znaleziskami: dwa artykuły odsyłające do siebie nawzajem to
 zwykły zapis. 678 z 1195 pętli ma dwa elementy.
@@ -87,8 +88,8 @@ Reguły oznaczają wskazanie (`kategoria: regula` z powodem) zamiast je kasować
 - odesłania do przepisu **uchylonego** z rozdziału przejściowego, epizodycznego albo końcowego; odesłania do nieistniejących zostają,
 - terminu, który dotyczy cudzego przepisu, budżetu, umowy albo zdarzenia.
 
-Koszt tych reguł zmierzony w #126: wśród 467 ocenionych ukrytych wskazań było 12 prawdziwych wad spoza listy i wróciły one na listę.
-Osiem kolejnych powtarzało wadę już pokazaną (ten sam wyrok, sąsiedni adres). Wcześniejsza informacja o jednej zgubionej wadzie była błędna.
+Koszt tych reguł zmierzony w #126: wśród 467 ocenionych ukrytych wskazań było 11 prawdziwych wad spoza listy i wróciły one na listę.
+Dziewięć kolejnych powtarzało wadę już pokazaną (ten sam wyrok, sąsiedni adres). Wcześniejsza informacja o jednej zgubionej wadzie była błędna.
 
 **Przepisy wygasłe to osobna lista, nie wady** (decyzja właściciela, #127). Przepis trafia na nią, gdy jego własny okres stosowania
 minął, a on nadal stoi w tekście ustawy (np. „w 2017 r. rezydentura jest finansowana z…”).
@@ -103,14 +104,14 @@ być kilka procent wpisów wątpliwych. Ustawy zmieniające są pokryte wyrywkow
 
 ## 7. Trafność
 
-**Ocena pojedyncza (od 2026-12-29).** Każde widoczne znalezisko ocenia model na tekście ustawy, tekście ujednoliconym Sejmu,
+**Ocena pojedyncza (od 2026-12-29).** Każde znalezisko, które ma wejść na listę, ocenia model na tekście ustawy, tekście ujednoliconym Sejmu,
 aktach zmieniających i wyrokach. Prawnik ocen nie sprawdzał.
 
 | Ocena | Znaczenie | Liczba |
 |---|---|---:|
-| trafne | wada jest w prawie, przepis nadal działa w tym brzmieniu | 212 |
-| pozorne | fakt się zgadza, ale to nie wada (przepis przejściowy, wyczerpany, wyrok wykonany) | 69 |
-| fałszywe | ustawa mówi co innego niż znalezisko | 31 |
+| trafne | wada jest w prawie, przepis nadal działa w tym brzmieniu | 134 |
+| pozorne | fakt się zgadza, ale to nie wada (przepis przejściowy, wyczerpany, wyrok wykonany) | 235 |
+| fałszywe | ustawa mówi co innego niż znalezisko | 152 |
 
 - Rejestr: `results/oceny_znalezisk.json`, składany przez `tools/oceny.py` z plików `results/kontrola_*.json`. Ocena trzyma się
   wyłącznie `id` znaleziska (akt, przepis, rodzaj, cytat); zmiana cytatu wymaga nowej oceny. Nowsza kontrola wygrywa.
@@ -118,7 +119,8 @@ aktach zmieniających i wyrokach. Prawnik ocen nie sprawdzał.
 - Na liście zostaje tylko wada potwierdzona przez **dwie niezależne oceny**; sporne są pozorne. W drugiej ocenie całej listy (125 wpisów,
   które miały jedną) potwierdziło się 105, a 18 z 18 pozornych dorzuconych dla kontroli znów wyszło jako pozorne. Dwadzieścia odrzuconych
   to nie pomyłki odczytu, tylko przepisy wyczerpane, martwe albo po wykonanym wyroku.
-- Jeden wyrok i jeden przepis to jeden wpis, także gdy program wskazał go pod dwoma adresami.
+- Jeden wyrok i jeden przepis to jeden wpis, także gdy program wskazał go pod dwoma adresami. Dwa różne wyroki o jednym przepisie to dwa
+  wpisy (do 2026-12-29 program gubił drugi; naprawione, wróciły dwa: DU/1964/296 art. 1 i art. 49 § 1).
 - Wcześniejsza próba powtarzalności: 30 losowych znalezisk ocenionych drugi raz bez wglądu w pierwszą ocenę, zgodnych 29. Osobno 16 najstarszych ocen
   „trafne” zapisanych bez cytatu: zgodnych 12, cztery zmienione na pozorne. To miara spójności, nie poprawności. Każda trafna ma dziś cytat.
 

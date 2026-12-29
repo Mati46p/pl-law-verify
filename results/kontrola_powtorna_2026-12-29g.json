@@ -1,6 +1,6 @@
 {
  "wydanie": "prawo-2026-12-29",
- "losowanie": "cala lista wad (bez przepisow po terminie), ktora miala tylko jedna ocene: 125 trafnych, do tego 18 pozornych dla kontroli; dopisane 4 blizniaki spornych i 8 powtorzen tego samego wyroku",
+ "losowanie": "cala lista wad (bez przepisow po terminie), ktora miala tylko jedna ocene: 125 trafnych, do tego 18 pozornych dla kontroli; dopisane 4 blizniaki spornych i 9 powtorzen tego samego wyroku",
  "oceniajacy": "model, druga ocena na zrodlach bez wgladu w pierwsza; trafne zostaje tylko przy zgodzie obu ocen (105 ze 125, pozorne kontrolne zgodne 18 z 18)",
  "znaleziska": [
   {
@@ -1431,6 +1431,16 @@
    "werdykt": "trafne",
    "powod": "Przepis o bezpieczeństwie pracy w spółdzielniach rolniczych odsyła do art. 217 § 2, a art. 217 nie ma żadnych paragrafów.",
    "dowod": "„rolniczych (usług rolniczych) stosuje się odpowiednio art. 208 § 1, art. 213 § 2, art. 217 § 2, art. 218, art. 220 § 1 i art. 221 § 1–3.” | „Art. 217. Niedopuszczalne jest wyposażanie stanowisk pracy w maszyny i inne urządzenia techniczne, które nie spełniają wymagań dotyczących oceny zgodności określonych w odrębnych przepisach. Art. 218.” (pdf_u/1974_141.pdf)",
+   "pierwsza_ocena": "trafne"
+  },
+  {
+   "id": "6d0cdf67efc8",
+   "eli": "DU/2002/1270",
+   "przepis": "art. 53 ust. 2",
+   "rodzaj": "odeslanie_do_niezgodnego",
+   "werdykt": "pozorne",
+   "powod": "Przepis tylko wskazuje art. 3 ust. 2 pkt 4, który jest już na liście z tym samym wyrokiem.",
+   "dowod": "„skargę na akty lub czynności, o których mowa w art. 3 § 2 pkt 4, wnosi się w terminie trzydziestu dni” (pdf_u/2002_1270.pdf) ; „Utracił moc z dniem 21 grudnia 2020 r. rozumiany w ten sposób, że nie obejmuje rozstrzygnięcia organu władzy publicznej w przedmiocie otwartego konkursu ofert” (pdf_u/2002_1270.pdf)",
    "pierwsza_ocena": "trafne"
   },
   {
