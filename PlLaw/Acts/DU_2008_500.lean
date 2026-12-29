@@ -10,7 +10,7 @@ open PlLaw
 def act : Act where
   eli := "DU/2008/500"
   title := "Rozporządzenie Ministra Środowiska z dnia 25 kwietnia 2008 r. w sprawie szczegółowych wymagań dotyczących rejestru zawierającego informacje o stanie akustycznym środowiska"
-  addrs := #["ust. 1", "ust. 1 pkt 1", "ust. 1 pkt 2", "ust. 1 pkt 3", "ust. 2", "ust. 2 pkt 1", "ust. 2 pkt 2", "ust. 2 pkt 3", "ust. 2 pkt 4", "ust. 2 pkt 5", "ust. 2 pkt 6", "ust. 3", "ust. 4", "ust. 5", "art. 175"]
+  addrs := #["ust. 1", "ust. 1 pkt 1", "ust. 1 pkt 2", "ust. 1 pkt 3", "ust. 2", "ust. 2 pkt 1", "ust. 2 pkt 2", "ust. 2 pkt 3", "ust. 2 pkt 4", "ust. 2 pkt 5", "ust. 2 pkt 6", "ust. 3", "ust. 4", "ust. 5"]
   units := [⟨0, .ust⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .ust⟩, ⟨5, .pkt⟩, ⟨6, .pkt⟩, ⟨7, .pkt⟩, ⟨8, .pkt⟩, ⟨9, .pkt⟩, ⟨10, .pkt⟩, ⟨11, .ust⟩, ⟨12, .ust⟩, ⟨13, .ust⟩]
   refs := []
   repealed := []
@@ -31,8 +31,7 @@ def own : List Nat := []
 theorem own_nodup : strictInc own = true := by decide +kernel
 
 /-- Odesłania do jednostek, których w akcie nie ma. -/
-def faults : List Ref := [⟨9, 14⟩]
--- usterka: ust. 2 pkt 5 -> art. 175 ust. 1
+def faults : List Ref := []
 
 theorem faults_broken : ∀ r ∈ faults, act.broken r :=
   Act.broken_of_check act faults (by decide +kernel) (by decide +kernel) (by decide +kernel)
@@ -43,7 +42,7 @@ def deadFaults : List Ref := []
 theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r :=
   Act.deadRef_of_check act deadFaults (by decide +kernel) (by decide +kernel)
 
-/-- Numery główne artykułów, rosnąco (art. 5a i 152^6 nie wchodzą). -/
+/-- Numery główne artykułów, rosnąco (art. 5a i 152^6 nie wchodzą, numery z uchylonych rozdziałów wchodzą). -/
 theorem art_nums_sorted : sortedB act.artNums = true := by decide +kernel
 
 /-- `act.gaps` to dokładnie luki liczone z `act.artNums` (kolejne numery różne o więcej niż 1). -/
@@ -53,9 +52,8 @@ theorem gaps_def : gapList act.artNums = act.gaps := by decide +kernel
 theorem gaps_real : ∀ g ∈ act.gaps, act.gapAt g :=
   Act.gaps_of_check act art_nums_sorted act.gaps gaps_def
 
-/-- Akt nie jest poprawny; usterki wyliczone jawnie (odesłania nieistniejące, uchylone, dublowane adresy). -/
-theorem sound_or_faults : ¬ act.sound own faults deadFaults ∧ (∀ r ∈ faults, act.broken r) ∧ (∀ r ∈ deadFaults, act.deadRef r) :=
-  ⟨fun h => absurd ((Act.sound_iff_ok act own faults deadFaults).1 h) (by decide +kernel),
-   faults_broken, dead_faults⟩
+/-- Akt jest poprawny: listy w postaci kanonicznej, odesłania istnieją i są żywe, adresy się nie powtarzają. -/
+theorem sound_or_faults : act.sound own faults deadFaults :=
+  (Act.sound_iff_ok act own faults deadFaults).2 (by decide +kernel)
 
 end PlLaw.Acts.DU_2008_500

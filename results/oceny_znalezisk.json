@@ -10,6 +10,16 @@
   "kontrola": "kontrola_100_2026-12-28.json"
  },
  {
+  "id": "7c7918483179",
+  "eli": "DU/1927/544",
+  "przepis": "art. 13",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "fałszywe",
+  "powod": "Wszystkie wskazane przepisy (art. 9 ust. 2 i art. 10–12) są w tym rozporządzeniu; zgubił je odczyt starego druku.",
+  "dowod": "„Jeżeli ściganie lub skazanie winnego jest nie­ możliwe, należy orzec samoistnie o konfiskacie.” (pdf_tekst/1927_544.txt); „Kierownicy zakładów pracy państwo­ wych, samorządowych” (pdf_tekst/1927_544.txt)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "cb0836348916",
   "eli": "DU/1928/278",
   "przepis": "art. 8",
@@ -110,6 +120,36 @@
   "kontrola": "kontrola_100_2026-12-29b.json"
  },
  {
+  "id": "dda8a0532da2",
+  "eli": "DU/1963/169",
+  "przepis": "art. 9 ust. 2",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "trafne",
+  "powod": "Przepis wskazuje „art. 6a pkt 1”, a art. 6a dzieli się na ustępy i punkt 1 jest dopiero w ust. 1, więc adres jest błędny.",
+  "dowod": "„o których mowa w art. 6 ust. 1 oraz art. 6a pkt 1, w równych częściach” (pdf_u/1963_169.pdf); „Art. 6a. 1. Jeżeli nie jest możliwe ustalenie uprawnionych” (pdf_u/1963_169.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "4ce5d8d8229f",
+  "eli": "DU/1963/169",
+  "przepis": "art. 9 ust. 3",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "trafne",
+  "powod": "Przepis wskazuje „art. 6a pkt 2”, a art. 6a dzieli się na ustępy i punkt 2 jest dopiero w ust. 1, więc adres jest błędny.",
+  "dowod": "„o której mowa w art. 6 ust. 2 oraz art. 6a pkt 2, ustala się na podstawie dokumentów” (pdf_u/1963_169.pdf); „Art. 6a. 1. Jeżeli nie jest możliwe ustalenie uprawnionych” (pdf_u/1963_169.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "16de50c18088",
+  "eli": "DU/1964/296",
+  "przepis": "art. 1",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Trybunał w 2000 r. zakwestionował przepis rozumiany tak, że wyklucza roszczenia pieniężne wynikające z decyzji administracyjnych, a definicja sprawy cywilnej nadal tego nie wyjaśnia.",
+  "dowod": "„2) Utracił moc z dniem 17 lipca 2000 r., rozumiany w ten sposób, iż w zakresie pojęcia „sprawy cywilnej” nie mogą się mieścić roszczenia dotyczące zobowiązań pieniężnych” [pdf_u/1964_296.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "88085aa2a570",
   "eli": "DU/1964/296",
   "przepis": "art. 365 ust. 1",
@@ -135,9 +175,9 @@
   "przepis": "art. 49 ust. 1",
   "rodzaj": "niezgodny_w_zakresie",
   "werdykt": "trafne",
-  "powod": "Przepis stoi w tym samym brzmieniu mimo wyroku zakresowego; ustawodawca go nie poprawił.",
-  "dowod": "„Utracił moc z dniem 9 czerwca 2020 r. w zakresie, w jakim dopuszcza rozpoznanie wniosku o wyłączenie sędziego z powodu podniesienia okoliczności wadliwości powołania sędziego” (pdf_u/1964_296.pdf)",
-  "kontrola": "kontrola_100_2026-12-29.json"
+  "powod": "Trybunał uznał przepis za częściowo niezgodny z Konstytucją w 2020 r., a jego treść się nie zmieniła; urzędowy tekst ma tylko przypis.",
+  "dowod": "pdf_u/1964_296.pdf: „6) Utracił moc z dniem 9 czerwca 2020 r. w zakresie, w jakim dopuszcza rozpoznanie wniosku o wyłączenie sędziego z powodu podniesienia okoliczności wadliwości powołania sędziego”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
  },
  {
   "id": "5d96b8d9263f",
@@ -150,6 +190,26 @@
   "kontrola": "kontrola_100_2026-12-29.json"
  },
  {
+  "id": "159abc116ed4",
+  "eli": "DU/1966/151",
+  "przepis": "art. 144",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Trybunał w 2017 r. zakwestionował brak ochrony przed bezdomnością przy opróżnianiu mieszkań, a artykuł nadal nie zawiera takiej ochrony.",
+  "dowod": "„Art. 144.14) Egzekutor usuwa z nieruchomości lub lokalu (pomieszczenia)” (pdf_u/1966_151.pdf); „14) Uznany za niezgodny z Konstytucją z dniem 20 października 2017 r. w zakresie, w jakim odnosi się do egzekucji z nieruchomości lub lokalu” (pdf_u/1966_151.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "f13b2ac2ad97",
+  "eli": "DU/1969/151",
+  "przepis": "art. 13 ust. 1",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "fałszywe",
+  "powod": "W oryginale jest „art. 12 ust. 2”, a taki ustęp istnieje; „ust. 7” to błąd odczytu skanu.",
+  "dowod": "„mowa wart. 12 ust. , 2;” (pdf/1969_151.pdf); „W stosunku do osób odbywających” (tekst_aktualny/1969_151.txt) [na obrazie skanu, s. 283: „W wypadkach, o których mowa w art. 12 ust. 2, zażalenie rozpoznaje sąd wojewódzki”]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "bbe1b1bfa005",
   "eli": "DU/1971/114",
   "przepis": "art. 138",
@@ -158,6 +218,36 @@
   "powod": "Przepis stoi w brzmieniu uznanym częściowo za niezgodny, nie zmieniono go po wyroku K 16/17.",
   "dowod": "„albo umyślnie bez uzasadnionej przyczyny odmawia świadczenia, do którego jest obowiązany” (pdf_u/1971_114.pdf); „Utracił moc z dniem 4 lipca 2019 r. w części zawierającej słowa” (pdf_u/1971_114.pdf)",
   "kontrola": "kontrola_100_2026-12-29.json"
+ },
+ {
+  "id": "a5d201feeb08",
+  "eli": "DU/1974/117",
+  "przepis": "art. 41",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Przepis nadal przyznaje inwalidom wojskowym uprawnienia z art. 13–18 i 21–23c, choć art. 13, 17 i 23 zostały uchylone.",
+  "dowod": "„Art. 41. Inwalidom wojskowym przysługują uprawnienia określone w art. 13–18 oraz 21–23c.” [pdf_u/1974_117.pdf]; „Art. 13. (uchylony)” [pdf_u/1974_117.pdf]; „Art. 17. (uchylony)” [pdf_u/1974_117.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "359982137bbe",
+  "eli": "DU/1974/117",
+  "przepis": "art. 62 pkt 2",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "trafne",
+  "powod": "Przepis odsyła do art. 25 ust. 2 pkt 1, a ust. 2 nie ma dziś żadnych punktów.",
+  "dowod": "„2. Podstawę wymiaru renty rodzinnej stanowi kwota ustalona w myśl art. 11, z tym że” [pdf_u/1974_117.pdf]; „oraz w art. 25 ust. 2 pkt 1;” [pdf_u/1974_117.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "cc24bf701f6f",
+  "eli": "DU/1974/117",
+  "przepis": "art. 62 pkt 3",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "trafne",
+  "powod": "Przepis odsyła do art. 37 ust. 5 i art. 46 ust. 2, a oba te artykuły mają dziś tylko jedno zdanie bez ustępów.",
+  "dowod": "„Art. 37. Podstawę wymiaru renty inwalidzkiej1) ustala się w myśl art. 11.” [pdf_u/1974_117.pdf]; „Art. 46. Podstawę wymiaru renty rodzinnej stanowi kwota ustalona w myśl art. 11” [pdf_u/1974_117.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "c2bdb9e9dda1",
@@ -180,6 +270,16 @@
   "kontrola": "kontrola_100_2026-12-28.json"
  },
  {
+  "id": "e2051868f8fb",
+  "eli": "DU/1974/141",
+  "przepis": "art. 23^1",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Trybunał uznał w 2005 r., że przepis niezgodnie z Konstytucją pomija współodpowiedzialność Skarbu Państwa za dawne długi szpitali, i do dziś jej nie dodano.",
+  "dowod": "„3) Uznany za niezgodny z Konstytucją Rzeczypospolitej Polskiej z dniem 25 kwietnia 2005 r. w zakresie, w jakim pomija współodpowiedzialność Skarbu Państwa” [pdf_u/1974_141.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "7b9204997b2d",
   "eli": "DU/1974/141",
   "przepis": "art. 304^2",
@@ -198,6 +298,16 @@
   "powod": "odczyt zgubił artykuł, który jest w Dzienniku Ustaw",
   "dowod": null,
   "kontrola": "kontrola_100_2026-12-28.json"
+ },
+ {
+  "id": "4af9c87c32af",
+  "eli": "DU/1982/124",
+  "przepis": "art. 58 pkt 12 lit. b",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Przepis ma nadal brzmienie z 2005 r., które Trybunał uznał za częściowo niezgodne z Konstytucją.",
+  "dowod": "„4) Uznany za niezgodny z Konstytucją z dniem 31 grudnia 2006 r. w zakresie, w jakim pozbawił samorząd adwokacki wpływu na ustalanie zasad składania egzaminu adwokackiego” (pdf_u/1982_124.pdf); „b) zasad odbywania aplikacji adwokackiej,” (html/2005_1361.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "cf35d1f7f137",
@@ -220,6 +330,26 @@
   "kontrola": "kontrola_100_2026-12-28.json"
  },
  {
+  "id": "e2a98c0f7050",
+  "eli": "DU/1982/124",
+  "przepis": "art. 66 ust. 1 pkt 5 lit. b",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Przepis nadal pomija asystentów radcy Prokuratorii Generalnej, choć Trybunał uznał to za niezgodne z Konstytucją.",
+  "dowod": "„5) Utracił moc z dniem 15 czerwca 2022 r. w zakresie, w jakim pomija osoby wykonujące obowiązki asystenta radcy Prokuratorii Generalnej” (pdf_u/1982_124.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "6a1361bdd14b",
+  "eli": "DU/1982/145",
+  "przepis": "art. 60 pkt 8 lit. c",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Przepis ma nadal brzmienie z 2005 r., które Trybunał uznał za częściowo niezgodne z Konstytucją.",
+  "dowod": "„c) odbywania aplikacji radcowskiej,” (pdf_u/1982_145.pdf); „w pkt 8 lit. c otrzymuje brzmienie: „ c) odbywania aplikacji radcowskiej,” (html/2005_1361.html); „w zakresie, w jakim pozbawił samorząd radcowski wpływu na ustalanie zasad składania egzaminu radcowskiego” (tk/html/DU_2006_1522.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "0a0f196c83c8",
   "eli": "DU/1982/147",
   "przepis": "art. 101",
@@ -235,9 +365,19 @@
   "przepis": "art. 76 ust. 1",
   "rodzaj": "uznany_niezgodny",
   "werdykt": "trafne",
-  "powod": "wyrok nadal niewykonany albo zapisany przy przepisie",
-  "dowod": null,
-  "kontrola": "kontrola_100_2026-12-28.json"
+  "powod": "Zdanie drugie tego przepisu utraciło moc w 2012 r. po wyroku Trybunału, a nadal stoi w tekście w tym samym brzmieniu, tylko z przypisem.",
+  "dowod": "pdf_u/1982_147.pdf: „Hipoteka na części ułamkowej nieruchomości obciąża w tym samym zakresie części ułamkowe wszystkich nieruchomości utworzonych przez podział.” | pdf_u/1982_147.pdf: „2) Zdanie drugie utraciło moc z dniem 19 lipca 2012 r. na podstawie wyroku Trybunału Konstytucyjnego”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
+ },
+ {
+  "id": "096713557320",
+  "eli": "DU/1982/19",
+  "przepis": "art. 91b ust. 2 pkt 3",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Przepis każe stosować przepisy wydane na podstawie art. 70a ust. 9, a ten ustęp uchylono z dniem 1 września 2019 r.",
+  "dowod": "„oraz przepisy wydane na podstawie art. 70a ust. 9” (pdf_u/1982_19.pdf); „Uchylony przez art. 6 pkt 18 lit. e ustawy z dnia 22 listopada 2018 r.” (pdf_u/1982_19.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "614f9893f639",
@@ -245,9 +385,9 @@
   "przepis": "art. 91b ust. 2 pkt 4",
   "rodzaj": "odeslanie_do_uchylonego",
   "werdykt": "trafne",
-  "powod": "Działający przepis odsyła do rozporządzeń z art. 70a ust. 9, który uchylono od 1.09.2019 r.",
-  "dowod": "„art. 88 i art. 88a oraz przepisy wydane na podstawie art. 70a ust. 9” | „Uchylony przez art. 6 pkt 18 lit. e ustawy z dnia 22 listopada 2018 r.” (pdf_u/1982_19.pdf)",
-  "kontrola": "kontrola_100_2026-12-29.json"
+  "powod": "Przepis nakazuje stosować przepisy wydane na podstawie art. 70a ust. 9, a ten ustęp uchylono z dniem 1 września 2019 r.",
+  "dowod": "pdf_u/1982_19.pdf: „art. 88 i art. 88a oraz przepisy wydane na podstawie art. 70a ust. 9 5)” | pdf_u/1982_19.pdf: „5) Uchylony przez art. 6 pkt 18 lit. e ustawy z dnia 22 listopada 2018 r.”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
  },
  {
   "id": "6d2a381d0a13",
@@ -280,6 +420,16 @@
   "kontrola": "kontrola_100_2026-12-28.json"
  },
  {
+  "id": "e1a830260e87",
+  "eli": "DU/1983/173",
+  "przepis": "art. 36a pkt 3",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Kryterium tworzenia archiwum odsyła do potrzeb określonych w art. 16 ust. 1, a ten ustęp uchylono w 2016 r.",
+  "dowod": "„posiada dokumentację przydatną dla potrzeb określonych w art. 16 ust. 1” (pdf_u/1983_173.pdf); „Art. 16. 1. (uchylony)” (pdf_u/1983_173.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "72f6469b75c9",
   "eli": "DU/1984/272",
   "przepis": "art. 62 ust. 2",
@@ -298,6 +448,16 @@
   "powod": "rozdział albo dział uchylony w całości, tekst sam to mówi",
   "dowod": null,
   "kontrola": "kontrola_100_2026-12-28.json"
+ },
+ {
+  "id": "e5cc57cd5707",
+  "eli": "DU/1989/92",
+  "przepis": "art. 12 ust. 3",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Przepis wskazuje organizacje z art. 7 ust. 3 pkt 2, a ten punkt jest uchylony.",
+  "dowod": "„wymienionych w art. 7 ust. 3 pkt 2 i 3, oraz cechów ogólnopolskich” (pdf_u/1989_92.pdf); „1) cechy; 2) (uchylony) 3) izby rzemieślnicze;” (pdf_u/1989_92.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "311620cea32e",
@@ -350,6 +510,36 @@
   "kontrola": "kontrola_100_2026-12-29b.json"
  },
  {
+  "id": "46a320c00b79",
+  "eli": "DU/1990/462",
+  "przepis": "art. 37 ust. 3",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Przepis nadal daje czas wolny „w tym samym wymiarze”, choć Trybunał uznał to wyrażenie za niezgodne z Europejską Kartą Społeczną.",
+  "dowod": "„funkcjonariuszowi przysługuje w okresie rozliczeniowym czas wolny od służby w tym samym wymiarze” (data/pdf_u/1990_462.pdf); „Utracił moc z dniem 30 listopada 2023 r. w zakresie obejmującym wyrażenie: „w tym samym wymiarze”” (data/pdf_u/1990_462.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "bee01ec769d2",
+  "eli": "DU/1991/17",
+  "przepis": "art. 3^7 ust. 4",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "fałszywe",
+  "powod": "Odesłanie prowadzi do art. 3 z indeksem 2, który istnieje i w ust. 1 pkt 2 mówi o obligacjach; odczyt zgubił indeks górny.",
+  "dowod": "„2) obligacji Skarbu Państwa.” (pdf_u/1991_17.pdf); „1. Różnica i nadpłata, o których mowa odpowiednio w art. 31” (pdf_u/1991_17.pdf) [w druku „2” w „art. 32 ust. 1 pkt 2” jest indeksem górnym]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "f1397762f79c",
+  "eli": "DU/1991/234",
+  "przepis": "art. 48 ust. 2",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "pozorne",
+  "powod": "To przepis przejściowy na czas do wydania rozporządzenia; akt wykonawczy wydano w 1992 r., a art. 39 później uchylono, więc przepis nie ma już zastosowania.",
+  "dowod": "„Do czasu wydania rozporządzenia Rady Ministrów, o którym mowa w art. 39 ust. 5 niniejszej ustawy, pozostają w mocy przepisy” (pdf_u/1991_234.pdf); „Art. 39. (uchylony)” (pdf_u/1991_234.pdf); „DU/1992/502” (acts/1991/234.json)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "3235aa4d0b17",
   "eli": "DU/1991/24",
   "przepis": "art. 27 ust. 1a",
@@ -368,6 +558,16 @@
   "powod": "Art. 19a jest uchylony, a działający przepis o wysokości świadczeń nadal go wskazuje.",
   "dowod": "„świadczeń, o których mowa w art. 19a i art. 26 ust. 3;” (pdf_u/1991_24.pdf); „Art. 19a. (uchylony)” (pdf_u/1991_24.pdf)",
   "kontrola": "kontrola_100_2026-12-29.json"
+ },
+ {
+  "id": "6eafcb64aa70",
+  "eli": "DU/1991/31",
+  "przepis": "art. 1a ust. 1 pkt 3",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Trybunał zakwestionował w 2021 r. uznawanie nieruchomości za związaną z działalnością tylko dlatego, że posiada ją przedsiębiorca, a definicja nadal opiera się na samym posiadaniu.",
+  "dowod": "„grunty, budynki i budowle będące w posiadaniu przedsiębiorcy lub innego podmiotu prowadzącego działalność gospodarczą, z zastrzeżeniem ust. 2a;” [pdf_u/1991_31.pdf]; „na podstawie wyroku Trybunału Konstytucyjnego z dnia 24 lutego 2021 r. sygn. akt SK 39/19” [pdf_u/1991_31.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "d2d87ff1f404",
@@ -390,6 +590,16 @@
   "kontrola": "kontrola_100_2026-12-29b.json"
  },
  {
+  "id": "773db72736c7",
+  "eli": "DU/1991/425",
+  "przepis": "art. 104 ust. 6",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "pozorne",
+  "powod": "Art. 90 już w ustawie nie ma, ale odsyłający do niego przepis dotyczył tylko dotacji do końca 1995 r.",
+  "dowod": "„6. Do dnia 31 grudnia 1995 r. niepubliczne szkoły podstawowe otrzymują dotacje z budżetu państwa” (pdf_u/1991_425.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "fb2770f1da9a",
   "eli": "DU/1991/425",
   "przepis": "art. 9fa ust. 2 pkt 1",
@@ -410,6 +620,16 @@
   "kontrola": "kontrola_100_2026-12-28.json"
  },
  {
+  "id": "14ffe51582c8",
+  "eli": "DU/1991/444",
+  "przepis": "art. 21a ust. 1 pkt 4",
+  "rodzaj": "uznany_niezgodny",
+  "werdykt": "pozorne",
+  "powod": "Punkt zakwestionowany przez Trybunał nie obowiązuje i w tekście ustawy jest już oznaczony jako „utracił moc”.",
+  "dowod": "„4) (utracił moc)” (pdf_u/1991_444.pdf); „Z dniem 5 kwietnia 2007 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 26 marca 2007 r.” (pdf_u/1991_444.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "e7bbe7ad474d",
   "eli": "DU/1991/464",
   "przepis": "art. 19 ust. 1",
@@ -425,9 +645,9 @@
   "przepis": "art. 47 ust. 1",
   "rodzaj": "niezgodny_w_zakresie",
   "werdykt": "trafne",
-  "powod": "Art. 47 § 1 uznano za niezgodny w podanym rozumieniu, a po wyroku przepis nie został zmieniony i stoi w tekście.",
-  "dowod": "„Utracił moc z dniem 11 grudnia 2018 r., rozumiany w ten sposób, że przewidziany w nim nadzór” (pdf_u/1991_91.pdf)",
-  "kontrola": "kontrola_100_2026-12-29b.json"
+  "powod": "Trybunał uznał w 2018 r. przepis za niezgodny z Konstytucją w określonym rozumieniu, a jego treść się nie zmieniła; urzędowy tekst ma tylko przypis.",
+  "dowod": "pdf_u/1991_91.pdf: „5) Utracił moc z dniem 11 grudnia 2018 r., rozumiany w ten sposób, że przewidziany w nim nadzór judykacyjny Sądu Najwyższego”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
  },
  {
   "id": "41eb11848302",
@@ -448,6 +668,16 @@
   "powod": "Datę zmieniono w 1995 r. na 8 maja 1999 r., a dotyczy ona artykułów uchylanej ustawy z 1960 r., nie tego przepisu.",
   "dowod": "wyrazy „8 maja 1995 r.” zastępuje się wyrazami „8 maja 1999 r.” [html/1995_419.html]",
   "kontrola": "kontrola_100_2026-12-29b.json"
+ },
+ {
+  "id": "40cc6f554d67",
+  "eli": "DU/1993/34",
+  "przepis": "art. 26 ust. 4",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Po wyroku z 2024 r. przepis ma to samo brzmienie i nadal nie wymienia wyłączeń, których brak zakwestionował Trybunał.",
+  "dowod": "„przepisy Kodeksu spółek handlowych z wyjątkiem art. 312 i 402.” (pdf_u/1993_34.pdf); „Utracił moc z dniem 26 stycznia 2024 r. w zakresie, w jakim pomija literalne wskazanie art. 459” (pdf_u/1993_34.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "5668f1f0fc70",
@@ -480,6 +710,66 @@
   "kontrola": "kontrola_100_2026-12-29.json"
  },
  {
+  "id": "d4f061f1a633",
+  "eli": "DU/1994/214",
+  "przepis": "art. 46 ust. 1",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "pozorne",
+  "powod": "Wyrok wykonano w 2014 r.: dodany ust. 1a pozwala wznowić wypłatę niedoręczonych świadczeń od miesiąca jej wstrzymania.",
+  "dowod": "„W przypadkach określonych w art. 45 ust. 1 pkt 2 lit. b wypłatę świadczeń wznawia się od miesiąca, w którym ją wstrzymano” (data/html/2014_696.html); „b) świadczenia nie mogą być doręczone z przyczyn niezależnych od organu emerytalnego” (data/pdf_u/1994_214.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "569cbfdd6cfc",
+  "eli": "DU/1994/214",
+  "przepis": "arti_13-para_2",
+  "rodzaj": "przeterminowany",
+  "werdykt": "fałszywe",
+  "powod": "Lata 1944–1956 określają okres dawnej służby, której przepis nie zalicza, a nie czas obowiązywania samego przepisu.",
+  "dowod": "„Przepisu ust. 1 nie stosuje się do służby w latach 1944–1956 w charakterze funkcjonariusza organów bezpieczeństwa państwa” (data/pdf_u/1994_214.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "9b389d34377c",
+  "eli": "DU/1994/3",
+  "przepis": "art. 17",
+  "rodzaj": "uznany_niezgodny",
+  "werdykt": "trafne",
+  "powod": "Trybunał uznał cały art. 17 za niezgodny z Konstytucją, a przepis nadal stoi w tekście, opatrzony tylko adnotacją.",
+  "dowod": "„(Art. 17 niezgodny z Konstytucją - wyrok TK, Dz.U. 2003 r. Nr 1, poz. 15)” (pdf_u/1994_3.pdf); „nie zalicza się wartości tego mienia na pokrycie ceny sprzedaży” (pdf_u/1994_3.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "f4c2c991f322",
+  "eli": "DU/1994/3",
+  "przepis": "art. 21",
+  "rodzaj": "odeslanie_do_niezgodnego",
+  "werdykt": "fałszywe",
+  "powod": "Art. 21 mówi tylko o wejściu ustawy w życie; cytat pochodzi z notatki redakcyjnej o pracach sejmowych, która nie jest częścią ustawy.",
+  "dowod": "„Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia.” (pdf_u/1994_3.pdf); „Nowelizacje w pracy DRUK NR 1463 (p.Przerwa) - po pierwszym czytaniu” (pdf_u/1994_3.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "6d28d0386eb7",
+  "eli": "DU/1994/36",
+  "przepis": "art. 45 ust. 1",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "pozorne",
+  "powod": "Wyrok wykonano w 2014 r.: dodany ust. 1a pozwala wznowić wypłatę niedoręczonych świadczeń od miesiąca jej wstrzymania.",
+  "dowod": "„W przypadkach określonych w art. 44 ust. 1 pkt 2 lit. b wypłatę świadczeń wznawia się od miesiąca, w którym ją wstrzymano” (data/html/2014_696.html); „b) świadczenia nie mogą być doręczone z przyczyn niezależnych od wojskowego organu emerytalnego” (data/pdf_u/1994_36.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "313afc833aba",
+  "eli": "DU/1994/363",
+  "przepis": "art. 23",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Przepis wyłącza stosowanie art. 16, a ten artykuł został uchylony, więc wyjątek niczego już nie dotyczy.",
+  "dowod": "„Art. 16. (uchylony)” [pdf_u/1994_363.pdf]; „stosuje się odpowiednio przepisy niniejszej ustawy, z wyjątkiem art. 16.” [pdf_u/1994_363.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "1ab5b8d13373",
   "eli": "DU/1994/363",
   "przepis": "art. 4",
@@ -488,6 +778,16 @@
   "powod": "Obowiązujący art. 4 definiuje osoby uprawnione przez uchylony art. 16.",
   "dowod": "„osobowości prawnej oraz osób uprawnionych, o których mowa w art. 16 ust. 1.” (pdf_u/1994_363.pdf); „Art. 16. (uchylony)” (pdf_u/1994_363.pdf)",
   "kontrola": "kontrola_100_2026-12-29.json"
+ },
+ {
+  "id": "4790fa96fc49",
+  "eli": "DU/1994/398",
+  "przepis": "art. 11 ust. 2",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Przepis o ciężarze dowodu wskazuje ryzyka określone w art. 2–4, a art. 4 jest uchylony.",
+  "dowod": "„określonego w art. 2–4, ciężar udowodnienia tego faktu” (pdf_u/1994_398.pdf); „Art. 4. (uchylony)” (pdf_u/1994_398.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "1e475bdb4422",
@@ -500,6 +800,26 @@
   "kontrola": "kontrola_100_2026-12-29.json"
  },
  {
+  "id": "b0bfb4417eb7",
+  "eli": "DU/1994/600",
+  "przepis": "art. 16 ust. 4",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Przepis odsyła do warunków z art. 19 ust. 2–4, choć ust. 2 jest uchylony.",
+  "dowod": "„następuje na warunkach określonych w art. 19 ust. 2–4.” (pdf_u/1994_600.pdf); „ustanowiona strefa. 2. (uchylony)” (pdf_u/1994_600.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "5ce580ae8794",
+  "eli": "DU/1994/83",
+  "przepis": "art. 79 ust. 1 pkt 3 lit. b",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Żądanie trzykrotności wynagrodzenia nadal stoi w ustawie, choć Trybunał uznał je za niezgodne z Konstytucją w 2015 r.; mówi o tym tylko przypis.",
+  "dowod": "„dwukrotności, a w przypadku gdy naruszenie jest zawinione – trzykrotności stosownego wynagrodzenia” (pdf_u/1994_83.pdf); „4) Utracił moc z dniem 1 lipca 2015 r. w zakresie, w jakim uprawniony” (pdf_u/1994_83.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "dc6d8b6ae0f3",
   "eli": "DU/1995/439",
   "przepis": "arti_60-para_1",
@@ -508,6 +828,26 @@
   "powod": "Data kończy moc dawnych zarządzeń Prezesa GUS, a nie samego art. 60 ust. 1, który jest przepisem przejściowym.",
   "dowod": "„zarządzenia Prezesa Głównego Urzędu Statystycznego nakładające obowiązki sprawozdawcze zachowują moc do dnia 30 czerwca 1996 r.” (pdf_u/1995_439.pdf)",
   "kontrola": "kontrola_100_2026-12-29.json"
+ },
+ {
+  "id": "fe2e395bac43",
+  "eli": "DU/1995/486",
+  "przepis": "art. 2 ust. 1",
+  "rodzaj": "uznany_niezgodny",
+  "werdykt": "trafne",
+  "powod": "Trybunał uznał ten przepis za niezgodny z Konstytucją w 2002 r., a ustawodawca nigdy go nie uchylił ani nie zmienił.",
+  "dowod": "„Art. 2 ust. 1 i 3 ustawy z dnia 23 czerwca 1995 r. o zmianie ustawy o pracowniczych ogrodach działkowych ( Dz. U. Nr 99, poz. 486 ) jest niezgodny z art. 165 ust. 1” (nowele_html/2002_184.html); „Polskiemu Związkowi Działkowców przysługuje roszczenie o ustanowienie użytkowania wieczystego gruntów” (html/1995_486.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "1b1eca445769",
+  "eli": "DU/1995/486",
+  "przepis": "art. 2 ust. 3",
+  "rodzaj": "uznany_niezgodny",
+  "werdykt": "trafne",
+  "powod": "Trybunał uznał to zwolnienie z opłat za niezgodne z Konstytucją w 2002 r., a ustawodawca nigdy go nie uchylił ani nie zmienił.",
+  "dowod": "„Art. 2 ust. 1 i 3 ustawy z dnia 23 czerwca 1995 r. o zmianie ustawy o pracowniczych ogrodach działkowych ( Dz. U. Nr 99, poz. 486 ) jest niezgodny z art. 165 ust. 1” (nowele_html/2002_184.html); „Polski Związek Działkowców, z zastrzeżeniem ust. 4, jest zwolniony z opłat z tytułu użytkowania wieczystego gruntów.” (html/1995_486.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "2338c4753f41",
@@ -670,6 +1010,26 @@
   "kontrola": "kontrola_100_2026-12-28.json"
  },
  {
+  "id": "ccfa2b8e1b03",
+  "eli": "DU/1997/152",
+  "przepis": "art. 16i ust. 5 pkt 2",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "trafne",
+  "powod": "Przepis o samodzielnych dyżurach odsyła do art. 16ph ust. 7, a takiego artykułu w ustawie nie ma: po art. 16p następuje art. 16r.",
+  "dowod": "„samodzielne dyżury medyczne – po uzyskaniu zgody kierownika specjalizacji albo zgodnie z art. 16ph ust. 7.” (pdf_u/1997_152.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "70ecd4d5fc18",
+  "eli": "DU/1997/152",
+  "przepis": "art. 16oa ust. 2 pkt 2",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "trafne",
+  "powod": "Przepis o urlopie szkoleniowym odsyła do art. 16pc, a takiego artykułu w ustawie nie ma: po art. 16p następuje art. 16r.",
+  "dowod": "„płatnego urlopu szkoleniowego, o którym mowa w art. 16h ust. 2 pkt 2, 3 i 5, art. 16pc i art. 16s ust. 2;” (pdf_u/1997_152.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "a27f5bdf2d6e",
   "eli": "DU/1997/24",
   "przepis": "art. 31b ust. 3",
@@ -720,6 +1080,16 @@
   "kontrola": "kontrola_100_2026-12-29.json"
  },
  {
+  "id": "d3ea5f50b7f6",
+  "eli": "DU/1997/348",
+  "przepis": "art. 52 ust. 2 pkt 3",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "trafne",
+  "powod": "Przepis mówi o uprawnieniach z art. 9e ust. 3 i art. 9o ust. 3, a pierwszy z tych artykułów utracił moc, drugi jest uchylony.",
+  "dowod": "„o których mowa w art. 9e ust. 3 i art. 9o ust. 3.” (pdf_u/1997_348.pdf); „Art. 9e. (utracił moc)” (pdf_u/1997_348.pdf); „Art. 9o. (uchylony)” (pdf_u/1997_348.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "8a5381409d5c",
   "eli": "DU/1997/348",
   "przepis": "art. 69a ust. 2",
@@ -728,6 +1098,16 @@
   "powod": "Art. 38a ust. 1a jest w tekście i wejdzie w życie 1 stycznia 2027 r., przed terminem z art. 69a ust. 2.",
   "dowod": "„<1a. W przypadku gdy koncesja na wytwarzanie paliw ciekłych dotyczy […]>”; „Dodany ust. 1a w art. 38a wejdzie w życie z dn. 1.01.2027 r.” (pdf_u/1997_348.pdf, s. 406)",
   "kontrola": "kontrola_100_2026-12-29b.json"
+ },
+ {
+  "id": "bdd0f50322be",
+  "eli": "DU/1997/348",
+  "przepis": "art. 69a ust. 3",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "fałszywe",
+  "powod": "Ustęp 1a w art. 38a został już dodany i wejdzie w życie 1 stycznia 2027 r., przed terminem, którego dotyczy ten przepis.",
+  "dowod": "„<1a. W przypadku gdy koncesja na wytwarzanie paliw ciekłych dotyczy działalności jedynie w zakresie” (pdf_u/1997_348.pdf); „Dodany ust. 1a w art. 38a wejdzie w życie z dn. 1.01.2027 r.” (pdf_u/1997_348.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "474a26133196",
@@ -770,6 +1150,26 @@
   "kontrola": "kontrola_100_2026-12-29.json"
  },
  {
+  "id": "b2b31545c8ff",
+  "eli": "DU/1997/491",
+  "przepis": "arti_16-para_5",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Zwolnienia podatkowe dla powodzian stosowało się do końca 1999 r., a przepis nadal stoi w ustawie.",
+  "dowod": "„5. Zwolnienia, o których mowa w ust. 1 pkt 1 i 2 oraz w ust. 3, stosuje się do dnia 31 grudnia 1999 r.” (pdf_u/1997_491.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "f8ee65ee12ea",
+  "eli": "DU/1997/553",
+  "przepis": "art. 271 ust. 1",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "pozorne",
+  "powod": "Wyrok wykonano w 2018 r. zmianą ustawy o transporcie drogowym: za ten sam czyn osoba fizyczna odpowiada już tylko administracyjnie.",
+  "dowod": "„wyczerpuje jednocześnie znamiona wykroczenia albo przestępstwa, w stosunku do podmiotu będącego osobą fizyczną stosuje się wyłącznie przepisy o odpowiedzialności administracyjnej.” (html/2018_1481.html); „9. Jeżeli czyn będący naruszeniem, o którym mowa w załącznikach nr 3 i 4 do ustawy, wyczerpuje jednocześnie znamiona wykroczenia albo przestępstwa” (tekst_aktualny/2001_1371.txt)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "e575662c8947",
   "eli": "DU/1997/553",
   "przepis": "art. 87 ust. 1",
@@ -800,6 +1200,16 @@
   "kontrola": "kontrola_100_2026-12-29b.json"
  },
  {
+  "id": "61ee3ee7bc5a",
+  "eli": "DU/1997/555",
+  "przepis": "art. 263 ust. 3",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "pozorne",
+  "powod": "Wyrok wykonano w 2009 r.: dodany § 3a każe wliczać do limitu aresztu czas kary odbywanej w innej sprawie.",
+  "dowod": "„§ 3a. W przypadku zbiegu tymczasowego aresztowania z wykonywaną karą pozbawienia wolności orzeczoną w innej sprawie do okresów, o których mowa w § 2 i 3, zalicza się” (pdf_u/1997_555.pdf); „w art. 263 po § 3 dodaje się § 3a” (html/2009_171.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "6d02f4f91e30",
   "eli": "DU/1997/555",
   "przepis": "art. 263 ust. 7",
@@ -828,6 +1238,16 @@
   "powod": "rozdział albo dział uchylony w całości, tekst sam to mówi",
   "dowod": null,
   "kontrola": "kontrola_100_2026-12-28.json"
+ },
+ {
+  "id": "4cc7127e9f3f",
+  "eli": "DU/1997/555",
+  "przepis": "art. 523 ust. 3",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Przepis o kasacji na niekorzyść nie został zmieniony po wyroku Trybunału z 2019 r. dotyczącym aktu łaski.",
+  "dowod": "„8) Utracił moc z dniem 8 lipca 2019 r. w zakresie, w jakim dopuszcza możliwość wniesienia kasacji na niekorzyść oskarżonego” (pdf_u/1997_555.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "501d62f45e04",
@@ -875,9 +1295,9 @@
   "przepis": "art. 10 ust. 3 pkt 2",
   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
   "werdykt": "trafne",
-  "powod": "Art. 2 ust. 2 pkt 1 nie ma liter, więc lit. c nie istnieje, a przepis o zgłoszeniu działa.",
-  "dowod": "„adres miejsca wykonywania praktyki, o której mowa w art. 2 ust. 2 pkt 1 lit. c” (pdf_u/1997_593.pdf); „odrębnymi przepisami, zwane dalej „podstawowymi jednostkami służby medycyny pracy”;” (pdf_u/1997_593.pdf)",
-  "kontrola": "kontrola_100_2026-12-29.json"
+  "powod": "Przepis odsyła do art. 2 ust. 2 pkt 1 lit. c, a ten punkt nie ma już liter.",
+  "dowod": "pdf_u/1997_593.pdf: „2) adres miejsca wykonywania praktyki, o której mowa w art. 2 ust. 2 pkt 1 lit. c i ust. 3 pkt 1” | pdf_u/1997_593.pdf: „1) podmioty wykonujące działalność leczniczą w celu sprawowania profilaktycznej opieki zdrowotnej nad pracującymi, z wyłączeniem pielęgniarek i położnych”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
  },
  {
   "id": "4121af9c3b9d",
@@ -888,6 +1308,16 @@
   "powod": "Art. 100aa ust. 7c istnieje jako przepis oczekujący na wejście w życie, tak samo jak odsyłająca lit. c.",
   "dowod": "„<7c. W odniesieniu do podmiotów, o których mowa w ust. 1 pkt 16, gromadzi się następujące dane:” (pdf_u/1997_602.pdf)",
   "kontrola": "kontrola_100_2026-12-29.json"
+ },
+ {
+  "id": "87e29f64c978",
+  "eli": "DU/1997/602",
+  "przepis": "art. 100al ust. 1",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "trafne",
+  "powod": "Przepis odsyła do art. 100ag–100ak, ale art. 100ag w ustawie nie ma: po art. 100af następuje od razu art. 100ah.",
+  "dowod": "„zgromadzone w ewidencji innym podmiotom niż wymienione w art. 100ag–100ak” (pdf_u/1997_602.pdf); „dotyczących zakazu prowadzenia pojazdu. Art. 100ah. 1.” (pdf_u/1997_602.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "57cd3e6e5464",
@@ -905,9 +1335,29 @@
   "przepis": "art. 130a ust. 5c",
   "rodzaj": "niezgodny_w_zakresie",
   "werdykt": "trafne",
-  "powod": "Ust. 5c nadal każe trzymać pojazd do czasu uiszczenia opłaty, czyli ma brzmienie zakwestionowane przez TK.",
-  "dowod": "„umieszcza się na wyznaczonym przez starostę parkingu strzeżonym do czasu uiszczenia opłaty za jego usunięcie i parkowanie, z uwzględnieniem ust. 7.” | „Utracił moc z dniem 13 września 2019 r. w zakresie, w jakim przewiduje” (pdf_u/1997_602.pdf)",
-  "kontrola": "kontrola_100_2026-12-29.json"
+  "powod": "Przepis częściowo utracił moc w 2019 r. po wyroku Trybunału, a jego treść nadal każe trzymać pojazd na parkingu do czasu zapłaty.",
+  "dowod": "pdf_u/1997_602.pdf: „umieszcza się na wyznaczonym przez starostę parkingu strzeżonym do czasu uiszczenia opłaty za jego usunięcie i parkowanie, z uwzględnieniem ust. 7.” | pdf_u/1997_602.pdf: „67) Utracił moc z dniem 13 września 2019 r. w zakresie, w jakim przewiduje, że pojazd usunięty z drogi”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
+ },
+ {
+  "id": "678004e1634c",
+  "eli": "DU/1997/602",
+  "przepis": "art. 131 ust. 2 pkt 2",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Upoważnienie do wydania rozporządzenia wskazuje sprawy z art. 130 ust. 1, a cały art. 130 jest uchylony.",
+  "dowod": "„w sprawach, o których mowa w art. 130 ust. 1.” (pdf_u/1997_602.pdf); „Art. 130. (uchylony)” (pdf_u/1997_602.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "33362f3891af",
+  "eli": "DU/1997/602",
+  "przepis": "art. 80ba ust. 1 pkt 10",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "fałszywe",
+  "powod": "Punkt 21a w art. 80b ust. 1 istnieje: dodano go razem z tym odesłaniem i oba wejdą w życie w tym samym dniu.",
+  "dowod": "„<21a)19) o wydanych zezwoleniach na odstępstwo od warunków technicznych, jakim powinien odpowiadać pojazd;>” (pdf_u/1997_602.pdf); „Wejdzie w życie z dniem wdrożenia rozwiązań technicznych” (pdf_u/1997_602.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "04bd964f5448",
@@ -930,6 +1380,16 @@
   "kontrola": "kontrola_100_2026-12-29.json"
  },
  {
+  "id": "475ce6147011",
+  "eli": "DU/1997/724",
+  "przepis": "art. 34 ust. 1",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Przepis nadal nie przewiduje wyjątku dla uboju wymaganego przez obrzędy religijne, choć Trybunał uznał to pominięcie za niezgodne z Konstytucją.",
+  "dowod": "„Zwierzę kręgowe w ubojni może zostać uśmiercone tylko po uprzednim pozbawieniu świadomości” (data/pdf_u/1997_724.pdf); „Uznany za niezgodny z Konstytucją z dniem 12 grudnia 2014 r. w zakresie, w jakim nie zezwala na poddawanie zwierząt ubojowi” (data/pdf_u/1997_724.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "904e25bdef64",
   "eli": "DU/1997/741",
   "przepis": "art. 136 ust. 3",
@@ -945,9 +1405,19 @@
   "przepis": "art. 215 ust. 2",
   "rodzaj": "niezgodny_w_zakresie",
   "werdykt": "trafne",
-  "powod": "Art. 215 ust. 2 nadal obejmuje tylko domy i działki jednorodzinne, a przypis potwierdza niezgodność w tym zakresie.",
-  "dowod": "9) Uznany za niezgodny z Konstytucją z dniem 22 czerwca 2011 r. w zakresie, w jakim pomija [pdf_u/1997_741.pdf]",
-  "kontrola": "kontrola_100_2026-12-29b.json"
+  "powod": "Trybunał uznał w 2011 r. przepis za niezgodny z Konstytucją w zakresie pominiętych nieruchomości, a przepis nadal obejmuje tylko domy jednorodzinne i działki pod nie.",
+  "dowod": "pdf_u/1997_741.pdf: „9) Uznany za niezgodny z Konstytucją z dniem 22 czerwca 2011 r. w zakresie, w jakim pomija stosowanie przepisów tej ustawy dotyczących odszkodowań za wywłaszczone nieruchomości”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
+ },
+ {
+  "id": "ac06f76f742a",
+  "eli": "DU/1997/770",
+  "przepis": "art. 9 ust. 2b",
+  "rodzaj": "uznany_niezgodny",
+  "werdykt": "trafne",
+  "powod": "Zdanie trzecie tego ustępu nadal stoi w tekście, choć straciło moc po wyroku Trybunału z 2019 r.; mówi o tym tylko przypis.",
+  "dowod": "„1) Zdanie trzecie utraciło moc z dniem 17 grudnia 2019 r. na podstawie wyroku TK z dnia 11 grudnia 2019 r. sygn. akt P 13/18” (pdf_u/1997_770.pdf); „udziału w majątku likwidacyjnym wygasają z chwilą wykreślenia podmiotu z rejestru.” (pdf_u/1997_770.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "f805184bb20b",
@@ -1005,9 +1475,9 @@
   "przepis": "art. 329 pkt 2",
   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
   "werdykt": "pozorne",
-  "powod": "Art. 80 § 1 nie ma już punktów, ale art. 329 to przepis przejściowy o podatku pobranym w miesiącu przed wejściem ustawy w życie.",
-  "dowod": "„jeżeli płatnik, w ciągu miesiąca poprzedzającego dzień wejścia w życie niniejszej ustawy, pobrał podatek nienależnie” (pdf_u/1997_926.pdf, s. 355); pierwotnie „Art. 80. § 1. Prawo do żądania stwierdzenia nadpłaty wygasa: 1)” (html/1997_926.html)",
-  "kontrola": "kontrola_100_2026-12-29b.json"
+  "powod": "Art. 80 § 1 nie ma już punktów, ale przepis jest przejściowy i dotyczy tylko podatku pobranego w miesiącu przed wejściem ustawy w życie.",
+  "dowod": "pdf_u/1997_926.pdf: „2) art. 80 § 1 pkt 1 – stosuje się również, jeżeli płatnik, w ciągu miesiąca poprzedzającego dzień wejścia w życie niniejszej ustawy, pobrał podatek” | pdf_u/1997_926.pdf: „Art. 80. § 1. Prawo do zwrotu nadpłaty podatku wygasa po upływie 5 lat”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
  },
  {
   "id": "c36f46a5a791",
@@ -1050,14 +1520,44 @@
   "kontrola": "kontrola_100_2026-12-29.json"
  },
  {
+  "id": "46b19a6f4e23",
+  "eli": "DU/1998/1016",
+  "przepis": "art. 1 pkt 1 lit. a",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Trybunał uznał wyrazy „ukraińskich nacjonalistów i” za niezgodne z Konstytucją, a w tekście ustawy nadal stoją, opatrzone tylko przypisem.",
+  "dowod": "„zbrodni ukraińskich nacjonalistów i członków ukraińskich formacji” (pdf_u/1998_1016.pdf); „Utraciło moc z dniem 23 stycznia 2019 r. w części obejmującej wyrazy „ukraińskich nacjonalistów i”” (pdf_u/1998_1016.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "2defd725de89",
+  "eli": "DU/1998/1016",
+  "przepis": "art. 52aa pkt 3",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Przepis każe przygotowywać katalogi z art. 52a pkt 5–8, a pkt 5 utracił moc.",
+  "dowod": "„3) przygotowywanie katalogów, o których mowa w art. 52a pkt 5–8.” (pdf_u/1998_1016.pdf); „5) (utracił moc)” (pdf_u/1998_1016.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "693339cc3974",
+  "eli": "DU/1998/1016",
+  "przepis": "art. 52b ust. 1",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Przepis opisuje zawartość katalogu z art. 52a pkt 5, choć ten punkt utracił moc.",
+  "dowod": "„Każdy katalog, o którym mowa w art. 52a pkt 5, 6 i 8, zawiera:” (pdf_u/1998_1016.pdf); „5) (utracił moc)” (pdf_u/1998_1016.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "ea954ef999d4",
   "eli": "DU/1998/1016",
   "przepis": "art. 52b ust. 2",
   "rodzaj": "odeslanie_do_uchylonego",
   "werdykt": "trafne",
-  "powod": "Art. 52a pkt 5 utracił moc, a art. 52b ust. 2 nadal każe uzupełniać katalog z tego punktu.",
-  "dowod": "„5) (utracił moc)3)” w art. 52a (pdf_u/1998_1016.pdf, s. 38)",
-  "kontrola": "kontrola_100_2026-12-29b.json"
+  "powod": "Przepis dotyczy katalogu z art. 52a pkt 5, a ten punkt utracił moc w 2007 r. po wyroku Trybunału.",
+  "dowod": "pdf_u/1998_1016.pdf: „5) (utracił moc)3)” | pdf_u/1998_1016.pdf: „2. W katalogu, o którym mowa w art. 52a pkt 5, zamieszcza się ponadto informację o wniosku, o którym mowa w art. 52d ust. 2.” | pdf_u/1998_1016.pdf: „3) Z dniem 15 maja 2007 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 11 maja 2007 r. sygn. akt K 2/07”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
  },
  {
   "id": "8e2849641152",
@@ -1078,6 +1578,36 @@
   "powod": "Art. 52a pkt 5 utracił moc, a art. 52d ust. 1 nadal odsyła do katalogu z tego punktu.",
   "dowod": "5) (utracił moc)3) [pdf_u/1998_1016.pdf]",
   "kontrola": "kontrola_100_2026-12-29b.json"
+ },
+ {
+  "id": "c334b3329234",
+  "eli": "DU/1998/1016",
+  "przepis": "art. 52d ust. 4",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Przepis daje prawo do sądu w sprawie katalogu z art. 52a pkt 5, a ten punkt utracił moc.",
+  "dowod": "„w katalogu, o którym mowa w art. 52a pkt 5, dotyczącą zmarłego może wystąpić do sądu” (pdf_u/1998_1016.pdf); „5) (utracił moc)” (pdf_u/1998_1016.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "8a3187503b69",
+  "eli": "DU/1998/1118",
+  "przepis": "art. 129 ust. 1",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Po wyroku z 2019 r. przepis zachował dawne brzmienie i nadal nie uwzględnia sytuacji wskazanej przez Trybunał.",
+  "dowod": "„niewcześniej jednak niż od miesiąca, w którym zgłoszono wniosek” (pdf_u/1998_1118.pdf); „Utracił moc z dniem 9 października 2019 r. w zakresie, w jakim” (pdf_u/1998_1118.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "d5070921f452",
+  "eli": "DU/1998/1118",
+  "przepis": "art. 186 ust. 3",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Po wyroku z 2000 r. przepis nadal bez wyjątku uzależnia dawne zasady od urodzenia przed 1 stycznia 1949 r.",
+  "dowod": "„Do wniosków osób urodzonych przed dniem 1 stycznia 1949 r., które do dnia wejścia w życie ustawy nie zgłosiły wniosku o emeryturę” (pdf_u/1998_1118.pdf); „Utracił moc z dniem 17 stycznia 2000 r. w zakresie, w jakim uzależnia od urodzenia przed 1 stycznia 1949 r.” (pdf_u/1998_1118.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "6ac636b4f497",
@@ -1115,9 +1645,9 @@
   "przepis": "art. 70 ust. 3",
   "rodzaj": "niezgodny_w_zakresie",
   "werdykt": "trafne",
-  "powod": "Przepis nadal wymaga alimentów ustalonych wyrokiem lub ugodą sądową, wyroku nie wykonano.",
-  "dowod": "„prawo do alimentów z jego strony ustalone wyrokiem lub ugodą sądową.” (pdf_u/1998_1118.pdf); „5) Utracił moc z dniem 26 maja 2014 r. w zakresie, w jakim uprawnienie małżonki rozwiedzionej” (pdf_u/1998_1118.pdf)",
-  "kontrola": "kontrola_100_2026-12-29.json"
+  "powod": "Trybunał zakwestionował w 2014 r. wymóg alimentów ustalonych wyłącznie wyrokiem lub ugodą sądową, a przepis nadal go zawiera.",
+  "dowod": "pdf_u/1998_1118.pdf: „prawo do alimentów z jego strony ustalone wyrokiem lub ugodą sądową.” | pdf_u/1998_1118.pdf: „5) Utracił moc z dniem 26 maja 2014 r. w zakresie, w jakim uprawnienie małżonki rozwiedzionej”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
  },
  {
   "id": "ed4c885b8f40",
@@ -1125,9 +1655,9 @@
   "przepis": "art. 3a ust. 2",
   "rodzaj": "odeslanie_do_uchylonego",
   "werdykt": "trafne",
-  "powod": "Odesłanie do art. 5 pkt 5–8 obejmuje uchylone pkt 5 i 8, a art. 3a ust. 2 nadal działa.",
-  "dowod": "5) (uchylony) 6) prokuraturze regionalnej – prokurator regionalny; 7) prokuraturze okręgowej i rejonowej – prokurator okręgowy. 8) (uchylony) [pdf_u/1998_1125.pdf]",
-  "kontrola": "kontrola_100_2026-12-29b.json"
+  "powod": "Przepis odsyła do art. 5 pkt 5–8, choć pkt 5 i 8 są uchylone; działają już tylko pkt 6 i 7.",
+  "dowod": "pdf_u/1998_1125.pdf: „o którym mowa w art. 5 pkt 5–8, zwany dalej „prokuratorem”” | pdf_u/1998_1125.pdf: „5) (uchylony) 6) prokuraturze regionalnej – prokurator regionalny; 7) prokuraturze okręgowej i rejonowej – prokurator okręgowy. 8) (uchylony)”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
  },
  {
   "id": "aaeb0e11dcd9",
@@ -1150,6 +1680,16 @@
   "kontrola": "kontrola_100_2026-12-28.json"
  },
  {
+  "id": "4468c650e983",
+  "eli": "DU/1998/872",
+  "przepis": "art. 58 ust. 3",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "pozorne",
+  "powod": "Przepis dotyczył stosunków pracy wygasających w 1999 r., a zakwestionowane zdanie jest w tekście urzędowym wyraźnie oznaczone jako objęte wyrokiem.",
+  "dowod": "„zmiana w art. 58 w ust. 3 - wyrok TK (Dz.U. z 2000 r. Nr 17, poz. 228).” [pdf_u/1998_872.pdf]; „wygasają z dniem 30 czerwca 1999 r.” [pdf_u/1998_872.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "99989a4cca08",
   "eli": "DU/1999/636",
   "przepis": "art. 52",
@@ -1170,6 +1710,26 @@
   "kontrola": "kontrola_100_2026-12-29b.json"
  },
  {
+  "id": "cf00b6a58b26",
+  "eli": "DU/1999/930",
+  "przepis": "art. 20 ust. 2",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "fałszywe",
+  "powod": "Przepis odsyła do art. 106 Kodeksu karnego, który obowiązuje, a nie do uchylonego art. 106 Kodeksu karnego skarbowego.",
+  "dowod": "„przepisy części ogólnej Kodeksu karnego stosuje się odpowiednio do przestępstw skarbowych” (data/pdf_u/1999_930.pdf); „Art. 106. Z chwilą zatarcia skazania uważa się je za niebyłe” (data/pdf_u/1997_553.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "e5896d14b884",
+  "eli": "DU/1999/930",
+  "przepis": "art. 20 ust. 2",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "fałszywe",
+  "powod": "Przepis odsyła do art. 58 Kodeksu karnego, który obowiązuje, a nie do uchylonego art. 58 Kodeksu karnego skarbowego.",
+  "dowod": "„przepisy części ogólnej Kodeksu karnego stosuje się odpowiednio do przestępstw skarbowych” (data/pdf_u/1999_930.pdf); „Art. 58. § 1. Jeżeli ustawa przewiduje możliwość wyboru rodzaju kary” (data/pdf_u/1997_553.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "69d706728840",
   "eli": "DU/2000/1037",
   "przepis": "art. 299 ust. 1",
@@ -1178,6 +1738,26 @@
   "powod": "Art. 299 § 1 uznano za niezgodny w zakresie, a brzmienia po wyroku nie dostosowano.",
   "dowod": "„4) Uznany za niezgodny z Konstytucją z dniem 19 kwietnia 2023 r. w zakresie, w jakim nie przewiduje możliwości, aby pozwany były członek zarządu […] uwolnił się od odpowiedzialności” (pdf_u/2000_1037.pdf, s. 97)",
   "kontrola": "kontrola_100_2026-12-29b.json"
+ },
+ {
+  "id": "895cc03e2599",
+  "eli": "DU/2000/1037",
+  "przepis": "art. 299 ust. 1",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Trybunał zakwestionował ten przepis w 2023 r., a jego brzmienie do dziś się nie zmieniło.",
+  "dowod": "„4) Uznany za niezgodny z Konstytucją z dniem 19 kwietnia 2023 r. w zakresie, w jakim nie przewiduje możliwości, aby pozwany były członek zarządu” (pdf_u/2000_1037.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "321f960cb90d",
+  "eli": "DU/2000/1037",
+  "przepis": "art. 299 ust. 2",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Przepis o uwolnieniu się członka zarządu od odpowiedzialności nadal nie uwzględnia wyroku Trybunału z 2023 r.",
+  "dowod": "„§ 2.4) Członek zarządu może się uwolnić od odpowiedzialności” (pdf_u/2000_1037.pdf); „4) Uznany za niezgodny z Konstytucją z dniem 19 kwietnia 2023 r.” (pdf_u/2000_1037.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "eb66e8b1d2d8",
@@ -1190,14 +1770,24 @@
   "kontrola": "kontrola_100_2026-12-29.json"
  },
  {
+  "id": "36caa20712cf",
+  "eli": "DU/2000/1037",
+  "przepis": "art. 594 ust. 1 pkt 2",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Przepis karny nadal odsyła do uchylonego art. 341 o księdze akcyjnej; poprawka jest uchwalona, ale jeszcze nie obowiązuje.",
+  "dowod": "„prowadzi księgi akcyjnej zgodnie z art. 341 § 1,]” (pdf_u/2000_1037.pdf); „Art. 341. (uchylony)” (pdf_u/2000_1037.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "e7cc718db286",
   "eli": "DU/2000/1252",
   "przepis": "art. 35a ust. 7",
   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
   "werdykt": "pozorne",
-  "powod": "Art. 22s zniknął z uchylonym rozdziałem 3b, ale ust. 7 to przepis przejściowy o funduszu zlikwidowanym najpóźniej 31.12.2021 r.",
-  "dowod": "„Rozdział 3b (uchylony)” | „jednak niepóźniej niż do dnia 31 grudnia 2021 r.” (pdf_u/2000_1252.pdf)",
-  "kontrola": "kontrola_100_2026-12-29.json"
+  "powod": "Rozdział z art. 22s uchylono, ale przepis dotyczy podziału środków funduszu, który miał być zlikwidowany najpóźniej 31 grudnia 2021 r., więc jest wyczerpany.",
+  "dowod": "pdf_u/2000_1252.pdf: „Rozdział 3b (uchylony)” | pdf_u/2000_1252.pdf: „8. Fundusz restrukturyzacji banków spółdzielczych zostaje zlikwidowany z dniem przekazania całości zgromadzonych na nim środków”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
  },
  {
   "id": "3ffdac48094a",
@@ -1230,14 +1820,24 @@
   "kontrola": "kontrola_100_2026-12-29.json"
  },
  {
+  "id": "4306eb2215e7",
+  "eli": "DU/2000/718",
+  "przepis": "art. 42b",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "pozorne",
+  "powod": "Art. 15 ust. 3a rzeczywiście już nie istnieje, ale sam przepis działał tylko do 1 maja 2008 r. i dziś nie ma zastosowania.",
+  "dowod": "„Do dnia 1 maja 2008 r. przepisów art. 15 ust. 3a i ust. 5, art. 20a, art. 20b, art. 28a, art. 28b i art. 42a nie stosuje się.” (pdf_u/2000_718.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "5994b812ba83",
   "eli": "DU/2000/948",
   "przepis": "art. 23 ust. 3",
   "rodzaj": "odeslanie_do_uchylonego",
   "werdykt": "pozorne",
-  "powod": "Pkt 1 jest uchylony, ale przepis dotyczy jednorazowej restrukturyzacji PKP z wnioskiem do 30 września 2003 r.",
-  "dowod": "„w terminie niepóźniej niż do dnia 30 września 2003 r.” (pdf_u/2000_948.pdf); „spełnienie przez PKP SA następujących warunków: 1) (uchylony)” (pdf_u/2000_948.pdf)",
-  "kontrola": "kontrola_100_2026-12-29.json"
+  "powod": "Art. 28 ust. 1 pkt 1 uchylono, ale przepis dotyczy jednorazowej restrukturyzacji długów PKP z wnioskiem do 30 września 2003 r. i jest wyczerpany.",
+  "dowod": "pdf_u/2000_948.pdf: „30 września 2003 r., do organu właściwego do ustalenia bądź do potwierdzenia oraz pobierania należności” | pdf_u/2000_948.pdf: „10) Uchylony przez art. 2 pkt 1 ustawy z dnia 22 listopada 2002 r.”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
  },
  {
   "id": "c9ba5bc20443",
@@ -1260,6 +1860,26 @@
   "kontrola": "kontrola_100_2026-12-29.json"
  },
  {
+  "id": "da6d1a659802",
+  "eli": "DU/2001/1070",
+  "przepis": "art. 114 ust. 6",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "fałszywe",
+  "powod": "Wyrok dotyczył dawnego brzmienia § 6 sprzed noweli z 2007 r.; dziś § 6 mówi o czym innym, a zażalenie na umorzenie przewiduje § 11.",
+  "dowod": "„i obowiązującym do dnia wejścia w życie ustawy z dnia 29 czerwca 2007 r. o zmianie ustawy - Prawo o ustroju sądów powszechnych” [tk/html/DU_2008_251.html]; „obwinionemu, organowi, który złożył wniosek o wszczęcie postępowania dyscyplinarnego i właściwemu kolegium, służy zażalenie do sądu dyscyplinarnego.” [pdf_u/2001_1070.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "3de7dee1abd5",
+  "eli": "DU/2001/1070",
+  "przepis": "art. 175dc ust. 1",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "fałszywe",
+  "powod": "Przepis odsyła do art. 15 i 16 unijnego rozporządzenia o ochronie danych (RODO), a nie do artykułów tej ustawy.",
+  "dowod": "„nie stosuje się przepisów art. 15, art. 16 – w zakresie, w jakim przepisy szczególne przewidują odrębny tryb sprostowania, oraz art. 18 i art. 19 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679” [pdf_u/2001_1070.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "49bb3113cc73",
   "eli": "DU/2001/1070",
   "przepis": "art. 198 ust. 4",
@@ -1268,6 +1888,16 @@
   "powod": "odesłanie w przepisie jednorazowym albo przejściowym, już wykonanym",
   "dowod": null,
   "kontrola": "kontrola_100_2026-12-28.json"
+ },
+ {
+  "id": "970ca4eb0c7d",
+  "eli": "DU/2001/1070",
+  "przepis": "art. 80 ust. 1",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Trybunał uznał przepis w 2015 r. za niezgodny z Konstytucją w części dotyczącej oświadczeń lustracyjnych, a przepis nadal tej luki nie wypełnia.",
+  "dowod": "„11) Uznany za niezgodny z Konstytucją z dniem 10 kwietnia 2015 r. w zakresie, w jakim nie obejmuje odpowiedzialności za złożenie niezgodnego z prawdą oświadczenia lustracyjnego” [pdf_u/2001_1070.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "2380af692cd8",
@@ -1300,6 +1930,46 @@
   "kontrola": "kontrola_100_2026-12-28.json"
  },
  {
+  "id": "ef7abba3c7cd",
+  "eli": "DU/2001/1148",
+  "przepis": "art. 5 ust. 1",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Trybunał uznał w 2018 r. za niezgodne z Konstytucją to, że przepis nie wymienia aktu abolicji indywidualnej wśród przeszkód postępowania, i nadal go nie wymienia.",
+  "dowod": "„1) Uznany za niezgodny z Konstytucją z dniem 19 lipca 2018 r. w zakresie, w jakim nie czyni aktu abolicji indywidualnej negatywną przesłanką prowadzenia postępowania w sprawach o wykroczenia” [pdf_u/2001_1148.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "0b49d3f40a4b",
+  "eli": "DU/2001/1196",
+  "przepis": "arti_42-para_2",
+  "rodzaj": "przeterminowany",
+  "werdykt": "pozorne",
+  "powod": "Termin dotyczył art. 14–19, a te w tekście ustawy są już oznaczone jako nieobowiązujące.",
+  "dowod": "„Przepisy art. 14–19 obowiązują do dnia 31 grudnia 2006 r.” (pdf_u/2001_1196.pdf); „Art. 14–19. (utraciły moc)” (pdf_u/2001_1196.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "d157eb7c2529",
+  "eli": "DU/2001/1371",
+  "przepis": "art. 18 ust. 1 pkt 1 lit. c",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Przepis wskazuje organ na podstawie porozumienia opisanego w art. 4 pkt 7a, a ten punkt został uchylony.",
+  "dowod": "„7a) (uchylony)” [pdf_u/2001_1371.pdf]; „któremu powierzono to zadanie na mocy porozumienia, o którym mowa w art. 4 pkt 7a” [pdf_u/2001_1371.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "47c985c6bfe9",
+  "eli": "DU/2001/1371",
+  "przepis": "art. 18 ust. 1 pkt 1 lit. d",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Przepis mówi o związku międzygminnym opisanym w art. 4 pkt 7a, a ten punkt został uchylony.",
+  "dowod": "„7a) (uchylony)” [pdf_u/2001_1371.pdf]; „będącego siedzibą związku międzygminnego, o którym mowa w art. 4 pkt 7a” [pdf_u/2001_1371.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "0ab562e164be",
   "eli": "DU/2001/1381",
   "przepis": "art. 116 ust. 2",
@@ -1318,6 +1988,26 @@
   "powod": "Trybunał zakwestionował ten przepis, ale to jednorazowa zmiana ustawy z 1994 r., a tekst ujednolicony ma zwrot w nawiasie i adnotację o wyroku.",
   "dowod": "uzależniający prawo do świadczenia przedemerytalnego pracowników byłych państwowych przedsiębiorstw gospodarki rolnej od posiadania w tym dniu statusu bezrobotnego - niezgodny z Konstytucją, wyrok TK (Dz.U. z 2005 r. Nr 59, poz. 517). [pdf_u/2001_1793.pdf]",
   "kontrola": "kontrola_100_2026-12-29b.json"
+ },
+ {
+  "id": "4d4df3d4c365",
+  "eli": "DU/2001/1793",
+  "przepis": "art. 3 pkt 14 lit. f",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "pozorne",
+  "powod": "Zakwestionowane słowa wprowadzono do ustawy o zatrudnieniu z 1994 r., która została uchylona w 2004 r.",
+  "dowod": "„Art. 151. Tracą moc: 1) ustawa z dnia 14 grudnia 1994 r. o zatrudnieniu i przeciwdziałaniu bezrobociu” (nowele_html/2004_1001.html); „wyrok TK (Dz.U. z 2005 r. Nr 59, poz. 517)” (pdf_u/2001_1793.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "8073dd55c572",
+  "eli": "DU/2001/1799",
+  "przepis": "art. 3 ust. 1 pkt 2",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "pozorne",
+  "powod": "Zakwestionowany zakaz wzrostu płac dotyczył wyłącznie 2002 r., więc przepis jest dawno wyczerpany, a wyrok odnotowano w tekście.",
+  "dowod": "„1. W 2002 r. wielkość wynagrodzeń nie może przekroczyć wielkości wynagrodzeń z 2001 r.” (pdf_u/2001_1799.pdf); „(pkt 2 niezgodny z Konstytucją w zakresie, w jakim zakazuje wzrostu wielkości wynagrodzeń w 2002 r.” (pdf_u/2001_1799.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "d5df887b568c",
@@ -1360,6 +2050,46 @@
   "kontrola": "kontrola_100_2026-12-28.json"
  },
  {
+  "id": "8fb04acfad10",
+  "eli": "DU/2001/27",
+  "przepis": "art. 49^1",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "fałszywe",
+  "powod": "Wyrok z 2018 r. dotyczył dawnej treści przepisu; w styczniu 2026 r. nadano mu całkiem nowe brzmienie.",
+  "dowod": "„w zakresie, w jakim dotyczy sytuacji, w których uczynienie zadość przesłance samodzielności lokalu wymaga wykonania robót adaptacyjnych, jest niezgodny z art. 45 ust. 1 Konstytucji” (nowele_html/2018_582.html); „otrzymuje brzmienie: „Art. 491 . Jeżeli spółdzielnia uchyla się jedynie od złożenia oświadczenia woli” (pdf/2026_39.pdf); „Jeżeli spółdzielnia uchyla się jedynie od złożenia oświadczenia woli o ustanowieniu albo przeniesieniu odrębnej własności lokalu” (pdf_u/2001_27.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "211f8e1152b2",
+  "eli": "DU/2001/27",
+  "przepis": "art. 8 pkt 3",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Przepis stoi w niezmienionym brzmieniu, choć od 2013 r. częściowo nie obowiązuje z powodu wyroku Trybunału, o czym mówi tylko przypis.",
+  "dowod": "„2) Utracił moc z dniem 16 lipca 2013 r. w zakresie, w jakim upoważnia spółdzielnię mieszkaniową do uregulowania w statucie zasad rozliczenia z tytułu zwrotu wkładu mieszkaniowego” (pdf_u/2001_27.pdf); „wnoszenia, ustalania i waloryzacji wkładu mieszkaniowego i budowlanego” (pdf_u/2001_27.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "00986e4e79eb",
+  "eli": "DU/2001/40",
+  "przepis": "arti_1-pint_7",
+  "rodzaj": "przeterminowany",
+  "werdykt": "pozorne",
+  "powod": "To jednorazowa zmiana ustawy o świadku koronnym, w której tego terminu już nie ma.",
+  "dowod": "„zastępuje się wyrazami „i obowiązuje do dnia 1 września 2006 r.”” (html/2001_40.html); „Art. 27. Ustawa wchodzi w życie z dniem 1 września 1998 r.” (pdf_u/1997_738.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "fbec4afbc2a8",
+  "eli": "DU/2001/508",
+  "przepis": "art. 117^1 ust. 2",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "fałszywe",
+  "powod": "Odesłanie dotyczy art. 12 ust. 3 Aktu genewskiego, czyli umowy międzynarodowej, a nie tej ustawy.",
+  "dowod": "„na podstawie art. 12 ust. 3 Aktu genewskiego.” (pdf_u/2001_508.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "eb04bff175b4",
   "eli": "DU/2001/627",
   "przepis": "art. 421",
@@ -1368,6 +2098,36 @@
   "powod": "rozdział albo dział uchylony w całości, tekst sam to mówi",
   "dowod": null,
   "kontrola": "kontrola_100_2026-12-28.json"
+ },
+ {
+  "id": "ed9b0eef0efd",
+  "eli": "DU/2001/733",
+  "przepis": "art. 11 ust. 6",
+  "rodzaj": "uznany_niezgodny",
+  "werdykt": "trafne",
+  "powod": "Zdanie trzecie o karze ustawowej uznano za niezgodne z Konstytucją w 2007 r., a nadal stoi w tekście, opatrzone tylko przypisem.",
+  "dowod": "„do zapłaty lokatorowi kary ustawowej w wysokości 15% wartości odtworzeniowej lokalu.” (pdf_u/2001_733.pdf); „Zdanie trzecie utraciło moc z dniem 18 lipca 2007 r.” (pdf_u/2001_733.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "b2dd23b500e7",
+  "eli": "DU/2001/907",
+  "przepis": "arti_8-para_6",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Zwolnienia dla powodzian stosowało się tylko do 31 grudnia 2003 r., a przepis nadal stoi w ustawie.",
+  "dowod": "„6. Zwolnienia, o których mowa w ust. 4 i 5, stosuje się do dnia 31 grudnia 2003 r.” (data/pdf_u/2001_907.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "116b526a5455",
+  "eli": "DU/2001/924",
+  "przepis": "arti_10-para_2",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Wyłączenie dotyczyło tylko lat 2003–2004, a przepis nadal stoi w ustawie.",
+  "dowod": "„2. W latach 2003-2004 nie stosuje się art. 6 ust. 2 oraz art. 8 ustawy” (pdf_u/2001_924.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "8ce623b05e7c",
@@ -1380,14 +2140,34 @@
   "kontrola": "kontrola_100_2026-12-28.json"
  },
  {
+  "id": "391314e05cd1",
+  "eli": "DU/2002/1270",
+  "przepis": "art. 18 ust. 1 pkt 6",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "pozorne",
+  "powod": "Lukę wskazaną w wyroku z 2008 r. usunięto: dodany później pkt 6a wyłącza sędziego, który wcześniej orzekał w sprawie zakończonej decyzją wydaną w zwykłym postępowaniu.",
+  "dowod": "„6a) dotyczących skargi na decyzję lub postanowienie rozstrzygające sprawę co do istoty wydanych w postępowaniu administracyjnym nadzwyczajnym” (pdf_u/2002_1270.pdf); „pomija jako podstawę wyłączenia sędziego od udziału w orzekaniu w postępowaniu sądowym toczącym się po wznowieniu postępowania administracyjnego” (tk/html/DU_2008_1171.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "2ad6be7f8e7b",
   "eli": "DU/2002/1270",
   "przepis": "art. 3 ust. 2 pkt 2",
   "rodzaj": "niezgodny_w_zakresie",
   "werdykt": "trafne",
-  "powod": "Pkt 2 stoi w brzmieniu zakwestionowanym w wyroku zakresowym SK 37/15, a tekst ujednolicony nadal niesie przypis o utracie mocy w tym zakresie.",
-  "dowod": "„1) Utracił moc z dniem 28 grudnia 2017 r. rozumiany jako wyłączający możliwość wniesienia skargi do sądu administracyjnego” (pdf_u/2002_1270.pdf) | „postanowienia wydane w postępowaniu administracyjnym, na które służy zażalenie albo kończące postępowanie” (pdf_u/2002_1270.pdf)",
-  "kontrola": "kontrola_100_2026-12-29b.json"
+  "powod": "Trybunał uznał w 2017 r. przepis za niezgodny z Konstytucją w określonym rozumieniu, a jego treść się nie zmieniła; urzędowy tekst ma tylko przypis.",
+  "dowod": "pdf_u/2002_1270.pdf: „1) Utracił moc z dniem 28 grudnia 2017 r. rozumiany jako wyłączający możliwość wniesienia skargi do sądu administracyjnego na postanowienie w przedmiocie zażalenia”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
+ },
+ {
+  "id": "51bd1d955684",
+  "eli": "DU/2002/1270",
+  "przepis": "art. 3 ust. 2 pkt 4",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Trybunał uznał przepis za niezgodny z Konstytucją w zakresie konkursów ofert na zadania publiczne, a jego treść nadal o nich nie wspomina.",
+  "dowod": "„Utracił moc z dniem 21 grudnia 2020 r. rozumiany w ten sposób, że nie obejmuje rozstrzygnięcia organu władzy publicznej w przedmiocie otwartego konkursu ofert” (pdf_u/2002_1270.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "77f76fd9093d",
@@ -1435,9 +2215,29 @@
   "przepis": "art. 4 pkt 30",
   "rodzaj": "uznany_niezgodny",
   "werdykt": "pozorne",
-  "powod": "Jednorazowy przepis zmieniający ordynację z 1998 r.; tekst ujednolicony już oznacza go jako niezgodny z Konstytucją.",
-  "dowod": "„W ustawie z dnia 16 lipca 1998 r. - Ordynacja wyborcza do rad gmin” | „pkt 30 niezgodny z Konstytucją - wyrok TK, Dz.U. z 2002 r. Nr 100, poz. 922.” (pdf_u/2002_220.pdf)",
-  "kontrola": "kontrola_100_2026-12-29.json"
+  "powod": "Niezgodny punkt zmieniał ordynację wyborczą z 1998 r., która została uchylona w 2011 r., a w tekście jest już oznaczony jako niezgodny z Konstytucją.",
+  "dowod": "pdf_u/2002_220.pdf: „pkt 30 niezgodny z Konstytucją - wyrok TK, Dz.U. z 2002 r. Nr 100, poz. 922.” | html/2011_113.html: „2) ustawa z dnia 16 lipca 1998 r. - Ordynacja wyborcza do rad gmin, rad powiatów i sejmików województw”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
+ },
+ {
+  "id": "9aa1215b435f",
+  "eli": "DU/2002/220",
+  "przepis": "art. 4 pkt 37",
+  "rodzaj": "uznany_niezgodny",
+  "werdykt": "pozorne",
+  "powod": "Punkt jest już oznaczony jako niezgodny z Konstytucją, a zmieniana nim ordynacja wyborcza z 1998 r. została uchylona w 2011 r.",
+  "dowod": "„pkt 37 niezgodny z Konstytucją - wyrok TK” (pdf_u/2002_220.pdf); „ustawa z dnia 16 lipca 1998 r. - Ordynacja wyborcza do rad gmin, rad powiatów i sejmików województw” (html/2011_113.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "2e520a6c1ec8",
+  "eli": "DU/2002/220",
+  "przepis": "art. 4 pkt 43",
+  "rodzaj": "uznany_niezgodny",
+  "werdykt": "pozorne",
+  "powod": "Punkt jest już oznaczony jako niezgodny z Konstytucją, a zmieniana nim ordynacja wyborcza z 1998 r. została uchylona w 2011 r.",
+  "dowod": "„pkt 43 niezgodny z Konstytucją - wyrok TK” (pdf_u/2002_220.pdf); „ustawa z dnia 16 lipca 1998 r. - Ordynacja wyborcza do rad gmin, rad powiatów i sejmików województw” (html/2011_113.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "7167da926e06",
@@ -1455,9 +2255,9 @@
   "przepis": "art. 142 ust. 3 pkt 2",
   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
   "werdykt": "pozorne",
-  "powod": "Przepis przejściowy z 2003 r. o wymianie dawnych kart pobytu; rozdział z art. 99 uchylono i oznaczono.",
-  "dowod": "„podlegają nieodpłatnej wymianie w terminie 6 miesięcy od dnia wejścia w życie ustawy” (pdf_u/2003_1176.pdf); „Rozdział 2 (uchylony) Rozdział 3 Ochrona czasowa cudzoziemców Art. 106.” (pdf_u/2003_1176.pdf)",
-  "kontrola": "kontrola_100_2026-12-29.json"
+  "powod": "Art. 99 uchylono razem z całym rozdziałem, ale odsyłający przepis jest przejściowy: dotyczył osób, których zezwolenia przekształcono w dniu wejścia ustawy w życie w 2003 r.",
+  "dowod": "pdf_u/2003_1176.pdf: „2) w ust. 2, wydaje się kartę pobytu, o której mowa w art. 99 ust. 1.” | pdf_u/2003_1176.pdf: „Rozdział 2 (uchylony) Rozdział 3 Ochrona czasowa cudzoziemców” | pdf_u/2003_1176.pdf: „2. Z dniem wejścia w życie ustawy zezwolenia na zamieszkanie na czas oznaczony”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
  },
  {
   "id": "70a2fe6c91f0",
@@ -1480,6 +2280,36 @@
   "kontrola": "kontrola_100_2026-12-29.json"
  },
  {
+  "id": "9e977b880854",
+  "eli": "DU/2003/1957",
+  "przepis": "arti_5-para_1",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Dawne zwolnienia podatkowe stosowało się tylko do 31 grudnia 2006 r., a przepis nadal stoi w ustawie.",
+  "dowod": "„stosuje się do dnia 31 grudnia 2006 r. w zakre-sie i na zasadach obowiązujących do dnia 31 grudnia 2003 r.” (data/pdf_u/2003_1957.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "6c3bba928a24",
+  "eli": "DU/2003/2255",
+  "przepis": "art. 3 pkt 13",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "fałszywe",
+  "powod": "Po wyroku z 2007 r. definicję zmieniono i obejmuje ona już alimenty ustalone ugodą sądową.",
+  "dowod": "„c) pkt 13 otrzymuje brzmienie:” (html/2007_747.html); „wyrokiem sądowym lub ugodą sądową prawa do alimentów z ich strony” (pdf_u/2003_2255.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "816ad6e9e248",
+  "eli": "DU/2003/2255",
+  "przepis": "art. 70a ust. 1",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "pozorne",
+  "powod": "Przepis dotyczył wyłącznie dodatku wypłacanego od maja do grudnia 2004 r. i dawno się wyczerpał.",
+  "dowod": "„w okresie od dnia 1 maja 2004 r. do dnia 31 grudnia 2004 r. prawo do tego dodatku” (pdf_u/2003_2255.pdf); „Art. 12. (utracił moc)” (pdf_u/2003_2255.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "8ebe6e0755c1",
   "eli": "DU/2003/2255",
   "przepis": "arti_11a-para_7",
@@ -1488,6 +2318,16 @@
   "powod": "termin minął, przepis nadal stoi w tekście",
   "dowod": null,
   "kontrola": "kontrola_100_2026-12-28.json"
+ },
+ {
+  "id": "8dcb25dd64e0",
+  "eli": "DU/2003/535",
+  "przepis": "art. 241",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Przepis odsyła do wymagań z art. 239, a ten artykuł jest uchylony.",
+  "dowod": "„pisma procesowego lub wymaganiom określonym w art. 239” (pdf_u/2003_535.pdf); „Art. 239. (uchylony)” (pdf_u/2003_535.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "ba2900fc9889",
@@ -1530,6 +2370,46 @@
   "kontrola": "kontrola_100_2026-12-29b.json"
  },
  {
+  "id": "1cfe5cd9f9de",
+  "eli": "DU/2004/1202",
+  "przepis": "art. 4 ust. 1 pkt 1 lit. b",
+  "rodzaj": "uznany_niezgodny",
+  "werdykt": "pozorne",
+  "powod": "Przepis był jednorazowy i dotyczył wyłącznie wynagrodzenia za 2004 r., a jego niezgodność z Konstytucją jest w tekście oznaczona.",
+  "dowod": "„1. Za 2004 r.: 1) dodatkowe wynagrodzenie roczne dla osób:” [pdf_u/2004_1202.pdf]; „lit. b niezgodna Konstytucją - wyrok TK (Dz.U. z 2006 r. Nr 34, poz. 243)” [pdf_u/2004_1202.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "feb660766164",
+  "eli": "DU/2004/1203",
+  "przepis": "art. 20 ust. 2",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "pozorne",
+  "powod": "Ustęp 1 jest uchylony, ale odsyłający do niego ust. 2 sam został uznany za niezgodny z Konstytucją w 2008 r., co zaznaczono w tekście, i już nie działa.",
+  "dowod": "„ust. 2 w związku z art. 20 ust. 1 i 3 niezgodny z Konstytucją - wyrok TK” (pdf_u/2004_1203.pdf); „Art. 20 ust. 2 w związku z art. 20 ust. 1 i 3 ustawy z dnia 16 kwietnia 2004 r.” (tk/html/DU_2008_299.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "b6e4b124da3b",
+  "eli": "DU/2004/1492",
+  "przepis": "art. 15",
+  "rodzaj": "uznany_niezgodny",
+  "werdykt": "pozorne",
+  "powod": "Przepis przejściowy z 2003 r. uchylił wyrok Trybunału i tekst urzędowy już to zaznacza.",
+  "dowod": "„Art. 15. niezgodny z Konstytucją - wyrok TK (Dz.U. z 2008 r. Nr 59, poz. 369).” (pdf_u/2004_1492.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "150862bd4b1c",
+  "eli": "DU/2004/1692",
+  "przepis": "art. 5",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Przepis nadal rozstrzyga, jakie prawo stosować do szkód sprzed września 2004 r., i mimo wyroku z 2009 r. zachował zakwestionowane brzmienie.",
+  "dowod": "„Do zdarzeń i stanów prawnych powstałych przed dniem wejścia w życie niniejszej ustawy stosuje się przepisy art. 417” (pdf_u/2004_1692.pdf); „art. 5 niezgodny z Konstytucją w zakresie, w jakim wyłącza skargę” (pdf_u/2004_1692.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "69d752c9e5d7",
   "eli": "DU/2004/1843",
   "przepis": "art. 1 ust. 2",
@@ -1548,6 +2428,16 @@
   "powod": "Rada oddziału ma wnioskować o odwołanie w przypadkach z art. 107 ust. 4, który uchylono.",
   "dowod": "„o których mowa w art. 107 ust. 4.” (pdf_u/2004_2135.pdf); „4. (uchylony) 5. Dyrektor oddziału wojewódzkiego Funduszu:” (pdf_u/2004_2135.pdf)",
   "kontrola": "kontrola_100_2026-12-29.json"
+ },
+ {
+  "id": "4a690482efad",
+  "eli": "DU/2004/2135",
+  "przepis": "art. 106 ust. 10 pkt 5",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Rada oddziału ma pilnować obowiązków z art. 21, a ten artykuł jest uchylony.",
+  "dowod": "„wykonywania przez świadczeniodawców obowiązków, o których mowa w art. 20 i art. 21;” (pdf_u/2004_2135.pdf); „Art. 21. (uchylony)” (pdf_u/2004_2135.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "2422f496467f",
@@ -1590,6 +2480,16 @@
   "kontrola": "kontrola_100_2026-12-29b.json"
  },
  {
+  "id": "0b82fe7c1d03",
+  "eli": "DU/2004/2783",
+  "przepis": "art. 1 pkt 9 lit. a",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "pozorne",
+  "powod": "Zakwestionowany limit podwyżek czynszu nie stoi już w ustawie o ochronie praw lokatorów: art. 9 ust. 1 jest tam oznaczony jako nieobowiązujący.",
+  "dowod": "„Art. 9. 1. (utracił moc)” (data/pdf_u/2001_733.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "633834f7d404",
   "eli": "DU/2004/2786",
   "przepis": "art. 1",
@@ -1630,6 +2530,16 @@
   "kontrola": "kontrola_100_2026-12-29b.json"
  },
  {
+  "id": "d6804c478113",
+  "eli": "DU/2004/623",
+  "przepis": "art. 22",
+  "rodzaj": "uznany_niezgodny",
+  "werdykt": "trafne",
+  "powod": "Trybunał uznał przepis za niezgodny z Konstytucją w 2005 r., a dodany nim art. 15a nadal stoi w zmienionej ustawie.",
+  "dowod": "„art. 22 niezgodny z Konstytucją - wyrok TK (Dz.U. z 2005 r. Nr 25, poz. 214)” (pdf_u/2004_623.pdf); „Art. 15a niezgodny z Konstytucją - wyrok TK (Dz.U. z 2005 r. Nr 25, poz. 214)” (pdf_u/1999_931.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "20c65942e051",
   "eli": "DU/2004/625",
   "przepis": "art. 91 ust. 3",
@@ -1638,6 +2548,26 @@
   "powod": "Art. 51 jest uchylony, ale art. 91 ust. 3 to przepis przejściowy o jednorazowym przejęciu danych ze starego systemu.",
   "dowod": "„wykorzystuje się do prowadzenia systemu, o którym mowa w art. 51.” (pdf_u/2004_625.pdf) | „Art. 51. (uchylony)” (pdf_u/2004_625.pdf)",
   "kontrola": "kontrola_100_2026-12-29b.json"
+ },
+ {
+  "id": "6935b64cec71",
+  "eli": "DU/2004/880",
+  "przepis": "art. 126 ust. 1 pkt 1",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Zakwestionowane wyrazy ograniczające odpowiedzialność za szkody żubrów nadal stoją w przepisie.",
+  "dowod": "„żubry – w uprawach, płodach rolnych lub w gospodarstwie leśnym;” (pdf_u/2004_880.pdf); „Utracił moc z dniem 30 lipca 2014 r. w części obejmującej wyrazy „w uprawach, płodach rolnych lub w gospodarstwie leśnym”” (pdf_u/2004_880.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "7766954bfd36",
+  "eli": "DU/2004/880",
+  "przepis": "art. 126 ust. 1 pkt 5",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Zakwestionowane ograniczenie odpowiedzialności za szkody bobrów nadal stoi w przepisie.",
+  "dowod": "„bobry – w gospodarstwie rolnym, leśnym lub rybackim.” (pdf_u/2004_880.pdf); „Utracił moc z dniem 26 lipca 2013 r. w zakresie, w jakim ogranicza odpowiedzialność Skarbu Państwa za szkody wyrządzone przez bobry” (pdf_u/2004_880.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "b32460de0df8",
@@ -1665,9 +2595,29 @@
   "przepis": "arti_26-para_2",
   "rodzaj": "przeterminowany",
   "werdykt": "trafne",
-  "powod": "Wyłączenie działało do 1 maja 2007 r., termin minął, a przepis nadal stoi w tekście.",
-  "dowod": "§ 2. Do dnia 1 maja 2007 r. wobec podatników prowadzących działalność [pdf_u/2005_1199.pdf]",
-  "kontrola": "kontrola_100_2026-12-29b.json"
+  "powod": "Szczególna zasada dla sektora transportu obowiązywała do 1 maja 2007 r., a przepis nadal stoi w tekście.",
+  "dowod": "pdf_u/2005_1199.pdf: „§ 2. Do dnia 1 maja 2007 r. wobec podatników prowadzących działalność gospodarczą w sektorze transportu”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
+ },
+ {
+  "id": "2169f5bb51d2",
+  "eli": "DU/2005/1398",
+  "przepis": "art. 104a",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Przepis nadal wyłącza zwolnienie od kosztów sądowych w elektronicznym postępowaniu upominawczym, choć Trybunał uznał to w 2020 r. za niezgodne z Konstytucją wobec pozwanych.",
+  "dowod": "„Art. 104a. W elektronicznym postępowaniu upominawczym oraz do złożenia wniosku o wpis” (data/pdf_u/2005_1398.pdf); „w zakresie, w jakim w elektronicznym postępowaniu upominawczym wyłącza możliwość uzyskania przez stronę pozwaną zwolnienia od kosztów sądowych, jest niezgodny” (data/tk/html/DU_2020_807.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "b71eff767103",
+  "eli": "DU/2005/1398",
+  "przepis": "art. 34 ust. 1",
+  "rodzaj": "uznany_niezgodny",
+  "werdykt": "fałszywe",
+  "powod": "Wyrok z grudnia 2020 r. dotyczył opłaty w wysokości pięciokrotności wpisu, a obecny przepis ma nowe brzmienie i przewiduje trzykrotność.",
+  "dowod": "„pobiera się opłatę stałą w wysokości trzykrotności wpisu wniesionego od odwołania” (data/pdf_u/2005_1398.pdf); „W tym brzmieniu obowiązuje do wejścia w życie zmiany, o której mowa w odnośniku 34. . Od skargi na orzeczenie Krajowej Izby Odwoławczej przy Prezesie Urzędu Zamówień Publicznych pobiera się opłatę stałą w wysokości pięciokrotności wpisu” (data/html_tj_hist/2005_1398/2020_755.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "e862ac059d08",
@@ -1690,6 +2640,36 @@
   "kontrola": "kontrola_100_2026-12-29.json"
  },
  {
+  "id": "7041054f8398",
+  "eli": "DU/2005/1485",
+  "przepis": "art. 47b ust. 4 pkt 5 lit. c",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "trafne",
+  "powod": "Art. 65 dzieli się dziś na ustępy, więc „art. 65 pkt 1” nie istnieje; powinno być „art. 65 ust. 1 pkt 1”.",
+  "dowod": "„art. 64, oraz wykroczenia, o którym mowa w art. 65 pkt 1, oraz że dane zawarte we wniosku są kompletne” (pdf_u/2005_1485.pdf); „Art. 65. 1. Kto: 1) uprawia lub skupuje mak niskomorfinowy” (pdf_u/2005_1485.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "af59c335619d",
+  "eli": "DU/2005/1485",
+  "przepis": "art. 70 ust. 1",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "pozorne",
+  "powod": "Po wyroku dodano ust. 1a, który pozwala odebrać cudzą rzecz tylko wtedy, gdy właściciel nie zachował ostrożności, więc wadę usunięto.",
+  "dowod": "„w art. 70 po ust. 1 dodaje się ust. 1a w brzmieniu” (html/2017_2439.html); „1a. Sąd może orzec przepadek przedmiotów i narzędzi niebędących własnością sprawcy, jeżeli ich właściciel lub inna osoba uprawniona, nie zachowując ostrożności wymaganej w danych okolicznościach” (pdf_u/2005_1485.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "df1bddb5f290",
+  "eli": "DU/2005/1493",
+  "przepis": "art. 6 ust. 4a",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "trafne",
+  "powod": "Przepis odsyła do art. 3 pkt 4, a art. 3 dzieli się na ustępy i właściwe miejsce to art. 3 ust. 1 pkt 4.",
+  "dowod": "„o których mowa w ust. 2 pkt 3, ust. 3 pkt 4 oraz w art. 3 pkt 4.” [pdf_u/2005_1493.pdf]; „Art. 3. 1. Osobie doznającej przemocy domowej udziela się bezpłatnej pomocy” [pdf_u/2005_1493.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "9f78ebcf4b86",
   "eli": "DU/2005/1538",
   "przepis": "arti_224",
@@ -1698,6 +2678,16 @@
   "powod": "Data dotyczy resztek uchylonej ustawy z 1997 r., nie art. 224, który jest zwykłym przepisem uchylającym.",
   "dowod": "„Traci moc ustawa z dnia 21 sierpnia 1997 r. – Prawo o publicznym obrocie papierami wartościowymi” (pdf_u/2005_1538.pdf); „z zastrzeżeniem art. 223, które tracą moc z dniem 31 grudnia 2005 r.” (pdf_u/2005_1538.pdf)",
   "kontrola": "kontrola_100_2026-12-29.json"
+ },
+ {
+  "id": "e529e3fd0bcf",
+  "eli": "DU/2005/1539",
+  "przepis": "art. 128 ust. 1",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Trybunał uznał przepis za niezgodny z Konstytucją w zakresie kar za zdarzenia sprzed wejścia ustawy w życie, a jego brzmienia od tego czasu nie zmieniono.",
+  "dowod": "„Do spraw wszczętych i niezakończonych przed dniem wejścia w życie ustawy stosuje się przepisy tej ustawy.” (pdf_u/2005_1539.pdf); „w zakresie, w jakim stanowi podstawę do zastosowania art. 96 ust. 1 pkt 2 tej ustawy do stanów faktycznych zaszłych w czasie obowiązywania ustawy z dnia 21 sierpnia 1997 r.” (tk/html/DU_2007_1734.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "993efc363f5b",
@@ -1740,6 +2730,16 @@
   "kontrola": "kontrola_100_2026-12-28.json"
  },
  {
+  "id": "05e1435e7edb",
+  "eli": "DU/2005/565",
+  "przepis": "art. 21 ust. 2 pkt 2",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Wskazana lit. a została uchylona we wrześniu 2025 r., a poprawione brzmienie odesłania wejdzie w życie dopiero 23 lutego 2027 r.",
+  "dowod": "„6) Uchylona przez art. 1 pkt 11 lit. b tiret trzecie podwójne tiret drugie ustawy z dnia 25 lipca 2025 r.” (pdf_u/2005_565.pdf); „a) (uchylona) b) testy akceptacyjne, z zastrzeżeniem ust. 4.” (pdf_u/2005_565.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "4ae853233ad7",
   "eli": "DU/2005/66",
   "przepis": "art. 1 pkt 1",
@@ -1748,6 +2748,16 @@
   "powod": "wyrok nadal niewykonany albo zapisany przy przepisie",
   "dowod": null,
   "kontrola": "kontrola_100_2026-12-28.json"
+ },
+ {
+  "id": "642e64ca7bc4",
+  "eli": "DU/2006/1045",
+  "przepis": "art. 12 ust. 1 pkt 6 lit. d",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "fałszywe",
+  "powod": "Odesłanie dotyczy art. 13 i 19 unijnego rozporządzenia nr 1831/2003, wskazanego na końcu wyliczenia, a nie tej ustawy.",
+  "dowod": "„d) składania wniosku, o którym mowa w art. 13 ust. 1 i w art. 19, e) powiadamiania Komisji Europejskiej o zasadach i środkach, o których mowa w art. 24 – rozporządzenia nr 1831/2003;” (pdf_u/2006_1045.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "c1641af516dd",
@@ -1760,6 +2770,16 @@
   "kontrola": "kontrola_100_2026-12-29b.json"
  },
  {
+  "id": "9285c7f70c60",
+  "eli": "DU/2006/1200",
+  "przepis": "art. 35a pkt 7",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "pozorne",
+  "powod": "Kara dotyczy już tylko naruszeń do końca 2024 r., do których stosuje się dawne przepisy, a ustawodawca sam wyznaczył uchylenie tego punktu na 1 stycznia 2030 r.",
+  "dowod": "„7) podmiot realizujący Narodowy Cel Redukcyjny, który nie wykonał obowiązku, o którym mowa w art. 30b ust. 1 i 2;” (data/pdf_u/2006_1200.pdf); „Art. 18. Obowiązek, o którym mowa w art. 30b ust. 1 i 2 ustawy zmienianej w art. 4, wykonuje się po raz ostatni za rok 2024.” (data/pdf/2025_303.pdf); „Do naruszeń obowiązków, o których mowa w art. 35a pkt 7, 8, 12 i 13 ustawy zmienianej w art. 4” (data/pdf/2025_303.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "1e46acc74083",
   "eli": "DU/2006/1200",
   "przepis": "art. 35a pkt 8",
@@ -1768,6 +2788,26 @@
   "powod": "odesłanie do uchylonego przepisu zostało w tekście",
   "dowod": null,
   "kontrola": "kontrola_100_2026-12-28.json"
+ },
+ {
+  "id": "6d15f45ccfba",
+  "eli": "DU/2006/1200",
+  "przepis": "art. 35b ust. 1",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "pozorne",
+  "powod": "Przepis służy już tylko karaniu za niewykonanie obowiązku do 2024 r. według dawnych przepisów i ma zostać uchylony 1 stycznia 2030 r.",
+  "dowod": "„Przepis uchylający art. 35b wejdzie w życie z dn. 1.01.2030 r.” (data/pdf_u/2006_1200.pdf); „Art. 18. Obowiązek, o którym mowa w art. 30b ust. 1 i 2 ustawy zmienianej w art. 4, wykonuje się po raz ostatni za rok 2024.” (data/pdf/2025_303.pdf); „stosuje się przepisy dotychczasowe. Przepisu art. 189g ustawy z dnia” (data/pdf/2025_303.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "2729a506032d",
+  "eli": "DU/2006/1200",
+  "przepis": "art. 35c ust. 3",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "pozorne",
+  "powod": "Wzór kary służy już tylko do rozliczenia obowiązku wykonywanego ostatni raz za 2024 r., a jego uchylenie wyznaczono na 1 stycznia 2030 r.",
+  "dowod": "„O – wartość niewykonanego obowiązku, o którym mowa w art. 30b ust. 1 i 2” (data/pdf_u/2006_1200.pdf); „Art. 18. Obowiązek, o którym mowa w art. 30b ust. 1 i 2 ustawy zmienianej w art. 4, wykonuje się po raz ostatni za rok 2024.” (data/pdf/2025_303.pdf); „b) uchyla się ust. 3 i 4;” (data/pdf/2025_303.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "3f68694c8932",
@@ -1780,6 +2820,16 @@
   "kontrola": "kontrola_100_2026-12-29b.json"
  },
  {
+  "id": "91cc99e4c0ca",
+  "eli": "DU/2006/1200",
+  "przepis": "art. 37a ust. 3",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "pozorne",
+  "powod": "Przepis epizodyczny o opłacie zastępczej za lata 2021–2024 jest już wyczerpany, bo obowiązek z uchylonego art. 30b wykonywano ostatni raz za 2024 r.",
+  "dowod": "„4) 5,0 % na 2024 r. 3. Minimalny poziom, o którym mowa w ust. 2, oblicza się zgodnie z art. 30b ust. 2 pkt 2.” (data/pdf_u/2006_1200.pdf); „Art. 18. Obowiązek, o którym mowa w art. 30b ust. 1 i 2 ustawy zmienianej w art. 4, wykonuje się po raz ostatni za rok 2024.” (data/pdf/2025_303.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "3b75c3acad94",
   "eli": "DU/2006/1200",
   "przepis": "art. 37a ust. 5",
@@ -1788,6 +2838,16 @@
   "powod": "Art. 30b jest uchylony, ale art. 37a to przepis epizodyczny za lata 2021–2024, a obowiązek wykonano ostatni raz za 2024 r.",
   "dowod": "„Obowiązek, o którym mowa w art. 30b ust. 1 i 2 ustawy zmienianej w art. 4, wykonuje się po raz ostatni za rok 2024.” (tekst_aktualny/2025_303.txt, art. 18); „Rozdział 4a Przepisy epizodyczne” (pdf_u/2006_1200.pdf, s. 46)",
   "kontrola": "kontrola_100_2026-12-29b.json"
+ },
+ {
+  "id": "f0567808cef1",
+  "eli": "DU/2006/1225",
+  "przepis": "art. 67 ust. 1 pkt 5",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Rejestr ma zawierać numer z art. 64 ust. 3 pkt 3, a ten punkt jest uchylony.",
+  "dowod": "„5) numer wpisu do ewidencji gospodarstw rolnych, o którym mowa w art. 64 ust. 3 pkt 3;” (pdf_u/2006_1225.pdf); „3. Do wniosku dołącza się: 1) (uchylony) 2) (uchylony) 3) (uchylony)” (pdf_u/2006_1225.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "42885033ca03",
@@ -1800,6 +2860,36 @@
   "kontrola": "kontrola_100_2026-12-28.json"
  },
  {
+  "id": "d463d3fc6dcc",
+  "eli": "DU/2006/1588",
+  "przepis": "arti_10-para_4",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Przepis o skali podatkowej działał tylko w latach 2007–2008, ale nadal stoi w tekście ustawy.",
+  "dowod": "„do przepisów tych w latach 2007-2008 ma zastosowanie skala podatkowa określona w ust. 2 albo odpowiednio w ust. 3” (pdf_u/2006_1588.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "421003fc0099",
+  "eli": "DU/2006/1588",
+  "przepis": "arti_7-para_1",
+  "rodzaj": "przeterminowany",
+  "werdykt": "fałszywe",
+  "powod": "Data 31 grudnia 2006 r. mówi, kiedy nabyto nieruchomość, a nie do kiedy przepis obowiązuje.",
+  "dowod": "„(oddanych do użytkowania) do dnia 31 grudnia 2006 r., stosuje się zasady określone w ustawie wymienionej w art. 1, w brzmieniu obowiązującym przed dniem 1 stycznia 2007 r.” (pdf_u/2006_1588.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "acea6a6879c5",
+  "eli": "DU/2006/1588",
+  "przepis": "arti_8-para_4",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Koszty uzyskania przychodów ustalono tylko na lata 2007–2008, a przepis nadal stoi w ustawie.",
+  "dowod": "„4. W latach 2007-2008 koszty uzyskania przychodów z tytułów określonych w art. 13 pkt 5, 7 i 9 ustawy wymienionej w art. 1 ustala się” (pdf_u/2006_1588.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "d2beeb902f9e",
   "eli": "DU/2006/1588",
   "przepis": "arti_8-para_8",
@@ -1808,6 +2898,16 @@
   "powod": "Przepis stosuje się tylko do przychodów z lat 2007–2008 i nadal stoi w tekście.",
   "dowod": "„8. Do przychodów, o których mowa w art. 42e ustawy wymienionej w art. 1, w latach 2007-2008 stosuje się” (pdf_u/2006_1588.pdf)",
   "kontrola": "kontrola_100_2026-12-29.json"
+ },
+ {
+  "id": "94fd63560cda",
+  "eli": "DU/2006/1588",
+  "przepis": "arti_9-para_1b",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Odsetki z lat 2002–2007 można było odliczyć tylko od dochodu za 2008 lub 2009 r., więc przepis się wyczerpał, a nadal stoi w ustawie.",
+  "dowod": "„od dochodu (przychodu) uzyskanego w roku 2008 lub 2009” (pdf_u/2006_1588.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "fc22699e4e4b",
@@ -1828,6 +2928,16 @@
   "powod": "Art. 11 ust. 1 o rejestrze utracił moc, a art. 20 ust. 7 nadal każe zamieszczać w nim informacje.",
   "dowod": "„Art. 11. 1. (utracił moc)2)”; „zamieszczane są w rejestrze, o którym mowa w art. 11 ust. 1” (pdf_u/2006_1592.pdf, s. 17 i 20)",
   "kontrola": "kontrola_100_2026-12-29b.json"
+ },
+ {
+  "id": "03a8f8580580",
+  "eli": "DU/2006/1658",
+  "przepis": "art. 14lzi ust. 1",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "trafne",
+  "powod": "Przepis odsyła do „art. 14lr pkt 2 i 3”, a art. 14lr dzieli się na ustępy i punkty te są dopiero w ust. 1.",
+  "dowod": "„przez podmioty, o których mowa w art. 14lr pkt 2 i 3” (data/pdf_u/2006_1658.pdf); „Art. 14lr. 1. Instytucja odpowiedzialna za realizację inwestycji przekazuje środki” (data/pdf_u/2006_1658.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "0a3fa11d3452",
@@ -1870,6 +2980,16 @@
   "kontrola": "kontrola_100_2026-12-28.json"
  },
  {
+  "id": "e51c11cb5448",
+  "eli": "DU/2006/61",
+  "przepis": "art. 12 pkt 4",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Umowa ma określać zasady finansowania z art. 7 ust. 6, a ten ustęp jest uchylony.",
+  "dowod": "„4) zasady udzielania finansowania, o którym mowa w art. 7 ust. 6.” (pdf_u/2006_61.pdf); „6. (uchylony) 7. (uchylony) Art. 8. Wolne środki Funduszu” (pdf_u/2006_61.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "644e56820611",
   "eli": "DU/2007/1219",
   "przepis": "arti_40-para_1",
@@ -1910,6 +3030,16 @@
   "kontrola": "kontrola_100_2026-12-28.json"
  },
  {
+  "id": "bf9ff911af60",
+  "eli": "DU/2007/590",
+  "przepis": "art. 34 ust. 2",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "pozorne",
+  "powod": "Art. 5 uchylono, ale przepis dotyczył tylko pierwszych planów, sporządzanych w ciągu 12 miesięcy od wejścia ustawy w życie w 2007 r., więc dawno się wyczerpał.",
+  "dowod": "„w terminie 12 miesięcy od dnia wejścia w życie ustawy. 2. Plany sporządzane w terminie, o którym mowa w ust. 1, mogą nie zawierać map” (pdf_u/2007_590.pdf); „Art. 5. (uchylony)” (pdf_u/2007_590.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "ddc629b88cb3",
   "eli": "DU/2007/665",
   "przepis": "arti_3-para_1",
@@ -1930,6 +3060,16 @@
   "kontrola": "kontrola_100_2026-12-28.json"
  },
  {
+  "id": "b0e2013eca62",
+  "eli": "DU/2008/1458",
+  "przepis": "arti_59-para_2",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Okres stosowania dawnych przepisów o wynagrodzeniach pracowników mianowanych skończył się 31 grudnia 2011 r., a przepis nadal stoi w ustawie.",
+  "dowod": "„Do dnia 31 grudnia 2011 r. w stosunku do pracowników samorządowych mianowanych stosuje się dotychczasowe przepisy dotyczące wynagrodzeń.” (pdf_u/2008_1458.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "5eff6bf8b15b",
   "eli": "DU/2008/1505",
   "przepis": "art. 203",
@@ -1940,6 +3080,16 @@
   "kontrola": "kontrola_100_2026-12-29.json"
  },
  {
+  "id": "d3869c1014e1",
+  "eli": "DU/2008/1569",
+  "przepis": "art. 114 ust. 2 pkt 4",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Przepis nadal wyłącza z ochrony starszych pracowników stoczni, choć Trybunał uznał to za niezgodne z Konstytucją.",
+  "dowod": "„7) Uznany za niezgodny z Konstytucją z dniem 13 lipca 2011 r., w zakresie, w jakim wyłącza objęcie ochroną” (pdf_u/2008_1569.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "70e927169c43",
   "eli": "DU/2008/1570",
   "przepis": "art. 32 ust. 2 pkt 1",
@@ -1948,6 +3098,16 @@
   "powod": "Art. 29 ust. 1 nie ma dziś punktów, a przepis o źródłach danych sanepidu działa.",
   "dowod": "„zgłoszeń, o których mowa w art. 27 ust. 1 i 8 oraz art. 29 ust. 1 pkt 1;” (pdf_u/2008_1570.pdf); „Art. 29. 1. Diagnosta laboratoryjny lub inna osoba uprawniona do samodzielnego wykonywania czynności medycyny laboratoryjnej” (pdf_u/2008_1570.pdf)",
   "kontrola": "kontrola_100_2026-12-29.json"
+ },
+ {
+  "id": "d6e0dd19381f",
+  "eli": "DU/2008/865",
+  "przepis": "arti_58-para_4",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Wyłączenie obowiązywało tylko do 1 maja 2012 r., a przepis nadal stoi w ustawie.",
+  "dowod": "„4. Do dnia 1 maja 2012 r. do odpadów wydobywczych obojętnych, odpadów innych niż niebezpieczne i obojętne oraz niezanieczyszczonej gleby nie stosuje się przepisów Tytułu V” [pdf_u/2008_865.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "33d1bf0e435f",
@@ -1995,9 +3155,9 @@
   "przepis": "arti_121-para_7",
   "rodzaj": "przeterminowany",
   "werdykt": "trafne",
-  "powod": "Wyjątek obowiązywał w latach 2010–2013, a ust. 7 nadal stoi w tekście.",
-  "dowod": "„7. W latach 2010–2013 zamiast zasad, o których mowa w art. 224 ust. 1 pkt 2 lit. b ustawy, o której mowa w art. 1, stosuje się zasady określone w art. 169 i art. 170” (pdf_u/2009_1241.pdf, s. 77)",
-  "kontrola": "kontrola_100_2026-12-29b.json"
+  "powod": "Zasady przejściowe dotyczyły lat 2010–2013, a przepis nadal stoi w tekście.",
+  "dowod": "pdf_u/2009_1241.pdf: „7. W latach 2010–2013 zamiast zasad, o których mowa w art. 224 ust. 1 pkt 2 lit. b ustawy, o której mowa w art. 1, stosuje się zasady”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
  },
  {
   "id": "fc5428ca320b",
@@ -2008,6 +3168,16 @@
   "powod": "termin minął, przepis nadal stoi w tekście",
   "dowod": null,
   "kontrola": "kontrola_100_2026-12-28.json"
+ },
+ {
+  "id": "b01957c661e1",
+  "eli": "DU/2009/1540",
+  "przepis": "art. 132 ust. 1",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "pozorne",
+  "powod": "Art. 25 rzeczywiście uchylono, ale odsyłający przepis przejściowy dotyczy salonów i automatów działających tylko do wygaśnięcia zezwoleń sprzed wejścia ustawy w życie.",
+  "dowod": "„Art. 25. (uchylony)” (data/pdf_u/2009_1540.pdf); „zezwoleń udzielonych przed dniem wejścia w życie ustawy jest prowadzona, do czasu wygaśnięcia tych zezwoleń” (data/pdf_u/2009_1540.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "83e472049a9b",
@@ -2030,6 +3200,16 @@
   "kontrola": "kontrola_100_2026-12-29.json"
  },
  {
+  "id": "05298dbd0810",
+  "eli": "DU/2009/1658",
+  "przepis": "arti_2-para_1",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Wyłączenie unijnych przepisów o prawach pasażerów obowiązywało do 30 czerwca 2011 r., a nadal stoi w ustawie.",
+  "dowod": "„nie stosuje się do dnia 30 czerwca 2011 r., do krajowych połączeń pasażerskich” (html/2009_1658.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "df0bf8862f19",
   "eli": "DU/2009/1779",
   "przepis": "art. 1 pkt 6",
@@ -2038,6 +3218,36 @@
   "powod": "To przepis nowelizujący, już wykonany; w ustawie o spółdzielniach art. 49(1) nie ma dziś zdania o kosztach.",
   "dowod": "„Koszty sądowe oraz koszty zastępstwa procesowego pokrywa spółdzielnia.” (html/2009_1779.html); „Jeżeli spółdzielnia uchyla się jedynie od złożenia oświadczenia woli o ustanowieniu albo przeniesieniu odrębnej własności lokalu” (pdf_u/2001_27.pdf)",
   "kontrola": "kontrola_100_2026-12-29.json"
+ },
+ {
+  "id": "d6f69371f8c1",
+  "eli": "DU/2009/504",
+  "przepis": "arti_79a",
+  "rodzaj": "przeterminowany",
+  "werdykt": "pozorne",
+  "powod": "Data kończy obowiązywanie rozdziału 9a, a nie tego artykułu, i rozdział ten jest już oznaczony jako „utracił moc”.",
+  "dowod": "„Art. 79a. Przepisy rozdziału 9a obowiązują do dnia 31 grudnia 2012 r.” (pdf_u/2009_504.pdf); „Rozdział 9a (utracił moc)” (pdf_u/2009_504.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "835ac3c41356",
+  "eli": "DU/2009/666",
+  "przepis": "art. 121 ust. 1",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "pozorne",
+  "powod": "To przepis przejściowy „do czasu utworzenia bazy danych”; bazę i same sprawozdania z ustawy usunięto, więc nie ma już czego stosować.",
+  "dowod": "„Do czasu utworzenia bazy danych, o której mowa w art. 23 ust. 1 pkt 1 i art. 69 ust. 2” (pdf_u/2009_666.pdf); „Art. 19–26. (uchylone)” (pdf_u/2009_666.pdf); „Art. 69. 1. (uchylony) 2. (uchylony) 3. (uchylony)” (pdf_u/2009_666.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "61dbe5bbc55c",
+  "eli": "DU/2010/1013",
+  "przepis": "arti_10-para_1",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Dawne zasady przemieszczania wyrobów akcyzowych miały działać do 31 grudnia 2010 r.; termin minął, a przepis nadal stoi w ustawie.",
+  "dowod": "„Do dnia 31 grudnia 2010 r. przemieszczanie wyrobów akcyzowych z zastosowaniem procedury zawieszenia poboru akcyzy odbywa się na zasadach” (html/2010_1013.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "2211e4cdbf16",
@@ -2090,6 +3300,16 @@
   "kontrola": "kontrola_100_2026-12-28.json"
  },
  {
+  "id": "0ebd2ec97c10",
+  "eli": "DU/2010/523",
+  "przepis": "art. 258 ust. 1",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Przepis każe odpowiednio stosować art. 237 ust. 2, który został uchylony w 2022 r.",
+  "dowod": "„6) Uchylony przez art. 1 pkt 117 ustawy z dnia 22 lipca 2022 r. o zmianie ustawy o Służbie Więziennej” [pdf_u/2010_523.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "53ed0fe39693",
   "eli": "DU/2010/857",
   "przepis": "art. 41 ust. 3 pkt 4",
@@ -2100,6 +3320,26 @@
   "kontrola": "kontrola_100_2026-12-29b.json"
  },
  {
+  "id": "9893d5011e43",
+  "eli": "DU/2011/112",
+  "przepis": "art. 229",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Przepis każe stosować art. 69 § 3, który uchylono w 2023 r.",
+  "dowod": "„i 3a, art. 71, art. 73 i art. 228 stosuje się odpowiednio.” (pdf_u/2011_112.pdf); „8) Uchylony przez art. 1 pkt 49 lit. b ustawy z dnia 26 stycznia 2023 r.” (pdf_u/2011_112.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "6bb4e427a8b9",
+  "eli": "DU/2011/1175",
+  "przepis": "art. 132b ust. 2",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Przepis każe stosować rozporządzenie wydane na podstawie art. 64a ust. 5, który uchylono w 2023 r.",
+  "dowod": "„oraz przepisy wykonawcze wydane na podstawie art. 64a ust. 5” (data/pdf_u/2011_1175.pdf); „Uchylony przez art. 23 pkt 17 lit. b ustawy z dnia 16 sierpnia 2023 r.” (data/pdf_u/2011_1175.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "3d1ba7791887",
   "eli": "DU/2011/1195",
   "przepis": "art. 1 pkt 4",
@@ -2108,6 +3348,16 @@
   "powod": "To jednorazowy przepis nowelizujący, a skutek wyroku jest już naniesiony w ustawie zmienianej.",
   "dowod": "„b)4) ust. 3 otrzymuje brzmienie”, przypis 4: „Wyrokiem TK z dn. 18.04.2012 r., sygn. akt K 33/11 […] uznana za niezgodną” (pdf_u/2011_1195.pdf, s. 1–2); „1a. (utracił moc)1)”, a ust. 3 już bez odesłania do ust. 1a (pdf_u/2001_1198.pdf, s. 2–3)",
   "kontrola": "kontrola_100_2026-12-29b.json"
+ },
+ {
+  "id": "747d29e2a0bb",
+  "eli": "DU/2011/1382",
+  "przepis": "arti_9",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Zasady oprocentowania rat obowiązywały do 31 grudnia 2013 r., a przepis nadal stoi w ustawie.",
+  "dowod": "„Do dnia 31 grudnia 2013 r. przy rozłożeniu spłaty należności na roczne lub półroczne raty Agencja Nieruchomości Rolnych stosuje oprocentowanie” (html/2011_1382.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "f0ce1aa27f1a",
@@ -2140,6 +3390,16 @@
   "kontrola": "kontrola_100_2026-12-28.json"
  },
  {
+  "id": "8ffcb248b171",
+  "eli": "DU/2011/1454",
+  "przepis": "art. 10",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "pozorne",
+  "powod": "Przepis przejściowy dotyczył tylko spraw o kary wszczętych i niezakończonych przed 1 stycznia 2012 r., więc jest już wyczerpany.",
+  "dowod": "„wszczętych i nie zakończonych decyzją ostateczną przed dniem jej wejścia w życie.” [html/2011_1454.html]; „Art. 11. Ustawa wchodzi w życie z dniem 1 stycznia 2012 r.” [html/2011_1454.html]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "df0f7ae36902",
   "eli": "DU/2011/151",
   "przepis": "art. 102 ust. 1 pkt 4",
@@ -2155,9 +3415,29 @@
   "przepis": "art. 47o ust. 1 pkt 14",
   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
   "werdykt": "fałszywe",
-  "powod": "Cele odesłania istnieją: art. 42a i art. 25 ust. 4–5 dodała ta sama nowela co art. 47o; art. 47o i 42a wchodzą w życie razem 1 stycznia 2028 r., a art. 25 ust. 4–5 rok wcześniej.",
-  "dowod": "„dodane art. 42a i 42b wejdą w życie z dn. 1.01.2028 r.” (pdf_u/2011_235.pdf) | „<4. Podmiot prowadzący żłobek jest obowiązany zapewnić na terenie” (pdf_u/2011_235.pdf) | „Ustawa wchodzi w życie z dniem 1 stycznia 2028 r., z wyjątkiem:” (pdf/2026_1123.pdf)",
-  "kontrola": "kontrola_100_2026-12-29b.json"
+  "powod": "Wskazane ustępy istnieją: art. 25 ust. 4–7 dodano ustawą z 2026 r. z wejściem w życie 1 stycznia 2027 r.",
+  "dowod": "pdf_u/2011_235.pdf: „<4. Podmiot prowadzący żłobek jest obowiązany zapewnić na terenie, na którym jest prowadzony żłobek, plac zabaw dla dzieci w wieku do lat 3.” | pdf_u/2011_235.pdf: „Dodane ust. 4-7 w art. 25 wejdą w życie z dn. 1.01.2027 r.”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
+ },
+ {
+  "id": "2cffc93aa1ec",
+  "eli": "DU/2011/235",
+  "przepis": "art. 47o ust. 1 pkt 7",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "fałszywe",
+  "powod": "Wskazany art. 42 ust. 6 istnieje w nowym brzmieniu art. 42, uchwalonym tą samą nowelą, które wejdzie w życie 1 stycznia 2028 r.",
+  "dowod": "„6. Minister właściwy do spraw rodziny określi, w drodze rozporządzenia, wymagania lokalowe, jakie musi spełniać lokal, w którym ma być prowadzony punkt opieki dziennej” [pdf_u/2011_235.pdf]; „Nowe brzmienie art. 42 oraz dodane art. 42a i 42b wejdą w życie z dn. 1.01.2028 r.” [pdf_u/2011_235.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "02bfc50883d2",
+  "eli": "DU/2011/235",
+  "przepis": "art. 47o ust. 1 pkt 9",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "fałszywe",
+  "powod": "Wskazany art. 6d ust. 2 pkt 1 istnieje w nowym brzmieniu art. 6d, uchwalonym tą samą nowelą z 2026 r.",
+  "dowod": "„2. Niezbędne standardy opieki obejmują standardy, które podmiot: 1) ubiegający się o wpis do rejestru, o którym mowa w art. 47i ust. 1, jest obowiązany spełnić przed uzyskaniem wpisu” [pdf_u/2011_235.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "499e85b31f01",
@@ -2200,14 +3480,34 @@
   "kontrola": "kontrola_100_2026-12-29b.json"
  },
  {
+  "id": "08372fc3ab0c",
+  "eli": "DU/2011/657",
+  "przepis": "art. 11a ust. 5 pkt 1 lit. b",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "fałszywe",
+  "powod": "Odesłanie dotyczy art. 13 ustawy o Krajowej Sieci Onkologicznej, a nie uchylonego art. 13 tej ustawy.",
+  "dowod": "„kryteriów, o których mowa w art. 13 ust. 1 i 2, oraz kryteriów określonych w przepisach wydanych na podstawie art. 13 ust. 3 ustawy z dnia 9 marca 2023 r. o Krajowej Sieci Onkologicznej” (pdf_u/2011_657.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "da5ca3eabd1f",
   "eli": "DU/2011/814",
   "przepis": "art. 119 ust. 3",
   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
   "werdykt": "pozorne",
-  "powod": "Art. 69 nie ma dziś ust. 3, ale art. 119 to przepis przejściowy o wnioskach składanych w maju i czerwcu 2012 r.",
-  "dowod": "„w terminie od dnia 15 maja 2012 r. do dnia 15 czerwca 2012 r.” (pdf_u/2011_814.pdf)",
-  "kontrola": "kontrola_100_2026-12-29b.json"
+  "powod": "Art. 69 nie ma już ust. 3, ale odsyłający przepis dotyczył wniosków składanych tylko od 15 maja do 15 czerwca 2012 r. i jest wyczerpany.",
+  "dowod": "pdf_u/2011_814.pdf: „do bazy danych SIO w terminie od dnia 15 maja 2012 r. do dnia 15 czerwca 2012 r.” | html/2011_814.html: „4) numer RSPO szkoły lub placówki oświatowej; 5) okres, na jaki ma być udzielone upoważnienie.”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
+ },
+ {
+  "id": "d43d2c2aa422",
+  "eli": "DU/2011/887",
+  "przepis": "art. 99 ust. 1",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Przepis wyłącza sytuację z art. 97 ust. 2, a ten ustęp jest uchylony.",
+  "dowod": "„z wyłączeniem sytuacji, o której mowa w art. 97 ust. 2” (pdf_u/2011_887.pdf); „wychowawcy. 2. (uchylony) 2a. W przypadku prowadzenia więcej niż jednej placówki” (pdf_u/2011_887.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "b3a49bd6a198",
@@ -2215,9 +3515,9 @@
   "przepis": "art. 210 ust. 3 pkt 1",
   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
   "werdykt": "trafne",
-  "powod": "Art. 53 ust. 1 pkt 5 nie ma już liter i dotyczy geologa, a art. 210 ust. 3 pkt 1 nadal odsyła do lit. a dla mierniczego.",
-  "dowod": "4) mierniczego górniczego, 5) geologa górniczego, [pdf_u/2011_981.pdf]",
-  "kontrola": "kontrola_100_2026-12-29b.json"
+  "powod": "Art. 53 ust. 1 pkt 5 nie ma już liter i dotyczy geologa górniczego, a przepis nadal na jego podstawie określa uprawnienia mierniczych górniczych.",
+  "dowod": "pdf_u/2011_981.pdf: „mogą wykonywać czynności mierniczego górniczego, o których mowa w art. 53 ust. 1 pkt 5 lit. a” | pdf_u/2011_981.pdf: „4) mierniczego górniczego, 5) geologa górniczego, 6) geofizyka górniczego,”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
  },
  {
   "id": "2edb21ef2091",
@@ -2228,6 +3528,26 @@
   "powod": "Art. 53 ust. 1 pkt 5 nie ma liter i dotyczy geologa, mierniczy jest w pkt 4, a uprawnienie z art. 210 ust. 3 trwa bezterminowo.",
   "dowod": "„4) mierniczego górniczego, 5) geologa górniczego,” (pdf_u/2011_981.pdf) | „o których mowa w art. 53 ust. 1 pkt 5 lit. b” (pdf_u/2011_981.pdf)",
   "kontrola": "kontrola_100_2026-12-29.json"
+ },
+ {
+  "id": "104eb88bea44",
+  "eli": "DU/2011/981",
+  "przepis": "art. 210 ust. 3 pkt 3",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "trafne",
+  "powod": "Przepis nadal daje uprawnienia geologom górniczym, ale odsyła do art. 53 ust. 1 pkt 6 lit. a, a dziś pkt 6 dotyczy geofizyka i nie ma liter.",
+  "dowod": "„mogą wykonywać czynności geologa górniczego, o których mowa w art. 53 ust. 1 pkt 6 lit. a” (pdf_u/2011_981.pdf); „5) geologa górniczego, 6) geofizyka górniczego, 7) kierownictwa” (pdf_u/2011_981.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "6394e72e4353",
+  "eli": "DU/2011/981",
+  "przepis": "art. 210 ust. 3 pkt 4",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "trafne",
+  "powod": "Przepis nadal daje uprawnienia geologom górniczym, ale odsyła do art. 53 ust. 1 pkt 6 lit. b, a dziś pkt 6 dotyczy geofizyka i nie ma liter.",
+  "dowod": "„czynności geologa górniczego, o których mowa w art. 53 ust. 1 pkt 6 lit. b” (pdf_u/2011_981.pdf); „5) geologa górniczego, 6) geofizyka górniczego, 7) kierownictwa” (pdf_u/2011_981.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "ade10100ca9d",
@@ -2260,6 +3580,26 @@
   "kontrola": "kontrola_100_2026-12-29b.json"
  },
  {
+  "id": "37bd0aff6e8f",
+  "eli": "DU/2012/243",
+  "przepis": "arti_12",
+  "rodzaj": "przeterminowany",
+  "werdykt": "pozorne",
+  "powod": "Termin dotyczył art. 35 i art. 37a innej ustawy, a rozdział, w którym się znajdowały, jest już uchylony.",
+  "dowod": "„Przepisy art. 35 i art. 37a ustawy wymienionej w art. 3, w brzmieniu nadanym niniejszą ustawą, obowiązują do dnia 30 czerwca 2012 r.” (html/2012_243.html); „Art. 34k. (uchylony) Rozdział 7 (uchylony) Rozdział 7a” (pdf_u/2004_386.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "9714f7d1b15f",
+  "eli": "DU/2013/1291",
+  "przepis": "arti_3-para_1a",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Przepis stosowało się tylko w latach 2015–2017, a nadal stoi w ustawie.",
+  "dowod": "„1a. Przepisy ustawy stosuje się w latach 2015–2017 do przedsiębiorcy” (data/pdf_u/2013_1291.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "526ac3635cb0",
   "eli": "DU/2013/1351",
   "przepis": "art. 5 pkt 2",
@@ -2270,14 +3610,74 @@
   "kontrola": "kontrola_100_2026-12-29b.json"
  },
  {
+  "id": "c51282239aae",
+  "eli": "DU/2013/1635",
+  "przepis": "art. 30 ust. 2",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "pozorne",
+  "powod": "Art. 17 uchylono, ale przepis dotyczył tylko operatorów z egzaminem zdanym przed 2014 r. i dawał im 3 lata na certyfikat, więc się wyczerpał.",
+  "dowod": "„w terminie 3 lat od dnia zdania egzaminu z zakresu wiedzy i umiejętności praktycznych” (pdf_u/2013_1635.pdf); „Art. 17. (uchylony)” (pdf_u/2013_1635.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "2e306ccd51e3",
   "eli": "DU/2013/21",
   "przepis": "arti_236-para_1",
   "rodzaj": "przeterminowany",
   "werdykt": "trafne",
-  "powod": "Stosowanie dawnych przepisów o ewidencji skończyło się 31 grudnia 2014 r., a przepis nadal stoi w tekście.",
-  "dowod": "Art. 236. 1. Do dnia 31 grudnia 2014 r. do ewidencji odpadów stosuje się przepisy dotychczasowe. [pdf_u/2013_21.pdf]",
-  "kontrola": "kontrola_100_2026-12-29b.json"
+  "powod": "Dawne zasady ewidencji odpadów stosowano do 31 grudnia 2014 r., a przepis nadal stoi w tekście.",
+  "dowod": "pdf_u/2013_21.pdf: „Art. 236. 1. Do dnia 31 grudnia 2014 r. do ewidencji odpadów stosuje się przepisy dotychczasowe.”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
+ },
+ {
+  "id": "2ebed1dd62f6",
+  "eli": "DU/2013/281",
+  "przepis": "chpt_5-para_46-pass_1",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Wyłączenie dla działających obiektów jądrowych skończyło się 31 marca 2015 r., a przepis nadal stoi w tekście.",
+  "dowod": "„§ 46. 1. Do dnia 31 marca 2015 r. do obiektów jądrowych eksploatowanych w dniu wejścia w życie rozporządzenia nie stosuje się przepisów” (html/2013_281.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "319a8b7620c1",
+  "eli": "DU/2013/455",
+  "przepis": "arti_83-para_5",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Przepis przejściowy o środkach ochrony roślin stosowało się do 14 czerwca 2015 r., a nadal stoi w ustawie.",
+  "dowod": "„5. Do dnia 14 czerwca 2015 r. przepisy niniejszej ustawy dotyczące środków ochrony roślin przeznaczonych dla użytkowników nieprofesjonalnych” (pdf_u/2013_455.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "e781607a259f",
+  "eli": "DU/2013/931",
+  "przepis": "para_8-pass_2",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Okres stosowania dawnych przepisów minął w 2013 r., a przepis przejściowy nadal stoi w rozporządzeniu.",
+  "dowod": "„do których przepisy dotychczasowe stosuje się do dnia 30 września 2013 r.” (html/2013_931.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "db6452257eda",
+  "eli": "DU/2014/1328",
+  "przepis": "arti_10-para_2",
+  "rodzaj": "przeterminowany",
+  "werdykt": "pozorne",
+  "powod": "Data 31 grudnia 2014 r. rozdziela dochód na część zwolnioną i opodatkowaną, a nie kończy działania przepisu, który stosuje się przy późniejszych wypłatach z tych umów.",
+  "dowod": "„określa się od tej części dochodów, jaka przypada na okres od dnia 1 stycznia 2015 r. proporcjonalnie do całego okresu obowiązywania umowy.” (pdf_u/2014_1328.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "2ce3ab6392af",
+  "eli": "DU/2014/1328",
+  "przepis": "arti_15-para_2-pint_1",
+  "rodzaj": "przeterminowany",
+  "werdykt": "pozorne",
+  "powod": "Data 31 grudnia 2014 r. rozdziela odsetki na część zwolnioną i opodatkowaną, a nie kończy działania przepisu, który stosuje się przy późniejszej wypłacie z książeczki.",
+  "dowod": "„określa się od tej części odsetek, jaka przypada na okres od dnia 1 stycznia 2015 r. proporcjonalnie do całego okresu, na jaki została założona ta książeczka;” (pdf_u/2014_1328.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "5a44ce02fc1e",
@@ -2290,14 +3690,24 @@
   "kontrola": "kontrola_100_2026-12-28.json"
  },
  {
+  "id": "8bba40581243",
+  "eli": "DU/2014/490",
+  "przepis": "arti_5-para_1",
+  "rodzaj": "przeterminowany",
+  "werdykt": "pozorne",
+  "powod": "Data wyznacza koniec obowiązku z art. 9a ust. 8 Prawa energetycznego, a nie tego przepisu, i cały art. 9a został już uchylony.",
+  "dowod": "„1. Przepisy dotyczące obowiązku, o którym mowa w art. 9a ust. 8 ustawy zmienianej w art. 1, stosuje się do dnia 30 czerwca 2019 r.” [html/2014_490.html]; „Art. 9a. (uchylony)” [pdf_u/1997_348.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "7d7d8a6dec70",
   "eli": "DU/2014/588",
   "przepis": "chpt_3-para_27-pass_4",
   "rodzaj": "przeterminowany",
   "werdykt": "trafne",
-  "powod": "Wyłączenie działało do 31 lipca 2013 r., czyli minęło jeszcze przed wejściem rozporządzenia w życie (24 maja 2014 r.), a przepis stoi w tekście.",
-  "dowod": "4. Do dnia 31 lipca 2013 r. nie stosuje się wartości granicznych, o których mowa w § 28 pkt 2, dla silników klasy SH:2 [html/2014_588.html]",
-  "kontrola": "kontrola_100_2026-12-29b.json"
+  "powod": "Wyłączenie dla silników klasy SH:2 obowiązywało do 31 lipca 2013 r., a przepis nadal stoi w rozporządzeniu, które wydano już po tej dacie.",
+  "dowod": "html/2014_588.html: „4. Do dnia 31 lipca 2013 r. nie stosuje się wartości granicznych, o których mowa w § 28 pkt 2, dla silników klasy SH:2”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
  },
  {
   "id": "89a151e6641b",
@@ -2310,6 +3720,26 @@
   "kontrola": "kontrola_100_2026-12-29b.json"
  },
  {
+  "id": "998d5ec41a17",
+  "eli": "DU/2014/827",
+  "przepis": "art. 3a ust. 2",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "trafne",
+  "powod": "Przepis wskazuje „art. 38 pkt 1, 3–6 i 8”, a art. 38 dzieli się dziś na ustępy i te punkty są w ust. 1, więc adres jest nieaktualny.",
+  "dowod": "„oraz art. 38 pkt 1, 3–6 i 8.” (pdf_u/2014_827.pdf); „Art. 38. 1. Prawo odstąpienia od umowy zawartej poza lokalem” (pdf_u/2014_827.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "4498223645ca",
+  "eli": "DU/2014/919",
+  "przepis": "para_3",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Rozporządzenie miało obowiązywać do 30 listopada 2016 r., a nadal figuruje jako obowiązujące.",
+  "dowod": "„§ 3. Rozporządzenie obowiązuje do dnia 30 listopada 2016 r.” (html/2014_919.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "0e10c7226e71",
   "eli": "DU/2015/1223",
   "przepis": "art. 141b ust. 5",
@@ -2318,6 +3748,16 @@
   "powod": "odesłanie w przepisie jednorazowym albo przejściowym, już wykonanym",
   "dowod": null,
   "kontrola": "kontrola_100_2026-12-28.json"
+ },
+ {
+  "id": "f2e57a649877",
+  "eli": "DU/2015/1272",
+  "przepis": "art. 12e ust. 1",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "trafne",
+  "powod": "Przepis odsyła do „art. 12a pkt 1 lit. a albo b”, a art. 12a dzieli się na ustępy i punkt ten jest dopiero w ust. 1.",
+  "dowod": "„określony w art. 12a pkt 1 lit. a albo b” (data/pdf_u/2015_1272.pdf); „Art. 12a. 1. W związku z sytuacją wywołaną COVID-19” (data/pdf_u/2015_1272.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "c1a10a4df044",
@@ -2355,9 +3795,9 @@
   "przepis": "arti_112-para_1",
   "rodzaj": "przeterminowany",
   "werdykt": "trafne",
-  "powod": "Termin stosowania minął 31 grudnia 2017 r., a ust. 1 nadal stoi w tekście.",
-  "dowod": "„Art. 112. 1. Do dnia 31 grudnia 2017 r. przepisy ustawy stosuje się do sprzętu należącego do jednej z grup sprzętu określonych w załączniku nr 6” (pdf_u/2015_1688.pdf, s. 54)",
-  "kontrola": "kontrola_100_2026-12-29b.json"
+  "powod": "Zakres stosowania ustawy określony w tym przepisie obowiązywał do 31 grudnia 2017 r., a przepis nadal stoi w tekście.",
+  "dowod": "pdf_u/2015_1688.pdf: „Art. 112. 1. Do dnia 31 grudnia 2017 r. przepisy ustawy stosuje się do sprzętu należącego do jednej z grup sprzętu określonych w załączniku nr 6 do ustawy.”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
  },
  {
   "id": "ada53c8eb848",
@@ -2380,6 +3820,26 @@
   "kontrola": "kontrola_100_2026-12-29.json"
  },
  {
+  "id": "2dfd046fd708",
+  "eli": "DU/2015/2068",
+  "przepis": "para_5",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Stary wzór zeznania można było składać do 30 czerwca 2016 r., a przepis nadal stoi w rozporządzeniu.",
+  "dowod": "„Do dnia 30 czerwca 2016 r. może być składane w postaci papierowej zeznanie podatkowe” (html/2015_2068.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "0f752499d49c",
+  "eli": "DU/2015/478",
+  "przepis": "art. 170 ust. 6a",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "fałszywe",
+  "powod": "Art. 168 pkt 15a istnieje: został już uchwalony i wejdzie w życie 17 lutego 2027 r.",
+  "dowod": "„<15a) po wypełnieniu zobowiązania, o którym mowa w art. 83zb ust. 3 pkt 9, dokonał sprzedaży biometanu” (pdf_u/2015_478.pdf); „Dodany pkt 15a w art. 168 wejdzie w życie z dn. 17.02.2027 r.” (pdf_u/2015_478.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "7480b65902ed",
   "eli": "DU/2015/478",
   "przepis": "art. 93 ust. 2 pkt 3 lit. h",
@@ -2388,6 +3848,16 @@
   "powod": "tekst obejmuje przepis z przyszłą datą wejścia w życie, a jego cel pominięto",
   "dowod": null,
   "kontrola": "kontrola_100_2026-12-28.json"
+ },
+ {
+  "id": "04cd6cf4bf6b",
+  "eli": "DU/2015/694",
+  "przepis": "arti_19-para_2",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Przepis dotyczył naboru na aplikacje w latach 2016–2018, okres ten minął, a przepis nadal stoi w tekście.",
+  "dowod": "„sędziowskiej lub aplikacji prokuratorskiej w latach 2016–2018, stosuje się przepisy dotychczasowe.” (pdf_u/2015_694.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "095396f7bc96",
@@ -2430,6 +3900,16 @@
   "kontrola": "kontrola_100_2026-12-29b.json"
  },
  {
+  "id": "59f6757b865a",
+  "eli": "DU/2016/1923",
+  "przepis": "arti_11-para_3",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Zarządca infrastruktury mógł stosować dawne przepisy tylko do 9 grudnia 2017 r., a przepis nadal stoi w ustawie.",
+  "dowod": "„3. Do dnia 9 grudnia 2017 r. do rozkładów jazdy obowiązujących od dnia 10 grudnia 2017 r. oraz związanych z nimi regulaminów i umów zarządca infrastruktury może stosować przepisy dotychczasowe.” [html/2016_1923.html]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "f697d7a07498",
   "eli": "DU/2016/1923",
   "przepis": "arti_7",
@@ -2470,6 +3950,26 @@
   "kontrola": "kontrola_100_2026-12-28.json"
  },
  {
+  "id": "4084f53a85b6",
+  "eli": "DU/2016/2074",
+  "przepis": "arti_11-para_3",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Możliwość zmiany statutu Biura Trybunału skończyła się 31 grudnia 2017 r., samo Biuro zniesiono, a przepis nadal stoi w ustawie.",
+  "dowod": "„Do dnia 31 grudnia 2017 r. Zgromadzenie Ogólne Sędziów Trybunału, zwane dalej „Zgromadzeniem Ogólnym”, może dokonywać zmian w obowiązującym statucie Biura Trybunału.” (pdf_u/2016_2074.pdf); „Z dniem 1 stycznia 2018 r. znosi się Biuro Trybunału” (pdf_u/2016_2074.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "e2d3da856d7a",
+  "eli": "DU/2016/2261",
+  "przepis": "art. 82 ust. 2",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "trafne",
+  "powod": "Przepis wskazuje punkty w art. 54 ust. 1, a warunki dla radcy są w ust. 2.",
+  "dowod": "„w art. 54 ust. 1 pkt 1–3 i 5.” (pdf_u/2016_2261.pdf); „Art. 54. 1. Nabór na stanowisko radcy jest otwarty i konkurencyjny. 2. Radcą może być osoba, która:” (pdf_u/2016_2261.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "c329cda5f386",
   "eli": "DU/2016/63",
   "przepis": "ust. 8",
@@ -2498,6 +3998,56 @@
   "powod": "Data kończy moc dawnych przepisów wykonawczych, a nie samego art. 15 ust. 2, który jest przepisem przejściowym.",
   "dowod": "„Przepisy wykonawcze wydane na podstawie art. 19 ust. 2 ustawy zmienianej w art. 1, w brzmieniu dotychczasowym, zachowują moc do dnia 31 grudnia 2016 r.” (pdf_u/2016_823.pdf)",
   "kontrola": "kontrola_100_2026-12-29.json"
+ },
+ {
+  "id": "5680d2863874",
+  "eli": "DU/2016/996",
+  "przepis": "arti_383-para_2",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Przepis kazał stosować dawną ustawę tylko do końca 2016 r., a nadal stoi w tekście.",
+  "dowod": "„art. 38r ust. 5 i art. 42a ustawy uchylanej w art. 388 stosuje się do dnia 31 grudnia 2016 r.” (pdf_u/2016_996.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "0c51b3661c73",
+  "eli": "DU/2016/996",
+  "przepis": "arti_384-para_3",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Przepis kazał stosować dawną ustawę tylko do końca 2016 r., a nadal stoi w tekście.",
+  "dowod": "„art. 26e oraz art. 42 ustawy uchylanej w art. 388 stosuje się do dnia 31 grudnia 2016 r.” (pdf_u/2016_996.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "108dc8692995",
+  "eli": "DU/2017/1051",
+  "przepis": "art. 58 ust. 2",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "pozorne",
+  "powod": "Przepis dotyczył jednorazowego powołania pierwszego składu Panelu po wejściu ustawy w życie w 2017 r., więc jest wyczerpany.",
+  "dowod": "„2. Członków pierwszego składu Panelu minister właściwy do spraw kultury fizycznej powołuje bez uprzedniego zasięgania opinii, o której mowa w art. 12 pkt 5.” (pdf_u/2017_1051.pdf); „5) (uchylony) Art. 13. 1. Rada Agencji” (pdf_u/2017_1051.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "3aa58384982a",
+  "eli": "DU/2017/1089",
+  "przepis": "art. 125",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "fałszywe",
+  "powod": "Wyliczone artykuły należą do Kodeksu postępowania administracyjnego, a nie do tej ustawy.",
+  "dowod": "„art. 141–144 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.” (pdf_u/2017_1089.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "4ca4a4cb3c1f",
+  "eli": "DU/2017/1596",
+  "przepis": "art. 4",
+  "rodzaj": "uznany_niezgodny",
+  "werdykt": "pozorne",
+  "powod": "Trybunał uznał przepis za niezgodny z Konstytucją, ale była to jednorazowa reguła przejściowa, która zadziałała w dniu wejścia ustawy w życie i nie trafiła do ustawy o spółdzielniach.",
+  "dowod": "„traci z tym dniem członkostwo w spółdzielni” (data/html/2017_1596.html); „Przepis wymieniony w części I traci moc obowiązującą po upływie 12 (dwunastu) miesięcy” (data/tk/html/DU_2020_1055.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "4437bfafd602",
@@ -2540,6 +4090,16 @@
   "kontrola": "kontrola_100_2026-12-29.json"
  },
  {
+  "id": "8f874f29fff2",
+  "eli": "DU/2017/2203",
+  "przepis": "arti_90-para_4",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Przepis o trzyletnim liceum działał w latach 2018–2023, a nadal stoi w ustawie.",
+  "dowod": "„4. W latach 2018–2023 przepisy art. 25 ust. 5 i 6 oraz art. 26 ust. 5 i 6 stosuje się odpowiednio do dotychczasowego trzyletniego liceum ogólnokształcącego.” (pdf_u/2017_2203.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "717001823734",
   "eli": "DU/2017/2422",
   "przepis": "arti_6",
@@ -2570,14 +4130,34 @@
   "kontrola": "kontrola_100_2026-12-28.json"
  },
  {
+  "id": "442f6794cfed",
+  "eli": "DU/2017/648",
+  "przepis": "art. 103 ust. 2",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "pozorne",
+  "powod": "Przepis dotyczył tylko lat obrotowych rozpoczętych w 2016 r., więc jest już wyczerpany; późniejsza zmiana z 2019 r. przeniosła definicje z art. 82 do ust. 1.",
+  "dowod": "„nie później jednak niż przed dniem 1 stycznia 2017 r., powstaje, jeżeli skonsolidowane przychody grupy kapitałowej, o której mowa w art. 82 pkt 1 lit. a i b” (pdf_u/2017_648.pdf); „dotychczasową treść oznacza się jako ust. 1” (html/2019_694.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "400d73cea56a",
+  "eli": "DU/2017/648",
+  "przepis": "art. 103 ust. 3",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "pozorne",
+  "powod": "Przelicznik kursu służy tylko progowi z ust. 2 za lata obrotowe rozpoczęte w 2016 r., więc przepis jest wyczerpany.",
+  "dowod": "„3. Wartość, o której mowa w ust. 2, przelicza się na złote polskie” (pdf_u/2017_648.pdf); „dotychczasową treść oznacza się jako ust. 1” (html/2019_694.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "733fc3fd8d07",
   "eli": "DU/2017/648",
   "przepis": "art. 103 ust. 3",
   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
   "werdykt": "pozorne",
-  "powod": "Przepis przejściowy za rok 2016; w chwili stosowania odesłanie było poprawne, ustępy w art. 82 dodano w 2019 r.",
-  "dowod": "„rozpoczynający się po dniu 31 grudnia 2015 r., nie później jednak niż przed dniem 1 stycznia 2017 r.” (pdf_u/2017_648.pdf); „w art. 82: a) dotychczasową treść oznacza się jako ust. 1” (html/2019_694.html)",
-  "kontrola": "kontrola_100_2026-12-29.json"
+  "powod": "Definicje są dziś w art. 82 ust. 1 pkt 7 i 8, ale odsyłający przepis jest przejściowy i dotyczy tylko roku obrotowego rozpoczętego w 2016 r.",
+  "dowod": "pdf_u/2017_648.pdf: „rozpoczynający się po dniu 31 grudnia 2015 r., nie później jednak niż przed dniem 1 stycznia 2017 r., powstaje” | pdf_u/2017_648.pdf: „3. Wartość, o której mowa w ust. 2, przelicza się na złote polskie”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
  },
  {
   "id": "f2f61e8e537c",
@@ -2590,14 +4170,44 @@
   "kontrola": "kontrola_100_2026-12-29.json"
  },
  {
+  "id": "1fb82b7e5173",
+  "eli": "DU/2017/648",
+  "przepis": "art. 104 ust. 1",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "trafne",
+  "powod": "Przepis bezterminowo określa, od którego roku stosuje się art. 84, a odsyła do art. 82 pkt 8, choć od 2019 r. ta definicja jest w art. 82 ust. 1 pkt 8.",
+  "dowod": "„Przepis art. 84 stosuje się od sprawozdawczego roku obrotowego, o którym mowa w art. 82 pkt 8, rozpoczynającego się po dniu 31 grudnia 2016 r.” (pdf_u/2017_648.pdf); „Art. 82. 1. Ilekroć w niniejszym dziale jest mowa o:” (pdf_u/2017_648.pdf); „dotychczasową treść oznacza się jako ust. 1” (html/2019_694.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "29fa3c711997",
   "eli": "DU/2017/648",
   "przepis": "art. 104 ust. 2",
   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
   "werdykt": "pozorne",
-  "powod": "Definicja istnieje, dziś jako art. 82 ust. 1 pkt 8, a art. 104 ust. 2 to przepis przejściowy tylko dla lat obrotowych zaczętych przed 1 stycznia 2018 r.",
-  "dowod": "„Art. 82. 1. Ilekroć […] 8) sprawozdawczym roku obrotowym – rozumie się przez to”; „nie później jednak niż przed dniem 1 stycznia 2018 r.” (pdf_u/2017_648.pdf); pierwotnie „Art. 82. Ilekroć” bez ustępów (html/2017_648.html)",
-  "kontrola": "kontrola_100_2026-12-29b.json"
+  "powod": "Definicja jest dziś w art. 82 ust. 1 pkt 8, ale odsyłający przepis jest przejściowy i dotyczy tylko roku obrotowego rozpoczętego w 2017 r.",
+  "dowod": "pdf_u/2017_648.pdf: „rozpoczynający się po dniu 31 grudnia 2016 r., nie później jednak niż przed dniem 1 stycznia 2018 r., powstaje” | pdf_u/2017_648.pdf: „8) sprawozdawczym roku obrotowym – rozumie się przez to rok obrotowy”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
+ },
+ {
+  "id": "f4ad0918a015",
+  "eli": "DU/2017/648",
+  "przepis": "art. 104 ust. 2",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "pozorne",
+  "powod": "Przepis dotyczył tylko lat obrotowych rozpoczętych w 2017 r., więc jest już wyczerpany; odesłanie rozjechało się dopiero po zmianie z 2019 r.",
+  "dowod": "„2016 r., nie później jednak niż przed dniem 1 stycznia 2018 r., powstaje, jeżeli” (pdf_u/2017_648.pdf); „dotychczasową treść oznacza się jako ust. 1” (html/2019_694.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "28ba1c360195",
+  "eli": "DU/2017/648",
+  "przepis": "art. 104 ust. 4",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "pozorne",
+  "powod": "Przepis dotyczył tylko informacji za lata obrotowe rozpoczęte w 2016 r., więc jest już wyczerpany.",
+  "dowod": "„rozpoczynający się po dniu 31 grudnia 2015 r., nie później jednak niż przed dniem 1 stycznia 2017 r. Art. 105.” (pdf_u/2017_648.pdf); „dotychczasową treść oznacza się jako ust. 1” (html/2019_694.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "5c5020d8863f",
@@ -2635,9 +4245,9 @@
   "przepis": "arti_20",
   "rodzaj": "przeterminowany",
   "werdykt": "trafne",
-  "powod": "Wyłączenie działało tylko do 31 lipca 2018 r., a przepis nadal stoi w tekście.",
-  "dowod": "„Do dnia 31 lipca 2018 r. do przewozów towarów po krajowej sieci kolejowej nie stosuje się przepisów” (tekst_aktualny/2018_1039.txt)",
-  "kontrola": "kontrola_100_2026-12-29b.json"
+  "powod": "Wyłączenie dla przewozów kolejowych obowiązywało do 31 lipca 2018 r., a przepis nadal stoi w tekście.",
+  "dowod": "tekst_aktualny/2018_1039.txt: „Do dnia 31 lipca 2018 r. do przewozów towarów po krajowej sieci kolejowej nie stosuje się przepisów art. 21 ust. 1-2a”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
  },
  {
   "id": "8006cbc5b926",
@@ -2660,6 +4270,36 @@
   "kontrola": "kontrola_100_2026-12-28.json"
  },
  {
+  "id": "a608d1e16aff",
+  "eli": "DU/2018/398",
+  "przepis": "art. 49",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Trybunał uznał za niezgodny z Konstytucją brak doręczenia i zaskarżenia wpisu do rejestru dłużników, a przepis nadal ma to samo brzmienie.",
+  "dowod": "„nie wymagają doręczenia i nie podlegają zaskarżeniu.” (pdf_u/2018_398.pdf); „Utracił moc z dniem 4 grudnia 2019 r. w zakresie, w jakim w sprawach dotyczących wpisów” (pdf_u/2018_398.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "e2513212e316",
+  "eli": "DU/2018/5",
+  "przepis": "art. 127 ust. 1",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "pozorne",
+  "powod": "Art. 27 rzeczywiście uchylono, ale odsyłający przepis przejściowy działał tylko do rozpoczęcia pierwszej kadencji ławników Sądu Najwyższego.",
+  "dowod": "„Art. 127. § 1. Do dnia rozpoczęcia pierwszej kadencji ławników Sądu Najwyższego obowiązki ławników Sądu Najwyższego wykonują ławnicy wskazani” [pdf_u/2018_5.pdf]; „Art. 27. (uchylony)” [pdf_u/2018_5.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "e9fde879a059",
+  "eli": "DU/2018/770",
+  "przepis": "art. 52 ust. 2",
+  "rodzaj": "niezgodny_w_zakresie",
+  "werdykt": "trafne",
+  "powod": "Przepis przejściowy nie został zmieniony po wyroku Trybunału z 2020 r. i nadal ma zakwestionowane brzmienie.",
+  "dowod": "„2) Utracił moc z dniem 8 grudnia 2020 r., w zakresie, w jakim dotyczy umorzenia postępowania egzekucyjnego na wniosek wierzyciela” (pdf_u/2018_770.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "e84c7f8be098",
   "eli": "DU/2019/1123",
   "przepis": "arti_30a-para_2",
@@ -2670,14 +4310,34 @@
   "kontrola": "kontrola_100_2026-12-28.json"
  },
  {
+  "id": "0dda77071ef2",
+  "eli": "DU/2019/1403",
+  "przepis": "arti_19",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Przepis przejściowy o ewidencji odpadów stosowało się do końca 2019 r., a nadal stoi w ustawie.",
+  "dowod": "„Art. 19. Do dnia 31 grudnia 2019 r. do ewidencji odpadów stosuje się przepisy dotychczasowe.” (pdf_u/2019_1403.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "8b1664feb5f9",
+  "eli": "DU/2019/1798",
+  "przepis": "arti_19",
+  "rodzaj": "przeterminowany",
+  "werdykt": "pozorne",
+  "powod": "Dla spółek będących w upadłości 30 września 2020 r. termin z art. 19 przesunięto na czas po jej zakończeniu, więc data 1 marca 2021 r. nie kończy stosowania przepisu wobec wszystkich.",
+  "dowod": "„Art. 19. Do dnia 1 marca 2021 r. do wykonywania i przenoszenia praw z akcji na okaziciela” (pdf_u/2019_1798.pdf); „1) termin określony w art. 15 ust. 1 i art. 19 przypada na pierwszy dzień po upływie okresu, o którym mowa w ust. 1;” (pdf_u/2019_1798.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "dc6a41a3cd96",
   "eli": "DU/2019/1924",
   "przepis": "art. 29 ust. 7",
   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
   "werdykt": "trafne",
-  "powod": "odesłanie w ustawie jest błędne",
-  "dowod": null,
-  "kontrola": "kontrola_100_2026-12-28.json"
+  "powod": "Przepis każe stosować art. 4 ust. 4, a art. 4 kończy się na ust. 3 i tak było od uchwalenia ustawy.",
+  "dowod": "pdf_u/2019_1924.pdf: „art. 4 ust. 4 i art. 6 stosuje się odpowiednio.” | pdf_u/2019_1924.pdf: „3. Wojewoda niezwłocznie zawiadamia organ wyższego stopnia o złożeniu wniosku o wydanie decyzji o ustaleniu lokalizacji inwestycji w zakresie budowy portu zewnętrznego oraz o wydaniu takiej decyzji. Art. 5. 1.”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
  },
  {
   "id": "5f4cca505d0f",
@@ -2688,6 +4348,16 @@
   "powod": "termin minął, przepis nadal stoi w tekście",
   "dowod": null,
   "kontrola": "kontrola_100_2026-12-28.json"
+ },
+ {
+  "id": "c5a993ab2a0b",
+  "eli": "DU/2020/1086",
+  "przepis": "arti_15-para_1",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Uproszczone postępowanie można było otworzyć tylko do 30 listopada 2021 r., a przepis nadal stoi w ustawie.",
+  "dowod": "„Art. 15. 1. Do dnia 30 listopada 2021 r. podmiot, do którego stosuje się przepisy ustawy z dnia 15 maja 2015 r. – Prawo restrukturyzacyjne” [pdf_u/2020_1086.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "5f41ae01c7c4",
@@ -2728,6 +4398,16 @@
   "powod": "Art. 15zn utracił moc 1 stycznia 2021 r., a art. 15zo pozostał w tekście i nadal do niego odsyła (działa tylko w stanie epidemii lub zagrożenia).",
   "dowod": "„może dokonać zmian i czynności, o których mowa w art. 15zn pkt 1 i 2” (pdf_u/2020_374.pdf); „Art. 15zn. (utracił moc)” (pdf_u/2020_374.pdf); „2. Przepisy art. 6 ust. 2, art. 15zn, art. 15va i art. 15vb tracą moc z dniem 1 stycznia 2021 r.” (pdf_u/2020_374.pdf)",
   "kontrola": "kontrola_100_2026-12-29.json"
+ },
+ {
+  "id": "e4940bd12295",
+  "eli": "DU/2020/374",
+  "przepis": "art. 15zzzj ust. 1",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Przepis o karze pieniężnej nadal powołuje się na obwieszczenie z art. 8, który utracił moc.",
+  "dowod": "„ustalone zgodnie z obwieszczeniem, o którym mowa w art. 8, lub z przepisami wykonawczymi wydanymi na podstawie art. 8a” (data/pdf_u/2020_374.pdf); „Art. 8. (utracił moc)” (data/pdf_u/2020_374.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "6534df95411e",
@@ -2790,6 +4470,16 @@
   "kontrola": "kontrola_100_2026-12-29.json"
  },
  {
+  "id": "92233af5b277",
+  "eli": "DU/2020/695",
+  "przepis": "arti_79-para_6a",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Uproszczona zmiana regulaminu studiów obowiązywała do 30 września 2021 r., a przepis nadal stoi w ustawie.",
+  "dowod": "„6a. Do dnia 30 września 2021 r. do zmiany regulaminu studiów nie stosuje się art. 75 ust. 2 i 4” (pdf_u/2020_695.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "a33e71dae4bd",
   "eli": "DU/2021/11",
   "przepis": "arti_43",
@@ -2810,6 +4500,16 @@
   "kontrola": "kontrola_100_2026-12-29b.json"
  },
  {
+  "id": "7c3b1d278834",
+  "eli": "DU/2021/616",
+  "przepis": "arti_2-para_2",
+  "rodzaj": "przeterminowany",
+  "werdykt": "fałszywe",
+  "powod": "Przepis zmieniono w 2022 r. i nie zawiera już daty 31 grudnia 2021 r.; termin dotyczy zresztą wykazu szpitali, a nie samego przepisu.",
+  "dowod": "„w art. 2: 1) ust. 2 otrzymuje brzmienie: „ 2. Pierwszy wykaz świadczeniodawców zakwalifikowanych do poszczególnych poziomów systemu zabezpieczenia” (html/2022_526.html); „obowiązuje do dnia 31 grudnia 2022 r.” (html/2022_526.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "c77134985eb5",
   "eli": "DU/2022/1370",
   "przepis": "art. 8 ust. 1 pkt 4",
@@ -2825,9 +4525,19 @@
   "przepis": "arti_82",
   "rodzaj": "przeterminowany",
   "werdykt": "trafne",
-  "powod": "Termin wyłączenia minął 28 lutego 2023 r., a przepis nadal stoi w tekście.",
-  "dowod": "„Do dnia 28 lutego 2023 r. nie stosuje się wymogu podawania nieodpłatnie do publicznej wiadomości raportu” (pdf_u/2022_1488.pdf)",
-  "kontrola": "kontrola_100_2026-12-29b.json"
+  "powod": "Zwolnienie z obowiązku obowiązywało do 28 lutego 2023 r., a przepis nadal stoi w tekście.",
+  "dowod": "pdf_u/2022_1488.pdf: „Art. 82. Do dnia 28 lutego 2023 r. nie stosuje się wymogu podawania nieodpłatnie do publicznej wiadomości raportu”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
+ },
+ {
+  "id": "0850b9f16c93",
+  "eli": "DU/2022/1967",
+  "przepis": "art. 29 ust. 3 pkt 1c",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "pozorne",
+  "powod": "Odesłanie jest błędne (art. 15a ust. 4 nie ma punktów), ale przepis dotyczył jednorazowych wniosków z 2024 r. i już się wyczerpał.",
+  "dowod": "„o których mowa w art. 15a ust. 4 pkt 2 – do dnia 31 kwietnia 2024 r., przy czym do dnia 30 czerwca 2024 r. gmina może złożyć jego korektę;” (pdf_u/2022_1967.pdf); „4. Wniosek o wypłatę świadczenia wyrównawczego składa się w terminie od dnia 1 kwietnia 2024 r. do dnia 31 maja 2024 r.” (pdf_u/2022_1967.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "205f87fce8c6",
@@ -2840,14 +4550,24 @@
   "kontrola": "kontrola_100_2026-12-29.json"
  },
  {
+  "id": "d95265204135",
+  "eli": "DU/2022/1967",
+  "przepis": "art. 30 ust. 4d",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "pozorne",
+  "powod": "Odesłanie jest błędne (art. 15a ust. 4 nie ma punktów), ale przepis dotyczył jednorazowego wniosku wojewody z 2024 r. i już się wyczerpał.",
+  "dowod": "„właściwy wojewoda składa jednorazowo do ministra właściwego do spraw energii” (pdf_u/2022_1967.pdf); „4f. Wojewoda może złożyć korektę wniosku w terminie do dnia 31 sierpnia 2024 r.” (pdf_u/2022_1967.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "a813d9023684",
   "eli": "DU/2022/1967",
   "przepis": "art. 30 ust. 4e",
   "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
-  "werdykt": "trafne",
-  "powod": "Art. 15a ust. 4 nie ma punktów; gminy opisuje ust. 3 pkt 2, więc odesłanie jest błędne.",
-  "dowod": "„mowa w art. 15a ust. 4 pkt 2, w terminie 30 dni od dnia złożenia wniosku” (pdf_u/2022_1967.pdf) | „4. Wniosek o wypłatę świadczenia wyrównawczego składa się w terminie od dnia 1 kwietnia 2024 r. do dnia 31 maja 2024 r.” (pdf_u/2022_1967.pdf)",
-  "kontrola": "kontrola_100_2026-12-29b.json"
+  "werdykt": "pozorne",
+  "powod": "Art. 15a ust. 4 nie ma punktów (chodziło o ust. 3 pkt 2), ale przepis dotyczył jednorazowej wypłaty środków w 2024 r. i jest już wyczerpany.",
+  "dowod": "pdf_u/2022_1967.pdf: „4. Wniosek o wypłatę świadczenia wyrównawczego składa się w terminie od dnia 1 kwietnia 2024 r. do dnia 31 maja 2024 r.” | pdf_u/2022_1967.pdf: „4f. Wojewoda może złożyć korektę wniosku w terminie do dnia 31 sierpnia 2024 r.”",
+  "kontrola": "kontrola_powtorna_2026-12-29d.json"
  },
  {
   "id": "56f29eb7189f",
@@ -2870,6 +4590,26 @@
   "kontrola": "kontrola_100_2026-12-29.json"
  },
  {
+  "id": "e147c30138e9",
+  "eli": "DU/2022/2088",
+  "przepis": "arti_13",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Zawieszenie zakazu skończyło się 30 kwietnia 2023 r., a przepis nadal stoi w tekście.",
+  "dowod": "„Art. 13. Do dnia 30 kwietnia 2023 r. nie stosuje się zakazu określonego w art. 7 ust. 7a pkt 2” (html/2022_2088.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "0522425d0a40",
+  "eli": "DU/2022/2243",
+  "przepis": "art. 19 ust. 3",
+  "rodzaj": "odeslanie_do_uchylonego",
+  "werdykt": "trafne",
+  "powod": "Przepis o zwrocie nienależnych rekompensat nadal działa, a odsyła do uchylonego art. 8 ust. 20.",
+  "dowod": "„zgodnie z ust. 2 lub art. 8 ust. 20 i art. 9 ust. 13, zarządca rozliczeń wydaje decyzję” (pdf_u/2022_2243.pdf); „20. (uchylony) 21. Rekompensata przysługuje za każdy miesiąc” (pdf_u/2022_2243.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "69ee0e02d912",
   "eli": "DU/2022/2687",
   "przepis": "art. 6 ust. 7",
@@ -2878,6 +4618,16 @@
   "powod": "odesłanie w ustawie jest błędne",
   "dowod": null,
   "kontrola": "kontrola_100_2026-12-28.json"
+ },
+ {
+  "id": "e010c2392ba3",
+  "eli": "DU/2022/2687",
+  "przepis": "art. 6 ust. 7",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "pozorne",
+  "powod": "Odesłanie jest błędne (art. 7 ust. 1 ma punkty, nie litery), ale dotyczy wniosków o rekompensaty za 2024 r., których rozliczanie zakończyło się w 2025 r.",
+  "dowod": "„o rozliczenie rekompensaty, o którym mowa w art. 7 ust. 1 lit. b, pozostawia się bez rozpoznania.” (pdf_u/2022_2687.pdf); „2) za rok 2024 – nie wcześniej niż od dnia 15 maja 2025 r. i nie później niż do dnia 31 sierpnia 2025 r.” (pdf_u/2022_2687.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "e9933af32ec7",
@@ -2920,6 +4670,16 @@
   "kontrola": "kontrola_100_2026-12-29b.json"
  },
  {
+  "id": "ae41a6901ebf",
+  "eli": "DU/2023/1234",
+  "przepis": "art. 75 ust. 1 pkt 3",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "fałszywe",
+  "powod": "Przepis wskazuje art. 32b ustawy o dowodach osobistych, a tam taki artykuł istnieje i ma potrzebne ustępy.",
+  "dowod": "„3) art. 32b w ust. 1 pkt 3 i ust. 1a” (data/pdf_u/2023_1234.pdf); „Artykuł 37 zawiera zmiany do ustawy z dnia 6 sierpnia 2010 r. o dowodach osobistych” (data/pdf_u/2023_1234.pdf); „Art. 32b. 1. Zgłoszenia, o którym mowa w art. 32a ust. 1, dokonuje się” (data/pdf_u/2010_1131.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "8cd8fc4a1b44",
   "eli": "DU/2023/1859",
   "przepis": "arti_15-para_3",
@@ -2930,6 +4690,16 @@
   "kontrola": "kontrola_100_2026-12-29.json"
  },
  {
+  "id": "caa6005aede2",
+  "eli": "DU/2023/1938",
+  "przepis": "arti_22-para_1",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Pierwszy wykaz limitów ustalano raz, a same limity obowiązywały do 30 czerwca 2024 r., więc przepis się wyczerpał, a nadal stoi w ustawie.",
+  "dowod": "„Limity te obowiązują do dnia 30 czerwca 2024 r.” (html/2023_1938.html)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "a2c9d89db1b3",
   "eli": "DU/2023/650",
   "przepis": "art. 49",
@@ -2938,6 +4708,56 @@
   "powod": "Art. 17 ma po zmianie z 2026 r. tylko ust. 1–2, ale art. 49 to jednorazowe zadanie Rady pierwszej kadencji.",
   "dowod": "„zgłosi po raz pierwszy propozycje kluczowych wskaźników jakości opieki onkologicznej” (pdf_u/2023_650.pdf) | „w terminie 2 miesięcy od dnia ustalenia składu Krajowej Rady Onkologicznej pierwszej kadencji” (pdf_u/2023_650.pdf)",
   "kontrola": "kontrola_100_2026-12-29.json"
+ },
+ {
+  "id": "1e5639ffb55f",
+  "eli": "DU/2024/1221",
+  "przepis": "art. 178 ust. 3",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "fałszywe",
+  "powod": "Przepis odsyła do art. 61 Europejskiego kodeksu łączności elektronicznej, czyli unijnej dyrektywy, a nie do tej ustawy.",
+  "dowod": "„przyjętych na podstawie art. 61 ust. 2 akapit drugi ppkt (ii) EKŁE.” [pdf_u/2024_1221.pdf]",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "b6dbb9f98f15",
+  "eli": "DU/2024/1572",
+  "przepis": "arti_100-para_2",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Przepis przejściowy miał być stosowany do 31 grudnia 2025 r., termin minął, a przepis nadal stoi w ustawie.",
+  "dowod": "„2. Do dnia 31 grudnia 2025 r. podatnicy podatku dochodowego od osób prawnych stosują przepisy art. 16j ust. 7, 10 i 11” (data/pdf_u/2024_1572.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "b4a0bfcccdbf",
+  "eli": "DU/2024/1572",
+  "przepis": "arti_99-para_2",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Przepis przejściowy miał być stosowany do 31 grudnia 2025 r., termin minął, a przepis nadal stoi w ustawie.",
+  "dowod": "„2. Do dnia 31 grudnia 2025 r. podatnicy podatku dochodowego od osób fizycznych stosują przepisy art. 22j ust. 7, 10 i 11” (data/pdf_u/2024_1572.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "6a472e69efb4",
+  "eli": "DU/2024/1863",
+  "przepis": "arti_28",
+  "rodzaj": "przeterminowany",
+  "werdykt": "trafne",
+  "powod": "Zwolnienie kontrolerów z wymogu doświadczenia skończyło się 31 grudnia 2025 r., a przepis nadal stoi w ustawie.",
+  "dowod": "„Do dnia 31 grudnia 2025 r. do kontrolerów Polskiej Agencji Nadzoru Audytowego nie stosuje się wymogu posiadania doświadczenia” (pdf_u/2024_1863.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
+  "id": "d28d3389ec9f",
+  "eli": "DU/2025/39",
+  "przepis": "art. 5 ust. 1 pkt 1 lit. b",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "trafne",
+  "powod": "W odesłaniu do art. 4 pkt 5 brakuje ustępu; właściwy przepis to art. 4 ust. 1 pkt 5.",
+  "dowod": "„b) zawartych w dokumentach, o których mowa w art. 4 pkt 5 lit. a oraz c, albo” (pdf_u/2025_39.pdf); „a) o których mowa w art. 4 ust. 1 pkt 1–4 oraz pkt 5 lit. b,” (pdf_u/2025_39.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  },
  {
   "id": "9005b5bb3b90",
@@ -2990,6 +4810,16 @@
   "kontrola": "kontrola_100_2026-12-29.json"
  },
  {
+  "id": "47be04e70b46",
+  "eli": "DU/2026/1609",
+  "przepis": "art. 7 ust. 1",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "fałszywe",
+  "powod": "Ustawa odsyła do art. 3 ust. 1 pkt 1–3, które istnieją; „pkt 13” to błąd odczytu ze zgubioną kreską.",
+  "dowod": "„o których mowa w art. 3 ust. 1 pkt 1–3, właściwy fundusz może” (pdf/2026_1609.pdf); „3) wyłączenie odpowiedzialności za spłatę należności;” (pdf/2026_1609.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
+ },
+ {
   "id": "e535a5819a1a",
   "eli": "DU/2026/1709",
   "przepis": "art. 19 ust. 2",
@@ -2998,5 +4828,15 @@
   "powod": "Nasz odczyt zgubił półpauzy: ustawa odsyła do art. 4–7 i art. 9–11, które istnieją.",
   "dowod": "„przepisy art. 4–7 i art. 9–11.” (pdf/2026_1709.pdf)",
   "kontrola": "kontrola_100_2026-12-29.json"
+ },
+ {
+  "id": "26a335fc8be7",
+  "eli": "DU/2026/465",
+  "przepis": "art. 20 ust. 2",
+  "rodzaj": "odeslanie_do_nieistniejacej_jednostki",
+  "werdykt": "fałszywe",
+  "powod": "Wskazany art. 43 ust. 9 pkt 2 istnieje i zawiera obowiązek ograniczenia ryzyka szkody, o który chodzi.",
+  "dowod": "„obowiązek, o którym mowa w art. 43 ust. 9 pkt 2.” (pdf/2026_465.pdf); „2) cofa zezwolenie udzielone temu podmiotowi i nakłada na ten podmiot obowiązek podjęcia działań ograniczających ryzyko wyrządzenia szkody” (pdf/2026_465.pdf)",
+  "kontrola": "kontrola_pelna_2026-12-29c.json"
  }
 ]

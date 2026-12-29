@@ -12,7 +12,7 @@ def act : Act where
   title := "Ustawa z dnia 11 stycznia 1938 r. o ratyfikacji podpisanych w Bernie dnia 30 czerwca 1937 r.: 1) protokołu dodatkowego do układu dodatkowego do konwencji handlowej między Polską a Szwajcarią z dnia 26 czerwca 1922 r., podpisanego dnia 3 lutego 1934 r., 2) protokołu końcowego do listy B., wymienionej w art. 2 powyższego protokołu dodatkowego."
   addrs := #["art. 1", "art. 1 pkt 1", "art. 1 pkt 2", "art. 2", "art. 3"]
   units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .art⟩, ⟨4, .art⟩]
-  refs := [⟨2, 3⟩]
+  refs := []
   repealed := []
   artNums := [1, 2, 3]
   gaps := []
@@ -42,7 +42,7 @@ def deadFaults : List Ref := []
 theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r :=
   Act.deadRef_of_check act deadFaults (by decide +kernel) (by decide +kernel)
 
-/-- Numery główne artykułów, rosnąco (art. 5a i 152^6 nie wchodzą). -/
+/-- Numery główne artykułów, rosnąco (art. 5a i 152^6 nie wchodzą, numery z uchylonych rozdziałów wchodzą). -/
 theorem art_nums_sorted : sortedB act.artNums = true := by decide +kernel
 
 /-- `act.gaps` to dokładnie luki liczone z `act.artNums` (kolejne numery różne o więcej niż 1). -/

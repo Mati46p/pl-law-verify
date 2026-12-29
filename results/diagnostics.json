@@ -150,8 +150,11 @@
   "2010_208"
  ],
  "usterki_zrodla_wg_rodzaju": {
+  "artykul_zgubiony_w_odczycie": 53,
   "brak_tekstu": 133,
-  "id_zdublowany": 2572
+  "id_zdublowany": 2572,
+  "luka_numeracji": 36,
+  "przeterminowany": 3
  },
  "usterki_prawa_wg_rodzaju": {
   "odeslanie_do_nieistniejacej_jednostki": 91,

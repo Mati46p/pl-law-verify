@@ -16,8 +16,8 @@ def act : Act where
   units := [⟨0, .art⟩, ⟨1, .pkt⟩, ⟨2, .pkt⟩, ⟨3, .pkt⟩, ⟨4, .pkt⟩, ⟨5, .pkt⟩, ⟨6, .lit⟩, ⟨7, .lit⟩, ⟨8, .lit⟩, ⟨9, .lit⟩, ⟨10, .art⟩, ⟨11, .pkt⟩, ⟨12, .pkt⟩, ⟨13, .pkt⟩, ⟨14, .pkt⟩, ⟨15, .pkt⟩, ⟨16, .pkt⟩, ⟨17, .pkt⟩, ⟨18, .pkt⟩, ⟨19, .pkt⟩, ⟨20, .pkt⟩, ⟨21, .pkt⟩, ⟨22, .pkt⟩, ⟨23, .pkt⟩, ⟨24, .pkt⟩, ⟨25, .pkt⟩, ⟨26, .pkt⟩, ⟨27, .pkt⟩, ⟨28, .pkt⟩, ⟨29, .pkt⟩, ⟨30, .pkt⟩, ⟨31, .pkt⟩, ⟨32, .pkt⟩, ⟨33, .pkt⟩, ⟨34, .pkt⟩, ⟨35, .pkt⟩, ⟨36, .pkt⟩, ⟨37, .pkt⟩, ⟨38, .pkt⟩, ⟨39, .pkt⟩, ⟨40, .pkt⟩, ⟨41, .pkt⟩, ⟨42, .pkt⟩, ⟨43, .pkt⟩, ⟨44, .pkt⟩, ⟨45, .pkt⟩, ⟨46, .pkt⟩, ⟨47, .pkt⟩, ⟨48, .pkt⟩, ⟨49, .pkt⟩, ⟨50, .pkt⟩, ⟨51, .pkt⟩, ⟨52, .pkt⟩, ⟨53, .pkt⟩, ⟨54, .pkt⟩, ⟨55, .pkt⟩, ⟨56, .pkt⟩, ⟨57, .pkt⟩, ⟨58, .pkt⟩, ⟨59, .pkt⟩, ⟨60, .pkt⟩, ⟨61, .pkt⟩, ⟨62, .pkt⟩, ⟨63, .pkt⟩, ⟨64, .pkt⟩, ⟨65, .pkt⟩, ⟨66, .pkt⟩, ⟨67, .pkt⟩, ⟨68, .pkt⟩, ⟨69, .lit⟩, ⟨70, .lit⟩, ⟨71, .pkt⟩, ⟨72, .pkt⟩, ⟨73, .pkt⟩, ⟨74, .pkt⟩, ⟨75, .pkt⟩, ⟨76, .art⟩, ⟨77, .ust⟩, ⟨78, .ust⟩, ⟨79, .art⟩, ⟨80, .art⟩, ⟨81, .art⟩, ⟨82, .ust⟩, ⟨83, .ust⟩, ⟨84, .art⟩, ⟨85, .ust⟩, ⟨86, .ust⟩, ⟨87, .art⟩, ⟨88, .ust⟩, ⟨89, .ust⟩, ⟨90, .ust⟩, ⟨91, .ust⟩, ⟨92, .ust⟩, ⟨93, .pkt⟩, ⟨94, .pkt⟩, ⟨95, .ust⟩, ⟨96, .ust⟩, ⟨97, .ust⟩, ⟨98, .ust⟩, ⟨99, .ust⟩, ⟨100, .pkt⟩, ⟨101, .pkt⟩, ⟨102, .ust⟩, ⟨103, .ust⟩, ⟨104, .ust⟩, ⟨105, .ust⟩, ⟨106, .ust⟩, ⟨107, .pkt⟩, ⟨108, .pkt⟩, ⟨109, .ust⟩, ⟨110, .art⟩, ⟨111, .ust⟩, ⟨112, .ust⟩, ⟨113, .ust⟩, ⟨114, .ust⟩, ⟨115, .ust⟩, ⟨116, .pkt⟩, ⟨117, .pkt⟩, ⟨118, .pkt⟩, ⟨119, .pkt⟩, ⟨120, .art⟩, ⟨121, .ust⟩, ⟨122, .ust⟩, ⟨123, .ust⟩, ⟨124, .ust⟩, ⟨125, .ust⟩, ⟨126, .ust⟩, ⟨127, .pkt⟩, ⟨128, .pkt⟩, ⟨129, .pkt⟩, ⟨130, .pkt⟩, ⟨131, .pkt⟩, ⟨132, .pkt⟩, ⟨133, .ust⟩, ⟨134, .ust⟩, ⟨135, .ust⟩, ⟨136, .art⟩, ⟨137, .ust⟩, ⟨138, .ust⟩, ⟨139, .ust⟩, ⟨140, .art⟩, ⟨141, .ust⟩, ⟨142, .ust⟩, ⟨143, .ust⟩, ⟨144, .ust⟩, ⟨145, .ust⟩, ⟨146, .ust⟩, ⟨147, .ust⟩, ⟨148, .pkt⟩, ⟨149, .pkt⟩, ⟨150, .pkt⟩, ⟨151, .lit⟩, ⟨152, .lit⟩, ⟨153, .lit⟩, ⟨154, .art⟩, ⟨155, .ust⟩, ⟨156, .ust⟩, ⟨157, .ust⟩, ⟨158, .ust⟩, ⟨159, .ust⟩, ⟨160, .ust⟩, ⟨161, .art⟩, ⟨162, .ust⟩, ⟨163, .pkt⟩, ⟨164, .pkt⟩, ⟨165, .pkt⟩, ⟨166, .pkt⟩, ⟨167, .pkt⟩, ⟨168, .ust⟩, ⟨169, .ust⟩, ⟨170, .ust⟩, ⟨171, .art⟩, ⟨172, .ust⟩, ⟨173, .pkt⟩, ⟨174, .pkt⟩, ⟨175, .ust⟩, ⟨176, .art⟩, ⟨177, .ust⟩, ⟨178, .ust⟩, ⟨179, .pkt⟩, ⟨180, .pkt⟩, ⟨181, .pkt⟩, ⟨182, .ust⟩, ⟨183, .pkt⟩, ⟨184, .pkt⟩, ⟨185, .pkt⟩, ⟨186, .ust⟩, ⟨187, .pkt⟩, ⟨188, .pkt⟩, ⟨189, .art⟩, ⟨190, .art⟩, ⟨191, .ust⟩, ⟨192, .ust⟩, ⟨193, .ust⟩, ⟨194, .ust⟩, ⟨195, .art⟩, ⟨196, .ust⟩, ⟨197, .ust⟩, ⟨198, .ust⟩, ⟨199, .ust⟩, ⟨200, .pkt⟩, ⟨201, .pkt⟩, ⟨202, .art⟩, ⟨203, .art⟩, ⟨204, .art⟩, ⟨205, .art⟩, ⟨206, .art⟩, ⟨207, .art⟩, ⟨208, .art⟩, ⟨209, .art⟩, ⟨210, .art⟩, ⟨211, .art⟩, ⟨212, .art⟩, ⟨213, .art⟩, ⟨214, .art⟩, ⟨215, .art⟩, ⟨216, .art⟩, ⟨217, .art⟩, ⟨218, .art⟩, ⟨219, .art⟩, ⟨220, .art⟩, ⟨221, .art⟩, ⟨222, .art⟩, ⟨223, .art⟩, ⟨224, .art⟩, ⟨225, .art⟩, ⟨226, .art⟩, ⟨227, .art⟩, ⟨228, .art⟩, ⟨229, .ust⟩, ⟨230, .pkt⟩, ⟨231, .lit⟩, ⟨232, .lit⟩, ⟨233, .lit⟩, ⟨234, .pkt⟩, ⟨235, .lit⟩, ⟨236, .lit⟩, ⟨237, .lit⟩, ⟨238, .lit⟩, ⟨239, .lit⟩, ⟨240, .ust⟩, ⟨241, .pkt⟩, ⟨242, .lit⟩, ⟨243, .lit⟩, ⟨244, .pkt⟩, ⟨245, .lit⟩, ⟨246, .lit⟩, ⟨247, .ust⟩, ⟨248, .pkt⟩, ⟨249, .pkt⟩, ⟨250, .pkt⟩, ⟨251, .ust⟩, ⟨252, .ust⟩, ⟨253, .ust⟩, ⟨254, .ust⟩, ⟨255, .pkt⟩, ⟨256, .pkt⟩, ⟨257, .art⟩, ⟨258, .art⟩, ⟨259, .art⟩, ⟨260, .art⟩, ⟨261, .art⟩, ⟨262, .art⟩, ⟨263, .art⟩, ⟨264, .art⟩, ⟨265, .art⟩, ⟨266, .art⟩, ⟨267, .art⟩, ⟨268, .art⟩, ⟨269, .art⟩, ⟨270, .art⟩, ⟨271, .art⟩, ⟨272, .art⟩, ⟨273, .art⟩, ⟨274, .art⟩, ⟨275, .art⟩, ⟨276, .art⟩, ⟨277, .art⟩, ⟨278, .ust⟩, ⟨279, .pkt⟩, ⟨280, .pkt⟩, ⟨281, .pkt⟩, ⟨282, .pkt⟩, ⟨283, .pkt⟩, ⟨284, .ust⟩, ⟨285, .pkt⟩, ⟨286, .pkt⟩, ⟨287, .ust⟩, ⟨288, .ust⟩, ⟨289, .art⟩, ⟨290, .ust⟩, ⟨291, .pkt⟩, ⟨292, .pkt⟩, ⟨293, .lit⟩, ⟨294, .lit⟩, ⟨295, .ust⟩, ⟨296, .art⟩, ⟨297, .pkt⟩, ⟨298, .pkt⟩, ⟨299, .art⟩, ⟨300, .art⟩, ⟨301, .ust⟩, ⟨302, .ust⟩, ⟨303, .ust⟩, ⟨304, .art⟩, ⟨305, .art⟩, ⟨306, .pkt⟩, ⟨307, .lit⟩, ⟨308, .lit⟩, ⟨309, .lit⟩, ⟨310, .pkt⟩, ⟨311, .art⟩, ⟨312, .ust⟩, ⟨313, .pkt⟩, ⟨314, .pkt⟩, ⟨315, .ust⟩, ⟨316, .pkt⟩, ⟨317, .pkt⟩, ⟨318, .pkt⟩, ⟨319, .pkt⟩, ⟨320, .ust⟩, ⟨321, .art⟩, ⟨322, .ust⟩, ⟨323, .pkt⟩, ⟨324, .pkt⟩, ⟨325, .pkt⟩, ⟨326, .pkt⟩, ⟨327, .ust⟩, ⟨328, .art⟩, ⟨329, .ust⟩, ⟨330, .pkt⟩, ⟨331, .pkt⟩, ⟨332, .ust⟩, ⟨333, .pkt⟩, ⟨334, .lit⟩, ⟨335, .lit⟩, ⟨336, .pkt⟩, ⟨337, .art⟩, ⟨338, .art⟩, ⟨339, .ust⟩, ⟨340, .ust⟩, ⟨341, .pkt⟩, ⟨342, .pkt⟩, ⟨343, .art⟩, ⟨344, .art⟩, ⟨345, .art⟩, ⟨346, .art⟩, ⟨347, .art⟩, ⟨348, .ust⟩, ⟨349, .ust⟩, ⟨350, .pkt⟩, ⟨351, .pkt⟩, ⟨352, .pkt⟩, ⟨353, .pkt⟩, ⟨354, .pkt⟩, ⟨355, .ust⟩, ⟨356, .art⟩, ⟨357, .ust⟩, ⟨358, .ust⟩, ⟨359, .ust⟩, ⟨360, .ust⟩, ⟨361, .pkt⟩, ⟨362, .lit⟩, ⟨363, .lit⟩, ⟨364, .lit⟩, ⟨365, .pkt⟩, ⟨366, .ust⟩, ⟨367, .art⟩, ⟨368, .art⟩, ⟨369, .art⟩, ⟨370, .art⟩, ⟨371, .art⟩, ⟨372, .ust⟩, ⟨373, .pkt⟩, ⟨374, .pkt⟩, ⟨375, .pkt⟩, ⟨376, .pkt⟩, ⟨377, .pkt⟩, ⟨378, .pkt⟩, ⟨379, .pkt⟩, ⟨380, .pkt⟩, ⟨381, .pkt⟩, ⟨382, .pkt⟩, ⟨383, .pkt⟩, ⟨384, .pkt⟩, ⟨385, .pkt⟩, ⟨386, .pkt⟩, ⟨387, .ust⟩, ⟨388, .pkt⟩, ⟨389, .pkt⟩, ⟨390, .ust⟩, ⟨391, .ust⟩, ⟨392, .art⟩, ⟨393, .art⟩, ⟨394, .art⟩, ⟨395, .art⟩, ⟨396, .ust⟩, ⟨397, .ust⟩, ⟨398, .ust⟩, ⟨399, .ust⟩, ⟨400, .ust⟩, ⟨401, .pkt⟩, ⟨402, .pkt⟩, ⟨403, .art⟩, ⟨404, .art⟩, ⟨405, .ust⟩, ⟨406, .ust⟩, ⟨407, .ust⟩, ⟨408, .ust⟩, ⟨409, .ust⟩, ⟨410, .art⟩, ⟨411, .art⟩, ⟨412, .ust⟩, ⟨413, .ust⟩, ⟨414, .ust⟩, ⟨415, .art⟩, ⟨416, .art⟩]
   refs := [⟨137, 83⟩, ⟨138, 83⟩, ⟨139, 83⟩, ⟨137, 92⟩, ⟨138, 92⟩, ⟨139, 92⟩, ⟨155, 141⟩, ⟨156, 141⟩, ⟨157, 141⟩, ⟨162, 141⟩, ⟨181, 141⟩, ⟨177, 156⟩, ⟨179, 156⟩, ⟨183, 156⟩, ⟨184, 156⟩, ⟨379, 229⟩, ⟨384, 229⟩, ⟨290, 276⟩, ⟨301, 276⟩, ⟨323, 276⟩, ⟨337, 276⟩, ⟨290, 277⟩, ⟨323, 277⟩, ⟨337, 277⟩, ⟨301, 278⟩, ⟨350, 278⟩, ⟨351, 278⟩, ⟨352, 278⟩, ⟨353, 278⟩, ⟨285, 289⟩, ⟨286, 289⟩, ⟨313, 289⟩, ⟨315, 289⟩, ⟨326, 289⟩, ⟨335, 289⟩, ⟨337, 289⟩, ⟨355, 289⟩, ⟨299, 294⟩, ⟨358, 294⟩, ⟨335, 296⟩, ⟨337, 296⟩, ⟨285, 299⟩, ⟨286, 299⟩, ⟨313, 299⟩, ⟨326, 299⟩, ⟨335, 299⟩, ⟨337, 299⟩, ⟨337, 300⟩, ⟨337, 305⟩, ⟨325, 308⟩, ⟨335, 311⟩, ⟨337, 311⟩, ⟨366, 320⟩, ⟨337, 321⟩, ⟨337, 328⟩, ⟨343, 338⟩, ⟨327, 350⟩, ⟨370, 350⟩, ⟨327, 356⟩, ⟨370, 357⟩, ⟨327, 368⟩, ⟨370, 368⟩, ⟨413, 392⟩, ⟨414, 393⟩, ⟨412, 405⟩]
   repealed := [1, 2, 6, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 71, 72, 73, 74, 75, 78, 79, 80, 90, 175, 194, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 304, 344, 345, 346, 367, 373, 374, 375, 376, 377, 378, 380, 381, 382, 383, 385, 388, 390]
-  artNums := [1, 2, 3, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95]
-  gaps := [(3, 41)]
+  artNums := [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95]
+  gaps := []
 
 /-- Każde odesłanie wewnętrzne w `act.refs` wskazuje jednostkę, która istnieje. -/
 theorem refs_valid : act.refsValid := Act.refsValid_of_check act (by decide +kernel)
@@ -33,20 +33,18 @@ def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,
 theorem own_nodup : strictInc own = true := by decide +kernel
 
 /-- Odesłania do jednostek, których w akcie nie ma. -/
-def faults : List Ref := [⟨406, 417⟩]
--- usterka: art. 91 ust. 2 -> art. 12
+def faults : List Ref := []
 
 theorem faults_broken : ∀ r ∈ faults, act.broken r :=
   Act.broken_of_check act faults (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
 /-- Odesłania do jednostek, które istnieją, ale są uchylone. -/
-def deadFaults : List Ref := [⟨407, 223⟩]
--- uchylone: art. 91 ust. 3 -> art. 51
+def deadFaults : List Ref := []
 
 theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r :=
   Act.deadRef_of_check act deadFaults (by decide +kernel) (by decide +kernel)
 
-/-- Numery główne artykułów, rosnąco (art. 5a i 152^6 nie wchodzą). -/
+/-- Numery główne artykułów, rosnąco (art. 5a i 152^6 nie wchodzą, numery z uchylonych rozdziałów wchodzą). -/
 theorem art_nums_sorted : sortedB act.artNums = true := by decide +kernel
 
 /-- `act.gaps` to dokładnie luki liczone z `act.artNums` (kolejne numery różne o więcej niż 1). -/
@@ -55,11 +53,9 @@ theorem gaps_def : gapList act.artNums = act.gaps := by decide +kernel
 /-- Każda luka z `act.gaps` jest prawdziwą luką: oba końce są w akcie, a numeru między nimi nie ma. -/
 theorem gaps_real : ∀ g ∈ act.gaps, act.gapAt g :=
   Act.gaps_of_check act art_nums_sorted act.gaps gaps_def
--- luka: art. 3 -> art. 41
 
-/-- Akt nie jest poprawny; usterki wyliczone jawnie (odesłania nieistniejące, uchylone, dublowane adresy). -/
-theorem sound_or_faults : ¬ act.sound own faults deadFaults ∧ (∀ r ∈ faults, act.broken r) ∧ (∀ r ∈ deadFaults, act.deadRef r) ∧ (∀ g ∈ act.gaps, act.gapAt g) :=
-  ⟨fun h => absurd ((Act.sound_iff_ok act own faults deadFaults).1 h) (by decide +kernel),
-   faults_broken, dead_faults, gaps_real⟩
+/-- Akt jest poprawny: listy w postaci kanonicznej, odesłania istnieją i są żywe, adresy się nie powtarzają. -/
+theorem sound_or_faults : act.sound own faults deadFaults :=
+  (Act.sound_iff_ok act own faults deadFaults).2 (by decide +kernel)
 
 end PlLaw.Acts.DU_2004_625

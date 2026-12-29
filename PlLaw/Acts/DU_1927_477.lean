@@ -12,7 +12,7 @@ open PlLaw
 def act : Act where
   eli := "DU/1927/477"
   title := "Rozporządzenie Prezydenta Rzeczypospolitej z dnia 10 czerwca 1927 r. o Państwowym Zakładzie Higieny."
-  addrs := #["art. 1", "art. 2", "art. 2 lit. a", "art. 2 lit. b", "art. 2 lit. c", "art. 2 lit. d", "art. 2 lit. e", "art. 2 lit. f", "art. 5", "art. 7", "art. 8", "art. 9", "art. 10", "art. 11", "art. 12", "art. 13", "art. 14", "art. 15", "art. 3", "art. 4"]
+  addrs := #["art. 1", "art. 2", "art. 2 lit. a", "art. 2 lit. b", "art. 2 lit. c", "art. 2 lit. d", "art. 2 lit. e", "art. 2 lit. f", "art. 5", "art. 7", "art. 8", "art. 9", "art. 10", "art. 11", "art. 12", "art. 13", "art. 14", "art. 15", "art. 4"]
   units := [⟨0, .art⟩, ⟨1, .art⟩, ⟨2, .lit⟩, ⟨3, .lit⟩, ⟨4, .lit⟩, ⟨5, .lit⟩, ⟨6, .lit⟩, ⟨7, .lit⟩, ⟨8, .art⟩, ⟨9, .art⟩, ⟨10, .art⟩, ⟨11, .art⟩, ⟨12, .art⟩, ⟨13, .art⟩, ⟨14, .art⟩, ⟨15, .art⟩, ⟨16, .art⟩, ⟨17, .art⟩]
   refs := [⟨1, 0⟩, ⟨17, 0⟩, ⟨13, 8⟩, ⟨15, 8⟩, ⟨15, 9⟩, ⟨10, 11⟩, ⟨17, 13⟩]
   repealed := []
@@ -33,8 +33,7 @@ def own : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,
 theorem own_nodup : strictInc own = true := by decide +kernel
 
 /-- Odesłania do jednostek, których w akcie nie ma. -/
-def faults : List Ref := [⟨1, 18⟩, ⟨8, 19⟩]
--- usterka: art. 2 -> art. 3
+def faults : List Ref := [⟨8, 18⟩]
 -- usterka: art. 5 -> art. 4
 
 theorem faults_broken : ∀ r ∈ faults, act.broken r :=
@@ -46,7 +45,7 @@ def deadFaults : List Ref := []
 theorem dead_faults : ∀ r ∈ deadFaults, act.deadRef r :=
   Act.deadRef_of_check act deadFaults (by decide +kernel) (by decide +kernel)
 
-/-- Numery główne artykułów, rosnąco (art. 5a i 152^6 nie wchodzą). -/
+/-- Numery główne artykułów, rosnąco (art. 5a i 152^6 nie wchodzą, numery z uchylonych rozdziałów wchodzą). -/
 theorem art_nums_sorted : sortedB act.artNums = true := by decide +kernel
 
 /-- `act.gaps` to dokładnie luki liczone z `act.artNums` (kolejne numery różne o więcej niż 1). -/
