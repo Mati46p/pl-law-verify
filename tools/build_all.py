@@ -447,12 +447,10 @@ def main() -> None:
                         usterki.append({"eli": eli, "przepis": f"art. {n}", "cytat": f"brak w odczycie, jest w: {g}", "link": lnk,
                                         "twierdzenie": "", "kategoria": "zrodlo", "rodzaj": "artykul_zgubiony_w_odczycie", **akt})
                 continue
-            if luka_to_odczyt or akt.get("tekst") == "ocr_uklad":
-                usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk, "twierdzenie": "",
-                                "kategoria": "zrodlo", "rodzaj": "artykul_zgubiony_w_odczycie", **akt})
-                continue
+            # luka bez wyjasnienia: prawodawca nie pomija numerow, a z 18 skontrolowanych luk zadna nie byla wada prawa (0/18);
+            # Lean nadal dowodzi luki w danych, ale to sprawa zrodla, nie znalezisko o prawie
             usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,
-                            "twierdzenie": f"PlLaw.Acts.{nazwa}.gaps_real", "kategoria": kat,
+                            "twierdzenie": f"PlLaw.Acts.{nazwa}.gaps_real", "kategoria": "zrodlo",
                             "rodzaj": "luka_numeracji", "zrodlo": "dowod_lean", **akt})
         for s in [x for x in held_art if x["rodzaj"] == "niezgodny_w_zakresie"]:  # bez twierdzenia Lean
             usterki.append({"eli": eli, "przepis": s["przepis"], "cytat": s["cytat"], "link": lnk,

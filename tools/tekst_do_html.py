@@ -141,6 +141,19 @@ def rozetnij_ustepy_naglowka(w: str) -> str:
     return "\n".join(wynik)
 
 
+def rozetnij_punkty(w: str) -> str:
+    """"1)rekrutuje asystentow; 2)wyznacza koordynatora; 3)..." -> punkty w osobnych wierszach (DU/2026/1556 art. 69). Tylko
+    numery kolejne od numeru, ktorym zaczyna sie wiersz, i tylko po sredniku."""
+    m = re.match(r"\s*(\d+)\)", w)
+    if not m or ";" not in w:
+        return w
+    wynik, reszta, n = [], w, int(m[1]) + 1
+    while nast := re.search(rf"(?<=;)\s*(?={n}\)\s*[a-ząćęłńóśźż])", reszta):
+        wynik.append(reszta[:nast.start()])
+        reszta, n = reszta[nast.end():], n + 1
+    return "\n".join(wynik + [reszta])
+
+
 def przygotuj_tekst(tekst: str) -> str:
     """Zrodlo w stylu ISAP (np. 1920_178.txt, Refs #112): twarde spacje jako literalne "&nbsp;" (psuja "Art.&nbsp;5.") oraz
     etykieta jednostki ("2.", "1)", "a)", "-") sama w wierszu, a tresc w kolejnych. Etykieta sklejana z nastepnym niepustym wierszem."""
@@ -275,6 +288,7 @@ def konwertuj(tekst: str, ocr: bool = False) -> str:
         tekst = cytowane_artykuly(popraw_numery_artykulow(popraw_naglowki_artykulow(tekst)))
     tekst = "\n".join(rozetnij_ustepy_naglowka(w) for w in tekst.split("\n"))
     tekst = "\n".join(rozetnij_ustepy(w) for w in tekst.split("\n"))
+    tekst = "\n".join(rozetnij_punkty(w) for w in tekst.split("\n"))
     rzym = artykuly_rzymskie(tekst)
     wzor_art = ART_RZYMSKI_RE if rzym else ART_RE
     out: list[str] = []

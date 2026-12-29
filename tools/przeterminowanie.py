@@ -66,6 +66,16 @@ NOWELIZACJA_RE = re.compile(
 UCHYLONY_RE = re.compile(r"\(\s*uchylon[aey]\s*\)", _FL)
 
 
+# "Przepisy wykonawcze/umowy/decyzje zachowuja moc do dnia D", "art. 77a ustawy zmienianej traci moc z dniem D": data konczy moc
+# czego innego niz ten przepis; dotyczy tej jednostki tylko, gdy podmiotem jest wlasna ustawa albo rozporzadzenie (Refs #123)
+MOC_RE = re.compile(r"\b(?:trac(?:i|ą)|zachowuj(?:e|ą)|pozostaj(?:e|ą)\s+w)\s+moc", _FL)
+WLASNA_MOC_RE = re.compile(r"(?:^|[.;]\s|\s)(?:niniejsz\w+\s+)?(?:ustawa|rozporządzenie|dekret|przepis(?:\s+(?:ust\.|§)\s*\d+[a-z]*)?)(?:\s+niniejsz\w+)?\s*$|^\W*$", _FL)
+UMOWA_RE = re.compile(r"(?:^|[.;]\s+)(?:Umow|Decyzj|Zezwoleni|Plan|Program)\w*\b[^;]*$")
+# "ustawy z dnia ... o ... w latach 2004-2006": lata z tytulu ustawy; "ktorzy w latach 1994-1996 nabyli prawo": lata zdarzenia
+TYTUL_RE = re.compile(r"\bustaw\w*\s+(?:z\s+dnia|o)\s[^;:]*$", _FL)
+KTORZY_RE = re.compile(r"\bktór\w+\s+$", _FL)
+
+
 def _do_daty(m: re.Match) -> datetime.date | None:
     g = m.groupdict()
     try:
@@ -102,9 +112,17 @@ def trafienia(tekst: str, dzis: datetime.date = DZIS) -> list[tuple[datetime.dat
                 continue  # "od dnia D1 r. do dnia D2 r." to okres, nie koniec obowiazywania
             if TERMIN_RE.search(_klauzula_przed(tekst, m.start()) + m.group(0)):
                 continue
+            if nazwa == "do_dnia_poczatek" and re.search(r"(?:zachowuj|pozostaj)$", m[0], _FL):
+                continue
+            if MOC_RE.match(m[0]) and not WLASNA_MOC_RE.search(tekst[:m.start()]):
+                continue
+            if nazwa == "do_dnia" and m[0].lower().startswith("obowiązuj") and UMOWA_RE.search(tekst[:m.start()]):
+                continue
             wynik.append((d, _cytat(tekst, m.start()), nazwa))
     for m in LATA_RE.finditer(tekst):
         rok = int(m["do"])
+        if TYTUL_RE.search(tekst[max(0, m.start() - 200):m.start()]) or KTORZY_RE.search(tekst[max(0, m.start() - 20):m.start()]):
+            continue
         if rok >= dzis.year or rok < int(m["od"]):
             continue
         zdanie = tekst[max(0, m.start() - 150):m.end() + 150]

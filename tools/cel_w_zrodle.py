@@ -151,10 +151,20 @@ def artykul_w_zrodle(stem: str, art: str, dane: pathlib.Path, pomin: tuple[str, 
     return None
 
 
-def rozbij_zakres(liczba: str, istniejace: set[str]) -> tuple[str, str] | None:
+ZAKRES_RE = re.compile(r"\d[a-z]?\s?[–—-]\s?\d")
+JEDNOSTKA_RE = re.compile(r"(?:\bart\.|\bust\.|\bpkt\b|§)\s*\d")
+
+
+def bez_kresek(tekst: str) -> bool:
+    """Czy odczyt zgubil polpauzy w calym akcie ("pkt 26" zamiast "pkt 2–6", DU/2026/1556): setki odeslan, prawie zadnego zakresu."""
+    n = len(JEDNOSTKA_RE.findall(tekst))
+    return n >= 50 and len(ZAKRES_RE.findall(tekst)) * 50 < n
+
+
+def rozbij_zakres(liczba: str, istniejace: set[str], min_cyfr: int = 3) -> tuple[str, str] | None:
     """"ust. 1113" ze zgubiona kreska -> ("11", "13"). Tylko gdy liczba ma >= 3 cyfry, takiej jednostki nie ma w `istniejace`
     (numery ustepow albo punktow wskazanego artykulu), a < b, oba konce istnieja i podzial jest jeden."""
-    if not liczba.isdigit() or len(liczba) < 3 or liczba in istniejace:
+    if not liczba.isdigit() or len(liczba) < min_cyfr or liczba in istniejace:
         return None
     podzialy = [(a, b) for i in range(1, len(liczba))
                 for a, b in [(liczba[:i], liczba[i:])]

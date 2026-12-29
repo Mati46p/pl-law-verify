@@ -18,6 +18,8 @@ import eli as eli_html  # noqa: E402
 import polecenia  # noqa: E402
 
 POZIOMY = {"art.": "art", "ust.": "ust", "pkt": "pkt", "lit.": "lit"}
+USTAWA_ZMIENIAJACA_RE = re.compile(r"^\s*(?:Ustawa\s+z\s+dnia\s+\d+\s+\w+\s+\d{4}\s*r\.\s*)?o\s+zmianie\s", re.I)
+DAWNE_BRZMIENIE_RE = re.compile(r"w\s+brzmieniu\s+(?:obowiązującym\s+)?(?:do|przed|sprzed)\s", re.I)
 ID_RE = re.compile(r"(?:^|-)(arti|pass|para|pint|lett|tire)_([^-]+)")
 
 
@@ -129,12 +131,14 @@ class Zmiany:
         przepis, data = sciezka_adresu(wpis["adres"]), wpis.get("data_wyroku") or wpis.get("data_ogloszenia")
         if not przepis or not data:
             return None
+        if DAWNE_BRZMIENIE_RE.search(wpis.get("cytat") or ""):
+            return "wyrok dotyczy dawnego brzmienia"
         nowela = self.zmiana_po(eli, przepis, data)
         if nowela:
             return f"zmieniony po wyroku ustawą {nowela}"
         cele = self.cele_zmieniajace(eli, przepis)
-        if not cele:
-            return None
+        if not cele:  # przepis ustawy zmieniajacej, ktory niczego dzis obowiazujacego nie wprowadza (przejsciowy, wejscie w zycie)
+            return "przepis ustawy zmieniającej: wykonany" if USTAWA_ZMIENIAJACA_RE.search(self.meta(eli).get("title") or "") else None
         nowele = [self.zmiana_po(u, j, data) for u, j in cele]
         if all(nowele):
             return (f"przepis zmieniający; jednostki w {', '.join(sorted({u for u, _ in cele}))} zmienione po wyroku "

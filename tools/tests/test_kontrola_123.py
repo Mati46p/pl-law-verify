@@ -158,3 +158,47 @@ def test_luka_nie_z_cudzej_ustawy(tmp_path):
     assert luki_wyjasnione(str(p), [(4, 6)]) == []
     p.write_text(wzor.format("Zadania wykonuje gmina. Art. 5 skreślony"), encoding="utf-8")
     assert luki_wyjasnione(str(p), [(4, 6)]) == [(4, 6)]
+
+
+def _obce(tmp_path, tresc):
+    from parse_act import parsuj
+    from tekst_do_html import konwertuj
+    p = tmp_path / "x.html"
+    p.write_text(konwertuj(tresc), encoding="utf-8")
+    w = parsuj(str(p))
+    return [o["tekst"] for o in w["odeslania"]], [o["tekst"] for o in w["odeslania_obce"]]
+
+
+def test_akt_w_czesci_wspolnej_wyliczenia(tmp_path):
+    wew, obce = _obce(tmp_path, "### Art. 1. Zakres ustawy.\n### Art. 2. Zalicza się zatrudnienie:\n1) w komórkach, o których mowa w art. 36,\n"
+                      "2) jako inspektorzy, o których mowa w art. 38 – ustawy z dnia 28 września 1991 r. o kontroli skarbowej.\n")
+    assert not wew and len(obce) == 2
+    wew, _ = _obce(tmp_path, "### Art. 1. Zakres ustawy.\n### Art. 2. Zalicza się zatrudnienie:\n1) w komórkach, o których mowa w art. 36,\n2) inne.\n")
+    assert wew == ["art. 36"]  # bez nazwy innego aktu blad zostaje znaleziskiem
+
+
+def test_punkty_w_jednym_wierszu():
+    from tekst_do_html import rozetnij_punkty
+    assert rozetnij_punkty("1)rekrutuje asystentów; 2)wyznacza osobę; 3)wspiera.").split("\n") == ["1)rekrutuje asystentów;", "2)wyznacza osobę;", "3)wspiera."]
+    assert "\n" not in rozetnij_punkty("1) kwoty; 3) inne")
+
+
+def test_zgubione_polpauzy():
+    from cel_w_zrodle import bez_kresek, rozbij_zakres
+    assert rozbij_zakres("26", {"1", "2", "3", "4", "5", "6"}, 2) == ("2", "6") and rozbij_zakres("26", {"2", "6"}) is None
+    assert bez_kresek("art. 5 ust. 2 " * 60) and not bez_kresek("art. 5 ust. 2 i art. 7–9 " * 60)
+
+
+def test_termin_innego_przepisu():
+    from przeterminowanie import trafienia
+    for t in ("Przepisy wykonawcze wydane na podstawie art. 18 zachowują moc do dnia 31 grudnia 2016 r.",
+              "Przepis art. 77a ustawy zmienianej w art. 1 traci moc z dniem 1 lipca 2017 r.",
+              "Do dnia 31 grudnia 1998 r. zachowują moc przepisy wydane na podstawie art. 18.",
+              "Umowa, o której mowa w art. 7 ust. 1, obowiązuje do dnia 31 grudnia 2023 r.",
+              "Do podatników, którzy w latach 1994-1996 nabyli prawo, stosuje się ust. 4.",
+              "Stosuje się przepisy ustawy z dnia 29 kwietnia 2004 r. o wsparciu tworzenia w latach 2004–2006 lokali socjalnych."):
+        assert trafienia(t) == [], t
+    for t in ("Przepis ust. 5 obowiązuje do dnia 31 sierpnia 2006 r.", "Ustawa traci moc z dniem 31 grudnia 2019 r.",
+              "Do dnia 31 grudnia 2019 r. do ewidencji odpadów stosuje się przepisy dotychczasowe.",
+              "Stawki te stosuje się do dnia 31 grudnia 2022 r.", "W latach 2018–2020 przepisy art. 14 stosuje się odpowiednio."):
+        assert trafienia(t), t
