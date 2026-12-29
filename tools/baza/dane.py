@@ -151,6 +151,8 @@ class Baza:
         wynik = []
         for zrodlo in ("faults", "ext_faults"):
             for u in self._lista(zrodlo):
+                if u.get("kategoria") == "regula" and kategoria != "regula":
+                    continue  # zdjete regula (#126): tylko na wyrazne zyczenie
                 e = normalizuj_eli(u.get("eli"))
                 if eli_n and e != eli_n:
                     continue

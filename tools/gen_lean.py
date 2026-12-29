@@ -181,13 +181,17 @@ def generuj_pelny(html: str, eli: str, title: str,
                   luki_out: list | None = None,
                   held: list | None = None,
                   held_out: list | None = None,
-                  w: dict | None = None) -> tuple[str, int, int, list[dict], list[dict]]:
+                  w: dict | None = None,
+                  regula_out: list | None = None,
+                  held_pominiete: list | None = None) -> tuple[str, int, int, list[dict], list[dict]]:
     """Jak `generuj`, plus listy usterek prawa: do nieistniejacych i do uchylonych jednostek.
     `duble_out` (opcjonalna lista) dostaje pary (k, [id_html...]) dla kazdego twierdzenia `dup_k`.
     `luki_out` (opcjonalna lista) dostaje {"przepis", "cytat"} dla kazdej luki w numeracji artykulow.
     `held` = wpisy wyrokow TK dla aktu ({"adres", "wyrok", "sygnatura", "utrata_mocy", "cytat", ...});
     `w` = gotowy wynik parsuj(html), gdy wolajacy juz go ma.
-    `held_out` dostaje usterki {"rodzaj": "uznany_niezgodny"|"odeslanie_do_niezgodnego", "przepis", "cytat", "dopasowanie"}."""
+    `held_out` dostaje usterki {"rodzaj": "uznany_niezgodny"|"odeslanie_do_niezgodnego", "przepis", "cytat", "dopasowanie"}.
+    `regula_out` dostaje znaleziska, ktore zdejmuje regula (#126): odeslania do uchylonych z przepisow koncowych i przejsciowych
+    oraz wpisy TK z `held_pominiete` (pole "pominiety"); kazde z polem "regula". Kodu Lean nie zmieniaja."""
     w = w or parsuj(html)
     teksty = {j["id"]: j["tekst"] for j in w["jednostki"]}
     numery: dict[tuple, int] = {}
@@ -240,18 +244,23 @@ def generuj_pelny(html: str, eli: str, title: str,
     # "Art. 20. (pominięte)": tekst ujednolicony opuszcza tresc, ktora stoi w ogloszonej ustawie; o jego ustepach nic nie wiemy (#123)
     pominiete = {src(j["id"]) for j in w["jednostki"] if j["rodzaj"] == "art" and POMINIETY_RE.search(j["tekst"])}
 
-    held_adr: dict[tuple, dict] = {}  # adres jednostki uznanej za niezgodna -> wpis wyroku
-    zakresowe: dict[tuple, dict] = {}  # wyrok "w zakresie": przepis niezgodny tylko czesciowo, NIE trafia do heldUnits
-    for hw in held or []:
-        ha = adres_z_tekstu(hw["adres"])
-        if ha in istniejace and ha not in martwe:
-            if hw.get("w_zakresie"):
-                zakresowe.setdefault(ha, hw)
-            else:
-                held_adr.setdefault(ha, hw)
-    for ha in list(zakresowe):
-        if ha in held_adr:  # wyrok pelny wygrywa nad zakresowym
-            del zakresowe[ha]
+    def wg_adresu(wpisy) -> tuple[dict, dict]:
+        pelne: dict[tuple, dict] = {}  # adres jednostki uznanej za niezgodna -> wpis wyroku
+        czesciowe: dict[tuple, dict] = {}  # wyrok "w zakresie": przepis niezgodny tylko czesciowo, NIE trafia do heldUnits
+        for hw in wpisy or []:
+            ha = adres_z_tekstu(hw["adres"])
+            if ha in istniejace and ha not in martwe:
+                (czesciowe if hw.get("w_zakresie") else pelne).setdefault(ha, hw)
+        for ha in list(czesciowe):
+            if ha in pelne:  # wyrok pelny wygrywa nad zakresowym
+                del czesciowe[ha]
+        return pelne, czesciowe
+
+    held_adr, zakresowe = wg_adresu(held)
+    pom_adr, pom_zakresowe = wg_adresu(held_pominiete)
+    # to, co pokazuje czynny wyrok, nie wraca drugi raz jako zdjete regula
+    pom_adr = {a: hw for a, hw in pom_adr.items() if a not in held_adr}
+    pom_zakresowe = {a: hw for a, hw in pom_zakresowe.items() if a not in held_adr and a not in zakresowe}
     zgubione_kreski = bez_kresek(" ".join(teksty.values()))
     przejsciowe = artykuly_przejsciowe(pathlib.Path(html).read_text(encoding="utf-8", errors="replace"))
     dobre, zle, szczegoly = [], [], []
@@ -267,18 +276,26 @@ def generuj_pelny(html: str, eli: str, title: str,
         if o.get("zakres_wewn") and (cel not in istniejace or cel in martwe):
             continue  # srodek zakresu "art. a-b": uchylony/brakujacy czlon to nie usterka, tylko konce zakresu (#44)
         para = (nr(s), nr(cel), o["tekst"])
-        if cel in istniejace and cel in martwe and (
-                any(KONCOWE_RE.search(teksty.get(x, "")) for x in [o["z"]] + rodzice(o["z"])) or przejsciowy(teksty, o["z"])
-                or w_rozdziale_przejsciowym(o["z"], przejsciowe)):
-            continue  # przepis koncowy, jednorazowy albo wskazujacy dawne brzmienie: historia, nie usterka (check_refs.przejsciowy)
         if cel in istniejace and cel in martwe:
-            martwe_ref.append(para)
-            szczegoly_uch.append({"przepis": tekst_adresu(s), "odeslanie": o["tekst"],
-                                  "cel": tekst_adresu(cel),
-                                  "cytat": wycinek(teksty.get(o["z"], ""), o["tekst"])})
+            wpis = {"przepis": tekst_adresu(s), "odeslanie": o["tekst"], "cel": tekst_adresu(cel),
+                    "cytat": wycinek(teksty.get(o["z"], ""), o["tekst"])}
+            # przepis koncowy, jednorazowy albo wskazujacy dawne brzmienie: zwykle historia, nie usterka (check_refs.przejsciowy);
+            # poza Lean, ale nie ginie: o pokazaniu decyduje ocena pojedyncza (#126)
+            if any(KONCOWE_RE.search(teksty.get(x, "")) for x in [o["z"]] + rodzice(o["z"])):
+                regula = "przepis końcowy (o wejściu w życie albo utracie mocy)"
+            elif przejsciowy(teksty, o["z"]):
+                regula = "przepis przejściowy, jednorazowy albo wskazujący dawne brzmienie"
+            elif w_rozdziale_przejsciowym(o["z"], przejsciowe):
+                regula = "rozdział z przepisami przejściowymi"
+            else:
+                martwe_ref.append(para)
+                szczegoly_uch.append(wpis)
+                continue
+            if regula_out is not None:
+                regula_out.append({**wpis, "rodzaj": "odeslanie_do_uchylonego", "regula": regula})
         elif cel in istniejace:
             dobre.append(para)
-            if cel in held_adr:
+            if cel in held_adr or cel in pom_adr:
                 dobre_szcz[para] = wycinek(teksty.get(o["z"], ""), o["tekst"])
         elif rozbij_zakres(cel[-1][1], {a[-1][1] for a in istniejace if len(a) == len(cel) and a[:-1] == cel[:-1]
                                         and a[-1][0] == cel[-1][0]}, 2 if zgubione_kreski else 3):
@@ -320,20 +337,28 @@ def generuj_pelny(html: str, eli: str, title: str,
         return {"zrodlo": "mechaniczne", "wyrok": hw["wyrok"], "sygnatura": hw.get("sygnatura"),
                 "data_ogloszenia": hw.get("data_ogloszenia"), "utrata_mocy": hw["utrata_mocy"],
                 "w_zakresie": hw.get("w_zakresie", False)}
+    def wpis_tk(rodzaj, przepis, cytat, hw):
+        return {"rodzaj": rodzaj, "przepis": przepis, "cytat": cytat, "dopasowanie": dop(hw)}
+
+    def usterki_tk(pelne, czesciowe) -> list[dict]:
+        wynik = [wpis_tk("uznany_niezgodny", tekst_adresu(a), f"wyrok TK {hw.get('sygnatura') or hw['wyrok']}: {hw.get('cytat', '')}", hw)
+                 for a, hw in pelne.items()]
+        po_numerze = {numery[a]: hw for a, hw in pelne.items()}
+        wynik += [wpis_tk("odeslanie_do_niezgodnego", adresy[p[0]], dobre_szcz[p], po_numerze[p[1]])
+                  for p in dobre if p[1] in po_numerze]
+        # bez Lean: mechaniczne dopasowanie sentencji, rodzina nieaktualne
+        wynik += [wpis_tk("niezgodny_w_zakresie", tekst_adresu(a),
+                          f"wyrok TK {hw.get('sygnatura') or hw['wyrok']} (w zakresie): {hw.get('cytat', '')}", hw)
+                  for a, hw in czesciowe.items()]
+        return wynik
+
     if held_out is not None:
-        for a, hw in held_adr.items():
-            held_out.append({"rodzaj": "uznany_niezgodny", "przepis": tekst_adresu(a),
-                             "cytat": f"wyrok TK {hw.get('sygnatura') or hw['wyrok']}: {hw.get('cytat', '')}",
-                             "dopasowanie": dop(hw)})
-        for para in held_ref:
-            hw = held_adr[next(a for a in held_adr if numery[a] == para[1])]
-            held_out.append({"rodzaj": "odeslanie_do_niezgodnego", "przepis": adresy[para[0]],
-                             "cytat": dobre_szcz[para], "dopasowanie": dop(hw)})
-    if held_out is not None:
-        for a, hw in zakresowe.items():  # bez Lean: mechaniczne dopasowanie sentencji, rodzina nieaktualne
-            held_out.append({"rodzaj": "niezgodny_w_zakresie", "przepis": tekst_adresu(a),
-                             "cytat": f"wyrok TK {hw.get('sygnatura') or hw['wyrok']} (w zakresie): {hw.get('cytat', '')}",
-                             "dopasowanie": dop(hw)})
+        held_out.extend(usterki_tk(held_adr, zakresowe))
+    if regula_out is not None:
+        for adr, hw in pom_adr.items():
+            regula_out.extend({**u, "regula": hw["pominiety"]} for u in usterki_tk({adr: hw}, {}))
+        for adr, hw in pom_zakresowe.items():
+            regula_out.extend({**u, "regula": hw["pominiety"]} for u in usterki_tk({}, {adr: hw}))
     units = [f"⟨{numery[a]}, .{a[-1][0]}⟩" for a in sorted(istniejace, key=numery.__getitem__)]
     dobre.sort(key=lambda p: p[1])
     zle.sort(key=lambda p: p[1])

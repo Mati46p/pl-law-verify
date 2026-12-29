@@ -80,7 +80,7 @@ def zaladuj_istniejace(korzen=KORZEN, wyjscie=KATALOG, kto="odczyt (werdykty_ust
     import export_prawo
     korzen, wyjscie = Path(korzen), Path(wyjscie)
     wyjscie.mkdir(parents=True, exist_ok=True)
-    faults = export_prawo.wczytaj(korzen / "results" / "faults.json", [])
+    faults = [u for u in export_prawo.wczytaj(korzen / "results" / "faults.json", []) if u.get("kategoria") != "regula"]
     werdykty = export_prawo.wczytaj(korzen / "results" / "werdykty_usterek.json", [])
     idx = export_prawo.indeks_werdyktow(werdykty)
     id_wg_werdyktu = {}

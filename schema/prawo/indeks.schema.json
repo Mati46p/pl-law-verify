@@ -96,6 +96,16 @@
           "minimum": 0,
           "description": "ustawy w mocy (results/eli_w_mocy.json) z modulem w PlLaw/Acts, takze te bez znalezisk"
         },
+        "ukryteBezOceny": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "znaleziska zdjete regula bez rozstrzygajacej oceny: poza eksportem"
+        },
+        "wygasle": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "wygasle.json: liczba przepisow"
+        },
         "odrzucone": {
           "type": "integer",
           "minimum": 0,

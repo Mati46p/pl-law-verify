@@ -55,12 +55,26 @@ def main() -> None:
         print(f"ocen: {len(oceny)}")
     from export_prawo import id_wniosku
     oceny = json.loads((kat / "oceny_znalezisk.json").read_text(encoding="utf-8"))
-    widoczne = [u for u in json.loads((kat / "faults.json").read_text(encoding="utf-8")) if u["kategoria"] in ("prawo", "niepewne")]
-    r, licz = Rejestr(oceny), {}
-    for uid, u in {id_wniosku(u): u for u in widoczne}.items():
-        w = (r.ocena(uid) or {}).get("werdykt", "bez oceny")
-        licz[w] = licz.get(w, 0) + 1
-    print("widoczne:", licz)
+    widoczne, regula = policz(json.loads((kat / "faults.json").read_text(encoding="utf-8")), oceny, id_wniosku)
+    print("widoczne:", widoczne)
+    print("zdjete regula:", regula)
+
+
+def policz(usterki: list[dict], oceny: list[dict], id_wniosku) -> tuple[dict, dict]:
+    """Werdykty osobno dla widocznych i dla zdjetych regula (#126); wpis widoczny nie liczy sie drugi raz."""
+    r, widziane, wyniki = Rejestr(oceny), set(), []
+    for kategorie in (("prawo", "niepewne"), ("regula",)):
+        licz: dict[str, int] = {}
+        for u in usterki:
+            uid = id_wniosku(u)
+            # przeterminowane ocenia tools/wygasle.py, eksport ich z faults.json nie bierze
+            if u["kategoria"] not in kategorie or u["rodzaj"] == "przeterminowany" or uid in widziane:
+                continue
+            widziane.add(uid)
+            w = (r.ocena(uid) or {}).get("werdykt", "bez oceny")
+            licz[w] = licz.get(w, 0) + 1
+        wyniki.append(licz)
+    return wyniki[0], wyniki[1]
 
 
 if __name__ == "__main__":

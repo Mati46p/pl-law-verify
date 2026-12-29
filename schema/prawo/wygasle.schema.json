@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://z-dykty.pl/schema/prawo/wygasle.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "wersja",
+    "wygasle"
+  ],
+  "properties": {
+    "wersja": {
+      "const": "1"
+    },
+    "wygasle": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "eli",
+          "tytul",
+          "przepis",
+          "przepisCzytelny",
+          "cytat",
+          "dataKonca",
+          "uwaga",
+          "link"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "eli": {
+            "type": "string"
+          },
+          "tytul": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "przepis": {
+            "type": "string"
+          },
+          "przepisCzytelny": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "cytat": {
+            "type": "string"
+          },
+          "dataKonca": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "uwaga": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "link": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
