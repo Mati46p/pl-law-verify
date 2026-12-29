@@ -17,11 +17,11 @@
       "zrodlo": "policzone z PlLaw/**/*.lean przez tools/benchmark_jednostki.py (wszystkie *.lean w PlLaw)"
     },
     "jednostki": {
-      "wartosc": 128761,
+      "wartosc": 128765,
       "zrodlo": "policzone z PlLaw/**/*.lean przez tools/benchmark_jednostki.py (suma .art w units, 16445 plikow PlLaw/Acts)"
     },
     "twierdzenia": {
-      "wartosc": 171320,
+      "wartosc": 171267,
       "zrodlo": "policzone z PlLaw/**/*.lean przez tools/benchmark_jednostki.py (linie ^(theorem|lemma)\b)"
     },
     "sorry": {
