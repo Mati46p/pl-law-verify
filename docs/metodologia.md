@@ -79,14 +79,27 @@ okazało się wadą.
 - Twierdzenie Lean przy odesłaniu mówi: „w danych nie ma takiej jednostki”. Jeśli parser przypisał odesłanie do złego aktu albo
   zgubił jednostkę, twierdzenie jest prawdziwe, a znalezisko fałszywe.
 
-Program nie zgłasza (#123):
+Reguły oznaczają wskazanie (`kategoria: regula` z powodem) zamiast je kasować (#126). Na listę wraca tylko takie, które ma ocenę
+„trafne”; pozostałe liczy pole `ukryteBezOceny`. Reguły dotyczą:
 
 - odesłania do innej ustawy, rozporządzenia albo aktu UE (wcześniej czytanego jako wewnętrzne), także przez „tej ustawy” po nazwie aktu,
 - wyroku TK, gdy przepis po wyroku zmieniono, uchylono albo wyrok dotyczył aktu jednorazowego lub nowelizacji już wchłoniętej,
 - odesłania do przepisu **uchylonego** z rozdziału przejściowego, epizodycznego albo końcowego; odesłania do nieistniejących zostają,
 - terminu, który dotyczy cudzego przepisu, budżetu, umowy albo zdarzenia.
 
-Znany koszt tych reguł: jedna wada oceniona wcześniej jako trafna zniknęła (DU/1995/78 art. 32 ust. 2).
+Koszt tych reguł zmierzony w #126: wśród 467 ocenionych ukrytych wskazań było 12 prawdziwych wad spoza listy i wróciły one na listę.
+Osiem kolejnych powtarzało wadę już pokazaną (ten sam wyrok, sąsiedni adres). Wcześniejsza informacja o jednej zgubionej wadzie była błędna.
+
+**Przepisy wygasłe to osobna lista, nie wady** (decyzja właściciela, #127). Przepis trafia na nią, gdy jego własny okres stosowania
+minął, a on nadal stoi w tekście ustawy (np. „w 2017 r. rezydentura jest finansowana z…”).
+
+1. `tools/wygasle.py` szuka w obowiązujących ustawach dat, lat i okresów, które minęły: 6508 kandydatów w 777 ustawach. Pomija ustawy
+   zmieniające i budżetowe, bo wygasają z natury.
+2. Model czyta każdego kandydata i ocenia: tak albo nie; wątpliwość to „nie” (`results/wygasle_oceny.json`).
+3. `tools/wygasle_lista.py` łączy punkty jednego ustępu i dokłada przepisy ocenione wcześniej z innych aktów: 2988 wpisów w 611 aktach.
+
+Druga, niezależna ocena 240 kandydatów zgodziła się z pierwszą w 225 (94%); ze 127 ocenionych „tak” potwierdziła 119. Na liście może więc
+być kilka procent wpisów wątpliwych. Ustawy zmieniające są pokryte wyrywkowo.
 
 ## 7. Trafność
 
@@ -102,7 +115,11 @@ aktach zmieniających i wyrokach. Prawnik ocen nie sprawdzał.
 - Rejestr: `results/oceny_znalezisk.json`, składany przez `tools/oceny.py` z plików `results/kontrola_*.json`. Ocena trzyma się
   wyłącznie `id` znaleziska (akt, przepis, rodzaj, cytat); zmiana cytatu wymaga nowej oceny. Nowsza kontrola wygrywa.
 - Eksport: trafne na liście z `werdykt` i `uwaga` (powód), pozorne i fałszywe w `odrzucone[]`.
-- Powtarzalność: 30 losowych znalezisk ocenionych drugi raz bez wglądu w pierwszą ocenę, zgodnych 29. Osobno 16 najstarszych ocen
+- Na liście zostaje tylko wada potwierdzona przez **dwie niezależne oceny**; sporne są pozorne. W drugiej ocenie całej listy (125 wpisów,
+  które miały jedną) potwierdziło się 105, a 18 z 18 pozornych dorzuconych dla kontroli znów wyszło jako pozorne. Dwadzieścia odrzuconych
+  to nie pomyłki odczytu, tylko przepisy wyczerpane, martwe albo po wykonanym wyroku.
+- Jeden wyrok i jeden przepis to jeden wpis, także gdy program wskazał go pod dwoma adresami.
+- Wcześniejsza próba powtarzalności: 30 losowych znalezisk ocenionych drugi raz bez wglądu w pierwszą ocenę, zgodnych 29. Osobno 16 najstarszych ocen
   „trafne” zapisanych bez cytatu: zgodnych 12, cztery zmienione na pozorne. To miara spójności, nie poprawności. Każda trafna ma dziś cytat.
 
 **Kontrole losowe programu**, po 100 znalezisk, przed oceną pojedynczą:
@@ -119,7 +136,15 @@ znaleziska zamiast kolejnych poprawek.
 - **Lean działa poprawnie** (próbka z 2026-12-28): 84 moduły skompilowane od nowa, 65 z 65 znalezisk z dowodem jest na liście objętej
   twierdzeniem, tylko standardowe aksjomaty, 9 z 9 celowo zepsutych modułów odrzuconych. 32 z tych 65 były mimo to fałszywe.
 - Bramka danych pomyłek odczytu nie wykrywa: kryterium „odesłania” pomija znaleziska z kategorii `prawo`.
-- Nie mierzymy, ile prawdziwych wad program przeoczył.
+
+**Ile wad program przeoczył (#126).** Dwa osobne pomiary:
+
+- *Wskazane, ale ukryte przez reguły.* Z 1368 dawnych wskazań reguły ukryły 1085, w tym 920 bez oceny. Oceniliśmy 467: próbę warstwową 149
+  i wszystkie z grup, w których trafiały się wady (przepis uchylony, wyrok TK, termin). W pozostałych dwóch grupach próba nie znalazła
+  ani jednej wady (0 z 45 odesłań do nieistniejącej jednostki, 0 z 14 luk w numeracji).
+- *Niewskazane wcale.* Model przeczytał 120 losowych fragmentów po 8000 znaków z 1263 ustaw. Znalazł 2 błędne odesłania spoza listy
+  (DU/2010/857 art. 45a ust. 6, DU/2000/948 art. 81 ust. 6), co daje szacunek ok. 210 w całym zbiorze, z przedziałem 95% od 0 do 520.
+  Lista wad **nie jest więc kompletna** i może obejmować mniejszość urwanych odesłań. Tych dwóch jeszcze na niej nie ma.
 
 ## 8. Sprzeczności
 
@@ -151,7 +176,7 @@ wynika z dowodu z sekcji 3, a silnik dostarczył tekst 32 ustaw, także objętyc
 ## 11. Czego metoda nie obejmuje
 
 - Zgodności odczytu z oryginałem: Lean ufa danym z parsera i OCR.
-- Oceny prawnika: znaleziska ocenia model. Wady przeoczone przez program nie są policzone.
+- Oceny prawnika: znaleziska ocenia model. Liczba wad przeoczonych jest tylko oszacowana z małej próby (sekcja 7).
 - Przepisów, które wejdą w życie później, i 217 nowel bez tekstu HTML: odesłanie do nich może wyglądać na urwane.
 - Sprzeczności poza opisanymi fragmentami.
 - Orzecznictwa poza wyrokami TK, prawa UE, historii prawa (dat uchylenia w źródłach praktycznie nie ma, #65).
