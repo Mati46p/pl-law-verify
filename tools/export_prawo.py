@@ -62,7 +62,7 @@ def wczytaj(sciezka, domyslne):
 
 
 _SEGMENTY = {"arti": "art.", "para": "§", "pass": "ust.", "pint": "pkt", "lett": "lit.", "tire": "tiret"}
-_CZYTELNY_RE = re.compile(r"^art\. \S+")
+_CZYTELNY_RE = re.compile(r"^(?:art\.|§) \S+")
 _ZAL_RE = re.compile(r"^zal_([0-9][0-9A-Za-z]*)$")
 _SEG_RE = re.compile(r"^(arti|para|pass|pint|lett|tire)_([0-9A-Za-z][0-9A-Za-z_]*)$")
 
