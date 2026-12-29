@@ -46,6 +46,11 @@ class SprawdzTest(unittest.TestCase):
         self.assertEqual(w["tekst_pierwotny"]["akty"], ["DU/2000/3", "DU/2000/4"])
         self.assertEqual(wyniki(pokrycie=p["akty"])["ma_tekst"]["liczba"], 2)  # sama lista tez dziala
 
+    def test_zrodlo_brak_to_nie_tekst(self):
+        """2026-12-29: "brak" liczylo sie jako zrodlo, wiec ma_tekst nie moglo sie zaczerwienic (#123)."""
+        p = {"akty": [{"akt": e, "zrodlo": "brak" if e == "DU/2000/2" else "html", "sparsowany": True} for e in WSZ]}
+        self.assertEqual(wyniki(pokrycie=p)["ma_tekst"]["akty"], ["DU/2000/2"])
+
     def test_silnik_jest_informacja_a_nie_kryterium(self):
         """Decyzja wlasciciela 2026-12-22: bramka mierzy dane, zgodnosc silnika idzie do raportu."""
         self.assertNotIn("zgodnosc_silnika", wyniki())

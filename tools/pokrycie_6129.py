@@ -5,7 +5,7 @@ Wejscie: wykaz ELI (JSON {"DU": [...]} lub sama lista; bierzemy type == "Ustawa"
   zrodla tekstu w katalogu danych (zmienna PLV_DATA, domyslnie <repo>/data):
   html (niepusty RRRR_POZ.html), html_tj (niepusty), pdf_tekst (RRRR_POZ.txt), ocr_uklad / ocr_poprawione
   (katalog RRRR_POZ z p-*.txt), lawcodex (du-RRRR-POZ-*.md w dowolnym podkatalogu).
-Wyjscie: results/pokrycie_6129.json = {"akty": [{"akt": "DU/R/P", "zrodlo": html|html_tj|lawcodex|ocr|pdf_tekst|brak,
+Wyjscie: results/pokrycie_6129.json = {"akty": [{"akt": "DU/R/P", "zrodlo": html|html_tj|lawcodex|ocr|pdf_tekst|tekst_reczny|brak,
   "sparsowany": bool, ...}], "podsumowanie": {...}}; sparsowany = istnieje PlLaw/Acts/DU_R_P.lean.
 Dodatkowe pola: status, tylko_pdf (ELI nie ma HTML), zrodla (wszystkie znalezione), pdf (PDF pobrany), brak (powod).
 Zrodlo = pierwsze wg kolejnosci html, html_tj, ocr, pdf_tekst, lawcodex.
@@ -20,7 +20,7 @@ from collections import Counter
 import zrodla_tekstu
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-KOLEJNOSC = ("html", "html_tj", "ocr", "pdf_tekst", "lawcodex")
+KOLEJNOSC = ("html", "html_tj", "ocr", "pdf_tekst", "lawcodex", "tekst_reczny")
 LAWCODEX_RE = re.compile(r"^du-(\d{4})-(\d+)(?:-|\.md$)")
 
 
@@ -101,6 +101,7 @@ def indeks_zrodel(dane: pathlib.Path) -> dict[str, set[str]]:
         "ocr": ocr,
         "pdf_tekst": _niepuste_pliki(dane / "pdf_tekst", ".txt"),
         "lawcodex": _lawcodex(dane / "lawcodex"),
+        "tekst_reczny": _niepuste_pliki(dane / "tekst_reczny", ".txt"),
     }
 
 
