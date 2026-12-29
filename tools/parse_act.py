@@ -103,7 +103,7 @@ INNY_AKT_RE = re.compile(rf"(?:{_NAZWY_WLASNE})\b|ustaw\w+\s+z\s+dnia|Dz\.\s*U\.
                          r"|\bkodeks\w*\s+(?:karn|cywiln|pracy|postęp|rodzin|handl|wykrocz|morsk|spółek|drogow|celn)\w*|\bprawo\s+karne\b")
 # czesc wspolna po ostatnim punkcie: "b) ... - ustawy z dnia 28 wrzesnia 1991 r. o kontroli skarbowej", "3) ... - Ordynacji podatkowej"
 ROZPORZADZENIE_UE_RE = re.compile(r"rozporządzeni\w+\s+(?:\([A-Z, ]+\)\s*)?\d+/\d+")
-CZESC_WSPOLNA_RE = re.compile(rf"[–—-]\s*(?:przepis\w+\s+)?(?:ustaw\w+\s+(?:z\s+dnia|o\s)|(?:{_NAZWY_WLASNE})\b|(?:rozporządzeni|dyrektyw|konwencj|dekret)\w*)")
+CZESC_WSPOLNA_RE = re.compile(rf"[–—-]\s*(?:przepis\w+\s+)?(?:ustaw\w+\s+(?:z\s+dnia|o\s)|(?:{_NAZWY_WLASNE})\b|(?:rozporządzeni[ea]|dyrektyw[ay]|konwencji|dekretu)\s+(?:Parlamentu|Rady|Komisji|Prezydenta|nr\b|\(|\d|z\s+dnia))")
 NOWELA_ART_RE = re.compile(r"Art\.\s*\S+\s+(?:W\s+)?(?:ustawie|rozporządzeniu|dekrecie|Kodeksie)\b.{0,1500}?(?:wprowadza\s+się\s+(?:następujące\s+)?zmiany|otrzymuj\w+\s+brzmienie|zmienia\s+się\s+następująco)", re.S)
 # ustawa zmieniajaca inne akty: brakujacy cel odeslania w jej przepisach to prawie zawsze akt zmieniany
 NOWELA_RE = re.compile(r"wprowadza\s+się\s+(?:następujące\s+)?zmiany|otrzymuj\w+\s+brzmienie|zmienia\s+się\s+następująco|ulega\s+zmianie")

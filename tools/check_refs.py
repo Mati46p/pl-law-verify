@@ -56,6 +56,10 @@ PRZEJSCIOWY_RE = re.compile(
     r"|dni(?:a|em|u)\s+(?:ogłoszenia\s+|wejścia\s+w\s+życie\s+)(?:niniejszej\s+)?ustawy"
     r"|po\s+raz\s+pierwszy|\bdo\s+czasu\b|pozostaj[eą]\s+w\s+mocy|zachowuj[eą]\s+moc|przepisy\s+dotychczasowe"
     r"|\((?:zawierający|zawierająca)\s", re.I)
+# Oznaki, przy ktorych nieistniejacy cel mial prawo istniec: samo "do czasu wydania decyzji" ani "w brzmieniu nadanym" go nie tlumaczy
+PRZEJSCIOWY_SCISLE_RE = re.compile(
+    r"w\s+brzmieniu\s+(?:obowiązującym|dotychczasowym|sprzed)|(?:dni(?:a|em|u)|przed)\s+wejści(?:a|em|u)\s+w\s+życie\s+(?:niniejszej\s+|tej\s+)?ustawy"
+    r"|po\s+raz\s+pierwszy|przepisy\s+dotychczasowe|\((?:zawierający|zawierająca)\s", re.I)
 # "(Dz. U. z 2001 r. ...)", "ustawy z dnia 6 czerwca 1997 r.", "rozporzadzenia ... 2017/1129": rok aktu, nie termin
 ROK_AKTU_RE = re.compile(r"\((?:Dz\.|M\.\s*P)[^)]*\)|\b(?:ustaw|rozporządze|dyrektyw|decyzj|konwencj|umow|dekret|kodeks)\w*[^.;]{0,120}?\bz\s+dnia\s+\d+\s+\w+\s+\d{4}\s*r?\.?"
                          r"|\d{4}/\d+|\bz\s+\d{4}\s*r\.\s*(?:poz|Nr)\b", re.I)

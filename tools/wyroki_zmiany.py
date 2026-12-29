@@ -20,6 +20,7 @@ import polecenia  # noqa: E402
 POZIOMY = {"art.": "art", "ust.": "ust", "pkt": "pkt", "lit.": "lit"}
 USTAWA_ZMIENIAJACA_RE = re.compile(r"^\s*(?:Ustawa\s+z\s+dnia\s+\d+\s+\w+\s+\d{4}\s*r\.\s*)?o\s+zmianie\s", re.I)
 DAWNE_BRZMIENIE_RE = re.compile(r"w\s+brzmieniu\s+(?:obowiązującym\s+)?(?:do|przed|sprzed)\s", re.I)
+WYKONANY_RE = re.compile(r"wprowadza\s+się|otrzymuj\w+\s+brzmienie|dodaje\s+się|skreśla\s+się|uchyla\s+się|zastępuje\s+się|wchodz\w+\s+w\s+życie", re.I)
 ID_RE = re.compile(r"(?:^|-)(arti|pass|para|pint|lett|tire)_([^-]+)")
 
 
@@ -101,6 +102,16 @@ class Zmiany:
             self._ops[k] = polecenia.wyciagnij(self.wezly(nowela), cel)[0] if cel and self.wezly(nowela) else []
         return self._ops[k]
 
+    def tekst(self, eli: str, przepis: tuple) -> str:
+        """Tekst przepisu aktu (bez jednostek podrzednych) razem z poczatkiem jego artykulu; "" gdy brak HTML."""
+        def szukaj(wezly):
+            for w in wezly:
+                s = sciezka_wezla(w.get("id") or "")
+                if s and (s == przepis or s == przepis[:1]):
+                    yield w.get("tekst") or ""
+                yield from szukaj(w.get("dzieci") or [])
+        return " ".join(szukaj(self.wezly(eli)))
+
     def _odniesienia(self, eli: str, rodzaj: str) -> list:
         return [x for x in (self.meta(eli).get("references") or {}).get(rodzaj, []) if x.get("id")]
 
@@ -137,8 +148,11 @@ class Zmiany:
         if nowela:
             return f"zmieniony po wyroku ustawą {nowela}"
         cele = self.cele_zmieniajace(eli, przepis)
-        if not cele:  # przepis ustawy zmieniajacej, ktory niczego dzis obowiazujacego nie wprowadza (przejsciowy, wejscie w zycie)
-            return "przepis ustawy zmieniającej: wykonany" if USTAWA_ZMIENIAJACA_RE.search(self.meta(eli).get("title") or "") else None
+        if not cele:
+            # przepis zmieniajacy albo o wejsciu w zycie, ktorego celu nie umiemy wskazac: wykonal sie raz. Przepis przejsciowy ustawy
+            # zmieniajacej zostaje, bo moze nadal dzialac (DU/2012/1548 art. 11)
+            zmienia = USTAWA_ZMIENIAJACA_RE.search(self.meta(eli).get("title") or "") and WYKONANY_RE.search(self.tekst(eli, przepis))
+            return "przepis ustawy zmieniającej: wykonany" if zmienia else None
         nowele = [self.zmiana_po(u, j, data) for u, j in cele]
         if all(nowele):
             return (f"przepis zmieniający; jednostki w {', '.join(sorted({u for u, _ in cele}))} zmienione po wyroku "

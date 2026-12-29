@@ -202,3 +202,14 @@ def test_termin_innego_przepisu():
               "Do dnia 31 grudnia 2019 r. do ewidencji odpadów stosuje się przepisy dotychczasowe.",
               "Stawki te stosuje się do dnia 31 grudnia 2022 r.", "W latach 2018–2020 przepisy art. 14 stosuje się odpowiednio."):
         assert trafienia(t), t
+
+
+def test_uwagi_z_drugiego_przegladu(tmp_path):
+    from przeterminowanie import trafienia
+    for t in ("Niniejsza ustawa, z wyjątkiem art. 5, traci moc z dniem 31 grudnia 2019 r.", "Art. 7. Traci moc z dniem 31 grudnia 2019 r."):
+        assert trafienia(t), t
+    # "- rozporzadzeniem moze okreslic" to forma dzialania ministra, nie nazwa aktu, do ktorego nalezy art. 99
+    wew, _ = _obce(tmp_path, "### Art. 1. Zakres ustawy.\n### Art. 2. Zadania wykonuje:\n1) podmiot, o którym mowa w art. 99,\n"
+                   "2) minister – rozporządzeniem może określić tryb.\n")
+    assert wew == ["art. 99"]
+    assert not check_refs.PRZEJSCIOWY_SCISLE_RE.search("Zadania z art. 99 wykonuje się do czasu wydania decyzji.")

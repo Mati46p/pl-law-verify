@@ -13,7 +13,7 @@ import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from check_refs import adres, norm, PRZEJSCIOWY_RE, przejsciowy  # noqa: E402
+from check_refs import adres, norm, PRZEJSCIOWY_SCISLE_RE, przejsciowy  # noqa: E402
 from cel_w_zrodle import bez_kresek, rozbij_zakres  # noqa: E402
 from parse_act import KONCOWE_RE, parsuj, rodzice  # noqa: E402
 
@@ -281,7 +281,7 @@ def generuj_pelny(html: str, eli: str, title: str,
         elif rozbij_zakres(cel[-1][1], {a[-1][1] for a in istniejace if len(a) == len(cel) and a[:-1] == cel[:-1]
                                         and a[-1][0] == cel[-1][0]}, 2 if zgubione_kreski else 3):
             continue  # "ust. 1113" = "ust. 11–13" bez kreski: oba konce istnieja (#123)
-        elif any(r.search(teksty.get(x, "")) for x in [o["z"]] + rodzice(o["z"]) for r in (KONCOWE_RE, PRZEJSCIOWY_RE)):
+        elif any(r.search(teksty.get(x, "")) for x in [o["z"]] + rodzice(o["z"]) for r in (KONCOWE_RE, PRZEJSCIOWY_SCISLE_RE)):
             continue  # przepis przejsciowy. Sam miniony rok nie wystarcza: blad mogl byc od poczatku (DU/2022/2687 art. 6 ust. 7)
         else:
             zle.append(para)

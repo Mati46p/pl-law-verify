@@ -69,7 +69,7 @@ UCHYLONY_RE = re.compile(r"\(\s*uchylon[aey]\s*\)", _FL)
 # "Przepisy wykonawcze/umowy/decyzje zachowuja moc do dnia D", "art. 77a ustawy zmienianej traci moc z dniem D": data konczy moc
 # czego innego niz ten przepis; dotyczy tej jednostki tylko, gdy podmiotem jest wlasna ustawa albo rozporzadzenie (Refs #123)
 MOC_RE = re.compile(r"\b(?:trac(?:i|ą)|zachowuj(?:e|ą)|pozostaj(?:e|ą)\s+w)\s+moc", _FL)
-WLASNA_MOC_RE = re.compile(r"(?:^|[.;]\s|\s)(?:niniejsz\w+\s+)?(?:ustawa|rozporządzenie|dekret|przepis(?:\s+(?:ust\.|§)\s*\d+[a-z]*)?)(?:\s+niniejsz\w+)?\s*$|^\W*$", _FL)
+WLASNA_MOC_RE = re.compile(r"(?:^|[.;]\s|\s)(?:niniejsz\w+\s+)?(?:ustawa|rozporządzenie|dekret|przepis(?:\s+(?:ust\.|§)\s*\d+[a-z]*)?)(?:\s+niniejsz\w+)?(?:,\s+z\s+wyjątkiem[^;]*,)?\s*$|^(?:\s*(?:Art\.|§|ust\.)?\s*\d+[a-z]*\.)*\W*$", _FL)
 UMOWA_RE = re.compile(r"(?:^|[.;]\s+)(?:Umow|Decyzj|Zezwoleni|Plan|Program)\w*\b[^;]*$")
 # "ustawy z dnia ... o ... w latach 2004-2006": lata z tytulu ustawy; "ktorzy w latach 1994-1996 nabyli prawo": lata zdarzenia
 TYTUL_RE = re.compile(r"\bustaw\w*\s+(?:z\s+dnia|o)\s[^;:]*$", _FL)
