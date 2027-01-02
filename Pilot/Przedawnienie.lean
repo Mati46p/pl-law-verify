@@ -72,8 +72,8 @@ def koniecPoEgzekucji (w : PrzedStartem) (p : Poczatek) (platnosc srodek : Data)
   else if (koniecPodstawowy platnosc).nr < srodek.nr then koniecPodstawowy platnosc
   else koniecOdNowa p srodek
 
-/-- Koniec terminu po kolejnych środkach egzekucyjnych, podanych w kolejności dat. Środek po upływie
-terminu niczego nie zmienia. -/
+/-- Koniec terminu po kolejnych środkach egzekucyjnych, podanych w kolejności dat (model kolejności nie
+sprawdza, ani tego, że środek jest po terminie płatności). Środek po upływie terminu niczego nie zmienia. -/
 def koniecPoWielu (w : PrzedStartem) (p : Poczatek) (platnosc : Data) (srodki : List Data) : Data :=
   srodki.foldl (fun koniec s =>
     if s.r ≤ platnosc.r ∧ w = .bezSkutku then koniec
@@ -137,12 +137,54 @@ theorem upadlosc_w_roku_platnosci_nie_wydluza (p : Poczatek) (platnosc zakonczen
   have a2 := plusLat_nr_le 5 (nastepny zakonczenie)
   cases p <;> simp only [koniecOdNowa, dzienPoczatkowy] <;> omega
 
-/-- **Brak górnej granicy.** Dla każdego roku istnieje data środka egzekucyjnego, po której termin
-kończy się później: § 4 nie ogranicza liczby przerwań ani łącznego czasu. -/
-theorem przerwania_bez_granicy (p : Poczatek) (rok : Nat) :
-    ∃ srodek : Data, srodek.ok ∧ rok < (koniecOdNowa p srodek).r := by
-  refine ⟨⟨rok, 1, 1⟩, by simp [Data.ok, dniMiesiaca], ?_⟩
-  cases p <;> simp [koniecOdNowa, dzienPoczatkowy, nastepny, plusLat, dniMiesiaca]
+theorem nastepny_nr_przed_30 (x : Data) (h : x.ok) (g : x.nr < x.r * 10000 + 1230) :
+    (nastepny x).nr ≤ x.r * 10000 + 1230 := by
+  have hd := dniMiesiaca_le x.r x.m
+  obtain ⟨_, h2, _, h4⟩ := h
+  have h12 : x.m = 12 → dniMiesiaca x.r x.m = 31 := by intro e; simp [dniMiesiaca, e]
+  unfold nastepny Data.nr at *
+  split
+  · simp only; omega
+  · split
+    · simp only; omega
+    · have e : x.m = 12 := by omega
+      have := h12 e
+      omega
+
+/-- Środek z roku płatności zastosowany przed 30 grudnia przy odczycie literalnym termin **skraca**. -/
+theorem egzekucja_przed_startem_skraca (p : Poczatek) (platnosc srodek : Data)
+    (hs : srodek.ok) (hr : srodek.r = platnosc.r) (hg : srodek.nr < srodek.r * 10000 + 1230) :
+    (koniecPoEgzekucji .liczyOdNowa p platnosc srodek).nr < (koniecPodstawowy platnosc).nr := by
+  have hb : (koniecPodstawowy platnosc).nr = platnosc.r * 10000 + 51231 := by
+    rw [koniecPodstawowy_eq]; simp only [Data.nr]; omega
+  have hn := nastepny_nr_przed_30 srodek hs hg
+  have a1 := plusLat_nr_le 5 srodek
+  have a2 := plusLat_nr_le 5 (nastepny srodek)
+  unfold koniecPoEgzekucji
+  simp only [reduceCtorEq, and_false, ite_false]
+  split
+  · omega
+  · cases p <;> simp only [koniecOdNowa, dzienPoczatkowy] <;> omega
+
+/-- Środek egzekucyjny 1 stycznia każdego z `n` lat po roku płatności. -/
+def coRok (platnosc : Data) (n : Nat) : List Data :=
+  (List.range n).map (fun k => ⟨platnosc.r + 1 + k, 1, 1⟩)
+
+/-- **Brak górnej granicy.** Dla każdego podatku i każdego `n` ciąg `n` środków, po jednym w roku, przesuwa
+koniec terminu o `n` lat. Każdy kolejny środek dokłada rok, więc każdy trafia w biegnący jeszcze termin. -/
+theorem przerwania_bez_granicy (w : PrzedStartem) (p : Poczatek) (platnosc : Data) (n : Nat) :
+    (koniecPoWielu w p platnosc (coRok platnosc n)).r = platnosc.r + 5 + n := by
+  induction n with
+  | zero => simp [koniecPoWielu, coRok, koniecPodstawowy_eq]
+  | succ n ih =>
+    unfold koniecPoWielu coRok at *
+    rw [List.range_succ, List.map_append, List.foldl_append]
+    simp only [List.map_cons, List.map_nil, List.foldl_cons, List.foldl_nil]
+    generalize List.foldl _ _ _ = k at ih ⊢
+    have h1 : ¬ (platnosc.r + 1 + n ≤ platnosc.r ∧ w = .bezSkutku) := by omega
+    have h2 : ¬ (k.nr < (Data.mk (platnosc.r + 1 + n) 1 1).nr) := by simp only [Data.nr]; omega
+    rw [ite_eq_right h1, ite_eq_right h2]
+    cases p <;> simp [koniecOdNowa, dzienPoczatkowy, nastepny, plusLat, dniMiesiaca] <;> omega
 
 /-! ## § 6 i § 7: kiedy kończy się zawieszenie -/
 
@@ -213,16 +255,19 @@ Podatki płatne w latach 2005–2013, skuteczne środki egzekucyjne 16.12.2013 i
 zobowiązania za przedawnione. Dokładnej daty upływu sąd nie podał, więc test sprawdza tylko zgodność
 z rozstrzygnięciem. Dzień płatności w roku nie ma znaczenia (§ 1), wpisany jest 31 grudnia. -/
 
--- rok 2013: środek z 16.12.2013 wyprzedza start biegu, a mimo to każdy odczyt daje przedawnienie przed orzeczeniem
-example : ∀ w ∈ [PrzedStartem.liczyOdNowa, .bezSkutku], ∀ p ∈ [Poczatek.dzienNastepny, .dzienZdarzenia],
-    (koniecPoWielu w p ⟨2013, 12, 31⟩ [⟨2013, 12, 16⟩, ⟨2016, 4, 6⟩]).nr < (Data.mk 2024 11 4).nr := by decide
--- tytuły z 2012 r. bez egzekucji: koniec 31.12.2017
+-- lata 2008–2013: każdy odczyt daje przedawnienie przed orzeczeniem; dla 2013 środek z 16.12.2013 wyprzedza start
+-- biegu. Lata 2005–2007 pominięte: termin skończyłby się przed 2013 r., a wcześniejszych środków orzeczenie nie podaje.
+example : ∀ rok ∈ [2008, 2009, 2010, 2011, 2012, 2013], ∀ w ∈ [PrzedStartem.liczyOdNowa, .bezSkutku],
+    ∀ p ∈ [Poczatek.dzienNastepny, .dzienZdarzenia],
+    (koniecPoWielu w p ⟨rok, 12, 31⟩ [⟨2013, 12, 16⟩, ⟨2016, 4, 6⟩]).nr < (Data.mk 2024 11 4).nr := by decide
+-- dwa tytuły z 2012 r. bez egzekucji: koniec 31.12.2017, także przed orzeczeniem
 example : koniecPoWielu .bezSkutku .dzienNastepny ⟨2012, 12, 31⟩ [] = ⟨2017, 12, 31⟩ := by decide
 -- bez środka z 2016 r. odczyty dałyby różne daty: 17.12.2018 albo 31.12.2018
 example : koniecPoWielu .liczyOdNowa .dzienNastepny ⟨2013, 12, 31⟩ [⟨2013, 12, 16⟩] = ⟨2018, 12, 17⟩ := by decide
 example : koniecPoWielu .bezSkutku .dzienNastepny ⟨2013, 12, 31⟩ [⟨2013, 12, 16⟩] = ⟨2018, 12, 31⟩ := by decide
 
 #print axioms egzekucja_przed_startem_nie_wydluza
+#print axioms egzekucja_przed_startem_skraca
 #print axioms upadlosc_w_roku_platnosci_nie_wydluza
 #print axioms przerwania_bez_granicy
 #print axioms spor_tylko_o_zarzadzenie

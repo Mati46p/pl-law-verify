@@ -64,3 +64,10 @@ def test_numery_linii_zachowane_po_komentarzu_blokowym(tmp_path, capsys):
 
 def test_repo_bez_trafien():
     assert audit_lean.main([audit_lean.KORZEN.as_posix()]) == 0
+
+
+def test_katalog_pilot_jest_sprawdzany(tmp_path, capsys):
+    (tmp_path / "Pilot").mkdir()
+    (tmp_path / "Pilot" / "B.lean").write_text("def b := sorry\n", encoding="utf-8")
+    assert audit_lean.main([str(tmp_path)]) == 1
+    assert "Pilot/B.lean:1: sorry" in capsys.readouterr().out
