@@ -1,0 +1,731 @@
+{
+ "opis": "Daty z orzeczeń sądów administracyjnych: „biegnie na nowo od [start]” i podany koniec terminu. Wyciąg automatyczny (tools/pilot_sprawy.py), liczył sąd, organ albo strona. Zbiór: overthelex/pl-court-decisions, CC BY 4.0.",
+ "sprawy": [
+  {
+   "start": "2001-01-26",
+   "zdarzenie": "2001-01-25",
+   "koniec": "2006-01-26",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-15764-data_28",
+     "sad": "Naczelny Sąd Administracyjny",
+     "data": "2009-09-16"
+    }
+   ]
+  },
+  {
+   "start": "2001-06-05",
+   "zdarzenie": "2001-06-04",
+   "koniec": "2006-06-05",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-15764-data_28",
+     "sad": "Naczelny Sąd Administracyjny",
+     "data": "2009-09-16"
+    }
+   ]
+  },
+  {
+   "start": "2001-08-14",
+   "zdarzenie": "2001-08-13",
+   "koniec": "2006-08-14",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-40514-data_44",
+     "sad": "Naczelny Sąd Administracyjny",
+     "data": "2010-09-30"
+    },
+    {
+     "id": "hf-pl-nsa-3361-data_8",
+     "sad": "Wojewódzki Sąd Administracyjny w Gdańsku",
+     "data": "2009-01-27"
+    }
+   ]
+  },
+  {
+   "start": "2001-11-14",
+   "zdarzenie": "2001-11-13",
+   "koniec": "2006-11-14",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-5527-data_42",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2014-07-22"
+    }
+   ]
+  },
+  {
+   "start": "2002-05-01",
+   "zdarzenie": "2002-04-30",
+   "koniec": "2007-05-01",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-8614-data_23",
+     "sad": "Naczelny Sąd Administracyjny",
+     "data": "2013-09-26"
+    }
+   ]
+  },
+  {
+   "start": "2003-11-26",
+   "zdarzenie": "2003-11-25",
+   "koniec": "2008-11-25",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-12735-data_15",
+     "sad": "Naczelny Sąd Administracyjny",
+     "data": "2013-01-25"
+    },
+    {
+     "id": "hf-pl-nsa-19609-data_23",
+     "sad": "Wojewódzki Sąd Administracyjny w Gdańsku",
+     "data": "2012-02-07"
+    }
+   ]
+  },
+  {
+   "start": "2003-12-31",
+   "zdarzenie": "2003-12-30",
+   "koniec": "2008-12-31",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-14065-data_3",
+     "sad": "Wojewódzki Sąd Administracyjny we Wrocławiu",
+     "data": "2011-10-20"
+    }
+   ]
+  },
+  {
+   "start": "2004-03-13",
+   "zdarzenie": "2004-03-12",
+   "koniec": "2009-03-13",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-41520-data_32",
+     "sad": "Wojewódzki Sąd Administracyjny w Bydgoszczy",
+     "data": "2010-04-27"
+    }
+   ]
+  },
+  {
+   "start": "2004-12-07",
+   "zdarzenie": "2004-12-06",
+   "koniec": "2009-12-06",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-48654-data_0",
+     "sad": "Wojewódzki Sąd Administracyjny w Olsztynie",
+     "data": "2011-05-12"
+    }
+   ]
+  },
+  {
+   "start": "2005-04-22",
+   "zdarzenie": "2005-04-21",
+   "koniec": "2010-04-22",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-22658-data_20",
+     "sad": "Wojewódzki Sąd Administracyjny w Łodzi",
+     "data": "2012-05-23"
+    }
+   ]
+  },
+  {
+   "start": "2005-07-21",
+   "zdarzenie": "2005-07-20",
+   "koniec": "2010-07-21",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-1977-data_18",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2015-04-22"
+    }
+   ]
+  },
+  {
+   "start": "2005-11-01",
+   "zdarzenie": "2005-10-31",
+   "koniec": "2010-11-02",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-1188-data_23",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2011-10-25"
+    }
+   ]
+  },
+  {
+   "start": "2005-12-15",
+   "zdarzenie": "2005-12-14",
+   "koniec": "2010-12-15",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-6466-data_23",
+     "sad": "Wojewódzki Sąd Administracyjny w Kielcach",
+     "data": "2009-01-15"
+    },
+    {
+     "id": "hf-pl-nsa-49055-data_30",
+     "sad": "Naczelny Sąd Administracyjny",
+     "data": "2010-09-02"
+    }
+   ]
+  },
+  {
+   "start": "2006-01-10",
+   "zdarzenie": "2006-01-09",
+   "koniec": "2011-01-10",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-44266-data_24",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2012-09-14"
+    },
+    {
+     "id": "hf-pl-nsa-9980-data_22",
+     "sad": "Naczelny Sąd Administracyjny",
+     "data": "2013-11-21"
+    }
+   ]
+  },
+  {
+   "start": "2006-02-01",
+   "zdarzenie": "2006-01-31",
+   "koniec": "2011-02-01",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-4018-data_2",
+     "sad": "Wojewódzki Sąd Administracyjny w Krakowie",
+     "data": "2011-10-26"
+    }
+   ]
+  },
+  {
+   "start": "2006-06-29",
+   "zdarzenie": "2006-06-28",
+   "koniec": "2011-06-29",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-19611-data_30",
+     "sad": "Naczelny Sąd Administracyjny",
+     "data": "2013-11-15"
+    },
+    {
+     "id": "hf-pl-nsa-29677-data_30",
+     "sad": "Wojewódzki Sąd Administracyjny w Gliwicach",
+     "data": "2014-05-26"
+    }
+   ]
+  },
+  {
+   "start": "2006-08-25",
+   "zdarzenie": "2006-08-24",
+   "koniec": "2011-08-24",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-4071-data_11",
+     "sad": "Wojewódzki Sąd Administracyjny w Łodzi",
+     "data": "2013-11-06"
+    }
+   ]
+  },
+  {
+   "start": "2007-01-23",
+   "zdarzenie": "2007-01-22",
+   "koniec": "2012-01-23",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-49963-data_13",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2013-09-20"
+    }
+   ]
+  },
+  {
+   "start": "2008-02-06",
+   "zdarzenie": "2008-02-05",
+   "koniec": "2013-02-06",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-26108-data_30",
+     "sad": "Wojewódzki Sąd Administracyjny w Szczecinie",
+     "data": "2013-11-20"
+    },
+    {
+     "id": "hf-pl-nsa-40211-data_3",
+     "sad": "Naczelny Sąd Administracyjny",
+     "data": "2016-04-07"
+    }
+   ]
+  },
+  {
+   "start": "2008-11-25",
+   "zdarzenie": "2008-11-24",
+   "koniec": "2013-11-24",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-30072-data_30",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2020-08-06"
+    }
+   ]
+  },
+  {
+   "start": "2008-12-03",
+   "zdarzenie": "2008-12-02",
+   "koniec": "2013-12-03",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-26459-data_28",
+     "sad": "Wojewódzki Sąd Administracyjny we Wrocławiu",
+     "data": "2011-02-14"
+    }
+   ]
+  },
+  {
+   "start": "2009-12-23",
+   "zdarzenie": "2009-12-22",
+   "koniec": "2014-12-23",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-16778-data_38",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2017-02-28"
+    }
+   ]
+  },
+  {
+   "start": "2010-06-18",
+   "zdarzenie": "2010-06-17",
+   "koniec": "2015-06-18",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-26568-data_2",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2016-11-23"
+    }
+   ]
+  },
+  {
+   "start": "2010-08-13",
+   "zdarzenie": "2010-08-12",
+   "koniec": "2015-08-13",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-6293-data_32",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2016-03-23"
+    }
+   ]
+  },
+  {
+   "start": "2010-09-24",
+   "zdarzenie": "2010-09-23",
+   "koniec": "2015-09-25",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-20276-data_11",
+     "sad": "Wojewódzki Sąd Administracyjny w Poznaniu",
+     "data": "2019-02-14"
+    }
+   ]
+  },
+  {
+   "start": "2010-10-11",
+   "zdarzenie": "2010-10-10",
+   "koniec": "2015-10-13",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-36403-data_31",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2016-03-23"
+    }
+   ]
+  },
+  {
+   "start": "2010-11-18",
+   "zdarzenie": "2010-11-17",
+   "koniec": "2015-11-18",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-2330-data_38",
+     "sad": "Naczelny Sąd Administracyjny",
+     "data": "2017-01-10"
+    }
+   ]
+  },
+  {
+   "start": "2012-01-17",
+   "zdarzenie": "2012-01-16",
+   "koniec": "2017-01-17",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-12823-data_3",
+     "sad": "Wojewódzki Sąd Administracyjny we Wrocławiu",
+     "data": "2019-11-13"
+    }
+   ]
+  },
+  {
+   "start": "2012-04-20",
+   "zdarzenie": "2012-04-19",
+   "koniec": "2017-04-20",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-36969-data_13",
+     "sad": "Naczelny Sąd Administracyjny",
+     "data": "2018-08-03"
+    }
+   ]
+  },
+  {
+   "start": "2012-09-04",
+   "zdarzenie": "2012-09-03",
+   "koniec": "2017-09-04",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-17287-data_17",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2014-01-15"
+    }
+   ]
+  },
+  {
+   "start": "2012-09-11",
+   "zdarzenie": "2012-09-10",
+   "koniec": "2017-09-11",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-29970-data_8",
+     "sad": "Wojewódzki Sąd Administracyjny w Łodzi",
+     "data": "2013-12-03"
+    }
+   ]
+  },
+  {
+   "start": "2012-10-09",
+   "zdarzenie": "2012-10-08",
+   "koniec": "2017-10-08",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-40576-data_2",
+     "sad": "Wojewódzki Sąd Administracyjny w Łodzi",
+     "data": "2016-07-05"
+    }
+   ]
+  },
+  {
+   "start": "2012-10-27",
+   "zdarzenie": "2012-10-26",
+   "koniec": "2017-10-27",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-8462-data_5",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2018-06-05"
+    }
+   ]
+  },
+  {
+   "start": "2013-05-03",
+   "zdarzenie": "2013-05-02",
+   "koniec": "2018-05-04",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-36534-data_22",
+     "sad": "Wojewódzki Sąd Administracyjny w Gdańsku",
+     "data": "2019-02-20"
+    }
+   ]
+  },
+  {
+   "start": "2013-05-30",
+   "zdarzenie": "2013-05-29",
+   "koniec": "2018-05-30",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-25663-data_38",
+     "sad": "Wojewódzki Sąd Administracyjny w Lublinie",
+     "data": "2017-01-13"
+    }
+   ]
+  },
+  {
+   "start": "2013-11-19",
+   "zdarzenie": "2013-11-18",
+   "koniec": "2018-11-19",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-2728-data_6",
+     "sad": "Wojewódzki Sąd Administracyjny w Bydgoszczy",
+     "data": "2015-12-16"
+    }
+   ]
+  },
+  {
+   "start": "2014-06-12",
+   "zdarzenie": "2014-06-11",
+   "koniec": "2019-06-12",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-4216-data_11",
+     "sad": "Wojewódzki Sąd Administracyjny w Krakowie",
+     "data": "2020-01-29"
+    }
+   ]
+  },
+  {
+   "start": "2014-09-12",
+   "zdarzenie": "2014-09-11",
+   "koniec": "2019-09-12",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-15209-data_15",
+     "sad": "Wojewódzki Sąd Administracyjny w Opolu",
+     "data": "2022-03-30"
+    }
+   ]
+  },
+  {
+   "start": "2014-10-18",
+   "zdarzenie": "2014-10-17",
+   "koniec": "2019-10-18",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-15124-data_8",
+     "sad": "Wojewódzki Sąd Administracyjny w Gliwicach",
+     "data": "2022-01-28"
+    }
+   ]
+  },
+  {
+   "start": "2015-05-13",
+   "zdarzenie": "2015-05-12",
+   "koniec": "2020-05-13",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-23528-data_28",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2022-04-20"
+    }
+   ]
+  },
+  {
+   "start": "2015-10-28",
+   "zdarzenie": "2015-10-27",
+   "koniec": "2020-10-27",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-40280-data_39",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2023-05-11"
+    }
+   ]
+  },
+  {
+   "start": "2016-02-11",
+   "zdarzenie": "2016-02-10",
+   "koniec": "2021-02-11",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-45595-data_14",
+     "sad": "Wojewódzki Sąd Administracyjny w Lublinie",
+     "data": "2022-11-16"
+    }
+   ]
+  },
+  {
+   "start": "2016-02-23",
+   "zdarzenie": "2016-02-22",
+   "koniec": "2021-02-23",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-17983-data_13",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2021-09-28"
+    }
+   ]
+  },
+  {
+   "start": "2016-02-24",
+   "zdarzenie": "2016-02-23",
+   "koniec": "2021-02-24",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-47159-data_42",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2021-03-25"
+    }
+   ]
+  },
+  {
+   "start": "2016-03-01",
+   "zdarzenie": "2016-02-29",
+   "koniec": "2021-03-01",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-9959-data_12",
+     "sad": "Naczelny Sąd Administracyjny",
+     "data": "2021-08-18"
+    }
+   ]
+  },
+  {
+   "start": "2016-03-03",
+   "zdarzenie": "2016-03-02",
+   "koniec": "2021-03-03",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-15282-data_20",
+     "sad": "Wojewódzki Sąd Administracyjny w Opolu",
+     "data": "2020-12-10"
+    }
+   ]
+  },
+  {
+   "start": "2018-01-24",
+   "zdarzenie": "2018-01-23",
+   "koniec": "2023-01-24",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-41654-data_12",
+     "sad": "Wojewódzki Sąd Administracyjny w Olsztynie",
+     "data": "2022-10-13"
+    }
+   ]
+  },
+  {
+   "start": "2018-02-09",
+   "zdarzenie": "2018-02-08",
+   "koniec": "2023-02-08",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-2262-data_14",
+     "sad": "Wojewódzki Sąd Administracyjny w Lublinie",
+     "data": "2019-03-08"
+    }
+   ]
+  },
+  {
+   "start": "2018-11-14",
+   "zdarzenie": "2018-11-13",
+   "koniec": "2023-11-14",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-44648-data_5",
+     "sad": "Wojewódzki Sąd Administracyjny w Krakowie",
+     "data": "2020-08-05"
+    }
+   ]
+  },
+  {
+   "start": "2019-04-11",
+   "zdarzenie": "2019-04-10",
+   "koniec": "2024-04-10",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-40280-data_39",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2023-05-11"
+    }
+   ]
+  },
+  {
+   "start": "2019-09-11",
+   "zdarzenie": "2019-09-10",
+   "koniec": "2024-09-11",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-6425-data_33",
+     "sad": "Wojewódzki Sąd Administracyjny w Lublinie",
+     "data": "2022-11-16"
+    }
+   ]
+  },
+  {
+   "start": "2021-09-07",
+   "zdarzenie": "2021-09-06",
+   "koniec": "2026-09-06",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-40280-data_39",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2023-05-11"
+    }
+   ]
+  },
+  {
+   "start": "2021-12-16",
+   "zdarzenie": "2021-12-15",
+   "koniec": "2026-12-15",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-40280-data_39",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2023-05-11"
+    }
+   ]
+  },
+  {
+   "start": "2022-02-22",
+   "zdarzenie": "2022-02-21",
+   "koniec": "2027-02-22",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-9836-data_42",
+     "sad": "Wojewódzki Sąd Administracyjny w Łodzi",
+     "data": "2023-06-28"
+    }
+   ]
+  },
+  {
+   "start": "2022-04-01",
+   "zdarzenie": "2022-03-31",
+   "koniec": "2027-03-31",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-40280-data_39",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2023-05-11"
+    }
+   ]
+  },
+  {
+   "start": "2022-07-16",
+   "zdarzenie": "2022-07-15",
+   "koniec": "2027-07-15",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-40280-data_39",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2023-05-11"
+    }
+   ]
+  },
+  {
+   "start": "2022-09-10",
+   "zdarzenie": "2022-09-09",
+   "koniec": "2027-09-09",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-40280-data_39",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2023-05-11"
+    }
+   ]
+  },
+  {
+   "start": "2022-09-30",
+   "zdarzenie": "2022-09-29",
+   "koniec": "2027-09-29",
+   "orzeczenia": [
+    {
+     "id": "hf-pl-nsa-40280-data_39",
+     "sad": "Wojewódzki Sąd Administracyjny w Warszawie",
+     "data": "2023-05-11"
+    }
+   ]
+  }
+ ]
+}

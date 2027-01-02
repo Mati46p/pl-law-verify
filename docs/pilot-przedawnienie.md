@@ -15,10 +15,33 @@ Model: `Pilot/Przedawnienie.lean`.
 
 Ostatni punkt odtwarza spór z uchwały NSA III FPS 4/24. Uchwała była znana przed zapisaniem modelu, więc to nie jest samodzielne wykrycie. Treść uchwały znamy z omówienia prasowego.
 
+## Zderzenie z orzecznictwem
+
+Trzy twierdzenia trafiają w spory, które sądy naprawdę rozstrzygały. Żaden nie jest nowym odkryciem.
+
+| Twierdzenie | Orzecznictwo |
+|---|---|
+| `egzekucja_przed_startem_skraca` | WSA w Warszawie, 14.09.2012 (`hf-pl-nsa-29716-data_22`): przerwanie przed startem biegu prowadziłoby do przedawnienia wcześniejszego niż z § 1, więc bieg „nie został przerwany”. Tak samo WSA w Warszawie 2.12.2009. To odczyt `bezSkutku`; luka w § 4 jest więc domykana wykładnią. |
+| `przerwania_bez_granicy` | TK, P 26/10 (za cytatem w wyroku z 14.09.2012): brak końcowego terminu jest zgodny z art. 2 Konstytucji. |
+| `spor_tylko_o_zarzadzenie` | NSA, III FPS 4/24 (za omówieniem prasowym). |
+
+**Dzień końcowy po przerwaniu.** Art. 12 § 4 nie rozstrzyga, który dzień jest początkowy, i w orzeczeniach widać oba sposoby liczenia.
+58 różnych par dat z 64 orzeczeń (`results/pilot_sprawy.json`), policzone w `Pilot/Sprawy.lean`:
+
+| Wynik | Par |
+|---|---:|
+| 5 lat od dnia po zdarzeniu (`dzienNastepny`) | 40 |
+| 5 lat od dnia zdarzenia (`dzienZdarzenia`), o dzień krócej | 14 |
+| żaden z odczytów | 4 |
+
+Z czterech niewyjaśnionych jedną tłumaczy dzień wolny (3.05.2018, art. 12 § 5), którego model nie zna. Trzy pozostałe (koniec o 1–2 dni
+później) mogą być błędem rachunku w orzeczeniu albo brakiem w modelu; nie sprawdziliśmy tego.
+
+Wyciąg jest automatyczny, z próby 1,01 mln wierszy, a datę liczył sąd, organ albo strona. Liczb nie można czytać jako linii orzeczniczej.
+
 ## Czego nie wiadomo
 
-- Czy luka w § 4 jest wadą prawa: nie znaleźliśmy orzeczenia, które ją rozstrzyga. Rozsądny odczyt („nie można przerwać biegu, który się nie zaczął”) ją usuwa.
-- Który dzień jest „początkowym dniem terminu” po przerwaniu (art. 12 § 4); model trzyma oba odczyty.
+- Który dzień jest „początkowym dniem terminu” po przerwaniu (art. 12 § 4); model trzyma oba odczyty, a orzeczenia są podzielone.
 - Model zapisał jeden czytający (model językowy). Prawnik go nie sprawdzał.
 - Długości zawieszeń (§ 2, § 6), § 1a, § 1b, § 8 oraz art. 68, 70a i 70e nie są zapisane.
 
@@ -26,11 +49,11 @@ Ostatni punkt odtwarza spór z uchwały NSA III FPS 4/24. Uchwała była znana p
 
 | Kryterium | Stan 2027-01-02 |
 |---|---|
-| Co najmniej 10 spraw z kompletem dat, model zgodny z każdą | 1 z 10 (SAOS 517012), zgodna z rozstrzygnięciem; sąd nie podał dokładnej daty |
+| Co najmniej 10 spraw z kompletem dat, model zgodny z każdą | dat wystarcza (58), zgodnych 54, czyli warunek **niespełniony**, dopóki 3 rozbieżności nie są wyjaśnione |
 | Drugi, niezależny zapis tych samych przepisów daje te same wyniki | spełnione dla § 1 i § 4: 3360 z 3360 dat (3000 losowych, 360 brzegowych) przy tym samym odczycie; drugi zapis też robił model |
-| Prawnik potwierdza zapis i ocenia lukę w § 4 | nie zrobione |
+| Prawnik potwierdza zapis | nie zrobione |
 
 Jedna niezgodność, której nie tłumaczy jawny parametr odczytu, oznacza błąd zapisu. Jeśli nie da się jej usunąć bez dopasowania modelu do
 pojedynczej sprawy, kończymy wątek Lean.
 
-Źródło spraw: lokalny zbiór orzeczeń to w przeszukanej części (370 tys.) wyłącznie sądy powszechne, a baza NSA odrzucała połączenia 2027-01-02.
+Źródło spraw: lokalny zbiór overthelex/pl-court-decisions (ok. 1,8 mln orzeczeń sądów administracyjnych), wyciąg `tools/pilot_sprawy.py`.
