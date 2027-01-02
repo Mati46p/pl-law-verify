@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Audyt Lean: szuka zakazanych słów w kodzie PlLaw/**/*.lean.
+"""Audyt Lean: szuka zakazanych słów w kodzie PlLaw/**/*.lean i Pilot/**/*.lean.
 
 Przed szukaniem usuwa komentarze (`--` do końca linii, `/- ... -/` z zagnieżdżeniem)
 i literały stringów, więc `sorry` w komentarzu nie jest błędem, a `sorry` w kodzie jest.
@@ -86,7 +86,7 @@ def skanuj(plik: pathlib.Path) -> list[tuple[int, str]]:
 
 def main(argv: list[str]) -> int:
     korzen = pathlib.Path(argv[0]).resolve() if argv else KORZEN
-    pliki = sorted((korzen / "PlLaw").rglob("*.lean"))
+    pliki = sorted(p for k in ("PlLaw", "Pilot") for p in (korzen / k).rglob("*.lean"))
     znaleziska = 0
     with ThreadPoolExecutor(8) as watki:  # ponad 20 tys. malych plikow: czas to otwieranie, nie skan (#113)
         for plik, trafienia in zip(pliki, watki.map(skanuj, pliki)):

@@ -39,6 +39,9 @@ jobs:
             .lake
             ~/.elan/toolchains
           key: lake-${{ runner.os }}-${{ hashFiles('lean-toolchain', 'lakefile.toml', 'lake-manifest.json') }}
+      - name: Pilot (przedawnienie)
+        if: steps.bramka.outcome == 'success'
+        run: lake build Pilot
       - name: Przebieg
         if: steps.bramka.outcome == 'success'
         run: ./run.sh --samples
