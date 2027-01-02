@@ -34,8 +34,18 @@ Trzy twierdzenia trafiają w spory, które sądy naprawdę rozstrzygały. Żaden
 | 5 lat od dnia zdarzenia (`dzienZdarzenia`), o dzień krócej | 14 |
 | żaden z odczytów | 4 |
 
-Z czterech niewyjaśnionych jedną tłumaczy dzień wolny (3.05.2018, art. 12 § 5), którego model nie zna. Trzy pozostałe (koniec o 1–2 dni
-później) mogą być błędem rachunku w orzeczeniu albo brakiem w modelu; nie sprawdziliśmy tego.
+Cztery niewyjaśnione pary sprawdzone w tekstach orzeczeń:
+
+| Koniec | Kto liczył | Wyjaśnienie |
+|---|---|---|
+| 4.05.2018 | organ, przyjęte przez WSA w Gdańsku | 3 maja to dzień wolny; powód podany wprost |
+| 2.11.2010 | strona, przyjęte przez WSA w Warszawie | 1 listopada to dzień wolny; data pasuje, powodu w tekście nie ma |
+| 25.09.2015 | organ | brak: 24.09.2015 był czwartkiem; wygląda na błąd rachunku o dzień |
+| 13.10.2015 | organ | brak: nawet z przesunięciem z niedzieli wychodzi 12.10.2015; WSA w innym miejscu liczył bieg od innej daty |
+
+**Brak w modelu:** przesunięcie z dnia wolnego (art. 12 § 5). Przepis mówi o terminie „do wykonania czynności”, więc nie jest pewne, czy
+obejmuje przedawnienie. W zbiorze pasuje do 2 par, a w 5 innych koniec wypadł w dzień wolny i nikt go nie przesunął. To trzecie miejsce
+niejasne; w modelu powinno być osobnym parametrem.
 
 Wyciąg jest automatyczny, z próby 1,01 mln wierszy, a datę liczył sąd, organ albo strona. Liczb nie można czytać jako linii orzeczniczej.
 
@@ -49,7 +59,7 @@ Wyciąg jest automatyczny, z próby 1,01 mln wierszy, a datę liczył sąd, orga
 
 | Kryterium | Stan 2027-01-02 |
 |---|---|
-| Co najmniej 10 spraw z kompletem dat, model zgodny z każdą | dat wystarcza (58), zgodnych 54, czyli warunek **niespełniony**, dopóki 3 rozbieżności nie są wyjaśnione |
+| Co najmniej 10 spraw z kompletem dat, model zgodny z każdą | 54 z 58 zgodne; 2 dalsze po dodaniu art. 12 § 5 (jeszcze nie w Lean); 2 to rachunki organu bez wyjaśnienia. Warunek dosłownie **niespełniony** |
 | Drugi, niezależny zapis tych samych przepisów daje te same wyniki | spełnione dla § 1 i § 4: 3360 z 3360 dat (3000 losowych, 360 brzegowych) przy tym samym odczycie; drugi zapis też robił model |
 | Prawnik potwierdza zapis | nie zrobione |
 
